@@ -1,0 +1,54 @@
+{
+  "lesson_id": "pl-a2-64a-kogo-z-kim",
+  "exercise_type": "true-false",
+  "title": "Jak na egzaminie",
+  "instruction": "Czytanie w formacie egzaminu.",
+  "estimated_minutes": 8,
+  "blocks": [
+    {
+      "block_id": "e1",
+      "exam_skill": "czytanie",
+      "exercise_type": "true-false",
+      "title": "Czytanie: prawda czy fałsz?",
+      "instruction": "Odpowiadaj tylko na podstawie tekstu „Sobota z mamą”.",
+      "items": [
+        {
+          "id": "e1-1",
+          "statement": "Rano mama idzie do sklepu po chleb i mleko.",
+          "answer": true,
+          "explanation": "„Olu, idę po chleb i po mleko.”"
+        },
+        {
+          "id": "e1-2",
+          "statement": "Olena i mama jadą na Kazimierz autobusem.",
+          "answer": false,
+          "explanation": "Jadą tramwajem."
+        },
+        {
+          "id": "e1-3",
+          "statement": "Mama kupuje bukiet, bo pani Agnieszka zaprosiła je na obiad.",
+          "answer": true,
+          "explanation": "Obiad jest w niedzielę u pani Agnieszki."
+        },
+        {
+          "id": "e1-4",
+          "statement": "Mama kupuje małą lampę.",
+          "answer": false,
+          "explanation": "Pyta o cenę, ale nie kupuje — lampa jest za droga."
+        },
+        {
+          "id": "e1-5",
+          "statement": "Bartek to kolega Tomka ze studiów.",
+          "answer": true,
+          "explanation": "„To Bartek, mój kolega ze studiów.”"
+        },
+        {
+          "id": "e1-6",
+          "statement": "Latem mama chce przyjechać do Krakowa sama.",
+          "answer": false,
+          "explanation": "Chce przyjechać z tatą."
+        }
+      ]
+    }
+  ]
+}

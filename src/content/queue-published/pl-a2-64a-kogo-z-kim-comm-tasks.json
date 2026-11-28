@@ -1,0 +1,110 @@
+{
+  "lesson_id": "pl-a2-64a-kogo-z-kim",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: dzień z gościem",
+  "instruction": "Odwróć kartę, przeczytaj sytuację i odegraj rozmowę. Potem zamieńcie się rolami.",
+  "estimated_minutes": 14,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Plan na niedzielę",
+      "back_scenario": "Najpierw przeczytaj przykładową rozmowę pod kartą. Potem Twoja kolej: do Ciebie przyjeżdża gość (nauczyciel). Zaplanujcie razem niedzielę w Twoim mieście.",
+      "back_checklist": [
+        "Zaproś gościa: Zapraszam cię na… · Masz ochotę na…?",
+        "Powiedz, czym pojedziecie: tramwajem, autobusem, pieszo…",
+        "Powiedz, z kim się spotkacie: z moją siostrą, z kolegą…",
+        "Umów miejsce: Spotkajmy się przed… / pod…",
+        "Podziękuj: Dziękuję za…"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Kasia",
+          "voice": "W2",
+          "line": "Olena, co robicie z mamą w niedzielę?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "W1",
+          "line": "Rano idziemy na spacer nad Wisłę."
+        },
+        {
+          "speaker": "Kasia",
+          "voice": "W2",
+          "line": "A potem?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "W1",
+          "line": "Potem jedziemy tramwajem do Nowej Huty. Mama interesuje się architekturą."
+        },
+        {
+          "speaker": "Kasia",
+          "voice": "W2",
+          "line": "Super! Macie ochotę na obiad z nami? Zapraszam was na pierogi."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "W1",
+          "line": "Bardzo dziękuję za zaproszenie! O której?"
+        },
+        {
+          "speaker": "Kasia",
+          "voice": "W2",
+          "line": "O czwartej. Przyjdę po was na przystanek."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "W1",
+          "line": "Świetnie. Mama ma dla ciebie mały prezent ze Lwowa."
+        },
+        {
+          "speaker": "Kasia",
+          "voice": "W2",
+          "line": "Naprawdę? Nie trzeba!"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "W1",
+          "line": "Trzeba, trzeba. To ręcznie malowany kubek."
+        },
+        {
+          "speaker": "Kasia",
+          "voice": "W2",
+          "line": "Piękny! Będę piła z niego kawę z mlekiem."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "W1",
+          "line": "To do zobaczenia w niedzielę na przystanku!"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Kim jest i z kim mieszka?",
+      "back_scenario": "Opowiedz o jednej osobie z Twojej rodziny albo o przyjacielu. Rozmówca zadaje pytania.",
+      "back_checklist": [
+        "Kim jest z zawodu? (jest nauczycielką, kierowcą…)",
+        "Czym się interesuje?",
+        "Kogo i co bardzo lubi?",
+        "Z kim mieszka i z kim spędza weekend?",
+        "Czym jeździ do pracy?"
+      ]
+    },
+    {
+      "id": "c3",
+      "mode": "play",
+      "front_title": "Prezent z targu",
+      "back_scenario": "Jesteś na targu i kupujesz prezent dla kogoś z rodziny. Rozmówca jest sprzedawcą.",
+      "back_checklist": [
+        "Powiedz, czego szukasz: Szukam prezentu dla… · Chcę kupić…",
+        "Zapytaj o cenę: Ile kosztuje ten / ta / to…?",
+        "Poproś o inną rzecz: Poproszę tę niebieską… / tego małego…",
+        "Zapytaj, czym możesz zapłacić: kartą czy gotówką?",
+        "Podziękuj i pożegnaj się."
+      ]
+    }
+  ]
+}

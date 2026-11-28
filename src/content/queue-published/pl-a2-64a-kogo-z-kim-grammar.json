@@ -1,0 +1,1431 @@
+{
+  "lesson_id": "pl-a2-64a-kogo-z-kim",
+  "exercise_type": "fill-in-blank",
+  "title": "Biernik i narzędnik: osobno, potem razem",
+  "instruction": "Teksty, słowa i ćwiczenia gramatyczne w trzech częściach: biernik, narzędnik, oba przypadki razem.",
+  "estimated_minutes": 60,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "Tekst 1. Ułóż w kolejności",
+      "instruction": "Co było najpierw, a co potem w sobotę Oleny i mamy? Klikaj zdania po kolei.",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Mama idzie rano po chleb i mleko.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Olena i mama jadą tramwajem na Kazimierz.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Mama rozmawia ze sprzedawczynią o kwiatach.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "Olena kupuje stary obraz z widokiem na Wawel.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "W kawiarni spotykają Tomka i Bartka.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "prompt": "Wieczorem wracają pieszo nad Wisłą.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Tekst 2. Co pamiętasz?",
+      "instruction": "Wybierz słowo, które pasuje do tekstu „Sobota z mamą”.",
+      "text": "W sobotę rano mama idzie po {t2-1}. Potem razem jadą {t2-2} na Kazimierz. Na targu mama kupuje {t2-3} dla pani Agnieszki, a Olena — stary {t2-4}.\n\nW kawiarni mama pije kawę z {t2-5}. Tam spotykają Tomka z {t2-6}. Bartek jest {t2-7} tramwaju. Latem mama chce przyjechać do Krakowa z {t2-8}.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "chleb",
+          "options": [
+            "ser",
+            "masło",
+            "chleb"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "„Olu, idę po chleb i po mleko.”"
+        },
+        {
+          "id": "t2-2",
+          "answer": "tramwajem",
+          "options": [
+            "tramwajem",
+            "pociągiem",
+            "autobusem"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "„Po śniadaniu jadą tramwajem na Kazimierz.”"
+        },
+        {
+          "id": "t2-3",
+          "answer": "bukiet",
+          "options": [
+            "obraz",
+            "lampę",
+            "bukiet"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Pani Agnieszka zaprosiła je na obiad, więc mama kupuje dla niej bukiet."
+        },
+        {
+          "id": "t2-4",
+          "answer": "obraz",
+          "options": [
+            "obraz",
+            "bukiet",
+            "szalik"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "„Olena kupuje stary obraz z widokiem na Wawel.”"
+        },
+        {
+          "id": "t2-5",
+          "answer": "mlekiem",
+          "options": [
+            "cytryną",
+            "mlekiem",
+            "cukrem"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Z cytryną pije herbatę Olena, nie mama."
+        },
+        {
+          "id": "t2-6",
+          "answer": "kolegą",
+          "options": [
+            "bratem",
+            "siostrą",
+            "kolegą"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "„Przy stoliku obok siedzi Tomek z kolegą.”"
+        },
+        {
+          "id": "t2-7",
+          "answer": "kierowcą",
+          "options": [
+            "nauczycielem",
+            "kierowcą",
+            "sprzedawcą"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "„Jest kierowcą tramwaju!”"
+        },
+        {
+          "id": "t2-8",
+          "answer": "tatą",
+          "options": [
+            "Oleną",
+            "tatą",
+            "Tomkiem"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "„Chcę tu przyjechać latem z tatą.”"
+        }
+      ]
+    },
+    {
+      "block_id": "s1",
+      "part": 1,
+      "exercise_type": "matching",
+      "title": "Słowa: czasownik i pytanie",
+      "instruction": "Połącz czasownik z pytaniem, na które odpowiada.",
+      "items": [
+        {
+          "id": "s1-1",
+          "left": "interesować się",
+          "right": "czym? (historią)",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s1-2",
+          "left": "czekać",
+          "right": "na kogo? na co? (na tramwaj)",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s1-3",
+          "left": "opiekować się",
+          "right": "kim? (wnukiem)",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s1-4",
+          "left": "pamiętać",
+          "right": "kogo? co? (Tomka)",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s1-5",
+          "left": "spotkać się",
+          "right": "z kim? (z Kasią)",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s1-6",
+          "left": "dziękować",
+          "right": "za co? (za kawę)",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "1. Biernik: wybierz formę",
+      "instruction": "Wybierz poprawną formę. Pamiętaj: kogo? co?",
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "Na śniadanie jem ___.",
+          "answer": "kanapkę",
+          "options": [
+            "kanapkę",
+            "kanapka"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "Kobiecy rzeczownik na -a: -a → -ę."
+        },
+        {
+          "id": "g1-2",
+          "text": "Znasz ___? To mój brat.",
+          "answer": "Marka",
+          "options": [
+            "Marek",
+            "Marka"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Mężczyzna (osoba) → -a, a -ek traci e: Marek → Marka."
+        },
+        {
+          "id": "g1-3",
+          "text": "Olena kupuje nowy ___ do kuchni.",
+          "answer": "stół",
+          "options": [
+            "stół",
+            "stoła"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "Rzecz rodzaju męskiego = forma jak w mianowniku. Końcówka -a jest tylko dla ludzi i zwierząt."
+        },
+        {
+          "id": "g1-4",
+          "text": "Mamy w domu ___ — nazywa się Burek.",
+          "answer": "psa",
+          "options": [
+            "pies",
+            "psa",
+            "piesa"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Zwierzę rodzaju męskiego → -a, e znika: pies → psa."
+        },
+        {
+          "id": "g1-5",
+          "text": "Mama lubi ___ ser.",
+          "answer": "żółty",
+          "options": [
+            "żółty",
+            "żółtego"
+          ],
+          "grammar_point": "biernik-przymiotnik",
+          "explanation": "Ser to rzecz: przymiotnik się nie zmienia. -ego tylko przy ludziach i zwierzętach."
+        },
+        {
+          "id": "g1-6",
+          "text": "Odwiedzam ___ brata w Lublinie.",
+          "answer": "mojego",
+          "options": [
+            "mój",
+            "mojego"
+          ],
+          "grammar_point": "biernik-przymiotnik",
+          "explanation": "Brat to osoba: mój → mojego."
+        },
+        {
+          "id": "g1-7",
+          "text": "Kupujesz ___ sukienkę?",
+          "answer": "tę",
+          "options": [
+            "tę",
+            "ta",
+            "ten"
+          ],
+          "grammar_point": "biernik-przymiotnik",
+          "explanation": "Ta w bierniku → tę."
+        },
+        {
+          "id": "g1-8",
+          "text": "Pani Agnieszka ma ___ córkę.",
+          "answer": "dorosłą",
+          "options": [
+            "dorosłą",
+            "dorosła"
+          ],
+          "grammar_point": "biernik-przymiotnik",
+          "explanation": "Przymiotnik kobiecy w bierniku: -a → -ą."
+        },
+        {
+          "id": "g1-9",
+          "text": "Pijesz ___ mleko?",
+          "answer": "zimne",
+          "options": [
+            "zimnego",
+            "zimne"
+          ],
+          "grammar_point": "biernik-przymiotnik",
+          "explanation": "Rodzaj nijaki: forma jak w mianowniku."
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "2. Biernik: wpisz formę",
+      "instruction": "Wpisz słowa z nawiasu w bierniku.",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "W sobotę odwiedzam ___ (babcia).",
+          "answer": "babcię",
+          "grammar_point": "biernik-rzeczownik"
+        },
+        {
+          "id": "g2-2",
+          "text": "Mama zna ___ (pan Piotr) z mojej pracy.",
+          "answer": "pana Piotra",
+          "grammar_point": "biernik-osobowy"
+        },
+        {
+          "id": "g2-3",
+          "text": "Mam ___ (młodszy brat).",
+          "answer": "młodszego brata",
+          "grammar_point": "biernik-osobowy"
+        },
+        {
+          "id": "g2-4",
+          "text": "Kupuję ___ (ta niebieska torba).",
+          "answer": "tę niebieską torbę",
+          "grammar_point": "biernik-przymiotnik"
+        },
+        {
+          "id": "g2-5",
+          "text": "Bartek ma ___ (czarny kot).",
+          "answer": "czarnego kota",
+          "grammar_point": "biernik-osobowy"
+        },
+        {
+          "id": "g2-6",
+          "text": "Olena zaprasza ___ (Kasia) do domu.",
+          "answer": "Kasię",
+          "grammar_point": "biernik-rzeczownik"
+        },
+        {
+          "id": "g2-7",
+          "text": "Widzę ___ (twoja mama) przez okno.",
+          "answer": "twoją mamę",
+          "grammar_point": "biernik-przymiotnik"
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "3. Wyjątki: tata, kolega, pani, w tenisa",
+      "instruction": "Wpisz słowo z nawiasu w bierniku. Uwaga — tu są tylko wyjątki!",
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "Znasz mojego ___ (tata)?",
+          "answer": "tatę",
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Tata kończy się na -a, więc w bierniku -ę, jak mama. Przymiotnik zostaje męski: mojego."
+        },
+        {
+          "id": "g3-2",
+          "text": "Mam w pracy nowego ___ (kolega).",
+          "answer": "kolegę",
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Kolega → kolegę, ale nowego (-ego)."
+        },
+        {
+          "id": "g3-3",
+          "text": "Widzisz tego ___ (mężczyzna) w czapce?",
+          "answer": "mężczyznę",
+          "grammar_point": "biernik-osobowy"
+        },
+        {
+          "id": "g3-4",
+          "text": "Bardzo lubię naszego ___ (kierowca) autobusu.",
+          "answer": "kierowcę",
+          "grammar_point": "biernik-osobowy"
+        },
+        {
+          "id": "g3-5",
+          "text": "Proszę pozdrowić ___ (pani) Agnieszkę.",
+          "answer": "panią",
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "Pani → panią, nie „panię”."
+        },
+        {
+          "id": "g3-6",
+          "text": "W sobotę Tomek gra w ___.",
+          "answer": "tenisa",
+          "options": [
+            "tenis",
+            "tenisa"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "Pułapka: po ukraińsku „в теніс”, po polsku gry mają -a: w tenisa."
+        },
+        {
+          "id": "g3-7",
+          "text": "Mój tata gra w ___ (golf).",
+          "answer": "golfa",
+          "grammar_point": "biernik-rzeczownik"
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "4. Biernik: kiedy?",
+      "instruction": "Wybierz poprawne słowo.",
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "Idę do piekarni ___ chleb.",
+          "answer": "po",
+          "options": [
+            "po",
+            "za"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "Pułapka: po coś = żeby kupić albo przynieść. „Za chlebem” znaczy: wyjechać szukać pracy."
+        },
+        {
+          "id": "g4-2",
+          "text": "Czekamy ___ tramwaj.",
+          "answer": "na",
+          "options": [
+            "na",
+            "o"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "Czekać na kogo? na co? + biernik."
+        },
+        {
+          "id": "g4-3",
+          "text": "Dziękuję ___ pomoc!",
+          "answer": "za",
+          "options": [
+            "na",
+            "za"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "Dziękować za coś + biernik."
+        },
+        {
+          "id": "g4-4",
+          "text": "Spotkajmy się ___ sobotę.",
+          "answer": "w",
+          "options": [
+            "na",
+            "we",
+            "w"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "W + dzień tygodnia. „We” tylko przed wtorkiem: we wtorek."
+        },
+        {
+          "id": "g4-5",
+          "text": "Zadzwonię ___ godzinę — teraz jestem w tramwaju.",
+          "answer": "za",
+          "options": [
+            "przez",
+            "za"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Za godzinę = через годину. Przez godzinę = протягом години."
+        },
+        {
+          "id": "g4-6",
+          "text": "Mama rozmawiała przez telefon ___ godzinę.",
+          "answer": "przez",
+          "options": [
+            "za",
+            "przez"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Jak długo? — przez godzinę."
+        },
+        {
+          "id": "g4-7",
+          "text": "Jutro idziemy ___ spacer.",
+          "answer": "na",
+          "options": [
+            "na",
+            "w"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "Dokąd? na spacer, na kawę, na targ + biernik."
+        },
+        {
+          "id": "g4-8",
+          "text": "Pytam sprzedawcę ___ cenę.",
+          "answer": "o",
+          "options": [
+            "na",
+            "o"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "Pytać kogo o co + biernik."
+        },
+        {
+          "id": "g4-9",
+          "text": "Mama nie kupuje ___ — jest za droga.",
+          "answer": "lampy",
+          "options": [
+            "lampy",
+            "lampę"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "Po „nie” biernik zmienia się w dopełniacz: kupuje lampę → nie kupuje lampy."
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "5. Narzędnik: wybierz formę",
+      "instruction": "Wybierz poprawną formę. Pamiętaj: z kim? z czym?",
+      "items": [
+        {
+          "id": "g5-1",
+          "text": "Idę na spacer z ___.",
+          "answer": "mamą",
+          "options": [
+            "mamą",
+            "mamę"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Kobiecy rzeczownik w narzędniku: -ą. Mamę to biernik."
+        },
+        {
+          "id": "g5-2",
+          "text": "Piję herbatę z ___.",
+          "answer": "cytryną",
+          "options": [
+            "cytryną",
+            "cytrynę"
+          ],
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g5-3",
+          "text": "Rozmawiam z ___.",
+          "answer": "Bartkiem",
+          "options": [
+            "Bartekiem",
+            "Bartkiem",
+            "Bartka"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "-em, a e znika: Bartek → Bartkiem. Po k piszemy -iem."
+        },
+        {
+          "id": "g5-4",
+          "text": "Kawa z ___, proszę.",
+          "answer": "mlekiem",
+          "options": [
+            "mlekiem",
+            "mlekem"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Po -k i -g: -iem (mleko → mlekiem)."
+        },
+        {
+          "id": "g5-5",
+          "text": "Mieszkam z ___ psem.",
+          "answer": "moim",
+          "options": [
+            "mojego",
+            "moim"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Narzędnik rodzaju męskiego: mój → moim. Mojego to biernik."
+        },
+        {
+          "id": "g5-6",
+          "text": "Olena idzie do kina z ___ koleżanką.",
+          "answer": "nową",
+          "options": [
+            "nowym",
+            "nowej",
+            "nową"
+          ],
+          "grammar_point": "narzednik-pelny"
+        },
+        {
+          "id": "g5-7",
+          "text": "Spotykam się z ___ panem.",
+          "answer": "tym",
+          "options": [
+            "ten",
+            "tego",
+            "tym"
+          ],
+          "grammar_point": "narzednik-pelny"
+        },
+        {
+          "id": "g5-8",
+          "text": "Mama rozmawia z ___ sprzedawczynią.",
+          "answer": "tą",
+          "options": [
+            "tę",
+            "tą"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Tę — biernik (kogo? co?), tą — narzędnik (z kim?)."
+        },
+        {
+          "id": "g5-9",
+          "text": "Jestem ___.",
+          "answer": "nauczycielką",
+          "options": [
+            "nauczycielkę",
+            "nauczycielką",
+            "nauczycielka"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Być + zawód → narzędnik."
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "6. Narzędnik: wpisz formę",
+      "instruction": "Wpisz słowa z nawiasu w narzędniku.",
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "Chodzę na basen z ___ (brat).",
+          "answer": "bratem",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g6-2",
+          "text": "Kanapka z ___ (żółty ser).",
+          "answer": "żółtym serem",
+          "grammar_point": "narzednik-pelny"
+        },
+        {
+          "id": "g6-3",
+          "text": "Lubię rozmawiać z ___ (babcia).",
+          "answer": "babcią",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g6-4",
+          "text": "Idę do lekarza z ___ (Tomek).",
+          "answer": "Tomkiem",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g6-5",
+          "text": "Zupa z ___ (jajko).",
+          "answer": "jajkiem",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g6-6",
+          "text": "Mieszkam z ___ (moja siostra).",
+          "answer": "moją siostrą",
+          "grammar_point": "narzednik-pelny"
+        },
+        {
+          "id": "g6-7",
+          "text": "Chleb z ___ (masło).",
+          "answer": "masłem",
+          "grammar_point": "narzednik-zawod-z"
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "7. Wyjątki: z tatą, z kolegą",
+      "instruction": "Wpisz słowa z nawiasu w narzędniku. Tu są tylko wyjątki!",
+      "items": [
+        {
+          "id": "g7-1",
+          "text": "Idę do kina z ___ (tata).",
+          "answer": "tatą",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Tata kończy się na -a, więc w narzędniku -ą, jak mama."
+        },
+        {
+          "id": "g7-2",
+          "text": "Rozmawiam z ___ (nowy kolega).",
+          "answer": "nowym kolegą",
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Rzeczownik -ą, ale przymiotnik męski: nowym."
+        },
+        {
+          "id": "g7-3",
+          "text": "Ona pracuje z ___ (miły mężczyzna).",
+          "answer": "miłym mężczyzną",
+          "grammar_point": "narzednik-pelny"
+        },
+        {
+          "id": "g7-4",
+          "text": "Mój brat jest ___ (kierowca).",
+          "answer": "kierowcą",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g7-5",
+          "text": "Rozmawiam z ___ (dentysta) o zębach.",
+          "answer": "dentystą",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g7-6",
+          "text": "Byłam w parku z ___ kolegą.",
+          "answer": "moim",
+          "options": [
+            "moją",
+            "moim"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Kolega to mężczyzna: z moim kolegą. Moją — tylko z koleżanką."
+        }
+      ]
+    },
+    {
+      "block_id": "g8",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "8. Narzędnik: kiedy?",
+      "instruction": "Wybierz poprawną formę.",
+      "items": [
+        {
+          "id": "g8-1",
+          "text": "Do pracy jeżdżę ___.",
+          "answer": "tramwajem",
+          "options": [
+            "tramwajem",
+            "tramwaj",
+            "na tramwaju"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Pułapka: czym jadę? — narzędnik bez przyimka. „Na tramwaju” to kalka z „на трамваї”."
+        },
+        {
+          "id": "g8-2",
+          "text": "Interesuję się ___.",
+          "answer": "muzyką",
+          "options": [
+            "muzykę",
+            "muzyką"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Interesować się czym? + narzędnik."
+        },
+        {
+          "id": "g8-3",
+          "text": "Bartek chce zostać ___.",
+          "answer": "pilotem",
+          "options": [
+            "pilot",
+            "pilotem",
+            "pilota"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Zostać kim? + narzędnik."
+        },
+        {
+          "id": "g8-4",
+          "text": "Czekam na ciebie przed ___.",
+          "answer": "kinem",
+          "options": [
+            "kinem",
+            "kino"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Gdzie? przed + narzędnik."
+        },
+        {
+          "id": "g8-5",
+          "text": "Kot śpi pod ___.",
+          "answer": "stołem",
+          "options": [
+            "stołem",
+            "stole"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Pod + narzędnik. Stole to miejscownik: na stole."
+        },
+        {
+          "id": "g8-6",
+          "text": "Moja mama opiekuje się ___.",
+          "answer": "wnukiem",
+          "options": [
+            "wnuka",
+            "wnukiem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Opiekować się kim? + narzędnik."
+        },
+        {
+          "id": "g8-7",
+          "text": "Bartek jest ___.",
+          "answer": "miły",
+          "options": [
+            "miły",
+            "miłym"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Sam przymiotnik po „jest” — mianownik: jest miły. Ale: jest miłym kolegą."
+        },
+        {
+          "id": "g8-8",
+          "text": "Do parku jadę ___ — mam blisko.",
+          "answer": "rowerem",
+          "options": [
+            "rower",
+            "rowerem"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Jadę rowerem albo na rowerze — oba są dobre."
+        },
+        {
+          "id": "g8-9",
+          "text": "W sklepie płacę ___.",
+          "answer": "kartą",
+          "options": [
+            "kartą",
+            "kartę"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Czym płacę? — kartą."
+        }
+      ]
+    },
+    {
+      "block_id": "g9",
+      "part": 3,
+      "exercise_type": "fill-in-blank",
+      "title": "9. Biernik czy narzędnik?",
+      "instruction": "Wybierz formę. Zadaj pytanie: kogo? co? dokąd? — czy z kim? czym? gdzie?",
+      "items": [
+        {
+          "id": "g9-1",
+          "text": "Znam ___ od roku.",
+          "answer": "Bartka",
+          "options": [
+            "Bartka",
+            "Bartkiem"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Znać kogo? — biernik."
+        },
+        {
+          "id": "g9-2",
+          "text": "Często rozmawiam z ___.",
+          "answer": "Bartkiem",
+          "options": [
+            "Bartka",
+            "Bartkiem"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Z kim? — narzędnik."
+        },
+        {
+          "id": "g9-3",
+          "text": "Latem jedziemy nad ___.",
+          "answer": "morze",
+          "options": [
+            "morze",
+            "morzem"
+          ],
+          "grammar_point": "przyimki-kierunku",
+          "explanation": "Dokąd? nad + biernik."
+        },
+        {
+          "id": "g9-4",
+          "text": "W lipcu byliśmy dwa tygodnie nad ___.",
+          "answer": "morzem",
+          "options": [
+            "morzem",
+            "morze"
+          ],
+          "grammar_point": "przyimki-kierunku",
+          "explanation": "Gdzie? nad + narzędnik."
+        },
+        {
+          "id": "g9-5",
+          "text": "Pies wchodzi pod ___.",
+          "answer": "łóżko",
+          "options": [
+            "łóżkiem",
+            "łóżko"
+          ],
+          "grammar_point": "przyimki-kierunku",
+          "explanation": "Ruch (dokąd?) — biernik."
+        },
+        {
+          "id": "g9-6",
+          "text": "Pies śpi pod ___.",
+          "answer": "łóżkiem",
+          "options": [
+            "łóżko",
+            "łóżkiem"
+          ],
+          "grammar_point": "przyimki-kierunku",
+          "explanation": "Miejsce (gdzie?) — narzędnik."
+        },
+        {
+          "id": "g9-7",
+          "text": "Lubię ___ i często gram w piłkę.",
+          "answer": "sport",
+          "options": [
+            "sport",
+            "sportem"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "Lubić co? — biernik."
+        },
+        {
+          "id": "g9-8",
+          "text": "Interesuję się ___ od dziecka.",
+          "answer": "sportem",
+          "options": [
+            "sport",
+            "sportem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Interesować się czym? — narzędnik."
+        },
+        {
+          "id": "g9-9",
+          "text": "Kupuję ___ lampę.",
+          "answer": "tę",
+          "options": [
+            "tę",
+            "tą"
+          ],
+          "grammar_point": "biernik-przymiotnik",
+          "explanation": "Kupować co? — biernik: tę."
+        },
+        {
+          "id": "g9-10",
+          "text": "Co zrobisz z ___ lampą?",
+          "answer": "tą",
+          "options": [
+            "tą",
+            "tę"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Z czym? — narzędnik: tą."
+        },
+        {
+          "id": "g9-11",
+          "text": "Kładę klucze pod ___.",
+          "answer": "wycieraczkę",
+          "options": [
+            "wycieraczką",
+            "wycieraczkę"
+          ],
+          "grammar_point": "przyimki-kierunku",
+          "explanation": "Kładę (ruch) — biernik. Klucze leżą pod wycieraczką — narzędnik."
+        }
+      ]
+    },
+    {
+      "block_id": "g10",
+      "part": 3,
+      "exercise_type": "sentence-building",
+      "title": "10. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden typowy błąd. Napisz całe zdanie poprawnie.",
+      "items": [
+        {
+          "id": "g10-1",
+          "prompt": "Idę za chlebem, wrócę za dziesięć minut.",
+          "answer": "Idę po chleb, wrócę za dziesięć minut.",
+          "accept": [
+            "Idę po chleb i wrócę za dziesięć minut."
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "Po co idę? — po + biernik."
+        },
+        {
+          "id": "g10-2",
+          "prompt": "Wczoraj grałem w tenis z kolegą.",
+          "answer": "Wczoraj grałem w tenisa z kolegą.",
+          "accept": [
+            "Wczoraj grałem z kolegą w tenisa.",
+            "Wczoraj z kolegą grałem w tenisa."
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "Gry: w tenisa, w golfa."
+        },
+        {
+          "id": "g10-3",
+          "prompt": "Do centrum jadę na tramwaju.",
+          "answer": "Do centrum jadę tramwajem.",
+          "accept": [
+            "Jadę do centrum tramwajem.",
+            "Jadę tramwajem do centrum.",
+            "Tramwajem jadę do centrum."
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Czym? — narzędnik bez „na”."
+        },
+        {
+          "id": "g10-4",
+          "prompt": "Rozmawiam z tę panią.",
+          "answer": "Rozmawiam z tą panią.",
+          "accept": [
+            "Z tą panią rozmawiam."
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Z kim? — tą (narzędnik). Tę to biernik."
+        },
+        {
+          "id": "g10-5",
+          "prompt": "Latem jedziemy nad morzem.",
+          "answer": "Latem jedziemy nad morze.",
+          "accept": [
+            "Jedziemy latem nad morze.",
+            "Jedziemy nad morze latem."
+          ],
+          "grammar_point": "przyimki-kierunku",
+          "explanation": "Jedziemy dokąd? — nad morze (biernik)."
+        },
+        {
+          "id": "g10-6",
+          "prompt": "Mój tata jest kierowca.",
+          "answer": "Mój tata jest kierowcą.",
+          "accept": [
+            "Mój tata to kierowca."
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Być kim? — narzędnik: kierowcą."
+        },
+        {
+          "id": "g10-7",
+          "prompt": "Mam brat i siostrę.",
+          "answer": "Mam brata i siostrę.",
+          "accept": [
+            "Mam siostrę i brata."
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Brat to osoba: brata."
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "part": 3,
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenie zbiorcze: biernik i narzędnik razem",
+      "instruction": "Jaki to przypadek? Wybierz albo wpisz formę.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "„Mama pije kawę z mlekiem.” Słowo „kawę” to ___.",
+          "answer": "biernik",
+          "options": [
+            "biernik",
+            "narzędnik"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "Co pije? — biernik (formy biernika)."
+        },
+        {
+          "id": "gz-2",
+          "text": "„Mama pije kawę z mlekiem.” Słowo „mlekiem” to ___.",
+          "answer": "narzędnik",
+          "options": [
+            "biernik",
+            "narzędnik"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Z czym? — narzędnik (formy narzędnika)."
+        },
+        {
+          "id": "gz-3",
+          "text": "„Jedziemy nad morze.” Słowo „morze” to ___.",
+          "answer": "biernik",
+          "options": [
+            "biernik",
+            "narzędnik"
+          ],
+          "grammar_point": "przyimki-kierunku",
+          "explanation": "Dokąd? — biernik (biernik czy narzędnik?)."
+        },
+        {
+          "id": "gz-4",
+          "text": "„Pies śpi pod stołem.” Słowo „stołem” to ___.",
+          "answer": "narzędnik",
+          "options": [
+            "narzędnik",
+            "biernik"
+          ],
+          "grammar_point": "przyimki-kierunku",
+          "explanation": "Gdzie? — narzędnik."
+        },
+        {
+          "id": "gz-5",
+          "text": "„Tomek jest kolegą Oleny.” Słowo „kolegą” to ___.",
+          "answer": "narzędnik",
+          "options": [
+            "biernik",
+            "narzędnik"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Kim jest? — narzędnik, wyjątek kolega → kolegą."
+        },
+        {
+          "id": "gz-6",
+          "text": "„Tomek gra w tenisa.” Słowo „tenisa” to ___.",
+          "answer": "biernik",
+          "options": [
+            "narzędnik",
+            "biernik"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "Grać w co? — biernik, wyjątek: gry mają -a."
+        },
+        {
+          "id": "gz-7",
+          "text": "Jadę do Lwowa ___ (pociąg).",
+          "answer": "pociągiem",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Czym? — narzędnik, po -g: -iem."
+        },
+        {
+          "id": "gz-8",
+          "text": "Kupię ___ (ta czerwona czapka).",
+          "answer": "tę czerwoną czapkę",
+          "grammar_point": "biernik-przymiotnik",
+          "explanation": "Kupić co? — biernik."
+        },
+        {
+          "id": "gz-9",
+          "text": "Interesuję się ___ (polska kuchnia).",
+          "answer": "polską kuchnią",
+          "grammar_point": "narzednik-pelny"
+        },
+        {
+          "id": "gz-10",
+          "text": "Zapraszam ___ (twój tata) na obiad.",
+          "answer": "twojego tatę",
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Zapraszać kogo? — biernik; tata → tatę, ale twojego."
+        }
+      ]
+    },
+    {
+      "block_id": "el1",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 1 — rozmowa",
+      "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
+      "text": "Mama: Olu, o której jesteśmy umówione u pani Agnieszki?\n\nOlena: {el1-1}\n\nMama: To dobrze. Czym tam pojedziemy?\n\nOlena: {el1-2}\n\nMama: Bukiet już mamy. Może kupimy jeszcze coś słodkiego?\n\nOlena: {el1-3}\n\nMama: {el1-4} Upiekę sernik!\n\nOlena: Mamo, nie musisz. Kupimy sernik w cukierni.\n\nMama: {el1-5}\n\nOlena: Dobrze, dobrze. Ty wygrałaś.\n\nMama: A kto jeszcze będzie na obiedzie?\n\nOlena: {el1-6}\n\nMama: {el1-7}\n\nOlena: Tylko pamiętaj: pan Marek jest bardzo spokojnym człowiekiem i mało mówi.\n\nMama: {el1-8}",
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "f) O drugiej. Zaprosiła nas na obiad.",
+          "options": [
+            "a) Może ciasto? Pani Agnieszka lubi słodycze.",
+            "b) Nie, nie. Domowy sernik jest najlepszy.",
+            "c) Nie martw się, ja będę mówić za nas dwoje!",
+            "d) Przepraszam, w niedzielę nie mam czasu.",
+            "e) Wspaniale, w końcu ich poznam!",
+            "f) O drugiej. Zaprosiła nas na obiad.",
+            "g) Pieszo, bo to bardzo daleko.",
+            "h) Tramwajem, to tylko dwadzieścia minut.",
+            "i) Jej mąż i córka z małym synkiem.",
+            "j) Świetny pomysł!"
+          ],
+          "explanation": "Mama pyta „o której?” — odpowiedź z godziną.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-2",
+          "answer": "h) Tramwajem, to tylko dwadzieścia minut.",
+          "options": [
+            "a) Może ciasto? Pani Agnieszka lubi słodycze.",
+            "b) Nie, nie. Domowy sernik jest najlepszy.",
+            "c) Nie martw się, ja będę mówić za nas dwoje!",
+            "d) Przepraszam, w niedzielę nie mam czasu.",
+            "e) Wspaniale, w końcu ich poznam!",
+            "f) O drugiej. Zaprosiła nas na obiad.",
+            "g) Pieszo, bo to bardzo daleko.",
+            "h) Tramwajem, to tylko dwadzieścia minut.",
+            "i) Jej mąż i córka z małym synkiem.",
+            "j) Świetny pomysł!"
+          ],
+          "explanation": "Pytanie „czym?” — odpowiedź w narzędniku: tramwajem. „Pieszo, bo daleko” nie ma sensu.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-3",
+          "answer": "a) Może ciasto? Pani Agnieszka lubi słodycze.",
+          "options": [
+            "a) Może ciasto? Pani Agnieszka lubi słodycze.",
+            "b) Nie, nie. Domowy sernik jest najlepszy.",
+            "c) Nie martw się, ja będę mówić za nas dwoje!",
+            "d) Przepraszam, w niedzielę nie mam czasu.",
+            "e) Wspaniale, w końcu ich poznam!",
+            "f) O drugiej. Zaprosiła nas na obiad.",
+            "g) Pieszo, bo to bardzo daleko.",
+            "h) Tramwajem, to tylko dwadzieścia minut.",
+            "i) Jej mąż i córka z małym synkiem.",
+            "j) Świetny pomysł!"
+          ],
+          "explanation": "Mama pyta o coś słodkiego — Olena proponuje ciasto.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-4",
+          "answer": "j) Świetny pomysł!",
+          "options": [
+            "a) Może ciasto? Pani Agnieszka lubi słodycze.",
+            "b) Nie, nie. Domowy sernik jest najlepszy.",
+            "c) Nie martw się, ja będę mówić za nas dwoje!",
+            "d) Przepraszam, w niedzielę nie mam czasu.",
+            "e) Wspaniale, w końcu ich poznam!",
+            "f) O drugiej. Zaprosiła nas na obiad.",
+            "g) Pieszo, bo to bardzo daleko.",
+            "h) Tramwajem, to tylko dwadzieścia minut.",
+            "i) Jej mąż i córka z małym synkiem.",
+            "j) Świetny pomysł!"
+          ],
+          "explanation": "Mama reaguje na propozycję i od razu mówi, co zrobi.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-5",
+          "answer": "b) Nie, nie. Domowy sernik jest najlepszy.",
+          "options": [
+            "a) Może ciasto? Pani Agnieszka lubi słodycze.",
+            "b) Nie, nie. Domowy sernik jest najlepszy.",
+            "c) Nie martw się, ja będę mówić za nas dwoje!",
+            "d) Przepraszam, w niedzielę nie mam czasu.",
+            "e) Wspaniale, w końcu ich poznam!",
+            "f) O drugiej. Zaprosiła nas na obiad.",
+            "g) Pieszo, bo to bardzo daleko.",
+            "h) Tramwajem, to tylko dwadzieścia minut.",
+            "i) Jej mąż i córka z małym synkiem.",
+            "j) Świetny pomysł!"
+          ],
+          "explanation": "Mama nie chce sernika z cukierni — woli domowy.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-6",
+          "answer": "i) Jej mąż i córka z małym synkiem.",
+          "options": [
+            "a) Może ciasto? Pani Agnieszka lubi słodycze.",
+            "b) Nie, nie. Domowy sernik jest najlepszy.",
+            "c) Nie martw się, ja będę mówić za nas dwoje!",
+            "d) Przepraszam, w niedzielę nie mam czasu.",
+            "e) Wspaniale, w końcu ich poznam!",
+            "f) O drugiej. Zaprosiła nas na obiad.",
+            "g) Pieszo, bo to bardzo daleko.",
+            "h) Tramwajem, to tylko dwadzieścia minut.",
+            "i) Jej mąż i córka z małym synkiem.",
+            "j) Świetny pomysł!"
+          ],
+          "explanation": "Pytanie „kto jeszcze będzie?” — odpowiedź: osoby.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-7",
+          "answer": "e) Wspaniale, w końcu ich poznam!",
+          "options": [
+            "a) Może ciasto? Pani Agnieszka lubi słodycze.",
+            "b) Nie, nie. Domowy sernik jest najlepszy.",
+            "c) Nie martw się, ja będę mówić za nas dwoje!",
+            "d) Przepraszam, w niedzielę nie mam czasu.",
+            "e) Wspaniale, w końcu ich poznam!",
+            "f) O drugiej. Zaprosiła nas na obiad.",
+            "g) Pieszo, bo to bardzo daleko.",
+            "h) Tramwajem, to tylko dwadzieścia minut.",
+            "i) Jej mąż i córka z małym synkiem.",
+            "j) Świetny pomysł!"
+          ],
+          "explanation": "Mama cieszy się, że pozna nowe osoby.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-8",
+          "answer": "c) Nie martw się, ja będę mówić za nas dwoje!",
+          "options": [
+            "a) Może ciasto? Pani Agnieszka lubi słodycze.",
+            "b) Nie, nie. Domowy sernik jest najlepszy.",
+            "c) Nie martw się, ja będę mówić za nas dwoje!",
+            "d) Przepraszam, w niedzielę nie mam czasu.",
+            "e) Wspaniale, w końcu ich poznam!",
+            "f) O drugiej. Zaprosiła nas na obiad.",
+            "g) Pieszo, bo to bardzo daleko.",
+            "h) Tramwajem, to tylko dwadzieścia minut.",
+            "i) Jej mąż i córka z małym synkiem.",
+            "j) Świetny pomysł!"
+          ],
+          "explanation": "Pan Marek mało mówi — mama żartuje, że będzie mówić za dwoje.",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "part": 2,
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 2 — e-mail",
+      "instruction": "Przeczytaj e-mail. W każdą lukę (1–10) wstaw właściwe słowo lub wyrażenie: a, b albo c.",
+      "text": "Szanowna Pani,\n\npiszę {el2-1} sprawie spaceru z przewodnikiem po Kazimierzu. Moja mama jest {el2-2} i bardzo interesuje się {el2-3} Krakowa. Chciałybyśmy zarezerwować spacer {el2-4} najbliższą sobotę. Czy spacer może zacząć się {el2-5} dziesiątej? Możemy spotkać się {el2-6} kościołem Bożego Ciała. Na Kazimierz przyjedziemy {el2-7} z centrum.\n\nMama nie chodzi szybko, więc prosimy {el2-8} spokojne tempo. Proszę też o informację, ile kosztuje spacer i czy można zapłacić {el2-9}.\n\nDziękuję {el2-10} odpowiedź.\n\nZ poważaniem\nOlena",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "a) w",
+          "options": [
+            "c) na",
+            "b) o",
+            "a) w"
+          ],
+          "explanation": "Piszę w sprawie… — stałe wyrażenie w liście.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-2",
+          "answer": "b) emerytowaną nauczycielką",
+          "options": [
+            "b) emerytowaną nauczycielką",
+            "c) emerytowaną nauczycielkę",
+            "a) emerytowana nauczycielka"
+          ],
+          "explanation": "Być kim? — narzędnik.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-3",
+          "answer": "c) historią",
+          "options": [
+            "c) historią",
+            "b) historii",
+            "a) historię"
+          ],
+          "explanation": "Interesować się czym? — narzędnik.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-4",
+          "answer": "a) na",
+          "options": [
+            "c) za",
+            "a) na",
+            "b) w"
+          ],
+          "explanation": "Zarezerwować na kiedy? — na sobotę (biernik).",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-5",
+          "answer": "c) o",
+          "options": [
+            "b) w",
+            "c) o",
+            "a) na"
+          ],
+          "explanation": "O której? — o dziesiątej.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-6",
+          "answer": "b) przed",
+          "options": [
+            "b) przed",
+            "a) do",
+            "c) na"
+          ],
+          "explanation": "Gdzie? — przed + narzędnik: przed kościołem.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-7",
+          "answer": "a) tramwajem",
+          "options": [
+            "b) na tramwaju",
+            "c) tramwaj",
+            "a) tramwajem"
+          ],
+          "explanation": "Czym? — narzędnik bez przyimka.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-8",
+          "answer": "c) o",
+          "options": [
+            "b) za",
+            "a) na",
+            "c) o"
+          ],
+          "explanation": "Prosić o coś + biernik.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-9",
+          "answer": "b) kartą",
+          "options": [
+            "b) kartą",
+            "c) na kartę",
+            "a) kartę"
+          ],
+          "explanation": "Zapłacić czym? — kartą.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-10",
+          "answer": "a) za",
+          "options": [
+            "c) o",
+            "b) na",
+            "a) za"
+          ],
+          "explanation": "Dziękować za coś + biernik.",
+          "grammar_point": "rejestr-formalny"
+        }
+      ]
+    }
+  ]
+}

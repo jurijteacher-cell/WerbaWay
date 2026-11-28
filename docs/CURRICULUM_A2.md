@@ -6,6 +6,8 @@
 
 **Готово на 2026-11-21: 35 уроків** — 47–81 (+ RU-версія 70). M2, M3 і M4 закрито, M5 у процесі (77–81 готово). Залишилось 7: 82–88.
 
+**v1.9a (2026-11-28)** — позаплановий урок 64a *Kogo? Z kim?* (знахідний + орудний окремо, потім разом) між 64 і 65; номер курсу 64.5, наступні номери не зсуваються.
+
 **v1.8 (2026-11-19)** — готові 68 (*Powtórka: ludzie i zdrowie*: e-mail мами пані Агнешці, прощання на автовокзалі), 69 (*Kontrolna: ludzie i zdrowie*: мама вже у Львові, Tomek хоче зелений шарф) і 72 (*Rezerwacja: ile osób, ile nocy*: множина у відмінках, ♻️ `pl-preg-05/06/07`). Сюжет M4 для 73: wyjazd integracyjny до Закопаного 14–16 березня, Pensjonat „Pod Jodłami” (вигаданий), 9 осіб, 3 двомісні + 1 тримісний, 2142 zł зі знижкою 10 %, паркінг за домом, тварин не можна (пес пана Пйотра лишається вдома); їдуть потягом. Аудіо e2 для 68, 69, 72 — 20.11.
 
 **v1.7 (2026-11-18)** — готові 63 (*Znam go, widzę ją*: знахідний істот, мама в офісі), 64 (*Jak wygląda?*: прикметник у п'яти відмінках, загублена торба в трамваї) і 67 (*Jest mi zimno*: давальний + безособові, ♻️ граматика `pl-preg-04`). Сюжет M3 для 68–69: мама в Кракові два тижні; у неї молодший брат у Гданську, син Andrij у Києві з онуком Marek (3 роки), чоловік лишився у Львові з котом; у пана Пйотра малий син і новий пес; торбу мами знайшов водій трамвая № 8; після гір мама застудилася, doktor Nowicka виписала сироп, три дні в ліжку. Аудіо e2 для 63, 64, 67 — 19.11.
@@ -125,6 +127,7 @@ Pan Adam, Kasia, Marek, pani Ewa, Taras — як у A1.
 |---|---|---|---|---|---|---|---|
 | 63 | 3.1 | ✅ | Znam go, widzę ją | `pl-a2-63-znam-go-widze-ja` (2026-11-18); без джерела, лексика родини — як у `pl-kp-03` | `biernik-osobowy` | `zaimki-osobowe-przypadki` | мама знайомиться з колегами |
 | 64 | 3.2 | ✅ | Jak wygląda? | `pl-a2-64-jak-wyglada` (2026-11-18); без джерела, давальний прикметника — у 67 | `przymiotnik-przypadki` | `narzednik-pelny`, `miejscownik-pelny` | зовнішність, одяг, загублена сумка |
+| 64a | 3.2a | ✅ | 64a · Kogo? Z kim? Biernik i narzędnik | `pl-a2-64a-kogo-z-kim` (2026-11-28); позапланово на прохання Юри, `number: 64.5`, 120 хв: знахідний → орудний → разом (*znam Bartka / z Bartkiem, nad morze / nad morzem*) | — (закріплення: `biernik-rzeczownik`, `biernik-przymiotnik`, `narzednik-zawod-z`, `narzednik-pelny`) | `biernik-osobowy`, `przymiotnik-przypadki` | субота мами в Кракові: ринок, кав'ярня, Tomek і Bartek |
 | 65 | 3.3 | ✅ | Zdrowy styl życia | `pl-a2-65-zdrowy-styl-zycia` (2026-11-12); граматика `pl-preg-03-przygotowania-do-porodu` (наказовий: ty / wy / my, *nie* + ndk, порада чи наказ) | `rozkaznik-pelny` | `rozkaznik-podstawowy`, `modalne-bezokolicznik` | спорт, сон, харчування |
 | 66 | 3.4 | ✅ | Co powinnam zrobić? | `pl-a2-66-co-powinnam-zrobic` (2026-11-12); граматика `pl-preg-01-pierwsza-wizyta` (модальні: піраміда) | `modalne-obowiazek` | `rozkaznik-pelny`, *powinienem* з 50 | поради мамі й колезі |
 | 67 | 3.5 | ✅ | Jest mi zimno | `pl-a2-67-jest-mi-zimno` (2026-11-18); граматика `pl-preg-04-pierwsze-dni-w-domu`, блоки ①–⑪, ⑬ (давальний: *komu?*, займенники, *jest mi, chce mi się*) | `celownik-osoby`, `celownik-bezosobowe` | *smakuje mi* з 48 | мама хворіє, візит до doktor Nowickiej |
