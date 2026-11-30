@@ -120,16 +120,96 @@ Słownictwo — fiszki
 
 ## 🧩 3. Gramatyka: liczba mnoga
 
-### Porcja 1. Jedno → dużo: cztery końcówki
+### Porcja 1. Jedno → dużo: grupy spółgłosek i końcówki
 
-Ta liczba mnoga jest dla <b>rzeczy, roślin i zwierząt</b>. Patrzymy na <b>koniec słowa</b>:
+Ta liczba mnoga jest dla <b>rzeczy, roślin i zwierząt</b> (nie dla grupy mężczyzn). Końcówka zależy od <b>ostatniej spółgłoski tematu</b>: odetnij <i>-a</i> albo <i>-o</i> i zobacz, jaka litera zostaje (<i>cytryn|a → n</i>, <i>cebul|a → l</i>, <i>pomidor → r</i>).
 
-| Koniec słowa | Liczba mnoga | Przykłady |
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+У польській приголосні діляться на <b>чотири групи</b>. Від групи залежить закінчення множини, тому спершу знайди останню приголосну основи, а потім подивись у таблицю нижче.
+
+</div></aside>
+
+#### 1️⃣ Spółgłoski twarde (тверді)
+
+<b>p, b, f, w, m, t, d, s, z, n, ł, r</b> → <b>-y</b>
+
+| Spółgłoska | Jedno | Dużo |
 | --- | --- | --- |
-| twarda spółgłoska: <i>r, n, t, p…</i> | <b>-y</b> | pomidor → pomidor<b>y</b>, banan → banan<b>y</b>, cytryna → cytryn<b>y</b> |
-| <i>-k, -g</i> (<i>-ka, -ga</i>) | <b>-i</b> | ziemniak → ziemniak<b>i</b>, pstrąg → pstrąg<b>i</b>, marchewka → marchewk<b>i</b> |
-| miękka albo <i>-cz, -sz, -l, -ś, -dź</i> | <b>-e</b> | dorsz → dorsz<b>e</b>, cebula → cebul<b>e</b>, pomarańcza → pomarańcz<b>e</b> |
-| <i>-o</i> (rodzaj nijaki) | <b>-a</b> | jabłko → jabłk<b>a</b>, winogrono → winogron<b>a</b> |
+| <b>r</b> | pomido<b>r</b> | pomidor<b>y</b> |
+| <b>n</b> | bana<b>n</b>, cytry<b>n</b>a | banan<b>y</b>, cytryn<b>y</b> |
+| <b>t</b> | kapus<b>t</b>a | kapust<b>y</b> |
+| <b>d</b> | obia<b>d</b> | obiad<b>y</b> |
+| <b>s</b> | anana<b>s</b> | ananas<b>y</b> |
+
+#### 2️⃣ Spółgłoski tylnojęzykowe: k, g, ch
+
+<b>k, g</b> → <b>-i</b> · <b>ch</b> → <b>-y</b>
+
+| Spółgłoska | Jedno | Dużo |
+| --- | --- | --- |
+| <b>k</b> | ziemnia<b>k</b>, bura<b>k</b>, marchew<b>k</b>a, truskaw<b>k</b>a | ziemniak<b>i</b>, burak<b>i</b>, marchewk<b>i</b>, truskawk<b>i</b> |
+| <b>g</b> | pstrą<b>g</b> | pstrąg<b>i</b> |
+| <b>ch</b> | da<b>ch</b> | dach<b>y</b> |
+
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
+
+<b>Чому після k, g пишемо -i?</b> У польських словах не буває <i>ky, gy</i> (лише <i>ki, gi</i>), тому тверде <b>-y</b> після k і g перетворюється на <b>-i</b>. Пастка: ✗ <i>ziemniaky</i> → ✓ <i>ziemniaki</i>.
+
+</div></aside>
+
+#### 3️⃣ Spółgłoski miękkie (м'які)
+
+<b>ś (si), ć (ci), ź (zi), dź (dzi), ń (ni), j, l</b> + м'які губні <b>p', b', w', m'</b> → <b>-e</b>
+
+Na końcu słowa piszemy <b>ś, ć, ź, dź, ń</b>, ale przed samogłoską — <b>si, ci, zi, dzi, ni</b>:
+
+| Spółgłoska | Jedno | Dużo |
+| --- | --- | --- |
+| <b>ś → si</b> | łoso<b>ś</b> | łoso<b>si</b>e |
+| <b>dź → dzi</b> | śle<b>dź</b> | śle<b>dzi</b>e |
+| <b>ć → ci</b> | liś<b>ć</b> | liś<b>ci</b>e |
+| <b>ń → ni</b> | ko<b>ń</b> | ko<b>ni</b>e |
+| <b>l</b> | cebu<b>l</b>a, makre<b>l</b>a | cebul<b>e</b>, makrel<b>e</b> |
+| <b>j</b> | kole<b>j</b> | kolej<b>e</b> |
+| <b>p'</b> (miękkie p) | kar<b>p</b> | kar<b>pi</b>e |
+
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Karp — чому -ie?</b> Деякі слова на <i>p, b, w, m</i> мають «приховано м'яку» губну: це видно з інших форм — <i>karp<b>i</b>a, karp<b>i</b>em</i>. Тому <b>karpie</b>, як і <i>gołąb → gołębie</i>, <i>paw → pawie</i>. Таких слів небагато, їх просто запам'ятовуємо.
+
+</div></aside>
+
+#### 4️⃣ Spółgłoski stwardniałe (стверділі)
+
+<b>c, dz, cz, dż, sz, ż, rz</b> → <b>-e</b>
+
+Колись вони були м'якими, тепер звучать твердо, але в множині поводяться як м'які:
+
+| Spółgłoska | Jedno | Dużo |
+| --- | --- | --- |
+| <b>sz</b> | dor<b>sz</b> | dorsz<b>e</b> |
+| <b>cz</b> | pomarań<b>cz</b>a | pomarańcz<b>e</b> |
+| <b>c</b> | uli<b>c</b>a | ulic<b>e</b> |
+| <b>ż</b> | gara<b>ż</b> | garaż<b>e</b> |
+| <b>rz</b> | tale<b>rz</b> | talerz<b>e</b> |
+
+#### 5️⃣ Rodzaj nijaki (середній рід) — завжди -a
+
+| Jedno | Dużo |
+| --- | --- |
+| jabłk<b>o</b>, winogron<b>o</b> | jabłk<b>a</b>, winogron<b>a</b> |
+| morz<b>e</b>, jaj<b>o</b> | morz<b>a</b>, jaj<b>a</b> |
+
+### 📌 Ściąga: wszystko razem
+
+| Grupa | Litery | Końcówka |
+| --- | --- | --- |
+| twarde | p, b, f, w, m, t, d, s, z, n, ł, r, ch | <b>-y</b> |
+| k, g | k, g | <b>-i</b> |
+| miękkie | ś/si, ć/ci, ź/zi, dź/dzi, ń/ni, j, l, p', b', w', m' | <b>-e</b> |
+| stwardniałe | c, dz, cz, dż, sz, ż, rz | <b>-e</b> |
+| nijakie | -o, -e | <b>-a</b> |
 
 <embed source="https://werba-way.vercel.app/embed/pl-a1-29a-na-targu/grammar?blocks=g1">
 1. Jeden czy dużo?
@@ -137,9 +217,9 @@ Ta liczba mnoga jest dla <b>rzeczy, roślin i zwierząt</b>. Patrzymy na <b>koni
 
 ### Porcja 2. Uwaga na środek słowa
 
-- <b>Ruchome e</b> znika: <i>ogór<b>e</b>k → ogórki</i>.
-- <b>ś, dź</b> robią się miękkie + <b>-e</b>: <i>łosoś → łososie</i>, <i>śledź → śledzie</i>.
-- <b>Karp → karpie</b> — zapamiętaj jako wyjątek.
+- <b>Ruchome e</b> znika: <i>ogór<b>e</b>k → ogórki</i>, <i>pies → psy</i>.
+- <b>ś, ć, ź, dź, ń</b> przed <i>-e</i> piszemy jako <b>si, ci, zi, dzi, ni</b>: <i>łosoś → łososie</i>, <i>śledź → śledzie</i> (grupa 3️⃣).
+- <b>Karp → karpie</b> — miękkie <i>p'</i> (grupa 3️⃣).
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
 
