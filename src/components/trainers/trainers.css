@@ -277,3 +277,9 @@
 .ww-tr .ktile[data-g="owoce"]{border-bottom:4px solid var(--ww-pink)}
 .ww-tr .ktile[data-g="ryby"]{border-bottom:4px solid var(--ww-sky)}
 @media (prefers-reduced-motion:reduce){.ww-tr .kpic img{animation:none!important}}
+/* картинки ElevenLabs 16:9 з предметом по центру — збільшуємо, щоб предмет заповнював плитку */
+.ww-tr .kpic{overflow:hidden}
+.ww-tr .ktile .kpic img{scale:1.75}
+.ww-tr .kpic.big:not(.many) img{scale:1.25}
+.ww-tr .kpic.many img{scale:1.5}
+.ww-tr .ktile .kpic{width:96px;height:76px}
