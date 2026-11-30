@@ -45,6 +45,7 @@ export type EmbedKind =
   | 'dialogi'
   | 'czytanie'
   | 'mapa-pl'
+  | 'karty'
   | 'quizlet'
   | 'other';
 
@@ -154,7 +155,7 @@ function embedKind(src: string): EmbedKind {
   const m = src.match(/\/embed\/[^/]+\/([a-z-]+)/) || src.match(/\/slides\//);
   if (src.includes('/slides/')) return 'slides';
   const k = m?.[1];
-  const known: EmbedKind[] = ['slides', 'exam', 'comm-tasks', 'grammar', 'grammar-board', 'hw', 'vocab', 'notes', 'pictures', 'mock-exam', 'placement', 'alfabet', 'sluchaj-wybierz', 'czytaj-glosno', 'liczby', 'dialogi', 'czytanie', 'mapa-pl'];
+  const known: EmbedKind[] = ['slides', 'exam', 'comm-tasks', 'grammar', 'grammar-board', 'hw', 'vocab', 'notes', 'pictures', 'mock-exam', 'placement', 'alfabet', 'sluchaj-wybierz', 'czytaj-glosno', 'liczby', 'dialogi', 'czytanie', 'mapa-pl', 'karty'];
   return known.includes(k as EmbedKind) ? (k as EmbedKind) : 'other';
 }
 

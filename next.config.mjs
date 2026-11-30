@@ -45,11 +45,18 @@ const nextConfig = {
       '/api/placement/[lessonId]/level': ['./src/content/queue-published/**/*', './src/content/i18n/**/*'],
       // сценарії озвучення: /audio/<file>.mp3 генерується з них (docs/AUDIO_SITE.md)
       '/api/audio/[...path]': ['./src/content/audio/**/*'],
+      // дзеркало картинок / відео ElevenLabs: /media/<lesson>/<file> (src/app/api/media)
+      '/api/media/[...path]': ['./src/content/media/**/*'],
     },
   },
   async rewrites() {
     // mp3, якого немає в public/audio/, сайт генерує сам: ElevenLabs → Supabase Storage (src/app/api/audio)
-    return { fallback: [{ source: '/audio/:path*', destination: '/api/audio/:path*' }] };
+    return {
+      fallback: [
+        { source: '/audio/:path*', destination: '/api/audio/:path*' },
+        { source: '/media/:path*', destination: '/api/media/:path*' },
+      ],
+    };
   },
   async headers() {
     // вправи, слайди, share-посилання й кабінет — не для пошуку: вправа без лекції у видачі лише плутає

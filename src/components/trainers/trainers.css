@@ -245,3 +245,35 @@
 .ww-tr .cityc h4{font-size:25px;line-height:1.2}
 .ww-tr .dlg-lines{gap:8px;align-items:flex-start}
 .ww-tr .dlg-lines .bub{margin:0;min-height:0;height:auto;flex:0 0 auto}
+/* ---------- karty: слово з картинкою, jeden → dużo (KartyTrainer) ---------- */
+.ww-tr .kgrid{grid-template-columns:repeat(auto-fill,minmax(118px,1fr))}
+.ww-tr .ktile{padding:10px 6px 8px}
+.ww-tr .ktile .kw{font-family:var(--nb-text);font-size:16px;font-weight:600;margin-top:4px}
+.ww-tr .ktile .wd{font-size:12.5px;color:var(--ww-muted)}
+.ww-tr .kend{color:var(--ww-violet-dark);background:var(--ww-violet-fill);border-radius:5px;padding:0 2px}
+.ww-tr .kpic{position:relative;width:84px;height:64px;display:flex;align-items:center;justify-content:center;border-radius:16px;
+    background:radial-gradient(circle at 50% 45%,var(--ww-paper) 0%,var(--ww-soft) 75%)}
+.ww-tr .kpic img{width:100%;height:100%;object-fit:contain;animation:k-float 3.2s var(--ww-ease) infinite;mix-blend-mode:multiply}
+.ww-tr .tile:nth-child(3n) .kpic img{animation-delay:-1.1s}
+.ww-tr .tile:nth-child(3n+1) .kpic img{animation-delay:-2.2s}
+.ww-tr .tile:hover .kpic img{animation:k-hop .5s var(--ww-spring)}
+.ww-tr .kpic.big{width:min(300px,86%);height:170px;margin:8px auto 0}
+.ww-tr .kpic.big .k0{animation:k-in .45s var(--ww-spring),k-float 3.2s var(--ww-ease) .45s infinite}
+.ww-tr .kpic.many img{position:absolute;width:54%;height:78%}
+.ww-tr .kpic.many .k0{left:23%;top:2%;z-index:2}
+.ww-tr .kpic.many .k1{left:-2%;top:20%;animation:k-pop .5s var(--ww-spring) .12s both,k-float 3.2s var(--ww-ease) .7s infinite}
+.ww-tr .kpic.many .k2{right:-2%;top:20%;animation:k-pop .5s var(--ww-spring) .26s both,k-float 3.2s var(--ww-ease) 1.1s infinite}
+@keyframes k-float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-5px) rotate(-3deg)}}
+@keyframes k-hop{0%{transform:none}40%{transform:translateY(-10px) scale(1.08)}100%{transform:none}}
+@keyframes k-in{from{transform:scale(.3) rotate(-14deg);opacity:0}to{transform:none;opacity:1}}
+@keyframes k-pop{from{transform:scale(0) translateY(20px);opacity:0}to{transform:none;opacity:1}}
+.ww-tr .kswitch{display:flex;gap:6px;justify-content:center}
+.ww-tr .kopts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.ww-tr .kopt{font-size:19px;font-family:var(--nb-text);font-weight:600;padding:12px 18px}
+.ww-tr .krule{margin-top:10px;color:var(--ww-ok);font-weight:700}
+.ww-tr .kvideo{margin:0 0 14px;border-radius:var(--ww-r-lg);overflow:hidden;border:1px solid var(--ww-line);background:var(--ww-soft)}
+.ww-tr .kvideo video{display:block;width:100%;max-height:300px;object-fit:cover}
+.ww-tr .ktile[data-g="warzywa"]{border-bottom:4px solid var(--ww-ok)}
+.ww-tr .ktile[data-g="owoce"]{border-bottom:4px solid var(--ww-pink)}
+.ww-tr .ktile[data-g="ryby"]{border-bottom:4px solid var(--ww-sky)}
+@media (prefers-reduced-motion:reduce){.ww-tr .kpic img{animation:none!important}}

@@ -1,0 +1,386 @@
+{
+  "lesson_id": "pl-a1-29a-na-targu",
+  "exercise_type": "karty",
+  "asset_base": "/media/pl-a1-29a-na-targu",
+  "image_base": "/media/pl-a1-29a-na-targu",
+  "audio_base": "/audio/pl-a1-29a-na-targu",
+  "title": "Karty: warzywa, owoce, ryby — jeden i dużo",
+  "instruction": "Kliknij kartę. Usłyszysz słowo. Naciśnij „A dużo?” — zobaczysz i usłyszysz liczbę mnogą.",
+  "instruction_uk": "Натисни картку: почуєш слово в однині. Натисни «A dużo?» — предмет розмножиться, і ти почуєш множину. Знаєш обидві форми — «Umiem». Наприкінці групи — «Sprawdź się».",
+  "check_instruction_uk": "Мініперевірка групи: дивись на картинку й вибери правильну множину.",
+  "card_groups": [
+    {
+      "id": "warzywa",
+      "icon": "🥕",
+      "label": "Warzywa",
+      "video": "/media/pl-a1-29a-na-targu/warzywa.mp4"
+    },
+    {
+      "id": "owoce",
+      "icon": "🍎",
+      "label": "Owoce",
+      "video": "/media/pl-a1-29a-na-targu/owoce.mp4"
+    },
+    {
+      "id": "ryby",
+      "icon": "🐟",
+      "label": "Ryby",
+      "video": "/media/pl-a1-29a-na-targu/ryby.mp4"
+    }
+  ],
+  "items": [
+    {
+      "id": "k01",
+      "w": "pomidor",
+      "p": "pomidory",
+      "pe": "y",
+      "t": "помідор",
+      "g": "warzywa",
+      "img": "pomidor",
+      "a": "pomidor",
+      "ap": "pomidor-mn",
+      "rule": "r — twarda → -y",
+      "wrong": [
+        "pomidori",
+        "pomidore"
+      ]
+    },
+    {
+      "id": "k02",
+      "w": "ogórek",
+      "p": "ogórki",
+      "pe": "i",
+      "t": "огірок",
+      "g": "warzywa",
+      "img": "ogorek",
+      "a": "ogorek",
+      "ap": "ogorek-mn",
+      "rule": "k → -i, e znika",
+      "wrong": [
+        "ogóreki",
+        "ogórky"
+      ]
+    },
+    {
+      "id": "k03",
+      "w": "marchewka",
+      "p": "marchewki",
+      "pe": "i",
+      "t": "морква",
+      "g": "warzywa",
+      "img": "marchewka",
+      "a": "marchewka",
+      "ap": "marchewka-mn",
+      "rule": "k → -i",
+      "wrong": [
+        "marchewky",
+        "marchewke"
+      ]
+    },
+    {
+      "id": "k04",
+      "w": "ziemniak",
+      "p": "ziemniaki",
+      "pe": "i",
+      "t": "картопля",
+      "g": "warzywa",
+      "img": "ziemniak",
+      "a": "ziemniak",
+      "ap": "ziemniak-mn",
+      "rule": "k → -i",
+      "wrong": [
+        "ziemniaky",
+        "ziemniake"
+      ]
+    },
+    {
+      "id": "k05",
+      "w": "cebula",
+      "p": "cebule",
+      "pe": "e",
+      "t": "цибуля",
+      "g": "warzywa",
+      "img": "cebula",
+      "a": "cebula",
+      "ap": "cebula-mn",
+      "rule": "l — miękka → -e",
+      "wrong": [
+        "cebuly",
+        "cebuli"
+      ]
+    },
+    {
+      "id": "k06",
+      "w": "papryka",
+      "p": "papryki",
+      "pe": "i",
+      "t": "перець",
+      "g": "warzywa",
+      "img": "papryka",
+      "a": "papryka",
+      "ap": "papryka-mn",
+      "rule": "k → -i",
+      "wrong": [
+        "papryky",
+        "paprykę"
+      ]
+    },
+    {
+      "id": "k07",
+      "w": "kapusta",
+      "p": "kapusty",
+      "pe": "y",
+      "t": "капуста",
+      "g": "warzywa",
+      "img": "kapusta",
+      "a": "kapusta",
+      "ap": "kapusta-mn",
+      "rule": "t — twarda → -y",
+      "wrong": [
+        "kapusti",
+        "kapuste"
+      ]
+    },
+    {
+      "id": "k08",
+      "w": "burak",
+      "p": "buraki",
+      "pe": "i",
+      "t": "буряк",
+      "g": "warzywa",
+      "img": "burak",
+      "a": "burak",
+      "ap": "burak-mn",
+      "rule": "k → -i",
+      "wrong": [
+        "buraky",
+        "burake"
+      ]
+    },
+    {
+      "id": "k09",
+      "w": "jabłko",
+      "p": "jabłka",
+      "pe": "a",
+      "t": "яблуко",
+      "g": "owoce",
+      "img": "jablko",
+      "a": "jablko",
+      "ap": "jablko-mn",
+      "rule": "nijaki -o → -a",
+      "wrong": [
+        "jabłki",
+        "jabłky"
+      ]
+    },
+    {
+      "id": "k10",
+      "w": "gruszka",
+      "p": "gruszki",
+      "pe": "i",
+      "t": "груша",
+      "g": "owoce",
+      "img": "gruszka",
+      "a": "gruszka",
+      "ap": "gruszka-mn",
+      "rule": "k → -i",
+      "wrong": [
+        "gruszky",
+        "gruszke"
+      ]
+    },
+    {
+      "id": "k11",
+      "w": "banan",
+      "p": "banany",
+      "pe": "y",
+      "t": "банан",
+      "g": "owoce",
+      "img": "banan",
+      "a": "banan",
+      "ap": "banan-mn",
+      "rule": "n — twarda → -y",
+      "wrong": [
+        "banani",
+        "banane"
+      ]
+    },
+    {
+      "id": "k12",
+      "w": "pomarańcza",
+      "p": "pomarańcze",
+      "pe": "e",
+      "t": "апельсин",
+      "g": "owoce",
+      "img": "pomarancza",
+      "a": "pomarancza",
+      "ap": "pomarancza-mn",
+      "rule": "cz — stwardniała → -e",
+      "wrong": [
+        "pomarańczy",
+        "pomarańczi"
+      ]
+    },
+    {
+      "id": "k13",
+      "w": "cytryna",
+      "p": "cytryny",
+      "pe": "y",
+      "t": "лимон",
+      "g": "owoce",
+      "img": "cytryna",
+      "a": "cytryna",
+      "ap": "cytryna-mn",
+      "rule": "n — twarda → -y",
+      "wrong": [
+        "cytryni",
+        "cytryne"
+      ]
+    },
+    {
+      "id": "k14",
+      "w": "truskawka",
+      "p": "truskawki",
+      "pe": "i",
+      "t": "полуниця",
+      "g": "owoce",
+      "img": "truskawka",
+      "a": "truskawka",
+      "ap": "truskawka-mn",
+      "rule": "k → -i",
+      "wrong": [
+        "truskawky",
+        "truskawke"
+      ]
+    },
+    {
+      "id": "k15",
+      "w": "śliwka",
+      "p": "śliwki",
+      "pe": "i",
+      "t": "слива",
+      "g": "owoce",
+      "img": "sliwka",
+      "a": "sliwka",
+      "ap": "sliwka-mn",
+      "rule": "k → -i",
+      "wrong": [
+        "śliwky",
+        "śliwke"
+      ]
+    },
+    {
+      "id": "k16",
+      "w": "winogrono",
+      "p": "winogrona",
+      "pe": "a",
+      "t": "виноградина",
+      "g": "owoce",
+      "img": "winogrono",
+      "a": "winogrono",
+      "ap": "winogrono-mn",
+      "rule": "nijaki -o → -a",
+      "wrong": [
+        "winogrony",
+        "winogroni"
+      ]
+    },
+    {
+      "id": "k17",
+      "w": "karp",
+      "p": "karpie",
+      "pe": "ie",
+      "t": "короп",
+      "g": "ryby",
+      "img": "karp",
+      "a": "karp",
+      "ap": "karp-mn",
+      "rule": "miękkie p' → -ie",
+      "wrong": [
+        "karpy",
+        "karpi"
+      ]
+    },
+    {
+      "id": "k18",
+      "w": "łosoś",
+      "p": "łososie",
+      "pe": "sie",
+      "t": "лосось",
+      "g": "ryby",
+      "img": "losos",
+      "a": "losos",
+      "ap": "losos-mn",
+      "rule": "ś → si + e",
+      "wrong": [
+        "łososy",
+        "łosośe"
+      ]
+    },
+    {
+      "id": "k19",
+      "w": "śledź",
+      "p": "śledzie",
+      "pe": "dzie",
+      "t": "оселедець",
+      "g": "ryby",
+      "img": "sledz",
+      "a": "sledz",
+      "ap": "sledz-mn",
+      "rule": "dź → dzi + e",
+      "wrong": [
+        "śledźe",
+        "śledzy"
+      ]
+    },
+    {
+      "id": "k20",
+      "w": "pstrąg",
+      "p": "pstrągi",
+      "pe": "i",
+      "t": "форель",
+      "g": "ryby",
+      "img": "pstrag",
+      "a": "pstrag",
+      "ap": "pstrag-mn",
+      "rule": "g → -i",
+      "wrong": [
+        "pstrągy",
+        "pstrąge"
+      ]
+    },
+    {
+      "id": "k21",
+      "w": "dorsz",
+      "p": "dorsze",
+      "pe": "e",
+      "t": "тріска",
+      "g": "ryby",
+      "img": "dorsz",
+      "a": "dorsz",
+      "ap": "dorsz-mn",
+      "rule": "sz — stwardniała → -e",
+      "wrong": [
+        "dorszy",
+        "dorszi"
+      ]
+    },
+    {
+      "id": "k22",
+      "w": "makrela",
+      "p": "makrele",
+      "pe": "e",
+      "t": "скумбрія",
+      "g": "ryby",
+      "img": "makrela",
+      "a": "makrela",
+      "ap": "makrela-mn",
+      "rule": "l — miękka → -e",
+      "wrong": [
+        "makrely",
+        "makreli"
+      ]
+    }
+  ],
+  "credits": "Ilustracje i animacje — ElevenLabs (Seedream 5.5, Seedance 2.5). Озвучка — ElevenLabs, голос Melania."
+}

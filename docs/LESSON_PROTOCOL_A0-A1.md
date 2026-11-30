@@ -113,6 +113,7 @@ Embed `vocab`, 10–15 слів (не 15–20: на A0 менше й з анім
 | `czytanie` | мікротексти-картки (цінник, SMS, список): прочитай — натисни — озвучка й переклад | 01 | **на сайті (27.11)** |
 | `mapa-pl` | карта Польщі: потяг Intercity їде маршрутом до міста, візитівка з 4–5 озвученими фактами; гори, озера, ліси, річки, сусіди; шари вмикаються | 01 | **на сайті (27.11)**; режим «знайди місто на слух» — черга |
 | `scenario` | аудіо-NPC + вибір реплік (`IMMERSION_QUEST` §4) | 03 | черга |
+| `karty` | картки слів «jeden → dużo»: картинка ElevenLabs, що «оживає» й розмножується на три, озвучка однини й множини, групи з відеозаставкою, «Umiem», мініперевірка «вибери множину» (`KartyTrainer.tsx`) | 29a | ✅ 30.11 |
 
 **Як влаштовано (27.11.2026).** Код — `src/components/trainers/` (спільне: `core.tsx` — озвучка, Lottie з лінивим завантаженням, конфеті; стилі `trainers.css`, корінь `.ww-tr`). Маршрути — `src/app/embed/[lessonId]/{тип}/page.tsx`, дані — `src/content/queue-published/{lesson_id}-{тип}.json` (поле `asset_base`), озвучка й анімації — `public/content/{lesson_id}/audio/{слаг}.mp3` і `anim/{слаг}.json`. Новий урок A0 бере ті самі компоненти й дає нові JSON; інший урок може посилатися на асети уроку 01 через `asset_base`. Перекладаються всі кириличні поля JSON (окрім ключів із `JSON_SKIP_KEYS` у `src/i18n/segment.mjs` — тому групи літер лежать у `letter_groups`, а не `groups`). Короткі кириличні рядки на 1–3 літери ділять ключ з іншими уроками — підказки звуку пишуться повною фразою («звучить як ш»).
 
@@ -219,3 +220,12 @@ Embed `vocab`, 10–15 слів (не 15–20: на A0 менше й з анім
 - [ ] Вправи не вимагають набирати польські знаки раніше уроку 03.
 - [ ] Домашка — 5–7 хв на день, із shadowing і streak.
 - [ ] Решта чекліста `LESSON_PROTOCOL` v3.15 (JSON, збірка, push, Notion, фото, факти, TEACHER, `check_answers.py`) пройдена без змін.
+
+
+### 5.4 Картки з ElevenLabs (`karty`, 30.11.2026)
+
+Коли для слів уроку немає Noto-анімацій (їх нема для банана, сливи, буряка, більшості риб), картинки й відео робимо в ElevenLabs в одному flow уроку: картинка на слово — `bytedance-seedream-5.5`, 1 дубль, ~98 кредитів, промпт «single cute … 3D clay-style cartoon character with big friendly eyes…, isolated on transparent background, no text»; відеозаставка групи — `bytedance-seedance-v2.5(-flash)`, 9–14 тис. кредитів за 5 с.
+
+Доставка на сайт (shell не бачить `elevenlabsusercontent.com`): `src/content/media/<lesson>.json` → `{ files: { "<lesson>/<slug>.webp": "<preview_url>" } }` (брати `preview_url` webp із `creative_get_generations` — легкий), відео — `content_url`. Маршрут `/media/<lesson>/<file>` (`src/app/api/media`) забирає файл у Supabase Storage (бакет `audio`, `media/…`) і віддає редиректом. **Підписані адреси ElevenLabs живуть ~2 год** → одразу після деплою відкрити `/api/media/_warm?lesson=<id>` (Vercel `web_fetch_vercel_url`) і переконатися, що `ready: true`.
+
+Озвучка карток — через сценарій `src/content/audio/<lesson>.json` (Melania `ITNQJp1lNjWbRXyrydj4`, `eleven_multilingual_v2`), файли `<lesson>/audio/<slug>.mp3` і `<slug>-mn.mp3`; у JSON тренажера `audio_base: "/audio/<lesson>"`. Генерується при першому відтворенні; без файлу — синтез браузера.

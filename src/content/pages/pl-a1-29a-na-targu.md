@@ -73,44 +73,13 @@ Tekst 3. Detektyw
 
 </div></aside>
 
-### 🥬 Warzywa
+👉 <b>Karty.</b> Wybierz grupę: najpierw krótki film, potem karty. Kliknij kartę — usłyszysz słowo. Naciśnij <b>„A dużo?”</b> — zobaczysz trzy i usłyszysz liczbę mnogą. Na końcu grupy — <b>„Sprawdź się”</b>.
 
-| | Jeden | Dużo | Po ukraińsku |
-| --- | --- | --- | --- |
-| 🍅 | pomidor | pomidor<b>y</b> | помідор |
-| 🥒 | ogórek | ogórk<b>i</b> | огірок |
-| 🥕 | marchewka | marchewk<b>i</b> | морква |
-| 🥔 | ziemniak | ziemniak<b>i</b> | картопля |
-| 🧅 | cebula | cebul<b>e</b> | цибуля |
-| 🫑 | papryka | papryk<b>i</b> | перець |
-| 🥬 | kapusta | kapust<b>y</b> | капуста |
-| 🟣 | burak | burak<b>i</b> | буряк |
+<embed source="https://werba-way.vercel.app/embed/pl-a1-29a-na-targu/karty">
+Karty: warzywa, owoce, ryby — jeden i dużo
+</embed>
 
-### 🍎 Owoce
-
-| | Jeden | Dużo | Po ukraińsku |
-| --- | --- | --- | --- |
-| 🍎 | jabłko | jabłk<b>a</b> | яблуко |
-| 🍐 | gruszka | gruszk<b>i</b> | груша |
-| 🍌 | banan | banan<b>y</b> | банан |
-| 🍊 | pomarańcza | pomarańcz<b>e</b> | апельсин |
-| 🍋 | cytryna | cytryn<b>y</b> | лимон |
-| 🍓 | truskawka | truskawk<b>i</b> | полуниця |
-| 🫐 | śliwka | śliwk<b>i</b> | слива |
-| 🍇 | winogrono | winogron<b>a</b> | виноград |
-
-### 🐟 Ryby
-
-| | Jeden | Dużo | Po ukraińsku |
-| --- | --- | --- | --- |
-| 🐟 | karp | karpi<b>e</b> | короп |
-| 🐟 | łosoś | łososi<b>e</b> | лосось |
-| 🐟 | śledź | śledzi<b>e</b> | оселедець |
-| 🐟 | pstrąg | pstrąg<b>i</b> | форель |
-| 🐟 | dorsz | dorsz<b>e</b> | тріска |
-| 🐟 | makrela | makrel<b>e</b> | скумбрія |
-
-👉 <b>Karty:</b> przeczytaj na głos jedno i dużo, potem sprawdź tłumaczenie.
+👉 <b>Fiszki:</b> 28 słów i zwrotów — trafią do Twojej talii słów.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a1-29a-na-targu/vocab">
 Słownictwo — fiszki

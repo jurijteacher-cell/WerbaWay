@@ -31,6 +31,7 @@ const HEIGHT: Record<EmbedKind, number> = {
   dialogi: 860,
   czytanie: 560,
   'mapa-pl': 1000,
+  karty: 1000,
   quizlet: 520,
   other: 760,
 };
@@ -54,6 +55,7 @@ const LABEL: Record<EmbedKind, string> = {
   dialogi: 'Rozmowy',
   czytanie: 'Czytanie',
   'mapa-pl': 'Mapa',
+  karty: 'Karty',
   quizlet: 'Fiszki',
   other: 'Ćwiczenie',
 };

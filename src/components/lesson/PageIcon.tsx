@@ -101,6 +101,7 @@ const BY_KIND: Record<string, PageIconName> = {
   dialogi: 'chat',
   czytanie: 'text',
   'mapa-pl': 'picture',
+  karty: 'cards',
   video: 'play',
 };
 
