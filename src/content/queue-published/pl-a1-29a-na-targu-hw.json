@@ -1,0 +1,178 @@
+{
+  "lesson_id": "pl-a1-29a-na-targu",
+  "exercise_type": "fill-in-blank",
+  "title": "Praca domowa: liczba mnoga na targu",
+  "instruction": "Trzy bloki: lista zakupów, wybór formy i poprawianie błędów. Potem napisz listę i dialog — zadanie jest na stronie lekcji.",
+  "estimated_minutes": 20,
+  "blocks": [
+    {
+      "block_id": "h1",
+      "exercise_type": "cloze-text",
+      "title": "1. Lista zakupów Oleny",
+      "instruction": "Wpisz liczbę mnogą słowa z nawiasu.",
+      "text": "Lista na sobotę:\n— {h1-1} na zupę\n— {h1-2} i {h1-3} na sałatkę\n— {h1-4} na sok\n— {h1-5} dla Tomka\n— {h1-6} na kolację",
+      "items": [
+        {
+          "id": "h1-1",
+          "answer": "buraki",
+          "accept": [],
+          "hint": "burak",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "-k → -ki"
+        },
+        {
+          "id": "h1-2",
+          "answer": "ogórki",
+          "accept": [],
+          "hint": "ogórek",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "ruchome e"
+        },
+        {
+          "id": "h1-3",
+          "answer": "papryki",
+          "accept": [],
+          "hint": "papryka",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "-ka → -ki"
+        },
+        {
+          "id": "h1-4",
+          "answer": "pomarańcze",
+          "accept": [],
+          "hint": "pomarańcza",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "-cza → -cze"
+        },
+        {
+          "id": "h1-5",
+          "answer": "banany",
+          "accept": [],
+          "hint": "banan",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "-n → -ny"
+        },
+        {
+          "id": "h1-6",
+          "answer": "śledzie",
+          "accept": [],
+          "hint": "śledź",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "dź → dzie"
+        }
+      ]
+    },
+    {
+      "block_id": "h2",
+      "exercise_type": "fill-in-blank",
+      "title": "2. Wybierz dobrą formę",
+      "instruction": "Kliknij poprawną odpowiedź.",
+      "items": [
+        {
+          "id": "h2-1",
+          "text": "Na stole leżą ___.",
+          "answer": "gruszki",
+          "options": [
+            "gruszky",
+            "gruszke",
+            "gruszki"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "-ka → -ki."
+        },
+        {
+          "id": "h2-2",
+          "text": "___ makrele są świeże?",
+          "answer": "Czy te",
+          "options": [
+            "Czy ta",
+            "Czy te",
+            "Czy ten"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Liczba mnoga → te."
+        },
+        {
+          "id": "h2-3",
+          "text": "Kapusty ___ tanie.",
+          "answer": "są",
+          "options": [
+            "są",
+            "jest",
+            "sa"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Liczba mnoga → są."
+        },
+        {
+          "id": "h2-4",
+          "text": "Poproszę ___ łososie.",
+          "answer": "dwa",
+          "options": [
+            "dwie",
+            "dwa",
+            "dwóch"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Łosoś — m. (zwierzę) → dwa."
+        },
+        {
+          "id": "h2-5",
+          "text": "Kupuję ___ marchewki.",
+          "answer": "dwie",
+          "options": [
+            "dwie",
+            "dwa",
+            "dwoje"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Marchewka — ż. → dwie."
+        }
+      ]
+    },
+    {
+      "block_id": "h3",
+      "exercise_type": "fill-in-blank",
+      "title": "3. Popraw błąd",
+      "instruction": "Wybierz poprawne zdanie.",
+      "items": [
+        {
+          "id": "h3-1",
+          "text": "Te banany jest tanie.",
+          "answer": "Te banany są tanie.",
+          "options": [
+            "Ten banany są tanie.",
+            "Te banany jest tani.",
+            "Te banany są tanie."
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Liczba mnoga → są."
+        },
+        {
+          "id": "h3-2",
+          "text": "Ogóreki są zielone.",
+          "answer": "Ogórki są zielone.",
+          "options": [
+            "Ogórki są zielone.",
+            "Ogóreky są zielone.",
+            "Ogórki jest zielone."
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Ruchome e: ogórki."
+        },
+        {
+          "id": "h3-3",
+          "text": "Kupuję dwa cytryny.",
+          "answer": "Kupuję dwie cytryny.",
+          "options": [
+            "Kupuję dwa cytryni.",
+            "Kupuję dwie cytryny.",
+            "Kupuję dwóch cytryny."
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Cytryna — ż. → dwie."
+        }
+      ]
+    }
+  ]
+}
