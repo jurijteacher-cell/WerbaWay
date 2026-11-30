@@ -18,7 +18,7 @@
 | **Черга, відкриті пункти, учні, голоси** | `STATE.md` (оновлювати в кожній сесії) |
 | **«Роби telc»** (пробний іспит telc) | `TELC_PLAYBOOK.md` |
 | **«Роби б1»** (пробний державний B1) | `B1_PLAYBOOK.md` |
-| **Нова лекція** | `LESSON_PROTOCOL.md` (~8k) · `GRAMMAR_METHOD.md` (~3k) · карта модуля · `ref/<тема>.md` |
+| **Нова лекція** | `LESSON_PROTOCOL.md` (~8k) · `GRAMMAR_METHOD.md` (~3k) · для A0–A2 ще `GRAMMAR_FORMAT_A0-A2.md` (обов'язково) · карта модуля · `ref/<тема>.md` |
 | Схеми JSON вправ | `CONTENT_SPEC.md` (~4k; лише потрібні типи) |
 | Слухання, озвучення | `AUDIO_SITE.md` · формати іспитів: `AUDIO_EXAM_SPEC.md` |
 | Новий тег граматики | `GRAMMAR_REGISTRY.md` |
