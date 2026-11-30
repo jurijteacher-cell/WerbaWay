@@ -51,8 +51,8 @@
           "text": "Na pierwszym straganie są owoce.",
           "answer": "fałsz",
           "options": [
-            "prawda",
-            "fałsz"
+            "fałsz",
+            "prawda"
           ],
           "grammar_point": "czytanie",
           "explanation": "Na pierwszym straganie są warzywa."
@@ -62,8 +62,8 @@
           "text": "Truskawki są tanie.",
           "answer": "fałsz",
           "options": [
-            "prawda",
-            "fałsz"
+            "fałsz",
+            "prawda"
           ],
           "grammar_point": "czytanie",
           "explanation": "Truskawki są drogie, a śliwki tanie."
@@ -73,8 +73,8 @@
           "text": "Olena chce zrobić sałatkę.",
           "answer": "prawda",
           "options": [
-            "prawda",
-            "fałsz"
+            "fałsz",
+            "prawda"
           ],
           "grammar_point": "czytanie",
           "explanation": "…bo chce zrobić sałatkę."
@@ -84,8 +84,8 @@
           "text": "Sprzedawca mówi, że pstrągi są świeże.",
           "answer": "prawda",
           "options": [
-            "prawda",
-            "fałsz"
+            "fałsz",
+            "prawda"
           ],
           "grammar_point": "czytanie",
           "explanation": "„Pstrągi są dzisiaj bardzo świeże!”"
@@ -95,8 +95,8 @@
           "text": "Wieczorem owoce są w garnku.",
           "answer": "fałsz",
           "options": [
-            "prawda",
-            "fałsz"
+            "fałsz",
+            "prawda"
           ],
           "grammar_point": "czytanie",
           "explanation": "Owoce leżą na stole."
@@ -115,8 +115,8 @@
           "text": "Truskawki?",
           "answer": "nie kupiła",
           "options": [
-            "kupiła",
-            "nie kupiła"
+            "nie kupiła",
+            "kupiła"
           ],
           "grammar_point": "czytanie",
           "explanation": "Truskawki są drogie — Olena bierze śliwki."
@@ -126,8 +126,8 @@
           "text": "Ogórki?",
           "answer": "kupiła",
           "options": [
-            "kupiła",
-            "nie kupiła"
+            "nie kupiła",
+            "kupiła"
           ],
           "grammar_point": "czytanie",
           "explanation": "Kupuje pomidory i ogórki."
@@ -137,8 +137,8 @@
           "text": "Karpie?",
           "answer": "nie kupiła",
           "options": [
-            "kupiła",
-            "nie kupiła"
+            "nie kupiła",
+            "kupiła"
           ],
           "grammar_point": "czytanie",
           "explanation": "Kupuje dwa pstrągi, nie karpie."
@@ -148,8 +148,8 @@
           "text": "Jabłka?",
           "answer": "kupiła",
           "options": [
-            "kupiła",
-            "nie kupiła"
+            "nie kupiła",
+            "kupiła"
           ],
           "grammar_point": "czytanie",
           "explanation": "Bierze jabłka i śliwki."
@@ -160,11 +160,160 @@
       "block_id": "g1",
       "part": 1,
       "exercise_type": "fill-in-blank",
-      "title": "1. Jeden czy dużo? -y, -i, -e, -a",
-      "instruction": "Wybierz liczbę mnogą.",
+      "title": "1. Jaka to spółgłoska?",
+      "instruction": "Spójrz na ostatnią spółgłoskę tematu. Do której grupy należy?",
       "items": [
         {
           "id": "g1-1",
+          "text": "cytryna (…n|a)",
+          "answer": "twarda",
+          "options": [
+            "stwardniała",
+            "rodzaj nijaki",
+            "miękka",
+            "twarda",
+            "k / g"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "n — twarda → cytryny"
+        },
+        {
+          "id": "g1-2",
+          "text": "burak",
+          "answer": "k / g",
+          "options": [
+            "stwardniała",
+            "rodzaj nijaki",
+            "miękka",
+            "twarda",
+            "k / g"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "k → buraki"
+        },
+        {
+          "id": "g1-3",
+          "text": "cebula (…l|a)",
+          "answer": "miękka",
+          "options": [
+            "stwardniała",
+            "rodzaj nijaki",
+            "miękka",
+            "twarda",
+            "k / g"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "l — miękka → cebule"
+        },
+        {
+          "id": "g1-4",
+          "text": "dorsz",
+          "answer": "stwardniała",
+          "options": [
+            "stwardniała",
+            "rodzaj nijaki",
+            "miękka",
+            "twarda",
+            "k / g"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "sz — stwardniała → dorsze"
+        },
+        {
+          "id": "g1-5",
+          "text": "jabłko",
+          "answer": "rodzaj nijaki",
+          "options": [
+            "stwardniała",
+            "rodzaj nijaki",
+            "miękka",
+            "twarda",
+            "k / g"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "-o → jabłka"
+        },
+        {
+          "id": "g1-6",
+          "text": "łosoś",
+          "answer": "miękka",
+          "options": [
+            "stwardniała",
+            "rodzaj nijaki",
+            "miękka",
+            "twarda",
+            "k / g"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "ś — miękka → łososie"
+        },
+        {
+          "id": "g1-7",
+          "text": "pomarańcza (…cz|a)",
+          "answer": "stwardniała",
+          "options": [
+            "stwardniała",
+            "rodzaj nijaki",
+            "miękka",
+            "twarda",
+            "k / g"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "cz — stwardniała → pomarańcze"
+        },
+        {
+          "id": "g1-8",
+          "text": "pomidor",
+          "answer": "twarda",
+          "options": [
+            "stwardniała",
+            "rodzaj nijaki",
+            "miękka",
+            "twarda",
+            "k / g"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "r — twarda → pomidory"
+        },
+        {
+          "id": "g1-9",
+          "text": "pstrąg",
+          "answer": "k / g",
+          "options": [
+            "stwardniała",
+            "rodzaj nijaki",
+            "miękka",
+            "twarda",
+            "k / g"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "g → pstrągi"
+        },
+        {
+          "id": "g1-10",
+          "text": "ulica (…c|a)",
+          "answer": "stwardniała",
+          "options": [
+            "stwardniała",
+            "rodzaj nijaki",
+            "miękka",
+            "twarda",
+            "k / g"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "c — stwardniała → ulice"
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "2. Jeden czy dużo? -y, -i, -e, -a",
+      "instruction": "Wybierz liczbę mnogą.",
+      "items": [
+        {
+          "id": "g2-1",
           "text": "pomidor → dwa ___",
           "answer": "pomidory",
           "options": [
@@ -176,55 +325,55 @@
           "explanation": "Twarda spółgłoska r → -y."
         },
         {
-          "id": "g1-2",
+          "id": "g2-2",
           "text": "ziemniak → dwa ___",
           "answer": "ziemniaki",
           "options": [
-            "ziemniaky",
+            "ziemniake",
             "ziemniaki",
-            "ziemniake"
+            "ziemniaky"
           ],
           "grammar_point": "liczba-mnoga-mianownik",
           "explanation": "Po k zawsze -i, nigdy -y."
         },
         {
-          "id": "g1-3",
+          "id": "g2-3",
           "text": "cytryna → dwie ___",
           "answer": "cytryny",
           "options": [
-            "cytryni",
             "cytryny",
-            "cytryne"
+            "cytryne",
+            "cytryni"
           ],
           "grammar_point": "liczba-mnoga-mianownik",
           "explanation": "Twarde n → -y."
         },
         {
-          "id": "g1-4",
+          "id": "g2-4",
           "text": "cebula → dwie ___",
           "answer": "cebule",
           "options": [
             "cebuly",
-            "cebuli",
-            "cebule"
+            "cebule",
+            "cebuli"
           ],
           "grammar_point": "liczba-mnoga-mianownik",
           "explanation": "Po l → -e."
         },
         {
-          "id": "g1-5",
+          "id": "g2-5",
           "text": "jabłko → dwa ___",
           "answer": "jabłka",
           "options": [
-            "jabłka",
+            "jabłky",
             "jabłki",
-            "jabłky"
+            "jabłka"
           ],
           "grammar_point": "liczba-mnoga-mianownik",
           "explanation": "Rodzaj nijaki -o → -a."
         },
         {
-          "id": "g1-6",
+          "id": "g2-6",
           "text": "dorsz → dwa ___",
           "answer": "dorsze",
           "options": [
@@ -236,7 +385,7 @@
           "explanation": "Po sz → -e."
         },
         {
-          "id": "g1-7",
+          "id": "g2-7",
           "text": "truskawka → dwie ___",
           "answer": "truskawki",
           "options": [
@@ -248,13 +397,13 @@
           "explanation": "-ka → -ki."
         },
         {
-          "id": "g1-8",
+          "id": "g2-8",
           "text": "winogrono → dwa ___",
           "answer": "winogrona",
           "options": [
-            "winogrony",
             "winogrone",
-            "winogrona"
+            "winogrona",
+            "winogrony"
           ],
           "grammar_point": "liczba-mnoga-mianownik",
           "explanation": "Rodzaj nijaki -o → -a."
@@ -262,67 +411,196 @@
       ]
     },
     {
-      "block_id": "g2",
+      "block_id": "g3",
       "part": 1,
       "exercise_type": "fill-in-blank",
-      "title": "2. Uwaga! Zmiany w środku słowa",
+      "title": "3. Nowe słowa: zrób liczbę mnogą",
+      "instruction": "Nie znasz tych słów? Nie szkodzi — patrz na koniec słowa.",
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "malina → dwie ___",
+          "answer": "maliny",
+          "options": [
+            "malini",
+            "maline",
+            "maliny"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "n — twarda → -y."
+        },
+        {
+          "id": "g3-2",
+          "text": "kalafior → dwa ___",
+          "answer": "kalafiory",
+          "options": [
+            "kalafiore",
+            "kalafiory",
+            "kalafiori"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "r — twarda → -y."
+        },
+        {
+          "id": "g3-3",
+          "text": "rzodkiewka → dwie ___",
+          "answer": "rzodkiewki",
+          "options": [
+            "rzodkiewky",
+            "rzodkiewke",
+            "rzodkiewki"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "-ka → -ki."
+        },
+        {
+          "id": "g3-4",
+          "text": "wiśnia → dwie ___",
+          "answer": "wiśnie",
+          "options": [
+            "wiśnia",
+            "wiśnie",
+            "wiśny"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "ni — miękka → -e."
+        },
+        {
+          "id": "g3-5",
+          "text": "morela → dwie ___",
+          "answer": "morele",
+          "options": [
+            "moreli",
+            "morely",
+            "morele"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "l — miękka → -e."
+        },
+        {
+          "id": "g3-6",
+          "text": "kurczak → dwa ___",
+          "answer": "kurczaki",
+          "options": [
+            "kurczake",
+            "kurczaki",
+            "kurczaky"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "k → -i."
+        },
+        {
+          "id": "g3-7",
+          "text": "jajko → dwa ___",
+          "answer": "jajka",
+          "options": [
+            "jajky",
+            "jajki",
+            "jajka"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Nijaki -o → -a."
+        },
+        {
+          "id": "g3-8",
+          "text": "arbuz → dwa ___",
+          "answer": "arbuzy",
+          "options": [
+            "arbuzy",
+            "arbuzi",
+            "arbuze"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "z — twarda → -y."
+        },
+        {
+          "id": "g3-9",
+          "text": "brzoskwinia → dwie ___",
+          "answer": "brzoskwinie",
+          "options": [
+            "brzoskwinie",
+            "brzoskwini",
+            "brzoskwiny"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "ni — miękka → -e."
+        },
+        {
+          "id": "g3-10",
+          "text": "kosz → dwa ___",
+          "answer": "kosze",
+          "options": [
+            "koszi",
+            "kosze",
+            "koszy"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "sz — stwardniała → -e."
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "4. Uwaga! Zmiany w środku słowa",
       "instruction": "Wybierz dobrą formę.",
       "items": [
         {
-          "id": "g2-1",
+          "id": "g4-1",
           "text": "Jeden ogórek, dwa ___.",
           "answer": "ogórki",
           "options": [
-            "ogórki",
+            "ogórky",
             "ogóreki",
-            "ogórky"
+            "ogórki"
           ],
           "grammar_point": "liczba-mnoga-mianownik",
           "explanation": "Ruchome e znika: ogórek → ogórki."
         },
         {
-          "id": "g2-2",
+          "id": "g4-2",
           "text": "Jeden łosoś, dwa ___.",
           "answer": "łososie",
           "options": [
+            "łososie",
             "łososy",
-            "łosośe",
-            "łososie"
+            "łosośe"
           ],
           "grammar_point": "liczba-mnoga-mianownik",
           "explanation": "ś → si + e: łososie."
         },
         {
-          "id": "g2-3",
+          "id": "g4-3",
           "text": "Jeden śledź, dwa ___.",
           "answer": "śledzie",
           "options": [
-            "śledźe",
+            "śledzy",
             "śledzie",
-            "śledzy"
+            "śledźe"
           ],
           "grammar_point": "liczba-mnoga-mianownik",
           "explanation": "dź → dzi + e: śledzie."
         },
         {
-          "id": "g2-4",
+          "id": "g4-4",
           "text": "Jeden karp, dwa ___.",
           "answer": "karpie",
           "options": [
+            "karpi",
             "karpie",
-            "karpy",
-            "karpi"
+            "karpy"
           ],
           "grammar_point": "liczba-mnoga-mianownik",
           "explanation": "Wyjątek: karp → karpie (karpia, karpiem)."
         },
         {
-          "id": "g2-5",
+          "id": "g4-5",
           "text": "Jeden pstrąg, dwa ___.",
           "answer": "pstrągi",
           "options": [
-            "pstrągy",
             "pstrąge",
+            "pstrągy",
             "pstrągi"
           ],
           "grammar_point": "liczba-mnoga-mianownik",
@@ -331,15 +609,96 @@
       ]
     },
     {
-      "block_id": "g3",
+      "block_id": "g5",
       "part": 1,
-      "exercise_type": "cloze-text",
-      "title": "3. Na straganie: wpisz liczbę mnogą",
-      "instruction": "Wpisz formę liczby mnogiej słowa z nawiasu.",
-      "text": "Na straganie leżą świeże {g3-1} i {g3-2}. Obok są {g3-3} i {g3-4}. {g3-5} są dzisiaj drogie, ale {g3-6} są tanie. W sklepie rybnym pływają {g3-7} i {g3-8}.",
+      "exercise_type": "fill-in-blank",
+      "title": "5. Ruchome e i si / ci / dzi / ni",
+      "instruction": "Wybierz dobrą formę.",
       "items": [
         {
-          "id": "g3-1",
+          "id": "g5-1",
+          "text": "Jeden czosnek, dwa ___.",
+          "answer": "czosnki",
+          "options": [
+            "czosnki",
+            "czosneki",
+            "czosnky"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Ruchome e znika: czosn(e)k → czosnki."
+        },
+        {
+          "id": "g5-2",
+          "text": "Jeden liść, dwa ___.",
+          "answer": "liście",
+          "options": [
+            "liśćie",
+            "liśce",
+            "liście"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "ć przed -e → ci: liście."
+        },
+        {
+          "id": "g5-3",
+          "text": "Jeden koń, dwa ___.",
+          "answer": "konie",
+          "options": [
+            "końe",
+            "konie",
+            "koni"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "ń przed -e → ni: konie."
+        },
+        {
+          "id": "g5-4",
+          "text": "Jeden pies, dwa ___.",
+          "answer": "psy",
+          "options": [
+            "psi",
+            "psy",
+            "piesy"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Ruchome e: p(ie)s → psy."
+        },
+        {
+          "id": "g5-5",
+          "text": "Jeden gołąb, dwa ___.",
+          "answer": "gołębie",
+          "options": [
+            "gołąbi",
+            "gołąby",
+            "gołębie"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Miękkie b' → -ie (+ ą → ę)."
+        },
+        {
+          "id": "g5-6",
+          "text": "Jeden kosz, dwa ___.",
+          "answer": "kosze",
+          "options": [
+            "koszy",
+            "kosze",
+            "koszie"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "sz — stwardniała: tylko -e, bez i."
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "6. Na straganie: wpisz liczbę mnogą",
+      "instruction": "Wpisz formę liczby mnogiej słowa z nawiasu.",
+      "text": "Na straganie leżą świeże {g6-1} i {g6-2}. Obok są {g6-3} i {g6-4}. {g6-5} są dzisiaj drogie, ale {g6-6} są tanie. W sklepie rybnym pływają {g6-7} i {g6-8}.",
+      "items": [
+        {
+          "id": "g6-1",
           "answer": "pomidory",
           "accept": [],
           "hint": "pomidor",
@@ -347,7 +706,7 @@
           "explanation": "-r → -y"
         },
         {
-          "id": "g3-2",
+          "id": "g6-2",
           "answer": "ogórki",
           "accept": [],
           "hint": "ogórek",
@@ -355,7 +714,7 @@
           "explanation": "ruchome e, -k → -i"
         },
         {
-          "id": "g3-3",
+          "id": "g6-3",
           "answer": "cytryny",
           "accept": [],
           "hint": "cytryna",
@@ -363,7 +722,7 @@
           "explanation": "-na → -ny"
         },
         {
-          "id": "g3-4",
+          "id": "g6-4",
           "answer": "pomarańcze",
           "accept": [],
           "hint": "pomarańcza",
@@ -371,7 +730,7 @@
           "explanation": "-cza → -cze"
         },
         {
-          "id": "g3-5",
+          "id": "g6-5",
           "answer": "Truskawki",
           "accept": [],
           "hint": "truskawka",
@@ -379,7 +738,7 @@
           "explanation": "-ka → -ki"
         },
         {
-          "id": "g3-6",
+          "id": "g6-6",
           "answer": "jabłka",
           "accept": [],
           "hint": "jabłko",
@@ -387,7 +746,7 @@
           "explanation": "-o → -a"
         },
         {
-          "id": "g3-7",
+          "id": "g6-7",
           "answer": "karpie",
           "accept": [],
           "hint": "karp",
@@ -395,7 +754,7 @@
           "explanation": "wyjątek → karpie"
         },
         {
-          "id": "g3-8",
+          "id": "g6-8",
           "answer": "pstrągi",
           "accept": [],
           "hint": "pstrąg",
@@ -405,80 +764,146 @@
       ]
     },
     {
-      "block_id": "g4",
+      "block_id": "g7",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "7. SMS od Tomka: wpisz liczbę mnogą",
+      "instruction": "Wpisz formę liczby mnogiej słowa z nawiasu.",
+      "text": "Olena, jestem w sklepie! Kupiłem już {g7-1} i {g7-2}. Truskawek nie ma — są tylko {g7-3}. Czy kupić też {g7-4} i {g7-5}? Wieczorem robię rybę: mam dwa {g7-6}. Aha, {g7-7} są dziś bardzo drogie!",
+      "items": [
+        {
+          "id": "g7-1",
+          "answer": "ziemniaki",
+          "accept": [],
+          "hint": "ziemniak",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "k → -i"
+        },
+        {
+          "id": "g7-2",
+          "answer": "cebule",
+          "accept": [],
+          "hint": "cebula",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "l → -e"
+        },
+        {
+          "id": "g7-3",
+          "answer": "maliny",
+          "accept": [],
+          "hint": "malina",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "n → -y"
+        },
+        {
+          "id": "g7-4",
+          "answer": "gruszki",
+          "accept": [],
+          "hint": "gruszka",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "-ka → -ki"
+        },
+        {
+          "id": "g7-5",
+          "answer": "banany",
+          "accept": [],
+          "hint": "banan",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "n → -y"
+        },
+        {
+          "id": "g7-6",
+          "answer": "dorsze",
+          "accept": [],
+          "hint": "dorsz",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "sz → -e"
+        },
+        {
+          "id": "g7-7",
+          "answer": "Łososie",
+          "accept": [],
+          "hint": "łosoś",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "ś → si + e"
+        }
+      ]
+    },
+    {
+      "block_id": "g8",
       "part": 2,
       "exercise_type": "fill-in-blank",
-      "title": "4. Te, są, świeże — zgoda w liczbie mnogiej",
+      "title": "8. Te, są, świeże — zgoda w liczbie mnogiej",
       "instruction": "Wybierz dobrą formę.",
       "items": [
         {
-          "id": "g4-1",
+          "id": "g8-1",
           "text": "___ banany są tanie.",
           "answer": "Te",
           "options": [
-            "Ten",
+            "Te",
             "Ta",
-            "Te"
+            "Ten"
           ],
           "grammar_point": "liczba-mnoga-mianownik",
           "explanation": "Liczba mnoga (nie męskoosobowa) → te."
         },
         {
-          "id": "g4-2",
+          "id": "g8-2",
           "text": "Jabłka ___ słodkie.",
           "answer": "są",
           "options": [
             "są",
-            "jest",
-            "to"
+            "to",
+            "jest"
           ],
           "grammar_point": "liczba-mnoga-mianownik",
           "explanation": "Dużo rzeczy → są."
         },
         {
-          "id": "g4-3",
+          "id": "g8-3",
           "text": "Kupuję ___ cytryny.",
           "answer": "dwie",
           "options": [
             "dwa",
-            "dwie",
-            "dwoje"
+            "dwoje",
+            "dwie"
           ],
           "grammar_point": "liczba-mnoga-mianownik",
           "explanation": "Cytryna — rodzaj żeński → dwie."
         },
         {
-          "id": "g4-4",
+          "id": "g8-4",
           "text": "Kupuję ___ banany.",
           "answer": "dwa",
           "options": [
-            "dwie",
+            "dwóch",
             "dwa",
-            "dwóch"
+            "dwie"
           ],
           "grammar_point": "liczba-mnoga-mianownik",
           "explanation": "Banan — rodzaj męski (rzecz) → dwa."
         },
         {
-          "id": "g4-5",
+          "id": "g8-5",
           "text": "Pomidory są bardzo ___.",
           "answer": "świeże",
           "options": [
+            "świeże",
             "świeży",
-            "świeża",
-            "świeże"
+            "świeża"
           ],
           "grammar_point": "liczba-mnoga-mianownik",
           "explanation": "Przymiotnik w l.mn. niemęskoosobowej → -e."
         },
         {
-          "id": "g4-6",
+          "id": "g8-6",
           "text": "Gdzie są ___ ryby?",
           "answer": "tanie",
           "options": [
-            "tanie",
             "tani",
-            "tania"
+            "tania",
+            "tanie"
           ],
           "grammar_point": "liczba-mnoga-mianownik",
           "explanation": "Ryby → tanie."
@@ -486,10 +911,91 @@
       ]
     },
     {
+      "block_id": "g9",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "9. Ten → te, jest → są: przepisz w liczbie mnogiej",
+      "instruction": "Wybierz zdanie w liczbie mnogiej.",
+      "items": [
+        {
+          "id": "g9-1",
+          "text": "Ta gruszka jest słodka.",
+          "answer": "Te gruszki są słodkie.",
+          "options": [
+            "Te gruszki są słodkie.",
+            "Ta gruszki są słodkie.",
+            "Te gruszki jest słodka."
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "ta → te, jest → są, słodka → słodkie."
+        },
+        {
+          "id": "g9-2",
+          "text": "Ten pomidor jest świeży.",
+          "answer": "Te pomidory są świeże.",
+          "options": [
+            "Te pomidory jest świeże.",
+            "Ten pomidory są świeży.",
+            "Te pomidory są świeże."
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "ten → te, świeży → świeże."
+        },
+        {
+          "id": "g9-3",
+          "text": "To jabłko jest tanie.",
+          "answer": "Te jabłka są tanie.",
+          "options": [
+            "To jabłka są tanie.",
+            "Te jabłka są tanie.",
+            "Te jabłko są tanie."
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "to → te, jabłko → jabłka."
+        },
+        {
+          "id": "g9-4",
+          "text": "Ten łosoś jest drogi.",
+          "answer": "Te łososie są drogie.",
+          "options": [
+            "Te łososie są drogie.",
+            "Te łososy są drogie.",
+            "Ci łososie są drogie."
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Ryby to nie ludzie → te, nie ci."
+        },
+        {
+          "id": "g9-5",
+          "text": "Ta cebula jest duża.",
+          "answer": "Te cebule są duże.",
+          "options": [
+            "Te cebuly są duże.",
+            "Te cebule są duże.",
+            "Te cebule są duża."
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "l → -e; duża → duże."
+        },
+        {
+          "id": "g9-6",
+          "text": "Kupuję jedną cytrynę. (2)",
+          "answer": "Kupuję dwie cytryny.",
+          "options": [
+            "Kupuję dwa cytryny.",
+            "Kupuję dwie cytrynę.",
+            "Kupuję dwie cytryny."
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "ż. → dwie + cytryny."
+        }
+      ]
+    },
+    {
       "block_id": "gz",
       "part": 2,
       "exercise_type": "fill-in-blank",
-      "title": "5. Ćwiczenia zbiorcze: liczba mnoga",
+      "title": "10. Ćwiczenia zbiorcze: liczba mnoga",
       "instruction": "Wszystko razem. Wybierz formę i powiedz, z której porcji jest reguła.",
       "items": [
         {
@@ -509,8 +1015,8 @@
           "text": "Jeden śledź, dwa ___.",
           "answer": "śledzie",
           "options": [
-            "śledźe",
             "śledzy",
+            "śledźe",
             "śledzie"
           ],
           "grammar_point": "liczba-mnoga-mianownik",
@@ -533,9 +1039,9 @@
           "text": "Jedno winogrono, trzy ___.",
           "answer": "winogrona",
           "options": [
-            "winogrony",
+            "winogrone",
             "winogrona",
-            "winogrone"
+            "winogrony"
           ],
           "grammar_point": "liczba-mnoga-mianownik",
           "explanation": "Porcja 1: -o → -a."
@@ -563,6 +1069,54 @@
           ],
           "grammar_point": "liczba-mnoga-mianownik",
           "explanation": "Porcja 1: po cz → -e."
+        },
+        {
+          "id": "gz-7",
+          "text": "Na stole leżą dwa ___ (ogórek).",
+          "answer": "ogórki",
+          "options": [
+            "ogórki",
+            "ogóreki",
+            "ogórky"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Porcja 2: ruchome e."
+        },
+        {
+          "id": "gz-8",
+          "text": "Te ___ (śliwka) są tanie.",
+          "answer": "śliwki",
+          "options": [
+            "śliwky",
+            "śliwke",
+            "śliwki"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Porcja 1: k → -i."
+        },
+        {
+          "id": "gz-9",
+          "text": "W akwarium pływają ___ (karp).",
+          "answer": "karpie",
+          "options": [
+            "karpi",
+            "karpie",
+            "karpy"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Porcja 1/2: miękkie p'."
+        },
+        {
+          "id": "gz-10",
+          "text": "Mam ___ (2) pomarańcze.",
+          "answer": "dwie",
+          "options": [
+            "dwóch",
+            "dwie",
+            "dwa"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Porcja 3: ż. → dwie."
         }
       ]
     }

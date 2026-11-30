@@ -211,8 +211,8 @@ Na końcu słowa piszemy <b>ś, ć, ź, dź, ń</b>, ale przed samogłoską — 
 | stwardniałe | c, dz, cz, dż, sz, ż, rz | <b>-e</b> |
 | nijakie | -o, -e | <b>-a</b> |
 
-<embed source="https://werba-way.vercel.app/embed/pl-a1-29a-na-targu/grammar?blocks=g1">
-1. Jeden czy dużo?
+<embed source="https://werba-way.vercel.app/embed/pl-a1-29a-na-targu/grammar?blocks=g1,g2,g3">
+1–3. Grupa spółgłoski → końcówka
 </embed>
 
 ### Porcja 2. Uwaga na środek słowa
@@ -227,8 +227,8 @@ Na końcu słowa piszemy <b>ś, ć, ź, dź, ń</b>, ale przed samogłoską — 
 
 </div></aside>
 
-<embed source="https://werba-way.vercel.app/embed/pl-a1-29a-na-targu/grammar?blocks=g2-g3">
-2–3. Zmiany w słowie i tekst z lukami
+<embed source="https://werba-way.vercel.app/embed/pl-a1-29a-na-targu/grammar?blocks=g4,g5,g6,g7">
+4–7. Zmiany w słowie i teksty z lukami
 </embed>
 
 ### Porcja 3. Te, są, świeże, dwa / dwie
@@ -242,8 +242,8 @@ Na końcu słowa piszemy <b>ś, ć, ź, dź, ń</b>, ale przed samogłoską — 
 
 Liczby <b>2, 3, 4</b> + ta sama forma: <b>dwa</b> banany, <b>trzy</b> jabłka, ale rodzaj żeński — <b>dwie</b> cytryny, <b>dwie</b> gruszki.
 
-<embed source="https://werba-way.vercel.app/embed/pl-a1-29a-na-targu/grammar?blocks=g4">
-4. Te, są, świeże
+<embed source="https://werba-way.vercel.app/embed/pl-a1-29a-na-targu/grammar?blocks=g8,g9">
+8–9. Te, są, świeże
 </embed>
 
 ### 🔁 Ćwiczenia zbiorcze
@@ -251,7 +251,7 @@ Liczby <b>2, 3, 4</b> + ta sama forma: <b>dwa</b> banany, <b>trzy</b> jabłka, a
 Wszystkie trzy porcje razem. Przy każdym zdaniu powiedz, która to reguła.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a1-29a-na-targu/grammar?blocks=gz">
-5. Ćwiczenia zbiorcze
+10. Ćwiczenia zbiorcze
 </embed>
 
 ---

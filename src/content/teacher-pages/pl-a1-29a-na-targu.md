@@ -21,7 +21,7 @@ teacherOf: pl-a1-29a-na-targu
 | 0–5 | Розминка | Анімація «Warzywa» з ElevenLabs без звуку: *Co to jest? — To jest pomidor.* Коли предмети множаться: *Co to są? — To są pomidory.* |
 | 5–17 | 1. Czytanie + t1–t3 | Учень читає текст уголос. t1 сам, t2 разом, t3 — учень доводить кожну відповідь цитатою. |
 | 17–27 | 2. Słownictwo | Таблиці: учень читає «jeden — dużo». Анімації «Owoce», «Ryby». Картки vocab. |
-| 27–45 | 3. Gramatyka g1–g4 | Порція 1 → g1; порція 2 → g2–g3; порція 3 → g4. На кожній таблиці учень сам називає правило за кінцем слова. |
+| 27–47 | 3. Gramatyka g1–g9, gz | Порція 1 (групи приголосних: тверді / k, g, ch / м'які / стверділі / середній рід) → g1 (визнач групу), g2, g3 (незнайомі слова — правило за кінцем). Порція 2 → g4–g7. Порція 3 → g8–g9. Збірні gz (10 пунктів). Якщо часу мало — g3, g7, g9 у ДЗ. |
 | 45–57 | 4. c0–c2 | c0 — читаємо діалог у ролях; c1 «Na targu» (цитрин немає — учень шукає заміну); c2 «W sklepie rybnym». |
 | 57–60 | 5. Podsumowanie + ДЗ | Чекліст, пояснити письмо. |
 
@@ -29,8 +29,9 @@ teacherOf: pl-a1-29a-na-targu
 
 - **t1:** Olena idzie na targ → kupuje pomidory i ogórki → bierze jabłka i śliwki → kupuje dwa pstrągi → gotuje.
 - **t2:** F · F · P · P · F. **t3:** truskawki — nie · ogórki — tak · karpie — nie · jabłka — tak.
-- **g3:** pomidory · ogórki · cytryny · pomarańcze · Truskawki · jabłka · karpie · pstrągi.
-- **hw h1:** buraki · ogórki · papryki · pomarańcze · banany · śledzie.
+- **g6:** pomidory · ogórki · cytryny · pomarańcze · Truskawki · jabłka · karpie · pstrągi.
+- **g7:** ziemniaki · cebule · maliny · gruszki · banany · dorsze · Łososie.
+- **hw h1:** buraki · ogórki · papryki · pomarańcze · banany · śledzie. **h4:** marchewki · kapusty · cebule · makrele · winogrona · truskawki.
 
 ## ⚠️ Типові помилки
 
