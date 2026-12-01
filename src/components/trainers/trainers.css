@@ -254,8 +254,6 @@
 .ww-tr .kpic{position:relative;width:84px;height:64px;display:flex;align-items:center;justify-content:center;border-radius:16px;
     background:radial-gradient(circle at 50% 45%,var(--ww-paper) 0%,var(--ww-soft) 75%)}
 .ww-tr .kpic img{width:100%;height:100%;object-fit:contain;animation:k-float 3.2s var(--ww-ease) infinite;mix-blend-mode:multiply}
-.ww-tr .tile:nth-child(3n) .kpic img{animation-delay:-1.1s}
-.ww-tr .tile:nth-child(3n+1) .kpic img{animation-delay:-2.2s}
 .ww-tr .tile:hover .kpic img{animation:k-hop .5s var(--ww-spring)}
 .ww-tr .kpic.big{width:min(300px,86%);height:170px;margin:8px auto 0}
 .ww-tr .kpic.big .k0{animation:k-in .45s var(--ww-spring),k-float 3.2s var(--ww-ease) .45s infinite}
@@ -283,3 +281,9 @@
 .ww-tr .kpic.big:not(.many) img{scale:1.25}
 .ww-tr .kpic.many img{scale:1.5}
 .ww-tr .ktile .kpic{width:96px;height:76px}
+/* картки групи з'являються по черзі: плитка вилітає знизу, персонаж вистрибує й підскакує */
+.ww-tr .ktile{animation:k-rise .5s var(--ww-spring) both;animation-delay:calc(var(--i,0) * 70ms)}
+.ww-tr .ktile .kpic img{animation:k-in .55s var(--ww-spring) both,k-float 3.2s var(--ww-ease) infinite;animation-delay:calc(var(--i,0) * 70ms + .2s),calc(var(--i,0) * 70ms + .75s)}
+.ww-tr .ktile:hover .kpic img{animation:k-hop .5s var(--ww-spring)}
+@keyframes k-rise{from{opacity:0;transform:translateY(28px) scale(.86) rotate(-3deg)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ww-tr .ktile{animation:none}}

@@ -73,7 +73,7 @@ Tekst 3. Detektyw
 
 </div></aside>
 
-👉 <b>Karty.</b> Wybierz grupę: najpierw krótki film, potem karty. Kliknij kartę — usłyszysz słowo. Naciśnij <b>„A dużo?”</b> — zobaczysz trzy i usłyszysz liczbę mnogą. Na końcu grupy — <b>„Sprawdź się”</b>.
+👉 <b>Karty.</b> Wybierz grupę — karty pojawią się jedna po drugiej. Kliknij kartę — usłyszysz słowo. Naciśnij <b>„A dużo?”</b> — zobaczysz trzy i usłyszysz liczbę mnogą. Na końcu grupy — <b>„Sprawdź się”</b>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a1-29a-na-targu/karty">
 Karty: warzywa, owoce, ryby — jeden i dużo

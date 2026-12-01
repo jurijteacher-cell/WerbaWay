@@ -22,16 +22,25 @@ export function envNames(pattern: RegExp): string[] {
   return Object.keys(process.env).filter((n) => pattern.test(n));
 }
 
-async function tts(key: string, voiceId: string, text: string, model: string): Promise<Buffer> {
+async function tts(key: string, voiceId: string, text: string, model: string, language?: string): Promise<Buffer> {
   const url = `https://api.elevenlabs.io/v1/text-to-speech/${voiceId}?output_format=mp3_44100_128`;
+  let lang = language;
   const call = (m: string) =>
     fetch(url, {
       method: 'POST',
       headers: { 'xi-api-key': key, 'Content-Type': 'application/json', Accept: 'audio/mpeg' },
-      body: JSON.stringify({ text, model_id: m }),
+      body: JSON.stringify(lang ? { text, model_id: m, language_code: lang } : { text, model_id: m }),
       cache: 'no-store',
     });
   let r = await call(model);
+  // модель не приймає language_code → без нього (мова тоді визначається з тексту)
+  if (!r.ok && (r.status === 400 || r.status === 422) && lang) {
+    const body = await r.clone().text();
+    if (/language/i.test(body)) {
+      lang = undefined;
+      r = await call(model);
+    }
+  }
   // модель недоступна на тарифі / в API → запасна багатомовна
   if (!r.ok && (r.status === 400 || r.status === 422) && model !== 'eleven_multilingual_v2') {
     const body = await r.text();
@@ -103,7 +112,7 @@ export function ensureAudio(f: ResolvedFile): Promise<string> {
     if (!apiKey) throw new Error('ELEVENLABS key is not configured');
     // однакова репліка (діалог, який на іспиті звучить двічі) озвучується один раз — звучить ідентично й коштує вдвічі менше
     const uniq = [...new Map(f.clips.map((c) => [`${c.voiceId}|${c.text}`, c] as const)).values()];
-    const done = await pool(uniq, 3, (c) => tts(apiKey, c.voiceId, c.text, f.model));
+    const done = await pool(uniq, 3, (c) => tts(apiKey, c.voiceId, c.text, f.model, f.language));
     const byKey = new Map(uniq.map((c, i) => [`${c.voiceId}|${c.text}`, done[i]] as const));
     const clips = f.clips.map((c) => byKey.get(`${c.voiceId}|${c.text}`)!);
     const { mp3 } = joinWithGaps(

@@ -1,6 +1,6 @@
 'use client';
 
-import { useMemo, useRef, useState } from 'react';
+import { useMemo, useRef, useState, type CSSProperties } from 'react';
 import { usePersistentState } from '@/lib/embed-progress';
 import { trackAttempt } from '@/lib/embed-tracker';
 import { TrainerShell, burst, useSay, wait, type TrainerBase } from './core';
@@ -8,7 +8,7 @@ import { TrainerShell, burst, useSay, wait, type TrainerBase } from './core';
 /**
  * Karty: картки слів «jeden → dużo» (A0–A2). Як alfabet, але одиниця — слово з картинкою:
  * картинка «оживає» (плаває, підстрибує), у режимі «dużo» розмножується на три; озвучка однини й множини;
- * кольорові групи; «Umiem»; мініперевірка групи «вибери множину».
+ * кольорові групи; картки вилітають по черзі (по 70 мс), персонаж «вистрибує»; «Umiem»; мініперевірка «вибери множину».
  *
  * Картинки: {image_base}/{img}.webp (на сайті — /media/…, дзеркало ElevenLabs → Supabase, src/app/api/media).
  * Озвучка: {audio_base}/audio/{a}.mp3 і {ap}.mp3 (на сайті — /audio/…, ElevenLabs через src/content/audio).
@@ -132,7 +132,6 @@ export function KartyTrainer({ data }: { data: KartyData }) {
   const stageRef = useRef<HTMLDivElement>(null);
 
   const list = useMemo(() => data.items.filter((l) => filter === 'all' || l.g === filter), [data.items, filter]);
-  const group = data.card_groups.find((g) => g.id === filter);
   const knownCount = data.items.filter((l) => known[l.id]).length;
   const pct = Math.round((knownCount / data.items.length) * 100);
   const groupDone = filter !== 'all' && list.length > 0 && list.every((l) => known[l.id]);
@@ -193,12 +192,6 @@ export function KartyTrainer({ data }: { data: KartyData }) {
         </button>
       </div>
 
-      {group?.video && !cur && checking !== filter && (
-        <div className="kvideo">
-          <video key={group.video} src={group.video} poster={group.poster} autoPlay muted loop playsInline controls preload="metadata" />
-        </div>
-      )}
-
       <div className="stage" ref={stageRef}>
         {cur && (
           <div className="card kcard" data-g={cur.g} data-item-id={`karty:${cur.id}`} role="dialog" aria-label={`${cur.w} — ${cur.p ?? ''}`}>
@@ -236,8 +229,8 @@ export function KartyTrainer({ data }: { data: KartyData }) {
         )}
       </div>
 
-      <div className="grid kgrid">
-        {list.map((l) => (
+      <div className="grid kgrid" key={filter}>
+        {list.map((l, idx) => (
           <button
             type="button"
             key={l.id}
@@ -245,6 +238,7 @@ export function KartyTrainer({ data }: { data: KartyData }) {
             data-g={l.g}
             data-item-id={`karty:${l.id}`}
             data-state={known[l.id] ? 'correct' : 'pending'}
+            style={{ '--i': idx } as CSSProperties}
             aria-label={`${l.w} — ${l.p ?? ''}`}
             onClick={() => open(l)}
           >

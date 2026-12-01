@@ -24,12 +24,16 @@ export type AudioFileSpec = {
   /** Пауза між репліками, с. Типово 0,45. */
   gap?: number;
   model?: string;
+  /** Мова озвучення (ISO 639-1, напр. "pl"): ElevenLabs не вгадує мову з одного слова й читає з акцентом. */
+  language?: string;
   lines: AudioLine[];
 };
 
 export type AudioScript = {
   lesson_id: string;
   model?: string;
+  /** Мова для всіх файлів сценарію (див. AudioFileSpec.language). */
+  language?: string;
   voices: Record<string, string>;
   files: Record<string, AudioFileSpec>;
 };
@@ -39,6 +43,7 @@ export type ResolvedFile = {
   name: string;
   lessonId: string;
   model: string;
+  language?: string;
   clips: ResolvedClip[];
   chars: number;
   hash: string;
@@ -60,6 +65,7 @@ export function loadScripts(): AudioScript[] {
 export function resolveFile(script: AudioScript, name: string): ResolvedFile {
   const spec = script.files[name];
   const model = spec.model ?? script.model ?? DEFAULT_MODEL;
+  const language = spec.language ?? script.language;
   const clips = spec.lines.map((l, i) => {
     const voiceId = script.voices[l.who] ?? l.who;
     if (!/^[A-Za-z0-9]{16,32}$/.test(voiceId)) throw new Error(`${name}: no voice for "${l.who}"`);
@@ -67,10 +73,10 @@ export function resolveFile(script: AudioScript, name: string): ResolvedFile {
   });
   const chars = clips.reduce((s, c) => s + c.text.length, 0);
   const hash = createHash('sha1')
-    .update(JSON.stringify({ model, clips }))
+    .update(JSON.stringify(language ? { model, language, clips } : { model, clips }))
     .digest('hex')
     .slice(0, 10);
-  return { name, lessonId: script.lesson_id, model, clips, chars, hash };
+  return { name, lessonId: script.lesson_id, model, language, clips, chars, hash };
 }
 
 export function findFile(name: string): ResolvedFile | null {
