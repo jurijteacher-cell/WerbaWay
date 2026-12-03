@@ -1,193 +1,127 @@
 {
   "lesson_id": "pl-a0-02-glosk",
   "exercise_type": "vocab-cards",
-  "title": "Słownictwo: rozmowa, miasto i noc",
-  "instruction": "19 słów w trzech grupach. Przeczytaj słowo na głos, potem sprawdź tłumaczenie.",
-  "instruction_uk": "19 слів у трьох групах. Прочитай слово вголос, потім перевір переклад.",
+  "title": "Słownictwo: jestem, mieszkam",
+  "instruction": "12 słów i zwrotów z lekcji. Przeczytaj słowo na głos, potem sprawdź tłumaczenie.",
+  "instruction_uk": "12 слів і фраз з уроку. Прочитай слово вголос, потім перевір переклад.",
   "estimated_minutes": 8,
   "groups": [
-    "Rozmowa",
-    "Miasto i droga",
-    "Dzień i noc"
+    "Być",
+    "Mieszkać",
+    "Pytania i małe słowa"
   ],
   "comm_groups": [
-    "Rozmowa",
-    "Miasto i droga"
+    "Być",
+    "Mieszkać"
   ],
-  "publish": "quizlet",
-  "quizlet_set_id": "1223962625",
-  "quizlet_url": "https://quizlet.com/1223962625/flashcards/embed",
   "items": [
     {
       "id": "v01",
-      "term": "cześć",
-      "group": "Rozmowa",
-      "part_of_speech": "zwrot",
-      "definition": "Krótkie słowo na powitanie i pożegnanie: kolega, brat, przyjaciółka.",
-      "example": "Cześć! Kawa?",
-      "translation_uk": "привіт; бувай"
+      "term": "jestem",
+      "group": "Być",
+      "part_of_speech": "czasownik",
+      "definition": "Mówisz o sobie: kim jesteś i gdzie jesteś.",
+      "example": "Jestem Olena.",
+      "translation_uk": "я є; я (хто, де)"
     },
     {
       "id": "v02",
-      "term": "proszę",
-      "group": "Rozmowa",
-      "part_of_speech": "zwrot",
-      "definition": "Grzeczne słowo: prośba albo odpowiedź na „dziękuję”.",
-      "example": "Kawa, proszę.",
-      "translation_uk": "будь ласка; прошу"
+      "term": "jesteś",
+      "group": "Być",
+      "part_of_speech": "czasownik",
+      "definition": "Mówisz do jednej osoby na „ty”.",
+      "example": "Jesteś z Polski?",
+      "translation_uk": "ти є; ти"
     },
     {
       "id": "v03",
-      "term": "tak",
-      "group": "Rozmowa",
-      "part_of_speech": "partykuła",
-      "definition": "Odpowiedź: zgoda.",
-      "example": "Tak, herbata.",
-      "translation_uk": "так"
+      "term": "jest",
+      "group": "Być",
+      "part_of_speech": "czasownik",
+      "definition": "Mówisz o kimś: on, ona, ono.",
+      "example": "Marek jest w domu.",
+      "translation_uk": "він / вона є"
     },
     {
       "id": "v04",
-      "term": "nie",
-      "group": "Rozmowa",
-      "part_of_speech": "partykuła",
-      "definition": "Odpowiedź: brak zgody.",
-      "example": "Nie, kawa.",
-      "translation_uk": "ні; не"
+      "term": "jesteśmy",
+      "group": "Być",
+      "part_of_speech": "czasownik",
+      "definition": "Mówisz o sobie i o kimś jeszcze.",
+      "example": "Jesteśmy w Krakowie.",
+      "translation_uk": "ми є; ми"
     },
     {
       "id": "v05",
-      "term": "dobrze",
-      "group": "Rozmowa",
-      "part_of_speech": "przysłówek",
-      "definition": "Okej, w porządku.",
-      "example": "Dobrze, dziękuję!",
-      "translation_uk": "добре"
+      "term": "mieszkam",
+      "group": "Mieszkać",
+      "part_of_speech": "czasownik",
+      "definition": "Mówisz, gdzie masz dom.",
+      "example": "Mieszkam w Krakowie.",
+      "translation_uk": "я живу"
     },
     {
       "id": "v06",
-      "term": "źle",
-      "group": "Rozmowa",
-      "part_of_speech": "przysłówek",
-      "definition": "Nie dobrze.",
-      "example": "Pogoda? Źle.",
-      "translation_uk": "погано"
+      "term": "mieszkasz",
+      "group": "Mieszkać",
+      "part_of_speech": "czasownik",
+      "definition": "Pytasz jedną osobę na „ty”.",
+      "example": "Gdzie mieszkasz?",
+      "translation_uk": "ти живеш"
     },
     {
       "id": "v07",
-      "term": "halo",
-      "group": "Rozmowa",
-      "part_of_speech": "wykrzyknik",
-      "definition": "Pierwsze słowo w telefonie.",
-      "example": "Halo? Taras?",
-      "translation_uk": "алло"
+      "term": "mieszka",
+      "group": "Mieszkać",
+      "part_of_speech": "czasownik",
+      "definition": "Mówisz o kimś: on, ona.",
+      "example": "Ewa mieszka w Gdańsku.",
+      "translation_uk": "він / вона живе"
     },
     {
       "id": "v08",
-      "term": "ulica",
-      "group": "Miasto i droga",
-      "part_of_speech": "rzeczownik, ż.",
-      "definition": "Droga w mieście: domy, sklepy, tramwaj.",
-      "example": "Ulica Floriańska.",
-      "translation_uk": "вулиця"
+      "term": "gdzie?",
+      "group": "Pytania i małe słowa",
+      "part_of_speech": "pytanie",
+      "definition": "Pytasz o miejsce.",
+      "example": "Gdzie jesteś?",
+      "translation_uk": "де?"
     },
     {
       "id": "v09",
-      "term": "miasto",
-      "group": "Miasto i droga",
-      "part_of_speech": "rzeczownik, n.",
-      "definition": "Duże miejsce: ulice, domy, tramwaje, ludzie.",
-      "example": "Miasto Gdynia.",
-      "translation_uk": "місто"
+      "term": "skąd?",
+      "group": "Pytania i małe słowa",
+      "part_of_speech": "pytanie",
+      "definition": "Pytasz o miejsce, z którego ktoś jest.",
+      "example": "Skąd jesteś?",
+      "translation_uk": "звідки?"
     },
     {
       "id": "v10",
-      "term": "taksówka",
-      "group": "Miasto i droga",
-      "part_of_speech": "rzeczownik, ż.",
-      "definition": "Samochód z kierowcą: płacisz za kurs.",
-      "example": "Taksówka i walizka.",
-      "translation_uk": "таксі"
+      "term": "tu",
+      "group": "Pytania i małe słowa",
+      "part_of_speech": "przysłówek",
+      "definition": "Mówisz o miejscu, w którym jesteś.",
+      "example": "Jestem tu.",
+      "translation_uk": "тут"
     },
     {
       "id": "v11",
-      "term": "tramwaj",
-      "group": "Miasto i droga",
-      "part_of_speech": "rzeczownik, m.",
-      "definition": "Pojazd na szynach w mieście.",
-      "example": "Tramwaj i przystanek.",
-      "translation_uk": "трамвай"
+      "term": "miło mi",
+      "group": "Pytania i małe słowa",
+      "part_of_speech": "zwrot",
+      "definition": "Mówisz, kiedy poznajesz kogoś nowego.",
+      "example": "Cześć, miło mi!",
+      "translation_uk": "приємно познайомитись"
     },
     {
       "id": "v12",
-      "term": "klucz",
-      "group": "Miasto i droga",
-      "part_of_speech": "rzeczownik, m.",
-      "definition": "Mała rzecz do drzwi i do zamka.",
-      "example": "Klucz i drzwi.",
-      "translation_uk": "ключ"
-    },
-    {
-      "id": "v13",
-      "term": "osiedle",
-      "group": "Miasto i droga",
-      "part_of_speech": "rzeczownik, n.",
-      "definition": "Część miasta: bloki, park, sklep.",
-      "example": "Osiedle i park.",
-      "translation_uk": "житловий масив, мікрорайон"
-    },
-    {
-      "id": "v14",
-      "term": "dzień",
-      "group": "Dzień i noc",
-      "part_of_speech": "rzeczownik, m.",
-      "definition": "Czas od rana do wieczoru.",
-      "example": "Dzień i noc.",
-      "translation_uk": "день"
-    },
-    {
-      "id": "v15",
-      "term": "noc",
-      "group": "Dzień i noc",
-      "part_of_speech": "rzeczownik, ż.",
-      "definition": "Czas, kiedy jest ciemno i śpimy.",
-      "example": "Noc i księżyc.",
-      "translation_uk": "ніч"
-    },
-    {
-      "id": "v16",
-      "term": "wieczór",
-      "group": "Dzień i noc",
-      "part_of_speech": "rzeczownik, m.",
-      "definition": "Czas po dniu, przed nocą.",
-      "example": "Wieczór i kolacja.",
-      "translation_uk": "вечір"
-    },
-    {
-      "id": "v17",
-      "term": "łóżko",
-      "group": "Dzień i noc",
-      "part_of_speech": "rzeczownik, n.",
-      "definition": "Mebel do spania.",
-      "example": "Łóżko i poduszka.",
-      "translation_uk": "ліжко"
-    },
-    {
-      "id": "v18",
-      "term": "mieszkanie",
-      "group": "Dzień i noc",
-      "part_of_speech": "rzeczownik, n.",
-      "definition": "Pokoje, kuchnia, łazienka: tu mieszkasz.",
-      "example": "Mieszkanie i balkon.",
-      "translation_uk": "квартира"
-    },
-    {
-      "id": "v19",
-      "term": "dobranoc",
-      "group": "Dzień i noc",
-      "part_of_speech": "zwrot",
-      "definition": "Słowo przed snem.",
-      "example": "Dobranoc, Taras!",
-      "translation_uk": "на добраніч"
+      "term": "też",
+      "group": "Pytania i małe słowa",
+      "part_of_speech": "partykuła",
+      "definition": "Mówisz, że coś jest takie samo.",
+      "example": "Ja też mieszkam w Polsce.",
+      "translation_uk": "теж; також"
     }
   ]
 }

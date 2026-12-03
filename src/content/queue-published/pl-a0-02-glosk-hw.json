@@ -1,232 +1,409 @@
 {
   "lesson_id": "pl-a0-02-glosk",
   "exercise_type": "fill-in-blank",
-  "title": "Praca domowa: miękkie głoski, ł i akcent",
-  "instruction": "Trzy bloki do zrobienia w domu. Shadowing i dyktando znajdziesz na stronie lekcji.",
-  "instruction_uk": "Три блоки для дому. Shadowing і диктант є на сторінці уроку.",
-  "estimated_minutes": 25,
+  "title": "Praca domowa: jestem, mieszkam, litery",
+  "instruction": "Pięć krótkich bloków. Tylko klikasz — nic nie piszesz z klawiatury.",
+  "instruction_uk": "П'ять коротких блоків на 5–7 хвилин. Лише натискаєш — нічого не друкуєш.",
+  "estimated_minutes": 7,
   "blocks": [
     {
-      "block_id": "hw1",
+      "block_id": "h1",
+      "part": 1,
       "exercise_type": "fill-in-blank",
-      "title": "1. Kreska czy i?",
-      "diacritics": "strict",
-      "instruction": "Nowe słowa. Wybierz zapis i przeczytaj słowo na głos.",
-      "instruction_uk": "Нові слова. Вибери написання й прочитай слово вголос.",
+      "title": "1. Być",
+      "instruction": "Wybierz formę „być”.",
       "items": [
         {
-          "id": "hw1-1",
-          "text": "___nieg",
+          "id": "h1-1",
+          "text": "Kasia ___ z Polski.",
           "options": [
-            "si",
-            "ś"
+            "jest",
+            "jesteś",
+            "jestem"
           ],
-          "answer": "ś",
-          "grammar_point": "pisownia",
-          "explanation": "Przed spółgłoską: kreska."
+          "answer": "jest",
+          "grammar_point": "byc"
         },
         {
-          "id": "hw1-2",
-          "text": "___ostra",
+          "id": "h1-2",
+          "text": "Ja ___ w Poznaniu.",
           "options": [
-            "si",
-            "ś"
+            "jest",
+            "jesteś",
+            "jestem"
           ],
-          "answer": "si",
-          "grammar_point": "pisownia",
-          "explanation": "Przed samogłoską: si."
+          "answer": "jestem",
+          "grammar_point": "byc"
         },
         {
-          "id": "hw1-3",
-          "text": "ko___",
+          "id": "h1-3",
+          "text": "Ty ___ tu?",
           "options": [
-            "ni",
-            "ń"
+            "są",
+            "jest",
+            "jesteś"
+          ],
+          "answer": "jesteś",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "h1-4",
+          "text": "My ___ z Ukrainy.",
+          "options": [
+            "jesteśmy",
+            "są",
+            "jesteście"
+          ],
+          "answer": "jesteśmy",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "h1-5",
+          "text": "Dzieci ___ w domu.",
+          "options": [
+            "jesteście",
+            "jest",
+            "są"
+          ],
+          "answer": "są",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "h1-6",
+          "text": "Wy ___ w Warszawie.",
+          "options": [
+            "jesteście",
+            "jesteśmy",
+            "są"
+          ],
+          "answer": "jesteście",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "h1-7",
+          "text": "Mój brat ___ w Lublinie.",
+          "options": [
+            "jestem",
+            "jest",
+            "jesteś"
+          ],
+          "answer": "jest",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "h1-8",
+          "text": "Skąd ___? (ty)",
+          "options": [
+            "jest",
+            "jesteś",
+            "jestem"
+          ],
+          "answer": "jesteś",
+          "grammar_point": "byc"
+        }
+      ]
+    },
+    {
+      "block_id": "h2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "2. Mieszkać",
+      "instruction": "Wybierz formę „mieszkać”.",
+      "items": [
+        {
+          "id": "h2-1",
+          "text": "Ja ___ w Gdańsku.",
+          "options": [
+            "mieszka",
+            "mieszkam",
+            "mieszkasz"
+          ],
+          "answer": "mieszkam",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h2-2",
+          "text": "Ty ___ tu?",
+          "options": [
+            "mieszkam",
+            "mieszka",
+            "mieszkasz"
+          ],
+          "answer": "mieszkasz",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h2-3",
+          "text": "Kasia ___ w Poznaniu.",
+          "options": [
+            "mieszka",
+            "mieszkam",
+            "mieszkasz"
+          ],
+          "answer": "mieszka",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h2-4",
+          "text": "My ___ w Polsce.",
+          "options": [
+            "mieszkają",
+            "mieszkamy",
+            "mieszkacie"
+          ],
+          "answer": "mieszkamy",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h2-5",
+          "text": "Wy ___ we Wrocławiu.",
+          "options": [
+            "mieszkają",
+            "mieszkacie",
+            "mieszkamy"
+          ],
+          "answer": "mieszkacie",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h2-6",
+          "text": "Anna i Piotr ___ w Łodzi.",
+          "options": [
+            "mieszkają",
+            "mieszkamy",
+            "mieszka"
+          ],
+          "answer": "mieszkają",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h2-7",
+          "text": "Gdzie ___ Marek?",
+          "options": [
+            "mieszkasz",
+            "mieszkam",
+            "mieszka"
+          ],
+          "answer": "mieszka",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h2-8",
+          "text": "Ja ___ tu od dawna.",
+          "options": [
+            "mieszka",
+            "mieszkam",
+            "mieszkasz"
+          ],
+          "answer": "mieszkam",
+          "grammar_point": "koniugacja-am-asz"
+        }
+      ]
+    },
+    {
+      "block_id": "h3",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "3. W czy we?",
+      "instruction": "Wybierz „w” albo „we”.",
+      "items": [
+        {
+          "id": "h3-1",
+          "text": "Mieszkam ___ Warszawie.",
+          "options": [
+            "w",
+            "we"
+          ],
+          "answer": "w",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "h3-2",
+          "text": "Jestem ___ Wrocławiu.",
+          "options": [
+            "w",
+            "we"
+          ],
+          "answer": "we",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "h3-3",
+          "text": "Kasia mieszka ___ Krakowie.",
+          "options": [
+            "we",
+            "w"
+          ],
+          "answer": "w",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "h3-4",
+          "text": "Jesteśmy ___ Lwowie.",
+          "options": [
+            "we",
+            "w"
+          ],
+          "answer": "we",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "h3-5",
+          "text": "Adam mieszka ___ Poznaniu.",
+          "options": [
+            "we",
+            "w"
+          ],
+          "answer": "w",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "h3-6",
+          "text": "Oni są ___ Gdańsku.",
+          "options": [
+            "w",
+            "we"
+          ],
+          "answer": "w",
+          "grammar_point": "miejscownik-miejsce"
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "4. Popraw błąd",
+      "instruction": "Wybierz poprawne zdanie.",
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "Wybierz:",
+          "options": [
+            "Ja z Polski.",
+            "Jestem z Polski."
+          ],
+          "answer": "Jestem z Polski.",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "h4-2",
+          "text": "Wybierz:",
+          "options": [
+            "Mieszkam w Wrocławiu.",
+            "Mieszkam we Wrocławiu."
+          ],
+          "answer": "Mieszkam we Wrocławiu.",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "h4-3",
+          "text": "Wybierz:",
+          "options": [
+            "Ty mieszkasz w Łodzi.",
+            "Ty mieszkam w Łodzi."
+          ],
+          "answer": "Ty mieszkasz w Łodzi.",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "h4-4",
+          "text": "Wybierz:",
+          "options": [
+            "Oni jest w domu.",
+            "Oni są w domu."
+          ],
+          "answer": "Oni są w domu.",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "h4-5",
+          "text": "Wybierz:",
+          "options": [
+            "Ewa mieszka w Polsce.",
+            "Ewa mieszkam w Polsce."
+          ],
+          "answer": "Ewa mieszka w Polsce.",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "h4-6",
+          "text": "Wybierz:",
+          "options": [
+            "My jesteśmy tu.",
+            "My jestem tu."
+          ],
+          "answer": "My jesteśmy tu.",
+          "grammar_point": "byc"
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "5. Brakuje litery",
+      "instruction": "Wybierz literę i przeczytaj słowo na głos.",
+      "items": [
+        {
+          "id": "h5-1",
+          "text": "kamie___",
+          "options": [
+            "ń",
+            "n"
           ],
           "answer": "ń",
-          "grammar_point": "pisownia",
-          "explanation": "Na końcu słowa: kreska."
-        },
-        {
-          "id": "hw1-4",
-          "text": "___ebo",
-          "options": [
-            "ni",
-            "ń"
-          ],
-          "answer": "ni",
           "grammar_point": "pisownia"
         },
         {
-          "id": "hw1-5",
-          "text": "___ma",
+          "id": "h5-2",
+          "text": "___limak",
           "options": [
-            "ci",
-            "ć"
+            "ś",
+            "s"
           ],
-          "answer": "ć",
+          "answer": "ś",
           "grammar_point": "pisownia"
         },
         {
-          "id": "hw1-6",
-          "text": "___ocia",
+          "id": "h5-3",
+          "text": "___rebak",
           "options": [
-            "ci",
-            "ć"
-          ],
-          "answer": "ci",
-          "grammar_point": "pisownia"
-        },
-        {
-          "id": "hw1-7",
-          "text": "___ródło",
-          "options": [
-            "ź",
-            "zi"
+            "z",
+            "ź"
           ],
           "answer": "ź",
           "grammar_point": "pisownia"
-        }
-      ]
-    },
-    {
-      "block_id": "hw2",
-      "exercise_type": "fill-in-blank",
-      "title": "2. Ł czy l?",
-      "instruction": "Przeczytaj słowo na głos i wybierz literę.",
-      "instruction_uk": "Прочитай слово вголос і вибери літеру.",
-      "items": [
-        {
-          "id": "hw2-1",
-          "text": "m___eko",
-          "options": [
-            "ł",
-            "l"
-          ],
-          "answer": "l",
-          "grammar_point": "wymowa-glosek"
         },
         {
-          "id": "hw2-2",
-          "text": "szko___a",
+          "id": "h5-4",
+          "text": "___yżwy",
           "options": [
             "ł",
             "l"
           ],
           "answer": "ł",
-          "grammar_point": "wymowa-glosek"
+          "grammar_point": "pisownia"
         },
         {
-          "id": "hw2-3",
-          "text": "___atwo",
+          "id": "h5-5",
+          "text": "___ódź",
           "options": [
-            "l",
-            "ł"
+            "Ł",
+            "L"
           ],
-          "answer": "ł",
-          "grammar_point": "wymowa-glosek"
+          "answer": "Ł",
+          "grammar_point": "pisownia"
         },
         {
-          "id": "hw2-4",
-          "text": "___ist",
+          "id": "h5-6",
+          "text": "Gda___sk",
           "options": [
-            "l",
-            "ł"
+            "n",
+            "ń"
           ],
-          "answer": "l",
-          "grammar_point": "wymowa-glosek"
-        },
-        {
-          "id": "hw2-5",
-          "text": "o___ówek",
-          "options": [
-            "l",
-            "ł"
-          ],
-          "answer": "ł",
-          "grammar_point": "wymowa-glosek"
-        },
-        {
-          "id": "hw2-6",
-          "text": "___ato",
-          "options": [
-            "ł",
-            "l"
-          ],
-          "answer": "l",
-          "grammar_point": "wymowa-glosek"
-        }
-      ]
-    },
-    {
-      "block_id": "hw3",
-      "exercise_type": "fill-in-blank",
-      "title": "3. Gdzie jest akcent?",
-      "instruction": "Przeczytaj słowo na głos i wybierz sylabę z akcentem.",
-      "instruction_uk": "Прочитай слово вголос і вибери наголошений склад.",
-      "items": [
-        {
-          "id": "hw3-1",
-          "text": "ko-bie-ta → ___",
-          "options": [
-            "bie",
-            "ta",
-            "ko"
-          ],
-          "answer": "bie",
-          "grammar_point": "akcent"
-        },
-        {
-          "id": "hw3-2",
-          "text": "sło-wo → ___",
-          "options": [
-            "wo",
-            "sło"
-          ],
-          "answer": "sło",
-          "grammar_point": "akcent"
-        },
-        {
-          "id": "hw3-3",
-          "text": "nie-bo → ___",
-          "options": [
-            "nie",
-            "bo"
-          ],
-          "answer": "nie",
-          "grammar_point": "akcent"
-        },
-        {
-          "id": "hw3-4",
-          "text": "szko-ła → ___",
-          "options": [
-            "ła",
-            "szko"
-          ],
-          "answer": "szko",
-          "grammar_point": "akcent"
-        },
-        {
-          "id": "hw3-5",
-          "text": "fi-li-żan-ka → ___",
-          "options": [
-            "ka",
-            "żan",
-            "li"
-          ],
-          "answer": "żan",
-          "grammar_point": "akcent"
-        },
-        {
-          "id": "hw3-6",
-          "text": "pia-sek → ___",
-          "options": [
-            "pia",
-            "sek"
-          ],
-          "answer": "pia",
-          "grammar_point": "akcent",
-          "explanation": "Pia to jedna sylaba."
+          "answer": "ń",
+          "grammar_point": "pisownia"
         }
       ]
     }

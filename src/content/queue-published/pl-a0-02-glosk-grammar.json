@@ -1,58 +1,228 @@
 {
   "lesson_id": "pl-a0-02-glosk",
   "exercise_type": "fill-in-blank",
-  "title": "Miękkie głoski, ł i akcent",
-  "instruction": "Cztery bloki po prezentacji: miękkie głoski, ł i l, pisownia, akcent i pułapki.",
-  "instruction_uk": "Чотири блоки після презентації: м'які звуки, ł і l, правопис, наголос і пастки.",
-  "estimated_minutes": 20,
+  "title": "Jestem, mieszkam — tekst i gramatyka",
+  "instruction": "Zadania do rozmowy, dwie porcje gramatyki i powtórka.",
+  "estimated_minutes": 25,
   "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "Tekst 1. Ułóż rozmowę",
+      "instruction": "Klikaj zdania we właściwej kolejności.",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Cześć! Jestem Marek.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Cześć, Marek. Jestem Olena.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Miło mi. Skąd jesteś?",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "Jestem z Ukrainy. A ty?",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "Jestem z Polski. Mieszkam we Wrocławiu.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Tekst 2. Prawda czy fałsz?",
+      "instruction": "Przeczytaj rozmowę z lekcji i wybierz: prawda czy fałsz.",
+      "items": [
+        {
+          "id": "t2-1",
+          "text": "Marek jest z Ukrainy.",
+          "options": [
+            "fałsz",
+            "prawda"
+          ],
+          "answer": "fałsz",
+          "grammar_point": "czytanie",
+          "explanation": "Marek jest z Polski."
+        },
+        {
+          "id": "t2-2",
+          "text": "Olena jest z Ukrainy.",
+          "options": [
+            "fałsz",
+            "prawda"
+          ],
+          "answer": "prawda",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-3",
+          "text": "Marek mieszka we Wrocławiu.",
+          "options": [
+            "fałsz",
+            "prawda"
+          ],
+          "answer": "prawda",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-4",
+          "text": "Olena mieszka we Lwowie.",
+          "options": [
+            "fałsz",
+            "prawda"
+          ],
+          "answer": "fałsz",
+          "grammar_point": "czytanie",
+          "explanation": "Olena mieszka w Krakowie. We Lwowie jest Taras."
+        },
+        {
+          "id": "t2-5",
+          "text": "Taras jest we Lwowie.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "prawda",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
     {
       "block_id": "g1",
       "part": 1,
-      "exercise_type": "matching",
-      "title": "1. Ten sam dźwięk",
-      "instruction": "Połącz literę ze słowem: ten sam dźwięk. Potem przeczytaj słowo na głos.",
-      "instruction_uk": "З'єднай літеру зі словом, у якому той самий звук. Потім прочитай слово вголос.",
-      "covers_slides": [
-        "s2",
-        "s3"
-      ],
+      "exercise_type": "fill-in-blank",
+      "title": "1. Kto to?",
+      "instruction": "Wybierz, kto mówi albo o kim mówimy.",
       "items": [
         {
           "id": "g1-1",
-          "left": "ś",
-          "right": "osiedle",
-          "grammar_point": "wymowa-glosek"
+          "text": "jestem = ___",
+          "options": [
+            "on / ona",
+            "ja",
+            "ty"
+          ],
+          "answer": "ja",
+          "grammar_point": "byc",
+          "explanation": "-em → ja"
         },
         {
           "id": "g1-2",
-          "left": "ć",
-          "right": "ciemno",
-          "grammar_point": "wymowa-glosek"
+          "text": "jesteś = ___",
+          "options": [
+            "my",
+            "ja",
+            "ty"
+          ],
+          "answer": "ty",
+          "grammar_point": "byc",
+          "explanation": "-eś → ty"
         },
         {
           "id": "g1-3",
-          "left": "ź",
-          "right": "zimno",
-          "grammar_point": "wymowa-glosek"
+          "text": "jest = ___",
+          "options": [
+            "ja",
+            "ty",
+            "on / ona"
+          ],
+          "answer": "on / ona",
+          "grammar_point": "byc",
+          "explanation": "bez końcówki → on, ona"
         },
         {
           "id": "g1-4",
-          "left": "ń",
-          "right": "nie",
-          "grammar_point": "wymowa-glosek"
+          "text": "jesteśmy = ___",
+          "options": [
+            "my",
+            "ja",
+            "wy"
+          ],
+          "answer": "my",
+          "grammar_point": "byc",
+          "explanation": "-śmy → my"
         },
         {
           "id": "g1-5",
-          "left": "dź",
-          "right": "dzień",
-          "grammar_point": "wymowa-glosek"
+          "text": "jesteście = ___",
+          "options": [
+            "oni",
+            "wy",
+            "my"
+          ],
+          "answer": "wy",
+          "grammar_point": "byc",
+          "explanation": "-ście → wy"
         },
         {
           "id": "g1-6",
-          "left": "ł",
-          "right": "łóżko",
-          "grammar_point": "wymowa-glosek"
+          "text": "są = ___",
+          "options": [
+            "oni / one",
+            "ty",
+            "wy"
+          ],
+          "answer": "oni / one",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g1-7",
+          "text": "Marek jest = ___",
+          "options": [
+            "on",
+            "ja",
+            "ty"
+          ],
+          "answer": "on",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g1-8",
+          "text": "Olena jest = ___",
+          "options": [
+            "ty",
+            "my",
+            "ona"
+          ],
+          "answer": "ona",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g1-9",
+          "text": "Pytam jedną osobę: „Skąd ___?”",
+          "options": [
+            "jesteś",
+            "jestem",
+            "jest"
+          ],
+          "answer": "jesteś",
+          "grammar_point": "byc",
+          "explanation": "Pytasz „ty” → jesteś."
+        },
+        {
+          "id": "g1-10",
+          "text": "Mówię o sobie: „___ z Ukrainy.”",
+          "options": [
+            "Jest",
+            "Jesteś",
+            "Jestem"
+          ],
+          "answer": "Jestem",
+          "grammar_point": "byc",
+          "explanation": "O sobie → jestem."
         }
       ]
     },
@@ -60,162 +230,193 @@
       "block_id": "g2",
       "part": 1,
       "exercise_type": "fill-in-blank",
-      "title": "2. Ł czy l? Dz, dż czy dź?",
-      "instruction": "Przeczytaj słowo na głos. Wybierz brakującą literę.",
-      "instruction_uk": "Прочитай слово вголос. Вибери літеру, якої бракує.",
-      "covers_slides": [
-        "s4",
-        "s5"
-      ],
+      "title": "2. Wybierz formę",
+      "instruction": "Wybierz poprawną formę czasownika „być”.",
       "items": [
         {
           "id": "g2-1",
-          "text": "___óżko",
+          "text": "Ja ___ Olena.",
           "options": [
-            "ł",
-            "l"
+            "jest",
+            "jestem",
+            "jesteś"
           ],
-          "answer": "ł",
-          "grammar_point": "wymowa-glosek"
+          "answer": "jestem",
+          "grammar_point": "byc"
         },
         {
           "id": "g2-2",
-          "text": "bi___et",
+          "text": "Ty ___ z Polski?",
           "options": [
-            "l",
-            "ł"
+            "jestem",
+            "jesteś",
+            "jest"
           ],
-          "answer": "l",
-          "grammar_point": "wymowa-glosek"
+          "answer": "jesteś",
+          "grammar_point": "byc"
         },
         {
           "id": "g2-3",
-          "text": "Wroc___aw",
+          "text": "Marek ___ z Wrocławia.",
           "options": [
-            "l",
-            "ł"
+            "jestem",
+            "jesteś",
+            "jest"
           ],
-          "answer": "ł",
-          "grammar_point": "wymowa-glosek"
+          "answer": "jest",
+          "grammar_point": "byc"
         },
         {
           "id": "g2-4",
-          "text": "Zie___ińska",
+          "text": "My ___ w Krakowie.",
           "options": [
-            "l",
-            "ł"
+            "jesteście",
+            "jesteśmy",
+            "są"
           ],
-          "answer": "l",
-          "grammar_point": "wymowa-glosek"
+          "answer": "jesteśmy",
+          "grammar_point": "byc"
         },
         {
           "id": "g2-5",
-          "text": "de, eł, u, gie, a = ___",
+          "text": "Wy ___ tu?",
           "options": [
-            "Dluga",
-            "Długa"
+            "jesteście",
+            "jesteśmy",
+            "są"
           ],
-          "answer": "Długa",
-          "grammar_point": "wymowa-glosek",
-          "explanation": "Eł to nazwa litery ł; el to l."
+          "answer": "jesteście",
+          "grammar_point": "byc"
         },
         {
           "id": "g2-6",
-          "text": "___em",
+          "text": "Ewa i Adam ___ w Łodzi.",
           "options": [
-            "dż",
-            "dz"
+            "jesteście",
+            "jesteśmy",
+            "są"
           ],
-          "answer": "dż",
-          "grammar_point": "wymowa-glosek"
+          "answer": "są",
+          "grammar_point": "byc"
         },
         {
           "id": "g2-7",
-          "text": "Łó___",
+          "text": "Ona ___ w domu.",
           "options": [
-            "dz",
-            "dź"
+            "jest",
+            "są",
+            "jesteś"
           ],
-          "answer": "dź",
-          "grammar_point": "wymowa-glosek"
+          "answer": "jest",
+          "grammar_point": "byc"
         },
         {
           "id": "g2-8",
-          "text": "___wonek",
+          "text": "___ z Ukrainy. (ja)",
           "options": [
-            "dź",
-            "dz"
+            "Jestem",
+            "Jest",
+            "Jesteś"
           ],
-          "answer": "dz",
-          "grammar_point": "wymowa-glosek"
+          "answer": "Jestem",
+          "grammar_point": "byc"
         }
       ]
     },
     {
       "block_id": "g3",
       "part": 1,
-      "exercise_type": "drag-and-drop",
-      "title": "3. Jak to napisać?",
-      "diacritics": "strict",
-      "instruction": "Przeciągnij litery do luki. Dwie karteczki w banku nigdzie nie pasują.",
-      "instruction_uk": "Перетягни літери в пропуск. Дві картки в банку нікуди не підходять.",
-      "covers_slides": [
-        "s3",
-        "s6"
-      ],
-      "bank": [
-        "si",
-        "ci",
-        "zi",
-        "ni",
-        "dzi",
-        "ó",
-        "rz",
-        "ś",
-        "ć"
-      ],
+      "exercise_type": "fill-in-blank",
+      "title": "3. Nowe zdania",
+      "instruction": "Wybierz formę w nowych zdaniach — reguła działa sama.",
       "items": [
         {
           "id": "g3-1",
-          "text": "o___edle",
-          "answer": "si",
-          "grammar_point": "pisownia"
+          "text": "Kasia ___ w Gdańsku.",
+          "options": [
+            "jest",
+            "są",
+            "jestem"
+          ],
+          "answer": "jest",
+          "grammar_point": "byc"
         },
         {
           "id": "g3-2",
-          "text": "___emno",
-          "answer": "ci",
-          "grammar_point": "pisownia"
+          "text": "Pan Piotr i pani Anna ___ w Polsce.",
+          "options": [
+            "jest",
+            "są",
+            "jesteśmy"
+          ],
+          "answer": "są",
+          "grammar_point": "byc"
         },
         {
           "id": "g3-3",
-          "text": "___mno",
-          "answer": "zi",
-          "grammar_point": "pisownia"
+          "text": "Ty i Taras ___ we Lwowie.",
+          "options": [
+            "jesteście",
+            "jesteśmy",
+            "są"
+          ],
+          "answer": "jesteście",
+          "grammar_point": "byc"
         },
         {
           "id": "g3-4",
-          "text": "mieszka___e",
-          "answer": "ni",
-          "grammar_point": "pisownia"
+          "text": "Gdzie ___? (ty)",
+          "options": [
+            "jestem",
+            "jest",
+            "jesteś"
+          ],
+          "answer": "jesteś",
+          "grammar_point": "byc"
         },
         {
           "id": "g3-5",
-          "text": "___eń",
-          "answer": "dzi",
-          "grammar_point": "pisownia"
+          "text": "Tomek i ja ___ tu.",
+          "options": [
+            "są",
+            "jesteście",
+            "jesteśmy"
+          ],
+          "answer": "jesteśmy",
+          "grammar_point": "byc"
         },
         {
           "id": "g3-6",
-          "text": "ł___żko",
-          "answer": "ó",
-          "grammar_point": "pisownia"
+          "text": "Skąd ___ Ewa?",
+          "options": [
+            "jestem",
+            "jest",
+            "jesteś"
+          ],
+          "answer": "jest",
+          "grammar_point": "byc"
         },
         {
           "id": "g3-7",
-          "text": "dob___e",
-          "answer": "rz",
-          "grammar_point": "pisownia"
+          "text": "Dzieci ___ w szkole.",
+          "options": [
+            "jest",
+            "jesteście",
+            "są"
+          ],
+          "answer": "są",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g3-8",
+          "text": "Ja ___ w Poznaniu, a ty ___ w Lublinie.",
+          "options": [
+            "jesteś / jest",
+            "jestem / jesteś",
+            "jest / jestem"
+          ],
+          "answer": "jestem / jesteś",
+          "grammar_point": "byc"
         }
       ]
     },
@@ -223,112 +424,447 @@
       "block_id": "g4",
       "part": 1,
       "exercise_type": "fill-in-blank",
-      "title": "4. Akcent i pułapki",
-      "instruction": "Wybierz sylabę z akcentem. W trzech ostatnich zadaniach wybierz dobry dźwięk.",
-      "instruction_uk": "Вибери наголошений склад. У трьох останніх завданнях вибери правильний звук.",
-      "covers_slides": [
-        "s7",
-        "s8",
-        "s9"
-      ],
+      "title": "4. Mieszkać — wybierz formę",
+      "instruction": "Wybierz poprawną formę czasownika „mieszkać”.",
       "items": [
         {
           "id": "g4-1",
-          "text": "u-li-ca → ___",
+          "text": "Ja ___ w Krakowie.",
           "options": [
-            "li",
-            "u",
-            "ca"
+            "mieszkam",
+            "mieszka",
+            "mieszkasz"
           ],
-          "answer": "li",
-          "grammar_point": "akcent"
+          "answer": "mieszkam",
+          "grammar_point": "koniugacja-am-asz"
         },
         {
           "id": "g4-2",
-          "text": "mia-sto → ___",
+          "text": "Ty ___ w Polsce?",
           "options": [
-            "sto",
-            "mia"
+            "mieszkam",
+            "mieszka",
+            "mieszkasz"
           ],
-          "answer": "mia",
-          "grammar_point": "akcent",
-          "explanation": "Mia to jedna sylaba: mia-sto."
+          "answer": "mieszkasz",
+          "grammar_point": "koniugacja-am-asz"
         },
         {
           "id": "g4-3",
-          "text": "do-brze → ___",
+          "text": "Marek ___ we Wrocławiu.",
           "options": [
-            "brze",
-            "do"
+            "mieszkam",
+            "mieszka",
+            "mieszkasz"
           ],
-          "answer": "do",
-          "grammar_point": "akcent"
+          "answer": "mieszka",
+          "grammar_point": "koniugacja-am-asz"
         },
         {
           "id": "g4-4",
-          "text": "pro-szę → ___",
+          "text": "Gdzie ___? (ty)",
           "options": [
-            "pro",
-            "szę"
+            "mieszkam",
+            "mieszka",
+            "mieszkasz"
           ],
-          "answer": "pro",
-          "grammar_point": "akcent"
+          "answer": "mieszkasz",
+          "grammar_point": "koniugacja-am-asz"
         },
         {
           "id": "g4-5",
-          "text": "Zie-liń-ska → ___",
+          "text": "My ___ w Łodzi.",
           "options": [
-            "liń",
-            "ska",
-            "Zie"
+            "mieszkacie",
+            "mieszkamy",
+            "mieszkają"
           ],
-          "answer": "liń",
-          "grammar_point": "akcent",
-          "explanation": "Zie to jedna sylaba, więc akcent: liń."
+          "answer": "mieszkamy",
+          "grammar_point": "koniugacja-am-asz"
         },
         {
           "id": "g4-6",
-          "text": "tak-sów-ka → ___",
+          "text": "Wy ___ tu?",
           "options": [
-            "ka",
-            "tak",
-            "sów"
+            "mieszkamy",
+            "mieszkają",
+            "mieszkacie"
           ],
-          "answer": "sów",
-          "grammar_point": "akcent"
+          "answer": "mieszkacie",
+          "grammar_point": "koniugacja-am-asz"
         },
         {
           "id": "g4-7",
-          "text": "łóżko: ł = ___",
+          "text": "Ewa i Adam ___ w Gdańsku.",
           "options": [
-            "w",
-            "l"
+            "mieszkają",
+            "mieszkamy",
+            "mieszkacie"
           ],
-          "answer": "w",
-          "grammar_point": "kalki-uk",
-          "explanation": "Укр. «лужко» ✗ — ł brzmi jak krótkie w."
+          "answer": "mieszkają",
+          "grammar_point": "koniugacja-am-asz"
         },
         {
           "id": "g4-8",
-          "text": "Kraków: ó = ___",
+          "text": "Ona ___ w Poznaniu.",
           "options": [
-            "u",
-            "o"
+            "mieszka",
+            "mieszkam",
+            "mieszkasz"
           ],
-          "answer": "u",
-          "grammar_point": "kalki-uk",
-          "explanation": "Укр. «Краков» ✗ — ó brzmi jak u."
+          "answer": "mieszka",
+          "grammar_point": "koniugacja-am-asz"
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "5. W czy we?",
+      "instruction": "Wybierz „w” albo „we” i przeczytaj zdanie na głos.",
+      "items": [
+        {
+          "id": "g5-1",
+          "text": "Mieszkam ___ Krakowie.",
+          "options": [
+            "we",
+            "w"
+          ],
+          "answer": "w",
+          "grammar_point": "miejscownik-miejsce"
         },
         {
-          "id": "g4-9",
-          "text": "ciemno: ci = ___",
+          "id": "g5-2",
+          "text": "Mieszkam ___ Wrocławiu.",
           "options": [
-            "c",
-            "ć"
+            "w",
+            "we"
           ],
-          "answer": "ć",
-          "grammar_point": "kalki-uk",
-          "explanation": "Przed samogłoską ci to ć: ćemno."
+          "answer": "we",
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Dwa „w” obok siebie trudno wymówić — dlatego „we”."
+        },
+        {
+          "id": "g5-3",
+          "text": "Jestem ___ Lwowie.",
+          "options": [
+            "we",
+            "w"
+          ],
+          "answer": "we",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "g5-4",
+          "text": "Jestem ___ Warszawie.",
+          "options": [
+            "w",
+            "we"
+          ],
+          "answer": "w",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "g5-5",
+          "text": "Marek mieszka ___ Gdańsku.",
+          "options": [
+            "we",
+            "w"
+          ],
+          "answer": "w",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "g5-6",
+          "text": "Mieszkamy ___ Poznaniu.",
+          "options": [
+            "we",
+            "w"
+          ],
+          "answer": "w",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "g5-7",
+          "text": "Ewa jest ___ Łodzi.",
+          "options": [
+            "w",
+            "we"
+          ],
+          "answer": "w",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "g5-8",
+          "text": "Taras mieszka ___ Kijowie.",
+          "options": [
+            "w",
+            "we"
+          ],
+          "answer": "w",
+          "grammar_point": "miejscownik-miejsce"
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "6. Jestem czy mieszkam?",
+      "instruction": "Wybierz czasownik, który pasuje do pytania.",
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "Skąd ___ ? — ___ z Polski.",
+          "options": [
+            "jesteś / Mieszkam",
+            "jesteś / Jestem",
+            "mieszkasz / Mieszkam"
+          ],
+          "answer": "jesteś / Jestem",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g6-2",
+          "text": "Gdzie ___ ? — ___ w Krakowie.",
+          "options": [
+            "mieszkasz / Mieszkam",
+            "jesteś / Jestem",
+            "jesteś / Mieszkam"
+          ],
+          "answer": "mieszkasz / Mieszkam",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g6-3",
+          "text": "Kim ___ ? — ___ Olena.",
+          "options": [
+            "mieszkasz / Mieszkam",
+            "jesteś / Jestem",
+            "mieszkasz / Jestem"
+          ],
+          "answer": "jesteś / Jestem",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g6-4",
+          "text": "Marek ___ z Wrocławia i ___ we Wrocławiu.",
+          "options": [
+            "jest / mieszka",
+            "mieszka / jest",
+            "jest / jest"
+          ],
+          "answer": "jest / mieszka",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g6-5",
+          "text": "Jesteśmy z Ukrainy i ___ w Polsce.",
+          "options": [
+            "mieszkacie",
+            "mieszkają",
+            "mieszkamy"
+          ],
+          "answer": "mieszkamy",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g6-6",
+          "text": "Ewa i Adam ___ z Polski i ___ w Łodzi.",
+          "options": [
+            "są / mieszka",
+            "jest / mieszka",
+            "są / mieszkają"
+          ],
+          "answer": "są / mieszkają",
+          "grammar_point": "byc"
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "7. Pułapka: bez „jestem” to nie zdanie",
+      "instruction": "Wybierz poprawne zdanie.",
+      "items": [
+        {
+          "id": "g7-1",
+          "text": "Jak powiedzieć „Я Олена”?",
+          "options": [
+            "Ja Olena.",
+            "Jestem Olena."
+          ],
+          "answer": "Jestem Olena.",
+          "grammar_point": "byc",
+          "explanation": "W polskim zdaniu musi być czasownik."
+        },
+        {
+          "id": "g7-2",
+          "text": "Jak powiedzieć „Я з України”?",
+          "options": [
+            "Ja z Ukrainy.",
+            "Jestem z Ukrainy."
+          ],
+          "answer": "Jestem z Ukrainy.",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g7-3",
+          "text": "Jak powiedzieć „Ти з Польщі?”",
+          "options": [
+            "Jesteś z Polski?",
+            "Ty z Polski?"
+          ],
+          "answer": "Jesteś z Polski?",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g7-4",
+          "text": "Jak powiedzieć „Він живе у Вроцлаві”?",
+          "options": [
+            "Mieszka w Wrocławiu.",
+            "Mieszka we Wrocławiu."
+          ],
+          "answer": "Mieszka we Wrocławiu.",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g7-5",
+          "text": "Jak powiedzieć „Ми тут”?",
+          "options": [
+            "Jesteśmy tu.",
+            "My tu."
+          ],
+          "answer": "Jesteśmy tu.",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g7-6",
+          "text": "Jak powiedzieć „Я живу в Польщі”?",
+          "options": [
+            "Mieszkam w Polsce.",
+            "Ja w Polsce."
+          ],
+          "answer": "Mieszkam w Polsce.",
+          "grammar_point": "byc"
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Powtórka: jestem i mieszkam",
+      "instruction": "Wybierz poprawną odpowiedź — wszystko z lekcji.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Ja ___ z Ukrainy.",
+          "options": [
+            "jestem",
+            "jesteś",
+            "jest"
+          ],
+          "answer": "jestem",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "gz-2",
+          "text": "Ty ___ w Polsce.",
+          "options": [
+            "mieszkam",
+            "mieszka",
+            "mieszkasz"
+          ],
+          "answer": "mieszkasz",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "gz-3",
+          "text": "Ewa ___ w Łodzi.",
+          "options": [
+            "mieszka",
+            "mieszkam",
+            "mieszkasz"
+          ],
+          "answer": "mieszka",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "gz-4",
+          "text": "My ___ w Krakowie.",
+          "options": [
+            "jesteście",
+            "jesteśmy",
+            "są"
+          ],
+          "answer": "jesteśmy",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "gz-5",
+          "text": "Mieszkam ___ Wrocławiu.",
+          "options": [
+            "w",
+            "we"
+          ],
+          "answer": "we",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "gz-6",
+          "text": "Mieszkam ___ Gdańsku.",
+          "options": [
+            "w",
+            "we"
+          ],
+          "answer": "w",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "gz-7",
+          "text": "Oni ___ z Polski.",
+          "options": [
+            "jesteśmy",
+            "jest",
+            "są"
+          ],
+          "answer": "są",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "gz-8",
+          "text": "Jak powiedzieć „Я з Києва”?",
+          "options": [
+            "Ja z Kijowa.",
+            "Jestem z Kijowa."
+          ],
+          "answer": "Jestem z Kijowa.",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "gz-9",
+          "text": "Wy ___ we Lwowie.",
+          "options": [
+            "mieszkacie",
+            "mieszkają",
+            "mieszkamy"
+          ],
+          "answer": "mieszkacie",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "gz-10",
+          "text": "Gdzie ___? (ty)",
+          "options": [
+            "mieszkam",
+            "mieszkasz",
+            "mieszka"
+          ],
+          "answer": "mieszkasz",
+          "grammar_point": "koniugacja-am-asz"
         }
       ]
     }

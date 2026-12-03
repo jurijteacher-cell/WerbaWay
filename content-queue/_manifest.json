@@ -675,31 +675,33 @@
     {
       "lesson_id": "pl-a0-02-glosk",
       "module": "pl-a1",
-      "title": "Miękkie głoski i ł",
+      "title": "Jestem… Mieszkam…",
       "course_order": 2,
       "curriculum_id": "0.2",
       "published_at": "2026-10-18T23:22:24Z",
-      "quizlet_set_id": "1223962625",
       "embeds": {
-        "comm_tasks": "https://werba-way.vercel.app/embed/pl-a0-02-glosk/comm-tasks",
-        "grammar": "https://werba-way.vercel.app/embed/pl-a0-02-glosk/grammar?blocks=g1-g4",
+        "sluchaj_wybierz": "https://werba-way.vercel.app/embed/pl-a0-02-glosk/sluchaj-wybierz",
+        "dialogi": "https://werba-way.vercel.app/embed/pl-a0-02-glosk/dialogi",
+        "czytanie": "https://werba-way.vercel.app/embed/pl-a0-02-glosk/czytanie",
+        "grammar": "https://werba-way.vercel.app/embed/pl-a0-02-glosk/grammar?blocks=t1,t2,g1,g2,g3,g4,g5,g6,g7,gz",
+        "vocab": "https://werba-way.vercel.app/embed/pl-a0-02-glosk/vocab",
+        "czytaj_glosno": "https://werba-way.vercel.app/embed/pl-a0-02-glosk/czytaj-glosno",
         "hw": "https://werba-way.vercel.app/embed/pl-a0-02-glosk/hw",
-        "slides": "https://werba-way.vercel.app/embed/pl-a0-02-glosk/slides?part=1",
-        "quizlet": "https://quizlet.com/1223962625/flashcards/embed"
+        "comm_tasks": "https://werba-way.vercel.app/embed/pl-a0-02-glosk/comm-tasks"
       },
       "images": {
         "header": "missing",
         "img1": "missing"
       },
-      "audio": [
-        "pl-a0-02-czytanie",
-        "pl-a0-02-c1-dialog"
-      ],
+      "audio": "public/content/pl-a0-02-glosk/audio (18 слів з уроку 01; репліки діалогів і речення Wyzwania — mp3 ще не згенеровано, браузерний синтез)",
       "status": "published",
       "notion_parent_id": "3e596e03-c7c8-815b-be7b-d031abb6a836",
       "notion_page_id": "3fd96e03-c7c8-8176-87f5-f2cade6c5507",
       "notion_page_url": "https://app.notion.com/p/3fd96e03c7c8817687f5f2cade6c5507",
-      "check_lesson_package": "traps 3 (known A0 WARN); vocab/czytanie/comm WARN ranges"
+      "check_lesson_package": "traps 3 (known A0 WARN); vocab/czytanie/comm WARN ranges",
+      "animations": "public/content/pl-a0-02-glosk/anim (Noto Animated Emoji, CC BY 4.0)",
+      "updated_at": "2026-12-03T08:00:00Z",
+      "notes": "03.12.2026: урок 02 перероблено за запитом Юри: повторення читання (ś ć ź ń ł) + być + mieszkać; формат A0 (sluchaj-wybierz, dialogi, czytanie, czytaj-glosno) + граматика за GRAMMAR_FORMAT_A0-A2. Озвучка нових реплік — ElevenLabs, не згенеровано."
     },
     {
       "lesson_id": "pl-a2-mow-04-jedzenie",

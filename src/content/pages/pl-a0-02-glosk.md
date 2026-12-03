@@ -1,170 +1,220 @@
 ---
-title: 02 · Miękkie głoski i ł
-icon: 📞
+title: 02 · Jestem… Mieszkam…
+icon: 🙋
 level: A0
 number: 2
 module: pl-a1
 moduleTitle: Польська з нуля A0–A1
 cover: https://images.unsplash.com/photo-1731430607085-2b6d4b18fe35?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
-notion: https://app.notion.com/p/02-Mi-kkie-g-oski-i-3fd96e03c7c8817687f5f2cade6c5507
 ---
 
-## Cele lekcji
+## 🙋 1. Jestem. Mieszkam.
 
-🎯 Po tej lekcji potrafisz:
+<b>Dziś mówisz, kim jesteś i gdzie mieszkasz.</b> Сьогодні ти кажеш, хто ти і де живеш: <i>Jestem Olena. Mieszkam w Krakowie.</i>
 
-1. przeczytać na głos <b>ś, ć, ź, ń, dź</b> i <b>si, ci, zi, ni, dzi</b>: <i>cześć, źle, zimno, dzień</i>;
-1. odróżnić <b>ł</b> od <b>l</b>: <i>łóżko, Długa, bilet</i>;
-1. postawić akcent w słowach z lekcji: <i>ulica, miasto, dobrze</i>;
-1. przedstawić się przez telefon i przeliterować nazwę ulicy.
+<aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">👀</span><div class="lp-callout-body">
 
----
+<b>Na start.</b> Прочитай уголос три слова й запам'ятай, яке найважче: <b>cześć · źle · łóżko</b>. До цього слова повернемося в кінці.
 
-## 1. Czytanie
-
-<b>Rozgrzewka.</b> Przeczytaj na głos: <b>cześć · źle · łóżko</b>. Zapisz jedno słowo: które jest najtrudniejsze? Wrócimy do niego na końcu lekcji.
-
-### Noc w Krakowie
-
-Kraków Główny. Noc. Ciemno i zimno. Pociąg, peron, wyjście. Olena: walizka, siatka, bilet.
-
-SMS: „Cześć! Kraków — dobrze czy źle?” Taras.
-
-„Cześć, Taras! Zimno, ale nie źle.”
-
-Olena: — Przepraszam, ulica Długa?
-
-Przechodzień: — Długa? Tramwaj albo taksówka.
-
-Olena: — Dziękuję.
-
-<i>&#91;Taksówka na ulicy w nocy — zdjęcie wkrótce&#93;</i>
-
-Tablica: Łódź, Poznań, Gdańsk.
-
-Telefon: Ewa Zielińska. Taksówka, osiedle, ulica Długa. Mieszkanie, herbata, łóżko. Dobranoc!
+</div></aside>
 
 ---
 
-## 2. Pytania do tekstu
+## 🔁 2. Powtórka czytania
 
-1. Dworzec: Kraków Główny czy Wrocław Główny?
-1. Kraków: zimno czy ciepło?
-1. Ulica Długa: tramwaj, taksówka czy pociąg?
-1. Tablica: przeczytaj na głos wszystkie miasta.
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Ciekawostka.</b> Перед голосною м'які звуки пишуться <b>si, ci, zi, ni</b>, а в кінці слова чи перед приголосною — <b>ś, ć, ź, ń</b>: <i>kość → kości</i>, <i>koń → koni</i>. Звук той самий, змінюється лише запис.
+
+</div></aside>
+
+Пригадай літери з уроку 01: звучить слово — вибери літеру, яка в ньому є. Тут лише м'які <b>ś ć ź ń</b>, <b>ł</b> проти <b>l</b> і двознаки <b>cz sz dź</b>.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a0-02-glosk/sluchaj-wybierz">
+Powtórka: miękkie głoski i ł
+</embed>
 
 ---
 
-## 3. Słownictwo
+## 💬 3. Rozmowy: Jestem… Mieszkam…
 
-<b>19 słów</b> w trzech grupach: rozmowa, miasto i droga, dzień i noc. Grupy „Rozmowa” i „Miasto i droga” przydadzą się w zadaniach komunikacyjnych. Pełna lista z tłumaczeniami jest na końcu lekcji, na stronie <b>Słowniczek</b>.
+Дві короткі розмови. Натискай кожну репліку, повторюй уголос, а потім розіграй розмову з викладачем — спершу за Олену, потім про себе: своє ім'я, країна, місто.
 
-<embed source="/embed/pl-a0-02-glosk/vocab">
+<embed source="https://werba-way.vercel.app/embed/pl-a0-02-glosk/dialogi">
+Rozmowy: na klatce schodowej i przez telefon
+</embed>
+
+👉 <b>Teraz Twoja kolej.</b> Прочитай чотири дрібні тексти — форма, SMS, візитка, листівка. Що в них спільного?
+
+<embed source="https://werba-way.vercel.app/embed/pl-a0-02-glosk/czytanie">
+Czytanie: krótkie teksty
+</embed>
+
+✍️ <b>Tekst 1</b> — ułóż rozmowę z klatki schodowej we właściwej kolejności.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a0-02-glosk/grammar?blocks=t1">
+Tekst 1. Ułóż rozmowę
+</embed>
+
+✍️ <b>Tekst 2</b> — prawda czy fałsz?
+
+<embed source="https://werba-way.vercel.app/embed/pl-a0-02-glosk/grammar?blocks=t2">
+Tekst 2. Prawda czy fałsz
+</embed>
+
+---
+
+## 🧩 4. Gramatyka: być i mieszkać
+
+### Porcja 1. Być: jestem, jesteś, jest
+
+Укр. «я є, ти є, він є» ми в теперішньому часі не кажемо, а в польській <b>дієслово обов'язкове</b>: <i>Jestem Olena</i> — не «Ja Olena». Закінчення вже каже, хто це, тому <b>ja / ty</b> зазвичай не потрібні.
+
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Звідки дивитися:</b> знайди <b>закінчення</b> після <i>jest-</i>: <b>-em</b> = я, <b>-eś</b> = ти, <b>нуль</b> = він / вона, <b>-eśmy</b> = ми, <b>-eście</b> = ви.
+
+</div></aside>
+
+#### 1️⃣ Liczba pojedyncza (однина)
+
+| Kto? | Forma | Przykład |
+| --- | --- | --- |
+| <b>ja</b> | jest<b>em</b> | Jestem Olena. |
+| <b>ty</b> | jest<b>eś</b> | Jesteś z Polski? |
+| <b>on / ona / ono</b> | jest | Marek jest w domu. |
+
+#### 2️⃣ Liczba mnoga (множина)
+
+| Kto? | Forma | Przykład |
+| --- | --- | --- |
+| <b>my</b> | jest<b>eśmy</b> | Jesteśmy w Krakowie. |
+| <b>wy</b> | jest<b>eście</b> | Jesteście tu? |
+| <b>oni / one</b> | są | Ewa i Adam są w Łodzi. |
+
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
+
+<b>Пастка з української:</b> ✗ <i>Ja Olena.</i> → ✓ <i>Jestem Olena.</i> <br><b>Dlaczego:</b> w polskim zdaniu musi być czasownik, także w teraźniejszym. Bez <i>jestem</i> zdanie jest niepoprawne.
+
+</div></aside>
+
+### 📌 Ściąga: być
+
+| Kto? | Zakończenie | Forma |
+| --- | --- | --- |
+| ja | <b>-em</b> | jestem |
+| ty | <b>-eś</b> | jesteś |
+| on, ona, ono | <b>—</b> | jest |
+| my | <b>-eśmy</b> | jesteśmy |
+| wy | <b>-eście</b> | jesteście |
+| oni, one | <b>są</b> | są |
+
+<embed source="https://werba-way.vercel.app/embed/pl-a0-02-glosk/grammar?blocks=g1,g2,g3">
+1–3. Być: kto → jaka forma
+</embed>
+
+### Porcja 2. Mieszkać: mieszkam, mieszkasz, mieszka
+
+#### 3️⃣ Mieszkać w liczbie pojedynczej
+
+| Kto? | Forma | Przykład |
+| --- | --- | --- |
+| <b>ja</b> | mieszka<b>m</b> | Mieszkam w Krakowie. |
+| <b>ty</b> | mieszka<b>sz</b> | Gdzie mieszkasz? |
+| <b>on / ona</b> | mieszka | Ewa mieszka w Gdańsku. |
+
+#### 4️⃣ Mieszkać w liczbie mnogiej
+
+| Kto? | Forma | Przykład |
+| --- | --- | --- |
+| <b>my</b> | mieszka<b>my</b> | Mieszkamy w Łodzi. |
+| <b>wy</b> | mieszka<b>cie</b> | Mieszkacie tu? |
+| <b>oni / one</b> | mieszka<b>ją</b> | Mieszkają we Wrocławiu. |
+
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Gdzie? → w + місто.</b> Закінчення міста змінюється: <i>Kraków → w Krakowie</i>. Правило (місцевий відмінок) буде пізніше, поки що тримай готові зразки. <b>w</b> чи <b>we</b>? Перед другим <i>w</i> і перед <i>Lw-</i> кажемо <b>we</b>: <i>we Wrocławiu, we Lwowie</i>.
+
+</div></aside>
+
+#### 5️⃣ Gotowe wzory: gdzie mieszkam?
+
+| Miasto | Mieszkam… |
+| --- | --- |
+| Kraków | <b>w</b> Krakowie |
+| Warszawa | <b>w</b> Warszawie |
+| Gdańsk | <b>w</b> Gdańsku |
+| Poznań | <b>w</b> Poznaniu |
+| Łódź | <b>w</b> Łodzi |
+| Kijów | <b>w</b> Kijowie |
+| Wrocław | <b>we</b> Wrocławiu |
+| Lwów | <b>we</b> Lwowie |
+
+### 📌 Ściąga: mieszkać
+
+| Kto? | Zakończenie | Forma |
+| --- | --- | --- |
+| ja | <b>-m</b> | mieszkam |
+| ty | <b>-sz</b> | mieszkasz |
+| on, ona | <b>—</b> | mieszka |
+| my | <b>-my</b> | mieszkamy |
+| wy | <b>-cie</b> | mieszkacie |
+| oni, one | <b>-ją</b> | mieszkają |
+
+<embed source="https://werba-way.vercel.app/embed/pl-a0-02-glosk/grammar?blocks=g4,g5,g6,g7">
+4–7. Mieszkać, w / we, pułapka
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a0-02-glosk/grammar?blocks=gz">
+Powtórka: jestem i mieszkam
+</embed>
+
+---
+
+## 🃏 5. Słownictwo
+
+12 слів і фраз з уроку. Вони потрапляють у твою колоду слів на сайті.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a0-02-glosk/vocab">
 Słownictwo — fiszki
 </embed>
 
 ---
 
-## 4. Praktyka mówienia
+## 🏁 6. Wyzwanie
 
-Mów na głos. Wystarczą słowa z lekcji 1 i 2, Twoje imię i dwa zwroty: <b>Jestem…</b> i <b>Mieszkam w…</b>.
+<aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
-- Przeczytaj: <b>cześć, źle, dzień, noc, łóżko</b>. Gdzie są miękkie głoski?
-- Powiedz: <b>Jestem …</b> (Twoje imię). Przeliteruj imię.
-- Dobrze czy źle? Nauczyciel pokazuje: kawa, herbata, zimno, noc, tramwaj. Ty mówisz: <b>Dobrze!</b> albo <b>Źle!</b>
-- Przeczytaj nazwy miast: <b>Łódź, Poznań, Gdańsk, Kraków, Wrocław</b>. Gdzie jest ł, a gdzie ń?
-- Twoja ulica: przeczytaj nazwę i przeliteruj ją.
+12 слів із м'якими звуками й назвами міст, а потім шість речень про себе: <b>Jestem… Mieszkam w…</b> Читай кожне вголос і тисни «Umiem». Годинник рахує час, рекорд зберігається.
 
----
+</div></aside>
 
-## 5. Zadania komunikacyjne
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-Najpierw przeczytaj rozmowę: Olena pierwszy raz dzwoni do pani Ewy.
+<b>Ciekawostka.</b> <b>Łódź</b> читається «Вудж»: <b>ł</b> — як англійське <i>w</i>, а <b>ó</b> — як «у». Це третє за величиною місто Польщі після Варшави й Кракова.
 
-Teraz Twoja kolej. Dwie sytuacje: telefon i taksówka. Odwróć kartę: gotowe zwroty są na karcie.
+</div></aside>
 
-<embed source="https://werba-way.vercel.app/embed/pl-a0-02-glosk/comm-tasks">
-Zadania komunikacyjne
+<embed source="https://werba-way.vercel.app/embed/pl-a0-02-glosk/czytaj-glosno">
+Wyzwanie: czytaj na głos i przedstaw się
 </embed>
 
 ---
 
-## 6. Gramatyka: miękkie głoski, ł i akcent
+## 🏠 7. Praca domowa
 
-Prezentacja krok po kroku: ś, ć, ź, ń, dź, zapis si, ci, zi, ni, dzi, ł czy l, dz, dż i dź, powtórka ó i rz, akcent, pułapki z ukraińskiego.
-
-<embed source="https://werba-way.vercel.app/embed/pl-a0-02-glosk/slides?part=1#s1">
-Slajdy gramatyczne
-</embed>
-
-<b>Ćwiczenia</b> — miękkie głoski, ł i l, pisownia, akcent i pułapki.
-
-<embed source="https://werba-way.vercel.app/embed/pl-a0-02-glosk/grammar?blocks=g1-g4">
-Ćwiczenia gramatyczne — g1-g4
-</embed>
-
----
-
-## 7. Podsumowanie
-
-Sprawdź, czy umiesz to, co obiecaliśmy na początku:
-
-- Przeczytaj: <b>cześć, źle, dzień, zimno, osiedle</b>. Gdzie jest kreska, a gdzie <b>i</b>?
-- Przeczytaj: <b>łóżko, Długa, bilet, Zielińska</b>. Gdzie jest ł, a gdzie l?
-- Postaw akcent: <b>ulica, miasto, dobrze, Zielińska</b>.
-- Zadzwoń do nauczyciela: <b>Dzień dobry. Jestem … Mieszkam w …</b> Przeliteruj nazwę swojej ulicy.
-- Wróć do rozgrzewki: przeczytaj jeszcze raz <b>cześć · źle · łóżko</b>. Co było najtrudniejsze? A teraz?
-
----
-
-## 8. Praca domowa
-
-Dwie części: ćwiczenia i czytanie na głos.
+5–7 хвилин на день. П'ять блоків — лише натискаєш, нічого не друкуєш.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a0-02-glosk/hw">
 Praca domowa
 </embed>
 
-### Czytanie na głos
+### Shadowing
 
-Przeczytaj rozmowę Oleny z panią Ewą (zadanie 1). Czytaj jedną kwestię po drugiej — na głos. Potem nagraj całą rozmowę: Ty mówisz za Olenę, ale ze <b>swoim</b> imieniem i <b>swoją</b> ulicą. Wyślij nagranie nauczycielowi.
+Щодня відкривай «Rozmowy» й читай обидві розмови вголос разом зі зразком. Потім пройди «Wyzwanie» ще раз і спробуй побити свій рекорд.
+
+### Pisanie
+
+Напиши від руки й сфотографуй три речення про себе: <b>Jestem… Jestem z… Mieszkam w…</b> (або <b>we</b>). Потім прочитай їх уголос.
 
 ---
-
-## Słowniczek
-
-Wszystkie 19 słów lekcji w jednym miejscu. Wracaj tu przed pracą domową i przed następnymi zajęciami.
-
-### Rozmowa
-
-| Słowo | Tłumaczenie | Przykład |
-| --- | --- | --- |
-| <b>cześć</b> | привіт; бувай | Cześć! Kawa? |
-| <b>proszę</b> | будь ласка; прошу | Kawa, proszę. |
-| <b>tak</b> | так | Tak, herbata. |
-| <b>nie</b> | ні; не | Nie, kawa. |
-| <b>dobrze</b> | добре | Dobrze, dziękuję! |
-| <b>źle</b> | погано | Pogoda? Źle. |
-| <b>halo</b> | алло | Halo? Taras? |
-
-### Miasto i droga
-
-| Słowo | Tłumaczenie | Przykład |
-| --- | --- | --- |
-| <b>ulica</b> | вулиця | Ulica Floriańska. |
-| <b>miasto</b> | місто | Miasto Gdynia. |
-| <b>taksówka</b> | таксі | Taksówka i walizka. |
-| <b>tramwaj</b> | трамвай | Tramwaj i przystanek. |
-| <b>klucz</b> | ключ | Klucz i drzwi. |
-| <b>osiedle</b> | житловий масив, мікрорайон | Osiedle i park. |
-
-### Dzień i noc
-
-| Słowo | Tłumaczenie | Przykład |
-| --- | --- | --- |
-| <b>dzień</b> | день | Dzień i noc. |
-| <b>noc</b> | ніч | Noc i księżyc. |
-| <b>wieczór</b> | вечір | Wieczór i kolacja. |
-| <b>łóżko</b> | ліжко | Łóżko i poduszka. |
-| <b>mieszkanie</b> | квартира | Mieszkanie i balkon. |
-| <b>dobranoc</b> | на добраніч | Dobranoc, Taras! |
