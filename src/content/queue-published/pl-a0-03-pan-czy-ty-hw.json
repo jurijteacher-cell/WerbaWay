@@ -29,8 +29,8 @@
           "text": "Mówisz do pani Marii, sąsiadki.",
           "options": [
             "Pani",
-            "ty",
-            "Pan"
+            "Pan",
+            "ty"
           ],
           "answer": "Pani",
           "grammar_point": "pan-pani"
@@ -51,8 +51,8 @@
           "text": "Mówisz do Kasi, koleżanki.",
           "options": [
             "ty",
-            "Pani",
-            "Pan"
+            "Pan",
+            "Pani"
           ],
           "answer": "ty",
           "grammar_point": "pan-pani"
@@ -95,8 +95,8 @@
           "text": "Mówisz do dyrektorki.",
           "options": [
             "Pani",
-            "Pan",
-            "ty"
+            "ty",
+            "Pan"
           ],
           "answer": "Pani",
           "grammar_point": "pan-pani"
@@ -137,8 +137,8 @@
           "text": "Kasia, ty ___ w Łodzi?",
           "options": [
             "mieszkasz",
-            "mieszka",
-            "mieszkam"
+            "mieszkam",
+            "mieszka"
           ],
           "answer": "mieszkasz",
           "grammar_point": "pan-pani"
@@ -147,8 +147,8 @@
           "id": "h2-4",
           "text": "Skąd Pan ___?",
           "options": [
-            "jesteś",
             "jestem",
+            "jesteś",
             "jest"
           ],
           "answer": "jest",
@@ -158,9 +158,9 @@
           "id": "h2-5",
           "text": "Gdzie Pani ___?",
           "options": [
-            "mieszkasz",
+            "mieszkam",
             "mieszka",
-            "mieszkam"
+            "mieszkasz"
           ],
           "answer": "mieszka",
           "grammar_point": "pan-pani"
@@ -169,9 +169,9 @@
           "id": "h2-6",
           "text": "Jak się ___? (do Kasi)",
           "options": [
-            "ma",
+            "mam",
             "masz",
-            "mam"
+            "ma"
           ],
           "answer": "masz",
           "grammar_point": "pan-pani"
@@ -181,8 +181,8 @@
           "text": "Jak się Pani ___?",
           "options": [
             "ma",
-            "masz",
-            "mam"
+            "mam",
+            "masz"
           ],
           "answer": "ma",
           "grammar_point": "pan-pani"
@@ -274,11 +274,11 @@
       "part": 1,
       "exercise_type": "fill-in-blank",
       "title": "4. Popraw błąd",
-      "instruction": "Wybierz poprawne zdanie.",
+      "instruction": "Przeczytaj zdanie po ukraińsku i wybierz poprawne zdanie po polsku.",
       "items": [
         {
           "id": "h4-1",
-          "text": "Wybierz:",
+          "text": "Звідки ви? (до пані) → ___",
           "options": [
             "Skąd Pani jest?",
             "Skąd Pani jesteś?"
@@ -288,7 +288,7 @@
         },
         {
           "id": "h4-2",
-          "text": "Wybierz:",
+          "text": "Пан живе в Гданську. → ___",
           "options": [
             "Pan mieszkasz w Gdańsku.",
             "Pan mieszka w Gdańsku."
@@ -298,7 +298,7 @@
         },
         {
           "id": "h4-3",
-          "text": "Wybierz:",
+          "text": "Як ти, Мареку? → ___",
           "options": [
             "Jak się ma, Marek?",
             "Jak się masz, Marek?"
@@ -308,7 +308,7 @@
         },
         {
           "id": "h4-4",
-          "text": "Wybierz:",
+          "text": "Дякую, добре. → ___",
           "options": [
             "Dziękuję, dobrze.",
             "Dziękuję, dobry."
@@ -318,7 +318,7 @@
         },
         {
           "id": "h4-5",
-          "text": "Wybierz:",
+          "text": "Де ви живете? (до пані) → ___",
           "options": [
             "Gdzie Pani mieszka?",
             "Gdzie Pani mieszkam?"
@@ -328,7 +328,7 @@
         },
         {
           "id": "h4-6",
-          "text": "Wybierz:",
+          "text": "До побачення, пані Анно! → ___",
           "options": [
             "Na razie, Pani Anno!",
             "Do widzenia, Pani Anno!"
@@ -342,67 +342,67 @@
       "block_id": "h5",
       "part": 1,
       "exercise_type": "fill-in-blank",
-      "title": "5. Brakuje litery",
-      "instruction": "Wybierz literę i przeczytaj słowo na głos.",
+      "title": "5. Która pisownia?",
+      "instruction": "Wybierz słowo napisane poprawnie i przeczytaj je na głos.",
       "items": [
         {
           "id": "h5-1",
-          "text": "w___ż",
+          "text": "змія → ___",
           "options": [
-            "a",
-            "ą"
+            "waż",
+            "wąż"
           ],
-          "answer": "ą",
+          "answer": "wąż",
           "grammar_point": "pisownia"
         },
         {
           "id": "h5-2",
-          "text": "g___ś",
+          "text": "гуска → ___",
           "options": [
-            "e",
-            "ę"
+            "geś",
+            "gęś"
           ],
-          "answer": "ę",
+          "answer": "gęś",
           "grammar_point": "pisownia"
         },
         {
           "id": "h5-3",
-          "text": "s___l",
+          "text": "сіль → ___",
           "options": [
-            "ó",
-            "u"
+            "sól",
+            "sul"
           ],
-          "answer": "ó",
+          "answer": "sól",
           "grammar_point": "pisownia"
         },
         {
           "id": "h5-4",
-          "text": "___aba",
+          "text": "жаба → ___",
           "options": [
-            "rz",
-            "ż"
+            "rzaba",
+            "żaba"
           ],
-          "answer": "ż",
+          "answer": "żaba",
           "grammar_point": "pisownia"
         },
         {
           "id": "h5-5",
-          "text": "o___eł",
+          "text": "орел → ___",
           "options": [
-            "rz",
-            "ż"
+            "orzeł",
+            "orżeł"
           ],
-          "answer": "rz",
+          "answer": "orzeł",
           "grammar_point": "pisownia"
         },
         {
           "id": "h5-6",
-          "text": "___leb",
+          "text": "хліб → ___",
           "options": [
-            "h",
-            "ch"
+            "hleb",
+            "chleb"
           ],
-          "answer": "ch",
+          "answer": "chleb",
           "grammar_point": "pisownia"
         }
       ]

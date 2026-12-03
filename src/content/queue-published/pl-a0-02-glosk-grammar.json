@@ -2,7 +2,7 @@
   "lesson_id": "pl-a0-02-glosk",
   "exercise_type": "fill-in-blank",
   "title": "Jestem, mieszkam — tekst i gramatyka",
-  "instruction": "Zadania do rozmowy, dwie porcje gramatyki i powtórka.",
+  "instruction": "Zadania do rozmowy, trzy porcje gramatyki i powtórka.",
   "estimated_minutes": 25,
   "blocks": [
     {
@@ -111,9 +111,9 @@
           "id": "g1-1",
           "text": "jestem = ___",
           "options": [
-            "on / ona",
+            "ty",
             "ja",
-            "ty"
+            "on / ona"
           ],
           "answer": "ja",
           "grammar_point": "byc",
@@ -123,8 +123,8 @@
           "id": "g1-2",
           "text": "jesteś = ___",
           "options": [
-            "my",
             "ja",
+            "my",
             "ty"
           ],
           "answer": "ty",
@@ -135,8 +135,8 @@
           "id": "g1-3",
           "text": "jest = ___",
           "options": [
-            "ja",
             "ty",
+            "ja",
             "on / ona"
           ],
           "answer": "on / ona",
@@ -148,8 +148,8 @@
           "text": "jesteśmy = ___",
           "options": [
             "my",
-            "ja",
-            "wy"
+            "wy",
+            "ja"
           ],
           "answer": "my",
           "grammar_point": "byc",
@@ -159,9 +159,9 @@
           "id": "g1-5",
           "text": "jesteście = ___",
           "options": [
-            "oni",
+            "my",
             "wy",
-            "my"
+            "oni"
           ],
           "answer": "wy",
           "grammar_point": "byc",
@@ -172,8 +172,8 @@
           "text": "są = ___",
           "options": [
             "oni / one",
-            "ty",
-            "wy"
+            "wy",
+            "ty"
           ],
           "answer": "oni / one",
           "grammar_point": "byc"
@@ -216,8 +216,8 @@
           "id": "g1-10",
           "text": "Mówię o sobie: „___ z Ukrainy.”",
           "options": [
-            "Jest",
             "Jesteś",
+            "Jest",
             "Jestem"
           ],
           "answer": "Jestem",
@@ -237,9 +237,9 @@
           "id": "g2-1",
           "text": "Ja ___ Olena.",
           "options": [
-            "jest",
+            "jesteś",
             "jestem",
-            "jesteś"
+            "jest"
           ],
           "answer": "jestem",
           "grammar_point": "byc"
@@ -292,8 +292,8 @@
           "id": "g2-6",
           "text": "Ewa i Adam ___ w Łodzi.",
           "options": [
-            "jesteście",
             "jesteśmy",
+            "jesteście",
             "są"
           ],
           "answer": "są",
@@ -304,8 +304,8 @@
           "text": "Ona ___ w domu.",
           "options": [
             "jest",
-            "są",
-            "jesteś"
+            "jesteś",
+            "są"
           ],
           "answer": "jest",
           "grammar_point": "byc"
@@ -315,8 +315,8 @@
           "text": "___ z Ukrainy. (ja)",
           "options": [
             "Jestem",
-            "Jest",
-            "Jesteś"
+            "Jesteś",
+            "Jest"
           ],
           "answer": "Jestem",
           "grammar_point": "byc"
@@ -335,8 +335,8 @@
           "text": "Kasia ___ w Gdańsku.",
           "options": [
             "jest",
-            "są",
-            "jestem"
+            "jestem",
+            "są"
           ],
           "answer": "jest",
           "grammar_point": "byc"
@@ -367,8 +367,8 @@
           "id": "g3-4",
           "text": "Gdzie ___? (ty)",
           "options": [
-            "jestem",
             "jest",
+            "jestem",
             "jesteś"
           ],
           "answer": "jesteś",
@@ -378,8 +378,8 @@
           "id": "g3-5",
           "text": "Tomek i ja ___ tu.",
           "options": [
-            "są",
             "jesteście",
+            "są",
             "jesteśmy"
           ],
           "answer": "jesteśmy",
@@ -389,9 +389,9 @@
           "id": "g3-6",
           "text": "Skąd ___ Ewa?",
           "options": [
-            "jestem",
+            "jesteś",
             "jest",
-            "jesteś"
+            "jestem"
           ],
           "answer": "jest",
           "grammar_point": "byc"
@@ -411,9 +411,9 @@
           "id": "g3-8",
           "text": "Ja ___ w Poznaniu, a ty ___ w Lublinie.",
           "options": [
-            "jesteś / jest",
+            "jest / jestem",
             "jestem / jesteś",
-            "jest / jestem"
+            "jesteś / jest"
           ],
           "answer": "jestem / jesteś",
           "grammar_point": "byc"
@@ -432,8 +432,8 @@
           "text": "Ja ___ w Krakowie.",
           "options": [
             "mieszkam",
-            "mieszka",
-            "mieszkasz"
+            "mieszkasz",
+            "mieszka"
           ],
           "answer": "mieszkam",
           "grammar_point": "koniugacja-am-asz"
@@ -618,9 +618,9 @@
           "id": "g6-1",
           "text": "Skąd ___ ? — ___ z Polski.",
           "options": [
-            "jesteś / Mieszkam",
+            "mieszkasz / Mieszkam",
             "jesteś / Jestem",
-            "mieszkasz / Mieszkam"
+            "jesteś / Mieszkam"
           ],
           "answer": "jesteś / Jestem",
           "grammar_point": "byc"
@@ -673,8 +673,8 @@
           "id": "g6-6",
           "text": "Ewa i Adam ___ z Polski i ___ w Łodzi.",
           "options": [
-            "są / mieszka",
             "jest / mieszka",
+            "są / mieszka",
             "są / mieszkają"
           ],
           "answer": "są / mieszkają",
@@ -753,6 +753,474 @@
       ]
     },
     {
+      "block_id": "g8",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "8. Jest czy są? Oni czy one?",
+      "instruction": "Wybierz poprawną formę.",
+      "items": [
+        {
+          "id": "g8-1",
+          "text": "Czy ___ cukierek?",
+          "options": [
+            "są",
+            "jest"
+          ],
+          "answer": "jest",
+          "grammar_point": "mn-mianownik-mos"
+        },
+        {
+          "id": "g8-2",
+          "text": "Czy ___ cukierki?",
+          "options": [
+            "jest",
+            "są"
+          ],
+          "answer": "są",
+          "grammar_point": "mn-mianownik-mos"
+        },
+        {
+          "id": "g8-3",
+          "text": "Czy ___ kawa?",
+          "options": [
+            "jest",
+            "są"
+          ],
+          "answer": "jest",
+          "grammar_point": "mn-mianownik-mos"
+        },
+        {
+          "id": "g8-4",
+          "text": "Czy ___ bilety?",
+          "options": [
+            "są",
+            "jest"
+          ],
+          "answer": "są",
+          "grammar_point": "mn-mianownik-mos"
+        },
+        {
+          "id": "g8-5",
+          "text": "Marek i Adam to…",
+          "options": [
+            "one",
+            "oni"
+          ],
+          "answer": "oni",
+          "grammar_point": "mn-mianownik-mos"
+        },
+        {
+          "id": "g8-6",
+          "text": "Ewa i Kasia to…",
+          "options": [
+            "one",
+            "oni"
+          ],
+          "answer": "one",
+          "grammar_point": "mn-mianownik-mos"
+        },
+        {
+          "id": "g8-7",
+          "text": "Ewa i Marek to…",
+          "options": [
+            "one",
+            "oni"
+          ],
+          "answer": "oni",
+          "grammar_point": "mn-mianownik-mos",
+          "explanation": "Wystarczy jeden mężczyzna w grupie — mówimy „oni”."
+        },
+        {
+          "id": "g8-8",
+          "text": "Koty i psy to…",
+          "options": [
+            "oni",
+            "one"
+          ],
+          "answer": "one",
+          "grammar_point": "mn-mianownik-mos",
+          "explanation": "W grupie nie ma mężczyzn (ludzi) — mówimy „one”."
+        },
+        {
+          "id": "g8-9",
+          "text": "Pan + pan =",
+          "options": [
+            "panie",
+            "państwo",
+            "panowie"
+          ],
+          "answer": "panowie",
+          "grammar_point": "mn-mianownik-mos"
+        },
+        {
+          "id": "g8-10",
+          "text": "Pani + pani =",
+          "options": [
+            "panowie",
+            "państwo",
+            "panie"
+          ],
+          "answer": "panie",
+          "grammar_point": "mn-mianownik-mos"
+        },
+        {
+          "id": "g8-11",
+          "text": "Pan + pani =",
+          "options": [
+            "państwo",
+            "panie",
+            "panowie"
+          ],
+          "answer": "państwo",
+          "grammar_point": "mn-mianownik-mos"
+        },
+        {
+          "id": "g8-12",
+          "text": "Państwo Nowak ___ w Krakowie.",
+          "options": [
+            "są",
+            "jest"
+          ],
+          "answer": "są",
+          "grammar_point": "mn-mianownik-mos"
+        }
+      ]
+    },
+    {
+      "block_id": "g9",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "9. Ten sam wzór: -m, -sz",
+      "instruction": "Wybierz formę czasownika.",
+      "items": [
+        {
+          "id": "g9-1",
+          "text": "Ja ___ po polsku. (czytać)",
+          "options": [
+            "czyta",
+            "czytasz",
+            "czytam"
+          ],
+          "answer": "czytam",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g9-2",
+          "text": "Ty ___ po polsku? (czytać)",
+          "options": [
+            "czytam",
+            "czytasz",
+            "czytają"
+          ],
+          "answer": "czytasz",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g9-3",
+          "text": "Olena ___ książkę. (czytać)",
+          "options": [
+            "czytam",
+            "czyta",
+            "czytacie"
+          ],
+          "answer": "czyta",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g9-4",
+          "text": "My ___ razem. (czytać)",
+          "options": [
+            "czytamy",
+            "czytacie",
+            "czytają"
+          ],
+          "answer": "czytamy",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g9-5",
+          "text": "Wy ___ szybko. (czytać)",
+          "options": [
+            "czytacie",
+            "czytamy",
+            "czytają"
+          ],
+          "answer": "czytacie",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g9-6",
+          "text": "Oni ___ gazety. (czytać)",
+          "options": [
+            "czyta",
+            "czytają",
+            "czytacie"
+          ],
+          "answer": "czytają",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g9-7",
+          "text": "Ja ___ po polsku. (rozumieć)",
+          "options": [
+            "rozumie",
+            "rozumiesz",
+            "rozumiem"
+          ],
+          "answer": "rozumiem",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g9-8",
+          "text": "Ty ___? (rozumieć)",
+          "options": [
+            "rozumiesz",
+            "rozumieją",
+            "rozumiem"
+          ],
+          "answer": "rozumiesz",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g9-9",
+          "text": "Marek ___ czytać po ukraińsku. (umieć)",
+          "options": [
+            "umiem",
+            "umie",
+            "umiesz"
+          ],
+          "answer": "umie",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g9-10",
+          "text": "My ___ czytać po polsku. (umieć)",
+          "options": [
+            "umieją",
+            "umiecie",
+            "umiemy"
+          ],
+          "answer": "umiemy",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g9-11",
+          "text": "Oni nie ___ po polsku. (rozumieć)",
+          "options": [
+            "rozumie",
+            "rozumiecie",
+            "rozumieją"
+          ],
+          "answer": "rozumieją",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g9-12",
+          "text": "Wy ___ pisać? (umieć)",
+          "options": [
+            "umiecie",
+            "umieją",
+            "umiemy"
+          ],
+          "answer": "umiecie",
+          "grammar_point": "koniugacja-am-asz"
+        }
+      ]
+    },
+    {
+      "block_id": "g10",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "10. Mieć: mam, masz, ma",
+      "instruction": "Wybierz formę czasownika „mieć”.",
+      "items": [
+        {
+          "id": "g10-1",
+          "text": "Ja ___ brata.",
+          "options": [
+            "mam",
+            "ma",
+            "masz"
+          ],
+          "answer": "mam",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "g10-2",
+          "text": "Ty ___ kawę?",
+          "options": [
+            "mają",
+            "masz",
+            "mam"
+          ],
+          "answer": "masz",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "g10-3",
+          "text": "Olena ___ mieszkanie w Krakowie.",
+          "options": [
+            "macie",
+            "ma",
+            "mam"
+          ],
+          "answer": "ma",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "g10-4",
+          "text": "My ___ czas.",
+          "options": [
+            "mamy",
+            "mają",
+            "macie"
+          ],
+          "answer": "mamy",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "g10-5",
+          "text": "Wy ___ bilety?",
+          "options": [
+            "mają",
+            "mamy",
+            "macie"
+          ],
+          "answer": "macie",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "g10-6",
+          "text": "Oni ___ psa.",
+          "options": [
+            "mają",
+            "ma",
+            "macie"
+          ],
+          "answer": "mają",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "g10-7",
+          "text": "Pan ___ numer telefonu?",
+          "options": [
+            "mam",
+            "masz",
+            "ma"
+          ],
+          "answer": "ma",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "g10-8",
+          "text": "Ewa i Kasia ___ kota.",
+          "options": [
+            "ma",
+            "mamy",
+            "mają"
+          ],
+          "answer": "mają",
+          "grammar_point": "miec"
+        }
+      ]
+    },
+    {
+      "block_id": "g11",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "11. Nazywać się",
+      "instruction": "Wybierz formę.",
+      "items": [
+        {
+          "id": "g11-1",
+          "text": "Ja ___ Olena.",
+          "options": [
+            "nazywam się",
+            "nazywasz się",
+            "nazywa się"
+          ],
+          "answer": "nazywam się",
+          "grammar_point": "czasownik-sie"
+        },
+        {
+          "id": "g11-2",
+          "text": "Jak się ___?",
+          "options": [
+            "nazywam",
+            "nazywasz",
+            "nazywa"
+          ],
+          "answer": "nazywasz",
+          "grammar_point": "czasownik-sie"
+        },
+        {
+          "id": "g11-3",
+          "text": "On ___ Marek.",
+          "options": [
+            "nazywa się",
+            "nazywam się",
+            "nazywają się"
+          ],
+          "answer": "nazywa się",
+          "grammar_point": "czasownik-sie"
+        },
+        {
+          "id": "g11-4",
+          "text": "My ___ Kowalenko.",
+          "options": [
+            "nazywacie się",
+            "nazywają się",
+            "nazywamy się"
+          ],
+          "answer": "nazywamy się",
+          "grammar_point": "czasownik-sie"
+        },
+        {
+          "id": "g11-5",
+          "text": "Jak ___? (wy)",
+          "options": [
+            "się nazywamy",
+            "się nazywacie",
+            "się nazywają"
+          ],
+          "answer": "się nazywacie",
+          "grammar_point": "czasownik-sie"
+        },
+        {
+          "id": "g11-6",
+          "text": "Oni ___ Nowak.",
+          "options": [
+            "nazywamy się",
+            "nazywa się",
+            "nazywają się"
+          ],
+          "answer": "nazywają się",
+          "grammar_point": "czasownik-sie"
+        },
+        {
+          "id": "g11-7",
+          "text": "Jak się Pani ___?",
+          "options": [
+            "nazywa",
+            "nazywasz",
+            "nazywam"
+          ],
+          "answer": "nazywa",
+          "grammar_point": "czasownik-sie"
+        },
+        {
+          "id": "g11-8",
+          "text": "Jak zapytać o imię kolegę?",
+          "options": [
+            "Jak się nazywa?",
+            "Jak się nazywasz?"
+          ],
+          "answer": "Jak się nazywasz?",
+          "grammar_point": "czasownik-sie"
+        }
+      ]
+    },
+    {
       "block_id": "gz",
       "part": 1,
       "exercise_type": "fill-in-blank",
@@ -764,8 +1232,8 @@
           "text": "Ja ___ z Ukrainy.",
           "options": [
             "jestem",
-            "jesteś",
-            "jest"
+            "jest",
+            "jesteś"
           ],
           "answer": "jestem",
           "grammar_point": "byc"
@@ -786,8 +1254,8 @@
           "text": "Ewa ___ w Łodzi.",
           "options": [
             "mieszka",
-            "mieszkam",
-            "mieszkasz"
+            "mieszkasz",
+            "mieszkam"
           ],
           "answer": "mieszka",
           "grammar_point": "koniugacja-am-asz"
@@ -796,9 +1264,9 @@
           "id": "gz-4",
           "text": "My ___ w Krakowie.",
           "options": [
-            "jesteście",
+            "są",
             "jesteśmy",
-            "są"
+            "jesteście"
           ],
           "answer": "jesteśmy",
           "grammar_point": "byc"
@@ -865,6 +1333,56 @@
           ],
           "answer": "mieszkasz",
           "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "gz-x1",
+          "text": "Czy ___ cukierki?",
+          "options": [
+            "jest",
+            "są"
+          ],
+          "answer": "są",
+          "grammar_point": "mn-mianownik-mos"
+        },
+        {
+          "id": "gz-x2",
+          "text": "Ewa i Kasia to…",
+          "options": [
+            "one",
+            "oni"
+          ],
+          "answer": "one",
+          "grammar_point": "mn-mianownik-mos"
+        },
+        {
+          "id": "gz-x3",
+          "text": "Ja ___ po polsku. (czytać)",
+          "options": [
+            "czytasz",
+            "czytam"
+          ],
+          "answer": "czytam",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "gz-x4",
+          "text": "Ty ___ brata? (mieć)",
+          "options": [
+            "masz",
+            "ma"
+          ],
+          "answer": "masz",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "gz-x5",
+          "text": "Jak się ___? (ty)",
+          "options": [
+            "nazywa",
+            "nazywasz"
+          ],
+          "answer": "nazywasz",
+          "grammar_point": "czasownik-sie"
         }
       ]
     }

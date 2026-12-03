@@ -28,13 +28,14 @@ teacherOf: pl-a0-02-glosk
 | 0–3 | 1. Start | Три слова <i>cześć · źle · łóżko</i>: учень читає й каже, яке найважче. Не виправляй, повернемося в кінці. |
 | 3–15 | 2. Powtórka czytania | 10 питань <code>sluchaj-wybierz</code>. Помилки на <i>ś/sz, ć/cz, ł/l</i> — вимов обидва звуки поряд, хай учень відчує різницю. |
 | 15–30 | 3. Rozmowy | Кожна репліка: слухає й повторює. Потім ролі: ти — Marek / Taras, учень — Olena, далі міняєтесь, а третій прохід — про себе (ім'я, країна, місто). Після цього <code>czytanie</code> і два блоки <code>t1, t2</code>. |
-| 30–42 | 4а. Porcja 1: być | Таблиці 1️⃣ 2️⃣, рамка «чому», пастка <i>Ja Olena ✗</i>. Учень промовляє парадигму, ти плескаєш на наголос (<i>JE-stem, JE-steś, je-STEŚ-my</i>). Блоки <code>g1, g2, g3</code> (26 пунктів). |
+| 30–42 | 4а. Porcja 1: być | Таблиці 1️⃣ 2️⃣, рамка «чому», пастка <i>Ja Olena ✗</i>. Учень промовляє парадигму, ти плескаєш на наголос (<i>JE-stem, JE-steś, je-STEŚ-my</i>). Блоки <code>g1, g2, g3</code> (26 пунктів). Далі <i>są</i> ≈ «соу», <i>oni / one</i> (чи є в групі чоловік), <i>panowie / panie / państwo</i>, <i>Czy jest…? Czy są…?</i> — блок <code>g8</code> (12). |
 | 42–60 | 4б. Porcja 2: mieszkać | Таблиці 3️⃣ 4️⃣ 5️⃣, <i>w / we</i>. Місто — закритий зразок, не пояснюй відмінок. Блоки <code>g4–g7</code> (28 пунктів), потім <code>gz</code> (10). |
-| 60–68 | 5. Słownictwo | 12 карток; учень читає слово до перевороту. |
-| 68–82 | 6. Wyzwanie | 12 слів + 6 речень на час. Повернись до «cześć · źle · łóżko»: що змінилося? |
-| 82–90 | 7. Praca domowa | hw1–hw5, shadowing, письмо від руки. |
+| 60–72 | 4в. Porcja 3: -m, -sz | Таблиці 6️⃣–9️⃣: відкинь <i>-ć</i> → форма <i>on / ona</i> → закінчення. <i>mieć</i> = основа <i>ma-</i>. <i>nazywać się</i>: <i>się</i> не змінюється, у питанні — <i>Jak się nazywasz?</i> Блоки <code>g9, g10, g11</code> (28 пунктів). |
+| 72–76 | 5. Słownictwo | 17 карток; учень читає слово до перевороту. |
+| 76–85 | 6. Wyzwanie | 12 слів + 6 речень на час. Повернись до «cześć · źle · łóżko»: що змінилося? |
+| 85–90 | 7. Praca domowa | h1–h6, shadowing, письмо від руки. |
 
-<b>Формат 2 × 45 хв:</b> ① Start, Powtórka, Rozmowy, Porcja 1 · ② Porcja 2, gz, Słownictwo, Wyzwanie, ДЗ.
+<b>Формат 2 × 45 хв:</b> ① Start, Powtórka, Rozmowy, Porcja 1 · ② Porcja 2, Porcja 3, gz, Słownictwo, Wyzwanie, ДЗ. Якщо 90 хв мало — Porcja 3 переходить на початок уроку 03.
 
 ### Учень швидший / повільніший
 
@@ -50,6 +51,10 @@ teacherOf: pl-a0-02-glosk
 - <b>Місто = готовий зразок.</b> Учень не вчить відмінок, він вчить 8 фраз. Теорія — на уроці про місцевий.
 
 ## 🪤 Типові помилки україномовних
+
+- ✗ <i>Ewa i Marek one są…</i> → ✓ <i>oni</i> (у групі є чоловік).
+- ✗ <i>Ja mieć brata.</i> → ✓ <i>Mam brata.</i>
+- ✗ <i>Ja nazywam Olena.</i> → ✓ <i>Nazywam się Olena.</i>
 
 - ✗ <i>Ja Olena.</i> → ✓ <i>Jestem Olena.</i> (укр. «я Олена» без дієслова).
 - ✗ <i>Mieszkam w Wrocławiu.</i> → ✓ <i>Mieszkam we Wrocławiu.</i>
@@ -68,6 +73,11 @@ teacherOf: pl-a0-02-glosk
 - <b>g5:</b> w, we, we, w, w, w, w, w.
 - <b>g6:</b> jesteś / Jestem; mieszkasz / Mieszkam; jesteś / Jestem; jest / mieszka; mieszkamy; są / mieszkają.
 - <b>g7:</b> Jestem Olena. · Jestem z Ukrainy. · Jesteś z Polski? · Mieszka we Wrocławiu. · Jesteśmy tu. · Mieszkam w Polsce.
+- <b>g8:</b> jest, są, jest, są, oni, one, oni, one, panowie, panie, państwo, są.
+- <b>g9:</b> czytam, czytasz, czyta, czytamy, czytacie, czytają, rozumiem, rozumiesz, umie, umiemy, rozumieją, umiecie.
+- <b>g10:</b> mam, masz, ma, mamy, macie, mają, ma, mają.
+- <b>g11:</b> nazywam się, nazywasz, nazywa się, nazywamy się, się nazywacie, nazywają się, nazywa, Jak się nazywasz?.
+- <b>h6:</b> czytam, masz, nazywasz, rozumieją, one, są.
 - <b>hw:</b> перевір ключі у вікні; у ДЗ щодня ті самі п'ять блоків, поки учень не проходить без помилок.
 - Вікно <code>comm-tasks</code> лежить у репо для сумісності (старі телефон і таксі); на сторінці учня його немає — розмову ведеш сам за розділом 3.
 

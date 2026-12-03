@@ -173,14 +173,14 @@ lessons:
     status: done
     title: "Jestem… Mieszkam…"
     story: "Olena poznaje Marka na klatce schodowej, potem dzwoni do niej Taras ze Lwowa."
-    new: [byc, koniugacja-am-asz, miejscownik-miejsce]
+    new: [byc, koniugacja-am-asz, miejscownik-miejsce, miec, czasownik-sie, mn-mianownik-mos]
     rec: [wymowa-glosek, pisownia, akcent]
     core: [jestem, jesteś, jest, jesteśmy, mieszkam, mieszkasz, mieszka, gdzie, skąd, tu, miło mi, też]
     chunks: ["Jestem Olena.", "Jestem z Ukrainy.", "Mieszkam w Krakowie.", "Mieszkam we Wrocławiu.", "Skąd jesteś?", "Gdzie mieszkasz?"]
     comm: ["Przedstaw się: imię, kraj, miasto.", "Zapytaj kolegę, skąd jest i gdzie mieszka."]
     write: "Trzy zdania o sobie: Jestem… Jestem z… Mieszkam w…"
     traps: ["✗ Ja Olena → ✓ Jestem Olena", "✗ w Wrocławiu → ✓ we Wrocławiu"]
-    note: "03.12.2026 перероблено за запитом Юри: повторення читання (ś ć ź ń ł) + повна парадигма być і mieszkać (шість осіб) + w/we + місто як закритий зразок (місцевий відмінок — пізніше). Формат A0: sluchaj-wybierz, dialogi, czytanie, grammar (t1–t2, g1–g7, gz), vocab, czytaj-glosno, hw. Озвучка нових реплік (d1m1…d2k3, r1–r4, s1–s6) — mp3 не згенеровано, кнопка мовчить (озвучка лише ElevenLabs). Уроки 03 (być, pan/pani), 05 і 07 більше не вводять парадигму з нуля: 03 бере pan/pani, miło mi, jak się masz; 05 — pytajniki й kim jesteś; 07 — коли дієвідміна -am/-asz стає темою (парадигма mieszkać уже відома)."
+    note: "03.12.2026 перероблено за запитом Юри: повторення читання (ś ć ź ń ł) + повна парадигма być і mieszkać (шість осіб) + w/we + місто як закритий зразок (місцевий відмінок — пізніше). 03.12 (дошка Юри) додано: są ≈ «соу», oni / one, panowie / panie / państwo, Czy jest / są, Porcja 3 — спільний зразок -m / -sz (czytać, umieć, rozumieć, nazywać się) і mieć. Формат A0: sluchaj-wybierz, dialogi, czytanie, grammar (t1–t2, g1–g11, gz), vocab, czytaj-glosno, hw. Озвучка нових реплік (d1m1…d2k3, r1–r4, s1–s6) — mp3 не згенеровано, кнопка мовчить (озвучка лише ElevenLabs). Уроки 03 (być, pan/pani), 05 і 07 більше не вводять парадигму з нуля: 03 бере pan/pani, miło mi, jak się masz; 05 — pytajniki й kim jesteś; 07 — коли дієвідміна -am/-asz стає темою (парадигма mieszkać уже відома)."
   - n: 3
     cid: "0.3"
     slug: pan-czy-ty

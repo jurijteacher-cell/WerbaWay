@@ -64,7 +64,7 @@ Tekst 2. Prawda czy fałsz
 
 ---
 
-## 🧩 4. Gramatyka: być i mieszkać
+## 🧩 4. Gramatyka: być, mieszkać i wzór -m, -sz
 
 ### Porcja 1. Być: jestem, jesteś, jest
 
@@ -98,6 +98,40 @@ Tekst 2. Prawda czy fałsz
 
 </div></aside>
 
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">🔊</span><div class="lp-callout-body">
+
+<b>Як читати <i>są</i>:</b> <b>ą</b> у кінці слова звучить приблизно як «оу», тому <i>są</i> ≈ «соу».
+
+</div></aside>
+
+#### 👥 Oni czy one?
+
+У польській два «вони». Вибір залежить від того, чи є в групі <b>хоча б один чоловік</b>.
+
+| Forma | Kto to? | Przykład |
+| --- | --- | --- |
+| <b>oni</b> | у групі є хоча б один чоловік | Marek i Ewa — oni są w domu. |
+| <b>one</b> | у групі немає чоловіків: жінки, діти, тварини, речі (навіть чоловічого роду) | Ewa i Kasia — one są w pracy. Koty — one są w domu. |
+
+#### 🎩 Pan, pani — i kiedy ich jest więcej
+
+| Kto? | Forma | Jak o nich mówimy |
+| --- | --- | --- |
+| <b>pan</b> | jeden mężczyzna | on |
+| <b>pani</b> | jedna kobieta | ona |
+| <b>pan + pan</b> | <b>panowie</b> | oni |
+| <b>pani + pani</b> | <b>panie</b> | one |
+| <b>pan + pani</b> | <b>państwo</b> | oni |
+
+#### ❓ Czy jest…? Czy są…?
+
+Одна річ — <b>jest</b>, кілька — <b>są</b>. Питання починаємо словом <b>czy</b>.
+
+| Ile? | Pytanie |
+| --- | --- |
+| <b>jedno</b> | Czy jest cukierek? |
+| <b>dużo</b> | Czy są cukierki? |
+
 ### 📌 Ściąga: być
 
 | Kto? | Zakończenie | Forma |
@@ -111,6 +145,10 @@ Tekst 2. Prawda czy fałsz
 
 <embed source="https://werba-way.vercel.app/embed/pl-a0-02-glosk/grammar?blocks=g1,g2,g3">
 1–3. Być: kto → jaka forma
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a0-02-glosk/grammar?blocks=g8">
+8. Jest czy są? Oni czy one?
 </embed>
 
 ### Porcja 2. Mieszkać: mieszkam, mieszkasz, mieszka
@@ -165,6 +203,78 @@ Tekst 2. Prawda czy fałsz
 4–7. Mieszkać, w / we, pułapka
 </embed>
 
+### Porcja 3. Ten sam wzór: czytać, umieć, rozumieć, mieć, nazywać się
+
+<i>Mieszkać</i> — не виняток, а зразок. Дієслова на <b>-ać</b> і <b>-eć</b> у теперішньому часі мають ті самі закінчення: <b>я — -m</b>, <b>ти — -sz</b>. Від інфінітива відкидаємо <b>-ć</b> і додаємо закінчення: <i>czyta<b>ć</b> → czyta-</i>.
+
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Звідки дивитися:</b> відкинь <b>-ć</b>: <i>czytać → czyta</i>. Це вже форма для <b>on / ona</b>. Далі: <b>-m</b> (ja), <b>-sz</b> (ty), <b>-my</b> (my), <b>-cie</b> (wy), <b>-ją</b> (oni).
+
+</div></aside>
+
+#### 6️⃣ Czytać: wzór
+
+| Kto? | Zakończenie | Forma |
+| --- | --- | --- |
+| <b>ja</b> | <b>-m</b> | czyta<b>m</b> |
+| <b>ty</b> | <b>-sz</b> | czyta<b>sz</b> |
+| <b>on / ona / ono</b> | — | czyta |
+| <b>my</b> | <b>-my</b> | czyta<b>my</b> |
+| <b>wy</b> | <b>-cie</b> | czyta<b>cie</b> |
+| <b>oni / one</b> | <b>-ją</b> | czyta<b>ją</b> |
+
+#### 7️⃣ Ten sam wzór: wszystkie czasowniki z lekcji
+
+| Bezokolicznik | ja | ty | on / ona | oni / one |
+| --- | --- | --- | --- | --- |
+| mieszkać | mieszka<b>m</b> | mieszka<b>sz</b> | mieszka | mieszka<b>ją</b> |
+| czytać | czyta<b>m</b> | czyta<b>sz</b> | czyta | czyta<b>ją</b> |
+| umieć | umie<b>m</b> | umie<b>sz</b> | umie | umie<b>ją</b> |
+| rozumieć | rozumie<b>m</b> | rozumie<b>sz</b> | rozumie | rozumie<b>ją</b> |
+| nazywać się | nazywa<b>m</b> się | nazywa<b>sz</b> się | nazywa się | nazywa<b>ją</b> się |
+
+#### 8️⃣ Mieć: krótko — ma-
+
+<i>Mieć</i> поводиться так само, але основа коротка: <b>ma-</b>, а не <i>mie-</i>.
+
+| Kto? | Forma | Przykład |
+| --- | --- | --- |
+| <b>ja</b> | ma<b>m</b> | Mam brata. |
+| <b>ty</b> | ma<b>sz</b> | Masz kawę? |
+| <b>on / ona</b> | ma | Olena ma mieszkanie. |
+| <b>my</b> | ma<b>my</b> | Mamy czas. |
+| <b>wy</b> | ma<b>cie</b> | Macie bilety? |
+| <b>oni / one</b> | ma<b>ją</b> | Oni mają psa. |
+
+#### 9️⃣ Nazywać się: gdzie stoi «się»?
+
+<i>Się</i> не змінюється в жодній особі: <i>nazywam się, nazywasz się, nazywa się, nazywamy się, nazywacie się, nazywają się</i>. У питанні його зазвичай ставлять ближче до початку.
+
+| Pytanie | Jak brzmi |
+| --- | --- |
+| <b>Jak się nazywasz?</b> | так кажуть найчастіше |
+| Jak nazywasz się? | теж зрозуміють, але звучить менш природно |
+
+### 📌 Ściąga: -m, -sz
+
+| Kto? | Zakończenie | czytać | mieć |
+| --- | --- | --- | --- |
+| ja | <b>-m</b> | czytam | mam |
+| ty | <b>-sz</b> | czytasz | masz |
+| on, ona, ono | — | czyta | ma |
+| my | <b>-my</b> | czytamy | mamy |
+| wy | <b>-cie</b> | czytacie | macie |
+| oni, one | <b>-ją</b> | czytają | mają |
+
+<embed source="https://werba-way.vercel.app/embed/pl-a0-02-glosk/grammar?blocks=g9,g10">
+9–10. Czytać, umieć, rozumieć, mieć
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a0-02-glosk/grammar?blocks=g11">
+11. Nazywać się
+</embed>
+
 <embed source="https://werba-way.vercel.app/embed/pl-a0-02-glosk/grammar?blocks=gz">
 Powtórka: jestem i mieszkam
 </embed>
@@ -173,7 +283,7 @@ Powtórka: jestem i mieszkam
 
 ## 🃏 5. Słownictwo
 
-12 слів і фраз з уроку. Вони потрапляють у твою колоду слів на сайті.
+17 слів і фраз з уроку. Вони потрапляють у твою колоду слів на сайті.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a0-02-glosk/vocab">
 Słownictwo — fiszki
@@ -203,7 +313,7 @@ Wyzwanie: czytaj na głos i przedstaw się
 
 ## 🏠 7. Praca domowa
 
-5–7 хвилин на день. П'ять блоків — лише натискаєш, нічого не друкуєш.
+7–8 хвилин на день. Шість блоків — лише натискаєш, нічого не друкуєш.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a0-02-glosk/hw">
 Praca domowa
