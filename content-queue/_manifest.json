@@ -693,7 +693,7 @@
         "header": "missing",
         "img1": "missing"
       },
-      "audio": "public/content/pl-a0-02-glosk/audio (18 слів з уроку 01; репліки діалогів і речення Wyzwania — mp3 ще не згенеровано, браузерний синтез)",
+      "audio": "public/content/pl-a0-02-glosk/audio (18 слів з уроку 01; репліки діалогів і речення Wyzwania — mp3 ще не згенеровано, кнопка мовчить, озвучка лише ElevenLabs)",
       "status": "published",
       "notion_parent_id": "3e596e03-c7c8-815b-be7b-d031abb6a836",
       "notion_page_id": "3fd96e03-c7c8-8176-87f5-f2cade6c5507",
@@ -3831,6 +3831,32 @@
       "status": "published",
       "published_by": "claude",
       "notes": "Позаплановий (Юра 30.11): liczba mnoga niemęskoosobowa, warzywa/owoce/ryby, sklep. Анімації ElevenLabs flow bbSLyAlNcl1WtOoX1tf4 — ще не на сайті."
+    },
+    {
+      "lesson_id": "pl-a0-03-pan-czy-ty",
+      "module": "pl-a1",
+      "title": "Dzień dobry — Pan czy ty?",
+      "course_order": 3,
+      "curriculum_id": "0.3",
+      "published_at": "2026-12-03T12:00:00Z",
+      "embeds": {
+        "sluchaj_wybierz": "https://werba-way.vercel.app/embed/pl-a0-03-pan-czy-ty/sluchaj-wybierz",
+        "dialogi": "https://werba-way.vercel.app/embed/pl-a0-03-pan-czy-ty/dialogi",
+        "czytanie": "https://werba-way.vercel.app/embed/pl-a0-03-pan-czy-ty/czytanie",
+        "grammar": "https://werba-way.vercel.app/embed/pl-a0-03-pan-czy-ty/grammar?blocks=t1,t2,g1,g2,g3,g4,g5,g6,gz",
+        "vocab": "https://werba-way.vercel.app/embed/pl-a0-03-pan-czy-ty/vocab",
+        "czytaj_glosno": "https://werba-way.vercel.app/embed/pl-a0-03-pan-czy-ty/czytaj-glosno",
+        "hw": "https://werba-way.vercel.app/embed/pl-a0-03-pan-czy-ty/hw",
+        "comm_tasks": "https://werba-way.vercel.app/embed/pl-a0-03-pan-czy-ty/comm-tasks"
+      },
+      "images": {
+        "header": "missing"
+      },
+      "audio": "public/content/pl-a0-03-pan-czy-ty/audio (8 слів з уроку 01; репліки діалогів, мікротексти r1–r4 і фрази s1–s7 — mp3 не згенеровано, кнопка мовчить, озвучка лише ElevenLabs)",
+      "status": "published",
+      "animations": "public/content/pl-a0-03-pan-czy-ty/anim (Noto Animated Emoji, CC BY 4.0)",
+      "updated_at": "2026-12-03T12:00:00Z",
+      "notes": "03.12.2026: урок 03 за картою курсу: повторення читання (ą ę ó ż rz ch h) + ty / Pan / Pani + привітання, прощання, jak się masz. Формат A0 як у 02. Озвучку нових реплік потрібно згенерувати в ElevenLabs."
     }
   ]
 }

@@ -180,13 +180,14 @@ lessons:
     comm: ["Przedstaw się: imię, kraj, miasto.", "Zapytaj kolegę, skąd jest i gdzie mieszka."]
     write: "Trzy zdania o sobie: Jestem… Jestem z… Mieszkam w…"
     traps: ["✗ Ja Olena → ✓ Jestem Olena", "✗ w Wrocławiu → ✓ we Wrocławiu"]
-    note: "03.12.2026 перероблено за запитом Юри: повторення читання (ś ć ź ń ł) + повна парадигма być і mieszkać (шість осіб) + w/we + місто як закритий зразок (місцевий відмінок — пізніше). Формат A0: sluchaj-wybierz, dialogi, czytanie, grammar (t1–t2, g1–g7, gz), vocab, czytaj-glosno, hw. Озвучка нових реплік (d1m1…d2k3, r1–r4, s1–s6) — mp3 не згенеровано, поки грає браузерний синтез. Уроки 03 (być, pan/pani), 05 і 07 більше не вводять парадигму з нуля: 03 бере pan/pani, miło mi, jak się masz; 05 — pytajniki й kim jesteś; 07 — коли дієвідміна -am/-asz стає темою (парадигма mieszkać уже відома)."
+    note: "03.12.2026 перероблено за запитом Юри: повторення читання (ś ć ź ń ł) + повна парадигма być і mieszkać (шість осіб) + w/we + місто як закритий зразок (місцевий відмінок — пізніше). Формат A0: sluchaj-wybierz, dialogi, czytanie, grammar (t1–t2, g1–g7, gz), vocab, czytaj-glosno, hw. Озвучка нових реплік (d1m1…d2k3, r1–r4, s1–s6) — mp3 не згенеровано, кнопка мовчить (озвучка лише ElevenLabs). Уроки 03 (być, pan/pani), 05 і 07 більше не вводять парадигму з нуля: 03 бере pan/pani, miło mi, jak się masz; 05 — pytajniki й kim jesteś; 07 — коли дієвідміна -am/-asz стає темою (парадигма mieszkać уже відома)."
   - n: 3
     cid: "0.3"
     slug: pan-czy-ty
     kind: lesson
     title: "Dzień dobry — Pan czy ty?"
     story: "Olena poznaje panią Ewę (formalnie) i sąsiada Marka (na ty)."
+    status: done
     new: [pan-pani]
     rec: [byc, wymowa-glosek]
     core: [pan, pani, sąsiad, sąsiadka, do widzenia, na razie, miło mi, jak się masz, bardzo, też]
@@ -194,6 +195,7 @@ lessons:
     comm: ["Przywitaj się z właścicielką mieszkania.", "Poznaj sąsiada na klatce schodowej."]
     write: "SMS: «Dzień dobry, tu Olena…»"
     traps: ["«ви» → ✗ wy → ✓ Pan / Pani", "«як справи?» → ✓ Jak się masz?", "«дякую, добре» → ✓ Dziękuję, dobrze."]
+    note: "03.12.2026 зроблено: повторення читання (ą ę ó ż rz ch h) + ty / Pan / Pani + дві версії розмови. Формат A0: sluchaj-wybierz, dialogi, czytanie, grammar (t1–t2, g1–g6, gz), vocab, czytaj-glosno, hw. Озвучка нових реплік — лише ElevenLabs, файлів ще немає."
   - n: 4
     cid: "0.4"
     slug: liczby-kontakt

@@ -24,26 +24,11 @@ export type TrainerBase = {
 const audioCache = new Map<string, HTMLAudioElement>();
 let current: HTMLAudioElement | null = null;
 
-function speakFallback(text?: string) {
-  if (!text || typeof window === 'undefined' || !window.speechSynthesis) return;
-  try {
-    window.speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = 'pl-PL';
-    u.rate = 0.82;
-    const v = window.speechSynthesis.getVoices().find((x) => x.lang?.toLowerCase().startsWith('pl'));
-    if (v) u.voice = v;
-    window.speechSynthesis.speak(u);
-  } catch {
-    /* немає синтезу — мовчимо */
-  }
-}
-
-/** say(slug, text): грає {base}/audio/{slug}.mp3; не вдалося — синтез браузера польською. */
+/** say(slug): грає {base}/audio/{slug}.mp3 (лише ElevenLabs); немає файлу — мовчимо, браузерного синтезу немає (Юра, 03.12.2026). */
 export function useSay(base: string) {
   return useCallback(
-    (slug?: string | null, text?: string) => {
-      if (!slug) return speakFallback(text);
+    (slug?: string | null, _text?: string) => {
+      if (!slug) return;
       const src = `${base}/audio/${slug}.mp3`;
       let a = audioCache.get(src);
       if (!a) {
@@ -60,7 +45,7 @@ export function useSay(base: string) {
       }
       current = a;
       const p = a.play();
-      if (p && typeof p.catch === 'function') p.catch(() => speakFallback(text));
+      if (p && typeof p.catch === 'function') p.catch(() => undefined);
     },
     [base]
   );

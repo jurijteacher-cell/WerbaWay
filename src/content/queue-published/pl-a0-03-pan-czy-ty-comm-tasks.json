@@ -1,0 +1,70 @@
+{
+  "lesson_id": "pl-a0-03-pan-czy-ty",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: Pani Ewa i Marek",
+  "instruction": "Odwróć kartę, przeczytaj sytuację i odegraj rozmowę. Gotowe zwroty są na karcie.",
+  "instruction_uk": "Переверни картку, прочитай ситуацію і розіграй розмову. Готові фрази є на картці.",
+  "estimated_minutes": 12,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Dzień dobry, Pani Ewo",
+      "comm_group": "Pani Ewa",
+      "back_scenario": "Spotykasz właścicielkę mieszkania, panią Ewę. Przywitaj się formalnie, powiedz, kim jesteś, i zapytaj, jak się ma. Najpierw przeczytaj rozmowę Oleny, potem odegraj swoją: Twoje imię i kraj. Gotowe zwroty: „Dzień dobry.” „Jestem …” „Miło mi.” „Jak się Pani ma?” „Dziękuję, dobrze.” „Do widzenia.”",
+      "back_checklist": [
+        "Powiedz „Dzień dobry” i przedstaw się: „Jestem …”.",
+        "Powiedz „Miło mi”.",
+        "Zapytaj formalnie: „Jak się Pani ma?”",
+        "Odpowiedz: „Dziękuję, dobrze.”",
+        "Pożegnaj się: „Do widzenia!”"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Pani Ewa",
+          "voice": "pl-PL-female",
+          "line": "Dzień dobry Pani! Jestem Ewa Zielińska."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Dzień dobry. Jestem Olena. Miło mi."
+        },
+        {
+          "speaker": "Pani Ewa",
+          "voice": "pl-PL-female",
+          "line": "Miło mi. Jak się Pani ma?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Dziękuję, dobrze. A Pani?"
+        },
+        {
+          "speaker": "Pani Ewa",
+          "voice": "pl-PL-female",
+          "line": "Też dobrze. Do widzenia!"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Do widzenia!"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Cześć, Marek!",
+      "comm_group": "Marek",
+      "back_scenario": "Spotykasz sąsiada, Marka, na klatce schodowej. Mówicie sobie „ty”. Przywitaj się, zapytaj, jak się ma i gdzie mieszka, a na końcu pożegnaj się. Gotowe zwroty: „Cześć!” „Jak się masz?” „Dziękuję, dobrze. A ty?” „Gdzie mieszkasz?” „Na razie!”",
+      "back_checklist": [
+        "Przywitaj się: „Cześć!”",
+        "Zapytaj: „Jak się masz?”",
+        "Odpowiedz: „Dziękuję, dobrze. A ty?”",
+        "Zapytaj: „Gdzie mieszkasz?”",
+        "Pożegnaj się: „Na razie!”"
+      ]
+    }
+  ]
+}

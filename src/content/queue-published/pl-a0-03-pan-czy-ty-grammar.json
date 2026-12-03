@@ -1,0 +1,781 @@
+{
+  "lesson_id": "pl-a0-03-pan-czy-ty",
+  "exercise_type": "fill-in-blank",
+  "title": "Pan czy ty — tekst i gramatyka",
+  "instruction": "Zadania do rozmowy, dwie porcje gramatyki i powtórka.",
+  "estimated_minutes": 25,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "Tekst 1. Ułóż rozmowę",
+      "instruction": "Klikaj zdania we właściwej kolejności.",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Dzień dobry Pani! Jestem Ewa Zielińska.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Dzień dobry. Jestem Olena. Miło mi.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Miło mi. Skąd Pani jest?",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "Jestem z Ukrainy. A Pani?",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "Jestem z Polski. Mieszkam tu, w tym domu.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Tekst 2. Prawda czy fałsz?",
+      "instruction": "Przeczytaj rozmowy z lekcji i wybierz: prawda czy fałsz.",
+      "items": [
+        {
+          "id": "t2-1",
+          "text": "Olena i pani Ewa mówią sobie „ty”.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "fałsz",
+          "grammar_point": "czytanie",
+          "explanation": "Mówią formalnie: Pan / Pani."
+        },
+        {
+          "id": "t2-2",
+          "text": "Pani Ewa jest z Polski.",
+          "options": [
+            "fałsz",
+            "prawda"
+          ],
+          "answer": "prawda",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-3",
+          "text": "Marek mówi do Oleny „Jak się Pani ma?”.",
+          "options": [
+            "fałsz",
+            "prawda"
+          ],
+          "answer": "fałsz",
+          "grammar_point": "czytanie",
+          "explanation": "Marek mówi: „Jak się masz?”."
+        },
+        {
+          "id": "t2-4",
+          "text": "Olena i Marek są sąsiadami.",
+          "options": [
+            "fałsz",
+            "prawda"
+          ],
+          "answer": "prawda",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-5",
+          "text": "Olena żegna się z Markiem słowami „Do widzenia”.",
+          "options": [
+            "fałsz",
+            "prawda"
+          ],
+          "answer": "fałsz",
+          "grammar_point": "czytanie",
+          "explanation": "Z Markiem mówi: „Na razie!”."
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "1. Pan, Pani czy ty?",
+      "instruction": "Wybierz, jak mówisz do tej osoby.",
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "Mówisz do swojego brata.",
+          "options": [
+            "Pan",
+            "Pani",
+            "ty"
+          ],
+          "answer": "ty",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g1-2",
+          "text": "Mówisz do nowego szefa (mężczyzna).",
+          "options": [
+            "ty",
+            "Pan",
+            "Pani"
+          ],
+          "answer": "Pan",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g1-3",
+          "text": "Mówisz do starszej sąsiadki, pani Anny.",
+          "options": [
+            "Pani",
+            "Pan",
+            "ty"
+          ],
+          "answer": "Pani",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g1-4",
+          "text": "Mówisz do przyjaciółki.",
+          "options": [
+            "Pani",
+            "ty",
+            "Pan"
+          ],
+          "answer": "ty",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g1-5",
+          "text": "Mówisz do lekarza, pana Piotra.",
+          "options": [
+            "Pan",
+            "Pani",
+            "ty"
+          ],
+          "answer": "Pan",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g1-6",
+          "text": "Mówisz do nauczycielki.",
+          "options": [
+            "Pani",
+            "ty",
+            "Pan"
+          ],
+          "answer": "Pani",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g1-7",
+          "text": "Mówisz do kolegi z kursu.",
+          "options": [
+            "Pan",
+            "Pani",
+            "ty"
+          ],
+          "answer": "ty",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g1-8",
+          "text": "Mówisz do sprzedawcy w sklepie (mężczyzna).",
+          "options": [
+            "ty",
+            "Pan",
+            "Pani"
+          ],
+          "answer": "Pan",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g1-9",
+          "text": "Mówisz do dziecka sąsiadów.",
+          "options": [
+            "Pani",
+            "Pan",
+            "ty"
+          ],
+          "answer": "ty",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g1-10",
+          "text": "Mówisz do sprzedawczyni.",
+          "options": [
+            "ty",
+            "Pani",
+            "Pan"
+          ],
+          "answer": "Pani",
+          "grammar_point": "pan-pani"
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "2. Wybierz formę czasownika",
+      "instruction": "Wybierz poprawną formę.",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "Pan ___ z Polski.",
+          "options": [
+            "jesteś",
+            "jest",
+            "jestem"
+          ],
+          "answer": "jest",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g2-2",
+          "text": "Pani ___ w Krakowie.",
+          "options": [
+            "mieszka",
+            "mieszkasz",
+            "mieszkam"
+          ],
+          "answer": "mieszka",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g2-3",
+          "text": "Ty ___ z Ukrainy?",
+          "options": [
+            "jest",
+            "jestem",
+            "jesteś"
+          ],
+          "answer": "jesteś",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g2-4",
+          "text": "Skąd Pani ___?",
+          "options": [
+            "jesteś",
+            "są",
+            "jest"
+          ],
+          "answer": "jest",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g2-5",
+          "text": "Gdzie Pan ___?",
+          "options": [
+            "mieszkasz",
+            "mieszka",
+            "mieszkam"
+          ],
+          "answer": "mieszka",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g2-6",
+          "text": "Gdzie ___? (do przyjaciela)",
+          "options": [
+            "mieszkasz",
+            "mieszka",
+            "mieszkam"
+          ],
+          "answer": "mieszkasz",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g2-7",
+          "text": "Jak się Pan ___?",
+          "options": [
+            "masz",
+            "mam",
+            "ma"
+          ],
+          "answer": "ma",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g2-8",
+          "text": "Jak się ___? (do znajomej)",
+          "options": [
+            "masz",
+            "ma",
+            "mam"
+          ],
+          "answer": "masz",
+          "grammar_point": "pan-pani"
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "3. Nowe zdania",
+      "instruction": "Wybierz formę w nowych zdaniach — reguła działa sama.",
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "Pan Piotr ___ we Wrocławiu.",
+          "options": [
+            "mieszkasz",
+            "mieszka",
+            "mieszkam"
+          ],
+          "answer": "mieszka",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g3-2",
+          "text": "Pani Anna ___ z Gdańska.",
+          "options": [
+            "jesteś",
+            "jestem",
+            "jest"
+          ],
+          "answer": "jest",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g3-3",
+          "text": "Kasia, ty ___ tu?",
+          "options": [
+            "mieszka",
+            "mieszkam",
+            "mieszkasz"
+          ],
+          "answer": "mieszkasz",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g3-4",
+          "text": "Czy Pani ___ w Warszawie?",
+          "options": [
+            "mieszka",
+            "mieszkasz",
+            "mieszkam"
+          ],
+          "answer": "mieszka",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g3-5",
+          "text": "Pan ___ z Ukrainy?",
+          "options": [
+            "jest",
+            "jesteś",
+            "jestem"
+          ],
+          "answer": "jest",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g3-6",
+          "text": "Jak się Pani ___?",
+          "options": [
+            "masz",
+            "mam",
+            "ma"
+          ],
+          "answer": "ma",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g3-7",
+          "text": "Marek, jak się ___?",
+          "options": [
+            "ma",
+            "masz",
+            "mam"
+          ],
+          "answer": "masz",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g3-8",
+          "text": "Marek i ja ___ sąsiedzi.",
+          "options": [
+            "jesteście",
+            "są",
+            "jesteśmy"
+          ],
+          "answer": "jesteśmy",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g3-9",
+          "text": "Skąd ___? (do Marka)",
+          "options": [
+            "jesteś",
+            "jest",
+            "jestem"
+          ],
+          "answer": "jesteś",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g3-10",
+          "text": "Czy Pan ___ w Poznaniu?",
+          "options": [
+            "mieszka",
+            "mieszkasz",
+            "mieszkam"
+          ],
+          "answer": "mieszka",
+          "grammar_point": "pan-pani"
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "4. Dzień dobry czy cześć?",
+      "instruction": "Wybierz powitanie albo pożegnanie.",
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "Do pani Ewy:",
+          "options": [
+            "Cześć!",
+            "Dzień dobry!"
+          ],
+          "answer": "Dzień dobry!",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g4-2",
+          "text": "Do Marka:",
+          "options": [
+            "Cześć!",
+            "Dzień dobry!"
+          ],
+          "answer": "Cześć!",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g4-3",
+          "text": "Do pana Adama na pożegnanie:",
+          "options": [
+            "Na razie!",
+            "Do widzenia!"
+          ],
+          "answer": "Do widzenia!",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g4-4",
+          "text": "Do kolegi na pożegnanie:",
+          "options": [
+            "Do widzenia!",
+            "Na razie!"
+          ],
+          "answer": "Na razie!",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g4-5",
+          "text": "Do sprzedawczyni w sklepie:",
+          "options": [
+            "Dzień dobry!",
+            "Cześć!"
+          ],
+          "answer": "Dzień dobry!",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g4-6",
+          "text": "Do siostry:",
+          "options": [
+            "Dzień dobry!",
+            "Cześć!"
+          ],
+          "answer": "Cześć!",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g4-7",
+          "text": "Do lekarza na pożegnanie:",
+          "options": [
+            "Na razie!",
+            "Do widzenia!"
+          ],
+          "answer": "Do widzenia!",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g4-8",
+          "text": "Do przyjaciela przed wyjściem:",
+          "options": [
+            "Na razie!",
+            "Do widzenia!"
+          ],
+          "answer": "Na razie!",
+          "grammar_point": "pan-pani"
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "5. Jak się masz — jak się Pani ma?",
+      "instruction": "Wybierz pytanie do tej osoby.",
+      "items": [
+        {
+          "id": "g5-1",
+          "text": "Do pani Ewy:",
+          "options": [
+            "Jak się masz?",
+            "Jak się Pani ma?"
+          ],
+          "answer": "Jak się Pani ma?",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g5-2",
+          "text": "Do Marka:",
+          "options": [
+            "Jak się masz?",
+            "Jak się Pan ma?"
+          ],
+          "answer": "Jak się masz?",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g5-3",
+          "text": "Do pana Adama:",
+          "options": [
+            "Jak się Pan ma?",
+            "Jak się masz?"
+          ],
+          "answer": "Jak się Pan ma?",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g5-4",
+          "text": "Do kolegi z kursu:",
+          "options": [
+            "Jak się Pani ma?",
+            "Jak się masz?"
+          ],
+          "answer": "Jak się masz?",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g5-5",
+          "text": "Do nauczycielki:",
+          "options": [
+            "Jak się masz?",
+            "Jak się Pani ma?"
+          ],
+          "answer": "Jak się Pani ma?",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g5-6",
+          "text": "Do doktora Piotra:",
+          "options": [
+            "Jak się Pan ma?",
+            "Jak się masz?"
+          ],
+          "answer": "Jak się Pan ma?",
+          "grammar_point": "pan-pani"
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "6. Pułapki: «ви», «як справи», «добре»",
+      "instruction": "Wybierz poprawne zdanie.",
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "Jak powiedzieć do pani Ewy „Звідки ви?”",
+          "options": [
+            "Skąd Pani jest?",
+            "Skąd wy jesteście?"
+          ],
+          "answer": "Skąd Pani jest?",
+          "grammar_point": "pan-pani",
+          "explanation": "„Wy” to „ви” do kilku osób, a do jednej mówimy Pan / Pani."
+        },
+        {
+          "id": "g6-2",
+          "text": "Jak zapytać znajomego „Як справи?”",
+          "options": [
+            "Jak się masz?",
+            "Jak sprawy?"
+          ],
+          "answer": "Jak się masz?",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g6-3",
+          "text": "Jak odpowiedzieć „Дякую, добре”?",
+          "options": [
+            "Dziękuję, dobry.",
+            "Dziękuję, dobrze."
+          ],
+          "answer": "Dziękuję, dobrze.",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g6-4",
+          "text": "Jak zapytać pana Adama „Де ви живете?”",
+          "options": [
+            "Gdzie wy mieszkacie?",
+            "Gdzie Pan mieszka?"
+          ],
+          "answer": "Gdzie Pan mieszka?",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g6-5",
+          "text": "Jak powiedzieć szefowi „Як ви?”",
+          "options": [
+            "Jak się Pan ma?",
+            "Jak się masz?"
+          ],
+          "answer": "Jak się Pan ma?",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g6-6",
+          "text": "Jak odpowiedzieć „Дуже приємно”?",
+          "options": [
+            "Bardzo miło mi.",
+            "Bardzo miły."
+          ],
+          "answer": "Bardzo miło mi.",
+          "grammar_point": "pan-pani"
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Powtórka: Pan, Pani, ty",
+      "instruction": "Wybierz poprawną odpowiedź — wszystko z lekcji.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Do nauczycielki mówię:",
+          "options": [
+            "Cześć, Pani!",
+            "Dzień dobry, Pani!"
+          ],
+          "answer": "Dzień dobry, Pani!",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "gz-2",
+          "text": "Pani Ewa ___ w Krakowie.",
+          "options": [
+            "mieszka",
+            "mieszkasz",
+            "mieszkam"
+          ],
+          "answer": "mieszka",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "gz-3",
+          "text": "Pan Adam ___ z Polski.",
+          "options": [
+            "jesteś",
+            "jestem",
+            "jest"
+          ],
+          "answer": "jest",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "gz-4",
+          "text": "Marek, skąd ___?",
+          "options": [
+            "jesteś",
+            "jest",
+            "jestem"
+          ],
+          "answer": "jesteś",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "gz-5",
+          "text": "Do sąsiada na pożegnanie (na ty):",
+          "options": [
+            "Na razie!",
+            "Do widzenia!"
+          ],
+          "answer": "Na razie!",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "gz-6",
+          "text": "Do szefa na pożegnanie:",
+          "options": [
+            "Na razie!",
+            "Do widzenia!"
+          ],
+          "answer": "Do widzenia!",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "gz-7",
+          "text": "Jak zapytać panią Annę o samopoczucie?",
+          "options": [
+            "Jak się Pani ma?",
+            "Jak się masz?"
+          ],
+          "answer": "Jak się Pani ma?",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "gz-8",
+          "text": "„Дякую, добре” po polsku:",
+          "options": [
+            "Dziękuję, dobrze.",
+            "Dziękuję, dobry."
+          ],
+          "answer": "Dziękuję, dobrze.",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "gz-9",
+          "text": "Mężczyzna, który mieszka obok, to…",
+          "options": [
+            "sąsiadka",
+            "sąsiad"
+          ],
+          "answer": "sąsiad",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "gz-10",
+          "text": "Pani Kasia i ja ___ w Poznaniu.",
+          "options": [
+            "jesteście",
+            "są",
+            "jesteśmy"
+          ],
+          "answer": "jesteśmy",
+          "grammar_point": "pan-pani"
+        }
+      ]
+    }
+  ]
+}

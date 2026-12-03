@@ -73,4 +73,4 @@ teacherOf: pl-a0-02-glosk
 
 ## 🔊 Озвучка
 
-Слова й міста з уроку 01 (<i>ślimak, kość, źrebak, kamień, łyżwy, niedźwiedź, Łódź, Gdańsk, Poznań, Wrocław, Kraków, Lublin</i>) грають готові ElevenLabs-файли. Нові репліки діалогів, мікротексти й шість речень у Wyzwaniu поки читає браузерний синтез: файли <code>public/content/pl-a0-02-glosk/audio/{d1m1…d2k3, r1–r4, s1–s6}.mp3</code> не згенеровано.
+Слова й міста з уроку 01 (<i>ślimak, kość, źrebak, kamień, łyżwy, niedźwiedź, Łódź, Gdańsk, Poznań, Wrocław, Kraków, Lublin</i>) грають готові ElevenLabs-файли. Нові репліки діалогів, мікротексти й шість речень у Wyzwaniu поки без файлів, кнопка 🔊 мовчить (браузерного синтезу немає, озвучка лише ElevenLabs): файли <code>public/content/pl-a0-02-glosk/audio/{d1m1…d2k3, r1–r4, s1–s6}.mp3</code> не згенеровано.

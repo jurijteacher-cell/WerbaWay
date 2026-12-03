@@ -1,0 +1,132 @@
+{
+  "lesson_id": "pl-a0-03-pan-czy-ty",
+  "exercise_type": "dialogi",
+  "asset_base": "/content/pl-a0-03-pan-czy-ty",
+  "title": "Pan czy ty?",
+  "instruction": "Naciśnij zdanie. Przeczytaj je na głos.",
+  "instruction_uk": "Натисни репліку, щоб почути її, і повтори вголос. Спершу розмова на «Pan / Pani», потім на «ти». Розіграй обидві з викладачем.",
+  "speakers": {
+    "k": "Olena",
+    "m": "Pani Ewa / Marek"
+  },
+  "dialogs": [
+    {
+      "id": "d1",
+      "t": "Pani Ewa: formalnie",
+      "lines": [
+        {
+          "id": "d1m1",
+          "s": "m",
+          "pl": "Dzień dobry Pani! Jestem Ewa Zielińska.",
+          "tr": "Доброго дня, пані! Я Ева Зєліньська.",
+          "a": "d1m1"
+        },
+        {
+          "id": "d1k1",
+          "s": "k",
+          "pl": "Dzień dobry. Jestem Olena. Miło mi.",
+          "tr": "Доброго дня. Я Олена. Приємно.",
+          "a": "d1k1"
+        },
+        {
+          "id": "d1m2",
+          "s": "m",
+          "pl": "Miło mi. Skąd Pani jest?",
+          "tr": "Мені також. Звідки ви?",
+          "a": "d1m2"
+        },
+        {
+          "id": "d1k2",
+          "s": "k",
+          "pl": "Jestem z Ukrainy. A Pani?",
+          "tr": "Я з України. А ви?",
+          "a": "d1k2"
+        },
+        {
+          "id": "d1m3",
+          "s": "m",
+          "pl": "Jestem z Polski. Mieszkam tu, w tym domu. Jak się Pani ma?",
+          "tr": "Я з Польщі. Живу тут, у цьому домі. Як ви?",
+          "a": "d1m3"
+        },
+        {
+          "id": "d1k3",
+          "s": "k",
+          "pl": "Dziękuję, dobrze. A Pani?",
+          "tr": "Дякую, добре. А ви?",
+          "a": "d1k3"
+        },
+        {
+          "id": "d1m4",
+          "s": "m",
+          "pl": "Też dobrze. Do widzenia!",
+          "tr": "Теж добре. До побачення!",
+          "a": "d1m4"
+        },
+        {
+          "id": "d1k4",
+          "s": "k",
+          "pl": "Do widzenia!",
+          "tr": "До побачення!",
+          "a": "d1k4"
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "t": "Marek: na ty",
+      "lines": [
+        {
+          "id": "d2m1",
+          "s": "m",
+          "pl": "Cześć, Olena! Jak się masz?",
+          "tr": "Привіт, Олено! Як ти?",
+          "a": "d2m1"
+        },
+        {
+          "id": "d2k1",
+          "s": "k",
+          "pl": "Cześć, Marek! Dziękuję, dobrze. A ty?",
+          "tr": "Привіт, Мареку! Дякую, добре. А ти?",
+          "a": "d2k1"
+        },
+        {
+          "id": "d2m2",
+          "s": "m",
+          "pl": "Też dobrze. Gdzie mieszkasz?",
+          "tr": "Теж добре. Де ти живеш?",
+          "a": "d2m2"
+        },
+        {
+          "id": "d2k2",
+          "s": "k",
+          "pl": "Mieszkam tu, w tym domu. A ty?",
+          "tr": "Я живу тут, у цьому домі. А ти?",
+          "a": "d2k2"
+        },
+        {
+          "id": "d2m3",
+          "s": "m",
+          "pl": "Ja też. Jesteśmy sąsiedzi!",
+          "tr": "Я теж. Ми сусіди!",
+          "a": "d2m3"
+        },
+        {
+          "id": "d2k3",
+          "s": "k",
+          "pl": "Super! Na razie!",
+          "tr": "Чудово! Бувай!",
+          "a": "d2k3"
+        },
+        {
+          "id": "d2m4",
+          "s": "m",
+          "pl": "Na razie!",
+          "tr": "Бувай!",
+          "a": "d2m4"
+        }
+      ]
+    }
+  ],
+  "credits": "Озвучка — лише ElevenLabs: слова з уроку 01 мають файли, нові репліки з'являться після генерації. Анімації — Noto Animated Emoji (Google), CC BY 4.0."
+}
