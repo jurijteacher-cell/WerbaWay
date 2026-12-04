@@ -1,0 +1,49 @@
+{
+  "lesson_id": "pl-a2-82-powtorka-ludzie-i-opinie",
+  "exercise_type": "true-false",
+  "title": "Jak na egzaminie A2",
+  "instruction": "Czytanie w formacie egzaminu.",
+  "estimated_minutes": 8,
+  "blocks": [
+    {
+      "block_id": "e1",
+      "exam_skill": "czytanie",
+      "source": "section:1",
+      "exercise_type": "true-false",
+      "title": "Czytanie: prawda czy fałsz?",
+      "instruction": "Pięć zdań o e-mailu Oleny. Odpowiadaj tylko na podstawie tekstu.",
+      "items": [
+        {
+          "id": "e1-1",
+          "statement": "Olena pisze e-mail w pociągu.",
+          "answer": true,
+          "explanation": "Piszę do Ciebie z pociągu…"
+        },
+        {
+          "id": "e1-2",
+          "statement": "Olena nie zgodziła się na nowy projekt.",
+          "answer": false,
+          "explanation": "Zgodziłam się!"
+        },
+        {
+          "id": "e1-3",
+          "statement": "Zespół w Gdańsku jest większy niż zespół w Krakowie.",
+          "answer": false,
+          "explanation": "…zespół w Gdańsku jest mniejszy, ale spokojniejszy niż nasz."
+        },
+        {
+          "id": "e1-4",
+          "statement": "Klient zapytał o termin pierwszego etapu.",
+          "answer": true,
+          "explanation": "Klient zapytał, czy możemy skończyć pierwszy etap do czerwca."
+        },
+        {
+          "id": "e1-5",
+          "statement": "Kubek i książka należą do pana przy oknie.",
+          "answer": false,
+          "explanation": "Tamten pan przy oknie mówi, że to nie jego."
+        }
+      ]
+    }
+  ]
+}

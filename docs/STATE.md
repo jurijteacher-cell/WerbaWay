@@ -34,7 +34,7 @@
 
 ## 2. Черга нових лекцій (перевірити за `_manifest.json` і картою перед стартом)
 
-- **A2 `pl-a2`:** зроблено 80 і 81. Далі — найменший невиконаний номер серед 73–88 (73 `isc-jechac-przedrostki` → 74 `ktory-podstawy` → 75–76 powtórka / kontrolna M4 → 77–83 M5 → 84–88).
+- **A2 `pl-a2`:** 47–82 готові (82 — 05.12). Далі — 83 kontrolna M5 → 84–88 (M6 та іспит). Номер брати за `docs/CURRICULUM_A2.md`.
 - **B1 `pl-b1-group`:** лекції 1–22, 23 (Internet), 24 (Wygląd i charakter) і 25 (Podróże, 27.11) + R1–R4 готові → **пробний іспит B1 курсу** (`mock-exam`, матеріал 1–22; слухання — лише з ElevenLabs). Довідник дієслів руху — `docs/ref/czasowniki-ruchu.md`.
 - **telc пробні `pl-telc-probny`:** 01–08 готові (08 — 27.11, аудіо `ready`); далі 09 за `TELC_PLAYBOOK.md`.
 - **Державні пробні `pl-b1-cert`:** `pl-b1-probny-01…08` готові (08 — 27.11, озвучено сайтом); далі 09 за `B1_PLAYBOOK.md` («роби б1»).

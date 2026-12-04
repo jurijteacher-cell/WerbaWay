@@ -1,0 +1,200 @@
+{
+  "lesson_id": "pl-a2-82-powtorka-ludzie-i-opinie",
+  "exercise_type": "fill-in-blank",
+  "title": "Praca domowa: powtórka modułu „Ludzie i opinie”",
+  "instruction": "Trzy bloki ćwiczeń. Potem napisz wiadomość z prośbą — zadanie jest na stronie lekcji.",
+  "estimated_minutes": 25,
+  "blocks": [
+    {
+      "block_id": "h1",
+      "exercise_type": "fill-in-blank",
+      "title": "1. Wpisz dobrą formę",
+      "instruction": "Wpisz słowo z nawiasu w dobrej formie.",
+      "items": [
+        {
+          "id": "h1-1",
+          "text": "Moja siostra jest dwa lata ___ ode mnie. (młody)",
+          "answer": "młodsza",
+          "grammar_point": "stopniowanie",
+          "explanation": "Siostra (ż.), młody → młodsza."
+        },
+        {
+          "id": "h1-2",
+          "text": "To jest ___ restauracja na naszej ulicy. (dobry, najwyższy stopień)",
+          "answer": "najlepsza",
+          "grammar_point": "stopniowanie",
+          "explanation": "Dobry → lepszy → najlepszy."
+        },
+        {
+          "id": "h1-3",
+          "text": "Sąsiad powiedział, że ___ nam pomóc w sobotę. (móc, on)",
+          "answer": "może",
+          "grammar_point": "mowa-zalezna-podstawy",
+          "explanation": "Mowa zależna: czas zostaje, osoba — on: może."
+        },
+        {
+          "id": "h1-4",
+          "text": "Kupiłam kwiaty, żeby ___ mamę. (ucieszyć)",
+          "answer": "ucieszyć",
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Żeby + bezokolicznik."
+        },
+        {
+          "id": "h1-5",
+          "text": "Czy widziałeś ___ przy drzwiach? (ktoś)",
+          "answer": "kogoś",
+          "grammar_point": "zaimki-wskazujace",
+          "explanation": "Widzieć kogo? — biernik osoby: kogoś."
+        },
+        {
+          "id": "h1-6",
+          "text": "Kto jest ten pan w ___ niebieskiej kurtce? (ta)",
+          "answer": "tej",
+          "grammar_point": "zaimki-wskazujace",
+          "explanation": "W + miejscownik ż.: w tej kurtce."
+        }
+      ]
+    },
+    {
+      "block_id": "h2",
+      "exercise_type": "fill-in-blank",
+      "title": "2. Bo, dlatego, żeby czy że?",
+      "instruction": "Wybierz dobre słowo.",
+      "items": [
+        {
+          "id": "h2-1",
+          "text": "Uczę się polskiego, ___ rozmawiać z sąsiadami.",
+          "answer": "żeby",
+          "options": [
+            "bo",
+            "że",
+            "żeby"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Cel: żeby + bezokolicznik."
+        },
+        {
+          "id": "h2-2",
+          "text": "Autobus nie przyjechał, ___ poszłam pieszo.",
+          "answer": "więc",
+          "options": [
+            "więc",
+            "żeby",
+            "bo"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Skutek: więc / dlatego."
+        },
+        {
+          "id": "h2-3",
+          "text": "Wydaje mi się, ___ Marek ma rację.",
+          "answer": "że",
+          "options": [
+            "czy",
+            "że",
+            "żeby"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Wydaje mi się + że."
+        },
+        {
+          "id": "h2-4",
+          "text": "Zamknęłam okno, ___ było zimno.",
+          "answer": "bo",
+          "options": [
+            "bo",
+            "żeby",
+            "dlatego"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Przyczyna: bo."
+        },
+        {
+          "id": "h2-5",
+          "text": "Sąsiadka zapytała, ___ mam jej klucze.",
+          "answer": "czy",
+          "options": [
+            "że",
+            "żeby",
+            "czy"
+          ],
+          "grammar_point": "mowa-zalezna-podstawy",
+          "explanation": "Pytanie tak / nie: czy."
+        },
+        {
+          "id": "h2-6",
+          "text": "Ten telefon jest tańszy ___ tamten.",
+          "answer": "niż",
+          "options": [
+            "niż",
+            "jak",
+            "od"
+          ],
+          "grammar_point": "porownania",
+          "explanation": "Niż + mianownik: niż tamten."
+        }
+      ]
+    },
+    {
+      "block_id": "h3",
+      "exercise_type": "sentence-building",
+      "title": "3. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "items": [
+        {
+          "id": "h3-1",
+          "prompt": "Ta sukienka jest bardziej ładniejsza.",
+          "answer": "Ta sukienka jest ładniejsza.",
+          "accept": [
+            "Ta sukienka jest bardziej ładna."
+          ],
+          "grammar_point": "stopniowanie",
+          "explanation": "Ładniejsza to już stopień wyższy."
+        },
+        {
+          "id": "h3-2",
+          "prompt": "Szef zapytał, że skończyłem raport.",
+          "answer": "Szef zapytał, czy skończyłem raport.",
+          "grammar_point": "mowa-zalezna-podstawy",
+          "explanation": "Zapytać + czy.",
+          "accept": [
+            "Szef zapytał mnie, czy skończyłem raport.",
+            "Szef zapytał, czy skończyłam raport.",
+            "Szef zapytał mnie, czy skończyłam raport."
+          ]
+        },
+        {
+          "id": "h3-3",
+          "prompt": "Dzwonię do ciebie, żeby zapytam o kolację.",
+          "answer": "Dzwonię do ciebie, żeby zapytać o kolację.",
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Żeby + bezokolicznik.",
+          "accept": [
+            "Dzwonię, żeby cię zapytać o kolację.",
+            "Dzwonię do ciebie, żeby cię zapytać o kolację."
+          ]
+        },
+        {
+          "id": "h3-4",
+          "prompt": "Czyje jest ten parasol?",
+          "answer": "Czyj jest ten parasol?",
+          "grammar_point": "zaimki-wskazujace",
+          "explanation": "Parasol (m.): czyj.",
+          "accept": [
+            "Czyj to parasol?"
+          ]
+        },
+        {
+          "id": "h3-5",
+          "prompt": "Moje miasto jest mniejsze niż Warszawy.",
+          "answer": "Moje miasto jest mniejsze niż Warszawa.",
+          "accept": [
+            "Moje miasto jest mniejsze od Warszawy."
+          ],
+          "grammar_point": "porownania",
+          "explanation": "Niż + mianownik albo od + dopełniacz."
+        }
+      ]
+    }
+  ]
+}

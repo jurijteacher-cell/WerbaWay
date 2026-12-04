@@ -6,6 +6,8 @@
 
 **Готово на 2026-11-21: 35 уроків** — 47–81 (+ RU-версія 70). M2, M3 і M4 закрито, M5 у процесі (77–81 готово). Залишилось 7: 82–88.
 
+**v1.10 (2026-12-05)** — готовий 82 (*Powtórka: ludzie i opinie*). Сюжет: Олена **погодилась** на проєкт з Гданськом; у четвер була в пані Еви, клієнт хоче перший етап до кінця червня; наступна зустріч — 14 травня в краківському офісі (лист у el2). 83+ цьому не суперечать.
+
 **v1.9a (2026-11-28)** — позаплановий урок 64a *Kogo? Z kim?* (знахідний + орудний окремо, потім разом) між 64 і 65; номер курсу 64.5, наступні номери не зсуваються.
 
 **v1.8 (2026-11-19)** — готові 68 (*Powtórka: ludzie i zdrowie*: e-mail мами пані Агнешці, прощання на автовокзалі), 69 (*Kontrolna: ludzie i zdrowie*: мама вже у Львові, Tomek хоче зелений шарф) і 72 (*Rezerwacja: ile osób, ile nocy*: множина у відмінках, ♻️ `pl-preg-05/06/07`). Сюжет M4 для 73: wyjazd integracyjny до Закопаного 14–16 березня, Pensjonat „Pod Jodłami” (вигаданий), 9 осіб, 3 двомісні + 1 тримісний, 2142 zł зі знижкою 10 %, паркінг за домом, тварин не можна (пес пана Пйотра лишається вдома); їдуть потягом. Аудіо e2 для 68, 69, 72 — 20.11.
@@ -155,7 +157,7 @@ Pan Adam, Kasia, Marek, pani Ewa, Taras — як у A1.
 | 79 | 5.3 | ✅ | Powiedział, że… | — | `mowa-zalezna-podstawy` | `zdania-zlozone-ze`, `aspekt-przeszly` | переказ розмови з pan Piotrem |
 | 80 | 5.4 | ✅ | Ten, tamten, ktoś | — | `zaimki-wskazujace` | `zaimki-osobowe-przypadki`, `ktory-podstawy` | речі й люди в офісі |
 | 81 | 5.5 | ✅ | **Kto starszy, kto lepszy** | — | `stopniowanie`, `porownania` | `przymiotnik-przypadki`, `mnoga-przypadki` | люди, діти, порівняння думок |
-| 82 | 5.6 | 🆕 | Powtórka: ludzie i opinie | — | — | теги M5 | — |
+| 82 | 5.6 | ✅ | Powtórka: ludzie i opinie | `pl-a2-82-powtorka-ludzie-i-opinie` (2026-12-05) | — | теги M5 | e-mail Олени Тарасові з потяга Гданськ → Краків |
 | 83 | 5.7 | 🆕 | Kontrolna: ludzie i opinie | — | — | теги M5 | — |
 
 ### M6 · Sprawy i egzamin (84–88)

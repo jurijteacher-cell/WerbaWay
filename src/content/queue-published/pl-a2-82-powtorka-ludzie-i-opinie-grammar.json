@@ -1,0 +1,813 @@
+{
+  "lesson_id": "pl-a2-82-powtorka-ludzie-i-opinie",
+  "exercise_type": "fill-in-blank",
+  "title": "Powtórka: dlaczego, po co, kto co powiedział i kto lepszy",
+  "instruction": "Ćwiczenia do tekstu, trzy bloki powtórki i poprawianie błędów.",
+  "estimated_minutes": 22,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "Tekst. Ułóż w kolejności",
+      "instruction": "Co było najpierw, a co potem? Klikaj zdania po kolei.",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Pan Piotr zaproponował Olenie nowy projekt.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Olena zgodziła się, bo Kasia powiedziała, że to dobra szansa.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Olena pojechała do Gdańska, żeby poznać klienta.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "Klient zapytał o termin pierwszego etapu.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "Olena i pani Ewa poszły nad morze.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "prompt": "W pociągu Olena znalazła na stoliku czyjś kubek i książkę.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Tekst. Wybierz słowo z e-maila",
+      "instruction": "Uzupełnij zdania z e-maila Oleny.",
+      "items": [
+        {
+          "id": "t2-1",
+          "text": "Piszę do Ciebie z pociągu, ___ mam cztery godziny.",
+          "answer": "bo",
+          "options": [
+            "bo",
+            "dlatego",
+            "żeby"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Przyczyna — dlaczego pisze teraz: bo."
+        },
+        {
+          "id": "t2-2",
+          "text": "Wczoraj pojechałam do Gdańska, ___ poznać naszego klienta.",
+          "answer": "żeby",
+          "options": [
+            "że",
+            "żeby",
+            "bo"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Cel — po co pojechała: żeby + bezokolicznik."
+        },
+        {
+          "id": "t2-3",
+          "text": "Klient zapytał, ___ możemy skończyć pierwszy etap do czerwca.",
+          "answer": "czy",
+          "options": [
+            "że",
+            "jeśli",
+            "czy"
+          ],
+          "grammar_point": "mowa-zalezna-podstawy",
+          "explanation": "Pytanie tak / nie w mowie zależnej: zapytał, czy…"
+        },
+        {
+          "id": "t2-4",
+          "text": "Zespół w Gdańsku jest ___, ale spokojniejszy niż nasz.",
+          "answer": "mniejszy",
+          "options": [
+            "mały",
+            "mniejszy",
+            "najmniejszy"
+          ],
+          "grammar_point": "stopniowanie",
+          "explanation": "Porównujemy dwa zespoły: stopień wyższy — mniejszy."
+        },
+        {
+          "id": "t2-5",
+          "text": "W ___ wagonie ktoś zostawił na stoliku kubek.",
+          "answer": "tym",
+          "options": [
+            "tym",
+            "tej",
+            "ten"
+          ],
+          "grammar_point": "zaimki-wskazujace",
+          "explanation": "W + miejscownik, wagon (m.): w tym wagonie."
+        },
+        {
+          "id": "t2-6",
+          "text": "___ to rzeczy? Tamten pan mówi, że nie jego.",
+          "answer": "Czyje",
+          "options": [
+            "Czyja",
+            "Czyj",
+            "Czyje"
+          ],
+          "grammar_point": "zaimki-wskazujace",
+          "explanation": "Rzeczy (l.mn., nie osoby): czyje."
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "1. Dlaczego? Po co? (lekcje 77 i 78)",
+      "instruction": "Wybierz dobre słowo.",
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "Nie przyszłam na zebranie, ___ byłam chora.",
+          "answer": "bo",
+          "options": [
+            "dlatego",
+            "żeby",
+            "bo"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Przyczyna: bo / ponieważ."
+        },
+        {
+          "id": "g1-2",
+          "text": "Nowe biuro jest daleko, ___ jeżdżę do pracy rowerem.",
+          "answer": "dlatego",
+          "options": [
+            "dlatego",
+            "że",
+            "bo"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Najpierw przyczyna, potem skutek: dlatego / więc."
+        },
+        {
+          "id": "g1-3",
+          "text": "Myślę, ___ ta decyzja jest dobra.",
+          "answer": "że",
+          "options": [
+            "żeby",
+            "bo",
+            "że"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Myślę, wiem, mówię + że."
+        },
+        {
+          "id": "g1-4",
+          "text": "Zostaję dłużej w pracy, ___ skończyć raport.",
+          "answer": "żeby",
+          "options": [
+            "bo",
+            "żeby",
+            "że"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Cel: żeby + bezokolicznik."
+        },
+        {
+          "id": "g1-5",
+          "text": "Wstałam wcześniej, żeby nie ___ na pociąg.",
+          "answer": "spóźnić się",
+          "options": [
+            "spóźnić się",
+            "spóźnię się",
+            "spóźniłam się"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Ta sama osoba: żeby (nie) + bezokolicznik."
+        },
+        {
+          "id": "g1-6",
+          "text": "— Po co dzwonisz do Kasi? — ___ zapytać o klucze.",
+          "answer": "Żeby",
+          "options": [
+            "Dlatego",
+            "Bo",
+            "Żeby"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Po co? → Żeby…"
+        },
+        {
+          "id": "g1-7",
+          "text": "— Dlaczego nie pracujesz z domu? — ___ w domu jest za głośno.",
+          "answer": "Bo",
+          "options": [
+            "Więc",
+            "Bo",
+            "Żeby"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Dlaczego? → Bo… / Ponieważ…"
+        },
+        {
+          "id": "g1-8",
+          "text": "Wiem, ___ pan Piotr jest dziś na urlopie.",
+          "answer": "że",
+          "options": [
+            "żeby",
+            "czy",
+            "że"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Wiem + że (informacja, nie pytanie)."
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "2. Powiedział, że… Zapytał, czy… (lekcja 79)",
+      "instruction": "Przekaż słowa innej osoby. Wybierz dobrą formę.",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "Tomek: „Jestem zmęczony.” → Tomek powiedział, że ___ zmęczony.",
+          "answer": "jest",
+          "options": [
+            "jestem",
+            "byłem",
+            "jest"
+          ],
+          "grammar_point": "mowa-zalezna-podstawy",
+          "explanation": "On mówi o sobie: jest. Czas zostaje ten sam co w jego słowach."
+        },
+        {
+          "id": "g2-2",
+          "text": "Kasia: „Masz czas?” → Kasia zapytała, ___ mam czas.",
+          "answer": "czy",
+          "options": [
+            "że",
+            "czy",
+            "jeśli"
+          ],
+          "grammar_point": "mowa-zalezna-podstawy",
+          "explanation": "Pytanie tak / nie → zapytała, czy…"
+        },
+        {
+          "id": "g2-3",
+          "text": "Pan Piotr: „Pomogę ci.” → Pan Piotr powiedział, że ___ pomoże.",
+          "answer": "mi",
+          "options": [
+            "ci",
+            "mu",
+            "mi"
+          ],
+          "grammar_point": "mowa-zalezna-podstawy",
+          "explanation": "„ci” w jego zdaniu to ja → mi."
+        },
+        {
+          "id": "g2-4",
+          "text": "Mama: „Gdzie mieszkasz?” → Mama zapytała, ___ mieszkam.",
+          "answer": "gdzie",
+          "options": [
+            "gdzie",
+            "czy",
+            "że"
+          ],
+          "grammar_point": "mowa-zalezna-podstawy",
+          "explanation": "Pytanie z gdzie, kiedy, co — to słowo zostaje."
+        },
+        {
+          "id": "g2-5",
+          "text": "Klient: „Zadzwonię jutro.” → Klient powiedział, że ___ jutro.",
+          "answer": "zadzwoni",
+          "options": [
+            "zadzwonię",
+            "zadzwoni",
+            "zadzwonił"
+          ],
+          "grammar_point": "mowa-zalezna-podstawy",
+          "explanation": "Zmienia się osoba (on), czas zostaje przyszły."
+        },
+        {
+          "id": "g2-6",
+          "text": "Pani Agnieszka: „Proszę podpisać umowę.” → Pani Agnieszka ___ mi podpisać umowę.",
+          "answer": "kazała",
+          "options": [
+            "kazała",
+            "powiedziała",
+            "zapytała"
+          ],
+          "grammar_point": "mowa-zalezna-podstawy",
+          "explanation": "Polecenie: kazać komu + bezokolicznik."
+        },
+        {
+          "id": "g2-7",
+          "text": "Pani Ewa: „Kiedy wracasz do Gdańska?” → Pani Ewa zapytała, ___ wracam do Gdańska.",
+          "answer": "kiedy",
+          "options": [
+            "czy",
+            "kiedy",
+            "że"
+          ],
+          "grammar_point": "mowa-zalezna-podstawy",
+          "explanation": "Pytanie z kiedy → zapytała, kiedy…"
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "3. Ten, ktoś, czyj i stopniowanie (lekcje 80 i 81)",
+      "instruction": "Wybierz dobrą formę.",
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "Czyj jest ___ długopis?",
+          "answer": "ten",
+          "options": [
+            "ten",
+            "ta",
+            "to"
+          ],
+          "grammar_point": "zaimki-wskazujace",
+          "explanation": "Długopis — rodzaj męski: ten."
+        },
+        {
+          "id": "g3-2",
+          "text": "Pracuję z ___ koleżanką od roku.",
+          "answer": "tą",
+          "options": [
+            "tej",
+            "tę",
+            "tą"
+          ],
+          "grammar_point": "zaimki-wskazujace",
+          "explanation": "Z kim? Narzędnik ż.: z tą koleżanką."
+        },
+        {
+          "id": "g3-3",
+          "text": "___ zostawił w kuchni parasol.",
+          "answer": "Ktoś",
+          "options": [
+            "Kogoś",
+            "Ktoś",
+            "Coś"
+          ],
+          "grammar_point": "zaimki-wskazujace",
+          "explanation": "Kto zostawił? Osoba, mianownik: ktoś."
+        },
+        {
+          "id": "g3-4",
+          "text": "Szukam ___ do pomocy przy przeprowadzce.",
+          "answer": "kogoś",
+          "options": [
+            "kogoś",
+            "komuś",
+            "ktoś"
+          ],
+          "grammar_point": "zaimki-wskazujace",
+          "explanation": "Szukać + dopełniacz: kogoś."
+        },
+        {
+          "id": "g3-5",
+          "text": "— ___ jest ta torba? — Pani Agnieszki.",
+          "answer": "Czyja",
+          "options": [
+            "Czyj",
+            "Czyja",
+            "Czyje"
+          ],
+          "grammar_point": "zaimki-wskazujace",
+          "explanation": "Torba — rodzaj żeński: czyja."
+        },
+        {
+          "id": "g3-6",
+          "text": "Nowe biuro jest ___ niż stare.",
+          "answer": "większe",
+          "options": [
+            "większy",
+            "bardziej duże",
+            "większe"
+          ],
+          "grammar_point": "stopniowanie",
+          "explanation": "Biuro (n.): większe. Duży → większy, bez „bardziej”."
+        },
+        {
+          "id": "g3-7",
+          "text": "Gdańsk jest spokojniejszy ___ Krakowa.",
+          "answer": "od",
+          "options": [
+            "niż",
+            "jak",
+            "od"
+          ],
+          "grammar_point": "porownania",
+          "explanation": "Od + dopełniacz (Krakowa); niż + mianownik (niż Kraków)."
+        },
+        {
+          "id": "g3-8",
+          "text": "To ___ kawa w całym Krakowie!",
+          "answer": "najlepsza",
+          "options": [
+            "najlepszy",
+            "najlepsza",
+            "lepsza"
+          ],
+          "grammar_point": "stopniowanie",
+          "explanation": "Jedna z wszystkich: stopień najwyższy, kawa (ż.) — najlepsza."
+        },
+        {
+          "id": "g3-9",
+          "text": "Kasia jest tak samo uparta ___ jej brat.",
+          "answer": "jak",
+          "options": [
+            "od",
+            "jak",
+            "niż"
+          ],
+          "grammar_point": "porownania",
+          "explanation": "Tak samo … jak."
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "part": 2,
+      "exercise_type": "sentence-building",
+      "title": "4. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "items": [
+        {
+          "id": "g4-1",
+          "prompt": "Kraków jest lepszy niż Gdańska.",
+          "answer": "Kraków jest lepszy niż Gdańsk.",
+          "accept": [
+            "Kraków jest lepszy od Gdańska."
+          ],
+          "grammar_point": "porownania",
+          "explanation": "Niż + mianownik: niż Gdańsk. Albo od + dopełniacz: od Gdańska."
+        },
+        {
+          "id": "g4-2",
+          "prompt": "Idę do banku, żeby otworzę konto.",
+          "answer": "Idę do banku, żeby otworzyć konto.",
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Ta sama osoba: żeby + bezokolicznik.",
+          "accept": [
+            "Do banku idę, żeby otworzyć konto."
+          ]
+        },
+        {
+          "id": "g4-3",
+          "prompt": "Tomek powiedział, że on mi pomogę.",
+          "answer": "Tomek powiedział, że mi pomoże.",
+          "accept": [
+            "Tomek powiedział, że on mi pomoże.",
+            "Tomek powiedział, że pomoże mi."
+          ],
+          "grammar_point": "mowa-zalezna-podstawy",
+          "explanation": "Tomek to on: pomoże."
+        },
+        {
+          "id": "g4-4",
+          "prompt": "Mój brat jest bardziej starszy ode mnie.",
+          "answer": "Mój brat jest starszy ode mnie.",
+          "accept": [
+            "Mój brat jest starszy niż ja.",
+            "Mój brat jest ode mnie starszy."
+          ],
+          "grammar_point": "stopniowanie",
+          "explanation": "Starszy to już stopień wyższy — bez „bardziej”."
+        },
+        {
+          "id": "g4-5",
+          "prompt": "Kasia zapytała, że mam wolny weekend.",
+          "answer": "Kasia zapytała, czy mam wolny weekend.",
+          "grammar_point": "mowa-zalezna-podstawy",
+          "explanation": "Zapytać + czy (pytanie tak / nie).",
+          "accept": [
+            "Kasia zapytała mnie, czy mam wolny weekend."
+          ]
+        },
+        {
+          "id": "g4-6",
+          "prompt": "Czyj jest ta książka?",
+          "answer": "Czyja jest ta książka?",
+          "grammar_point": "zaimki-wskazujace",
+          "explanation": "Książka (ż.): czyja.",
+          "accept": [
+            "Czyja to książka?"
+          ]
+        },
+        {
+          "id": "g4-7",
+          "prompt": "Nie poszłam do pracy, dlatego byłam chora.",
+          "answer": "Nie poszłam do pracy, bo byłam chora.",
+          "accept": [
+            "Nie poszłam do pracy, ponieważ byłam chora.",
+            "Byłam chora, dlatego nie poszłam do pracy.",
+            "Byłam chora, więc nie poszłam do pracy."
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Przyczyna: bo / ponieważ. Dlatego wprowadza skutek."
+        }
+      ]
+    },
+    {
+      "block_id": "el1",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 1 — rozmowa",
+      "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
+      "text": "Pani Ewa: Halo, Ewa, słucham.\n\nOlena: Dzień dobry, pani Ewo, tu Olena z Krakowa. {el1-1}\n\nPani Ewa: Dzień dobry! {el1-2}\n\nOlena: Chciałabym przyjechać w czwartek. {el1-3}\n\nPani Ewa: Tak, czwartek jest dobry. Klient będzie u nas od dziesiątej.\n\nOlena: Świetnie. {el1-4}\n\nPani Ewa: Najlepiej tramwajem. To tylko trzy przystanki.\n\nOlena: {el1-5}\n\nPani Ewa: W naszym biurze, oczywiście. {el1-6}\n\nOlena: Dziękuję. Po spotkaniu muszę od razu wrócić do Krakowa.\n\nPani Ewa: {el1-7}\n\nOlena: Może zdążymy na krótki spacer. Pociąg mam o dziewiętnastej.\n\nPani Ewa: Wspaniale. {el1-8}\n\nOlena: Do zobaczenia!",
+      "bank": [
+        "a) Dzwonię w sprawie wizyty w Gdańsku.",
+        "b) Jak najlepiej dojechać z dworca do biura?",
+        "c) To do zobaczenia w czwartek!",
+        "d) Mamy dużą szafę przy wejściu.",
+        "e) Przepraszam, w czwartek nie mam czasu.",
+        "f) Proszę zadzwonić jutro rano.",
+        "g) Miło Panią słyszeć!",
+        "h) A gdzie mogę zostawić walizkę?",
+        "i) Czy to dobry termin?",
+        "j) Szkoda! Chciałam pokazać Pani morze."
+      ],
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "a) Dzwonię w sprawie wizyty w Gdańsku.",
+          "options": [
+            "a) Dzwonię w sprawie wizyty w Gdańsku.",
+            "b) Jak najlepiej dojechać z dworca do biura?",
+            "c) To do zobaczenia w czwartek!",
+            "d) Mamy dużą szafę przy wejściu.",
+            "e) Przepraszam, w czwartek nie mam czasu.",
+            "f) Proszę zadzwonić jutro rano.",
+            "g) Miło Panią słyszeć!",
+            "h) A gdzie mogę zostawić walizkę?",
+            "i) Czy to dobry termin?",
+            "j) Szkoda! Chciałam pokazać Pani morze."
+          ],
+          "explanation": "Olena mówi, po co dzwoni: „Dzwonię w sprawie…” to typowy początek rozmowy telefonicznej.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-2",
+          "answer": "g) Miło Panią słyszeć!",
+          "options": [
+            "a) Dzwonię w sprawie wizyty w Gdańsku.",
+            "b) Jak najlepiej dojechać z dworca do biura?",
+            "c) To do zobaczenia w czwartek!",
+            "d) Mamy dużą szafę przy wejściu.",
+            "e) Przepraszam, w czwartek nie mam czasu.",
+            "f) Proszę zadzwonić jutro rano.",
+            "g) Miło Panią słyszeć!",
+            "h) A gdzie mogę zostawić walizkę?",
+            "i) Czy to dobry termin?",
+            "j) Szkoda! Chciałam pokazać Pani morze."
+          ],
+          "explanation": "Pani Ewa wita Olenę miło. Inne fragmenty nie pasują do powitania.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-3",
+          "answer": "i) Czy to dobry termin?",
+          "options": [
+            "a) Dzwonię w sprawie wizyty w Gdańsku.",
+            "b) Jak najlepiej dojechać z dworca do biura?",
+            "c) To do zobaczenia w czwartek!",
+            "d) Mamy dużą szafę przy wejściu.",
+            "e) Przepraszam, w czwartek nie mam czasu.",
+            "f) Proszę zadzwonić jutro rano.",
+            "g) Miło Panią słyszeć!",
+            "h) A gdzie mogę zostawić walizkę?",
+            "i) Czy to dobry termin?",
+            "j) Szkoda! Chciałam pokazać Pani morze."
+          ],
+          "explanation": "Olena proponuje dzień i pyta, czy pasuje. Odpowiedź „Tak, czwartek jest dobry” pokazuje, że było pytanie o termin.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-4",
+          "answer": "b) Jak najlepiej dojechać z dworca do biura?",
+          "options": [
+            "a) Dzwonię w sprawie wizyty w Gdańsku.",
+            "b) Jak najlepiej dojechać z dworca do biura?",
+            "c) To do zobaczenia w czwartek!",
+            "d) Mamy dużą szafę przy wejściu.",
+            "e) Przepraszam, w czwartek nie mam czasu.",
+            "f) Proszę zadzwonić jutro rano.",
+            "g) Miło Panią słyszeć!",
+            "h) A gdzie mogę zostawić walizkę?",
+            "i) Czy to dobry termin?",
+            "j) Szkoda! Chciałam pokazać Pani morze."
+          ],
+          "explanation": "Pani Ewa odpowiada „Najlepiej tramwajem” — więc Olena zapytała, jak dojechać.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-5",
+          "answer": "h) A gdzie mogę zostawić walizkę?",
+          "options": [
+            "a) Dzwonię w sprawie wizyty w Gdańsku.",
+            "b) Jak najlepiej dojechać z dworca do biura?",
+            "c) To do zobaczenia w czwartek!",
+            "d) Mamy dużą szafę przy wejściu.",
+            "e) Przepraszam, w czwartek nie mam czasu.",
+            "f) Proszę zadzwonić jutro rano.",
+            "g) Miło Panią słyszeć!",
+            "h) A gdzie mogę zostawić walizkę?",
+            "i) Czy to dobry termin?",
+            "j) Szkoda! Chciałam pokazać Pani morze."
+          ],
+          "explanation": "Odpowiedź „W naszym biurze” mówi, że było pytanie „gdzie?”. Olena pyta o walizkę.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-6",
+          "answer": "d) Mamy dużą szafę przy wejściu.",
+          "options": [
+            "a) Dzwonię w sprawie wizyty w Gdańsku.",
+            "b) Jak najlepiej dojechać z dworca do biura?",
+            "c) To do zobaczenia w czwartek!",
+            "d) Mamy dużą szafę przy wejściu.",
+            "e) Przepraszam, w czwartek nie mam czasu.",
+            "f) Proszę zadzwonić jutro rano.",
+            "g) Miło Panią słyszeć!",
+            "h) A gdzie mogę zostawić walizkę?",
+            "i) Czy to dobry termin?",
+            "j) Szkoda! Chciałam pokazać Pani morze."
+          ],
+          "explanation": "Pani Ewa dodaje, gdzie w biurze jest miejsce na walizkę.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-7",
+          "answer": "j) Szkoda! Chciałam pokazać Pani morze.",
+          "options": [
+            "a) Dzwonię w sprawie wizyty w Gdańsku.",
+            "b) Jak najlepiej dojechać z dworca do biura?",
+            "c) To do zobaczenia w czwartek!",
+            "d) Mamy dużą szafę przy wejściu.",
+            "e) Przepraszam, w czwartek nie mam czasu.",
+            "f) Proszę zadzwonić jutro rano.",
+            "g) Miło Panią słyszeć!",
+            "h) A gdzie mogę zostawić walizkę?",
+            "i) Czy to dobry termin?",
+            "j) Szkoda! Chciałam pokazać Pani morze."
+          ],
+          "explanation": "Olena musi od razu wracać, a pani Ewa żałuje: „Szkoda!”. Potem Olena mówi o spacerze nad morzem.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-8",
+          "answer": "c) To do zobaczenia w czwartek!",
+          "options": [
+            "a) Dzwonię w sprawie wizyty w Gdańsku.",
+            "b) Jak najlepiej dojechać z dworca do biura?",
+            "c) To do zobaczenia w czwartek!",
+            "d) Mamy dużą szafę przy wejściu.",
+            "e) Przepraszam, w czwartek nie mam czasu.",
+            "f) Proszę zadzwonić jutro rano.",
+            "g) Miło Panią słyszeć!",
+            "h) A gdzie mogę zostawić walizkę?",
+            "i) Czy to dobry termin?",
+            "j) Szkoda! Chciałam pokazać Pani morze."
+          ],
+          "explanation": "Na końcu rozmowy umawiamy się: „To do zobaczenia w czwartek!”. Olena odpowiada „Do zobaczenia!”.",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "part": 2,
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 2 — e-mail",
+      "instruction": "Przeczytaj e-mail. W każdą lukę (1–10) wstaw właściwe słowo lub wyrażenie: a, b albo c.",
+      "text": "{el2-1} Panie,\n\ndziękuję {el2-2} czwartkowe spotkanie w Gdańsku. {el2-3} Pan prosił, przesyłam plan pierwszego etapu projektu. Pierwszy etap skończymy do końca czerwca, {el2-4} od kwietnia mamy w zespole dwie nowe osoby.\n\nPani Ewa zapytała mnie, {el2-5} możemy spotkać się jeszcze raz w maju. Proponuję czternastego maja w naszym biurze w Krakowie, {el2-6} pokazać Panu cały zespół. Biuro, {el2-7} mamy od kwietnia, jest {el2-8} niż stare i ma salę konferencyjną.\n\nProszę {el2-9} informację, czy ten termin Panu odpowiada.\n\n{el2-10} poważaniem\nOlena Kowalenko",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "b) Szanowny",
+          "options": [
+            "c) Szanowna",
+            "a) Szanowni",
+            "b) Szanowny"
+          ],
+          "explanation": "List do jednego mężczyzny: Szanowny Panie. „Szanowni” — do wielu osób, „Szanowna” — do kobiety.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-2",
+          "answer": "a) za",
+          "options": [
+            "c) na",
+            "b) o",
+            "a) za"
+          ],
+          "explanation": "Dziękować za coś: dziękuję za spotkanie.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-3",
+          "answer": "c) Tak jak",
+          "options": [
+            "b) Tak, że",
+            "c) Tak jak",
+            "a) Tak samo"
+          ],
+          "explanation": "„Tak jak Pan prosił” — czyli zgodnie z Pana prośbą.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-4",
+          "answer": "b) ponieważ",
+          "options": [
+            "c) żeby",
+            "b) ponieważ",
+            "a) dlatego"
+          ],
+          "explanation": "Przyczyna — dlaczego skończą do czerwca: ponieważ mają nowe osoby.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-5",
+          "answer": "c) czy",
+          "options": [
+            "b) jeśli",
+            "a) że",
+            "c) czy"
+          ],
+          "explanation": "Pytanie tak / nie w mowie zależnej: zapytała, czy…",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-6",
+          "answer": "a) żeby",
+          "options": [
+            "a) żeby",
+            "b) bo",
+            "c) że"
+          ],
+          "explanation": "Cel spotkania: żeby pokazać zespół.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-7",
+          "answer": "b) które",
+          "options": [
+            "c) którego",
+            "b) które",
+            "a) który"
+          ],
+          "explanation": "Biuro (n.), mamy co? — biernik: które.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-8",
+          "answer": "c) większe",
+          "options": [
+            "a) bardziej duże",
+            "b) większy",
+            "c) większe"
+          ],
+          "explanation": "Biuro (n.): większe. Duży → większy, bez „bardziej”.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-9",
+          "answer": "c) o",
+          "options": [
+            "c) o",
+            "a) na",
+            "b) za"
+          ],
+          "explanation": "Prosić o coś: proszę o informację.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-10",
+          "answer": "b) Z",
+          "options": [
+            "b) Z",
+            "c) Od",
+            "a) Ze"
+          ],
+          "explanation": "Stała formuła na końcu oficjalnego listu: Z poważaniem.",
+          "grammar_point": "rejestr-formalny"
+        }
+      ]
+    }
+  ]
+}
