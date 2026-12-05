@@ -1,0 +1,1156 @@
+{
+  "lesson_id": "pl-a2-84-formalny-e-mail",
+  "exercise_type": "fill-in-blank",
+  "title": "Formalny e-mail: Pan / Pani, nagłówek, prośba",
+  "instruction": "Ćwiczenia do tekstu i do trzech porcji gramatyki.",
+  "estimated_minutes": 30,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "Tekst. Ułóż w kolejności",
+      "instruction": "Co było najpierw, a co potem? Klikaj zdania po kolei.",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "W poniedziałek w mieszkaniu Oleny nie ma ciepłej wody.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "We wtorek Olena zgłasza awarię przez telefon.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Pani z biura obiecuje, że hydraulik przyjdzie w środę.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "W środę nikt nie przychodzi i nikt nie dzwoni.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "Olena pisze oficjalny e-mail do administracji.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "prompt": "Olena pisze SMS do Kasi i prosi o pomoc.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Tekst. Uzupełnij e-mail Oleny",
+      "instruction": "Wybierz słowo, które jest w e-mailu Oleny.",
+      "text": "{t2-1} Panie,\n\npiszę {t2-2} ciepłej wody w moim mieszkaniu. […] Uprzejmie proszę {t2-3} szybką naprawę. Czy {t2-4} Pan poinformować mnie, kiedy przyjdzie hydraulik? […]\n\nZ góry dziękuję {t2-5} za odpowiedź.\n\n{t2-6}\nOlena Kowalenko",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "Szanowny",
+          "options": [
+            "Szanowny",
+            "Szanowni",
+            "Szanowna"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Do jednego mężczyzny: Szanowny Panie."
+        },
+        {
+          "id": "t2-2",
+          "answer": "w sprawie",
+          "options": [
+            "o sprawie",
+            "w sprawie",
+            "na sprawę"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Piszę w sprawie + dopełniacz: w sprawie ciepłej wody."
+        },
+        {
+          "id": "t2-3",
+          "answer": "o",
+          "options": [
+            "na",
+            "za",
+            "o"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Proszę o + biernik: o naprawę."
+        },
+        {
+          "id": "t2-4",
+          "answer": "mógłby",
+          "options": [
+            "mogłaby",
+            "mógłby",
+            "możesz"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Do Pana: czy mógłby Pan…?"
+        },
+        {
+          "id": "t2-5",
+          "answer": "Panu",
+          "options": [
+            "Pan",
+            "Pana",
+            "Panu"
+          ],
+          "grammar_point": "pan-pani",
+          "explanation": "Dziękuję komu? — celownik: Panu."
+        },
+        {
+          "id": "t2-6",
+          "answer": "Z poważaniem",
+          "options": [
+            "Buziaki",
+            "Z poważaniem",
+            "Pozdrawiam serdecznie"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Oficjalne zakończenie: Z poważaniem."
+        }
+      ],
+      "part": 1
+    },
+    {
+      "block_id": "g1",
+      "exercise_type": "fill-in-blank",
+      "title": "1. Pan, Pani czy Państwo? Wybierz formę",
+      "instruction": "Popatrz na pytanie w nawiasie i wybierz dobrą formę.",
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "Dziękuję ___ za pomoc. (komu? — mężczyzna)",
+          "answer": "Panu",
+          "options": [
+            "Panem",
+            "Panu",
+            "Pana"
+          ],
+          "grammar_point": "pan-pani",
+          "explanation": "Komu? — celownik: Panu."
+        },
+        {
+          "id": "g1-2",
+          "text": "Czy mogę ___ o coś zapytać? (kogo? — kobieta)",
+          "answer": "Panią",
+          "options": [
+            "Pani",
+            "Panu",
+            "Panią"
+          ],
+          "grammar_point": "pan-pani",
+          "explanation": "Zapytać kogo? — biernik kobiety: Panią."
+        },
+        {
+          "id": "g1-3",
+          "text": "Bardzo miło było ___ poznać. (kogo? — mężczyzna i kobieta)",
+          "answer": "Państwa",
+          "options": [
+            "Państwu",
+            "Państwem",
+            "Państwa"
+          ],
+          "grammar_point": "pan-pani",
+          "explanation": "Poznać kogo? — biernik grupy: Państwa."
+        },
+        {
+          "id": "g1-4",
+          "text": "Wczoraj rozmawiałam z ___ przez telefon. (z kim? — mężczyzna)",
+          "answer": "Panem",
+          "options": [
+            "Panem",
+            "Panu",
+            "Pana"
+          ],
+          "grammar_point": "pan-pani",
+          "explanation": "Z kim? — narzędnik: z Panem."
+        },
+        {
+          "id": "g1-5",
+          "text": "Przesyłam ___ plan spotkania. (komu? — grupa)",
+          "answer": "Państwu",
+          "options": [
+            "Państwu",
+            "Państwem",
+            "Państwa"
+          ],
+          "grammar_point": "pan-pani",
+          "explanation": "Komu? — celownik grupy: Państwu."
+        },
+        {
+          "id": "g1-6",
+          "text": "Nie ma ___ dziś w biurze? (kogo? — kobieta)",
+          "answer": "Pani",
+          "options": [
+            "Panią",
+            "Pani",
+            "Panem"
+          ],
+          "grammar_point": "pan-pani",
+          "explanation": "Nie ma kogo? — dopełniacz kobiety: Pani (taki sam jak mianownik)."
+        },
+        {
+          "id": "g1-7",
+          "text": "Czy ___ Państwo zarezerwować stolik?",
+          "answer": "chcieliby",
+          "options": [
+            "chcieliby",
+            "chciałby",
+            "chcielibyście"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Państwo = kilka osób, kobiety i mężczyźni: chcieliby (3 osoba l.mn.)."
+        },
+        {
+          "id": "g1-8",
+          "text": "Czy ___ Pani podać mi numer telefonu?",
+          "answer": "mogłaby",
+          "options": [
+            "mogłaby",
+            "mógłby",
+            "mogłabyś"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Do kobiety: mogłaby Pani (3 osoba, rodzaj żeński)."
+        }
+      ],
+      "part": 1
+    },
+    {
+      "block_id": "g2",
+      "exercise_type": "fill-in-blank",
+      "title": "2. Z „ty” na „Pan / Pani”",
+      "instruction": "Zmień zdanie na oficjalne. Wpisz czasownik w dobrej formie.",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "Masz czas jutro? → Czy ___ Pan czas jutro?",
+          "answer": "ma",
+          "grammar_point": "pan-pani",
+          "explanation": "Pan + 3 osoba: Pan ma."
+        },
+        {
+          "id": "g2-2",
+          "text": "Gdzie mieszkasz? → Gdzie ___ Pani?",
+          "answer": "mieszka",
+          "grammar_point": "pan-pani",
+          "explanation": "Pani + 3 osoba: Pani mieszka."
+        },
+        {
+          "id": "g2-3",
+          "text": "Możecie przyjść o dziesiątej? → Czy ___ Państwo przyjść o dziesiątej?",
+          "answer": "mogą",
+          "grammar_point": "pan-pani",
+          "explanation": "Państwo + 3 osoba l.mn.: Państwo mogą."
+        },
+        {
+          "id": "g2-4",
+          "text": "Zadzwonisz do mnie? → Czy ___ Pan do mnie?",
+          "answer": "zadzwoni",
+          "grammar_point": "pan-pani",
+          "explanation": "Pan + 3 osoba: zadzwoni."
+        },
+        {
+          "id": "g2-5",
+          "text": "Wiesz, gdzie jest sala? → Czy ___ Pani, gdzie jest sala?",
+          "answer": "wie",
+          "grammar_point": "pan-pani",
+          "explanation": "Wiedzieć: ona wie → Pani wie."
+        },
+        {
+          "id": "g2-6",
+          "text": "Mógłbyś otworzyć okno? → Czy ___ Pan otworzyć okno?",
+          "answer": "mógłby",
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Pan + tryb warunkowy: mógłby."
+        },
+        {
+          "id": "g2-7",
+          "text": "Pomożesz mi z formularzem? → Czy ___ mi Pani z formularzem?",
+          "answer": "pomoże",
+          "grammar_point": "pan-pani",
+          "explanation": "Pani + 3 osoba: pomoże."
+        },
+        {
+          "id": "g2-8",
+          "text": "Jesteście zadowoleni? → Czy ___ Państwo zadowoleni?",
+          "answer": "są",
+          "grammar_point": "pan-pani",
+          "explanation": "Państwo + 3 osoba l.mn.: są."
+        }
+      ],
+      "part": 1
+    },
+    {
+      "block_id": "g3",
+      "exercise_type": "sentence-building",
+      "title": "3. Popraw: Pan / Pani, nie „Wy”",
+      "instruction": "To e-maile i rozmowy z jedną osobą z biura. Napisz zdanie poprawnie.",
+      "items": [
+        {
+          "id": "g3-1",
+          "prompt": "Proszę Was o szybką odpowiedź. (do pana z administracji)",
+          "answer": "Proszę Pana o szybką odpowiedź.",
+          "grammar_point": "pan-pani",
+          "explanation": "Do jednego mężczyzny: Pana, nie „Was”.",
+          "accept": [
+            "O szybką odpowiedź proszę Pana."
+          ]
+        },
+        {
+          "id": "g3-2",
+          "prompt": "Czy możecie mi pomóc? (do pani w recepcji)",
+          "answer": "Czy może mi Pani pomóc?",
+          "accept": [
+            "Czy Pani może mi pomóc?",
+            "Czy może Pani mi pomóc?",
+            "Czy mogłaby mi Pani pomóc?",
+            "Czy mogłaby Pani mi pomóc?"
+          ],
+          "grammar_point": "pan-pani",
+          "explanation": "Do jednej kobiety: Pani + 3 osoba (może)."
+        },
+        {
+          "id": "g3-3",
+          "prompt": "Dziękuję Wam za informację. (do pani z banku)",
+          "answer": "Dziękuję Pani za informację.",
+          "grammar_point": "pan-pani",
+          "explanation": "Dziękuję komu? — Pani.",
+          "accept": [
+            "Pani dziękuję za informację.",
+            "Za informację dziękuję Pani."
+          ]
+        },
+        {
+          "id": "g3-4",
+          "prompt": "Kiedy możecie przyjść? (do hydraulika)",
+          "answer": "Kiedy może Pan przyjść?",
+          "accept": [
+            "Kiedy Pan może przyjść?"
+          ],
+          "grammar_point": "pan-pani",
+          "explanation": "Do jednego mężczyzny: Pan może."
+        }
+      ],
+      "part": 1
+    },
+    {
+      "block_id": "g4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Jak zacząć i jak skończyć?",
+      "instruction": "Wybierz zwrot, który pasuje do sytuacji.",
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "E-mail do pana z administracji: „___ Panie,”",
+          "answer": "Szanowny",
+          "options": [
+            "Szanowny",
+            "Szanowna",
+            "Szanowni"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Do mężczyzny: Szanowny Panie."
+        },
+        {
+          "id": "g4-2",
+          "text": "E-mail do pani doktor: „___”",
+          "answer": "Szanowna Pani Doktor,",
+          "options": [
+            "Szanowna Pani Nowicka,",
+            "Droga Pani Doktor!",
+            "Szanowna Pani Doktor,"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Tytuł tak, nazwisko nie: Szanowna Pani Doktor."
+        },
+        {
+          "id": "g4-3",
+          "text": "E-mail do hotelu (nie wiesz, kto przeczyta): „___”",
+          "answer": "Szanowni Państwo,",
+          "options": [
+            "Cześć,",
+            "Szanowni Państwo,",
+            "Szanowny Panie,"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Do firmy albo kilku osób: Szanowni Państwo."
+        },
+        {
+          "id": "g4-4",
+          "text": "„Piszę ___ rezerwacji pokoju.”",
+          "answer": "w sprawie",
+          "options": [
+            "o sprawie",
+            "na temat o",
+            "w sprawie"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Piszę w sprawie + dopełniacz."
+        },
+        {
+          "id": "g4-5",
+          "text": "„W nawiązaniu do naszej ___ przesyłam dokumenty.”",
+          "answer": "rozmowy",
+          "options": [
+            "rozmowę",
+            "rozmowy",
+            "rozmowa"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "W nawiązaniu do + dopełniacz: do rozmowy."
+        },
+        {
+          "id": "g4-6",
+          "text": "„Z góry dziękuję za ___.”",
+          "answer": "odpowiedź",
+          "options": [
+            "odpowiedź",
+            "odpowiedzią",
+            "odpowiedzi"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Dziękuję za + biernik: za odpowiedź (biernik = mianownik)."
+        },
+        {
+          "id": "g4-7",
+          "text": "Oficjalny koniec e-maila: „___”",
+          "answer": "Z poważaniem",
+          "options": [
+            "Do zobaczenia!",
+            "Z poważaniem,",
+            "Z poważaniem"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Po „Z poważaniem” nie stawiamy przecinka."
+        },
+        {
+          "id": "g4-8",
+          "text": "Półoficjalny koniec (do znanej pani z biura): „___”",
+          "answer": "Pozdrawiam serdecznie",
+          "options": [
+            "Trzymaj się",
+            "Pozdrawiam serdecznie",
+            "Całuję"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Półoficjalnie: Pozdrawiam (serdecznie)."
+        }
+      ],
+      "part": 1
+    },
+    {
+      "block_id": "g5",
+      "exercise_type": "cloze-text",
+      "title": "5. E-mail do hotelu",
+      "instruction": "Wybierz brakujący zwrot.",
+      "text": "{g5-1}\n\n{g5-2} rezerwacji na piętnastego czerwca. Chciałbym zmienić termin na szesnastego czerwca, bo piętnastego mam ważne spotkanie.\n\n{g5-3} o informację, czy jest wolny pokój dla dwóch osób. {g5-4} za szybką odpowiedź.\n\n{g5-5}\n{g5-6}",
+      "items": [
+        {
+          "id": "g5-1",
+          "answer": "Szanowni Państwo,",
+          "options": [
+            "Szanowni Państwo,",
+            "Szanowni Państwo.",
+            "Cześć wszystkim,"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Do hotelu: Szanowni Państwo + przecinek."
+        },
+        {
+          "id": "g5-2",
+          "answer": "piszę w sprawie",
+          "options": [
+            "piszę o sprawie",
+            "Piszę w sprawie",
+            "piszę w sprawie"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Po przecinku w nagłówku zaczynamy małą literą: piszę w sprawie…"
+        },
+        {
+          "id": "g5-3",
+          "answer": "Uprzejmie proszę",
+          "options": [
+            "Uprzejmie dziękuję",
+            "Uprzejmie proszę",
+            "Uprzejmie pytam"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Proszę o + biernik: proszę o informację."
+        },
+        {
+          "id": "g5-4",
+          "answer": "Z góry dziękuję",
+          "options": [
+            "Z góry dziękuję",
+            "Od góry dziękuję",
+            "Na górze dziękuję"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Stały zwrot: Z góry dziękuję."
+        },
+        {
+          "id": "g5-5",
+          "answer": "Z poważaniem",
+          "options": [
+            "Z poważaniem!",
+            "Z poważaniem",
+            "Z poważaniem,"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Bez znaku po „Z poważaniem”."
+        },
+        {
+          "id": "g5-6",
+          "answer": "Marek Lis",
+          "options": [
+            "Marek Lis",
+            "Buziaki, Marek",
+            "Twój Marek"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Na końcu: imię i nazwisko."
+        }
+      ],
+      "part": 1
+    },
+    {
+      "block_id": "g6",
+      "exercise_type": "sentence-building",
+      "title": "6. Popraw nagłówek",
+      "instruction": "Napisz nagłówek poprawnie.",
+      "items": [
+        {
+          "id": "g6-1",
+          "prompt": "Szanowny Panie Wójcik,",
+          "answer": "Szanowny Panie,",
+          "grammar_point": "rejestr-formalny",
+          "explanation": "W nagłówku nie piszemy nazwiska."
+        },
+        {
+          "id": "g6-2",
+          "prompt": "Szanowna Pani Kowalska,",
+          "answer": "Szanowna Pani,",
+          "grammar_point": "rejestr-formalny",
+          "explanation": "W nagłówku nie piszemy nazwiska."
+        },
+        {
+          "id": "g6-3",
+          "prompt": "Szanowny Panie Doktorze Nowak,",
+          "answer": "Szanowny Panie Doktorze,",
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Tytuł tak, nazwisko nie.",
+          "accept": [
+            "Szanowny Panie Doktorze"
+          ]
+        }
+      ],
+      "part": 1
+    },
+    {
+      "block_id": "g7",
+      "exercise_type": "fill-in-blank",
+      "title": "7. Proszę o… — biernik",
+      "instruction": "Wpisz słowo z nawiasu w bierniku.",
+      "items": [
+        {
+          "id": "g7-1",
+          "text": "Uprzejmie proszę o ___. (informacja)",
+          "answer": "informację",
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Ż. -a → -ę: informację."
+        },
+        {
+          "id": "g7-2",
+          "text": "Proszę o szybką ___. (naprawa)",
+          "answer": "naprawę",
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Szybka naprawa → o szybką naprawę."
+        },
+        {
+          "id": "g7-3",
+          "text": "Proszę o ___ do piątku. (odpowiedź)",
+          "answer": "odpowiedź",
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Ż. na spółgłoskę: biernik = mianownik."
+        },
+        {
+          "id": "g7-4",
+          "text": "Czy mogę prosić o ___ pieniędzy? (zwrot)",
+          "answer": "zwrot",
+          "grammar_point": "rejestr-formalny",
+          "explanation": "M. rzecz: biernik = mianownik."
+        },
+        {
+          "id": "g7-5",
+          "text": "Zwracam się z prośbą o ___ terminu. (zmiana)",
+          "answer": "zmianę",
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Zmiana → o zmianę."
+        },
+        {
+          "id": "g7-6",
+          "text": "Proszę o ___ z hydraulikiem. (kontakt)",
+          "answer": "kontakt",
+          "grammar_point": "rejestr-formalny",
+          "explanation": "M. rzecz: kontakt."
+        },
+        {
+          "id": "g7-7",
+          "text": "Bardzo proszę o ___ rachunku. (kopia)",
+          "answer": "kopię",
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Kopia → o kopię."
+        },
+        {
+          "id": "g7-8",
+          "text": "Proszę o ___ na pytanie. (szybka odpowiedź)",
+          "answer": "szybką odpowiedź",
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Przymiotnik ż. w bierniku: szybką."
+        }
+      ],
+      "part": 1
+    },
+    {
+      "block_id": "g8",
+      "exercise_type": "sentence-building",
+      "title": "8. Ułóż oficjalną prośbę",
+      "instruction": "Ułóż zdanie ze słów. Pierwsza fiszka — z małej litery.",
+      "items": [
+        {
+          "id": "g8-1",
+          "words": [
+            "czy",
+            "mógłby",
+            "pan",
+            "zadzwonić",
+            "do",
+            "mnie",
+            "jutro"
+          ],
+          "answer": "Czy mógłby Pan zadzwonić do mnie jutro?",
+          "accept": [
+            "Czy mógłby Pan jutro do mnie zadzwonić?",
+            "Czy mógłby Pan jutro zadzwonić do mnie?",
+            "Czy mógłby Pan zadzwonić jutro do mnie?"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Czy mógłby Pan + bezokolicznik."
+        },
+        {
+          "id": "g8-2",
+          "words": [
+            "uprzejmie",
+            "proszę",
+            "o",
+            "pilną",
+            "naprawę",
+            "windy"
+          ],
+          "answer": "Uprzejmie proszę o pilną naprawę windy.",
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Proszę o + biernik: o pilną naprawę.",
+          "accept": [
+            "Proszę uprzejmie o pilną naprawę windy."
+          ]
+        },
+        {
+          "id": "g8-3",
+          "words": [
+            "chciałabym",
+            "zapytać",
+            "czy",
+            "czynsz",
+            "będzie",
+            "niższy"
+          ],
+          "answer": "Chciałabym zapytać, czy czynsz będzie niższy.",
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Chciałabym zapytać, czy…",
+          "accept": [
+            "Chciałabym zapytać, czy czynsz będzie niższy"
+          ]
+        },
+        {
+          "id": "g8-4",
+          "words": [
+            "niestety",
+            "hydraulik",
+            "nie",
+            "przyszedł",
+            "w",
+            "środę"
+          ],
+          "answer": "Niestety hydraulik nie przyszedł w środę.",
+          "accept": [
+            "Niestety w środę hydraulik nie przyszedł.",
+            "Niestety, hydraulik nie przyszedł w środę."
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Skargę zaczynamy grzecznie: Niestety…"
+        },
+        {
+          "id": "g8-5",
+          "words": [
+            "czy",
+            "mogłaby",
+            "pani",
+            "przesłać",
+            "mi",
+            "fakturę"
+          ],
+          "answer": "Czy mogłaby Pani przesłać mi fakturę?",
+          "accept": [
+            "Czy mogłaby mi Pani przesłać fakturę?"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Do kobiety: mogłaby Pani."
+        },
+        {
+          "id": "g8-6",
+          "words": [
+            "piszę",
+            "w",
+            "sprawie",
+            "hałasu",
+            "w",
+            "nocy"
+          ],
+          "answer": "Piszę w sprawie hałasu w nocy.",
+          "grammar_point": "rejestr-formalny",
+          "explanation": "W sprawie + dopełniacz: hałasu.",
+          "accept": [
+            "W sprawie hałasu w nocy piszę."
+          ]
+        }
+      ],
+      "part": 1
+    },
+    {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem: Pan / Pani, nagłówek, prośba. Wybierz dobrą formę.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Dzień dobry, czy mogę rozmawiać z ___ Wójcikiem?",
+          "answer": "panem",
+          "options": [
+            "panem",
+            "panu",
+            "pan"
+          ],
+          "grammar_point": "pan-pani",
+          "explanation": "Z kim? — z panem (narzędnik). Porcja 1."
+        },
+        {
+          "id": "gz-2",
+          "text": "Szanowna ___,",
+          "answer": "Pani",
+          "options": [
+            "Pani",
+            "Panią",
+            "Pani Kowalska"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Nagłówek do kobiety: Szanowna Pani. Porcja 2."
+        },
+        {
+          "id": "gz-3",
+          "text": "Proszę o ___ rachunku do piątku.",
+          "answer": "kopię",
+          "options": [
+            "kopia",
+            "kopii",
+            "kopię"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Proszę o + biernik. Porcja 3."
+        },
+        {
+          "id": "gz-4",
+          "text": "Czy Państwo ___ jutro w biurze?",
+          "answer": "będą",
+          "options": [
+            "będą",
+            "będziecie",
+            "będzie"
+          ],
+          "grammar_point": "pan-pani",
+          "explanation": "Państwo + 3 osoba l.mn. Porcja 1."
+        },
+        {
+          "id": "gz-5",
+          "text": "Piszę w sprawie ___ w mieszkaniu.",
+          "answer": "awarii",
+          "options": [
+            "awaria",
+            "awarię",
+            "awarii"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "W sprawie + dopełniacz. Porcja 2."
+        },
+        {
+          "id": "gz-6",
+          "text": "Czy ___ Pan sprawdzić tę fakturę?",
+          "answer": "mógłby",
+          "options": [
+            "mogłaby",
+            "mógłby",
+            "mógłbyś"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Do mężczyzny: mógłby Pan. Porcja 3."
+        },
+        {
+          "id": "gz-7",
+          "text": "Z góry ___ za pomoc.",
+          "answer": "dziękuję",
+          "options": [
+            "dziękujesz",
+            "dzięki",
+            "dziękuję"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Oficjalnie: Z góry dziękuję. Porcja 2."
+        },
+        {
+          "id": "gz-8",
+          "text": "Bardzo dziękuję ___ za szybką odpowiedź. (do kobiety)",
+          "answer": "Pani",
+          "options": [
+            "Pani",
+            "Państwa",
+            "Panią"
+          ],
+          "grammar_point": "pan-pani",
+          "explanation": "Komu? — Pani. Porcja 1."
+        },
+        {
+          "id": "gz-9",
+          "text": "Uprzejmie proszę o ___ terminu wizyty.",
+          "answer": "zmianę",
+          "options": [
+            "zmiany",
+            "zmiana",
+            "zmianę"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Proszę o + biernik: zmianę. Porcja 3."
+        },
+        {
+          "id": "gz-10",
+          "text": "Na końcu oficjalnego e-maila piszemy: „Z ___”",
+          "answer": "poważaniem",
+          "options": [
+            "poważanie",
+            "poważaniem",
+            "pozdrowieniem"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Z poważaniem — bez przecinka. Porcja 2."
+        }
+      ],
+      "part": 1
+    },
+    {
+      "block_id": "el1",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 1 — rozmowa",
+      "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
+      "text": "Pan Wójcik: Administracja, Krzysztof Wójcik, słucham.\n\nOlena: {el1-1}\n\nPan Wójcik: Rozumiem. {el1-2}\n\nOlena: Ulica Miodowa czternaście, mieszkanie numer sześć. {el1-3}\n\nPan Wójcik: {el1-4} Hydraulik był chory. Może przyjść jutro o dziewiątej.\n\nOlena: {el1-5} Jestem w pracy od ósmej. Czy hydraulik może przyjść w sobotę?\n\nPan Wójcik: Tak, w sobotę o dziesiątej. {el1-6}\n\nOlena: Świetnie, dziękuję. {el1-7}\n\nPan Wójcik: Oczywiście.\n\nOlena: Czy w tym miesiącu czynsz będzie niższy?\n\nPan Wójcik: Tak, zmniejszymy go o pięćdziesiąt złotych. Do widzenia!\n\nOlena: {el1-8}",
+      "bank": [
+        "a) Bardzo przepraszam za kłopot.",
+        "b) Do widzenia, życzę miłego dnia!",
+        "c) Jutro rano niestety nie mogę.",
+        "d) Czy mógłby Pan przyjść jutro rano?",
+        "e) Od poniedziałku nie mam ciepłej wody.",
+        "f) Proszę zadzwonić do hydraulika.",
+        "g) Dzień dobry, dzwonię w sprawie awarii.",
+        "h) Jaki jest Pani adres?",
+        "i) Czy mogę jeszcze o coś zapytać?",
+        "j) W takim razie zapisuję Panią na sobotę."
+      ],
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "g) Dzień dobry, dzwonię w sprawie awarii.",
+          "options": [
+            "a) Bardzo przepraszam za kłopot.",
+            "b) Do widzenia, życzę miłego dnia!",
+            "c) Jutro rano niestety nie mogę.",
+            "d) Czy mógłby Pan przyjść jutro rano?",
+            "e) Od poniedziałku nie mam ciepłej wody.",
+            "f) Proszę zadzwonić do hydraulika.",
+            "g) Dzień dobry, dzwonię w sprawie awarii.",
+            "h) Jaki jest Pani adres?",
+            "i) Czy mogę jeszcze o coś zapytać?",
+            "j) W takim razie zapisuję Panią na sobotę."
+          ],
+          "explanation": "Olena zaczyna rozmowę i mówi, po co dzwoni.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-2",
+          "answer": "h) Jaki jest Pani adres?",
+          "options": [
+            "a) Bardzo przepraszam za kłopot.",
+            "b) Do widzenia, życzę miłego dnia!",
+            "c) Jutro rano niestety nie mogę.",
+            "d) Czy mógłby Pan przyjść jutro rano?",
+            "e) Od poniedziałku nie mam ciepłej wody.",
+            "f) Proszę zadzwonić do hydraulika.",
+            "g) Dzień dobry, dzwonię w sprawie awarii.",
+            "h) Jaki jest Pani adres?",
+            "i) Czy mogę jeszcze o coś zapytać?",
+            "j) W takim razie zapisuję Panią na sobotę."
+          ],
+          "explanation": "Pan Wójcik pyta o adres — Olena odpowiada „Ulica Miodowa…”.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-3",
+          "answer": "e) Od poniedziałku nie mam ciepłej wody.",
+          "options": [
+            "a) Bardzo przepraszam za kłopot.",
+            "b) Do widzenia, życzę miłego dnia!",
+            "c) Jutro rano niestety nie mogę.",
+            "d) Czy mógłby Pan przyjść jutro rano?",
+            "e) Od poniedziałku nie mam ciepłej wody.",
+            "f) Proszę zadzwonić do hydraulika.",
+            "g) Dzień dobry, dzwonię w sprawie awarii.",
+            "h) Jaki jest Pani adres?",
+            "i) Czy mogę jeszcze o coś zapytać?",
+            "j) W takim razie zapisuję Panią na sobotę."
+          ],
+          "explanation": "Olena opisuje problem po adresie.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-4",
+          "answer": "a) Bardzo przepraszam za kłopot.",
+          "options": [
+            "a) Bardzo przepraszam za kłopot.",
+            "b) Do widzenia, życzę miłego dnia!",
+            "c) Jutro rano niestety nie mogę.",
+            "d) Czy mógłby Pan przyjść jutro rano?",
+            "e) Od poniedziałku nie mam ciepłej wody.",
+            "f) Proszę zadzwonić do hydraulika.",
+            "g) Dzień dobry, dzwonię w sprawie awarii.",
+            "h) Jaki jest Pani adres?",
+            "i) Czy mogę jeszcze o coś zapytać?",
+            "j) W takim razie zapisuję Panią na sobotę."
+          ],
+          "explanation": "Pan Wójcik przeprasza i tłumaczy, że hydraulik był chory.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-5",
+          "answer": "c) Jutro rano niestety nie mogę.",
+          "options": [
+            "a) Bardzo przepraszam za kłopot.",
+            "b) Do widzenia, życzę miłego dnia!",
+            "c) Jutro rano niestety nie mogę.",
+            "d) Czy mógłby Pan przyjść jutro rano?",
+            "e) Od poniedziałku nie mam ciepłej wody.",
+            "f) Proszę zadzwonić do hydraulika.",
+            "g) Dzień dobry, dzwonię w sprawie awarii.",
+            "h) Jaki jest Pani adres?",
+            "i) Czy mogę jeszcze o coś zapytać?",
+            "j) W takim razie zapisuję Panią na sobotę."
+          ],
+          "explanation": "Olena odmawia: jest w pracy od ósmej, więc „jutro rano nie mogę”.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-6",
+          "answer": "j) W takim razie zapisuję Panią na sobotę.",
+          "options": [
+            "a) Bardzo przepraszam za kłopot.",
+            "b) Do widzenia, życzę miłego dnia!",
+            "c) Jutro rano niestety nie mogę.",
+            "d) Czy mógłby Pan przyjść jutro rano?",
+            "e) Od poniedziałku nie mam ciepłej wody.",
+            "f) Proszę zadzwonić do hydraulika.",
+            "g) Dzień dobry, dzwonię w sprawie awarii.",
+            "h) Jaki jest Pani adres?",
+            "i) Czy mogę jeszcze o coś zapytać?",
+            "j) W takim razie zapisuję Panią na sobotę."
+          ],
+          "explanation": "Pan Wójcik potwierdza nowy termin: zapisuje Olenę na sobotę.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-7",
+          "answer": "i) Czy mogę jeszcze o coś zapytać?",
+          "options": [
+            "a) Bardzo przepraszam za kłopot.",
+            "b) Do widzenia, życzę miłego dnia!",
+            "c) Jutro rano niestety nie mogę.",
+            "d) Czy mógłby Pan przyjść jutro rano?",
+            "e) Od poniedziałku nie mam ciepłej wody.",
+            "f) Proszę zadzwonić do hydraulika.",
+            "g) Dzień dobry, dzwonię w sprawie awarii.",
+            "h) Jaki jest Pani adres?",
+            "i) Czy mogę jeszcze o coś zapytać?",
+            "j) W takim razie zapisuję Panią na sobotę."
+          ],
+          "explanation": "Odpowiedź „Oczywiście” i pytanie o czynsz pokazują, że Olena prosiła o jeszcze jedno pytanie.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-8",
+          "answer": "b) Do widzenia, życzę miłego dnia!",
+          "options": [
+            "a) Bardzo przepraszam za kłopot.",
+            "b) Do widzenia, życzę miłego dnia!",
+            "c) Jutro rano niestety nie mogę.",
+            "d) Czy mógłby Pan przyjść jutro rano?",
+            "e) Od poniedziałku nie mam ciepłej wody.",
+            "f) Proszę zadzwonić do hydraulika.",
+            "g) Dzień dobry, dzwonię w sprawie awarii.",
+            "h) Jaki jest Pani adres?",
+            "i) Czy mogę jeszcze o coś zapytać?",
+            "j) W takim razie zapisuję Panią na sobotę."
+          ],
+          "explanation": "Na koniec Olena żegna się grzecznie.",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "part": 2,
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 2 — e-mail",
+      "instruction": "Przeczytaj e-mail. W każdą lukę (1–10) wstaw właściwe słowo lub wyrażenie: a, b albo c.",
+      "text": "{el2-1} Pani,\n\npiszę {el2-2} zamówienia numer 4512. Dwa tygodnie temu zamówiłam w Państwa sklepie niebieską lampę. Niestety lampa, {el2-3} dostałam wczoraj, jest zielona, a nie niebieska.\n\nUprzejmie proszę o {el2-4} lampy na niebieską. Czy mogłaby Pani {el2-5}, kiedy kurier odbierze zieloną lampę? Jestem w domu {el2-6} siedemnastej. Lampę mogę też odesłać sama, {el2-7} nie wiem, ile kosztuje przesyłka.\n\n{el2-8} za pomoc i {el2-9} na odpowiedź.\n\n{el2-10}\nOlena Kowalenko",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "a) Szanowna",
+          "options": [
+            "a) Szanowna",
+            "b) Szanowny",
+            "c) Szanowni"
+          ],
+          "explanation": "Do kobiety: Szanowna Pani.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-2",
+          "answer": "b) w sprawie",
+          "options": [
+            "c) na sprawę",
+            "b) w sprawie",
+            "a) w sprawach"
+          ],
+          "explanation": "Piszę w sprawie + dopełniacz.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-3",
+          "answer": "b) którą",
+          "options": [
+            "c) które",
+            "a) która",
+            "b) którą"
+          ],
+          "explanation": "Lampa (ż.), dostałam co? — biernik: którą.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-4",
+          "answer": "c) wymianę",
+          "options": [
+            "a) wymiana",
+            "c) wymianę",
+            "b) wymiany"
+          ],
+          "explanation": "Proszę o + biernik: wymianę.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-5",
+          "answer": "a) napisać",
+          "options": [
+            "b) napisała",
+            "c) napiszesz",
+            "a) napisać"
+          ],
+          "explanation": "Mogłaby Pani + bezokolicznik.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-6",
+          "answer": "a) po",
+          "options": [
+            "c) za",
+            "a) po",
+            "b) od"
+          ],
+          "explanation": "Po + godzina: po siedemnastej.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-7",
+          "answer": "a) ale",
+          "options": [
+            "a) ale",
+            "c) żeby",
+            "b) więc"
+          ],
+          "explanation": "Kontrast: mogę sama, ale nie wiem…",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-8",
+          "answer": "a) Z góry dziękuję",
+          "options": [
+            "a) Z góry dziękuję",
+            "b) Na górze dziękuję",
+            "c) Do góry dziękuję"
+          ],
+          "explanation": "Stały zwrot: Z góry dziękuję.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-9",
+          "answer": "a) czekam",
+          "options": [
+            "b) czekała",
+            "c) poczekasz",
+            "a) czekam"
+          ],
+          "explanation": "Czekam na odpowiedź — teraz, ja.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-10",
+          "answer": "c) Z poważaniem",
+          "options": [
+            "c) Z poważaniem",
+            "b) Buziaki",
+            "a) Pozdrowienia!"
+          ],
+          "explanation": "Oficjalne zakończenie: Z poważaniem.",
+          "grammar_point": "rejestr-formalny"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "lesson_id": "pl-a2-84-formalny-e-mail",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: oficjalnie",
+  "instruction": "Odwróć kartę, przeczytaj sytuację i odegraj rozmowę.",
+  "estimated_minutes": 16,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Telefon do administracji",
+      "back_scenario": "W Twoim bloku od trzech dni nie działa winda. Dzwonisz do administracji. Najpierw przeczytajcie w rolach rozmowę pani Marii i pana Jana, potem odegraj swoją: inny problem, inny termin.",
+      "back_checklist": [
+        "Przywitaj się i powiedz, w jakiej sprawie dzwonisz.",
+        "Opisz problem: od kiedy i co nie działa.",
+        "Poproś grzecznie o naprawę: Czy mógłby Pan…?",
+        "Umów termin albo zaproponuj inny.",
+        "Podziękuj i pożegnaj się oficjalnie."
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "pan Jan",
+          "voice": "pl-PL-male",
+          "line": "Administracja, Jan Kos, słucham."
+        },
+        {
+          "speaker": "pani Maria",
+          "voice": "pl-PL-female",
+          "line": "Dzień dobry, dzwonię w sprawie światła na klatce schodowej."
+        },
+        {
+          "speaker": "pan Jan",
+          "voice": "pl-PL-male",
+          "line": "Dzień dobry. Co się stało?"
+        },
+        {
+          "speaker": "pani Maria",
+          "voice": "pl-PL-female",
+          "line": "Od soboty na trzecim piętrze nie ma światła. Wieczorem jest zupełnie ciemno."
+        },
+        {
+          "speaker": "pan Jan",
+          "voice": "pl-PL-male",
+          "line": "Przepraszam za kłopot. Jaki jest Pani adres?"
+        },
+        {
+          "speaker": "pani Maria",
+          "voice": "pl-PL-female",
+          "line": "Ulica Lipowa siedem. Czy mógłby Pan przysłać elektryka jeszcze dziś?"
+        },
+        {
+          "speaker": "pan Jan",
+          "voice": "pl-PL-male",
+          "line": "Dziś niestety nie, ale jutro przed południem na pewno."
+        },
+        {
+          "speaker": "pani Maria",
+          "voice": "pl-PL-female",
+          "line": "Dobrze. Czy mógłby Pan do mnie zadzwonić, kiedy elektryk skończy?"
+        },
+        {
+          "speaker": "pan Jan",
+          "voice": "pl-PL-male",
+          "line": "Oczywiście. Poinformuję Panią."
+        },
+        {
+          "speaker": "pani Maria",
+          "voice": "pl-PL-female",
+          "line": "Bardzo dziękuję. Do widzenia!"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Ty czy Pan? Dwie wiadomości",
+      "back_scenario": "Zgubiłeś / zgubiłaś w pociągu torbę. Najpierw powiedz na głos krótką wiadomość do przyjaciela (na „ty”). Potem powiedz to samo jako oficjalny e-mail do biura rzeczy znalezionych (na „Pan / Pani”). Nauczyciel słucha i pyta, co się zmieniło.",
+      "back_checklist": [
+        "Wiadomość 1: Cześć…, wyobraź sobie… · Pomożesz mi…?",
+        "Wiadomość 2: Szanowni Państwo, piszę w sprawie…",
+        "Opisz torbę: jaka jest, co jest w środku.",
+        "Poproś: Uprzejmie proszę o informację, czy… · Czy mogliby Państwo…?",
+        "Zakończ: Z góry dziękuję. Z poważaniem…"
+      ]
+    }
+  ]
+}
