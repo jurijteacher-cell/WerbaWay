@@ -115,6 +115,6 @@ teacherOf: pl-b1-group-28-pogoda
 
 ## 🖼️ Фото
 
-- **Обкладинка:** Michael Niessl / Unsplash (засніжене село).
+- **Обкладинка:** Michael Niessl / Unsplash (засніжені гори й хатинки на заході сонця).
 - **У тексті 1:** Kotryna Juskaite / Unsplash (будинок під снігом біля лісу — Залесся).
 - **У тексті 2:** FELIXFELIX FELIX / Unsplash (засніжений парк із лавками).
