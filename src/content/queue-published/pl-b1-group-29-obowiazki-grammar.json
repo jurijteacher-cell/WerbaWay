@@ -1,0 +1,1176 @@
+{
+  "lesson_id": "pl-b1-group-29-obowiazki",
+  "exercise_type": "mixed",
+  "title": "Ćwiczenia: obowiązki domowe, zaimki nieokreślone i partykuły",
+  "instruction": "Ćwiczenia do tekstu, słownictwa i gramatyki lekcji 29.",
+  "estimated_minutes": 95,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "t1 · Kolejność wydarzeń w tekście",
+      "instruction": "Ułóż zdania w takiej kolejności, w jakiej pojawiają się w tekście.",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Olena wiesza na lodówce kartkę z napisem „Strajk”.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Rodzina siada przy stole i pisze grafik obowiązków.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Maksym myje podłogę byle jak i biegnie na trening.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "Taras dopiero w niedzielę wieczorem prasuje koszule.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "Babcia Hanna przez telefon opowiada, jak było kiedyś.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "prompt": "Bartek skarży się, że jego współlokator zostawia naczynia w zlewie.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "t2 · Luki w streszczeniu",
+      "instruction": "Uzupełnij streszczenie tekstu. Wybierz właściwą formę albo słowo.",
+      "text": "W poniedziałek Olena powiesiła na lodówce kartkę „Strajk”, bo miała {t2-1} bałaganu. Wieczorem {t2-2} usiedli przy stole i ułożyli grafik. Maksym umył podłogę {t2-3} i pobiegł na trening. Taras powiedział: „{t2-4} zawsze odkurzam!”, ale Olena przypomniała, że ostatnio odkurzał w październiku. Babcia stwierdziła, że kiedyś {t2-5} robiły kobiety. Bartek pisał, że jego współlokator Filip nigdy {t2-6} nie zmywa. Taras zabrał się do prasowania {t2-7} w niedzielę wieczorem. Na koniec Olena przyznała, że strajk {t2-8} się udał.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "dość",
+          "options": [
+            "dość",
+            "mało",
+            "dosyć się"
+          ],
+          "hint": "(mieć …)",
+          "explanation": "Mieć dość — nie chcieć dłużej czegoś znosić.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "t2-2",
+          "answer": "wszyscy",
+          "options": [
+            "wszyscy",
+            "wszystkie",
+            "wszystko"
+          ],
+          "hint": "(zaimek)",
+          "explanation": "Cała rodzina, ludzie — męskoosobowe: wszyscy.",
+          "grammar_point": "zaimki-nieokreslone"
+        },
+        {
+          "id": "t2-3",
+          "answer": "byle jak",
+          "options": [
+            "jakoś",
+            "byle jak",
+            "jakkolwiek"
+          ],
+          "hint": "(jak?)",
+          "explanation": "Niestarannie — byle jak.",
+          "grammar_point": "zaimki-nieokreslone"
+        },
+        {
+          "id": "t2-4",
+          "answer": "Przecież",
+          "options": [
+            "Nawet",
+            "Chyba",
+            "Przecież"
+          ],
+          "hint": "(partykuła)",
+          "explanation": "Coś oczywistego, z wyrzutem: przecież.",
+          "grammar_point": "partykuly"
+        },
+        {
+          "id": "t2-5",
+          "answer": "wszystko",
+          "options": [
+            "każdy",
+            "wszystko",
+            "wszyscy"
+          ],
+          "hint": "(zaimek)",
+          "explanation": "Wszystkie prace — wszystko.",
+          "grammar_point": "zaimki-nieokreslone"
+        },
+        {
+          "id": "t2-6",
+          "answer": "nic",
+          "options": [
+            "nic",
+            "coś",
+            "cokolwiek"
+          ],
+          "hint": "(zaimek)",
+          "explanation": "Nigdy + nie + nic: podwójne zaprzeczenie.",
+          "grammar_point": "negacja-podwojna"
+        },
+        {
+          "id": "t2-7",
+          "answer": "dopiero",
+          "options": [
+            "tylko",
+            "już",
+            "dopiero"
+          ],
+          "hint": "(partykuła)",
+          "explanation": "Później, niż się spodziewano: dopiero.",
+          "grammar_point": "partykuly"
+        },
+        {
+          "id": "t2-8",
+          "answer": "chyba",
+          "options": [
+            "przecież",
+            "aż",
+            "chyba"
+          ],
+          "hint": "(partykuła)",
+          "explanation": "Przypuszczenie, niepewność: chyba.",
+          "grammar_point": "partykuly"
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "part": 1,
+      "exercise_type": "matching",
+      "title": "g1 · Połącz słowo z opisem",
+      "instruction": "Połącz słowo z jego znaczeniem.",
+      "items": [
+        {
+          "id": "g1-1",
+          "left": "bałaganiarz",
+          "right": "ktoś, kto nie sprząta po sobie",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-2",
+          "left": "wymówka",
+          "right": "wymyślony powód, żeby czegoś nie zrobić",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-3",
+          "left": "na zmianę",
+          "right": "raz jedna osoba, raz druga",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-4",
+          "left": "wyręczać",
+          "right": "robić coś za kogoś",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-5",
+          "left": "ustąpić",
+          "right": "zrezygnować ze swojego zdania",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-6",
+          "left": "grafik",
+          "right": "plan, kto i kiedy coś robi",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-7",
+          "left": "mieć pretensje",
+          "right": "mieć do kogoś żal",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-8",
+          "left": "resztki",
+          "right": "to, co zostało z jedzenia",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "g2 · Ktoś, coś, jakiś, gdzieś",
+      "instruction": "Wybierz właściwy zaimek w dobrej formie.",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "___ zostawił brudne skarpetki w łazience!",
+          "answer": "Ktoś",
+          "options": [
+            "Kogoś",
+            "Ktoś",
+            "Coś"
+          ],
+          "explanation": "Nieznana osoba, mianownik: ktoś.",
+          "grammar_point": "zaimki-nieokreslone"
+        },
+        {
+          "id": "g2-2",
+          "text": "Słyszę ___ w kuchni — chyba kot.",
+          "answer": "coś",
+          "options": [
+            "ktoś",
+            "czegoś",
+            "coś"
+          ],
+          "explanation": "Nieznana rzecz, biernik = mianownik: coś.",
+          "grammar_point": "zaimki-nieokreslone"
+        },
+        {
+          "id": "g2-3",
+          "text": "Szukam ___, kto pomoże mi przy przeprowadzce.",
+          "answer": "kogoś",
+          "options": [
+            "ktoś",
+            "kogoś",
+            "komuś"
+          ],
+          "explanation": "Szukać + dopełniacz: kogoś.",
+          "grammar_point": "zaimki-nieokreslone"
+        },
+        {
+          "id": "g2-4",
+          "text": "Kupiłam ___ nowy płyn do naczyń, ale nie pamiętam marki.",
+          "answer": "jakiś",
+          "options": [
+            "jakieś",
+            "jakaś",
+            "jakiś"
+          ],
+          "explanation": "Płyn — rodzaj męski: jakiś.",
+          "grammar_point": "zaimki-nieokreslone"
+        },
+        {
+          "id": "g2-5",
+          "text": "Klucze muszą być ___ w przedpokoju.",
+          "answer": "gdzieś",
+          "options": [
+            "kiedyś",
+            "jakoś",
+            "gdzieś"
+          ],
+          "explanation": "Nieznane miejsce: gdzieś.",
+          "grammar_point": "zaimki-nieokreslone"
+        },
+        {
+          "id": "g2-6",
+          "text": "___ musimy kupić nową pralkę.",
+          "answer": "Kiedyś",
+          "options": [
+            "Jakoś",
+            "Kiedyś",
+            "Gdzieś"
+          ],
+          "explanation": "Nieokreślony czas w przyszłości: kiedyś.",
+          "grammar_point": "zaimki-nieokreslone"
+        },
+        {
+          "id": "g2-7",
+          "text": "Nie martw się, ___ to posprzątamy.",
+          "answer": "jakoś",
+          "options": [
+            "jakoś",
+            "gdzieś",
+            "jakiś"
+          ],
+          "explanation": "Nieokreślony sposób: jakoś.",
+          "grammar_point": "zaimki-nieokreslone"
+        },
+        {
+          "id": "g2-8",
+          "text": "Daj to ___ z sąsiadów, może się przyda.",
+          "answer": "komuś",
+          "options": [
+            "ktoś",
+            "kogoś",
+            "komuś"
+          ],
+          "explanation": "Dać + celownik: komuś.",
+          "grammar_point": "zaimki-nieokreslone"
+        },
+        {
+          "id": "g2-9",
+          "text": "Myślę o ___ ważnym, nie przeszkadzaj.",
+          "answer": "czymś",
+          "options": [
+            "czymś",
+            "coś",
+            "czegoś"
+          ],
+          "explanation": "Myśleć o + miejscownik: czymś.",
+          "grammar_point": "zaimki-nieokreslone"
+        },
+        {
+          "id": "g2-10",
+          "text": "Na stole leży ___ list, nie wiem czyj.",
+          "answer": "czyjś",
+          "options": [
+            "czyja",
+            "czyjś",
+            "jakiś"
+          ],
+          "explanation": "Nieznany właściciel: czyjś.",
+          "grammar_point": "zaimki-nieokreslone"
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "g3 · Cokolwiek czy byle co?",
+      "instruction": "Wybierz: -ś (konkretne, ale nieznane), -kolwiek (każde, obojętnie które) albo byle (niestarannie, bez wyboru).",
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "Jestem tak głodny, że zjem ___.",
+          "answer": "cokolwiek",
+          "options": [
+            "coś",
+            "byle co",
+            "cokolwiek"
+          ],
+          "explanation": "Wszystko jedno co — cokolwiek.",
+          "grammar_point": "zaimki-nieokreslone"
+        },
+        {
+          "id": "g3-2",
+          "text": "Nie kupuj ___ — to ma być prezent dla babci.",
+          "answer": "byle czego",
+          "options": [
+            "byle czego",
+            "czegokolwiek",
+            "czegoś"
+          ],
+          "explanation": "Byle co = rzecz słaba, bez namysłu.",
+          "grammar_point": "zaimki-nieokreslone"
+        },
+        {
+          "id": "g3-3",
+          "text": "Jeśli ___ zadzwoni, powiedz, że wracam o szóstej.",
+          "answer": "ktoś",
+          "options": [
+            "coś",
+            "ktoś",
+            "byle kto"
+          ],
+          "explanation": "Osoba, która może zadzwonić: ktoś.",
+          "grammar_point": "zaimki-nieokreslone"
+        },
+        {
+          "id": "g3-4",
+          "text": "Możesz przyjść ___ — zawsze jestem w domu.",
+          "answer": "kiedykolwiek",
+          "options": [
+            "kiedykolwiek",
+            "byle kiedy",
+            "kiedyś"
+          ],
+          "explanation": "O każdej porze: kiedykolwiek.",
+          "grammar_point": "zaimki-nieokreslone"
+        },
+        {
+          "id": "g3-5",
+          "text": "Nie wpuszczamy do mieszkania ___.",
+          "answer": "byle kogo",
+          "options": [
+            "kogoś",
+            "kogokolwiek",
+            "byle kogo"
+          ],
+          "explanation": "Pierwszej lepszej osoby: byle kogo.",
+          "grammar_point": "zaimki-nieokreslone"
+        },
+        {
+          "id": "g3-6",
+          "text": "Usiądź ___, zaraz przyniosę krzesła.",
+          "answer": "gdziekolwiek",
+          "options": [
+            "gdzieś",
+            "gdziekolwiek",
+            "byle gdzie"
+          ],
+          "explanation": "Obojętnie gdzie: gdziekolwiek.",
+          "grammar_point": "zaimki-nieokreslone"
+        },
+        {
+          "id": "g3-7",
+          "text": "Zrób to porządnie, a nie ___!",
+          "answer": "byle jak",
+          "options": [
+            "jakkolwiek",
+            "byle jak",
+            "jakoś"
+          ],
+          "explanation": "Niestarannie: byle jak.",
+          "grammar_point": "zaimki-nieokreslone"
+        },
+        {
+          "id": "g3-8",
+          "text": "Czy ___ z was widział mój telefon?",
+          "answer": "ktoś",
+          "options": [
+            "ktoś",
+            "coś",
+            "byle kto"
+          ],
+          "explanation": "Zwykłe pytanie o osobę: ktoś.",
+          "grammar_point": "zaimki-nieokreslone"
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "g4 · Każdy, wszyscy, wszystkie, nikt",
+      "instruction": "Wybierz zaimek i dobrą formę czasownika.",
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "___ domownik ma swoje zadanie.",
+          "answer": "Każdy",
+          "options": [
+            "Wszyscy",
+            "Każdy",
+            "Wszystkie"
+          ],
+          "explanation": "Każdy + rzeczownik w lp.",
+          "grammar_point": "zaimki-nieokreslone"
+        },
+        {
+          "id": "g4-2",
+          "text": "___ talerze są już w zmywarce.",
+          "answer": "Wszystkie",
+          "options": [
+            "Wszystko",
+            "Wszystkie",
+            "Wszyscy"
+          ],
+          "explanation": "Talerze — niemęskoosobowe: wszystkie.",
+          "grammar_point": "mn-mianownik-mos"
+        },
+        {
+          "id": "g4-3",
+          "text": "Po obiedzie ___ poszli na spacer.",
+          "answer": "wszyscy",
+          "options": [
+            "wszyscy",
+            "wszystko",
+            "wszystkie"
+          ],
+          "explanation": "Ludzie — męskoosobowe: wszyscy.",
+          "grammar_point": "mn-mianownik-mos"
+        },
+        {
+          "id": "g4-4",
+          "text": "___ jest już posprzątane.",
+          "answer": "Wszystko",
+          "options": [
+            "Wszyscy",
+            "Wszystko",
+            "Wszystkie"
+          ],
+          "explanation": "Wszystko + czasownik w lp. nijakim.",
+          "grammar_point": "zaimki-nieokreslone"
+        },
+        {
+          "id": "g4-5",
+          "text": "W tym domu ___ nie wynosi śmieci!",
+          "answer": "nikt",
+          "options": [
+            "każdy",
+            "ktoś",
+            "nikt"
+          ],
+          "explanation": "Nikt + nie.",
+          "grammar_point": "negacja-podwojna"
+        },
+        {
+          "id": "g4-6",
+          "text": "Nigdy ___ nie zrobił sam.",
+          "answer": "nic",
+          "options": [
+            "wszystko",
+            "coś",
+            "nic"
+          ],
+          "explanation": "Nigdy + nic + nie.",
+          "grammar_point": "negacja-podwojna"
+        },
+        {
+          "id": "g4-7",
+          "text": "Kluczy szukałam ___ i nie znalazłam.",
+          "answer": "wszędzie",
+          "options": [
+            "wszędzie",
+            "gdzieś",
+            "nigdzie"
+          ],
+          "explanation": "W każdym miejscu: wszędzie.",
+          "grammar_point": "zaimki-nieokreslone"
+        },
+        {
+          "id": "g4-8",
+          "text": "Dziewczyny z akademika ___ sprzątały w sobotę.",
+          "answer": "zawsze",
+          "options": [
+            "zawsze",
+            "nikt",
+            "każdy"
+          ],
+          "explanation": "Każdy raz: zawsze.",
+          "grammar_point": "zaimki-nieokreslone"
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "part": 2,
+      "exercise_type": "sentence-building",
+      "title": "g5 · Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz zdanie poprawnie.",
+      "items": [
+        {
+          "id": "g5-1",
+          "prompt": "Wszyscy kubki są brudne.",
+          "answer": "Wszystkie kubki są brudne.",
+          "accept": [
+            "Wszystkie kubki sa brudne."
+          ],
+          "explanation": "Kubki — niemęskoosobowe: wszystkie.",
+          "grammar_point": "mn-mianownik-mos"
+        },
+        {
+          "id": "g5-2",
+          "prompt": "Wszystkie chłopcy pomagali w sprzątaniu.",
+          "answer": "Wszyscy chłopcy pomagali w sprzątaniu.",
+          "accept": [
+            "Wszyscy chlopcy pomagali w sprzataniu."
+          ],
+          "explanation": "Chłopcy — męskoosobowi: wszyscy chłopcy.",
+          "grammar_point": "mn-mianownik-mos"
+        },
+        {
+          "id": "g5-3",
+          "prompt": "Nikt nic zrobił.",
+          "answer": "Nikt nic nie zrobił.",
+          "accept": [
+            "Nikt nic nie zrobil."
+          ],
+          "explanation": "Podwójne zaprzeczenie wymaga nie.",
+          "grammar_point": "negacja-podwojna"
+        },
+        {
+          "id": "g5-4",
+          "prompt": "Każdy z nas mają swój pokój.",
+          "answer": "Każdy z nas ma swój pokój.",
+          "accept": [
+            "Kazdy z nas ma swoj pokoj."
+          ],
+          "explanation": "Każdy + czasownik w lp.",
+          "grammar_point": "zaimki-nieokreslone"
+        },
+        {
+          "id": "g5-5",
+          "prompt": "Szukam kogośkolwiek do pomocy.",
+          "answer": "Szukam kogokolwiek do pomocy.",
+          "accept": [
+            "Szukam kogoś do pomocy."
+          ],
+          "explanation": "Albo -ś, albo -kolwiek: kogokolwiek / kogoś.",
+          "grammar_point": "zaimki-nieokreslone"
+        },
+        {
+          "id": "g5-6",
+          "prompt": "Wszystko domownicy mają klucze.",
+          "answer": "Wszyscy domownicy mają klucze.",
+          "accept": [
+            "Wszyscy domownicy maja klucze."
+          ],
+          "explanation": "Domownicy — męskoosobowi: wszyscy.",
+          "grammar_point": "mn-mianownik-mos"
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "g6 · Przecież, chyba, nawet, dopiero, aż",
+      "instruction": "Wybierz partykułę, która pasuje do sensu.",
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "___ wiesz, że nie znoszę prasowania!",
+          "answer": "Przecież",
+          "options": [
+            "Przecież",
+            "Dopiero",
+            "Chyba"
+          ],
+          "explanation": "Rzecz oczywista, z wyrzutem: przecież.",
+          "grammar_point": "partykuly"
+        },
+        {
+          "id": "g6-2",
+          "text": "Nie wiem na pewno, ale ___ dziś jest kolej Maksyma.",
+          "answer": "chyba",
+          "options": [
+            "nawet",
+            "przecież",
+            "chyba"
+          ],
+          "explanation": "Przypuszczenie: chyba.",
+          "grammar_point": "partykuly"
+        },
+        {
+          "id": "g6-3",
+          "text": "Jest takim bałaganiarzem, że ___ łóżka nie ścieli.",
+          "answer": "nawet",
+          "options": [
+            "nawet",
+            "aż",
+            "dopiero"
+          ],
+          "explanation": "Coś zaskakującego: nawet.",
+          "grammar_point": "partykuly"
+        },
+        {
+          "id": "g6-4",
+          "text": "Wrócił z pracy ___ o północy.",
+          "answer": "dopiero",
+          "options": [
+            "tylko",
+            "już",
+            "dopiero"
+          ],
+          "explanation": "Później niż się spodziewano: dopiero.",
+          "grammar_point": "partykuly"
+        },
+        {
+          "id": "g6-5",
+          "text": "Sprzątaliśmy ___ do trzeciej w nocy.",
+          "answer": "aż",
+          "options": [
+            "nawet",
+            "aż",
+            "dopiero"
+          ],
+          "explanation": "Aż do — tak długo, dłużej niż normalnie.",
+          "grammar_point": "partykuly"
+        },
+        {
+          "id": "g6-6",
+          "text": "To ___ ten płyn, o który pytałaś.",
+          "answer": "właśnie",
+          "options": [
+            "przecież",
+            "właśnie",
+            "chyba"
+          ],
+          "explanation": "Wskazanie dokładnie tego: właśnie.",
+          "grammar_point": "partykuly"
+        },
+        {
+          "id": "g6-7",
+          "text": "Zmywarka kosztowała ___ dwa tysiące złotych!",
+          "answer": "aż",
+          "options": [
+            "dopiero",
+            "nawet",
+            "aż"
+          ],
+          "explanation": "Dużo, więcej, niż się chciało: aż.",
+          "grammar_point": "partykuly"
+        },
+        {
+          "id": "g6-8",
+          "text": "Mam ___ dziesięć minut, potem wychodzę.",
+          "answer": "tylko",
+          "options": [
+            "aż",
+            "tylko",
+            "dopiero"
+          ],
+          "explanation": "Mało, ograniczenie: tylko.",
+          "grammar_point": "partykuly"
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "part": 2,
+      "exercise_type": "sentence-building",
+      "title": "g7 · Popraw błąd: partykuły",
+      "instruction": "Napisz zdanie poprawnie.",
+      "items": [
+        {
+          "id": "g7-1",
+          "prompt": "Chyba ty nie wiesz, że dziś twoja kolej?",
+          "answer": "Czy ty nie wiesz, że dziś twoja kolej?",
+          "accept": [
+            "Naprawdę nie wiesz, że dziś twoja kolej?",
+            "Czyżbyś nie wiedział, że dziś twoja kolej?",
+            "Czy nie wiesz, że dziś twoja kolej?"
+          ],
+          "explanation": "Chyba = prawdopodobnie. Ukraińskie „хіба” w pytaniu — po polsku czy / naprawdę / czyżby.",
+          "grammar_point": "partykuly"
+        },
+        {
+          "id": "g7-2",
+          "prompt": "Przyszedł tylko o jedenastej, kiedy wszystko było zrobione.",
+          "answer": "Przyszedł dopiero o jedenastej, kiedy wszystko było zrobione.",
+          "accept": [
+            "Przyszedł dopiero o jedenastej, kiedy wszystko bylo zrobione."
+          ],
+          "explanation": "O czasie, później niż trzeba: dopiero, nie tylko.",
+          "grammar_point": "partykuly"
+        },
+        {
+          "id": "g7-3",
+          "prompt": "Obiad będzie tylko o siódmej, bo mama późno wraca.",
+          "answer": "Obiad będzie dopiero o siódmej, bo mama późno wraca.",
+          "accept": [
+            "Obiad bedzie dopiero o siodmej, bo mama pozno wraca."
+          ],
+          "explanation": "Później niż zwykle — dopiero.",
+          "grammar_point": "partykuly"
+        },
+        {
+          "id": "g7-4",
+          "prompt": "Chyba nie widzisz tego bałaganu?",
+          "answer": "Czy nie widzisz tego bałaganu?",
+          "accept": [
+            "Naprawdę nie widzisz tego bałaganu?",
+            "Nie widzisz tego bałaganu?"
+          ],
+          "explanation": "Pytanie z wyrzutem — nie chyba.",
+          "grammar_point": "partykuly"
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "gz · Wszystko razem (zadania zbiorcze)",
+      "instruction": "Mieszane zadania ze wszystkich porcji i z poprzednich lekcji.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Czy ___ widział moje klucze?",
+          "answer": "ktoś",
+          "options": [
+            "kogoś",
+            "ktoś",
+            "coś"
+          ],
+          "explanation": "Pytanie o osobę: ktoś.",
+          "grammar_point": "zaimki-nieokreslone"
+        },
+        {
+          "id": "gz-2",
+          "text": "___ okna trzeba umyć przed świętami.",
+          "answer": "Wszystkie",
+          "options": [
+            "Wszyscy",
+            "Wszystkie"
+          ],
+          "explanation": "Okna — niemęskoosobowe.",
+          "grammar_point": "mn-mianownik-mos"
+        },
+        {
+          "id": "gz-3",
+          "text": "Nie kupuj ___ — weź dobry odkurzacz.",
+          "answer": "byle czego",
+          "options": [
+            "byle czego",
+            "coś",
+            "cokolwiek"
+          ],
+          "explanation": "Byle co = niestarannie wybrane.",
+          "grammar_point": "zaimki-nieokreslone"
+        },
+        {
+          "id": "gz-4",
+          "text": "Odkurzałem ___ wczoraj!",
+          "answer": "przecież",
+          "options": [
+            "chyba",
+            "przecież",
+            "dopiero"
+          ],
+          "explanation": "Oczywiste, z wyrzutem: przecież.",
+          "grammar_point": "partykuly"
+        },
+        {
+          "id": "gz-5",
+          "text": "W tym tygodniu nikt ___ nie posprzątał.",
+          "answer": "nic",
+          "options": [
+            "nic",
+            "coś"
+          ],
+          "explanation": "Nikt + nic + nie.",
+          "grammar_point": "negacja-podwojna"
+        },
+        {
+          "id": "gz-6",
+          "text": "___ mi się pomagać w kuchni — jestem zmęczony.",
+          "answer": "Nie chce",
+          "options": [
+            "Mi nie chce",
+            "Nie chcę",
+            "Nie chce"
+          ],
+          "explanation": "Chce mi się (lekcja 12); mi nie na początku (lekcja 27).",
+          "grammar_point": "celownik-bezosobowe"
+        },
+        {
+          "id": "gz-7",
+          "text": "Z powodu ___ nie mogłam się skupić.",
+          "answer": "bałaganu",
+          "options": [
+            "bałaganem",
+            "bałagan",
+            "bałaganu"
+          ],
+          "explanation": "Z powodu + dopełniacz (lekcja 28).",
+          "grammar_point": "przyimki-przyczyny"
+        },
+        {
+          "id": "gz-8",
+          "text": "Niech Maksym ___ śmieci, dziś jego kolej.",
+          "answer": "wyniesie",
+          "options": [
+            "wyniesie",
+            "wynosi",
+            "wynieś"
+          ],
+          "explanation": "Niech + 3. osoba, jedna czynność (lekcja 26).",
+          "grammar_point": "niech"
+        },
+        {
+          "id": "gz-9",
+          "text": "Zwykle ___ naczynia od razu po obiedzie.",
+          "answer": "zmywam",
+          "options": [
+            "zmyję",
+            "zmywam"
+          ],
+          "explanation": "Zwykle — niedokonany (lekcja 27).",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "gz-10",
+          "text": "Podzieliliśmy się ___ sprawiedliwie.",
+          "answer": "obowiązkami",
+          "options": [
+            "obowiązki",
+            "obowiązkami",
+            "obowiązków"
+          ],
+          "explanation": "Podzielić się czym? — narzędnik.",
+          "grammar_point": "rekcja"
+        }
+      ]
+    },
+    {
+      "block_id": "el1",
+      "part": 2,
+      "exercise_type": "cloze-text",
+      "title": "el1 · Elementy języka: rozmowa",
+      "instruction": "Uzupełnij rozmowę. Wybierz z listy brakujące zdanie. Dwie odpowiedzi są niepotrzebne.",
+      "text": "Bartek: Filip, masz chwilę? {el1-1}\n\nFilip: Jasne. Coś się stało?\n\nBartek: {el1-2}\n\nFilip: Wiem, wiem. Miałem straszny tydzień w pracy.\n\nBartek: Rozumiem, ale ja też pracuję. {el1-3}\n\nFilip: Masz rację. Co proponujesz?\n\nBartek: {el1-4}\n\nFilip: Dobry pomysł. A łazienka?\n\nBartek: {el1-5}\n\nFilip: Zgoda. Tylko nie w poniedziałki, bo wracam późno.\n\nBartek: {el1-6}\n\nFilip: Super. I przepraszam za te garnki. {el1-7}\n\nBartek: Spoko. {el1-8}\n\nFilip: To idę od razu zmywać!",
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "g) Chciałem pogadać o kuchni.",
+          "options": [
+            "a) Nie ma problemu, możesz wybrać dzień.",
+            "b) Kupiłem nowy odkurzacz w promocji.",
+            "c) Łazienkę sprzątamy na zmianę co tydzień.",
+            "d) Więcej się to nie powtórzy.",
+            "e) W zlewie od trzech dni stoją twoje garnki.",
+            "f) Nie chcę zmywać za nas dwóch.",
+            "g) Chciałem pogadać o kuchni.",
+            "h) Ważne, że się dogadaliśmy.",
+            "i) Wolę zamówić pizzę niż gotować.",
+            "j) Grafik: ty zmywasz w dni parzyste, ja w nieparzyste."
+          ],
+          "explanation": "Bartek zapowiada temat rozmowy.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-2",
+          "answer": "e) W zlewie od trzech dni stoją twoje garnki.",
+          "options": [
+            "a) Nie ma problemu, możesz wybrać dzień.",
+            "b) Kupiłem nowy odkurzacz w promocji.",
+            "c) Łazienkę sprzątamy na zmianę co tydzień.",
+            "d) Więcej się to nie powtórzy.",
+            "e) W zlewie od trzech dni stoją twoje garnki.",
+            "f) Nie chcę zmywać za nas dwóch.",
+            "g) Chciałem pogadać o kuchni.",
+            "h) Ważne, że się dogadaliśmy.",
+            "i) Wolę zamówić pizzę niż gotować.",
+            "j) Grafik: ty zmywasz w dni parzyste, ja w nieparzyste."
+          ],
+          "explanation": "Konkretny problem: garnki w zlewie.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-3",
+          "answer": "f) Nie chcę zmywać za nas dwóch.",
+          "options": [
+            "a) Nie ma problemu, możesz wybrać dzień.",
+            "b) Kupiłem nowy odkurzacz w promocji.",
+            "c) Łazienkę sprzątamy na zmianę co tydzień.",
+            "d) Więcej się to nie powtórzy.",
+            "e) W zlewie od trzech dni stoją twoje garnki.",
+            "f) Nie chcę zmywać za nas dwóch.",
+            "g) Chciałem pogadać o kuchni.",
+            "h) Ważne, że się dogadaliśmy.",
+            "i) Wolę zamówić pizzę niż gotować.",
+            "j) Grafik: ty zmywasz w dni parzyste, ja w nieparzyste."
+          ],
+          "explanation": "Bartek mówi, czego nie chce.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-4",
+          "answer": "j) Grafik: ty zmywasz w dni parzyste, ja w nieparzyste.",
+          "options": [
+            "a) Nie ma problemu, możesz wybrać dzień.",
+            "b) Kupiłem nowy odkurzacz w promocji.",
+            "c) Łazienkę sprzątamy na zmianę co tydzień.",
+            "d) Więcej się to nie powtórzy.",
+            "e) W zlewie od trzech dni stoją twoje garnki.",
+            "f) Nie chcę zmywać za nas dwóch.",
+            "g) Chciałem pogadać o kuchni.",
+            "h) Ważne, że się dogadaliśmy.",
+            "i) Wolę zamówić pizzę niż gotować.",
+            "j) Grafik: ty zmywasz w dni parzyste, ja w nieparzyste."
+          ],
+          "explanation": "Konkretna propozycja grafiku.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-5",
+          "answer": "c) Łazienkę sprzątamy na zmianę co tydzień.",
+          "options": [
+            "a) Nie ma problemu, możesz wybrać dzień.",
+            "b) Kupiłem nowy odkurzacz w promocji.",
+            "c) Łazienkę sprzątamy na zmianę co tydzień.",
+            "d) Więcej się to nie powtórzy.",
+            "e) W zlewie od trzech dni stoją twoje garnki.",
+            "f) Nie chcę zmywać za nas dwóch.",
+            "g) Chciałem pogadać o kuchni.",
+            "h) Ważne, że się dogadaliśmy.",
+            "i) Wolę zamówić pizzę niż gotować.",
+            "j) Grafik: ty zmywasz w dni parzyste, ja w nieparzyste."
+          ],
+          "explanation": "Odpowiedź na pytanie o łazienkę.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-6",
+          "answer": "a) Nie ma problemu, możesz wybrać dzień.",
+          "options": [
+            "a) Nie ma problemu, możesz wybrać dzień.",
+            "b) Kupiłem nowy odkurzacz w promocji.",
+            "c) Łazienkę sprzątamy na zmianę co tydzień.",
+            "d) Więcej się to nie powtórzy.",
+            "e) W zlewie od trzech dni stoją twoje garnki.",
+            "f) Nie chcę zmywać za nas dwóch.",
+            "g) Chciałem pogadać o kuchni.",
+            "h) Ważne, że się dogadaliśmy.",
+            "i) Wolę zamówić pizzę niż gotować.",
+            "j) Grafik: ty zmywasz w dni parzyste, ja w nieparzyste."
+          ],
+          "explanation": "Odpowiedź na „nie w poniedziałki”.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-7",
+          "answer": "d) Więcej się to nie powtórzy.",
+          "options": [
+            "a) Nie ma problemu, możesz wybrać dzień.",
+            "b) Kupiłem nowy odkurzacz w promocji.",
+            "c) Łazienkę sprzątamy na zmianę co tydzień.",
+            "d) Więcej się to nie powtórzy.",
+            "e) W zlewie od trzech dni stoją twoje garnki.",
+            "f) Nie chcę zmywać za nas dwóch.",
+            "g) Chciałem pogadać o kuchni.",
+            "h) Ważne, że się dogadaliśmy.",
+            "i) Wolę zamówić pizzę niż gotować.",
+            "j) Grafik: ty zmywasz w dni parzyste, ja w nieparzyste."
+          ],
+          "explanation": "Filip przeprasza i obiecuje.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-8",
+          "answer": "h) Ważne, że się dogadaliśmy.",
+          "options": [
+            "a) Nie ma problemu, możesz wybrać dzień.",
+            "b) Kupiłem nowy odkurzacz w promocji.",
+            "c) Łazienkę sprzątamy na zmianę co tydzień.",
+            "d) Więcej się to nie powtórzy.",
+            "e) W zlewie od trzech dni stoją twoje garnki.",
+            "f) Nie chcę zmywać za nas dwóch.",
+            "g) Chciałem pogadać o kuchni.",
+            "h) Ważne, że się dogadaliśmy.",
+            "i) Wolę zamówić pizzę niż gotować.",
+            "j) Grafik: ty zmywasz w dni parzyste, ja w nieparzyste."
+          ],
+          "explanation": "Bartek kończy pojednawczo.",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "part": 2,
+      "exercise_type": "cloze-text",
+      "title": "el2 · Elementy języka: ogłoszenie do sąsiadów",
+      "instruction": "Uzupełnij list. Wybierz a, b albo c.",
+      "text": "Drodzy Sąsiedzi,\n\nod kilku tygodni {el2-1} zostawia worki ze śmieciami na klatce schodowej przy drzwiach do piwnicy. Rozumiem, że do kontenera jest daleko, {el2-2} worki stoją tam czasem po dwa dni, a zapach czuć {el2-3} na drugim piętrze.\n\nPrzypominam, że {el2-4} mieszkańcy płacą za wywóz śmieci, a kontenery stoją za budynkiem, {el2-5} trzydzieści metrów od wejścia. Śmieci {el2-6} segregować: plastik, papier, szkło, bio i resztę.\n\nJeśli {el2-7} z Państwa ma problem z wyniesieniem śmieci — na przykład z powodu wieku albo choroby — proszę dać znać. Chętnie {el2-8} pomogę albo poproszę o pomoc kogoś z młodszych sąsiadów.\n\nLiczę na Państwa {el2-9}.\n\n{el2-10}\nOlena z mieszkania nr 7",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "b) ktoś",
+          "options": [
+            "a) każdy",
+            "c) nikt",
+            "b) ktoś"
+          ],
+          "explanation": "Nieznana osoba: ktoś.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-2",
+          "answer": "a) ale",
+          "options": [
+            "b) więc",
+            "c) bo",
+            "a) ale"
+          ],
+          "explanation": "Kontrast: rozumiem…, ale…",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-3",
+          "answer": "c) nawet",
+          "options": [
+            "c) nawet",
+            "b) chyba",
+            "a) dopiero"
+          ],
+          "explanation": "Zaskakująco daleko: nawet.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-4",
+          "answer": "a) wszyscy",
+          "options": [
+            "c) wszystko",
+            "a) wszyscy",
+            "b) wszystkie"
+          ],
+          "explanation": "Mieszkańcy — męskoosobowi: wszyscy.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-5",
+          "answer": "b) tylko",
+          "options": [
+            "c) dopiero",
+            "b) tylko",
+            "a) aż"
+          ],
+          "explanation": "Niedaleko, mało: tylko.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-6",
+          "answer": "c) należy",
+          "options": [
+            "c) należy",
+            "b) wolno",
+            "a) można by"
+          ],
+          "explanation": "Obowiązek w ogłoszeniu: należy.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-7",
+          "answer": "a) ktoś",
+          "options": [
+            "b) nikt",
+            "c) każdy",
+            "a) ktoś"
+          ],
+          "explanation": "Jeśli ktoś z Państwa…",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-8",
+          "answer": "b) sama",
+          "options": [
+            "b) sama",
+            "a) samo",
+            "c) sami"
+          ],
+          "explanation": "Olena — rodzaj żeński: sama.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-9",
+          "answer": "c) zrozumienie",
+          "options": [
+            "b) zrozumieniem",
+            "a) zrozumienia",
+            "c) zrozumienie"
+          ],
+          "explanation": "Liczyć na + biernik.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-10",
+          "answer": "a) Pozdrawiam serdecznie",
+          "options": [
+            "c) Do jutra",
+            "a) Pozdrawiam serdecznie",
+            "b) Całuję mocno"
+          ],
+          "explanation": "Półoficjalne zakończenie do sąsiadów.",
+          "grammar_point": "rejestr-formalny"
+        }
+      ]
+    }
+  ]
+}
