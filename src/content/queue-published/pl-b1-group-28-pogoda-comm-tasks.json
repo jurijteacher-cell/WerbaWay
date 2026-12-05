@@ -1,0 +1,123 @@
+{
+  "lesson_id": "pl-b1-group-28-pogoda",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: pogoda i plany",
+  "instruction": "Odwróć kartę, przeczytaj sytuację i odegraj rozmowę z nauczycielem.",
+  "estimated_minutes": 40,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Wycieczka a prognoza",
+      "back_scenario": "Najpierw przeczytaj przykładową rozmowę. Potem odegraj swoją: zapisałeś się na wycieczkę, ale prognoza jest zła. Dzwonisz do organizatora (gra nauczyciel).",
+      "back_checklist": [
+        "Powiedz, co zapowiada prognoza.",
+        "Zapytaj, czy wycieczka się odbędzie i kiedy zapadnie decyzja.",
+        "Dowiedz się, co z pieniędzmi, jeśli wycieczka zostanie odwołana.",
+        "Zapytaj, jak się ubrać i co zabrać.",
+        "Ustal, jak dowiesz się o decyzji."
+      ],
+      "model_dialogue": [
+        {
+          "role": "Ty",
+          "text": "Halo, dzień dobry. Dzwonię w sprawie wycieczki w góry w sobotę."
+        },
+        {
+          "role": "Przewodnik",
+          "text": "Dzień dobry. Tak, słucham."
+        },
+        {
+          "role": "Ty",
+          "text": "Widziałem prognozę: zapowiadają zamieć. Czy wycieczka się odbędzie?"
+        },
+        {
+          "role": "Przewodnik",
+          "text": "Na razie tak. Decyzję podejmiemy w piątek wieczorem."
+        },
+        {
+          "role": "Ty",
+          "text": "A jeśli się nie odbędzie, oddadzą państwo pieniądze?"
+        },
+        {
+          "role": "Przewodnik",
+          "text": "Tak, albo przeniesiemy wyjazd na inny termin."
+        },
+        {
+          "role": "Ty",
+          "text": "Jak mam się ubrać, jeśli będzie mróz?"
+        },
+        {
+          "role": "Przewodnik",
+          "text": "Na cebulkę. Ciepła kurtka, czapka, rękawiczki i dobre buty."
+        },
+        {
+          "role": "Ty",
+          "text": "Czy na szlaku będzie ślisko?"
+        },
+        {
+          "role": "Przewodnik",
+          "text": "Na pewno. Zabierzemy dla wszystkich raczki na buty."
+        },
+        {
+          "role": "Ty",
+          "text": "Mam dwoje dzieci, dziesięć i dwanaście lat. Dadzą radę?"
+        },
+        {
+          "role": "Przewodnik",
+          "text": "Trasa jest łatwa, ale przy zamieci skrócimy ją o połowę."
+        },
+        {
+          "role": "Ty",
+          "text": "Dobrze. Jak się dowiem o decyzji?"
+        },
+        {
+          "role": "Przewodnik",
+          "text": "Wyślemy SMS w piątek do dwudziestej."
+        }
+      ],
+      "grammar_point": "przyimki-zlozone"
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Pogoda u mnie i u ciebie",
+      "back_scenario": "Rozmawiasz z przyjacielem z innego kraju (gra nauczyciel) przez wideo. Porównujecie pogodę, klimat i to, jak ludzie radzą sobie z zimą albo upałem.",
+      "back_checklist": [
+        "Opisz pogodę dziś i w ostatnim tygodniu.",
+        "Powiedz, jaka pogoda jest typowa w twoim kraju o tej porze roku.",
+        "Użyj trzech konstrukcji: pada / jest + przysłówek / zrobiło się.",
+        "Zapytaj, jak jest u rozmówcy, i porównaj.",
+        "Powiedz, której pogody nie znosisz i dlaczego."
+      ],
+      "grammar_point": "pogoda-pory-roku"
+    },
+    {
+      "id": "c3",
+      "mode": "play",
+      "front_title": "Ostrzeżenie dla sąsiadów",
+      "back_scenario": "Dostałeś ostrzeżenie przed silną burzą albo gołoledzią. Uprzedzasz starszą sąsiadkę (gra nauczyciel), która nie ma smartfona.",
+      "back_checklist": [
+        "Powiedz, przed czym jest ostrzeżenie i kiedy.",
+        "Wyjaśnij, co może się stać.",
+        "Doradź jej trzy rzeczy, co zrobić albo czego nie robić.",
+        "Zaproponuj konkretną pomoc.",
+        "Użyj co najmniej dwóch przyimków: podczas, w ciągu, z powodu, zgodnie z."
+      ],
+      "grammar_point": "przyimki-zlozone"
+    },
+    {
+      "id": "c4",
+      "mode": "play",
+      "front_title": "Czy klimat naprawdę się zmienia?",
+      "back_scenario": "Wypowiedz swoje zdanie (2–3 minuty): czy zauważasz zmiany klimatu w miejscu, gdzie mieszkasz? Co powinniśmy zmienić? Potem odpowiedz na pytania nauczyciela.",
+      "back_checklist": [
+        "Porównaj pogodę dziś i w czasach twojego dzieciństwa.",
+        "Użyj form bezosobowych: mówi się, uważa się, przewiduje się.",
+        "Podaj dwa argumenty i jeden przykład z życia.",
+        "Odpowiedz na kontrargument: pogoda zawsze była różna.",
+        "Zakończ konkretną propozycją dla siebie albo miasta."
+      ],
+      "grammar_point": "bezosobowe-sie"
+    }
+  ]
+}

@@ -1,0 +1,1158 @@
+{
+  "lesson_id": "pl-b1-group-28-pogoda",
+  "exercise_type": "mixed",
+  "title": "Ćwiczenia: pogoda, konstrukcje bezosobowe i przyimki",
+  "instruction": "Ćwiczenia do tekstu, słownictwa i gramatyki lekcji 28.",
+  "estimated_minutes": 95,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "t1 · Kolejność wydarzeń w tekście",
+      "instruction": "Ułóż zdania w takiej kolejności, w jakiej pojawiają się w tekście.",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "W nocy z soboty na niedzielę spadło czterdzieści centymetrów śniegu.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Autobus do Zalesia nie przyjechał z powodu zasp.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Bartek odśnieżył drogę do domu babci Hanny.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "Pan Wiesław czyta sąsiadom ostrzeżenie przed gołoledzią.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "Ira pisze z Toronto, że u nich jest minus dwadzieścia pięć.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "prompt": "W środę zaczyna się ocieplenie i śnieg topnieje.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "t2 · Luki w streszczeniu",
+      "instruction": "Uzupełnij streszczenie tekstu. Wybierz właściwą formę albo słowo.",
+      "text": "W nocy z soboty na niedzielę {t2-1} czterdzieści centymetrów śniegu. Rano autobus do Zalesia nie przyjechał {t2-2} zasp. Bartek odśnieżył drogę, a babcia powiedziała, że kiedyś takie zimy {t2-3} co roku. W Lublinie na chodnikach było {t2-4}, więc pan Wiesław czytał wszystkim {t2-5}. Taras biegał w sobotę mimo mrozu i {t2-6}. Ira napisała, że w Toronto jest {t2-7} dwadzieścia pięć stopni. W środę {t2-8} się i śnieg zaczął topnieć.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "spadło",
+          "options": [
+            "spadała",
+            "spadło",
+            "spadł"
+          ],
+          "hint": "(spaść)",
+          "explanation": "Czterdzieści centymetrów — liczebnik + czasownik w lp. nijakim: spadło.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "t2-2",
+          "answer": "z powodu",
+          "options": [
+            "dzięki",
+            "wbrew",
+            "z powodu"
+          ],
+          "hint": "(przyczyna)",
+          "explanation": "Przyczyna negatywna + dopełniacz: z powodu zasp.",
+          "grammar_point": "przyimki-przyczyny"
+        },
+        {
+          "id": "t2-3",
+          "answer": "były",
+          "options": [
+            "była",
+            "były",
+            "było"
+          ],
+          "hint": "(być)",
+          "explanation": "Zimy — l. mn. niemęskoosobowa: były.",
+          "grammar_point": "mn-mianownik-mos"
+        },
+        {
+          "id": "t2-4",
+          "answer": "ślisko",
+          "options": [
+            "ślisko",
+            "śliska",
+            "śliski"
+          ],
+          "hint": "(przysłówek)",
+          "explanation": "Jest + przysłówek: ślisko.",
+          "grammar_point": "pogoda-pory-roku"
+        },
+        {
+          "id": "t2-5",
+          "answer": "ostrzeżenie",
+          "options": [
+            "ostrzeżenie",
+            "prognozę",
+            "burzę"
+          ],
+          "hint": "(rzeczownik)",
+          "explanation": "Informacja o niebezpieczeństwie — ostrzeżenie.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "t2-6",
+          "answer": "przemarzł",
+          "options": [
+            "przemarzał",
+            "przemarznie",
+            "przemarzł"
+          ],
+          "hint": "(przemarznąć)",
+          "explanation": "Jedno zdarzenie, rezultat: przemarzł.",
+          "grammar_point": "aspekt-uzycie"
+        },
+        {
+          "id": "t2-7",
+          "answer": "minus",
+          "options": [
+            "zero",
+            "mróz",
+            "minus"
+          ],
+          "hint": "(słowo)",
+          "explanation": "Temperatura poniżej zera: minus.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "t2-8",
+          "answer": "ociepliło",
+          "options": [
+            "ociepliło",
+            "ocieplił",
+            "ociepliła"
+          ],
+          "hint": "(ocieplić się)",
+          "explanation": "Bez podmiotu — 3. os. lp. nijaka: ociepliło się.",
+          "grammar_point": "bezosobowe-sie"
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "part": 1,
+      "exercise_type": "matching",
+      "title": "g1 · Połącz słowo z opisem",
+      "instruction": "Połącz słowo z jego znaczeniem.",
+      "items": [
+        {
+          "id": "g1-1",
+          "left": "ulewa",
+          "right": "bardzo silny deszcz",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-2",
+          "left": "gołoledź",
+          "right": "cienki lód na drodze",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-3",
+          "left": "zaspa",
+          "right": "duża góra śniegu",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-4",
+          "left": "upał",
+          "right": "bardzo wysoka temperatura",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-5",
+          "left": "susza",
+          "right": "długi czas bez deszczu",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-6",
+          "left": "synoptyk",
+          "right": "specjalista od prognozy pogody",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-7",
+          "left": "przemarznąć",
+          "right": "bardzo zmarznąć",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-8",
+          "left": "na dworze",
+          "right": "poza domem, na zewnątrz",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "g2 · Pada, grzmi, jest ślisko",
+      "instruction": "Wybierz poprawną formę.",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "Weź parasol, od rana ___ deszcz.",
+          "answer": "pada",
+          "options": [
+            "pada",
+            "idzie",
+            "leci"
+          ],
+          "explanation": "Deszcz i śnieg: pada.",
+          "grammar_point": "pogoda-pory-roku"
+        },
+        {
+          "id": "g2-2",
+          "text": "Całą noc ___ i nikt nie spał.",
+          "answer": "grzmiało",
+          "options": [
+            "grzmiał",
+            "grzmiała",
+            "grzmiało"
+          ],
+          "explanation": "Bez podmiotu w czasie przeszłym — rodzaj nijaki: grzmiało.",
+          "grammar_point": "pogoda-pory-roku"
+        },
+        {
+          "id": "g2-3",
+          "text": "Jutro rano ___ ślisko, uważaj na schodach.",
+          "answer": "będzie",
+          "options": [
+            "będzie",
+            "jest",
+            "będą"
+          ],
+          "explanation": "Jutro + jest → będzie.",
+          "grammar_point": "pogoda-pory-roku"
+        },
+        {
+          "id": "g2-4",
+          "text": "Nad morzem zawsze ___ wiatr.",
+          "answer": "wieje",
+          "options": [
+            "pada",
+            "dmucha",
+            "wieje"
+          ],
+          "explanation": "O wietrze: wieje.",
+          "grammar_point": "pogoda-pory-roku"
+        },
+        {
+          "id": "g2-5",
+          "text": "Wczoraj ___ bardzo pochmurno.",
+          "answer": "było",
+          "options": [
+            "była",
+            "było",
+            "był"
+          ],
+          "explanation": "Było + przysłówek.",
+          "grammar_point": "pogoda-pory-roku"
+        },
+        {
+          "id": "g2-6",
+          "text": "___ jest dziś minus dziesięć.",
+          "answer": "Na dworze",
+          "options": [
+            "Na dworze",
+            "Na powietrzu",
+            "Na ulicy"
+          ],
+          "explanation": "Poza domem — na dworze.",
+          "grammar_point": "pogoda-pory-roku"
+        },
+        {
+          "id": "g2-7",
+          "text": "W lipcu było tak ___, że nie dało się spać.",
+          "answer": "gorąco",
+          "options": [
+            "gorący",
+            "gorąco",
+            "gorąca"
+          ],
+          "explanation": "Było + przysłówek: gorąco.",
+          "grammar_point": "pogoda-pory-roku"
+        },
+        {
+          "id": "g2-8",
+          "text": "Jutro po południu ma ___ śnieg.",
+          "answer": "padać",
+          "options": [
+            "padać",
+            "iść",
+            "lecieć"
+          ],
+          "explanation": "Ma padać — bezokolicznik pada.",
+          "grammar_point": "pogoda-pory-roku"
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "g3 · Jest mi zimno, zrobiło się ciemno",
+      "instruction": "Wybierz poprawną formę.",
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "___ zimno, zamknij okno.",
+          "answer": "Jest mi",
+          "options": [
+            "Mi jest",
+            "Jestem",
+            "Jest mi"
+          ],
+          "explanation": "Jest mi zimno — mi nie na początku; „jestem zimny” to cecha charakteru.",
+          "grammar_point": "celownik-bezosobowe"
+        },
+        {
+          "id": "g3-2",
+          "text": "O szesnastej już ___ ciemno.",
+          "answer": "zrobiło się",
+          "options": [
+            "zrobiło się",
+            "zrobiła",
+            "zrobił się"
+          ],
+          "explanation": "Zrobiło się + przysłówek: zmiana stanu.",
+          "grammar_point": "celownik-bezosobowe"
+        },
+        {
+          "id": "g3-3",
+          "text": "Po południu ___ i wyszło słońce.",
+          "answer": "przejaśniło się",
+          "options": [
+            "przejaśnił się",
+            "przejaśniło się",
+            "przejaśniło"
+          ],
+          "explanation": "Bez podmiotu, z się: przejaśniło się.",
+          "grammar_point": "bezosobowe-sie"
+        },
+        {
+          "id": "g3-4",
+          "text": "Coraz bardziej ___ — chyba będzie burza.",
+          "answer": "się chmurzy",
+          "options": [
+            "chmurzy",
+            "chmury",
+            "się chmurzy"
+          ],
+          "explanation": "Chmurzyć się — czasownik z się.",
+          "grammar_point": "bezosobowe-sie"
+        },
+        {
+          "id": "g3-5",
+          "text": "W autobusie ___ słabo, bo było duszno.",
+          "answer": "zrobiło mi się",
+          "options": [
+            "zrobiło mi się",
+            "mi się zrobiło",
+            "zrobiłem się"
+          ],
+          "explanation": "Komu się zrobiło: zrobiło mi się; mi nie na początku.",
+          "grammar_point": "celownik-bezosobowe"
+        },
+        {
+          "id": "g3-6",
+          "text": "Od jutra ___ — zapowiadają plus pięć.",
+          "answer": "ociepli się",
+          "options": [
+            "ociepli",
+            "ociepli się",
+            "ocieplę się"
+          ],
+          "explanation": "Ocieplić się, bez podmiotu: ociepli się.",
+          "grammar_point": "bezosobowe-sie"
+        },
+        {
+          "id": "g3-7",
+          "text": "Dzieciom ___ gorąco w kurtkach.",
+          "answer": "było",
+          "options": [
+            "było",
+            "byli",
+            "były"
+          ],
+          "explanation": "Komu jest gorąco: było.",
+          "grammar_point": "celownik-bezosobowe"
+        },
+        {
+          "id": "g3-8",
+          "text": "Wieczorem ___ i spadł pierwszy śnieg.",
+          "answer": "ochłodziło się",
+          "options": [
+            "ochłodził się",
+            "ochłodziło się",
+            "ochłodził"
+          ],
+          "explanation": "Ochłodzić się, bez podmiotu: ochłodziło się.",
+          "grammar_point": "bezosobowe-sie"
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "g4 · Mówi się, przewiduje się, że…",
+      "instruction": "Wybierz formę bezosobową z się albo zwykłą formę.",
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "W prognozie ___, że zima będzie łagodna.",
+          "answer": "przewiduje się",
+          "options": [
+            "przewiduje się",
+            "przewidują się",
+            "przewiduję się"
+          ],
+          "explanation": "Bezosobowo: 3. os. lp. + się.",
+          "grammar_point": "bezosobowe-sie"
+        },
+        {
+          "id": "g4-2",
+          "text": "Kiedyś ___, że w Wigilię zawsze pada śnieg.",
+          "answer": "mówiło się",
+          "options": [
+            "mówiły się",
+            "mówił się",
+            "mówiło się"
+          ],
+          "explanation": "Czas przeszły bezosobowy: mówiło się.",
+          "grammar_point": "bezosobowe-sie"
+        },
+        {
+          "id": "g4-3",
+          "text": "W Polsce ___, że po zimnym maju przychodzi gorące lato.",
+          "answer": "uważa się",
+          "options": [
+            "uważa się",
+            "uważasz się",
+            "uważają się"
+          ],
+          "explanation": "Ogólna opinia: uważa się.",
+          "grammar_point": "bezosobowe-sie"
+        },
+        {
+          "id": "g4-4",
+          "text": "Za dziesięć lat ___ się mówić o suszy jeszcze częściej.",
+          "answer": "będzie",
+          "options": [
+            "będą",
+            "będziemy",
+            "będzie"
+          ],
+          "explanation": "Przyszły bezosobowy: będzie się mówić.",
+          "grammar_point": "bezosobowe-sie"
+        },
+        {
+          "id": "g4-5",
+          "text": "Jak ___ po polsku „ожеледь”? — Gołoledź.",
+          "answer": "się mówi",
+          "options": [
+            "mówią się",
+            "się mówi",
+            "mówi się się"
+          ],
+          "explanation": "Pytanie o słowo: jak się mówi.",
+          "grammar_point": "bezosobowe-sie"
+        },
+        {
+          "id": "g4-6",
+          "text": "W lutym ___ ochłodzenia, ale przyszło ocieplenie.",
+          "answer": "spodziewano się",
+          "options": [
+            "spodziewano się",
+            "spodziewał się",
+            "spodziewało się"
+          ],
+          "explanation": "Czasownik spodziewać się ma już się — bezosobowo: forma na -no (lekcja 21).",
+          "grammar_point": "bezosobowe-no-to"
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "g5 · Z powodu, dzięki, podczas, w ciągu",
+      "instruction": "Wybierz przyimek. Pamiętaj o przypadku.",
+      "items": [
+        {
+          "id": "g5-1",
+          "text": "___ burzy w całej dzielnicy nie było prądu.",
+          "answer": "Podczas",
+          "options": [
+            "Podczas",
+            "Dzięki",
+            "Wbrew"
+          ],
+          "explanation": "Kiedy trwała burza: podczas + dopełniacz.",
+          "grammar_point": "przyimki-zlozone"
+        },
+        {
+          "id": "g5-2",
+          "text": "Szkoły zamknięto ___ mrozu.",
+          "answer": "z powodu",
+          "options": [
+            "z powodu",
+            "zgodnie z",
+            "dzięki"
+          ],
+          "explanation": "Negatywna przyczyna: z powodu + dopełniacz.",
+          "grammar_point": "przyimki-przyczyny"
+        },
+        {
+          "id": "g5-3",
+          "text": "___ nocy spadło pół metra śniegu.",
+          "answer": "W ciągu",
+          "options": [
+            "Na ciągu",
+            "Przez ciąg",
+            "W ciągu"
+          ],
+          "explanation": "Okres czasu: w ciągu + dopełniacz.",
+          "grammar_point": "przyimki-zlozone"
+        },
+        {
+          "id": "g5-4",
+          "text": "___ ulewy rzeka wylała.",
+          "answer": "W wyniku",
+          "options": [
+            "Wbrew",
+            "Dzięki",
+            "W wyniku"
+          ],
+          "explanation": "Skutek: w wyniku + dopełniacz.",
+          "grammar_point": "przyimki-zlozone"
+        },
+        {
+          "id": "g5-5",
+          "text": "___ słońcu śnieg szybko stopniał.",
+          "answer": "Dzięki",
+          "options": [
+            "Z powodu",
+            "Dzięki",
+            "Podczas"
+          ],
+          "explanation": "Pozytywna przyczyna: dzięki + celownik.",
+          "grammar_point": "przyimki-przyczyny"
+        },
+        {
+          "id": "g5-6",
+          "text": "Spóźniłem się ___ gołoledzi.",
+          "answer": "przez",
+          "options": [
+            "wbrew",
+            "dzięki",
+            "przez"
+          ],
+          "explanation": "Potocznie, z pretensją: przez + biernik.",
+          "grammar_point": "przyimki-przyczyny"
+        },
+        {
+          "id": "g5-7",
+          "text": "___ prognozą w niedzielę ma być słonecznie.",
+          "answer": "Zgodnie z",
+          "options": [
+            "Z powodu",
+            "Zgodnie z",
+            "W ciągu"
+          ],
+          "explanation": "Zgodnie z + narzędnik.",
+          "grammar_point": "przyimki-zlozone"
+        },
+        {
+          "id": "g5-8",
+          "text": "___ prognozom cały weekend było słonecznie.",
+          "answer": "Wbrew",
+          "options": [
+            "Dzięki",
+            "Wbrew",
+            "Zgodnie z"
+          ],
+          "explanation": "Przeciwnie niż w prognozie: wbrew + celownik.",
+          "grammar_point": "przyimki-zlozone"
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "g6 · Wyjątki: dzięki słońcu, wbrew prognozom, zgodnie z planem",
+      "instruction": "Te przyimki nie łączą się z dopełniaczem. Wpisz właściwą formę.",
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "Dzięki ___ mieliśmy prąd przez całą burzę.",
+          "answer": "sąsiadowi",
+          "hint": "(sąsiad)",
+          "explanation": "Dzięki + celownik.",
+          "grammar_point": "przyimki-zlozone"
+        },
+        {
+          "id": "g6-2",
+          "text": "Wbrew ___ szkoły były otwarte.",
+          "answer": "ostrzeżeniom",
+          "options": [
+            "ostrzeżeniami",
+            "ostrzeżeniom",
+            "ostrzeżeń"
+          ],
+          "explanation": "Wbrew + celownik.",
+          "grammar_point": "przyimki-zlozone"
+        },
+        {
+          "id": "g6-3",
+          "text": "Zgodnie z ___ wyjeżdżamy o siódmej.",
+          "answer": "planem",
+          "options": [
+            "planem",
+            "plan",
+            "planu"
+          ],
+          "explanation": "Zgodnie z + narzędnik.",
+          "grammar_point": "przyimki-zlozone"
+        },
+        {
+          "id": "g6-4",
+          "text": "W związku z ___ lot został odwołany.",
+          "answer": "burzą",
+          "options": [
+            "burzy",
+            "burzą",
+            "burzę"
+          ],
+          "explanation": "W związku z + narzędnik.",
+          "grammar_point": "przyimki-zlozone"
+        },
+        {
+          "id": "g6-5",
+          "text": "Dzięki ___ dzieci nie przemarzły.",
+          "answer": "rękawiczkom",
+          "options": [
+            "rękawiczkom",
+            "rękawiczkami",
+            "rękawiczek"
+          ],
+          "explanation": "Dzięki + celownik.",
+          "grammar_point": "przyimki-zlozone"
+        },
+        {
+          "id": "g6-6",
+          "text": "Przez ___ nie mogliśmy wyjechać z garażu.",
+          "answer": "śnieg",
+          "options": [
+            "śniegiem",
+            "śniegu",
+            "śnieg"
+          ],
+          "explanation": "Przez (przyczyna) + biernik.",
+          "grammar_point": "przyimki-przyczyny"
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "part": 2,
+      "exercise_type": "sentence-building",
+      "title": "g7 · Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd typowy dla osób mówiących po ukraińsku. Napisz zdanie poprawnie.",
+      "items": [
+        {
+          "id": "g7-1",
+          "prompt": "Weź parasol, idzie deszcz.",
+          "answer": "Weź parasol, pada deszcz.",
+          "accept": [
+            "Wez parasol, pada deszcz.",
+            "Weź parasol, bo pada deszcz."
+          ],
+          "explanation": "Deszcz i śnieg po polsku padają.",
+          "grammar_point": "pogoda-pory-roku"
+        },
+        {
+          "id": "g7-2",
+          "prompt": "Na ulicy jest bardzo zimno.",
+          "answer": "Na dworze jest bardzo zimno.",
+          "accept": [
+            "Na zewnątrz jest bardzo zimno.",
+            "Na dworze jest bardzo zimno!"
+          ],
+          "explanation": "Poza domem: na dworze / na zewnątrz; na ulicy = dosłownie na jezdni albo chodniku.",
+          "grammar_point": "pogoda-pory-roku"
+        },
+        {
+          "id": "g7-3",
+          "prompt": "Pod czas burzy nie było prądu.",
+          "answer": "Podczas burzy nie było prądu.",
+          "accept": [
+            "Podczas burzy nie bylo pradu."
+          ],
+          "explanation": "Podczas piszemy razem.",
+          "grammar_point": "przyimki-zlozone"
+        },
+        {
+          "id": "g7-4",
+          "prompt": "Mi jest zimno, zamknij okno.",
+          "answer": "Jest mi zimno, zamknij okno.",
+          "accept": [
+            "Zimno mi, zamknij okno.",
+            "Jest mi zimno, zamknij okno!"
+          ],
+          "explanation": "Mi nie stoi na początku zdania (lekcja 27).",
+          "grammar_point": "enklityki-zaimki"
+        },
+        {
+          "id": "g7-5",
+          "prompt": "Wczoraj padał i grzmiał całą noc.",
+          "answer": "Wczoraj padało i grzmiało całą noc.",
+          "accept": [
+            "Wczoraj padalo i grzmialo cala noc.",
+            "Wczoraj całą noc padało i grzmiało."
+          ],
+          "explanation": "Bez podmiotu — rodzaj nijaki.",
+          "grammar_point": "pogoda-pory-roku"
+        },
+        {
+          "id": "g7-6",
+          "prompt": "Dzięki mrozu szkoły zamknięto.",
+          "answer": "Z powodu mrozu szkoły zamknięto.",
+          "accept": [
+            "Przez mróz szkoły zamknięto.",
+            "Z powodu mrozu zamknięto szkoły."
+          ],
+          "explanation": "Przyczyna negatywna: z powodu + dopełniacz; dzięki — dla dobrych skutków i z celownikiem.",
+          "grammar_point": "przyimki-przyczyny"
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "gz · Wszystko razem (zadania zbiorcze)",
+      "instruction": "Mieszane zadania ze wszystkich porcji i z poprzednich lekcji.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "W nocy ___ dziesięć centymetrów śniegu.",
+          "answer": "spadło",
+          "options": [
+            "spadło",
+            "spadł",
+            "spadły"
+          ],
+          "explanation": "Liczebnik 5+ + czasownik nijaki (lekcja 26).",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "gz-2",
+          "text": "Kiedy wyszliśmy z kina, było już ___.",
+          "answer": "ciemno",
+          "options": [
+            "ciemny",
+            "ciemno",
+            "ciemna"
+          ],
+          "explanation": "Było + przysłówek.",
+          "grammar_point": "pogoda-pory-roku"
+        },
+        {
+          "id": "gz-3",
+          "text": "___ zimno w nogi, chodźmy do domu.",
+          "answer": "Jest mi",
+          "options": [
+            "Jest mi",
+            "Mi jest"
+          ],
+          "explanation": "Mi nie na początku.",
+          "grammar_point": "enklityki-zaimki"
+        },
+        {
+          "id": "gz-4",
+          "text": "Po burzy szybko ___.",
+          "answer": "się przejaśniło",
+          "options": [
+            "przejaśniło",
+            "się przejaśniło",
+            "się przejaśnił"
+          ],
+          "explanation": "Bez podmiotu, z się.",
+          "grammar_point": "bezosobowe-sie"
+        },
+        {
+          "id": "gz-5",
+          "text": "___ się, że będzie łagodna zima.",
+          "answer": "Mówi",
+          "options": [
+            "Mówi",
+            "Mówimy",
+            "Mówią"
+          ],
+          "explanation": "Bezosobowo: mówi się.",
+          "grammar_point": "bezosobowe-sie"
+        },
+        {
+          "id": "gz-6",
+          "text": "Nie wyjechaliśmy ___ zamieci.",
+          "answer": "z powodu",
+          "options": [
+            "zgodnie z",
+            "dzięki",
+            "z powodu"
+          ],
+          "explanation": "Przyczyna negatywna.",
+          "grammar_point": "przyimki-przyczyny"
+        },
+        {
+          "id": "gz-7",
+          "text": "Niech dzieci ___ szaliki, jest mróz.",
+          "answer": "założą",
+          "options": [
+            "załóżcie",
+            "założy",
+            "założą"
+          ],
+          "explanation": "Niech + 3. os. lm. (lekcja 26).",
+          "grammar_point": "niech"
+        },
+        {
+          "id": "gz-8",
+          "text": "Wczoraj ___ cały odcinek prognozy, a dziś niczego nie pamiętam.",
+          "answer": "obejrzałem",
+          "options": [
+            "obejrzałem",
+            "oglądałem"
+          ],
+          "explanation": "Cały, do końca — dokonany (lekcja 27).",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "gz-9",
+          "text": "Kurtkę zimową ___ do szafy dopiero w kwietniu.",
+          "answer": "odkładam",
+          "options": [
+            "odłożę",
+            "odkładam"
+          ],
+          "explanation": "Co roku, zwykle — niedokonany (lekcja 27).",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "gz-10",
+          "text": "W czasie ulewy ___ pod mostem.",
+          "answer": "staliśmy",
+          "options": [
+            "staliśmy",
+            "stało",
+            "stały"
+          ],
+          "explanation": "My — męskoosobowe lub mieszane: staliśmy.",
+          "grammar_point": "mn-mianownik-mos"
+        }
+      ]
+    },
+    {
+      "block_id": "el1",
+      "part": 2,
+      "exercise_type": "cloze-text",
+      "title": "el1 · Elementy języka: rozmowa",
+      "instruction": "Uzupełnij rozmowę. Wybierz z listy brakujące zdanie. Dwie odpowiedzi są niepotrzebne.",
+      "text": "Pan Wiesław: Dzień dobry, pani Moniko! {el1-1}\n\nMonika: Dzień dobry. Właśnie wracam z nocnego dyżuru. Co się stało?\n\nPan Wiesław: {el1-2}\n\nMonika: Gołoledź? Przecież wczoraj było plus trzy.\n\nPan Wiesław: {el1-3}\n\nMonika: To rzeczywiście niebezpieczne. {el1-4}\n\nPan Wiesław: Już posypałem piaskiem, ale tylko przed klatką.\n\nMonika: {el1-5}\n\nPan Wiesław: Nie trzeba, ja i tak nie śpię od piątej.\n\nMonika: {el1-6}\n\nPan Wiesław: Wiem, wiem. Kolano, operacja… Będę uważał.\n\nMonika: {el1-7}\n\nPan Wiesław: Dobrze. A pani niech idzie spać. {el1-8}\n\nMonika: Dziękuję. Do zobaczenia!",
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "i) Widziała pani ostrzeżenie w telefonie?",
+          "options": [
+            "a) Chodniki trzeba posypać, zanim dzieci pójdą do szkoły.",
+            "b) Po dyżurze człowiekowi zawsze jest zimno.",
+            "c) Pan musi na siebie uważać, panie Wiesławie.",
+            "d) Synoptycy zapowiadają gołoledź do południa.",
+            "e) Uwielbiam taką pogodę na spacery.",
+            "f) Właśnie dlatego, że w nocy przyszedł mróz.",
+            "g) Może pomogę panu przy chodniku?",
+            "h) Niech pan dziś nie chodzi na basen pieszo.",
+            "i) Widziała pani ostrzeżenie w telefonie?",
+            "j) Zamówię panu taksówkę, jeśli pan chce."
+          ],
+          "explanation": "Pan Wiesław zaczyna od pytania o ostrzeżenie.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-2",
+          "answer": "d) Synoptycy zapowiadają gołoledź do południa.",
+          "options": [
+            "a) Chodniki trzeba posypać, zanim dzieci pójdą do szkoły.",
+            "b) Po dyżurze człowiekowi zawsze jest zimno.",
+            "c) Pan musi na siebie uważać, panie Wiesławie.",
+            "d) Synoptycy zapowiadają gołoledź do południa.",
+            "e) Uwielbiam taką pogodę na spacery.",
+            "f) Właśnie dlatego, że w nocy przyszedł mróz.",
+            "g) Może pomogę panu przy chodniku?",
+            "h) Niech pan dziś nie chodzi na basen pieszo.",
+            "i) Widziała pani ostrzeżenie w telefonie?",
+            "j) Zamówię panu taksówkę, jeśli pan chce."
+          ],
+          "explanation": "Mówi, przed czym jest ostrzeżenie.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-3",
+          "answer": "f) Właśnie dlatego, że w nocy przyszedł mróz.",
+          "options": [
+            "a) Chodniki trzeba posypać, zanim dzieci pójdą do szkoły.",
+            "b) Po dyżurze człowiekowi zawsze jest zimno.",
+            "c) Pan musi na siebie uważać, panie Wiesławie.",
+            "d) Synoptycy zapowiadają gołoledź do południa.",
+            "e) Uwielbiam taką pogodę na spacery.",
+            "f) Właśnie dlatego, że w nocy przyszedł mróz.",
+            "g) Może pomogę panu przy chodniku?",
+            "h) Niech pan dziś nie chodzi na basen pieszo.",
+            "i) Widziała pani ostrzeżenie w telefonie?",
+            "j) Zamówię panu taksówkę, jeśli pan chce."
+          ],
+          "explanation": "Wyjaśnia, skąd gołoledź, chociaż wczoraj było plus trzy.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-4",
+          "answer": "a) Chodniki trzeba posypać, zanim dzieci pójdą do szkoły.",
+          "options": [
+            "a) Chodniki trzeba posypać, zanim dzieci pójdą do szkoły.",
+            "b) Po dyżurze człowiekowi zawsze jest zimno.",
+            "c) Pan musi na siebie uważać, panie Wiesławie.",
+            "d) Synoptycy zapowiadają gołoledź do południa.",
+            "e) Uwielbiam taką pogodę na spacery.",
+            "f) Właśnie dlatego, że w nocy przyszedł mróz.",
+            "g) Może pomogę panu przy chodniku?",
+            "h) Niech pan dziś nie chodzi na basen pieszo.",
+            "i) Widziała pani ostrzeżenie w telefonie?",
+            "j) Zamówię panu taksówkę, jeśli pan chce."
+          ],
+          "explanation": "Monika mówi, co trzeba zrobić.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-5",
+          "answer": "g) Może pomogę panu przy chodniku?",
+          "options": [
+            "a) Chodniki trzeba posypać, zanim dzieci pójdą do szkoły.",
+            "b) Po dyżurze człowiekowi zawsze jest zimno.",
+            "c) Pan musi na siebie uważać, panie Wiesławie.",
+            "d) Synoptycy zapowiadają gołoledź do południa.",
+            "e) Uwielbiam taką pogodę na spacery.",
+            "f) Właśnie dlatego, że w nocy przyszedł mróz.",
+            "g) Może pomogę panu przy chodniku?",
+            "h) Niech pan dziś nie chodzi na basen pieszo.",
+            "i) Widziała pani ostrzeżenie w telefonie?",
+            "j) Zamówię panu taksówkę, jeśli pan chce."
+          ],
+          "explanation": "Monika proponuje pomoc; on odpowiada „nie trzeba”.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-6",
+          "answer": "c) Pan musi na siebie uważać, panie Wiesławie.",
+          "options": [
+            "a) Chodniki trzeba posypać, zanim dzieci pójdą do szkoły.",
+            "b) Po dyżurze człowiekowi zawsze jest zimno.",
+            "c) Pan musi na siebie uważać, panie Wiesławie.",
+            "d) Synoptycy zapowiadają gołoledź do południa.",
+            "e) Uwielbiam taką pogodę na spacery.",
+            "f) Właśnie dlatego, że w nocy przyszedł mróz.",
+            "g) Może pomogę panu przy chodniku?",
+            "h) Niech pan dziś nie chodzi na basen pieszo.",
+            "i) Widziała pani ostrzeżenie w telefonie?",
+            "j) Zamówię panu taksówkę, jeśli pan chce."
+          ],
+          "explanation": "On odpowiada „wiem, wiem… kolano”.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-7",
+          "answer": "h) Niech pan dziś nie chodzi na basen pieszo.",
+          "options": [
+            "a) Chodniki trzeba posypać, zanim dzieci pójdą do szkoły.",
+            "b) Po dyżurze człowiekowi zawsze jest zimno.",
+            "c) Pan musi na siebie uważać, panie Wiesławie.",
+            "d) Synoptycy zapowiadają gołoledź do południa.",
+            "e) Uwielbiam taką pogodę na spacery.",
+            "f) Właśnie dlatego, że w nocy przyszedł mróz.",
+            "g) Może pomogę panu przy chodniku?",
+            "h) Niech pan dziś nie chodzi na basen pieszo.",
+            "i) Widziała pani ostrzeżenie w telefonie?",
+            "j) Zamówię panu taksówkę, jeśli pan chce."
+          ],
+          "explanation": "Konkretna rada związana z kolanem.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-8",
+          "answer": "b) Po dyżurze człowiekowi zawsze jest zimno.",
+          "options": [
+            "a) Chodniki trzeba posypać, zanim dzieci pójdą do szkoły.",
+            "b) Po dyżurze człowiekowi zawsze jest zimno.",
+            "c) Pan musi na siebie uważać, panie Wiesławie.",
+            "d) Synoptycy zapowiadają gołoledź do południa.",
+            "e) Uwielbiam taką pogodę na spacery.",
+            "f) Właśnie dlatego, że w nocy przyszedł mróz.",
+            "g) Może pomogę panu przy chodniku?",
+            "h) Niech pan dziś nie chodzi na basen pieszo.",
+            "i) Widziała pani ostrzeżenie w telefonie?",
+            "j) Zamówię panu taksówkę, jeśli pan chce."
+          ],
+          "explanation": "Pan Wiesław wyjaśnia, dlaczego ona powinna iść spać.",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "part": 2,
+      "exercise_type": "cloze-text",
+      "title": "el2 · Elementy języka: prośba do administracji",
+      "instruction": "Uzupełnij list. Wybierz a, b albo c.",
+      "text": "Szanowni Państwo,\n\nzwracam się do Państwa w imieniu mieszkańców bloku przy ulicy Lipowej 12. {el2-1} ostatnich dwóch tygodni chodnik przed budynkiem ani razu nie był odśnieżony. {el2-2} gołoledzi w zeszły wtorek przewróciła się starsza sąsiadka z drugiego piętra. Na szczęście nic poważnego jej się nie {el2-3}.\n\nZgodnie {el2-4} umową firma sprzątająca powinna odśnieżać chodniki codziennie do godziny siódmej. Tymczasem {el2-5} się, że pracownicy przychodzą dopiero koło południa, kiedy większość mieszkańców jest już w pracy.\n\nProszę o {el2-6} sprawy i o informację, czy firma {el2-7} karę. Prosimy też o postawienie przy wejściu skrzyni z piaskiem — {el2-8} temu mieszkańcy mogliby sami posypać schody.\n\nZ góry dziękuję za {el2-9} odpowiedź.\n\nZ {el2-10}\nWiesław (lokal nr 1)",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "a) W ciągu",
+          "options": [
+            "a) W ciągu",
+            "c) Przez ciąg",
+            "b) Podczas"
+          ],
+          "explanation": "W ciągu + dopełniacz: okres.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-2",
+          "answer": "b) Z powodu",
+          "options": [
+            "b) Z powodu",
+            "c) Wbrew",
+            "a) Dzięki"
+          ],
+          "explanation": "Przyczyna negatywna: z powodu.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-3",
+          "answer": "c) stało",
+          "options": [
+            "a) stała",
+            "c) stało",
+            "b) stał"
+          ],
+          "explanation": "Nic się nie stało — nijaki.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-4",
+          "answer": "a) z",
+          "options": [
+            "c) do",
+            "b) ze",
+            "a) z"
+          ],
+          "explanation": "Zgodnie z umową.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-5",
+          "answer": "b) okazuje",
+          "options": [
+            "a) okazują",
+            "b) okazuje",
+            "c) okażę"
+          ],
+          "explanation": "Bezosobowo: okazuje się.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-6",
+          "answer": "c) wyjaśnienie",
+          "options": [
+            "a) wyjaśnienia",
+            "b) wyjaśnieniem",
+            "c) wyjaśnienie"
+          ],
+          "explanation": "Proszę o + biernik.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-7",
+          "answer": "a) dostanie",
+          "options": [
+            "a) dostanie",
+            "c) dostała",
+            "b) dostaje"
+          ],
+          "explanation": "Pytanie o przyszłość: dostanie.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-8",
+          "answer": "b) dzięki",
+          "options": [
+            "a) z powodu",
+            "c) przez",
+            "b) dzięki"
+          ],
+          "explanation": "Dobry skutek + celownik: dzięki temu.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-9",
+          "answer": "c) szybką",
+          "options": [
+            "c) szybką",
+            "a) szybka",
+            "b) szybkiej"
+          ],
+          "explanation": "Dziękuję za + biernik: szybką odpowiedź.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-10",
+          "answer": "a) poważaniem",
+          "options": [
+            "b) poważanie",
+            "c) poważania",
+            "a) poważaniem"
+          ],
+          "explanation": "Z poważaniem.",
+          "grammar_point": "rejestr-formalny"
+        }
+      ]
+    }
+  ]
+}
