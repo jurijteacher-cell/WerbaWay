@@ -1,0 +1,350 @@
+{
+  "lesson_id": "pl-a0-en-04-sklep",
+  "exercise_type": "fill-in-blank",
+  "title": "Praca domowa: dopełniacz",
+  "instruction": "Pięć ćwiczeń. 20 minut.",
+  "instruction_uk": "Five exercises, 20 minutes. New words, new situations.",
+  "estimated_minutes": 20,
+  "blocks": [
+    {
+      "block_id": "h1",
+      "exercise_type": "cloze-text",
+      "title": "1. Wiadomość od Bena",
+      "instruction": "Wpisz słowa z nawiasu w dobrej formie.",
+      "instruction_uk": "Ben's text message. After nie / nie ma → dopełniacz.",
+      "text": "Tom, jestem w sklepie. Niestety, nie ma {h1-1} (szynka) i nie ma {h1-2} (bułka). Kupuję {h1-3} (chleb). Nie mamy {h1-4} (herbata), prawda? I nie mam {h1-5} (gotówka) — płacę kartą. Nie piję już {h1-6} (cola)!",
+      "items": [
+        {
+          "id": "h1-1",
+          "answer": "szynki",
+          "accept": [],
+          "hint": "szynka",
+          "grammar_point": "dopelniacz-nie-ma",
+          "explanation": "k → -i"
+        },
+        {
+          "id": "h1-2",
+          "answer": "bułki",
+          "accept": [],
+          "hint": "bułka",
+          "grammar_point": "dopelniacz-nie-ma",
+          "explanation": "k → -i"
+        },
+        {
+          "id": "h1-3",
+          "answer": "chleb",
+          "accept": [],
+          "hint": "chleb",
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "no nie → biernik, no change"
+        },
+        {
+          "id": "h1-4",
+          "answer": "herbaty",
+          "accept": [],
+          "hint": "herbata",
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "t → -y"
+        },
+        {
+          "id": "h1-5",
+          "answer": "gotówki",
+          "accept": [],
+          "hint": "gotówka",
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "k → -i"
+        },
+        {
+          "id": "h1-6",
+          "answer": "coli",
+          "accept": [],
+          "hint": "cola",
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "l → -i"
+        }
+      ]
+    },
+    {
+      "block_id": "h2",
+      "exercise_type": "cloze-text",
+      "title": "2. Na zakupach",
+      "instruction": "Wpisz słowa z nawiasu w dobrej formie.",
+      "instruction_uk": "Amounts and bez. Write the noun in dopełniacz.",
+      "text": "Poproszę pół kilo {h2-1} (ser), dwa litry {h2-2} (mleko), butelkę {h2-3} (woda) i paczkę {h2-4} (ryż). Jeszcze kawałek {h2-5} (ciasto) i kawę bez {h2-6} (cukier).",
+      "items": [
+        {
+          "id": "h2-1",
+          "answer": "sera",
+          "accept": [],
+          "hint": "ser",
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "ser → sera"
+        },
+        {
+          "id": "h2-2",
+          "answer": "mleka",
+          "accept": [],
+          "hint": "mleko",
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "ono → -a"
+        },
+        {
+          "id": "h2-3",
+          "answer": "wody",
+          "accept": [],
+          "hint": "woda",
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "d → -y"
+        },
+        {
+          "id": "h2-4",
+          "answer": "ryżu",
+          "accept": [],
+          "hint": "ryż",
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "a substance → -u"
+        },
+        {
+          "id": "h2-5",
+          "answer": "ciasta",
+          "accept": [],
+          "hint": "ciasto",
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "ono → -a"
+        },
+        {
+          "id": "h2-6",
+          "answer": "cukru",
+          "accept": [],
+          "hint": "cukier",
+          "grammar_point": "dopelniacz-przyimki",
+          "explanation": "-u, the e drops"
+        }
+      ]
+    },
+    {
+      "block_id": "h3",
+      "exercise_type": "fill-in-blank",
+      "title": "3. Wybierz formę",
+      "instruction": "Wybierz dobrą odpowiedź.",
+      "instruction_uk": "Biernik or dopełniacz?",
+      "items": [
+        {
+          "id": "h3-1",
+          "text": "Masz ___? (gazeta)",
+          "answer": "gazetę",
+          "options": [
+            "gazeta",
+            "gazetę",
+            "gazety"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "No nie → biernik."
+        },
+        {
+          "id": "h3-2",
+          "text": "Nie, nie mam ___. (gazeta)",
+          "answer": "gazety",
+          "options": [
+            "gazety",
+            "gazeta",
+            "gazetą"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "nie → dopełniacz."
+        },
+        {
+          "id": "h3-3",
+          "text": "Nie lubię ___. (zupa)",
+          "answer": "zupy",
+          "options": [
+            "zupy",
+            "zupa",
+            "zupę"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "p → -y."
+        },
+        {
+          "id": "h3-4",
+          "text": "W domu nie ma ___. (jajko)",
+          "answer": "jajka",
+          "options": [
+            "jajko",
+            "jajku",
+            "jajka"
+          ],
+          "grammar_point": "dopelniacz-nie-ma",
+          "explanation": "ono → -a."
+        },
+        {
+          "id": "h3-5",
+          "text": "Nie mam ___. (siostra)",
+          "answer": "siostry",
+          "options": [
+            "siostrę",
+            "siostry",
+            "siostra"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "r → -y."
+        },
+        {
+          "id": "h3-6",
+          "text": "To nie jest ___. (szynka)",
+          "answer": "szynka",
+          "options": [
+            "szynka",
+            "szynkę",
+            "szynki"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "To nie jest … → no change."
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "sentence-building",
+      "title": "4. Popraw błąd",
+      "instruction": "Napisz zdanie poprawnie.",
+      "instruction_uk": "Each sentence has one mistake. Write it correctly.",
+      "items": [
+        {
+          "id": "h4-1",
+          "prompt": "Nie mam kawę.",
+          "answer": "Nie mam kawy.",
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "nie → kawy.",
+          "accept": [
+            "Ja nie mam kawy.",
+            "Kawy nie mam."
+          ]
+        },
+        {
+          "id": "h4-2",
+          "prompt": "W lodówce nie jest mleko.",
+          "answer": "W lodówce nie ma mleka.",
+          "grammar_point": "dopelniacz-nie-ma",
+          "explanation": "there is no = nie ma + dopełniacz.",
+          "accept": [
+            "Nie ma mleka w lodówce."
+          ]
+        },
+        {
+          "id": "h4-3",
+          "prompt": "Poproszę litr mleko.",
+          "answer": "Poproszę litr mleka.",
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "litr + mleka.",
+          "accept": [
+            "Litr mleka poproszę."
+          ]
+        },
+        {
+          "id": "h4-4",
+          "prompt": "Piję herbatę bez cukier.",
+          "answer": "Piję herbatę bez cukru.",
+          "grammar_point": "dopelniacz-przyimki",
+          "explanation": "bez + cukru.",
+          "accept": [
+            "Herbatę piję bez cukru.",
+            "Ja piję herbatę bez cukru."
+          ]
+        },
+        {
+          "id": "h4-5",
+          "prompt": "Ben nie lubi ser.",
+          "answer": "Ben nie lubi sera.",
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "nie → sera.",
+          "accept": [
+            "Sera Ben nie lubi."
+          ]
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "fill-in-blank",
+      "title": "5. Nie mam czy nie ma?",
+      "instruction": "Wybierz dobrą odpowiedź.",
+      "instruction_uk": "nie mam = I don't have · nie ma = there is no. Both + dopełniacz.",
+      "items": [
+        {
+          "id": "h5-1",
+          "text": "W lodówce ___ masła.",
+          "answer": "nie ma",
+          "options": [
+            "nie ma",
+            "nie mam",
+            "nie jest"
+          ],
+          "grammar_point": "dopelniacz-nie-ma",
+          "explanation": "W lodówce = in the fridge → there is no: nie ma."
+        },
+        {
+          "id": "h5-2",
+          "text": "Przepraszam, ___ czasu.",
+          "answer": "nie mam",
+          "options": [
+            "nie ma",
+            "nie jestem",
+            "nie mam"
+          ],
+          "grammar_point": "dopelniacz-nie-ma",
+          "explanation": "I don't have time: nie mam."
+        },
+        {
+          "id": "h5-3",
+          "text": "W sklepie ___ chleba.",
+          "answer": "nie ma",
+          "options": [
+            "nie mam",
+            "nie ma",
+            "nie są"
+          ],
+          "grammar_point": "dopelniacz-nie-ma",
+          "explanation": "W sklepie → there is no."
+        },
+        {
+          "id": "h5-4",
+          "text": "Ja ___ samochodu.",
+          "answer": "nie mam",
+          "options": [
+            "nie ma",
+            "nie mam",
+            "nie mamy"
+          ],
+          "grammar_point": "dopelniacz-nie-ma",
+          "explanation": "Ja → nie mam."
+        },
+        {
+          "id": "h5-5",
+          "text": "Tu ___ wody?",
+          "answer": "nie ma",
+          "options": [
+            "nie ma",
+            "nie mam",
+            "nie jesteś"
+          ],
+          "grammar_point": "dopelniacz-nie-ma",
+          "explanation": "Tu = here → there is no."
+        },
+        {
+          "id": "h5-6",
+          "text": "Niestety, ___ gotówki, tylko kartę.",
+          "answer": "nie mam",
+          "options": [
+            "nie mam",
+            "nie jest",
+            "nie ma",
+            "nie jestem"
+          ],
+          "grammar_point": "dopelniacz-nie-ma",
+          "explanation": "I don't have cash: nie mam."
+        }
+      ]
+    }
+  ]
+}

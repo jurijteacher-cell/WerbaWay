@@ -1,0 +1,1034 @@
+{
+  "lesson_id": "pl-a0-en-04-sklep",
+  "exercise_type": "fill-in-blank",
+  "title": "Ćwiczenia: dopełniacz — nie mam, nie ma, ile?",
+  "instruction": "Try first, then press Sprawdź (check).",
+  "eyebrow": "ćwiczenia",
+  "estimated_minutes": 30,
+  "blocks": [
+    {
+      "block_id": "g1",
+      "exercise_type": "fill-in-blank",
+      "title": "1. Powtórka: biernik",
+      "instruction": "Wybierz dobrą odpowiedź.",
+      "instruction_uk": "Lesson 3 review. After poproszę, mam, lubię, chcę → biernik.",
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "Poproszę ___ z mlekiem.",
+          "answer": "kawę",
+          "options": [
+            "kawy",
+            "kawa",
+            "kawę"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "poproszę + biernik: kawa → kawę."
+        },
+        {
+          "id": "g1-2",
+          "text": "Mam ___ i siostrę.",
+          "answer": "brata",
+          "options": [
+            "brat",
+            "brata",
+            "bratem"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "a person (on) → -a."
+        },
+        {
+          "id": "g1-3",
+          "text": "Na śniadanie jem ___.",
+          "answer": "kanapkę",
+          "options": [
+            "kanapka",
+            "kanapki",
+            "kanapkę"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "-ka → -kę."
+        },
+        {
+          "id": "g1-4",
+          "text": "Lubię ___ i ciastka.",
+          "answer": "sernik",
+          "options": [
+            "sernik",
+            "sernika",
+            "sernikiem"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "a thing (on): no change."
+        },
+        {
+          "id": "g1-5",
+          "text": "Chcę ___ z cytryną.",
+          "answer": "herbatę",
+          "options": [
+            "herbatę",
+            "herbaty",
+            "herbatą"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "-a → -ę."
+        },
+        {
+          "id": "g1-6",
+          "text": "Piję ___ bez lodu.",
+          "answer": "wodę",
+          "options": [
+            "woda",
+            "wody",
+            "wodę"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "piję + biernik: wodę. (bez lodu — today's new case!)"
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "exercise_type": "true-false",
+      "title": "2. Prawda czy fałsz?",
+      "instruction": "Przeczytaj zdanie i wybierz: prawda czy fałsz.",
+      "instruction_uk": "The text „Pusta lodówka”. Prawda = true, fałsz = false.",
+      "items": [
+        {
+          "id": "g2-1",
+          "statement": "Rano Tom nie ma mleka.",
+          "answer": true,
+          "explanation": "„W lodówce nie ma mleka.”",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "g2-2",
+          "statement": "Ben pije kawę bez cukru.",
+          "answer": false,
+          "explanation": "„Ben zawsze pije kawę z cukrem.”",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "g2-3",
+          "statement": "Tom kupuje litr mleka i bochenek chleba.",
+          "answer": true,
+          "explanation": "„Poproszę litr mleka i bochenek chleba.”",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "g2-4",
+          "statement": "W sklepie jest szynka.",
+          "answer": false,
+          "explanation": "„Niestety, dzisiaj nie ma szynki.”",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "g2-5",
+          "statement": "Tom bierze kawałek sera.",
+          "answer": true,
+          "explanation": "„To poproszę kawałek sera.”",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "g2-6",
+          "statement": "Tom płaci gotówką.",
+          "answer": false,
+          "explanation": "„Kartą, proszę.”",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "3. Która grupa?",
+      "instruction": "Przeczytaj słowo i wybierz grupę.",
+      "instruction_uk": "Cut off -a or -o. Look at the letter before it. Which group?",
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "kawa",
+          "answer": "1️⃣ twarde → -y",
+          "options": [
+            "5️⃣ ono → -a",
+            "3️⃣ k, g → -i",
+            "1️⃣ twarde → -y",
+            "4️⃣ l, j, i → -i",
+            "2️⃣ c, cz, sz, ż, rz → -y"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "kaw|a → w: hard → kawy."
+        },
+        {
+          "id": "g3-2",
+          "text": "kanapka",
+          "answer": "3️⃣ k, g → -i",
+          "options": [
+            "4️⃣ l, j, i → -i",
+            "3️⃣ k, g → -i",
+            "2️⃣ c, cz, sz, ż, rz → -y",
+            "5️⃣ ono → -a",
+            "1️⃣ twarde → -y"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "kanap|k|a → k → kanapki."
+        },
+        {
+          "id": "g3-3",
+          "text": "mleko",
+          "answer": "5️⃣ ono → -a",
+          "options": [
+            "1️⃣ twarde → -y",
+            "2️⃣ c, cz, sz, ż, rz → -y",
+            "3️⃣ k, g → -i",
+            "4️⃣ l, j, i → -i",
+            "5️⃣ ono → -a"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "-o → ono → mleka."
+        },
+        {
+          "id": "g3-4",
+          "text": "praca",
+          "answer": "2️⃣ c, cz, sz, ż, rz → -y",
+          "options": [
+            "3️⃣ k, g → -i",
+            "5️⃣ ono → -a",
+            "4️⃣ l, j, i → -i",
+            "1️⃣ twarde → -y",
+            "2️⃣ c, cz, sz, ż, rz → -y"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "pra|c|a → c → pracy."
+        },
+        {
+          "id": "g3-5",
+          "text": "cebula",
+          "answer": "4️⃣ l, j, i → -i",
+          "options": [
+            "1️⃣ twarde → -y",
+            "4️⃣ l, j, i → -i",
+            "3️⃣ k, g → -i",
+            "5️⃣ ono → -a",
+            "2️⃣ c, cz, sz, ż, rz → -y"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "cebu|l|a → l → cebuli."
+        },
+        {
+          "id": "g3-6",
+          "text": "woda",
+          "answer": "1️⃣ twarde → -y",
+          "options": [
+            "2️⃣ c, cz, sz, ż, rz → -y",
+            "4️⃣ l, j, i → -i",
+            "3️⃣ k, g → -i",
+            "5️⃣ ono → -a",
+            "1️⃣ twarde → -y"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "wo|d|a → d → wody."
+        },
+        {
+          "id": "g3-7",
+          "text": "bułka",
+          "answer": "3️⃣ k, g → -i",
+          "options": [
+            "5️⃣ ono → -a",
+            "1️⃣ twarde → -y",
+            "4️⃣ l, j, i → -i",
+            "3️⃣ k, g → -i",
+            "2️⃣ c, cz, sz, ż, rz → -y"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "buł|k|a → k → bułki."
+        },
+        {
+          "id": "g3-8",
+          "text": "masło",
+          "answer": "5️⃣ ono → -a",
+          "options": [
+            "4️⃣ l, j, i → -i",
+            "2️⃣ c, cz, sz, ż, rz → -y",
+            "5️⃣ ono → -a",
+            "1️⃣ twarde → -y",
+            "3️⃣ k, g → -i"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "-o → ono → masła."
+        },
+        {
+          "id": "g3-9",
+          "text": "kasza",
+          "answer": "2️⃣ c, cz, sz, ż, rz → -y",
+          "options": [
+            "2️⃣ c, cz, sz, ż, rz → -y",
+            "1️⃣ twarde → -y",
+            "3️⃣ k, g → -i",
+            "5️⃣ ono → -a",
+            "4️⃣ l, j, i → -i"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "ka|sz|a → sz → kaszy."
+        },
+        {
+          "id": "g3-10",
+          "text": "kuchnia",
+          "answer": "4️⃣ l, j, i → -i",
+          "options": [
+            "3️⃣ k, g → -i",
+            "5️⃣ ono → -a",
+            "2️⃣ c, cz, sz, ż, rz → -y",
+            "4️⃣ l, j, i → -i",
+            "1️⃣ twarde → -y"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "kuch|ni|a → i → kuchni."
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Nie mam…: wybierz formę",
+      "instruction": "Wybierz dobrą odpowiedź.",
+      "instruction_uk": "Words from the lesson. Mam kawę → Nie mam kawy.",
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "Nie mam ___. Idę do sklepu.",
+          "answer": "wody",
+          "options": [
+            "woda",
+            "wody",
+            "wodę"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "1️⃣ d → -y."
+        },
+        {
+          "id": "g4-2",
+          "text": "W domu nie ma ___.",
+          "answer": "mleka",
+          "options": [
+            "mleko",
+            "mleku",
+            "mleka"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "5️⃣ ono → -a."
+        },
+        {
+          "id": "g4-3",
+          "text": "Ben nie lubi ___.",
+          "answer": "herbaty",
+          "options": [
+            "herbata",
+            "herbatę",
+            "herbaty"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "1️⃣ t → -y. Any verb with nie."
+        },
+        {
+          "id": "g4-4",
+          "text": "Nie jem ___ rano.",
+          "answer": "kanapki",
+          "options": [
+            "kanapkę",
+            "kanapki",
+            "kanapky"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "3️⃣ k → -i (never „ky”)."
+        },
+        {
+          "id": "g4-5",
+          "text": "Nie mam ___ dla Bena.",
+          "answer": "kawy",
+          "options": [
+            "kawę",
+            "kawa",
+            "kawy"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "1️⃣ w → -y."
+        },
+        {
+          "id": "g4-6",
+          "text": "Tom nie pije ___.",
+          "answer": "piwa",
+          "options": [
+            "piwa",
+            "piwem",
+            "piwo"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "5️⃣ ono → -a."
+        },
+        {
+          "id": "g4-7",
+          "text": "Dziś nie ma ___ w sklepie.",
+          "answer": "szynki",
+          "options": [
+            "szynki",
+            "szynka",
+            "szynkę"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "3️⃣ k → -i."
+        },
+        {
+          "id": "g4-8",
+          "text": "Nie mam ___ do zupy.",
+          "answer": "cebuli",
+          "options": [
+            "cebulę",
+            "cebuli",
+            "cebula"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "4️⃣ l → -i."
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "exercise_type": "fill-in-blank",
+      "title": "5. Nowe słowa: napisz formę",
+      "instruction": "Napisz formę.",
+      "instruction_uk": "New words — the rule works by itself. Write the form after nie.",
+      "items": [
+        {
+          "id": "g5-1",
+          "text": "Nie mam ___. (gazeta)",
+          "answer": "gazety",
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "1️⃣ t → -y."
+        },
+        {
+          "id": "g5-2",
+          "text": "W pokoju nie ma ___. (lampa)",
+          "answer": "lampy",
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "1️⃣ p → -y."
+        },
+        {
+          "id": "g5-3",
+          "text": "Nie lubię ___. (pizza)",
+          "answer": "pizzy",
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "1️⃣ z → -y."
+        },
+        {
+          "id": "g5-4",
+          "text": "Nie mam ___. (książka)",
+          "answer": "książki",
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "3️⃣ k → -i."
+        },
+        {
+          "id": "g5-5",
+          "text": "Nie jem ___. (czekolada)",
+          "answer": "czekolady",
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "1️⃣ d → -y."
+        },
+        {
+          "id": "g5-6",
+          "text": "Nie mam ___. (koleżanka)",
+          "answer": "koleżanki",
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "3️⃣ k → -i."
+        },
+        {
+          "id": "g5-7",
+          "text": "Nie piję ___. (wino)",
+          "answer": "wina",
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "5️⃣ ono → -a."
+        },
+        {
+          "id": "g5-8",
+          "text": "W kuchni nie ma ___. (sól)",
+          "answer": "soli",
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "4️⃣ soft word without -a: sól → soli. Learn it with the word."
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "exercise_type": "cloze-text",
+      "title": "6. Notatka Toma",
+      "instruction": "Wpisz słowa z nawiasu w dobrej formie.",
+      "instruction_uk": "Tom's note on the fridge. After nie / nie ma → dopełniacz.",
+      "text": "Ben! W lodówce nie ma {g6-1} (mleko) i nie ma {g6-2} (woda). Nie mamy też {g6-3} (kawa)! Nie kupuj {g6-4} (piwo) — mamy dużo. Ja nie jem {g6-5} (kiełbasa), ale kupuję {g6-6} (szynka). A nie ma {g6-7} (bułka) na śniadanie.",
+      "items": [
+        {
+          "id": "g6-1",
+          "answer": "mleka",
+          "accept": [],
+          "hint": "mleko",
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "5️⃣ ono → -a"
+        },
+        {
+          "id": "g6-2",
+          "answer": "wody",
+          "accept": [],
+          "hint": "woda",
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "1️⃣ d → -y"
+        },
+        {
+          "id": "g6-3",
+          "answer": "kawy",
+          "accept": [],
+          "hint": "kawa",
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "1️⃣ w → -y"
+        },
+        {
+          "id": "g6-4",
+          "answer": "piwa",
+          "accept": [],
+          "hint": "piwo",
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "5️⃣ ono → -a"
+        },
+        {
+          "id": "g6-5",
+          "answer": "kiełbasy",
+          "accept": [],
+          "hint": "kiełbasa",
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "1️⃣ s → -y"
+        },
+        {
+          "id": "g6-6",
+          "answer": "szynkę",
+          "accept": [],
+          "hint": "szynka",
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "no nie → biernik: szynkę!"
+        },
+        {
+          "id": "g6-7",
+          "answer": "bułki",
+          "accept": [],
+          "hint": "bułka",
+          "grammar_point": "dopelniacz-nie-ma",
+          "explanation": "3️⃣ k → -i"
+        }
+      ],
+      "part": 1
+    },
+    {
+      "block_id": "g7",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "7. On: -a czy -u?",
+      "instruction": "Wybierz formę.",
+      "instruction_uk": "On-words (he-words). Person, animal or a „piece” → -a. Something you pour or spoon, or an idea → -u.",
+      "items": [
+        {
+          "id": "g7-1",
+          "text": "brat → nie mam ___",
+          "answer": "brata",
+          "options": [
+            "bratu",
+            "brata"
+          ],
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "a person → -a."
+        },
+        {
+          "id": "g7-2",
+          "text": "sok → nie ma ___",
+          "answer": "soku",
+          "options": [
+            "soka",
+            "soku"
+          ],
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "a drink you pour → -u."
+        },
+        {
+          "id": "g7-3",
+          "text": "chleb → bochenek ___",
+          "answer": "chleba",
+          "options": [
+            "chleba",
+            "chlebu"
+          ],
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "chleb → chleba: learn it with the word."
+        },
+        {
+          "id": "g7-4",
+          "text": "cukier → kawa bez ___",
+          "answer": "cukru",
+          "options": [
+            "cukiera",
+            "cukru"
+          ],
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "a substance → -u; the e drops: cukier → cukru."
+        },
+        {
+          "id": "g7-5",
+          "text": "ser → kawałek ___",
+          "answer": "sera",
+          "options": [
+            "seru",
+            "sera"
+          ],
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "ser → sera: learn it with the word."
+        },
+        {
+          "id": "g7-6",
+          "text": "ryż → paczka ___",
+          "answer": "ryżu",
+          "options": [
+            "ryżu",
+            "ryża"
+          ],
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "a substance → -u."
+        },
+        {
+          "id": "g7-7",
+          "text": "kot → nie mam ___",
+          "answer": "kota",
+          "options": [
+            "kotu",
+            "kota"
+          ],
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "an animal → -a."
+        },
+        {
+          "id": "g7-8",
+          "text": "czas → nie mam ___",
+          "answer": "czasu",
+          "options": [
+            "czasu",
+            "czasa"
+          ],
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "abstract → -u."
+        }
+      ]
+    },
+    {
+      "block_id": "g8",
+      "exercise_type": "fill-in-blank",
+      "title": "8. Ile? Wybierz formę",
+      "instruction": "Wybierz dobrą odpowiedź.",
+      "instruction_uk": "Amounts: litr, butelka, kilo, kawałek, paczka + dopełniacz.",
+      "items": [
+        {
+          "id": "g8-1",
+          "text": "Poproszę litr ___.",
+          "answer": "mleka",
+          "options": [
+            "mleko",
+            "mleka",
+            "mlekiem"
+          ],
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "litr + dopełniacz: mleko → mleka."
+        },
+        {
+          "id": "g8-2",
+          "text": "Butelka ___, proszę.",
+          "answer": "wody",
+          "options": [
+            "woda",
+            "wodę",
+            "wody"
+          ],
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "butelka + dopełniacz: woda → wody."
+        },
+        {
+          "id": "g8-3",
+          "text": "Kilo ___ kosztuje cztery złote.",
+          "answer": "cukru",
+          "options": [
+            "cukru",
+            "cukier",
+            "cukra"
+          ],
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "cukier → cukru."
+        },
+        {
+          "id": "g8-4",
+          "text": "Poproszę pół kilo ___.",
+          "answer": "sera",
+          "options": [
+            "seru",
+            "sera",
+            "ser"
+          ],
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "ser → sera."
+        },
+        {
+          "id": "g8-5",
+          "text": "Paczka ___ jest w szafce.",
+          "answer": "kawy",
+          "options": [
+            "kawę",
+            "kawa",
+            "kawy"
+          ],
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "paczka + dopełniacz: kawy."
+        },
+        {
+          "id": "g8-6",
+          "text": "Herbata bez ___, proszę.",
+          "answer": "cytryny",
+          "options": [
+            "cytryny",
+            "cytrynę",
+            "cytryną"
+          ],
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "bez + dopełniacz: cytryna → cytryny."
+        },
+        {
+          "id": "g8-7",
+          "text": "Mam dużo ___.",
+          "answer": "czasu",
+          "options": [
+            "czas",
+            "czasu",
+            "czasa"
+          ],
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "dużo + dopełniacz: czas → czasu."
+        },
+        {
+          "id": "g8-8",
+          "text": "Poproszę trochę ___.",
+          "answer": "soku",
+          "options": [
+            "sok",
+            "soka",
+            "soku"
+          ],
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "trochę + dopełniacz: sok → soku."
+        }
+      ],
+      "part": 2
+    },
+    {
+      "block_id": "g9",
+      "exercise_type": "cloze-text",
+      "title": "9. Lista zakupów",
+      "instruction": "Wpisz słowa z nawiasu w dobrej formie.",
+      "instruction_uk": "Tom's shopping list. Amount + dopełniacz.",
+      "text": "Lista: litr {g9-1} (mleko), bochenek {g9-2} (chleb), kostka {g9-3} (masło), kawałek {g9-4} (ser), kilo {g9-5} (cukier), butelka {g9-6} (sok), paczka {g9-7} (herbata) i dwie bułki. Kawa dla Bena: bez {g9-8} (mleko)!",
+      "items": [
+        {
+          "id": "g9-1",
+          "answer": "mleka",
+          "accept": [],
+          "hint": "mleko",
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "ono → -a"
+        },
+        {
+          "id": "g9-2",
+          "answer": "chleba",
+          "accept": [],
+          "hint": "chleb",
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "chleb → chleba"
+        },
+        {
+          "id": "g9-3",
+          "answer": "masła",
+          "accept": [],
+          "hint": "masło",
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "ono → -a"
+        },
+        {
+          "id": "g9-4",
+          "answer": "sera",
+          "accept": [],
+          "hint": "ser",
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "ser → sera"
+        },
+        {
+          "id": "g9-5",
+          "answer": "cukru",
+          "accept": [],
+          "hint": "cukier",
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "-u, the e drops"
+        },
+        {
+          "id": "g9-6",
+          "answer": "soku",
+          "accept": [],
+          "hint": "sok",
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "a drink → -u"
+        },
+        {
+          "id": "g9-7",
+          "answer": "herbaty",
+          "accept": [],
+          "hint": "herbata",
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "t → -y"
+        },
+        {
+          "id": "g9-8",
+          "answer": "mleka",
+          "accept": [],
+          "hint": "mleko",
+          "grammar_point": "dopelniacz-przyimki",
+          "explanation": "bez + dopełniacz"
+        }
+      ],
+      "part": 2
+    },
+    {
+      "block_id": "g10",
+      "exercise_type": "sentence-building",
+      "title": "10. Mam → Nie mam",
+      "instruction": "Napisz zdanie poprawnie.",
+      "instruction_uk": "Write the sentence with nie. Only the object changes.",
+      "items": [
+        {
+          "id": "g10-1",
+          "prompt": "Mam kawę.",
+          "answer": "Nie mam kawy.",
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "kawę → kawy.",
+          "accept": [
+            "Ja nie mam kawy.",
+            "Kawy nie mam."
+          ]
+        },
+        {
+          "id": "g10-2",
+          "prompt": "W domu jest mleko.",
+          "answer": "W domu nie ma mleka.",
+          "grammar_point": "dopelniacz-nie-ma",
+          "explanation": "jest → nie ma + dopełniacz.",
+          "accept": [
+            "Nie ma mleka w domu."
+          ]
+        },
+        {
+          "id": "g10-3",
+          "prompt": "Lubię herbatę.",
+          "answer": "Nie lubię herbaty.",
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "herbatę → herbaty.",
+          "accept": [
+            "Ja nie lubię herbaty.",
+            "Herbaty nie lubię."
+          ]
+        },
+        {
+          "id": "g10-4",
+          "prompt": "Ben ma brata.",
+          "answer": "Ben nie ma brata.",
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "brata → brata: the same form!",
+          "accept": [
+            "Brata Ben nie ma."
+          ]
+        },
+        {
+          "id": "g10-5",
+          "prompt": "Jem chleb.",
+          "answer": "Nie jem chleba.",
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "chleb → chleba.",
+          "accept": [
+            "Ja nie jem chleba.",
+            "Chleba nie jem."
+          ]
+        },
+        {
+          "id": "g10-6",
+          "prompt": "W sklepie jest szynka.",
+          "answer": "W sklepie nie ma szynki.",
+          "grammar_point": "dopelniacz-nie-ma",
+          "explanation": "jest → nie ma; szynka → szynki.",
+          "accept": [
+            "Nie ma szynki w sklepie."
+          ]
+        }
+      ],
+      "part": 2
+    },
+    {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "11. Wszystko razem",
+      "instruction": "Wybierz dobrą odpowiedź.",
+      "instruction_uk": "Mixed: biernik or dopełniacz? Porcja 1 and 2.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Poproszę ___. (woda)",
+          "answer": "wodę",
+          "options": [
+            "wodę",
+            "wody",
+            "woda"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "No nie → biernik."
+        },
+        {
+          "id": "gz-2",
+          "text": "Nie mam ___. (woda)",
+          "answer": "wody",
+          "options": [
+            "wody",
+            "wodą",
+            "wodę"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "Porcja 1: nie → wody."
+        },
+        {
+          "id": "gz-3",
+          "text": "To nie jest ___. (kawa)",
+          "answer": "kawa",
+          "options": [
+            "kawę",
+            "kawy",
+            "kawa"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "To (nie) jest … → no change. Only „nie ma” and „nie + verb with an object” change."
+        },
+        {
+          "id": "gz-4",
+          "text": "W lodówce nie ma ___. (masło)",
+          "answer": "masła",
+          "options": [
+            "masło",
+            "masła",
+            "masłu"
+          ],
+          "grammar_point": "dopelniacz-nie-ma",
+          "explanation": "Porcja 1: ono → -a."
+        },
+        {
+          "id": "gz-5",
+          "text": "Herbata bez ___. (cukier)",
+          "answer": "cukru",
+          "options": [
+            "cukru",
+            "cukra",
+            "cukier"
+          ],
+          "grammar_point": "dopelniacz-przyimki",
+          "explanation": "Porcja 2: bez + -u."
+        },
+        {
+          "id": "gz-6",
+          "text": "Litr ___, proszę. (sok)",
+          "answer": "soku",
+          "options": [
+            "soka",
+            "soku",
+            "sok"
+          ],
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "Porcja 2: amount + -u."
+        },
+        {
+          "id": "gz-7",
+          "text": "Mam ___. (kot)",
+          "answer": "kota",
+          "options": [
+            "kotu",
+            "kota",
+            "kot"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "Biernik: an animal → -a."
+        },
+        {
+          "id": "gz-8",
+          "text": "Nie mam ___. (kot)",
+          "answer": "kota",
+          "options": [
+            "kot",
+            "kotem",
+            "kota"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "Dopełniacz: kota. Same form as biernik!"
+        },
+        {
+          "id": "gz-9",
+          "text": "Nie lubię ___. (kiełbasa)",
+          "answer": "kiełbasy",
+          "options": [
+            "kiełbasa",
+            "kiełbasę",
+            "kiełbasy"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "Porcja 1: s → -y."
+        },
+        {
+          "id": "gz-10",
+          "text": "Kawałek ___, proszę. (ser)",
+          "answer": "sera",
+          "options": [
+            "sera",
+            "seru",
+            "ser"
+          ],
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "Porcja 2: ser → sera."
+        },
+        {
+          "id": "gz-11",
+          "text": "Nie jem ___. (bułka)",
+          "answer": "bułki",
+          "options": [
+            "bułkę",
+            "bułky",
+            "bułki"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "Porcja 1: k → -i."
+        },
+        {
+          "id": "gz-12",
+          "text": "Kupuję ___. (chleb)",
+          "answer": "chleb",
+          "options": [
+            "chlebu",
+            "chleb",
+            "chleba"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "No nie → biernik: a thing, no change."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1033 @@
+{
+  "lesson_id": "pl-a0-en-05-co-robisz",
+  "exercise_type": "fill-in-blank",
+  "title": "Ćwiczenia: czas teraźniejszy",
+  "instruction": "Try first, then press Sprawdź (check).",
+  "eyebrow": "ćwiczenia",
+  "estimated_minutes": 30,
+  "blocks": [
+    {
+      "block_id": "g1",
+      "exercise_type": "fill-in-blank",
+      "title": "1. Powtórka: nie mam…",
+      "instruction": "Wybierz dobrą odpowiedź.",
+      "instruction_uk": "Lesson 4 review. After nie, nie ma, bez and amounts → dopełniacz.",
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "W lodówce nie ma ___.",
+          "answer": "mleka",
+          "options": [
+            "mlekiem",
+            "mleko",
+            "mleka"
+          ],
+          "grammar_point": "dopelniacz-nie-ma",
+          "explanation": "ono → -a."
+        },
+        {
+          "id": "g1-2",
+          "text": "Poproszę bochenek ___.",
+          "answer": "chleba",
+          "options": [
+            "chlebu",
+            "chleb",
+            "chleba"
+          ],
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "chleb → chleba."
+        },
+        {
+          "id": "g1-3",
+          "text": "Nie mam ___ dzisiaj.",
+          "answer": "czasu",
+          "options": [
+            "czasu",
+            "czasa",
+            "czas"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "czas → czasu."
+        },
+        {
+          "id": "g1-4",
+          "text": "Kawa bez ___, proszę.",
+          "answer": "cukru",
+          "options": [
+            "cukier",
+            "cukru",
+            "cukra"
+          ],
+          "grammar_point": "dopelniacz-przyimki",
+          "explanation": "bez + cukru."
+        },
+        {
+          "id": "g1-5",
+          "text": "Ben nie je ___.",
+          "answer": "szynki",
+          "options": [
+            "szynkę",
+            "szynka",
+            "szynki"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "k → -i."
+        },
+        {
+          "id": "g1-6",
+          "text": "Butelka ___ kosztuje trzy złote.",
+          "answer": "wody",
+          "options": [
+            "wody",
+            "woda",
+            "wodę"
+          ],
+          "grammar_point": "dopelniacz-ilosc",
+          "explanation": "d → -y."
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "exercise_type": "true-false",
+      "title": "2. Prawda czy fałsz?",
+      "instruction": "Przeczytaj zdanie i wybierz: prawda czy fałsz.",
+      "instruction_uk": "The text „Dzień Toma” and the messages. Prawda = true, fałsz = false.",
+      "items": [
+        {
+          "id": "g2-1",
+          "statement": "Tom studiuje na uniwersytecie.",
+          "answer": false,
+          "explanation": "„Tom pracuje w biurze, a Ben studiuje.”",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "g2-2",
+          "statement": "Rano Tom czyta wiadomości.",
+          "answer": true,
+          "explanation": "„Rano Tom pije kawę i czyta wiadomości.”",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "g2-3",
+          "statement": "Tom uczy się polskiego.",
+          "answer": true,
+          "explanation": "„… ale uczy się też polskiego.”",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "g2-4",
+          "statement": "Wieczorem Tom gotuje obiad sam.",
+          "answer": false,
+          "explanation": "„Wieczorem bracia razem gotują obiad.”",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "g2-5",
+          "statement": "W weekend bracia spacerują po Rynku.",
+          "answer": true,
+          "explanation": "„Spacerują po Rynku i piją kawę.”",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "g2-6",
+          "statement": "Ben pisze, że w domu nie ma chleba.",
+          "answer": true,
+          "explanation": "„Nie mamy chleba!”",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "3. Który wzór?",
+      "instruction": "Przeczytaj czasownik i wybierz wzór.",
+      "instruction_uk": "Look at the end of the dictionary form: -ać, -ić / -yć or -ować?",
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "czytać",
+          "answer": "1️⃣ -ać → -am, -asz",
+          "options": [
+            "2️⃣ -ić, -yć → -ę, -isz",
+            "1️⃣ -ać → -am, -asz",
+            "3️⃣ -ować → -uję, -ujesz"
+          ],
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "-ać → czytam, czytasz."
+        },
+        {
+          "id": "g3-2",
+          "text": "robić",
+          "answer": "2️⃣ -ić, -yć → -ę, -isz",
+          "options": [
+            "3️⃣ -ować → -uję, -ujesz",
+            "2️⃣ -ić, -yć → -ę, -isz",
+            "1️⃣ -ać → -am, -asz"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "-ić → robię, robisz."
+        },
+        {
+          "id": "g3-3",
+          "text": "pracować",
+          "answer": "3️⃣ -ować → -uję, -ujesz",
+          "options": [
+            "2️⃣ -ić, -yć → -ę, -isz",
+            "1️⃣ -ać → -am, -asz",
+            "3️⃣ -ować → -uję, -ujesz"
+          ],
+          "grammar_point": "koniugacja-e-esz",
+          "explanation": "-ować → pracuję, pracujesz."
+        },
+        {
+          "id": "g3-4",
+          "text": "oglądać",
+          "answer": "1️⃣ -ać → -am, -asz",
+          "options": [
+            "2️⃣ -ić, -yć → -ę, -isz",
+            "3️⃣ -ować → -uję, -ujesz",
+            "1️⃣ -ać → -am, -asz"
+          ],
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "-ać → oglądam."
+        },
+        {
+          "id": "g3-5",
+          "text": "uczyć się",
+          "answer": "2️⃣ -ić, -yć → -ę, -isz",
+          "options": [
+            "2️⃣ -ić, -yć → -ę, -isz",
+            "3️⃣ -ować → -uję, -ujesz",
+            "1️⃣ -ać → -am, -asz"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "-yć → uczę się, uczysz się."
+        },
+        {
+          "id": "g3-6",
+          "text": "gotować",
+          "answer": "3️⃣ -ować → -uję, -ujesz",
+          "options": [
+            "2️⃣ -ić, -yć → -ę, -isz",
+            "3️⃣ -ować → -uję, -ujesz",
+            "1️⃣ -ać → -am, -asz"
+          ],
+          "grammar_point": "koniugacja-e-esz",
+          "explanation": "-ować → gotuję."
+        },
+        {
+          "id": "g3-7",
+          "text": "mówić",
+          "answer": "2️⃣ -ić, -yć → -ę, -isz",
+          "options": [
+            "2️⃣ -ić, -yć → -ę, -isz",
+            "3️⃣ -ować → -uję, -ujesz",
+            "1️⃣ -ać → -am, -asz"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "-ić → mówię, mówisz."
+        },
+        {
+          "id": "g3-8",
+          "text": "słuchać",
+          "answer": "1️⃣ -ać → -am, -asz",
+          "options": [
+            "3️⃣ -ować → -uję, -ujesz",
+            "1️⃣ -ać → -am, -asz",
+            "2️⃣ -ić, -yć → -ę, -isz"
+          ],
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "-ać → słucham."
+        },
+        {
+          "id": "g3-9",
+          "text": "kupować",
+          "answer": "3️⃣ -ować → -uję, -ujesz",
+          "options": [
+            "2️⃣ -ić, -yć → -ę, -isz",
+            "1️⃣ -ać → -am, -asz",
+            "3️⃣ -ować → -uję, -ujesz"
+          ],
+          "grammar_point": "koniugacja-e-esz",
+          "explanation": "-ować → kupuję."
+        },
+        {
+          "id": "g3-10",
+          "text": "mieszkać",
+          "answer": "1️⃣ -ać → -am, -asz",
+          "options": [
+            "3️⃣ -ować → -uję, -ujesz",
+            "2️⃣ -ić, -yć → -ę, -isz",
+            "1️⃣ -ać → -am, -asz"
+          ],
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "-ać → mieszkam."
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Ja, ty, on: wybierz formę",
+      "instruction": "Wybierz dobrą odpowiedź.",
+      "instruction_uk": "Verbs from the lesson. Who is it: ja, ty or on / ona?",
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "Ja ___ w Krakowie. (mieszkać)",
+          "answer": "mieszkam",
+          "options": [
+            "mieszkam",
+            "mieszkasz",
+            "mieszka"
+          ],
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "1️⃣ ja → -m."
+        },
+        {
+          "id": "g4-2",
+          "text": "Co ty ___ wieczorem? (robić)",
+          "answer": "robisz",
+          "options": [
+            "robię",
+            "robisz",
+            "robi"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "2️⃣ ty → -isz."
+        },
+        {
+          "id": "g4-3",
+          "text": "Tom ___ w biurze. (pracować)",
+          "answer": "pracuje",
+          "options": [
+            "pracujesz",
+            "pracuje",
+            "pracuję"
+          ],
+          "grammar_point": "koniugacja-e-esz",
+          "explanation": "3️⃣ on → -uje."
+        },
+        {
+          "id": "g4-4",
+          "text": "Rano ___ wiadomości. (ja, czytać)",
+          "answer": "czytam",
+          "options": [
+            "czytam",
+            "czyta",
+            "czytasz"
+          ],
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "1️⃣ ja → -m."
+        },
+        {
+          "id": "g4-5",
+          "text": "Ben ___ po polsku. (mówić)",
+          "answer": "mówi",
+          "options": [
+            "mówię",
+            "mówi",
+            "mówisz"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "2️⃣ on → -i."
+        },
+        {
+          "id": "g4-6",
+          "text": "Co ___ na obiad? (ty, gotować)",
+          "answer": "gotujesz",
+          "options": [
+            "gotuje",
+            "gotuję",
+            "gotujesz"
+          ],
+          "grammar_point": "koniugacja-e-esz",
+          "explanation": "3️⃣ ty → -ujesz."
+        },
+        {
+          "id": "g4-7",
+          "text": "Ja ___ się polskiego. (uczyć się)",
+          "answer": "uczę",
+          "options": [
+            "uczę",
+            "uczysz",
+            "uczy"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "2️⃣ ja → -ę."
+        },
+        {
+          "id": "g4-8",
+          "text": "Ona ___ muzyki. (słuchać)",
+          "answer": "słucha",
+          "options": [
+            "słucham",
+            "słuchasz",
+            "słucha"
+          ],
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "1️⃣ on / ona → -a."
+        }
+      ],
+      "part": 1
+    },
+    {
+      "block_id": "g5",
+      "exercise_type": "fill-in-blank",
+      "title": "5. Nowe czasowniki: napisz formę",
+      "instruction": "Napisz formę.",
+      "instruction_uk": "New verbs — the recipe works by itself. Write the form.",
+      "items": [
+        {
+          "id": "g5-1",
+          "text": "Ja ___ dobrze. (pamiętać)",
+          "answer": "pamiętam",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "1️⃣ -ać → -am."
+        },
+        {
+          "id": "g5-2",
+          "text": "Ty ___ w morzu? (pływać)",
+          "answer": "pływasz",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "1️⃣ -ać → -asz."
+        },
+        {
+          "id": "g5-3",
+          "text": "On ___ do mamy. (dzwonić)",
+          "answer": "dzwoni",
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "2️⃣ -ić → -i."
+        },
+        {
+          "id": "g5-4",
+          "text": "Ja ___ pracę o piątej. (kończyć)",
+          "answer": "kończę",
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "2️⃣ -yć → -ę."
+        },
+        {
+          "id": "g5-5",
+          "text": "Ty ___ dobrze! (tańczyć)",
+          "answer": "tańczysz",
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "2️⃣ -yć → -ysz."
+        },
+        {
+          "id": "g5-6",
+          "text": "Ja ___ w parku. (spacerować)",
+          "answer": "spaceruję",
+          "grammar_point": "koniugacja-e-esz",
+          "explanation": "3️⃣ -ować → -uję."
+        },
+        {
+          "id": "g5-7",
+          "text": "Ona ___ obrazy. (malować)",
+          "answer": "maluje",
+          "grammar_point": "koniugacja-e-esz",
+          "explanation": "3️⃣ -ować → -uje."
+        },
+        {
+          "id": "g5-8",
+          "text": "Ty ___ w domu? (odpoczywać)",
+          "answer": "odpoczywasz",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "1️⃣ -ać → -asz."
+        }
+      ],
+      "part": 1
+    },
+    {
+      "block_id": "g6",
+      "exercise_type": "cloze-text",
+      "title": "6. Dzień Bena",
+      "instruction": "Wpisz słowa z nawiasu w dobrej formie.",
+      "instruction_uk": "Ben tells about his day. Write the verb for ja (I).",
+      "text": "Rano {g6-1} (pić) kawę i {g6-2} (czytać) książkę. Potem {g6-3} (studiować) na uniwersytecie. Po południu {g6-4} (pracować) w kawiarni. Tam dużo {g6-5} (mówić) po polsku. Wieczorem {g6-6} (gotować) z Tomem, a potem {g6-7} (oglądać) film. Codziennie {g6-8} (uczyć się) polskich słów.",
+      "items": [
+        {
+          "id": "g6-1",
+          "answer": "piję",
+          "accept": [],
+          "hint": "pić",
+          "grammar_point": "jesc-pic",
+          "explanation": "pić → piję (like 3️⃣)"
+        },
+        {
+          "id": "g6-2",
+          "answer": "czytam",
+          "accept": [],
+          "hint": "czytać",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "1️⃣ -ać → -am"
+        },
+        {
+          "id": "g6-3",
+          "answer": "studiuję",
+          "accept": [],
+          "hint": "studiować",
+          "grammar_point": "koniugacja-e-esz",
+          "explanation": "3️⃣ -ować → -uję"
+        },
+        {
+          "id": "g6-4",
+          "answer": "pracuję",
+          "accept": [],
+          "hint": "pracować",
+          "grammar_point": "koniugacja-e-esz",
+          "explanation": "3️⃣ -ować → -uję"
+        },
+        {
+          "id": "g6-5",
+          "answer": "mówię",
+          "accept": [],
+          "hint": "mówić",
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "2️⃣ -ić → -ę"
+        },
+        {
+          "id": "g6-6",
+          "answer": "gotuję",
+          "accept": [],
+          "hint": "gotować",
+          "grammar_point": "koniugacja-e-esz",
+          "explanation": "3️⃣ -ować → -uję"
+        },
+        {
+          "id": "g6-7",
+          "answer": "oglądam",
+          "accept": [],
+          "hint": "oglądać",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "1️⃣ -ać → -am"
+        },
+        {
+          "id": "g6-8",
+          "answer": "uczę się",
+          "accept": [
+            "się uczę"
+          ],
+          "hint": "uczyć się",
+          "grammar_point": "czasownik-sie",
+          "explanation": "2️⃣ -yć → -ę + się"
+        }
+      ],
+      "part": 1
+    },
+    {
+      "block_id": "g7",
+      "exercise_type": "fill-in-blank",
+      "title": "7. My, wy, oni: wybierz formę",
+      "instruction": "Wybierz dobrą odpowiedź.",
+      "instruction_uk": "my = on + my · wy = on + cie · oni = -ją / -ą.",
+      "items": [
+        {
+          "id": "g7-1",
+          "text": "My ___ w Krakowie. (mieszkać)",
+          "answer": "mieszkamy",
+          "options": [
+            "mieszkają",
+            "mieszkacie",
+            "mieszkamy"
+          ],
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "1️⃣ my → -amy."
+        },
+        {
+          "id": "g7-2",
+          "text": "Co wy ___ w weekend? (robić)",
+          "answer": "robicie",
+          "options": [
+            "robicie",
+            "robimy",
+            "robią"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "2️⃣ wy → robi + cie."
+        },
+        {
+          "id": "g7-3",
+          "text": "Tom i Ben ___ obiad. (gotować)",
+          "answer": "gotują",
+          "options": [
+            "gotują",
+            "gotujecie",
+            "gotujemy"
+          ],
+          "grammar_point": "koniugacja-e-esz",
+          "explanation": "3️⃣ oni → gotuję → gotują."
+        },
+        {
+          "id": "g7-4",
+          "text": "Oni ___ muzyki. (słuchać)",
+          "answer": "słuchają",
+          "options": [
+            "słuchamy",
+            "słuchają",
+            "słuchacie"
+          ],
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "1️⃣ oni → -ają."
+        },
+        {
+          "id": "g7-5",
+          "text": "My ___ po angielsku. (mówić)",
+          "answer": "mówimy",
+          "options": [
+            "mówimy",
+            "mówią",
+            "mówicie"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "2️⃣ my → mówi + my."
+        },
+        {
+          "id": "g7-6",
+          "text": "Wy ___ w biurze? (pracować)",
+          "answer": "pracujecie",
+          "options": [
+            "pracujemy",
+            "pracujecie",
+            "pracują"
+          ],
+          "grammar_point": "koniugacja-e-esz",
+          "explanation": "3️⃣ wy → pracuje + cie."
+        },
+        {
+          "id": "g7-7",
+          "text": "Dzieci ___ się w szkole. (uczyć się)",
+          "answer": "uczą",
+          "options": [
+            "uczymy",
+            "uczycie",
+            "uczą"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "2️⃣ oni → uczę → uczą."
+        },
+        {
+          "id": "g7-8",
+          "text": "Wy ___ film? (oglądać)",
+          "answer": "oglądacie",
+          "options": [
+            "oglądacie",
+            "oglądamy",
+            "oglądają"
+          ],
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "1️⃣ wy → ogląda + cie."
+        }
+      ],
+      "part": 2
+    },
+    {
+      "block_id": "g8",
+      "exercise_type": "fill-in-blank",
+      "title": "8. Wyjątki: wybierz formę",
+      "instruction": "Wybierz dobrą odpowiedź.",
+      "instruction_uk": "Irregular verbs: jeść, iść, pisać, wstawać, być.",
+      "items": [
+        {
+          "id": "g8-1",
+          "text": "Na śniadanie ___ jajko. (ja, jeść)",
+          "answer": "jem",
+          "options": [
+            "jeję",
+            "jem",
+            "jesz"
+          ],
+          "grammar_point": "jesc-pic",
+          "explanation": "jeść: jem, jesz, je."
+        },
+        {
+          "id": "g8-2",
+          "text": "Codziennie ___ do pracy. (ja, iść)",
+          "answer": "idę",
+          "options": [
+            "idę",
+            "iszę",
+            "idziesz"
+          ],
+          "grammar_point": "isc-jechac",
+          "explanation": "iść: idę, idziesz, idzie."
+        },
+        {
+          "id": "g8-3",
+          "text": "Ben ___ wiadomość do Toma. (pisać)",
+          "answer": "pisze",
+          "options": [
+            "piszę",
+            "pisze",
+            "pisa"
+          ],
+          "grammar_point": "czasowniki-nieregularne",
+          "explanation": "pisać: s → sz: piszę, piszesz, pisze."
+        },
+        {
+          "id": "g8-4",
+          "text": "O której ___? (ty, wstawać)",
+          "answer": "wstajesz",
+          "options": [
+            "wstawasz",
+            "wstaję",
+            "wstajesz"
+          ],
+          "grammar_point": "czasowniki-nieregularne",
+          "explanation": "wstawać: wstaję, wstajesz (-wa- disappears)."
+        },
+        {
+          "id": "g8-5",
+          "text": "Oni ___ w domu. (być)",
+          "answer": "są",
+          "options": [
+            "jesteśmy",
+            "są",
+            "jesteście"
+          ],
+          "grammar_point": "czasowniki-nieregularne",
+          "explanation": "być: oni są."
+        },
+        {
+          "id": "g8-6",
+          "text": "Dzieci ___ dużo słodyczy. (jeść)",
+          "answer": "jedzą",
+          "options": [
+            "jedzą",
+            "jedzie",
+            "jeją"
+          ],
+          "grammar_point": "jesc-pic",
+          "explanation": "jeść: oni jedzą."
+        },
+        {
+          "id": "g8-7",
+          "text": "My ___ do kina. (iść)",
+          "answer": "idziemy",
+          "options": [
+            "idziemy",
+            "idziecie",
+            "iścimy"
+          ],
+          "grammar_point": "isc-jechac",
+          "explanation": "iść: idziemy."
+        },
+        {
+          "id": "g8-8",
+          "text": "Wy ___ bardzo szybko! (pisać)",
+          "answer": "piszecie",
+          "options": [
+            "piszą",
+            "pisacie",
+            "piszecie"
+          ],
+          "grammar_point": "czasowniki-nieregularne",
+          "explanation": "pisać: piszecie."
+        }
+      ],
+      "part": 2
+    },
+    {
+      "block_id": "g9",
+      "exercise_type": "cloze-text",
+      "title": "9. Weekend braci",
+      "instruction": "Wpisz słowa z nawiasu w dobrej formie.",
+      "instruction_uk": "Write the verb for oni (they) or my (we).",
+      "text": "W sobotę Tom i Ben długo {g9-1} (spać — oni: śpią). Potem {g9-2} (jeść — oni) śniadanie i {g9-3} (pić — oni) kawę. Po południu {g9-4} (spacerować — oni) po Rynku. Tom mówi: „Wieczorem {g9-5} (gotować — my) pierogi, a potem {g9-6} (oglądać — my) mecz”. Ben odpowiada: „Dobrze! A w niedzielę {g9-7} (odpoczywać — my) i nic nie {g9-8} (robić — my)”.",
+      "items": [
+        {
+          "id": "g9-1",
+          "answer": "śpią",
+          "accept": [],
+          "hint": "spać",
+          "grammar_point": "czasowniki-nieregularne",
+          "explanation": "given: oni śpią"
+        },
+        {
+          "id": "g9-2",
+          "answer": "jedzą",
+          "accept": [],
+          "hint": "jeść",
+          "grammar_point": "jesc-pic",
+          "explanation": "jeść → jedzą"
+        },
+        {
+          "id": "g9-3",
+          "answer": "piją",
+          "accept": [],
+          "hint": "pić",
+          "grammar_point": "jesc-pic",
+          "explanation": "piję → piją"
+        },
+        {
+          "id": "g9-4",
+          "answer": "spacerują",
+          "accept": [],
+          "hint": "spacerować",
+          "grammar_point": "koniugacja-e-esz",
+          "explanation": "3️⃣ spaceruję → spacerują"
+        },
+        {
+          "id": "g9-5",
+          "answer": "gotujemy",
+          "accept": [],
+          "hint": "gotować",
+          "grammar_point": "koniugacja-e-esz",
+          "explanation": "3️⃣ gotuje + my"
+        },
+        {
+          "id": "g9-6",
+          "answer": "oglądamy",
+          "accept": [],
+          "hint": "oglądać",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "1️⃣ ogląda + my"
+        },
+        {
+          "id": "g9-7",
+          "answer": "odpoczywamy",
+          "accept": [],
+          "hint": "odpoczywać",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "1️⃣ odpoczywa + my"
+        },
+        {
+          "id": "g9-8",
+          "answer": "robimy",
+          "accept": [],
+          "hint": "robić",
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "2️⃣ robi + my"
+        }
+      ],
+      "part": 2
+    },
+    {
+      "block_id": "g10",
+      "exercise_type": "sentence-building",
+      "title": "10. Ja → my",
+      "instruction": "Napisz zdanie poprawnie.",
+      "instruction_uk": "Change the sentence from ja (I) to my (we).",
+      "items": [
+        {
+          "id": "g10-1",
+          "prompt": "Mieszkam w Krakowie.",
+          "answer": "Mieszkamy w Krakowie.",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "mieszka + my.",
+          "accept": [
+            "My mieszkamy w Krakowie."
+          ]
+        },
+        {
+          "id": "g10-2",
+          "prompt": "Pracuję w biurze.",
+          "answer": "Pracujemy w biurze.",
+          "grammar_point": "koniugacja-e-esz",
+          "explanation": "pracuje + my.",
+          "accept": [
+            "My pracujemy w biurze."
+          ]
+        },
+        {
+          "id": "g10-3",
+          "prompt": "Wieczorem robię obiad.",
+          "answer": "Wieczorem robimy obiad.",
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "robi + my.",
+          "accept": [
+            "My wieczorem robimy obiad.",
+            "Robimy obiad wieczorem."
+          ]
+        },
+        {
+          "id": "g10-4",
+          "prompt": "Uczę się polskiego.",
+          "answer": "Uczymy się polskiego.",
+          "grammar_point": "czasownik-sie",
+          "explanation": "uczy + my; się stays.",
+          "accept": [
+            "My uczymy się polskiego."
+          ]
+        },
+        {
+          "id": "g10-5",
+          "prompt": "Rano piję kawę.",
+          "answer": "Rano pijemy kawę.",
+          "grammar_point": "jesc-pic",
+          "explanation": "pije + my.",
+          "accept": [
+            "My rano pijemy kawę.",
+            "Pijemy kawę rano."
+          ]
+        },
+        {
+          "id": "g10-6",
+          "prompt": "Czytam książkę.",
+          "answer": "Czytamy książkę.",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "czyta + my.",
+          "accept": [
+            "My czytamy książkę."
+          ]
+        }
+      ],
+      "part": 2
+    },
+    {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "11. Wszystko razem",
+      "instruction": "Wybierz dobrą odpowiedź.",
+      "instruction_uk": "Mixed: patterns 1–3, persons, irregular verbs. Porcja 1 and 2.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Gdzie ty ___? (mieszkać)",
+          "answer": "mieszkasz",
+          "options": [
+            "mieszkasz",
+            "mieszkam",
+            "mieszka"
+          ],
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "Porcja 1: 1️⃣ ty → -asz."
+        },
+        {
+          "id": "gz-2",
+          "text": "Ja ___ w szkole. (pracować)",
+          "answer": "pracuję",
+          "options": [
+            "pracuje",
+            "pracowam",
+            "pracuję"
+          ],
+          "grammar_point": "koniugacja-e-esz",
+          "explanation": "Porcja 1: 3️⃣ ja → -uję."
+        },
+        {
+          "id": "gz-3",
+          "text": "Anna ___ po polsku. (mówić)",
+          "answer": "mówi",
+          "options": [
+            "mówi",
+            "mówię",
+            "mówa"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "Porcja 1: 2️⃣ ona → -i."
+        },
+        {
+          "id": "gz-4",
+          "text": "Oni ___ w Gdańsku. (mieszkać)",
+          "answer": "mieszkają",
+          "options": [
+            "mieszką",
+            "mieszkają",
+            "mieszkacie"
+          ],
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "Porcja 2: 1️⃣ oni → -ają."
+        },
+        {
+          "id": "gz-5",
+          "text": "Lubię ___. (gotować)",
+          "answer": "gotować",
+          "options": [
+            "gotuję",
+            "gotować",
+            "gotuje"
+          ],
+          "grammar_point": "lubic-podobac",
+          "explanation": "After lubię → the dictionary form."
+        },
+        {
+          "id": "gz-6",
+          "text": "My ___ się polskiego. (uczyć się)",
+          "answer": "uczymy",
+          "options": [
+            "uczymy",
+            "uczą",
+            "uczyjemy"
+          ],
+          "grammar_point": "czasownik-sie",
+          "explanation": "Porcja 2: uczy + my."
+        },
+        {
+          "id": "gz-7",
+          "text": "Co ___ na obiad? (wy, jeść)",
+          "answer": "jecie",
+          "options": [
+            "jedzą",
+            "jecie",
+            "jeście"
+          ],
+          "grammar_point": "jesc-pic",
+          "explanation": "Wyjątek: jeść → jecie."
+        },
+        {
+          "id": "gz-8",
+          "text": "Ben ___ do pracy. (iść)",
+          "answer": "idzie",
+          "options": [
+            "idzie",
+            "idę",
+            "iści"
+          ],
+          "grammar_point": "isc-jechac",
+          "explanation": "Wyjątek: iść → idzie."
+        },
+        {
+          "id": "gz-9",
+          "text": "Teraz ___ e-mail. (ja, pisać)",
+          "answer": "piszę",
+          "options": [
+            "pisam",
+            "pisze",
+            "piszę"
+          ],
+          "grammar_point": "czasowniki-nieregularne",
+          "explanation": "Wyjątek: s → sz, piszę."
+        },
+        {
+          "id": "gz-10",
+          "text": "Wy ___ mleko? (kupować)",
+          "answer": "kupujecie",
+          "options": [
+            "kupowacie",
+            "kupujecie",
+            "kupują"
+          ],
+          "grammar_point": "koniugacja-e-esz",
+          "explanation": "Porcja 2: kupuje + cie."
+        },
+        {
+          "id": "gz-11",
+          "text": "Tom i Ben ___ film. (oglądać)",
+          "answer": "oglądają",
+          "options": [
+            "oglądacie",
+            "oglądamy",
+            "oglądają"
+          ],
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "Porcja 2: oni → -ają."
+        },
+        {
+          "id": "gz-12",
+          "text": "Dzieci ___ dużo. (robić)",
+          "answer": "robią",
+          "options": [
+            "robicie",
+            "robi",
+            "robią"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "Porcja 2: robię → robią."
+        }
+      ]
+    }
+  ]
+}

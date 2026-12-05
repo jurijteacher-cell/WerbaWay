@@ -1,0 +1,347 @@
+{
+  "lesson_id": "pl-a0-en-05-co-robisz",
+  "exercise_type": "fill-in-blank",
+  "title": "Praca domowa: czas teraźniejszy",
+  "instruction": "Pięć ćwiczeń. 20 minut.",
+  "instruction_uk": "Five exercises, 20 minutes. New verbs, new situations.",
+  "estimated_minutes": 20,
+  "blocks": [
+    {
+      "block_id": "h1",
+      "exercise_type": "cloze-text",
+      "title": "1. E-mail do mamy",
+      "instruction": "Wpisz słowa z nawiasu w dobrej formie.",
+      "instruction_uk": "Tom writes to his mum. Write the verb for ja (I).",
+      "text": "Cześć, mamo! W Krakowie wszystko dobrze. Codziennie {h1-1} (pracować) w biurze. Wieczorem {h1-2} (uczyć się) polskiego i {h1-3} (czytać) proste teksty. Już trochę {h1-4} (mówić) po polsku! W sobotę {h1-5} (spacerować) po mieście. Często {h1-6} (dzwonić) do Bena, kiedy jest na uniwersytecie.",
+      "items": [
+        {
+          "id": "h1-1",
+          "answer": "pracuję",
+          "accept": [],
+          "hint": "pracować",
+          "grammar_point": "koniugacja-e-esz",
+          "explanation": "3️⃣ -uję"
+        },
+        {
+          "id": "h1-2",
+          "answer": "uczę się",
+          "accept": [
+            "się uczę"
+          ],
+          "hint": "uczyć się",
+          "grammar_point": "czasownik-sie",
+          "explanation": "2️⃣ -ę + się"
+        },
+        {
+          "id": "h1-3",
+          "answer": "czytam",
+          "accept": [],
+          "hint": "czytać",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "1️⃣ -am"
+        },
+        {
+          "id": "h1-4",
+          "answer": "mówię",
+          "accept": [],
+          "hint": "mówić",
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "2️⃣ -ę"
+        },
+        {
+          "id": "h1-5",
+          "answer": "spaceruję",
+          "accept": [],
+          "hint": "spacerować",
+          "grammar_point": "koniugacja-e-esz",
+          "explanation": "3️⃣ -uję"
+        },
+        {
+          "id": "h1-6",
+          "answer": "dzwonię",
+          "accept": [],
+          "hint": "dzwonić",
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "2️⃣ -ę"
+        }
+      ]
+    },
+    {
+      "block_id": "h2",
+      "exercise_type": "cloze-text",
+      "title": "2. Sąsiedzi",
+      "instruction": "Wpisz słowa z nawiasu w dobrej formie.",
+      "instruction_uk": "Tom's neighbours. Write the verb for on / ona or oni.",
+      "text": "Pani Ewa {h2-1} (mieszkać) obok. Ona {h2-2} (pracować) w szkole i {h2-3} (śpiewać) w chórze. Jej synowie {h2-4} (grać — oni: grają) w piłkę i {h2-5} (słuchać) głośnej muzyki. W niedzielę cała rodzina {h2-6} (jeść) obiad u babci.",
+      "items": [
+        {
+          "id": "h2-1",
+          "answer": "mieszka",
+          "accept": [],
+          "hint": "mieszkać",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "1️⃣ ona → -a"
+        },
+        {
+          "id": "h2-2",
+          "answer": "pracuje",
+          "accept": [],
+          "hint": "pracować",
+          "grammar_point": "koniugacja-e-esz",
+          "explanation": "3️⃣ ona → -uje"
+        },
+        {
+          "id": "h2-3",
+          "answer": "śpiewa",
+          "accept": [],
+          "hint": "śpiewać",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "1️⃣ ona → -a"
+        },
+        {
+          "id": "h2-4",
+          "answer": "grają",
+          "accept": [],
+          "hint": "grać",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "given"
+        },
+        {
+          "id": "h2-5",
+          "answer": "słuchają",
+          "accept": [],
+          "hint": "słuchać",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "1️⃣ oni → -ają"
+        },
+        {
+          "id": "h2-6",
+          "answer": "je",
+          "accept": [],
+          "hint": "jeść",
+          "grammar_point": "jesc-pic",
+          "explanation": "rodzina = ona → je"
+        }
+      ]
+    },
+    {
+      "block_id": "h3",
+      "exercise_type": "fill-in-blank",
+      "title": "3. Wybierz formę",
+      "instruction": "Wybierz dobrą odpowiedź.",
+      "instruction_uk": "Who is it? Choose the ending.",
+      "items": [
+        {
+          "id": "h3-1",
+          "text": "Gdzie ___? (ty, pracować)",
+          "answer": "pracujesz",
+          "options": [
+            "pracujesz",
+            "pracuje",
+            "pracujecie"
+          ],
+          "grammar_point": "koniugacja-e-esz",
+          "explanation": "3️⃣ ty → -ujesz."
+        },
+        {
+          "id": "h3-2",
+          "text": "Moi rodzice ___ w Londynie. (mieszkać)",
+          "answer": "mieszkają",
+          "options": [
+            "mieszka",
+            "mieszkają",
+            "mieszkamy"
+          ],
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "1️⃣ oni → -ają."
+        },
+        {
+          "id": "h3-3",
+          "text": "Co ___ wieczorem? (wy, robić)",
+          "answer": "robicie",
+          "options": [
+            "robimy",
+            "robią",
+            "robicie"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "2️⃣ wy → -icie."
+        },
+        {
+          "id": "h3-4",
+          "text": "Ja ___ kawę. (pić)",
+          "answer": "piję",
+          "options": [
+            "pije",
+            "piję",
+            "pijam"
+          ],
+          "grammar_point": "jesc-pic",
+          "explanation": "pić → piję."
+        },
+        {
+          "id": "h3-5",
+          "text": "Kasia ___ po angielsku. (mówić)",
+          "answer": "mówi",
+          "options": [
+            "mówisz",
+            "mówię",
+            "mówi"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "2️⃣ ona → -i."
+        },
+        {
+          "id": "h3-6",
+          "text": "Teraz ___ do domu. (my, iść)",
+          "answer": "idziemy",
+          "options": [
+            "idą",
+            "idziecie",
+            "idziemy"
+          ],
+          "grammar_point": "isc-jechac",
+          "explanation": "iść → idziemy."
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "sentence-building",
+      "title": "4. Popraw błąd",
+      "instruction": "Napisz zdanie poprawnie.",
+      "instruction_uk": "Each sentence has one mistake. Write it correctly.",
+      "items": [
+        {
+          "id": "h4-1",
+          "prompt": "Ja pracować w biurze.",
+          "answer": "Ja pracuję w biurze.",
+          "grammar_point": "koniugacja-e-esz",
+          "explanation": "ja → pracuję.",
+          "accept": [
+            "Pracuję w biurze."
+          ]
+        },
+        {
+          "id": "h4-2",
+          "prompt": "Ty mówi po polsku?",
+          "answer": "Ty mówisz po polsku?",
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "ty → -isz.",
+          "accept": [
+            "Mówisz po polsku?"
+          ]
+        },
+        {
+          "id": "h4-3",
+          "prompt": "Oni mieszka w Gdańsku.",
+          "answer": "Oni mieszkają w Gdańsku.",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "oni → -ają.",
+          "accept": [
+            "Mieszkają w Gdańsku."
+          ]
+        },
+        {
+          "id": "h4-4",
+          "prompt": "Lubię gotuję.",
+          "answer": "Lubię gotować.",
+          "grammar_point": "lubic-podobac",
+          "explanation": "lubię + dictionary form.",
+          "accept": []
+        },
+        {
+          "id": "h4-5",
+          "prompt": "Ja jestem czytam książkę.",
+          "answer": "Ja czytam książkę.",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "no „am + -ing” in Polish.",
+          "accept": [
+            "Czytam książkę."
+          ]
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "fill-in-blank",
+      "title": "5. Pułapka: lubię + …",
+      "instruction": "Wybierz dobrą odpowiedź.",
+      "instruction_uk": "After lubię, chcę, umiem → the dictionary form (-ć). Otherwise → the person form.",
+      "items": [
+        {
+          "id": "h5-1",
+          "text": "Lubię ___ w parku. (spacerować)",
+          "answer": "spacerować",
+          "options": [
+            "spaceruję",
+            "spaceruje",
+            "spacerować"
+          ],
+          "grammar_point": "lubic-podobac",
+          "explanation": "lubię + -ć."
+        },
+        {
+          "id": "h5-2",
+          "text": "Codziennie ___ w parku. (spacerować)",
+          "answer": "spaceruję",
+          "options": [
+            "spaceruję",
+            "spacerujesz",
+            "spacerować"
+          ],
+          "grammar_point": "koniugacja-e-esz",
+          "explanation": "No lubię → ja form."
+        },
+        {
+          "id": "h5-3",
+          "text": "Chcesz ___ film? (oglądać)",
+          "answer": "oglądać",
+          "options": [
+            "oglądam",
+            "oglądać",
+            "oglądasz"
+          ],
+          "grammar_point": "modalne-bezokolicznik",
+          "explanation": "chcesz + -ć."
+        },
+        {
+          "id": "h5-4",
+          "text": "Wieczorem ___ film. (oglądać — ty)",
+          "answer": "oglądasz",
+          "options": [
+            "oglądać",
+            "ogląda",
+            "oglądasz"
+          ],
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "ty form."
+        },
+        {
+          "id": "h5-5",
+          "text": "Umiem ___ pierogi. (robić)",
+          "answer": "robić",
+          "options": [
+            "robię",
+            "robisz",
+            "robić"
+          ],
+          "grammar_point": "modalne-bezokolicznik",
+          "explanation": "umiem + -ć."
+        },
+        {
+          "id": "h5-6",
+          "text": "Dzisiaj ___ pierogi. (robić — ja)",
+          "answer": "robię",
+          "options": [
+            "robię",
+            "robi",
+            "robić"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "ja form."
+        }
+      ]
+    }
+  ]
+}
