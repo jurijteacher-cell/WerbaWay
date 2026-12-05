@@ -1,0 +1,49 @@
+{
+  "lesson_id": "pl-a2-87-powtorka-generalna",
+  "exercise_type": "true-false",
+  "title": "Jak na egzaminie A2",
+  "instruction": "Czytanie w formacie egzaminu.",
+  "estimated_minutes": 6,
+  "blocks": [
+    {
+      "block_id": "e1",
+      "exam_skill": "czytanie",
+      "source": "section:1",
+      "exercise_type": "true-false",
+      "title": "Czytanie: prawda czy fałsz?",
+      "instruction": "Pięć zdań o e-mailu Oleny. Odpowiadaj tylko na podstawie tekstu.",
+      "items": [
+        {
+          "id": "e1-1",
+          "statement": "Iryna zaczyna pracę w poniedziałek.",
+          "answer": true,
+          "explanation": "…od poniedziałku będziesz pracować w naszym dziale."
+        },
+        {
+          "id": "e1-2",
+          "statement": "Olena przyjechała do Krakowa z rodziną.",
+          "answer": false,
+          "explanation": "…przyjechałam tu sama."
+        },
+        {
+          "id": "e1-3",
+          "statement": "Do pana Piotra trzeba mówić na „ty”.",
+          "answer": false,
+          "explanation": "Do szefa — „Panie Piotrze”; na „ty” — do kolegów."
+        },
+        {
+          "id": "e1-4",
+          "statement": "Olena na początku robiła dużo błędów.",
+          "answer": true,
+          "explanation": "Na początku robiłam dużo błędów…"
+        },
+        {
+          "id": "e1-5",
+          "statement": "W piątek Olena chce pokazać Irynie rynek i Wawel.",
+          "answer": true,
+          "explanation": "…pokażę Ci rynek i Wawel."
+        }
+      ]
+    }
+  ]
+}
