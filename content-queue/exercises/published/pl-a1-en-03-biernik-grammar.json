@@ -1,0 +1,862 @@
+{
+ "lesson_id": "pl-a1-en-03-biernik",
+ "exercise_type": "fill-in-blank",
+ "title": "Ćwiczenia: biernik",
+ "instruction": "Try first, then press Sprawdź (check).",
+ "eyebrow": "ćwiczenia",
+ "estimated_minutes": 35,
+ "blocks": [
+  {
+   "block_id": "g1",
+   "part": 1,
+   "exercise_type": "true-false",
+   "title": "1. Prawda czy fałsz?",
+   "instruction": "Przeczytaj zdanie i wybierz: prawda czy fałsz.",
+   "instruction_uk": "Texts 1 and 2. Prawda = true, fałsz = false.",
+   "items": [
+    {
+     "id": "g1-1",
+     "statement": "W sobotę rano Emma pije herbatę.",
+     "answer": false,
+     "explanation": "„Najpierw piję kawę i jem kanapkę.”",
+     "grammar_point": "czytanie"
+    },
+    {
+     "id": "g1-2",
+     "statement": "Na targu Emma kupuje rybę i kapustę.",
+     "answer": true,
+     "explanation": "„Kupuję świeżą rybę, dużą kapustę i jedną cytrynę.”",
+     "grammar_point": "czytanie"
+    },
+    {
+     "id": "g1-3",
+     "statement": "Mama Emmy lubi pisać wiadomości.",
+     "answer": false,
+     "explanation": "„Mama nie lubi pisać — woli dzwonić.”",
+     "grammar_point": "czytanie"
+    },
+    {
+     "id": "g1-4",
+     "statement": "Tom ma starszego brata i młodszą siostrę.",
+     "answer": true,
+     "explanation": "„Ma starszego brata, młodszą siostrę i małego psa.”",
+     "grammar_point": "czytanie"
+    },
+    {
+     "id": "g1-5",
+     "statement": "Tom często widzi brata.",
+     "answer": false,
+     "explanation": "„Tom bardzo lubi brata, ale rzadko go widzi.”",
+     "grammar_point": "czytanie"
+    },
+    {
+     "id": "g1-6",
+     "statement": "Pan Adam zna Emmę.",
+     "answer": true,
+     "explanation": "„Tak, znam ją!”",
+     "grammar_point": "czytanie"
+    }
+   ]
+  },
+  {
+   "block_id": "g2",
+   "part": 1,
+   "exercise_type": "fill-in-blank",
+   "title": "2. Która grupa?",
+   "instruction": "Przeczytaj słowo i wybierz grupę.",
+   "instruction_uk": "Look at the last letter and the gender. Which group is it? Does it change after mam / lubię / kupuję?",
+   "items": [
+    {
+     "id": "g2-1",
+     "text": "herbata",
+     "answer": "1️⃣ ona, -a → -ę",
+     "options": [
+      "2️⃣ ona, spółgłoska → bez zmiany",
+      "4️⃣ on, rzecz → bez zmiany",
+      "3️⃣ ono → bez zmiany",
+      "1️⃣ ona, -a → -ę"
+     ],
+     "grammar_point": "biernik-rzeczownik",
+     "explanation": "-a, ona → herbatę."
+    },
+    {
+     "id": "g2-2",
+     "text": "telefon",
+     "answer": "4️⃣ on, rzecz → bez zmiany",
+     "options": [
+      "2️⃣ ona, spółgłoska → bez zmiany",
+      "4️⃣ on, rzecz → bez zmiany",
+      "3️⃣ ono → bez zmiany",
+      "1️⃣ ona, -a → -ę"
+     ],
+     "grammar_point": "biernik-rzeczownik",
+     "explanation": "consonant, a thing → telefon."
+    },
+    {
+     "id": "g2-3",
+     "text": "mieszkanie",
+     "answer": "3️⃣ ono → bez zmiany",
+     "options": [
+      "2️⃣ ona, spółgłoska → bez zmiany",
+      "4️⃣ on, rzecz → bez zmiany",
+      "3️⃣ ono → bez zmiany",
+      "1️⃣ ona, -a → -ę"
+     ],
+     "grammar_point": "biernik-rzeczownik",
+     "explanation": "-e → ono → mieszkanie."
+    },
+    {
+     "id": "g2-4",
+     "text": "noc",
+     "answer": "2️⃣ ona, spółgłoska → bez zmiany",
+     "options": [
+      "2️⃣ ona, spółgłoska → bez zmiany",
+      "4️⃣ on, rzecz → bez zmiany",
+      "3️⃣ ono → bez zmiany",
+      "1️⃣ ona, -a → -ę"
+     ],
+     "grammar_point": "biernik-rzeczownik",
+     "explanation": "noc is ona but ends in a consonant → noc."
+    },
+    {
+     "id": "g2-5",
+     "text": "kuchnia",
+     "answer": "1️⃣ ona, -a → -ę",
+     "options": [
+      "2️⃣ ona, spółgłoska → bez zmiany",
+      "4️⃣ on, rzecz → bez zmiany",
+      "3️⃣ ono → bez zmiany",
+      "1️⃣ ona, -a → -ę"
+     ],
+     "grammar_point": "biernik-rzeczownik",
+     "explanation": "-ia → kuchnię."
+    },
+    {
+     "id": "g2-6",
+     "text": "chleb",
+     "answer": "4️⃣ on, rzecz → bez zmiany",
+     "options": [
+      "2️⃣ ona, spółgłoska → bez zmiany",
+      "4️⃣ on, rzecz → bez zmiany",
+      "3️⃣ ono → bez zmiany",
+      "1️⃣ ona, -a → -ę"
+     ],
+     "grammar_point": "biernik-rzeczownik",
+     "explanation": "a thing → chleb."
+    },
+    {
+     "id": "g2-7",
+     "text": "wiadomość",
+     "answer": "2️⃣ ona, spółgłoska → bez zmiany",
+     "options": [
+      "2️⃣ ona, spółgłoska → bez zmiany",
+      "4️⃣ on, rzecz → bez zmiany",
+      "3️⃣ ono → bez zmiany",
+      "1️⃣ ona, -a → -ę"
+     ],
+     "grammar_point": "biernik-rzeczownik",
+     "explanation": "-ość → ona, no change → wiadomość."
+    },
+    {
+     "id": "g2-8",
+     "text": "muzeum",
+     "answer": "3️⃣ ono → bez zmiany",
+     "options": [
+      "2️⃣ ona, spółgłoska → bez zmiany",
+      "4️⃣ on, rzecz → bez zmiany",
+      "3️⃣ ono → bez zmiany",
+      "1️⃣ ona, -a → -ę"
+     ],
+     "grammar_point": "biernik-rzeczownik",
+     "explanation": "-um → ono → muzeum."
+    }
+   ]
+  },
+  {
+   "block_id": "g3",
+   "part": 1,
+   "exercise_type": "fill-in-blank",
+   "title": "3. Wybierz formę",
+   "instruction": "Wybierz dobrą formę.",
+   "instruction_uk": "Words from the lesson. Only group 1 changes.",
+   "items": [
+    {
+     "id": "g3-1",
+     "text": "Rano piję ___.",
+     "answer": "kawę",
+     "options": [
+      "kawa",
+      "kawą",
+      "kawę"
+     ],
+     "grammar_point": "biernik-rzeczownik",
+     "explanation": "kawa → kawę."
+    },
+    {
+     "id": "g3-2",
+     "text": "Na targu kupuję ___.",
+     "answer": "kapustę",
+     "options": [
+      "kapustę",
+      "kapustą",
+      "kapusta"
+     ],
+     "grammar_point": "biernik-rzeczownik",
+     "explanation": "kapusta → kapustę."
+    },
+    {
+     "id": "g3-3",
+     "text": "Lubię polski ___.",
+     "answer": "chleb",
+     "options": [
+      "chlebę",
+      "chleb",
+      "chleba"
+     ],
+     "grammar_point": "biernik-rzeczownik",
+     "explanation": "a thing (on) → no change."
+    },
+    {
+     "id": "g3-4",
+     "text": "Codziennie jem ___ z serem.",
+     "answer": "kanapkę",
+     "options": [
+      "kanapkie",
+      "kanapka",
+      "kanapkę"
+     ],
+     "grammar_point": "biernik-rzeczownik",
+     "explanation": "-ka → -kę."
+    },
+    {
+     "id": "g3-5",
+     "text": "Mam nowe ___.",
+     "answer": "mieszkanie",
+     "options": [
+      "mieszkania",
+      "mieszkanie",
+      "mieszkanię"
+     ],
+     "grammar_point": "biernik-rzeczownik",
+     "explanation": "ono → no change."
+    },
+    {
+     "id": "g3-6",
+     "text": "Biorę ___ i idę na targ.",
+     "answer": "torbę",
+     "options": [
+      "torby",
+      "torbę",
+      "torba"
+     ],
+     "grammar_point": "biernik-rzeczownik",
+     "explanation": "torba → torbę."
+    },
+    {
+     "id": "g3-7",
+     "text": "Piszę ___ do mamy.",
+     "answer": "wiadomość",
+     "options": [
+      "wiadomośćę",
+      "wiadomości",
+      "wiadomość"
+     ],
+     "grammar_point": "biernik-rzeczownik",
+     "explanation": "-ość → no change."
+    },
+    {
+     "id": "g3-8",
+     "text": "Kupuję ___ i masło.",
+     "answer": "cytrynę",
+     "options": [
+      "cytrynę",
+      "cytryny",
+      "cytryna"
+     ],
+     "grammar_point": "biernik-rzeczownik",
+     "explanation": "cytryna → cytrynę."
+    }
+   ]
+  },
+  {
+   "block_id": "g4",
+   "part": 1,
+   "exercise_type": "fill-in-blank",
+   "title": "4. Nowe słowa: napisz formę",
+   "instruction": "Wpisz słowo z nawiasu w dobrej formie.",
+   "instruction_uk": "New words — the rule works by itself. Write the form.",
+   "items": [
+    {
+     "id": "g4-1",
+     "text": "W kiosku kupuję ___. (gazeta)",
+     "answer": "gazetę",
+     "grammar_point": "biernik-rzeczownik",
+     "explanation": "-a → -ę."
+    },
+    {
+     "id": "g4-2",
+     "text": "Mam dobry ___! (pomysł)",
+     "answer": "pomysł",
+     "grammar_point": "biernik-rzeczownik",
+     "explanation": "on, a thing → no change."
+    },
+    {
+     "id": "g4-3",
+     "text": "W sobotę oglądamy ___ w muzeum. (wystawa)",
+     "answer": "wystawę",
+     "grammar_point": "biernik-rzeczownik",
+     "explanation": "-a → -ę."
+    },
+    {
+     "id": "g4-4",
+     "text": "Wieczorem jemy ___. (pizza)",
+     "answer": "pizzę",
+     "grammar_point": "biernik-rzeczownik",
+     "explanation": "-a → -ę."
+    },
+    {
+     "id": "g4-5",
+     "text": "Czytam długą ___. (powieść)",
+     "answer": "powieść",
+     "grammar_point": "biernik-rzeczownik",
+     "explanation": "-ść → ona, no change."
+    },
+    {
+     "id": "g4-6",
+     "text": "Pada, więc biorę ___. (parasol)",
+     "answer": "parasol",
+     "grammar_point": "biernik-rzeczownik",
+     "explanation": "on, a thing → no change."
+    },
+    {
+     "id": "g4-7",
+     "text": "Zamawiam zimne ___. (piwo)",
+     "answer": "piwo",
+     "grammar_point": "biernik-rzeczownik",
+     "explanation": "ono → no change."
+    },
+    {
+     "id": "g4-8",
+     "text": "Bardzo lubię polską ___. (muzyka)",
+     "answer": "muzykę",
+     "grammar_point": "biernik-rzeczownik",
+     "explanation": "-ka → -kę."
+    }
+   ]
+  },
+  {
+   "block_id": "g5",
+   "part": 1,
+   "exercise_type": "cloze-text",
+   "title": "5. Na targu: przymiotnik + rzeczownik",
+   "instruction": "Wpisz słowa z nawiasu w dobrej formie.",
+   "instruction_uk": "Adjective + noun. For ona both change: świeża ryba → świeżą rybę. On and ono things stay the same.",
+   "text": "W sobotę Emma kupuje {g5-1}, {g5-2} i {g5-3}. Lubi też {g5-4}, więc bierze jeden bochenek. W domu ma już {g5-5} i {g5-6}. Na obiad robi {g5-7}, a wieczorem pije {g5-8}.",
+   "items": [
+    {
+     "id": "g5-1",
+     "answer": "świeżą rybę",
+     "accept": [],
+     "hint": "świeża ryba",
+     "grammar_point": "biernik-przymiotnik",
+     "explanation": "ona: -a → -ą, -a → -ę"
+    },
+    {
+     "id": "g5-2",
+     "answer": "dużą kapustę",
+     "accept": [],
+     "hint": "duża kapusta",
+     "grammar_point": "biernik-przymiotnik",
+     "explanation": "ona: dużą kapustę"
+    },
+    {
+     "id": "g5-3",
+     "answer": "zielone jabłko",
+     "accept": [],
+     "hint": "zielone jabłko",
+     "grammar_point": "biernik-przymiotnik",
+     "explanation": "ono → no change"
+    },
+    {
+     "id": "g5-4",
+     "answer": "polski chleb",
+     "accept": [],
+     "hint": "polski chleb",
+     "grammar_point": "biernik-przymiotnik",
+     "explanation": "on, a thing → no change"
+    },
+    {
+     "id": "g5-5",
+     "answer": "dobre masło",
+     "accept": [],
+     "hint": "dobre masło",
+     "grammar_point": "biernik-przymiotnik",
+     "explanation": "ono → no change"
+    },
+    {
+     "id": "g5-6",
+     "answer": "tanią herbatę",
+     "accept": [],
+     "hint": "tania herbata",
+     "grammar_point": "biernik-przymiotnik",
+     "explanation": "tania → tanią (-ia → -ią)"
+    },
+    {
+     "id": "g5-7",
+     "answer": "gorącą zupę",
+     "accept": [],
+     "hint": "gorąca zupa",
+     "grammar_point": "biernik-przymiotnik",
+     "explanation": "ona: gorącą zupę"
+    },
+    {
+     "id": "g5-8",
+     "answer": "moją ulubioną kawę",
+     "accept": [],
+     "hint": "moja ulubiona kawa",
+     "grammar_point": "biernik-przymiotnik",
+     "explanation": "moja → moją, ulubiona → ulubioną, kawa → kawę"
+    }
+   ]
+  },
+  {
+   "block_id": "g6",
+   "part": 2,
+   "exercise_type": "fill-in-blank",
+   "title": "6. Kogo? Wybierz formę",
+   "instruction": "Wybierz dobrą formę.",
+   "instruction_uk": "People and animals. A man or a male animal → -a. A man ending in -a (tata) → -ę.",
+   "items": [
+    {
+     "id": "g6-1",
+     "text": "Tom ma ___.",
+     "answer": "brata",
+     "options": [
+      "brata",
+      "bratę",
+      "brat"
+     ],
+     "grammar_point": "biernik-osobowy",
+     "explanation": "brat is a person → brata."
+    },
+    {
+     "id": "g6-2",
+     "text": "Tom ma też ___.",
+     "answer": "siostrę",
+     "options": [
+      "siostra",
+      "siostry",
+      "siostrę"
+     ],
+     "grammar_point": "biernik-osobowy",
+     "explanation": "siostra → siostrę (like kawę)."
+    },
+    {
+     "id": "g6-3",
+     "text": "Rano zabiera ___ do parku.",
+     "answer": "psa",
+     "options": [
+      "piesa",
+      "psa",
+      "pies"
+     ],
+     "grammar_point": "biernik-osobowy",
+     "explanation": "pies → psa: the e disappears."
+    },
+    {
+     "id": "g6-4",
+     "text": "Pan Adam ma ___.",
+     "answer": "kota",
+     "options": [
+      "kotę",
+      "kot",
+      "kota"
+     ],
+     "grammar_point": "biernik-osobowy",
+     "explanation": "kot is an animal → kota."
+    },
+    {
+     "id": "g6-5",
+     "text": "W niedzielę odwiedza ___.",
+     "answer": "tatę",
+     "options": [
+      "taty",
+      "tatę",
+      "tata"
+     ],
+     "grammar_point": "biernik-osobowy",
+     "explanation": "tata ends in -a → tatę."
+    },
+    {
+     "id": "g6-6",
+     "text": "Rano spotyka ___.",
+     "answer": "sąsiada",
+     "options": [
+      "sąsiadę",
+      "sąsiad",
+      "sąsiada"
+     ],
+     "grammar_point": "biernik-osobowy",
+     "explanation": "sąsiad → sąsiada."
+    },
+    {
+     "id": "g6-7",
+     "text": "Znasz ___ Emmę?",
+     "answer": "moją koleżankę",
+     "options": [
+      "moją koleżankę",
+      "moja koleżanka",
+      "mojego koleżankę"
+     ],
+     "grammar_point": "biernik-przymiotnik",
+     "explanation": "ona: moją koleżankę."
+    },
+    {
+     "id": "g6-8",
+     "text": "Lubię ___.",
+     "answer": "twojego kolegę",
+     "options": [
+      "twojego kolegę",
+      "twój kolega",
+      "twojego kolegi"
+     ],
+     "grammar_point": "biernik-osobowy",
+     "explanation": "kolega is a man → twojego; ends in -a → kolegę."
+    }
+   ]
+  },
+  {
+   "block_id": "g7",
+   "part": 2,
+   "exercise_type": "fill-in-blank",
+   "title": "7. Nowe słowa: kogo?",
+   "instruction": "Wpisz słowo z nawiasu w dobrej formie.",
+   "instruction_uk": "New words. Person or animal (on) → -a; -ek → -ka; -a → -ę.",
+   "items": [
+    {
+     "id": "g7-1",
+     "text": "Dobrze znam ___. (lekarz)",
+     "answer": "lekarza",
+     "grammar_point": "biernik-osobowy",
+     "explanation": "a person → lekarza."
+    },
+    {
+     "id": "g7-2",
+     "text": "Codziennie widzę ___. (listonosz)",
+     "answer": "listonosza",
+     "grammar_point": "biernik-osobowy",
+     "explanation": "a person → listonosza."
+    },
+    {
+     "id": "g7-3",
+     "text": "Mój syn ma ___. (chomik)",
+     "answer": "chomika",
+     "grammar_point": "biernik-osobowy",
+     "explanation": "an animal → chomika."
+    },
+    {
+     "id": "g7-4",
+     "text": "Bardzo kocham ___. (dziadek)",
+     "answer": "dziadka",
+     "grammar_point": "biernik-osobowy",
+     "explanation": "-ek → -ka: dziadek → dziadka."
+    },
+    {
+     "id": "g7-5",
+     "text": "Jutro pytam ___ o urlop. (szef)",
+     "answer": "szefa",
+     "grammar_point": "biernik-osobowy",
+     "explanation": "a person → szefa."
+    },
+    {
+     "id": "g7-6",
+     "text": "W sobotę odwiedzam ___. (wujek)",
+     "answer": "wujka",
+     "grammar_point": "biernik-osobowy",
+     "explanation": "-ek → -ka."
+    },
+    {
+     "id": "g7-7",
+     "text": "Zapraszam ___ na kawę. (kolega)",
+     "answer": "kolegę",
+     "grammar_point": "biernik-osobowy",
+     "explanation": "a man in -a → -ę."
+    },
+    {
+     "id": "g7-8",
+     "text": "Rozumiem ___. (nauczyciel)",
+     "answer": "nauczyciela",
+     "grammar_point": "biernik-osobowy",
+     "explanation": "a person → nauczyciela."
+    }
+   ]
+  },
+  {
+   "block_id": "g8",
+   "part": 2,
+   "exercise_type": "cloze-text",
+   "title": "8. Rodzina Toma",
+   "instruction": "Wpisz słowa z nawiasu w dobrej formie.",
+   "instruction_uk": "On (person/animal): -ego + -a. Ona: -ą + -ę.",
+   "text": "Tom ma {g8-1} i {g8-2}. Ma też {g8-3}. W niedzielę odwiedza {g8-4} i {g8-5}. W parku często spotyka {g8-6}. Zna też {g8-7}, bo ona mieszka obok.",
+   "items": [
+    {
+     "id": "g8-1",
+     "answer": "starszego brata",
+     "accept": [],
+     "hint": "starszy brat",
+     "grammar_point": "biernik-osobowy",
+     "explanation": "on, person: -ego + -a"
+    },
+    {
+     "id": "g8-2",
+     "answer": "młodszą siostrę",
+     "accept": [],
+     "hint": "młodsza siostra",
+     "grammar_point": "biernik-przymiotnik",
+     "explanation": "ona: -ą + -ę"
+    },
+    {
+     "id": "g8-3",
+     "answer": "małego psa",
+     "accept": [],
+     "hint": "mały pies",
+     "grammar_point": "biernik-osobowy",
+     "explanation": "animal: małego psa (pies → psa)"
+    },
+    {
+     "id": "g8-4",
+     "answer": "mamę",
+     "accept": [],
+     "hint": "mama",
+     "grammar_point": "biernik-rzeczownik",
+     "explanation": "mama → mamę"
+    },
+    {
+     "id": "g8-5",
+     "answer": "tatę",
+     "accept": [],
+     "hint": "tata",
+     "grammar_point": "biernik-osobowy",
+     "explanation": "tata → tatę"
+    },
+    {
+     "id": "g8-6",
+     "answer": "nowego sąsiada",
+     "accept": [],
+     "hint": "nowy sąsiad",
+     "grammar_point": "biernik-osobowy",
+     "explanation": "nowego sąsiada"
+    },
+    {
+     "id": "g8-7",
+     "answer": "miłą sąsiadkę",
+     "accept": [],
+     "hint": "miła sąsiadka",
+     "grammar_point": "biernik-przymiotnik",
+     "explanation": "miłą sąsiadkę"
+    }
+   ]
+  },
+  {
+   "block_id": "g9",
+   "part": 2,
+   "exercise_type": "sentence-building",
+   "title": "9. Popraw zdanie",
+   "instruction": "Napisz zdanie poprawnie.",
+   "instruction_uk": "Each sentence has one mistake. Write the correct sentence.",
+   "items": [
+    {
+     "id": "g9-1",
+     "prompt": "Lubię kawa z mlekiem.",
+     "answer": "Lubię kawę z mlekiem.",
+     "grammar_point": "lubic-podobac",
+     "explanation": "lubię + kawę.",
+     "accept": [
+      "Kawę z mlekiem lubię."
+     ]
+    },
+    {
+     "id": "g9-2",
+     "prompt": "Mam pies i kot.",
+     "answer": "Mam psa i kota.",
+     "grammar_point": "biernik-osobowy",
+     "explanation": "animals → psa, kota.",
+     "accept": [
+      "Mam kota i psa."
+     ]
+    },
+    {
+     "id": "g9-3",
+     "prompt": "Znam twój brat.",
+     "answer": "Znam twojego brata.",
+     "grammar_point": "biernik-osobowy",
+     "explanation": "a person → twojego brata.",
+     "accept": [
+      "Twojego brata znam."
+     ]
+    },
+    {
+     "id": "g9-4",
+     "prompt": "Znasz Kasia? Tak, znam ona.",
+     "answer": "Znasz Kasię? Tak, znam ją.",
+     "grammar_point": "biernik-osobowy",
+     "explanation": "Kasia → Kasię, ona → ją.",
+     "accept": [
+      "Znasz Kasię? Tak, ją znam."
+     ]
+    },
+    {
+     "id": "g9-5",
+     "prompt": "Kupuję nowa torba.",
+     "answer": "Kupuję nową torbę.",
+     "grammar_point": "biernik-przymiotnik",
+     "explanation": "ona: nową torbę.",
+     "accept": [
+      "Nową torbę kupuję."
+     ]
+    },
+    {
+     "id": "g9-6",
+     "prompt": "Odwiedzam mój tata.",
+     "answer": "Odwiedzam mojego tatę.",
+     "grammar_point": "biernik-osobowy",
+     "explanation": "tata is a man: mojego tatę.",
+     "accept": [
+      "Mojego tatę odwiedzam."
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "gz",
+   "part": 3,
+   "exercise_type": "fill-in-blank",
+   "title": "10. Wszystko razem",
+   "instruction": "Wybierz dobrą formę.",
+   "instruction_uk": "Mixed: things and people, porcja 1 and 2.",
+   "items": [
+    {
+     "id": "gz-1",
+     "text": "Codziennie piję ___.",
+     "answer": "zieloną herbatę",
+     "options": [
+      "zielona herbata",
+      "zieloną herbatę",
+      "zielonego herbatę"
+     ],
+     "grammar_point": "biernik-przymiotnik",
+     "explanation": "Porcja 1: ona → -ą, -ę."
+    },
+    {
+     "id": "gz-2",
+     "text": "Mam ___ telefon.",
+     "answer": "nowy",
+     "options": [
+      "nowego",
+      "nową",
+      "nowy"
+     ],
+     "grammar_point": "biernik-przymiotnik",
+     "explanation": "Porcja 1: a thing → no change."
+    },
+    {
+     "id": "gz-3",
+     "text": "Mam ___ brata.",
+     "answer": "młodszego",
+     "options": [
+      "młodszą",
+      "młodszy",
+      "młodszego"
+     ],
+     "grammar_point": "biernik-osobowy",
+     "explanation": "Porcja 2: a person → -ego."
+    },
+    {
+     "id": "gz-4",
+     "text": "Oglądam ___ film.",
+     "answer": "ciekawy",
+     "options": [
+      "ciekawy",
+      "ciekawego",
+      "ciekawą"
+     ],
+     "grammar_point": "biernik-przymiotnik",
+     "explanation": "Porcja 1: film is a thing."
+    },
+    {
+     "id": "gz-5",
+     "text": "Kocham ___.",
+     "answer": "mojego psa",
+     "options": [
+      "moją psa",
+      "mojego psa",
+      "mój pies"
+     ],
+     "grammar_point": "biernik-osobowy",
+     "explanation": "Porcja 2: an animal → mojego psa."
+    },
+    {
+     "id": "gz-6",
+     "text": "Kupuję ___ mieszkanie.",
+     "answer": "małe",
+     "options": [
+      "małą",
+      "małe",
+      "małego"
+     ],
+     "grammar_point": "biernik-przymiotnik",
+     "explanation": "Porcja 1: ono → no change."
+    },
+    {
+     "id": "gz-7",
+     "text": "Lubisz ___?",
+     "answer": "moją siostrę",
+     "options": [
+      "moja siostra",
+      "mojego siostrę",
+      "moją siostrę"
+     ],
+     "grammar_point": "biernik-przymiotnik",
+     "explanation": "Porcja 2: a woman → moją siostrę."
+    },
+    {
+     "id": "gz-8",
+     "text": "Gdzie jest Piotr? Nie wiem, rzadko ___ widzę.",
+     "answer": "go",
+     "options": [
+      "on",
+      "go",
+      "ją"
+     ],
+     "grammar_point": "biernik-osobowy",
+     "explanation": "Porcja 2: on → go."
+    },
+    {
+     "id": "gz-9",
+     "text": "Znasz Emmę? Tak, znam ___.",
+     "answer": "ją",
+     "options": [
+      "ona",
+      "go",
+      "ją"
+     ],
+     "grammar_point": "biernik-osobowy",
+     "explanation": "Porcja 2: ona → ją."
+    },
+    {
+     "id": "gz-10",
+     "text": "Zapraszam ___ kolegę.",
+     "answer": "naszego",
+     "options": [
+      "naszego",
+      "nasz",
+      "naszą"
+     ],
+     "grammar_point": "biernik-osobowy",
+     "explanation": "Porcja 2: kolega is a man → naszego kolegę."
+    }
+   ]
+  }
+ ]
+}
