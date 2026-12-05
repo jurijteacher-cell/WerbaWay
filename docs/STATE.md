@@ -40,6 +40,7 @@
 - **Державні пробні `pl-b1-cert`:** `pl-b1-probny-01…08` готові (08 — 27.11, озвучено сайтом); далі 09 за `B1_PLAYBOOK.md` («роби б1»).
 - **telc B1 `pl-telc-b1`:** далі урок 5 «U lekarza» (`pl-telc-b1-05-zdrowie`, dopełniacz) → 6 powtórka-1 + mini-test. Глоси — російською.
 - **B2:** №3 Media i dezinformacja → №4 → №6 → №10 → №11.
+- **`pl-a1-en`:** 01–03 готові (03 «biernik» — 05.12). Далі **04 narzędnik** (Ona jest nauczycielką, być + rzeczownik; обіцяно в уроці 2), потім заперечення + родовий (nie mam samochodu). Карти курсу немає — тема наступного уроку тут. У 03 немає відео ДЗ.
 - **`pl-ksieg`:** 01–05 готові. Далі **06** — типи договорів, składki ZUS, lista płac (пасивний стан). Сюжет: Halina у бюро; клієнти pani Iwona (kwiaciarnia), pan Tomasz (sklep rowerowy), pan Adam (sp. z o.o., 9% CIT).
 - **`pl-nier`** (ріелторка, 15 уроків після зміни плану 24.11): 01–07 готові (06 Dopełniacz і 07 Liczebniki i ceny — 27.11). Далі **08** (Miejscownik i przyimki) — §3a карти `CURRICULUM_PL-NIER.md`; поверхи (`na trzecim piętrze`, `na parterze`) і години (`o` + місцевий) уже стоять у 07, у 08 їх закріплюємо. Колишні B2-уроки стали 13–15.
 - **`pl-gram-ru`:** наступна тема з кандидатів: aspekt w praktyce · stopniowanie + im…tym · czasowniki ruchu з przedrostkami · mowa zależna (imiesłowy przysłówkowe і gdyby Юра відхилив).
