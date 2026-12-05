@@ -1,0 +1,1240 @@
+{
+  "lesson_id": "pl-b1-group-27-kultura",
+  "exercise_type": "mixed",
+  "title": "Ćwiczenia: kultura, pary aspektowe i szyk zaimków",
+  "instruction": "Ćwiczenia do tekstu, słownictwa i gramatyki lekcji 27.",
+  "estimated_minutes": 95,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "t1 · Kolejność wydarzeń w tekście",
+      "instruction": "Ułóż zdania w takiej kolejności, w jakiej pojawiają się w tekście.",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Olena kupuje w listopadzie dwa bilety na komedię.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Taras czyta recenzję i zmienia zdanie.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "W przerwie Olena wysyła Irze zdjęcie sceny.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "Babcia Hanna opowiada przez telefon o dwóch odcinkach serialu.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "Bartek przysyła zdjęcie z wystawy o wynalazcach.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "prompt": "Taras przy śniadaniu mówi, że następnym razem on kupi bilety.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "t2 · Luki w streszczeniu",
+      "instruction": "Uzupełnij streszczenie tekstu. Wybierz właściwą formę albo słowo.",
+      "text": "W listopadzie Olena {t2-1} dwa bilety do teatru. Taras najpierw marudził, ale po lekturze {t2-2} zmienił zdanie. Na spektaklu nikt nie {t2-3}, a ludzie śmiali się co chwilę. Ira z Toronto {t2-4} po minucie. Maksym z Kubą {t2-5} bilety na koncert przez trzy tygodnie. Babcia Hanna co wieczór {t2-6} serial o lekarzach, a wczoraj {t2-7} dwa odcinki naraz. Pan Wiesław śpiewa w {t2-8} od trzydziestu lat.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "kupiła",
+          "options": [
+            "kupi",
+            "kupowała",
+            "kupiła"
+          ],
+          "hint": "(kupić / kupować)",
+          "explanation": "Jedna zakończona czynność — dokonany: kupiła.",
+          "grammar_point": "aspekt-uzycie"
+        },
+        {
+          "id": "t2-2",
+          "answer": "recenzji",
+          "options": [
+            "przerwy",
+            "recenzji",
+            "premiery"
+          ],
+          "hint": "(rzeczownik)",
+          "explanation": "Taras przeczytał tekst z oceną spektaklu — recenzję.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "t2-3",
+          "answer": "zasnął",
+          "options": [
+            "zasnął",
+            "zasypiał",
+            "zasypia"
+          ],
+          "hint": "(zasnąć / zasypiać)",
+          "explanation": "Ani razu, jedno zdarzenie — dokonany: zasnął.",
+          "grammar_point": "aspekt-uzycie"
+        },
+        {
+          "id": "t2-4",
+          "answer": "odpisała",
+          "options": [
+            "odpisze",
+            "odpisała",
+            "odpisywała"
+          ],
+          "hint": "(odpisać / odpisywać)",
+          "explanation": "Jedna odpowiedź, gotowa — odpisała.",
+          "grammar_point": "aspekt-uzycie"
+        },
+        {
+          "id": "t2-5",
+          "answer": "kupowali",
+          "options": [
+            "kupili",
+            "kupowali",
+            "kupują"
+          ],
+          "hint": "(kupić / kupować)",
+          "explanation": "Przez trzy tygodnie — proces: kupowali.",
+          "grammar_point": "aspekt-uzycie"
+        },
+        {
+          "id": "t2-6",
+          "answer": "ogląda",
+          "options": [
+            "ogląda",
+            "obejrzała",
+            "obejrzy"
+          ],
+          "hint": "(oglądać / obejrzeć)",
+          "explanation": "Co wieczór — powtarzanie: ogląda.",
+          "grammar_point": "aspekt-uzycie"
+        },
+        {
+          "id": "t2-7",
+          "answer": "obejrzała",
+          "options": [
+            "obejrzała",
+            "ogląda",
+            "oglądała"
+          ],
+          "hint": "(oglądać / obejrzeć)",
+          "explanation": "Dwa odcinki do końca — rezultat: obejrzała.",
+          "grammar_point": "aspekt-uzycie"
+        },
+        {
+          "id": "t2-8",
+          "answer": "chórze",
+          "options": [
+            "koncercie",
+            "zespole",
+            "chórze"
+          ],
+          "hint": "(rzeczownik)",
+          "explanation": "Śpiewa razem z innymi przy kościele — w chórze.",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "part": 1,
+      "exercise_type": "matching",
+      "title": "g1 · Połącz słowo z opisem",
+      "instruction": "Połącz słowo z jego znaczeniem.",
+      "items": [
+        {
+          "id": "g1-1",
+          "left": "widownia",
+          "right": "miejsce, gdzie siedzą widzowie",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-2",
+          "left": "premiera",
+          "right": "pierwsze pokazanie spektaklu",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-3",
+          "left": "odcinek",
+          "right": "jedna część serialu",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-4",
+          "left": "eksponat",
+          "right": "przedmiot pokazywany w muzeum",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-5",
+          "left": "przegapić",
+          "right": "nie zdążyć z czymś, stracić okazję",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-6",
+          "left": "oklaski",
+          "right": "klaskanie publiczności",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-7",
+          "left": "nadrobić",
+          "right": "zrobić później to, czego się nie zrobiło",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-8",
+          "left": "bilet ulgowy",
+          "right": "tańszy bilet, na przykład dla studenta",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "g2 · Robić → zrobić: który przedrostek?",
+      "instruction": "Wpisz albo wybierz czasownik dokonany. Pamiętaj: przedrostek trzeba znać, nie da się go zgadnąć.",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "Najpierw ___ lekcje, potem pójdziesz na koncert.",
+          "answer": "zrób",
+          "options": [
+            "narób",
+            "przerób",
+            "zrób"
+          ],
+          "hint": "(robić)",
+          "explanation": "robić → zrobić (z-).",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "g2-2",
+          "text": "Czy ___ już tę książkę? Mogę ją wypożyczyć?",
+          "answer": "przeczytałeś",
+          "options": [
+            "naczytałeś",
+            "przeczytałeś",
+            "poczytałeś"
+          ],
+          "hint": "(czytać)",
+          "explanation": "czytać → przeczytać (prze-). Poczytać = czytać przez chwilę.",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "g2-3",
+          "text": "Recenzję ___ wczoraj w nocy i wysłałam do redakcji.",
+          "answer": "napisałam",
+          "options": [
+            "zapisałam",
+            "przepisałam",
+            "napisałam"
+          ],
+          "hint": "(pisać)",
+          "explanation": "pisać → napisać (na-). Zapisać i przepisać mają inne znaczenie.",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "g2-4",
+          "text": "Za bilety ___ kartą, ale potem przyszedł mi SMS z banku.",
+          "answer": "zapłaciłem",
+          "options": [
+            "wypłaciłem",
+            "zapłaciłem",
+            "popłaciłem"
+          ],
+          "hint": "(płacić)",
+          "explanation": "płacić → zapłacić (za-).",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "g2-5",
+          "text": "Po spektaklu ___ do Ireny i opowiedziałam jej wszystko.",
+          "answer": "zadzwoniłam",
+          "options": [
+            "zadzwoniłam",
+            "podzwoniłam",
+            "wydzwoniłam"
+          ],
+          "hint": "(dzwonić)",
+          "explanation": "dzwonić → zadzwonić (za-).",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "g2-6",
+          "text": "Babcia ___ pierogi dla całego chóru.",
+          "answer": "ugotowała",
+          "options": [
+            "zgotowała",
+            "ugotowała",
+            "przygotowała"
+          ],
+          "hint": "(gotować)",
+          "explanation": "gotować → ugotować (u-). Przygotować = przyszykować coś.",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "g2-7",
+          "text": "___ chwilę, zaraz otworzą salę.",
+          "answer": "Poczekaj",
+          "options": [
+            "Poczekaj",
+            "Naczekaj",
+            "Przeczekaj"
+          ],
+          "hint": "(czekać)",
+          "explanation": "czekać → poczekać (po-); można też: zaczekaj.",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "g2-8",
+          "text": "Kiedy ___ ten dokument, wyślij mi go.",
+          "answer": "przetłumaczysz",
+          "options": [
+            "przetłumaczysz",
+            "natłumaczysz",
+            "wytłumaczysz"
+          ],
+          "hint": "(tłumaczyć)",
+          "explanation": "tłumaczyć tekst → przetłumaczyć (prze-). Wytłumaczyć = wyjaśnić.",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "g2-9",
+          "text": "Kawa wystygła, bo ___ ją dopiero po przerwie.",
+          "answer": "wypiłem",
+          "options": [
+            "napiłem",
+            "wypiłem",
+            "przepiłem"
+          ],
+          "hint": "(pić)",
+          "explanation": "pić → wypić (wy-).",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "g2-10",
+          "text": "Musimy ___ aktorom za piękny wieczór.",
+          "answer": "podziękować",
+          "options": [
+            "zadziękować",
+            "wydziękować",
+            "podziękować"
+          ],
+          "hint": "(dziękować)",
+          "explanation": "dziękować → podziękować (po-).",
+          "grammar_point": "aspekt-tworzenie"
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "g3 · Zapisać → zapisywać: przyrostek",
+      "instruction": "Od czasownika dokonanego utwórz albo wybierz niedokonany (proces, powtarzanie).",
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "Przewodnik zawsze ___ nam najpierw najstarsze eksponaty.",
+          "answer": "pokazuje",
+          "options": [
+            "pokazywa",
+            "pokazuje",
+            "pokaże"
+          ],
+          "hint": "(pokazać)",
+          "explanation": "pokazać → pokazywać (-ywać): pokazuje.",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "g3-2",
+          "text": "Co roku ___ się na warsztaty teatralne.",
+          "answer": "zapisuję",
+          "options": [
+            "zapisuję",
+            "zapisywam",
+            "zapiszę"
+          ],
+          "hint": "(zapisać)",
+          "explanation": "zapisać → zapisywać: zapisuję.",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "g3-3",
+          "text": "Teatr ___ drzwi pół godziny przed spektaklem.",
+          "answer": "otwiera",
+          "options": [
+            "otwiera",
+            "otwarza",
+            "otworzy"
+          ],
+          "hint": "(otworzyć)",
+          "explanation": "otworzyć → otwierać (-ać, o → ie).",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "g3-4",
+          "text": "Ciągle ___, gdzie położyłam bilety!",
+          "answer": "zapominam",
+          "options": [
+            "zapomnę",
+            "zapominam",
+            "zapomniewam"
+          ],
+          "hint": "(zapomnieć)",
+          "explanation": "zapomnieć → zapominać.",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "g3-5",
+          "text": "Babcia często ___ sąsiadki na herbatę.",
+          "answer": "zaprasza",
+          "options": [
+            "zaprasza",
+            "zaprosi",
+            "zaprosza"
+          ],
+          "hint": "(zaprosić)",
+          "explanation": "zaprosić → zapraszać (s → sz).",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "g3-6",
+          "text": "Od lat ___ na urodziny książki.",
+          "answer": "dostaję",
+          "options": [
+            "dostawam",
+            "dostaję",
+            "dostanę"
+          ],
+          "hint": "(dostać)",
+          "explanation": "dostać → dostawać; teraźniejszy: dostaję (bez -wa-).",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "g3-7",
+          "text": "W tym kiosku ___ bilety na wszystkie koncerty.",
+          "answer": "sprzedają",
+          "options": [
+            "sprzedają",
+            "sprzedawają",
+            "sprzedadzą"
+          ],
+          "hint": "(sprzedać)",
+          "explanation": "sprzedać → sprzedawać; teraźniejszy: sprzedają.",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "g3-8",
+          "text": "Zawsze ___ przed końcem filmu, nawet w kinie.",
+          "answer": "zasypiam",
+          "options": [
+            "zasnę",
+            "zasnuwam",
+            "zasypiam"
+          ],
+          "hint": "(zasnąć)",
+          "explanation": "zasnąć → zasypiać.",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "g3-9",
+          "text": "Kiedy ___ do domu, zawsze dzwonię do mamy.",
+          "answer": "wracam",
+          "options": [
+            "wrócę",
+            "wrócam",
+            "wracam"
+          ],
+          "hint": "(wrócić)",
+          "explanation": "wrócić → wracać (ó → a).",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "g3-10",
+          "text": "Zwykle ___ pieniądze na bilety z każdej wypłaty.",
+          "answer": "odkładam",
+          "options": [
+            "odłażam",
+            "odkładam",
+            "odłożę"
+          ],
+          "hint": "(odłożyć)",
+          "explanation": "odłożyć → odkładać.",
+          "grammar_point": "aspekt-tworzenie"
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "g4 · Wyjątki: brać — wziąć, mówić — powiedzieć",
+      "instruction": "Te pary mają zupełnie różne podstawy. Wybierz właściwy czasownik.",
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "Wczoraj ___ z biblioteki trzy książki.",
+          "answer": "wziąłem",
+          "options": [
+            "wziąłem",
+            "wziąłbym",
+            "brałem"
+          ],
+          "explanation": "Jedna czynność zakończona: wziąć → wziąłem.",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "g4-2",
+          "text": "Zawsze ___ ze sobą parasol do teatru.",
+          "answer": "biorę",
+          "options": [
+            "biorę",
+            "wziąłem",
+            "wezmę"
+          ],
+          "explanation": "Zawsze — niedokonany: brać → biorę.",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "g4-3",
+          "text": "Nie ___ ci, jak się skończył film!",
+          "answer": "powiem",
+          "options": [
+            "mówię",
+            "mówiłem",
+            "powiem"
+          ],
+          "explanation": "Jedna wypowiedź w przyszłości: powiedzieć → powiem.",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "g4-4",
+          "text": "Jutro ___ nową wystawę w galerii.",
+          "answer": "zobaczę",
+          "options": [
+            "zobaczę",
+            "widzę",
+            "oglądnę"
+          ],
+          "explanation": "Jedno zdarzenie w przyszłości: widzieć → zobaczyć: zobaczę.",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "g4-5",
+          "text": "Wieczorem ___ cały sezon serialu — skończyłam o trzeciej w nocy.",
+          "answer": "obejrzałam",
+          "options": [
+            "obejrzałam",
+            "patrzyłam",
+            "oglądałam"
+          ],
+          "explanation": "Cały sezon do końca: obejrzeć → obejrzałam.",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "g4-6",
+          "text": "___ płaszcz na krzesło i usiadł.",
+          "answer": "Położył",
+          "options": [
+            "Kładł",
+            "Położył",
+            "Kłaść"
+          ],
+          "explanation": "Jedna czynność: kłaść → położyć.",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "g4-7",
+          "text": "W kinie zawsze ___ w ostatnim rzędzie.",
+          "answer": "siadam",
+          "options": [
+            "usiądę",
+            "usiadłam",
+            "siadam"
+          ],
+          "explanation": "Zawsze — niedokonany: siadać → siadam.",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "g4-8",
+          "text": "Jutro ___ Ci mój bilet, bo nie mogę iść.",
+          "answer": "dam",
+          "options": [
+            "dawam",
+            "dam",
+            "daję"
+          ],
+          "explanation": "Jedna czynność w przyszłości: dać → dam.",
+          "grammar_point": "aspekt-tworzenie"
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "part": 2,
+      "exercise_type": "sentence-building",
+      "title": "g5 · Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz zdanie poprawnie.",
+      "items": [
+        {
+          "id": "g5-1",
+          "prompt": "Wczoraj popatrzyłam film o Marii Skłodowskiej.",
+          "answer": "Wczoraj obejrzałam film o Marii Skłodowskiej.",
+          "accept": [
+            "Wczoraj obejrzałam film o Marii Sklodowskiej.",
+            "Obejrzałam wczoraj film o Marii Skłodowskiej."
+          ],
+          "explanation": "Film do końca: obejrzeć (bez przyimka). Popatrzeć = krótko spojrzeć na coś.",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "g5-2",
+          "prompt": "Przewodnik skazał, że muzeum zamykają o osiemnastej.",
+          "answer": "Przewodnik powiedział, że muzeum zamykają o osiemnastej.",
+          "accept": [
+            "Przewodnik powiedzial, ze muzeum zamykaja o osiemnastej."
+          ],
+          "explanation": "Skazać = wydać wyrok w sądzie. Сказати → powiedzieć.",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "g5-3",
+          "prompt": "Codziennie kupię gazetę w kiosku.",
+          "answer": "Codziennie kupuję gazetę w kiosku.",
+          "accept": [
+            "Codziennie kupuje gazete w kiosku.",
+            "W kiosku codziennie kupuję gazetę."
+          ],
+          "explanation": "Codziennie — niedokonany: kupuję.",
+          "grammar_point": "aspekt-uzycie"
+        },
+        {
+          "id": "g5-4",
+          "prompt": "Zawsze zapomnię, gdzie jest szatnia.",
+          "answer": "Zawsze zapominam, gdzie jest szatnia.",
+          "accept": [
+            "Zawsze zapominam, gdzie jest szatnia."
+          ],
+          "explanation": "Zawsze — niedokonany: zapominam.",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "g5-5",
+          "prompt": "Proszę, powiedz mi, co skazała reżyserka.",
+          "answer": "Proszę, powiedz mi, co powiedziała reżyserka.",
+          "accept": [
+            "Powiedz mi, proszę, co powiedziała reżyserka."
+          ],
+          "explanation": "Skazać to termin sądowy; tu: powiedzieć.",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "g5-6",
+          "prompt": "Wziąłem zawsze bilety ulgowe.",
+          "answer": "Brałem zawsze bilety ulgowe.",
+          "accept": [
+            "Zawsze brałem bilety ulgowe.",
+            "Zawsze bralem bilety ulgowe."
+          ],
+          "explanation": "Zawsze — niedokonany: brałem.",
+          "grammar_point": "aspekt-tworzenie"
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "g6 · Podoba mi się: gdzie stoi mi, go, się?",
+      "instruction": "Wybierz zdanie z poprawnym szykiem.",
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "Jak było w teatrze?",
+          "answer": "Bardzo mi się podobało.",
+          "options": [
+            "Bardzo mi się podobało.",
+            "Bardzo podobało się mi.",
+            "Mi się bardzo podobało."
+          ],
+          "explanation": "Krótka forma nie stoi na początku; mi stoi przed się.",
+          "grammar_point": "enklityki-zaimki"
+        },
+        {
+          "id": "g6-2",
+          "text": "Pytanie o kolegę:",
+          "answer": "Dobrze go znam.",
+          "options": [
+            "Go dobrze znam.",
+            "Dobrze znam jego.",
+            "Dobrze go znam."
+          ],
+          "explanation": "Go nie na początku; jego tylko z akcentem albo po przyimku.",
+          "grammar_point": "enklityki-zaimki"
+        },
+        {
+          "id": "g6-3",
+          "text": "Mama dzwoni:",
+          "answer": "Nie martw się, wrócę o dziesiątej.",
+          "options": [
+            "Się nie martw, wrócę o dziesiątej.",
+            "Nie martw się, wrócę o dziesiątej."
+          ],
+          "explanation": "Się nie zaczyna zdania.",
+          "grammar_point": "enklityki-zaimki"
+        },
+        {
+          "id": "g6-4",
+          "text": "Kolega pyta o prezent:",
+          "answer": "Nic mu nie powiem.",
+          "options": [
+            "Mu nic nie powiem.",
+            "Nic nie powiem mu.",
+            "Nic mu nie powiem."
+          ],
+          "explanation": "Mu blisko początku, przed czasownikiem.",
+          "grammar_point": "enklityki-zaimki"
+        },
+        {
+          "id": "g6-5",
+          "text": "Rozmowa w kawiarni:",
+          "answer": "Mnie się podobało, a tobie?",
+          "options": [
+            "Mi się podobało, a tobie?",
+            "Mnie się podobało, a tobie?"
+          ],
+          "explanation": "Akcent, kontrast — długa forma: mnie.",
+          "grammar_point": "zaimki-formy"
+        },
+        {
+          "id": "g6-6",
+          "text": "W kasie:",
+          "answer": "Czy może mi pani dać program?",
+          "options": [
+            "Czy może mi pani dać program?",
+            "Czy może pani dać program mi?",
+            "Mi pani może dać program?"
+          ],
+          "explanation": "Mi blisko początku zdania, nie na końcu.",
+          "grammar_point": "enklityki-zaimki"
+        },
+        {
+          "id": "g6-7",
+          "text": "O bilecie:",
+          "answer": "Zapomniałam go w domu.",
+          "options": [
+            "Zapomniałam w domu jego.",
+            "Zapomniałam go w domu.",
+            "Go zapomniałam w domu."
+          ],
+          "explanation": "Go zaraz po czasowniku, nie na początku ani na końcu.",
+          "grammar_point": "enklityki-zaimki"
+        },
+        {
+          "id": "g6-8",
+          "text": "O spektaklu dla Ireny:",
+          "answer": "Opowiem ci wszystko w niedzielę.",
+          "options": [
+            "Opowiem wszystko w niedzielę ci.",
+            "Opowiem ci wszystko w niedzielę.",
+            "Ci opowiem wszystko w niedzielę."
+          ],
+          "explanation": "Ci zaraz po czasowniku.",
+          "grammar_point": "enklityki-zaimki"
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "part": 2,
+      "exercise_type": "sentence-building",
+      "title": "g7 · Popraw szyk",
+      "instruction": "Przestaw krótki zaimek albo się. Napisz zdanie poprawnie.",
+      "items": [
+        {
+          "id": "g7-1",
+          "prompt": "Mi się podobał ten koncert.",
+          "answer": "Podobał mi się ten koncert.",
+          "accept": [
+            "Ten koncert mi się podobał.",
+            "Ten koncert podobał mi się.",
+            "Bardzo mi się podobał ten koncert."
+          ],
+          "explanation": "Mi nie na początku zdania.",
+          "grammar_point": "enklityki-zaimki"
+        },
+        {
+          "id": "g7-2",
+          "prompt": "Się nie spóźnij na spektakl!",
+          "answer": "Nie spóźnij się na spektakl!",
+          "accept": [
+            "Nie spoznij sie na spektakl!"
+          ],
+          "explanation": "Się nie zaczyna zdania.",
+          "grammar_point": "enklityki-zaimki"
+        },
+        {
+          "id": "g7-3",
+          "prompt": "Obraz nie podoba się mi.",
+          "answer": "Obraz nie podoba mi się.",
+          "accept": [
+            "Obraz mi się nie podoba.",
+            "Obraz nie podoba mi sie."
+          ],
+          "explanation": "Krótki zaimek stoi przed się.",
+          "grammar_point": "enklityki-zaimki"
+        },
+        {
+          "id": "g7-4",
+          "prompt": "Go nie widziałam od premiery.",
+          "answer": "Nie widziałam go od premiery.",
+          "accept": [
+            "Od premiery go nie widziałam.",
+            "Nie widzialam go od premiery."
+          ],
+          "explanation": "Go nie na początku.",
+          "grammar_point": "enklityki-zaimki"
+        },
+        {
+          "id": "g7-5",
+          "prompt": "Mi jest zimno w tej sali.",
+          "answer": "Jest mi zimno w tej sali.",
+          "accept": [
+            "W tej sali jest mi zimno.",
+            "Jest mi zimno w tej sali."
+          ],
+          "explanation": "Mi nie na początku zdania.",
+          "grammar_point": "enklityki-zaimki"
+        },
+        {
+          "id": "g7-6",
+          "prompt": "Ci powiem po koncercie.",
+          "answer": "Powiem ci po koncercie.",
+          "accept": [
+            "Po koncercie ci powiem.",
+            "Po koncercie powiem ci."
+          ],
+          "explanation": "Ci nie na początku.",
+          "grammar_point": "enklityki-zaimki"
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "gz · Wszystko razem (zadania zbiorcze)",
+      "instruction": "Mieszane zadania ze wszystkich porcji i z poprzednich lekcji.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Przez cały wieczór ___ zdjęcia sceny.",
+          "answer": "robiłam",
+          "options": [
+            "zrobiłam",
+            "robiłam"
+          ],
+          "explanation": "Przez cały wieczór — proces: robiłam.",
+          "grammar_point": "aspekt-uzycie"
+        },
+        {
+          "id": "gz-2",
+          "text": "Kiedy ___ zdjęcie, od razu wysłałam je Irze.",
+          "answer": "zrobiłam",
+          "options": [
+            "robiłam",
+            "zrobiłam"
+          ],
+          "explanation": "Najpierw jedna czynność zakończona, potem następna: zrobiłam.",
+          "grammar_point": "aspekt-uzycie"
+        },
+        {
+          "id": "gz-3",
+          "text": "Czy ___ mi pan, gdzie jest szatnia?",
+          "answer": "powie",
+          "options": [
+            "skaże",
+            "mówi",
+            "powie"
+          ],
+          "explanation": "Jedna prośba: powiedzieć → powie.",
+          "grammar_point": "aspekt-tworzenie"
+        },
+        {
+          "id": "gz-4",
+          "text": "Jak było? — Bardzo ___ podobało!",
+          "answer": "mi się",
+          "options": [
+            "się mi",
+            "mi się"
+          ],
+          "explanation": "Zaimek przed się: mi się.",
+          "grammar_point": "enklityki-zaimki"
+        },
+        {
+          "id": "gz-5",
+          "text": "Co roku na Wigilię ___ kolędy z całą rodziną.",
+          "answer": "śpiewamy",
+          "options": [
+            "śpiewamy",
+            "zaśpiewamy"
+          ],
+          "explanation": "Co roku — niedokonany: śpiewamy.",
+          "grammar_point": "aspekt-uzycie"
+        },
+        {
+          "id": "gz-6",
+          "text": "Niech pan ___ płaszcz w szatni.",
+          "answer": "zostawi",
+          "options": [
+            "zostawi",
+            "zostaw",
+            "zostawia"
+          ],
+          "explanation": "Niech pan + 3. osoba, dokonany (lekcja 26): zostawi.",
+          "grammar_point": "niech"
+        },
+        {
+          "id": "gz-7",
+          "text": "Na koncercie było mnóstwo ___ w każdym wieku.",
+          "answer": "ludzi",
+          "options": [
+            "ludźmi",
+            "ludzie",
+            "ludzi"
+          ],
+          "explanation": "Mnóstwo + dopełniacz (lekcja 26): ludzi.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "gz-8",
+          "text": "Przyjechałam do teatru z ___.",
+          "answer": "przyjaciółmi",
+          "options": [
+            "przyjaciółmi",
+            "przyjacielami"
+          ],
+          "explanation": "Narzędnik na -mi (lekcja 26).",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "gz-9",
+          "text": "Maksym ___ na koncert pieszo, bo to blisko.",
+          "answer": "idzie",
+          "options": [
+            "chodzi",
+            "idzie"
+          ],
+          "explanation": "Jedna droga teraz — idzie (lekcja 25).",
+          "grammar_point": "ruch-iterat"
+        },
+        {
+          "id": "gz-10",
+          "text": "— Podobał ci się koncert? — ___ tak, a Maksymowi nie.",
+          "answer": "Mnie",
+          "options": [
+            "Mi",
+            "Mnie"
+          ],
+          "explanation": "Kontrast i początek zdania — długa forma: mnie.",
+          "grammar_point": "zaimki-formy"
+        }
+      ]
+    },
+    {
+      "block_id": "el1",
+      "part": 2,
+      "exercise_type": "cloze-text",
+      "title": "el1 · Elementy języka: rozmowa",
+      "instruction": "Uzupełnij rozmowę. Wybierz z listy brakujące zdanie. Dwie odpowiedzi są niepotrzebne.",
+      "text": "Ira: Halo, Olenko! {el1-1}\n\nOlena: Nareszcie! Mogę ci opowiedzieć?\n\nIra: Oczywiście, po to dzwonię. {el1-2}\n\nOlena: Komedia o dwóch sąsiadach, którzy kłócą się o płot.\n\nIra: Brzmi zwyczajnie. {el1-3}\n\nOlena: Właśnie że nie! Ludzie płakali ze śmiechu.\n\nIra: A Taras? {el1-4}\n\nOlena: Nie tylko nie zasnął, ale klaskał najgłośniej.\n\nIra: Niemożliwe! {el1-5}\n\nOlena: Powiedział, że następnym razem on kupi bilety.\n\nIra: {el1-6}\n\nOlena: Tak, w lipcu też grają. {el1-7}\n\nIra: Bardzo chętnie. {el1-8}\n\nOlena: Dobrze, kupię cztery.",
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "b) Jak było w czwartek w teatrze?",
+          "options": [
+            "a) To może pójdziemy razem, kiedy przylecę?",
+            "b) Jak było w czwartek w teatrze?",
+            "c) I co, było nudno?",
+            "d) Zabiorę ciebie i Maksyma.",
+            "e) Czy w teatrze była szatnia?",
+            "f) Tylko kup bilety z wyprzedzeniem.",
+            "g) Nie zasnął w połowie?",
+            "h) Wolę oglądać seriale w domu.",
+            "i) Na co w ogóle poszliście?",
+            "j) Co powiedział po spektaklu?"
+          ],
+          "explanation": "Ira zaczyna rozmowę pytaniem o teatr.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-2",
+          "answer": "i) Na co w ogóle poszliście?",
+          "options": [
+            "a) To może pójdziemy razem, kiedy przylecę?",
+            "b) Jak było w czwartek w teatrze?",
+            "c) I co, było nudno?",
+            "d) Zabiorę ciebie i Maksyma.",
+            "e) Czy w teatrze była szatnia?",
+            "f) Tylko kup bilety z wyprzedzeniem.",
+            "g) Nie zasnął w połowie?",
+            "h) Wolę oglądać seriale w domu.",
+            "i) Na co w ogóle poszliście?",
+            "j) Co powiedział po spektaklu?"
+          ],
+          "explanation": "Olena odpowiada, jaki to był spektakl.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-3",
+          "answer": "c) I co, było nudno?",
+          "options": [
+            "a) To może pójdziemy razem, kiedy przylecę?",
+            "b) Jak było w czwartek w teatrze?",
+            "c) I co, było nudno?",
+            "d) Zabiorę ciebie i Maksyma.",
+            "e) Czy w teatrze była szatnia?",
+            "f) Tylko kup bilety z wyprzedzeniem.",
+            "g) Nie zasnął w połowie?",
+            "h) Wolę oglądać seriale w domu.",
+            "i) Na co w ogóle poszliście?",
+            "j) Co powiedział po spektaklu?"
+          ],
+          "explanation": "„Brzmi zwyczajnie” — Ira przypuszcza, że było nudno.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-4",
+          "answer": "g) Nie zasnął w połowie?",
+          "options": [
+            "a) To może pójdziemy razem, kiedy przylecę?",
+            "b) Jak było w czwartek w teatrze?",
+            "c) I co, było nudno?",
+            "d) Zabiorę ciebie i Maksyma.",
+            "e) Czy w teatrze była szatnia?",
+            "f) Tylko kup bilety z wyprzedzeniem.",
+            "g) Nie zasnął w połowie?",
+            "h) Wolę oglądać seriale w domu.",
+            "i) Na co w ogóle poszliście?",
+            "j) Co powiedział po spektaklu?"
+          ],
+          "explanation": "Olena odpowiada: nie zasnął.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-5",
+          "answer": "j) Co powiedział po spektaklu?",
+          "options": [
+            "a) To może pójdziemy razem, kiedy przylecę?",
+            "b) Jak było w czwartek w teatrze?",
+            "c) I co, było nudno?",
+            "d) Zabiorę ciebie i Maksyma.",
+            "e) Czy w teatrze była szatnia?",
+            "f) Tylko kup bilety z wyprzedzeniem.",
+            "g) Nie zasnął w połowie?",
+            "h) Wolę oglądać seriale w domu.",
+            "i) Na co w ogóle poszliście?",
+            "j) Co powiedział po spektaklu?"
+          ],
+          "explanation": "Olena mówi, co Taras powiedział.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-6",
+          "answer": "a) To może pójdziemy razem, kiedy przylecę?",
+          "options": [
+            "a) To może pójdziemy razem, kiedy przylecę?",
+            "b) Jak było w czwartek w teatrze?",
+            "c) I co, było nudno?",
+            "d) Zabiorę ciebie i Maksyma.",
+            "e) Czy w teatrze była szatnia?",
+            "f) Tylko kup bilety z wyprzedzeniem.",
+            "g) Nie zasnął w połowie?",
+            "h) Wolę oglądać seriale w domu.",
+            "i) Na co w ogóle poszliście?",
+            "j) Co powiedział po spektaklu?"
+          ],
+          "explanation": "Ira proponuje wspólne wyjście latem.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-7",
+          "answer": "d) Zabiorę ciebie i Maksyma.",
+          "options": [
+            "a) To może pójdziemy razem, kiedy przylecę?",
+            "b) Jak było w czwartek w teatrze?",
+            "c) I co, było nudno?",
+            "d) Zabiorę ciebie i Maksyma.",
+            "e) Czy w teatrze była szatnia?",
+            "f) Tylko kup bilety z wyprzedzeniem.",
+            "g) Nie zasnął w połowie?",
+            "h) Wolę oglądać seriale w domu.",
+            "i) Na co w ogóle poszliście?",
+            "j) Co powiedział po spektaklu?"
+          ],
+          "explanation": "Olena dodaje, kogo jeszcze weźmie.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-8",
+          "answer": "f) Tylko kup bilety z wyprzedzeniem.",
+          "options": [
+            "a) To może pójdziemy razem, kiedy przylecę?",
+            "b) Jak było w czwartek w teatrze?",
+            "c) I co, było nudno?",
+            "d) Zabiorę ciebie i Maksyma.",
+            "e) Czy w teatrze była szatnia?",
+            "f) Tylko kup bilety z wyprzedzeniem.",
+            "g) Nie zasnął w połowie?",
+            "h) Wolę oglądać seriale w domu.",
+            "i) Na co w ogóle poszliście?",
+            "j) Co powiedział po spektaklu?"
+          ],
+          "explanation": "Ira radzi kupić bilety wcześniej.",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "part": 2,
+      "exercise_type": "cloze-text",
+      "title": "el2 · Elementy języka: reklamacja biletów",
+      "instruction": "Uzupełnij list. Wybierz a, b albo c.",
+      "text": "Szanowni Państwo,\n\npiszę w sprawie {el2-1} na koncert kolęd, który miał się odbyć 14 grudnia o godzinie 19.00. Bilety {el2-2} przez internet trzy tygodnie temu. W dniu koncertu {el2-3} SMS, że koncert został odwołany z powodu choroby solisty.\n\nRozumiem, że takie sytuacje {el2-4}, jednak wiadomość przyszła dwie godziny przed koncertem, kiedy byliśmy już w drodze. {el2-5} z rodziną specjalnie z innej dzielnicy.\n\nProszę o {el2-6} pieniędzy za cztery bilety albo o informację, czy koncert odbędzie się w innym {el2-7}. Jeśli tak, chętnie {el2-8} z nowego terminu.\n\nProszę o odpowiedź {el2-9} dwóch tygodni.\n\nZ {el2-10}\nOlena Kowal",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "b) biletów",
+          "options": [
+            "c) biletami",
+            "a) bilety",
+            "b) biletów"
+          ],
+          "explanation": "W sprawie + dopełniacz: biletów.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-2",
+          "answer": "a) kupiłam",
+          "options": [
+            "a) kupiłam",
+            "c) kupię",
+            "b) kupowałam"
+          ],
+          "explanation": "Jedna zakończona czynność: kupiłam.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-3",
+          "answer": "c) dostałam",
+          "options": [
+            "b) dostaję",
+            "a) dostawałam",
+            "c) dostałam"
+          ],
+          "explanation": "Jedno zdarzenie: dostałam.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-4",
+          "answer": "a) się zdarzają",
+          "options": [
+            "b) się zdarzyły",
+            "c) się zdarzą",
+            "a) się zdarzają"
+          ],
+          "explanation": "Ogólna prawda — czas teraźniejszy: się zdarzają.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-5",
+          "answer": "a) Jechaliśmy",
+          "options": [
+            "a) Jechaliśmy",
+            "b) Jeździliśmy",
+            "c) Pojechaliśmy"
+          ],
+          "explanation": "Byliśmy w drodze, jedna podróż w toku: jechaliśmy.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-6",
+          "answer": "c) zwrot",
+          "options": [
+            "c) zwrot",
+            "b) zwrotem",
+            "a) zwrotu"
+          ],
+          "explanation": "Proszę o + biernik: zwrot.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-7",
+          "answer": "b) terminie",
+          "options": [
+            "c) terminu",
+            "a) termin",
+            "b) terminie"
+          ],
+          "explanation": "W + miejscownik: w innym terminie.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-8",
+          "answer": "a) skorzystamy",
+          "options": [
+            "a) skorzystamy",
+            "c) skorzystaliśmy",
+            "b) korzystamy"
+          ],
+          "explanation": "Jedna przyszła czynność: skorzystamy.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-9",
+          "answer": "c) w ciągu",
+          "options": [
+            "a) przez ciąg",
+            "c) w ciągu",
+            "b) na ciągu"
+          ],
+          "explanation": "Stałe wyrażenie: w ciągu dwóch tygodni.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-10",
+          "answer": "b) poważaniem",
+          "options": [
+            "c) poważania",
+            "b) poważaniem",
+            "a) poważanie"
+          ],
+          "explanation": "Z poważaniem — narzędnik.",
+          "grammar_point": "rejestr-formalny"
+        }
+      ]
+    }
+  ]
+}
