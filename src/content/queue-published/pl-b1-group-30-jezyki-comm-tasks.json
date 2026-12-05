@@ -1,0 +1,123 @@
+{
+  "lesson_id": "pl-b1-group-30-jezyki",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: nauka języków",
+  "instruction": "Odwróć kartę, przeczytaj sytuację i odegraj rozmowę z nauczycielem.",
+  "estimated_minutes": 40,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Zapisy na egzamin",
+      "back_scenario": "Najpierw przeczytaj przykładową rozmowę. Potem odegraj swoją: dzwonisz do centrum egzaminacyjnego (gra nauczyciel), bo chcesz zdawać egzamin z polskiego. Szczegóły ustalasz sam.",
+      "back_checklist": [
+        "Powiedz, na jaki poziom i w jakim terminie chcesz zdawać.",
+        "Zapytaj, jak się zapisać i ile to kosztuje.",
+        "Dowiedz się, jak wygląda część ustna.",
+        "Zapytaj, kiedy będą wyniki.",
+        "Użyj spójników: zanim, jak tylko, dopóki."
+      ],
+      "model_dialogue": [
+        {
+          "role": "Ty",
+          "text": "Dzień dobry, chciałbym zapisać się na egzamin z polskiego na poziomie B1."
+        },
+        {
+          "role": "Pracownica",
+          "text": "Dzień dobry. Najbliższy termin jest w czerwcu. Ma pan już konto w systemie?"
+        },
+        {
+          "role": "Ty",
+          "text": "Jeszcze nie. Czy mogę się zapisać przez telefon?"
+        },
+        {
+          "role": "Pracownica",
+          "text": "Niestety nie, tylko przez internet. Ale wyślę panu link."
+        },
+        {
+          "role": "Ty",
+          "text": "Dziękuję. Ile trwa cały egzamin?"
+        },
+        {
+          "role": "Pracownica",
+          "text": "Część pisemna kilka godzin, a ustna około kwadransa, zwykle następnego dnia."
+        },
+        {
+          "role": "Ty",
+          "text": "Czy na części ustnej rozmawia się z egzaminatorem sam na sam?"
+        },
+        {
+          "role": "Pracownica",
+          "text": "Z dwiema osobami z komisji. Proszę się nie stresować."
+        },
+        {
+          "role": "Ty",
+          "text": "A kiedy będą wyniki?"
+        },
+        {
+          "role": "Pracownica",
+          "text": "Wyniki są po kilku tygodniach, certyfikat przychodzi później."
+        },
+        {
+          "role": "Ty",
+          "text": "Czy mogę zrezygnować, jeśli zachoruję?"
+        },
+        {
+          "role": "Pracownica",
+          "text": "Wszystko jest w regulaminie. Proszę go przeczytać, zanim pan zapłaci."
+        },
+        {
+          "role": "Ty",
+          "text": "Dobrze. Co mam zabrać w dniu egzaminu?"
+        },
+        {
+          "role": "Pracownica",
+          "text": "Dokument tożsamości i długopis. Telefon zostawia pan w szatni."
+        }
+      ],
+      "grammar_point": "zdania-czasowe"
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Rada dla początkującego",
+      "back_scenario": "Znajomy (gra nauczyciel) właśnie przyjechał do Polski i nie zna polskiego. Pyta cię, jak się uczyć.",
+      "back_checklist": [
+        "Opowiedz, jak sam zaczynałeś.",
+        "Daj trzy konkretne rady.",
+        "Użyj co najmniej dwóch imiesłowów na -ąc: jadąc, słuchając, czytając…",
+        "Ostrzeż przed jednym typowym błędem.",
+        "Zaproponuj wspólną rozmowę po polsku raz w tygodniu."
+      ],
+      "grammar_point": "imieslow-ac"
+    },
+    {
+      "id": "c3",
+      "mode": "play",
+      "front_title": "Nieporozumienie",
+      "back_scenario": "Przekręciłeś słowo i powstało zabawne albo niezręczne nieporozumienie. Opowiedz tę historię (prawdziwą albo wymyśloną) nauczycielowi, a on będzie dopytywał.",
+      "back_checklist": [
+        "Powiedz, gdzie i kiedy to było.",
+        "Opowiedz, co chciałeś powiedzieć, a co powiedziałeś.",
+        "Opisz reakcję rozmówcy.",
+        "Użyj: kiedy, zanim, jak tylko, aż.",
+        "Powiedz, czego się nauczyłeś."
+      ],
+      "grammar_point": "zdania-czasowe"
+    },
+    {
+      "id": "c4",
+      "mode": "play",
+      "front_title": "Czy w przyszłości będziemy się uczyć języków?",
+      "back_scenario": "Wypowiedz swoje zdanie (2–3 minuty): czy przy dzisiejszych tłumaczach w telefonie warto jeszcze uczyć się języków? Potem odpowiedz na pytania nauczyciela.",
+      "back_checklist": [
+        "Powiedz jasno, co myślisz, i podaj dwa argumenty.",
+        "Podaj przykład z życia, kiedy tłumacz pomógł albo zawiódł.",
+        "Odpowiedz na kontrargument.",
+        "Użyj: odkąd, dopóki, zanim.",
+        "Zakończ wnioskiem."
+      ],
+      "grammar_point": "zdania-czasowe"
+    }
+  ]
+}

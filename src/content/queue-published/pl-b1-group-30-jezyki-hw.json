@@ -1,0 +1,350 @@
+{
+  "lesson_id": "pl-b1-group-30-jezyki",
+  "exercise_type": "mixed",
+  "title": "Praca domowa: nauka języków",
+  "instruction": "Pięć ćwiczeń. Każde sprawdzasz przyciskiem „Sprawdź”.",
+  "estimated_minutes": 40,
+  "blocks": [
+    {
+      "block_id": "h1",
+      "exercise_type": "fill-in-blank",
+      "title": "h1 · Zdania czasowe",
+      "instruction": "Wybierz spójnik.",
+      "items": [
+        {
+          "id": "h1-1",
+          "text": "___ wyjdziesz, zamknij okno.",
+          "answer": "Zanim",
+          "options": [
+            "Zanim",
+            "Dopóki",
+            "Odkąd"
+          ],
+          "explanation": "Wcześniej niż wyjście.",
+          "grammar_point": "zdania-czasowe"
+        },
+        {
+          "id": "h1-2",
+          "text": "___ mam psa, chodzę więcej na spacery.",
+          "answer": "Odkąd",
+          "options": [
+            "Aż",
+            "Zanim",
+            "Odkąd"
+          ],
+          "explanation": "Od momentu w przeszłości.",
+          "grammar_point": "zdania-czasowe"
+        },
+        {
+          "id": "h1-3",
+          "text": "Mieszaj zupę, ___ się zagotuje.",
+          "answer": "aż",
+          "options": [
+            "zanim",
+            "aż",
+            "odkąd"
+          ],
+          "explanation": "Do momentu rezultatu.",
+          "grammar_point": "zdania-czasowe"
+        },
+        {
+          "id": "h1-4",
+          "text": "___ pada, siedzimy w domu.",
+          "answer": "Dopóki",
+          "options": [
+            "Aż",
+            "Dopóki",
+            "Zanim"
+          ],
+          "explanation": "Tak długo, jak trwa.",
+          "grammar_point": "zdania-czasowe"
+        },
+        {
+          "id": "h1-5",
+          "text": "___ tylko skończę, zadzwonię.",
+          "answer": "Jak",
+          "options": [
+            "Kiedy",
+            "Zanim",
+            "Jak"
+          ],
+          "explanation": "Jak tylko — natychmiast po.",
+          "grammar_point": "zdania-czasowe"
+        },
+        {
+          "id": "h1-6",
+          "text": "Nie zasnę, dopóki ___ wrócisz.",
+          "answer": "nie",
+          "options": [
+            "się",
+            "już",
+            "nie"
+          ],
+          "explanation": "Dopóki nie = aż.",
+          "grammar_point": "zdania-czasowe"
+        }
+      ]
+    },
+    {
+      "block_id": "h2",
+      "exercise_type": "fill-in-blank",
+      "title": "h2 · Imiesłów na -ąc",
+      "instruction": "Utwórz imiesłów.",
+      "items": [
+        {
+          "id": "h2-1",
+          "text": "Ona zawsze śpiewa, ___ obiad.",
+          "answer": "gotując",
+          "hint": "(gotować)",
+          "explanation": "gotują → gotując.",
+          "grammar_point": "imieslow-ac"
+        },
+        {
+          "id": "h2-2",
+          "text": "___ przez park, spotkałem sąsiada.",
+          "answer": "Idąc",
+          "hint": "(iść)",
+          "explanation": "idą → idąc.",
+          "grammar_point": "imieslow-ac"
+        },
+        {
+          "id": "h2-3",
+          "text": "___ zmęczony, poszedł spać wcześniej.",
+          "answer": "Będąc",
+          "hint": "(być)",
+          "explanation": "być → będąc.",
+          "grammar_point": "imieslow-ac"
+        },
+        {
+          "id": "h2-4",
+          "text": "Pracuje, ___ muzyki.",
+          "answer": "słuchając",
+          "hint": "(słuchać)",
+          "explanation": "słuchają → słuchając.",
+          "grammar_point": "imieslow-ac"
+        },
+        {
+          "id": "h2-5",
+          "text": "___ drogi, zapytaliśmy przechodnia.",
+          "answer": "Nie znając",
+          "hint": "(nie znać)",
+          "explanation": "znają → znając; nie piszemy osobno.",
+          "grammar_point": "imieslow-ac"
+        },
+        {
+          "id": "h2-6",
+          "text": "___ list, płakała.",
+          "answer": "Pisząc",
+          "hint": "(pisać)",
+          "explanation": "piszą → pisząc.",
+          "grammar_point": "imieslow-ac"
+        }
+      ]
+    },
+    {
+      "block_id": "h3",
+      "exercise_type": "fill-in-blank",
+      "title": "h3 · Kiedy + aspekt",
+      "instruction": "Wybierz formę.",
+      "items": [
+        {
+          "id": "h3-1",
+          "text": "Kiedy ___ na studiach, pracowałam w kawiarni.",
+          "answer": "byłam",
+          "options": [
+            "będąc",
+            "byłam",
+            "zostałam"
+          ],
+          "explanation": "Tło.",
+          "grammar_point": "aspekt-uzycie"
+        },
+        {
+          "id": "h3-2",
+          "text": "Kiedy ___ wiadomość, od razu odpisałem.",
+          "answer": "przeczytałem",
+          "options": [
+            "przeczytałem",
+            "czytałem"
+          ],
+          "explanation": "Kolejność — dk.",
+          "grammar_point": "aspekt-uzycie"
+        },
+        {
+          "id": "h3-3",
+          "text": "Jak tylko ___ do domu, zdejmę buty.",
+          "answer": "wrócę",
+          "options": [
+            "wracam",
+            "wrócę"
+          ],
+          "explanation": "Przyszłość, dk.",
+          "grammar_point": "aspekt-uzycie"
+        },
+        {
+          "id": "h3-4",
+          "text": "Zanim ___ test, sprawdź imię na kartce.",
+          "answer": "oddasz",
+          "options": [
+            "oddajesz",
+            "oddasz"
+          ],
+          "explanation": "Zanim + dk przyszły.",
+          "grammar_point": "aspekt-uzycie"
+        },
+        {
+          "id": "h3-5",
+          "text": "Odkąd ___ biegać, lepiej śpię.",
+          "answer": "zacząłem",
+          "options": [
+            "zacząłem",
+            "zaczynałem"
+          ],
+          "explanation": "Moment początku — dk.",
+          "grammar_point": "aspekt-uzycie"
+        },
+        {
+          "id": "h3-6",
+          "text": "Kiedy ___ do pracy, słucham podcastów.",
+          "answer": "jadę",
+          "options": [
+            "jadę",
+            "pojadę"
+          ],
+          "explanation": "Zawsze w trakcie — ndk.",
+          "grammar_point": "aspekt-uzycie"
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "sentence-building",
+      "title": "h4 · Ułóż zdanie",
+      "instruction": "Ułóż zdanie z rozsypanych wyrazów.",
+      "items": [
+        {
+          "id": "h4-1",
+          "words": [
+            "zanim",
+            "wyjdziesz",
+            "zjedz",
+            "śniadanie"
+          ],
+          "answer": "Zanim wyjdziesz, zjedz śniadanie.",
+          "accept": [
+            "Zjedz śniadanie, zanim wyjdziesz.",
+            "Zanim wyjdziesz, zjedz sniadanie."
+          ],
+          "explanation": "Zanim + dk.",
+          "grammar_point": "zdania-czasowe"
+        },
+        {
+          "id": "h4-2",
+          "words": [
+            "odkąd",
+            "tu",
+            "mieszkam",
+            "jestem",
+            "szczęśliwa"
+          ],
+          "answer": "Odkąd tu mieszkam, jestem szczęśliwa.",
+          "accept": [
+            "Jestem szczęśliwa, odkąd tu mieszkam.",
+            "Odkad tu mieszkam, jestem szczesliwa."
+          ],
+          "explanation": "Odkąd + teraźniejszy.",
+          "grammar_point": "zdania-czasowe"
+        },
+        {
+          "id": "h4-3",
+          "words": [
+            "czytając",
+            "notatki",
+            "robię"
+          ],
+          "answer": "Czytając, robię notatki.",
+          "accept": [
+            "Robię notatki, czytając.",
+            "Czytajac, robie notatki."
+          ],
+          "explanation": "Imiesłów + przecinek.",
+          "grammar_point": "imieslow-ac"
+        },
+        {
+          "id": "h4-4",
+          "words": [
+            "poczekaj",
+            "aż",
+            "skończę"
+          ],
+          "answer": "Poczekaj, aż skończę.",
+          "accept": [
+            "Poczekaj, az skoncze."
+          ],
+          "explanation": "Aż + dk.",
+          "grammar_point": "zdania-czasowe"
+        },
+        {
+          "id": "h4-5",
+          "words": [
+            "jak",
+            "tylko",
+            "zdam",
+            "świętujemy"
+          ],
+          "answer": "Jak tylko zdam, świętujemy.",
+          "accept": [
+            "Świętujemy, jak tylko zdam.",
+            "Jak tylko zdam, swietujemy."
+          ],
+          "explanation": "Jak tylko + dk.",
+          "grammar_point": "zdania-czasowe"
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "matching",
+      "title": "h5 · Spójnik i znaczenie",
+      "instruction": "Połącz spójnik z jego znaczeniem.",
+      "items": [
+        {
+          "id": "h5-1",
+          "left": "zanim",
+          "right": "wcześniej niż",
+          "grammar_point": "zdania-czasowe"
+        },
+        {
+          "id": "h5-2",
+          "left": "odkąd",
+          "right": "od tamtego momentu do teraz",
+          "grammar_point": "zdania-czasowe"
+        },
+        {
+          "id": "h5-3",
+          "left": "dopóki",
+          "right": "tak długo, jak",
+          "grammar_point": "zdania-czasowe"
+        },
+        {
+          "id": "h5-4",
+          "left": "aż",
+          "right": "do momentu, kiedy coś się stanie",
+          "grammar_point": "zdania-czasowe"
+        },
+        {
+          "id": "h5-5",
+          "left": "jak tylko",
+          "right": "zaraz po tym, jak",
+          "grammar_point": "zdania-czasowe"
+        },
+        {
+          "id": "h5-6",
+          "left": "podczas gdy",
+          "right": "w tym samym czasie, kiedy",
+          "grammar_point": "zdania-czasowe"
+        }
+      ]
+    }
+  ]
+}
