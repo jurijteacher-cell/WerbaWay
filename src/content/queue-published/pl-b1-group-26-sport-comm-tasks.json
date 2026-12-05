@@ -1,0 +1,123 @@
+{
+  "lesson_id": "pl-b1-group-26-sport",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: sport i zdrowie",
+  "instruction": "Odwróć kartę, przeczytaj sytuację i odegraj rozmowę z nauczycielem.",
+  "estimated_minutes": 40,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Karnet w klubie sportowym",
+      "back_scenario": "Najpierw przeczytaj przykładową rozmowę. Potem odegraj swoją: chcesz kupić karnet w klubie sportowym, a recepcjonistką jest nauczyciel. Masz mało czasu i chcesz przychodzić z rodziną.",
+      "back_checklist": [
+        "Powiedz, jak często i o której godzinie chcesz ćwiczyć.",
+        "Zapytaj, co jest w cenie karnetu.",
+        "Powiedz o swoim zdrowiu: co Cię boli albo czego nie możesz robić.",
+        "Zapytaj o zajęcia dla dzieci albo dla przyjaciół.",
+        "Dowiedz się, co się dzieje z karnetem, kiedy zachorujesz."
+      ],
+      "model_dialogue": [
+        {
+          "role": "Ty",
+          "text": "Dzień dobry, chciałbym zapytać o karnet na siłownię i basen."
+        },
+        {
+          "role": "Recepcjonistka",
+          "text": "Dzień dobry. Mamy karnet miesięczny i karnet na trzy miesiące. Jak często chce pan przychodzić?"
+        },
+        {
+          "role": "Ty",
+          "text": "Dwa, może trzy razy w tygodniu. Pracuję do siedemnastej."
+        },
+        {
+          "role": "Recepcjonistka",
+          "text": "To polecam karnet poranny i wieczorny, bez weekendów. Jest tańszy o czterdzieści złotych."
+        },
+        {
+          "role": "Ty",
+          "text": "A czy w cenie jest trening z trenerem?"
+        },
+        {
+          "role": "Recepcjonistka",
+          "text": "Pierwszy trening jest gratis. Trener pokaże panu maszyny i ułoży plan."
+        },
+        {
+          "role": "Ty",
+          "text": "Świetnie, bo od lat nie ćwiczyłem i boli mnie kolano."
+        },
+        {
+          "role": "Recepcjonistka",
+          "text": "Niech pan powie o tym trenerowi od razu. Ułoży ćwiczenia, które nie obciążają kolan."
+        },
+        {
+          "role": "Ty",
+          "text": "Mam też dwoje dzieci. Czy mogą chodzić ze mną na basen?"
+        },
+        {
+          "role": "Recepcjonistka",
+          "text": "Tak, dzieci do dwunastu lat pływają z rodzicem za połowę ceny."
+        },
+        {
+          "role": "Ty",
+          "text": "A jeśli zachoruję, mogę zawiesić karnet?"
+        },
+        {
+          "role": "Recepcjonistka",
+          "text": "Tak, na dwa tygodnie, ze zwolnieniem lekarskim."
+        },
+        {
+          "role": "Ty",
+          "text": "Dobrze, to biorę karnet na trzy miesiące."
+        },
+        {
+          "role": "Recepcjonistka",
+          "text": "Proszę wypełnić formularz. Pierwszy trening może być już jutro."
+        }
+      ],
+      "grammar_point": "rzecz-nieregularne"
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "U fizjoterapeuty po kontuzji",
+      "back_scenario": "Biegałeś i coś stało się z kolanem. Idziesz do fizjoterapeuty (gra nauczyciel). Opisz problem i ustal plan.",
+      "back_checklist": [
+        "Opowiedz, kiedy i jak doszło do kontuzji.",
+        "Opisz, co boli i kiedy: rano, przy chodzeniu, po schodach.",
+        "Zapytaj, ile tygodni potrwa przerwa w bieganiu.",
+        "Dowiedz się, jakie ćwiczenia możesz robić w domu.",
+        "Zapytaj, czy możesz w tym czasie pływać albo chodzić z kijkami."
+      ],
+      "grammar_point": "rzecz-nieregularne"
+    },
+    {
+      "id": "c3",
+      "mode": "play",
+      "front_title": "Namów kogoś do ruchu",
+      "back_scenario": "Twój przyjaciel (gra nauczyciel) od lat nie uprawia sportu i mówi, że nie ma czasu ani kondycji. Przekonaj go, żeby spróbował jednego sportu razem z Tobą.",
+      "back_checklist": [
+        "Zaproponuj konkretny sport, dzień i godzinę.",
+        "Podaj dwa argumenty: zdrowie i ludzie, których można poznać.",
+        "Odpowiedz na wymówki: brak czasu, brak pieniędzy, wstyd.",
+        "Użyj co najmniej dwóch zdań z „niech”: Niech… spróbuje / Kto nie może…, niech…",
+        "Ustalcie, co zrobicie, jeśli po dwóch tygodniach będzie chciał się poddać."
+      ],
+      "grammar_point": "niech"
+    },
+    {
+      "id": "c4",
+      "mode": "play",
+      "front_title": "Czy w szkole powinno być więcej WF-u?",
+      "back_scenario": "Wypowiedz swoje zdanie (2–3 minuty): czy szkoły powinny mieć więcej lekcji wychowania fizycznego? Potem odpowiedz na pytania nauczyciela.",
+      "back_checklist": [
+        "Powiedz jasno, co myślisz, i podaj dwa argumenty.",
+        "Porównaj szkołę dawniej (Twoje lata szkolne) i dziś.",
+        "Powiedz, co dzieci tracą przez siedzący tryb życia.",
+        "Odpowiedz na kontrargument: dzieci i tak mają za dużo lekcji.",
+        "Zakończ propozycją: jak to zmienić od przyszłego roku."
+      ],
+      "grammar_point": "rzecz-nieregularne"
+    }
+  ]
+}

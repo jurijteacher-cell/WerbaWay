@@ -1,0 +1,1313 @@
+{
+  "lesson_id": "pl-b1-group-26-sport",
+  "exercise_type": "mixed",
+  "title": "Ćwiczenia: sport, rzeczowniki nieregularne i niech",
+  "instruction": "Ćwiczenia do tekstu, słownictwa i gramatyki lekcji 26.",
+  "estimated_minutes": 95,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "t1 · Kolejność wydarzeń w tekście",
+      "instruction": "Ułóż zdania w takiej kolejności, w jakiej pojawiają się w tekście.",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Pani Monika namawia Tarasa na klatce schodowej, żeby przyszedł w sobotę do parku.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Taras pierwszy raz pokonuje trasę: połowę idzie, a połowę biegnie.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Na mecie wolontariusze klaszczą każdemu, nawet ostatniej osobie.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "Trener mówi chłopcom, że trzeba patrzeć oczami, nie tylko rękami.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "Olena daje dwieście złotych na autokar na turniej.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "prompt": "Taras przynosi Olenie buty do biegania.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "t2 · Luki w streszczeniu",
+      "instruction": "Uzupełnij streszczenie tekstu. Wybierz właściwą formę albo słowo.",
+      "text": "Od dwóch {t2-1} Taras w każdą sobotę biega w parku. Na starcie stoi razem z setką {t2-2} w każdym wieku. Na bieg namówiła go pani Monika: „Niech pan {t2-3} w sobotę” — powiedziała. Maksym gra w siatkówkę, a w niedziele spotyka się z {t2-4} na boisku. Trener mówi, że trzeba patrzeć {t2-5}, nie tylko rękami. Rodzice zbierają pieniądze na {t2-6} do Rzeszowa. Babcia Hanna ma siedemdziesiąt osiem {t2-7} i chodzi z kijkami. Kiedy Taras przyniósł Olenie buty, odpowiedziała tylko: „Niech {t2-8}”.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "tygodni",
+          "options": [
+            "tygodniów",
+            "tygodni",
+            "tygodnie"
+          ],
+          "hint": "(tydzień)",
+          "explanation": "Po dwóch — dopełniacz l. mn.: tygodni.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "t2-2",
+          "answer": "ludzi",
+          "options": [
+            "ludzie",
+            "ludzi",
+            "ludźmi"
+          ],
+          "hint": "(ludzie)",
+          "explanation": "Setka czego? — dopełniacz: ludzi.",
+          "grammar_point": "mn-przypadki"
+        },
+        {
+          "id": "t2-3",
+          "answer": "przyjdzie",
+          "options": [
+            "przyjdzie",
+            "przyszedł",
+            "przyjdź"
+          ],
+          "hint": "(przyjść)",
+          "explanation": "Niech + 3. osoba czasu przyszłego: przyjdzie.",
+          "grammar_point": "niech"
+        },
+        {
+          "id": "t2-4",
+          "answer": "przyjaciółmi",
+          "options": [
+            "przyjaciołami",
+            "przyjacielami",
+            "przyjaciółmi"
+          ],
+          "hint": "(przyjaciele)",
+          "explanation": "Z kim? — narzędnik na -mi: przyjaciółmi.",
+          "grammar_point": "mn-przypadki"
+        },
+        {
+          "id": "t2-5",
+          "answer": "oczami",
+          "options": [
+            "oczami",
+            "oczy",
+            "oczach"
+          ],
+          "hint": "(oczy)",
+          "explanation": "Czym patrzymy? — narzędnik: oczami.",
+          "grammar_point": "mn-przypadki"
+        },
+        {
+          "id": "t2-6",
+          "answer": "autokar",
+          "options": [
+            "turniej",
+            "autokar",
+            "trening"
+          ],
+          "hint": "(rzeczownik)",
+          "explanation": "Pieniądze zbierają na przejazd — autokar.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "t2-7",
+          "answer": "lat",
+          "options": [
+            "roków",
+            "lata",
+            "lat"
+          ],
+          "hint": "(rok)",
+          "explanation": "78 to liczba od 5 w górę — lat.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "t2-8",
+          "answer": "pomyślę",
+          "options": [
+            "pomyśl",
+            "pomyślę",
+            "pomyśli"
+          ],
+          "hint": "(pomyśleć)",
+          "explanation": "Niech + 1. osoba: niech pomyślę = daj mi się zastanowić.",
+          "grammar_point": "niech"
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "part": 1,
+      "exercise_type": "matching",
+      "title": "g1 · Połącz słowo z opisem",
+      "instruction": "Połącz słowo z jego znaczeniem.",
+      "items": [
+        {
+          "id": "g1-1",
+          "left": "rozgrzewka",
+          "right": "lekkie ćwiczenia przed treningiem",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-2",
+          "left": "zakwasy",
+          "right": "ból mięśni dzień po wysiłku",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-3",
+          "left": "meta",
+          "right": "miejsce, w którym kończy się wyścig",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-4",
+          "left": "kibicować",
+          "right": "wspierać zawodników okrzykami",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-5",
+          "left": "zadyszka",
+          "right": "szybki, ciężki oddech",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-6",
+          "left": "nawyk",
+          "right": "coś, co robimy regularnie prawie bez myślenia",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-7",
+          "left": "wytrwały",
+          "right": "taki, który się nie poddaje",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-8",
+          "left": "kontuzja",
+          "right": "uraz w czasie sportu",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "g2 · Ludzie, dzieci, ręce, lata",
+      "instruction": "Wybierz poprawną formę liczby mnogiej albo czasownika.",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "W parku co sobotę biegają ___ w każdym wieku.",
+          "answer": "ludzie",
+          "options": [
+            "ludy",
+            "ludzie",
+            "człowieki"
+          ],
+          "explanation": "Człowiek ma w liczbie mnogiej zupełnie inne słowo: ludzie.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g2-2",
+          "text": "Moi ___ z drużyny grają w każdą niedzielę.",
+          "answer": "przyjaciele",
+          "options": [
+            "przyjaciele",
+            "przyjaciely",
+            "przyjacieli"
+          ],
+          "explanation": "Przyjaciel → przyjaciele (forma męskoosobowa na -e).",
+          "grammar_point": "mn-mianownik-mos"
+        },
+        {
+          "id": "g2-3",
+          "text": "Po treningu na siłowni bolą mnie ___.",
+          "answer": "ręce",
+          "options": [
+            "ręce",
+            "rąki",
+            "ręki"
+          ],
+          "explanation": "Ręka ma w l. mn. dawną formę podwójną: ręce, nie „ręki”.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g2-4",
+          "text": "Masz zmęczone ___ — za długo patrzysz w telefon.",
+          "answer": "oczy",
+          "options": [
+            "oka",
+            "oczy",
+            "oki"
+          ],
+          "explanation": "Oko → oczy (dawna liczba podwójna).",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g2-5",
+          "text": "Dzieci ___ na boisko przed trenerem.",
+          "answer": "pobiegły",
+          "options": [
+            "pobiegli",
+            "pobiegły"
+          ],
+          "explanation": "Dzieci to forma niemęskoosobowa: pobiegły, były, grały.",
+          "grammar_point": "mn-mianownik-mos"
+        },
+        {
+          "id": "g2-6",
+          "text": "Ludzie z parku ___ po biegu na kawę.",
+          "answer": "poszli",
+          "options": [
+            "poszli",
+            "poszły"
+          ],
+          "explanation": "Ludzie — męskoosobowe: poszli.",
+          "grammar_point": "mn-mianownik-mos"
+        },
+        {
+          "id": "g2-7",
+          "text": "Moi bracia ___ kiedyś w tej samej drużynie.",
+          "answer": "grali",
+          "options": [
+            "grali",
+            "grały"
+          ],
+          "explanation": "Bracia — męskoosobowe: grali.",
+          "grammar_point": "mn-mianownik-mos"
+        },
+        {
+          "id": "g2-8",
+          "text": "To były trudne ___ dla naszego klubu.",
+          "answer": "lata",
+          "options": [
+            "roki",
+            "roku",
+            "lata"
+          ],
+          "explanation": "Rok w l. mn. to lata.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g2-9",
+          "text": "Pierwsze ___ treningów są najgorsze.",
+          "answer": "tygodnie",
+          "options": [
+            "tygodnie",
+            "tygodni",
+            "tydzienie"
+          ],
+          "explanation": "Tydzień → tygodnie: temat tygodni-.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g2-10",
+          "text": "Zimą ___ bolą mnie od wiatru, więc biegam w opasce.",
+          "answer": "uszy",
+          "options": [
+            "ucha",
+            "uchy",
+            "uszy"
+          ],
+          "explanation": "Ucho → uszy (dawna liczba podwójna).",
+          "grammar_point": "rzecz-nieregularne"
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "g3 · Przypadki: ludzi, dzieciom, rękach, pieniędzy",
+      "instruction": "Wybierz albo wpisz właściwą formę. Pomyśl, jakiego przypadku wymaga czasownik albo przyimek.",
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "Często mówię o moich ___ z drużyny.",
+          "answer": "przyjaciołach",
+          "options": [
+            "przyjaciołach",
+            "przyjaciółach",
+            "przyjacielach"
+          ],
+          "explanation": "O kim? — miejscownik: przyjaciołach (temat przyjacioł-).",
+          "grammar_point": "mn-przypadki"
+        },
+        {
+          "id": "g3-2",
+          "text": "Na siłowni boję się ___, którzy wszystko wiedzą lepiej.",
+          "answer": "ludzi",
+          "options": [
+            "ludziów",
+            "ludzie",
+            "ludzi"
+          ],
+          "explanation": "Bać się + dopełniacz: ludzi.",
+          "grammar_point": "mn-przypadki"
+        },
+        {
+          "id": "g3-3",
+          "text": "Trener dał ___ wolne w sobotę.",
+          "answer": "dzieciom",
+          "options": [
+            "dzieciom",
+            "dzieciam",
+            "dzieci"
+          ],
+          "explanation": "Komu? — celownik: dzieciom.",
+          "grammar_point": "mn-przypadki"
+        },
+        {
+          "id": "g3-4",
+          "text": "Złap piłkę obiema ___!",
+          "answer": "rękami",
+          "accept": [
+            "rękoma"
+          ],
+          "hint": "(ręce)",
+          "explanation": "Czym? — narzędnik: rękami albo rękoma (obie formy poprawne).",
+          "grammar_point": "mn-przypadki"
+        },
+        {
+          "id": "g3-5",
+          "text": "Widziałam to na własne oczy, a on mówi, że widział to własnymi ___.",
+          "answer": "oczami",
+          "accept": [
+            "oczyma"
+          ],
+          "hint": "(oczy)",
+          "explanation": "Czym? — narzędnik: oczami albo oczyma.",
+          "grammar_point": "mn-przypadki"
+        },
+        {
+          "id": "g3-6",
+          "text": "W ___ nie mam już tyle siły co kiedyś.",
+          "answer": "rękach",
+          "options": [
+            "rękami",
+            "ręcach",
+            "rękach"
+          ],
+          "explanation": "W czym? — miejscownik: rękach (k zostaje).",
+          "grammar_point": "mn-przypadki"
+        },
+        {
+          "id": "g3-7",
+          "text": "Opowiedziałam ___ o naszym turnieju.",
+          "answer": "braciom",
+          "options": [
+            "bratom",
+            "braciom",
+            "braciam"
+          ],
+          "explanation": "Komu? — celownik od bracia: braciom.",
+          "grammar_point": "mn-przypadki"
+        },
+        {
+          "id": "g3-8",
+          "text": "Nie mam ___ na nowy rower.",
+          "answer": "pieniędzy",
+          "options": [
+            "pieniądzy",
+            "pieniądze",
+            "pieniędzy"
+          ],
+          "explanation": "Nie mam + dopełniacz; ą → ę: pieniędzy.",
+          "grammar_point": "mn-przypadki"
+        },
+        {
+          "id": "g3-9",
+          "text": "Często myślę o ___, które spędziłem w klubie.",
+          "answer": "latach",
+          "options": [
+            "latach",
+            "rokach",
+            "latami"
+          ],
+          "explanation": "O czym? — miejscownik od lata: latach.",
+          "grammar_point": "mn-przypadki"
+        },
+        {
+          "id": "g3-10",
+          "text": "Znam tych ___ z widzenia, biegają ze mną w sobotę.",
+          "answer": "ludzi",
+          "options": [
+            "ludzie",
+            "ludzi"
+          ],
+          "explanation": "Biernik męskoosobowych = dopełniacz: znam ludzi.",
+          "grammar_point": "mn-przypadki"
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "g4 · Wyjątki: narzędnik na -mi",
+      "instruction": "Te słowa nie mają w narzędniku -ami, tylko -mi. Wybierz albo wpisz poprawną formę.",
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "W sobotę biegam z ___ z pracy.",
+          "answer": "przyjaciółmi",
+          "options": [
+            "przyjaciołami",
+            "przyjacielami",
+            "przyjaciółmi"
+          ],
+          "explanation": "Przyjaciele → przyjaciółmi: -mi i ó w temacie.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g4-2",
+          "text": "Lubię pracować z ___ — dlatego jestem trenerem.",
+          "answer": "ludźmi",
+          "hint": "(ludzie)",
+          "explanation": "Ludzie → ludźmi (-mi, zmiękczenie ź).",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g4-3",
+          "text": "Mamy z ___ w wózkach też biorą udział w biegu.",
+          "answer": "dziećmi",
+          "options": [
+            "dziećmi",
+            "dzieciami",
+            "dziecmi"
+          ],
+          "explanation": "Dzieci → dziećmi.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g4-4",
+          "text": "Kuba gra w kosza ze swoimi ___.",
+          "answer": "braćmi",
+          "options": [
+            "bratami",
+            "braćmi",
+            "braciami"
+          ],
+          "explanation": "Bracia → braćmi.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g4-5",
+          "text": "Po meczu siedzieliśmy z ___ do północy.",
+          "answer": "gośćmi",
+          "options": [
+            "gościami",
+            "gośćami",
+            "gośćmi"
+          ],
+          "explanation": "Goście → gośćmi.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g4-6",
+          "text": "Klub sportowy ma ciągle problemy z ___.",
+          "answer": "pieniędzmi",
+          "options": [
+            "pieniądzami",
+            "pieniędzmi",
+            "pieniędzami"
+          ],
+          "explanation": "Pieniądze → pieniędzmi: -mi i ą → ę.",
+          "grammar_point": "rzecz-nieregularne"
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "part": 2,
+      "exercise_type": "sentence-building",
+      "title": "g5 · Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd typowy dla osób mówiących po ukraińsku. Napisz zdanie poprawnie.",
+      "items": [
+        {
+          "id": "g5-1",
+          "prompt": "Dzieci z drużyny poszli na boisko.",
+          "answer": "Dzieci z drużyny poszły na boisko.",
+          "accept": [
+            "Dzieci z druzyny poszly na boisko."
+          ],
+          "explanation": "Dzieci to forma niemęskoosobowa: poszły.",
+          "grammar_point": "mn-mianownik-mos"
+        },
+        {
+          "id": "g5-2",
+          "prompt": "W sobotę biegam z przyjacielami z pracy.",
+          "answer": "W sobotę biegam z przyjaciółmi z pracy.",
+          "accept": [
+            "W sobote biegam z przyjaciolmi z pracy.",
+            "Z przyjaciółmi z pracy biegam w sobotę."
+          ],
+          "explanation": "Narzędnik: przyjaciółmi, nie „przyjacielami”.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g5-3",
+          "prompt": "Bolą mnie ręki po treningu.",
+          "answer": "Bolą mnie ręce po treningu.",
+          "accept": [
+            "Po treningu bolą mnie ręce.",
+            "Bola mnie rece po treningu."
+          ],
+          "explanation": "Ręka → ręce.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g5-4",
+          "prompt": "Nie mam pieniądzy na karnet.",
+          "answer": "Nie mam pieniędzy na karnet.",
+          "accept": [
+            "Nie mam pieniedzy na karnet."
+          ],
+          "explanation": "Dopełniacz: pieniędzy (ą → ę).",
+          "grammar_point": "mn-przypadki"
+        },
+        {
+          "id": "g5-5",
+          "prompt": "Znam tych ludzie z parku.",
+          "answer": "Znam tych ludzi z parku.",
+          "accept": [
+            "Tych ludzi znam z parku."
+          ],
+          "explanation": "Biernik męskoosobowych = dopełniacz: ludzi.",
+          "grammar_point": "mn-przypadki"
+        },
+        {
+          "id": "g5-6",
+          "prompt": "Moi bracia grały w koszykówkę.",
+          "answer": "Moi bracia grali w koszykówkę.",
+          "accept": [
+            "Moi bracia grali w koszykowke."
+          ],
+          "explanation": "Bracia — męskoosobowe: grali.",
+          "grammar_point": "mn-mianownik-mos"
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "g6 · Dwa lata, pięć lat, pięcioro dzieci",
+      "instruction": "Wybierz formę po liczebniku albo formę czasownika.",
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "Babcia Hanna ma siedemdziesiąt osiem ___.",
+          "answer": "lat",
+          "options": [
+            "roków",
+            "lata",
+            "lat"
+          ],
+          "explanation": "78 — ostatnia cyfra 8, więc dopełniacz: lat.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g6-2",
+          "text": "Pan Wiesław pływa już dwadzieścia dwa ___.",
+          "answer": "lata",
+          "options": [
+            "roki",
+            "lat",
+            "lata"
+          ],
+          "explanation": "22 kończy się na 2 (ale nie 12) — mianownik: lata.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g6-3",
+          "text": "Kuba ma czternaście ___ i świetnie gra w kosza.",
+          "answer": "lat",
+          "options": [
+            "lat",
+            "lata"
+          ],
+          "explanation": "12, 13, 14 łączą się z dopełniaczem: czternaście lat.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g6-4",
+          "text": "Do turnieju zostały trzy ___.",
+          "answer": "tygodnie",
+          "options": [
+            "tygodni",
+            "tygodnie"
+          ],
+          "explanation": "2–4 → mianownik l. mn.: tygodnie.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g6-5",
+          "text": "Na boisku grało ___ dzieci z naszego bloku.",
+          "answer": "pięcioro",
+          "options": [
+            "pięcioro",
+            "pięciu",
+            "pięć"
+          ],
+          "explanation": "Z dziećmi — liczebnik zbiorowy: pięcioro dzieci.",
+          "grammar_point": "liczebniki-zbiorowe"
+        },
+        {
+          "id": "g6-6",
+          "text": "Na kawę po biegu poszło ___ ludzi.",
+          "answer": "pięciu",
+          "options": [
+            "pięć",
+            "pięciu"
+          ],
+          "explanation": "Ludzie są męskoosobowi: pięciu ludzi.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g6-7",
+          "text": "W sobotę ___ do parku trzech moich przyjaciół.",
+          "answer": "przyszło",
+          "options": [
+            "przyszło",
+            "przyszli",
+            "przyszły"
+          ],
+          "explanation": "Trzech przyjaciół + czasownik w 3. os. lp. rodzaju nijakiego: przyszło.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g6-8",
+          "text": "Od operacji ___ już pięć tygodni.",
+          "answer": "minęło",
+          "options": [
+            "minęło",
+            "minęły"
+          ],
+          "explanation": "Pięć tygodni + czasownik w lp. nijakim: minęło.",
+          "grammar_point": "rzecz-nieregularne"
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "g7 · Niech: niech przyjdzie, niech pan usiądzie",
+      "instruction": "Uzupełnij zdanie z „niech”. Pamiętaj: po „niech” stoi 3. osoba czasu teraźniejszego albo przyszłego.",
+      "items": [
+        {
+          "id": "g7-1",
+          "text": "Powiedz Kubie, niech ___ jutro przed meczem.",
+          "answer": "zadzwoni",
+          "options": [
+            "zadzwonił",
+            "zadzwoni",
+            "zadzwoń"
+          ],
+          "hint": "(zadzwonić)",
+          "explanation": "Niech + 3. osoba (dokonany = czas przyszły prosty): zadzwoni.",
+          "grammar_point": "niech"
+        },
+        {
+          "id": "g7-2",
+          "text": "Niech pan ___, lekarz zaraz przyjdzie.",
+          "answer": "usiądzie",
+          "options": [
+            "usiądź",
+            "usiąść",
+            "usiądzie"
+          ],
+          "hint": "(usiąść)",
+          "explanation": "Do pana / pani: niech pan + 3. osoba: usiądzie.",
+          "grammar_point": "niech"
+        },
+        {
+          "id": "g7-3",
+          "text": "Niech państwo ___ do środka, tu jest zimno.",
+          "answer": "wejdą",
+          "options": [
+            "wejdzie",
+            "wejdą",
+            "wejdźcie"
+          ],
+          "hint": "(wejść)",
+          "explanation": "Państwo = 3. osoba l. mn.: wejdą.",
+          "grammar_point": "niech"
+        },
+        {
+          "id": "g7-4",
+          "text": "Kto nie chce biec, niech ___ szybkim marszem.",
+          "answer": "idzie",
+          "options": [
+            "iść",
+            "idzie",
+            "chodzi"
+          ],
+          "hint": "(iść)",
+          "explanation": "Jeden marsz, teraz, w jednym kierunku: niech idzie.",
+          "grammar_point": "niech"
+        },
+        {
+          "id": "g7-5",
+          "text": "Niech dzieci ___ na boisku, mają wakacje.",
+          "answer": "się bawią",
+          "options": [
+            "się bawią",
+            "się bawi",
+            "się bawiły"
+          ],
+          "hint": "(bawić się)",
+          "explanation": "Dzieci = 3. os. l. mn.: niech się bawią.",
+          "grammar_point": "niech"
+        },
+        {
+          "id": "g7-6",
+          "text": "— Pobiegniesz z nami? — Niech ___...",
+          "answer": "pomyślę",
+          "options": [
+            "pomyśl",
+            "pomyśli",
+            "pomyślę"
+          ],
+          "hint": "(pomyśleć)",
+          "explanation": "Niech + 1. osoba (potocznie): niech pomyślę.",
+          "grammar_point": "niech"
+        },
+        {
+          "id": "g7-7",
+          "text": "Przed finałem kibice krzyczą: „Niech ___ lepsza drużyna!”",
+          "answer": "wygra",
+          "options": [
+            "wygrała",
+            "wygrywa",
+            "wygra"
+          ],
+          "hint": "(wygrać)",
+          "explanation": "Życzenie, jeden wynik: dokonany — niech wygra.",
+          "grammar_point": "niech"
+        },
+        {
+          "id": "g7-8",
+          "text": "Powiedz trenerowi, niech już nie ___ do mnie w niedziele.",
+          "answer": "dzwoni",
+          "options": [
+            "dzwoni",
+            "zadzwoni",
+            "dzwonił"
+          ],
+          "hint": "(dzwonić / zadzwonić)",
+          "explanation": "Zakaz czynności powtarzanej: niedokonany — niech nie dzwoni.",
+          "grammar_point": "rozkazujacy-aspekt"
+        }
+      ]
+    },
+    {
+      "block_id": "g8",
+      "part": 2,
+      "exercise_type": "sentence-building",
+      "title": "g8 · Popraw błąd: liczebniki i niech",
+      "instruction": "Napisz zdanie poprawnie.",
+      "items": [
+        {
+          "id": "g8-1",
+          "prompt": "Pan Wiesław pływa już piętnaście roków.",
+          "answer": "Pan Wiesław pływa już piętnaście lat.",
+          "accept": [
+            "Pan Wieslaw plywa juz pietnascie lat.",
+            "Pan Wiesław już piętnaście lat pływa."
+          ],
+          "explanation": "Rok → lata, a po 5+ dopełniacz: lat.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g8-2",
+          "prompt": "Mój syn ma dwanaście lata.",
+          "answer": "Mój syn ma dwanaście lat.",
+          "accept": [
+            "Moj syn ma dwanascie lat."
+          ],
+          "explanation": "12–14 łączą się z dopełniaczem: dwanaście lat.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g8-3",
+          "prompt": "Panie doktorze, siadajcie, proszę.",
+          "answer": "Panie doktorze, proszę usiąść.",
+          "accept": [
+            "Panie doktorze, niech pan usiądzie.",
+            "Panie doktorze, niech pan siada.",
+            "Panie doktorze, proszę siadać.",
+            "Panie doktorze, proszę usiąść!",
+            "Panie doktorze, proszę usiasc."
+          ],
+          "explanation": "Do jednej osoby na „pan” nie mówimy w 2. os. l. mn.: proszę + bezokolicznik albo niech pan + 3. os.",
+          "grammar_point": "niech"
+        },
+        {
+          "id": "g8-4",
+          "prompt": "Powiedz mu, niech zadzwonił wieczorem.",
+          "answer": "Powiedz mu, niech zadzwoni wieczorem.",
+          "accept": [
+            "Powiedz mu, niech wieczorem zadzwoni."
+          ],
+          "explanation": "Po niech nie ma czasu przeszłego: zadzwoni.",
+          "grammar_point": "niech"
+        },
+        {
+          "id": "g8-5",
+          "prompt": "Na kawę przyszli pięciu ludzi.",
+          "answer": "Na kawę przyszło pięciu ludzi.",
+          "accept": [
+            "Pięciu ludzi przyszło na kawę.",
+            "Na kawe przyszlo pieciu ludzi."
+          ],
+          "explanation": "Pięciu ludzi + czasownik w lp. nijakim: przyszło.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g8-6",
+          "prompt": "Dwaj tygodnie temu zacząłem biegać.",
+          "answer": "Dwa tygodnie temu zacząłem biegać.",
+          "accept": [
+            "Dwa tygodnie temu zaczęłam biegać.",
+            "Dwa tygodnie temu zaczalem biegac."
+          ],
+          "explanation": "Dwaj tylko z mężczyznami; z tygodniami — dwa.",
+          "grammar_point": "rzecz-nieregularne"
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "gz · Wszystko razem (zadania zbiorcze)",
+      "instruction": "Mieszane zadania ze wszystkich porcji i z poprzednich lekcji. Przy każdym pomyśl, która reguła działa.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Na mecie wolontariusze klaskali w ___.",
+          "answer": "ręce",
+          "options": [
+            "ręce",
+            "rękach",
+            "ręki"
+          ],
+          "explanation": "Klaskać w + biernik: ręce.",
+          "grammar_point": "mn-przypadki"
+        },
+        {
+          "id": "gz-2",
+          "text": "Kuba ma szesnaście ___ i gra w kosza od dziecka.",
+          "answer": "lat",
+          "options": [
+            "lata",
+            "lat"
+          ],
+          "explanation": "16 → dopełniacz: lat.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "gz-3",
+          "text": "Niech Maksym ___ pierwszy, jest najszybszy.",
+          "answer": "biegnie",
+          "options": [
+            "biegnie",
+            "biegł",
+            "biega"
+          ],
+          "explanation": "Jeden bieg teraz — forma jednokrotna (lekcja 25): biegnie.",
+          "grammar_point": "ruch-iterat"
+        },
+        {
+          "id": "gz-4",
+          "text": "Pani Monika co sobotę ___ po parku.",
+          "answer": "biega",
+          "options": [
+            "biegnie",
+            "biega"
+          ],
+          "explanation": "Nawyk — forma wielokrotna: biega.",
+          "grammar_point": "ruch-iterat"
+        },
+        {
+          "id": "gz-5",
+          "text": "W sobotę poznałem dwóch ___ z Ukrainy.",
+          "answer": "braci",
+          "options": [
+            "bratów",
+            "braci",
+            "bracia"
+          ],
+          "explanation": "Poznać + biernik = dopełniacz męskoosobowy: braci.",
+          "grammar_point": "mn-przypadki"
+        },
+        {
+          "id": "gz-6",
+          "text": "Dzieci świetnie ___ się na turnieju.",
+          "answer": "bawiły",
+          "options": [
+            "bawiły",
+            "bawili"
+          ],
+          "explanation": "Dzieci — niemęskoosobowe: bawiły.",
+          "grammar_point": "mn-mianownik-mos"
+        },
+        {
+          "id": "gz-7",
+          "text": "Niech się pan ___ na chwilę, to minie.",
+          "answer": "położy",
+          "options": [
+            "połóż",
+            "położył",
+            "położy"
+          ],
+          "explanation": "Niech pan + 3. osoba czasu przyszłego: położy.",
+          "grammar_point": "niech"
+        },
+        {
+          "id": "gz-8",
+          "text": "Bardzo kibicowaliśmy ___ z naszej szkoły.",
+          "answer": "dzieciom",
+          "options": [
+            "dzieciami",
+            "dzieciom",
+            "dziećmi"
+          ],
+          "explanation": "Kibicować komu? — celownik: dzieciom.",
+          "grammar_point": "mn-przypadki"
+        },
+        {
+          "id": "gz-9",
+          "text": "Ćwiczę regularnie, ___ za dziesięć lat nie bolały mnie kolana.",
+          "answer": "żeby",
+          "options": [
+            "żeby",
+            "niech",
+            "że"
+          ],
+          "explanation": "Cel — żeby + forma na -ł (lekcja 16).",
+          "grammar_point": "zeby-cel"
+        },
+        {
+          "id": "gz-10",
+          "text": "Ludzie, ___ biegają w parku, są w każdym wieku.",
+          "answer": "którzy",
+          "options": [
+            "który",
+            "które",
+            "którzy"
+          ],
+          "explanation": "Ludzie — męskoosobowe: którzy.",
+          "grammar_point": "ktory-przypadki"
+        },
+        {
+          "id": "gz-11",
+          "text": "Na boisku gracze muszą widzieć ___ nawzajem.",
+          "answer": "siebie",
+          "options": [
+            "sobą",
+            "siebie",
+            "sobie"
+          ],
+          "explanation": "Widzieć kogo? — siebie (lekcja 23).",
+          "grammar_point": "zaimek-siebie"
+        }
+      ]
+    },
+    {
+      "block_id": "el1",
+      "part": 2,
+      "exercise_type": "cloze-text",
+      "title": "el1 · Elementy języka: rozmowa",
+      "instruction": "Uzupełnij rozmowę. Wybierz z listy brakujące zdanie. Dwie odpowiedzi są niepotrzebne.",
+      "text": "Olena: Dzień dobry, pani Moniko! {el1-1}\n\nMonika: Oczywiście. Co się stało?\n\nOlena: Taras chce, żebym w sobotę biegła z wami. {el1-2}\n\nMonika: Nic nie szkodzi. {el1-3}\n\nOlena: A jak długa jest trasa?\n\nMonika: Pięć kilometrów. {el1-4}\n\nOlena: Pół godziny? Dla mnie to za szybko.\n\nMonika: {el1-5}\n\nOlena: A co mam wziąć ze sobą?\n\nMonika: Wygodne buty i wodę. {el1-6}\n\nOlena: A jeśli w połowie trasy już nie dam rady?\n\nMonika: {el1-7}\n\nOlena: Dobrze. {el1-8}\n\nMonika: Świetnie! Czekam o wpół do dziewiątej przy bramie parku.",
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "d) Mogę panią o coś zapytać?",
+          "options": [
+            "a) Większość ludzi pokonuje ją w pół godziny.",
+            "b) Kto nie może biec, niech idzie.",
+            "c) Rozgrzewkę robimy wszyscy razem przed startem.",
+            "d) Mogę panią o coś zapytać?",
+            "e) Niech będzie, spróbuję w tę sobotę.",
+            "f) Tylko że ja nie biegałam od lat.",
+            "g) Medale dostają tylko trzy pierwsze osoby.",
+            "h) To usiądzie pani na ławce i poczeka na nas.",
+            "i) Nikt tu nie liczy czasu, naprawdę.",
+            "j) Biegam tylko wtedy, kiedy pada deszcz."
+          ],
+          "explanation": "Olena zaczyna rozmowę i zapowiada pytanie.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-2",
+          "answer": "f) Tylko że ja nie biegałam od lat.",
+          "options": [
+            "a) Większość ludzi pokonuje ją w pół godziny.",
+            "b) Kto nie może biec, niech idzie.",
+            "c) Rozgrzewkę robimy wszyscy razem przed startem.",
+            "d) Mogę panią o coś zapytać?",
+            "e) Niech będzie, spróbuję w tę sobotę.",
+            "f) Tylko że ja nie biegałam od lat.",
+            "g) Medale dostają tylko trzy pierwsze osoby.",
+            "h) To usiądzie pani na ławce i poczeka na nas.",
+            "i) Nikt tu nie liczy czasu, naprawdę.",
+            "j) Biegam tylko wtedy, kiedy pada deszcz."
+          ],
+          "explanation": "Olena wyjaśnia, czego się boi.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-3",
+          "answer": "b) Kto nie może biec, niech idzie.",
+          "options": [
+            "a) Większość ludzi pokonuje ją w pół godziny.",
+            "b) Kto nie może biec, niech idzie.",
+            "c) Rozgrzewkę robimy wszyscy razem przed startem.",
+            "d) Mogę panią o coś zapytać?",
+            "e) Niech będzie, spróbuję w tę sobotę.",
+            "f) Tylko że ja nie biegałam od lat.",
+            "g) Medale dostają tylko trzy pierwsze osoby.",
+            "h) To usiądzie pani na ławce i poczeka na nas.",
+            "i) Nikt tu nie liczy czasu, naprawdę.",
+            "j) Biegam tylko wtedy, kiedy pada deszcz."
+          ],
+          "explanation": "Monika odpowiada na obawę: można iść zamiast biec.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-4",
+          "answer": "a) Większość ludzi pokonuje ją w pół godziny.",
+          "options": [
+            "a) Większość ludzi pokonuje ją w pół godziny.",
+            "b) Kto nie może biec, niech idzie.",
+            "c) Rozgrzewkę robimy wszyscy razem przed startem.",
+            "d) Mogę panią o coś zapytać?",
+            "e) Niech będzie, spróbuję w tę sobotę.",
+            "f) Tylko że ja nie biegałam od lat.",
+            "g) Medale dostają tylko trzy pierwsze osoby.",
+            "h) To usiądzie pani na ławce i poczeka na nas.",
+            "i) Nikt tu nie liczy czasu, naprawdę.",
+            "j) Biegam tylko wtedy, kiedy pada deszcz."
+          ],
+          "explanation": "Po długości trasy — ile czasu zajmuje.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-5",
+          "answer": "i) Nikt tu nie liczy czasu, naprawdę.",
+          "options": [
+            "a) Większość ludzi pokonuje ją w pół godziny.",
+            "b) Kto nie może biec, niech idzie.",
+            "c) Rozgrzewkę robimy wszyscy razem przed startem.",
+            "d) Mogę panią o coś zapytać?",
+            "e) Niech będzie, spróbuję w tę sobotę.",
+            "f) Tylko że ja nie biegałam od lat.",
+            "g) Medale dostają tylko trzy pierwsze osoby.",
+            "h) To usiądzie pani na ławce i poczeka na nas.",
+            "i) Nikt tu nie liczy czasu, naprawdę.",
+            "j) Biegam tylko wtedy, kiedy pada deszcz."
+          ],
+          "explanation": "Odpowiedź na „za szybko”: czas nie jest ważny.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-6",
+          "answer": "c) Rozgrzewkę robimy wszyscy razem przed startem.",
+          "options": [
+            "a) Większość ludzi pokonuje ją w pół godziny.",
+            "b) Kto nie może biec, niech idzie.",
+            "c) Rozgrzewkę robimy wszyscy razem przed startem.",
+            "d) Mogę panią o coś zapytać?",
+            "e) Niech będzie, spróbuję w tę sobotę.",
+            "f) Tylko że ja nie biegałam od lat.",
+            "g) Medale dostają tylko trzy pierwsze osoby.",
+            "h) To usiądzie pani na ławce i poczeka na nas.",
+            "i) Nikt tu nie liczy czasu, naprawdę.",
+            "j) Biegam tylko wtedy, kiedy pada deszcz."
+          ],
+          "explanation": "Co jeszcze trzeba wiedzieć przed biegiem.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-7",
+          "answer": "h) To usiądzie pani na ławce i poczeka na nas.",
+          "options": [
+            "a) Większość ludzi pokonuje ją w pół godziny.",
+            "b) Kto nie może biec, niech idzie.",
+            "c) Rozgrzewkę robimy wszyscy razem przed startem.",
+            "d) Mogę panią o coś zapytać?",
+            "e) Niech będzie, spróbuję w tę sobotę.",
+            "f) Tylko że ja nie biegałam od lat.",
+            "g) Medale dostają tylko trzy pierwsze osoby.",
+            "h) To usiądzie pani na ławce i poczeka na nas.",
+            "i) Nikt tu nie liczy czasu, naprawdę.",
+            "j) Biegam tylko wtedy, kiedy pada deszcz."
+          ],
+          "explanation": "Odpowiedź na pytanie „a jeśli nie dam rady”.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-8",
+          "answer": "e) Niech będzie, spróbuję w tę sobotę.",
+          "options": [
+            "a) Większość ludzi pokonuje ją w pół godziny.",
+            "b) Kto nie może biec, niech idzie.",
+            "c) Rozgrzewkę robimy wszyscy razem przed startem.",
+            "d) Mogę panią o coś zapytać?",
+            "e) Niech będzie, spróbuję w tę sobotę.",
+            "f) Tylko że ja nie biegałam od lat.",
+            "g) Medale dostają tylko trzy pierwsze osoby.",
+            "h) To usiądzie pani na ławce i poczeka na nas.",
+            "i) Nikt tu nie liczy czasu, naprawdę.",
+            "j) Biegam tylko wtedy, kiedy pada deszcz."
+          ],
+          "explanation": "Olena się zgadza.",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "part": 2,
+      "exercise_type": "cloze-text",
+      "title": "el2 · Elementy języka: prośba do basenu",
+      "instruction": "Uzupełnij list. Wybierz a, b albo c.",
+      "text": "Szanowni Państwo,\n\nzwracam się {el2-1} prośbą o zawieszenie mojego karnetu na basen. Pływam u Państwa od {el2-2} i do tej pory prawie nie opuszczałem treningów. W zeszłym miesiącu przeszedłem jednak operację {el2-3}, a lekarz zalecił mi przerwę w pływaniu na sześć {el2-4}.\n\nChciałbym zapytać, czy {el2-5} przedłużyć karnet o ten okres bez dodatkowej opłaty. Do wiadomości {el2-6} kopię zwolnienia lekarskiego. Jeśli potrzebne są inne dokumenty, {el2-7} dać mi znać — dostarczę je osobiście.\n\nProszę też o informację, czy w czasie rehabilitacji mogę korzystać z sauny. Fizjoterapeuta uważa, że ciepło dobrze {el2-8} na kolano.\n\nZ góry dziękuję za {el2-9} i łączę wyrazy {el2-10},\nWiesław (karnet nr 2417)",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "a) z",
+          "options": [
+            "c) o",
+            "b) do",
+            "a) z"
+          ],
+          "explanation": "Zwracać się z prośbą — stały zwrot.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-2",
+          "answer": "b) pięciu lat",
+          "options": [
+            "b) pięciu lat",
+            "a) pięć lat",
+            "c) pięciu lata"
+          ],
+          "explanation": "Od + dopełniacz: od pięciu lat.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-3",
+          "answer": "c) kolana",
+          "options": [
+            "c) kolana",
+            "b) kolanem",
+            "a) kolano"
+          ],
+          "explanation": "Operacja czego? — dopełniacz: kolana.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-4",
+          "answer": "a) tygodni",
+          "options": [
+            "c) tygodniów",
+            "a) tygodni",
+            "b) tygodnie"
+          ],
+          "explanation": "Sześć + dopełniacz l. mn.: tygodni.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-5",
+          "answer": "b) można",
+          "options": [
+            "b) można",
+            "c) należy",
+            "a) trzeba"
+          ],
+          "explanation": "Pytanie o możliwość: czy można.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-6",
+          "answer": "c) załączam",
+          "options": [
+            "b) zapraszam",
+            "a) zawieszam",
+            "c) załączam"
+          ],
+          "explanation": "Dokument w liście: załączam kopię.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-7",
+          "answer": "a) proszę",
+          "options": [
+            "b) niech",
+            "a) proszę",
+            "c) żeby"
+          ],
+          "explanation": "Uprzejma prośba w liście: proszę + bezokolicznik.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-8",
+          "answer": "b) działa",
+          "options": [
+            "c) idzie",
+            "a) robi",
+            "b) działa"
+          ],
+          "explanation": "Coś dobrze działa na coś — wpływa.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-9",
+          "answer": "c) zrozumienie",
+          "options": [
+            "c) zrozumienie",
+            "b) zrozumieniem",
+            "a) zrozumienia"
+          ],
+          "explanation": "Dziękuję za + biernik: zrozumienie.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-10",
+          "answer": "a) szacunku",
+          "options": [
+            "c) szacunkiem",
+            "a) szacunku",
+            "b) szacunek"
+          ],
+          "explanation": "Łączę wyrazy szacunku — dopełniacz.",
+          "grammar_point": "rejestr-formalny"
+        }
+      ]
+    }
+  ]
+}
