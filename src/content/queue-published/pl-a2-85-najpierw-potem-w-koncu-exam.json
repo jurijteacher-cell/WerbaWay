@@ -1,0 +1,49 @@
+{
+  "lesson_id": "pl-a2-85-najpierw-potem-w-koncu",
+  "exercise_type": "true-false",
+  "title": "Jak na egzaminie A2",
+  "instruction": "Czytanie w formacie egzaminu.",
+  "estimated_minutes": 6,
+  "blocks": [
+    {
+      "block_id": "e1",
+      "exam_skill": "czytanie",
+      "source": "section:1",
+      "exercise_type": "true-false",
+      "title": "Czytanie: prawda czy fałsz?",
+      "instruction": "Pięć zdań o wiadomości Oleny. Odpowiadaj tylko na podstawie tekstu.",
+      "items": [
+        {
+          "id": "e1-1",
+          "statement": "Hydraulik przyszedł punktualnie.",
+          "answer": false,
+          "explanation": "…czekałam na hydraulika godzinę, bo stał w korku."
+        },
+        {
+          "id": "e1-2",
+          "statement": "Problem był w piwnicy, nie w kuchni.",
+          "answer": true,
+          "explanation": "…powiedział, że problem jest w piwnicy."
+        },
+        {
+          "id": "e1-3",
+          "statement": "Latarkę miał pan Wójcik.",
+          "answer": false,
+          "explanation": "…pan Zbyszek z parteru miał latarkę."
+        },
+        {
+          "id": "e1-4",
+          "statement": "Ciepła woda wróciła po południu.",
+          "answer": true,
+          "explanation": "W końcu, o czternastej, z kranu poleciała ciepła woda!"
+        },
+        {
+          "id": "e1-5",
+          "statement": "Olena dziękuje dwóm sąsiadom.",
+          "answer": true,
+          "explanation": "…panu Zbyszkowi za latarkę i pani Basi z drugiego piętra za kawę."
+        }
+      ]
+    }
+  ]
+}

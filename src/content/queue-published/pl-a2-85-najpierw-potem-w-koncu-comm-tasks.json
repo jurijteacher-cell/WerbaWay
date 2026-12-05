@@ -1,0 +1,87 @@
+{
+  "lesson_id": "pl-a2-85-najpierw-potem-w-koncu",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: opowiadam historię",
+  "instruction": "Odwróć kartę, przeczytaj sytuację i opowiedz.",
+  "estimated_minutes": 16,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Jak minął weekend?",
+      "back_scenario": "Kolega pyta, jak minął Twój weekend. Coś poszło nie tak, ale w końcu dobrze się skończyło. Najpierw przeczytajcie w rolach rozmowę Ani i Marka, potem opowiedz swoją historię.",
+      "back_checklist": [
+        "Na początku…, najpierw…",
+        "Potem… / Później…",
+        "Nagle… · Niestety…",
+        "Na szczęście… · Okazało się, że…",
+        "W końcu… · W sumie…"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Marek",
+          "voice": "pl-PL-male",
+          "line": "Cześć, Ania! Jak minął weekend?"
+        },
+        {
+          "speaker": "Ania",
+          "voice": "pl-PL-female",
+          "line": "Ojej, to długa historia. W sobotę pojechałam z siostrą do Wieliczki."
+        },
+        {
+          "speaker": "Marek",
+          "voice": "pl-PL-male",
+          "line": "Do kopalni soli? I jak było?"
+        },
+        {
+          "speaker": "Ania",
+          "voice": "pl-PL-female",
+          "line": "Najpierw pociąg miał pół godziny opóźnienia, więc spóźniłyśmy się na naszą grupę."
+        },
+        {
+          "speaker": "Marek",
+          "voice": "pl-PL-male",
+          "line": "O nie! I co potem?"
+        },
+        {
+          "speaker": "Ania",
+          "voice": "pl-PL-female",
+          "line": "Na szczęście pani w kasie zapisała nas do następnej grupy."
+        },
+        {
+          "speaker": "Marek",
+          "voice": "pl-PL-male",
+          "line": "Super. A w kopalni?"
+        },
+        {
+          "speaker": "Ania",
+          "voice": "pl-PL-female",
+          "line": "Było pięknie. Ale nagle siostra powiedziała, że nie ma telefonu!"
+        },
+        {
+          "speaker": "Marek",
+          "voice": "pl-PL-male",
+          "line": "Zgubiła go?"
+        },
+        {
+          "speaker": "Ania",
+          "voice": "pl-PL-female",
+          "line": "Okazało się, że był w mojej torbie. W końcu wszyscy się śmiali. W sumie to był świetny dzień!"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Moja historia — 2 minuty",
+      "back_scenario": "Opowiedz prawdziwą historię: przeprowadzka, pierwszy dzień w pracy, zgubiona rzecz albo awaria w domu. Mów dwie minuty. Nauczyciel słucha i na końcu zadaje dwa pytania.",
+      "back_checklist": [
+        "Na początku… · Najpierw…",
+        "Potem… · Następnie… · Później…",
+        "Nagle… · Niestety… · Okazało się, że…",
+        "Poza tym… · Na przykład…",
+        "Na szczęście… · W końcu… · W sumie…"
+      ]
+    }
+  ]
+}

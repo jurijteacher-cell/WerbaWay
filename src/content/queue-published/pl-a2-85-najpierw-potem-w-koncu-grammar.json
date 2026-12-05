@@ -1,0 +1,1253 @@
+{
+  "lesson_id": "pl-a2-85-najpierw-potem-w-koncu",
+  "exercise_type": "fill-in-blank",
+  "title": "Najpierw, potem, w końcu: jak opowiadać historię",
+  "instruction": "Ćwiczenia do tekstu i do trzech porcji gramatyki.",
+  "estimated_minutes": 30,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "Tekst. Ułóż w kolejności",
+      "instruction": "Co było najpierw, a co potem? Klikaj zdania po kolei.",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Olena czeka godzinę na hydraulika.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Hydraulik sprawdza kran w kuchni.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Olena i hydraulik schodzą do piwnicy.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "W piwnicy gaśnie światło.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "Pan Wójcik przychodzi sprawdzić pracę.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "prompt": "Z kranu leci ciepła woda.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Tekst. Słowa, które łączą historię",
+      "instruction": "Wybierz słowo z wiadomości Oleny.",
+      "text": "{t2-1} nic nie działało. W sobotę rano {t2-2} czekałam na hydraulika godzinę. {t2-3} przyszedł i sprawdził kran. {t2-4} zgasło światło! {t2-5} pan Zbyszek miał latarkę. {t2-6}, o czternastej, z kranu poleciała ciepła woda!",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "Na początku",
+          "options": [
+            "W końcu",
+            "Na końcu",
+            "Na początku"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Pierwszy moment historii: na początku."
+        },
+        {
+          "id": "t2-2",
+          "answer": "najpierw",
+          "options": [
+            "najpierw",
+            "później",
+            "w końcu"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Pierwsza czynność: najpierw."
+        },
+        {
+          "id": "t2-3",
+          "answer": "Potem",
+          "options": [
+            "Potem",
+            "Na początku",
+            "Najpierw"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Następna czynność: potem."
+        },
+        {
+          "id": "t2-4",
+          "answer": "Nagle",
+          "options": [
+            "Zwykle",
+            "Nagle",
+            "Często"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Coś niespodziewanego, w jednej chwili: nagle."
+        },
+        {
+          "id": "t2-5",
+          "answer": "Na szczęście",
+          "options": [
+            "Niestety",
+            "Na szczęście",
+            "Na przykład"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Dobra wiadomość w złej sytuacji: na szczęście."
+        },
+        {
+          "id": "t2-6",
+          "answer": "W końcu",
+          "options": [
+            "W końcu",
+            "Na końcu",
+            "Na początku"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Po długim czekaniu: w końcu (нарешті)."
+        }
+      ],
+      "part": 1
+    },
+    {
+      "block_id": "g1",
+      "exercise_type": "fill-in-blank",
+      "title": "1. Który moment historii?",
+      "instruction": "Wybierz słowo, które pasuje do zdania.",
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "___ zrobiłam kawę, a potem otworzyłam laptop.",
+          "answer": "Najpierw",
+          "options": [
+            "Później",
+            "Najpierw",
+            "W końcu"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Pierwsza czynność, potem następna: najpierw … potem."
+        },
+        {
+          "id": "g1-2",
+          "text": "Najpierw poszliśmy do kina, a ___ na pizzę.",
+          "answer": "potem",
+          "options": [
+            "potem",
+            "na początku",
+            "najpierw"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Druga czynność: potem."
+        },
+        {
+          "id": "g1-3",
+          "text": "Czekaliśmy na autobus czterdzieści minut. ___ przyjechał!",
+          "answer": "W końcu",
+          "options": [
+            "Na końcu",
+            "W końcu",
+            "Najpierw"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Po długim czekaniu: w końcu = нарешті."
+        },
+        {
+          "id": "g1-4",
+          "text": "Imię i nazwisko piszemy ___ e-maila.",
+          "answer": "na końcu",
+          "options": [
+            "potem",
+            "w końcu",
+            "na końcu"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Miejsce, ostatnia część czegoś: na końcu (в кінці)."
+        },
+        {
+          "id": "g1-5",
+          "text": "___ nie rozumiałam nic po polsku, a teraz rozmawiam z sąsiadami.",
+          "answer": "Na początku",
+          "options": [
+            "Najpierw",
+            "Na początku",
+            "Nagle"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Pierwszy okres, który już minął: na początku."
+        },
+        {
+          "id": "g1-6",
+          "text": "Szef sprawdził raport, ___ wysłał go do klienta.",
+          "answer": "następnie",
+          "options": [
+            "nagle",
+            "następnie",
+            "na początku"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Następna czynność (oficjalnie): następnie."
+        },
+        {
+          "id": "g1-7",
+          "text": "Rano byłam w banku, a dwie godziny ___ — u lekarza.",
+          "answer": "później",
+          "options": [
+            "później",
+            "w końcu",
+            "najpierw"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Po jakimś czasie: później."
+        },
+        {
+          "id": "g1-8",
+          "text": "Szłam spokojnie do domu, kiedy ___ zaczął padać deszcz.",
+          "answer": "nagle",
+          "options": [
+            "najpierw",
+            "na końcu",
+            "nagle"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "W jednej chwili, niespodziewanie: nagle."
+        }
+      ],
+      "part": 1
+    },
+    {
+      "block_id": "g2",
+      "exercise_type": "cloze-text",
+      "title": "2. Opowiedz po kolei",
+      "instruction": "Wybierz słowo do każdej luki. Historia Tomka.",
+      "text": "W piątek Tomek wrócił z pracy zmęczony. {g2-1} zjadł kolację, {g2-2} wziął prysznic. Chciał obejrzeć film, ale {g2-3} zadzwonił telefon — to była mama. Rozmawiali godzinę. {g2-4} zrobił herbatę i usiadł przed telewizorem. Film był długi i nudny, a {g2-5} filmu Tomek już spał. {g2-6} obudził się o drugiej w nocy na kanapie.",
+      "items": [
+        {
+          "id": "g2-1",
+          "answer": "Najpierw",
+          "options": [
+            "Nagle",
+            "Najpierw",
+            "W końcu"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Pierwsza czynność: najpierw."
+        },
+        {
+          "id": "g2-2",
+          "answer": "potem",
+          "options": [
+            "na początku",
+            "najpierw",
+            "potem"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Druga czynność: potem."
+        },
+        {
+          "id": "g2-3",
+          "answer": "nagle",
+          "options": [
+            "najpierw",
+            "w końcu",
+            "nagle"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Niespodziewanie: nagle."
+        },
+        {
+          "id": "g2-4",
+          "answer": "Później",
+          "options": [
+            "Najpierw",
+            "Później",
+            "Na początku"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Po rozmowie, po czasie: później."
+        },
+        {
+          "id": "g2-5",
+          "answer": "na końcu",
+          "options": [
+            "na końcu",
+            "w końcu",
+            "nagle"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Końcowa część filmu: na końcu filmu."
+        },
+        {
+          "id": "g2-6",
+          "answer": "W końcu",
+          "options": [
+            "Na początku",
+            "W końcu",
+            "Najpierw"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Po długim spaniu na kanapie — wreszcie się obudził: w końcu."
+        }
+      ],
+      "part": 1
+    },
+    {
+      "block_id": "g3",
+      "exercise_type": "sentence-building",
+      "title": "3. Popraw: w końcu czy na końcu?",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "items": [
+        {
+          "id": "g3-1",
+          "prompt": "W końcu listu napisałam „Z poważaniem”.",
+          "answer": "Na końcu listu napisałam „Z poważaniem”.",
+          "accept": [
+            "Na końcu listu napisałam Z poważaniem."
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Miejsce w liście: na końcu."
+        },
+        {
+          "id": "g3-2",
+          "prompt": "Na końcu! Czekam na ciebie od godziny!",
+          "answer": "W końcu! Czekam na ciebie od godziny!",
+          "accept": [
+            "Nareszcie! Czekam na ciebie od godziny!",
+            "Wreszcie! Czekam na ciebie od godziny!"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Нарешті = w końcu / nareszcie / wreszcie."
+        },
+        {
+          "id": "g3-3",
+          "prompt": "Sklep jest w końcu ulicy.",
+          "answer": "Sklep jest na końcu ulicy.",
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Miejsce: na końcu ulicy.",
+          "accept": [
+            "Na końcu ulicy jest sklep."
+          ]
+        },
+        {
+          "id": "g3-4",
+          "prompt": "Po trzech latach na końcu zdałam egzamin.",
+          "answer": "Po trzech latach w końcu zdałam egzamin.",
+          "accept": [
+            "Po trzech latach wreszcie zdałam egzamin.",
+            "Po trzech latach nareszcie zdałam egzamin.",
+            "W końcu po trzech latach zdałam egzamin."
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Po długim czasie: w końcu."
+        }
+      ],
+      "part": 1
+    },
+    {
+      "block_id": "g4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Dodaj informację albo przykład",
+      "instruction": "Wybierz słowo.",
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "Mieszkanie jest duże i jasne. ___ jest blisko parku.",
+          "answer": "Poza tym",
+          "options": [
+            "Na przykład",
+            "Poza tym",
+            "Nagle"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Dodaję nową informację: poza tym."
+        },
+        {
+          "id": "g4-2",
+          "text": "Lubię polskie zupy, ___ żurek i barszcz.",
+          "answer": "na przykład",
+          "options": [
+            "oprócz",
+            "poza tym",
+            "na przykład"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Podaję przykład: na przykład."
+        },
+        {
+          "id": "g4-3",
+          "text": "___ pracy uczę się polskiego i gram w tenisa.",
+          "answer": "Oprócz",
+          "options": [
+            "Oprócz",
+            "Poza tym",
+            "Też"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Oprócz + dopełniacz: oprócz pracy."
+        },
+        {
+          "id": "g4-4",
+          "text": "Kasia lubi góry. Ja ___ lubię góry.",
+          "answer": "też",
+          "options": [
+            "oprócz",
+            "poza tym",
+            "też"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Też stoi po słowie, do którego się odnosi: ja też."
+        },
+        {
+          "id": "g4-5",
+          "text": "Hotel był tani. ___ śniadanie było w cenie.",
+          "answer": "Oprócz tego",
+          "options": [
+            "Oprócz tego",
+            "Też",
+            "Na przykład"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Dodaję informację: oprócz tego (= poza tym)."
+        },
+        {
+          "id": "g4-6",
+          "text": "W Krakowie jest dużo muzeów, ___ Muzeum Narodowe.",
+          "answer": "na przykład",
+          "options": [
+            "też",
+            "na przykład",
+            "oprócz tego"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Przykład: na przykład."
+        },
+        {
+          "id": "g4-7",
+          "text": "W sklepie kupiłam chleb i mleko. Kupiłam ___ kwiaty dla mamy.",
+          "answer": "też",
+          "options": [
+            "też",
+            "na przykład",
+            "oprócz"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Też po czasowniku: kupiłam też…"
+        },
+        {
+          "id": "g4-8",
+          "text": "Nie lubię zimy, bo jest zimno. ___ wcześnie robi się ciemno.",
+          "answer": "Poza tym",
+          "options": [
+            "Oprócz",
+            "Poza tym",
+            "Na przykład"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Drugi powód: poza tym."
+        }
+      ],
+      "part": 1
+    },
+    {
+      "block_id": "g5",
+      "exercise_type": "sentence-building",
+      "title": "5. Ułóż zdanie",
+      "instruction": "Ułóż zdanie ze słów. Pierwsza fiszka — z małej litery.",
+      "items": [
+        {
+          "id": "g5-1",
+          "words": [
+            "poza",
+            "tym",
+            "w",
+            "mieszkaniu",
+            "jest",
+            "balkon"
+          ],
+          "answer": "Poza tym w mieszkaniu jest balkon.",
+          "accept": [
+            "Poza tym jest balkon w mieszkaniu."
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Poza tym — na początku zdania."
+        },
+        {
+          "id": "g5-2",
+          "words": [
+            "oprócz",
+            "polskiego",
+            "znam",
+            "angielski"
+          ],
+          "answer": "Oprócz polskiego znam angielski.",
+          "accept": [
+            "Znam angielski oprócz polskiego."
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Oprócz + dopełniacz."
+        },
+        {
+          "id": "g5-3",
+          "words": [
+            "mój",
+            "brat",
+            "też",
+            "pracuje",
+            "w",
+            "banku"
+          ],
+          "answer": "Mój brat też pracuje w banku.",
+          "accept": [
+            "Mój brat pracuje też w banku."
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Też po słowie, do którego się odnosi."
+        },
+        {
+          "id": "g5-4",
+          "words": [
+            "lubię",
+            "owoce",
+            "na",
+            "przykład",
+            "jabłka",
+            "i",
+            "gruszki"
+          ],
+          "answer": "Lubię owoce, na przykład jabłka i gruszki.",
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Na przykład — przed przykładami.",
+          "accept": [
+            "Lubię owoce, np. jabłka i gruszki."
+          ]
+        },
+        {
+          "id": "g5-5",
+          "words": [
+            "zwiedziliśmy",
+            "też",
+            "stare",
+            "miasto"
+          ],
+          "answer": "Zwiedziliśmy też stare miasto.",
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Też po czasowniku: zwiedziliśmy też."
+        },
+        {
+          "id": "g5-6",
+          "words": [
+            "oprócz",
+            "tego",
+            "kupiłam",
+            "bilety",
+            "na",
+            "koncert"
+          ],
+          "answer": "Oprócz tego kupiłam bilety na koncert.",
+          "accept": [
+            "Kupiłam oprócz tego bilety na koncert."
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Oprócz tego = poza tym."
+        },
+        {
+          "id": "g5-7",
+          "words": [
+            "ola",
+            "też",
+            "była",
+            "na",
+            "imprezie"
+          ],
+          "answer": "Ola też była na imprezie.",
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Ola też — tak samo jak ktoś inny.",
+          "accept": [
+            "Na imprezie też była Ola."
+          ]
+        }
+      ],
+      "part": 1
+    },
+    {
+      "block_id": "g6",
+      "exercise_type": "sentence-building",
+      "title": "6. Popraw: gdzie stoi „też”?",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "items": [
+        {
+          "id": "g6-1",
+          "prompt": "Też odwiedziliśmy muzeum.",
+          "answer": "Odwiedziliśmy też muzeum.",
+          "accept": [
+            "Poza tym odwiedziliśmy muzeum.",
+            "Oprócz tego odwiedziliśmy muzeum.",
+            "Odwiedziliśmy także muzeum."
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "„Też” nie zaczyna zdania. Na początku: poza tym / oprócz tego."
+        },
+        {
+          "id": "g6-2",
+          "prompt": "Też kupiłam mleko.",
+          "answer": "Kupiłam też mleko.",
+          "accept": [
+            "Poza tym kupiłam mleko.",
+            "Oprócz tego kupiłam mleko.",
+            "Kupiłam także mleko."
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "„Też” po czasowniku albo poza tym na początku."
+        },
+        {
+          "id": "g6-3",
+          "prompt": "Też w hotelu był basen.",
+          "answer": "W hotelu był też basen.",
+          "accept": [
+            "Poza tym w hotelu był basen.",
+            "Oprócz tego w hotelu był basen.",
+            "W hotelu był także basen."
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "„Też” nie na początku zdania."
+        }
+      ],
+      "part": 1
+    },
+    {
+      "block_id": "g7",
+      "exercise_type": "fill-in-blank",
+      "title": "7. Na szczęście, niestety, okazało się",
+      "instruction": "Wybierz słowo, które pasuje do historii.",
+      "items": [
+        {
+          "id": "g7-1",
+          "text": "Zgubiłam klucze. ___ sąsiadka miała drugi komplet.",
+          "answer": "Na szczęście",
+          "options": [
+            "Na szczęście",
+            "Na przykład",
+            "Niestety"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Dobra wiadomość w problemie: na szczęście."
+        },
+        {
+          "id": "g7-2",
+          "text": "Chcieliśmy jechać nad morze, ale ___ padał deszcz.",
+          "answer": "niestety",
+          "options": [
+            "na szczęście",
+            "w końcu",
+            "niestety"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Zła wiadomość: niestety."
+        },
+        {
+          "id": "g7-3",
+          "text": "Myślałam, że to mój telefon. ___, że to telefon Kasi.",
+          "answer": "Okazało się",
+          "options": [
+            "Na szczęście",
+            "Okazało się",
+            "Najpierw"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Nowa, niespodziewana informacja: okazało się, że…"
+        },
+        {
+          "id": "g7-4",
+          "text": "Autobus się spóźnił. ___ zdążyłam na pociąg.",
+          "answer": "Na szczęście",
+          "options": [
+            "Okazało się",
+            "Na szczęście",
+            "Niestety"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Mimo problemu dobrze się skończyło: na szczęście."
+        },
+        {
+          "id": "g7-5",
+          "text": "Pojechałam do urzędu, ale ___ był zamknięty.",
+          "answer": "niestety",
+          "options": [
+            "nagle",
+            "na szczęście",
+            "niestety"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Zła wiadomość: niestety."
+        },
+        {
+          "id": "g7-6",
+          "text": "Szukaliśmy psa cały dzień. ___, że spał u sąsiada.",
+          "answer": "Okazało się",
+          "options": [
+            "Okazało się",
+            "Niestety",
+            "Na przykład"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Okazało się, że… — wynik szukania."
+        },
+        {
+          "id": "g7-7",
+          "text": "___, wakacje były udane: dobra pogoda, dobre jedzenie i miły hotel.",
+          "answer": "W sumie",
+          "options": [
+            "Najpierw",
+            "Nagle",
+            "W sumie"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Podsumowanie: w sumie."
+        },
+        {
+          "id": "g7-8",
+          "text": "Film był długi, ale ___ ciekawy.",
+          "answer": "w sumie",
+          "options": [
+            "w sumie",
+            "nagle",
+            "najpierw"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Ogólna ocena na końcu: w sumie."
+        }
+      ],
+      "part": 1
+    },
+    {
+      "block_id": "g8",
+      "exercise_type": "fill-in-blank",
+      "title": "8. Robił czy zrobił? Czasownik w historii",
+      "instruction": "Wybierz formę czasownika. W historii: tło (ndk) albo jedno zdarzenie (dk).",
+      "items": [
+        {
+          "id": "g8-1",
+          "text": "Czytałam książkę, kiedy nagle ___ światło.",
+          "answer": "zgasło",
+          "options": [
+            "gaśnie",
+            "gasło",
+            "zgasło"
+          ],
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Nagle + jedno zdarzenie: dk (zgasło)."
+        },
+        {
+          "id": "g8-2",
+          "text": "Najpierw ___ obiad, a potem poszłam na spacer.",
+          "answer": "zjadłam",
+          "options": [
+            "jadłam",
+            "jem",
+            "zjadłam"
+          ],
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Kolejne czynności, skończone: dk."
+        },
+        {
+          "id": "g8-3",
+          "text": "Hydraulik ___ trzy godziny.",
+          "answer": "pracował",
+          "options": [
+            "pracuje",
+            "pracował",
+            "popracował"
+          ],
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Jak długo? — proces: ndk."
+        },
+        {
+          "id": "g8-4",
+          "text": "W końcu ___ autobus.",
+          "answer": "przyjechał",
+          "options": [
+            "przyjedzie",
+            "przyjechał",
+            "przyjeżdżał"
+          ],
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "W końcu + rezultat: dk."
+        },
+        {
+          "id": "g8-5",
+          "text": "Na początku często ___ błędy, ale teraz piszę lepiej.",
+          "answer": "robiłam",
+          "options": [
+            "zrobiłam",
+            "zrobię",
+            "robiłam"
+          ],
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Często, przez jakiś czas: ndk."
+        },
+        {
+          "id": "g8-6",
+          "text": "Okazało się, że Tomek ___ bilety w domu.",
+          "answer": "zostawił",
+          "options": [
+            "zostawił",
+            "zostawiał",
+            "zostawi"
+          ],
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Jedno zdarzenie z wynikiem: dk."
+        }
+      ],
+      "part": 1
+    },
+    {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem: kolejność, dodawanie, komentarz. Wybierz dobrą formę.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "___ myślałam, że Kraków jest za duży. Teraz go kocham.",
+          "answer": "Na początku",
+          "options": [
+            "Na początku",
+            "Nagle",
+            "Na końcu"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Porcja 1: na początku (pierwszy okres)."
+        },
+        {
+          "id": "gz-2",
+          "text": "Szukałam pracy pół roku. ___ dostałam ofertę!",
+          "answer": "W końcu",
+          "options": [
+            "Na końcu",
+            "W końcu",
+            "Też"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Porcja 1: w końcu = нарешті."
+        },
+        {
+          "id": "gz-3",
+          "text": "W mieście jest dużo zieleni, ___ park nad Wisłą.",
+          "answer": "na przykład",
+          "options": [
+            "oprócz",
+            "poza tym",
+            "na przykład"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Porcja 2: przykład."
+        },
+        {
+          "id": "gz-4",
+          "text": "Ja ___ chcę iść na koncert!",
+          "answer": "też",
+          "options": [
+            "też",
+            "poza tym",
+            "oprócz tego"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Porcja 2: też po słowie."
+        },
+        {
+          "id": "gz-5",
+          "text": "Zepsuł się samochód. ___ pomógł nam miły kierowca.",
+          "answer": "Na szczęście",
+          "options": [
+            "Niestety",
+            "Najpierw",
+            "Na szczęście"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Porcja 3: dobra wiadomość."
+        },
+        {
+          "id": "gz-6",
+          "text": "Wstałam, ___ wypiłam kawę, a potem wyszłam.",
+          "answer": "najpierw",
+          "options": [
+            "w końcu",
+            "najpierw",
+            "na końcu"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Porcja 1: pierwsza czynność."
+        },
+        {
+          "id": "gz-7",
+          "text": "___ pracy chodzę na kurs tańca.",
+          "answer": "Oprócz",
+          "options": [
+            "Też",
+            "Oprócz",
+            "Poza tym"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Porcja 2: oprócz + dopełniacz."
+        },
+        {
+          "id": "gz-8",
+          "text": "Czekałam na paczkę. ___, że kurier zostawił ją u sąsiada.",
+          "answer": "Okazało się",
+          "options": [
+            "Najpierw",
+            "Na przykład",
+            "Okazało się"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Porcja 3: okazało się, że…"
+        },
+        {
+          "id": "gz-9",
+          "text": "Szłam do domu, kiedy ___ ktoś zawołał moje imię.",
+          "answer": "nagle",
+          "options": [
+            "nagle",
+            "najpierw",
+            "w sumie"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Porcja 1: nagle."
+        },
+        {
+          "id": "gz-10",
+          "text": "Restauracja jest droga. ___ obsługa jest bardzo wolna.",
+          "answer": "Poza tym",
+          "options": [
+            "Poza tym",
+            "Na przykład",
+            "Na szczęście"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Porcja 2: kolejny argument."
+        },
+        {
+          "id": "gz-11",
+          "text": "Impreza była głośna, ale ___ bardzo udana.",
+          "answer": "w sumie",
+          "options": [
+            "nagle",
+            "najpierw",
+            "w sumie"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Porcja 3: podsumowanie."
+        },
+        {
+          "id": "gz-12",
+          "text": "Pan Wójcik przyszedł ___ — po hydrauliku.",
+          "answer": "na końcu",
+          "options": [
+            "na końcu",
+            "w końcu",
+            "na początku"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Porcja 1: ostatni w kolejności."
+        }
+      ],
+      "part": 1
+    },
+    {
+      "block_id": "el1",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 1 — rozmowa",
+      "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
+      "text": "Tomek: Cześć, Olena! {el1-1}\n\nOlena: Ciekawie! W sobotę przyszedł hydraulik.\n\nTomek: Naprawdę? {el1-2}\n\nOlena: {el1-3} Hydraulik stał w korku.\n\nTomek: Typowe! I co dalej?\n\nOlena: Potem zeszliśmy do piwnicy. {el1-4}\n\nTomek: O nie! W ciemnej piwnicy?\n\nOlena: Tak. {el1-5}\n\nTomek: {el1-6}\n\nOlena: Hydraulik pracował trzy godziny. {el1-7}\n\nTomek: Super! Czyli wszystko dobrze się skończyło.\n\nOlena: Tak. {el1-8} A ja w końcu wzięłam ciepły prysznic!",
+      "bank": [
+        "a) Opowiadaj!",
+        "b) Jak minął weekend?",
+        "c) W sumie to był dobry dzień.",
+        "d) Nagle zgasło światło.",
+        "e) W końcu poleciała ciepła woda.",
+        "f) Na przykład w poniedziałek.",
+        "g) Najpierw czekałam godzinę.",
+        "h) Oprócz pracy nic nie robiłam.",
+        "i) Na szczęście sąsiad miał latarkę.",
+        "j) A potem co?"
+      ],
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "b) Jak minął weekend?",
+          "options": [
+            "a) Opowiadaj!",
+            "b) Jak minął weekend?",
+            "c) W sumie to był dobry dzień.",
+            "d) Nagle zgasło światło.",
+            "e) W końcu poleciała ciepła woda.",
+            "f) Na przykład w poniedziałek.",
+            "g) Najpierw czekałam godzinę.",
+            "h) Oprócz pracy nic nie robiłam.",
+            "i) Na szczęście sąsiad miał latarkę.",
+            "j) A potem co?"
+          ],
+          "explanation": "Tomek zaczyna rozmowę i pyta o weekend.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-2",
+          "answer": "a) Opowiadaj!",
+          "options": [
+            "a) Opowiadaj!",
+            "b) Jak minął weekend?",
+            "c) W sumie to był dobry dzień.",
+            "d) Nagle zgasło światło.",
+            "e) W końcu poleciała ciepła woda.",
+            "f) Na przykład w poniedziałek.",
+            "g) Najpierw czekałam godzinę.",
+            "h) Oprócz pracy nic nie robiłam.",
+            "i) Na szczęście sąsiad miał latarkę.",
+            "j) A potem co?"
+          ],
+          "explanation": "Tomek jest ciekawy i prosi o więcej: Opowiadaj!",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-3",
+          "answer": "g) Najpierw czekałam godzinę.",
+          "options": [
+            "a) Opowiadaj!",
+            "b) Jak minął weekend?",
+            "c) W sumie to był dobry dzień.",
+            "d) Nagle zgasło światło.",
+            "e) W końcu poleciała ciepła woda.",
+            "f) Na przykład w poniedziałek.",
+            "g) Najpierw czekałam godzinę.",
+            "h) Oprócz pracy nic nie robiłam.",
+            "i) Na szczęście sąsiad miał latarkę.",
+            "j) A potem co?"
+          ],
+          "explanation": "Olena zaczyna historię i mówi, co było najpierw — potem tłumaczy, że hydraulik stał w korku.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-4",
+          "answer": "d) Nagle zgasło światło.",
+          "options": [
+            "a) Opowiadaj!",
+            "b) Jak minął weekend?",
+            "c) W sumie to był dobry dzień.",
+            "d) Nagle zgasło światło.",
+            "e) W końcu poleciała ciepła woda.",
+            "f) Na przykład w poniedziałek.",
+            "g) Najpierw czekałam godzinę.",
+            "h) Oprócz pracy nic nie robiłam.",
+            "i) Na szczęście sąsiad miał latarkę.",
+            "j) A potem co?"
+          ],
+          "explanation": "„W ciemnej piwnicy?” — więc Olena powiedziała, że zgasło światło.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-5",
+          "answer": "i) Na szczęście sąsiad miał latarkę.",
+          "options": [
+            "a) Opowiadaj!",
+            "b) Jak minął weekend?",
+            "c) W sumie to był dobry dzień.",
+            "d) Nagle zgasło światło.",
+            "e) W końcu poleciała ciepła woda.",
+            "f) Na przykład w poniedziałek.",
+            "g) Najpierw czekałam godzinę.",
+            "h) Oprócz pracy nic nie robiłam.",
+            "i) Na szczęście sąsiad miał latarkę.",
+            "j) A potem co?"
+          ],
+          "explanation": "Olena mówi o dobrym rozwiązaniu: sąsiad miał latarkę.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-6",
+          "answer": "j) A potem co?",
+          "options": [
+            "a) Opowiadaj!",
+            "b) Jak minął weekend?",
+            "c) W sumie to był dobry dzień.",
+            "d) Nagle zgasło światło.",
+            "e) W końcu poleciała ciepła woda.",
+            "f) Na przykład w poniedziałek.",
+            "g) Najpierw czekałam godzinę.",
+            "h) Oprócz pracy nic nie robiłam.",
+            "i) Na szczęście sąsiad miał latarkę.",
+            "j) A potem co?"
+          ],
+          "explanation": "Tomek pyta o dalszy ciąg historii.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-7",
+          "answer": "e) W końcu poleciała ciepła woda.",
+          "options": [
+            "a) Opowiadaj!",
+            "b) Jak minął weekend?",
+            "c) W sumie to był dobry dzień.",
+            "d) Nagle zgasło światło.",
+            "e) W końcu poleciała ciepła woda.",
+            "f) Na przykład w poniedziałek.",
+            "g) Najpierw czekałam godzinę.",
+            "h) Oprócz pracy nic nie robiłam.",
+            "i) Na szczęście sąsiad miał latarkę.",
+            "j) A potem co?"
+          ],
+          "explanation": "Po trzech godzinach pracy — rezultat: ciepła woda.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-8",
+          "answer": "c) W sumie to był dobry dzień.",
+          "options": [
+            "a) Opowiadaj!",
+            "b) Jak minął weekend?",
+            "c) W sumie to był dobry dzień.",
+            "d) Nagle zgasło światło.",
+            "e) W końcu poleciała ciepła woda.",
+            "f) Na przykład w poniedziałek.",
+            "g) Najpierw czekałam godzinę.",
+            "h) Oprócz pracy nic nie robiłam.",
+            "i) Na szczęście sąsiad miał latarkę.",
+            "j) A potem co?"
+          ],
+          "explanation": "Olena podsumowuje cały dzień.",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "part": 2,
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 2 — e-mail",
+      "instruction": "Przeczytaj e-mail. W każdą lukę (1–10) wstaw właściwe słowo lub wyrażenie: a, b albo c.",
+      "text": "{el2-1} Panie,\n\ndziękuję za szybką pomoc w sprawie ciepłej wody. W sobotę {el2-2} hydraulik się spóźnił, bo stał w korku, ale potem pracował bardzo dobrze. {el2-3} w piwnicy zgasło światło. {el2-4} sąsiad z parteru miał latarkę.\n\n{el2-5} się, że stary podgrzewacz wody był zepsuty. {el2-6} tego w rurze był mały wyciek. {el2-7}, o czternastej, wszystko działało.\n\nChciałabym zapytać, {el2-8} podgrzewacz trzeba będzie wymienić. Proszę też o {el2-9} o nowym czynszu.\n\n{el2-10}\nOlena Kowalenko",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "b) Szanowny",
+          "options": [
+            "b) Szanowny",
+            "a) Szanowna",
+            "c) Szanowni"
+          ],
+          "explanation": "Do pana Wójcika: Szanowny Panie.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-2",
+          "answer": "a) najpierw",
+          "options": [
+            "c) nagle",
+            "a) najpierw",
+            "b) na końcu"
+          ],
+          "explanation": "Pierwsza rzecz w historii: najpierw.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el2-3",
+          "answer": "b) Nagle",
+          "options": [
+            "b) Nagle",
+            "a) Najpierw",
+            "c) Na przykład"
+          ],
+          "explanation": "Niespodziewane zdarzenie: nagle.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el2-4",
+          "answer": "b) Na szczęście",
+          "options": [
+            "c) Oprócz tego",
+            "b) Na szczęście",
+            "a) Niestety"
+          ],
+          "explanation": "Dobre rozwiązanie problemu: na szczęście.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el2-5",
+          "answer": "a) Okazało",
+          "options": [
+            "b) Okazała",
+            "c) Okazał",
+            "a) Okazało"
+          ],
+          "explanation": "Stały zwrot: okazało się, że…",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el2-6",
+          "answer": "b) Oprócz",
+          "options": [
+            "c) Też",
+            "a) Poza",
+            "b) Oprócz"
+          ],
+          "explanation": "Oprócz tego = poza tym. „Poza tego” — błąd.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el2-7",
+          "answer": "b) W końcu",
+          "options": [
+            "c) Na początku",
+            "b) W końcu",
+            "a) Na końcu"
+          ],
+          "explanation": "Po długiej pracy: w końcu.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el2-8",
+          "answer": "b) czy",
+          "options": [
+            "a) że",
+            "c) żeby",
+            "b) czy"
+          ],
+          "explanation": "Pytanie tak / nie: zapytać, czy…",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-9",
+          "answer": "b) informację",
+          "options": [
+            "b) informację",
+            "a) informacja",
+            "c) informacji"
+          ],
+          "explanation": "Proszę o + biernik.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-10",
+          "answer": "a) Z poważaniem",
+          "options": [
+            "b) Pozdrowienia!",
+            "a) Z poważaniem",
+            "c) Buziaki"
+          ],
+          "explanation": "Oficjalne zakończenie.",
+          "grammar_point": "rejestr-formalny"
+        }
+      ]
+    }
+  ]
+}
