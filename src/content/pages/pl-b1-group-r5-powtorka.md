@@ -38,9 +38,11 @@ W środę od rana padało, a po południu przyszła ulewa. Z powodu pogody Taras
 
 W sobotę była Noc Muzeów. Olena i Taras stali w kolejce prawie godzinę, ale obejrzeli całą wystawę o historii Lublina. Przewodniczka mówiła szybko, a Taras rozumiał prawie wszystko. — Bardzo mi się podobało — powiedział po polsku, zanim zdążył pomyśleć.
 
-![Ludzie patrzą przez duże okno na zachód słońca. Fot. Alice Kotlyarenko / Unsplash](https://images.unsplash.com/photo-1778688425123-61b9d97270d0?w=1200&q=80&fm=jpg&fit=max)
+![Ludzie oglądają obrazy w sali muzeum. Fot. Amy-Leigh Barnard / Unsplash](https://images.unsplash.com/photo-1572953109213-3be62398eb95?w=1200&q=80&fm=jpg&fit=max)
 
 W niedzielę napisał Bartek: przyjedzie w piątek pociągiem, z przesiadką w Dęblinie. Filip nie przyjedzie, bo ma dyżur w szpitalu. — Trzymamy za ciebie kciuki — dodał.
+
+![Ludzie patrzą przez duże okno na zachód słońca. Fot. Alice Kotlyarenko / Unsplash](https://images.unsplash.com/photo-1778688425123-61b9d97270d0?w=1200&q=80&fm=jpg&fit=max)
 
 Wieczorem Taras usiadł ze ściągą do pisania. — Mówienia już się nie boję — powiedział. — Odkąd rozmawiam z wami tylko po polsku, nawet myślę po polsku. Najbardziej boję się pisania. Maksym wziął jego zeszyt i, czytając, poprawiał błędy. — Tato, jak tylko zdasz, robimy imprezę.
 
