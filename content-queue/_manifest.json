@@ -4179,6 +4179,25 @@
         "grammar_el1-el2": "https://werba-way.vercel.app/embed/pl-b1-group-r5-powtorka/grammar?blocks=el1-el2",
         "exam_e3": "https://werba-way.vercel.app/embed/pl-b1-group-r5-powtorka/exam?blocks=e3"
       }
+    },
+    {
+      "lesson_id": "pl-b1-group-egzamin",
+      "module": "pl-b1-group",
+      "course_order": 31,
+      "level": "B1",
+      "title": "Egzamin próbny kursu B1",
+      "published_at": "2026-12-05T18:00:21Z",
+      "template": "mock-exam B1 państwowy",
+      "embeds": {
+        "mock_exam": "https://werba-way.vercel.app/embed/pl-b1-group-egzamin/mock-exam"
+      },
+      "audio": {
+        "status": "generuje strona: src/content/audio/pl-b1-group-egzamin.json",
+        "max_plays": "1/1/2/2/1"
+      },
+      "status": "published",
+      "published_by": "claude",
+      "site_url": "https://werbaway.com/learn/pl-b1-group-egzamin"
     }
   ]
 }

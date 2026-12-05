@@ -1,0 +1,1834 @@
+{
+  "lesson_id": "pl-b1-group-egzamin",
+  "exercise_type": "mock-exam",
+  "exam_label": "Egzamin kursu",
+  "title": "Egzamin próbny kursu B1",
+  "subtitle": "Pełna część pisemna jak na egzaminie państwowym — materiał lekcji 1–30",
+  "eyebrow": "egzamin próbny · kurs B1",
+  "source": "Materiały własne Werba Way w formacie egzaminu państwowego B1, na podstawie lekcji kursu B1. Nagrania: głosy syntetyczne.",
+  "pass_ratio": 0.5,
+  "rules": [
+    "Słuchanie: nagranie do zadań 1, 2 i 5 włączysz jeden raz (w zadaniach 2 i 5 powtórzenie jest w nagraniu), nagrania do zadań 3 i 4 — dwa razy.",
+    "Bez słownika i tłumacza. Możesz przechodzić między częściami.",
+    "Na egzaminie trzeba mieć co najmniej 50% w każdej części.",
+    "Wypowiedź pisemną oceni AI (orientacyjnie)."
+  ],
+  "sections": [
+    {
+      "id": "rs",
+      "tab": "Słuchanie",
+      "title": "Rozumienie ze słuchu",
+      "minutes": 30,
+      "tasks": [
+        {
+          "id": "rs1",
+          "title": "Zadanie 1",
+          "layout": "mc-passages",
+          "points_per_item": 0.5,
+          "instruction": "Proszę wysłuchać nagrań i zaznaczyć prawidłową odpowiedź. Każde nagranie usłyszysz jeden raz.",
+          "audio": {
+            "src": "/audio/pl-b1-group-egzamin/b1-sluchanie-1.mp3",
+            "max_plays": 1
+          },
+          "transcript": "Lektor: Rozumienie ze słuchu. Zadanie pierwsze. Za chwilę usłyszysz czternaście krótkich nagrań. Do każdego nagrania wybierz prawidłową odpowiedź. Każde nagranie usłyszysz jeden raz. Przykład.\nNagranie: Dzień dobry, chciałbym nadać tę paczkę priorytetem. Ile będzie kosztować do Krakowa?\n\nLektor: Numer jeden.\nNagranie: Proszę państwa, za chwilę zaczynamy zwiedzanie. Plecaki i duże torby proszę zostawić w szatni, a w salach nie robimy zdjęć z lampą błyskową.\n\nLektor: Numer dwa.\nNagranie: Tyle razy cię prosiłam, żebyś wyniósł śmieci! Kosz jest pełny od wczoraj, a ty znowu grasz w gry.\n\nLektor: Numer trzy.\nNagranie: Numerek sto dwadzieścia trzy, stanowisko piąte. Proszę przygotować paszport i wypełniony wniosek o kartę pobytu.\n\nLektor: Numer cztery.\nNagranie: Słuchaj, w sobotę gramy z chłopakami w siatkówkę na plaży. Może wpadniesz? Brakuje nam jednej osoby.\n\nLektor: Numer pięć.\nNagranie: Uwaga kierowcy. Z powodu gęstej mgły na autostradzie A dwa obowiązuje ograniczenie prędkości do sześćdziesięciu kilometrów na godzinę.\n\nLektor: Numer sześć.\nNagranie: Nie dotykaj tego garnka! Jest gorący, przed chwilą zdjęłam go z kuchenki.\n\nLektor: Numer siedem.\nNagranie: Ten sweter jest w rozmiarze M. Jeśli będzie za mały, może pani go wymienić w ciągu czternastu dni, tylko proszę zachować paragon.\n\nLektor: Numer osiem.\nNagranie: Obiecuję, że od jutra będę wstawać wcześniej i codziennie przez pół godziny powtarzać słówka.\n\nLektor: Numer dziewięć.\nNagranie: Proszę głęboko oddychać. Jeszcze raz. Płuca są czyste, ale przez trzy dni powinien pan zostać w łóżku.\n\nLektor: Numer dziesięć.\nNagranie: Naprawdę bardzo ci dziękuję za pomoc przy przeprowadzce. Bez ciebie nosilibyśmy te szafy do rana.\n\nLektor: Numer jedenaście.\nNagranie: Pociąg TLK z Lublina do Warszawy jest opóźniony o około czterdzieści minut. Opóźnienie może ulec zmianie.\n\nLektor: Numer dwanaście.\nNagranie: Gdybym był na twoim miejscu, zapisałbym się na kurs przygotowawczy. Sam w domu trudno się zmobilizować.\n\nLektor: Numer trzynaście.\nNagranie: Drodzy widzowie, bardzo prosimy o wyłączenie telefonów komórkowych. Spektakl rozpocznie się za trzy minuty.\n\nLektor: Numer czternaście.\nNagranie: No pięknie. Autobus znowu uciekł mi sprzed nosa, a następny jest za godzinę. Po prostu cudowny dzień.",
+          "example": {
+            "stem": "Gdzie można usłyszeć tę wypowiedź?",
+            "options": [
+              "na poczcie",
+              "w banku",
+              "w sklepie"
+            ],
+            "answer": "a"
+          },
+          "items": [
+            {
+              "id": "rs1-1",
+              "stem": "Gdzie można usłyszeć tę wypowiedź?",
+              "options": [
+                "na dworcu",
+                "w teatrze",
+                "w muzeum"
+              ],
+              "answer": "c",
+              "explain": "Zwiedzanie, sale, zakaz zdjęć z lampą — to muzeum. W teatrze się nie zwiedza sal."
+            },
+            {
+              "id": "rs1-2",
+              "stem": "To jest",
+              "options": [
+                "pochwała.",
+                "wyrzut.",
+                "zaproszenie."
+              ],
+              "answer": "b",
+              "explain": "Mówiąca ma pretensje, że ktoś nie zrobił obowiązku — to wyrzut."
+            },
+            {
+              "id": "rs1-3",
+              "stem": "Gdzie można usłyszeć tę wypowiedź?",
+              "options": [
+                "w urzędzie",
+                "w przychodni",
+                "w banku"
+              ],
+              "answer": "a",
+              "explain": "Numerek, stanowisko, wniosek o kartę pobytu — to urząd. W banku nie składa się wniosków o pobyt."
+            },
+            {
+              "id": "rs1-4",
+              "stem": "To jest",
+              "options": [
+                "przeprosiny.",
+                "propozycja.",
+                "skarga."
+              ],
+              "answer": "b",
+              "explain": "Mówiący zaprasza kolegę do gry — to propozycja."
+            },
+            {
+              "id": "rs1-5",
+              "stem": "Gdzie można usłyszeć tę wypowiedź?",
+              "options": [
+                "w radiu",
+                "w szkole",
+                "w kinie"
+              ],
+              "answer": "a",
+              "explain": "Komunikat dla kierowców o mgle i ograniczeniu prędkości nadaje radio."
+            },
+            {
+              "id": "rs1-6",
+              "stem": "To jest",
+              "options": [
+                "obietnica.",
+                "ostrzeżenie.",
+                "podziękowanie."
+              ],
+              "answer": "b",
+              "explain": "„Nie dotykaj, jest gorący” — mówiąca ostrzega przed niebezpieczeństwem."
+            },
+            {
+              "id": "rs1-7",
+              "stem": "Gdzie można usłyszeć tę wypowiedź?",
+              "options": [
+                "w sklepie odzieżowym",
+                "w pralni",
+                "u krawca"
+              ],
+              "answer": "a",
+              "explain": "Rozmiar, wymiana w ciągu czternastu dni, paragon — to sklep z ubraniami."
+            },
+            {
+              "id": "rs1-8",
+              "stem": "To jest",
+              "options": [
+                "zakaz.",
+                "postanowienie.",
+                "rada."
+              ],
+              "answer": "b",
+              "explain": "Mówiąca obiecuje sobie zmianę zachowania — to postanowienie, a nie rada dla kogoś."
+            },
+            {
+              "id": "rs1-9",
+              "stem": "Gdzie można usłyszeć tę wypowiedź?",
+              "options": [
+                "na siłowni",
+                "w aptece",
+                "w gabinecie lekarskim"
+              ],
+              "answer": "c",
+              "explain": "Badanie płuc i zalecenie, żeby leżeć w łóżku — to lekarz. Farmaceuta nie bada pacjenta."
+            },
+            {
+              "id": "rs1-10",
+              "stem": "To jest",
+              "options": [
+                "prośba.",
+                "wyrzut.",
+                "podziękowanie."
+              ],
+              "answer": "c",
+              "explain": "Mówiąca dziękuje za pomoc przy przeprowadzce."
+            },
+            {
+              "id": "rs1-11",
+              "stem": "Gdzie można usłyszeć tę wypowiedź?",
+              "options": [
+                "na lotnisku",
+                "na dworcu kolejowym",
+                "na przystanku autobusowym"
+              ],
+              "answer": "b",
+              "explain": "Pociąg TLK i opóźnienie — komunikat na dworcu kolejowym."
+            },
+            {
+              "id": "rs1-12",
+              "stem": "To jest",
+              "options": [
+                "zaproszenie.",
+                "rozkaz.",
+                "rada."
+              ],
+              "answer": "c",
+              "explain": "„Gdybym był na twoim miejscu…” to typowy początek rady."
+            },
+            {
+              "id": "rs1-13",
+              "stem": "Gdzie można usłyszeć tę wypowiedź?",
+              "options": [
+                "na stadionie",
+                "w bibliotece",
+                "w teatrze"
+              ],
+              "answer": "c",
+              "explain": "Widzowie i spektakl — to teatr."
+            },
+            {
+              "id": "rs1-14",
+              "stem": "To jest",
+              "options": [
+                "ironiczna skarga.",
+                "propozycja wycieczki.",
+                "szczera radość."
+              ],
+              "answer": "a",
+              "explain": "„Pięknie… cudowny dzień” mówi się ironicznie: mówiący narzeka na autobus."
+            }
+          ]
+        },
+        {
+          "id": "rs2",
+          "title": "Zadanie 2",
+          "layout": "mc-passages",
+          "points_per_item": 1,
+          "instruction": "Proszę wysłuchać siedmiu dialogów i zaznaczyć prawidłową odpowiedź. Każdy dialog usłyszysz dwa razy.",
+          "audio": {
+            "src": "/audio/pl-b1-group-egzamin/b1-sluchanie-2.mp3",
+            "max_plays": 1,
+            "note": "Nagranie włączysz raz — każdy dialog jest w nim powtórzony dwa razy, jak na egzaminie."
+          },
+          "transcript": "Lektor: Zadanie drugie. Usłyszysz siedem dialogów. Do każdego dialogu wybierz prawidłową odpowiedź. Każdy dialog usłyszysz dwa razy. Przykład.\nKobieta: Idziemy w sobotę na basen?\nMężczyzna: W sobotę basen jest zamknięty, są jakieś zawody. Może w niedzielę rano?\nKobieta: Rano śpię. Chodźmy w niedzielę po obiedzie.\n\nKobieta: Idziemy w sobotę na basen?\nMężczyzna: W sobotę basen jest zamknięty, są jakieś zawody. Może w niedzielę rano?\nKobieta: Rano śpię. Chodźmy w niedzielę po obiedzie.\n\nLektor: Dialog jeden.\nKlientka: Dzień dobry, chciałam złożyć wniosek o zameldowanie.\nUrzędnik: Ma pani umowę najmu?\nKlientka: Mam, ale zostawiłam ją w samochodzie.\nUrzędnik: Bez umowy nie przyjmę wniosku. Proszę po nią pójść, poczekam na panią do piętnastej.\n\nKlientka: Dzień dobry, chciałam złożyć wniosek o zameldowanie.\nUrzędnik: Ma pani umowę najmu?\nKlientka: Mam, ale zostawiłam ją w samochodzie.\nUrzędnik: Bez umowy nie przyjmę wniosku. Proszę po nią pójść, poczekam na panią do piętnastej.\n\nLektor: Dialog dwa.\nSyn: Tato, mogę pojechać z kolegami nad jezioro?\nTata: A co z pogodą? Na jutro zapowiadają burze.\nSyn: Burze mają być dopiero wieczorem. Wrócimy przed szóstą.\nTata: Dobrze, ale zadzwoń, jak będziecie na miejscu.\n\nSyn: Tato, mogę pojechać z kolegami nad jezioro?\nTata: A co z pogodą? Na jutro zapowiadają burze.\nSyn: Burze mają być dopiero wieczorem. Wrócimy przed szóstą.\nTata: Dobrze, ale zadzwoń, jak będziecie na miejscu.\n\nLektor: Dialog trzy.\nPacjent: Poproszę coś na ból gardła.\nFarmaceutka: Mamy tabletki do ssania i syrop. Ma pan gorączkę?\nPacjent: Nie, tylko boli przy przełykaniu.\nFarmaceutka: To wystarczą tabletki. Jeśli za trzy dni nie przejdzie, proszę iść do lekarza.\n\nPacjent: Poproszę coś na ból gardła.\nFarmaceutka: Mamy tabletki do ssania i syrop. Ma pan gorączkę?\nPacjent: Nie, tylko boli przy przełykaniu.\nFarmaceutka: To wystarczą tabletki. Jeśli za trzy dni nie przejdzie, proszę iść do lekarza.\n\nLektor: Dialog cztery.\nKoleżanka: Jak ci poszedł egzamin na prawo jazdy?\nKolega: Teorię zdałem bez problemu, ale na placu przewróciłem pachołek.\nKoleżanka: Szkoda! Kiedy poprawka?\nKolega: Za trzy tygodnie. Tym razem trochę poćwiczę parkowanie.\n\nKoleżanka: Jak ci poszedł egzamin na prawo jazdy?\nKolega: Teorię zdałem bez problemu, ale na placu przewróciłem pachołek.\nKoleżanka: Szkoda! Kiedy poprawka?\nKolega: Za trzy tygodnie. Tym razem trochę poćwiczę parkowanie.\n\nLektor: Dialog pięć.\nSąsiadka: Panie Adamie, u mnie w łazience kapie z sufitu. Może coś panu cieknie?\nSąsiad: U mnie sucho, ale pralka chodziła rano. Zaraz zajrzę za nią.\nSąsiadka: Dziękuję. Jakby co, zadzwonię po hydraulika.\n\nSąsiadka: Panie Adamie, u mnie w łazience kapie z sufitu. Może coś panu cieknie?\nSąsiad: U mnie sucho, ale pralka chodziła rano. Zaraz zajrzę za nią.\nSąsiadka: Dziękuję. Jakby co, zadzwonię po hydraulika.\n\nLektor: Dialog sześć.\nStudentka: Przepraszam, nie mogę przyjść w środę na zajęcia. Czy mogę przyjść w czwartek z drugą grupą?\nLektor kursu: W czwartek grupa jest pełna. Proszę zrobić zadania z platformy, a nagranie lekcji wyślę pani mailem.\nStudentka: Świetnie, dziękuję.\n\nStudentka: Przepraszam, nie mogę przyjść w środę na zajęcia. Czy mogę przyjść w czwartek z drugą grupą?\nLektor kursu: W czwartek grupa jest pełna. Proszę zrobić zadania z platformy, a nagranie lekcji wyślę pani mailem.\nStudentka: Świetnie, dziękuję.\n\nLektor: Dialog siedem.\nKlient: Poproszę żurek i pierogi ruskie.\nKelnerka: Niestety żurek się skończył. Polecam dzisiaj zupę grzybową.\nKlient: Grzybów nie jem. To wezmę same pierogi, ale podwójną porcję.\n\nKlient: Poproszę żurek i pierogi ruskie.\nKelnerka: Niestety żurek się skończył. Polecam dzisiaj zupę grzybową.\nKlient: Grzybów nie jem. To wezmę same pierogi, ale podwójną porcję.",
+          "example": {
+            "stem": "Kobieta i mężczyzna pójdą na basen",
+            "options": [
+              "w sobotę.",
+              "w niedzielę rano.",
+              "w niedzielę po południu."
+            ],
+            "answer": "c"
+          },
+          "items": [
+            {
+              "id": "rs2-1",
+              "stem": "Klientka",
+              "options": [
+                "przyjdzie innego dnia.",
+                "musi przynieść dokument.",
+                "złoży wniosek przez internet."
+              ],
+              "answer": "b",
+              "explain": "Urzędnik nie przyjmie wniosku bez umowy najmu, a umowa jest w samochodzie — klientka musi ją przynieść."
+            },
+            {
+              "id": "rs2-2",
+              "stem": "Tata",
+              "options": [
+                "nie zgadza się na wyjazd.",
+                "pojedzie razem z synem.",
+                "pozwala synowi pojechać."
+              ],
+              "answer": "c",
+              "explain": "Tata mówi „dobrze”, prosi tylko o telefon — pozwala jechać. O burzy wspomina, ale nie zabrania."
+            },
+            {
+              "id": "rs2-3",
+              "stem": "Farmaceutka poleca pacjentowi",
+              "options": [
+                "tabletki do ssania.",
+                "wizytę u lekarza od razu.",
+                "syrop."
+              ],
+              "answer": "a",
+              "explain": "Pacjent nie ma gorączki, więc wystarczą tabletki. Lekarz — dopiero jeśli nie przejdzie za trzy dni."
+            },
+            {
+              "id": "rs2-4",
+              "stem": "Kolega",
+              "options": [
+                "zdał cały egzamin.",
+                "nie zdał teorii.",
+                "nie zdał części praktycznej."
+              ],
+              "answer": "c",
+              "explain": "Teorię zdał, a na placu, czyli w części praktycznej, przewrócił pachołek i ma poprawkę."
+            },
+            {
+              "id": "rs2-5",
+              "stem": "Sąsiad",
+              "options": [
+                "zadzwoni po hydraulika.",
+                "sprawdzi swoją pralkę.",
+                "naprawi sufit sąsiadki."
+              ],
+              "answer": "b",
+              "explain": "Sąsiad mówi, że zajrzy za pralkę. Po hydraulika ewentualnie zadzwoni sąsiadka."
+            },
+            {
+              "id": "rs2-6",
+              "stem": "Studentka",
+              "options": [
+                "przyjdzie na zajęcia w czwartek.",
+                "nadrobi lekcję samodzielnie.",
+                "zmieni grupę na stałe."
+              ],
+              "answer": "b",
+              "explain": "Grupa w czwartek jest pełna, więc studentka zrobi zadania i obejrzy nagranie sama."
+            },
+            {
+              "id": "rs2-7",
+              "stem": "Klient zamówi",
+              "options": [
+                "tylko pierogi.",
+                "żurek i pierogi.",
+                "zupę grzybową."
+              ],
+              "answer": "a",
+              "explain": "Żurku już nie ma, a grzybów klient nie je — zamawia tylko pierogi, podwójną porcję."
+            }
+          ]
+        },
+        {
+          "id": "rs3",
+          "title": "Zadanie 3",
+          "layout": "true-false",
+          "points_per_item": 1,
+          "instruction": "Proszę wysłuchać wywiadu z lektorką języka polskiego i zaznaczyć: TAK – jeśli zdanie jest zgodne z nagraniem, NIE – jeśli nie jest zgodne. Nagranie usłyszysz dwa razy.",
+          "audio": {
+            "src": "/audio/pl-b1-group-egzamin/b1-sluchanie-3.mp3",
+            "max_plays": 2
+          },
+          "transcript": "Lektor: Zadanie trzecie. Usłyszysz wywiad z lektorką języka polskiego. Zaznacz TAK, jeśli zdanie jest zgodne z nagraniem, albo NIE, jeśli nie jest zgodne. Przykład: Agata Wrona uczy Polaków języka angielskiego. Odpowiedź: NIE.\n\nLektor: Wywiad.\nDziennikarz: Pani Agato, od jak dawna uczy pani polskiego jako języka obcego?\nAgata Wrona: Od dziewięciu lat. Wcześniej uczyłam angielskiego w liceum, ale zawsze bardziej ciekawiło mnie, jak cudzoziemcy patrzą na mój własny język.\nDziennikarz: Kim są pani uczniowie?\nAgata Wrona: Najczęściej to dorośli, którzy przyjechali tu do pracy: kierowcy, pielęgniarki, informatycy. Wiele osób myśli, że najwięcej jest studentów. U mnie studenci to może jedna piąta grupy.\nDziennikarz: Co jest dla nich najtrudniejsze?\nAgata Wrona: Mówi się, że przypadki. A ja widzę, że przypadki z czasem wchodzą do głowy. Gorzej jest z wymową, szczególnie z dźwiękami takimi jak w słowie „szczęście”. Ćwiczymy je na każdych zajęciach, nawet kiedy grupa narzeka.\nDziennikarz: Czy osobom z Ukrainy jest łatwiej?\nAgata Wrona: Na początku tak, bo wiele słów brzmi podobnie. Ale właśnie te podobne słowa bywają pułapką. Ktoś mówi „szukam dywanu”, a myśli o kanapie. Takie pomyłki zdarzają się nawet na wysokim poziomie.\nDziennikarz: Jak najlepiej przygotować się do egzaminu B jeden?\nAgata Wrona: Przede wszystkim rozmawiać. Ćwiczenia z podręcznika są ważne, ale na egzaminie ustnym liczy się odwaga. Zachęcam też, żeby rozwiązać przynajmniej dwa pełne testy próbne w domu, z zegarkiem w ręku.\nDziennikarz: A gdyby miała pani dać jedną radę na sam dzień egzaminu?\nAgata Wrona: Wyspać się. Wieczorem przed egzaminem nie uczyć się już nowych słówek, tylko odpocząć.",
+          "example": {
+            "text": "Agata Wrona uczy Polaków języka angielskiego.",
+            "answer": "NIE"
+          },
+          "items": [
+            {
+              "id": "rs3-1",
+              "text": "Większość uczniów pani Agaty to studenci.",
+              "answer": "NIE",
+              "explain": "NIE: najczęściej to dorośli, którzy przyjechali do pracy; studenci to około jedna piąta."
+            },
+            {
+              "id": "rs3-2",
+              "text": "Według pani Agaty wymowa sprawia więcej kłopotów niż przypadki.",
+              "answer": "TAK",
+              "explain": "TAK: przypadki „wchodzą do głowy”, gorzej jest z wymową."
+            },
+            {
+              "id": "rs3-3",
+              "text": "Podobieństwo słów ukraińskich i polskich może prowadzić do błędów.",
+              "answer": "TAK",
+              "explain": "TAK: podobne słowa bywają pułapką (dywan ≠ kanapa)."
+            },
+            {
+              "id": "rs3-4",
+              "text": "Pani Agata uważa, że do egzaminu ustnego wystarczy podręcznik.",
+              "answer": "NIE",
+              "explain": "NIE: ćwiczenia z podręcznika są ważne, ale liczy się rozmowa i odwaga."
+            },
+            {
+              "id": "rs3-5",
+              "text": "Wieczorem przed egzaminem lektorka radzi powtórzyć nowe słówka.",
+              "answer": "NIE",
+              "explain": "NIE: radzi nie uczyć się nowych słówek, tylko odpocząć."
+            }
+          ]
+        },
+        {
+          "id": "rs4",
+          "title": "Zadanie 4",
+          "layout": "matching",
+          "points_per_item": 1,
+          "reuse_keys": true,
+          "instruction": "Proszę wysłuchać wypowiedzi czterech osób na temat dzielenia się obowiązkami domowymi i dopasować do każdej opinii właściwą osobę. Jedna osoba może pasować do kilku opinii. Nagranie usłyszysz dwa razy.",
+          "audio": {
+            "src": "/audio/pl-b1-group-egzamin/b1-sluchanie-4.mp3",
+            "max_plays": 2
+          },
+          "transcript": "Lektor: Zadanie czwarte. Usłyszysz cztery osoby, które mówią o dzieleniu się obowiązkami domowymi. Dopasuj opinie do osób. Jedna osoba może pasować do kilku opinii. Przykład: Ta osoba mieszka z kolegami ze studiów. Odpowiedź: B, Kuba.\n\nLektor: Osoba pierwsza, Pani Teresa.\nPani Teresa: Przez trzydzieści lat sama prałam, gotowałam i sprzątałam, a mąż tylko wynosił śmieci. Dopiero na emeryturze nauczył się gotować i dzisiaj robi lepszy rosół niż ja. Szkoda, że tak późno.\n\nLektor: Osoba druga, Kuba.\nKuba: Mieszkam z trzema kolegami ze studiów. Na lodówce wisi grafik i każdy wie, kiedy sprząta łazienkę. Bez grafiku byłyby ciągłe kłótnie, sprawdziliśmy to w pierwszym semestrze.\n\nLektor: Osoba trzecia, Pan Witold.\nPan Witold: Uważam, że dzieci powinny pomagać od małego. Mój syn ma osiem lat i sam ścieli łóżko, a córka karmi kota. Kieszonkowe dostają tylko wtedy, kiedy wszystko jest zrobione.\n\nLektor: Osoba czwarta, Natalia.\nNatalia: Z partnerem pracujemy oboje po dziesięć godzin, więc raz w tygodniu przychodzi do nas pani do sprzątania. Kiedyś miałam wyrzuty sumienia, ale teraz uważam, że to najlepiej wydane pieniądze. Wolę ten czas spędzić z nim niż ze szczotką.",
+          "left_label": "Opinie",
+          "right_label": "Osoby",
+          "right": [
+            {
+              "key": "A",
+              "text": "Pani Teresa"
+            },
+            {
+              "key": "B",
+              "text": "Kuba"
+            },
+            {
+              "key": "C",
+              "text": "Pan Witold"
+            },
+            {
+              "key": "D",
+              "text": "Natalia"
+            }
+          ],
+          "example": {
+            "text": "Ta osoba mieszka z kolegami ze studiów.",
+            "answer": "B"
+          },
+          "items": [
+            {
+              "id": "rs4-1",
+              "text": "Ta osoba płaci komuś za sprzątanie.",
+              "answer": "D",
+              "explain": "Natalia: raz w tygodniu przychodzi pani do sprzątania."
+            },
+            {
+              "id": "rs4-2",
+              "text": "Ta osoba żałuje, że zmiana przyszła tak późno.",
+              "answer": "A",
+              "explain": "Pani Teresa: mąż nauczył się gotować dopiero na emeryturze — „szkoda, że tak późno”."
+            },
+            {
+              "id": "rs4-3",
+              "text": "Według tej osoby jasne zasady pomagają uniknąć konfliktów.",
+              "answer": "B",
+              "explain": "Kuba: bez grafiku byłyby ciągłe kłótnie."
+            },
+            {
+              "id": "rs4-4",
+              "text": "Ta osoba łączy obowiązki z pieniędzmi dla dzieci.",
+              "answer": "C",
+              "explain": "Pan Witold: kieszonkowe tylko wtedy, kiedy wszystko jest zrobione."
+            },
+            {
+              "id": "rs4-5",
+              "text": "Ta osoba przez długi czas zajmowała się domem sama.",
+              "answer": "A",
+              "explain": "Pani Teresa: przez trzydzieści lat sama prała, gotowała i sprzątała."
+            },
+            {
+              "id": "rs4-6",
+              "text": "Ta osoba zmieniła zdanie o swoim rozwiązaniu.",
+              "answer": "D",
+              "explain": "Natalia: kiedyś miała wyrzuty sumienia, teraz uważa to za dobrze wydane pieniądze."
+            }
+          ]
+        },
+        {
+          "id": "rs5",
+          "title": "Zadanie 5",
+          "layout": "matching",
+          "points_per_item": 0.5,
+          "instruction": "Pani Iryna jutro zdaje egzamin z języka polskiego. Jej lektor daje jej rady. Proszę wysłuchać dziesięciu wypowiedzi i do każdej dopasować właściwy obrazek. Jeden obrazek jest niepotrzebny. Każdą wypowiedź usłyszysz dwa razy.",
+          "audio": {
+            "src": "/audio/pl-b1-group-egzamin/b1-sluchanie-5.mp3",
+            "max_plays": 1,
+            "note": "Nagranie włączysz raz — każda wypowiedź jest w nim powtórzona dwa razy, jak na egzaminie."
+          },
+          "transcript": "Lektor: Zadanie piąte. Pani Iryna jutro zdaje egzamin z języka polskiego. Jej lektor daje jej rady. Do każdej wypowiedzi dopasuj właściwy obrazek. Jeden obrazek jest niepotrzebny. Każdą wypowiedź usłyszysz dwa razy. Przykład.\nLektor kursu: Przed egzaminem coś słodkiego dobrze robi na nerwy. Włóż do torebki tabliczkę, ale zjedz ją dopiero w przerwie.\n\nLektor kursu: Przed egzaminem coś słodkiego dobrze robi na nerwy. Włóż do torebki tabliczkę, ale zjedz ją dopiero w przerwie.\n\nLektor: Numer jeden.\nLektor kursu: Nastaw dwa budziki, jeden w telefonie, drugi zwykły. Lepiej wstać za wcześnie niż za późno.\n\nLektor kursu: Nastaw dwa budziki, jeden w telefonie, drugi zwykły. Lepiej wstać za wcześnie niż za późno.\n\nLektor: Numer dwa.\nLektor kursu: Pamiętaj, że bez dokumentu ze zdjęciem nie wpuszczą cię na salę. Paszport też wystarczy.\n\nLektor kursu: Pamiętaj, że bez dokumentu ze zdjęciem nie wpuszczą cię na salę. Paszport też wystarczy.\n\nLektor: Numer trzy.\nLektor kursu: Weź coś do pisania, najlepiej dwa, bo jeden może przestać pisać w połowie wypracowania.\n\nLektor kursu: Weź coś do pisania, najlepiej dwa, bo jeden może przestać pisać w połowie wypracowania.\n\nLektor: Numer cztery.\nLektor kursu: Egzamin trwa kilka godzin. Zabierz coś do picia, ale bez gazu, żeby nie przeszkadzać innym.\n\nLektor kursu: Egzamin trwa kilka godzin. Zabierz coś do picia, ale bez gazu, żeby nie przeszkadzać innym.\n\nLektor: Numer pięć.\nLektor kursu: Telefon musisz mieć zupełnie wyłączony. Wyciszony nie wystarczy, egzaminator to sprawdza.\n\nLektor kursu: Telefon musisz mieć zupełnie wyłączony. Wyciszony nie wystarczy, egzaminator to sprawdza.\n\nLektor: Numer sześć.\nLektor kursu: Na sali nie zawsze widać zegar na ścianie. Weź coś, na czym sprawdzisz godzinę, ale nie telefon.\n\nLektor kursu: Na sali nie zawsze widać zegar na ścianie. Weź coś, na czym sprawdzisz godzinę, ale nie telefon.\n\nLektor: Numer siedem.\nLektor kursu: Rano tramwaje jeżdżą objazdem. Najlepiej podjedź autobusem numer osiemnaście, staje prawie pod budynkiem.\n\nLektor kursu: Rano tramwaje jeżdżą objazdem. Najlepiej podjedź autobusem numer osiemnaście, staje prawie pod budynkiem.\n\nLektor: Numer osiem.\nLektor kursu: Jeśli czytasz w okularach, nie zapomnij ich. Teksty w części pisemnej są drukowane dość małą czcionką.\n\nLektor kursu: Jeśli czytasz w okularach, nie zapomnij ich. Teksty w części pisemnej są drukowane dość małą czcionką.\n\nLektor: Numer dziewięć.\nLektor kursu: W przerwie zjedz coś konkretnego, na przykład bułkę z serem. Na pusty żołądek trudno się skupić.\n\nLektor kursu: W przerwie zjedz coś konkretnego, na przykład bułkę z serem. Na pusty żołądek trudno się skupić.\n\nLektor: Numer dziesięć.\nLektor kursu: Mają padać deszcze, więc weź coś na głowę. Nie chcesz przecież siedzieć cztery godziny w mokrym swetrze.\n\nLektor kursu: Mają padać deszcze, więc weź coś na głowę. Nie chcesz przecież siedzieć cztery godziny w mokrym swetrze.",
+          "left_label": "Wypowiedzi",
+          "right_label": "Obrazki",
+          "right": [
+            {
+              "key": "A",
+              "text": "🍫 czekolada"
+            },
+            {
+              "key": "B",
+              "text": "🎧 słuchawki"
+            },
+            {
+              "key": "C",
+              "text": "🚌 autobus"
+            },
+            {
+              "key": "D",
+              "text": "🪪 dowód osobisty"
+            },
+            {
+              "key": "E",
+              "text": "⏰ budzik"
+            },
+            {
+              "key": "F",
+              "text": "🕰️ zegarek"
+            },
+            {
+              "key": "G",
+              "text": "👓 okulary"
+            },
+            {
+              "key": "H",
+              "text": "☂️ parasol"
+            },
+            {
+              "key": "I",
+              "text": "💧 butelka wody"
+            },
+            {
+              "key": "J",
+              "text": "🥪 kanapka"
+            },
+            {
+              "key": "K",
+              "text": "🖊️ długopis"
+            },
+            {
+              "key": "L",
+              "text": "📵 wyłączony telefon"
+            }
+          ],
+          "example": {
+            "text": "Wypowiedź 0",
+            "answer": "A"
+          },
+          "items": [
+            {
+              "id": "rs5-1",
+              "text": "Wypowiedź",
+              "answer": "E",
+              "explain": "Mowa o nastawieniu budzika."
+            },
+            {
+              "id": "rs5-2",
+              "text": "Wypowiedź",
+              "answer": "D",
+              "explain": "Dokument ze zdjęciem — dowód osobisty (albo paszport)."
+            },
+            {
+              "id": "rs5-3",
+              "text": "Wypowiedź",
+              "answer": "K",
+              "explain": "Coś do pisania, dwa na wszelki wypadek — długopis."
+            },
+            {
+              "id": "rs5-4",
+              "text": "Wypowiedź",
+              "answer": "I",
+              "explain": "Coś do picia bez gazu — butelka wody."
+            },
+            {
+              "id": "rs5-5",
+              "text": "Wypowiedź",
+              "answer": "L",
+              "explain": "Telefon ma być wyłączony, nie tylko wyciszony."
+            },
+            {
+              "id": "rs5-6",
+              "text": "Wypowiedź",
+              "answer": "F",
+              "explain": "Sprawdzanie godziny bez telefonu — zegarek."
+            },
+            {
+              "id": "rs5-7",
+              "text": "Wypowiedź",
+              "answer": "C",
+              "explain": "Rada, czym dojechać — autobus."
+            },
+            {
+              "id": "rs5-8",
+              "text": "Wypowiedź",
+              "answer": "G",
+              "explain": "Mowa o okularach do czytania."
+            },
+            {
+              "id": "rs5-9",
+              "text": "Wypowiedź",
+              "answer": "J",
+              "explain": "Bułka z serem — kanapka."
+            },
+            {
+              "id": "rs5-10",
+              "text": "Wypowiedź",
+              "answer": "H",
+              "explain": "Deszcz i mokry sweter — parasol."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rt",
+      "tab": "Czytanie",
+      "title": "Rozumienie tekstów pisanych",
+      "minutes": 45,
+      "tasks": [
+        {
+          "id": "rt1",
+          "title": "Zadanie 1",
+          "layout": "mc-passages",
+          "points_per_item": 1,
+          "instruction": "Proszę przeczytać fragmenty tekstów i zaznaczyć prawidłową odpowiedź.",
+          "example": {
+            "passage": "Biblioteka Miejska zaprasza na wieczór z poezją ukraińską i polską. Wiersze będą czytane w obu językach. Wstęp wolny, ale prosimy o wcześniejsze zgłoszenie.",
+            "stem": "Z tego tekstu wynika, że",
+            "options": [
+              "za wstęp trzeba zapłacić.",
+              "trzeba się zgłosić wcześniej.",
+              "wiersze będą tylko po polsku."
+            ],
+            "answer": "b"
+          },
+          "items": [
+            {
+              "id": "rt1-1",
+              "stem": "Z tego tekstu wynika, że",
+              "options": [
+                "warto nabrać wody przed czwartkiem.",
+                "administracja wymieni rury w mieszkaniach.",
+                "przez cały czwartek nie będzie wody."
+              ],
+              "answer": "a",
+              "explain": "Administracja prosi, żeby wcześniej przygotować zapas wody. Wody nie będzie tylko od 8 do 14.",
+              "passage": "Szanowni Mieszkańcy! W czwartek w godzinach 8–14 w budynku nie będzie wody z powodu wymiany rur. Prosimy wcześniej przygotować zapas. Administracja."
+            },
+            {
+              "id": "rt1-2",
+              "stem": "Z tego tekstu wynika, że",
+              "options": [
+                "zapisać się można tylko osobiście.",
+                "za pierwsze zajęcia nie trzeba płacić.",
+                "kurs odbywa się w weekendy."
+              ],
+              "answer": "b",
+              "explain": "„Pierwsza lekcja jest bezpłatna” — nie trzeba za nią płacić. Zapisy są telefoniczne.",
+              "passage": "Kurs polskiego dla dorosłych, poziom B1. Zajęcia we wtorki i czwartki o 18:00. Pierwsza lekcja jest bezpłatna. Liczba miejsc ograniczona — zapisy telefoniczne."
+            },
+            {
+              "id": "rt1-3",
+              "stem": "Z tego tekstu wynika, że",
+              "options": [
+                "Taras ma rozładowany telefon.",
+                "Taras jedzie do Lublina autobusem.",
+                "Taras spędzi noc u znajomej."
+              ],
+              "answer": "c",
+              "explain": "Pociąg odwołali, więc Taras przenocuje u Kasi.",
+              "passage": "Mamo, wracam dopiero jutro rano. Pociąg do Lublina odwołali z powodu burzy, przenocuję u Kasi. Nie martw się, telefon mam naładowany. Taras"
+            },
+            {
+              "id": "rt1-4",
+              "stem": "Z tego tekstu wynika, że",
+              "options": [
+                "od czerwca siłownia będzie tańsza.",
+                "karnet roczny kupiony w maju będzie w starej cenie.",
+                "w czerwcu siłownia będzie zamknięta."
+              ],
+              "answer": "b",
+              "explain": "Kto kupi karnet roczny przed końcem maja, zapłaci według starego cennika.",
+              "passage": "Siłownia „Forma” informuje: od 1 czerwca karnet miesięczny kosztuje 129 zł. Klienci, którzy kupią karnet roczny przed końcem maja, zapłacą jeszcze według starego cennika."
+            },
+            {
+              "id": "rt1-5",
+              "stem": "Z tego tekstu wynika, że",
+              "options": [
+                "Olena Kowal znalazła portfel.",
+                "portfel zginął w pociągu.",
+                "właścicielka nagrodzi osobę, która odda portfel."
+              ],
+              "answer": "c",
+              "explain": "„Uczciwego znalazcę… Nagroda!” — właścicielka da nagrodę temu, kto odda portfel.",
+              "passage": "Zgubiono czarny portfel w okolicy dworca PKP. W środku dokumenty na nazwisko Olena Kowal. Uczciwego znalazcę proszę o kontakt: 600 112 434. Nagroda!"
+            }
+          ]
+        },
+        {
+          "id": "rt2",
+          "title": "Zadanie 2",
+          "layout": "true-false",
+          "points_per_item": 1,
+          "instruction": "Proszę przeczytać tekst, a następnie zaznaczyć: TAK – gdy zdanie jest zgodne z tekstem, NIE – gdy nie jest zgodne.",
+          "passage_title": "Przewodniczka z Lublina",
+          "passage": "Kiedy trzy lata temu Daria Bondar przyjechała z Charkowa do Lublina, nie znała w mieście nikogo. W Ukrainie była nauczycielką historii, ale w Polsce przez pierwsze miesiące pracowała w piekarni na nocną zmianę. — Byłam zmęczona, ale nie chciałam siedzieć w domu i płakać — wspomina.\n\nPo pracy chodziła po Starym Mieście i czytała tablice na kamienicach. Szybko zauważyła, że historia Lublina często łączy się z historią Ukrainy. — Tu podpisano unię lubelską, tu mieszkali ukraińscy studenci i artyści. Pomyślałam, że ludzie z Ukrainy też powinni to usłyszeć — mówi Daria.\n\nNajpierw prowadziła darmowe spacery dla znajomych. Mówiła po ukraińsku, a gdy dołączali Polacy — po polsku, chociaż na początku bardzo się tego bała. Po roku zdała egzamin z polskiego na poziomie B1 i zaczęła kurs dla przewodników. Najtrudniejszy był dla niej egzamin ustny, bo musiała przez pół godziny opowiadać o zabytkach bez kartki.\n\nDziś Daria oprowadza wycieczki w trzech językach: po ukraińsku, po polsku i po angielsku. Najwięcej klientów ma latem i podczas Nocy Kultury, kiedy w mieście są tłumy. Zimą pisze przewodnik po Lublinie dla Ukraińców, który ma się ukazać w przyszłym roku.\n\n— Czasami ktoś po wycieczce mówi mi, że pierwszy raz poczuł się w Polsce jak u siebie. Dla takich chwil warto było zacząć — uśmiecha się Daria.",
+          "example": {
+            "text": "Daria przyjechała do Lublina z Charkowa.",
+            "answer": "TAK"
+          },
+          "items": [
+            {
+              "id": "rt2-1",
+              "text": "W Ukrainie Daria uczyła w szkole.",
+              "answer": "TAK",
+              "explain": "TAK: była nauczycielką historii."
+            },
+            {
+              "id": "rt2-2",
+              "text": "Pierwsza praca w Polsce dawała Darii dużo energii.",
+              "answer": "NIE",
+              "explain": "NIE: pracowała w nocy w piekarni i była zmęczona."
+            },
+            {
+              "id": "rt2-3",
+              "text": "Pomysł na wycieczki przyszedł jej podczas spacerów po mieście.",
+              "answer": "TAK",
+              "explain": "TAK: chodziła po Starym Mieście, czytała tablice i zauważyła związki z historią Ukrainy."
+            },
+            {
+              "id": "rt2-4",
+              "text": "Od początku chętnie mówiła po polsku do grup.",
+              "answer": "NIE",
+              "explain": "NIE: na początku bardzo się tego bała."
+            },
+            {
+              "id": "rt2-5",
+              "text": "Na egzaminie dla przewodników mogła korzystać z notatek.",
+              "answer": "NIE",
+              "explain": "NIE: musiała mówić pół godziny bez kartki."
+            },
+            {
+              "id": "rt2-6",
+              "text": "Zimą Daria ma więcej klientów niż latem.",
+              "answer": "NIE",
+              "explain": "NIE: najwięcej klientów ma latem i podczas Nocy Kultury."
+            },
+            {
+              "id": "rt2-7",
+              "text": "Przewodnik napisany przez Darię jest już w księgarniach.",
+              "answer": "NIE",
+              "explain": "NIE: dopiero go pisze, ma się ukazać w przyszłym roku."
+            }
+          ]
+        },
+        {
+          "id": "rt3",
+          "title": "Zadanie 3",
+          "layout": "cloze",
+          "points_per_item": 1,
+          "instruction": "Proszę przeczytać tekst i dopasować usunięte z niego fragmenty (A–I). Jeden fragment jest niepotrzebny.",
+          "passage_title": "Jak zapamiętać nowe słowa",
+          "bank": [
+            {
+              "key": "A",
+              "text": "kiedy wieszamy karteczki na przedmiotach w domu"
+            },
+            {
+              "key": "B",
+              "text": "a po tygodniu nie pamiętamy prawie nic"
+            },
+            {
+              "key": "C",
+              "text": "zamiast siedzieć nad książką dwie godziny w niedzielę"
+            },
+            {
+              "key": "D",
+              "text": "który zawsze ma najlepsze oceny"
+            },
+            {
+              "key": "E",
+              "text": "nawet jeśli robimy przy tym błędy"
+            },
+            {
+              "key": "F",
+              "text": "zanim zapomnimy je na dobre"
+            },
+            {
+              "key": "G",
+              "text": "na przykład kuchnia, praca albo zdrowie"
+            },
+            {
+              "key": "H",
+              "text": "bo wtedy mózg musi sam szukać odpowiedzi"
+            },
+            {
+              "key": "I",
+              "text": "dlatego warto zapisać całe zdanie z tym słowem"
+            }
+          ],
+          "example": {
+            "answer": "B"
+          },
+          "text": "Każdy, kto uczy się języka, zna ten problem: uczymy się listy słówek, {{ex}}. Na szczęście są sposoby, żeby to zmienić.\n\nPo pierwsze, nie uczmy się pojedynczych słów, tylko słów razem z kontekstem. Samo słowo „pociąg” niewiele nam daje, {{1}}: „Pociąg do Krakowa jest opóźniony”. Dobrze jest też grupować słowa według tematów, {{2}}.\n\nPo drugie, powtarzajmy krótko, ale często. Dziesięć minut codziennie daje więcej, {{3}}. Najlepiej wracać do słówka po jednym dniu, po trzech dniach i po tygodniu, czyli {{4}}.\n\nPo trzecie, sprawdzajmy się zamiast tylko czytać. Zakryjmy tłumaczenie i spróbujmy przypomnieć sobie słowo, {{5}}. Takie zadanie jest trudniejsze, ale efekt jest dużo lepszy.\n\nWiele osób lubi też naukę „w terenie”, {{6}}: na lodówce, na szafie czy na lustrze. Codziennie widzimy je kilka razy i uczymy się prawie bez wysiłku.\n\nNajważniejsze jednak to używać nowych słów w rozmowie, {{7}}. Słowo, którego użyliśmy kilka razy, zostaje z nami na długo.",
+          "gaps": [
+            {
+              "id": "rt3-1",
+              "n": 1,
+              "kind": "bank",
+              "answer": "I",
+              "explain": "Po „samo słowo niewiele nam daje” rada: zapisać całe zdanie — i dalej jest przykład zdania."
+            },
+            {
+              "id": "rt3-2",
+              "n": 2,
+              "kind": "bank",
+              "answer": "G",
+              "explain": "Grupowanie według tematów → przykłady tematów: kuchnia, praca, zdrowie."
+            },
+            {
+              "id": "rt3-3",
+              "n": 3,
+              "kind": "bank",
+              "answer": "C",
+              "explain": "Porównanie: dziesięć minut codziennie daje więcej niż dwie godziny w niedzielę."
+            },
+            {
+              "id": "rt3-4",
+              "n": 4,
+              "kind": "bank",
+              "answer": "F",
+              "explain": "Powtórki w odstępach — zanim zapomnimy słowo na dobre."
+            },
+            {
+              "id": "rt3-5",
+              "n": 5,
+              "kind": "bank",
+              "answer": "H",
+              "explain": "Przypominanie sobie bez tłumaczenia działa, bo mózg musi sam szukać odpowiedzi."
+            },
+            {
+              "id": "rt3-6",
+              "n": 6,
+              "kind": "bank",
+              "answer": "A",
+              "explain": "Nauka „w terenie” to karteczki na przedmiotach — dalej: na lodówce, na szafie."
+            },
+            {
+              "id": "rt3-7",
+              "n": 7,
+              "kind": "bank",
+              "answer": "E",
+              "explain": "Używać słów w rozmowie, nawet jeśli robimy błędy."
+            }
+          ]
+        },
+        {
+          "id": "rt4",
+          "title": "Zadanie 4",
+          "layout": "matching",
+          "points_per_item": 1,
+          "instruction": "Proszę połączyć tytuły z kolumny I z fragmentami tekstu z kolumny II. Jeden fragment jest niepotrzebny.",
+          "passage_title": "Burza — jak się przygotować",
+          "right": [
+            {
+              "key": "A",
+              "text": "Kiedy zbliża się burza, nie zostawiaj samochodu pod wysokim drzewem. Silny wiatr łamie gałęzie, a naprawa auta może kosztować więcej niż mandat za złe parkowanie."
+            },
+            {
+              "key": "B",
+              "text": "Zainstaluj w telefonie aplikację z ostrzeżeniami meteorologicznymi. Dzięki niej dowiesz się o nawałnicy, zanim zobaczysz chmury."
+            },
+            {
+              "key": "C",
+              "text": "Zamknij okna i zdejmij z balkonu doniczki, krzesła i suszarkę. To, co lekkie, wiatr może zrzucić komuś na głowę."
+            },
+            {
+              "key": "D",
+              "text": "Jeśli burza złapie cię w górach, jak najszybciej zejdź ze szczytu i nie chowaj się pod pojedynczym drzewem."
+            },
+            {
+              "key": "E",
+              "text": "Odłącz z prądu telewizor i komputer. Uderzenie pioruna w sieć może zniszczyć sprzęt w kilka sekund."
+            },
+            {
+              "key": "F",
+              "text": "Przygotuj latarkę, świeczki i naładowany powerbank. Po silnej burzy w domu przez kilka godzin może nie być prądu."
+            },
+            {
+              "key": "G",
+              "text": "Na rowerze przyjemnie jeździ się wiosną, kiedy jest ciepło, ale jeszcze nie upalnie."
+            },
+            {
+              "key": "H",
+              "text": "Jeśli jesteś nad wodą, natychmiast wyjdź z jeziora lub z basenu. Woda dobrze przewodzi prąd."
+            },
+            {
+              "key": "I",
+              "text": "Po burzy sprawdź, czy z drzew nie zwisają złamane gałęzie, i omijaj leżące na ziemi przewody."
+            }
+          ],
+          "example": {
+            "text": "Śledź prognozy",
+            "answer": "B"
+          },
+          "items": [
+            {
+              "id": "rt4-1",
+              "text": "Zabezpiecz balkon",
+              "answer": "C",
+              "explain": "Fragment mówi o zdejmowaniu z balkonu doniczek i krzeseł."
+            },
+            {
+              "id": "rt4-2",
+              "text": "Chroń sprzęt elektroniczny",
+              "answer": "E",
+              "explain": "Odłączenie telewizora i komputera z prądu."
+            },
+            {
+              "id": "rt4-3",
+              "text": "Bądź gotowy na brak prądu",
+              "answer": "F",
+              "explain": "Latarka, świeczki, powerbank — na wypadek braku prądu."
+            },
+            {
+              "id": "rt4-4",
+              "text": "Uważaj, gdzie parkujesz",
+              "answer": "A",
+              "explain": "Nie zostawiać samochodu pod drzewem."
+            },
+            {
+              "id": "rt4-5",
+              "text": "Uciekaj z wody",
+              "answer": "H",
+              "explain": "Wyjść z jeziora lub basenu."
+            },
+            {
+              "id": "rt4-6",
+              "text": "Nie zostawaj na szczycie",
+              "answer": "D",
+              "explain": "Zejść ze szczytu w górach."
+            },
+            {
+              "id": "rt4-7",
+              "text": "Rozejrzyj się, kiedy burza minie",
+              "answer": "I",
+              "explain": "Po burzy sprawdzić gałęzie i przewody."
+            }
+          ]
+        },
+        {
+          "id": "rt5",
+          "title": "Zadanie 5",
+          "layout": "cloze",
+          "points_per_item": 0.5,
+          "instruction": "Proszę wybrać najlepszą spośród możliwości podanych w nawiasach.",
+          "passage_title": "Noc Muzeów",
+          "example": {
+            "options": [
+              "roku",
+              "tygodnia",
+              "dnia"
+            ],
+            "answer": "roku"
+          },
+          "text": "Noc Muzeów to wydarzenie, które raz w {{ex}} zmienia polskie miasta. W jedną majową sobotę muzea, galerie i zabytki są {{1}} do późnej nocy, a wstęp jest zwykle bezpłatny. Przed najpopularniejszymi miejscami {{2}} się długie kolejki, ale mało kto narzeka. Wiele instytucji przygotowuje specjalny {{3}}: koncerty, pokazy i zajęcia dla dzieci. Można też {{4}} miejsca, do których na co dzień nikt nie wchodzi, na przykład piwnice ratusza czy dawne {{5}} fabryk. Ludzie chodzą od muzeum do muzeum, a autobusy {{6}} częściej niż zwykle. Dla wielu osób to jedyna {{7}}, żeby w jedną noc zobaczyć kilka wystaw. Muzealnicy mówią, że po Nocy Muzeów więcej ludzi {{8}} do nich także w zwykłe dni.",
+          "gaps": [
+            {
+              "id": "rt5-1",
+              "n": 1,
+              "kind": "options",
+              "options": [
+                "otwarte",
+                "zamknięte",
+                "zajęte"
+              ],
+              "answer": "otwarte",
+              "explain": "Muzea są czynne do późna: „otwarte”."
+            },
+            {
+              "id": "rt5-2",
+              "n": 2,
+              "kind": "options",
+              "options": [
+                "tworzą",
+                "robią",
+                "dzieją"
+              ],
+              "answer": "tworzą",
+              "explain": "Kolokacja: kolejki się tworzą."
+            },
+            {
+              "id": "rt5-3",
+              "n": 3,
+              "kind": "options",
+              "options": [
+                "program",
+                "rozkład",
+                "plan lekcji"
+              ],
+              "answer": "program",
+              "explain": "Koncerty i pokazy to program wydarzenia."
+            },
+            {
+              "id": "rt5-4",
+              "n": 4,
+              "kind": "options",
+              "options": [
+                "zwiedzić",
+                "zwiedzać się",
+                "odwiedzić się"
+              ],
+              "answer": "zwiedzić",
+              "explain": "Zwiedzić miejsce — czasownik bez „się”, dokonany po „można”."
+            },
+            {
+              "id": "rt5-5",
+              "n": 5,
+              "kind": "options",
+              "options": [
+                "hale",
+                "sale gimnastyczne",
+                "kasy"
+              ],
+              "answer": "hale",
+              "explain": "W fabryce są hale produkcyjne."
+            },
+            {
+              "id": "rt5-6",
+              "n": 6,
+              "kind": "options",
+              "options": [
+                "kursują",
+                "chodzą pieszo",
+                "przejeżdżają się"
+              ],
+              "answer": "kursują",
+              "explain": "Autobusy kursują — jeżdżą regularnie."
+            },
+            {
+              "id": "rt5-7",
+              "n": 7,
+              "kind": "options",
+              "options": [
+                "okazja",
+                "sprawa",
+                "przyczyna"
+              ],
+              "answer": "okazja",
+              "explain": "„Jedyna okazja, żeby…” — możliwość."
+            },
+            {
+              "id": "rt5-8",
+              "n": 8,
+              "kind": "options",
+              "options": [
+                "przychodzi",
+                "przychodzą",
+                "przychodzimy"
+              ],
+              "answer": "przychodzi",
+              "explain": "„Więcej ludzi” łączy się z czasownikiem w 3. osobie liczby pojedynczej: przychodzi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pg",
+      "tab": "Gramatyka",
+      "title": "Poprawność gramatyczna",
+      "minutes": 45,
+      "tasks": [
+        {
+          "id": "pg1",
+          "title": "Zadanie 1",
+          "topic": "odmiana rzeczowników, przymiotników i zaimków",
+          "layout": "cloze",
+          "points_per_item": 0.5,
+          "instruction": "Proszę wybrać poprawne formy wyrazów podanych w nawiasach.",
+          "passage_title": "Koleżanka z kursu",
+          "example": {
+            "options": [
+              "kurs",
+              "kursie",
+              "kursu"
+            ],
+            "answer": "kursie"
+          },
+          "text": "Na {{ex}} polskiego poznałam Marię. Maria przyjechała do Polski z {{1}} pięć lat temu. Pracuje jako pielęgniarka w {{2}} szpitalu. Mieszka z mężem i {{3}} w Lublinie. Często opowiada nam o swoich {{4}}, które już chodzą do polskiej szkoły. W wolnym czasie Maria interesuje się {{5}} i chodzi na koncerty. Zawsze pomaga {{6}} kolegom z grupy, kiedy czegoś nie rozumieją. Nie ma {{7}} problemu, którego nie umiałaby rozwiązać. Ostatnio dała {{8}} swoją książkę kucharską. Wczoraj długo rozmawiałyśmy o {{9}} egzaminie. Po kursie pójdziemy razem na kawę z {{10}} koleżankami.",
+          "gaps": [
+            {
+              "id": "pg1-1",
+              "n": 1,
+              "kind": "options",
+              "options": [
+                "Mołdawia",
+                "Mołdawii",
+                "Mołdawią"
+              ],
+              "answer": "Mołdawii",
+              "explain": "Po „z” (skąd?) — dopełniacz: z Mołdawii."
+            },
+            {
+              "id": "pg1-2",
+              "n": 2,
+              "kind": "options",
+              "options": [
+                "dużym",
+                "duży",
+                "dużego"
+              ],
+              "answer": "dużym",
+              "explain": "„W” + miejscownik: w dużym szpitalu."
+            },
+            {
+              "id": "pg1-3",
+              "n": 3,
+              "kind": "options",
+              "options": [
+                "dwoje dzieci",
+                "dwojgiem dzieci",
+                "dwojga dzieci"
+              ],
+              "answer": "dwojgiem dzieci",
+              "explain": "„Z” (z kim?) — narzędnik liczebnika zbiorowego: z dwojgiem dzieci."
+            },
+            {
+              "id": "pg1-4",
+              "n": 4,
+              "kind": "options",
+              "options": [
+                "dzieciach",
+                "dziećmi",
+                "dzieci"
+              ],
+              "answer": "dzieciach",
+              "explain": "„Opowiadać o” + miejscownik: o dzieciach."
+            },
+            {
+              "id": "pg1-5",
+              "n": 5,
+              "kind": "options",
+              "options": [
+                "muzyka",
+                "muzyki",
+                "muzyką"
+              ],
+              "answer": "muzyką",
+              "explain": "„Interesować się” + narzędnik: muzyką."
+            },
+            {
+              "id": "pg1-6",
+              "n": 6,
+              "kind": "options",
+              "options": [
+                "innym",
+                "innych",
+                "inni"
+              ],
+              "answer": "innym",
+              "explain": "„Pomagać komu?” — celownik lm: innym kolegom."
+            },
+            {
+              "id": "pg1-7",
+              "n": 7,
+              "kind": "options",
+              "options": [
+                "takiego",
+                "taki",
+                "takiemu"
+              ],
+              "answer": "takiego",
+              "explain": "Po przeczeniu „nie ma” — dopełniacz: takiego problemu."
+            },
+            {
+              "id": "pg1-8",
+              "n": 8,
+              "kind": "options",
+              "options": [
+                "mi",
+                "mną",
+                "ja"
+              ],
+              "answer": "mi",
+              "explain": "„Dać komu?” — celownik, forma krótka: dała mi."
+            },
+            {
+              "id": "pg1-9",
+              "n": 9,
+              "kind": "options",
+              "options": [
+                "następny",
+                "następnym",
+                "następnego"
+              ],
+              "answer": "następnym",
+              "explain": "„Rozmawiać o” + miejscownik: o następnym egzaminie."
+            },
+            {
+              "id": "pg1-10",
+              "n": 10,
+              "kind": "options",
+              "options": [
+                "naszymi",
+                "nasze",
+                "naszych"
+              ],
+              "answer": "naszymi",
+              "explain": "„Z kim?” — narzędnik lm: z naszymi koleżankami."
+            }
+          ]
+        },
+        {
+          "id": "pg2",
+          "title": "Zadanie 2",
+          "topic": "spójniki",
+          "layout": "cloze",
+          "points_per_item": 0.5,
+          "instruction": "Proszę uzupełnić tekst wyrazami z ramki. Jeden wyraz jest niepotrzebny.",
+          "bank_words": [
+            "że",
+            "albo",
+            "dopóki",
+            "chociaż",
+            "dlatego",
+            "jak tylko",
+            "żeby"
+          ],
+          "example": {
+            "answer": "że"
+          },
+          "text": "Taras myślał, {{ex}} egzamin będzie łatwy. {{1}} uczył się od roku, pierwszy test próbny poszedł mu słabo. Lektorka powiedziała, {{2}} codziennie czytał krótkie teksty po polsku. Postanowił nie wychodzić wieczorem z kolegami, {{3}} nie skończy wszystkich ćwiczeń. Teraz {{4}} wróci z pracy i zje kolację, od razu siada do książek. Ma coraz lepsze wyniki, {{5}} jest spokojniejszy.",
+          "gaps": [
+            {
+              "id": "pg2-1",
+              "n": 1,
+              "kind": "bank",
+              "answer": "chociaż",
+              "explain": "Rok nauki, a wynik słaby — przeciwieństwo: chociaż."
+            },
+            {
+              "id": "pg2-2",
+              "n": 2,
+              "kind": "bank",
+              "answer": "żeby",
+              "explain": "Rada / polecenie po „powiedziała” — żeby czytał."
+            },
+            {
+              "id": "pg2-3",
+              "n": 3,
+              "kind": "bank",
+              "answer": "dopóki",
+              "explain": "„Nie wychodzić, dopóki nie skończy” — do momentu, aż skończy."
+            },
+            {
+              "id": "pg2-4",
+              "n": 4,
+              "kind": "bank",
+              "answer": "jak tylko",
+              "explain": "Natychmiast po powrocie i kolacji — jak tylko wróci."
+            },
+            {
+              "id": "pg2-5",
+              "n": 5,
+              "kind": "bank",
+              "answer": "dlatego",
+              "explain": "Lepsze wyniki → skutek: dlatego jest spokojniejszy."
+            }
+          ]
+        },
+        {
+          "id": "pg3",
+          "title": "Zadanie 3",
+          "topic": "stopniowanie przymiotników i przysłówków",
+          "layout": "cloze",
+          "points_per_item": 0.5,
+          "instruction": "Proszę wybrać poprawne formy wyrazów podanych w nawiasach.",
+          "passage_title": "Lublin czy Warszawa?",
+          "example": {
+            "options": [
+              "mniejszy",
+              "najmniejszy",
+              "mały"
+            ],
+            "answer": "mniejszy"
+          },
+          "text": "Lublin jest {{ex}} od Warszawy, ale wcale nie jest nudny. Mieszkania są tu {{1}} niż w stolicy, więc łatwiej coś wynająć. Do pracy jeżdżę {{2}} niż mój brat w Warszawie, bo nie ma takich korków. Stare Miasto to moim zdaniem {{3}} miejsce w całym mieście. Latem bywa tu {{4}} niż nad morzem. Ale dla mnie {{5}} jest to, że mam tu przyjaciół.",
+          "gaps": [
+            {
+              "id": "pg3-1",
+              "n": 1,
+              "kind": "options",
+              "options": [
+                "tańsze",
+                "najtańsze",
+                "taniej"
+              ],
+              "answer": "tańsze",
+              "explain": "Porównanie dwóch miast: stopień wyższy przymiotnika (mieszkania są tańsze)."
+            },
+            {
+              "id": "pg3-2",
+              "n": 2,
+              "kind": "options",
+              "options": [
+                "krócej",
+                "krótszy",
+                "najkrócej"
+              ],
+              "answer": "krócej",
+              "explain": "„Jeżdżę jak długo?” — przysłówek w stopniu wyższym: krócej."
+            },
+            {
+              "id": "pg3-3",
+              "n": 3,
+              "kind": "options",
+              "options": [
+                "najładniejsze",
+                "ładniejsze",
+                "najładniej"
+              ],
+              "answer": "najładniejsze",
+              "explain": "„W całym mieście” — stopień najwyższy przymiotnika: najładniejsze miejsce."
+            },
+            {
+              "id": "pg3-4",
+              "n": 4,
+              "kind": "options",
+              "options": [
+                "gorętsze",
+                "goręcej",
+                "najgoręcej"
+              ],
+              "answer": "goręcej",
+              "explain": "„Bywa tu (jak?)” — przysłówek: goręcej niż nad morzem."
+            },
+            {
+              "id": "pg3-5",
+              "n": 5,
+              "kind": "options",
+              "options": [
+                "najważniejsze",
+                "ważniej",
+                "ważny"
+              ],
+              "answer": "najważniejsze",
+              "explain": "„Dla mnie najważniejsze jest to, że…” — stopień najwyższy, rodzaj nijaki."
+            }
+          ]
+        },
+        {
+          "id": "pg4",
+          "title": "Zadanie 4",
+          "topic": "czas przeszły",
+          "layout": "cloze",
+          "points_per_item": 0.5,
+          "instruction": "Proszę wpisać poprawne formy wyrazów podanych w nawiasach (czas przeszły).",
+          "example": {
+            "answer": "pojechaliśmy"
+          },
+          "text": "W niedzielę {{ex}} (pojechać – my) na mecz. Rano {{1}} (świecić) słońce, ale po południu {{2}} (zrobić się) zimno. W przerwie nagle {{3}} (zacząć) padać deszcz. Moja żona {{4}} (chcieć) wracać do domu, ale dzieci {{5}} (nie zgodzić się). W drugiej połowie nasza drużyna {{6}} (strzelić) dwa gole. Kibice {{7}} (śpiewać) do samego końca. Ja {{8}} (zmoknąć – mężczyzna) do suchej nitki. Po meczu wszyscy {{9}} (pójść) na gorącą herbatę. Nikt nie {{10}} (żałować), że zostaliśmy.",
+          "gaps": [
+            {
+              "id": "pg4-1",
+              "n": 1,
+              "kind": "input",
+              "answer": "świeciło",
+              "accept": [
+                "świeciło"
+              ],
+              "explain": "„Słońce” — rodzaj nijaki: świeciło."
+            },
+            {
+              "id": "pg4-2",
+              "n": 2,
+              "kind": "input",
+              "answer": "zrobiło się",
+              "accept": [
+                "zrobiło się"
+              ],
+              "explain": "Konstrukcja bezosobowa: zrobiło się zimno (rodzaj nijaki)."
+            },
+            {
+              "id": "pg4-3",
+              "n": 3,
+              "kind": "input",
+              "answer": "zaczął",
+              "accept": [
+                "zaczął"
+              ],
+              "explain": "„Deszcz” — rodzaj męski: zaczął."
+            },
+            {
+              "id": "pg4-4",
+              "n": 4,
+              "kind": "input",
+              "answer": "chciała",
+              "accept": [
+                "chciała"
+              ],
+              "explain": "„Żona” — rodzaj żeński: chciała."
+            },
+            {
+              "id": "pg4-5",
+              "n": 5,
+              "kind": "input",
+              "answer": "nie zgodziły się",
+              "accept": [
+                "nie zgodziły się",
+                "się nie zgodziły"
+              ],
+              "explain": "„Dzieci” — forma niemęskoosobowa: nie zgodziły się."
+            },
+            {
+              "id": "pg4-6",
+              "n": 6,
+              "kind": "input",
+              "answer": "strzeliła",
+              "accept": [
+                "strzeliła"
+              ],
+              "explain": "„Drużyna” — rodzaj żeński: strzeliła."
+            },
+            {
+              "id": "pg4-7",
+              "n": 7,
+              "kind": "input",
+              "answer": "śpiewali",
+              "accept": [
+                "śpiewali"
+              ],
+              "explain": "„Kibice” — męskoosobowe: śpiewali."
+            },
+            {
+              "id": "pg4-8",
+              "n": 8,
+              "kind": "input",
+              "answer": "zmokłem",
+              "accept": [
+                "zmokłem"
+              ],
+              "explain": "Ja, mężczyzna: zmokłem (bez -ną-)."
+            },
+            {
+              "id": "pg4-9",
+              "n": 9,
+              "kind": "input",
+              "answer": "poszli",
+              "accept": [
+                "poszli",
+                "poszliśmy"
+              ],
+              "explain": "„Wszyscy” — męskoosobowe: poszli (jeśli mówiący liczy siebie — poszliśmy)."
+            },
+            {
+              "id": "pg4-10",
+              "n": 10,
+              "kind": "input",
+              "answer": "żałował",
+              "accept": [
+                "żałował"
+              ],
+              "explain": "„Nikt” łączy się z czasownikiem w rodzaju męskim lp: nikt nie żałował."
+            }
+          ]
+        },
+        {
+          "id": "pg5",
+          "title": "Zadanie 5",
+          "topic": "pytania",
+          "layout": "questions",
+          "points_per_item": 0.5,
+          "instruction": "Proszę zapytać o podkreśloną część zdania.",
+          "example": {
+            "sentence": "Jadę do pracy __tramwajem__.",
+            "answer": "Czym",
+            "after": "jedziesz do pracy?",
+            "reply": "Tramwajem."
+          },
+          "items": [
+            {
+              "id": "pg5-1",
+              "sentence": "Ten parasol należy __do Oleny__.",
+              "after": "należy ten parasol?",
+              "reply": "Do Oleny.",
+              "accept": [
+                "Do kogo"
+              ],
+              "explain": "Pytamy o osobę po „do”: do kogo."
+            },
+            {
+              "id": "pg5-2",
+              "sentence": "Mecz zaczyna się __o osiemnastej__.",
+              "after": "zaczyna się mecz?",
+              "reply": "O osiemnastej.",
+              "accept": [
+                "O której",
+                "O której godzinie",
+                "Kiedy"
+              ],
+              "explain": "O godzinę pytamy „o której”."
+            },
+            {
+              "id": "pg5-3",
+              "sentence": "Taras martwi się __egzaminem__.",
+              "after": "martwi się Taras?",
+              "reply": "Egzaminem.",
+              "accept": [
+                "Czym"
+              ],
+              "explain": "„Martwić się czym?” — narzędnik: czym."
+            },
+            {
+              "id": "pg5-4",
+              "sentence": "Kupiłam __niebieską__ kurtkę.",
+              "after": "kurtkę kupiłaś?",
+              "reply": "Niebieską.",
+              "accept": [
+                "Jaką"
+              ],
+              "explain": "O cechę pytamy „jaką” (biernik, rodzaj żeński)."
+            },
+            {
+              "id": "pg5-5",
+              "sentence": "Mieszkam w Polsce __od trzech lat__.",
+              "after": "mieszkasz w Polsce?",
+              "reply": "Od trzech lat.",
+              "accept": [
+                "Od kiedy",
+                "Jak długo",
+                "Od jak dawna"
+              ],
+              "explain": "O czas trwania pytamy „od kiedy / jak długo”."
+            }
+          ]
+        },
+        {
+          "id": "pg6",
+          "title": "Zadanie 6",
+          "topic": "przekształcenia zdań",
+          "layout": "transform",
+          "points_per_item": 1,
+          "instruction": "Proszę użyć wyrazu w nawiasie i przekształcić zdanie tak, by miało ten sam sens.",
+          "example": {
+            "sentence": "Mam na imię Taras.",
+            "keyword": "nazywam",
+            "answer": "Nazywam się Taras."
+          },
+          "items": [
+            {
+              "id": "pg6-1",
+              "sentence": "Wczoraj padało, więc zostaliśmy w domu.",
+              "keyword": "powodu",
+              "model": "Z powodu deszczu zostaliśmy w domu.",
+              "accept": [
+                "Z powodu deszczu zostaliśmy w domu.",
+                "Wczoraj z powodu deszczu zostaliśmy w domu.",
+                "Z powodu deszczu wczoraj zostaliśmy w domu.",
+                "Zostaliśmy w domu z powodu deszczu.",
+                "Wczoraj zostaliśmy w domu z powodu deszczu."
+              ],
+              "explain": "„Z powodu” + dopełniacz: z powodu deszczu."
+            },
+            {
+              "id": "pg6-2",
+              "sentence": "Kiedy czytam, słucham muzyki.",
+              "keyword": "czytając",
+              "model": "Czytając, słucham muzyki.",
+              "accept": [
+                "Czytając, słucham muzyki.",
+                "Czytając słucham muzyki.",
+                "Słucham muzyki, czytając.",
+                "Słucham muzyki czytając."
+              ],
+              "explain": "Imiesłów na -ąc: ta sama osoba robi dwie rzeczy jednocześnie."
+            },
+            {
+              "id": "pg6-3",
+              "sentence": "Musisz koniecznie zobaczyć ten film.",
+              "keyword": "warto",
+              "model": "Warto zobaczyć ten film.",
+              "accept": [
+                "Warto zobaczyć ten film.",
+                "Ten film warto zobaczyć.",
+                "Warto obejrzeć ten film.",
+                "Ten film warto obejrzeć."
+              ],
+              "explain": "„Warto” + bezokolicznik — konstrukcja bezosobowa."
+            },
+            {
+              "id": "pg6-4",
+              "sentence": "Ola jest wyższa od Kasi.",
+              "keyword": "niższa",
+              "model": "Kasia jest niższa od Oli.",
+              "accept": [
+                "Kasia jest niższa od Oli.",
+                "Kasia jest niższa niż Ola."
+              ],
+              "explain": "Odwracamy porównanie: Kasia jest niższa od Oli / niż Ola."
+            },
+            {
+              "id": "pg6-5",
+              "sentence": "Niech pan zamknie okno.",
+              "keyword": "proszę",
+              "model": "Proszę zamknąć okno.",
+              "accept": [
+                "Proszę zamknąć okno.",
+                "Proszę zamknąć to okno."
+              ],
+              "explain": "„Proszę” + bezokolicznik — grzeczne polecenie."
+            }
+          ]
+        },
+        {
+          "id": "pg7",
+          "title": "Zadanie 7",
+          "topic": "aspekt i tryby",
+          "layout": "cloze",
+          "points_per_item": 0.5,
+          "instruction": "Proszę wybrać poprawną formę wyrazów podanych w nawiasach.",
+          "example": {
+            "options": [
+              "zrobiłaś",
+              "zrób",
+              "robić"
+            ],
+            "answer": "zrób"
+          },
+          "text": "– Olenko, {{ex}} mi przysługę i kup chleb. – Dobrze, ale nie {{1}}, że wieczorem przychodzą goście. – Pamiętam. Wczoraj przez cały dzień {{2}} mieszkanie i jestem zmęczony. – A {{3}} już zakupy na kolację? – Jeszcze nie. Gdybym miał czas, {{4}} je rano. – To ja je zrobię. Co {{5}} na deser? – Może sernik? Kiedy byłem mały, babcia {{6}} go co niedzielę. – Świetnie. Tylko nie {{7}} się, jeśli nie wyjdzie. – Spokojnie. Jutro rano {{8}} do babci po przepis. A teraz {{9}} herbaty, bo jest zimno. – Chętnie. {{10}} mi ten kubek z półki?",
+          "gaps": [
+            {
+              "id": "pg7-1",
+              "n": 1,
+              "kind": "options",
+              "options": [
+                "zapomnij",
+                "zapominaj",
+                "zapomniałeś"
+              ],
+              "answer": "zapominaj",
+              "explain": "Zaprzeczony tryb rozkazujący — aspekt niedokonany: nie zapominaj."
+            },
+            {
+              "id": "pg7-2",
+              "n": 2,
+              "kind": "options",
+              "options": [
+                "sprzątałem",
+                "posprzątałem",
+                "posprzątam"
+              ],
+              "answer": "sprzątałem",
+              "explain": "„Przez cały dzień” — proces, czynność trwająca: niedokonany."
+            },
+            {
+              "id": "pg7-3",
+              "n": 3,
+              "kind": "options",
+              "options": [
+                "zrobiłeś",
+                "robiłeś",
+                "zrobisz"
+              ],
+              "answer": "zrobiłeś",
+              "explain": "„Już” + rezultat — aspekt dokonany: zrobiłeś."
+            },
+            {
+              "id": "pg7-4",
+              "n": 4,
+              "kind": "options",
+              "options": [
+                "zrobiłbym",
+                "zrobię",
+                "robiłem"
+              ],
+              "answer": "zrobiłbym",
+              "explain": "Zdanie warunkowe z „gdybym” — tryb przypuszczający: zrobiłbym."
+            },
+            {
+              "id": "pg7-5",
+              "n": 5,
+              "kind": "options",
+              "options": [
+                "upieczemy",
+                "piekliśmy",
+                "upiekliby"
+              ],
+              "answer": "upieczemy",
+              "explain": "Plan na przyszłość, jeden rezultat — przyszły dokonany: upieczemy."
+            },
+            {
+              "id": "pg7-6",
+              "n": 6,
+              "kind": "options",
+              "options": [
+                "piekła",
+                "upiekła",
+                "upiecze"
+              ],
+              "answer": "piekła",
+              "explain": "„Co niedzielę” — czynność powtarzana w przeszłości: niedokonany."
+            },
+            {
+              "id": "pg7-7",
+              "n": 7,
+              "kind": "options",
+              "options": [
+                "martw",
+                "zmartw",
+                "martwisz"
+              ],
+              "answer": "martw",
+              "explain": "Zaprzeczony rozkaz — niedokonany: nie martw się."
+            },
+            {
+              "id": "pg7-8",
+              "n": 8,
+              "kind": "options",
+              "options": [
+                "zadzwonię",
+                "dzwonię",
+                "zadzwoniłem"
+              ],
+              "answer": "zadzwonię",
+              "explain": "„Jutro rano” + jedno działanie — przyszły dokonany: zadzwonię."
+            },
+            {
+              "id": "pg7-9",
+              "n": 9,
+              "kind": "options",
+              "options": [
+                "napijmy się",
+                "pijemy się",
+                "wypili"
+              ],
+              "answer": "napijmy się",
+              "explain": "Propozycja dla nas obojga — tryb rozkazujący 1. os. lm: napijmy się."
+            },
+            {
+              "id": "pg7-10",
+              "n": 10,
+              "kind": "options",
+              "options": [
+                "Podałbyś",
+                "Podawałeś",
+                "Podaj się"
+              ],
+              "answer": "Podałbyś",
+              "explain": "Grzeczna prośba — tryb przypuszczający: Podałbyś mi…?"
+            }
+          ]
+        },
+        {
+          "id": "pg8",
+          "title": "Zadanie 8",
+          "topic": "przyimki",
+          "layout": "cloze",
+          "points_per_item": 0.5,
+          "instruction": "Proszę uzupełnić tekst wyrazami z ramki. Jeden wyraz jest niepotrzebny.",
+          "bank_words": [
+            "do",
+            "przez",
+            "dzięki",
+            "podczas",
+            "z powodu",
+            "w ciągu",
+            "bez"
+          ],
+          "example": {
+            "answer": "do"
+          },
+          "text": "W sobotę Bartek przyjechał {{ex}} Lublina. Pociąg spóźnił się pół godziny {{1}} awarii sieci. Bartek czytał książkę o historii miasta {{2}} całej podróży. Na miejscu szybko znalazł dworzec autobusowy {{3}} Tarasowi, bo kolega wysłał mu mapę. Zwiedzili całe Stare Miasto {{4}} jednego weekendu. Wieczorem szli do domu {{5}} park, bo tak było najkrócej.",
+          "gaps": [
+            {
+              "id": "pg8-1",
+              "n": 1,
+              "kind": "bank",
+              "answer": "z powodu",
+              "explain": "Przyczyna negatywna: z powodu awarii."
+            },
+            {
+              "id": "pg8-2",
+              "n": 2,
+              "kind": "bank",
+              "answer": "podczas",
+              "explain": "W czasie podróży — podczas + dopełniacz."
+            },
+            {
+              "id": "pg8-3",
+              "n": 3,
+              "kind": "bank",
+              "answer": "dzięki",
+              "explain": "Przyczyna pozytywna + celownik: dzięki Tarasowi."
+            },
+            {
+              "id": "pg8-4",
+              "n": 4,
+              "kind": "bank",
+              "answer": "w ciągu",
+              "explain": "W okresie jednego weekendu — w ciągu + dopełniacz."
+            },
+            {
+              "id": "pg8-5",
+              "n": 5,
+              "kind": "bank",
+              "answer": "przez",
+              "explain": "Droga przez coś — przez + biernik: przez park."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pi",
+      "tab": "Pisanie",
+      "title": "Wypowiedź pisemna",
+      "minutes": 75,
+      "manual": true,
+      "manual_points": 30,
+      "tasks": [
+        {
+          "id": "pi1",
+          "title": "Wypowiedź pisemna",
+          "layout": "writing",
+          "points_per_item": 0,
+          "instruction": "Proszę wybrać jeden zestaw i napisać oba teksty. Liczba słów może się różnić od podanej najwyżej o 10%. Czas: 75 minut.",
+          "choices": [
+            {
+              "id": "z1",
+              "label": "Zestaw I",
+              "intro": "SMS do sąsiada · e-mail o sporcie",
+              "parts": [
+                {
+                  "id": "z1a",
+                  "label": "Tekst krótki (35 słów)",
+                  "words": 35,
+                  "prompt": "Wyjeżdża Pan/Pani na tydzień. Proszę napisać SMS do sąsiada: poprosić, żeby podlewał kwiaty i odbierał pocztę, i napisać, gdzie zostawi Pan/Pani klucz."
+                },
+                {
+                  "id": "z1b",
+                  "label": "Tekst długi (160 słów)",
+                  "words": 160,
+                  "prompt": "Proszę napisać e-mail do kolegi lub koleżanki o sporcie, który Pan/Pani uprawia albo chciał(a)by uprawiać: od kiedy, jak często, ile to kosztuje i dlaczego warto spróbować."
+                }
+              ]
+            },
+            {
+              "id": "z2",
+              "label": "Zestaw II",
+              "intro": "ogłoszenie o kursie · opowiadanie",
+              "parts": [
+                {
+                  "id": "z2a",
+                  "label": "Tekst krótki (30 słów)",
+                  "words": 30,
+                  "prompt": "Szuka Pan/Pani osoby do wymiany językowej. Proszę napisać ogłoszenie: jaki język Pan/Pani zna, czego chce się nauczyć, kiedy ma Pan/Pani czas i jak się skontaktować."
+                },
+                {
+                  "id": "z2b",
+                  "label": "Tekst długi (170 słów)",
+                  "words": 170,
+                  "prompt": "Proszę napisać opowiadanie pod tytułem „Dzień, w którym wszystko poszło nie tak”."
+                }
+              ]
+            },
+            {
+              "id": "z3",
+              "label": "Zestaw III",
+              "intro": "reklamacja · rozprawka",
+              "parts": [
+                {
+                  "id": "z3a",
+                  "label": "Tekst krótki (40 słów)",
+                  "words": 40,
+                  "prompt": "Kupił(a) Pan/Pani przez internet buty, ale przyszedł zły rozmiar. Proszę napisać krótką reklamację do sklepu: co Pan/Pani zamówił(a), co przyszło i czego Pan/Pani oczekuje."
+                },
+                {
+                  "id": "z3b",
+                  "label": "Tekst długi (170 słów)",
+                  "words": 170,
+                  "prompt": "Proszę napisać rozprawkę na temat: „Czy obowiązki domowe powinny być dzielone po równo?”. Proszę przedstawić swoją opinię i podać argumenty."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

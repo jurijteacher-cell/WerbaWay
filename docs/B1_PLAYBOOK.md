@@ -8,7 +8,7 @@
 |---|---|
 | **«роби б1»**, «роби екзамен б1», «роби державний» | наступний **пробний державний іспит** `pl-b1-probny-{NN}` (найбільший номер у `src/content/queue-published/pl-b1-probny-*-mock.json` + 1), модуль `pl-b1-cert` |
 | «роби урок б1» | наступна **лекція** групи `pl-b1-group` з черги `STATE.md` / `CURRICULUM_GROUP_B1.md` (звичайний протокол `LESSON_PROTOCOL.md`) |
-| «пробний іспит курсу B1» | окремий іспит по матеріалу лекцій `pl-b1-group` 1–22 (пункт у `STATE.md`) — **не** «роби б1» |
+| «пробний іспит курсу B1» | готовий: `pl-b1-group-egzamin` (лекції 1–30, модуль `pl-b1-group`, `number: 31`); той самий `build_b1_exam.py`, у `oral.json` поля `module`, `moduleTitle`, `title`, `teacher_title`, `i18n_from` — **не** «роби б1» |
 
 Telc — інший формат і інша команда: `TELC_PLAYBOOK.md`.
 

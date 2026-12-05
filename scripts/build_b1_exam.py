@@ -109,8 +109,14 @@ def audio_script(lid, exam, voices):
 
 
 def frontmatter(o, title, icon, extra=""):
-    return (f"---\n{extra}title: {title}\nicon: {icon}\nlevel: B1\nnumber: {o['number']}\nmodule: pl-b1-cert\n"
-            f"moduleTitle: Державний іспит B1\ncover: {o['cover']}\n---\n")
+    return (f"---\n{extra}title: {title}\nicon: {icon}\nlevel: B1\nnumber: {o['number']}\nmodule: {o.get('module', 'pl-b1-cert')}\n"
+            f"moduleTitle: {o.get('moduleTitle', 'Державний іспит B1')}\ncover: {o['cover']}\n---\n")
+
+
+def page_title(o):
+    """Назва сторінки: державні пробні — «NN · Egzamin próbny B1 — N»; інші (іспит курсу) — з oral.json."""
+    n = o["number"]
+    return o.get("title") or f"{n:02d} · Egzamin próbny B1 — {n}"
 
 
 ROMAN = ["I", "II", "III"]
@@ -137,7 +143,7 @@ def student_page(lid, exam, o):
         oral.append(f"### Zestaw {ROMAN[i]}\n\n![{p['alt']}. Fot. {p['credit']}]({p['url']})\n\n"
                     f"1. <b>Zdjęcie.</b> {s['photo_q']}\n1. <b>Monolog.</b> {s['monolog']}\n1. <b>Dialog.</b> {s['dialog']}\n")
     parts.append("## 🗣️ Egzamin ustny\n\n" + "\n".join(oral))
-    return frontmatter(o, f"{n:02d} · Egzamin próbny B1 — {n}", "📝") + "\n" + "\n---\n\n".join(parts)
+    return frontmatter(o, page_title(o), "📝") + "\n" + "\n---\n\n".join(parts)
 
 
 def answer_row(t):
@@ -173,7 +179,7 @@ def teacher_page(lid, exam, o):
     credits = "; ".join(s["photo"]["credit"] for s in o["sets"])
     out = [
         callout("red", "🔒", f'<b>Для викладача.</b> Ключ, письмо, ролі для усної частини й транскрипти. Спроби учнів: '
-                f'/teacher/exams. Сторінка учня: <a href="/learn/{lid}">{n:02d} · Egzamin próbny B1 — {n}</a>'),
+                f'/teacher/exams. Сторінка учня: <a href="/learn/{lid}">{page_title(o)}</a>'),
         "## 🔑 Ключ (90 p.)\n\n" + "\n".join(rows) + "\n\nПрохідний поріг — 50% у кожній частині (15 з 30). "
         "Gramatyka 6: система приймає кілька варіантів; якщо відповідь не збіглася зі списком — «do sprawdzenia» і 0 p., "
         "перевірте вручну.\n",
@@ -186,13 +192,14 @@ def teacher_page(lid, exam, o):
         "Аудіо озвучене на сайті (ElevenLabs), голоси — `scripts/mock_audio/" + lid + ".voices.json`.\n\n" + "\n".join(transcripts),
         f"## 📌 Факти\n\nУсі тексти, люди, установи й ціни вигадані. Фото усної частини: {credits}.\n",
     ]
-    fm = frontmatter(o, f"Egzamin próbny B1 — {n}", "🔑", extra=f"teacherOf: {lid}\n")
+    fm = frontmatter(o, o.get("teacher_title") or f"Egzamin próbny B1 — {n}", "🔑", extra=f"teacherOf: {lid}\n")
     return fm + "\n" + "\n".join(x for x in out if x)
 
 
 def manifest(lid, o):
     n = o["number"]
-    _manifest(lid, o, {"module": "pl-b1-cert", "title": f"Egzamin próbny B1 — {n}", "template": "mock-exam B1 państwowy",
+    _manifest(lid, o, {"module": o.get("module", "pl-b1-cert"), "title": o.get("teacher_title") or f"Egzamin próbny B1 — {n}",
+                       "template": "mock-exam B1 państwowy",
                        "audio": {"status": f"generuje strona: src/content/audio/{lid}.json", "max_plays": "1/1/2/2/1"}})
 
 
@@ -217,7 +224,7 @@ def main():
     write(f"src/content/audio/{lid}.json", dump(script))
     write(f"src/content/pages/{lid}.md", student_page(lid, exam, o))
     write(f"src/content/teacher-pages/{lid}.md", teacher_page(lid, exam, o))
-    prev = f"{lid.rsplit('-', 1)[0]}-{o['number'] - 1:02d}"
+    prev = o.get("i18n_from") or f"{lid.rsplit('-', 1)[0]}-{o['number'] - 1:02d}"
     for loc in ("ru", "pl", "en"):
         src = path("src", "content", "i18n", "pages", f"{prev}.{loc}.json")
         if os.path.exists(src):

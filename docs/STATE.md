@@ -35,7 +35,7 @@
 ## 2. Черга нових лекцій (перевірити за `_manifest.json` і картою перед стартом)
 
 - **A2 `pl-a2`:** 47–87 готові (82–87 — 05.12). Далі — 88 «Egzamin A2» (2 × 60: тест 30 + усне / письмо; слухання — лише ElevenLabs або без нього). Номер брати за `docs/CURRICULUM_A2.md`.
-- **B1 `pl-b1-group`:** лекції 1–30 (26–30 — 05.12) + R1–R5 готові (R5 — 05.12) → **пробний іспит B1 курсу** (`mock-exam`, матеріал 1–30; слухання — лише з ElevenLabs). Нові лекції 31+ — лише за прогалинами реєстру тегів B1 (B1-теги реєстру без лекцій курсу лишились тільки базові `rzecz-lp-meski/zenski/nijaki` — вони пройдені на A2; далі — теми іспиту, яких ще немає: zdrowie psychiczne / stres, media — лише якщо не дублює B2 №3) і тем іспиту. Довідники — `docs/ref/czasowniki-ruchu.md`, `docs/ref/rzeczowniki-nieregularne.md`.
+- **B1 `pl-b1-group`:** лекції 1–30 + R1–R5 + **пробний іспит курсу** `pl-b1-group-egzamin` (`number: 31`, 05.12) готові — курс за планом закрито. Нові одиниці — лише за прогалинами реєстру тегів B1 (B1-теги реєстру без лекцій курсу лишились тільки базові `rzecz-lp-meski/zenski/nijaki` — вони пройдені на A2; далі — теми іспиту, яких ще немає: zdrowie psychiczne / stres, media — лише якщо не дублює B2 №3) і тем іспиту. Довідники — `docs/ref/czasowniki-ruchu.md`, `docs/ref/rzeczowniki-nieregularne.md`.
 - **telc пробні `pl-telc-probny`:** 01–08 готові (08 — 27.11, аудіо `ready`); далі 09 за `TELC_PLAYBOOK.md`.
 - **Державні пробні `pl-b1-cert`:** `pl-b1-probny-01…08` готові (08 — 27.11, озвучено сайтом); далі 09 за `B1_PLAYBOOK.md` («роби б1»).
 - **telc B1 `pl-telc-b1`:** далі урок 5 «U lekarza» (`pl-telc-b1-05-zdrowie`, dopełniacz) → 6 powtórka-1 + mini-test. Глоси — російською.
