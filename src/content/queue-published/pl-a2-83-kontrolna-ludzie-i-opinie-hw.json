@@ -1,0 +1,172 @@
+{
+  "lesson_id": "pl-a2-83-kontrolna-ludzie-i-opinie",
+  "exercise_type": "fill-in-blank",
+  "title": "Praca domowa: typowe błędy modułu „Ludzie i opinie”",
+  "instruction": "Dwa bloki na błędy, które najczęściej robimy w tym module.",
+  "estimated_minutes": 15,
+  "blocks": [
+    {
+      "block_id": "h1",
+      "exercise_type": "fill-in-blank",
+      "title": "1. Wybierz dobrą formę",
+      "instruction": "Wybierz dobrą formę.",
+      "items": [
+        {
+          "id": "h1-1",
+          "text": "Nie kupiłem tego telefonu, ___ był za drogi.",
+          "answer": "bo",
+          "options": [
+            "bo",
+            "żeby",
+            "dlatego"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Przyczyna: bo. Dlatego wprowadza skutek."
+        },
+        {
+          "id": "h1-2",
+          "text": "Otworzyłam okno, ___ wpuścić trochę powietrza.",
+          "answer": "żeby",
+          "options": [
+            "że",
+            "żeby",
+            "bo"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Cel: żeby + bezokolicznik."
+        },
+        {
+          "id": "h1-3",
+          "text": "Babcia zapytała, ___ przyjedziemy na święta.",
+          "answer": "czy",
+          "options": [
+            "czy",
+            "jeśli",
+            "że"
+          ],
+          "grammar_point": "mowa-zalezna-podstawy",
+          "explanation": "Pytanie tak / nie: czy."
+        },
+        {
+          "id": "h1-4",
+          "text": "Lekarz kazał ___ więcej spacerować.",
+          "answer": "mi",
+          "options": [
+            "ja",
+            "mnie",
+            "mi"
+          ],
+          "grammar_point": "mowa-zalezna-podstawy",
+          "explanation": "Kazać komu? — celownik: mi."
+        },
+        {
+          "id": "h1-5",
+          "text": "— ___ są te rękawiczki? — Chyba Tomka.",
+          "answer": "Czyje",
+          "options": [
+            "Czyja",
+            "Czyje",
+            "Czyj"
+          ],
+          "grammar_point": "zaimki-wskazujace",
+          "explanation": "Rękawiczki (l.mn.): czyje."
+        },
+        {
+          "id": "h1-6",
+          "text": "Ten pokój jest ___ niż tamten.",
+          "answer": "jaśniejszy",
+          "options": [
+            "najjaśniejszy",
+            "bardziej jasny",
+            "jaśniejszy"
+          ],
+          "grammar_point": "stopniowanie",
+          "explanation": "Jasny → jaśniejszy (s → ś przed -ejszy)."
+        },
+        {
+          "id": "h1-7",
+          "text": "Moja córka jest tak samo wysoka ___ ja.",
+          "answer": "jak",
+          "options": [
+            "jak",
+            "niż",
+            "od"
+          ],
+          "grammar_point": "porownania",
+          "explanation": "Tak samo … jak."
+        }
+      ]
+    },
+    {
+      "block_id": "h2",
+      "exercise_type": "sentence-building",
+      "title": "2. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "items": [
+        {
+          "id": "h2-1",
+          "prompt": "Wziąłem parasol, dlatego padał deszcz.",
+          "answer": "Wziąłem parasol, bo padał deszcz.",
+          "accept": [
+            "Wziąłem parasol, ponieważ padał deszcz.",
+            "Padał deszcz, dlatego wziąłem parasol.",
+            "Padał deszcz, więc wziąłem parasol."
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Przyczyna: bo / ponieważ."
+        },
+        {
+          "id": "h2-2",
+          "prompt": "Idę na pocztę, żeby wyślę paczkę.",
+          "answer": "Idę na pocztę, żeby wysłać paczkę.",
+          "accept": [
+            "Na pocztę idę, żeby wysłać paczkę."
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Żeby + bezokolicznik."
+        },
+        {
+          "id": "h2-3",
+          "prompt": "Ola powiedziała, że ona przyjdę jutro.",
+          "answer": "Ola powiedziała, że przyjdzie jutro.",
+          "accept": [
+            "Ola powiedziała, że ona przyjdzie jutro.",
+            "Ola powiedziała, że jutro przyjdzie."
+          ],
+          "grammar_point": "mowa-zalezna-podstawy",
+          "explanation": "Ola to ona: przyjdzie."
+        },
+        {
+          "id": "h2-4",
+          "prompt": "Spotkałam się z tę sąsiadką na rynku.",
+          "answer": "Spotkałam się z tą sąsiadką na rynku.",
+          "accept": [
+            "Na rynku spotkałam się z tą sąsiadką."
+          ],
+          "grammar_point": "zaimki-wskazujace",
+          "explanation": "Z kim? Narzędnik ż.: z tą."
+        },
+        {
+          "id": "h2-5",
+          "prompt": "Ten hotel jest bardziej tańszy.",
+          "answer": "Ten hotel jest tańszy.",
+          "accept": [
+            "Ten hotel jest bardziej tani."
+          ],
+          "grammar_point": "stopniowanie",
+          "explanation": "Tańszy to już stopień wyższy — bez „bardziej”."
+        },
+        {
+          "id": "h2-6",
+          "prompt": "Warszawa jest większa niż Krakowa.",
+          "answer": "Warszawa jest większa niż Kraków.",
+          "accept": [
+            "Warszawa jest większa od Krakowa."
+          ],
+          "grammar_point": "porownania",
+          "explanation": "Niż + mianownik albo od + dopełniacz."
+        }
+      ]
+    }
+  ]
+}

@@ -35,7 +35,7 @@
 
 ## 2. Черга нових лекцій (перевірити за `_manifest.json` і картою перед стартом)
 
-- **A2 `pl-a2`:** 47–82 готові (82 — 05.12). Далі — 83 kontrolna M5 → 84–88 (M6 та іспит). Номер брати за `docs/CURRICULUM_A2.md`.
+- **A2 `pl-a2`:** 47–83 готові (82, 83 — 05.12). Далі — 84 «Formalny e-mail» → 85–88 (M6 та іспит). Номер брати за `docs/CURRICULUM_A2.md`.
 - **B1 `pl-b1-group`:** лекції 1–26 (26 Sport — 05.12) + R1–R4 готові → **пробний іспит B1 курсу** (`mock-exam`, матеріал 1–22; слухання — лише з ElevenLabs). Нові лекції 27+ — лише за прогалинами реєстру тегів B1 (ще без лекцій курсу: `aspekt-tworzenie`, `enklityki-zaimki` майже не покритий) і тем іспиту. Довідники — `docs/ref/czasowniki-ruchu.md`, `docs/ref/rzeczowniki-nieregularne.md`.
 - **telc пробні `pl-telc-probny`:** 01–08 готові (08 — 27.11, аудіо `ready`); далі 09 за `TELC_PLAYBOOK.md`.
 - **Державні пробні `pl-b1-cert`:** `pl-b1-probny-01…08` готові (08 — 27.11, озвучено сайтом); далі 09 за `B1_PLAYBOOK.md` («роби б1»).
