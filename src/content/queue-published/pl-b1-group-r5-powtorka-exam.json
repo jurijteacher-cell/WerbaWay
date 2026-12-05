@@ -1,0 +1,235 @@
+{
+  "lesson_id": "pl-b1-group-r5-powtorka",
+  "exercise_type": "mixed",
+  "title": "Egzamin: czytanie i mini-test",
+  "instruction": "Czytanie i mini-test z całego kursu.",
+  "estimated_minutes": 25,
+  "blocks": [
+    {
+      "block_id": "e1",
+      "exam_skill": "czytanie",
+      "exercise_type": "true-false",
+      "source": "Tekst lekcji: „Maj przed egzaminem”",
+      "title": "e1 · Prawda czy fałsz",
+      "instruction": "Zaznacz, czy zdanie zgadza się z tekstem.",
+      "items": [
+        {
+          "id": "e1-1",
+          "statement": "Rodzina zorganizowała Tarasowi tydzień rozmów tylko po polsku.",
+          "answer": true,
+          "explanation": "Każdy dzień — inny temat i inna osoba.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "e1-2",
+          "statement": "Babcia Hanna zadzwoniła do Tarasa zwykłym telefonem.",
+          "answer": false,
+          "explanation": "Rozmawiali przez wideorozmowę na smartfonie.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "e1-3",
+          "statement": "W środę Taras biegał w parku mimo deszczu.",
+          "answer": false,
+          "explanation": "Z powodu ulewy został w domu i robił to, co było w grafiku.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "e1-4",
+          "statement": "Na Nocy Muzeów Olena i Taras obejrzeli wystawę do końca.",
+          "answer": true,
+          "explanation": "Obejrzeli całą wystawę o historii Lublina.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "e1-5",
+          "statement": "Bartek przyjedzie do Lublina z Filipem.",
+          "answer": false,
+          "explanation": "Filip ma dyżur, Bartek przyjedzie sam.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "e1-6",
+          "statement": "Taras uważa, że najtrudniejsze będzie dla niego pisanie.",
+          "answer": true,
+          "explanation": "Najbardziej boi się części pisemnej.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "e3",
+      "exam_skill": "gramatyka",
+      "exercise_type": "multiple-choice",
+      "title": "Mini-test: lekcje 1–30",
+      "instruction": "Piętnaście zdań z całego kursu. Wybierz poprawną formę. Pracuj sam / sama, bez notatek.",
+      "items": [
+        {
+          "id": "e3-1",
+          "question": "Mieszkam w Polsce od trzech ___.",
+          "options": [
+            "lat",
+            "lata",
+            "roków"
+          ],
+          "answer": "lat",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "e3-2",
+          "question": "Wczoraj ___ cały film do końca.",
+          "options": [
+            "oglądałem",
+            "obejrzałem",
+            "popatrzyłem"
+          ],
+          "answer": "obejrzałem",
+          "grammar_point": "aspekt-uzycie"
+        },
+        {
+          "id": "e3-3",
+          "question": "Bardzo ___ podobał ten koncert.",
+          "options": [
+            "się mi",
+            "mi się",
+            "mnie się"
+          ],
+          "answer": "mi się",
+          "grammar_point": "enklityki-zaimki"
+        },
+        {
+          "id": "e3-4",
+          "question": "Niech pani ___, zaraz przyjdzie lekarz.",
+          "options": [
+            "usiądzie",
+            "usiądź",
+            "usiadła"
+          ],
+          "answer": "usiądzie",
+          "grammar_point": "niech"
+        },
+        {
+          "id": "e3-5",
+          "question": "Co sobotę ___ na basen.",
+          "options": [
+            "pójdę",
+            "chodzę",
+            "idę"
+          ],
+          "answer": "chodzę",
+          "grammar_point": "ruch-iterat"
+        },
+        {
+          "id": "e3-6",
+          "question": "___ ulewy autobus się spóźnił.",
+          "options": [
+            "Dzięki",
+            "Z powodu",
+            "Wbrew"
+          ],
+          "answer": "Z powodu",
+          "grammar_point": "przyimki-przyczyny"
+        },
+        {
+          "id": "e3-7",
+          "question": "Czy ___ dzwonił, kiedy mnie nie było?",
+          "options": [
+            "ktoś",
+            "coś",
+            "nikt"
+          ],
+          "answer": "ktoś",
+          "grammar_point": "zaimki-nieokreslone"
+        },
+        {
+          "id": "e3-8",
+          "question": "___ zaczniesz pisać, przeczytaj polecenie.",
+          "options": [
+            "Odkąd",
+            "Aż",
+            "Zanim"
+          ],
+          "answer": "Zanim",
+          "grammar_point": "zdania-czasowe"
+        },
+        {
+          "id": "e3-9",
+          "question": "Babcia i dziadek bardzo ___ kochają.",
+          "options": [
+            "siebie",
+            "się",
+            "sobie"
+          ],
+          "answer": "się",
+          "grammar_point": "zaimek-siebie"
+        },
+        {
+          "id": "e3-10",
+          "question": "To jest książka, o ___ ci mówiłem.",
+          "options": [
+            "której",
+            "która",
+            "którą"
+          ],
+          "answer": "której",
+          "grammar_point": "ktory-przypadki"
+        },
+        {
+          "id": "e3-11",
+          "question": "Gdybym miał czas, ___ z tobą do kina.",
+          "options": [
+            "pójdę",
+            "szedłem",
+            "poszedłbym"
+          ],
+          "answer": "poszedłbym",
+          "grammar_point": "przypuszczajacy-formy"
+        },
+        {
+          "id": "e3-12",
+          "question": "Szef powiedział, ___ jutro przyszedł wcześniej.",
+          "options": [
+            "czy",
+            "że",
+            "żebym"
+          ],
+          "answer": "żebym",
+          "grammar_point": "mowa-zalezna"
+        },
+        {
+          "id": "e3-13",
+          "question": "Most ___ zbudowany w zeszłym roku.",
+          "options": [
+            "była",
+            "został",
+            "jest"
+          ],
+          "answer": "został",
+          "grammar_point": "bierna-byc-zostac"
+        },
+        {
+          "id": "e3-14",
+          "question": "Dziękuję ___ pomoc!",
+          "options": [
+            "na",
+            "o",
+            "za"
+          ],
+          "answer": "za",
+          "grammar_point": "rekcja"
+        },
+        {
+          "id": "e3-15",
+          "question": "___ w tramwaju, słucham muzyki.",
+          "options": [
+            "Jadąc",
+            "Jechany",
+            "Pojechawszy"
+          ],
+          "answer": "Jadąc",
+          "grammar_point": "imieslow-ac"
+        }
+      ]
+    }
+  ]
+}
