@@ -112,7 +112,7 @@ teacherOf: pl-b1-group-29-obowiazki
 
 ## 🎬 Відео в ДЗ
 
-Відео немає: у цій сесії браузер (Chrome) не був під'єднаний, YouTube не перевіряли — посилання не вигадано. Додати <code>### 🎬 Wideo</code> із польським роликом про хатні обов'язки / прибирання (3–15 хв, ≥ 10 тис. переглядів, ≤ 2 роки) і 2–3 письмові питання.
+Відео: [80 Polish Phrases to Use at Home with Family, Roommates, or Your Partner | Super Easy Polish 90](https://www.youtube.com/watch?v=_dQkaOWd4JY) — Easy Polish · 23 тис. переглядів · 16.01.2025 · 10:18. Перевірено в браузері 05.12.2026.
 
 ## 🖼️ Фото
 

@@ -272,11 +272,27 @@ Rozmowa i ogłoszenie
 
 ## 🏠 10. Praca domowa
 
-Trzy części: <b>ćwiczenia</b>, <b>nagranie</b> i <b>pisanie</b>.
+Cztery części: <b>ćwiczenia</b>, <b>wideo</b>, <b>nagranie</b> i <b>pisanie</b>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-b1-group-29-obowiazki/hw">
 Praca domowa
 </embed>
+
+### 🎬 Wideo
+
+Obejrzyj film <b>„80 Polish Phrases to Use at Home with Family, Roommates, or Your Partner | Super Easy Polish 90”</b> (kanał Easy Polish, około 10 minut):
+
+<video source="https://www.youtube.com/watch?v=_dQkaOWd4JY">
+80 Polish Phrases to Use at Home with Family, Roommates, or Your Partner | Super Easy Polish 90
+</video>
+
+Odpowiedz pisemnie (po 1–2 zdania):
+
+1. Wypisz pięć zwrotów z filmu, które przydadzą ci się w rozmowie ze współlokatorem albo z rodziną.
+1. Ułóż krótki dialog (4–6 replik) o tym, kto dziś zmywa, używając dwóch zwrotów z filmu i słów <i>ktoś, każdy, przecież</i>.
+1. Który zwrot z filmu brzmi według ciebie najbardziej naturalnie? Dlaczego?
+
+---
 
 ### 🎙️ Nagranie
 

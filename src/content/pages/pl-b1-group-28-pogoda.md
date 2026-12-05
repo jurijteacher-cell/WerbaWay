@@ -268,11 +268,27 @@ Rozmowa i list
 
 ## 🏠 10. Praca domowa
 
-Trzy części: <b>ćwiczenia</b>, <b>nagranie</b> i <b>pisanie</b>.
+Cztery części: <b>ćwiczenia</b>, <b>wideo</b>, <b>nagranie</b> i <b>pisanie</b>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-b1-group-28-pogoda/hw">
 Praca domowa
 </embed>
+
+### 🎬 Wideo
+
+Obejrzyj film <b>„Egzamin z języka polskiego B1 – monologi: klimat i środowisko”</b> (kanał KonwersHuB, około 8 minut):
+
+<video source="https://www.youtube.com/watch?v=9MdQYveY0Ms">
+Egzamin z języka polskiego B1 – monologi: klimat i środowisko
+</video>
+
+Odpowiedz pisemnie (po 1–2 zdania):
+
+1. Wypisz pięć słów albo zwrotów o klimacie, których jeszcze nie znałeś.
+1. Odpowiedz pisemnie na jedno pytanie z filmu (4–5 zdań), używając <i>mówi się, że…</i> i jednego przyimka: <i>z powodu, dzięki, w wyniku</i>.
+1. Które argumenty z filmu wykorzystasz na egzaminie? Dlaczego?
+
+---
 
 ### 🎙️ Nagranie
 

@@ -242,11 +242,27 @@ Rozmowa i list
 
 ## 🏠 9. Praca domowa
 
-Trzy części: <b>ćwiczenia</b>, <b>nagranie</b> i <b>pisanie</b>.
+Cztery części: <b>ćwiczenia</b>, <b>wideo</b>, <b>nagranie</b> i <b>pisanie</b>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-b1-group-30-jezyki/hw">
 Praca domowa
 </embed>
+
+### 🎬 Wideo
+
+Obejrzyj film <b>„Egzamin B1 ✅ | Pisanie Na Przykładzie”</b> (kanał Anna InVia | Uczymy się polskiego, około 17 minut):
+
+<video source="https://www.youtube.com/watch?v=QQRXdSTLN8g">
+Egzamin B1 ✅ | Pisanie Na Przykładzie
+</video>
+
+Odpowiedz pisemnie (po 1–2 zdania):
+
+1. Wypisz trzy rady autorki dotyczące pisania na egzaminie B1.
+1. Które z tych rad zastosujesz w swoim e-mailu do szkoły językowej z tej pracy domowej?
+1. Zanim zaczniesz pisać, zrób plan w trzech punktach — tak jak w filmie — i dołącz go do e-maila.
+
+---
 
 ### 🎙️ Nagranie
 

@@ -264,11 +264,27 @@ Rozmowa i list
 
 ## 🏠 9. Praca domowa
 
-Trzy części: <b>ćwiczenia</b>, <b>nagranie</b> i <b>pisanie</b>.
+Cztery części: <b>ćwiczenia</b>, <b>wideo</b>, <b>nagranie</b> i <b>pisanie</b>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-b1-group-27-kultura/hw">
 Praca domowa
 </embed>
+
+### 🎬 Wideo
+
+Obejrzyj film <b>„A Tour of Świdnica with Julia from PLA PLA Polish”</b> (kanał Easy Polish, około 12 minut):
+
+<video source="https://www.youtube.com/watch?v=VRJeWad9AOo">
+A Tour of Świdnica with Julia from PLA PLA Polish
+</video>
+
+Odpowiedz pisemnie (po 1–2 zdania):
+
+1. Wypisz trzy miejsca, które bohaterki zwiedzają, i jedno zdanie o każdym.
+1. Co zobaczyłeś do końca, a co oglądałeś tylko przez chwilę? Użyj par <i>oglądać / obejrzeć, zwiedzać / zwiedzić</i>.
+1. Co ci się najbardziej podobało? Napisz dwa zdania z <i>podobało mi się / spodobał mi się</i> — z dobrym miejscem <i>mi</i>.
+
+---
 
 ### 🎙️ Nagranie
 

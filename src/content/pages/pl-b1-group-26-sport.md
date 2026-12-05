@@ -323,11 +323,27 @@ Rozmowa i list
 
 ## 🏠 10. Praca domowa
 
-Trzy części: <b>ćwiczenia</b>, <b>nagranie</b> i <b>pisanie</b>.
+Cztery części: <b>ćwiczenia</b>, <b>wideo</b>, <b>nagranie</b> i <b>pisanie</b>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-b1-group-26-sport/hw">
 Praca domowa
 </embed>
+
+### 🎬 Wideo
+
+Obejrzyj film <b>„Błędy początkujących w bieganiu. Czyli jak NIE biegać?”</b> (kanał Michała Wrzoska, około 16 minut):
+
+<video source="https://www.youtube.com/watch?v=yB80uEFy-Ec">
+Błędy początkujących w bieganiu. Czyli jak NIE biegać?
+</video>
+
+Odpowiedz pisemnie (po 1–2 zdania):
+
+1. Wypisz trzy błędy, które według autora najczęściej robią początkujący biegacze.
+1. Który błąd z filmu zdarzył się tobie albo komuś, kogo znasz? Opisz w 2–3 zdaniach, używając form: <i>ludzie, przyjaciele, lata, tygodnie</i>.
+1. Przekaż jedną radę z filmu komuś trzeciemu przez <i>niech</i>: <i>Niech…</i>
+
+---
 
 ### 🎙️ Nagranie
 
