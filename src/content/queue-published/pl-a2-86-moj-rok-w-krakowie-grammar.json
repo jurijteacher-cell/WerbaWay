@@ -1,0 +1,760 @@
+{
+  "lesson_id": "pl-a2-86-moj-rok-w-krakowie",
+  "exercise_type": "fill-in-blank",
+  "title": "Mój rok: przeszłość, teraźniejszość, przyszłość",
+  "instruction": "Ćwiczenia do tekstu, trzy bloki na czasy i aspekt, poprawianie błędów.",
+  "estimated_minutes": 25,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "Tekst. Ułóż w kolejności",
+      "instruction": "Ułóż wydarzenia z tekstu Oleny od najstarszego do przyszłości.",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Olena przyjechała do Krakowa z jedną walizką.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Olena podpisała umowę w biurze podróży.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Firma przeniosła się do nowego biura na Zabłociu.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "Olena zaczęła prowadzić projekt z Gdańskiem.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "W czerwcu do Krakowa przyjedzie Taras.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "prompt": "W lipcu Olena pojedzie do Lwowa na wesele.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "fill-in-blank",
+      "title": "Tekst. Który czas?",
+      "instruction": "Wybierz formę, która jest w tekście Oleny.",
+      "items": [
+        {
+          "id": "t2-1",
+          "text": "Dwa lata temu ___ do Krakowa z jedną walizką.",
+          "answer": "przyjechałam",
+          "options": [
+            "przyjeżdżałam",
+            "przyjadę",
+            "przyjechałam"
+          ],
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Jedno zdarzenie w przeszłości: dk."
+        },
+        {
+          "id": "t2-2",
+          "text": "Na początku często ___ słów w sklepie.",
+          "answer": "szukałam",
+          "options": [
+            "znalazłam",
+            "poszukam",
+            "szukałam"
+          ],
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Często, wiele razy: ndk."
+        },
+        {
+          "id": "t2-3",
+          "text": "Teraz ___ projekt z firmą z Gdańska.",
+          "answer": "prowadzę",
+          "options": [
+            "prowadziłam",
+            "prowadzę",
+            "poprowadzę"
+          ],
+          "grammar_point": "koniugacje",
+          "explanation": "Teraz: czas teraźniejszy."
+        },
+        {
+          "id": "t2-4",
+          "text": "Co tydzień ___ z panią Ewą przez internet.",
+          "answer": "rozmawiam",
+          "options": [
+            "rozmawiam",
+            "porozmawiam",
+            "rozmawiałam"
+          ],
+          "grammar_point": "koniugacje",
+          "explanation": "Co tydzień, regularnie teraz: teraźniejszy."
+        },
+        {
+          "id": "t2-5",
+          "text": "W lipcu ___ do Lwowa na wesele przyjaciółki.",
+          "answer": "pojadę",
+          "options": [
+            "jadę",
+            "pojadę",
+            "jechałam"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Jedno zdarzenie w przyszłości: dk przyszły."
+        },
+        {
+          "id": "t2-6",
+          "text": "Przez całe lato ___ się do egzaminu B1.",
+          "answer": "będę uczyć",
+          "options": [
+            "będę uczyć",
+            "uczyłam",
+            "nauczę"
+          ],
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "Przez całe lato — proces: będę + ndk."
+        }
+      ],
+      "part": 1
+    },
+    {
+      "block_id": "g1",
+      "exercise_type": "fill-in-blank",
+      "title": "1. Przeszłość: robiłam czy zrobiłam?",
+      "instruction": "Wybierz formę. Proces, powtarzanie (ndk) czy jedno zdarzenie z wynikiem (dk)?",
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "W zeszłym roku ___ angielskiego dwa razy w tygodniu.",
+          "answer": "uczyłem się",
+          "options": [
+            "nauczę się",
+            "nauczyłem się",
+            "uczyłem się"
+          ],
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Regularnie, dwa razy w tygodniu: ndk."
+        },
+        {
+          "id": "g1-2",
+          "text": "Wczoraj w końcu ___ ten raport.",
+          "answer": "skończyłam",
+          "options": [
+            "skończyłam",
+            "skończę",
+            "kończyłam"
+          ],
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "W końcu + wynik: dk."
+        },
+        {
+          "id": "g1-3",
+          "text": "Kiedy ___ obiad, zadzwonił telefon.",
+          "answer": "gotowałam",
+          "options": [
+            "ugotowałam",
+            "gotowałam",
+            "ugotuję"
+          ],
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Tło (trwało), na nim zdarzenie: ndk."
+        },
+        {
+          "id": "g1-4",
+          "text": "Tomek ___ klucze i nie mógł wejść do domu.",
+          "answer": "zgubił",
+          "options": [
+            "zgubi",
+            "gubił",
+            "zgubił"
+          ],
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Jedno zdarzenie z wynikiem: dk."
+        },
+        {
+          "id": "g1-5",
+          "text": "Przez całe wakacje ___ na plaży.",
+          "answer": "leżeliśmy",
+          "options": [
+            "leżeliśmy",
+            "poleżymy",
+            "położyliśmy się"
+          ],
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Przez całe wakacje — proces: ndk."
+        },
+        {
+          "id": "g1-6",
+          "text": "Pani Ewa ___ mi trzy książki o Gdańsku.",
+          "answer": "pożyczyła",
+          "options": [
+            "pożyczy",
+            "pożyczyła",
+            "pożyczała"
+          ],
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Konkretne zdarzenie z wynikiem: dk."
+        },
+        {
+          "id": "g1-7",
+          "text": "Na studiach często ___ do domu na weekend.",
+          "answer": "jeździłam",
+          "options": [
+            "pojadę",
+            "pojechałam",
+            "jeździłam"
+          ],
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Często: ndk (jeździć)."
+        },
+        {
+          "id": "g1-8",
+          "text": "Najpierw ___ maila, potem zamknęłam komputer.",
+          "answer": "wysłałam",
+          "options": [
+            "wysyłałam",
+            "wysłałam",
+            "wyślę"
+          ],
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Najpierw … potem — kolejne zdarzenia: dk."
+        }
+      ],
+      "part": 1
+    },
+    {
+      "block_id": "g2",
+      "exercise_type": "fill-in-blank",
+      "title": "2. Przyszłość: będę robić czy zrobię?",
+      "instruction": "Wybierz formę. Proces w przyszłości (będę + ndk) czy jedno zdarzenie z wynikiem (dk)?",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "Jutro ___ do ciebie po pracy.",
+          "answer": "zadzwonię",
+          "options": [
+            "zadzwonię",
+            "będę dzwonić",
+            "dzwoniłam"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Jedno zdarzenie: dk przyszły."
+        },
+        {
+          "id": "g2-2",
+          "text": "Od września ___ w nowej firmie.",
+          "answer": "będę pracować",
+          "options": [
+            "pracowałam",
+            "będę pracować",
+            "popracuję"
+          ],
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "Od września, długo — proces: będę + ndk."
+        },
+        {
+          "id": "g2-3",
+          "text": "Na pewno ___ egzamin w czerwcu!",
+          "answer": "zdasz",
+          "options": [
+            "zdasz",
+            "będziesz zdawać",
+            "zdawałeś"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Wynik (zdać = pass): dk."
+        },
+        {
+          "id": "g2-4",
+          "text": "Cały wieczór ___ film.",
+          "answer": "będziemy oglądać",
+          "options": [
+            "oglądaliśmy",
+            "obejrzymy",
+            "będziemy oglądać"
+          ],
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "Cały wieczór — proces: będę + ndk."
+        },
+        {
+          "id": "g2-5",
+          "text": "Kiedy ___ projekt, pojadę na urlop.",
+          "answer": "skończę",
+          "options": [
+            "skończę",
+            "kończyłam",
+            "będę kończyć"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Najpierw wynik, potem urlop: dk."
+        },
+        {
+          "id": "g2-6",
+          "text": "W przyszłym roku ___ w Gdańsku raz w miesiącu.",
+          "answer": "będę bywać",
+          "options": [
+            "będę bywać",
+            "byłam",
+            "pobędę"
+          ],
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "Regularnie w przyszłości: będę + ndk."
+        },
+        {
+          "id": "g2-7",
+          "text": "Obiecuję, że ___ ci książkę jutro.",
+          "answer": "oddam",
+          "options": [
+            "oddawałam",
+            "oddam",
+            "będę oddawać"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Obietnica jednego zdarzenia: dk."
+        },
+        {
+          "id": "g2-8",
+          "text": "Wieczorem ___ walizkę, bo rano mam pociąg.",
+          "answer": "spakuję",
+          "options": [
+            "będę pakować się",
+            "pakowałam",
+            "spakuję"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Jedno zadanie z wynikiem przed pociągiem: dk."
+        }
+      ],
+      "part": 1
+    },
+    {
+      "block_id": "g3",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "3. Trzy czasy w jednym tekście",
+      "instruction": "Wpisz czasownik z nawiasu w dobrym czasie i aspekcie.",
+      "text": "Kasia pisze do koleżanki:\n\nW zeszłym roku {g3-1} (przeprowadzić się) do Krakowa. Na początku {g3-2} (mieszkać) u cioci, bo nie {g3-3} (mieć) pieniędzy na mieszkanie. Teraz {g3-4} (wynajmować) małe mieszkanie na Podgórzu i {g3-5} (pracować) w kawiarni. W przyszłym miesiącu {g3-6} (kupić) rower, a całe lato {g3-7} (jeździć) nim do pracy. W sierpniu {g3-8} (pojechać) nad morze!",
+      "items": [
+        {
+          "id": "g3-1",
+          "answer": "przeprowadziłam się",
+          "accept": [
+            "przeprowadziłam"
+          ],
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Jedno zdarzenie w przeszłości: dk."
+        },
+        {
+          "id": "g3-2",
+          "answer": "mieszkałam",
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Przez jakiś czas: ndk."
+        },
+        {
+          "id": "g3-3",
+          "answer": "miałam",
+          "grammar_point": "czas-przeszly",
+          "explanation": "Stan w przeszłości: miałam."
+        },
+        {
+          "id": "g3-4",
+          "answer": "wynajmuję",
+          "grammar_point": "koniugacje",
+          "explanation": "Teraz: teraźniejszy."
+        },
+        {
+          "id": "g3-5",
+          "answer": "pracuję",
+          "grammar_point": "koniugacje",
+          "explanation": "Teraz: teraźniejszy."
+        },
+        {
+          "id": "g3-6",
+          "answer": "kupię",
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Jedno zdarzenie w przyszłości: dk."
+        },
+        {
+          "id": "g3-7",
+          "answer": "będę jeździć",
+          "accept": [
+            "będę jeździła"
+          ],
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "Całe lato, regularnie: będę + ndk."
+        },
+        {
+          "id": "g3-8",
+          "answer": "pojadę",
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Jedno zdarzenie w przyszłości: dk."
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "exercise_type": "sentence-building",
+      "title": "4. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "items": [
+        {
+          "id": "g4-1",
+          "prompt": "Jutro będę zadzwonić do mamy.",
+          "answer": "Jutro zadzwonię do mamy.",
+          "accept": [
+            "Zadzwonię jutro do mamy.",
+            "Jutro będę dzwonić do mamy."
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Będę + ndk albo forma dk: zadzwonię."
+        },
+        {
+          "id": "g4-2",
+          "prompt": "Wczoraj przez trzy godziny przeczytałam książkę.",
+          "answer": "Wczoraj przez trzy godziny czytałam książkę.",
+          "accept": [
+            "Wczoraj czytałam książkę przez trzy godziny."
+          ],
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Przez trzy godziny — proces: ndk."
+        },
+        {
+          "id": "g4-3",
+          "prompt": "W przyszłym roku pojadę do Gdańska co miesiąc.",
+          "answer": "W przyszłym roku będę jeździć do Gdańska co miesiąc.",
+          "accept": [
+            "W przyszłym roku będę jeździła do Gdańska co miesiąc.",
+            "W przyszłym roku będę jeździł do Gdańska co miesiąc."
+          ],
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "Co miesiąc — regularnie: będę + ndk."
+        },
+        {
+          "id": "g4-4",
+          "prompt": "Kiedy będę skończyć studia, wrócę do domu.",
+          "answer": "Kiedy skończę studia, wrócę do domu.",
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Wynik: skończę (dk).",
+          "accept": [
+            "Wrócę do domu, kiedy skończę studia."
+          ]
+        },
+        {
+          "id": "g4-5",
+          "prompt": "Rok temu mieszkam we Lwowie.",
+          "answer": "Rok temu mieszkałam we Lwowie.",
+          "accept": [
+            "Rok temu mieszkałem we Lwowie."
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Rok temu: czas przeszły."
+        },
+        {
+          "id": "g4-6",
+          "prompt": "Co roku zrobiłam duże przyjęcie urodzinowe.",
+          "answer": "Co roku robiłam duże przyjęcie urodzinowe.",
+          "accept": [
+            "Co roku robię duże przyjęcie urodzinowe."
+          ],
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Co roku: ndk."
+        }
+      ],
+      "part": 1
+    },
+    {
+      "block_id": "el1",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 1 — rozmowa",
+      "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
+      "text": "Pani Ewa: Oleno, a ty długo jesteś w Krakowie?\n\nOlena: Prawie dwa lata. {el1-1}\n\nPani Ewa: Dlaczego?\n\nOlena: Nie znałam nikogo i słabo mówiłam po polsku.\n\nPani Ewa: A teraz mówisz świetnie! {el1-2}\n\nOlena: Ludzie, kawiarnie i to, że wszędzie można dojść pieszo.\n\nPani Ewa: {el1-3}\n\nOlena: Latem mam dużo planów. {el1-4} Moja przyjaciółka bierze ślub.\n\nPani Ewa: Pięknie! A egzamin?\n\nOlena: Zdałam już test próbny na B1.\n\nPani Ewa: {el1-5} {el1-6}\n\nOlena: We wrześniu. Będę się uczyć całe lato.\n\nPani Ewa: Na pewno zdasz. {el1-7}\n\nOlena: Dziękuję! {el1-8}",
+      "bank": [
+        "a) Trzymam kciuki!",
+        "b) Wczoraj byłam w kinie.",
+        "c) W lipcu pojadę do Lwowa.",
+        "d) Ile lat tu mieszkasz?",
+        "e) Na początku było trudno.",
+        "f) Gratuluję!",
+        "g) Kiedy zdajesz egzamin?",
+        "h) Nie lubię gór.",
+        "i) Co ci się najbardziej podoba?",
+        "j) A co będzie dalej?"
+      ],
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "e) Na początku było trudno.",
+          "options": [
+            "a) Trzymam kciuki!",
+            "b) Wczoraj byłam w kinie.",
+            "c) W lipcu pojadę do Lwowa.",
+            "d) Ile lat tu mieszkasz?",
+            "e) Na początku było trudno.",
+            "f) Gratuluję!",
+            "g) Kiedy zdajesz egzamin?",
+            "h) Nie lubię gór.",
+            "i) Co ci się najbardziej podoba?",
+            "j) A co będzie dalej?"
+          ],
+          "explanation": "Olena odpowiada na „Dlaczego?” — więc wcześniej powiedziała, że na początku było trudno.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-2",
+          "answer": "i) Co ci się najbardziej podoba?",
+          "options": [
+            "a) Trzymam kciuki!",
+            "b) Wczoraj byłam w kinie.",
+            "c) W lipcu pojadę do Lwowa.",
+            "d) Ile lat tu mieszkasz?",
+            "e) Na początku było trudno.",
+            "f) Gratuluję!",
+            "g) Kiedy zdajesz egzamin?",
+            "h) Nie lubię gór.",
+            "i) Co ci się najbardziej podoba?",
+            "j) A co będzie dalej?"
+          ],
+          "explanation": "Olena wymienia, co lubi — pani Ewa pytała, co się jej podoba.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-3",
+          "answer": "j) A co będzie dalej?",
+          "options": [
+            "a) Trzymam kciuki!",
+            "b) Wczoraj byłam w kinie.",
+            "c) W lipcu pojadę do Lwowa.",
+            "d) Ile lat tu mieszkasz?",
+            "e) Na początku było trudno.",
+            "f) Gratuluję!",
+            "g) Kiedy zdajesz egzamin?",
+            "h) Nie lubię gór.",
+            "i) Co ci się najbardziej podoba?",
+            "j) A co będzie dalej?"
+          ],
+          "explanation": "Olena mówi o planach — pani Ewa pytała o przyszłość.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-4",
+          "answer": "c) W lipcu pojadę do Lwowa.",
+          "options": [
+            "a) Trzymam kciuki!",
+            "b) Wczoraj byłam w kinie.",
+            "c) W lipcu pojadę do Lwowa.",
+            "d) Ile lat tu mieszkasz?",
+            "e) Na początku było trudno.",
+            "f) Gratuluję!",
+            "g) Kiedy zdajesz egzamin?",
+            "h) Nie lubię gór.",
+            "i) Co ci się najbardziej podoba?",
+            "j) A co będzie dalej?"
+          ],
+          "explanation": "„Przyjaciółka bierze ślub” — Olena jedzie na wesele do Lwowa.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-5",
+          "answer": "f) Gratuluję!",
+          "options": [
+            "a) Trzymam kciuki!",
+            "b) Wczoraj byłam w kinie.",
+            "c) W lipcu pojadę do Lwowa.",
+            "d) Ile lat tu mieszkasz?",
+            "e) Na początku było trudno.",
+            "f) Gratuluję!",
+            "g) Kiedy zdajesz egzamin?",
+            "h) Nie lubię gór.",
+            "i) Co ci się najbardziej podoba?",
+            "j) A co będzie dalej?"
+          ],
+          "explanation": "Olena zdała test — pani Ewa gratuluje.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-6",
+          "answer": "g) Kiedy zdajesz egzamin?",
+          "options": [
+            "a) Trzymam kciuki!",
+            "b) Wczoraj byłam w kinie.",
+            "c) W lipcu pojadę do Lwowa.",
+            "d) Ile lat tu mieszkasz?",
+            "e) Na początku było trudno.",
+            "f) Gratuluję!",
+            "g) Kiedy zdajesz egzamin?",
+            "h) Nie lubię gór.",
+            "i) Co ci się najbardziej podoba?",
+            "j) A co będzie dalej?"
+          ],
+          "explanation": "Olena odpowiada „We wrześniu” — pytanie było „kiedy?”.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-7",
+          "answer": "a) Trzymam kciuki!",
+          "options": [
+            "a) Trzymam kciuki!",
+            "b) Wczoraj byłam w kinie.",
+            "c) W lipcu pojadę do Lwowa.",
+            "d) Ile lat tu mieszkasz?",
+            "e) Na początku było trudno.",
+            "f) Gratuluję!",
+            "g) Kiedy zdajesz egzamin?",
+            "h) Nie lubię gór.",
+            "i) Co ci się najbardziej podoba?",
+            "j) A co będzie dalej?"
+          ],
+          "explanation": "Pani Ewa życzy powodzenia: trzymam kciuki.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-8",
+          "answer": "d) Ile lat tu mieszkasz?",
+          "options": [
+            "a) Trzymam kciuki!",
+            "b) Wczoraj byłam w kinie.",
+            "c) W lipcu pojadę do Lwowa.",
+            "d) Ile lat tu mieszkasz?",
+            "e) Na początku było trudno.",
+            "f) Gratuluję!",
+            "g) Kiedy zdajesz egzamin?",
+            "h) Nie lubię gór.",
+            "i) Co ci się najbardziej podoba?",
+            "j) A co będzie dalej?"
+          ],
+          "explanation": "Olena dziękuje i odwraca pytanie do pani Ewy.",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "part": 2,
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 2 — e-mail",
+      "instruction": "Przeczytaj e-mail. W każdą lukę (1–10) wstaw właściwe słowo lub wyrażenie: a, b albo c.",
+      "text": "{el2-1} Pani,\n\npiszę {el2-2} egzaminu certyfikatowego z języka polskiego na poziomie B1. {el2-3} roku mieszkam w Krakowie i pracuję w biurze podróży. W zeszłym miesiącu {el2-4} test próbny i chciałabym zdawać egzamin we wrześniu.\n\nChciałabym zapytać, {el2-5} są jeszcze wolne miejsca. Przez całe lato {el2-6} się uczyć, ale w lipcu {el2-7} na tydzień do Lwowa. Czy mogłaby Pani przesłać mi formularz zgłoszenia? {el2-8} też o informację o cenie.\n\n{el2-9} dziękuję za odpowiedź.\n\n{el2-10}\nOlena Kowalenko",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "b) Szanowna",
+          "options": [
+            "b) Szanowna",
+            "a) Szanowny",
+            "c) Szanowni"
+          ],
+          "explanation": "Do kobiety: Szanowna Pani.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-2",
+          "answer": "a) w sprawie",
+          "options": [
+            "b) o sprawie",
+            "c) na sprawę",
+            "a) w sprawie"
+          ],
+          "explanation": "Piszę w sprawie + dopełniacz.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-3",
+          "answer": "b) Od",
+          "options": [
+            "c) Za",
+            "a) Przez",
+            "b) Od"
+          ],
+          "explanation": "Od roku = od jakiegoś czasu do teraz.",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "el2-4",
+          "answer": "b) zdałam",
+          "options": [
+            "b) zdałam",
+            "a) zdawałam",
+            "c) zdam"
+          ],
+          "explanation": "Jedno zdarzenie z wynikiem w przeszłości: dk.",
+          "grammar_point": "aspekt-przeszly"
+        },
+        {
+          "id": "el2-5",
+          "answer": "b) czy",
+          "options": [
+            "c) żeby",
+            "b) czy",
+            "a) że"
+          ],
+          "explanation": "Pytanie tak / nie: czy.",
+          "grammar_point": "zdania-zlozone-ze"
+        },
+        {
+          "id": "el2-6",
+          "answer": "a) będę",
+          "options": [
+            "a) będę",
+            "c) jestem",
+            "b) byłam"
+          ],
+          "explanation": "Przez całe lato — proces w przyszłości: będę + ndk.",
+          "grammar_point": "czas-przyszly-bede"
+        },
+        {
+          "id": "el2-7",
+          "answer": "b) pojadę",
+          "options": [
+            "c) będę jechać",
+            "b) pojadę",
+            "a) jechałam"
+          ],
+          "explanation": "Jedno zdarzenie w przyszłości: dk.",
+          "grammar_point": "czas-przyszly-dk"
+        },
+        {
+          "id": "el2-8",
+          "answer": "a) Proszę",
+          "options": [
+            "b) Pytam",
+            "c) Dziękuję",
+            "a) Proszę"
+          ],
+          "explanation": "Proszę o + biernik: proszę o informację.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-9",
+          "answer": "a) Z góry",
+          "options": [
+            "b) Od góry",
+            "c) Na górze",
+            "a) Z góry"
+          ],
+          "explanation": "Stały zwrot: Z góry dziękuję.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-10",
+          "answer": "b) Z poważaniem",
+          "options": [
+            "b) Z poważaniem",
+            "a) Buziaki",
+            "c) Na razie"
+          ],
+          "explanation": "Oficjalne zakończenie.",
+          "grammar_point": "rejestr-formalny"
+        }
+      ]
+    }
+  ]
+}

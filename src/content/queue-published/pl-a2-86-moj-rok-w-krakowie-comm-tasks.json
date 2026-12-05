@@ -1,0 +1,87 @@
+{
+  "lesson_id": "pl-a2-86-moj-rok-w-krakowie",
+  "exercise_type": "flip-task",
+  "title": "Mówienie: mój rok",
+  "instruction": "Odwróć kartę, przeczytaj zadanie i mów.",
+  "estimated_minutes": 16,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Rozmowa o roku",
+      "back_scenario": "Spotykasz znajomego, którego nie widziałeś / nie widziałaś od roku. Najpierw przeczytajcie w rolach rozmowę Marty i Adama, potem rozmawiajcie o Waszym roku.",
+      "back_checklist": [
+        "Co się zmieniło w tym roku (przeszłość, dk)",
+        "Co robiłeś / robiłaś regularnie (ndk)",
+        "Jak jest teraz (teraźniejszy)",
+        "Plany: zrobię… / będę robić…",
+        "Zareaguj: Gratuluję! · Trzymam kciuki!"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Adam",
+          "voice": "pl-PL-male",
+          "line": "Marta! Ile lat… Co u ciebie słychać?"
+        },
+        {
+          "speaker": "Marta",
+          "voice": "pl-PL-female",
+          "line": "Adam! Dużo się zmieniło. W marcu przeprowadziłam się do Wrocławia."
+        },
+        {
+          "speaker": "Adam",
+          "voice": "pl-PL-male",
+          "line": "Naprawdę? Dlaczego?"
+        },
+        {
+          "speaker": "Marta",
+          "voice": "pl-PL-female",
+          "line": "Dostałam tam pracę w szpitalu. Na początku codziennie tęskniłam za Krakowem."
+        },
+        {
+          "speaker": "Adam",
+          "voice": "pl-PL-male",
+          "line": "A teraz?"
+        },
+        {
+          "speaker": "Marta",
+          "voice": "pl-PL-female",
+          "line": "Teraz czuję się tam jak w domu. Mam fajne mieszkanie i dużo znajomych."
+        },
+        {
+          "speaker": "Adam",
+          "voice": "pl-PL-male",
+          "line": "Gratuluję! A jakie masz plany?"
+        },
+        {
+          "speaker": "Marta",
+          "voice": "pl-PL-female",
+          "line": "Jesienią zacznę studia podyplomowe, a całą zimę będę się uczyć wieczorami."
+        },
+        {
+          "speaker": "Adam",
+          "voice": "pl-PL-male",
+          "line": "Odważnie! Trzymam kciuki."
+        },
+        {
+          "speaker": "Marta",
+          "voice": "pl-PL-female",
+          "line": "Dzięki! A ty? Opowiadaj!"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Mój rok — 4 minuty",
+      "back_scenario": "Mów cztery minuty bez przerwy o swoim roku. Nauczyciel zatrzymuje Cię dopiero po czterech minutach i zadaje dwa pytania.",
+      "back_checklist": [
+        "Rok temu… · Na początku… (przeszłość)",
+        "Najważniejsze wydarzenie: najpierw…, potem…, w końcu…",
+        "Teraz… (teraźniejszy)",
+        "Mój największy sukces i z czego jestem dumny / dumna",
+        "Plany: w przyszłym roku zrobię… / będę…"
+      ]
+    }
+  ]
+}

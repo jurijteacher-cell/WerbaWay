@@ -1,0 +1,201 @@
+{
+  "lesson_id": "pl-a2-86-moj-rok-w-krakowie",
+  "exercise_type": "fill-in-blank",
+  "title": "Praca domowa: mój rok",
+  "instruction": "Trzy bloki ćwiczeń. Potem napisz tekst o swoim roku — zadanie jest na stronie lekcji.",
+  "estimated_minutes": 25,
+  "blocks": [
+    {
+      "block_id": "h1",
+      "exercise_type": "fill-in-blank",
+      "title": "1. Przeszłość, teraz czy przyszłość?",
+      "instruction": "Wybierz formę.",
+      "items": [
+        {
+          "id": "h1-1",
+          "text": "Dwa lata temu ___ w Warszawie.",
+          "answer": "mieszkałem",
+          "options": [
+            "zamieszkam",
+            "mieszkam",
+            "mieszkałem"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Dwa lata temu: przeszły."
+        },
+        {
+          "id": "h1-2",
+          "text": "Teraz ___ w małej firmie IT.",
+          "answer": "pracuję",
+          "options": [
+            "pracuję",
+            "popracuję",
+            "pracowałem"
+          ],
+          "grammar_point": "koniugacje",
+          "explanation": "Teraz: teraźniejszy."
+        },
+        {
+          "id": "h1-3",
+          "text": "Wczoraj ___ w końcu nowy telefon.",
+          "answer": "kupiłam",
+          "options": [
+            "kupiłam",
+            "kupię",
+            "kupowałam"
+          ],
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "W końcu + wynik: dk."
+        },
+        {
+          "id": "h1-4",
+          "text": "Jutro ___ ci zdjęcia z wesela.",
+          "answer": "wyślę",
+          "options": [
+            "wysyłałam",
+            "wyślę",
+            "będę wysłać"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Jedno zdarzenie w przyszłości: dk."
+        },
+        {
+          "id": "h1-5",
+          "text": "Przez całą zimę ___ na nartach.",
+          "answer": "będziemy jeździć",
+          "options": [
+            "pojedziemy",
+            "jeździmy",
+            "będziemy jeździć"
+          ],
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "Przez całą zimę — proces: będę + ndk."
+        },
+        {
+          "id": "h1-6",
+          "text": "Na studiach codziennie ___ do biblioteki.",
+          "answer": "chodziłam",
+          "options": [
+            "chodziłam",
+            "poszłam",
+            "pójdę"
+          ],
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Codziennie: ndk."
+        }
+      ]
+    },
+    {
+      "block_id": "h2",
+      "exercise_type": "cloze-text",
+      "title": "2. Rok pana Piotra",
+      "instruction": "Wpisz czasownik z nawiasu w dobrym czasie i aspekcie.",
+      "text": "Pan Piotr opowiada: W tym roku {h2-1} (urodzić się) mój syn. Przez pierwsze miesiące prawie nie {h2-2} (spać)! Teraz syn już {h2-3} (chodzić) i {h2-4} (mówić) „tata”. W maju {h2-5} (kupić) psa — to był pomysł żony. W przyszłym roku {h2-6} (wziąć) dłuższy urlop i całe lato {h2-7} (odpoczywać) nad jeziorem.",
+      "items": [
+        {
+          "id": "h2-1",
+          "answer": "urodził się",
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Jedno zdarzenie: dk."
+        },
+        {
+          "id": "h2-2",
+          "answer": "spałem",
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Przez miesiące — proces: ndk."
+        },
+        {
+          "id": "h2-3",
+          "answer": "chodzi",
+          "grammar_point": "koniugacje",
+          "explanation": "Teraz: teraźniejszy."
+        },
+        {
+          "id": "h2-4",
+          "answer": "mówi",
+          "grammar_point": "koniugacje",
+          "explanation": "Teraz: teraźniejszy."
+        },
+        {
+          "id": "h2-5",
+          "answer": "kupiliśmy",
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Jedno zdarzenie: dk; my (ja i żona)."
+        },
+        {
+          "id": "h2-6",
+          "answer": "wezmę",
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Jedno zdarzenie w przyszłości: dk."
+        },
+        {
+          "id": "h2-7",
+          "answer": "będę odpoczywać",
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "Całe lato — proces: będę + ndk."
+        }
+      ]
+    },
+    {
+      "block_id": "h3",
+      "exercise_type": "sentence-building",
+      "title": "3. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "items": [
+        {
+          "id": "h3-1",
+          "prompt": "Jutro będę napisać e-mail.",
+          "answer": "Jutro napiszę e-mail.",
+          "accept": [
+            "Jutro będę pisać e-mail.",
+            "Napiszę jutro e-mail."
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Napiszę (dk) albo będę pisać (ndk)."
+        },
+        {
+          "id": "h3-2",
+          "prompt": "W zeszłym roku często pojechałem do babci.",
+          "answer": "W zeszłym roku często jeździłem do babci.",
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Często: ndk.",
+          "accept": [
+            "W zeszłym roku często jeździłam do babci.",
+            "Często jeździłem do babci w zeszłym roku."
+          ]
+        },
+        {
+          "id": "h3-3",
+          "prompt": "Teraz mieszkałam na Kazimierzu.",
+          "answer": "Teraz mieszkam na Kazimierzu.",
+          "grammar_point": "koniugacje",
+          "explanation": "Teraz: teraźniejszy.",
+          "accept": [
+            "Teraz mieszkam na Kazimierzu"
+          ]
+        },
+        {
+          "id": "h3-4",
+          "prompt": "Kiedy będę zdać egzamin, zrobię imprezę.",
+          "answer": "Kiedy zdam egzamin, zrobię imprezę.",
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Wynik w przyszłości: zdam.",
+          "accept": [
+            "Zrobię imprezę, kiedy zdam egzamin."
+          ]
+        },
+        {
+          "id": "h3-5",
+          "prompt": "Przez dwa lata nauczyłam się w szkole językowej.",
+          "answer": "Przez dwa lata uczyłam się w szkole językowej.",
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Przez dwa lata — proces: ndk.",
+          "accept": [
+            "Przez dwa lata uczyłem się w szkole językowej.",
+            "Uczyłam się w szkole językowej przez dwa lata."
+          ]
+        }
+      ]
+    }
+  ]
+}
