@@ -1,0 +1,1095 @@
+{
+  "lesson_id": "pl-a2-72a-dwoch-kolegow-dwoje-dzieci",
+  "exercise_type": "fill-in-blank",
+  "title": "Dwóch kolegów, dwoje dzieci: liczebniki z ludźmi",
+  "instruction": "Ćwiczenia do tekstu i do dwóch porcji gramatyki.",
+  "estimated_minutes": 28,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "exercise_type": "matching",
+      "title": "Tekst. Kto śpi w którym pokoju?",
+      "instruction": "Połącz pokój z osobami.",
+      "part": 1,
+      "items": [
+        {
+          "id": "t1-1",
+          "left": "Pokój 1",
+          "right": "dwaj koledzy z IT: Kuba i Adam",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "left": "Pokój 2",
+          "right": "dwie koleżanki: Kasia i Magda",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "left": "Pokój 3",
+          "right": "dwóch panów, którzy wstają najwcześniej",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "left": "Pokój 4",
+          "right": "Olena, pani Danuta i pani Ola z synkiem",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Tekst. Wybierz formę",
+      "instruction": "Wybierz formę z wiadomości Oleny.",
+      "part": 1,
+      "text": "W piątek jedzie dziewięć osób: pięć kobiet i {t2-1} mężczyzn. W pokoju 1 śpią {t2-2} koledzy z IT. W pokoju 2 są {t2-3} koleżanki. Bilety kupiłam dla {t2-4} osób. W niedzielę {t2-5} kolegów chce iść na Nosal. Tomek weźmie {t2-6} sanek.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "czterech",
+          "options": [
+            "cztery",
+            "czterech",
+            "czworo"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Mężczyźni, 4 + dopełniacz: czterech mężczyzn."
+        },
+        {
+          "id": "t2-2",
+          "answer": "dwaj",
+          "options": [
+            "dwoje",
+            "dwaj",
+            "dwa"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Mężczyźni + mianownik (koledzy): dwaj."
+        },
+        {
+          "id": "t2-3",
+          "answer": "dwie",
+          "options": [
+            "dwoje",
+            "dwa",
+            "dwie"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Kobiety: dwie koleżanki."
+        },
+        {
+          "id": "t2-4",
+          "answer": "ośmiu",
+          "options": [
+            "ośmiu",
+            "osiem"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Po „dla” — dopełniacz: dla ośmiu osób."
+        },
+        {
+          "id": "t2-5",
+          "answer": "trzech",
+          "options": [
+            "trzej",
+            "trzy",
+            "trzech"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Mężczyźni + kolegów (dopełniacz): trzech."
+        },
+        {
+          "id": "t2-6",
+          "answer": "dwoje",
+          "options": [
+            "dwoje",
+            "dwie",
+            "dwa"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Sanki — tylko liczba mnoga: dwoje sanek."
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "exercise_type": "fill-in-blank",
+      "title": "1. Dwaj, dwie, dwa czy dwoje?",
+      "instruction": "Kto albo co to jest? Wybierz formę liczby 2.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "___ koledzy",
+          "answer": "dwaj",
+          "options": [
+            "dwie",
+            "dwoje",
+            "dwa",
+            "dwaj"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Mężczyźni (koledzy): dwaj."
+        },
+        {
+          "id": "g1-2",
+          "text": "___ koleżanki",
+          "answer": "dwie",
+          "options": [
+            "dwie",
+            "dwoje",
+            "dwa",
+            "dwaj"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Kobiety: dwie."
+        },
+        {
+          "id": "g1-3",
+          "text": "___ pokoje",
+          "answer": "dwa",
+          "options": [
+            "dwie",
+            "dwoje",
+            "dwa",
+            "dwaj"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Rzecz, rodzaj męski: dwa."
+        },
+        {
+          "id": "g1-4",
+          "text": "___ dzieci",
+          "answer": "dwoje",
+          "options": [
+            "dwie",
+            "dwoje",
+            "dwa",
+            "dwaj"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Dzieci: dwoje."
+        },
+        {
+          "id": "g1-5",
+          "text": "___ panowie",
+          "answer": "dwaj",
+          "options": [
+            "dwie",
+            "dwoje",
+            "dwa",
+            "dwaj"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Mężczyźni: dwaj."
+        },
+        {
+          "id": "g1-6",
+          "text": "___ łóżka",
+          "answer": "dwa",
+          "options": [
+            "dwie",
+            "dwoje",
+            "dwa",
+            "dwaj"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Rodzaj nijaki: dwa."
+        },
+        {
+          "id": "g1-7",
+          "text": "___ kobiety",
+          "answer": "dwie",
+          "options": [
+            "dwie",
+            "dwoje",
+            "dwa",
+            "dwaj"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Kobiety: dwie."
+        },
+        {
+          "id": "g1-8",
+          "text": "___ sanek",
+          "answer": "dwoje",
+          "options": [
+            "dwie",
+            "dwoje",
+            "dwa",
+            "dwaj"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Sanki — tylko liczba mnoga: dwoje sanek."
+        },
+        {
+          "id": "g1-9",
+          "text": "___ studenci",
+          "answer": "dwaj",
+          "options": [
+            "dwie",
+            "dwoje",
+            "dwa",
+            "dwaj"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Mężczyźni: dwaj."
+        },
+        {
+          "id": "g1-10",
+          "text": "___ noce",
+          "answer": "dwie",
+          "options": [
+            "dwie",
+            "dwoje",
+            "dwa",
+            "dwaj"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Noc — rodzaj żeński: dwie."
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "exercise_type": "fill-in-blank",
+      "title": "2. Wybierz formę",
+      "instruction": "Wybierz liczebnik i czasownik, który pasuje.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "W pokoju śpi ___ kolegów.",
+          "answer": "dwóch",
+          "options": [
+            "dwóch",
+            "dwa",
+            "dwaj"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Dwóch + dopełniacz (kolegów)."
+        },
+        {
+          "id": "g2-2",
+          "text": "___ koledzy jadą pociągiem.",
+          "answer": "Trzej",
+          "options": [
+            "Trzy",
+            "Trzej",
+            "Troje"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Trzej + mianownik (koledzy) + czasownik w l. mn."
+        },
+        {
+          "id": "g2-3",
+          "text": "Na wycieczkę idzie ___ mężczyzn.",
+          "answer": "pięciu",
+          "options": [
+            "pięć",
+            "pięcioro",
+            "pięciu"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Mężczyźni, 5+: pięciu."
+        },
+        {
+          "id": "g2-4",
+          "text": "Na kolację przyszło ___ kobiet.",
+          "answer": "sześć",
+          "options": [
+            "sześć",
+            "sześciu"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Kobiety: sześć (jak rzeczy)."
+        },
+        {
+          "id": "g2-5",
+          "text": "Mamy ___ dzieci: syna i córkę.",
+          "answer": "dwoje",
+          "options": [
+            "dwa",
+            "dwoje",
+            "dwie"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Dzieci: dwoje."
+        },
+        {
+          "id": "g2-6",
+          "text": "Pięciu kolegów ___ do Zakopanego.",
+          "answer": "pojechało",
+          "options": [
+            "pojechali",
+            "pojechało"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Pięciu kolegów + czasownik jak „ono”: pojechało."
+        },
+        {
+          "id": "g2-7",
+          "text": "Dwaj koledzy ___ do Zakopanego.",
+          "answer": "pojechali",
+          "options": [
+            "pojechali",
+            "pojechało"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Dwaj + mianownik + czasownik w l. mn.: pojechali."
+        },
+        {
+          "id": "g2-8",
+          "text": "W tym domu mieszka ___ dzieci.",
+          "answer": "troje",
+          "options": [
+            "trzy",
+            "troje",
+            "trzech"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Dzieci: troje."
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "exercise_type": "fill-in-blank",
+      "title": "3. Napisz liczebnik słowami",
+      "instruction": "Wpisz liczebnik słowami. Pomyśl: kto to jest?",
+      "part": 1,
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "(3) ___ panów czeka na dworcu.",
+          "answer": "trzech",
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Panowie + dopełniacz (panów): trzech."
+        },
+        {
+          "id": "g3-2",
+          "text": "(4) ___ studenci przyszli na egzamin.",
+          "answer": "czterej",
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Studenci (mianownik) + przyszli: czterej."
+        },
+        {
+          "id": "g3-3",
+          "text": "(5) ___ chłopców gra w piłkę.",
+          "answer": "pięciu",
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Chłopcy, 5+: pięciu."
+        },
+        {
+          "id": "g3-4",
+          "text": "(2) ___ dzieci bawi się w ogrodzie.",
+          "answer": "dwoje",
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Dzieci: dwoje."
+        },
+        {
+          "id": "g3-5",
+          "text": "(6) ___ kierowców czeka na klientów.",
+          "answer": "sześciu",
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Kierowcy, 5+: sześciu."
+        },
+        {
+          "id": "g3-6",
+          "text": "(3) ___ dzieci poszło do szkoły.",
+          "answer": "troje",
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Dzieci: troje."
+        },
+        {
+          "id": "g3-7",
+          "text": "(2) ___ lekarze pracują w nocy.",
+          "answer": "dwaj",
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Lekarze (mianownik) + pracują: dwaj."
+        },
+        {
+          "id": "g3-8",
+          "text": "(7) ___ kobiet pracuje w dziale HR.",
+          "answer": "siedem",
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Kobiety: siedem (jak rzeczy)."
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "exercise_type": "sentence-building",
+      "title": "4. Popraw: mężczyźni, kobiety, dzieci",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g4-1",
+          "prompt": "W pokoju śpi dwoje mężczyzn.",
+          "answer": "W pokoju śpi dwóch mężczyzn.",
+          "accept": [
+            "W pokoju śpią dwaj mężczyźni.",
+            "Dwóch mężczyzn śpi w pokoju."
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Sami mężczyźni: dwóch / dwaj, nie „dwoje”."
+        },
+        {
+          "id": "g4-2",
+          "prompt": "Pięciu kolegów przyszli na imprezę.",
+          "answer": "Pięciu kolegów przyszło na imprezę.",
+          "accept": [
+            "Na imprezę przyszło pięciu kolegów."
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Pięciu kolegów + czasownik jak „ono”: przyszło."
+        },
+        {
+          "id": "g4-3",
+          "prompt": "Na wycieczkę jedzie pięć kolegów.",
+          "answer": "Na wycieczkę jedzie pięciu kolegów.",
+          "accept": [
+            "Pięciu kolegów jedzie na wycieczkę."
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Mężczyźni, 5+: pięciu."
+        },
+        {
+          "id": "g4-4",
+          "prompt": "Dwaj kolegów czekają na nas.",
+          "answer": "Dwaj koledzy czekają na nas.",
+          "accept": [
+            "Dwóch kolegów czeka na nas.",
+            "Na nas czekają dwaj koledzy."
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Dwaj + mianownik (koledzy) albo dwóch + kolegów."
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "exercise_type": "fill-in-blank",
+      "title": "5. Liczebnik po przyimku",
+      "instruction": "Wybierz formę liczebnika po przyimku.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g5-1",
+          "text": "Zarezerwowałam pokój dla ___ osób.",
+          "answer": "trzech",
+          "options": [
+            "trzema",
+            "trzy",
+            "trzech"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Dla + dopełniacz: trzech."
+        },
+        {
+          "id": "g5-2",
+          "text": "Pojechałam w góry z ___ koleżankami.",
+          "answer": "dwiema",
+          "options": [
+            "dwóch",
+            "dwie",
+            "dwiema"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Z + narzędnik, kobiety: dwiema."
+        },
+        {
+          "id": "g5-3",
+          "text": "Rozmawiałam z ___ kolegami.",
+          "answer": "pięcioma",
+          "options": [
+            "pięć",
+            "pięcioma",
+            "pięciu"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Z + narzędnik: pięcioma."
+        },
+        {
+          "id": "g5-4",
+          "text": "Bilety kupiłam dla ___ osób.",
+          "answer": "dziewięciu",
+          "options": [
+            "dziewięciu",
+            "dziewięć"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Dla + dopełniacz: dziewięciu."
+        },
+        {
+          "id": "g5-5",
+          "text": "Mieszkam w pokoju z ___ kolegami.",
+          "answer": "dwoma",
+          "options": [
+            "dwoma",
+            "dwaj",
+            "dwóch"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Z + narzędnik: dwoma."
+        },
+        {
+          "id": "g5-6",
+          "text": "Opowiadała o ___ dzieciach.",
+          "answer": "dwojgu",
+          "options": [
+            "dwoje",
+            "dwóch",
+            "dwojgu"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "O + miejscownik, dzieci: dwojgu."
+        },
+        {
+          "id": "g5-7",
+          "text": "Nie ma jeszcze ___ kolegów.",
+          "answer": "czterech",
+          "options": [
+            "czterej",
+            "czterech",
+            "cztery"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Nie ma + dopełniacz: czterech."
+        },
+        {
+          "id": "g5-8",
+          "text": "Stolik jest dla ___ osób.",
+          "answer": "sześciu",
+          "options": [
+            "sześciu",
+            "sześć"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Dla + dopełniacz: sześciu."
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "exercise_type": "cloze-text",
+      "title": "6. Sobota w pensjonacie",
+      "instruction": "Wybierz formę do każdej luki.",
+      "part": 1,
+      "text": "W sobotę rano {g6-1} kolegów poszło na Nosal. {g6-2} koleżanki zostały w pensjonacie i piły kawę. Pani Ola wyszła na spacer z synkiem i z {g6-3} dziećmi pani Anny. Wieczorem {g6-4} panowie grali w karty. Na kolacji było {g6-5} osób i {g6-6} dzieci. Pani Anna przygotowała stół dla {g6-7} osób.",
+      "items": [
+        {
+          "id": "g6-1",
+          "answer": "trzech",
+          "options": [
+            "trzej",
+            "trzy",
+            "trzech"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Kolegów (dopełniacz) + poszło: trzech."
+        },
+        {
+          "id": "g6-2",
+          "answer": "Dwie",
+          "options": [
+            "Dwa",
+            "Dwie",
+            "Dwoje"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Koleżanki: dwie."
+        },
+        {
+          "id": "g6-3",
+          "answer": "dwojgiem",
+          "options": [
+            "dwoma",
+            "dwoje",
+            "dwojgiem"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Z + narzędnik, dzieci: dwojgiem."
+        },
+        {
+          "id": "g6-4",
+          "answer": "czterej",
+          "options": [
+            "czterej",
+            "czworo",
+            "cztery"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Panowie (mianownik) + grali: czterej."
+        },
+        {
+          "id": "g6-5",
+          "answer": "dziewięć",
+          "options": [
+            "dziewięć",
+            "dziewięciu"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Osoby (rodzaj ż.): było dziewięć osób."
+        },
+        {
+          "id": "g6-6",
+          "answer": "troje",
+          "options": [
+            "trzy",
+            "troje",
+            "trzech"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Dzieci: troje."
+        },
+        {
+          "id": "g6-7",
+          "answer": "dwunastu",
+          "options": [
+            "dwanaście",
+            "dwunastu"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Dla + dopełniacz: dwunastu."
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, która to porcja.",
+      "part": 1,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "W biurze pracuje ___ informatyków.",
+          "answer": "pięciu",
+          "options": [
+            "pięciu",
+            "pięć"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Porcja 1: mężczyźni, 5+ → pięciu."
+        },
+        {
+          "id": "gz-2",
+          "text": "___ koledzy przyjechali z Gdańska.",
+          "answer": "Dwaj",
+          "options": [
+            "Dwa",
+            "Dwaj",
+            "Dwoje"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Porcja 1: dwaj + koledzy + przyjechali."
+        },
+        {
+          "id": "gz-3",
+          "text": "Mają ___ dzieci: dwóch synów i córkę.",
+          "answer": "troje",
+          "options": [
+            "troje",
+            "trzech",
+            "trzy"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Porcja 2: dzieci → troje."
+        },
+        {
+          "id": "gz-4",
+          "text": "Pojechałam do Zakopanego z ___ koleżankami.",
+          "answer": "trzema",
+          "options": [
+            "trzech",
+            "trzema",
+            "trzy"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Porcja 2: z + narzędnik → trzema."
+        },
+        {
+          "id": "gz-5",
+          "text": "Na spotkanie przyszło ___ klientów.",
+          "answer": "sześciu",
+          "options": [
+            "sześć",
+            "sześciu"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Porcja 1: klienci (mężczyźni) → sześciu + przyszło."
+        },
+        {
+          "id": "gz-6",
+          "text": "Na kursie jest ___ dziewczyn.",
+          "answer": "siedem",
+          "options": [
+            "siedem",
+            "siedmiu"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Porcja 1: kobiety → siedem."
+        },
+        {
+          "id": "gz-7",
+          "text": "Zamówiłam taksówkę dla ___ osób.",
+          "answer": "czterech",
+          "options": [
+            "cztery",
+            "czterech"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Porcja 2: dla + dopełniacz → czterech."
+        },
+        {
+          "id": "gz-8",
+          "text": "Trzech kolegów ___ na nartach.",
+          "answer": "jeździ",
+          "options": [
+            "jeździ",
+            "jeżdżą"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Porcja 1: trzech kolegów + czasownik jak „on”."
+        },
+        {
+          "id": "gz-9",
+          "text": "W pokoju są ___ drzwi.",
+          "answer": "dwoje",
+          "options": [
+            "dwie",
+            "dwa",
+            "dwoje"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Porcja 2: drzwi — tylko liczba mnoga → dwoje."
+        },
+        {
+          "id": "gz-10",
+          "text": "Rozmawiałam z ___ panami z recepcji.",
+          "answer": "dwoma",
+          "options": [
+            "dwaj",
+            "dwóch",
+            "dwoma"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Porcja 2: z + narzędnik → dwoma."
+        },
+        {
+          "id": "gz-11",
+          "text": "___ studenci zdali egzamin.",
+          "answer": "Czterej",
+          "options": [
+            "Czworo",
+            "Czterej",
+            "Cztery"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Porcja 1: czterej + studenci + zdali."
+        },
+        {
+          "id": "gz-12",
+          "text": "Pięć kobiet ___ na wycieczkę.",
+          "answer": "pojechało",
+          "options": [
+            "pojechało",
+            "pojechały"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Porcja 1: pięć + rzeczownik → czasownik jak „ono”."
+        }
+      ]
+    },
+    {
+      "block_id": "el1",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 1 — rozmowa",
+      "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
+      "text": "Pani Anna: Pensjonat „Pod Jodłami”, dzień dobry.\n\nOlena: Dzień dobry, mówi Olena Kowalenko. Dzwonię w sprawie naszej rezerwacji na piątek.\n\nPani Anna: Tak, pamiętam. {el1-1}\n\nOlena: Dziewięć osób: pięć kobiet i czterech mężczyzn.\n\nPani Anna: {el1-2}\n\nOlena: {el1-3} Potrzebujemy łóżeczka.\n\nPani Anna: Oczywiście. A czy wszyscy przyjadą pociągiem?\n\nOlena: Nie. {el1-4} Reszta przyjedzie pociągiem o 17:40.\n\nPani Anna: Dobrze. {el1-5}\n\nOlena: {el1-6} Kuba i Adam.\n\nPani Anna: A kolacja w sobotę — dla ilu osób?\n\nOlena: {el1-7} I jedno krzesełko dla dziecka.\n\nPani Anna: {el1-8} Do zobaczenia w piątek!",
+      "bank": [
+        "a) Jedno, ma dwa lata.",
+        "b) Super, to wszystko jasne.",
+        "c) Kto śpi w pokoju numer jeden?",
+        "d) Dla dziewięciu osób.",
+        "e) Ile osób jedzie w sumie?",
+        "f) Dwaj koledzy z IT.",
+        "g) Byłam tam w zeszłym roku.",
+        "h) Pan Piotr przyjedzie samochodem.",
+        "i) A ile dzieci?",
+        "j) Dwie koleżanki z HR."
+      ],
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "e) Ile osób jedzie w sumie?",
+          "options": [
+            "a) Jedno, ma dwa lata.",
+            "b) Super, to wszystko jasne.",
+            "c) Kto śpi w pokoju numer jeden?",
+            "d) Dla dziewięciu osób.",
+            "e) Ile osób jedzie w sumie?",
+            "f) Dwaj koledzy z IT.",
+            "g) Byłam tam w zeszłym roku.",
+            "h) Pan Piotr przyjedzie samochodem.",
+            "i) A ile dzieci?",
+            "j) Dwie koleżanki z HR."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Pani Anna pyta o liczbę osób; Olena odpowiada: dziewięć osób."
+        },
+        {
+          "id": "el1-2",
+          "answer": "i) A ile dzieci?",
+          "options": [
+            "a) Jedno, ma dwa lata.",
+            "b) Super, to wszystko jasne.",
+            "c) Kto śpi w pokoju numer jeden?",
+            "d) Dla dziewięciu osób.",
+            "e) Ile osób jedzie w sumie?",
+            "f) Dwaj koledzy z IT.",
+            "g) Byłam tam w zeszłym roku.",
+            "h) Pan Piotr przyjedzie samochodem.",
+            "i) A ile dzieci?",
+            "j) Dwie koleżanki z HR."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Po osobach dorosłych — pytanie o dzieci."
+        },
+        {
+          "id": "el1-3",
+          "answer": "a) Jedno, ma dwa lata.",
+          "options": [
+            "a) Jedno, ma dwa lata.",
+            "b) Super, to wszystko jasne.",
+            "c) Kto śpi w pokoju numer jeden?",
+            "d) Dla dziewięciu osób.",
+            "e) Ile osób jedzie w sumie?",
+            "f) Dwaj koledzy z IT.",
+            "g) Byłam tam w zeszłym roku.",
+            "h) Pan Piotr przyjedzie samochodem.",
+            "i) A ile dzieci?",
+            "j) Dwie koleżanki z HR."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Odpowiedź na „A ile dzieci?” — jedno, ma dwa lata."
+        },
+        {
+          "id": "el1-4",
+          "answer": "h) Pan Piotr przyjedzie samochodem.",
+          "options": [
+            "a) Jedno, ma dwa lata.",
+            "b) Super, to wszystko jasne.",
+            "c) Kto śpi w pokoju numer jeden?",
+            "d) Dla dziewięciu osób.",
+            "e) Ile osób jedzie w sumie?",
+            "f) Dwaj koledzy z IT.",
+            "g) Byłam tam w zeszłym roku.",
+            "h) Pan Piotr przyjedzie samochodem.",
+            "i) A ile dzieci?",
+            "j) Dwie koleżanki z HR."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "„Nie” — nie wszyscy pociągiem: pan Piotr samochodem."
+        },
+        {
+          "id": "el1-5",
+          "answer": "c) Kto śpi w pokoju numer jeden?",
+          "options": [
+            "a) Jedno, ma dwa lata.",
+            "b) Super, to wszystko jasne.",
+            "c) Kto śpi w pokoju numer jeden?",
+            "d) Dla dziewięciu osób.",
+            "e) Ile osób jedzie w sumie?",
+            "f) Dwaj koledzy z IT.",
+            "g) Byłam tam w zeszłym roku.",
+            "h) Pan Piotr przyjedzie samochodem.",
+            "i) A ile dzieci?",
+            "j) Dwie koleżanki z HR."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Pani Anna pyta o pokoje: kto śpi w pokoju 1?"
+        },
+        {
+          "id": "el1-6",
+          "answer": "f) Dwaj koledzy z IT.",
+          "options": [
+            "a) Jedno, ma dwa lata.",
+            "b) Super, to wszystko jasne.",
+            "c) Kto śpi w pokoju numer jeden?",
+            "d) Dla dziewięciu osób.",
+            "e) Ile osób jedzie w sumie?",
+            "f) Dwaj koledzy z IT.",
+            "g) Byłam tam w zeszłym roku.",
+            "h) Pan Piotr przyjedzie samochodem.",
+            "i) A ile dzieci?",
+            "j) Dwie koleżanki z HR."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Odpowiedź: dwaj koledzy z IT (Kuba i Adam)."
+        },
+        {
+          "id": "el1-7",
+          "answer": "d) Dla dziewięciu osób.",
+          "options": [
+            "a) Jedno, ma dwa lata.",
+            "b) Super, to wszystko jasne.",
+            "c) Kto śpi w pokoju numer jeden?",
+            "d) Dla dziewięciu osób.",
+            "e) Ile osób jedzie w sumie?",
+            "f) Dwaj koledzy z IT.",
+            "g) Byłam tam w zeszłym roku.",
+            "h) Pan Piotr przyjedzie samochodem.",
+            "i) A ile dzieci?",
+            "j) Dwie koleżanki z HR."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Dla ilu osób? — dla dziewięciu osób (dopełniacz)."
+        },
+        {
+          "id": "el1-8",
+          "answer": "b) Super, to wszystko jasne.",
+          "options": [
+            "a) Jedno, ma dwa lata.",
+            "b) Super, to wszystko jasne.",
+            "c) Kto śpi w pokoju numer jeden?",
+            "d) Dla dziewięciu osób.",
+            "e) Ile osób jedzie w sumie?",
+            "f) Dwaj koledzy z IT.",
+            "g) Byłam tam w zeszłym roku.",
+            "h) Pan Piotr przyjedzie samochodem.",
+            "i) A ile dzieci?",
+            "j) Dwie koleżanki z HR."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Na koniec: wszystko jasne."
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 2 — e-mail",
+      "instruction": "Przeczytaj e-mail. W każdą lukę (1–10) wstaw właściwe słowo lub wyrażenie: a, b albo c.",
+      "part": 2,
+      "text": "{el2-1} Pani Anno,\n\ndziękuję {el2-2} potwierdzenie rezerwacji. Przesyłam listę gości. W piątek przyjedzie dziewięć osób: pięć kobiet i {el2-3} mężczyzn. Z nami jedzie też {el2-4} dziecko, synek pani Oli.\n\nW pokoju numer 1 będą spać {el2-5} koledzy, Kuba i Adam. W pokoju numer 2 — {el2-6} koleżanki, Kasia i Magda. Pokój trzyosobowy jest dla mnie i {el2-7} pań z dzieckiem.\n\nCzy mogłaby Pani przygotować kolację w sobotę dla {el2-8} osób? Pan Piotr przyjedzie samochodem, {el2-9} reszta — pociągiem.\n\n{el2-10}\nOlena Kowalenko",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "c) Szanowna",
+          "options": [
+            "a) Szanowny",
+            "c) Szanowna",
+            "b) Szanowni"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Do pani Anny: Szanowna Pani."
+        },
+        {
+          "id": "el2-2",
+          "answer": "a) za",
+          "options": [
+            "c) o",
+            "a) za",
+            "b) na"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Dziękuję za + biernik."
+        },
+        {
+          "id": "el2-3",
+          "answer": "b) czterech",
+          "options": [
+            "b) czterech",
+            "c) czworo",
+            "a) cztery"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Mężczyzn (dopełniacz): czterech."
+        },
+        {
+          "id": "el2-4",
+          "answer": "a) jedno",
+          "options": [
+            "c) jedna",
+            "b) jeden",
+            "a) jedno"
+          ],
+          "grammar_point": "liczebnik-rzeczownik",
+          "explanation": "Dziecko — rodzaj nijaki: jedno."
+        },
+        {
+          "id": "el2-5",
+          "answer": "c) dwaj",
+          "options": [
+            "c) dwaj",
+            "b) dwoje",
+            "a) dwa"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Koledzy (mianownik) + będą spać: dwaj."
+        },
+        {
+          "id": "el2-6",
+          "answer": "b) dwie",
+          "options": [
+            "c) dwaj",
+            "a) dwa",
+            "b) dwie"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Koleżanki: dwie."
+        },
+        {
+          "id": "el2-7",
+          "answer": "a) dwóch",
+          "options": [
+            "a) dwóch",
+            "c) dwoma",
+            "b) dwie"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Dla mnie i (dla) dwóch pań — dopełniacz."
+        },
+        {
+          "id": "el2-8",
+          "answer": "c) dziewięciu",
+          "options": [
+            "c) dziewięciu",
+            "b) dziewięcioma",
+            "a) dziewięć"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Dla + dopełniacz: dziewięciu."
+        },
+        {
+          "id": "el2-9",
+          "answer": "b) a",
+          "options": [
+            "c) bo",
+            "a) więc",
+            "b) a"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Kontrast: pan Piotr samochodem, a reszta pociągiem."
+        },
+        {
+          "id": "el2-10",
+          "answer": "a) Z poważaniem",
+          "options": [
+            "b) Całuję",
+            "a) Z poważaniem",
+            "c) Pa"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Oficjalny e-mail: Z poważaniem."
+        }
+      ]
+    }
+  ]
+}

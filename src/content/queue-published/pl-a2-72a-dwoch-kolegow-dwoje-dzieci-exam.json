@@ -1,0 +1,49 @@
+{
+  "lesson_id": "pl-a2-72a-dwoch-kolegow-dwoje-dzieci",
+  "exercise_type": "true-false",
+  "title": "Jak na egzaminie A2",
+  "instruction": "Czytanie w formacie egzaminu.",
+  "estimated_minutes": 5,
+  "blocks": [
+    {
+      "block_id": "e1",
+      "exam_skill": "czytanie",
+      "source": "section:1",
+      "exercise_type": "true-false",
+      "title": "Czytanie: prawda czy fałsz?",
+      "instruction": "Pięć zdań o tekście. Odpowiadaj tylko na podstawie tekstu.",
+      "items": [
+        {
+          "id": "e1-1",
+          "statement": "Na wyjazd jedzie pięć kobiet i czterech mężczyzn.",
+          "answer": true,
+          "explanation": "…pięć kobiet i czterech mężczyzn."
+        },
+        {
+          "id": "e1-2",
+          "statement": "Pani Ola jedzie z córką.",
+          "answer": false,
+          "explanation": "Pani Ola jedzie też z synkiem."
+        },
+        {
+          "id": "e1-3",
+          "statement": "Kasia i Magda śpią w jednym pokoju.",
+          "answer": true,
+          "explanation": "Pokój 2: Kasia i Magda."
+        },
+        {
+          "id": "e1-4",
+          "statement": "Olena kupiła bilety dla dziewięciu osób.",
+          "answer": false,
+          "explanation": "Bilety kupiłam dla ośmiu osób — pan Piotr przyjedzie samochodem."
+        },
+        {
+          "id": "e1-5",
+          "statement": "Tomek weźmie sanki.",
+          "answer": true,
+          "explanation": "Tomek weźmie dwoje sanek."
+        }
+      ]
+    }
+  ]
+}

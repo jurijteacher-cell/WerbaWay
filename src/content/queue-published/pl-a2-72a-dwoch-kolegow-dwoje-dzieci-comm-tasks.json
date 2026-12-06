@@ -1,0 +1,85 @@
+{
+  "lesson_id": "pl-a2-72a-dwoch-kolegow-dwoje-dzieci",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: ilu nas jest?",
+  "instruction": "Odwróć kartę, przeczytaj sytuację i porozmawiaj.",
+  "estimated_minutes": 14,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Na recepcji",
+      "back_scenario": "Przyjeżdżasz z grupą do hotelu. Mówisz, ile jest kobiet, mężczyzn i dzieci, i pytasz o pokoje i kolację. Najpierw przeczytajcie w rolach rozmowę Kuby z recepcjonistką, potem zagrajcie swoją wersję.",
+      "back_checklist": [
+        "Ile osób? — Pięć kobiet i trzech mężczyzn.",
+        "Dwaj koledzy · dwie koleżanki · dwoje dzieci",
+        "Kolacja dla ośmiu osób",
+        "Pokój dla dwóch pań / dwóch panów"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Recepcjonistka",
+          "voice": "pl-PL-female",
+          "line": "Dzień dobry, w czym mogę pomóc?"
+        },
+        {
+          "speaker": "Kuba",
+          "voice": "pl-PL-male",
+          "line": "Dzień dobry. Mamy rezerwację na nazwisko Nowak."
+        },
+        {
+          "speaker": "Recepcjonistka",
+          "voice": "pl-PL-female",
+          "line": "Tak. Ile osób?"
+        },
+        {
+          "speaker": "Kuba",
+          "voice": "pl-PL-male",
+          "line": "Sześć: dwaj koledzy, ja i trzy koleżanki."
+        },
+        {
+          "speaker": "Recepcjonistka",
+          "voice": "pl-PL-female",
+          "line": "A dzieci?"
+        },
+        {
+          "speaker": "Kuba",
+          "voice": "pl-PL-male",
+          "line": "Jedna koleżanka jest z dwojgiem dzieci. Czy jest łóżeczko?"
+        },
+        {
+          "speaker": "Recepcjonistka",
+          "voice": "pl-PL-female",
+          "line": "Tak, jest bezpłatne. Kolacja dla ośmiu osób?"
+        },
+        {
+          "speaker": "Kuba",
+          "voice": "pl-PL-male",
+          "line": "Tak, dla sześciu dorosłych i dwojga dzieci."
+        },
+        {
+          "speaker": "Recepcjonistka",
+          "voice": "pl-PL-female",
+          "line": "Dobrze. Pokoje 5 i 6 są dla panów, 7 i 8 — dla pań."
+        },
+        {
+          "speaker": "Kuba",
+          "voice": "pl-PL-male",
+          "line": "Świetnie, dziękuję!"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Moja rodzina i moja grupa — 1 minuta",
+      "back_scenario": "Opowiedz minutę: ile osób jest w Twojej rodzinie (bracia, siostry, dzieci), ile osób pracuje z Tobą albo jest w Twojej grupie na kursie — ile kobiet, ile mężczyzn. Nauczyciel pyta: „A dla ilu osób gotujesz w święta?”.",
+      "back_checklist": [
+        "Mam dwóch braci / dwie siostry / dwoje dzieci.",
+        "W pracy jest pięciu mężczyzn i trzy kobiety.",
+        "Gotuję dla sześciu osób.",
+        "W sumie…"
+      ]
+    }
+  ]
+}
