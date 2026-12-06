@@ -4,7 +4,7 @@
 Запит у новому чаті: «Урок 2.3» (або «Урок 58»).
 Теги `grammar_point` — лише з `docs/GRAMMAR_REGISTRY.md`.
 
-**Стан на 2026-12-06:** готові 47–87 + 64a + 53a + 58a + 71a + 72a (на сайті немає сторінок 55–59 — є лише JSON вправ). Попереду: 88 (іспит) і вставні уроки на граматику, якої бракувало (§4, 🆕): 80a.
+**Стан на 2026-12-06:** готові 47–87 + 64a + 53a + 58a + 71a + 72a + 80a (на сайті немає сторінок 55–59 — є лише JSON вправ). Усі вставні уроки на граматику, якої бракувало, готові. Попереду: 88 (іспит).
 
 **Рішення Юри 06.12.2026 (аудит курсу):**
 1. Сюжет і дати в усіх текстах A2 зведені до одного канону (§3); уроки `mow` (47, 48, 50, 70, 71) переписані під нього.
@@ -165,7 +165,7 @@
 | 78 | 5.2 | ✅ | Żeby… | — | `zdania-celu-zeby` | `zdania-zlozone-ze`, `modalne-obowiazek` | прохання про послугу |
 | 79 | 5.3 | ✅ | Powiedział, że… | — | `mowa-zalezna-podstawy` | `zdania-zlozone-ze`, `aspekt-przeszly` | переказ розмови з pan Piotrem |
 | 80 | 5.4 | ✅ | Ten, tamten, ktoś | — | `zaimki-wskazujace` | `zaimki-osobowe-przypadki`, `ktory-podstawy` | речі й люди в офісі |
-| 80a | 5.4a | 🆕 | 80a · Nikt, nic, nigdy | — (`number: 80.5`); подвійне заперечення *nikt / nic / nigdy / nigdzie / żaden + nie*; відмінки *nikogo, niczego (nic), nikomu, z nikim, o niczym*; *czyj → niczyj* | `przeczenie-nikt-nic` | `zaimki-wskazujace` (*ktoś, coś*), `przeczenie-dopelniacz` | загадка в новому офісі: ніхто нічого не бачив |
+| 80a | 5.4a | ✅ | 80a · Nikt, nic, nigdy | — (`number: 80.5`); подвійне заперечення *nikt / nic / nigdy / nigdzie / żaden + nie*; відмінки *nikogo, niczego (nic), nikomu, z nikim, o niczym*; *czyj → niczyj* | `przeczenie-nikt-nic` | `zaimki-wskazujace` (*ktoś, coś*), `przeczenie-dopelniacz` | загадка в новому офісі: ніхто нічого не бачив |
 | 81 | 5.5 | ✅ | **Kto starszy, kto lepszy** | — | `stopniowanie`, `porownania` | `przymiotnik-przypadki`, `mnoga-przypadki` | люди, діти, порівняння думок |
 | 82 | 5.6 | ✅ | Powtórka: ludzie i opinie | `pl-a2-82-powtorka-ludzie-i-opinie` (2026-12-05) | — | теги M5 | e-mail Олени Тарасові з потяга Гданськ → Краків |
 | 83 | 5.7 | ✅ | Kontrolna: ludzie i opinie | `pl-a2-83-kontrolna-ludzie-i-opinie` (2026-12-05) | — | теги M5 | Тарас відповідає Олені: нова робота, у червні — targi в Кракові |
