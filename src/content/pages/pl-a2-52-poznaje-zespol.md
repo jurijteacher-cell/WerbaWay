@@ -40,11 +40,11 @@ Jest wtorek, pierwszy grudnia, za dwadzieścia dziewiąta. Olena wchodzi do biur
 
 Pani Agnieszka wita ją z uśmiechem i daje jej identyfikator, laptop służbowy i hasło do poczty.
 
-— Tomek jest Pani opiekunem — mówi. — Proszę go pytać o wszystko.
+— Tomek jest pani opiekunem — mówi. — Proszę go pytać o wszystko.
 
 Potem Tomek pokazuje jej biuro: kuchnię, salę konferencyjną i drukarkę.
 
-— Ona często nie działa. Wtedy piszemy do Bartka z IT — śmieje się Tomek.
+— Ona często nie działa. Wtedy piszemy do Kuby z IT — śmieje się Tomek.
 
 Przy oknie siedzi Magda. Organizuje wycieczki do Włoch.
 
@@ -54,7 +54,7 @@ Przy oknie siedzi Magda. Organizuje wycieczki do Włoch.
 
 O jedenastej przychodzi pan Piotr Mazur.
 
-— Dzień dobry. Miło mi Panią poznać. Jeśli ma Pani pytania, proszę pisać do mnie albo do Tomka.
+— Dzień dobry. Miło mi panią poznać. Jeśli ma pani pytania, proszę pisać do mnie albo do Tomka.
 
 O trzynastej Tomek i Magda idą z nią na lunch. Olena jeszcze ich dobrze nie zna, ale już ich lubi. Wieczorem dzwoni do mamy: „Mamo, mam super zespół!”
 
@@ -250,7 +250,7 @@ Elementy języka
 
 <b>Sprawdź, czy umiesz to, co obiecaliśmy na początku:</b>
 
-- ☐ Zamień imię na zaimek: <i>Znam Magdę. Pytam Tomka. Idę z Bartkiem. Nie widzę Magdy.</i>
+- ☐ Zamień imię na zaimek: <i>Znam Magdę. Pytam Tomka. Idę z Kubą. Nie widzę Magdy.</i>
 - ☐ Powiedz trzy zdania po przyimku: <i>dla…, do…, z…</i> — o kimś z Twojej rodziny.
 - ☐ Jestem nową osobą w Twojej firmie. Przywitaj mnie oficjalnie, a potem zaproponuj przejście na ty.
 - ☐ Zapytaj mnie o trzy osoby z mojego zespołu: kim są i do kogo pisać w jakiej sprawie.

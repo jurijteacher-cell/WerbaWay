@@ -50,7 +50,7 @@ teacherOf: pl-a2-73-przyjechal-wyszedl
 1. Tramwajem. Tomek zapomniał biletu i musiał wrócić do domu; wsiadł do wagonu minutę przed odjazdem.
 1. Pociąg stał pół godziny. Grupa dojechała o 17:40.
 1. Przeszli przez ulicę na przystanek i pojechali busem.
-1. Zjechał z drogi w złym miejscu i długo szukał pensjonatu. W sobotę wychodzą w góry, w niedzielę po obiedzie wyjeżdżają i wieczorem przyjeżdżają do Krakowa.
+1. Zjechał z drogi w złym miejscu i długo szukał pensjonatu. W sobotę Kasia pokazuje im miasto, w niedzielę rano wychodzą w góry, po obiedzie wyjeżdżają i wieczorem przyjeżdżają do Krakowa.
 
 <b>e1:</b> P · F · P · F · P.
 
@@ -71,7 +71,7 @@ teacherOf: pl-a2-73-przyjechal-wyszedl
 
 - <b>Граматика:</b> <i>przyimki-kierunku</i> з 70 (<i>do, z, przez, za domem</i>); вид у минулому з 57 і майбутнє dk з 58; <i>niech Pan</i> з 65; множина з 72 (<i>busem, z przyjaciółmi</i> — у c2).
 - <b>Слова 70–72:</b> <i>pensjonat, recepcja, parking, peron</i>, ціни й години.
-- <b>Сюжет:</b> п'ятниця 14 березня — потяг Краків → Закопане о 14:05, Томек забув квиток і повернувся додому, у Новому Таргу 30 хв стоянки, прибуття 17:40, бусом до пансіонату, пані Анна з рецепції чекала перед будинком, чай з малиновим соком. Пан Пйотр приїхав машиною о 19:30 — з'їхав з дороги не там. Субота — у гори о 8:00. Гачок на 74: улюблені місця в Закопаному (Krupówki, Gubałówka).
+- <b>Сюжет:</b> п'ятниця 12 березня — потяг Краків → Закопане о 14:05, Томек забув квиток і повернувся додому, у Новому Таргу 30 хв стоянки, прибуття 17:40, бусом до пансіонату, пані Анна з рецепції чекала перед будинком, чай з малиновим соком. Пан Пйотр приїхав машиною о 19:30 — з'їхав з дороги не там. Субота — у гори о 8:00. Гачок на 74: улюблені місця в Закопаному (Krupówki, Gubałówka).
 
 ---
 

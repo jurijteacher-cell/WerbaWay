@@ -41,7 +41,7 @@ cover: https://images.unsplash.com/photo-1753126203222-4904180f6e83?w=1600&h=900
 
 <b>Nasz wyjazd do Zakopanego</b>
 
-W piątek czternastego marca nasz zespół <b>pojechał do Zakopanego</b> na wyjazd integracyjny. Dziewięć <b>osób</b>, dwie <b>noce</b> i jeden <b>pensjonat, w którym</b> czuliśmy się jak w domu.
+W piątek dwunastego marca nasz zespół <b>pojechał do Zakopanego</b> na wyjazd integracyjny. Dziewięć <b>osób</b>, dwie <b>noce</b> i jeden <b>pensjonat, w którym</b> czuliśmy się jak w domu.
 
 Do Zakopanego <b>dojechaliśmy</b> pociągiem, z małym opóźnieniem. Tylko pan Piotr <b>przyjechał</b> samochodem i trochę się zgubił — ale <b>przejechał przez most</b>, skręcił za kościołem i zdążył na kolację!
 

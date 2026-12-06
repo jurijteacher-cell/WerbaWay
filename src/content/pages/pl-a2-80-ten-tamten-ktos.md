@@ -153,6 +153,17 @@ Słownictwo — karty
 | <b>o kimś · o czymś</b> | miejscownik | Myślę o kimś z pracy. |
 | <b>coś + -ego</b> | coś jakiego? | coś ciepłego · coś nowego · coś miłego |
 
+### 🏷️ Czyj? Czyja? Czyje?
+
+| Rodzaj | Pytanie | Nie wiem czyj | Przykład |
+| --- | --- | --- | --- |
+| męski | <b>czyj</b> | <b>czyjś</b> | Czyj to parasol? — Szefa. |
+| żeński | <b>czyja</b> | <b>czyjaś</b> | Czyja to kurtka? — Moja. |
+| nijaki | <b>czyje</b> | <b>czyjeś</b> | Czyje to biurko? — Kasi. |
+| l. mn. (rzeczy) | <b>czyje</b> | <b>czyjeś</b> | Czyje to książki? Na półce stoją czyjeś książki. |
+
+📌 <i>Czyj</i> ma rodzaj rzeczy, a nie osoby: <i>czyja torba</i>, <i>czyj telefon</i>. Odpowiedź: <i>mój / moja</i> albo dopełniacz osoby — <i>szefa, Kasi, pana Piotra</i>.
+
 ### 🇺🇦 Pułapki z ukraińskiego
 
 | Po ukraińsku | ✗ | ✓ | Dlaczego |

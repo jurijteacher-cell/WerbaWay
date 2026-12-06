@@ -128,7 +128,7 @@ Rada, prośba, zakaz i propozycja — wszystko to jedna forma. Robimy ją z form
 | <b>Wstań</b> na chwilę. | <b>Nie wstawaj</b> tak szybko. |
 | <b>Wypij</b> szklankę wody. | <b>Nie pij</b> kawy po osiemnastej. |
 
-📌 Po <i>nie</i> zawsze forma niedokonana — także wtedy, gdy chodzi o jeden raz.
+📌 Rada i zakaz po <i>nie</i> — forma niedokonana, także wtedy, gdy chodzi o jeden raz: <i>Nie wstawaj tak szybko!</i> Inaczej jest tylko w ostrzeżeniu „uważaj, żeby to się nie stało”: tu forma dokonana — <i>Nie zapomnij wody! Nie spóźnij się! Nie zgub kluczy!</i>
 
 ### 🤝 Grzecznie: <i>proszę</i> i <i>niech</i>
 

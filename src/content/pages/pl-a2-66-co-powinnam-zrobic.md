@@ -34,7 +34,7 @@ notion: https://app.notion.com/p/41696e03c7c881dbb5c6c44517d70455
 
 <b>Przeczytaj tekst. Co pani Halina musi zrobić, czego nie musi, a czego nie wolno?</b>
 
-W piątek wieczór. Pani Halina stoi w kuchni z mapą. W sobotę chce pojechać w góry — pierwszy raz sama, bo Olena pracuje.
+W piątek wieczór. Pani Halina stoi w kuchni z mapą. W sobotę chce pojechać w góry — pierwszy raz sama, bo Olena obiecała w sobotę pomóc Kasi w przeprowadzce.
 
 — Co powinnam zrobić, żeby wszystko było dobrze? — pyta.
 
@@ -133,7 +133,7 @@ W poprzedniej lekcji mówiliśmy wprost: <i>Weź kurtkę!</i> Dziś to samo powi
 | wszyscy albo nie wiadomo kto | trzeba + bezokolicznik | <b>Trzeba</b> sprawdzić pogodę. |
 | nie ma potrzeby | nie trzeba + bezokolicznik | <b>Nie trzeba</b> brać dużego plecaka. |
 
-📌 <i>Trzeba</i> nie ma osoby — po polsku nie mówimy „mi trzeba”. Albo <i>muszę</i>, albo <i>trzeba</i>.
+📌 <i>Trzeba</i> nie zmienia formy i przed bezokolicznikiem nie łączy się z osobą: nie „mi trzeba kupić”, tylko <i>muszę kupić</i> albo <i>trzeba kupić</i>.
 
 ### 🚫 Nie wolno to nie to samo co nie musisz
 

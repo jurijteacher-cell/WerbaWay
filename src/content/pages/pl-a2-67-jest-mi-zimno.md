@@ -46,11 +46,11 @@ Olena zrobiła <b>mamie</b> herbatę z miodem i cytryną i dała <b>jej</b> ciep
 
 W poniedziałek rano pojechały do przychodni. Doktor Nowicka zbadała mamę.
 
-— Co <b>Pani</b> dolega?
+— Co <b>pani</b> dolega?
 
 — Od wczoraj <b>jest mi</b> raz zimno, raz gorąco. I bardzo boli mnie gardło.
 
-— To przeziębienie. Przepiszę <b>Pani</b> syrop i tabletki na gardło. Proszę dużo pić i leżeć w łóżku trzy dni.
+— To przeziębienie. Przepiszę <b>pani</b> syrop i tabletki na gardło. Proszę dużo pić i leżeć w łóżku trzy dni.
 
 Olena chciała przetłumaczyć <b>mamie</b> kilka słów, ale mama wszystko rozumiała.
 

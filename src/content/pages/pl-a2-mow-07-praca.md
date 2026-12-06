@@ -30,27 +30,27 @@ notion: https://app.notion.com/p/07-Moja-praca-to-moja-pasja-Zawody-warunki-i-ro
 
 </div></aside>
 
-### ☕ Kawa, rysunki i jedna ważna rozmowa
+### ☕ Kawa, CV i jedna ważna rozmowa
 
-Olena od dwóch miesięcy mieszka we Wrocławiu i pracuje jako kelnerka w kawiarni „Pod Zegarem”. Praca nie jest trudna, ale ma dużo minusów: pensja jest niska, a szef ciągle prosi o nadgodziny. W zeszłym tygodniu Olena pracowała w sobotę i w niedzielę, a w poniedziałek nie miała siły wstać z łóżka. <b>Przeczytaj i zgadnij: dlaczego Olena chce zmienić pracę i czy rozmowa poszła dobrze?</b>
+Olena od ponad roku mieszka w Krakowie i pracuje jako kelnerka w kawiarni „Pod Zegarem” obok Rynku. Praca nie jest trudna, ale ma dużo minusów: pensja jest niska, a szef ciągle prosi o nadgodziny. W zeszłym tygodniu Olena pracowała w sobotę i w niedzielę, a w poniedziałek nie miała siły wstać z łóżka. <b>Przeczytaj i zgadnij: dlaczego Olena chce zmienić pracę i czy rozmowa poszła dobrze?</b>
 
-W Ukrainie Olena skończyła studia graficzne i przez dwa lata pracowała w małej agencji reklamowej. Rysowanie to jej pasja: w wolnym czasie projektuje plakaty i logo dla znajomych.
+We Lwowie Olena skończyła filologię angielską i przez pół roku pracowała na recepcji w hotelu. Podróże to jej pasja: w wolnym czasie chodzi po górach i planuje wycieczki dla znajomych.
 
 Wieczorem dzwoni do Kasi.
 
-— Mam tego dość! Jestem wykończona, a w przyszłym tygodniu znowu pracuję w weekend.<br>— Na twoim miejscu poszukałabym nowej pracy. Jesteś graficzką, a nie kelnerką! Powinnaś wysłać CV do kilku firm.
+— Mam tego dość! Jestem wykończona, a w przyszłym tygodniu znowu pracuję w weekend.<br>— Na twoim miejscu poszukałabym nowej pracy. Masz dyplom i staż w hotelu — jesteś kimś więcej niż kelnerką! Powinnaś wysłać CV do kilku firm.<br>— Już wysłałam, do biura podróży na Kazimierzu. Pracuje tam Tomek.
 
-Olena znajduje w internecie ogłoszenie: „Studio graficzne zatrudni grafika. Oferujemy umowę o pracę, elastyczne godziny i dwa dni pracy zdalnej w tygodniu”. Wysyła CV, a po dwóch dniach dzwoni do niej pani Agnieszka Sowa z działu HR i zaprasza ją na rozmowę kwalifikacyjną.
+We wtorek dzwoni do Oleny pani Agnieszka Sowa z działu HR tego biura i zaprasza ją na rozmowę kwalifikacyjną. Firma oferuje umowę o pracę na pełny etat i pracę od poniedziałku do piątku.
 
 ![Rozmowa kwalifikacyjna. Fot. Resume Genius / Unsplash](https://images.unsplash.com/photo-1698047682091-782b1e5c6536?fm=jpg&q=80&w=1600&fit=max)
 
 W dniu rozmowy zepsuł się tramwaj i Olena spóźniła się dziesięć minut.
 
-— Bardzo przepraszam za spóźnienie. Tramwaj stał na moście i nie mogłam nic zrobić.<br>— Nic się nie stało, proszę usiąść. Jakie ma pani wykształcenie?<br>— Skończyłam grafikę we Lwowie. Potem przez dwa lata projektowałam reklamy i strony internetowe.<br>— A dlaczego chce pani u nas pracować?<br>— Bo projektowanie to moja pasja. W kawiarni robię dobrą kawę, ale chciałabym robić to, co naprawdę umiem.<br>— Rozumiem. Czy mogłaby pani przynieść w piątek kilka swoich projektów?
+— Bardzo przepraszam za spóźnienie. Tramwaj stał na moście i nie mogłam nic zrobić.<br>— Nic się nie stało, proszę usiąść. Jakie ma pani wykształcenie?<br>— Skończyłam filologię angielską we Lwowie. Potem przez pół roku pracowałam na recepcji w hotelu.<br>— A dlaczego chce pani u nas pracować?<br>— Bo podróże to moja pasja. W kawiarni robię dobrą kawę, ale chciałabym robić to, co naprawdę lubię: pomagać ludziom planować wycieczki.<br>— Rozumiem. Czy mogłaby pani przyjść w piątek na drugą rozmowę, z kierownikiem działu?
 
 Po rozmowie Olena idzie prosto do kawiarni. Szef od razu pyta:
 
-— Możesz jutro zostać dłużej?<br>— Niestety, jutro nie mogę — odpowiada Olena z uśmiechem. — Muszę przygotować swoje projekty.
+— Możesz jutro zostać dłużej?<br>— Niestety, jutro nie mogę — odpowiada Olena z uśmiechem. — Muszę przygotować się do ważnej rozmowy.
 
 ### ❓ Pytania do tekstu
 
@@ -63,7 +63,7 @@ Po rozmowie Olena idzie prosto do kawiarni. Szef od razu pyta:
 1. Co Olenie przeszkadza w pracy w kawiarni?
 1. Jaką radę daje jej Kasia? Czy to dobra rada?
 1. Dlaczego Olena spóźniła się na rozmowę i co powiedziała pani Sowie?
-1. Jak myślisz, czy Olena dostanie tę pracę? Co powinna przynieść w piątek?
+1. Jak myślisz, czy Olena dostanie tę pracę? O czym powinna opowiedzieć w piątek?
 
 ---
 
@@ -130,7 +130,7 @@ Kiedy mówisz o pracy, mówisz, kim jesteś i od kiedy pracujesz, narzekasz, daj
 | <b>na</b> | miejscownik | na budowie, na poczcie, na uczelni |
 | <b>u</b> → osoba | dopełniacz | Pracuję u wujka w warsztacie. |
 
-📌 To ta sama zasada co na poprzedniej lekcji: <i>na poczcie, w banku, u fryzjera</i>.
+📌 Miejscownik po <i>w / na</i> znasz z A1. Pełną tabelę końcówek poznasz w lekcji 60.
 
 ### ⏳ Od kiedy? Jak długo? Kiedy?
 
@@ -164,7 +164,13 @@ Kiedy mówisz o pracy, mówisz, kim jesteś i od kiedy pracujesz, narzekasz, daj
 
 📌 Po wszystkich formach — bezokolicznik: <i>porozmawiać, odpocząć, wysłać</i>.
 
-### 
+### 🤔 Na twoim miejscu…
+
+| Kto mówi | Forma | Przykład |
+| --- | --- | --- |
+| ja (mężczyzna) | na twoim miejscu + <b>-łbym</b> | Na twoim miejscu <b>poszukałbym</b> nowej pracy. |
+| ja (kobieta) | na twoim miejscu + <b>-łabym</b> | Na twoim miejscu <b>poszukałabym</b> nowej pracy. |
+| do pana / pani | na pana / pani miejscu + <b>-łbym / -łabym</b> | Na pani miejscu <b>porozmawiałabym</b> z szefem. |
 
 📌 To ta sama forma co <i>chciałbym / chciałabym</i>: czas przeszły + <i>bym</i>. Liczy się, kto mówi, a nie, do kogo.
 

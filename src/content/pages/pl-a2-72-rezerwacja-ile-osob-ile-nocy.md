@@ -32,15 +32,15 @@ cover: https://images.unsplash.com/photo-1744381326084-b1bb61996a04?w=1600&h=900
 
 ### 🏔️ Wyjazd w góry
 
-<b>Zespół Oleny jedzie w marcu na wyjazd integracyjny do Zakopanego. Olena pisze do pensjonatu. Przeczytaj dwa e-maile. Ile osób jedzie i ile nocy zostaną?</b>
+<b>Zespół Oleny jedzie w marcu na wyjazd integracyjny do Zakopanego. Jedzie też Kasia, przyjaciółka Oleny — od lutego pracuje z nią w biurze, w dziale sprzedaży. Olena pisze do pensjonatu. Przeczytaj dwa e-maile. Ile osób jedzie i ile nocy zostaną?</b>
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📧</span><div class="lp-callout-body">
 
-<b>Temat:</b> Rezerwacja dla grupy, 14–16 marca
+<b>Temat:</b> Rezerwacja dla grupy, 12–14 marca
 
 Dzień dobry,
 
-piszę w imieniu naszej firmy z Krakowa. W marcu organizujemy wyjazd integracyjny w góry. Chcielibyśmy zarezerwować noclegi dla <b>dziewięciu osób</b> od piątku 14 do niedzieli 16 marca, czyli na <b>dwie noce</b>. Potrzebujemy <b>trzech pokoi</b> dwuosobowych i jednego trzyosobowego. Jedna koleżanka przyjedzie z małym synkiem — potrzebujemy łóżeczka.
+piszę w imieniu naszej firmy z Krakowa. W marcu organizujemy wyjazd integracyjny w góry. Chcielibyśmy zarezerwować noclegi dla <b>dziewięciu osób</b> od piątku 12 do niedzieli 14 marca, czyli na <b>dwie noce</b>. Potrzebujemy <b>trzech pokoi</b> dwuosobowych i jednego trzyosobowego. Jedna koleżanka przyjedzie z małym synkiem — potrzebujemy łóżeczka.
 
 Czy <b>w pokojach</b> są łazienki? Ile kosztuje nocleg ze śniadaniem? Czy dają Państwo zniżki <b>dla grup</b>? W sobotę chcielibyśmy też zjeść razem kolację.
 
@@ -50,7 +50,7 @@ Z góry dziękuję za odpowiedź.<br>Pozdrawiam<br>Olena
 
 <aside class="lp-callout" data-tone="blue"><span class="lp-callout-icon" aria-hidden="true">📨</span><div class="lp-callout-body">
 
-<b>Temat:</b> Re: Rezerwacja dla grupy, 14–16 marca
+<b>Temat:</b> Re: Rezerwacja dla grupy, 12–14 marca
 
 Dzień dobry, Pani Oleno,
 

@@ -48,7 +48,7 @@ Nie wszystko było łatwe. <b>Tydzień temu</b> <b>przez godzinę</b> szukałam 
 
 <b>Za tydzień</b> mam rozmowę z panią Agnieszką <b>z działu HR</b>. Trochę się boję, ale chyba jestem gotowa.
 
-A co u ciebie? Kiedy możesz przyjechać do Krakowa?
+A co u ciebie? Kiedy w końcu idziemy razem na kawę?
 
 Ściskam,<br>Olena
 

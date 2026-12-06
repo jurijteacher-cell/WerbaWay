@@ -37,7 +37,7 @@ cover: https://images.unsplash.com/photo-1593100126453-19b562a800c1?w=1600&h=900
 
 > Droga Pani Agnieszko,
 >
-> jutro rano wracam do Lwowa i chcę <b>Pani</b> bardzo podziękować za te dwa tygodnie. Poznałam <b>Tomka</b>, <b>pana Piotra</b> i <b>Panią</b> — teraz rozumiem, dlaczego Olena tak lubi swoją pracę.
+> jutro rano wracam do Lwowa i chcę <b>Pani</b> bardzo podziękować za te trzy tygodnie. Poznałam <b>Tomka</b>, <b>pana Piotra</b> i <b>Panią</b> — teraz rozumiem, dlaczego Olena tak lubi swoją pracę.
 >
 > Nie wszystko było łatwe. W środę zgubiłam w tramwaju <b>moją czarną torbę</b>, a po wycieczce w góry było <b>mi</b> tak zimno, że się przeziębiłam. Na szczęście doktor Nowicka szybko <b>mi</b> pomogła, a córka robiła <b>mi</b> herbatę z miodem. Najbardziej podobała <b>mi</b> się piątkowa kolacja z <b>Kasią</b> i <b>Tomkiem</b> w <b>małym mieszkaniu</b> Oleny.
 >
@@ -133,7 +133,7 @@ Pięć tematów z ostatnich lekcji na jednej mapie. Każdy blok: zasada, przykł
 | nie ma obowiązku | nie muszę · nie trzeba | <b>Nie musisz</b> kupować nowych butów. |
 | zakaz | nie wolno | Tu <b>nie wolno</b> palić. |
 
-📌 Najczęstszy błąd: <i>nie musisz palić</i> (o zakazie) → <b>nie wolno palić</b>. I nie ma <i>mi trzeba</i>: albo <b>muszę</b>, albo <b>trzeba</b>.
+📌 Najczęstszy błąd: <i>nie musisz palić</i> (o zakazie) → <b>nie wolno palić</b>. I nie mówimy <i>mi trzeba kupić</i>: albo <b>muszę kupić</b>, albo <b>trzeba kupić</b>.
 
 ### 🎁 Komu? Jest mi zimno (lekcja 67)
 

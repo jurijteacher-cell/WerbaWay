@@ -107,7 +107,7 @@
 | `przymiotnik-przypadki` | прикметник у відмінках однини |
 | `przyimki-kierunku` | gdzie / dokąd / skąd |
 | `isc-jechac-przedrostki` | przyjść, wyjść, dojechać (основи) |
-| `warunkowy-prosby` | mógłbyś, czy mógłby Pan |
+| `warunkowy-prosby` | умовний спосіб у проханнях: усі особи (*chciałbym … chcieliby*), *mógłbyś, czy mógłby Pan, mogliby Państwo*, *na twoim miejscu* |
 | `stopniowanie` | ступені прикметників і прислівників |
 | `porownania` | niż / od, im… tym, najlepszy |
 | `ktory-podstawy` | який: називний, знахідний |
@@ -118,6 +118,10 @@
 | `mnoga-przypadki` | множина: знахідний, родовий, орудний |
 | `rejestr-formalny` | Szanowny Panie, w sprawie, z poważaniem |
 | `spojniki-narracyjne` | najpierw, potem, w końcu, poza tym |
+| `isc-chodzic` | iść / chodzić, jechać / jeździć: один раз чи регулярно (A2-основа; глибше — `ruch-iterat`, B1) |
+| `jesli-przyszly` | jeśli / jeżeli + майбутній; kiedy чи jeśli (A2-основа; глибше — `warunek-realny`, B1) |
+| `liczebniki-meskoosobowe` | dwaj / dwóch, pięciu kolegów; dla dziewięciu osób; dwoje dzieci — основа (глибше — `liczebniki-odmiana`, `liczebniki-zbiorowe`, B2) |
+| `przeczenie-nikt-nic` | nikt / nic / nigdy / nigdzie / żaden + nie, niczyj (A2-основа; глибше — `negacja-podwojna`, B2) |
 
 ### B1
 `przypadki-funkcje` · `przypadki-przyimki` · `rzecz-lp-meski` · `rzecz-lp-zenski` · `rzecz-lp-nijaki` · `przym-lp` · `zaimki-przym` · `mn-mianownik-mos` · `mn-przypadki` · `rzecz-nieregularne` · `koniugacje` · `czasowniki-nieregularne` · `aspekt-tworzenie` · `aspekt-uzycie` · `ruch-przedrostki` · `ruch-iterat` · `zaimki-formy` · `enklityki-zaimki` · `zaimek-siebie` · `ktory-przypadki` · `wzgledne-inne` · `przyczyna-skutek` · `przyimki-przyczyny` · `przyzwolenie` · `przeciwstawienie` · `zeby-cel` · `zeby-zyczenie` · `niech` · `mowa-zalezna` · `pytania-zalezne` · `przypuszczajacy-formy` · `by-ruchome` · `warunek-realny` · `warunek-nierealny` · `modalne` · `rozkazujacy` · `rozkazujacy-aspekt`

@@ -49,7 +49,7 @@ Na kawę idą do małej kawiarni <b>pod starym drzewem</b>. Mama pije kawę <b>z
 — Oczywiście! Jest pan <b>kolegą</b> Oleny z pracy. A to jest…?<br>
 — To Bartek, mój kolega ze studiów. Jest <b>kierowcą</b> tramwaju!
 
-Mama jest zachwycona. W Polsce interesuje się wszystkim: tramwajami, ludźmi, cenami. Była kiedyś <b>nauczycielką</b> i lubi pytać. Teraz pyta <b>Bartka</b> o pracę i o bilety. Na koniec Tomek zaprasza <b>ją</b> na swój mecz w przyszłą sobotę.
+Mama jest zachwycona. W Polsce interesuje się wszystkim: tramwajami, ludźmi, cenami. Była kiedyś <b>nauczycielką</b> i lubi pytać. Teraz pyta <b>Bartka</b> o pracę i o bilety. Na koniec Tomek zaprasza <b>ją</b> na pierogi, kiedy znowu przyjedzie do Krakowa.
 
 Wieczorem Olena i mama wracają pieszo <b>nad Wisłą</b>. Mama robi zdjęcie Wawelu.<br>
 — Wiesz co, Olu? Chcę tu przyjechać latem <b>z tatą</b>. A potem pojedziemy <b>nad morze</b>?<br>

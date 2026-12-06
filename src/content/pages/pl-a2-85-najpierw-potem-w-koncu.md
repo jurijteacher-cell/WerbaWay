@@ -156,7 +156,7 @@ Popraw: w końcu czy na końcu?
 | --- | --- | --- |
 | <b>poza tym</b> · <b>oprócz tego</b> | na początku zdania | Mieszkanie jest jasne. <b>Poza tym</b> jest blisko parku. |
 | <b>oprócz</b> + dopełniacz | przed rzeczownikiem | <b>Oprócz</b> prac<b>y</b> uczę się polskiego. |
-| <b>też</b> · także | <b>po</b> słowie, do którego się odnosi | <b>Ja też</b> lubię góry. · Kupiłam <b>też</b> kwiaty. |
+| <b>też</b> · także | nie na początku zdania: zaraz <b>po</b> słowie, do którego się odnosi, albo po czasowniku | <b>Ja też</b> lubię góry. · Kupiłam <b>też</b> kwiaty. |
 
 #### 2️⃣ Daję przykład
 
@@ -192,7 +192,7 @@ Dodaję i daję przykład — ćwiczenia
 
 | Po ukraińsku | ✗ Błąd | ✓ Poprawnie | Dlaczego |
 | --- | --- | --- | --- |
-| Також ми відвідали музей. | Też odwiedziliśmy muzeum. | Odwiedziliśmy <b>też</b> muzeum. · <b>Poza tym</b> odwiedziliśmy muzeum. | <i>Też</i> не починає речення: стоїть після слова, до якого належить. |
+| Також ми відвідали музей. | Też odwiedziliśmy muzeum. | Odwiedziliśmy <b>też</b> muzeum. · <b>Poza tym</b> odwiedziliśmy muzeum. | <i>Też</i> не починає речення: стоїть після слова, до якого належить, або після дієслова. |
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-85-najpierw-potem-w-koncu/grammar?blocks=g6">
 Popraw: gdzie stoi „też”?

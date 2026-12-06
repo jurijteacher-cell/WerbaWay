@@ -48,7 +48,7 @@ teacherOf: pl-a2-72-rezerwacja-ile-osob-ile-nocy
 
 ## 🔑 Pytania do tekstu
 
-1. Od piątku 14 do niedzieli 16 marca; dziewięć osób; dwie noce.
+1. Od piątku 12 do niedzieli 14 marca; dziewięć osób; dwie noce.
 2. Trzy pokoje dwuosobowe i jeden trzyosobowy; koleżanka potrzebuje łóżeczka dla synka.
 3. Dwuosobowy — 280 zł za noc, trzyosobowy — 350 zł; śniadanie jest w cenie.
 4. Dziesięć procent zniżki dla grup powyżej ośmiu osób, bezpłatne łóżeczka, kolacje od 18 do 20. Zameldować się można od czternastej.

@@ -39,11 +39,11 @@ cover: https://images.unsplash.com/photo-1637855193741-56c0c01b1537?w=1600&h=900
 
 Drodzy,
 
-mam dla Was kilka ważnych informacji. Od pierwszego maja pracujemy w nowym biurze na Zabłociu, <b>ponieważ</b> nasze stare biuro jest za małe. W zeszłym roku pracowało tu sześć osób, a teraz jest nas dwanaście, <b>więc</b> potrzebujemy więcej miejsca. W nowej siedzibie są dwie sale konferencyjne i duża kuchnia.
+mam dla Was kilka ważnych informacji. Od dziesiątego maja pracujemy w nowym biurze na Zabłociu, <b>ponieważ</b> nasze stare biuro jest za małe. W zeszłym roku pracowało tu sześć osób, a teraz jest nas dwanaście, <b>więc</b> potrzebujemy więcej miejsca. W nowej siedzibie są dwie sale konferencyjne i duża kuchnia.
 
 Wiem, <b>że</b> dla niektórych z Was to daleko od domu. <b>Dlatego</b> od maja każdy może pracować dwa dni w tygodniu z domu. Proszę wybrać dni do piętnastego kwietnia i napisać do pani Agnieszki.
 
-Zmieniają się też godziny pracy: zaczynamy o dziewiątej, a nie o ósmej, <b>bo</b> wiele osób dojeżdża z daleka.
+Zmieniają się też godziny pracy: w piątki kończymy o piętnastej, a nie o siedemnastej, <b>bo</b> wiele osób dojeżdża z daleka.
 
 Myślę, <b>że</b> te zmiany są dobre dla nas wszystkich. Jeśli macie pytania, zapraszam w piątek na zebranie o piętnastej.
 

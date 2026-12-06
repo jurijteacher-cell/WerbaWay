@@ -42,7 +42,7 @@ Mamo, jesteśmy już w Zakopanem! Wczoraj o pierwszej <b>wyszłam</b> z biura i 
 
 Pociąg <b>wyjechał</b> z Krakowa punktualnie, ale w Nowym Targu stał pół godziny. Do Zakopanego <b>dojechaliśmy</b> dopiero o 17:40. <b>Wysiedliśmy</b> z pociągu, <b>wyszliśmy</b> z dworca i <b>przeszliśmy</b> przez ulicę na przystanek. Pensjonat jest daleko od centrum, więc <b>pojechaliśmy</b> busem. Pani Anna z recepcji czekała na nas przed domem. Kiedy <b>weszliśmy</b> do środka, na stole już stała herbata z sokiem malinowym.
 
-Pan Piotr <b>przyjechał</b> samochodem dopiero o wpół do ósmej, bo <b>zjechał</b> z drogi w złym miejscu i długo szukał pensjonatu. Dziś o ósmej <b>wychodzimy</b> w góry. Jutro po obiedzie <b>wyjedziemy</b> z Zakopanego i wieczorem <b>przyjedziemy</b> do Krakowa. Zadzwonię, jak <b>dojdziemy</b> na szczyt!
+Pan Piotr <b>przyjechał</b> samochodem dopiero o wpół do ósmej, bo <b>zjechał</b> z drogi w złym miejscu i długo szukał pensjonatu. Dziś Kasia pokaże nam miasto, a jutro rano <b>wyjdziemy</b> w góry. Po obiedzie <b>wyjedziemy</b> z Zakopanego i wieczorem <b>przyjedziemy</b> do Krakowa. Zadzwonię, jak <b>dojdziemy</b> na szczyt!
 
 Całuję, Olena
 

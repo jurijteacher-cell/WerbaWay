@@ -33,7 +33,7 @@ glossLang: ru
 
 ### 📦 Poniedziałek, czyli wszystko naraz
 
-Olena od dwóch miesięcy mieszka we Wrocławiu. W poniedziałek ma wolne, ale nie odpoczywa, bo ma bardzo dużo na głowie. Rano pisze listę. <b>Przeczytaj i zgadnij: co z listy Olena załatwiła, a czego nie?</b>
+Olena wzięła w poniedziałek dzień urlopu, ale nie odpoczywa, bo ma bardzo dużo na głowie. Rano pisze listę. <b>Przeczytaj i zgadnij: co z listy Olena załatwiła, a czego nie?</b>
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📝</span><div class="lp-callout-body">
 
@@ -42,7 +42,7 @@ Olena od dwóch miesięcy mieszka we Wrocławiu. W poniedziałek ma wolne, ale n
 - wysłać paczkę do mamy — urodziny w piątek!
 - odebrać kurtkę z pralni
 - fryzjer, 15:00
-- kupić bilet do Krakowa na sobotę
+- kupić bilet do Gdańska na sobotę (wujek!)
 
 </div></aside>
 
@@ -52,7 +52,7 @@ Najpierw idzie na pocztę. Na poczcie jest długa kolejka, więc Olena czeka dwa
 
 Olena wypełnia formularz bardzo powoli, bo nie wie, co znaczy słowo „zawartość”. Na szczęście pani w okienku jest miła i wszystko tłumaczy.
 
-Potem Olena idzie do pralni. Po drodze dzwoni do niej siostra. Olena rozmawia, idzie szybko i nagle wpada na rowerzystę. Telefon wypada jej z ręki i ekran pęka. Na szczęście na rogu jest serwis.
+Potem Olena idzie do pralni. Po drodze dzwoni do niej brat z Kijowa. Olena rozmawia, idzie szybko i nagle wpada na rowerzystę. Telefon wypada jej z ręki i ekran pęka. Na szczęście na rogu jest serwis.
 
 — Dzień dobry, zepsuł mi się telefon. Czy mógłby pan go naprawić?<br>— Mogę wymienić ekran, ale gwarancja tu nie pomoże, bo telefon spadł. Proszę go odebrać w środę.
 
@@ -64,7 +64,7 @@ Kiedy Olena wraca do domu, w łazience na podłodze jest woda. Pralka też się 
 
 O piętnastej! Przecież o piętnastej ma fryzjera. Olena jeszcze raz prosi sąsiadkę o telefon i przekłada wizytę na czwartek. Hydraulik przyjeżdża punktualnie i szybko usuwa awarię.
 
-Wieczorem Olena siedzi na kanapie z laptopem. Bilet do Krakowa kupuje przez internet — na szczęście laptop działa. Potem pisze do mamy: „Mamo, paczka jest już w drodze! A u mnie? Dziś wszystko się zepsuło, ale już jest dobrze”.
+Wieczorem Olena siedzi na kanapie z laptopem. Bilet do Gdańska kupuje przez internet — na szczęście laptop działa. Potem pisze do mamy: „Mamo, paczka jest już w drodze! A u mnie? Dziś wszystko się zepsuło, ale już jest dobrze”.
 
 ### ❓ Pytania do tekstu
 
@@ -144,7 +144,7 @@ Kiedy załatwiasz sprawy, mówisz, gdzie jesteś i dokąd idziesz, grzecznie pro
 | <b>można</b> | wszyscy, ogólnie | Tu można płacić kartą. |
 | <b>nie można</b> | wszyscy, ogólnie | Nie można tu parkować. |
 
-📌 Po wszystkich czterech — bezokolicznik: wysłać, wypełnić, płacić.
+📌 Po wszystkich czterech — bezokolicznik: wysłać, wypełnić, płacić. Zakaz to także <b>nie wolno</b> (lekcja 66): <i>Tu nie wolno parkować</i> = <i>Tu nie można parkować</i>. Ale <i>nie musisz</i> to nie zakaz — tylko brak obowiązku.
 
 ### 🙏 Grzeczna prośba
 

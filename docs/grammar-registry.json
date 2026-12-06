@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-11-24",
+  "updated": "2026-12-06",
   "note": "Канонічний реєстр grammar_point Werba Way. Джерело істини — claude/GRAMMAR_REGISTRY.md і таблиці course_grammar_points / course_grammar_aliases у Supabase. Цей файл — копія для перевірки в CI.",
   "service": [
     "slownictwo",
@@ -349,7 +349,7 @@
     },
     "warunkowy-prosby": {
       "level": "A2",
-      "pl": "Mógłbyś…? Chciałbym… Czy mógłby Pan…?",
+      "pl": "Chciałbym… Mógłbyś…? Czy mógłby Pan…? Mogliby Państwo…? Na twoim miejscu…",
       "uk": "ввічливі прохання"
     },
     "stopniowanie": {
@@ -401,6 +401,26 @@
       "level": "A2",
       "pl": "Najpierw, potem, w końcu, poza tym, na przykład",
       "uk": "сполучні слова розповіді"
+    },
+    "isc-chodzic": {
+      "level": "A2",
+      "pl": "Iść czy chodzić? Jechać czy jeździć?",
+      "uk": "рух один раз чи регулярно"
+    },
+    "jesli-przyszly": {
+      "level": "A2",
+      "pl": "Jeśli / jeżeli + czas przyszły",
+      "uk": "умова в майбутньому: jeśli"
+    },
+    "liczebniki-meskoosobowe": {
+      "level": "A2",
+      "pl": "Dwóch kolegów, pięciu panów, dwoje dzieci",
+      "uk": "числівники з людьми і збірні (основа)"
+    },
+    "przeczenie-nikt-nic": {
+      "level": "A2",
+      "pl": "Nikt, nic, nigdy + nie",
+      "uk": "подвійне заперечення (основа)"
     },
     "przypadki-funkcje": {
       "level": "B1",

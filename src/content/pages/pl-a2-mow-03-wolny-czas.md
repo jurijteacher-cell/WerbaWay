@@ -22,17 +22,17 @@ notion: https://app.notion.com/p/03-Uwielbiam-ta-czy-Czas-wolny-i-pasje-3fa96e03
 
 ### Sonda: co robisz, kiedy masz wolny czas?
 
-Nasza reporterka stanęła z mikrofonem na rynku we Wrocławiu i zadała przechodniom jedno pytanie: co robisz w wolnym czasie? Sześć osób odpowiedziało, ale żadna nie nazwała swojego hobby. Spróbuj je zgadnąć.
+Nasza reporterka stanęła z mikrofonem na Rynku w Krakowie i zadała przechodniom jedno pytanie: co robisz w wolnym czasie? Sześć osób odpowiedziało, ale żadna nie nazwała swojego hobby. Spróbuj je zgadnąć.
 
 <b>Zbigniew, 63 lata</b>
 
 Za miastem mam mały ogródek i spędzam tam każdą wolną chwilę. Wiosną sadzę pomidory i ogórki, a latem podlewam wszystko dwa razy dziennie. Żona woli kwiaty niż warzywa, więc rosną u nas też róże. Najpiękniejszy moment? Kiedy jem sałatkę z własnych pomidorów.
 
-<b>Kasia, 29 lat</b>
+<b>Marta, 29 lat</b>
 
 Zimą w każdą niedzielę jeżdżę z przyjaciółmi nad jezioro. Najpierw robimy na plaży rozgrzewkę, a potem wchodzimy do lodowatej wody — tylko na kilka minut! Mama mówi, że to szaleństwo. A ja uwielbiam to uczucie, kiedy wychodzę z wody: mam energię na cały tydzień.
 
-<b>Tomek, 34 lata</b>
+<b>Wojtek, 34 lata</b>
 
 W każdy piątek koledzy przychodzą do mnie. Siadamy przy dużym stole, rozkładamy planszę, karty i pionki i gramy do północy. Wolę takie wieczory od komputera, bo widzę twarze przyjaciół i słyszę, jak się śmieją. Kto przegra, robi wszystkim herbatę.
 
@@ -40,11 +40,11 @@ W każdy piątek koledzy przychodzą do mnie. Siadamy przy dużym stole, rozkła
 
 Trzy lata temu mąż zapisał nas na kurs, bo chciał spróbować czegoś nowego. On zrezygnował po miesiącu, a ja chodzę na zajęcia do dziś, we wtorki i czwartki. Kubańska muzyka, kolorowa sukienka, buty na obcasie i partner, który dobrze prowadzi — to moja terapia po ośmiu godzinach w biurze.
 
-<b>Bartek, 22 lata</b>
+<b>Filip, 22 lata</b>
 
-Zawsze mam przy sobie aparat. W weekendy wstaję o piątej rano i jadę nad rzekę albo do lasu. Czasem czekam w ciszy trzy godziny, aż przyleci ptak. Interesuję się przyrodą od dziecka. Moje najlepsze zdjęcie? Zimorodek nad Odrą.
+Zawsze mam przy sobie aparat. W weekendy wstaję o piątej rano i jadę nad rzekę albo do lasu. Czasem czekam w ciszy trzy godziny, aż przyleci ptak. Interesuję się przyrodą od dziecka. Moje najlepsze zdjęcie? Zimorodek nad Wisłą.
 
-<b>Pani Halina, 70 lat</b>
+<b>Pani Krystyna, 70 lat</b>
 
 Na emeryturze wcale się nie nudzę! Rano chodzę z koleżankami po parku z dwoma kijkami — wyglądamy jak narciarki bez śniegu. Po południu mam wykłady na Uniwersytecie Trzeciego Wieku, a w tym semestrze uczę się hiszpańskiego. Kto powiedział, że emerytura jest nudna?
 
@@ -55,8 +55,8 @@ Na emeryturze wcale się nie nudzę! Rano chodzę z koleżankami po parku z dwom
 <b>Najpierw zgadnij:</b> jakie hobby ma każda z sześciu osób? Po czym to poznałeś / poznałaś?
 
 1. Kto z tych osób spędza wolny czas aktywnie, a kto spokojnie?
-1. Dlaczego Tomek woli wieczory przy stole od komputera? Zgadzasz się z nim?
-1. Co mama myśli o hobby Kasi? A co Ty o nim myślisz?
+1. Dlaczego Wojtek woli wieczory przy stole od komputera? Zgadzasz się z nim?
+1. Co mama myśli o hobby Marty? A co Ty o nim myślisz?
 1. Które hobby z sondy chciałbyś / chciałabyś spróbować, a którego nie spróbujesz nigdy? Dlaczego?
 
 ---
@@ -107,7 +107,7 @@ Odpowiadaj szybko: <i>Wolę… niż… / Wolę… od…, bo…</i> — i zawsze 
 Tu nie ma dobrych i złych odpowiedzi — są argumenty.
 
 - Czy hobby musi coś dawać — pieniądze, zdrowie, nowe umiejętności — czy może być tylko dla przyjemności?
-- Kasia zimą wchodzi do lodowatej wody. Gdzie jest granica między pasją a szaleństwem?
+- Marta zimą wchodzi do lodowatej wody. Gdzie jest granica między pasją a szaleństwem?
 - Czy dorosły człowiek ma dziś naprawdę wolny czas? Ile godzin w tygodniu masz tylko dla siebie?
 - Wspólne hobby z partnerem albo partnerką — dobry pomysł czy ryzyko?
 - Czy gry komputerowe to hobby jak każde inne?

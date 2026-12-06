@@ -31,15 +31,15 @@ cover: https://images.unsplash.com/photo-1568749402196-dc116bcfca04?w=1600&h=900
 
 ### 📅 Mój rok w Krakowie
 
-<b>W grudniu Olena pisze tekst do firmowej gazetki. Przeczytaj go. Co było, co jest i co będzie?</b>
+<b>Pod koniec maja Olena pisze tekst do firmowej gazetki. Przeczytaj go. Co było, co jest i co będzie?</b>
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📰</span><div class="lp-callout-body">
 
-<b>Gazetka firmowa · grudzień</b>
+<b>Gazetka firmowa · maj</b>
 
 <b>Mój rok w Krakowie</b>
 
-Dwa lata temu <b>przyjechałam</b> do Krakowa z jedną walizką. Na początku nie <b>znałam</b> nikogo i często <b>szukałam</b> słów w sklepie. Rok temu <b>podpisałam</b> umowę w naszym biurze podróży — i to był najlepszy dzień tamtego roku!
+Dwa lata temu <b>przyjechałam</b> do Krakowa z jedną walizką. Na początku nie <b>znałam</b> nikogo i często <b>szukałam</b> słów w sklepie. Rok temu <b>pracowałam</b> jeszcze w kawiarni, a w listopadzie <b>podpisałam</b> umowę w naszym biurze podróży — i to był najlepszy dzień tamtego roku!
 
 Przez pierwsze miesiące <b>uczyłam się</b> wszystkiego: rezerwacji, maili do klientów, rozmów przez telefon. Wiosną <b>przenieśliśmy się</b> do nowego biura na Zabłociu. Pamiętacie, jak <b>pakowaliśmy</b> kartony do siódmej? W kwietniu pan Piotr <b>zaproponował</b> mi projekt z Gdańskiem i <b>zgodziłam się</b>.
 
@@ -110,7 +110,7 @@ Nowej gramatyki nie ma. Wszystko znasz z lekcji 56–59 i 85 — tutaj zbieramy 
 | --- | --- | --- |
 | proces, tło: jak długo? | <b>ndk</b> | Przez pierwsze miesiące <b>uczyłam się</b> wszystkiego. |
 | powtarzanie: często, co tydzień | <b>ndk</b> | Często <b>szukałam</b> słów w sklepie. |
-| jedno zdarzenie, wynik | <b>dk</b> | Rok temu <b>podpisałam</b> umowę. |
+| jedno zdarzenie, wynik | <b>dk</b> | W listopadzie <b>podpisałam</b> umowę. |
 | zdarzenia po kolei: najpierw, potem, w końcu | <b>dk</b> | Pan Piotr <b>zaproponował</b>, a ja <b>zgodziłam się</b>. |
 
 📌 Najczęstszy błąd: <i>przez trzy godziny przeczytałam</i> → <b>przez trzy godziny czytałam</b>.

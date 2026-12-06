@@ -30,13 +30,13 @@ notion: https://app.notion.com/p/05-Szukam-mieszkania-Dom-pokoje-i-okolica-40596
 
 </div></aside>
 
-### 🔑 Mieszkanie w Poznaniu: trzy oferty i trzy osoby
+### 🔑 Mieszkanie w Krakowie: trzy oferty i trzy osoby
 
 Na portalu z ogłoszeniami są trzy oferty, a pod nimi — trzy wiadomości od osób, które szukają mieszkania. <b>Przeczytaj i zgadnij: która oferta jest dla kogo? Czy ktoś nie znajdzie nic dobrego?</b>
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🏛️</span><div class="lp-callout-body">
 
-<b>Kawalerka na Jeżycach</b> · 2400 zł + opłaty
+<b>Kawalerka na Kazimierzu</b> · 2400 zł + opłaty
 
 Do wynajęcia przytulna kawalerka (28 m²) na czwartym piętrze w starej kamienicy. W pokoju są wygodna kanapa, regał i biurko przy dużym oknie. Kuchnia jest mała, ale ma wszystko: lodówkę, kuchenkę i zmywarkę. W łazience jest prysznic. Minus: w kamienicy nie ma windy. Obok bramy jest piekarnia, a naprzeciwko — przystanek tramwajowy.
 
@@ -44,7 +44,7 @@ Do wynajęcia przytulna kawalerka (28 m²) na czwartym piętrze w starej kamieni
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🏢</span><div class="lp-callout-body">
 
-<b>Pokój na Ratajach</b> · 1100 zł razem z opłatami
+<b>Pokój na Ruczaju</b> · 1100 zł razem z opłatami
 
 Szukamy współlokatorki! Mieszkamy we trzy w mieszkaniu na drugim piętrze, w bloku na dużym osiedlu. Wolny jest mały pokój z balkonem. Kuchnia i łazienka są wspólne. W salonie często gramy w planszówki albo oglądamy razem filmy. Blok stoi między parkiem a centrum handlowym, a przed blokiem jest parking dla rowerów. Nie palimy i nie lubimy imprez do rana.
 
@@ -52,15 +52,15 @@ Szukamy współlokatorki! Mieszkamy we trzy w mieszkaniu na drugim piętrze, w b
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🏡</span><div class="lp-callout-body">
 
-<b>Dom we wsi pod Poznaniem</b> · 5200 zł + opłaty
+<b>Dom we wsi pod Krakowem</b> · 5200 zł + opłaty
 
-Wynajmę dom (120 m²) z ogrodem. Na parterze są salon z kominkiem i duża kuchnia, a na piętrze — trzy sypialnie i łazienka z wanną. Za domem jest ogród, a w ogrodzie — huśtawka. W garażu jest miejsce na dwa samochody. Szkoła jest blisko, ale do centrum Poznania jedzie się autobusem prawie godzinę.
+Wynajmę dom (120 m²) z ogrodem. Na parterze są salon z kominkiem i duża kuchnia, a na piętrze — trzy sypialnie i łazienka z wanną. Za domem jest ogród, a w ogrodzie — huśtawka. W garażu jest miejsce na dwa samochody. Szkoła jest blisko, ale do centrum Krakowa jedzie się autobusem prawie godzinę.
 
 </div></aside>
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">💻</span><div class="lp-callout-body">
 
-<b>Tomek</b> · 27 lat
+<b>Paweł</b> · 27 lat
 
 Jestem programistą i pracuję w domu, więc potrzebuję biurka i spokoju. Chcę mieszkać sam, blisko centrum. Wszędzie jeżdżę rowerem. Mam drogi rower i nigdy nie zostawiam go na ulicy.
 
@@ -76,9 +76,9 @@ Przyjechałam z Charkowa na studia. Nie chcę mieszkać sama, bo jeszcze nikogo 
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">👨‍👩‍👧‍👦</span><div class="lp-callout-body">
 
-<b>Iryna i Marek</b> · 38 i 41 lat
+<b>Oksana i Michał</b> · 38 i 41 lat
 
-Mamy dwoje dzieci i dużego psa. Marek pracuje w centrum Poznania, a ja — w domu, jestem tłumaczką. Dzieci uwielbiają grać w piłkę. W bloku czujemy się jak w pudełku.
+Mamy dwoje dzieci i dużego psa. Michał pracuje w centrum Krakowa, a ja — w domu, jestem tłumaczką. Dzieci uwielbiają grać w piłkę. W bloku czujemy się jak w pudełku.
 
 </div></aside>
 
@@ -88,13 +88,13 @@ Mamy dwoje dzieci i dużego psa. Marek pracuje w centrum Poznania, a ja — w do
 
 <aside class="lp-callout" data-tone="orange"><span class="lp-callout-icon" aria-hidden="true">🔍</span><div class="lp-callout-body">
 
-<b>Najpierw zgadnij:</b> która oferta jest dla Tomka, która dla Darii, a która dla Iryny i Marka? Czy każdy znajdzie idealne mieszkanie?
+<b>Najpierw zgadnij:</b> która oferta jest dla Pawła, która dla Darii, a która dla Oksany i Michała? Czy każdy znajdzie idealne mieszkanie?
 
 </div></aside>
 
-1. Co jest w kawalerce na Jeżycach, a czego tam brakuje?
-1. Dlaczego pokój na Ratajach może być dobry dla Darii? Co jej się tam spodoba?
-1. Jaki problem będzie miał Tomek w kawalerce? Co mu doradzisz?
+1. Co jest w kawalerce na Kazimierzu, a czego tam brakuje?
+1. Dlaczego pokój na Ruczaju może być dobry dla Darii? Co jej się tam spodoba?
+1. Jaki problem będzie miał Paweł w kawalerce? Co mu doradzisz?
 1. Którą ofertę wybierasz Ty? Dlaczego?
 
 ---
@@ -125,7 +125,7 @@ Słownictwo — karty
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-Kiedy opisujesz mieszkanie, ciągle odpowiadasz na pytanie <i>gdzie?</i> Polski ma na to trzy grupy przyimków — i każda lubi inny przypadek.
+Kiedy opisujesz mieszkanie, ciągle odpowiadasz na pytanie <i>gdzie?</i> Polski ma na to trzy grupy przyimków — i każda lubi inny przypadek. Miejscownik znasz z lekcji 60, narzędnik z lekcji 53, dopełniacz z lekcji 49 — tu zbieramy je w jednym mieszkaniu.
 
 <b>w / na / przy + miejscownik</b>   ·   <b>obok / naprzeciwko / blisko + dopełniacz</b>   ·   <b>nad / pod / przed / za / między + narzędnik</b>
 

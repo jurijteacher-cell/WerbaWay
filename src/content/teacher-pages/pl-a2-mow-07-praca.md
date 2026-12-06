@@ -34,16 +34,16 @@ teacherOf: pl-a2-mow-07-praca
 
 ## 📖 Ключі до читання
 
-<b>«Чому хоче змінити роботу»:</b> низька pensja, постійні nadgodziny, роботи у вихідні; і головне — у кав'ярні вона не робить того, що вміє (projektowanie — її pasja).
+<b>«Чому хоче змінити роботу»:</b> низька pensja, постійні nadgodziny, роботи у вихідні; і головне — у кав'ярні вона не робить того, що любить (podróże — її pasja).
 
-<b>«Чи вдалася співбесіда»:</b> у тексті результату немає. Ознаки, що добре: pani Sowa спокійно сприйняла спізнення і просить принести projekty в п'ятницю. Хай учень аргументує через <i>Myślę, że…, bo…</i>.
+<b>«Чи вдалася співбесіда»:</b> у тексті результату немає. Ознаки, що добре: pani Sowa спокійно сприйняла спізнення і кличе на другу розмову в п'ятницю, з kierownikiem działu. Хай учень аргументує через <i>Myślę, że…, bo…</i>.
 
 <b>Питання:</b>
 
-1. Niska pensja, nadgodziny, praca w sobotę i w niedzielę. Підштовхніть до <i>przeszkadza jej…</i> (повтор з уроку 05).
+1. Niska pensja, nadgodziny, praca w sobotę i w niedzielę. Підштовхніть до <i>przeszkadza jej…</i>.
 1. Poszukać nowej pracy i wysłać CV do kilku firm. Можна запитати: <i>A Ty zrobiłbyś / zrobiłabyś tak samo?</i>
 1. Zepsuł się tramwaj, stał na moście. Powiedziała: <i>Bardzo przepraszam za spóźnienie…</i> Зверніть увагу: <i>spóźniła się </i><i><b>na</b></i><i> rozmowę</i>, але <i><b>do</b></i><i> pracy</i>.
-1. Відкрите. Принести kilka projektów (portfolio). Спитайте, що сам учень приніс би на співбесіду.
+1. Відкрите. Про staż w hotelu, angielski, любов до podróży (з тексту). Спитайте, що сам учень розповів би на співбесіді.
 
 <b>Praktyka A — ключі:</b> kucharz — w restauracji, w kuchni · nauczycielka — w szkole · pielęgniarz — w szpitalu, w przychodni · murarz — na budowie · listonosz — na poczcie · rolnik — na wsi, w gospodarstwie · ratownik — na basenie, na plaży · stewardesa — w samolocie.
 
@@ -92,7 +92,7 @@ teacherOf: pl-a2-mow-07-praca
 
 <b>Зразок (≈115 слів):</b>
 
-> Cześć Natalio! Bardzo się cieszę, że przyjeżdżasz do Wrocławia. Na twoim miejscu poszukałabym najpierw pracy w hotelu albo w kawiarni, bo znasz angielski, a turystów jest tu dużo. Moim zdaniem w pracy najważniejsza jest umowa o pracę i dobra atmosfera — pensja też, ale nie tylko. Ogłoszeń warto szukać w internecie, ale czasem wiszą też na drzwiach restauracji. Przed rozmową kwalifikacyjną powinnaś przygotować CV po polsku i odpowiedzi na typowe pytania: o wykształcenie, doświadczenie i mocne strony. Jeśli chcesz, mogę sprawdzić Twoje CV i poćwiczyć z Tobą rozmowę. Trzymam kciuki! Ściskam, Oksana
+> Cześć Natalio! Bardzo się cieszę, że przyjeżdżasz do Krakowa. Na twoim miejscu poszukałabym najpierw pracy w hotelu albo w kawiarni, bo znasz angielski, a turystów jest tu dużo. Moim zdaniem w pracy najważniejsza jest umowa o pracę i dobra atmosfera — pensja też, ale nie tylko. Ogłoszeń warto szukać w internecie, ale czasem wiszą też na drzwiach restauracji. Przed rozmową kwalifikacyjną powinnaś przygotować CV po polsku i odpowiedzi na typowe pytania: o wykształcenie, doświadczenie i mocne strony. Jeśli chcesz, mogę sprawdzić Twoje CV i poćwiczyć z Tobą rozmowę. Trzymam kciuki! Ściskam, Oksana
 
 ---
 

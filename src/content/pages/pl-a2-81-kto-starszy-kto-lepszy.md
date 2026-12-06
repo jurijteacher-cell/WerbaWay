@@ -169,8 +169,8 @@ Słownictwo — karty
 
 | Konstrukcja | Przykład |
 | --- | --- |
-| <b>tak samo</b> + przysłówek + <b>jak</b> | Ten projekt jest tak samo ważny jak poprzedni. |
-| <b>taki (-a, -e) sam</b> + rzeczownik + <b>jak</b> | Mam taki sam telefon jak Ty. |
+| <b>tak samo</b> + przymiotnik / przysłówek + <b>jak</b> | Ten projekt jest tak samo ważny jak poprzedni. · Mówisz tak samo dobrze jak Kasia. |
+| <b>taki (-a, -e) sam</b> + rzeczownik + <b>jak</b> | Mam taki sam telefon jak ty. |
 
 ### 📈 Im więcej, tym lepiej
 
@@ -205,7 +205,7 @@ Słownictwo — karty
 | на мою думку | w moim zdaniu | <b>moim</b> zdaniem | narzędnik bez przyimka „w” |
 | найбільш здібний | najbardziej zdolny | <b>naj</b>zdolniejszy | zdolny stopniuje się regularnie |
 
-✍️ <b>Ćwiczenie 1–3</b> — stopniowanie: od łatwego do tekstu z propuskami.
+✍️ <b>Ćwiczenie 1–3</b> — stopniowanie: od łatwego do tekstu z lukami.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-81-kto-starszy-kto-lepszy/grammar?blocks=g1-g3">
 Ćwiczenia gramatyczne — g1-g3
@@ -226,7 +226,7 @@ Słownictwo — karty
 <b>Warto użyć</b>
 
 - <b>Porównuję:</b> X jest większy / ciekawszy / lepszy niż Y. · X jest starszy od Y.
-- <b>To samo:</b> Oba miasta są tak samo piękne. · Mam taki sam telefon jak Ty.
+- <b>To samo:</b> Oba miasta są tak samo piękne. · Mam taki sam telefon jak ty.
 - <b>Moje zdanie:</b> Moim zdaniem… · Wydaje mi się, że… · Z jednej strony…, z drugiej strony…
 - <b>Reaguję:</b> Zgadzam się! · Nie zgadzam się, bo… · Masz rację co do…
 - <b>Ludzie:</b> On jest bardziej towarzyski niż ona. · Ona jest najzdolniejsza z całej rodziny.

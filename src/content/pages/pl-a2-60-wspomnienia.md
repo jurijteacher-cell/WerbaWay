@@ -190,7 +190,7 @@ Miejscownik znasz z pytania <b>gdzie?</b>: <i>w Krakowie, na poczcie</i>. Dziś 
 | dom, syn, pan | w domu, o synu, o panu | -u, chociaż nie ma -k, -g, -ch |
 | wieś, las | na wsi, w lesie | zmienia się cały temat |
 | Lwów, Wrocław | we Lwowie, we Wrocławiu | we przed w- + spółgłoska |
-| mama, tata | o mamie, o tacie | męskie na -a jak żeńskie |
+| tata, kolega | o tacie, o koledze | męskie na -a — końcówka jak w żeńskim (mama → o mamie) |
 
 ### 🇺🇦 Pułapki z ukraińskiego
 

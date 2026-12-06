@@ -45,7 +45,7 @@ teacherOf: pl-a2-68-powtorka-ludzie-i-zdrowie
 
 ## 🔑 Pytania do tekstu
 
-1. Za te dwa tygodnie; poznała Tomka, pana Piotra i panią Agnieszkę.
+1. Za te trzy tygodnie; poznała Tomka, pana Piotra i panią Agnieszkę.
 2. Zgubiła w tramwaju czarną torbę i przeziębiła się po wycieczce w góry.
 3. Doktor Nowicka i Olena (robiła jej herbatę z miodem).
 4. Pani Agnieszka ma powiedzieć Olenie, że powinna czasem kończyć pracę o czwartej; mama zaprasza ją z mężem do Lwowa w lipcu.

@@ -35,7 +35,7 @@ Bar mleczny „Pod Kogutem” działa w Krakowie od ponad pięćdziesięciu lat.
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🎓</span><div class="lp-callout-body">
 
-<b>Marek</b> · 23 lata
+<b>Kamil</b> · 23 lata
 
 Najlepsze pierogi ruskie w mieście! Porcja jest duża, pierogi są gorące, z cebulką i śmietaną, a cena — jak dla studenta. Jem tu trzy razy w tygodniu. Jedyny minus: w porze obiadu jest długa kolejka, więc przychodzę przed dwunastą.
 

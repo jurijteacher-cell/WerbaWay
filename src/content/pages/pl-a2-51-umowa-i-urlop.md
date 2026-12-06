@@ -42,7 +42,7 @@ Olena czyta każdą stronę. Ma pełny etat: pracuje od poniedziałku do piątku
 
 — A urlop? — pyta Olena. — W lipcu moja przyjaciółka we Lwowie bierze ślub.
 
-— Na pełnym etacie ma Pani dwadzieścia albo dwadzieścia sześć dni urlopu w roku. To zależy od stażu pracy, a studia też się liczą. Wniosek o urlop proszę złożyć wcześniej, najlepiej miesiąc przed terminem.
+— Na pełnym etacie ma pani dwadzieścia albo dwadzieścia sześć dni urlopu w roku. To zależy od stażu pracy, a studia też się liczą. Wniosek o urlop proszę złożyć wcześniej, najlepiej miesiąc przed terminem.
 
 Olena już wie: chce wziąć urlop od piątego do szesnastego lipca. To dziesięć dni roboczych. Podpisuje dwa egzemplarze umowy: jeden jest dla firmy, drugi dla niej.
 

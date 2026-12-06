@@ -93,7 +93,7 @@ Słownictwo — karty
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-Przymiotnik idzie za rzeczownikiem: <b>ten sam przypadek, ten sam rodzaj</b>. Znasz już narzędnik (<i>z nowym kolegą</i>) i miejscownik (<i>w małym domu</i>). Dziś zbieramy wszystko razem i dodajemy dopełniacz.
+Przymiotnik idzie za rzeczownikiem: <b>ten sam przypadek, ten sam rodzaj</b>. Znasz już narzędnik (<i>z nowym kolegą</i>) i miejscownik (<i>w małym domu</i>). Dopełniacz przymiotnika był w lekcji 49 (<i>bez nowego stażu</i>). Dziś zbieramy wszystkie przypadki w jedną tabelę.
 
 <b>bez ciepłego szalika</b>   ·   <b>z długim paskiem</b>   ·   <b>w szarym płaszczu</b>
 

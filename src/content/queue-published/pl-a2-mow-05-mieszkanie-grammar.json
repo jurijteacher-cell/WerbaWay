@@ -120,14 +120,14 @@
         {
           "id": "g3-1",
           "text": "Mieszkamy blisko ___.",
-          "answer": "Poznania",
+          "answer": "Krakowa",
           "grammar_point": "przyimki-dopelniacz-miejsce",
           "options": [
-            "Poznań",
-            "Poznania",
-            "Poznaniu"
+            "Kraków",
+            "Krakowa",
+            "Krakowie"
           ],
-          "explanation": "Blisko, obok, naprzeciwko + dopełniacz: blisko Poznania."
+          "explanation": "Blisko, obok, naprzeciwko + dopełniacz: blisko Krakowa."
         },
         {
           "id": "g3-2",
@@ -293,8 +293,8 @@
       "items": [
         {
           "id": "g5-1",
-          "prompt": "Mieszkam w centrze Poznania.",
-          "answer": "Mieszkam w centrum Poznania.",
+          "prompt": "Mieszkam w centrze Krakowa.",
+          "answer": "Mieszkam w centrum Krakowa.",
           "grammar_point": "kalki-uk",
           "explanation": "Centrum w liczbie pojedynczej się nie odmienia: w centrum."
         },
@@ -354,7 +354,7 @@
       "exercise_type": "cloze-text",
       "title": "Elementy języka 1 — rozmowa",
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
-      "text": "Ewa: Dzień dobry, słucham.\n\nTomek: Dzień dobry, dzwonię w sprawie ogłoszenia o kawalerce na Jeżycach. {el1-1}\n\nEwa: Tak, jest jeszcze wolna. To czwarte piętro, 28 metrów.\n\nTomek: {el1-2} Czy w kamienicy jest winda?\n\nEwa: Niestety nie ma windy.\n\nTomek: {el1-3} Pracuję w domu, więc potrzebuję biurka. Czy jest w pokoju biurko?\n\nEwa: Tak, stoi przy dużym oknie.\n\nTomek: Świetnie. A ile wynoszą opłaty?\n\nEwa: {el1-4} Zimą jest drożej, latem taniej. Zwykle około trzystu złotych.\n\nTomek: Dobrze. {el1-5}\n\nEwa: {el1-6} Jutro po szesnastej jestem w domu.\n\nTomek: To mi pasuje. {el1-7}\n\nEwa: Ulica Kossaka 8, mieszkanie 12. {el1-8}",
+      "text": "Bożena: Dzień dobry, słucham.\n\nPaweł: Dzień dobry, dzwonię w sprawie ogłoszenia o kawalerce na Kazimierzu. {el1-1}\n\nBożena: Tak, jest jeszcze wolna. To czwarte piętro, 28 metrów.\n\nPaweł: {el1-2} Czy w kamienicy jest winda?\n\nBożena: Niestety nie ma windy.\n\nPaweł: {el1-3} Pracuję w domu, więc potrzebuję biurka. Czy jest w pokoju biurko?\n\nBożena: Tak, stoi przy dużym oknie.\n\nPaweł: Świetnie. A ile wynoszą opłaty?\n\nBożena: {el1-4} Zimą jest drożej, latem taniej. Zwykle około trzystu złotych.\n\nPaweł: Dobrze. {el1-5}\n\nBożena: {el1-6} Jutro po szesnastej jestem w domu.\n\nPaweł: To mi pasuje. {el1-7}\n\nBożena: Ulica Kossaka 8, mieszkanie 12. {el1-8}",
       "bank": [
         "a) Niestety jest już wynajęte.",
         "b) To dobra wiadomość.",
@@ -383,7 +383,7 @@
             "i) Oczywiście, to możliwe.",
             "j) Czy można obejrzeć mieszkanie jutro?"
           ],
-          "explanation": "Tomek zaczyna od pytania o ogłoszenie, a Ewa odpowiada „Tak, jest jeszcze wolna”. Fragment „Niestety jest już wynajęte.” przeczy jej odpowiedzi.",
+          "explanation": "Paweł zaczyna od pytania o ogłoszenie, a Bożena odpowiada „Tak, jest jeszcze wolna”. Fragment „Niestety jest już wynajęte.” przeczy jej odpowiedzi.",
           "grammar_point": "slownictwo"
         },
         {
@@ -401,7 +401,7 @@
             "i) Oczywiście, to możliwe.",
             "j) Czy można obejrzeć mieszkanie jutro?"
           ],
-          "explanation": "Tomek reaguje na dobrą informację, że mieszkanie jest wolne. „Szkoda, ale to nie problem.” pasuje do złej wiadomości, a tu jej nie ma.",
+          "explanation": "Paweł reaguje na dobrą informację, że mieszkanie jest wolne. „Szkoda, ale to nie problem.” pasuje do złej wiadomości, a tu jej nie ma.",
           "grammar_point": "slownictwo"
         },
         {
@@ -419,7 +419,7 @@
             "i) Oczywiście, to możliwe.",
             "j) Czy można obejrzeć mieszkanie jutro?"
           ],
-          "explanation": "Ewa mówi, że nie ma windy, więc Tomek odpowiada z lekkim żalem, ale spokojnie. „To dobra wiadomość.” nie pasuje do braku windy.",
+          "explanation": "Bożena mówi, że nie ma windy, więc Paweł odpowiada z lekkim żalem, ale spokojnie. „To dobra wiadomość.” nie pasuje do braku windy.",
           "grammar_point": "slownictwo"
         },
         {
@@ -437,7 +437,7 @@
             "i) Oczywiście, to możliwe.",
             "j) Czy można obejrzeć mieszkanie jutro?"
           ],
-          "explanation": "Na pytanie o wysokość opłat Ewa odpowiada „To zależy od miesiąca”, bo zimą płaci się więcej. Dalej wyjaśnia różnicę między zimą a latem.",
+          "explanation": "Na pytanie o wysokość opłat Bożena odpowiada „To zależy od miesiąca”, bo zimą płaci się więcej. Dalej wyjaśnia różnicę między zimą a latem.",
           "grammar_point": "slownictwo"
         },
         {
@@ -455,7 +455,7 @@
             "i) Oczywiście, to możliwe.",
             "j) Czy można obejrzeć mieszkanie jutro?"
           ],
-          "explanation": "Tomek chce zobaczyć mieszkanie, więc pyta o oglądanie jutro. Pytanie „Czy mieszkanie jest jeszcze wolne?” już padło na początku rozmowy.",
+          "explanation": "Paweł chce zobaczyć mieszkanie, więc pyta o oglądanie jutro. Pytanie „Czy mieszkanie jest jeszcze wolne?” już padło na początku rozmowy.",
           "grammar_point": "slownictwo"
         },
         {
@@ -473,7 +473,7 @@
             "i) Oczywiście, to możliwe.",
             "j) Czy można obejrzeć mieszkanie jutro?"
           ],
-          "explanation": "Ewa zgadza się na oglądanie i podaje godzinę. „Zaraz do pana zadzwonię.” nie pasuje, bo Ewa od razu proponuje termin.",
+          "explanation": "Bożena zgadza się na oglądanie i podaje godzinę. „Zaraz do pana zadzwonię.” nie pasuje, bo Bożena od razu proponuje termin.",
           "grammar_point": "slownictwo"
         },
         {
@@ -491,7 +491,7 @@
             "i) Oczywiście, to możliwe.",
             "j) Czy można obejrzeć mieszkanie jutro?"
           ],
-          "explanation": "Tomek zgadza się na termin i prosi o adres, który Ewa podaje w następnej wypowiedzi. Bez adresu nie trafi do kamienicy.",
+          "explanation": "Paweł zgadza się na termin i prosi o adres, który Bożena podaje w następnej wypowiedzi. Bez adresu nie trafi do kamienicy.",
           "grammar_point": "slownictwo"
         },
         {
@@ -509,7 +509,7 @@
             "i) Oczywiście, to możliwe.",
             "j) Czy można obejrzeć mieszkanie jutro?"
           ],
-          "explanation": "Ewa podała adres i kończy rozmowę, więc żegna się i przypomina o jutrzejszym spotkaniu.",
+          "explanation": "Bożena podała adres i kończy rozmowę, więc żegna się i przypomina o jutrzejszym spotkaniu.",
           "grammar_point": "slownictwo"
         }
       ]
@@ -520,7 +520,7 @@
       "exercise_type": "cloze-text",
       "title": "Elementy języka 2 — e-mail",
       "instruction": "Przeczytaj e-mail. W każdą lukę (1–10) wstaw właściwe słowo lub wyrażenie: a, b albo c.",
-      "text": "{el2-1} Pani Ewo,\n\nPiszę, {el2-2} zgłosić awarię w mieszkaniu przy ulicy Kossaka 8. Od tygodnia w łazience nie ma ciepłej wody. Chciałbym zapytać {el2-3} termin naprawy. W zeszłą środę hydraulik nie przyszedł, {el2-4} Pani obiecała jego wizytę. Jestem w domu {el2-5} poniedziałku do piątku po szesnastej. Proszę o kontakt {el2-6} telefon: 600 100 200. Mam nadzieję, {el2-7} hydraulik przyjdzie jutro. Będę {el2-8} wdzięczny za szybką odpowiedź. Z góry dziękuję {el2-9} pomoc.\n\n{el2-10} poważaniem\nTomek Kowal",
+      "text": "{el2-1} Pani Bożeno,\n\nPiszę, {el2-2} zgłosić awarię w mieszkaniu przy ulicy Kossaka 8. Od tygodnia w łazience nie ma ciepłej wody. Chciałbym zapytać {el2-3} termin naprawy. W zeszłą środę hydraulik nie przyszedł, {el2-4} Pani obiecała jego wizytę. Jestem w domu {el2-5} poniedziałku do piątku po szesnastej. Proszę o kontakt {el2-6} telefon: 600 100 200. Mam nadzieję, {el2-7} hydraulik przyjdzie jutro. Będę {el2-8} wdzięczny za szybką odpowiedź. Z góry dziękuję {el2-9} pomoc.\n\n{el2-10} poważaniem\nPaweł Kowal",
       "items": [
         {
           "id": "el2-1",
@@ -530,7 +530,7 @@
             "b) Szanowny",
             "c) Szanowni"
           ],
-          "explanation": "Zwracamy się do kobiety, więc piszemy „Szanowna Pani Ewo”. „Szanowny” jest formą męską, a „Szanowni” — liczby mnogiej.",
+          "explanation": "Zwracamy się do kobiety, więc piszemy „Szanowna Pani Bożeno”. „Szanowny” jest formą męską, a „Szanowni” — liczby mnogiej.",
           "grammar_point": "rejestr-formalny"
         },
         {

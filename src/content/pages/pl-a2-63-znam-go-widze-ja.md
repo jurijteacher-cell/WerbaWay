@@ -38,15 +38,15 @@ W sobotę o siódmej rano Olena odebrała <b>mamę</b> z dworca autobusowego. W 
 
 — Mamo, poznaj <b>Tomka</b> — powiedziała Olena. — To mój kolega z pokoju.
 
-— Dzień dobry! Olena dużo o Panu opowiadała — uśmiechnęła się mama.
+— Dzień dobry! Olena dużo o panu opowiadała — uśmiechnęła się mama.
 
 — Mam nadzieję, że tylko dobre rzeczy! — zaśmiał się Tomek.
 
 Po chwili przyszedł pan Piotr. Mama od razu <b>go</b> poznała, bo widziała <b>go</b> na zdjęciu z wycieczki.
 
-— Zna Pani już <b>naszego nowego przewodnika</b>? — zapytał pan Piotr i pokazał <b>Tomka</b>.
+— Zna pani już <b>naszego najlepszego przewodnika</b>? — zapytał pan Piotr i pokazał <b>Tomka</b>.
 
-— Tak, już <b>go</b> znam. A Pan ma podobno <b>małego syna</b>?
+— Tak, już <b>go</b> znam. A pan ma podobno <b>małego syna</b>?
 
 — Tak, a syn ma teraz <b>nowego psa</b>, więc w domu jest wesoło!
 
@@ -54,7 +54,7 @@ Potem pani Agnieszka zaprosiła <b>mamę</b> na kawę. Pani Halina opowiedziała
 
 Wieczorem w tramwaju mama powiedziała:
 
-— Masz świetny zespół. <b>Tomka</b> od razu polubiłam. <b>Pana Piotra</b> też lubię, ale trochę się <b>go</b> boję!
+— Masz świetny zespół. <b>Tomka</b> od razu polubiłam. <b>pana Piotra</b> też lubię, ale trochę się <b>go</b> boję!
 
 Olena się zaśmiała:
 
