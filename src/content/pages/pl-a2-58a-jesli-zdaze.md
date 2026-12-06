@@ -191,8 +191,12 @@ Warunek mówi: <b>to się stanie, jeśli…</b> Kiedy mówimy o konkretnej przys
 | --- | --- | --- |
 | <b>kiedy</b> + przyszły | <b>jeśli / jeżeli</b> + przyszły | <b>czy</b> |
 
-<embed source="https://werba-way.vercel.app/embed/pl-a2-58a-jesli-zdaze/grammar?blocks=g5,g6">
-5–6. Kiedy, jeśli czy czy?
+<embed source="https://werba-way.vercel.app/embed/pl-a2-58a-jesli-zdaze/grammar?blocks=g5">
+5. Kiedy, jeśli czy czy?
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-58a-jesli-zdaze/grammar?blocks=g6">
+6. Plan Tomka
 </embed>
 
 ### 🔁 Ćwiczenia zbiorcze

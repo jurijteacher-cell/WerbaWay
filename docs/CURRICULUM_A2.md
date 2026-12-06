@@ -4,7 +4,7 @@
 Запит у новому чаті: «Урок 2.3» (або «Урок 58»).
 Теги `grammar_point` — лише з `docs/GRAMMAR_REGISTRY.md`.
 
-**Стан на 2026-12-06:** готові 47–87 + 64a + 53a + 58a + 71a (на сайті немає сторінок 55–59 — є лише JSON вправ). Попереду: 88 (іспит) і вставні уроки на граматику, якої бракувало (§4, 🆕): 72a, 80a.
+**Стан на 2026-12-06:** готові 47–87 + 64a + 53a + 58a + 71a + 72a (на сайті немає сторінок 55–59 — є лише JSON вправ). Попереду: 88 (іспит) і вставні уроки на граматику, якої бракувало (§4, 🆕): 80a.
 
 **Рішення Юри 06.12.2026 (аудит курсу):**
 1. Сюжет і дати в усіх текстах A2 зведені до одного канону (§3); уроки `mow` (47, 48, 50, 70, 71) переписані під нього.
@@ -151,7 +151,7 @@
 | 71 | 4.2 | ✅ | 06 · Muszę wysłać paczkę! Poczta, bank i naprawy | `pl-a2-mow-06-uslugi` | `warunkowy-prosby` (ввічливе прохання) | `czas-przeszly`, `przyimki-kierunku` | пошта, банк, сервіс |
 | 71a | 4.2a | ✅ | 71a · Chcielibyśmy, mógłbyś | `pl-a2-71a-chcielibysmy-moglbys` (2026-12-06, `number: 71.5`); умовний спосіб у всіх особах: *chciałbym … chcieliby*, *mógłbyś / mogłabyś*, *moglibyście*, *mogliby Państwo*; *na twoim miejscu + -łbym*; *by* після особового закінчення | `warunkowy-prosby` (повні форми) | `czas-przeszly`, `pan-pani` | прохання до колег і до готелю перед поїздкою |
 | 72 | 4.3 | ✅ | Rezerwacja: ile osób, ile nocy | `pl-a2-72-rezerwacja-ile-osob-ile-nocy` (2026-11-19); граматика множини з `pl-preg-05`, `-06`, `-07` (місцевий, орудний, родовий множини) | `mnoga-przypadki` | `liczba-mnoga-mianownik`, `liczebnik-rzeczownik`, `przyimki-kierunku` | готель, квитки, бронювання |
-| 72a | 4.3a | 🆕 | 72a · Dwóch kolegów, dwoje dzieci | — (`number: 72.5`); числівник з людьми: *dwaj / dwóch, trzech, pięciu kolegów*; *dla dziewięciu osób*; збірні *dwoje, troje dzieci*; *oboje rodzice* — розпізнати | `liczebniki-meskoosobowe` | `mnoga-przypadki`, `liczebnik-rzeczownik` | хто їде, скільки дорослих і дітей, кімнати |
+| 72a | 4.3a | ✅ | 72a · Dwóch kolegów, dwoje dzieci | `pl-a2-72a-dwoch-kolegow-dwoje-dzieci` (2026-12-06, `number: 72.5`); числівник з людьми: *dwaj / dwóch, trzech, pięciu kolegów*; *dla dziewięciu osób*; збірні *dwoje, troje dzieci*; *oboje rodzice* — розпізнати | `liczebniki-meskoosobowe` | `mnoga-przypadki`, `liczebnik-rzeczownik` | хто їде, скільки дорослих і дітей, кімнати |
 | 73 | 4.4 | ✅ | Przyjechał, wyszedł | `pl-a2-73-przyjechal-wyszedl` (2026-11-21) | `isc-jechac-przedrostki` | `przyimki-kierunku`, `aspekt-przeszly` | поїзд до Zakopanego |
 | 74 | 4.5 | ✅ | Miejsce, które lubię | `pl-a2-74-miejsce-ktore-lubie` (2026-11-21) | `ktory-podstawy` | `miejscownik-pelny`, `mnoga-przypadki` | місто, пам'ятки |
 | 75 | 4.6 | ✅ | Powtórka: podróże | `pl-a2-75-powtorka-podroze` (2026-11-21) | — | теги M4 | — |

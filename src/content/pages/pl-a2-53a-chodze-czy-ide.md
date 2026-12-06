@@ -202,8 +202,12 @@ Polski ma dwie pary czasowników ruchu. Zadaj sobie dwa pytania: <b>pieszo czy p
 | plan na konkretny dzień | <b>iść / jechać</b> (forma teraźniejsza) |
 | byłam w drodze (przeszłość) | <b>szłam, jechałam</b> |
 
-<embed source="https://werba-way.vercel.app/embed/pl-a2-53a-chodze-czy-ide/grammar?blocks=g5,g6">
-5–6. Umiem, po mieście, przeszłość
+<embed source="https://werba-way.vercel.app/embed/pl-a2-53a-chodze-czy-ide/grammar?blocks=g5">
+5. Umiem, po mieście, plan na jutro
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-53a-chodze-czy-ide/grammar?blocks=g6">
+6. Weekend Oleny i Tomka
 </embed>
 
 ### 🔁 Ćwiczenia zbiorcze
