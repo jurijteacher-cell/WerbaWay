@@ -13,15 +13,13 @@
 | 4 | VAT і JPK | числівники, суми, відсотки | цифри вголос без паузи | ✅ `pl-ksieg-04-vat-i-jpk` (2026-11-08) |
 | 5 | PIT/CIT, форми оподаткування JDG | умовні речення (jeśli/gdyby) | порадити клієнту | ✅ `pl-ksieg-05-pit-cit-formy-opodatkowania` (2026-11-21) |
 | 6 | Типи договорів, складки ZUS, lista płac | пасивний стан | пояснити працівнику зарплату | ✅ `pl-ksieg-06-umowy-zus-lista-plac` (2026-11-24) |
-| 7 | Urlop, L4, chorobowe | непряма мова | відповідь на питання працівника | — |
+| 7 | Urlop, L4, chorobowe | непряма мова | відповідь на питання працівника | ✅ `pl-ksieg-07-urlop-l4-chorobowe` (2026-12-06) |
 | 8 | E-mail клієнту чи в установу | ввічливі форми, умовний спосіб | формальний лист | — |
 | 9 | Телефон: попросити документи, нагадати про термін | підрядні (że, żeby, który) | розмова з клієнтом | — |
 | 10 | Листи з US і тексти законів | дієприкметники, -no/-to | зрозуміти офіційний текст | — |
 | 11 | CV і лист мотиваційний | віддієслівні іменники | описати компетенції | — |
 | 12 | Симуляція співбесіди | повтор часів і виду | співбесіда від початку до кінця | — |
 
-**Для уроку 06:** повторити з 04–05 — слова (termin, wynosić, około, składka zdrowotna, zaliczka, pod warunkiem, że) і граматику (do + родовий, дати й числівники, gdyby). Сюжет: pani Iwona наймає pani Natalię на свята (umowa o pracę, 4 806 zł brutto = płaca minimalna 2026); окремо — student на zleceniu. Терміни для JDG-pracodawcy: składki ZUS і zaliczka PIT до 20., wypłata до 10.
-
-**Для уроку 05:** повторити з 03–04 — слова (KSeF, korekta, VAT należny / naliczony, mikrorachunek, JPK_V7M, termin, wynosi, ponad / około) і граматику (liczebnik po przyimku, o ile / do ilu, dopełniacz po liczebnikach). Урок 04 уже дав: VAT до 25-го на mikrorachunek, ліміт zwolnienia 240 000 zł з 2026, nadwyżka (przeniesienie / zwrot ~60 dni), split payment >15 000 zł brutto (зал. 15). Сюжет: pani Iwona (kwiaciarnia, JDG) — природне продовження в 05: вона питає, чи змінити форму оподаткування з січня (умовні речення). Ставку VAT на квіти не називати без перевірки.
+**Для уроку 08:** повторити з 06–07 — слова (wniosek, przysługiwać, przekazać, upewnić się, zawiadomić, termin, wynagrodzenie, płatnik) і граматику (пасив *zostało wysłane*, mowa zależna *że / czy / żeby*). Тема 08 — e-mail клієнту чи в установу (ввічливі форми, умовний спосіб): природний сюжет — Halina пише в ZUS або pani Iwonie / panu Adamowi; урок 07 уже дав зразок півофіційного листа (el2: *W nawiązaniu do…, W razie pytań pozostaję do dyspozycji, Z poważaniem*), не повторювати ці формули як нове. Персонажі: pani Iwona (kwiaciarnia, JDG), pani Natalia (umowa o pracę з 01.12, L4 14–18.12, urlop 30–31.12), pani Karolina, pan Kuba (zlecenie), pan Tomasz (sklep rowerowy; pracownik pan Oleh), pan Adam (sp. z o.o.; pracownice pani Marta, pani Ewa).
 
 **Правила модуля:** факти польського права перевіряються пошуком у кожному уроці; кожен урок тихо повторює два попередні (≥6 слів + 1 граматична тема у вправах). Курс — мовний місток, не курс бухгалтерії: їй окремо потрібні професійний курс і практика в програмах (Optima, Symfonia, enova).

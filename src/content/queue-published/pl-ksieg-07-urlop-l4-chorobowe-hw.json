@@ -1,0 +1,189 @@
+{
+  "lesson_id": "pl-ksieg-07-urlop-l4-chorobowe",
+  "exercise_type": "fill-in-blank",
+  "title": "Praca domowa: przekazujemy słowa pracowników",
+  "instruction": "Trzy ćwiczenia. Zrób je przed pisaniem wiadomości. Potem obejrzyj wideo.",
+  "estimated_minutes": 18,
+  "blocks": [
+    {
+      "block_id": "h1",
+      "exercise_type": "cloze-text",
+      "title": "1. Notatka dla pana Adama",
+      "instruction": "Tam, gdzie jest lista — wybierz właściwą formę.",
+      "text": "Panie Adamie,\n\ndzwoniła pani Ewa z działu sprzedaży. Powiedziała, {h1-1} jest na zwolnieniu do środy. Zapytała, {h1-2} musi przysłać zwolnienie pocztą — wyjaśniłam, że e-ZLA {h1-3} do Pana przez ZUS. Chciała też wiedzieć, {h1-4} dni urlopu zostało jej z zeszłego roku. Prosiła, {h1-5} Pan oddzwonił po piętnastej. Powiedziała, że w czwartek {h1-6} do pracy. Mnie poprosiła, {h1-7} sprawdziła jej podstawę wymiaru zasiłku.\n\nPozdrawiam\nHalina",
+      "items": [
+        {
+          "id": "h1-1",
+          "answer": "że",
+          "options": [
+            "czy",
+            "żeby",
+            "że"
+          ],
+          "grammar_point": "mowa-zalezna",
+          "explanation": "Fakt → że."
+        },
+        {
+          "id": "h1-2",
+          "answer": "czy",
+          "options": [
+            "że",
+            "czy",
+            "jeśli"
+          ],
+          "grammar_point": "pytania-zalezne",
+          "explanation": "Pytanie tak / nie → czy (nie „jeśli”)."
+        },
+        {
+          "id": "h1-3",
+          "answer": "trafia",
+          "options": [
+            "trafiam",
+            "trafia",
+            "trafiał"
+          ],
+          "grammar_point": "mowa-zalezna",
+          "explanation": "E-ZLA (3. os.) trafia — zasada, czas teraźniejszy."
+        },
+        {
+          "id": "h1-4",
+          "answer": "ile",
+          "options": [
+            "ile",
+            "jak",
+            "czy"
+          ],
+          "grammar_point": "pytania-zalezne",
+          "explanation": "Pytanie o liczbę → ile."
+        },
+        {
+          "id": "h1-5",
+          "answer": "żeby",
+          "options": [
+            "że",
+            "czy",
+            "żeby"
+          ],
+          "grammar_point": "zeby-zyczenie",
+          "explanation": "Prośba → żeby Pan oddzwonił."
+        },
+        {
+          "id": "h1-6",
+          "answer": "wróci",
+          "options": [
+            "wróci",
+            "wrócę",
+            "wróciła"
+          ],
+          "grammar_point": "mowa-zalezna",
+          "explanation": "„Wrócę” → że wróci (czas bez zmian)."
+        },
+        {
+          "id": "h1-7",
+          "answer": "żebym",
+          "options": [
+            "żeby ja",
+            "że",
+            "żebym"
+          ],
+          "grammar_point": "zeby-zyczenie",
+          "explanation": "Ja → żebym (nie: żeby ja)."
+        }
+      ]
+    },
+    {
+      "block_id": "h2",
+      "exercise_type": "fill-in-blank",
+      "title": "2. Mowa zależna: wpisz jedno słowo",
+      "instruction": "Przekaż słowa innej osoby. Wpisz brakujące słowo.",
+      "items": [
+        {
+          "id": "h2-1",
+          "text": "Pan Tomasz: „Mam za mało ludzi w grudniu.” → Pan Tomasz mówi, że ___ za mało ludzi w grudniu.",
+          "answer": "ma",
+          "grammar_point": "mowa-zalezna",
+          "explanation": "Mam → ma (3. osoba)."
+        },
+        {
+          "id": "h2-2",
+          "text": "Pani Marta: „Czy mogę przenieść urlop na marzec?” → Pani Marta pyta, ___ może przenieść urlop na marzec.",
+          "answer": "czy",
+          "grammar_point": "pytania-zalezne",
+          "explanation": "Tak / nie → czy."
+        },
+        {
+          "id": "h2-3",
+          "text": "Pan Adam: „Kto przygotuje listę płac?” → Pan Adam pyta, kto ___ listę płac.",
+          "answer": "przygotuje",
+          "grammar_point": "pytania-zalezne",
+          "explanation": "Słowo pytające i czas bez zmian."
+        },
+        {
+          "id": "h2-4",
+          "text": "Halina do pana Adama: „Proszę podpisać wniosek.” → Halina prosi, żeby pan Adam ___ wniosek.",
+          "answer": "podpisał",
+          "grammar_point": "zeby-zyczenie",
+          "explanation": "Po żeby forma na -ł: podpisał."
+        },
+        {
+          "id": "h2-5",
+          "text": "Pani Iwona do mnie: „Wyślij grafik do piątku.” → Pani Iwona prosi, ___ wysłała grafik do piątku.",
+          "answer": "żebym",
+          "grammar_point": "zeby-zyczenie",
+          "explanation": "Ja → żebym."
+        },
+        {
+          "id": "h2-6",
+          "text": "Pan Oleh: „Nie wiem, jak napisać wniosek.” → Pan Oleh mówi, że nie ___, jak napisać wniosek.",
+          "answer": "wie",
+          "grammar_point": "mowa-zalezna",
+          "explanation": "Wiem → wie."
+        }
+      ]
+    },
+    {
+      "block_id": "h3",
+      "exercise_type": "matching",
+      "title": "3. Słowa z lekcji",
+      "instruction": "Połącz słowo z opisem.",
+      "items": [
+        {
+          "id": "h3-1",
+          "left": "przysługiwać",
+          "right": "należeć się komuś według przepisów",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h3-2",
+          "left": "wyzdrowieć",
+          "right": "znowu być zdrowym",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h3-3",
+          "left": "zaległy urlop",
+          "right": "dni wolne z poprzedniego roku",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h3-4",
+          "left": "urlop bezpłatny",
+          "right": "wolne bez wynagrodzenia",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h3-5",
+          "left": "niezdolność do pracy",
+          "right": "stan, w którym choroba nie pozwala pracować",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h3-6",
+          "left": "podstawa wymiaru",
+          "right": "kwota, od której liczy się zasiłek",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    }
+  ]
+}

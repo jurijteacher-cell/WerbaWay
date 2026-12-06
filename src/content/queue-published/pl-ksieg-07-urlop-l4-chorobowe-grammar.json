@@ -1,0 +1,950 @@
+{
+  "lesson_id": "pl-ksieg-07-urlop-l4-chorobowe",
+  "exercise_type": "fill-in-blank",
+  "title": "Mowa zależna — tekst i gramatyka",
+  "instruction": "Zadania do tekstu, słowa, trzy porcje gramatyki, ćwiczenie zbiorcze i elementy języka.",
+  "estimated_minutes": 30,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "Tekst 1. Ułóż w kolejności",
+      "instruction": "Co było najpierw, a co potem? Klikaj zdania po kolei.",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Pani Natalia napisała do pani Iwony SMS-a, że jest chora.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Pani Iwona zadzwoniła do biura Haliny.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Halina wyjaśniła, że e-ZLA trafia do pracodawcy przez ZUS.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "Halina zapytała, gdzie pani Natalia pracowała wcześniej.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "Halina powiedziała, że pani Natalia dostanie wynagrodzenie chorobowe.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "prompt": "Pani Iwona obiecała, że powie pani Natalii o wniosku urlopowym.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Tekst 2. Streszczenie rozmowy",
+      "instruction": "Wpisz brakujące słowa. W nawiasie podpowiedź.",
+      "text": "Pani Natalia napisała, {t2-1} ma gorączkę. Lekarz wystawił jej {t2-2} do piątku. Pani Natalia zapytała, {t2-3} musi przynieść jakiś papier. Halina wyjaśniła, że e-ZLA trafia do pracodawcy przez {t2-4}. Pracownik powinien zawiadomić pracodawcę najpóźniej w {t2-5} dniu nieobecności. Pani Natalia dostanie wynagrodzenie chorobowe, bo przerwa w ubezpieczeniu była {t2-6} niż 30 dni. Za pierwsze 33 dni choroby w roku płaci {t2-7}. Pani Natalia prosiła, {t2-8} pani Iwona zapytała o urlop.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "że",
+          "hint": "spójnik: informacja",
+          "grammar_point": "mowa-zalezna",
+          "explanation": "Przekazujemy informację: napisała, że…"
+        },
+        {
+          "id": "t2-2",
+          "answer": "zwolnienie",
+          "hint": "dokument od lekarza",
+          "accept": [
+            "zwolnienie lekarskie",
+            "L4",
+            "e-ZLA"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Lekarz wystawił zwolnienie (L4, e-ZLA)."
+        },
+        {
+          "id": "t2-3",
+          "answer": "czy",
+          "hint": "pytanie tak / nie",
+          "grammar_point": "pytania-zalezne",
+          "explanation": "Pytanie tak / nie w mowie zależnej: zapytała, czy…"
+        },
+        {
+          "id": "t2-4",
+          "answer": "ZUS",
+          "hint": "instytucja",
+          "grammar_point": "czytanie",
+          "explanation": "E-ZLA idzie do ZUS, a ZUS udostępnia je pracodawcy."
+        },
+        {
+          "id": "t2-5",
+          "answer": "drugim",
+          "hint": "który dzień?",
+          "grammar_point": "czytanie",
+          "explanation": "Najpóźniej w drugim dniu nieobecności."
+        },
+        {
+          "id": "t2-6",
+          "answer": "krótsza",
+          "hint": "przerwa: 10 dni",
+          "grammar_point": "czytanie",
+          "explanation": "Przerwa była krótsza niż 30 dni, więc poprzednie ubezpieczenie się liczy."
+        },
+        {
+          "id": "t2-7",
+          "answer": "pracodawca",
+          "hint": "kto płaci?",
+          "accept": [
+            "pani Iwona"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Przez pierwsze 33 dni w roku płaci pracodawca."
+        },
+        {
+          "id": "t2-8",
+          "answer": "żeby",
+          "hint": "spójnik: prośba",
+          "grammar_point": "zeby-zyczenie",
+          "explanation": "Prośba w mowie zależnej: prosiła, żeby…"
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "exercise_type": "matching",
+      "title": "1. Słowa o urlopie i chorobie",
+      "instruction": "Kliknij słowo po lewej, a potem jego opis po prawej.",
+      "items": [
+        {
+          "id": "g1-1",
+          "left": "okres wyczekiwania",
+          "right": "30 dni ubezpieczenia przed prawem do chorobowego",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-2",
+          "left": "urlop na żądanie",
+          "right": "cztery dni w roku, zgłaszane najpóźniej w dniu urlopu",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-3",
+          "left": "e-ZLA",
+          "right": "zwolnienie, które lekarz wysyła elektronicznie",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-4",
+          "left": "zasiłek chorobowy",
+          "right": "świadczenie za dni choroby po 33 dniach w roku",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-5",
+          "left": "urlop proporcjonalny",
+          "right": "część urlopu za przepracowane miesiące",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-6",
+          "left": "wniosek urlopowy",
+          "right": "pisemna prośba o dni wolne",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "exercise_type": "fill-in-blank",
+      "title": "2. Mówi, że…: osoba i zaimek",
+      "instruction": "Przekaż słowa innej osoby. Czas się nie zmienia, zmienia się osoba i zaimek.",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "Natalia: „Jestem chora.” → Natalia napisała, że ___ chora.",
+          "answer": "jest",
+          "options": [
+            "jestem",
+            "była",
+            "jest"
+          ],
+          "grammar_point": "mowa-zalezna",
+          "explanation": "Po polsku czas się nie zmienia: „jestem” → że jest (3. osoba)."
+        },
+        {
+          "id": "g2-2",
+          "text": "Natalia: „Lekarz dał mi zwolnienie.” → Natalia napisała, że lekarz dał ___ zwolnienie.",
+          "answer": "jej",
+          "options": [
+            "mi",
+            "jej",
+            "mu"
+          ],
+          "grammar_point": "mowa-zalezna",
+          "explanation": "Mi (ja = Natalia) → jej (ona)."
+        },
+        {
+          "id": "g2-3",
+          "text": "Halina: „Wyślę listę płac jutro.” → Halina powiedziała, że ___ listę płac jutro.",
+          "answer": "wyśle",
+          "options": [
+            "wyśle",
+            "wyślę",
+            "wysłała"
+          ],
+          "grammar_point": "mowa-zalezna",
+          "explanation": "Przyszły zostaje przyszłym, tylko w 3. osobie: wyśle."
+        },
+        {
+          "id": "g2-4",
+          "text": "Pan Kuba: „Nie mogę przyjść w sobotę.” → Pan Kuba napisał, że nie ___ przyjść w sobotę.",
+          "answer": "może",
+          "options": [
+            "może",
+            "mógł",
+            "mogę"
+          ],
+          "grammar_point": "mowa-zalezna",
+          "explanation": "Teraźniejszy zostaje: nie może."
+        },
+        {
+          "id": "g2-5",
+          "text": "Pani Iwona: „Moja pracownica jest chora.” → Pani Iwona mówi, że ___ pracownica jest chora.",
+          "answer": "jej",
+          "options": [
+            "swoja",
+            "moja",
+            "jej"
+          ],
+          "grammar_point": "mowa-zalezna",
+          "explanation": "Moja → jej. „Swoja” nie stoi w podmiocie zdania z że."
+        },
+        {
+          "id": "g2-6",
+          "text": "Natalia: „Pracowałam w kawiarni.” → Natalia mówiła, że ___ w kawiarni.",
+          "answer": "pracowała",
+          "options": [
+            "pracuje",
+            "pracowała",
+            "pracowałam"
+          ],
+          "grammar_point": "mowa-zalezna",
+          "explanation": "Przeszły zostaje przeszłym, zmienia się tylko osoba: pracowała."
+        },
+        {
+          "id": "g2-7",
+          "text": "Halina: „Pani Natalia dostanie 80 procent.” → Halina wyjaśniła, ___ pani Natalia dostanie 80 procent.",
+          "answer": "że",
+          "options": [
+            "czy",
+            "żeby",
+            "że"
+          ],
+          "grammar_point": "mowa-zalezna",
+          "explanation": "Informacja (fakt) → że."
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "exercise_type": "fill-in-blank",
+      "title": "3. Pyta, czy… / pyta, kiedy…",
+      "instruction": "Przekaż pytanie. Tak / nie → czy; pytanie ze słowem → to samo słowo.",
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "„Czy muszę przynieść papier?” → Zapytała, ___ musi przynieść papier.",
+          "answer": "czy",
+          "options": [
+            "czy",
+            "co",
+            "że"
+          ],
+          "grammar_point": "pytania-zalezne",
+          "explanation": "Pytanie tak / nie → czy. Nie można go opuścić."
+        },
+        {
+          "id": "g3-2",
+          "text": "„Ile dni urlopu mam?” → Pyta, ___ dni urlopu ma.",
+          "answer": "ile",
+          "options": [
+            "czy",
+            "jak",
+            "ile"
+          ],
+          "grammar_point": "pytania-zalezne",
+          "explanation": "Słowo pytające zostaje: ile."
+        },
+        {
+          "id": "g3-3",
+          "text": "„Kiedy dostanę pieniądze?” → Chce wiedzieć, kiedy ___ pieniądze.",
+          "answer": "dostanie",
+          "options": [
+            "dostała",
+            "dostanie",
+            "dostanę"
+          ],
+          "grammar_point": "pytania-zalezne",
+          "explanation": "Czas bez zmian, osoba: dostanę → dostanie."
+        },
+        {
+          "id": "g3-4",
+          "text": "„Gdzie pani wcześniej pracowała?” → Halina zapytała, gdzie pani Natalia wcześniej ___.",
+          "answer": "pracowała",
+          "options": [
+            "pracuje",
+            "pracowałam",
+            "pracowała"
+          ],
+          "grammar_point": "pytania-zalezne",
+          "explanation": "Czas przeszły zostaje."
+        },
+        {
+          "id": "g3-5",
+          "text": "„Czy pani zapłaci za te dni?” → Natalia pyta, czy pani Iwona ___ za te dni.",
+          "answer": "zapłaci",
+          "options": [
+            "zapłaciła",
+            "zapłaci",
+            "zapłacę"
+          ],
+          "grammar_point": "pytania-zalezne",
+          "explanation": "Przyszły zostaje: zapłaci."
+        },
+        {
+          "id": "g3-6",
+          "text": "„Dlaczego na liście płac nie ma premii?” → Pan Tomasz nie rozumie, ___ na liście płac nie ma premii.",
+          "answer": "dlaczego",
+          "options": [
+            "dlaczego",
+            "że",
+            "czy"
+          ],
+          "grammar_point": "pytania-zalezne",
+          "explanation": "Słowo pytające zostaje: dlaczego."
+        },
+        {
+          "id": "g3-7",
+          "text": "„Do kogo mam wysłać wniosek?” → Zapytała, do ___ ma wysłać wniosek.",
+          "answer": "kogo",
+          "options": [
+            "komu",
+            "kogo",
+            "kto"
+          ],
+          "grammar_point": "pytania-zalezne",
+          "explanation": "Forma słowa pytającego się nie zmienia: do kogo."
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "exercise_type": "cloze-text",
+      "title": "4. Wiadomość od pani Iwony",
+      "instruction": "Wpisz że, czy, żeby (z końcówką) albo właściwą formę czasownika z nawiasu.",
+      "text": "Pani Natalio,\n\nrozmawiałam z panią Haliną. Prosiła, {g4-1} Pani się nie martwiła: e-ZLA przyszło już do mnie przez ZUS. Pani Halina powiedziała, {g4-2} dostanie Pani wynagrodzenie chorobowe. Prosiła też, żeby Pani {g4-3} (napisać) wniosek urlopowy, kiedy Pani wyzdrowieje. Mnie poprosiła, {g4-4} sprawdziła grafik na koniec grudnia. Pani Halina radzi, {g4-5} (my) ustaliły termin urlopu do 20 grudnia. Zapytała też, {g4-6} wraca Pani do pracy w poniedziałek. Kazała mi {g4-7} (przekazać) Pani życzenia zdrowia. Proszę, {g4-8} Pani odpisała, jak się Pani czuje.\n\nIwona",
+      "items": [
+        {
+          "id": "g4-1",
+          "answer": "żeby",
+          "hint": "prośba",
+          "grammar_point": "zeby-zyczenie",
+          "explanation": "Prośba → żeby; osoba: Pani (3. os.) → żeby."
+        },
+        {
+          "id": "g4-2",
+          "answer": "że",
+          "hint": "informacja",
+          "grammar_point": "mowa-zalezna",
+          "explanation": "Fakt → że."
+        },
+        {
+          "id": "g4-3",
+          "answer": "napisała",
+          "hint": "napisać, Pani",
+          "grammar_point": "zeby-zyczenie",
+          "explanation": "Po żeby forma na -ł: żeby Pani napisała."
+        },
+        {
+          "id": "g4-4",
+          "answer": "żebym",
+          "hint": "ja, prośba",
+          "grammar_point": "zeby-zyczenie",
+          "explanation": "Osoba „ja” siedzi w żeby: żebym sprawdziła."
+        },
+        {
+          "id": "g4-5",
+          "answer": "żebyśmy",
+          "hint": "my, prośba",
+          "grammar_point": "zeby-zyczenie",
+          "explanation": "My → żebyśmy ustaliły (dwie kobiety)."
+        },
+        {
+          "id": "g4-6",
+          "answer": "czy",
+          "hint": "pytanie tak / nie",
+          "grammar_point": "pytania-zalezne",
+          "explanation": "Pytanie tak / nie → czy."
+        },
+        {
+          "id": "g4-7",
+          "answer": "przekazać",
+          "hint": "kazać + ?",
+          "grammar_point": "zeby-zyczenie",
+          "explanation": "Kazać komuś + bezokolicznik: kazała mi przekazać."
+        },
+        {
+          "id": "g4-8",
+          "answer": "żeby",
+          "hint": "prośba do Pani",
+          "grammar_point": "zeby-zyczenie",
+          "explanation": "Proszę, żeby Pani odpisała."
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "exercise_type": "sentence-building",
+      "title": "5. Przekaż słowa innej osoby",
+      "instruction": "Ułóż zdanie w mowie zależnej. Klikaj słowa w kolejności.",
+      "items": [
+        {
+          "id": "g5-1",
+          "prompt": "Halina do pani Iwony: „Proszę przekazać pani Natalii życzenia.”",
+          "answer": "Halina prosi, żeby pani Iwona przekazała pani Natalii życzenia.",
+          "words": [
+            "Halina",
+            "prosi,",
+            "żeby",
+            "pani",
+            "Iwona",
+            "przekazała",
+            "pani",
+            "Natalii",
+            "życzenia."
+          ],
+          "accept": [
+            "Halina prosi, żeby pani Iwona przekazała życzenia pani Natalii."
+          ],
+          "grammar_point": "zeby-zyczenie",
+          "explanation": "Prośba → żeby + forma na -ł: przekazała."
+        },
+        {
+          "id": "g5-2",
+          "prompt": "Natalia: „Czy mogę wziąć wolne 31 grudnia?”",
+          "answer": "Natalia pyta, czy może wziąć wolne 31 grudnia.",
+          "words": [
+            "Natalia",
+            "pyta,",
+            "czy",
+            "może",
+            "wziąć",
+            "wolne",
+            "31",
+            "grudnia."
+          ],
+          "accept": [
+            "Natalia pyta, czy 31 grudnia może wziąć wolne."
+          ],
+          "grammar_point": "pytania-zalezne",
+          "explanation": "Tak / nie → czy; mogę → może."
+        },
+        {
+          "id": "g5-3",
+          "prompt": "Pani Iwona: „Jestem zadowolona z pracy pani Natalii.”",
+          "answer": "Pani Iwona mówi, że jest zadowolona z pracy pani Natalii.",
+          "words": [
+            "Pani",
+            "Iwona",
+            "mówi,",
+            "że",
+            "jest",
+            "zadowolona",
+            "z",
+            "pracy",
+            "pani",
+            "Natalii."
+          ],
+          "accept": [
+            "Pani Iwona mówi, że z pracy pani Natalii jest zadowolona."
+          ],
+          "grammar_point": "mowa-zalezna",
+          "explanation": "Fakt → że; jestem → jest."
+        },
+        {
+          "id": "g5-4",
+          "prompt": "Halina do mnie: „Zadzwoń do ZUS-u.”",
+          "answer": "Halina kazała mi zadzwonić do ZUS-u.",
+          "words": [
+            "Halina",
+            "kazała",
+            "mi",
+            "zadzwonić",
+            "do",
+            "ZUS-u."
+          ],
+          "accept": [
+            "Halina mi kazała zadzwonić do ZUS-u."
+          ],
+          "grammar_point": "zeby-zyczenie",
+          "explanation": "Kazać komuś + bezokolicznik."
+        },
+        {
+          "id": "g5-5",
+          "prompt": "Pan Kuba: „Ile zarobię w grudniu?”",
+          "answer": "Pan Kuba chce wiedzieć, ile zarobi w grudniu.",
+          "words": [
+            "Pan",
+            "Kuba",
+            "chce",
+            "wiedzieć,",
+            "ile",
+            "zarobi",
+            "w",
+            "grudniu."
+          ],
+          "accept": [
+            "Pan Kuba chce wiedzieć, ile w grudniu zarobi."
+          ],
+          "grammar_point": "pytania-zalezne",
+          "explanation": "Słowo pytające zostaje; zarobię → zarobi."
+        },
+        {
+          "id": "g5-6",
+          "prompt": "Halina do pani Iwony i do mnie: „Sprawdźcie grafik.”",
+          "answer": "Halina prosi, żebyśmy sprawdziły grafik.",
+          "words": [
+            "Halina",
+            "prosi,",
+            "żebyśmy",
+            "sprawdziły",
+            "grafik."
+          ],
+          "accept": [
+            "Halina prosi, żebyśmy sprawdzili grafik."
+          ],
+          "grammar_point": "zeby-zyczenie",
+          "explanation": "My → żebyśmy + forma na -ł w liczbie mnogiej."
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "exercise_type": "sentence-building",
+      "title": "6. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "items": [
+        {
+          "id": "g6-1",
+          "prompt": "Zapytam u niej, czy wraca w poniedziałek.",
+          "answer": "Zapytam ją, czy wraca w poniedziałek.",
+          "accept": [
+            "Zapytam ją, czy w poniedziałek wraca."
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "Zapytać kogo? — biernik: zapytać ją (nie: u niej)."
+        },
+        {
+          "id": "g6-2",
+          "prompt": "Prosiła, żeby ja zadzwoniła do ZUS-u.",
+          "answer": "Prosiła, żebym zadzwoniła do ZUS-u.",
+          "accept": [
+            "Prosiła, żebym zadzwonił do ZUS-u."
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "Osoba „ja” jest w końcówce: żebym, a czasownik w formie na -ł bez -m."
+        },
+        {
+          "id": "g6-3",
+          "prompt": "Pan Adam chce wziąć urlop za swój rachunek.",
+          "answer": "Pan Adam chce wziąć urlop bezpłatny.",
+          "accept": [
+            "Pan Adam chce wziąć bezpłatny urlop."
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "Відпустка за свій рахунок → urlop bezpłatny."
+        },
+        {
+          "id": "g6-4",
+          "prompt": "Natalia zapytała, że musi przynieść zwolnienie.",
+          "answer": "Natalia zapytała, czy musi przynieść zwolnienie.",
+          "accept": [
+            "Natalia zapytała, czy powinna przynieść zwolnienie.",
+            "Natalia zapytała, czy zwolnienie musi przynieść."
+          ],
+          "grammar_point": "pytania-zalezne",
+          "explanation": "Pytanie tak / nie → czy, nie że."
+        },
+        {
+          "id": "g6-5",
+          "prompt": "Halina radzi, żeby pani Natalia napisze wniosek.",
+          "answer": "Halina radzi, żeby pani Natalia napisała wniosek.",
+          "accept": [
+            "Halina radzi, żeby pani Natalia złożyła wniosek.",
+            "Halina radzi pani Natalii, żeby napisała wniosek."
+          ],
+          "grammar_point": "zeby-zyczenie",
+          "explanation": "Po żeby zawsze forma na -ł, nie czas przyszły."
+        },
+        {
+          "id": "g6-6",
+          "prompt": "Pani Iwona prosiła mnie, że sprawdziłam grafik.",
+          "answer": "Pani Iwona prosiła mnie, żebym sprawdziła grafik.",
+          "accept": [
+            "Pani Iwona prosiła mnie, żebym sprawdził grafik."
+          ],
+          "grammar_point": "zeby-zyczenie",
+          "explanation": "Prośba → żeby; osoba „ja” → żebym."
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "exercise_type": "cloze-text",
+      "title": "Ćwiczenie zbiorcze: e-mail Haliny do pani Iwony",
+      "instruction": "Wszystko razem: że, czy, słowo pytające, żeby — i formy z poprzednich lekcji.",
+      "text": "Pani Iwono,\n\nrozmawiałam dziś z panią Natalią. Powiedziała, {gz-1} czuje się już lepiej. Zapytała, {gz-2} zwolnienie zostało już {gz-3} (przekazać) przez ZUS — odpowiedziałam, że tak. Chciała też wiedzieć, {gz-4} dostanie za dni choroby. Wynagrodzenie chorobowe zostanie {gz-5} (wypłacić) razem z pensją do 10. stycznia. Prosiła, {gz-6} Pani zatwierdziła jej urlop 30 i 31 grudnia. Ja radzę, {gz-7} (my) wpisały te dni do grafiku od razu. Gdyby pani Natalia {gz-8} (zachorować) jeszcze raz, proszę dać mi znać.\n\nPozdrawiam\nHalina",
+      "items": [
+        {
+          "id": "gz-1",
+          "answer": "że",
+          "hint": "informacja",
+          "grammar_point": "mowa-zalezna",
+          "explanation": "Fakt → że."
+        },
+        {
+          "id": "gz-2",
+          "answer": "czy",
+          "hint": "tak / nie",
+          "grammar_point": "pytania-zalezne",
+          "explanation": "Pytanie tak / nie → czy."
+        },
+        {
+          "id": "gz-3",
+          "answer": "przekazane",
+          "hint": "przekazać (zwolnienie)",
+          "grammar_point": "bierna-byc-zostac",
+          "explanation": "Strona bierna (lekcja 6): zwolnienie (n.) zostało przekazane."
+        },
+        {
+          "id": "gz-4",
+          "answer": "ile",
+          "hint": "jaka kwota?",
+          "grammar_point": "pytania-zalezne",
+          "explanation": "Słowo pytające zostaje: ile."
+        },
+        {
+          "id": "gz-5",
+          "answer": "wypłacone",
+          "hint": "wypłacić (wynagrodzenie)",
+          "grammar_point": "bierna-byc-zostac",
+          "explanation": "Wynagrodzenie (n.) zostanie wypłacone."
+        },
+        {
+          "id": "gz-6",
+          "answer": "żeby",
+          "hint": "prośba",
+          "grammar_point": "zeby-zyczenie",
+          "explanation": "Prośba → żeby Pani zatwierdziła."
+        },
+        {
+          "id": "gz-7",
+          "answer": "żebyśmy",
+          "hint": "my, rada",
+          "grammar_point": "zeby-zyczenie",
+          "explanation": "Radzę, żebyśmy wpisały (my = dwie kobiety)."
+        },
+        {
+          "id": "gz-8",
+          "answer": "zachorowała",
+          "hint": "gdyby + ?",
+          "grammar_point": "warunek-nierealny",
+          "explanation": "Gdyby + forma na -ł (lekcja 5): gdyby zachorowała."
+        }
+      ]
+    },
+    {
+      "block_id": "el1",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka: rozmowa telefoniczna",
+      "instruction": "Uzupełnij rozmowę. Dwie frazy z listy nie pasują nigdzie.",
+      "text": "— Dzień dobry, pani Halino, tu Natalia z kwiaciarni. Przepraszam, {el1-1}?\n— Oczywiście. Jak się pani czuje?\n— Już lepiej, dziękuję. Najpierw chcę zapytać, {el1-2}?\n— Tak, ZUS przekazał je w poniedziałek. Nie musi pani nic przynosić.\n— To dobrze. A {el1-3}?\n— Razem z pensją, do dziesiątego stycznia.\n— Rozumiem. A {el1-4}?\n— W tym roku ma pani u pani Iwony dwa dni.\n— A {el1-5}?\n— U pani Iwony, najlepiej e-mailem.\n— Dobrze. Pani Iwona prosiła, {el1-6}.\n— Słusznie. {el1-7}?\n— W poniedziałek, dwudziestego pierwszego. Bardzo dziękuję za pomoc.\n— {el1-8}!",
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "czy mogę zadać kilka pytań",
+          "options": [
+            "czy zwolnienie doszło do pani Iwony",
+            "żeby pani podpisała umowę",
+            "gdzie mam złożyć wniosek",
+            "żebym zadzwoniła przed powrotem",
+            "Kiedy wraca pani do pracy",
+            "ile dni urlopu mi zostało",
+            "ile wynosi składka zdrowotna",
+            "Nie ma za co, dużo zdrowia",
+            "kiedy dostanę pieniądze za te dni",
+            "czy mogę zadać kilka pytań"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Natalia prosi o chwilę rozmowy: pytanie tak / nie z czy."
+        },
+        {
+          "id": "el1-2",
+          "answer": "czy zwolnienie doszło do pani Iwony",
+          "options": [
+            "czy zwolnienie doszło do pani Iwony",
+            "żeby pani podpisała umowę",
+            "gdzie mam złożyć wniosek",
+            "żebym zadzwoniła przed powrotem",
+            "Kiedy wraca pani do pracy",
+            "ile dni urlopu mi zostało",
+            "ile wynosi składka zdrowotna",
+            "Nie ma za co, dużo zdrowia",
+            "kiedy dostanę pieniądze za te dni",
+            "czy mogę zadać kilka pytań"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Odpowiedź mówi o ZUS i o tym, że nie trzeba nic przynosić."
+        },
+        {
+          "id": "el1-3",
+          "answer": "kiedy dostanę pieniądze za te dni",
+          "options": [
+            "czy zwolnienie doszło do pani Iwony",
+            "żeby pani podpisała umowę",
+            "gdzie mam złożyć wniosek",
+            "żebym zadzwoniła przed powrotem",
+            "Kiedy wraca pani do pracy",
+            "ile dni urlopu mi zostało",
+            "ile wynosi składka zdrowotna",
+            "Nie ma za co, dużo zdrowia",
+            "kiedy dostanę pieniądze za te dni",
+            "czy mogę zadać kilka pytań"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Odpowiedź podaje termin wypłaty."
+        },
+        {
+          "id": "el1-4",
+          "answer": "ile dni urlopu mi zostało",
+          "options": [
+            "czy zwolnienie doszło do pani Iwony",
+            "żeby pani podpisała umowę",
+            "gdzie mam złożyć wniosek",
+            "żebym zadzwoniła przed powrotem",
+            "Kiedy wraca pani do pracy",
+            "ile dni urlopu mi zostało",
+            "ile wynosi składka zdrowotna",
+            "Nie ma za co, dużo zdrowia",
+            "kiedy dostanę pieniądze za te dni",
+            "czy mogę zadać kilka pytań"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Odpowiedź podaje liczbę dni urlopu."
+        },
+        {
+          "id": "el1-5",
+          "answer": "gdzie mam złożyć wniosek",
+          "options": [
+            "czy zwolnienie doszło do pani Iwony",
+            "żeby pani podpisała umowę",
+            "gdzie mam złożyć wniosek",
+            "żebym zadzwoniła przed powrotem",
+            "Kiedy wraca pani do pracy",
+            "ile dni urlopu mi zostało",
+            "ile wynosi składka zdrowotna",
+            "Nie ma za co, dużo zdrowia",
+            "kiedy dostanę pieniądze za te dni",
+            "czy mogę zadać kilka pytań"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Odpowiedź mówi, u kogo i jak złożyć wniosek."
+        },
+        {
+          "id": "el1-6",
+          "answer": "żebym zadzwoniła przed powrotem",
+          "options": [
+            "czy zwolnienie doszło do pani Iwony",
+            "żeby pani podpisała umowę",
+            "gdzie mam złożyć wniosek",
+            "żebym zadzwoniła przed powrotem",
+            "Kiedy wraca pani do pracy",
+            "ile dni urlopu mi zostało",
+            "ile wynosi składka zdrowotna",
+            "Nie ma za co, dużo zdrowia",
+            "kiedy dostanę pieniądze za te dni",
+            "czy mogę zadać kilka pytań"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Po „prosiła” → żebym + forma na -ł."
+        },
+        {
+          "id": "el1-7",
+          "answer": "Kiedy wraca pani do pracy",
+          "options": [
+            "czy zwolnienie doszło do pani Iwony",
+            "żeby pani podpisała umowę",
+            "gdzie mam złożyć wniosek",
+            "żebym zadzwoniła przed powrotem",
+            "Kiedy wraca pani do pracy",
+            "ile dni urlopu mi zostało",
+            "ile wynosi składka zdrowotna",
+            "Nie ma za co, dużo zdrowia",
+            "kiedy dostanę pieniądze za te dni",
+            "czy mogę zadać kilka pytań"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Odpowiedź podaje dzień powrotu."
+        },
+        {
+          "id": "el1-8",
+          "answer": "Nie ma za co, dużo zdrowia",
+          "options": [
+            "czy zwolnienie doszło do pani Iwony",
+            "żeby pani podpisała umowę",
+            "gdzie mam złożyć wniosek",
+            "żebym zadzwoniła przed powrotem",
+            "Kiedy wraca pani do pracy",
+            "ile dni urlopu mi zostało",
+            "ile wynosi składka zdrowotna",
+            "Nie ma za co, dużo zdrowia",
+            "kiedy dostanę pieniądze za te dni",
+            "czy mogę zadać kilka pytań"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Odpowiedź na podziękowanie i życzenia."
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka: e-mail do pracownicy",
+      "instruction": "Wybierz formę, która pasuje do zdania.",
+      "text": "Szanowna Pani,\n\nw {el2-1} do naszej rozmowy przesyłam najważniejsze informacje. Zwolnienie lekarskie {el2-2} przekazane pracodawcy przez ZUS, dlatego nie musi Pani go dostarczać. Za okres choroby {el2-3} Pani wynagrodzenie chorobowe w wysokości 80 procent podstawy. Kwota zostanie wypłacona razem z wynagrodzeniem {el2-4} grudzień.\nW tym roku ma Pani prawo do dwóch dni urlopu. Wniosek urlopowy należy {el2-5} u pani Iwony. {el2-6} również pamiętać, że o każdej nieobecności trzeba zawiadomić pracodawcę najpóźniej w {el2-7} dniu.\nPani Iwona prosiła, {el2-8} przed powrotem do pracy zadzwoniła Pani do kwiaciarni. W razie {el2-9} pozostaję do dyspozycji.\nŻyczę szybkiego {el2-10} do zdrowia.\n\nZ poważaniem\nHalina",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "nawiązaniu",
+          "options": [
+            "nawiązaniu",
+            "nawiązanie",
+            "nawiązania"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "W nawiązaniu do + dopełniacz — stała formuła listu."
+        },
+        {
+          "id": "el2-2",
+          "answer": "zostało",
+          "options": [
+            "zostały",
+            "zostało",
+            "została"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Zwolnienie (n.) zostało przekazane."
+        },
+        {
+          "id": "el2-3",
+          "answer": "przysługuje",
+          "options": [
+            "należy",
+            "przysługują",
+            "przysługuje"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Wynagrodzenie (lp.) przysługuje Pani; „należy” wymaga „się”."
+        },
+        {
+          "id": "el2-4",
+          "answer": "za",
+          "options": [
+            "za",
+            "od",
+            "na"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Wynagrodzenie za grudzień — za + biernik (za jaki okres)."
+        },
+        {
+          "id": "el2-5",
+          "answer": "złożyć",
+          "options": [
+            "złożony",
+            "złożyć",
+            "złożenie"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Należy + bezokolicznik: należy złożyć."
+        },
+        {
+          "id": "el2-6",
+          "answer": "Proszę",
+          "options": [
+            "Poproszę",
+            "Proszę",
+            "Prosiłam"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Grzeczne polecenie w liście: Proszę pamiętać."
+        },
+        {
+          "id": "el2-7",
+          "answer": "drugim",
+          "options": [
+            "drugim",
+            "drugi",
+            "drugiego"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "W + miejscownik: w drugim dniu."
+        },
+        {
+          "id": "el2-8",
+          "answer": "żeby",
+          "options": [
+            "że",
+            "czy",
+            "żeby"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Prośba → żeby (zadzwoniła Pani)."
+        },
+        {
+          "id": "el2-9",
+          "answer": "pytań",
+          "options": [
+            "pytania",
+            "pytaniach",
+            "pytań"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "W razie + dopełniacz lm.: w razie pytań."
+        },
+        {
+          "id": "el2-10",
+          "answer": "powrotu",
+          "options": [
+            "powrotu",
+            "powrót",
+            "powrotem"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Życzyć + dopełniacz: szybkiego powrotu."
+        }
+      ]
+    }
+  ]
+}

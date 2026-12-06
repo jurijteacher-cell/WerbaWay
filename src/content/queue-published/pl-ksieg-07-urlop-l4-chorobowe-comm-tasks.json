@@ -1,0 +1,87 @@
+{
+  "lesson_id": "pl-ksieg-07-urlop-l4-chorobowe",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: pytania pracowników",
+  "instruction": "Odwróć kartę, przeczytaj sytuację i odegraj rozmowę. Potem zamieńcie się rolami.",
+  "estimated_minutes": 12,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Czy dostanę pieniądze za L4?",
+      "back_scenario": "Najpierw przeczytaj przykładową rozmowę pod kartą. Potem Twoja kolej: jesteś Haliną. Pan Oleh (nauczyciel) pracuje od 1 grudnia w sklepie rowerowym pana Tomasza na umowie o pracę. Wcześniej nie pracował od lipca. 10 grudnia dostał L4 na cztery dni. Ma 12 lat stażu pracy. Pyta, czy dostanie pieniądze za chorobę i ile ma urlopu w tym roku.",
+      "back_checklist": [
+        "Powtórz pytanie, żeby się upewnić: Pyta pan, czy… / Rozumiem, że pan pyta, ile…",
+        "Wyjaśnij okres wyczekiwania: 30 dni ubezpieczenia; przerwa od lipca była dłuższa niż 30 dni.",
+        "Powiedz uprzejmie, że za te dni wynagrodzenie chorobowe nie przysługuje.",
+        "Policz urlop: 12 lat stażu → 26 dni; 26 × 1/12 = 2,17 → zaokrąglamy w górę: 3 dni.",
+        "Obiecaj, że przekażesz panu Tomaszowi jego pytania: Powiem panu Tomaszowi, że… / żeby…"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Karolina",
+          "voice": "W1",
+          "line": "Pani Halino, mam pytanie. Koleżanka mówiła, że każdemu przysługują cztery dni urlopu na żądanie. Czy to prawda?"
+        },
+        {
+          "speaker": "Halina",
+          "voice": "W2",
+          "line": "Tak. Ale to część zwykłego urlopu wypoczynkowego, a nie dodatkowe dni."
+        },
+        {
+          "speaker": "Karolina",
+          "voice": "W1",
+          "line": "A kiedy muszę o nim powiedzieć?"
+        },
+        {
+          "speaker": "Halina",
+          "voice": "W2",
+          "line": "Najpóźniej w dniu urlopu, przed rozpoczęciem pracy."
+        },
+        {
+          "speaker": "Karolina",
+          "voice": "W1",
+          "line": "Pani Iwona pytała, czy wystarczy SMS."
+        },
+        {
+          "speaker": "Halina",
+          "voice": "W2",
+          "line": "Przepisy nie mówią, w jakiej formie. Radzę jednak, żeby pani napisała SMS-a albo e-mail — wtedy ma pani dowód."
+        },
+        {
+          "speaker": "Karolina",
+          "voice": "W1",
+          "line": "A jeśli nie wykorzystam tych czterech dni?"
+        },
+        {
+          "speaker": "Halina",
+          "voice": "W2",
+          "line": "Nic nie przepada. Zostają w puli zwykłego urlopu."
+        },
+        {
+          "speaker": "Karolina",
+          "voice": "W1",
+          "line": "Czyli mogę powiedzieć mężowi, że w piątek mam wolne?"
+        },
+        {
+          "speaker": "Halina",
+          "voice": "W2",
+          "line": "Może pani — pod warunkiem, że zgłosi pani urlop najpóźniej w piątek rano."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Co powiedziała pani Natalia?",
+      "back_scenario": "Jesteś Haliną. Przed chwilą rozmawiałaś przez telefon z panią Natalią. Teraz pani Iwona (nauczyciel) pyta, co powiedziała. Przekaż jej całą rozmowę w mowie zależnej. Słowa pani Natalii: „Czuję się już lepiej.” · „Wrócę do pracy w poniedziałek.” · „Czy mogę wziąć wolne 30 i 31 grudnia?” · „Kiedy dostanę pieniądze za chorobę?” · „Proszę, żeby pani Iwona nie dzwoniła do mnie przed dziesiątą, bo po lekach długo śpię.”",
+      "back_checklist": [
+        "Informacje → że: Powiedziała, że czuje się już lepiej i że wróci w poniedziałek.",
+        "Pytanie tak / nie → czy: Zapytała, czy może wziąć wolne…",
+        "Pytanie ze słowem → to samo słowo: Chciała wiedzieć, kiedy dostanie…",
+        "Prośba → żeby: Prosiła, żeby pani do niej nie dzwoniła przed dziesiątą.",
+        "Odpowiedz na pytania pani Iwony i poradź: Radzę, żeby pani zatwierdziła urlop od razu."
+      ]
+    }
+  ]
+}
