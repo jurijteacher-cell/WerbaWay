@@ -1,0 +1,1081 @@
+{
+  "lesson_id": "pl-a2-80a-nikt-nic-nigdy",
+  "exercise_type": "fill-in-blank",
+  "title": "Nikt, nic, nigdy: przeczenie",
+  "instruction": "Ćwiczenia do tekstu i do dwóch porcji gramatyki.",
+  "estimated_minutes": 28,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "exercise_type": "matching",
+      "title": "Tekst. Kto co mówi?",
+      "instruction": "Połącz osobę z tym, co napisała na czacie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "t1-1",
+          "left": "Tomek",
+          "right": "Pracuje dziś z domu, nigdzie nie był.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "left": "Kuba",
+          "right": "Z nikim nie rozmawiał, był w serwerowni.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "left": "Olena",
+          "right": "Nigdy nie je sernika przed obiadem.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "left": "Pani Danuta",
+          "right": "W lodówce nie było żadnej kartki.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "left": "Magda",
+          "right": "Nic nie szkodzi — w piątek upieką nowy.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Tekst. Wybierz słowo",
+      "instruction": "Wybierz słowo z czatu.",
+      "part": 1,
+      "text": "Nikt {t2-1} nie widział? Ja nic nie wiem, {t2-2} nie byłem. Byłem w serwerowni i z {t2-3} nie rozmawiałem. Ja {t2-4} nie jem sernika przed obiadem. W lodówce nie było {t2-5} kartki. No to {t2-6} nie powiem!",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "nic",
+          "options": [
+            "coś",
+            "nic",
+            "nikt"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Nikt nic nie widział — dwa przeczenia + nie."
+        },
+        {
+          "id": "t2-2",
+          "answer": "nigdzie",
+          "options": [
+            "nigdy",
+            "nigdzie",
+            "gdzieś"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Nie byłem w żadnym miejscu: nigdzie."
+        },
+        {
+          "id": "t2-3",
+          "answer": "nikim",
+          "options": [
+            "nikim",
+            "nikt",
+            "nikogo"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Z + narzędnik: z nikim."
+        },
+        {
+          "id": "t2-4",
+          "answer": "nigdy",
+          "options": [
+            "kiedyś",
+            "nigdzie",
+            "nigdy"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Ani razu: nigdy."
+        },
+        {
+          "id": "t2-5",
+          "answer": "żadnej",
+          "options": [
+            "żadnej",
+            "żadną",
+            "żadna"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Nie było + dopełniacz, kartka (ż.): żadnej."
+        },
+        {
+          "id": "t2-6",
+          "answer": "nikomu",
+          "options": [
+            "nikogo",
+            "nikt",
+            "nikomu"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Powiedzieć komu? — nikomu."
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "exercise_type": "fill-in-blank",
+      "title": "1. Ktoś → nikt",
+      "instruction": "Znajdź przeczenie do słowa.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "ktoś → ___",
+          "answer": "nikt",
+          "options": [
+            "nic",
+            "nigdy",
+            "nigdzie",
+            "nikt"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Ktoś (osoba) → nikt."
+        },
+        {
+          "id": "g1-2",
+          "text": "coś → ___",
+          "answer": "nic",
+          "options": [
+            "nikt",
+            "nic",
+            "nigdy",
+            "nigdzie"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Coś (rzecz) → nic."
+        },
+        {
+          "id": "g1-3",
+          "text": "kiedyś → ___",
+          "answer": "nigdy",
+          "options": [
+            "nigdy",
+            "nic",
+            "nikt",
+            "nigdzie"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Kiedyś (czas) → nigdy."
+        },
+        {
+          "id": "g1-4",
+          "text": "gdzieś → ___",
+          "answer": "nigdzie",
+          "options": [
+            "nic",
+            "nikt",
+            "nigdzie",
+            "nigdy"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Gdzieś (miejsce) → nigdzie."
+        },
+        {
+          "id": "g1-5",
+          "text": "jakiś (problem) → ___",
+          "answer": "żaden",
+          "options": [
+            "nic",
+            "nikt",
+            "żaden"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Jakiś → żaden (problem)."
+        },
+        {
+          "id": "g1-6",
+          "text": "zawsze → ___",
+          "answer": "nigdy",
+          "options": [
+            "nic",
+            "nigdy",
+            "nigdzie"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Zawsze ↔ nigdy."
+        },
+        {
+          "id": "g1-7",
+          "text": "wszyscy → ___",
+          "answer": "nikt",
+          "options": [
+            "nikt",
+            "nic",
+            "żaden"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Wszyscy ↔ nikt."
+        },
+        {
+          "id": "g1-8",
+          "text": "wszystko → ___",
+          "answer": "nic",
+          "options": [
+            "nikt",
+            "nic",
+            "nigdy"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Wszystko ↔ nic."
+        },
+        {
+          "id": "g1-9",
+          "text": "wszędzie → ___",
+          "answer": "nigdzie",
+          "options": [
+            "nic",
+            "nigdzie",
+            "nigdy"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Wszędzie ↔ nigdzie."
+        },
+        {
+          "id": "g1-10",
+          "text": "czyjś → ___",
+          "answer": "niczyj",
+          "options": [
+            "niczyj",
+            "żaden",
+            "nikt"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Czyjś → niczyj."
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "exercise_type": "fill-in-blank",
+      "title": "2. Dwa razy „nie”",
+      "instruction": "Wybierz poprawne zdanie przeczące.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "Czy ktoś dzwonił? — Nie, ___ nie dzwonił.",
+          "answer": "nikt",
+          "options": [
+            "nic",
+            "ktoś",
+            "nikt"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Nikt + nie dzwonił."
+        },
+        {
+          "id": "g2-2",
+          "text": "Masz jakieś pytania? — Nie, nie mam ___ pytań.",
+          "answer": "żadnych",
+          "options": [
+            "jakichś",
+            "żadnych",
+            "nic"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Nie mam + dopełniacz: żadnych pytań."
+        },
+        {
+          "id": "g2-3",
+          "text": "Byłeś kiedyś w Gdańsku? — Nie, ___ nie byłem.",
+          "answer": "nigdy",
+          "options": [
+            "kiedyś",
+            "nigdzie",
+            "nigdy"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Ani razu: nigdy nie byłem."
+        },
+        {
+          "id": "g2-4",
+          "text": "Gdzie jedziesz w weekend? — ___ nie jadę, zostaję w domu.",
+          "answer": "Nigdzie",
+          "options": [
+            "Nigdzie",
+            "Gdzieś",
+            "Nigdy"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Żadne miejsce: nigdzie."
+        },
+        {
+          "id": "g2-5",
+          "text": "Co kupiłaś? — ___ nie kupiłam, wszystko było drogie.",
+          "answer": "Nic",
+          "options": [
+            "Nikt",
+            "Coś",
+            "Nic"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Żadna rzecz: nic."
+        },
+        {
+          "id": "g2-6",
+          "text": "Nikt nic ___ powiedział.",
+          "answer": "nie",
+          "options": [
+            "już",
+            "nie"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Po nikt, nic — zawsze nie przed czasownikiem."
+        },
+        {
+          "id": "g2-7",
+          "text": "W biurze nie było ___.",
+          "answer": "nikogo",
+          "options": [
+            "nikt",
+            "nikogo",
+            "nikim"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Nie było + dopełniacz: nikogo."
+        },
+        {
+          "id": "g2-8",
+          "text": "Żaden autobus ___ jedzie na lotnisko.",
+          "answer": "nie",
+          "options": [
+            "nie",
+            "już"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Żaden + nie + czasownik."
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "exercise_type": "fill-in-blank",
+      "title": "3. Zmień na „nie”",
+      "instruction": "Odpowiedz przecząco. Wpisz brakujące słowo.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "Ktoś był w kuchni. → ___ nie był w kuchni.",
+          "answer": "Nikt",
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Ktoś → nikt."
+        },
+        {
+          "id": "g3-2",
+          "text": "Coś się stało. → ___ się nie stało.",
+          "answer": "Nic",
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Coś → nic."
+        },
+        {
+          "id": "g3-3",
+          "text": "Kiedyś jeździłam na nartach. → ___ nie jeździłam na nartach.",
+          "answer": "Nigdy",
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Kiedyś → nigdy."
+        },
+        {
+          "id": "g3-4",
+          "text": "Gdzieś zostawiłam klucze. → ___ nie zostawiłam kluczy.",
+          "answer": "Nigdzie",
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Gdzieś → nigdzie (i klucze → kluczy)."
+        },
+        {
+          "id": "g3-5",
+          "text": "Jakiś pan czeka na ciebie. → ___ pan nie czeka na ciebie.",
+          "answer": "Żaden",
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Jakiś → żaden."
+        },
+        {
+          "id": "g3-6",
+          "text": "Ktoś zjadł sernik. → ___ nie zjadł sernika.",
+          "answer": "Nikt",
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Ktoś → nikt (sernik → sernika)."
+        },
+        {
+          "id": "g3-7",
+          "text": "Zawsze piję kawę rano. → ___ nie piję kawy rano.",
+          "answer": "Nigdy",
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Zawsze → nigdy."
+        },
+        {
+          "id": "g3-8",
+          "text": "Wszędzie są ludzie. → ___ nie ma ludzi.",
+          "answer": "Nigdzie",
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Wszędzie → nigdzie."
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Nikogo, nikomu, z nikim",
+      "instruction": "Wybierz formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "Nie znam tu ___.",
+          "answer": "nikogo",
+          "options": [
+            "nikt",
+            "nikomu",
+            "nikogo"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Znać kogo? → nikogo."
+        },
+        {
+          "id": "g4-2",
+          "text": "Nie powiem o tym ___.",
+          "answer": "nikomu",
+          "options": [
+            "nikogo",
+            "nikomu",
+            "nikim"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Powiedzieć komu? → nikomu."
+        },
+        {
+          "id": "g4-3",
+          "text": "Nie rozmawiałam z ___.",
+          "answer": "nikim",
+          "options": [
+            "nikomu",
+            "nikogo",
+            "nikim"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Z kim? → z nikim."
+        },
+        {
+          "id": "g4-4",
+          "text": "Nie myślę o ___.",
+          "answer": "niczym",
+          "options": [
+            "niczego",
+            "nic",
+            "niczym"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "O czym? → o niczym."
+        },
+        {
+          "id": "g4-5",
+          "text": "Nie boję się ___.",
+          "answer": "niczego",
+          "options": [
+            "nic",
+            "niczego",
+            "niczym"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Bać się czego? → niczego."
+        },
+        {
+          "id": "g4-6",
+          "text": "Nie widziałam ___ samochodu.",
+          "answer": "żadnego",
+          "options": [
+            "żadnego",
+            "żaden",
+            "żadnym"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Nie widziałam + dopełniacz: żadnego."
+        },
+        {
+          "id": "g4-7",
+          "text": "Ten parasol jest ___ — weź go.",
+          "answer": "niczyj",
+          "options": [
+            "niczyj",
+            "żaden",
+            "nikt"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Czyj? — niczyj."
+        },
+        {
+          "id": "g4-8",
+          "text": "Nie pracuję z ___ komputerem, tylko z laptopem.",
+          "answer": "żadnym",
+          "options": [
+            "żadnego",
+            "żadnym",
+            "żaden"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Z + narzędnik: z żadnym."
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "exercise_type": "cloze-text",
+      "title": "5. Pierwszy dzień w nowym biurze",
+      "instruction": "Wybierz formę do każdej luki.",
+      "part": 1,
+      "text": "W poniedziałek w nowym biurze {g5-1} nie działało: ani drukarka, ani kawa. Kuba szukał kabli, ale {g5-2} ich nie było. Olena chciała zadzwonić do klienta, ale {g5-3} nie odbierał. Pani Danuta nie rozmawiała z {g5-4}, bo była zła. Tomek pracował z domu i o {g5-5} nie wiedział. Na końcu pan Piotr powiedział: „Spokojnie, {g5-6} się nie stało”. I jeszcze jedno: na półce stał parasol — {g5-7}, więc Kasia go wzięła.",
+      "items": [
+        {
+          "id": "g5-1",
+          "answer": "nic",
+          "options": [
+            "nikt",
+            "coś",
+            "nic"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Żadna rzecz: nic."
+        },
+        {
+          "id": "g5-2",
+          "answer": "nigdzie",
+          "options": [
+            "gdzieś",
+            "nigdzie"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Żadne miejsce: nigdzie."
+        },
+        {
+          "id": "g5-3",
+          "answer": "nikt",
+          "options": [
+            "nikt",
+            "nikogo"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Podmiot: nikt nie odbierał."
+        },
+        {
+          "id": "g5-4",
+          "answer": "nikim",
+          "options": [
+            "nikim",
+            "nikogo"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Z + narzędnik: z nikim."
+        },
+        {
+          "id": "g5-5",
+          "answer": "niczym",
+          "options": [
+            "nic",
+            "niczym"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "O + miejscownik: o niczym."
+        },
+        {
+          "id": "g5-6",
+          "answer": "nic",
+          "options": [
+            "nic",
+            "niczego"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Nic się nie stało — stałe wyrażenie."
+        },
+        {
+          "id": "g5-7",
+          "answer": "niczyj",
+          "options": [
+            "żaden",
+            "niczyj",
+            "nikt"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Czyj? — niczyj."
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "exercise_type": "sentence-building",
+      "title": "6. Popraw: ni z kim, ni o czym?",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g6-1",
+          "prompt": "Ni z kim nie rozmawiałam.",
+          "answer": "Z nikim nie rozmawiałam.",
+          "accept": [
+            "Nie rozmawiałam z nikim."
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Po polsku przyimek przed całym słowem: z nikim."
+        },
+        {
+          "id": "g6-2",
+          "prompt": "Ni o czym nie myślę.",
+          "answer": "O niczym nie myślę.",
+          "accept": [
+            "Nie myślę o niczym."
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Przyimek przed słowem: o niczym."
+        },
+        {
+          "id": "g6-3",
+          "prompt": "Ni do kogo nie dzwoniłam.",
+          "answer": "Do nikogo nie dzwoniłam.",
+          "accept": [
+            "Nie dzwoniłam do nikogo."
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Przyimek przed słowem: do nikogo."
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, która to porcja.",
+      "part": 1,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "___ nie wie, gdzie jest szef.",
+          "answer": "Nikt",
+          "options": [
+            "Nikogo",
+            "Nikt",
+            "Ktoś"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Porcja 1: nikt + nie."
+        },
+        {
+          "id": "gz-2",
+          "text": "Nie mam ___ planów na weekend.",
+          "answer": "żadnych",
+          "options": [
+            "żadnych",
+            "jakichś"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Porcja 2: nie mam + dopełniacz → żadnych."
+        },
+        {
+          "id": "gz-3",
+          "text": "___ nie byłam w Japonii.",
+          "answer": "Nigdy",
+          "options": [
+            "Nigdy",
+            "Nigdzie"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Porcja 1: ani razu → nigdy."
+        },
+        {
+          "id": "gz-4",
+          "text": "Nie pytaj ___ o to.",
+          "answer": "nikogo",
+          "options": [
+            "nikomu",
+            "nikogo",
+            "nikt"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Porcja 2: pytać kogo? → nikogo."
+        },
+        {
+          "id": "gz-5",
+          "text": "W sklepie nie ma ___ chleba.",
+          "answer": "żadnego",
+          "options": [
+            "żaden",
+            "żadnego"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Porcja 2: nie ma + dopełniacz → żadnego."
+        },
+        {
+          "id": "gz-6",
+          "text": "Nie mów o tym ___!",
+          "answer": "nikomu",
+          "options": [
+            "nikomu",
+            "nikim"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Porcja 2: mówić komu? → nikomu."
+        },
+        {
+          "id": "gz-7",
+          "text": "Nic się ___ stało.",
+          "answer": "nie",
+          "options": [
+            "już",
+            "nie"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Porcja 1: nic + nie."
+        },
+        {
+          "id": "gz-8",
+          "text": "Ten kot jest ___ — mieszka na ulicy.",
+          "answer": "niczyj",
+          "options": [
+            "niczyj",
+            "nikt"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Porcja 2: czyj? → niczyj."
+        },
+        {
+          "id": "gz-9",
+          "text": "W weekend ___ nie wychodzę.",
+          "answer": "nigdzie",
+          "options": [
+            "nigdzie",
+            "nigdy"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Porcja 1: żadne miejsce → nigdzie."
+        },
+        {
+          "id": "gz-10",
+          "text": "Nie zgadzam się z ___.",
+          "answer": "nikim",
+          "options": [
+            "nikogo",
+            "nikim"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Porcja 2: z + narzędnik → z nikim."
+        },
+        {
+          "id": "gz-11",
+          "text": "___ nie rozumiem!",
+          "answer": "Nic",
+          "options": [
+            "Nic",
+            "Coś"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Porcja 1: żadna rzecz → nic."
+        },
+        {
+          "id": "gz-12",
+          "text": "Nie czekam na ___.",
+          "answer": "nikogo",
+          "options": [
+            "nikogo",
+            "nikt",
+            "nikim"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Porcja 2: czekać na kogo? → nikogo."
+        }
+      ]
+    },
+    {
+      "block_id": "el1",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 1 — rozmowa",
+      "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
+      "text": "Kasia: Olena, mój sernik zniknął z lodówki! {el1-1}\n\nOlena: Ja nie. Rano w kuchni nikogo nie było.\n\nKasia: A Tomek? Gdzie był rano?\n\nOlena: Tomek pracuje dziś z domu.\n\nKasia: A Kuba? {el1-2}\n\nOlena: Kuba siedzi w serwerowni od ósmej. Ale zapytaj go sama.\n\nKuba: {el1-3}\n\nKasia: Dobrze. A ty, Olena, mówiłaś komuś o serniku?\n\nOlena: {el1-4}\n\nKasia: To naprawdę zagadka. {el1-5}\n\nPani Danuta: Pani Ela pytała mnie rano o ciasto dla panów od mebli…\n\nKasia: Aha! Tylko nie mówcie Magdzie, że to był jej sernik. {el1-6}\n\nOlena: {el1-7} A w piątek upieczemy nowy.\n\nKasia: Ty umiesz piec? {el1-8}",
+      "bank": [
+        "a) Zawsze jem sernik.",
+        "b) Nigdy w życiu!",
+        "c) Wszystko jest jasne.",
+        "d) Nikt nic nie widział?",
+        "e) Nie mam żadnego pomysłu.",
+        "f) Nic nie szkodzi.",
+        "g) Był rano w kuchni?",
+        "h) Nie, nigdzie nie wychodziłem z serwerowni.",
+        "i) Z nikim o tym nie rozmawiałam.",
+        "j) Nikomu nie powiem!"
+      ],
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "d) Nikt nic nie widział?",
+          "options": [
+            "a) Zawsze jem sernik.",
+            "b) Nigdy w życiu!",
+            "c) Wszystko jest jasne.",
+            "d) Nikt nic nie widział?",
+            "e) Nie mam żadnego pomysłu.",
+            "f) Nic nie szkodzi.",
+            "g) Był rano w kuchni?",
+            "h) Nie, nigdzie nie wychodziłem z serwerowni.",
+            "i) Z nikim o tym nie rozmawiałam.",
+            "j) Nikomu nie powiem!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Kasia pyta, czy ktoś coś widział — dwa przeczenia."
+        },
+        {
+          "id": "el1-2",
+          "answer": "g) Był rano w kuchni?",
+          "options": [
+            "a) Zawsze jem sernik.",
+            "b) Nigdy w życiu!",
+            "c) Wszystko jest jasne.",
+            "d) Nikt nic nie widział?",
+            "e) Nie mam żadnego pomysłu.",
+            "f) Nic nie szkodzi.",
+            "g) Był rano w kuchni?",
+            "h) Nie, nigdzie nie wychodziłem z serwerowni.",
+            "i) Z nikim o tym nie rozmawiałam.",
+            "j) Nikomu nie powiem!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Kasia pyta o Kubę: czy był w kuchni?"
+        },
+        {
+          "id": "el1-3",
+          "answer": "h) Nie, nigdzie nie wychodziłem z serwerowni.",
+          "options": [
+            "a) Zawsze jem sernik.",
+            "b) Nigdy w życiu!",
+            "c) Wszystko jest jasne.",
+            "d) Nikt nic nie widział?",
+            "e) Nie mam żadnego pomysłu.",
+            "f) Nic nie szkodzi.",
+            "g) Był rano w kuchni?",
+            "h) Nie, nigdzie nie wychodziłem z serwerowni.",
+            "i) Z nikim o tym nie rozmawiałam.",
+            "j) Nikomu nie powiem!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Kuba odpowiada, gdzie był: nigdzie, w biurze."
+        },
+        {
+          "id": "el1-4",
+          "answer": "i) Z nikim o tym nie rozmawiałam.",
+          "options": [
+            "a) Zawsze jem sernik.",
+            "b) Nigdy w życiu!",
+            "c) Wszystko jest jasne.",
+            "d) Nikt nic nie widział?",
+            "e) Nie mam żadnego pomysłu.",
+            "f) Nic nie szkodzi.",
+            "g) Był rano w kuchni?",
+            "h) Nie, nigdzie nie wychodziłem z serwerowni.",
+            "i) Z nikim o tym nie rozmawiałam.",
+            "j) Nikomu nie powiem!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena nie mówiła nikomu: z nikim nie rozmawiała."
+        },
+        {
+          "id": "el1-5",
+          "answer": "e) Nie mam żadnego pomysłu.",
+          "options": [
+            "a) Zawsze jem sernik.",
+            "b) Nigdy w życiu!",
+            "c) Wszystko jest jasne.",
+            "d) Nikt nic nie widział?",
+            "e) Nie mam żadnego pomysłu.",
+            "f) Nic nie szkodzi.",
+            "g) Był rano w kuchni?",
+            "h) Nie, nigdzie nie wychodziłem z serwerowni.",
+            "i) Z nikim o tym nie rozmawiałam.",
+            "j) Nikomu nie powiem!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Kasia nie wie, kto to zrobił: nie ma żadnego pomysłu."
+        },
+        {
+          "id": "el1-6",
+          "answer": "j) Nikomu nie powiem!",
+          "options": [
+            "a) Zawsze jem sernik.",
+            "b) Nigdy w życiu!",
+            "c) Wszystko jest jasne.",
+            "d) Nikt nic nie widział?",
+            "e) Nie mam żadnego pomysłu.",
+            "f) Nic nie szkodzi.",
+            "g) Był rano w kuchni?",
+            "h) Nie, nigdzie nie wychodziłem z serwerowni.",
+            "i) Z nikim o tym nie rozmawiałam.",
+            "j) Nikomu nie powiem!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Kasia prosi: nikomu nie mówcie — i sama obiecuje."
+        },
+        {
+          "id": "el1-7",
+          "answer": "f) Nic nie szkodzi.",
+          "options": [
+            "a) Zawsze jem sernik.",
+            "b) Nigdy w życiu!",
+            "c) Wszystko jest jasne.",
+            "d) Nikt nic nie widział?",
+            "e) Nie mam żadnego pomysłu.",
+            "f) Nic nie szkodzi.",
+            "g) Był rano w kuchni?",
+            "h) Nie, nigdzie nie wychodziłem z serwerowni.",
+            "i) Z nikim o tym nie rozmawiałam.",
+            "j) Nikomu nie powiem!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena pociesza: nic nie szkodzi."
+        },
+        {
+          "id": "el1-8",
+          "answer": "b) Nigdy w życiu!",
+          "options": [
+            "a) Zawsze jem sernik.",
+            "b) Nigdy w życiu!",
+            "c) Wszystko jest jasne.",
+            "d) Nikt nic nie widział?",
+            "e) Nie mam żadnego pomysłu.",
+            "f) Nic nie szkodzi.",
+            "g) Był rano w kuchni?",
+            "h) Nie, nigdzie nie wychodziłem z serwerowni.",
+            "i) Z nikim o tym nie rozmawiałam.",
+            "j) Nikomu nie powiem!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Kasia nie wierzy: nigdy w życiu!"
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 2 — e-mail",
+      "instruction": "Przeczytaj e-mail. W każdą lukę (1–10) wstaw właściwe słowo lub wyrażenie: a, b albo c.",
+      "part": 2,
+      "text": "{el2-1} Pani Agnieszko,\n\npiszę {el2-2} sprawie kuchni w nowym biurze. Po przeprowadzce w lodówce nie ma {el2-3} kartek z imionami i {el2-4} nie wie, czyje są rzeczy. Wczoraj zniknął sernik Kasi — {el2-5} nie wiedział, że to jej ciasto. Pani Ela nie zrobiła {el2-6} złego, bo nie było napisane, że sernik jest Kasi.\n\nCzy mogłaby Pani powiesić w kuchni zasady? Na przykład: rzeczy bez imienia są {el2-7}. Nie widzę {el2-8} innego dobrego rozwiązania.\n\nZ góry dziękuję {el2-9} pomoc.\n\n{el2-10}\nOlena Kowalenko",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "b) Szanowna",
+          "options": [
+            "c) Szanowni",
+            "a) Szanowny",
+            "b) Szanowna"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Do pani Agnieszki: Szanowna Pani."
+        },
+        {
+          "id": "el2-2",
+          "answer": "a) w",
+          "options": [
+            "c) na",
+            "b) o",
+            "a) w"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "W sprawie."
+        },
+        {
+          "id": "el2-3",
+          "answer": "c) żadnych",
+          "options": [
+            "c) żadnych",
+            "b) żadne",
+            "a) jakichś"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Nie ma + dopełniacz l. mn.: żadnych."
+        },
+        {
+          "id": "el2-4",
+          "answer": "a) nikt",
+          "options": [
+            "c) ktoś",
+            "a) nikt",
+            "b) nikogo"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Podmiot: nikt nie wie."
+        },
+        {
+          "id": "el2-5",
+          "answer": "b) nikt",
+          "options": [
+            "c) nic",
+            "b) nikt",
+            "a) ktoś"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Osoba: nikt nie wiedział."
+        },
+        {
+          "id": "el2-6",
+          "answer": "c) nic",
+          "options": [
+            "a) coś",
+            "b) nikt",
+            "c) nic"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Nie zrobiła + nic (złego) — dwa przeczenia."
+        },
+        {
+          "id": "el2-7",
+          "answer": "a) niczyje",
+          "options": [
+            "a) niczyje",
+            "b) nikogo",
+            "c) żadne"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Czyje? — niczyje."
+        },
+        {
+          "id": "el2-8",
+          "answer": "b) żadnego",
+          "options": [
+            "a) żaden",
+            "b) żadnego",
+            "c) żadnym"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Nie widzę + dopełniacz: żadnego."
+        },
+        {
+          "id": "el2-9",
+          "answer": "c) za",
+          "options": [
+            "b) na",
+            "c) za",
+            "a) o"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Dziękuję za + biernik."
+        },
+        {
+          "id": "el2-10",
+          "answer": "a) Z poważaniem",
+          "options": [
+            "a) Z poważaniem",
+            "c) Pa",
+            "b) Całuję"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Oficjalny e-mail: Z poważaniem."
+        }
+      ]
+    }
+  ]
+}

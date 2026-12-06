@@ -1,0 +1,85 @@
+{
+  "lesson_id": "pl-a2-80a-nikt-nic-nigdy",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: nikt nic nie wie",
+  "instruction": "Odwróć kartę, przeczytaj sytuację i porozmawiaj.",
+  "estimated_minutes": 14,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Zgubiona rzecz",
+      "back_scenario": "Coś zgubiłeś / zgubiłaś w biurze albo w domu. Pytasz kolegę; on niczego nie widział. Najpierw przeczytajcie w rolach rozmowę Magdy i Kuby, potem zagrajcie swoją historię z inną rzeczą.",
+      "back_checklist": [
+        "Nie widziałeś / nie widziałaś…?",
+        "Nikt nic nie wie. · Nigdzie tego nie ma.",
+        "Nie ma tam żadnej…",
+        "Nic nie szkodzi. · Nic się nie stało."
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Magda",
+          "voice": "pl-PL-female",
+          "line": "Kuba, nie widziałeś mojej zielonej teczki?"
+        },
+        {
+          "speaker": "Kuba",
+          "voice": "pl-PL-male",
+          "line": "Nie, niczego nie widziałem. Gdzie ją zostawiłaś?"
+        },
+        {
+          "speaker": "Magda",
+          "voice": "pl-PL-female",
+          "line": "Na biurku. Ale nikt nie przyznaje się, że ją wziął."
+        },
+        {
+          "speaker": "Kuba",
+          "voice": "pl-PL-male",
+          "line": "A pytałaś Kasię?"
+        },
+        {
+          "speaker": "Magda",
+          "voice": "pl-PL-female",
+          "line": "Tak. Ona też nic nie wie. Nigdzie jej nie ma!"
+        },
+        {
+          "speaker": "Kuba",
+          "voice": "pl-PL-male",
+          "line": "A w kuchni?"
+        },
+        {
+          "speaker": "Magda",
+          "voice": "pl-PL-female",
+          "line": "Byłam. Nie ma tam żadnej teczki."
+        },
+        {
+          "speaker": "Kuba",
+          "voice": "pl-PL-male",
+          "line": "Hmm… A co to jest pod twoją kurtką?"
+        },
+        {
+          "speaker": "Magda",
+          "voice": "pl-PL-female",
+          "line": "Ojej! Moja teczka! Przepraszam, Kuba."
+        },
+        {
+          "speaker": "Kuba",
+          "voice": "pl-PL-male",
+          "line": "Nic nie szkodzi. Nic się nie stało!"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Nigdy w życiu! — 1 minuta",
+      "back_scenario": "Nauczyciel pyta: „Byłeś kiedyś w…? Jadłaś kiedyś…? Ktoś z twojej rodziny…? Masz jakiś…?”. Odpowiadaj tylko przecząco i dodaj jedno zdanie więcej. Potem zadaj nauczycielowi trzy takie pytania.",
+      "back_checklist": [
+        "Nigdy nie byłem / byłam…",
+        "Nikt w mojej rodzinie nie…",
+        "Nie mam żadnego / żadnej…",
+        "Nigdzie nie… · Nic nie…"
+      ]
+    }
+  ]
+}
