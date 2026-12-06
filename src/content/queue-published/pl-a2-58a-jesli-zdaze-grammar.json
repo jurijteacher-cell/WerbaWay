@@ -1,0 +1,1081 @@
+{
+  "lesson_id": "pl-a2-58a-jesli-zdaze",
+  "exercise_type": "fill-in-blank",
+  "title": "Jeśli zdążę… Jeśli, kiedy, czy",
+  "instruction": "Ćwiczenia do tekstu i do dwóch porcji gramatyki.",
+  "estimated_minutes": 28,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "exercise_type": "matching",
+      "title": "Tekst. Jeśli… — to…",
+      "instruction": "Połącz warunek z tym, co się stanie (według wiadomości).",
+      "part": 1,
+      "items": [
+        {
+          "id": "t1-1",
+          "left": "Jeśli będzie ładna pogoda,",
+          "right": "pojadą do Ojcowa.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "left": "Jeśli Olena zdąży skończyć raport,",
+          "right": "w sobotę będzie wolna od rana.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "left": "Jeśli Olena nie zdąży,",
+          "right": "będzie pracować do południa.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "left": "Jeśli będzie padać,",
+          "right": "zostaną w Krakowie i pójdą na łyżwy.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "left": "Jeśli Tomek pojedzie,",
+          "right": "weźmie samochód.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Tekst. Wybierz formę",
+      "instruction": "Wybierz formę z wiadomości Kasi i Oleny.",
+      "part": 1,
+      "text": "Jeśli {t2-1} ładna pogoda, pojedziemy do Ojcowa. Jeśli {t2-2} skończyć raport, w sobotę będę wolna. Jeśli {t2-3} późno, pojedziemy po obiedzie. {t2-4} skończysz raport, napisz do mnie. Nie wiem, {t2-5} Tomek ma czas. Jeśli {t2-6}, weźmie samochód.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "będzie",
+          "options": [
+            "będzie",
+            "była",
+            "jest"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Warunek w przyszłości: jeśli będzie."
+        },
+        {
+          "id": "t2-2",
+          "answer": "zdążę",
+          "options": [
+            "będę zdążyć",
+            "zdążę",
+            "zdążam"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Jedna rzecz z wynikiem: zdążę (dk)."
+        },
+        {
+          "id": "t2-3",
+          "answer": "skończysz",
+          "options": [
+            "skończysz",
+            "kończysz"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Przyszłość, wynik: skończysz."
+        },
+        {
+          "id": "t2-4",
+          "answer": "Kiedy",
+          "options": [
+            "Jeśli",
+            "Kiedy",
+            "Czy"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Olena na pewno skończy — pytanie tylko kiedy."
+        },
+        {
+          "id": "t2-5",
+          "answer": "czy",
+          "options": [
+            "kiedy",
+            "czy",
+            "jeśli"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Pytanie tak / nie w środku zdania: czy."
+        },
+        {
+          "id": "t2-6",
+          "answer": "pojedzie",
+          "options": [
+            "jedzie",
+            "pojechał",
+            "pojedzie"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Przyszłość: pojedzie."
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "exercise_type": "fill-in-blank",
+      "title": "1. Konkretna przyszłość czy ogólna zasada?",
+      "instruction": "Przeczytaj zdanie. To plan na konkretny dzień — czy zasada „zawsze tak jest”?",
+      "part": 1,
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "Jeśli jutro będzie padać, zostaniemy w domu. → ___",
+          "answer": "konkretna przyszłość",
+          "options": [
+            "ogólna zasada",
+            "konkretna przyszłość"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Jutro + czas przyszły: konkretna przyszłość."
+        },
+        {
+          "id": "g1-2",
+          "text": "Jeśli pada, jeżdżę do pracy tramwajem. → ___",
+          "answer": "ogólna zasada",
+          "options": [
+            "konkretna przyszłość",
+            "ogólna zasada"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Czas teraźniejszy: tak robię zawsze."
+        },
+        {
+          "id": "g1-3",
+          "text": "Jeśli zdążę, zadzwonię do ciebie wieczorem. → ___",
+          "answer": "konkretna przyszłość",
+          "options": [
+            "konkretna przyszłość",
+            "ogólna zasada"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Wieczorem, jeden raz: konkretna przyszłość."
+        },
+        {
+          "id": "g1-4",
+          "text": "Jeśli jestem zmęczona, piję herbatę z miodem. → ___",
+          "answer": "ogólna zasada",
+          "options": [
+            "ogólna zasada",
+            "konkretna przyszłość"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Zawsze tak robię: ogólna zasada."
+        },
+        {
+          "id": "g1-5",
+          "text": "Jeśli Tomek przyjdzie, zrobię pizzę. → ___",
+          "answer": "konkretna przyszłość",
+          "options": [
+            "ogólna zasada",
+            "konkretna przyszłość"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Konkretna sytuacja: przyjdzie, zrobię."
+        },
+        {
+          "id": "g1-6",
+          "text": "Jeśli woda ma sto stopni, gotuje się. → ___",
+          "answer": "ogólna zasada",
+          "options": [
+            "konkretna przyszłość",
+            "ogólna zasada"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Prawda zawsze: czas teraźniejszy."
+        },
+        {
+          "id": "g1-7",
+          "text": "Jeśli kupię bilety, pojedziemy w piątek. → ___",
+          "answer": "konkretna przyszłość",
+          "options": [
+            "konkretna przyszłość",
+            "ogólna zasada"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "W piątek: konkretna przyszłość."
+        },
+        {
+          "id": "g1-8",
+          "text": "Jeżeli szef jest w biurze, drzwi są otwarte. → ___",
+          "answer": "ogólna zasada",
+          "options": [
+            "konkretna przyszłość",
+            "ogólna zasada"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Zawsze tak: ogólna zasada."
+        },
+        {
+          "id": "g1-9",
+          "text": "Jeśli nie znajdę kluczy, spóźnię się. → ___",
+          "answer": "konkretna przyszłość",
+          "options": [
+            "ogólna zasada",
+            "konkretna przyszłość"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Jedna sytuacja w przyszłości."
+        },
+        {
+          "id": "g1-10",
+          "text": "Jeśli mam czas, chodzę na basen. → ___",
+          "answer": "ogólna zasada",
+          "options": [
+            "ogólna zasada",
+            "konkretna przyszłość"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Nawyk: chodzę — ogólna zasada."
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "exercise_type": "fill-in-blank",
+      "title": "2. Wybierz formę",
+      "instruction": "Wybierz czasownik. Pamiętaj: konkretna przyszłość — czas przyszły w obu częściach.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "Jeśli ___ ładnie, pójdziemy na spacer.",
+          "answer": "będzie",
+          "options": [
+            "będzie",
+            "jest",
+            "był"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Konkretna przyszłość: będzie."
+        },
+        {
+          "id": "g2-2",
+          "text": "Jeśli zdążę na pociąg, ___ o ósmej.",
+          "answer": "przyjadę",
+          "options": [
+            "przyjadę",
+            "przyjeżdżam",
+            "przyjechałam"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Wynik w przyszłości: przyjadę (dk)."
+        },
+        {
+          "id": "g2-3",
+          "text": "Jeśli ___ raport do piątku, szef będzie zadowolony.",
+          "answer": "skończę",
+          "options": [
+            "będę skończyć",
+            "skończę",
+            "kończę"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Jedna rzecz z wynikiem: skończę."
+        },
+        {
+          "id": "g2-4",
+          "text": "Jeśli będzie padać, ___ cały dzień w domu.",
+          "answer": "będziemy siedzieć",
+          "options": [
+            "siedzimy",
+            "będziemy posiedzieć",
+            "będziemy siedzieć"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Proces, cały dzień: będziemy siedzieć."
+        },
+        {
+          "id": "g2-5",
+          "text": "Jeśli nie ___ biletów, pojedziemy autobusem.",
+          "answer": "kupimy",
+          "options": [
+            "kupiliśmy",
+            "kupujemy",
+            "kupimy"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Wynik w przyszłości: kupimy."
+        },
+        {
+          "id": "g2-6",
+          "text": "Zadzwonię do ciebie, jeśli ___ problem.",
+          "answer": "będzie",
+          "options": [
+            "jest",
+            "będzie",
+            "będę"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Problem (on) — będzie."
+        },
+        {
+          "id": "g2-7",
+          "text": "Jeśli Kasia ___, zrobimy imprezę.",
+          "answer": "przyjedzie",
+          "options": [
+            "przyjedzie",
+            "przyjeżdża",
+            "przyjechała"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Jedna sytuacja w przyszłości: przyjedzie."
+        },
+        {
+          "id": "g2-8",
+          "text": "Jeśli się ___, nie śmiej się!",
+          "answer": "przewrócę",
+          "options": [
+            "przewrócę",
+            "przewracam"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Jeden raz, wynik: przewrócę."
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "exercise_type": "fill-in-blank",
+      "title": "3. Nowe zdania — wpisz czas przyszły",
+      "instruction": "Wpisz czasownik z nawiasu w czasie przyszłym. Uważaj na aspekt.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "Jeśli ___ (napisać) maila dziś, klient dostanie odpowiedź jutro. (ja)",
+          "answer": "napiszę",
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Jeden mail, wynik: napiszę."
+        },
+        {
+          "id": "g3-2",
+          "text": "Jeśli ___ (mieć) czas, pomogę ci. (ja)",
+          "answer": "będę miała",
+          "accept": [
+            "będę miał",
+            "będę mieć"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Mieć — tylko będę + forma: będę miała / będę miał."
+        },
+        {
+          "id": "g3-3",
+          "text": "Jeśli ___ (wygrać) mecz, będziemy świętować. (my)",
+          "answer": "wygramy",
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Wynik: wygramy."
+        },
+        {
+          "id": "g3-4",
+          "text": "Jeśli dzieci ___ (zasnąć) szybko, obejrzymy film.",
+          "answer": "zasną",
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Wynik: zasną."
+        },
+        {
+          "id": "g3-5",
+          "text": "Jeśli jutro ___ (być) korki, wyjdę wcześniej.",
+          "answer": "będą",
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Korki — liczba mnoga: będą."
+        },
+        {
+          "id": "g3-6",
+          "text": "Jeśli ___ (wrócić) przed północą, zadzwoń. (ty)",
+          "answer": "wrócisz",
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Wynik: wrócisz."
+        },
+        {
+          "id": "g3-7",
+          "text": "Jeśli pociąg się ___ (spóźnić), napiszę do ciebie.",
+          "answer": "spóźni",
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Jeden raz: spóźni się."
+        },
+        {
+          "id": "g3-8",
+          "text": "Jeśli ___ (uczyć się) codziennie, zdasz egzamin. (ty)",
+          "answer": "będziesz się uczyć",
+          "accept": [
+            "będziesz uczyć się",
+            "będziesz się uczył",
+            "będziesz się uczyła"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Proces, codziennie: będziesz się uczyć."
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "exercise_type": "sentence-building",
+      "title": "4. Popraw: będę zrobić?",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g4-1",
+          "prompt": "Jeśli będę skończyć wcześniej, zadzwonię.",
+          "answer": "Jeśli skończę wcześniej, zadzwonię.",
+          "accept": [
+            "Zadzwonię, jeśli skończę wcześniej.",
+            "Jeżeli skończę wcześniej, zadzwonię."
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Będę + bezokolicznik dokonany — nie ma takiej formy. Dokonany: skończę."
+        },
+        {
+          "id": "g4-2",
+          "prompt": "Jeśli jutro jest ładnie, pojedziemy nad jezioro.",
+          "answer": "Jeśli jutro będzie ładnie, pojedziemy nad jezioro.",
+          "accept": [
+            "Jeżeli jutro będzie ładnie, pojedziemy nad jezioro.",
+            "Pojedziemy nad jezioro, jeśli jutro będzie ładnie."
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Jutro — konkretna przyszłość: będzie."
+        },
+        {
+          "id": "g4-3",
+          "prompt": "Jeśli będę kupić bilety, pojedziemy pociągiem.",
+          "answer": "Jeśli kupię bilety, pojedziemy pociągiem.",
+          "accept": [
+            "Jeżeli kupię bilety, pojedziemy pociągiem.",
+            "Pojedziemy pociągiem, jeśli kupię bilety."
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Dokonany: kupię, bez będę."
+        },
+        {
+          "id": "g4-4",
+          "prompt": "Jeśli będziesz mnie potrzebować, dzwonisz.",
+          "answer": "Jeśli będziesz mnie potrzebować, zadzwoń.",
+          "accept": [
+            "Jeśli będziesz mnie potrzebować, zadzwonisz.",
+            "Jeżeli będziesz mnie potrzebować, zadzwoń."
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Druga część też o przyszłości: zadzwoń / zadzwonisz."
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "exercise_type": "fill-in-blank",
+      "title": "5. Kiedy, jeśli czy czy?",
+      "instruction": "Wybierz słowo. Na pewno? — kiedy. Może tak, może nie? — jeśli. Pytanie tak / nie? — czy.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g5-1",
+          "text": "___ skończę pracę, zadzwonię do mamy. (na pewno skończę)",
+          "answer": "Kiedy",
+          "options": [
+            "Jeśli",
+            "Kiedy"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Na pewno skończę — pytanie tylko kiedy: kiedy."
+        },
+        {
+          "id": "g5-2",
+          "text": "___ wygram w lotto, kupię dom.",
+          "answer": "Jeśli",
+          "options": [
+            "Kiedy",
+            "Jeśli"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Nie wiadomo, czy wygram: jeśli."
+        },
+        {
+          "id": "g5-3",
+          "text": "Nie wiem, ___ Tomek ma czas.",
+          "answer": "czy",
+          "options": [
+            "czy",
+            "jeśli"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Pytanie tak / nie w zdaniu: czy."
+        },
+        {
+          "id": "g5-4",
+          "text": "Napisz do mnie, ___ będziesz w domu. (wiem, że wrócisz)",
+          "answer": "kiedy",
+          "options": [
+            "czy",
+            "kiedy"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Na pewno wróci: kiedy."
+        },
+        {
+          "id": "g5-5",
+          "text": "Zapytam szefa, ___ mogę wyjść wcześniej.",
+          "answer": "czy",
+          "options": [
+            "jeśli",
+            "kiedy",
+            "czy"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Zapytam: tak czy nie? — czy."
+        },
+        {
+          "id": "g5-6",
+          "text": "___ będzie padać, weźmiemy parasole.",
+          "answer": "Jeśli",
+          "options": [
+            "Czy",
+            "Jeśli"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Może będzie, może nie: jeśli."
+        },
+        {
+          "id": "g5-7",
+          "text": "___ przyjdzie wiosna, pojedziemy w góry.",
+          "answer": "Kiedy",
+          "options": [
+            "Kiedy",
+            "Czy"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Wiosna przyjdzie na pewno: kiedy."
+        },
+        {
+          "id": "g5-8",
+          "text": "Nie pamiętam, ___ zamknęłam okno.",
+          "answer": "czy",
+          "options": [
+            "czy",
+            "jeśli"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Pytanie tak / nie: czy."
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "exercise_type": "cloze-text",
+      "title": "6. Plan Tomka",
+      "instruction": "Wybierz słowo albo formę do każdej luki.",
+      "part": 1,
+      "text": "Tomek planuje wyjazd w Tatry. {g6-1} skończy pracę w piątek, od razu pojedzie do Zakopanego. Nie wie jeszcze, {g6-2} Kasia pojedzie z nim. {g6-3} pojedzie, wezmą jego samochód. Jeśli w sobotę {g6-4} śnieg, pójdą na krótki szlak. Jeśli pogoda {g6-5} dobra, wejdą na Giewont. {g6-6} wróci, pokaże Olenie zdjęcia. Jeśli Olena {g6-7} czas, w lutym pojedzie z nimi.",
+      "items": [
+        {
+          "id": "g6-1",
+          "answer": "Kiedy",
+          "options": [
+            "Czy",
+            "Jeśli",
+            "Kiedy"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Na pewno skończy pracę: kiedy."
+        },
+        {
+          "id": "g6-2",
+          "answer": "czy",
+          "options": [
+            "jeśli",
+            "czy"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Nie wie: tak czy nie — czy."
+        },
+        {
+          "id": "g6-3",
+          "answer": "Jeśli",
+          "options": [
+            "Jeśli",
+            "Kiedy"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Może pojedzie, może nie: jeśli."
+        },
+        {
+          "id": "g6-4",
+          "answer": "będzie",
+          "options": [
+            "jest",
+            "będzie"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Konkretna przyszłość: będzie."
+        },
+        {
+          "id": "g6-5",
+          "answer": "będzie",
+          "options": [
+            "będzie",
+            "była"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Przyszłość: będzie."
+        },
+        {
+          "id": "g6-6",
+          "answer": "Kiedy",
+          "options": [
+            "Czy",
+            "Kiedy"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Na pewno wróci: kiedy."
+        },
+        {
+          "id": "g6-7",
+          "answer": "będzie miała",
+          "options": [
+            "będzie miała",
+            "miała"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Warunek w przyszłości: będzie miała."
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, która to porcja.",
+      "part": 1,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Jeśli ___ wolny weekend, pojedziemy nad morze.",
+          "answer": "będziemy mieć",
+          "options": [
+            "mamy",
+            "mieliśmy",
+            "będziemy mieć"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Porcja 1: konkretna przyszłość → będziemy mieć."
+        },
+        {
+          "id": "gz-2",
+          "text": "Jeśli jestem głodna, ___ zła.",
+          "answer": "jestem",
+          "options": [
+            "będę",
+            "jestem"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Porcja 1: ogólna zasada → czas teraźniejszy."
+        },
+        {
+          "id": "gz-3",
+          "text": "___ wrócę z pracy, zrobię obiad. (na pewno)",
+          "answer": "Kiedy",
+          "options": [
+            "Kiedy",
+            "Jeśli"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Porcja 2: na pewno → kiedy."
+        },
+        {
+          "id": "gz-4",
+          "text": "Nie wiem, ___ zdążę.",
+          "answer": "czy",
+          "options": [
+            "jeśli",
+            "czy"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Porcja 2: pytanie tak / nie → czy."
+        },
+        {
+          "id": "gz-5",
+          "text": "Jeśli ___ ten film, opowiem ci. (obejrzeć, ja)",
+          "answer": "obejrzę",
+          "options": [
+            "obejrzę",
+            "będę obejrzeć",
+            "oglądam"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Porcja 1: wynik → obejrzę."
+        },
+        {
+          "id": "gz-6",
+          "text": "Jeśli jutro nie ___ autobusu, pójdę pieszo.",
+          "answer": "będzie",
+          "options": [
+            "będzie",
+            "jest"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Porcja 1: konkretna przyszłość → nie będzie."
+        },
+        {
+          "id": "gz-7",
+          "text": "___ spadnie śnieg, ulepimy bałwana.",
+          "answer": "Jeśli",
+          "options": [
+            "Czy",
+            "Jeśli"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Porcja 2: może tak, może nie → jeśli."
+        },
+        {
+          "id": "gz-8",
+          "text": "Zapytam Kasię, ___ ma czas w sobotę.",
+          "answer": "czy",
+          "options": [
+            "czy",
+            "kiedy"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Porcja 2: pytanie tak / nie → czy."
+        },
+        {
+          "id": "gz-9",
+          "text": "Jeżeli ___ korek, spóźnię się.",
+          "answer": "będzie",
+          "options": [
+            "był",
+            "będzie"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Porcja 1: jeżeli = jeśli, czas przyszły."
+        },
+        {
+          "id": "gz-10",
+          "text": "Jeśli ___ codziennie, będziesz mówić coraz lepiej.",
+          "answer": "będziesz ćwiczyć",
+          "options": [
+            "będziesz ćwiczyć",
+            "poćwiczysz"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Porcja 1: proces, codziennie → będziesz + ndk."
+        },
+        {
+          "id": "gz-11",
+          "text": "Kiedy ___ pociąg, napisz do mnie.",
+          "answer": "przyjedzie",
+          "options": [
+            "przyjeżdża",
+            "przyjedzie"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Porcja 2: kiedy + czas przyszły."
+        },
+        {
+          "id": "gz-12",
+          "text": "Jeśli się zgubię, ___ do ciebie.",
+          "answer": "zadzwonię",
+          "options": [
+            "zadzwonię",
+            "dzwonię"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Porcja 1: przyszłość w obu częściach → zadzwonię."
+        }
+      ]
+    },
+    {
+      "block_id": "el1",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 1 — rozmowa",
+      "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
+      "text": "Tomek: Cześć, Olena! Kasia mówi, że w sobotę jedziecie do Ojcowa.\n\nOlena: {el1-1} Ale w piątek mam dużo pracy. {el1-2}\n\nTomek: {el1-3}\n\nOlena: Jutro do trzeciej, mam nadzieję.\n\nTomek: Dobrze. {el1-4}\n\nOlena: Wtedy zostaniemy w Krakowie i pójdziemy na łyżwy.\n\nTomek: Na łyżwy? Ja też chcę! {el1-5}\n\nOlena: {el1-6} Kasia się ucieszy.\n\nTomek: Napiszesz mi, kiedy skończysz raport?\n\nOlena: {el1-7}\n\nTomek: A trafisz do mnie? Mieszkam daleko od centrum.\n\nOlena: {el1-8}",
+      "bank": [
+        "a) Tak, byłam wczoraj na łyżwach.",
+        "b) Tak, jeśli się nie zgubię.",
+        "c) Kiedy wracasz z Gdańska?",
+        "d) Świetny pomysł, dziękuję!",
+        "e) Jasne, napiszę, kiedy wyślę.",
+        "f) A jeśli będzie padać?",
+        "g) Tak, jeśli będzie ładna pogoda.",
+        "h) Jeśli chcesz, wezmę samochód.",
+        "i) Nie wiem, czy zdążę.",
+        "j) Kiedy wyślesz raport?"
+      ],
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "g) Tak, jeśli będzie ładna pogoda.",
+          "options": [
+            "a) Tak, byłam wczoraj na łyżwach.",
+            "b) Tak, jeśli się nie zgubię.",
+            "c) Kiedy wracasz z Gdańska?",
+            "d) Świetny pomysł, dziękuję!",
+            "e) Jasne, napiszę, kiedy wyślę.",
+            "f) A jeśli będzie padać?",
+            "g) Tak, jeśli będzie ładna pogoda.",
+            "h) Jeśli chcesz, wezmę samochód.",
+            "i) Nie wiem, czy zdążę.",
+            "j) Kiedy wyślesz raport?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena potwierdza plan, ale z warunkiem: jeśli."
+        },
+        {
+          "id": "el1-2",
+          "answer": "i) Nie wiem, czy zdążę.",
+          "options": [
+            "a) Tak, byłam wczoraj na łyżwach.",
+            "b) Tak, jeśli się nie zgubię.",
+            "c) Kiedy wracasz z Gdańska?",
+            "d) Świetny pomysł, dziękuję!",
+            "e) Jasne, napiszę, kiedy wyślę.",
+            "f) A jeśli będzie padać?",
+            "g) Tak, jeśli będzie ładna pogoda.",
+            "h) Jeśli chcesz, wezmę samochód.",
+            "i) Nie wiem, czy zdążę.",
+            "j) Kiedy wyślesz raport?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena nie jest pewna — zdąży czy nie? Nie wie, czy…"
+        },
+        {
+          "id": "el1-3",
+          "answer": "j) Kiedy wyślesz raport?",
+          "options": [
+            "a) Tak, byłam wczoraj na łyżwach.",
+            "b) Tak, jeśli się nie zgubię.",
+            "c) Kiedy wracasz z Gdańska?",
+            "d) Świetny pomysł, dziękuję!",
+            "e) Jasne, napiszę, kiedy wyślę.",
+            "f) A jeśli będzie padać?",
+            "g) Tak, jeśli będzie ładna pogoda.",
+            "h) Jeśli chcesz, wezmę samochód.",
+            "i) Nie wiem, czy zdążę.",
+            "j) Kiedy wyślesz raport?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Odpowiedź „Jutro do trzeciej” — Tomek pytał: kiedy?"
+        },
+        {
+          "id": "el1-4",
+          "answer": "f) A jeśli będzie padać?",
+          "options": [
+            "a) Tak, byłam wczoraj na łyżwach.",
+            "b) Tak, jeśli się nie zgubię.",
+            "c) Kiedy wracasz z Gdańska?",
+            "d) Świetny pomysł, dziękuję!",
+            "e) Jasne, napiszę, kiedy wyślę.",
+            "f) A jeśli będzie padać?",
+            "g) Tak, jeśli będzie ładna pogoda.",
+            "h) Jeśli chcesz, wezmę samochód.",
+            "i) Nie wiem, czy zdążę.",
+            "j) Kiedy wyślesz raport?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena mówi, co zrobią, jeśli pogoda będzie zła."
+        },
+        {
+          "id": "el1-5",
+          "answer": "h) Jeśli chcesz, wezmę samochód.",
+          "options": [
+            "a) Tak, byłam wczoraj na łyżwach.",
+            "b) Tak, jeśli się nie zgubię.",
+            "c) Kiedy wracasz z Gdańska?",
+            "d) Świetny pomysł, dziękuję!",
+            "e) Jasne, napiszę, kiedy wyślę.",
+            "f) A jeśli będzie padać?",
+            "g) Tak, jeśli będzie ładna pogoda.",
+            "h) Jeśli chcesz, wezmę samochód.",
+            "i) Nie wiem, czy zdążę.",
+            "j) Kiedy wyślesz raport?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Tomek proponuje pomoc z warunkiem: jeśli chcesz."
+        },
+        {
+          "id": "el1-6",
+          "answer": "d) Świetny pomysł, dziękuję!",
+          "options": [
+            "a) Tak, byłam wczoraj na łyżwach.",
+            "b) Tak, jeśli się nie zgubię.",
+            "c) Kiedy wracasz z Gdańska?",
+            "d) Świetny pomysł, dziękuję!",
+            "e) Jasne, napiszę, kiedy wyślę.",
+            "f) A jeśli będzie padać?",
+            "g) Tak, jeśli będzie ładna pogoda.",
+            "h) Jeśli chcesz, wezmę samochód.",
+            "i) Nie wiem, czy zdążę.",
+            "j) Kiedy wyślesz raport?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Reakcja na propozycję samochodu: dziękuję."
+        },
+        {
+          "id": "el1-7",
+          "answer": "e) Jasne, napiszę, kiedy wyślę.",
+          "options": [
+            "a) Tak, byłam wczoraj na łyżwach.",
+            "b) Tak, jeśli się nie zgubię.",
+            "c) Kiedy wracasz z Gdańska?",
+            "d) Świetny pomysł, dziękuję!",
+            "e) Jasne, napiszę, kiedy wyślę.",
+            "f) A jeśli będzie padać?",
+            "g) Tak, jeśli będzie ładna pogoda.",
+            "h) Jeśli chcesz, wezmę samochód.",
+            "i) Nie wiem, czy zdążę.",
+            "j) Kiedy wyślesz raport?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Odpowiedź na pytanie „Napiszesz mi…?” — tak, kiedy wyślę."
+        },
+        {
+          "id": "el1-8",
+          "answer": "b) Tak, jeśli się nie zgubię.",
+          "options": [
+            "a) Tak, byłam wczoraj na łyżwach.",
+            "b) Tak, jeśli się nie zgubię.",
+            "c) Kiedy wracasz z Gdańska?",
+            "d) Świetny pomysł, dziękuję!",
+            "e) Jasne, napiszę, kiedy wyślę.",
+            "f) A jeśli będzie padać?",
+            "g) Tak, jeśli będzie ładna pogoda.",
+            "h) Jeśli chcesz, wezmę samochód.",
+            "i) Nie wiem, czy zdążę.",
+            "j) Kiedy wyślesz raport?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Trafisz do mnie? — Tak, jeśli się nie zgubię."
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 2 — e-mail",
+      "instruction": "Przeczytaj e-mail. W każdą lukę (1–10) wstaw właściwe słowo lub wyrażenie: a, b albo c.",
+      "part": 2,
+      "text": "{el2-1} Panie,\n\npiszę {el2-2} sprawie raportu dla klienta z Lublina. Raport jest prawie gotowy. {el2-3} wszystko pójdzie dobrze, {el2-4} go w piątek do piętnastej. Nie wiem jeszcze, {el2-5} klient przyśle nowe ceny hoteli. Jeśli ich nie {el2-6}, napiszę do niego jeszcze raz w piątek rano.\n\n{el2-7} raport będzie gotowy, wyślę go Panu i Tomkowi. Jeśli będzie Pan miał pytania, proszę {el2-8} kontakt.\n\nZ góry dziękuję {el2-9} cierpliwość.\n\n{el2-10}\nOlena Kowalenko",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "a) Szanowny",
+          "options": [
+            "a) Szanowny",
+            "b) Szanowna",
+            "c) Szanowni"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Do pana Piotra: Szanowny Panie."
+        },
+        {
+          "id": "el2-2",
+          "answer": "c) w",
+          "options": [
+            "b) na",
+            "c) w",
+            "a) o"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Stały zwrot: w sprawie."
+        },
+        {
+          "id": "el2-3",
+          "answer": "b) Jeśli",
+          "options": [
+            "a) Czy",
+            "b) Jeśli",
+            "c) Kiedy"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Może tak, może nie: jeśli."
+        },
+        {
+          "id": "el2-4",
+          "answer": "a) wyślę",
+          "options": [
+            "b) wysyłam",
+            "c) będę wysłać",
+            "a) wyślę"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Konkretna przyszłość, wynik: wyślę."
+        },
+        {
+          "id": "el2-5",
+          "answer": "c) czy",
+          "options": [
+            "a) jeśli",
+            "b) kiedy",
+            "c) czy"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Nie wiem: tak czy nie? — czy."
+        },
+        {
+          "id": "el2-6",
+          "answer": "b) dostanę",
+          "options": [
+            "a) dostaję",
+            "b) dostanę",
+            "c) dostałam"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Warunek w przyszłości: dostanę."
+        },
+        {
+          "id": "el2-7",
+          "answer": "a) Kiedy",
+          "options": [
+            "c) Jeśli",
+            "b) Czy",
+            "a) Kiedy"
+          ],
+          "grammar_point": "jesli-przyszly",
+          "explanation": "Raport na pewno będzie gotowy: kiedy."
+        },
+        {
+          "id": "el2-8",
+          "answer": "b) o",
+          "options": [
+            "c) za",
+            "a) na",
+            "b) o"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Proszę o kontakt (biernik)."
+        },
+        {
+          "id": "el2-9",
+          "answer": "c) za",
+          "options": [
+            "c) za",
+            "b) na",
+            "a) o"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Dziękuję za + biernik."
+        },
+        {
+          "id": "el2-10",
+          "answer": "b) Z poważaniem",
+          "options": [
+            "b) Z poważaniem",
+            "c) Cześć",
+            "a) Buziaki"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Oficjalny e-mail: Z poważaniem."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "lesson_id": "pl-a2-58a-jesli-zdaze",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: plan A i plan B",
+  "instruction": "Odwróć kartę, przeczytaj sytuację i porozmawiaj.",
+  "estimated_minutes": 14,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Plan na weekend",
+      "back_scenario": "Planujecie razem weekend, ale nie wiecie, jaka będzie pogoda i czy wszyscy mają czas. Najpierw przeczytajcie w rolach rozmowę Magdy i Kuby, potem zróbcie swój plan A i plan B.",
+      "back_checklist": [
+        "To zależy od… · Jeśli będzie…, to…",
+        "A jeśli…? · Wtedy…",
+        "Nie wiem, czy… · Zapytam, czy…",
+        "Napiszę, kiedy…"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Magda",
+          "voice": "pl-PL-female",
+          "line": "Kuba, masz plany na weekend?"
+        },
+        {
+          "speaker": "Kuba",
+          "voice": "pl-PL-male",
+          "line": "To zależy od pogody. Jeśli będzie ładnie, pojadę rowerem nad Wisłę."
+        },
+        {
+          "speaker": "Magda",
+          "voice": "pl-PL-female",
+          "line": "A jeśli będzie padać?"
+        },
+        {
+          "speaker": "Kuba",
+          "voice": "pl-PL-male",
+          "line": "Wtedy zostanę w domu i będę grać w gry. A ty?"
+        },
+        {
+          "speaker": "Magda",
+          "voice": "pl-PL-female",
+          "line": "Nie wiem jeszcze, czy siostra przyjedzie. Jeśli przyjedzie, pójdziemy na łyżwy."
+        },
+        {
+          "speaker": "Kuba",
+          "voice": "pl-PL-male",
+          "line": "Na łyżwy? Super. Kiedy będziesz wiedzieć?"
+        },
+        {
+          "speaker": "Magda",
+          "voice": "pl-PL-female",
+          "line": "Siostra napisze, kiedy kupi bilet. Jeśli chcesz, idź z nami!"
+        },
+        {
+          "speaker": "Kuba",
+          "voice": "pl-PL-male",
+          "line": "Chętnie, jeśli nie będę jechać nad Wisłę!"
+        },
+        {
+          "speaker": "Magda",
+          "voice": "pl-PL-female",
+          "line": "Dobrze. Napiszę do ciebie, kiedy będę wiedzieć."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Co zrobisz, jeśli…? — 1 minuta",
+      "back_scenario": "Nauczyciel podaje trzy sytuacje: „wygrasz dużo pieniędzy”, „jutro nie będzie internetu”, „spóźnisz się na samolot”. Na każdą odpowiedz dwoma zdaniami z jeśli. Potem zadaj nauczycielowi jedno pytanie: „Co zrobisz, jeśli…?”.",
+      "back_checklist": [
+        "Jeśli…, to…",
+        "Kiedy…, wtedy…",
+        "Nie wiem, czy…",
+        "Na pewno… · Może…"
+      ]
+    }
+  ]
+}
