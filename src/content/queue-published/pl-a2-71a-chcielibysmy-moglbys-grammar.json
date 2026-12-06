@@ -1,0 +1,1145 @@
+{
+  "lesson_id": "pl-a2-71a-chcielibysmy-moglbys",
+  "exercise_type": "fill-in-blank",
+  "title": "Chcielibyśmy, mógłbyś: tryb przypuszczający",
+  "instruction": "Ćwiczenia do tekstu i do dwóch porcji gramatyki.",
+  "estimated_minutes": 28,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "exercise_type": "matching",
+      "title": "Tekst. Kto co by chciał?",
+      "instruction": "Połącz osobę z tym, co powiedziała na czacie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "t1-1",
+          "left": "Olena",
+          "right": "chciałaby pojechać w góry.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "left": "Tomek",
+          "right": "mógłby sprawdzić pociągi.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "left": "Kasia",
+          "right": "mogłaby pokazać miasto i zapytać babcię o pensjonat.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "left": "Magda",
+          "right": "wolałaby morze.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "left": "Pan Piotr",
+          "right": "pojechałby samochodem.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Tekst. Wybierz formę",
+      "instruction": "Wybierz formę z czatu.",
+      "part": 1,
+      "text": "Dokąd {t2-1} pojechać? Ja {t2-2} w góry. {t2-3} pojechać do Zakopanego. Tomek, czy {t2-4} sprawdzić pociągi? Pani Oleno, czy {t2-5} Pani napisać do pensjonatu? Na twoim miejscu {t2-6} wszystkich do piątku.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "chcielibyście",
+          "options": [
+            "chcielibyśmy",
+            "chcieliby",
+            "chcielibyście"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Olena pyta cały zespół (wy): chcielibyście."
+        },
+        {
+          "id": "t2-2",
+          "answer": "chciałabym",
+          "options": [
+            "chciałaby",
+            "chciałabym",
+            "chciałbym"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Olena (ja, kobieta): chciałabym."
+        },
+        {
+          "id": "t2-3",
+          "answer": "Moglibyśmy",
+          "options": [
+            "Mógłbym",
+            "Mogliby",
+            "Moglibyśmy"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Tomek proponuje: my — moglibyśmy."
+        },
+        {
+          "id": "t2-4",
+          "answer": "mógłbyś",
+          "options": [
+            "mógłby",
+            "mógłbyś",
+            "mogłabyś"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Do Tomka (ty, mężczyzna): mógłbyś."
+        },
+        {
+          "id": "t2-5",
+          "answer": "mogłaby",
+          "options": [
+            "mogłaby",
+            "mógłby",
+            "mogłabyś"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Do pani (Pani + 3 osoba): mogłaby Pani."
+        },
+        {
+          "id": "t2-6",
+          "answer": "zapytałabym",
+          "options": [
+            "zapytałbym",
+            "zapytałaby",
+            "zapytałabym"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Kasia (ja, kobieta): zapytałabym."
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "exercise_type": "fill-in-blank",
+      "title": "1. Kto to mówi?",
+      "instruction": "Zobacz końcówkę. Kto to jest?",
+      "part": 1,
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "mógłbym → ___",
+          "answer": "ja",
+          "options": [
+            "ja",
+            "on / ona / Pan / Pani",
+            "ty"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "-bym = ja."
+        },
+        {
+          "id": "g1-2",
+          "text": "chciałabyś → ___",
+          "answer": "ty",
+          "options": [
+            "ty",
+            "ja",
+            "wy"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "-byś = ty."
+        },
+        {
+          "id": "g1-3",
+          "text": "moglibyśmy → ___",
+          "answer": "my",
+          "options": [
+            "wy",
+            "my",
+            "oni / one / Państwo"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "-byśmy = my."
+        },
+        {
+          "id": "g1-4",
+          "text": "chcielibyście → ___",
+          "answer": "wy",
+          "options": [
+            "my",
+            "oni / one / Państwo",
+            "wy"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "-byście = wy."
+        },
+        {
+          "id": "g1-5",
+          "text": "pojechałaby → ___",
+          "answer": "on / ona / Pan / Pani",
+          "options": [
+            "on / ona / Pan / Pani",
+            "ty",
+            "ja"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "-by bez końcówki, l. poj.: ona."
+        },
+        {
+          "id": "g1-6",
+          "text": "mogliby → ___",
+          "answer": "oni / one / Państwo",
+          "options": [
+            "wy",
+            "my",
+            "oni / one / Państwo"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "-by bez końcówki, l. mn.: oni / Państwo."
+        },
+        {
+          "id": "g1-7",
+          "text": "zrobiłabym → ___",
+          "answer": "ja",
+          "options": [
+            "ty",
+            "ja",
+            "on / ona / Pan / Pani"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "-bym = ja (kobieta: -łabym)."
+        },
+        {
+          "id": "g1-8",
+          "text": "pomógłbyś → ___",
+          "answer": "ty",
+          "options": [
+            "on / ona / Pan / Pani",
+            "ty",
+            "my"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "-byś = ty."
+        },
+        {
+          "id": "g1-9",
+          "text": "chciałybyśmy → ___",
+          "answer": "my",
+          "options": [
+            "oni / one / Państwo",
+            "wy",
+            "my"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "-byśmy = my (same kobiety: -łybyśmy)."
+        },
+        {
+          "id": "g1-10",
+          "text": "byłby → ___",
+          "answer": "on / ona / Pan / Pani",
+          "options": [
+            "on / ona / Pan / Pani",
+            "oni / one / Państwo",
+            "ja"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "-by, l. poj.: on."
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "exercise_type": "fill-in-blank",
+      "title": "2. Wybierz formę",
+      "instruction": "Wybierz formę trybu przypuszczającego.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "(ja, Olena) ___ kawę z mlekiem.",
+          "answer": "Chciałabym",
+          "options": [
+            "Chciałaby",
+            "Chciałabym",
+            "Chciałbym"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Ja, kobieta: chciała + bym."
+        },
+        {
+          "id": "g2-2",
+          "text": "Tomek, ___ mi pomóc?",
+          "answer": "mógłbyś",
+          "options": [
+            "mógłby",
+            "mogłabyś",
+            "mógłbyś"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Do Tomka (ty, m.): mógłbyś."
+        },
+        {
+          "id": "g2-3",
+          "text": "(my) ___ pojechać w piątek po pracy.",
+          "answer": "Moglibyśmy",
+          "options": [
+            "Moglibyście",
+            "Moglibyśmy",
+            "Mogliby"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "My (z mężczyzną): mogli + byśmy."
+        },
+        {
+          "id": "g2-4",
+          "text": "Pani Agnieszko, czy ___ Pani podpisać ten wniosek?",
+          "answer": "mogłaby",
+          "options": [
+            "mogłaby",
+            "moglibyście",
+            "mogłabyś"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Pani + 3 osoba: mogłaby."
+        },
+        {
+          "id": "g2-5",
+          "text": "Dzieci ___ jechać nad morze.",
+          "answer": "chciałyby",
+          "options": [
+            "chciałybyśmy",
+            "chcieliby",
+            "chciałyby"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Dzieci → one: chciały + by."
+        },
+        {
+          "id": "g2-6",
+          "text": "(wy, Kasia i Magda) ___ iść z nami?",
+          "answer": "Chciałybyście",
+          "options": [
+            "Chciałabyś",
+            "Chcielibyście",
+            "Chciałybyście"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Wy, same kobiety: chciały + byście."
+        },
+        {
+          "id": "g2-7",
+          "text": "Szanowni Państwo, czy ___ Państwo przyjść o dziesiątej?",
+          "answer": "mogliby",
+          "options": [
+            "mogliby",
+            "moglibyście",
+            "mógłby"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Państwo + 3 osoba l. mn.: mogliby."
+        },
+        {
+          "id": "g2-8",
+          "text": "Na twoim miejscu (ja, Tomek) ___ taksówkę.",
+          "answer": "wziąłbym",
+          "options": [
+            "wziąłby",
+            "wziąłbym",
+            "wzięłabym"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Ja, mężczyzna: wziął + bym."
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "exercise_type": "fill-in-blank",
+      "title": "3. Zrób formę sam / sama",
+      "instruction": "Wpisz formę trybu przypuszczającego. W nawiasie: bezokolicznik i osoba.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "Czy ___ zamknąć okno? (móc, ty — mężczyzna)",
+          "answer": "mógłbyś",
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "mógł + byś."
+        },
+        {
+          "id": "g3-2",
+          "text": "Na twoim miejscu ___ do lekarza. (pójść, ja — kobieta)",
+          "answer": "poszłabym",
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "poszła + bym."
+        },
+        {
+          "id": "g3-3",
+          "text": "___ więcej czasu na sport. (mieć, my — z mężczyzną)",
+          "answer": "Mielibyśmy",
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "mieli + byśmy."
+        },
+        {
+          "id": "g3-4",
+          "text": "Czy ___ Pani chwilę? (mieć, Pani)",
+          "answer": "miałaby",
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "miała + by + Pani."
+        },
+        {
+          "id": "g3-5",
+          "text": "Oni ___ szczęśliwi w tym mieszkaniu. (być, oni)",
+          "answer": "byliby",
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "byli + by."
+        },
+        {
+          "id": "g3-6",
+          "text": "Ona ___ to zrobić szybciej. (móc, ona)",
+          "answer": "mogłaby",
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "mogła + by."
+        },
+        {
+          "id": "g3-7",
+          "text": "Czy ___ mi tę książkę? (dać, ty — kobieta)",
+          "answer": "dałabyś",
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "dała + byś."
+        },
+        {
+          "id": "g3-8",
+          "text": "___ chętnie z wami. (pojechać, ja — mężczyzna)",
+          "answer": "Pojechałbym",
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "pojechał + bym."
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "exercise_type": "sentence-building",
+      "title": "4. Popraw: razem czy osobno?",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g4-1",
+          "prompt": "Chciał bym zamówić pizzę.",
+          "answer": "Chciałbym zamówić pizzę.",
+          "accept": [
+            "Chciałbym zamówić pizzę"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Bym piszemy razem z czasownikiem: chciałbym."
+        },
+        {
+          "id": "g4-2",
+          "prompt": "Czy mogła byś mi pomóc?",
+          "answer": "Czy mogłabyś mi pomóc?",
+          "accept": [
+            "Mogłabyś mi pomóc?"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Razem: mogłabyś."
+        },
+        {
+          "id": "g4-3",
+          "prompt": "Chcieli byśmy pojechać w góry.",
+          "answer": "Chcielibyśmy pojechać w góry.",
+          "accept": [
+            "Chcielibyśmy w góry pojechać."
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Razem: chcielibyśmy."
+        },
+        {
+          "id": "g4-4",
+          "prompt": "Mógł byś zamknąć drzwi?",
+          "answer": "Mógłbyś zamknąć drzwi?",
+          "accept": [
+            "Czy mógłbyś zamknąć drzwi?"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Razem: mógłbyś."
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "exercise_type": "fill-in-blank",
+      "title": "5. Do kogo mówisz? Co chcesz powiedzieć?",
+      "instruction": "Wybierz formę, która pasuje do sytuacji.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g5-1",
+          "text": "Do szefa: Panie Piotrze, czy ___ podpisać wniosek o urlop?",
+          "answer": "mógłby Pan",
+          "options": [
+            "mógłby Pan",
+            "moglibyście",
+            "mógłbyś"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Do jednego pana: mógłby Pan."
+        },
+        {
+          "id": "g5-2",
+          "text": "Do koleżanki: Kasiu, ___ mi pomóc z kartonami?",
+          "answer": "mogłabyś",
+          "options": [
+            "mogłaby Pani",
+            "mogłabyś",
+            "mogłaby"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Do koleżanki na ty: mogłabyś."
+        },
+        {
+          "id": "g5-3",
+          "text": "Do grupy turystów: Czy ___ Państwo poczekać pięć minut?",
+          "answer": "mogliby",
+          "options": [
+            "mogliby",
+            "moglibyście",
+            "mógłby"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Do grupy oficjalnie: mogliby Państwo."
+        },
+        {
+          "id": "g5-4",
+          "text": "Propozycja: Jest ładnie. ___ pójść na spacer!",
+          "answer": "Moglibyśmy",
+          "options": [
+            "Mogliby",
+            "Moglibyśmy",
+            "Mógłbyś"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Propozycja (my, razem): moglibyśmy."
+        },
+        {
+          "id": "g5-5",
+          "text": "Rada: Jesteś zmęczony? Na twoim miejscu (ja, kobieta) ___ dzień wolny.",
+          "answer": "wzięłabym",
+          "options": [
+            "wzięłabym",
+            "wzięłabyś",
+            "wzięłaby"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Rada od siebie (ja, kobieta): wzięła + bym."
+        },
+        {
+          "id": "g5-6",
+          "text": "Życzenie: (ja, on) ___ mieszkać nad morzem.",
+          "answer": "Chciałbym",
+          "options": [
+            "Chciałby",
+            "Chcę",
+            "Chciałbym"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Marzenie, życzenie: chciałbym."
+        },
+        {
+          "id": "g5-7",
+          "text": "W restauracji (ja, kobieta): ___ zamówić zupę dnia.",
+          "answer": "Chciałabym",
+          "options": [
+            "Chciałybyśmy",
+            "Chciałaby",
+            "Chciałabym"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Grzecznie o sobie (ja, kobieta): chciałabym."
+        },
+        {
+          "id": "g5-8",
+          "text": "Do pani doktor: Czy ___ Pani przepisać mi coś na gardło?",
+          "answer": "mogłaby",
+          "options": [
+            "mogliby",
+            "mogłaby",
+            "mogłabyś"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Pani + 3 osoba: mogłaby."
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "exercise_type": "cloze-text",
+      "title": "6. Wiadomość Oleny do Tomka",
+      "instruction": "Wybierz formę do każdej luki.",
+      "part": 1,
+      "text": "Tomek, mam do ciebie prośbę. {g6-1} sprawdzić pociągi do Zakopanego na piątek? Pan Piotr {g6-2} jechać samochodem, ale my {g6-3} pojechać razem pociągiem. Kasia {g6-4} kupić bilety w aplikacji. Na twoim miejscu {g6-5} też plecak, bo w górach będzie śnieg. A może {g6-6} w sobotę pójść na Nosal? Napisz, co {g6-7} robić!",
+      "items": [
+        {
+          "id": "g6-1",
+          "answer": "Mógłbyś",
+          "options": [
+            "Mogłabyś",
+            "Mógłby",
+            "Mógłbyś"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Do Tomka (ty): mógłbyś."
+        },
+        {
+          "id": "g6-2",
+          "answer": "wolałby",
+          "options": [
+            "wolałby",
+            "wolałaby",
+            "wolałbym"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Pan Piotr (on): wolałby."
+        },
+        {
+          "id": "g6-3",
+          "answer": "moglibyśmy",
+          "options": [
+            "mogliby",
+            "moglibyście",
+            "moglibyśmy"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "My: moglibyśmy."
+        },
+        {
+          "id": "g6-4",
+          "answer": "mogłaby",
+          "options": [
+            "mogłabyś",
+            "mogłaby",
+            "mógłby"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Kasia (ona): mogłaby."
+        },
+        {
+          "id": "g6-5",
+          "answer": "wzięłabym",
+          "options": [
+            "wziąłbym",
+            "wzięłaby",
+            "wzięłabym"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Olena mówi o sobie (ja, kobieta): wzięła + bym."
+        },
+        {
+          "id": "g6-6",
+          "answer": "moglibyśmy",
+          "options": [
+            "moglibyśmy",
+            "mogłybyśmy"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "My — z Tomkiem (mężczyzna): moglibyśmy."
+        },
+        {
+          "id": "g6-7",
+          "answer": "chciałbyś",
+          "options": [
+            "chciałby",
+            "chciałbyś",
+            "chciałabyś"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Tomek (ty, m.): chciałbyś."
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "exercise_type": "sentence-building",
+      "title": "7. Popraw: jedna osoba czy kilka?",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g7-1",
+          "prompt": "Panie Piotrze, czy moglibyście podpisać ten dokument?",
+          "answer": "Panie Piotrze, czy mógłby Pan podpisać ten dokument?",
+          "accept": [
+            "Panie Piotrze, czy mógłby pan podpisać ten dokument?",
+            "Panie Piotrze, mógłby Pan podpisać ten dokument?"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Do jednej osoby oficjalnie: mógłby Pan, nie „moglibyście”."
+        },
+        {
+          "id": "g7-2",
+          "prompt": "Pani doktor, czy moglibyście mi pomóc?",
+          "answer": "Pani doktor, czy mogłaby Pani mi pomóc?",
+          "accept": [
+            "Pani doktor, czy mogłaby mi Pani pomóc?",
+            "Pani doktor, czy mogłaby pani mi pomóc?",
+            "Pani doktor, czy mogłaby mi pani pomóc?"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Do jednej pani: mogłaby Pani."
+        },
+        {
+          "id": "g7-3",
+          "prompt": "Pani Anno, czy mogłabyś zarezerwować nam pokoje?",
+          "answer": "Pani Anno, czy mogłaby Pani zarezerwować nam pokoje?",
+          "accept": [
+            "Pani Anno, czy mogłaby pani zarezerwować nam pokoje?",
+            "Pani Anno, czy mogłaby nam Pani zarezerwować pokoje?"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Pani + 3 osoba, nie „ty”: mogłaby Pani."
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, która to porcja.",
+      "part": 1,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "(ja, Kasia) ___ pojechać do Zakopanego.",
+          "answer": "Chciałabym",
+          "options": [
+            "Chciałabym",
+            "Chciałaby",
+            "Chciałbym"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Porcja 1: ja, kobieta → chciała + bym."
+        },
+        {
+          "id": "gz-2",
+          "text": "Tomek, czy ___ otworzyć okno?",
+          "answer": "mógłbyś",
+          "options": [
+            "mogłabyś",
+            "mógłby",
+            "mógłbyś"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Porcja 1: ty, mężczyzna → mógłbyś."
+        },
+        {
+          "id": "gz-3",
+          "text": "Panie Piotrze, czy ___ Pan przyjść o dziewiątej?",
+          "answer": "mógłby",
+          "options": [
+            "mógłbyś",
+            "mógłby",
+            "moglibyście"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Porcja 2: do pana → mógłby Pan."
+        },
+        {
+          "id": "gz-4",
+          "text": "(my) ___ zamówić pizzę dla wszystkich!",
+          "answer": "Moglibyśmy",
+          "options": [
+            "Mogłyby",
+            "Moglibyśmy",
+            "Mogliby"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Porcja 2: propozycja → moglibyśmy."
+        },
+        {
+          "id": "gz-5",
+          "text": "Oni ___ mieszkać bliżej centrum.",
+          "answer": "chcieliby",
+          "options": [
+            "chciałby",
+            "chcielibyście",
+            "chcieliby"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Porcja 1: oni → chcieli + by."
+        },
+        {
+          "id": "gz-6",
+          "text": "Na twoim miejscu (ja, Tomek) ___ do szefa.",
+          "answer": "poszedłbym",
+          "options": [
+            "poszedłbym",
+            "poszłabym",
+            "poszedłby"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Porcja 2: rada od siebie (ja, m.) → poszedłbym."
+        },
+        {
+          "id": "gz-7",
+          "text": "Szanowni Państwo, czy ___ Państwo odpowiedzieć do piątku?",
+          "answer": "mogliby",
+          "options": [
+            "moglibyście",
+            "mogliby",
+            "mogłaby"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Porcja 2: Państwo → mogliby."
+        },
+        {
+          "id": "gz-8",
+          "text": "Magda, czy ___ mi pożyczyć ładowarkę?",
+          "answer": "mogłabyś",
+          "options": [
+            "mogłaby",
+            "mogłabyś",
+            "mógłbyś"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Porcja 1: ty, kobieta → mogłabyś."
+        },
+        {
+          "id": "gz-9",
+          "text": "Wy, dziewczyny, ___ iść z nami do kina?",
+          "answer": "chciałybyście",
+          "options": [
+            "chciałybyście",
+            "chcielibyście",
+            "chciałyby"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Porcja 1: wy, same kobiety → chciały + byście."
+        },
+        {
+          "id": "gz-10",
+          "text": "Pani Agnieszko, ___ Pani chwilę?",
+          "answer": "miałaby",
+          "options": [
+            "miałabyś",
+            "mieliby",
+            "miałaby"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Porcja 2: Pani → miałaby."
+        },
+        {
+          "id": "gz-11",
+          "text": "(ja, mężczyzna) Bardzo ___ zobaczyć Tatry zimą.",
+          "answer": "chciałbym",
+          "options": [
+            "chciałbym",
+            "chciałabym",
+            "chciałby"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Porcja 1: ja, m. → chciał + bym."
+        },
+        {
+          "id": "gz-12",
+          "text": "Ona ___ szczęśliwa w tej pracy.",
+          "answer": "byłaby",
+          "options": [
+            "byłabym",
+            "byłby",
+            "byłaby"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Porcja 1: ona → była + by."
+        }
+      ]
+    },
+    {
+      "block_id": "el1",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 1 — rozmowa",
+      "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
+      "text": "Olena: Kasiu, twoja babcia mieszka w Zakopanem, prawda? {el1-1}\n\nKasia: {el1-2} Ona zna wszystkie pensjonaty.\n\nOlena: {el1-3} Mamy mało czasu.\n\nKasia: Dobrze, zadzwonię po pracy. A gdzie chcielibyście mieszkać?\n\nOlena: {el1-4} Żeby wszędzie chodzić pieszo.\n\nKasia: Rozumiem. A ile was będzie?\n\nOlena: Dziewięć osób, z panem Piotrem. {el1-5}\n\nKasia: Babcia ma znajomą, pani Annę. Prowadzi pensjonat „Pod Jodłami”.\n\nOlena: {el1-6} Napiszę do niej e-mail.\n\nKasia: A w sobotę mogłabym pokazać wam miasto.\n\nOlena: {el1-7}\n\nKasia: {el1-8}",
+      "bank": [
+        "a) Na twoim miejscu zapytałabym jeszcze dziś.",
+        "b) Moglibyśmy tam pojechać razem.",
+        "c) Byłam tam w zeszłym roku na nartach.",
+        "d) Ile osób by pojechało?",
+        "e) Czy mógłbyś mi pomóc?",
+        "f) Wolałabym coś blisko Krupówek.",
+        "g) Czy mogłabyś do niej zadzwonić?",
+        "h) Chętnie, jeśli babcia ma czas.",
+        "i) To byłoby świetnie!",
+        "j) Super, dzięki!"
+      ],
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "g) Czy mogłabyś do niej zadzwonić?",
+          "options": [
+            "a) Na twoim miejscu zapytałabym jeszcze dziś.",
+            "b) Moglibyśmy tam pojechać razem.",
+            "c) Byłam tam w zeszłym roku na nartach.",
+            "d) Ile osób by pojechało?",
+            "e) Czy mógłbyś mi pomóc?",
+            "f) Wolałabym coś blisko Krupówek.",
+            "g) Czy mogłabyś do niej zadzwonić?",
+            "h) Chętnie, jeśli babcia ma czas.",
+            "i) To byłoby świetnie!",
+            "j) Super, dzięki!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena prosi Kasię o telefon do babci: czy mogłabyś…"
+        },
+        {
+          "id": "el1-2",
+          "answer": "h) Chętnie, jeśli babcia ma czas.",
+          "options": [
+            "a) Na twoim miejscu zapytałabym jeszcze dziś.",
+            "b) Moglibyśmy tam pojechać razem.",
+            "c) Byłam tam w zeszłym roku na nartach.",
+            "d) Ile osób by pojechało?",
+            "e) Czy mógłbyś mi pomóc?",
+            "f) Wolałabym coś blisko Krupówek.",
+            "g) Czy mogłabyś do niej zadzwonić?",
+            "h) Chętnie, jeśli babcia ma czas.",
+            "i) To byłoby świetnie!",
+            "j) Super, dzięki!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Kasia zgadza się, ale z warunkiem: jeśli babcia ma czas."
+        },
+        {
+          "id": "el1-3",
+          "answer": "a) Na twoim miejscu zapytałabym jeszcze dziś.",
+          "options": [
+            "a) Na twoim miejscu zapytałabym jeszcze dziś.",
+            "b) Moglibyśmy tam pojechać razem.",
+            "c) Byłam tam w zeszłym roku na nartach.",
+            "d) Ile osób by pojechało?",
+            "e) Czy mógłbyś mi pomóc?",
+            "f) Wolałabym coś blisko Krupówek.",
+            "g) Czy mogłabyś do niej zadzwonić?",
+            "h) Chętnie, jeśli babcia ma czas.",
+            "i) To byłoby świetnie!",
+            "j) Super, dzięki!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Rada z „na twoim miejscu”, bo jest mało czasu."
+        },
+        {
+          "id": "el1-4",
+          "answer": "f) Wolałabym coś blisko Krupówek.",
+          "options": [
+            "a) Na twoim miejscu zapytałabym jeszcze dziś.",
+            "b) Moglibyśmy tam pojechać razem.",
+            "c) Byłam tam w zeszłym roku na nartach.",
+            "d) Ile osób by pojechało?",
+            "e) Czy mógłbyś mi pomóc?",
+            "f) Wolałabym coś blisko Krupówek.",
+            "g) Czy mogłabyś do niej zadzwonić?",
+            "h) Chętnie, jeśli babcia ma czas.",
+            "i) To byłoby świetnie!",
+            "j) Super, dzięki!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Odpowiedź na pytanie „gdzie chcielibyście mieszkać?” — blisko Krupówek."
+        },
+        {
+          "id": "el1-5",
+          "answer": "d) Ile osób by pojechało?",
+          "options": [
+            "a) Na twoim miejscu zapytałabym jeszcze dziś.",
+            "b) Moglibyśmy tam pojechać razem.",
+            "c) Byłam tam w zeszłym roku na nartach.",
+            "d) Ile osób by pojechało?",
+            "e) Czy mógłbyś mi pomóc?",
+            "f) Wolałabym coś blisko Krupówek.",
+            "g) Czy mogłabyś do niej zadzwonić?",
+            "h) Chętnie, jeśli babcia ma czas.",
+            "i) To byłoby świetnie!",
+            "j) Super, dzięki!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena myśli o liczbie osób w pokojach."
+        },
+        {
+          "id": "el1-6",
+          "answer": "i) To byłoby świetnie!",
+          "options": [
+            "a) Na twoim miejscu zapytałabym jeszcze dziś.",
+            "b) Moglibyśmy tam pojechać razem.",
+            "c) Byłam tam w zeszłym roku na nartach.",
+            "d) Ile osób by pojechało?",
+            "e) Czy mógłbyś mi pomóc?",
+            "f) Wolałabym coś blisko Krupówek.",
+            "g) Czy mogłabyś do niej zadzwonić?",
+            "h) Chętnie, jeśli babcia ma czas.",
+            "i) To byłoby świetnie!",
+            "j) Super, dzięki!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Reakcja na dobrą informację o pensjonacie."
+        },
+        {
+          "id": "el1-7",
+          "answer": "b) Moglibyśmy tam pojechać razem.",
+          "options": [
+            "a) Na twoim miejscu zapytałabym jeszcze dziś.",
+            "b) Moglibyśmy tam pojechać razem.",
+            "c) Byłam tam w zeszłym roku na nartach.",
+            "d) Ile osób by pojechało?",
+            "e) Czy mógłbyś mi pomóc?",
+            "f) Wolałabym coś blisko Krupówek.",
+            "g) Czy mogłabyś do niej zadzwonić?",
+            "h) Chętnie, jeśli babcia ma czas.",
+            "i) To byłoby świetnie!",
+            "j) Super, dzięki!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Odpowiedź na propozycję Kasi: moglibyśmy pojechać razem."
+        },
+        {
+          "id": "el1-8",
+          "answer": "j) Super, dzięki!",
+          "options": [
+            "a) Na twoim miejscu zapytałabym jeszcze dziś.",
+            "b) Moglibyśmy tam pojechać razem.",
+            "c) Byłam tam w zeszłym roku na nartach.",
+            "d) Ile osób by pojechało?",
+            "e) Czy mógłbyś mi pomóc?",
+            "f) Wolałabym coś blisko Krupówek.",
+            "g) Czy mogłabyś do niej zadzwonić?",
+            "h) Chętnie, jeśli babcia ma czas.",
+            "i) To byłoby świetnie!",
+            "j) Super, dzięki!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Na koniec Kasia dziękuje / cieszy się."
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 2 — e-mail",
+      "instruction": "Przeczytaj e-mail. W każdą lukę (1–10) wstaw właściwe słowo lub wyrażenie: a, b albo c.",
+      "part": 2,
+      "text": "{el2-1} Panie,\n\npiszę {el2-2} sprawie wyjazdu integracyjnego. Większość zespołu {el2-3} pojechać do Zakopanego w marcu, od piątku do niedzieli. Tomek {el2-4} sprawdzić pociągi, a Kasia zapyta babcię o dobry pensjonat.\n\nChciałabym zapytać, czy {el2-5} Pan pojechać z nami pociągiem. Jeśli nie, {el2-6} Pan przyjechać samochodem w piątek wieczorem. {el2-7} też wiedzieć, ile pieniędzy firma może dać na wyjazd.\n\nCzy mógłby Pan odpowiedzieć {el2-8} środy? Z góry dziękuję {el2-9} odpowiedź.\n\n{el2-10}\nOlena Kowalenko",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "a) Szanowny",
+          "options": [
+            "a) Szanowny",
+            "c) Szanowni",
+            "b) Szanowna"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Do pana Piotra: Szanowny Panie."
+        },
+        {
+          "id": "el2-2",
+          "answer": "b) w",
+          "options": [
+            "b) w",
+            "c) na",
+            "a) o"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "W sprawie."
+        },
+        {
+          "id": "el2-3",
+          "answer": "c) chciałaby",
+          "options": [
+            "a) chciałbym",
+            "b) chcieliby",
+            "c) chciałaby"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Większość (ona, rodzaj żeński): chciałaby."
+        },
+        {
+          "id": "el2-4",
+          "answer": "a) mógłby",
+          "options": [
+            "b) mógłbyś",
+            "a) mógłby",
+            "c) mogłaby"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Tomek (on): mógłby."
+        },
+        {
+          "id": "el2-5",
+          "answer": "b) chciałby",
+          "options": [
+            "a) chciałbyś",
+            "c) chcieliby",
+            "b) chciałby"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Pan + 3 osoba: chciałby Pan."
+        },
+        {
+          "id": "el2-6",
+          "answer": "c) mógłby",
+          "options": [
+            "a) moglibyście",
+            "c) mógłby",
+            "b) mógłbyś"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Do jednego pana: mógłby Pan."
+        },
+        {
+          "id": "el2-7",
+          "answer": "a) Chciałabym",
+          "options": [
+            "c) Chciałaby",
+            "a) Chciałabym",
+            "b) Chciałbym"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Olena o sobie: chciałabym."
+        },
+        {
+          "id": "el2-8",
+          "answer": "b) do",
+          "options": [
+            "b) do",
+            "a) od",
+            "c) za"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Termin: do środy (dopełniacz)."
+        },
+        {
+          "id": "el2-9",
+          "answer": "c) za",
+          "options": [
+            "b) na",
+            "c) za",
+            "a) o"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Dziękuję za + biernik."
+        },
+        {
+          "id": "el2-10",
+          "answer": "a) Z poważaniem",
+          "options": [
+            "c) Na razie",
+            "b) Buziaki",
+            "a) Z poważaniem"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Oficjalny e-mail: Z poważaniem."
+        }
+      ]
+    }
+  ]
+}
