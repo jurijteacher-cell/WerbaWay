@@ -4,7 +4,7 @@
 Запит у новому чаті: «Урок 2.3» (або «Урок 58»).
 Теги `grammar_point` — лише з `docs/GRAMMAR_REGISTRY.md`.
 
-**Стан на 2026-12-06:** готові 47–87 + 64a + 53a (на сайті немає сторінок 55–59 — є лише JSON вправ). Попереду: 88 (іспит) і вставні уроки на граматику, якої бракувало (§4, 🆕): 58a, 71a, 72a, 80a.
+**Стан на 2026-12-06:** готові 47–87 + 64a + 53a + 58a (на сайті немає сторінок 55–59 — є лише JSON вправ). Попереду: 88 (іспит) і вставні уроки на граматику, якої бракувало (§4, 🆕): 71a, 72a, 80a.
 
 **Рішення Юри 06.12.2026 (аудит курсу):**
 1. Сюжет і дати в усіх текстах A2 зведені до одного канону (§3); уроки `mow` (47, 48, 50, 70, 71) переписані під нього.
@@ -124,7 +124,7 @@
 | 56 | 2.1 | ✅ | 56 · Co się stało? | граматика `pl-preg-02-kolejne-badania`, блоки 1–3 (процес чи результат, пари) | `aspekt-podstawy` | `czas-przeszly`, `czas-przeszly-nieregularny` | події, пригоди |
 | 57 | 2.2 | ✅ | 57 · Robiłam czy zrobiłam? | граматика `pl-preg-02`, блоки 4, 7–8 (регулярно → вчора, *zacząć / skończyć*) | `aspekt-przeszly` | `aspekt-podstawy`, `data-pelna` | справи за тиждень |
 | 58 | 2.3 | ✅ | 58 · Jutro to zrobię | граматика `pl-preg-02`, блок 5 (плани) + нові блоки | `czas-przyszly-dk` | `aspekt-przeszly`, `czas-przyszly-bede` | плани, відрядження |
-| 58a | 2.3a | 🆕 | 58a · Jeśli zdążę… | — (`number: 58.5`); *jeśli / jeżeli* + майбутній (dk / ndk): *Jeśli zdążę, zadzwonię*; *kiedy* vs *jeśli*; заборона *jeśli + będę zrobić* | `jesli-przyszly` | `czas-przyszly-dk`, `czas-przyszly-bede`, `aspekt-podstawy` | плани на вихідні, погода, запасний план |
+| 58a | 2.3a | ✅ | 58a · Jeśli zdążę… | `pl-a2-58a-jesli-zdaze` (2026-12-06, `number: 58.5`); *jeśli / jeżeli* + майбутній (dk / ndk): *Jeśli zdążę, zadzwonię*; *kiedy* vs *jeśli*; заборона *jeśli + będę zrobić* | `jesli-przyszly` | `czas-przyszly-dk`, `czas-przyszly-bede`, `aspekt-podstawy` | плани на вихідні, погода, запасний план |
 | 59 | 2.4 | ✅ | 59 · Kiedy, zanim, po tym jak | — | `zdania-czasowe` | `przyimki-czasu`, `czas-przyszly-dk` | порядок подій, розклад |
 | 60 | 2.5 | ✅ | 60 · Wspomnienia | `pl-a2-60-wspomnienia` (2026-11-18); граматика `pl-preg-05-pierwsze-wyjscia` (місцевий: *o kim / o czym*, *po, przy*, прикметник, займенники; *pytać o* + знахідний як контраст; множина — лише рядок *-ach*) | `miejscownik-pelny` | `miejscownik-miejsce`, `aspekt-przeszly` | спогади, люди, місця |
 | 61 | 2.6 | ✅ | 61 · Powtórka: opowiadam | `pl-a2-61-powtorka-opowiadam` (2026-11-18) | — | теги M2 | щоденник Олени |
