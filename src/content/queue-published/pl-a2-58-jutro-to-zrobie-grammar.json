@@ -3,8 +3,137 @@
   "exercise_type": "fill-in-blank",
   "title": "Czas przyszły dokonany: zrobię czy będę robić?",
   "instruction": "Pięć krótkich bloków. Na lekcji robimy bloki 1–3, bloki 4 i 5 — jeśli zostanie czas albo w domu.",
-  "estimated_minutes": 18,
+  "estimated_minutes": 40,
   "blocks": [
+    {
+      "block_id": "t1",
+      "exercise_type": "matching",
+      "title": "Tekst. Plan delegacji",
+      "instruction": "Kliknij czas po lewej, a potem po prawej — co Olena zrobi.",
+      "part": 1,
+      "items": [
+        {
+          "id": "t1-1",
+          "left": "Jutro o piątej",
+          "right": "wstanie i weźmie taksówkę",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "left": "Jutro o dziewiątej",
+          "right": "spotka się z panią Zofią na dworcu",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "left": "W czwartek",
+          "right": "zapyta w hotelach o ceny",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "left": "W piątek rano",
+          "right": "pójdzie z panią Zofią na Ostrów Tumski",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "left": "W piątek po południu",
+          "right": "wróci do Krakowa",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Tekst. Co zrobi Olena?",
+      "instruction": "Wybierz formę z wiadomości Oleny.",
+      "part": 1,
+      "text": "Jutro Olena {t2-1} o piątej i {t2-2} taksówkę. Do Wrocławia {t2-3} o dziewiątej. Na dworcu {t2-4} się z panią Zofią. Wieczorem {t2-5} notatki, a o dziewiątej {t2-6} do mamy. W piątek po południu {t2-7} do Krakowa, a w weekend {t2-8}.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "wstanie",
+          "options": [
+            "wstanie",
+            "wstaje"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Jutro, jeden raz: dokonany → wstanie."
+        },
+        {
+          "id": "t2-2",
+          "answer": "weźmie",
+          "options": [
+            "weźmie",
+            "bierze"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "wziąć → weźmie."
+        },
+        {
+          "id": "t2-3",
+          "answer": "przyjedzie",
+          "options": [
+            "przyjeżdża",
+            "przyjedzie"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "przyjechać → przyjedzie."
+        },
+        {
+          "id": "t2-4",
+          "answer": "spotka",
+          "options": [
+            "będzie spotykać",
+            "spotka"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Jedno spotkanie: spotka się."
+        },
+        {
+          "id": "t2-5",
+          "answer": "będzie pisać",
+          "options": [
+            "będzie pisać",
+            "napisze"
+          ],
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "Wieczorem, proces: będzie pisać."
+        },
+        {
+          "id": "t2-6",
+          "answer": "zadzwoni",
+          "options": [
+            "zadzwoni",
+            "dzwoni"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Jeden telefon: zadzwoni."
+        },
+        {
+          "id": "t2-7",
+          "answer": "wróci",
+          "options": [
+            "wraca",
+            "wróci"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "wrócić → wróci."
+        },
+        {
+          "id": "t2-8",
+          "answer": "odpocznie",
+          "options": [
+            "odpocznie",
+            "odpoczywa"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "odpocząć → odpocznie."
+        }
+      ]
+    },
     {
       "block_id": "g1",
       "part": 1,
@@ -219,8 +348,8 @@
           "text": "Wczoraj ___ do mamy, a jutro zadzwonię do taty.",
           "answer": "zadzwoniłam",
           "options": [
-            "dzwonię",
             "zadzwonię",
+            "dzwonię",
             "zadzwoniłam"
           ],
           "grammar_point": "aspekt-przeszly",
@@ -267,9 +396,9 @@
           "text": "Kiedy oddasz mi książkę? — ___ ją w poniedziałek.",
           "answer": "Oddam",
           "options": [
-            "Oddałem",
+            "Będę oddać",
             "Oddam",
-            "Będę oddać"
+            "Oddałem"
           ],
           "grammar_point": "czas-przyszly-dk",
           "explanation": "Jedna akcja w przyszłości — oddam."
@@ -279,9 +408,9 @@
           "text": "Tomek wczoraj ___ mi, że jutro przyjedzie.",
           "answer": "powiedział",
           "options": [
-            "mówi",
+            "powie",
             "powiedział",
-            "powie"
+            "mówi"
           ],
           "grammar_point": "aspekt-przeszly",
           "explanation": "„Wczoraj” — powiedział."
@@ -358,6 +487,421 @@
           "answer": "Właśnie pakuję prezenty, nie przeszkadzaj.",
           "grammar_point": "czas-przyszly-dk",
           "explanation": "„Właśnie”, teraz — niedokonany: pakuję."
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, która to porcja.",
+      "part": 1,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Jutro ___ o szóstej.",
+          "answer": "wstanę",
+          "options": [
+            "wstałem",
+            "wstanę",
+            "wstaję"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Porcja 1: wstać → wstanę."
+        },
+        {
+          "id": "gz-2",
+          "text": "Na wycieczkę ___ ciepły sweter.",
+          "answer": "wezmę",
+          "options": [
+            "weźmę",
+            "biorę",
+            "wezmę"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Porcja 1: wziąć → wezmę (e)."
+        },
+        {
+          "id": "gz-3",
+          "text": "Kiedy ___ do Polski?",
+          "answer": "przyjedziesz",
+          "options": [
+            "przyjeżdżałeś",
+            "przyjadziesz",
+            "przyjedziesz"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Porcja 1: przyjechać → przyjedziesz."
+        },
+        {
+          "id": "gz-4",
+          "text": "Wszystko ci ___ wieczorem.",
+          "answer": "powiem",
+          "options": [
+            "powiem",
+            "mówiłem",
+            "powiedzę"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Porcja 1: powiedzieć → powiem."
+        },
+        {
+          "id": "gz-5",
+          "text": "Spokojnie, ___ ci znać.",
+          "answer": "dam",
+          "options": [
+            "daję",
+            "dam",
+            "dadzę"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Porcja 1: dać → dam."
+        },
+        {
+          "id": "gz-6",
+          "text": "W sobotę cały dzień ___ mieszkanie.",
+          "answer": "będę sprzątać",
+          "options": [
+            "sprzątałem",
+            "posprzątam się",
+            "będę sprzątać"
+          ],
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "Porcja 2: cały dzień — proces: będę + niedokonany."
+        },
+        {
+          "id": "gz-7",
+          "text": "Od lutego ___ na siłownię dwa razy w tygodniu.",
+          "answer": "będę chodzić",
+          "options": [
+            "pójdę",
+            "będę chodzić",
+            "chodziłam"
+          ],
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "Porcja 2: regularnie — będę chodzić."
+        },
+        {
+          "id": "gz-8",
+          "text": "Nie martw się, jutro ___ ten raport.",
+          "answer": "skończę",
+          "options": [
+            "skończę",
+            "będę kończyć",
+            "kończę"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Porcja 2: wynik jutro — dokonany."
+        },
+        {
+          "id": "gz-9",
+          "text": "Wieczorem ___.",
+          "answer": "zadzwonię do ciebie",
+          "options": [
+            "podzwonię tobie",
+            "zadzwonię tobie",
+            "zadzwonię do ciebie"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Pułapka: zadzwonić do kogo."
+        },
+        {
+          "id": "gz-10",
+          "text": "Właśnie ___ walizkę, nie mogę rozmawiać.",
+          "answer": "pakuję",
+          "options": [
+            "pakuję",
+            "spakuję",
+            "będę spakować"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Teraz, właśnie — czas teraźniejszy."
+        }
+      ]
+    },
+    {
+      "block_id": "el1",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 1 — rozmowa",
+      "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
+      "text": "Tomek: {el1-1}\n\nOlena: Tak, na trzy dni. {el1-2}\n\nTomek: Nie wiedziałaś wcześniej? No to szybko! {el1-3}\n\nOlena: O 6:15. Jutro wstanę o piątej.\n\nTomek: Jak dojedziesz na dworzec tak wcześnie?\n\nOlena: {el1-4}\n\nTomek: {el1-5}\n\nOlena: {el1-6} Razem zobaczymy hotele dla grupy seniorów.\n\nTomek: Super. Zadzwonisz wieczorem?\n\nOlena: Wieczorem będę pisać notatki. {el1-7}\n\nTomek: Dobrze. {el1-8} I weź ciepłą kurtkę!\n\nOlena: Wezmę, dzięki!",
+      "bank": [
+        "a) A kto cię odbierze z dworca?",
+        "b) Wezmę taksówkę, bo o piątej jest jeszcze ciemno.",
+        "c) Szczęśliwej podróży!",
+        "d) Pan Piotr powiedział mi dopiero dziś rano.",
+        "e) Spotkam się z panią Zofią z biura partnerskiego.",
+        "f) Dam ci znać, jak było.",
+        "g) Słyszałem, że jutro jedziesz do Wrocławia!",
+        "h) Wczoraj byłam w kinie z Kasią.",
+        "i) Codziennie jeżdżę do pracy rowerem.",
+        "j) O której masz pociąg?"
+      ],
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "g) Słyszałem, że jutro jedziesz do Wrocławia!",
+          "options": [
+            "a) A kto cię odbierze z dworca?",
+            "b) Wezmę taksówkę, bo o piątej jest jeszcze ciemno.",
+            "c) Szczęśliwej podróży!",
+            "d) Pan Piotr powiedział mi dopiero dziś rano.",
+            "e) Spotkam się z panią Zofią z biura partnerskiego.",
+            "f) Dam ci znać, jak było.",
+            "g) Słyszałem, że jutro jedziesz do Wrocławia!",
+            "h) Wczoraj byłam w kinie z Kasią.",
+            "i) Codziennie jeżdżę do pracy rowerem.",
+            "j) O której masz pociąg?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Tomek zaczyna rozmowę; Olena odpowiada „Tak”."
+        },
+        {
+          "id": "el1-2",
+          "answer": "d) Pan Piotr powiedział mi dopiero dziś rano.",
+          "options": [
+            "a) A kto cię odbierze z dworca?",
+            "b) Wezmę taksówkę, bo o piątej jest jeszcze ciemno.",
+            "c) Szczęśliwej podróży!",
+            "d) Pan Piotr powiedział mi dopiero dziś rano.",
+            "e) Spotkam się z panią Zofią z biura partnerskiego.",
+            "f) Dam ci znać, jak było.",
+            "g) Słyszałem, że jutro jedziesz do Wrocławia!",
+            "h) Wczoraj byłam w kinie z Kasią.",
+            "i) Codziennie jeżdżę do pracy rowerem.",
+            "j) O której masz pociąg?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena mówi, kiedy się dowiedziała."
+        },
+        {
+          "id": "el1-3",
+          "answer": "j) O której masz pociąg?",
+          "options": [
+            "a) A kto cię odbierze z dworca?",
+            "b) Wezmę taksówkę, bo o piątej jest jeszcze ciemno.",
+            "c) Szczęśliwej podróży!",
+            "d) Pan Piotr powiedział mi dopiero dziś rano.",
+            "e) Spotkam się z panią Zofią z biura partnerskiego.",
+            "f) Dam ci znać, jak było.",
+            "g) Słyszałem, że jutro jedziesz do Wrocławia!",
+            "h) Wczoraj byłam w kinie z Kasią.",
+            "i) Codziennie jeżdżę do pracy rowerem.",
+            "j) O której masz pociąg?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena podaje godzinę: 6:15."
+        },
+        {
+          "id": "el1-4",
+          "answer": "b) Wezmę taksówkę, bo o piątej jest jeszcze ciemno.",
+          "options": [
+            "a) A kto cię odbierze z dworca?",
+            "b) Wezmę taksówkę, bo o piątej jest jeszcze ciemno.",
+            "c) Szczęśliwej podróży!",
+            "d) Pan Piotr powiedział mi dopiero dziś rano.",
+            "e) Spotkam się z panią Zofią z biura partnerskiego.",
+            "f) Dam ci znać, jak było.",
+            "g) Słyszałem, że jutro jedziesz do Wrocławia!",
+            "h) Wczoraj byłam w kinie z Kasią.",
+            "i) Codziennie jeżdżę do pracy rowerem.",
+            "j) O której masz pociąg?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Odpowiedź na pytanie, jak dojedzie na dworzec."
+        },
+        {
+          "id": "el1-5",
+          "answer": "a) A kto cię odbierze z dworca?",
+          "options": [
+            "a) A kto cię odbierze z dworca?",
+            "b) Wezmę taksówkę, bo o piątej jest jeszcze ciemno.",
+            "c) Szczęśliwej podróży!",
+            "d) Pan Piotr powiedział mi dopiero dziś rano.",
+            "e) Spotkam się z panią Zofią z biura partnerskiego.",
+            "f) Dam ci znać, jak było.",
+            "g) Słyszałem, że jutro jedziesz do Wrocławia!",
+            "h) Wczoraj byłam w kinie z Kasią.",
+            "i) Codziennie jeżdżę do pracy rowerem.",
+            "j) O której masz pociąg?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Pytanie o spotkanie we Wrocławiu."
+        },
+        {
+          "id": "el1-6",
+          "answer": "e) Spotkam się z panią Zofią z biura partnerskiego.",
+          "options": [
+            "a) A kto cię odbierze z dworca?",
+            "b) Wezmę taksówkę, bo o piątej jest jeszcze ciemno.",
+            "c) Szczęśliwej podróży!",
+            "d) Pan Piotr powiedział mi dopiero dziś rano.",
+            "e) Spotkam się z panią Zofią z biura partnerskiego.",
+            "f) Dam ci znać, jak było.",
+            "g) Słyszałem, że jutro jedziesz do Wrocławia!",
+            "h) Wczoraj byłam w kinie z Kasią.",
+            "i) Codziennie jeżdżę do pracy rowerem.",
+            "j) O której masz pociąg?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Odpowiedź: pani Zofia."
+        },
+        {
+          "id": "el1-7",
+          "answer": "f) Dam ci znać, jak było.",
+          "options": [
+            "a) A kto cię odbierze z dworca?",
+            "b) Wezmę taksówkę, bo o piątej jest jeszcze ciemno.",
+            "c) Szczęśliwej podróży!",
+            "d) Pan Piotr powiedział mi dopiero dziś rano.",
+            "e) Spotkam się z panią Zofią z biura partnerskiego.",
+            "f) Dam ci znać, jak było.",
+            "g) Słyszałem, że jutro jedziesz do Wrocławia!",
+            "h) Wczoraj byłam w kinie z Kasią.",
+            "i) Codziennie jeżdżę do pracy rowerem.",
+            "j) O której masz pociąg?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Obietnica na później."
+        },
+        {
+          "id": "el1-8",
+          "answer": "c) Szczęśliwej podróży!",
+          "options": [
+            "a) A kto cię odbierze z dworca?",
+            "b) Wezmę taksówkę, bo o piątej jest jeszcze ciemno.",
+            "c) Szczęśliwej podróży!",
+            "d) Pan Piotr powiedział mi dopiero dziś rano.",
+            "e) Spotkam się z panią Zofią z biura partnerskiego.",
+            "f) Dam ci znać, jak było.",
+            "g) Słyszałem, że jutro jedziesz do Wrocławia!",
+            "h) Wczoraj byłam w kinie z Kasią.",
+            "i) Codziennie jeżdżę do pracy rowerem.",
+            "j) O której masz pociąg?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Życzenia przed podróżą."
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 2 — e-mail",
+      "instruction": "Przeczytaj e-mail. W każdą lukę (1–10) wstaw właściwe słowo lub wyrażenie: a, b albo c.",
+      "part": 2,
+      "text": "{el2-1} Pani Zofio,\n\ndziękuję za szybką odpowiedź. {el2-2} do Wrocławia jutro o 9:05 pociągiem z Krakowa. {el2-3} czekać przy wyjściu z peronu 3.\n\nPo spotkaniu w pierwszym hotelu chętnie {el2-4} z Panią obiad. W czwartek {el2-5} w drugim hotelu o ceny dla grupy. Czy Pani {el2-6} ze mną w piątek rano na Ostrów Tumski? Wieczorem {el2-7} program wycieczki, więc mogę mieć pytania.\n\nWrócę do Krakowa {el2-8} piątek po południu. {el2-9} Pani znać z pociągu, gdzie dokładnie jestem.\n\n{el2-10} poważaniem\nOlena Kowalenko",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "a) Szanowna",
+          "options": [
+            "a) Szanowna",
+            "c) Szanowni",
+            "b) Szanowny"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Formalnie, do pani: Szanowna Pani."
+        },
+        {
+          "id": "el2-2",
+          "answer": "b) Przyjadę",
+          "options": [
+            "a) Przyjechałam",
+            "c) Przyjeżdżałam",
+            "b) Przyjadę"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "przyjechać → przyjadę."
+        },
+        {
+          "id": "el2-3",
+          "answer": "c) Będę",
+          "options": [
+            "b) Jestem",
+            "a) Byłam",
+            "c) Będę"
+          ],
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "Jutro, proces: będę czekać."
+        },
+        {
+          "id": "el2-4",
+          "answer": "a) zjem",
+          "options": [
+            "b) jem",
+            "a) zjem",
+            "c) zjadłam"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Jutro, jeden obiad: zjem."
+        },
+        {
+          "id": "el2-5",
+          "answer": "b) zapytam",
+          "options": [
+            "c) zapytałam",
+            "b) zapytam",
+            "a) pytam"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "W czwartek — przyszłość, dokonany."
+        },
+        {
+          "id": "el2-6",
+          "answer": "a) pójdzie",
+          "options": [
+            "a) pójdzie",
+            "b) idzie",
+            "c) szła"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "W piątek rano — przyszłość: pójdzie."
+        },
+        {
+          "id": "el2-7",
+          "answer": "c) będę pisać",
+          "options": [
+            "c) będę pisać",
+            "a) pisałam",
+            "b) napisałam"
+          ],
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "Wieczorem — proces: będę pisać."
+        },
+        {
+          "id": "el2-8",
+          "answer": "a) w",
+          "options": [
+            "b) we",
+            "a) w",
+            "c) na"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "W piątek."
+        },
+        {
+          "id": "el2-9",
+          "answer": "b) Dam",
+          "options": [
+            "a) Daję",
+            "c) Dałam",
+            "b) Dam"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "dać → dam: obietnica."
+        },
+        {
+          "id": "el2-10",
+          "answer": "a) Z",
+          "options": [
+            "a) Z",
+            "c) Do",
+            "b) Ze"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Z poważaniem."
         }
       ]
     }

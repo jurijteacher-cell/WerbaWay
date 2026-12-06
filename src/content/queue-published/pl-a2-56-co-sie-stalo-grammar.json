@@ -3,8 +3,137 @@
   "exercise_type": "fill-in-blank",
   "title": "Aspekt: proces czy wynik? Pary i formy czasu przeszłego",
   "instruction": "Pięć krótkich bloków. Na lekcji robimy bloki 1–3, bloki 4 i 5 — jeśli zostanie czas albo w domu.",
-  "estimated_minutes": 18,
+  "estimated_minutes": 40,
   "blocks": [
+    {
+      "block_id": "t1",
+      "exercise_type": "matching",
+      "title": "Tekst. Kto co zrobił?",
+      "instruction": "Kliknij osobę po lewej, a potem po prawej — co robiła albo zrobiła.",
+      "part": 1,
+      "items": [
+        {
+          "id": "t1-1",
+          "left": "Pan Zieliński — wczoraj wieczorem",
+          "right": "pakował walizkę",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "left": "Olena — najpierw",
+          "right": "sprawdziła rezerwację w systemie",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "left": "Pani Zielińska",
+          "right": "znalazła paszport i przywiozła go taksówką",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "left": "Magda",
+          "right": "była na szkoleniu",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "left": "Olena — kiedy czekali",
+          "right": "robiła herbatę i drukowała kartę pokładową",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Tekst. Proces czy wynik?",
+      "instruction": "Wybierz formę z wiadomości Oleny.",
+      "part": 1,
+      "text": "Wczoraj pan Zieliński {t2-1} walizkę przez cały wieczór, ale paszport został na biurku. Rano Olena {t2-2} rezerwację — wszystko było w porządku. Potem pan Zieliński {t2-3} do żony. Żona pojechała do domu i od razu {t2-4} paszport. W biurze pan Zieliński pół godziny {t2-5} od okna do drzwi. Kiedy Olena {t2-6} kartę pokładową, nagle {t2-7} się drzwi. Pan Zieliński {t2-8} na samolot!",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "pakował",
+          "options": [
+            "pakował",
+            "spakował"
+          ],
+          "grammar_point": "aspekt-podstawy",
+          "explanation": "Przez cały wieczór — proces, niedokonany."
+        },
+        {
+          "id": "t2-2",
+          "answer": "sprawdziła",
+          "options": [
+            "sprawdziła",
+            "sprawdzała"
+          ],
+          "grammar_point": "aspekt-podstawy",
+          "explanation": "Najpierw… — jedna czynność z wynikiem: dokonany."
+        },
+        {
+          "id": "t2-3",
+          "answer": "zadzwonił",
+          "options": [
+            "dzwonił",
+            "zadzwonił"
+          ],
+          "grammar_point": "aspekt-podstawy",
+          "explanation": "Jeden telefon, potem następna czynność: dokonany."
+        },
+        {
+          "id": "t2-4",
+          "answer": "znalazła",
+          "options": [
+            "szukała",
+            "znalazła"
+          ],
+          "grammar_point": "aspekt-podstawy",
+          "explanation": "Od razu… — wynik: paszport jest."
+        },
+        {
+          "id": "t2-5",
+          "answer": "chodził",
+          "options": [
+            "chodził",
+            "poszedł"
+          ],
+          "grammar_point": "aspekt-podstawy",
+          "explanation": "Pół godziny — proces, niedokonany."
+        },
+        {
+          "id": "t2-6",
+          "answer": "drukowała",
+          "options": [
+            "drukowała",
+            "wydrukowała"
+          ],
+          "grammar_point": "aspekt-podstawy",
+          "explanation": "Kiedy… — czynność w tle: niedokonany."
+        },
+        {
+          "id": "t2-7",
+          "answer": "otworzyły",
+          "options": [
+            "otwierały",
+            "otworzyły"
+          ],
+          "grammar_point": "aspekt-podstawy",
+          "explanation": "Nagle — jedna czynność: dokonany."
+        },
+        {
+          "id": "t2-8",
+          "answer": "zdążył",
+          "options": [
+            "zdążył",
+            "zdążał"
+          ],
+          "grammar_point": "aspekt-podstawy",
+          "explanation": "Zdążył — wynik: był na lotnisku na czas."
+        }
+      ]
+    },
     {
       "block_id": "g1",
       "part": 1,
@@ -273,8 +402,8 @@
           "answer": "przyszła",
           "options": [
             "przyszła",
-            "przyszłam",
-            "przyszedła"
+            "przyszedła",
+            "przyszłam"
           ],
           "grammar_point": "czas-przeszly-nieregularny",
           "explanation": "Ona: przyszła, tak jak poszła."
@@ -297,8 +426,8 @@
           "answer": "poszli",
           "options": [
             "poszli",
-            "poszedli",
-            "poszły"
+            "poszły",
+            "poszedli"
           ],
           "grammar_point": "czas-przeszly-nieregularny",
           "explanation": "Oni: poszli. Klienci to mężczyźni albo grupa mieszana."
@@ -376,6 +505,421 @@
           "answer": "Przeczytałam cały list od babci.",
           "grammar_point": "aspekt-podstawy",
           "explanation": "Cały list, do końca — przeczytać. Poczytać = czytać przez chwilę."
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, która to porcja.",
+      "part": 1,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Przez cały dzień ___ maile od klientów.",
+          "answer": "pisałam",
+          "options": [
+            "napisałam",
+            "podpisałam",
+            "pisałam"
+          ],
+          "grammar_point": "aspekt-podstawy",
+          "explanation": "Porcja 1: przez cały dzień — proces."
+        },
+        {
+          "id": "gz-2",
+          "text": "Wreszcie ___ raport i wysłałam go szefowi.",
+          "answer": "skończyłam",
+          "options": [
+            "kończyłam",
+            "skończę",
+            "skończyłam"
+          ],
+          "grammar_point": "aspekt-podstawy",
+          "explanation": "Porcja 1: wreszcie — wynik."
+        },
+        {
+          "id": "gz-3",
+          "text": "Kiedy jadłam obiad, nagle ___ telefon.",
+          "answer": "zadzwonił",
+          "options": [
+            "dzwonił",
+            "zadzwonił",
+            "podzwonił"
+          ],
+          "grammar_point": "aspekt-podstawy",
+          "explanation": "Porcja 1 i 2: nagle — dokonany; zadzwonić, nie „podzwonić”."
+        },
+        {
+          "id": "gz-4",
+          "text": "Wczoraj ___ cały list od babci.",
+          "answer": "przeczytałem",
+          "options": [
+            "czytam",
+            "przeczytałem",
+            "poczytałem"
+          ],
+          "grammar_point": "aspekt-podstawy",
+          "explanation": "Porcja 2: cały list = przeczytać; poczytać = trochę."
+        },
+        {
+          "id": "gz-5",
+          "text": "Pan Piotr nie ___ przyjść na naradę.",
+          "answer": "mógł",
+          "options": [
+            "mogł",
+            "możył",
+            "mógł"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Porcja 2: móc → mógł (ó)."
+        },
+        {
+          "id": "gz-6",
+          "text": "Kasia ___ do kina sama.",
+          "answer": "poszła",
+          "options": [
+            "poszła",
+            "poszedła",
+            "szła"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Porcja 2: iść → poszła."
+        },
+        {
+          "id": "gz-7",
+          "text": "Goście ___ cały tort.",
+          "answer": "zjedli",
+          "options": [
+            "zjadli",
+            "jedli",
+            "zjedli"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Porcja 2: oni zjedli (e), ale on zjadł (a)."
+        },
+        {
+          "id": "gz-8",
+          "text": "Codziennie ___ rezerwacje w systemie.",
+          "answer": "sprawdzam",
+          "options": [
+            "sprawdzam",
+            "sprawdziłam",
+            "sprawdzę"
+          ],
+          "grammar_point": "aspekt-podstawy",
+          "explanation": "Porcja 1: codziennie — niedokonany."
+        },
+        {
+          "id": "gz-9",
+          "text": "Klienci ___ do biura o dziesiątej.",
+          "answer": "przyszli",
+          "options": [
+            "przyszedli",
+            "przyszli",
+            "przyszły"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Porcja 2: oni przyszli."
+        },
+        {
+          "id": "gz-10",
+          "text": "Długo ___ na autobus, a potem pojechałam taksówką.",
+          "answer": "czekałam",
+          "options": [
+            "poczekam",
+            "czekałam",
+            "zaczekam"
+          ],
+          "grammar_point": "aspekt-podstawy",
+          "explanation": "Porcja 1: długo — proces."
+        }
+      ]
+    },
+    {
+      "block_id": "el1",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 1 — rozmowa",
+      "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
+      "text": "Magda: Cześć, Olena! Jak było wczoraj beze mnie? {el1-1}\n\nOlena: Oj, była! Pan Zieliński przyszedł rano bez paszportu.\n\nMagda: {el1-2}\n\nOlena: No właśnie. Najpierw sprawdziłam rezerwację. {el1-3}\n\nMagda: A paszport?\n\nOlena: {el1-4}\n\nMagda: {el1-5}\n\nOlena: Pół godziny. Robiłam mu herbatę, a on chodził od okna do drzwi.\n\nMagda: {el1-6}\n\nOlena: Tak! Wieczorem napisał SMS-a z Rzymu.\n\nMagda: {el1-7}\n\nOlena: Nie ma za co. A jak szkolenie? {el1-8}\n\nMagda: Tak, opowiem ci wszystko przy kawie.",
+      "bank": [
+        "a) Ile czekaliście?",
+        "b) Wszystko było w porządku.",
+        "c) Całe szczęście! Dziękuję, że mu pomogłaś.",
+        "d) Nie, jeszcze nie spakowałam walizki.",
+        "e) Codziennie dzwonię do mamy.",
+        "f) Dużo się nauczyłaś?",
+        "g) Co ty mówisz? Przecież miał samolot o 13:40!",
+        "h) I zdążył na samolot?",
+        "i) Zadzwonił do żony i ona przywiozła go taksówką.",
+        "j) Słyszałam, że była jakaś przygoda."
+      ],
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "j) Słyszałam, że była jakaś przygoda.",
+          "options": [
+            "a) Ile czekaliście?",
+            "b) Wszystko było w porządku.",
+            "c) Całe szczęście! Dziękuję, że mu pomogłaś.",
+            "d) Nie, jeszcze nie spakowałam walizki.",
+            "e) Codziennie dzwonię do mamy.",
+            "f) Dużo się nauczyłaś?",
+            "g) Co ty mówisz? Przecież miał samolot o 13:40!",
+            "h) I zdążył na samolot?",
+            "i) Zadzwonił do żony i ona przywiozła go taksówką.",
+            "j) Słyszałam, że była jakaś przygoda."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Magda pyta, co się stało — słyszała o przygodzie."
+        },
+        {
+          "id": "el1-2",
+          "answer": "g) Co ty mówisz? Przecież miał samolot o 13:40!",
+          "options": [
+            "a) Ile czekaliście?",
+            "b) Wszystko było w porządku.",
+            "c) Całe szczęście! Dziękuję, że mu pomogłaś.",
+            "d) Nie, jeszcze nie spakowałam walizki.",
+            "e) Codziennie dzwonię do mamy.",
+            "f) Dużo się nauczyłaś?",
+            "g) Co ty mówisz? Przecież miał samolot o 13:40!",
+            "h) I zdążył na samolot?",
+            "i) Zadzwonił do żony i ona przywiozła go taksówką.",
+            "j) Słyszałam, że była jakaś przygoda."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Reakcja: lot był ten sam dzień."
+        },
+        {
+          "id": "el1-3",
+          "answer": "b) Wszystko było w porządku.",
+          "options": [
+            "a) Ile czekaliście?",
+            "b) Wszystko było w porządku.",
+            "c) Całe szczęście! Dziękuję, że mu pomogłaś.",
+            "d) Nie, jeszcze nie spakowałam walizki.",
+            "e) Codziennie dzwonię do mamy.",
+            "f) Dużo się nauczyłaś?",
+            "g) Co ty mówisz? Przecież miał samolot o 13:40!",
+            "h) I zdążył na samolot?",
+            "i) Zadzwonił do żony i ona przywiozła go taksówką.",
+            "j) Słyszałam, że była jakaś przygoda."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Wynik sprawdzania: rezerwacja OK."
+        },
+        {
+          "id": "el1-4",
+          "answer": "i) Zadzwonił do żony i ona przywiozła go taksówką.",
+          "options": [
+            "a) Ile czekaliście?",
+            "b) Wszystko było w porządku.",
+            "c) Całe szczęście! Dziękuję, że mu pomogłaś.",
+            "d) Nie, jeszcze nie spakowałam walizki.",
+            "e) Codziennie dzwonię do mamy.",
+            "f) Dużo się nauczyłaś?",
+            "g) Co ty mówisz? Przecież miał samolot o 13:40!",
+            "h) I zdążył na samolot?",
+            "i) Zadzwonił do żony i ona przywiozła go taksówką.",
+            "j) Słyszałam, że była jakaś przygoda."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Odpowiedź na pytanie o paszport."
+        },
+        {
+          "id": "el1-5",
+          "answer": "a) Ile czekaliście?",
+          "options": [
+            "a) Ile czekaliście?",
+            "b) Wszystko było w porządku.",
+            "c) Całe szczęście! Dziękuję, że mu pomogłaś.",
+            "d) Nie, jeszcze nie spakowałam walizki.",
+            "e) Codziennie dzwonię do mamy.",
+            "f) Dużo się nauczyłaś?",
+            "g) Co ty mówisz? Przecież miał samolot o 13:40!",
+            "h) I zdążył na samolot?",
+            "i) Zadzwonił do żony i ona przywiozła go taksówką.",
+            "j) Słyszałam, że była jakaś przygoda."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena odpowiada „pół godziny” — pytanie: ile?"
+        },
+        {
+          "id": "el1-6",
+          "answer": "h) I zdążył na samolot?",
+          "options": [
+            "a) Ile czekaliście?",
+            "b) Wszystko było w porządku.",
+            "c) Całe szczęście! Dziękuję, że mu pomogłaś.",
+            "d) Nie, jeszcze nie spakowałam walizki.",
+            "e) Codziennie dzwonię do mamy.",
+            "f) Dużo się nauczyłaś?",
+            "g) Co ty mówisz? Przecież miał samolot o 13:40!",
+            "h) I zdążył na samolot?",
+            "i) Zadzwonił do żony i ona przywiozła go taksówką.",
+            "j) Słyszałam, że była jakaś przygoda."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena odpowiada „Tak!” i mówi o Rzymie."
+        },
+        {
+          "id": "el1-7",
+          "answer": "c) Całe szczęście! Dziękuję, że mu pomogłaś.",
+          "options": [
+            "a) Ile czekaliście?",
+            "b) Wszystko było w porządku.",
+            "c) Całe szczęście! Dziękuję, że mu pomogłaś.",
+            "d) Nie, jeszcze nie spakowałam walizki.",
+            "e) Codziennie dzwonię do mamy.",
+            "f) Dużo się nauczyłaś?",
+            "g) Co ty mówisz? Przecież miał samolot o 13:40!",
+            "h) I zdążył na samolot?",
+            "i) Zadzwonił do żony i ona przywiozła go taksówką.",
+            "j) Słyszałam, że była jakaś przygoda."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Reakcja na dobry koniec + podziękowanie."
+        },
+        {
+          "id": "el1-8",
+          "answer": "f) Dużo się nauczyłaś?",
+          "options": [
+            "a) Ile czekaliście?",
+            "b) Wszystko było w porządku.",
+            "c) Całe szczęście! Dziękuję, że mu pomogłaś.",
+            "d) Nie, jeszcze nie spakowałam walizki.",
+            "e) Codziennie dzwonię do mamy.",
+            "f) Dużo się nauczyłaś?",
+            "g) Co ty mówisz? Przecież miał samolot o 13:40!",
+            "h) I zdążył na samolot?",
+            "i) Zadzwonił do żony i ona przywiozła go taksówką.",
+            "j) Słyszałam, że była jakaś przygoda."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Pytanie o szkolenie — Magda odpowiada „Tak”."
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 2 — e-mail",
+      "instruction": "Przeczytaj e-mail. W każdą lukę (1–10) wstaw właściwe słowo lub wyrażenie: a, b albo c.",
+      "part": 2,
+      "text": "{el2-1} Panie Piotrze,\n\npiszę {el2-2} sprawie pana Zielińskiego. Wczoraj rano klient {el2-3} do biura bez paszportu, a o 13:40 miał samolot do Rzymu. Najpierw {el2-4} jego rezerwację w systemie — wszystko było w porządku. Potem pan Zieliński {el2-5} do żony i żona przywiozła paszport. Czekaliśmy {el2-6} pół godziny. W tym czasie {el2-7} kartę pokładową. Na szczęście klient {el2-8} na samolot i wieczorem napisał do nas z Rzymu.\n\nMyślę, że warto {el2-9} przypominać klientom o dokumentach dzień przed wylotem.\n\n{el2-10} pozdrowieniami\nOlena Kowalenko",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "b) Szanowny",
+          "options": [
+            "a) Szanowna",
+            "c) Szanowni",
+            "b) Szanowny"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Do pana Piotra: Szanowny Panie."
+        },
+        {
+          "id": "el2-2",
+          "answer": "a) w",
+          "options": [
+            "c) na",
+            "b) o",
+            "a) w"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Piszę w sprawie + D."
+        },
+        {
+          "id": "el2-3",
+          "answer": "c) przyszedł",
+          "options": [
+            "a) przychodził",
+            "c) przyszedł",
+            "b) przyjdzie"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Jeden raz, wczoraj: przyszedł."
+        },
+        {
+          "id": "el2-4",
+          "answer": "b) sprawdziłam",
+          "options": [
+            "b) sprawdziłam",
+            "a) sprawdzałam",
+            "c) sprawdzę"
+          ],
+          "grammar_point": "aspekt-podstawy",
+          "explanation": "Najpierw — wynik: dokonany."
+        },
+        {
+          "id": "el2-5",
+          "answer": "c) zadzwonił",
+          "options": [
+            "b) podzwonił",
+            "c) zadzwonił",
+            "a) dzwonił"
+          ],
+          "grammar_point": "aspekt-podstawy",
+          "explanation": "Jeden telefon: zadzwonić (nie „podzwonić”)."
+        },
+        {
+          "id": "el2-6",
+          "answer": "b) przez",
+          "options": [
+            "c) od",
+            "a) za",
+            "b) przez"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Jak długo? — przez pół godziny."
+        },
+        {
+          "id": "el2-7",
+          "answer": "a) wydrukowałam",
+          "options": [
+            "a) wydrukowałam",
+            "b) wydrukuję",
+            "c) drukuję"
+          ],
+          "grammar_point": "aspekt-podstawy",
+          "explanation": "Czas przeszły, gotowa karta: wydrukowałam."
+        },
+        {
+          "id": "el2-8",
+          "answer": "a) zdążył",
+          "options": [
+            "c) zdąży",
+            "a) zdążył",
+            "b) zdążał"
+          ],
+          "grammar_point": "aspekt-podstawy",
+          "explanation": "Wynik: był na czas."
+        },
+        {
+          "id": "el2-9",
+          "answer": "c) zawsze",
+          "options": [
+            "a) nikt",
+            "c) zawsze",
+            "b) nigdy"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Propozycja na przyszłość: zawsze przypominać."
+        },
+        {
+          "id": "el2-10",
+          "answer": "b) Z",
+          "options": [
+            "a) Ze",
+            "c) Za",
+            "b) Z"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Z pozdrowieniami."
         }
       ]
     }

@@ -3,8 +3,134 @@
   "exercise_type": "fill-in-blank",
   "title": "Kiedy, zanim, po tym, jak, podczas — kolejność zdarzeń",
   "instruction": "Pięć krótkich bloków. Na lekcji robimy bloki 1–3, bloki 4 i 5 — jeśli zostanie czas albo w domu.",
-  "estimated_minutes": 18,
+  "estimated_minutes": 40,
   "blocks": [
+    {
+      "block_id": "t1",
+      "exercise_type": "matching",
+      "title": "Tekst. Co i kiedy?",
+      "instruction": "Kliknij początek po lewej, a potem jego koniec po prawej — jak w programie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "t1-1",
+          "left": "Zanim wsiądziemy do autobusu,",
+          "right": "sprawdzę listę i dam każdemu bilet.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "left": "Podczas podróży",
+          "right": "będzie krótka przerwa na kawę.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "left": "Po przyjeździe",
+          "right": "najpierw pojedziemy do hotelu.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "left": "Gdy zrobi się ciemno,",
+          "right": "zobaczymy latarnika.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "left": "Po tym, jak zobaczymy Panoramę,",
+          "right": "będzie czas wolny.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Tekst. Kiedy, zanim, po…",
+      "instruction": "Wybierz słowo z programu wycieczki.",
+      "part": 1,
+      "text": "Zbiórka jest o 7:30. {t2-1} wsiądziemy do autobusu, Olena sprawdzi listę. {t2-2} podróży będzie przerwa na kawę. {t2-3} przyjeździe najpierw pojedziemy do hotelu, {t2-4} zjemy obiad na Rynku. Wieczorem, {t2-5} zrobi się ciemno, zobaczymy latarnika. W czwartek {t2-6} śniadaniu pójdziemy do Panoramy Racławickiej. Do Krakowa wrócimy {t2-7} dziewiętnastej.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "Zanim",
+          "options": [
+            "Zanim",
+            "Podczas",
+            "Po tym, jak"
+          ],
+          "grammar_point": "zdania-czasowe",
+          "explanation": "Najpierw lista, potem autobus: zanim."
+        },
+        {
+          "id": "t2-2",
+          "answer": "Podczas",
+          "options": [
+            "Podczas",
+            "Zanim",
+            "Kiedy"
+          ],
+          "grammar_point": "zdania-czasowe",
+          "explanation": "Podczas + rzeczownik (D.): podczas podróży."
+        },
+        {
+          "id": "t2-3",
+          "answer": "Po",
+          "options": [
+            "Po tym, jak",
+            "Po",
+            "Przed"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Po + rzeczownik (Ms.): po przyjeździe."
+        },
+        {
+          "id": "t2-4",
+          "answer": "a potem",
+          "options": [
+            "a zanim",
+            "a potem",
+            "a podczas"
+          ],
+          "grammar_point": "zdania-czasowe",
+          "explanation": "Najpierw…, a potem…"
+        },
+        {
+          "id": "t2-5",
+          "answer": "gdy",
+          "options": [
+            "gdy",
+            "podczas",
+            "zanim"
+          ],
+          "grammar_point": "zdania-czasowe",
+          "explanation": "Gdy = kiedy."
+        },
+        {
+          "id": "t2-6",
+          "answer": "po",
+          "options": [
+            "przed",
+            "podczas",
+            "po"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Po śniadaniu (Ms.)."
+        },
+        {
+          "id": "t2-7",
+          "answer": "około",
+          "options": [
+            "podczas",
+            "zanim",
+            "około"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Około dziewiętnastej — mniej więcej."
+        }
+      ]
+    },
     {
       "block_id": "g1",
       "part": 1,
@@ -301,6 +427,421 @@
           ],
           "grammar_point": "zdania-czasowe",
           "explanation": "W pytaniu — kiedy, nie gdy."
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, która to porcja.",
+      "part": 1,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "___ wyjdę z domu, wyłączę światło.",
+          "answer": "Zanim",
+          "options": [
+            "Podczas",
+            "Zanim",
+            "Po"
+          ],
+          "grammar_point": "zdania-czasowe",
+          "explanation": "Porcja 1: zanim + przyszły dokonany."
+        },
+        {
+          "id": "gz-2",
+          "text": "Kiedy ___ pracę, zadzwonię do ciebie.",
+          "answer": "skończę",
+          "options": [
+            "skończę",
+            "kończę",
+            "skończyłem"
+          ],
+          "grammar_point": "zdania-czasowe",
+          "explanation": "Porcja 1: kiedy + przyszłość: skończę."
+        },
+        {
+          "id": "gz-3",
+          "text": "Po tym, jak ___ obiad, poszliśmy na spacer.",
+          "answer": "zjedliśmy",
+          "options": [
+            "jemy",
+            "zjedliśmy",
+            "zjemy"
+          ],
+          "grammar_point": "zdania-czasowe",
+          "explanation": "Porcja 1: przeszłość."
+        },
+        {
+          "id": "gz-4",
+          "text": "Gdy byłam mała, często ___ u babci.",
+          "answer": "spałam",
+          "options": [
+            "będę spać",
+            "śpię",
+            "spałam"
+          ],
+          "grammar_point": "zdania-czasowe",
+          "explanation": "Porcja 1: przeszłość."
+        },
+        {
+          "id": "gz-5",
+          "text": "Kiedy jest zimno, zawsze ___ szalik.",
+          "answer": "noszę",
+          "options": [
+            "założyłem",
+            "założę",
+            "noszę"
+          ],
+          "grammar_point": "zdania-czasowe",
+          "explanation": "Porcja 1: zawsze — teraźniejszy."
+        },
+        {
+          "id": "gz-6",
+          "text": "Podczas ___ padał deszcz.",
+          "answer": "wycieczki",
+          "options": [
+            "wycieczka",
+            "wycieczki",
+            "wycieczce"
+          ],
+          "grammar_point": "zdania-czasowe",
+          "explanation": "Porcja 2: podczas + D."
+        },
+        {
+          "id": "gz-7",
+          "text": "Przed ___ zawsze piję kawę.",
+          "answer": "pracą",
+          "options": [
+            "pracą",
+            "pracę",
+            "pracy"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Porcja 2: przed + N."
+        },
+        {
+          "id": "gz-8",
+          "text": "Po ___ pójdziemy na lody.",
+          "answer": "koncercie",
+          "options": [
+            "koncert",
+            "koncercie",
+            "koncertu"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Porcja 2: po + Ms."
+        },
+        {
+          "id": "gz-9",
+          "text": "___ lotu oglądałam film.",
+          "answer": "Podczas",
+          "options": [
+            "Pod czas",
+            "Kiedy",
+            "Podczas"
+          ],
+          "grammar_point": "zdania-czasowe",
+          "explanation": "Porcja 2: podczas — jedno słowo."
+        },
+        {
+          "id": "gz-10",
+          "text": "___, jak wróciłam, ugotowałam obiad.",
+          "answer": "Po tym",
+          "options": [
+            "Po tym",
+            "Po tego",
+            "Podczas"
+          ],
+          "grammar_point": "zdania-czasowe",
+          "explanation": "Porcja 1: po tym, jak."
+        }
+      ]
+    },
+    {
+      "block_id": "el1",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 1 — rozmowa",
+      "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
+      "text": "Pan Henryk: Dzień dobry, pani Oleno! Mam kilka pytań o wycieczkę. {el1-1}\n\nOlena: O 7:30 przed Teatrem Słowackiego.\n\nPan Henryk: {el1-2} Mieszkam w Nowej Hucie.\n\nOlena: Trochę wcześnie, ale podróż jest długa.\n\nPan Henryk: {el1-3}\n\nOlena: W autobusie. Każdy dostanie kanapkę i wodę.\n\nPan Henryk: {el1-4}\n\nOlena: Około czterech godzin. {el1-5}\n\nPan Henryk: To dobrze. A co będzie po przyjeździe?\n\nOlena: {el1-6}\n\nPan Henryk: A w czwartek? Kiedy będziemy w Krakowie?\n\nOlena: {el1-7}\n\nPan Henryk: Dziękuję, pani Oleno.\n\nOlena: Proszę bardzo. {el1-8}",
+      "bank": [
+        "a) Wrócimy około dziewiętnastej.",
+        "b) Ile trwa podróż?",
+        "c) Czy to nie za wcześnie?",
+        "d) Wczoraj zwiedziłem Gdańsk.",
+        "e) Codziennie gram w szachy.",
+        "f) A kiedy zjemy śniadanie?",
+        "g) Podczas podróży będzie przerwa na kawę.",
+        "h) Najpierw pojedziemy do hotelu, a potem na obiad.",
+        "i) O której jest zbiórka?",
+        "j) W razie czego proszę do mnie dzwonić."
+      ],
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "i) O której jest zbiórka?",
+          "options": [
+            "a) Wrócimy około dziewiętnastej.",
+            "b) Ile trwa podróż?",
+            "c) Czy to nie za wcześnie?",
+            "d) Wczoraj zwiedziłem Gdańsk.",
+            "e) Codziennie gram w szachy.",
+            "f) A kiedy zjemy śniadanie?",
+            "g) Podczas podróży będzie przerwa na kawę.",
+            "h) Najpierw pojedziemy do hotelu, a potem na obiad.",
+            "i) O której jest zbiórka?",
+            "j) W razie czego proszę do mnie dzwonić."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Pan pyta o godzinę zbiórki."
+        },
+        {
+          "id": "el1-2",
+          "answer": "c) Czy to nie za wcześnie?",
+          "options": [
+            "a) Wrócimy około dziewiętnastej.",
+            "b) Ile trwa podróż?",
+            "c) Czy to nie za wcześnie?",
+            "d) Wczoraj zwiedziłem Gdańsk.",
+            "e) Codziennie gram w szachy.",
+            "f) A kiedy zjemy śniadanie?",
+            "g) Podczas podróży będzie przerwa na kawę.",
+            "h) Najpierw pojedziemy do hotelu, a potem na obiad.",
+            "i) O której jest zbiórka?",
+            "j) W razie czego proszę do mnie dzwonić."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Reakcja na 7:30 + mieszka daleko."
+        },
+        {
+          "id": "el1-3",
+          "answer": "f) A kiedy zjemy śniadanie?",
+          "options": [
+            "a) Wrócimy około dziewiętnastej.",
+            "b) Ile trwa podróż?",
+            "c) Czy to nie za wcześnie?",
+            "d) Wczoraj zwiedziłem Gdańsk.",
+            "e) Codziennie gram w szachy.",
+            "f) A kiedy zjemy śniadanie?",
+            "g) Podczas podróży będzie przerwa na kawę.",
+            "h) Najpierw pojedziemy do hotelu, a potem na obiad.",
+            "i) O której jest zbiórka?",
+            "j) W razie czego proszę do mnie dzwonić."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena odpowiada o kanapkach — pytanie o śniadanie."
+        },
+        {
+          "id": "el1-4",
+          "answer": "b) Ile trwa podróż?",
+          "options": [
+            "a) Wrócimy około dziewiętnastej.",
+            "b) Ile trwa podróż?",
+            "c) Czy to nie za wcześnie?",
+            "d) Wczoraj zwiedziłem Gdańsk.",
+            "e) Codziennie gram w szachy.",
+            "f) A kiedy zjemy śniadanie?",
+            "g) Podczas podróży będzie przerwa na kawę.",
+            "h) Najpierw pojedziemy do hotelu, a potem na obiad.",
+            "i) O której jest zbiórka?",
+            "j) W razie czego proszę do mnie dzwonić."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Odpowiedź: około czterech godzin."
+        },
+        {
+          "id": "el1-5",
+          "answer": "g) Podczas podróży będzie przerwa na kawę.",
+          "options": [
+            "a) Wrócimy około dziewiętnastej.",
+            "b) Ile trwa podróż?",
+            "c) Czy to nie za wcześnie?",
+            "d) Wczoraj zwiedziłem Gdańsk.",
+            "e) Codziennie gram w szachy.",
+            "f) A kiedy zjemy śniadanie?",
+            "g) Podczas podróży będzie przerwa na kawę.",
+            "h) Najpierw pojedziemy do hotelu, a potem na obiad.",
+            "i) O której jest zbiórka?",
+            "j) W razie czego proszę do mnie dzwonić."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Informacja o przerwie."
+        },
+        {
+          "id": "el1-6",
+          "answer": "h) Najpierw pojedziemy do hotelu, a potem na obiad.",
+          "options": [
+            "a) Wrócimy około dziewiętnastej.",
+            "b) Ile trwa podróż?",
+            "c) Czy to nie za wcześnie?",
+            "d) Wczoraj zwiedziłem Gdańsk.",
+            "e) Codziennie gram w szachy.",
+            "f) A kiedy zjemy śniadanie?",
+            "g) Podczas podróży będzie przerwa na kawę.",
+            "h) Najpierw pojedziemy do hotelu, a potem na obiad.",
+            "i) O której jest zbiórka?",
+            "j) W razie czego proszę do mnie dzwonić."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Odpowiedź na „co po przyjeździe?”."
+        },
+        {
+          "id": "el1-7",
+          "answer": "a) Wrócimy około dziewiętnastej.",
+          "options": [
+            "a) Wrócimy około dziewiętnastej.",
+            "b) Ile trwa podróż?",
+            "c) Czy to nie za wcześnie?",
+            "d) Wczoraj zwiedziłem Gdańsk.",
+            "e) Codziennie gram w szachy.",
+            "f) A kiedy zjemy śniadanie?",
+            "g) Podczas podróży będzie przerwa na kawę.",
+            "h) Najpierw pojedziemy do hotelu, a potem na obiad.",
+            "i) O której jest zbiórka?",
+            "j) W razie czego proszę do mnie dzwonić."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Odpowiedź na „kiedy wrócimy?”."
+        },
+        {
+          "id": "el1-8",
+          "answer": "j) W razie czego proszę do mnie dzwonić.",
+          "options": [
+            "a) Wrócimy około dziewiętnastej.",
+            "b) Ile trwa podróż?",
+            "c) Czy to nie za wcześnie?",
+            "d) Wczoraj zwiedziłem Gdańsk.",
+            "e) Codziennie gram w szachy.",
+            "f) A kiedy zjemy śniadanie?",
+            "g) Podczas podróży będzie przerwa na kawę.",
+            "h) Najpierw pojedziemy do hotelu, a potem na obiad.",
+            "i) O której jest zbiórka?",
+            "j) W razie czego proszę do mnie dzwonić."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Na koniec — numer telefonu w razie problemu."
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 2 — e-mail",
+      "instruction": "Przeczytaj e-mail. W każdą lukę (1–10) wstaw właściwe słowo lub wyrażenie: a, b albo c.",
+      "part": 2,
+      "text": "{el2-1} Państwo,\n\npiszę w sprawie obiadu dla grupy seniorów z Krakowa (24 osoby) {el2-2} środę, 27 stycznia. Przyjedziemy do Wrocławia około dwunastej. {el2-3} pojedziemy do hotelu, a {el2-4} — około 13:30 — przyjdziemy do Państwa restauracji.\n\n{el2-5} przyjdziemy, chciałabym wybrać menu. Czy mogą Państwo przesłać je {el2-6} piątkiem? {el2-7} obiadu przewodniczka opowie krótko o Rynku. {el2-8} obiedzie pójdziemy do Ratusza.\n\nKiedy {el2-9} menu, od razu odpiszę.\n\n{el2-10} pozdrowieniami\nOlena Kowalenko",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "b) Szanowni",
+          "options": [
+            "a) Szanowna",
+            "b) Szanowni",
+            "c) Szanowny"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Do restauracji, do wszystkich: Szanowni Państwo."
+        },
+        {
+          "id": "el2-2",
+          "answer": "a) w",
+          "options": [
+            "b) we",
+            "c) na",
+            "a) w"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "W środę."
+        },
+        {
+          "id": "el2-3",
+          "answer": "c) Najpierw",
+          "options": [
+            "c) Najpierw",
+            "b) Potem",
+            "a) Na końcu"
+          ],
+          "grammar_point": "zdania-czasowe",
+          "explanation": "Pierwszy krok: najpierw."
+        },
+        {
+          "id": "el2-4",
+          "answer": "a) potem",
+          "options": [
+            "c) podczas",
+            "a) potem",
+            "b) zanim"
+          ],
+          "grammar_point": "zdania-czasowe",
+          "explanation": "Najpierw…, a potem…"
+        },
+        {
+          "id": "el2-5",
+          "answer": "b) Zanim",
+          "options": [
+            "c) Podczas",
+            "a) Kiedy",
+            "b) Zanim"
+          ],
+          "grammar_point": "zdania-czasowe",
+          "explanation": "Menu przed przyjazdem: zanim."
+        },
+        {
+          "id": "el2-6",
+          "answer": "c) przed",
+          "options": [
+            "b) podczas",
+            "c) przed",
+            "a) po"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Przed piątkiem (N.)."
+        },
+        {
+          "id": "el2-7",
+          "answer": "a) Podczas",
+          "options": [
+            "a) Podczas",
+            "c) Kiedy",
+            "b) Zanim"
+          ],
+          "grammar_point": "zdania-czasowe",
+          "explanation": "Podczas + D.: podczas obiadu."
+        },
+        {
+          "id": "el2-8",
+          "answer": "b) Po",
+          "options": [
+            "b) Po",
+            "a) Przed",
+            "c) Po tym, jak"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Po + Ms.: po obiedzie."
+        },
+        {
+          "id": "el2-9",
+          "answer": "c) dostanę",
+          "options": [
+            "a) dostaję",
+            "b) dostałam",
+            "c) dostanę"
+          ],
+          "grammar_point": "zdania-czasowe",
+          "explanation": "Kiedy + przyszłość: dostanę."
+        },
+        {
+          "id": "el2-10",
+          "answer": "a) Z",
+          "options": [
+            "b) Ze",
+            "a) Z",
+            "c) Do"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Z pozdrowieniami."
         }
       ]
     }
