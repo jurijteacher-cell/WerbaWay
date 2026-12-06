@@ -1,0 +1,1071 @@
+{
+  "lesson_id": "pl-a2-53a-chodze-czy-ide",
+  "exercise_type": "fill-in-blank",
+  "title": "Chodzę czy idę? Iść, chodzić, jechać, jeździć",
+  "instruction": "Ćwiczenia do tekstu i do dwóch porcji gramatyki.",
+  "estimated_minutes": 28,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "exercise_type": "matching",
+      "title": "Tekst. Kto jak dojeżdża?",
+      "instruction": "Kliknij osobę po lewej, a potem po prawej — jak jeździ albo chodzi.",
+      "part": 1,
+      "items": [
+        {
+          "id": "t1-1",
+          "left": "Olena — zwykle",
+          "right": "tramwajem numer 8",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "left": "Olena — dziś",
+          "right": "pieszo przez Planty i Rynek",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "left": "Tomek",
+          "right": "codziennie rowerem, nawet w grudniu",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "left": "Magda",
+          "right": "pieszo, bo mieszka blisko biura",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "left": "Pan Piotr",
+          "right": "samochodem, w korkach",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Tekst. Kto dokąd?",
+      "instruction": "Wybierz formę z wiadomości Oleny.",
+      "part": 1,
+      "text": "Zwykle Olena {t2-1} do pracy tramwajem. Dziś tramwaje nie {t2-2}, więc Olena {t2-3} pieszo. Tomek codziennie {t2-4} rowerem. Magda zawsze {t2-5} pieszo. W piątek Olena {t2-6} z Tomkiem na ściankę wspinaczkową.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "jeździ",
+          "options": [
+            "chodzi",
+            "jeździ",
+            "jedzie"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Zwykle + tramwaj: jeździ."
+        },
+        {
+          "id": "t2-2",
+          "answer": "jeżdżą",
+          "options": [
+            "chodzą",
+            "jadą",
+            "jeżdżą"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Tramwaje — pojazd; dziś w ogóle nie: jeżdżą."
+        },
+        {
+          "id": "t2-3",
+          "answer": "idzie",
+          "options": [
+            "idzie",
+            "jedzie",
+            "chodzi"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Dziś, teraz, pieszo: idzie."
+        },
+        {
+          "id": "t2-4",
+          "answer": "jeździ",
+          "options": [
+            "jedzie",
+            "jeździ"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Codziennie: jeździ."
+        },
+        {
+          "id": "t2-5",
+          "answer": "chodzi",
+          "options": [
+            "idzie",
+            "chodzi"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Zawsze: chodzi."
+        },
+        {
+          "id": "t2-6",
+          "answer": "jedzie",
+          "options": [
+            "jedzie",
+            "jeździ"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Plan na piątek: jedzie."
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "exercise_type": "fill-in-blank",
+      "title": "1. Teraz czy regularnie?",
+      "instruction": "Przeczytaj zdanie. Ruch jest teraz, w jedną stronę — czy regularnie?",
+      "part": 1,
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "Codziennie jeżdżę do pracy tramwajem. → ___",
+          "answer": "regularnie",
+          "options": [
+            "teraz, w jedną stronę",
+            "regularnie"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Codziennie — sygnał: regularnie (jeździć)."
+        },
+        {
+          "id": "g1-2",
+          "text": "Teraz idę przez park. → ___",
+          "answer": "teraz, w jedną stronę",
+          "options": [
+            "teraz, w jedną stronę",
+            "regularnie"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Teraz — jeden ruch w tej chwili (iść)."
+        },
+        {
+          "id": "g1-3",
+          "text": "Magda zawsze chodzi pieszo. → ___",
+          "answer": "regularnie",
+          "options": [
+            "regularnie",
+            "teraz, w jedną stronę"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Zawsze — regularnie (chodzić)."
+        },
+        {
+          "id": "g1-4",
+          "text": "Uwaga, tramwaj właśnie jedzie! → ___",
+          "answer": "teraz, w jedną stronę",
+          "options": [
+            "regularnie",
+            "teraz, w jedną stronę"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Właśnie — w tej chwili (jechać)."
+        },
+        {
+          "id": "g1-5",
+          "text": "W soboty chodzimy na basen. → ___",
+          "answer": "regularnie",
+          "options": [
+            "regularnie",
+            "teraz, w jedną stronę"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "W soboty = w każdą sobotę: regularnie."
+        },
+        {
+          "id": "g1-6",
+          "text": "Dokąd idziesz? — Do sklepu. → ___",
+          "answer": "teraz, w jedną stronę",
+          "options": [
+            "regularnie",
+            "teraz, w jedną stronę"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Jeden kierunek, teraz: iść."
+        },
+        {
+          "id": "g1-7",
+          "text": "Dwa razy w miesiącu jeździsz do Gdańska? → ___",
+          "answer": "regularnie",
+          "options": [
+            "regularnie",
+            "teraz, w jedną stronę"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Dwa razy w miesiącu — regularnie."
+        },
+        {
+          "id": "g1-8",
+          "text": "Dziś jadę rowerem, bo jest ładnie. → ___",
+          "answer": "teraz, w jedną stronę",
+          "options": [
+            "regularnie",
+            "teraz, w jedną stronę"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Dziś, jeden raz: jechać."
+        },
+        {
+          "id": "g1-9",
+          "text": "Nigdy nie jeżdżę taksówką. → ___",
+          "answer": "regularnie",
+          "options": [
+            "teraz, w jedną stronę",
+            "regularnie"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Nigdy — mówimy o nawyku: jeździć."
+        },
+        {
+          "id": "g1-10",
+          "text": "Patrz, Tomek idzie do nas! → ___",
+          "answer": "teraz, w jedną stronę",
+          "options": [
+            "teraz, w jedną stronę",
+            "regularnie"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Patrz — widzimy ruch teraz: iść."
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "exercise_type": "fill-in-blank",
+      "title": "2. Wybierz formę",
+      "instruction": "Wybierz formę czasownika. Uważaj: pieszo czy pojazdem? Teraz czy regularnie?",
+      "part": 1,
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "Codziennie ___ do pracy pieszo. (ja)",
+          "answer": "chodzę",
+          "options": [
+            "idę",
+            "chodzi",
+            "chodzę"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Codziennie + pieszo: chodzę."
+        },
+        {
+          "id": "g2-2",
+          "text": "Teraz ___ autobusem do centrum. (my)",
+          "answer": "jedziemy",
+          "options": [
+            "idziemy",
+            "jedziemy",
+            "jeździmy"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Teraz + autobus: jedziemy."
+        },
+        {
+          "id": "g2-3",
+          "text": "Tomek zwykle ___ rowerem.",
+          "answer": "jeździ",
+          "options": [
+            "chodzi",
+            "jeździ",
+            "jedzie"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Zwykle + rower (pojazd): jeździ."
+        },
+        {
+          "id": "g2-4",
+          "text": "Dokąd ___? — Do biura, jestem spóźniona! (ty)",
+          "answer": "idziesz",
+          "options": [
+            "idziesz",
+            "chodzisz",
+            "jeździsz"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Teraz, jeden kierunek, pieszo: idziesz."
+        },
+        {
+          "id": "g2-5",
+          "text": "Moi rodzice co roku ___ nad morze.",
+          "answer": "jeżdżą",
+          "options": [
+            "jeżdżą",
+            "jadą",
+            "jeździą"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Co roku — regularnie. Forma: jeżdżą (żdż przed -ą)."
+        },
+        {
+          "id": "g2-6",
+          "text": "Uwaga, ___ tramwaj!",
+          "answer": "jedzie",
+          "options": [
+            "idzie",
+            "jedzie",
+            "jeździ"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Tramwaj teraz: jedzie."
+        },
+        {
+          "id": "g2-7",
+          "text": "W poniedziałki ___ na siłownię. (ja)",
+          "answer": "chodzę",
+          "options": [
+            "idę",
+            "chodzię",
+            "chodzę"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "W poniedziałki — regularnie: chodzę (dz przed -ę)."
+        },
+        {
+          "id": "g2-8",
+          "text": "Dzieci teraz ___ do szkoły.",
+          "answer": "idą",
+          "options": [
+            "chodzą",
+            "idą",
+            "idzie"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Teraz, oni: idą."
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "exercise_type": "fill-in-blank",
+      "title": "3. Nowe sytuacje — wpisz formę",
+      "instruction": "Wpisz czasownik w dobrej formie. Wybierz z pary w nawiasie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "Mój sąsiad co miesiąc ___ do Niemiec. (jechać / jeździć)",
+          "answer": "jeździ",
+          "grammar_point": "isc-chodzic",
+          "explanation": "Co miesiąc — regularnie: jeździ."
+        },
+        {
+          "id": "g3-2",
+          "text": "Patrz, tam ___ karetka! (jechać / jeździć)",
+          "answer": "jedzie",
+          "grammar_point": "isc-chodzic",
+          "explanation": "Teraz widzimy: jedzie."
+        },
+        {
+          "id": "g3-3",
+          "text": "Wy często ___ do teatru? (iść / chodzić)",
+          "answer": "chodzicie",
+          "grammar_point": "isc-chodzic",
+          "explanation": "Często — chodzicie."
+        },
+        {
+          "id": "g3-4",
+          "text": "Ciocia właśnie ___ do nas z tortem. (iść / chodzić)",
+          "answer": "idzie",
+          "grammar_point": "isc-chodzic",
+          "explanation": "Właśnie, teraz: idzie."
+        },
+        {
+          "id": "g3-5",
+          "text": "Oni nigdy nie ___ metrem. (jechać / jeździć)",
+          "answer": "jeżdżą",
+          "grammar_point": "isc-chodzic",
+          "explanation": "Nigdy — nawyk: jeżdżą."
+        },
+        {
+          "id": "g3-6",
+          "text": "Ty teraz ___ do domu czy do pracy? (jechać / jeździć)",
+          "answer": "jedziesz",
+          "grammar_point": "isc-chodzic",
+          "explanation": "Teraz: jedziesz."
+        },
+        {
+          "id": "g3-7",
+          "text": "W niedziele ___ do babci. (my, iść / chodzić)",
+          "answer": "chodzimy",
+          "grammar_point": "isc-chodzic",
+          "explanation": "W niedziele — regularnie: chodzimy."
+        },
+        {
+          "id": "g3-8",
+          "text": "Kasia co tydzień ___ na kurs tańca. (iść / chodzić)",
+          "answer": "chodzi",
+          "grammar_point": "isc-chodzic",
+          "explanation": "Co tydzień: chodzi."
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "exercise_type": "sentence-building",
+      "title": "4. Popraw: pieszo czy pojazdem?",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g4-1",
+          "prompt": "Autobusy chodzą tu co dziesięć minut.",
+          "answer": "Autobusy jeżdżą tu co dziesięć minut.",
+          "accept": [
+            "Tu autobusy jeżdżą co dziesięć minut.",
+            "Autobusy jeżdżą co dziesięć minut tutaj."
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Autobus to pojazd: jeżdżą, nie chodzą."
+        },
+        {
+          "id": "g4-2",
+          "prompt": "Codziennie idę do pracy pieszo.",
+          "answer": "Codziennie chodzę do pracy pieszo.",
+          "accept": [
+            "Codziennie chodzę pieszo do pracy.",
+            "Do pracy chodzę codziennie pieszo."
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Codziennie — regularnie: chodzę."
+        },
+        {
+          "id": "g4-3",
+          "prompt": "Tomek chodzi do pracy rowerem.",
+          "answer": "Tomek jeździ do pracy rowerem.",
+          "accept": [
+            "Tomek jeździ rowerem do pracy.",
+            "Tomek jeździ do pracy na rowerze."
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Rower to pojazd: jeździ."
+        },
+        {
+          "id": "g4-4",
+          "prompt": "Patrz, tramwaj jeździ!",
+          "answer": "Patrz, tramwaj jedzie!",
+          "accept": [
+            "Patrz, jedzie tramwaj!"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Patrz — teraz: jedzie."
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "exercise_type": "fill-in-blank",
+      "title": "5. Umiem, po mieście, plan na jutro",
+      "instruction": "Wybierz czasownik. Pomyśl: umiejętność? ruch po mieście? plan na konkretny dzień? jedna droga w przeszłości?",
+      "part": 1,
+      "items": [
+        {
+          "id": "g5-1",
+          "text": "Umiesz ___ na nartach?",
+          "answer": "jeździć",
+          "options": [
+            "jeździć",
+            "jechać"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Umiejętność: jeździć."
+        },
+        {
+          "id": "g5-2",
+          "text": "Mały Marek już ___ — ma dopiero rok!",
+          "answer": "chodzi",
+          "options": [
+            "idzie",
+            "chodzi"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Umie chodzić (umiejętność): chodzi."
+        },
+        {
+          "id": "g5-3",
+          "text": "Cały dzień ___ po Kazimierzu. (my)",
+          "answer": "chodziliśmy",
+          "options": [
+            "szliśmy",
+            "poszliśmy",
+            "chodziliśmy"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Po Kazimierzu, w różne strony: chodziliśmy."
+        },
+        {
+          "id": "g5-4",
+          "text": "Jutro ___ do dentysty. (ja)",
+          "answer": "idę",
+          "options": [
+            "idę",
+            "chodzę"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Plan na konkretny dzień: idę."
+        },
+        {
+          "id": "g5-5",
+          "text": "W sobotę ___ do Zakopanego. (my)",
+          "answer": "jedziemy",
+          "options": [
+            "jedziemy",
+            "jeździmy"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Plan na sobotę: jedziemy."
+        },
+        {
+          "id": "g5-6",
+          "text": "Wczoraj ___ do lekarza, a o pierwszej byłam już w pracy.",
+          "answer": "chodziłam",
+          "options": [
+            "szłam",
+            "chodziłam"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Tam i z powrotem: chodziłam (= byłam u lekarza)."
+        },
+        {
+          "id": "g5-7",
+          "text": "Kiedy ___ przez Rynek, zadzwoniła mama.",
+          "answer": "szłam",
+          "options": [
+            "chodziłam",
+            "szłam"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Byłam w drodze, w jednym kierunku: szłam."
+        },
+        {
+          "id": "g5-8",
+          "text": "Tomek lubi ___ po górach.",
+          "answer": "chodzić",
+          "options": [
+            "chodzić",
+            "iść"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Po górach, bez jednego kierunku: chodzić."
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "exercise_type": "cloze-text",
+      "title": "6. Weekend Oleny i Tomka",
+      "instruction": "Wybierz formę do każdej luki.",
+      "part": 1,
+      "text": "Kiedyś Tomek {g6-1} do pracy autobusem, ale od roku {g6-2} tylko rowerem. W sobotę razem {g6-3} po Kazimierzu cały dzień. Kiedy {g6-4} przez most, zaczął padać deszcz. Tomek {g6-5} na przystanek, a ja zostałam w kawiarni. Wieczorem tramwaje nie {g6-6}. Mama zadzwoniła, kiedy {g6-7} pieszo do domu.",
+      "items": [
+        {
+          "id": "g6-1",
+          "answer": "jeździł",
+          "options": [
+            "chodził",
+            "jeździł",
+            "jechał"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Kiedyś, regularnie, autobus: jeździł."
+        },
+        {
+          "id": "g6-2",
+          "answer": "jeździ",
+          "options": [
+            "jedzie",
+            "jeździ"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Od roku, regularnie, teraz: jeździ."
+        },
+        {
+          "id": "g6-3",
+          "answer": "chodziliśmy",
+          "options": [
+            "jeździliśmy",
+            "szliśmy",
+            "chodziliśmy"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Po Kazimierzu, w różne strony: chodziliśmy."
+        },
+        {
+          "id": "g6-4",
+          "answer": "szliśmy",
+          "options": [
+            "szliśmy",
+            "chodziliśmy"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Byliśmy w drodze przez most: szliśmy."
+        },
+        {
+          "id": "g6-5",
+          "answer": "poszedł",
+          "options": [
+            "szedł",
+            "chodził",
+            "poszedł"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Jedna droga z wynikiem (A1): poszedł."
+        },
+        {
+          "id": "g6-6",
+          "answer": "jeździły",
+          "options": [
+            "jeździły",
+            "jechały"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Ogólnie, cały wieczór — tramwaje nie jeździły."
+        },
+        {
+          "id": "g6-7",
+          "answer": "szłam",
+          "options": [
+            "szłam",
+            "chodziłam"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Byłam w drodze: szłam."
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, która to porcja.",
+      "part": 1,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Codziennie ___ do biura tramwajem.",
+          "answer": "jeżdżę",
+          "options": [
+            "jadę",
+            "jeżdżę",
+            "chodzę"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Porcja 1: codziennie + tramwaj → jeżdżę."
+        },
+        {
+          "id": "gz-2",
+          "text": "Teraz ___ do domu, zadzwonię później. (ja, pieszo)",
+          "answer": "idę",
+          "options": [
+            "chodzę",
+            "idę"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Porcja 1: teraz, pieszo → idę."
+        },
+        {
+          "id": "gz-3",
+          "text": "Mój brat nie umie ___ samochodem.",
+          "answer": "jeździć",
+          "options": [
+            "jeździć",
+            "jechać"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Porcja 2: umiejętność → jeździć."
+        },
+        {
+          "id": "gz-4",
+          "text": "Uwaga, ___ rower!",
+          "answer": "jedzie",
+          "options": [
+            "jeździ",
+            "jedzie"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Porcja 1: teraz → jedzie."
+        },
+        {
+          "id": "gz-5",
+          "text": "W lipcu ___ do Lwowa na wesele. (ja)",
+          "answer": "jadę",
+          "options": [
+            "jadę",
+            "jeżdżę"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Porcja 2: plan na konkretny termin → jadę."
+        },
+        {
+          "id": "gz-6",
+          "text": "Turyści ___ po Rynku z aparatami.",
+          "answer": "chodzą",
+          "options": [
+            "idą",
+            "chodzą"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Porcja 2: po Rynku, w różne strony → chodzą."
+        },
+        {
+          "id": "gz-7",
+          "text": "Kiedy ___ do pracy, spotkałam Tomka.",
+          "answer": "szłam",
+          "options": [
+            "szłam",
+            "chodziłam"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Porcja 2: byłam w drodze → szłam."
+        },
+        {
+          "id": "gz-8",
+          "text": "Autobus numer 4 ___ co pięć minut.",
+          "answer": "jeździ",
+          "options": [
+            "chodzi",
+            "jeździ"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Porcja 1, pułapka: autobus → jeździ."
+        },
+        {
+          "id": "gz-9",
+          "text": "Ona często ___ do kina?",
+          "answer": "chodzi",
+          "options": [
+            "chodzi",
+            "idzie"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Porcja 1: często → chodzi."
+        },
+        {
+          "id": "gz-10",
+          "text": "Wczoraj ___ do urzędu i wróciłam o pierwszej.",
+          "answer": "chodziłam",
+          "options": [
+            "chodziłam",
+            "szłam"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Porcja 2: tam i z powrotem → chodziłam."
+        },
+        {
+          "id": "gz-11",
+          "text": "My ___ teraz pociągiem do Gdańska.",
+          "answer": "jedziemy",
+          "options": [
+            "jeździmy",
+            "jedziemy"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Porcja 1: teraz → jedziemy."
+        },
+        {
+          "id": "gz-12",
+          "text": "Oni zawsze ___ do pracy rowerem.",
+          "answer": "jeżdżą",
+          "options": [
+            "jeżdżą",
+            "jadą"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Porcja 1: zawsze → jeżdżą."
+        }
+      ]
+    },
+    {
+      "block_id": "el1",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 1 — rozmowa",
+      "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
+      "text": "Tomek: Cześć, Olena! {el1-1}\n\nOlena: Dziś szłam pieszo. Tramwaje nie jeżdżą, bo na moście jest awaria.\n\nTomek: {el1-2} Długo szłaś?\n\nOlena: Dwadzieścia pięć minut. {el1-3}\n\nTomek: To dobry spacer! A jak zwykle jeździsz?\n\nOlena: {el1-4} Tylko dziesięć minut.\n\nTomek: {el1-5} Ja codziennie jeżdżę rowerem.\n\nOlena: W grudniu? {el1-6}\n\nTomek: Nie, mam dobrą kurtkę. Spróbuj kiedyś!\n\nOlena: {el1-7} Ale nie umiem dobrze jeździć w mieście.\n\nTomek: {el1-8} W sobotę możemy razem jeździć po parku.",
+      "bank": [
+        "a) Tramwajem numer 8.",
+        "b) O nie!",
+        "c) Nie marzniesz?",
+        "d) Nie ma problemu!",
+        "e) Było zimno, ale pięknie.",
+        "f) Może kiedyś.",
+        "g) Często chodzisz na basen?",
+        "h) Dokąd teraz jedziesz?",
+        "i) Ja nie lubię tramwajów.",
+        "j) Jesteś cała w śniegu!"
+      ],
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "j) Jesteś cała w śniegu!",
+          "options": [
+            "a) Tramwajem numer 8.",
+            "b) O nie!",
+            "c) Nie marzniesz?",
+            "d) Nie ma problemu!",
+            "e) Było zimno, ale pięknie.",
+            "f) Może kiedyś.",
+            "g) Często chodzisz na basen?",
+            "h) Dokąd teraz jedziesz?",
+            "i) Ja nie lubię tramwajów.",
+            "j) Jesteś cała w śniegu!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena odpowiada, że szła pieszo — Tomek widzi śnieg na jej kurtce."
+        },
+        {
+          "id": "el1-2",
+          "answer": "b) O nie!",
+          "options": [
+            "a) Tramwajem numer 8.",
+            "b) O nie!",
+            "c) Nie marzniesz?",
+            "d) Nie ma problemu!",
+            "e) Było zimno, ale pięknie.",
+            "f) Może kiedyś.",
+            "g) Często chodzisz na basen?",
+            "h) Dokąd teraz jedziesz?",
+            "i) Ja nie lubię tramwajów.",
+            "j) Jesteś cała w śniegu!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Reakcja na złą wiadomość o awarii."
+        },
+        {
+          "id": "el1-3",
+          "answer": "e) Było zimno, ale pięknie.",
+          "options": [
+            "a) Tramwajem numer 8.",
+            "b) O nie!",
+            "c) Nie marzniesz?",
+            "d) Nie ma problemu!",
+            "e) Było zimno, ale pięknie.",
+            "f) Może kiedyś.",
+            "g) Często chodzisz na basen?",
+            "h) Dokąd teraz jedziesz?",
+            "i) Ja nie lubię tramwajów.",
+            "j) Jesteś cała w śniegu!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena mówi, jak było na spacerze. Tomek odpowiada: „To dobry spacer!”."
+        },
+        {
+          "id": "el1-4",
+          "answer": "a) Tramwajem numer 8.",
+          "options": [
+            "a) Tramwajem numer 8.",
+            "b) O nie!",
+            "c) Nie marzniesz?",
+            "d) Nie ma problemu!",
+            "e) Było zimno, ale pięknie.",
+            "f) Może kiedyś.",
+            "g) Często chodzisz na basen?",
+            "h) Dokąd teraz jedziesz?",
+            "i) Ja nie lubię tramwajów.",
+            "j) Jesteś cała w śniegu!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Pytanie „Jak zwykle jeździsz?” — odpowiedź: czym."
+        },
+        {
+          "id": "el1-5",
+          "answer": "i) Ja nie lubię tramwajów.",
+          "options": [
+            "a) Tramwajem numer 8.",
+            "b) O nie!",
+            "c) Nie marzniesz?",
+            "d) Nie ma problemu!",
+            "e) Było zimno, ale pięknie.",
+            "f) Może kiedyś.",
+            "g) Często chodzisz na basen?",
+            "h) Dokąd teraz jedziesz?",
+            "i) Ja nie lubię tramwajów.",
+            "j) Jesteś cała w śniegu!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Tomek mówi, dlaczego wybiera rower."
+        },
+        {
+          "id": "el1-6",
+          "answer": "c) Nie marzniesz?",
+          "options": [
+            "a) Tramwajem numer 8.",
+            "b) O nie!",
+            "c) Nie marzniesz?",
+            "d) Nie ma problemu!",
+            "e) Było zimno, ale pięknie.",
+            "f) Może kiedyś.",
+            "g) Często chodzisz na basen?",
+            "h) Dokąd teraz jedziesz?",
+            "i) Ja nie lubię tramwajów.",
+            "j) Jesteś cała w śniegu!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena dziwi się, że Tomek jeździ rowerem zimą. Tomek: „Nie, mam dobrą kurtkę”."
+        },
+        {
+          "id": "el1-7",
+          "answer": "f) Może kiedyś.",
+          "options": [
+            "a) Tramwajem numer 8.",
+            "b) O nie!",
+            "c) Nie marzniesz?",
+            "d) Nie ma problemu!",
+            "e) Było zimno, ale pięknie.",
+            "f) Może kiedyś.",
+            "g) Często chodzisz na basen?",
+            "h) Dokąd teraz jedziesz?",
+            "i) Ja nie lubię tramwajów.",
+            "j) Jesteś cała w śniegu!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Odpowiedź na „Spróbuj kiedyś!” — Olena nie jest pewna."
+        },
+        {
+          "id": "el1-8",
+          "answer": "d) Nie ma problemu!",
+          "options": [
+            "a) Tramwajem numer 8.",
+            "b) O nie!",
+            "c) Nie marzniesz?",
+            "d) Nie ma problemu!",
+            "e) Było zimno, ale pięknie.",
+            "f) Może kiedyś.",
+            "g) Często chodzisz na basen?",
+            "h) Dokąd teraz jedziesz?",
+            "i) Ja nie lubię tramwajów.",
+            "j) Jesteś cała w śniegu!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Tomek odpowiada na problem Oleny i od razu proponuje sobotę."
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 2 — e-mail",
+      "instruction": "Przeczytaj e-mail. W każdą lukę (1–10) wstaw właściwe słowo lub wyrażenie: a, b albo c.",
+      "part": 2,
+      "text": "{el2-1} Pani Agnieszko,\n\npiszę {el2-2} sprawie biletu miesięcznego. Zwykle {el2-3} do pracy tramwajem, a od stycznia chcę kupować bilet na cały miesiąc. Tomek powiedział mi, {el2-4} firma płaci część ceny biletu. Czy to prawda? Chciałabym też zapytać, {el2-5} trzeba złożyć wniosek.\n\nDziś rano tramwaje nie {el2-6}, więc {el2-7} do biura pieszo i spóźniłam się dziesięć minut. Bardzo przepraszam {el2-8} spóźnienie.\n\nZ góry dziękuję {el2-9} odpowiedź.\n\n{el2-10}\nOlena Kowalenko",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "b) Szanowna",
+          "options": [
+            "c) Szanowni",
+            "a) Szanowny",
+            "b) Szanowna"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Do kobiety: Szanowna Pani."
+        },
+        {
+          "id": "el2-2",
+          "answer": "a) w",
+          "options": [
+            "c) na",
+            "a) w",
+            "b) o"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Stały zwrot: piszę w sprawie."
+        },
+        {
+          "id": "el2-3",
+          "answer": "c) jeżdżę",
+          "options": [
+            "c) jeżdżę",
+            "b) chodzę",
+            "a) jadę"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Zwykle + tramwaj: jeżdżę."
+        },
+        {
+          "id": "el2-4",
+          "answer": "b) że",
+          "options": [
+            "c) żeby",
+            "a) czy",
+            "b) że"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Powiedział, że… — informacja."
+        },
+        {
+          "id": "el2-5",
+          "answer": "a) czy",
+          "options": [
+            "b) że",
+            "c) co",
+            "a) czy"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Pytanie tak / nie: zapytać, czy…"
+        },
+        {
+          "id": "el2-6",
+          "answer": "c) jeździły",
+          "options": [
+            "b) chodziły",
+            "c) jeździły",
+            "a) jechały"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Tramwaje (pojazd) w ogóle nie: jeździły."
+        },
+        {
+          "id": "el2-7",
+          "answer": "b) poszłam",
+          "options": [
+            "b) poszłam",
+            "a) chodziłam",
+            "c) jeździłam"
+          ],
+          "grammar_point": "isc-chodzic",
+          "explanation": "Jedna droga z wynikiem, pieszo: poszłam."
+        },
+        {
+          "id": "el2-8",
+          "answer": "a) za",
+          "options": [
+            "a) za",
+            "b) na",
+            "c) o"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Przepraszam za + biernik."
+        },
+        {
+          "id": "el2-9",
+          "answer": "c) za",
+          "options": [
+            "b) o",
+            "a) na",
+            "c) za"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Dziękuję za + biernik."
+        },
+        {
+          "id": "el2-10",
+          "answer": "a) Z poważaniem",
+          "options": [
+            "c) Cześć",
+            "a) Z poważaniem",
+            "b) Całuję"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Oficjalny e-mail: Z poważaniem."
+        }
+      ]
+    }
+  ]
+}

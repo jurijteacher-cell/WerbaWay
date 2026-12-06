@@ -1,0 +1,80 @@
+{
+  "lesson_id": "pl-a2-53a-chodze-czy-ide",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: jak dojeżdżasz?",
+  "instruction": "Odwróć kartę, przeczytaj sytuację i porozmawiaj.",
+  "estimated_minutes": 14,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Jak dojeżdżasz?",
+      "back_scenario": "Nowy kolega pyta, jak dojeżdżasz do pracy albo na kurs i dokąd chodzisz po pracy. Najpierw przeczytajcie w rolach rozmowę Magdy i Kuby, potem porozmawiajcie o sobie.",
+      "back_checklist": [
+        "Zwykle jeżdżę… · Codziennie chodzę…",
+        "Dziś jadę / idę…, bo…",
+        "W soboty / we wtorki chodzę na…",
+        "A ty? Jak dojeżdżasz?"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Kuba",
+          "voice": "pl-PL-male",
+          "line": "Magda, jak dojeżdżasz do pracy?"
+        },
+        {
+          "speaker": "Magda",
+          "voice": "pl-PL-female",
+          "line": "Nie dojeżdżam — chodzę pieszo. Mieszkam dwie ulice stąd."
+        },
+        {
+          "speaker": "Kuba",
+          "voice": "pl-PL-male",
+          "line": "Masz szczęście! Ja jeżdżę autobusem prawie godzinę."
+        },
+        {
+          "speaker": "Magda",
+          "voice": "pl-PL-female",
+          "line": "Codziennie? To długo. Dziś też jechałeś autobusem?"
+        },
+        {
+          "speaker": "Kuba",
+          "voice": "pl-PL-male",
+          "line": "Nie, dziś jechałem z bratem samochodem."
+        },
+        {
+          "speaker": "Magda",
+          "voice": "pl-PL-female",
+          "line": "A po pracy gdzieś chodzisz?"
+        },
+        {
+          "speaker": "Kuba",
+          "voice": "pl-PL-male",
+          "line": "We wtorki chodzę na siłownię, a w weekendy jeżdżę rowerem za miasto."
+        },
+        {
+          "speaker": "Magda",
+          "voice": "pl-PL-female",
+          "line": "Super. Ja w soboty chodzę na basen. Dziś idę z Oleną na pizzę — idziesz z nami?"
+        },
+        {
+          "speaker": "Kuba",
+          "voice": "pl-PL-male",
+          "line": "Chętnie! Ale najpierw jadę do domu po kurtkę."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Mój tydzień w ruchu — 1 minuta",
+      "back_scenario": "Opowiedz minutę: jak dojeżdżasz, dokąd chodzisz regularnie, co umiesz (jeździć na rowerze? na nartach?) i co w tym tygodniu robisz inaczej. Na końcu nauczyciel pyta: „Dokąd idziesz albo jedziesz po lekcji?”.",
+      "back_checklist": [
+        "Zwykle… · Codziennie… · W soboty…",
+        "Umiem / nie umiem jeździć…",
+        "W tym tygodniu jadę / idę…",
+        "Wczoraj, kiedy szłam / szedłem…"
+      ]
+    }
+  ]
+}
