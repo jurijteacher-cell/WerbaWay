@@ -4,7 +4,7 @@
 Запит у новому чаті: «Урок 2.3» (або «Урок 58»).
 Теги `grammar_point` — лише з `docs/GRAMMAR_REGISTRY.md`.
 
-**Стан на 2026-12-06:** готові 47–87 + 64a (на сайті немає сторінок 55–59 — є лише JSON вправ). Попереду: 88 (іспит) і п'ять вставних уроків на граматику, якої бракувало (§4, 🆕): 53a, 58a, 71a, 72a, 80a.
+**Стан на 2026-12-06:** готові 47–87 + 64a + 53a (на сайті немає сторінок 55–59 — є лише JSON вправ). Попереду: 88 (іспит) і вставні уроки на граматику, якої бракувало (§4, 🆕): 58a, 71a, 72a, 80a.
 
 **Рішення Юри 06.12.2026 (аудит курсу):**
 1. Сюжет і дати в усіх текстах A2 зведені до одного канону (§3); уроки `mow` (47, 48, 50, 70, 71) переписані під нього.
@@ -113,7 +113,7 @@
 | 51 | 1.3 | ✅ | 51 · Umowa i urlop | `pl-a2-51-umowa-i-urlop` (2026-11-05); граматика `pl-b1-group-02-wydarzenia`, спрощена до A2 (порядкові, повна дата, *od … do*) | `liczebniki-porzadkowe`, `data-pelna` | `przyimki-czasu`, `godzina` | договір, графік, відпустка |
 | 52 | 1.4 | ✅ | 52 · Poznaję zespół | `pl-a2-52-poznaje-zespol` (2026-11-09) | `zaimki-osobowe-przypadki` | `biernik-rzeczownik`, `pan-pani` | перший день, офіс, колеги |
 | 53 | 1.5 | ✅ | Z kim pracuję | `pl-a2-53-z-kim-pracuje` (2026-11-10); граматика `pl-preg-06-wizyta-po-pologu` (орудний: прикметник, *być kimś*, прийменники) | `narzednik-pelny` | `zaimki-osobowe-przypadki`, `narzednik-zawod-z` | відділи, посади, наради |
-| 53a | 1.5a | 🆕 | 53a · Chodzę czy idę? | — (`number: 53.5`); *iść / chodzić, jechać / jeździć*: один раз / зараз чи регулярно; *chodzę na siłownię, jeżdżę tramwajem, idę teraz do biura*; минулий *szedł / chodził*; ♻️ теорія — `docs/ref/czasowniki-ruchu.md` | `isc-chodzic` | `isc-jechac`, `narzednik-pelny` (*jeżdżę tramwajem*), `przyimki-czasu` | дорога на роботу, тиждень Олени |
+| 53a | 1.5a | ✅ | 53a · Chodzę czy idę? | `pl-a2-53a-chodze-czy-ide` (2026-12-06, `number: 53.5`); *iść / chodzić, jechać / jeździć*: один раз / зараз чи регулярно; *chodzę na siłownię, jeżdżę tramwajem, idę teraz do biura*; минулий *szedł / chodził*; ♻️ теорія — `docs/ref/czasowniki-ruchu.md` | `isc-chodzic` | `isc-jechac`, `narzednik-pelny` (*jeżdżę tramwajem*), `przyimki-czasu` | дорога на роботу, тиждень Олени |
 | 54 | 1.6 | ✅ | 54 · Powtórka: praca | — | — | теги M1 | перший місяць у фірмі |
 | 55 | 1.7 | ✅ | 55 · Kontrolna: praca | — | — | теги M1 | Taras питає про роботу |
 
