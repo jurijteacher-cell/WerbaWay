@@ -94,3 +94,7 @@ Dzień dobry,<br>w lutym zarezerwowałam w Państwa hotelu dwa pokoje dwuosobowe
 
 - Обкладинка: Fot. konrad dobosz / Unsplash (photo-1753126203222).
 - Фото в тексті: Fot. Alexander Lunyov / Unsplash (photo-1781807763892).
+
+## 🎬 Відео в ДЗ (додано 07.12.2026)
+
+Tripmania · «Zakopane w 2 dni — co zobaczyć, gdzie zjeść + mapa» · ≈ 160 тис. переглядів · 2023 (oEmbed 200). Тема — Закопане, як у сюжеті 72–76.

@@ -61,3 +61,7 @@ teacherOf: pl-a2-87-powtorka-generalna
 ## 🎬 Відео
 
 Відео в ДЗ немає: повторення (як 75, 82).
+
+## 🎬 Відео в ДЗ (додано 07.12.2026)
+
+Storylang Polish · «Słuchaj i ucz się… Moja codzienna rutyna (A1–A2)» · ≈ 56 тис. · 11.2025 (oEmbed 200).

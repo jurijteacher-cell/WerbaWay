@@ -204,11 +204,25 @@ Elementy języka
 
 ## 🏠 6. Praca domowa
 
-Dwie części — <b>ćwiczenia</b> i <b>tekst o Twoim roku</b>.
+Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>tekst o Twoim roku</b>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-86-moj-rok-w-krakowie/hw">
 Praca domowa
 </embed>
+
+### 🎬 Wideo
+
+Obejrzyj film <b>„Prawdziwa rozmowa po polsku z objaśnieniami (A2–B1): Blok czy kamienica? Życie z sąsiadami”</b> (Polish Listening Room, około 30 minut; wystarczy pierwsze 10–12 minut):
+
+<video source="https://www.youtube.com/watch?v=BuDBjkC3v1A">
+Prawdziwa rozmowa po polsku z objaśnieniami (A2–B1): Blok czy kamienica? Życie z sąsiadami
+</video>
+
+Odpowiedz pisemnie (po 1–2 zdania):
+
+1. Gdzie wolą mieszkać osoby z filmu: w bloku czy w kamienicy? Dlaczego?
+1. Zapisz trzy słowa o sąsiadach i mieszkaniu.
+1. Napisz trzy zdania o swoim mieszkaniu: jak było rok temu, jak jest teraz, co zmienisz.
 
 ### ✍️ Pisanie
 

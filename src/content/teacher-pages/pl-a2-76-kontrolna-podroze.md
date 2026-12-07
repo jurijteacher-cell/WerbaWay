@@ -94,3 +94,7 @@ Dzień dobry,<br>bardzo dziękuję za miły pobyt w Państwa hotelu. Byłam u Pa
 
 - Обкладинка: Fot. Douglas Schneiders / Unsplash (photo-1779200534309).
 - Фото в тексті: Fot. Paul Müller / Unsplash (photo-1755372726597).
+
+## 🎬 Відео в ДЗ (додано 07.12.2026)
+
+StoryTalks Polish · «10 Short Polish Conversations for Beginners (A1–A2) — Train Travel» · ≈ 17 тис. · 02.2026 (oEmbed 200). Діалоги на вокзалі й у поїзді.

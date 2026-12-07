@@ -220,11 +220,25 @@ Elementy języka
 
 ## 🏠 6. Praca domowa
 
-Dwie części — <b>ćwiczenia</b> i <b>e-mail do hotelu</b>.
+Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>e-mail do hotelu</b>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-75-powtorka-podroze/hw">
 Praca domowa
 </embed>
+
+### 🎬 Wideo
+
+Obejrzyj film <b>„Zakopane w 2 dni — co zobaczyć, gdzie zjeść + mapa”</b> (Tripmania, około 12 minut):
+
+<video source="https://www.youtube.com/watch?v=mFAYrZyy3X4">
+Zakopane w 2 dni — co zobaczyć, gdzie zjeść + mapa
+</video>
+
+Odpowiedz pisemnie (po 1–2 zdania):
+
+1. Wypisz trzy miejsca z filmu, które Olena i jej koledzy mogliby zobaczyć w Zakopanem.
+1. Gdzie autorzy jedzą? Napisz dwa zdania: <i>Najpierw…, potem…</i>
+1. Które miejsce chcesz zobaczyć i dlaczego? Użyj <i>który / która / które</i>.
 
 ### ✍️ Pisanie
 

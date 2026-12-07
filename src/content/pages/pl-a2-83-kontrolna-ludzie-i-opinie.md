@@ -102,11 +102,25 @@ Użyj <b>bo / ponieważ</b>, <b>dlatego</b>, <b>żeby</b>, <b>jedno</b> <i>powie
 
 ## 🏠 4. Praca domowa
 
-Po teście nauczyciel powie, które tematy powtórzyć. Zrób <b>ćwiczenia na typowe błędy</b> i <b>powtórz słowa modułu</b>.
+Po teście nauczyciel powie, które tematy powtórzyć. Zrób <b>ćwiczenia na typowe błędy</b>, <b>powtórz słowa modułu</b> i obejrzyj <b>wideo</b>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-83-kontrolna-ludzie-i-opinie/hw">
 Praca domowa
 </embed>
+
+### 🎬 Wideo
+
+Obejrzyj film <b>„11 Minute Conversation in Slow Polish — Super Easy Polish 75”</b> (Easy Polish, około 11 minut):
+
+<video source="https://www.youtube.com/watch?v=GaaFckXtsqk">
+11 Minute Conversation in Slow Polish — Super Easy Polish 75
+</video>
+
+Odpowiedz pisemnie (po 1–2 zdania):
+
+1. O czym rozmawiają osoby w filmie? Napisz dwa tematy.
+1. Zapisz trzy zwroty, którymi wyrażają opinię albo się zgadzają.
+1. Napisz swoją opinię o jednym temacie z filmu (3 zdania): <i>Moim zdaniem…, bo…</i>
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-83-kontrolna-ludzie-i-opinie/vocab">
 Słownictwo — karty

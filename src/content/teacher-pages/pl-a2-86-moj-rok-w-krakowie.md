@@ -81,3 +81,7 @@ teacherOf: pl-a2-86-moj-rok-w-krakowie
 ## 🎬 Відео
 
 Відео в ДЗ немає: урок інтеграційний, як powtórka (75, 82). ДЗ — 3 блоки + письмо.
+
+## 🎬 Відео в ДЗ (додано 07.12.2026)
+
+Polish Listening Room · «Real-Life Polish Conversation, Explained (A2–B1): Blok czy kamienica?» · ≈ 14 тис. · 11.2026 (oEmbed 200).

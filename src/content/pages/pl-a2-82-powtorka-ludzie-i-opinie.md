@@ -230,11 +230,25 @@ Elementy języka
 
 ## 🏠 6. Praca domowa
 
-Dwie części — <b>ćwiczenia</b> i <b>wiadomość z prośbą</b>.
+Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>wiadomość z prośbą</b>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-82-powtorka-ludzie-i-opinie/hw">
 Praca domowa
 </embed>
+
+### 🎬 Wideo
+
+Obejrzyj film <b>„Describe yourself — Easy Polish 75”</b> (Easy Polish, około 5 minut):
+
+<video source="https://www.youtube.com/watch?v=UlOwALe94FU">
+Describe yourself — Easy Polish 75
+</video>
+
+Odpowiedz pisemnie (po 1–2 zdania):
+
+1. Zapisz trzy przymiotniki, którymi ludzie z filmu opisują siebie.
+1. Napisz, jaki / jaka jesteś: trzy zdania, jedno z porównaniem (<i>bardziej… niż…</i>).
+1. Kto z filmu jest najbardziej podobny do Ciebie? Dlaczego?
 
 ### ✍️ Pisanie
 

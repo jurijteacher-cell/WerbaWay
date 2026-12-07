@@ -101,11 +101,25 @@ Wróciłeś / wróciłaś z wyjazdu i zostawiłeś / zostawiłaś coś w hotelu.
 
 ## 🏠 4. Praca domowa
 
-Po teście nauczyciel powie, które tematy powtórzyć. Zrób <b>ćwiczenia na typowe błędy</b> i <b>powtórz słowa modułu</b>.
+Po teście nauczyciel powie, które tematy powtórzyć. Zrób <b>ćwiczenia na typowe błędy</b>, <b>powtórz słowa modułu</b> i obejrzyj <b>wideo</b>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-76-kontrolna-podroze/hw">
 Praca domowa
 </embed>
+
+### 🎬 Wideo
+
+Obejrzyj film <b>„10 Short Polish Conversations for Beginners (A1–A2) — Train Travel”</b> (StoryTalks Polish, około 24 minut; wystarczy pierwsze 10 minut):
+
+<video source="https://www.youtube.com/watch?v=H8SoWm94KF4">
+10 Short Polish Conversations for Beginners (A1–A2) — Train Travel
+</video>
+
+Odpowiedz pisemnie (po 1–2 zdania):
+
+1. Zapisz trzy pytania, które pasażer zadaje w kasie albo w pociągu.
+1. Napisz, jak kupić bilet: <i>Poproszę bilet do… na…</i>
+1. Opisz swoją ostatnią podróż pociągiem albo autobusem (3 zdania, czas przeszły).
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-76-kontrolna-podroze/vocab">
 Słownictwo — karty

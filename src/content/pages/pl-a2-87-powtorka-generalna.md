@@ -192,11 +192,25 @@ Elementy języka
 
 ## 🏠 6. Praca domowa
 
-Dwie części — <b>ćwiczenia</b> i <b>e-mail z radami</b>.
+Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>e-mail z radami</b>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-87-powtorka-generalna/hw">
 Praca domowa
 </embed>
+
+### 🎬 Wideo
+
+Obejrzyj film <b>„Słuchaj i ucz się wymowy po polsku (A1–A2): Moja codzienna rutyna”</b> (Storylang Polish, około 23 minut; wystarczy pierwsze 10 minut):
+
+<video source="https://www.youtube.com/watch?v=kuxKgzZAj7Q">
+Słuchaj i ucz się wymowy po polsku (A1–A2): Moja codzienna rutyna
+</video>
+
+Odpowiedz pisemnie (po 1–2 zdania):
+
+1. Zapisz pięć czynności z dnia bohatera.
+1. Napisz swój dzień w pięciu zdaniach: <i>najpierw, potem, zanim, po tym, jak, w końcu</i>.
+1. Co zrobisz jutro inaczej? Dwa zdania w czasie przyszłym.
 
 ### ✍️ Pisanie
 
