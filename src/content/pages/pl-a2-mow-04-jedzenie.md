@@ -96,6 +96,18 @@ W soboty przychodzimy tu z mężem i dziećmi. Dzieci uwielbiają naleśniki z t
 1. Co zrobił Kevin, kiedy nie rozumiał karty? Co Ty robisz w takiej sytuacji?
 1. Do którego gościa jesteś najbardziej podobny / podobna? Dlaczego?
 
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-04-jedzenie/grammar?blocks=t1">
+Opinie — kto co napisał?
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-04-jedzenie/grammar?blocks=t2">
+Opinie — wybierz formę
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-04-jedzenie/exam?blocks=e1">
+Czytanie: prawda czy fałsz?
+</embed>
+
 ---
 
 ## 📚 2. Słownictwo
@@ -114,66 +126,112 @@ Słownictwo — karty
 
 ---
 
-## 🧩 3. Gramatyka: poproszę, nie jem, smakuje mi
+## 🧩 3. Gramatyka: poproszę, nie jem
 
-<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+#### 1️⃣ Poproszę… — co? (biernik)
 
-Krótko i od razu do mówienia: jak zamówić, jak powiedzieć, czego nie jesz, i jak pochwalić jedzenie.
+| Rodzaj | Co to jest? | Poproszę… |
+| --- | --- | --- |
+| ona | zupa pomidorowa | zup<b>ę</b> pomidorow<b>ą</b> |
+| ona | herbata z cytryną | herbat<b>ę</b> z cytryną |
+| on | sok jabłkowy | sok jabłkowy |
+| ono | piwo, ciasto | piwo, ciasto |
+| oni / one | pierogi, frytki | pierogi, frytki |
 
-<b>poproszę…</b>   ·   <b>nie jem…</b>   ·   <b>smakuje mi…</b>
+Tak samo po: <i>zamawiam, biorę, jem, piję, chcę</i>. Zmienia się głównie rodzaj żeński: <i>-a → -ę</i>, przymiotnik <i>-a → -ą</i>.
+
+📌 <b>Wyjątek:</b> wiele nazw jedzenia rodzaju męskiego ma w bierniku <b>-a</b>: <i>Poproszę <b>pączka</b>. Zjem <b>banana</b> i <b>ogórka</b>.</i> Inne bez zmian: <i>sok, chleb, ser, rosół</i>. Czasem słychać oba: <i>zjadłem kotlet / kotleta</i>.
+
+#### 2️⃣ Ile? i nie — dopełniacz
+
+| Ile? | Czego? |
+| --- | --- |
+| szklanka, butelka | wod<b>y</b>, sok<b>u</b> |
+| filiżanka | kaw<b>y</b>, herbat<b>y</b> |
+| kawałek | ciast<b>a</b>, ser<b>a</b> |
+| trochę / dużo | cukr<b>u</b>, sol<b>i</b> |
+| kilo | jabłek, pomidor<b>ów</b> |
+
+| Tak — biernik | Nie — dopełniacz |
+| --- | --- |
+| Jem <b>mięso</b>. | Nie jem <b>mięsa</b>. |
+| Piję <b>kawę</b>. | Nie piję <b>kawy</b>. |
+| Mamy <b>zupę</b> dnia. | Nie ma już <b>zupy</b>. |
+
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> Як і українською: «склянка води», «шматок сиру», «немає супу» — родовий. А от «не їм м'ясо» в польській неможливе: після <i>nie</i> завжди <i>mięsa</i>.
 
 </div></aside>
 
-<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-04-jedzenie/slides?part=1">
-Slajdy gramatyczne
+### 📌 Ściąga: porcja 1
+
+- <i>Poproszę / zamawiam / biorę</i> + biernik: <i>zupę, herbatę, sok, pączka</i>.
+- <i>szklanka, kawałek, trochę, kilo, bez</i> + dopełniacz: <i>wody, ciasta, cukru</i>.
+- <i>nie jem / nie piję / nie ma</i> + dopełniacz.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-04-jedzenie/grammar?blocks=g1">
+1. Poproszę… — biernik
 </embed>
 
-✍️ <b>Ćwiczenia</b> — biernik przy zamawianiu, dopełniacz po <i>ile?</i> i po <i>nie</i>, <i>smakuje / smakują</i> i pułapki z ukraińskiego.
-
-<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-04-jedzenie/grammar?blocks=g1-g3">
-Ćwiczenia gramatyczne — g1-g3
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-04-jedzenie/grammar?blocks=g2">
+2. Ile? i nie — dopełniacz
 </embed>
 
 ---
 
-## 🗣️ 4. Praktyka mówienia
+## 🧩 4. Gramatyka: smakuje mi, do picia
 
-### 😋 A. Smakuje ci?
+#### 1️⃣ Smakuje mi — komu?
 
-<aside class="lp-callout" data-tone="pink"><span class="lp-callout-icon" aria-hidden="true">⚡</span><div class="lp-callout-body">
+| Komu? | smakuje + jedna rzecz | smakują + dużo rzeczy |
+| --- | --- | --- |
+| mi / ci | Smakuje mi <b>zupa</b>. | Smakują ci <b>pierogi</b>? |
+| mu / jej | Nie smakuje mu ryba. | Smakują jej gołąbki. |
+| nam / wam | Smakuje nam polska kuchnia. | Smakują wam naleśniki? |
+| im | Dzieciom smakuje owsianka. | Smakują im lody. |
 
-Odpowiadaj szybko: <i>Smakuje mi… / Smakują mi… / Nie jem…, bo…</i> — i zawsze zapytaj: <i>A tobie?</i>
+Co smakuje? — <b>mianownik</b>. Komu? — <b>celownik</b>. Czasownik zgadza się z jedzeniem, nie z osobą.
+
+#### 2️⃣ Na obiad, do picia, dla dziecka
+
+| Wyrażenie | Przypadek | Przykład |
+| --- | --- | --- |
+| na śniadanie / obiad / deser | na + biernik | Na <b>deser</b> jemy lody. |
+| do picia, do kawy | do + dopełniacz | Coś <b>do picia</b>? |
+| dla mnie, dla dziecka | dla + dopełniacz | Macie coś <b>dla dziecka</b>? |
+| z / bez | z + narzędnik, bez + dopełniacz | Kawa <b>z mlekiem</b>, herbata <b>bez cukru</b>. |
+
+### 📌 Ściąga: porcja 2
+
+- <i>smakuje mi</i> + jedna rzecz · <i>smakują mi</i> + dużo rzeczy.
+- <i>na obiad · do picia · dla mnie · z mlekiem · bez cukru</i>.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-04-jedzenie/grammar?blocks=g3">
+3. Smakuje, do picia i pułapki
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-04-jedzenie/grammar?blocks=g4">
+4. Smakuje, na, do, dla, z, bez
+</embed>
+
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
+
+<b>Пастка:</b> «мені подобається цей суп» → ✓ <i><b>smakuje</b> mi ta zupa</i> (<i>podobać się</i> — про те, що бачиш). «Офіціант» → ✓ <i>kelner</i>. «Овочі» → ✓ <i>warzywa</i> (<i>owoce</i> — фрукти). «Диня» → ✓ <i>melon</i> (<i>dynia</i> — гарбуз). «Чек» → ✓ <i>paragon</i>.
 
 </div></aside>
 
-- 🍣 Sushi?
-- 🍲 Barszcz czerwony z uszkami?
-- 🌶️ Bardzo ostre jedzenie?
-- ☕ Kawa bez cukru i bez mleka?
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-04-jedzenie/grammar?blocks=g5">
+5. Popraw błąd — pułapki
+</embed>
 
-- 🐟 Śledź w śmietanie?
-- 🍍 Pizza z ananasem?
-- 🥒 Kiszone ogórki?
-- 🥣 Owsianka na śniadanie?
+### 🔁 Ćwiczenia zbiorcze
 
-### 💬 B. Porozmawiajmy
+Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
 
-<i>Tu nie ma dobrych i złych odpowiedzi — są argumenty.</i>
-
-- Czy polska kuchnia jest podobna do ukraińskiej? Co jest takie samo, a co inne?
-- Bar mleczny czy dobra restauracja — co wolisz i dlaczego?
-- Napiwek: zawsze, czasem czy nigdy? Ile to jest „dobry” napiwek?
-- Jedzenie jest złe: mówisz o tym kelnerowi czy płacisz i nie wracasz?
-- Jedzenie na wynos i z dostawą do domu — wygoda czy lenistwo?
-- Ania nie je mięsa. Czy każda restauracja musi mieć dania dla wegetarian?
-
-### 🕵️ C. Zgadnij, co to za danie
-
-<aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🤔</span><div class="lp-callout-body">
-
-Opisz swoje ulubione danie, ale nie mów jego nazwy: z czego jest, jak smakuje, kiedy się je i z czym. Druga osoba zadaje <b>maksymalnie pięć pytań</b> i zgaduje. Potem zamiana.
-
-</div></aside>
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-04-jedzenie/grammar?blocks=gz">
+Ćwiczenia zbiorcze
+</embed>
 
 ---
 
@@ -197,22 +255,6 @@ Opisz swoje ulubione danie, ale nie mów jego nazwy: z czego jest, jak smakuje, 
 Zadania komunikacyjne
 </embed>
 
----
-
-## 🎓 6. Jak na egzaminie: mówienie
-
-Odpowiedz pełnymi zdaniami, <b>minimum trzy zdania</b> na każde pytanie:
-
-1. Co zwykle jesz na śniadanie, na obiad i na kolację? Co jesz w weekend inaczej niż w tygodniu?
-1. Wolisz gotować w domu czy jeść na mieście? Dlaczego?
-1. Opowiedz o ostatniej wizycie w restauracji albo w kawiarni: gdzie, z kim, co zamówiłeś / zamówiłaś i czy smakowało.
-
-<aside class="lp-callout" data-tone="red"><span class="lp-callout-icon" aria-hidden="true">⏱️</span><div class="lp-callout-body">
-
-<b>Minuta bez przerwy:</b> <i>Danie, którego musisz spróbować w Ukrainie</i> — co to jest, z czego się je robi, kiedy się je je i dlaczego warto.
-
-</div></aside>
-
 ### 🧩 Elementy języka — jak na egzaminie telc
 
 <b>Dwa zadania w formacie egzaminu telc:</b> najpierw rozmowa (fragmenty a–j), potem e-mail (a, b albo c).
@@ -223,7 +265,7 @@ Elementy języka
 
 ---
 
-## ✅ 7. Podsumowanie
+## ✅ 6. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -238,9 +280,9 @@ Elementy języka
 
 ---
 
-## 🏠 8. Praca domowa
+## 🏠 7. Praca domowa
 
-Cztery części — <b>słownictwo i gramatyka</b>, <b>wideo</b>, <b>wiadomość głosowa</b> i <b>pisanie</b>.
+Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>pisanie</b>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-mow-04-jedzenie/hw">
 Praca domowa
@@ -260,19 +302,11 @@ Odpowiedz pisemnie (po 1–2 zdania):
 1. Co im smakuje, a co nie? Napisz dwa zdania: <i>Smakuje im…, Nie smakuje im…</i>
 1. Jesteś w barze mlecznym. Napisz, co zamawiasz: <i>Poproszę…</i>
 
-### 🎙️ Wiadomość głosowa
-
-<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">🍳</span><div class="lp-callout-body">
-
-Nagraj wiadomość głosową (<b>około jednej minuty</b>) do znajomej osoby, która mówi po polsku, albo do nauczyciela. Podaj przepis na danie z Twojego domu: co trzeba kupić i ile (<i>kilo…, trochę…, szklanka…, dwie łyżki…</i>), jak to zrobić i z czym to podać.
-
-</div></aside>
-
 ### ✍️ Pisanie
 
 <aside class="lp-callout" data-tone="blue"><span class="lp-callout-icon" aria-hidden="true">⭐</span><div class="lp-callout-body">
 
-Napisz opinię w internecie o restauracji, kawiarni albo barze, w którym ostatnio jadłeś / jadłaś (<b>80–100 słów</b>). Na początku podaj liczbę gwiazdek (od jednej do pięciu).
+Napisz opinię w internecie o restauracji, kawiarni albo barze, w którym ostatnio jadłeś / jadłaś (<b>60–80 słów</b>). Na początku podaj liczbę gwiazdek (od jednej do pięciu).
 
 <b>W opinii:</b>
 
@@ -280,6 +314,8 @@ Napisz opinię w internecie o restauracji, kawiarni albo barze, w którym ostatn
 - napisz, co ci smakowało, a co nie i dlaczego,
 - oceń obsługę, ceny i miejsce,
 - napisz, czy polecasz to miejsce i komu.
+
+Użyj <i>zamówiłem / zamówiłam…, smakował / smakowała mi…, nie było…</i>
 
 </div></aside>
 
@@ -333,8 +369,6 @@ Napisz opinię w internecie o restauracji, kawiarni albo barze, w którym ostatn
 | <b>najeść się</b> | наїстися | Po trzech kawałkach pizzy w końcu się najadłem. |
 | <b>wegetarianin / wegetarianka</b> | вегетаріанець / вегетаріанка | Mój brat jest wegetarianinem od pięciu lat. |
 | <b>nakryć do stołu</b> | накрити на стіл | Pomożesz mi nakryć do stołu? Goście już są. |
-
----
 
 ## Źródła
 

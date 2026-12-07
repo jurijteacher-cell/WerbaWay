@@ -101,8 +101,8 @@
 
 | n | cid | Статус | Урок | Джерело | new | rec | Тема |
 |---|---|---|---|---|---|---|---|
-| 47 | 0.1 | ✅ | 03 · Uwielbiam tańczyć! Czas wolny i pasje | `pl-a2-mow-03-wolny-czas` | `porownania` (вступ: *woleć … niż / od*), `grac-w-na` | `lubic-podobac`, теперішній час | вільний час, хобі |
-| 48 | 0.2 | ✅ | 04 · Poproszę pierogi! Jedzenie i restauracja | `pl-a2-mow-04-jedzenie` | (вступ) знахідний при замовленні, родовий кількості й заперечення, *smakuje mi* | `biernik-rzeczownik`, `dopelniacz-nie-ma` | їжа, ресторан |
+| 47 | 0.1 | ✅ | 03 · Uwielbiam tańczyć! Czas wolny i pasje | `pl-a2-mow-03-wolny-czas` (уніфіковано 2026-12-07) | `porownania` (вступ: *woleć … niż / od*), `grac-w-na` | `lubic-podobac`, теперішній час | вільний час, хобі |
+| 48 | 0.2 | ✅ | 04 · Poproszę pierogi! Jedzenie i restauracja | `pl-a2-mow-04-jedzenie` (уніфіковано 2026-12-07) | (вступ) знахідний при замовленні, родовий кількості й заперечення, *smakuje mi* | `biernik-rzeczownik`, `dopelniacz-nie-ma` | їжа, ресторан |
 
 ### M1 · Praca (49–55)
 

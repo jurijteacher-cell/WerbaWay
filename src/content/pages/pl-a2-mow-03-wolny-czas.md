@@ -1,5 +1,6 @@
 ---
 title: 03 · Uwielbiam tańczyć! Czas wolny i pasje
+icon: 🕺
 level: A2
 number: 47
 module: pl-a2
@@ -16,7 +17,7 @@ notion: https://app.notion.com/p/03-Uwielbiam-ta-czy-Czas-wolny-i-pasje-3fa96e03
 
 ---
 
-## 1. Czytanie
+## 📖 1. Czytanie
 
 <b>Zanim przeczytasz:</b> dokończ zdanie jednym słowem — <i>W wolnym czasie najbardziej lubię…</i> Zapisz to słowo. Na końcu lekcji do niego wrócimy.
 
@@ -59,9 +60,21 @@ Na emeryturze wcale się nie nudzę! Rano chodzę z koleżankami po parku z dwom
 1. Co mama myśli o hobby Marty? A co Ty o nim myślisz?
 1. Które hobby z sondy chciałbyś / chciałabyś spróbować, a którego nie spróbujesz nigdy? Dlaczego?
 
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-03-wolny-czas/grammar?blocks=t1">
+Sonda — kto co robi?
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-03-wolny-czas/grammar?blocks=t2">
+Sonda — wybierz słowo
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-03-wolny-czas/exam?blocks=e1">
+Czytanie: prawda czy fałsz?
+</embed>
+
 ---
 
-## 2. Słownictwo
+## 📚 2. Słownictwo
 
 <b>25 słów</b> w czterech grupach: czas wolny, sport i ruch, zaproszenia i plany, zapisy na zajęcia. Wybierz pięć słów, które najlepiej opisują Twój tydzień, i powiedz z każdym jedno zdanie. Pełna lista z tłumaczeniami jest na końcu lekcji, na stronie <b>Słowniczek</b>.
 
@@ -71,55 +84,108 @@ Słownictwo — karty
 
 ---
 
-## 3. Gramatyka: lubię, uwielbiam, wolę
+## 🧩 3. Gramatyka: lubię, uwielbiam, wolę
 
-Krótko i od razu do mówienia: jak powiedzieć, co lubisz, co wolisz i dokąd chodzisz w wolnym czasie.
+#### 1️⃣ Od „nie lubię” do „uwielbiam”
 
-<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-03-wolny-czas/slides?part=1">
-Slajdy gramatyczne
+| | + co robić? (bezokolicznik) | + co? (biernik) |
+| --- | --- | --- |
+| lubię | lubię <b>tańczyć</b> | lubię <b>jazz</b> |
+| uwielbiam | uwielbiam <b>gotować</b> | uwielbiam <b>góry</b> |
+| kocham | kocham <b>czytać</b> | kocham <b>kino</b> |
+| nie lubię | nie lubię <b>biegać</b> | nie lubię <b>sportu</b> (dopełniacz!) |
+
+#### 2️⃣ Woleć = bardziej lubić
+
+| ja | ty | on / ona | my | wy | oni / one |
+| --- | --- | --- | --- | --- | --- |
+| wol<b>ę</b> | wol<b>isz</b> | wol<b>i</b> | wol<b>imy</b> | wol<b>icie</b> | wol<b>ą</b> |
+
+#### 3️⃣ Wolę… niż… / Wolę… od…
+
+| niż — ten sam przypadek po obu stronach | od + dopełniacz (tylko rzeczowniki) |
+| --- | --- |
+| Wolę <b>herbatę niż kawę</b>. | Wolę herbatę <b>od kawy</b>. |
+| Wolę <b>góry niż morze</b>. | Wolę góry <b>od morza</b>. |
+| Wolę <b>tańczyć niż śpiewać</b>. | ✗ — z bezokolicznikiem tylko <i>niż</i> |
+
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> «Не люблю спорту» — і українською після «не» буває родовий. А <i>woleć</i> — окреме дієслово, як «волію»: <i>wolę góry niż morze</i> = «волію гори, ніж море».
+
+</div></aside>
+
+### 📌 Ściąga: porcja 1
+
+- <i>lubię / uwielbiam / kocham</i> + bezokolicznik albo biernik; <i>nie lubię</i> + dopełniacz.
+- <i>wolę, wolisz, woli, wolimy, wolicie, wolą</i>.
+- <i>Wolę A niż B</i> (ten sam przypadek) = <i>Wolę A od B</i> (dopełniacz).
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-03-wolny-czas/grammar?blocks=g1">
+1. Woleć: forma i niż / od
 </embed>
 
-<b>Ćwiczenia</b> — formy <i>woleć</i>, przypadki po <i>interesować się, grać, chodzić</i> i pułapki z ukraińskiego.
-
-<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-03-wolny-czas/grammar?blocks=g1-g3">
-Ćwiczenia gramatyczne — g1-g3
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-03-wolny-czas/grammar?blocks=g4">
+4. Lubię, nie lubię, wolę
 </embed>
 
 ---
 
-## 4. Praktyka mówienia
+## 🧩 4. Gramatyka: interesuję się, gram, chodzę
 
-### A. Co wolisz?
+#### 1️⃣ Interesuję się, gram, uprawiam
 
-Odpowiadaj szybko: <i>Wolę… niż… / Wolę… od…, bo…</i> — i zawsze zapytaj: <i>A ty?</i>
+| Konstrukcja | Przypadek | Przykład |
+| --- | --- | --- |
+| interesować się | + narzędnik (kim? czym?) | interesuję się <b>fotografią</b> |
+| grać w | + biernik — gry i sport | gram w <b>szachy</b>, w <b>tenisa</b> |
+| grać na | + miejscownik — instrumenty | gram na <b>gitarze</b> |
+| uprawiać | + biernik | uprawiam <b>sport</b> |
 
-- Kanapa i serial czy spacer w deszczu?
-- Góry czy morze?
-- Gotować w domu czy jeść na mieście?
-- Sport w telewizji czy sport na boisku?
-- Książka czy film na podstawie książki?
-- Planować weekend czy improwizować?
-- Odpoczywać samemu / samej czy w dużej grupie?
-- Koncert na żywo czy playlista w słuchawkach?
+#### 2️⃣ Dokąd chodzisz?
 
-### B. Porozmawiajmy
+| Przyimek | Przypadek | Przykłady |
+| --- | --- | --- |
+| do | + dopełniacz — zwykle budynek | do <b>kina</b>, do <b>teatru</b> |
+| na | + biernik — zajęcia, wydarzenia, sport | na <b>basen</b>, na <b>siłownię</b>, na <b>koncert</b>, na <b>zajęcia</b> |
 
-Tu nie ma dobrych i złych odpowiedzi — są argumenty.
+📌 <b>Wyjątek — jeździć na:</b> <i>na czym?</i> — miejscownik: <i>jeżdżę na <b>rowerze</b>, na <b>nartach</b></i>; <i>po co?</i> — biernik: <i>jedziemy na <b>narty</b> w Tatry</i>.
 
-- Czy hobby musi coś dawać — pieniądze, zdrowie, nowe umiejętności — czy może być tylko dla przyjemności?
-- Marta zimą wchodzi do lodowatej wody. Gdzie jest granica między pasją a szaleństwem?
-- Czy dorosły człowiek ma dziś naprawdę wolny czas? Ile godzin w tygodniu masz tylko dla siebie?
-- Wspólne hobby z partnerem albo partnerką — dobry pomysł czy ryzyko?
-- Czy gry komputerowe to hobby jak każde inne?
-- Jakie hobby jest popularne w Ukrainie, a rzadkie w Polsce — albo odwrotnie?
+### 📌 Ściąga: porcja 2
 
-### C. Dwie prawdy, jedno kłamstwo
+- <i>interesuję się</i> + N.; <i>gram w</i> + B. (gry, sport); <i>gram na</i> + Ms. (instrument).
+- <i>do kina</i> (budynek) · <i>na basen, na zajęcia</i> (zajęcia, sport).
+- W wolnym czasie <i>uprawiam</i> sport (nie „zajmuję się”).
 
-Powiedz trzy zdania o swoim wolnym czasie: dwa prawdziwe i jedno nieprawdziwe. Druga osoba zadaje maksymalnie pięć pytań i zgaduje, które zdanie to kłamstwo. Potem zamiana.
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-03-wolny-czas/grammar?blocks=g2">
+2. Interesuję się, gram, chodzę, jeżdżę
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-03-wolny-czas/grammar?blocks=g3">
+3. Nie lubię… i pułapki
+</embed>
+
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
+
+<b>Пастка:</b> «займаюся спортом» → ✓ <i>uprawiam sport</i> (<i>zajmować się</i> — робити щось професійно). «У вільний час» → ✓ <i>w wolnym czasie</i>. «Ходжу в кіно» → ✓ <i>chodzę do kina</i>; «в спортзал» → ✓ <i>na siłownię</i>; «відвідую заняття» → ✓ <i>chodzę na zajęcia</i>.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-03-wolny-czas/grammar?blocks=g5">
+5. Popraw błąd — pułapki
+</embed>
+
+### 🔁 Ćwiczenia zbiorcze
+
+Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-03-wolny-czas/grammar?blocks=gz">
+Ćwiczenia zbiorcze
+</embed>
 
 ---
 
-## 5. Zadania komunikacyjne
+## 🎭 5. Zadania komunikacyjne
 
 <b>Warto użyć</b>
 
@@ -135,18 +201,6 @@ Teraz Twoja kolej. Trzy sytuacje — odwróć kartę i odegraj rozmowę.
 Zadania komunikacyjne
 </embed>
 
----
-
-## 6. Jak na egzaminie: mówienie
-
-Odpowiedz pełnymi zdaniami, minimum trzy zdania na każde pytanie:
-
-1. Jak zmienił się Twój wolny czas w ostatnich latach?
-1. Wolisz sporty indywidualne czy drużynowe? Dlaczego?
-1. Co robisz w wolnym czasie zimą, a co latem?
-
-<b>Minuta bez przerwy:</b> <i>Mój idealny wolny dzień</i> — od rana do wieczora. Gdzie jesteś, z kim, co robisz i dlaczego właśnie to?
-
 ### 🧩 Elementy języka — jak na egzaminie telc
 
 <b>Dwa zadania w formacie egzaminu telc:</b> najpierw rozmowa (fragmenty a–j), potem e-mail (a, b albo c).
@@ -157,7 +211,7 @@ Elementy języka
 
 ---
 
-## 7. Podsumowanie
+## ✅ 6. Podsumowanie
 
 Sprawdź, czy umiesz to, co obiecaliśmy na początku:
 
@@ -168,9 +222,9 @@ Sprawdź, czy umiesz to, co obiecaliśmy na początku:
 
 ---
 
-## 8. Praca domowa
+## 🏠 7. Praca domowa
 
-Cztery części — słownictwo i gramatyka, wideo, wiadomość głosowa i pisanie.
+Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>pisanie</b>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-mow-03-wolny-czas/hw">
 Praca domowa
@@ -190,22 +244,18 @@ Odpowiedz pisemnie (po 1–2 zdania):
 1. Napisz trzy zdania: <i>Uwielbiam…, Lubię…, Wolę… niż…</i>
 1. Które hobby z filmu chcesz spróbować i dlaczego?
 
-### Wiadomość głosowa
-
-Nagraj wiadomość głosową (około jednej minuty) do znajomej osoby, która mówi po polsku, albo do nauczyciela. Zaproś ją na swoje hobby: powiedz, co to jest, gdzie i kiedy się spotkacie i dlaczego warto przyjść.
-
 ### Pisanie
 
-Twój znajomy Staszek pisze, że w sobotę idzie na kurs gotowania sushi, i zaprasza Cię. Nie możesz iść. Napisz odpowiedź (<b>80–100 słów</b>).
+Twój znajomy Staszek pisze, że w sobotę idzie na kurs gotowania sushi, i zaprasza Cię. Nie możesz iść. Napisz odpowiedź (<b>60–80 słów</b>).
 
 W wiadomości:
 
 - wyjaśnij, dlaczego nie możesz,
-    - podziękuj za zaproszenie,
+- podziękuj za zaproszenie,
 - napisz, co wolisz robić w wolnym czasie i dlaczego,
 - zaproponuj inny plan: co, gdzie, kiedy i o której.
 
-Zacznij od <b>Cześć Staszku!</b> i zakończ <b>Pozdrawiam</b>.
+Użyj <i>wolę… niż…</i> i <i>chodzę na / do…</i>. Zacznij od <b>Cześć Staszku!</b> i zakończ <b>Pozdrawiam</b>.
 
 ---
 
