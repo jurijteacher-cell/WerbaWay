@@ -128,7 +128,7 @@ Zadania komunikacyjne
 
 ---
 
-## 🧩 5. Gramatyka: zaimki osobowe — go, jego czy niego? Część 1
+## 🧩 5. Gramatyka: zaimki osobowe — go, jego czy niego?
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -136,7 +136,9 @@ Ten sam człowiek — trzy formy. Wybór zależy od miejsca w zdaniu.<br><b>go �
 
 </div></aside>
 
-### 🧍 Ja i ty
+### 🧍 Formy zaimków osobowych
+
+#### 🧍 Ja i ty
 
 | Przypadek | Pytanie | ja | ty |
 | --- | --- | --- | --- |
@@ -148,7 +150,7 @@ Ten sam człowiek — trzy formy. Wybór zależy od miejsca w zdaniu.<br><b>go �
 
 📌 Pierwsza forma jest długa, druga krótka: <i>tobie / ci, ciebie / cię</i>.
 
-### 👫 My i wy
+#### 👫 My i wy
 
 | Przypadek | my | wy | Przykład |
 | --- | --- | --- | --- |
@@ -160,7 +162,7 @@ Ten sam człowiek — trzy formy. Wybór zależy od miejsca w zdaniu.<br><b>go �
 
 📌 My i wy mają tylko jedną formę — nie ma tu krótkich i długich.
 
-### 👤 On, ono, ona
+#### 👤 On, ono, ona
 
 | Przypadek | on, ono | ona | Po przyimku |
 | --- | --- | --- | --- |
@@ -172,7 +174,7 @@ Ten sam człowiek — trzy formy. Wybór zależy od miejsca w zdaniu.<br><b>go �
 
 📌 Narzędnik i miejscownik mają tylko formę z <b>n-</b> — także bez przyimka: <i>Opiekuję się nim. Interesuję się nią.</i>
 
-### 👥 Oni i one
+#### 👥 Oni i one
 
 | Przypadek | oni | one | Po przyimku |
 | --- | --- | --- | --- |
@@ -196,6 +198,10 @@ Ten sam człowiek — trzy formy. Wybór zależy od miejsca w zdaniu.<br><b>go �
 
 📌 Krótkie formy mają tylko: <b>mi, ci, mu, go, cię</b>. Formy <i>ją, jej, ich, im, nas</i> są zawsze takie same.
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-08-przyjazn/grammar?blocks=g2">
+2. Krótka czy długa forma?
+</embed>
+
 ### ➡️ Po przyimku: niego, nią, nich
 
 | Bez przyimka | Z przyimkiem | Przykład |
@@ -207,6 +213,14 @@ Ten sam człowiek — trzy formy. Wybór zależy od miejsca w zdaniu.<br><b>go �
 | je (one) | <b>nie</b> | Patrzę na nie. |
 
 📌 <b>n-</b> mają tylko <i>on, ona, ono, oni, one</i>. Ja, ty, my, wy — bez zmian: <i>do mnie, z tobą, dla nas</i>.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-08-przyjazn/grammar?blocks=g3">
+3. Po przyimku
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-08-przyjazn/grammar?blocks=g5">
+5. Zamień na zaimek
+</embed>
 
 ### 🏷️ Jego, jej, ich — czyj?
 
@@ -220,13 +234,13 @@ Ten sam człowiek — trzy formy. Wybór zależy od miejsca w zdaniu.<br><b>go �
 
 ✍️ <b>Ćwiczenia 2–5</b> — krótka czy długa forma, zaimki po przyimku, jego czy niego i zamiana na zaimek.
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-08-przyjazn/grammar?blocks=g2-g5">
-Ćwiczenia gramatyczne — część 1
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-08-przyjazn/grammar?blocks=g4">
+4. Jego czy niego? Czyj czy kogo?
 </embed>
 
 ---
 
-## 🧩 6. Gramatyka: ktoś, nikt, nic — część 2
+## 🧩 6. Gramatyka: ktoś, nikt, nic
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -246,6 +260,10 @@ Z pytania robimy „może tak” albo „na pewno nie”.<br><b>kto? → ktoś �
 
 📌 <i>Kiedyś</i> znaczy „колись” — i w przeszłości, i w przyszłości: <i>Kiedyś tam pojadę.</i>
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-08-przyjazn/grammar?blocks=g6">
+6. Ktoś, coś, gdzieś, kiedyś
+</embed>
+
 ### 🚫 Podwójne przeczenie
 
 - <b>Nikt nie</b> dzwonił.
@@ -254,6 +272,10 @@ Z pytania robimy „może tak” albo „na pewno nie”.<br><b>kto? → ktoś �
 - <b>Nikt nikomu nic nie</b> powiedział.
 
 📌 Jak po ukraińsku: słowo z <b>ni-</b> zawsze idzie z <b>nie</b> przy czasowniku — <i>ніхто не дзвонив = nikt nie dzwonił</i>.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-08-przyjazn/grammar?blocks=g7">
+7. Powiedz „nie”!
+</embed>
 
 ### 🔄 Ktoś i nikt w przypadkach
 
@@ -275,6 +297,10 @@ Z pytania robimy „może tak” albo „na pewno nie”.<br><b>kto? → ktoś �
 | Miejscownik | o <b>czymś</b> | o <b>niczym</b> | O niczym nie myślę. |
 
 📌 Po <i>nie</i> biernik zwykle zmienia się w dopełniacz (jak w lekcji „U lekarza”): <i>widzę coś → nie widzę niczego</i>. W mowie częściej: <i>nic nie widzę</i>.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-08-przyjazn/grammar?blocks=g8">
+8. Nikogo, nikomu, z nikim
+</embed>
 
 ### ⚖️ Nikt + czasownik
 
@@ -312,8 +338,14 @@ Z pytania robimy „może tak” albo „na pewno nie”.<br><b>kto? → ktoś �
 
 ✍️ <b>Ćwiczenia 6–9</b> — ktoś i coś, podwójne przeczenie, nikogo i nikomu, pułapki na koniec.
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-08-przyjazn/grammar?blocks=g6-g9">
-Ćwiczenia gramatyczne — część 2
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-08-przyjazn/grammar?blocks=g9">
+9. Pułapki z ukraińskiego
+</embed>
+
+### 🧮 Wszystko razem
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-08-przyjazn/grammar?blocks=gz">
+Zadania zbiorcze
 </embed>
 
 ### 🧩 Elementy języka — jak na egzaminie telc

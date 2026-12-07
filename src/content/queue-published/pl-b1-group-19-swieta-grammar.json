@@ -573,6 +573,111 @@
       ]
     },
     {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "gz · Wszystko razem (zadania zbiorcze)",
+      "instruction": "Mieszane zadania ze wszystkich porcji lekcji. Wybierz właściwą formę.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Mama powiedziała, ___ kutia jest gotowa.",
+          "answer": "że",
+          "options": [
+            "czy",
+            "że",
+            "żeby"
+          ],
+          "explanation": "Informacja: że.",
+          "grammar_point": "ze-czy-zeby"
+        },
+        {
+          "id": "gz-2",
+          "text": "Ira zapytała, ___ w Lublinie pada śnieg.",
+          "answer": "czy",
+          "options": [
+            "że",
+            "żeby",
+            "czy"
+          ],
+          "explanation": "Pytanie tak/nie: czy.",
+          "grammar_point": "pytanie-zalezne-czy"
+        },
+        {
+          "id": "gz-3",
+          "text": "Babcia poprosiła, ___ Taras przyjechał po nią.",
+          "answer": "żeby",
+          "options": [
+            "że",
+            "żeby",
+            "czy"
+          ],
+          "explanation": "Prośba: żeby.",
+          "grammar_point": "prosba-zeby"
+        },
+        {
+          "id": "gz-4",
+          "text": "„Przyjdę po kolacji” → Kuba napisał, że ___ po kolacji.",
+          "answer": "przyjdzie",
+          "options": [
+            "przyjdzie",
+            "przyjdę",
+            "przyszedł"
+          ],
+          "explanation": "Zmiana osoby: ja → on.",
+          "grammar_point": "zmiana-osoby"
+        },
+        {
+          "id": "gz-5",
+          "text": "Maksym zapytał, ___ Polacy jedzą w Wigilię rybę.",
+          "answer": "dlaczego",
+          "options": [
+            "żeby",
+            "że",
+            "dlaczego"
+          ],
+          "explanation": "Pytanie z zaimkiem: zaimek zostaje.",
+          "grammar_point": "pytanie-zalezne-zaimek"
+        },
+        {
+          "id": "gz-6",
+          "text": "Pani Monika poradziła nam, ___ postawili jeden talerz więcej.",
+          "answer": "żebyśmy",
+          "options": [
+            "że",
+            "żebyśmy",
+            "żeby my"
+          ],
+          "explanation": "Prośba / rada: żebyśmy + forma przeszła.",
+          "grammar_point": "prosba-zeby"
+        },
+        {
+          "id": "gz-7",
+          "text": "Babcia kazała Maksymowi ___ do Kuby.",
+          "answer": "odpisać",
+          "options": [
+            "odpisać",
+            "odpisał",
+            "odpisze"
+          ],
+          "explanation": "Kazać + bezokolicznik.",
+          "grammar_point": "prosba-zeby"
+        },
+        {
+          "id": "gz-8",
+          "text": "„Nie przywoź niczego!” → Babcia napisała, ___ Kuba niczego nie przywoził.",
+          "answer": "żeby",
+          "options": [
+            "że",
+            "żeby",
+            "czy"
+          ],
+          "explanation": "Rozkaz → żeby.",
+          "grammar_point": "ze-czy-zeby"
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -580,50 +685,50 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Halina: Sklep rybny, dzień dobry.\n\nOlena: Dzień dobry. {el1-1} Chciałabym zamówić karpia na Wigilię.\n\nHalina: {el1-2} Na kiedy ma być ryba?\n\nOlena: Na dwudziestego trzeciego grudnia. {el1-3}\n\nHalina: Tak, od ósmej. Chce pani karpia żywego czy już oczyszczonego?\n\nOlena: {el1-4}\n\nHalina: Dobrze. A ile ma ważyć?\n\nOlena: Będzie nas siedem osób. {el1-5}\n\nHalina: Radzę wziąć trzy kilogramy, tak będzie bezpiecznie. Może jeszcze śledzie w oleju?\n\nOlena: {el1-6} {el1-7}\n\nHalina: Oczywiście. Proszę tylko podać imię i numer telefonu.\n\nOlena: {el1-8}\n\nHalina: Nawzajem! Do zobaczenia.",
       "bank": [
-        "a) Dziękuję i życzę wesołych świąt!",
+        "a) Z przyjemnością pomogę.",
         "b) Czy mogę odebrać go rano?",
-        "c) Czy mogę zapłacić przy odbiorze?",
-        "d) Co pani radzi?",
-        "e) Poproszę już oczyszczonego.",
-        "f) Z przyjemnością pomogę.",
-        "g) Przepraszam, pomyliłam numery.",
+        "c) Co pani radzi?",
+        "d) Dziękuję i życzę wesołych świąt!",
+        "e) Mam do pani prośbę.",
+        "f) Poproszę już oczyszczonego.",
+        "g) Czy mogę zapłacić przy odbiorze?",
         "h) Niestety nie lubię ryby.",
-        "i) Dobry pomysł, poproszę dwa słoiki.",
-        "j) Mam do pani prośbę."
+        "i) Przepraszam, pomyliłam numery.",
+        "j) Dobry pomysł, poproszę dwa słoiki."
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "j) Mam do pani prośbę.",
+          "answer": "e) Mam do pani prośbę.",
           "options": [
-            "a) Dziękuję i życzę wesołych świąt!",
+            "a) Z przyjemnością pomogę.",
             "b) Czy mogę odebrać go rano?",
-            "c) Czy mogę zapłacić przy odbiorze?",
-            "d) Co pani radzi?",
-            "e) Poproszę już oczyszczonego.",
-            "f) Z przyjemnością pomogę.",
-            "g) Przepraszam, pomyliłam numery.",
+            "c) Co pani radzi?",
+            "d) Dziękuję i życzę wesołych świąt!",
+            "e) Mam do pani prośbę.",
+            "f) Poproszę już oczyszczonego.",
+            "g) Czy mogę zapłacić przy odbiorze?",
             "h) Niestety nie lubię ryby.",
-            "i) Dobry pomysł, poproszę dwa słoiki.",
-            "j) Mam do pani prośbę."
+            "i) Przepraszam, pomyliłam numery.",
+            "j) Dobry pomysł, poproszę dwa słoiki."
           ],
           "explanation": "Switłana zaczyna rozmowę prośbą, a potem mówi, co chce zamówić. Zwrot „Mam do pani prośbę” przygotowuje na to zamówienie.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "f) Z przyjemnością pomogę.",
+          "answer": "a) Z przyjemnością pomogę.",
           "options": [
-            "a) Dziękuję i życzę wesołych świąt!",
+            "a) Z przyjemnością pomogę.",
             "b) Czy mogę odebrać go rano?",
-            "c) Czy mogę zapłacić przy odbiorze?",
-            "d) Co pani radzi?",
-            "e) Poproszę już oczyszczonego.",
-            "f) Z przyjemnością pomogę.",
-            "g) Przepraszam, pomyliłam numery.",
+            "c) Co pani radzi?",
+            "d) Dziękuję i życzę wesołych świąt!",
+            "e) Mam do pani prośbę.",
+            "f) Poproszę już oczyszczonego.",
+            "g) Czy mogę zapłacić przy odbiorze?",
             "h) Niestety nie lubię ryby.",
-            "i) Dobry pomysł, poproszę dwa słoiki.",
-            "j) Mam do pani prośbę."
+            "i) Przepraszam, pomyliłam numery.",
+            "j) Dobry pomysł, poproszę dwa słoiki."
           ],
           "explanation": "Sprzedawczyni odpowiada na prośbę klientki i od razu pyta o termin. „Z przyjemnością pomogę” to grzeczna zgoda na pomoc.",
           "grammar_point": "slownictwo"
@@ -632,106 +737,106 @@
           "id": "el1-3",
           "answer": "b) Czy mogę odebrać go rano?",
           "options": [
-            "a) Dziękuję i życzę wesołych świąt!",
+            "a) Z przyjemnością pomogę.",
             "b) Czy mogę odebrać go rano?",
-            "c) Czy mogę zapłacić przy odbiorze?",
-            "d) Co pani radzi?",
-            "e) Poproszę już oczyszczonego.",
-            "f) Z przyjemnością pomogę.",
-            "g) Przepraszam, pomyliłam numery.",
+            "c) Co pani radzi?",
+            "d) Dziękuję i życzę wesołych świąt!",
+            "e) Mam do pani prośbę.",
+            "f) Poproszę już oczyszczonego.",
+            "g) Czy mogę zapłacić przy odbiorze?",
             "h) Niestety nie lubię ryby.",
-            "i) Dobry pomysł, poproszę dwa słoiki.",
-            "j) Mam do pani prośbę."
+            "i) Przepraszam, pomyliłam numery.",
+            "j) Dobry pomysł, poproszę dwa słoiki."
           ],
           "explanation": "Halina odpowiada „Tak, od ósmej”, więc Switłana musiała zapytać o godzinę odbioru. Pytanie o płatność nie pasuje do tej odpowiedzi.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "e) Poproszę już oczyszczonego.",
+          "answer": "f) Poproszę już oczyszczonego.",
           "options": [
-            "a) Dziękuję i życzę wesołych świąt!",
+            "a) Z przyjemnością pomogę.",
             "b) Czy mogę odebrać go rano?",
-            "c) Czy mogę zapłacić przy odbiorze?",
-            "d) Co pani radzi?",
-            "e) Poproszę już oczyszczonego.",
-            "f) Z przyjemnością pomogę.",
-            "g) Przepraszam, pomyliłam numery.",
+            "c) Co pani radzi?",
+            "d) Dziękuję i życzę wesołych świąt!",
+            "e) Mam do pani prośbę.",
+            "f) Poproszę już oczyszczonego.",
+            "g) Czy mogę zapłacić przy odbiorze?",
             "h) Niestety nie lubię ryby.",
-            "i) Dobry pomysł, poproszę dwa słoiki.",
-            "j) Mam do pani prośbę."
+            "i) Przepraszam, pomyliłam numery.",
+            "j) Dobry pomysł, poproszę dwa słoiki."
           ],
           "explanation": "Halina pyta, czy karp ma być żywy czy oczyszczony. Switłana wybiera drugą możliwość.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "d) Co pani radzi?",
+          "answer": "c) Co pani radzi?",
           "options": [
-            "a) Dziękuję i życzę wesołych świąt!",
+            "a) Z przyjemnością pomogę.",
             "b) Czy mogę odebrać go rano?",
-            "c) Czy mogę zapłacić przy odbiorze?",
-            "d) Co pani radzi?",
-            "e) Poproszę już oczyszczonego.",
-            "f) Z przyjemnością pomogę.",
-            "g) Przepraszam, pomyliłam numery.",
+            "c) Co pani radzi?",
+            "d) Dziękuję i życzę wesołych świąt!",
+            "e) Mam do pani prośbę.",
+            "f) Poproszę już oczyszczonego.",
+            "g) Czy mogę zapłacić przy odbiorze?",
             "h) Niestety nie lubię ryby.",
-            "i) Dobry pomysł, poproszę dwa słoiki.",
-            "j) Mam do pani prośbę."
+            "i) Przepraszam, pomyliłam numery.",
+            "j) Dobry pomysł, poproszę dwa słoiki."
           ],
           "explanation": "Switłana nie wie, ile ryby kupić dla siedmiu osób, więc prosi o radę. Odpowiedź Haliny zaczyna się od „Radzę”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "i) Dobry pomysł, poproszę dwa słoiki.",
+          "answer": "j) Dobry pomysł, poproszę dwa słoiki.",
           "options": [
-            "a) Dziękuję i życzę wesołych świąt!",
+            "a) Z przyjemnością pomogę.",
             "b) Czy mogę odebrać go rano?",
-            "c) Czy mogę zapłacić przy odbiorze?",
-            "d) Co pani radzi?",
-            "e) Poproszę już oczyszczonego.",
-            "f) Z przyjemnością pomogę.",
-            "g) Przepraszam, pomyliłam numery.",
+            "c) Co pani radzi?",
+            "d) Dziękuję i życzę wesołych świąt!",
+            "e) Mam do pani prośbę.",
+            "f) Poproszę już oczyszczonego.",
+            "g) Czy mogę zapłacić przy odbiorze?",
             "h) Niestety nie lubię ryby.",
-            "i) Dobry pomysł, poproszę dwa słoiki.",
-            "j) Mam do pani prośbę."
+            "i) Przepraszam, pomyliłam numery.",
+            "j) Dobry pomysł, poproszę dwa słoiki."
           ],
           "explanation": "Switłana zgadza się na propozycję śledzi i zamawia dwa słoiki. Zdanie zaczyna się od oceny pomysłu.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "c) Czy mogę zapłacić przy odbiorze?",
+          "answer": "g) Czy mogę zapłacić przy odbiorze?",
           "options": [
-            "a) Dziękuję i życzę wesołych świąt!",
+            "a) Z przyjemnością pomogę.",
             "b) Czy mogę odebrać go rano?",
-            "c) Czy mogę zapłacić przy odbiorze?",
-            "d) Co pani radzi?",
-            "e) Poproszę już oczyszczonego.",
-            "f) Z przyjemnością pomogę.",
-            "g) Przepraszam, pomyliłam numery.",
+            "c) Co pani radzi?",
+            "d) Dziękuję i życzę wesołych świąt!",
+            "e) Mam do pani prośbę.",
+            "f) Poproszę już oczyszczonego.",
+            "g) Czy mogę zapłacić przy odbiorze?",
             "h) Niestety nie lubię ryby.",
-            "i) Dobry pomysł, poproszę dwa słoiki.",
-            "j) Mam do pani prośbę."
+            "i) Przepraszam, pomyliłam numery.",
+            "j) Dobry pomysł, poproszę dwa słoiki."
           ],
           "explanation": "Halina odpowiada „Oczywiście”, a zaraz prosi o dane, więc pytanie dotyczy płatności przy odbiorze. Pytanie o godzinę było wcześniej.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "a) Dziękuję i życzę wesołych świąt!",
+          "answer": "d) Dziękuję i życzę wesołych świąt!",
           "options": [
-            "a) Dziękuję i życzę wesołych świąt!",
+            "a) Z przyjemnością pomogę.",
             "b) Czy mogę odebrać go rano?",
-            "c) Czy mogę zapłacić przy odbiorze?",
-            "d) Co pani radzi?",
-            "e) Poproszę już oczyszczonego.",
-            "f) Z przyjemnością pomogę.",
-            "g) Przepraszam, pomyliłam numery.",
+            "c) Co pani radzi?",
+            "d) Dziękuję i życzę wesołych świąt!",
+            "e) Mam do pani prośbę.",
+            "f) Poproszę już oczyszczonego.",
+            "g) Czy mogę zapłacić przy odbiorze?",
             "h) Niestety nie lubię ryby.",
-            "i) Dobry pomysł, poproszę dwa słoiki.",
-            "j) Mam do pani prośbę."
+            "i) Przepraszam, pomyliłam numery.",
+            "j) Dobry pomysł, poproszę dwa słoiki."
           ],
           "explanation": "Switłana żegna się i składa życzenia, a Halina odpowiada „Nawzajem!”. „Niestety nie lubię ryby” nie pasuje do wesołego pożegnania.",
           "grammar_point": "slownictwo"
@@ -762,8 +867,8 @@
           "answer": "c) wezmę udział",
           "options": [
             "c) wezmę udział",
-            "b) będę udział",
-            "a) wezmę część"
+            "a) wezmę część",
+            "b) będę udział"
           ],
           "explanation": "Stałe wyrażenie to „wziąć udział w czymś”. „Wziąć część” i „być udział” nie są poprawne.",
           "grammar_point": "rejestr-formalny"
@@ -772,8 +877,8 @@
           "id": "el2-3",
           "answer": "a) o",
           "options": [
-            "c) do",
             "b) na",
+            "c) do",
             "a) o"
           ],
           "explanation": "Godzinę podajemy w formie „o szesnastej”. „Na szesnastej” i „do szesnastej” oznaczają coś innego.",
@@ -794,9 +899,9 @@
           "id": "el2-5",
           "answer": "c) o",
           "options": [
-            "b) na",
+            "a) za",
             "c) o",
-            "a) za"
+            "b) na"
           ],
           "explanation": "Mówimy „prosić o coś”, tu o informacje. „Za” i „na” nie łączą się z tym czasownikiem.",
           "grammar_point": "rejestr-formalny"
@@ -816,8 +921,8 @@
           "id": "el2-7",
           "answer": "a) o",
           "options": [
-            "c) z",
             "b) na",
+            "c) z",
             "a) o"
           ],
           "explanation": "Stałe wyrażenie to „myśleć o czymś”, tu o makowcu. „Na” i „z” nie pasują.",
@@ -828,8 +933,8 @@
           "answer": "c) poinformować",
           "options": [
             "c) poinformować",
-            "b) wiedzieć",
-            "a) powiedzieć"
+            "a) powiedzieć",
+            "b) wiedzieć"
           ],
           "explanation": "Formuła „Proszę mnie poinformować, co…” jest uprzejma i poprawna. „Proszę mnie powiedzieć” jest błędne, bo trzeba „mi”.",
           "grammar_point": "rejestr-formalny"
@@ -839,8 +944,8 @@
           "answer": "a) z okazji",
           "options": [
             "a) z okazji",
-            "c) w okazji",
-            "b) na okazji"
+            "b) na okazji",
+            "c) w okazji"
           ],
           "explanation": "Życzenia składamy „z okazji” święta. Pozostałe połączenia są błędne.",
           "grammar_point": "rejestr-formalny"

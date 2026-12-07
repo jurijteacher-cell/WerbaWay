@@ -103,7 +103,7 @@ Słownictwo — karty
 
 ---
 
-## 🧩 4. Gramatyka: dlaczego? — bo, ponieważ, więc, dlatego — część 1
+## 🧩 4. Gramatyka: dlaczego? — bo, ponieważ, więc, dlatego
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -142,6 +142,10 @@ Zdanie złożone ma dwie części: <b>przyczynę</b> i <b>skutek</b>. Słowo ł�
 
 📌 <i>Dlatego</i>, <i>z tego powodu</i> i <i>w związku z tym</i> mogą zacząć nowe zdanie po kropce.
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-17-migracje/grammar?blocks=g2">
+2. Przyczyna czy skutek?
+</embed>
+
 ### ✏️ Przecinek
 
 | Słowo | Przecinek | Przykład |
@@ -150,6 +154,10 @@ Zdanie złożone ma dwie części: <b>przyczynę</b> i <b>skutek</b>. Słowo ł�
 | więc, dlatego | <b>przed</b> słowem | Była chora<b>,</b> więc nie przyszła. |
 | Ponieważ… na początku | <b>po</b> całej przyczynie | Ponieważ była chora<b>,</b> nie przyszła. |
 | dlatego że | przed „dlatego”; przed „że” — można | Wrócił<b>,</b> dlatego że tęsknił. / Wrócił<b>,</b> dlatego<b>,</b> że tęsknił. |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-17-migracje/grammar?blocks=g3">
+3. Połącz dwa zdania
+</embed>
 
 ### ❓ Dlaczego? czy Po co?
 
@@ -164,13 +172,13 @@ Zdanie złożone ma dwie części: <b>przyczynę</b> i <b>skutek</b>. Słowo ł�
 
 ✍️ <b>Ćwiczenia 2–4</b> — przyczyna czy skutek, połącz zdania, bo czy żeby.
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-17-migracje/grammar?blocks=g2-g4">
-Ćwiczenia gramatyczne — część 1
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-17-migracje/grammar?blocks=g4">
+4. Bo czy żeby? Dlaczego czy po co?
 </embed>
 
 ---
 
-## 🧩 5. Gramatyka: z powodu, dzięki, przez — część 2
+## 🧩 5. Gramatyka: z powodu, dzięki, przez
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -211,6 +219,14 @@ Zamiast całego zdania z <i>bo</i> możemy powiedzieć krócej: przyimek + rzecz
 
 📌 <i>Przez</i> często brzmi jak pretensja albo żal: <i>przez ciebie, przez tę pogodę</i>.
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-17-migracje/grammar?blocks=g5">
+5. Z powodu, dzięki czy przez?
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-17-migracje/grammar?blocks=g6">
+6. Jaka forma po przyimku?
+</embed>
+
 ### 🔁 Od zdania do rzeczownika
 
 | Zdanie z „bo” | Krócej |
@@ -219,6 +235,10 @@ Zamiast całego zdania z <i>bo</i> możemy powiedzieć krócej: przyimek + rzecz
 | Pracuje z domu, bo ma światłowód. | Pracuje z domu <b>dzięki światłowodowi</b>. |
 | Spóźniła się, bo były korki. | Spóźniła się <b>przez korki</b>. |
 | Zdała, bo nauczyciel jej pomógł. | Zdała <b>dzięki pomocy nauczyciela</b>. |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-17-migracje/grammar?blocks=g7">
+7. Zamiast zdania — rzeczownik
+</embed>
 
 ### 🧷 Dzięki temu, przez to, z tego powodu
 
@@ -255,8 +275,14 @@ Zamiast całego zdania z <i>bo</i> możemy powiedzieć krócej: przyimek + rzecz
 
 ✍️ <b>Ćwiczenia 5–8</b> — z powodu, dzięki czy przez; formy po przyimkach; zdanie → rzeczownik; pułapki na koniec.
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-17-migracje/grammar?blocks=g5-g8">
-Ćwiczenia gramatyczne — część 2
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-17-migracje/grammar?blocks=g8">
+8. Pułapki z ukraińskiego
+</embed>
+
+### 🧮 Wszystko razem
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-17-migracje/grammar?blocks=gz">
+Zadania zbiorcze
 </embed>
 
 ---

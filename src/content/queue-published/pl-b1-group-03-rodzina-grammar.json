@@ -757,6 +757,111 @@
       ]
     },
     {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "gz · Wszystko razem (zadania zbiorcze)",
+      "instruction": "Mieszane zadania ze wszystkich porcji lekcji. Wybierz właściwą formę.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Moi dziadkowie ___ (mieszkać) na wsi.",
+          "answer": "mieszkali",
+          "options": [
+            "mieszkały",
+            "mieszkali",
+            "mieszkał"
+          ],
+          "explanation": "Dziadkowie — męskoosobowe: -li.",
+          "grammar_point": "oni-one-czasownik"
+        },
+        {
+          "id": "gz-2",
+          "text": "Moje siostry ___ (być) wczoraj w kinie.",
+          "answer": "były",
+          "options": [
+            "byli",
+            "były",
+            "była"
+          ],
+          "explanation": "Same kobiety: były.",
+          "grammar_point": "oni-one-czasownik"
+        },
+        {
+          "id": "gz-3",
+          "text": "Na weselu byli ___ (nasz) kuzyni.",
+          "answer": "nasi",
+          "options": [
+            "nasi",
+            "nasze",
+            "naszych"
+          ],
+          "explanation": "Kuzyni — męskoosobowe: nasi.",
+          "grammar_point": "lm-przymiotniki"
+        },
+        {
+          "id": "gz-4",
+          "text": "Odwiedzamy ___ (nasi dziadkowie) w każdą niedzielę.",
+          "answer": "naszych dziadków",
+          "options": [
+            "naszych dziadków",
+            "nasi dziadkowie",
+            "naszym dziadkom"
+          ],
+          "explanation": "Biernik męskoosobowy = dopełniacz.",
+          "grammar_point": "lm-biernik"
+        },
+        {
+          "id": "gz-5",
+          "text": "Kupiłam prezenty dla ___ (wnuczki).",
+          "answer": "wnuczek",
+          "options": [
+            "wnuczki",
+            "wnuczkom",
+            "wnuczek"
+          ],
+          "explanation": "Dla + dopełniacz lm.",
+          "grammar_point": "lm-dopelniacz"
+        },
+        {
+          "id": "gz-6",
+          "text": "Babcia rozmawia z ___ (sąsiadki).",
+          "answer": "sąsiadkami",
+          "options": [
+            "sąsiadkami",
+            "sąsiadki",
+            "sąsiadkach"
+          ],
+          "explanation": "Z + narzędnik lm: -ami.",
+          "grammar_point": "lm-narzednik"
+        },
+        {
+          "id": "gz-7",
+          "text": "Wszyscy ___ (ludzie) przy stole śmiali się.",
+          "answer": "ludzie",
+          "options": [
+            "ludźmi",
+            "ludzi",
+            "ludzie"
+          ],
+          "explanation": "Mianownik lm: ludzie.",
+          "grammar_point": "lm-wyjatki"
+        },
+        {
+          "id": "gz-8",
+          "text": "Mam dwoje ___ (dziecko).",
+          "answer": "dzieci",
+          "options": [
+            "dziecka",
+            "dzieci",
+            "dzieciom"
+          ],
+          "explanation": "Dwoje + dopełniacz lm: dzieci.",
+          "grammar_point": "lm-wyjatki"
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -764,158 +869,158 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Pracownik: Restauracja Pod Lipą, słucham.\n\nOlena: Dzień dobry. Chciałabym zarezerwować stolik na sobotę wieczorem. {el1-1}\n\nPracownik: {el1-2}\n\nOlena: {el1-3}\n\nPracownik: Rozumiem. {el1-4} Może być o osiemnastej albo o dwudziestej pierwszej.\n\nOlena: {el1-5} Babcia nie lubi późnych kolacji.\n\nPracownik: Dobrze. Na jakie nazwisko?\n\nOlena: Kowalenko. {el1-6}\n\nPracownik: {el1-7} Proszę przyjść kwadrans wcześniej.\n\nOlena: {el1-8}",
       "bank": [
-        "a) Osiemnasta będzie w sam raz.",
-        "b) Niestety o dziewiętnastej mamy już zajęty duży stół.",
-        "c) Czy można jeszcze dostawić krzesełko dla dziecka?",
-        "d) Będzie nas dziesięcioro, w tym dwoje dzieci.",
-        "e) Dziękuję bardzo, do zobaczenia w sobotę.",
+        "a) Będziemy świętować urodziny mojej babci.",
+        "b) Oczywiście, nie ma problemu.",
+        "c) Dziękuję bardzo, do zobaczenia w sobotę.",
+        "d) Czy można jeszcze dostawić krzesełko dla dziecka?",
+        "e) Gratuluję! Na ile osób ma być stolik?",
         "f) Poproszę o rachunek.",
-        "g) Niestety dzisiaj nie przyjmujemy rezerwacji.",
-        "h) Oczywiście, nie ma problemu.",
-        "i) Będziemy świętować urodziny mojej babci.",
-        "j) Gratuluję! Na ile osób ma być stolik?"
+        "g) Niestety o dziewiętnastej mamy już zajęty duży stół.",
+        "h) Będzie nas dziesięcioro, w tym dwoje dzieci.",
+        "i) Niestety dzisiaj nie przyjmujemy rezerwacji.",
+        "j) Osiemnasta będzie w sam raz."
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "i) Będziemy świętować urodziny mojej babci.",
+          "answer": "a) Będziemy świętować urodziny mojej babci.",
           "options": [
-            "a) Osiemnasta będzie w sam raz.",
-            "b) Niestety o dziewiętnastej mamy już zajęty duży stół.",
-            "c) Czy można jeszcze dostawić krzesełko dla dziecka?",
-            "d) Będzie nas dziesięcioro, w tym dwoje dzieci.",
-            "e) Dziękuję bardzo, do zobaczenia w sobotę.",
+            "a) Będziemy świętować urodziny mojej babci.",
+            "b) Oczywiście, nie ma problemu.",
+            "c) Dziękuję bardzo, do zobaczenia w sobotę.",
+            "d) Czy można jeszcze dostawić krzesełko dla dziecka?",
+            "e) Gratuluję! Na ile osób ma być stolik?",
             "f) Poproszę o rachunek.",
-            "g) Niestety dzisiaj nie przyjmujemy rezerwacji.",
-            "h) Oczywiście, nie ma problemu.",
-            "i) Będziemy świętować urodziny mojej babci.",
-            "j) Gratuluję! Na ile osób ma być stolik?"
+            "g) Niestety o dziewiętnastej mamy już zajęty duży stół.",
+            "h) Będzie nas dziesięcioro, w tym dwoje dzieci.",
+            "i) Niestety dzisiaj nie przyjmujemy rezerwacji.",
+            "j) Osiemnasta będzie w sam raz."
           ],
           "explanation": "Switłana podaje okazję rodzinną. Pracownik zaraz reaguje życzeniami, więc ta informacja musi paść wcześniej.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "j) Gratuluję! Na ile osób ma być stolik?",
+          "answer": "e) Gratuluję! Na ile osób ma być stolik?",
           "options": [
-            "a) Osiemnasta będzie w sam raz.",
-            "b) Niestety o dziewiętnastej mamy już zajęty duży stół.",
-            "c) Czy można jeszcze dostawić krzesełko dla dziecka?",
-            "d) Będzie nas dziesięcioro, w tym dwoje dzieci.",
-            "e) Dziękuję bardzo, do zobaczenia w sobotę.",
+            "a) Będziemy świętować urodziny mojej babci.",
+            "b) Oczywiście, nie ma problemu.",
+            "c) Dziękuję bardzo, do zobaczenia w sobotę.",
+            "d) Czy można jeszcze dostawić krzesełko dla dziecka?",
+            "e) Gratuluję! Na ile osób ma być stolik?",
             "f) Poproszę o rachunek.",
-            "g) Niestety dzisiaj nie przyjmujemy rezerwacji.",
-            "h) Oczywiście, nie ma problemu.",
-            "i) Będziemy świętować urodziny mojej babci.",
-            "j) Gratuluję! Na ile osób ma być stolik?"
+            "g) Niestety o dziewiętnastej mamy już zajęty duży stół.",
+            "h) Będzie nas dziesięcioro, w tym dwoje dzieci.",
+            "i) Niestety dzisiaj nie przyjmujemy rezerwacji.",
+            "j) Osiemnasta będzie w sam raz."
           ],
           "explanation": "Pracownik reaguje na urodziny gratulacjami i pyta o liczbę gości. To typowe w rezerwacji.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "d) Będzie nas dziesięcioro, w tym dwoje dzieci.",
+          "answer": "h) Będzie nas dziesięcioro, w tym dwoje dzieci.",
           "options": [
-            "a) Osiemnasta będzie w sam raz.",
-            "b) Niestety o dziewiętnastej mamy już zajęty duży stół.",
-            "c) Czy można jeszcze dostawić krzesełko dla dziecka?",
-            "d) Będzie nas dziesięcioro, w tym dwoje dzieci.",
-            "e) Dziękuję bardzo, do zobaczenia w sobotę.",
+            "a) Będziemy świętować urodziny mojej babci.",
+            "b) Oczywiście, nie ma problemu.",
+            "c) Dziękuję bardzo, do zobaczenia w sobotę.",
+            "d) Czy można jeszcze dostawić krzesełko dla dziecka?",
+            "e) Gratuluję! Na ile osób ma być stolik?",
             "f) Poproszę o rachunek.",
-            "g) Niestety dzisiaj nie przyjmujemy rezerwacji.",
-            "h) Oczywiście, nie ma problemu.",
-            "i) Będziemy świętować urodziny mojej babci.",
-            "j) Gratuluję! Na ile osób ma być stolik?"
+            "g) Niestety o dziewiętnastej mamy już zajęty duży stół.",
+            "h) Będzie nas dziesięcioro, w tym dwoje dzieci.",
+            "i) Niestety dzisiaj nie przyjmujemy rezerwacji.",
+            "j) Osiemnasta będzie w sam raz."
           ],
           "explanation": "To odpowiedź na pytanie o liczbę osób. Słowo „dziesięcioro” pasuje do grupy z dziećmi.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "b) Niestety o dziewiętnastej mamy już zajęty duży stół.",
+          "answer": "g) Niestety o dziewiętnastej mamy już zajęty duży stół.",
           "options": [
-            "a) Osiemnasta będzie w sam raz.",
-            "b) Niestety o dziewiętnastej mamy już zajęty duży stół.",
-            "c) Czy można jeszcze dostawić krzesełko dla dziecka?",
-            "d) Będzie nas dziesięcioro, w tym dwoje dzieci.",
-            "e) Dziękuję bardzo, do zobaczenia w sobotę.",
+            "a) Będziemy świętować urodziny mojej babci.",
+            "b) Oczywiście, nie ma problemu.",
+            "c) Dziękuję bardzo, do zobaczenia w sobotę.",
+            "d) Czy można jeszcze dostawić krzesełko dla dziecka?",
+            "e) Gratuluję! Na ile osób ma być stolik?",
             "f) Poproszę o rachunek.",
-            "g) Niestety dzisiaj nie przyjmujemy rezerwacji.",
-            "h) Oczywiście, nie ma problemu.",
-            "i) Będziemy świętować urodziny mojej babci.",
-            "j) Gratuluję! Na ile osób ma być stolik?"
+            "g) Niestety o dziewiętnastej mamy już zajęty duży stół.",
+            "h) Będzie nas dziesięcioro, w tym dwoje dzieci.",
+            "i) Niestety dzisiaj nie przyjmujemy rezerwacji.",
+            "j) Osiemnasta będzie w sam raz."
           ],
           "explanation": "Restauracja nie może przyjąć gości o wybranej porze, dlatego pracownik proponuje inne godziny. „Niestety” zapowiada odmowę.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "a) Osiemnasta będzie w sam raz.",
+          "answer": "j) Osiemnasta będzie w sam raz.",
           "options": [
-            "a) Osiemnasta będzie w sam raz.",
-            "b) Niestety o dziewiętnastej mamy już zajęty duży stół.",
-            "c) Czy można jeszcze dostawić krzesełko dla dziecka?",
-            "d) Będzie nas dziesięcioro, w tym dwoje dzieci.",
-            "e) Dziękuję bardzo, do zobaczenia w sobotę.",
+            "a) Będziemy świętować urodziny mojej babci.",
+            "b) Oczywiście, nie ma problemu.",
+            "c) Dziękuję bardzo, do zobaczenia w sobotę.",
+            "d) Czy można jeszcze dostawić krzesełko dla dziecka?",
+            "e) Gratuluję! Na ile osób ma być stolik?",
             "f) Poproszę o rachunek.",
-            "g) Niestety dzisiaj nie przyjmujemy rezerwacji.",
-            "h) Oczywiście, nie ma problemu.",
-            "i) Będziemy świętować urodziny mojej babci.",
-            "j) Gratuluję! Na ile osób ma być stolik?"
+            "g) Niestety o dziewiętnastej mamy już zajęty duży stół.",
+            "h) Będzie nas dziesięcioro, w tym dwoje dzieci.",
+            "i) Niestety dzisiaj nie przyjmujemy rezerwacji.",
+            "j) Osiemnasta będzie w sam raz."
           ],
           "explanation": "Switłana wybiera jedną z dwóch proponowanych godzin. Następne zdanie wyjaśnia, dlaczego woli wcześniej.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "c) Czy można jeszcze dostawić krzesełko dla dziecka?",
+          "answer": "d) Czy można jeszcze dostawić krzesełko dla dziecka?",
           "options": [
-            "a) Osiemnasta będzie w sam raz.",
-            "b) Niestety o dziewiętnastej mamy już zajęty duży stół.",
-            "c) Czy można jeszcze dostawić krzesełko dla dziecka?",
-            "d) Będzie nas dziesięcioro, w tym dwoje dzieci.",
-            "e) Dziękuję bardzo, do zobaczenia w sobotę.",
+            "a) Będziemy świętować urodziny mojej babci.",
+            "b) Oczywiście, nie ma problemu.",
+            "c) Dziękuję bardzo, do zobaczenia w sobotę.",
+            "d) Czy można jeszcze dostawić krzesełko dla dziecka?",
+            "e) Gratuluję! Na ile osób ma być stolik?",
             "f) Poproszę o rachunek.",
-            "g) Niestety dzisiaj nie przyjmujemy rezerwacji.",
-            "h) Oczywiście, nie ma problemu.",
-            "i) Będziemy świętować urodziny mojej babci.",
-            "j) Gratuluję! Na ile osób ma być stolik?"
+            "g) Niestety o dziewiętnastej mamy już zajęty duży stół.",
+            "h) Będzie nas dziesięcioro, w tym dwoje dzieci.",
+            "i) Niestety dzisiaj nie przyjmujemy rezerwacji.",
+            "j) Osiemnasta będzie w sam raz."
           ],
           "explanation": "To dodatkowa prośba po podaniu nazwiska. Pracownik odpowiada „Oczywiście, nie ma problemu”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "h) Oczywiście, nie ma problemu.",
+          "answer": "b) Oczywiście, nie ma problemu.",
           "options": [
-            "a) Osiemnasta będzie w sam raz.",
-            "b) Niestety o dziewiętnastej mamy już zajęty duży stół.",
-            "c) Czy można jeszcze dostawić krzesełko dla dziecka?",
-            "d) Będzie nas dziesięcioro, w tym dwoje dzieci.",
-            "e) Dziękuję bardzo, do zobaczenia w sobotę.",
+            "a) Będziemy świętować urodziny mojej babci.",
+            "b) Oczywiście, nie ma problemu.",
+            "c) Dziękuję bardzo, do zobaczenia w sobotę.",
+            "d) Czy można jeszcze dostawić krzesełko dla dziecka?",
+            "e) Gratuluję! Na ile osób ma być stolik?",
             "f) Poproszę o rachunek.",
-            "g) Niestety dzisiaj nie przyjmujemy rezerwacji.",
-            "h) Oczywiście, nie ma problemu.",
-            "i) Będziemy świętować urodziny mojej babci.",
-            "j) Gratuluję! Na ile osób ma być stolik?"
+            "g) Niestety o dziewiętnastej mamy już zajęty duży stół.",
+            "h) Będzie nas dziesięcioro, w tym dwoje dzieci.",
+            "i) Niestety dzisiaj nie przyjmujemy rezerwacji.",
+            "j) Osiemnasta będzie w sam raz."
           ],
           "explanation": "Pracownik zgadza się na prośbę o krzesełko. „Poproszę o rachunek” dotyczy końca posiłku, nie rezerwacji.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "e) Dziękuję bardzo, do zobaczenia w sobotę.",
+          "answer": "c) Dziękuję bardzo, do zobaczenia w sobotę.",
           "options": [
-            "a) Osiemnasta będzie w sam raz.",
-            "b) Niestety o dziewiętnastej mamy już zajęty duży stół.",
-            "c) Czy można jeszcze dostawić krzesełko dla dziecka?",
-            "d) Będzie nas dziesięcioro, w tym dwoje dzieci.",
-            "e) Dziękuję bardzo, do zobaczenia w sobotę.",
+            "a) Będziemy świętować urodziny mojej babci.",
+            "b) Oczywiście, nie ma problemu.",
+            "c) Dziękuję bardzo, do zobaczenia w sobotę.",
+            "d) Czy można jeszcze dostawić krzesełko dla dziecka?",
+            "e) Gratuluję! Na ile osób ma być stolik?",
             "f) Poproszę o rachunek.",
-            "g) Niestety dzisiaj nie przyjmujemy rezerwacji.",
-            "h) Oczywiście, nie ma problemu.",
-            "i) Będziemy świętować urodziny mojej babci.",
-            "j) Gratuluję! Na ile osób ma być stolik?"
+            "g) Niestety o dziewiętnastej mamy już zajęty duży stół.",
+            "h) Będzie nas dziesięcioro, w tym dwoje dzieci.",
+            "i) Niestety dzisiaj nie przyjmujemy rezerwacji.",
+            "j) Osiemnasta będzie w sam raz."
           ],
           "explanation": "Switłana kończy rozmowę grzecznym podziękowaniem i przypomina o terminie. Zdanie o braku rezerwacji nie pasuje do ustaleń.",
           "grammar_point": "slownictwo"
@@ -945,9 +1050,9 @@
           "id": "el2-2",
           "answer": "b) oddać",
           "options": [
-            "c) odebrać",
+            "a) wydać",
             "b) oddać",
-            "a) wydać"
+            "c) odebrać"
           ],
           "explanation": "Pracę lub projekt się „oddaje” nauczycielowi. „Wydać projekt” i „odebrać projekt” oznaczają coś innego.",
           "grammar_point": "rejestr-formalny"
@@ -956,8 +1061,8 @@
           "id": "el2-3",
           "answer": "a) opracować",
           "options": [
-            "c) odpowiedzieć",
             "b) opowiedzieć",
+            "c) odpowiedzieć",
             "a) opracować"
           ],
           "explanation": "„Opracować materiały” znaczy uporządkować je i przygotować do pracy. „Opowiedzieć materiały” i „odpowiedzieć materiały” są niepoprawne.",
@@ -967,8 +1072,8 @@
           "id": "el2-4",
           "answer": "b) poprosić",
           "options": [
-            "c) odpowiedzieć",
             "a) odmówić",
+            "c) odpowiedzieć",
             "b) poprosić"
           ],
           "explanation": "Mówimy „poprosić o coś”, np. o dłuższy termin. „Odmówić o” i „odpowiedzieć o” nie pasują do tej prośby.",
@@ -989,9 +1094,9 @@
           "id": "el2-6",
           "answer": "c) Za",
           "options": [
-            "b) Do",
+            "a) Na",
             "c) Za",
-            "a) Na"
+            "b) Do"
           ],
           "explanation": "Mówimy „być wdzięcznym za coś”. „Na zgodę” i „do zgody” nie pasują do słowa „wdzięczna”.",
           "grammar_point": "rejestr-formalny"
@@ -1011,8 +1116,8 @@
           "id": "el2-8",
           "answer": "b) poinformować",
           "options": [
-            "c) opowiedzieć",
             "a) powiedzieć",
+            "c) opowiedzieć",
             "b) poinformować"
           ],
           "explanation": "Po „proszę mnie” pasuje „poinformować” (powiedzieć oficjalnie). „Powiedzieć mnie” i „opowiedzieć mnie” są niepoprawne.",
@@ -1023,8 +1128,8 @@
           "answer": "a) Z góry",
           "options": [
             "a) Z góry",
-            "c) W górę",
-            "b) Na górze"
+            "b) Na górze",
+            "c) W górę"
           ],
           "explanation": "„Z góry dziękuję” to stała formuła przed otrzymaniem odpowiedzi. Inne wyrażenia dotyczą miejsca lub kierunku.",
           "grammar_point": "rejestr-formalny"

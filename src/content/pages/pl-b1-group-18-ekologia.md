@@ -101,7 +101,7 @@ Słownictwo — karty
 
 ---
 
-## 🧩 4. Gramatyka: a, ale, natomiast, jednak — część 1
+## 🧩 4. Gramatyka: a, ale, natomiast, jednak
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -119,6 +119,10 @@ Czasem dwie rzeczy są po prostu <b>różne</b> (zestawiamy je), a czasem coś d
 | <b>a nie</b> | poprawiamy błąd | Do żółtego, <b>a nie</b> do niebieskiego! |
 
 📌 Prosty test: w dwóch częściach są <b>dwie różne</b> osoby albo rzeczy → zwykle <i>a</i>. Druga część „nie pasuje” do pierwszej → <i>ale</i>.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-18-ekologia/grammar?blocks=g2">
+2. I, a czy ale?
+</embed>
 
 ### ⚖️ Natomiast, za to, podczas gdy
 
@@ -141,6 +145,10 @@ Czasem dwie rzeczy są po prostu <b>różne</b> (zestawiamy je), a czasem coś d
 
 📌 <i>Jednak</i> może stać na początku, w środku albo na końcu zdania: <i>Jednak poszliśmy. / Poszliśmy jednak. / Nie nudziłam się jednak.</i>
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-18-ekologia/grammar?blocks=g3">
+3. Natomiast, za to, jednak, mimo to
+</embed>
+
 ### ✏️ Przecinek
 
 | Słowo | Przecinek? | Przykład |
@@ -152,13 +160,13 @@ Czasem dwie rzeczy są po prostu <b>różne</b> (zestawiamy je), a czasem coś d
 
 ✍️ <b>Ćwiczenia 2–4</b> — i, a czy ale; natomiast, za to, jednak; połącz zdania.
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-18-ekologia/grammar?blocks=g2-g4">
-Ćwiczenia gramatyczne — część 1
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-18-ekologia/grammar?blocks=g4">
+4. Połącz zdania
 </embed>
 
 ---
 
-## 🧩 5. Gramatyka: chociaż, mimo że, mimo deszczu — część 2
+## 🧩 5. Gramatyka: chociaż, mimo że, mimo deszczu
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -187,6 +195,10 @@ Coś przeszkadza, a my i tak to robimy. Przeszkodę możemy podać całym zdanie
 
 📌 Para to <i>wprawdzie…, ale…</i> Natomiast <i>chociaż</i> wystarcza samo — bez <i>ale</i> w drugiej części.
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-18-ekologia/grammar?blocks=g5">
+5. Chociaż, mimo że czy mimo?
+</embed>
+
 ### 📦 Mimo / pomimo + dopełniacz
 
 | Mianownik | Mimo… | Przykład |
@@ -199,6 +211,10 @@ Coś przeszkadza, a my i tak to robimy. Przeszkodę możemy podać całym zdanie
 
 📌 <i>Pomimo</i> = <i>mimo</i>, tylko trochę bardziej oficjalnie. Dopełniacz znasz z lekcji „U lekarza”.
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-18-ekologia/grammar?blocks=g6">
+6. Mimo + dopełniacz
+</embed>
+
 ### 🔁 Zdanie ↔ rzeczownik
 
 | Chociaż / mimo że + zdanie | Mimo + rzeczownik |
@@ -207,6 +223,10 @@ Coś przeszkadza, a my i tak to robimy. Przeszkodę możemy podać całym zdanie
 | Mimo że był zmęczony, pomógł mi. | <b>Mimo zmęczenia</b> pomógł mi. |
 | Chociaż ludzie protestowali, drzewa wycięto. | <b>Mimo protestów</b> drzewa wycięto. |
 | Chociaż było gorąco, pracowali. | <b>Mimo upału</b> pracowali. |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-18-ekologia/grammar?blocks=g7">
+7. Chociaż → mimo, mimo → chociaż
+</embed>
 
 ### 🔍 Trzy znaczenia „chociaż”
 
@@ -241,8 +261,14 @@ Coś przeszkadza, a my i tak to robimy. Przeszkodę możemy podać całym zdanie
 
 ✍️ <b>Ćwiczenia 5–8</b> — chociaż czy mimo; mimo + dopełniacz; zdanie ↔ rzeczownik; pułapki na koniec.
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-18-ekologia/grammar?blocks=g5-g8">
-Ćwiczenia gramatyczne — część 2
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-18-ekologia/grammar?blocks=g8">
+8. Pułapki z ukraińskiego
+</embed>
+
+### 🧮 Wszystko razem
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-18-ekologia/grammar?blocks=gz">
+Zadania zbiorcze
 </embed>
 
 ---

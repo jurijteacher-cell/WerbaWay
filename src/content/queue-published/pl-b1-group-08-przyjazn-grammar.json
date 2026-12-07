@@ -764,6 +764,111 @@
       ]
     },
     {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "gz · Wszystko razem (zadania zbiorcze)",
+      "instruction": "Mieszane zadania ze wszystkich porcji lekcji. Wybierz właściwą formę.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Znam ___ od pierwszej klasy. (ona)",
+          "answer": "ją",
+          "options": [
+            "jej",
+            "nią",
+            "ją"
+          ],
+          "explanation": "Znać kogo? — biernik: ją.",
+          "grammar_point": "zaimki-krotkie-dlugie"
+        },
+        {
+          "id": "gz-2",
+          "text": "Rozmawiałam z ___ wczoraj. (on)",
+          "answer": "nim",
+          "options": [
+            "go",
+            "nim",
+            "niego"
+          ],
+          "explanation": "Po przyimku: n- (nim).",
+          "grammar_point": "zaimki-po-przyimku"
+        },
+        {
+          "id": "gz-3",
+          "text": "Daj ___ znać, kiedy wrócisz. (ja)",
+          "answer": "mi",
+          "options": [
+            "mnie",
+            "mi",
+            "ja"
+          ],
+          "explanation": "Krótka forma w środku zdania: mi.",
+          "grammar_point": "zaimki-krotkie-dlugie"
+        },
+        {
+          "id": "gz-4",
+          "text": "Czekam na ___ już godzinę. (on)",
+          "answer": "niego",
+          "options": [
+            "jego",
+            "go",
+            "niego"
+          ],
+          "explanation": "Po przyimku: niego.",
+          "grammar_point": "jego-czy-niego"
+        },
+        {
+          "id": "gz-5",
+          "text": "To jest ___ telefon? — Tak, Kuby. (on)",
+          "answer": "jego",
+          "options": [
+            "jego",
+            "niego",
+            "go"
+          ],
+          "explanation": "Czyj? — jego (bez n-).",
+          "grammar_point": "jego-czy-niego"
+        },
+        {
+          "id": "gz-6",
+          "text": "Czy ___ dzwonił? — Nie, nikt.",
+          "answer": "ktoś",
+          "options": [
+            "coś",
+            "nikt",
+            "ktoś"
+          ],
+          "explanation": "Pytanie: ktoś.",
+          "grammar_point": "ktos-cos"
+        },
+        {
+          "id": "gz-7",
+          "text": "Nie widziałam ___ na przystanku.",
+          "answer": "nikogo",
+          "options": [
+            "nikomu",
+            "nikt",
+            "nikogo"
+          ],
+          "explanation": "Nie widzieć kogo? — nikogo.",
+          "grammar_point": "nikt-nic-odmiana"
+        },
+        {
+          "id": "gz-8",
+          "text": "Ira ___ nie odpisała przez dwa tygodnie.",
+          "answer": "nic",
+          "options": [
+            "nic",
+            "nikt",
+            "coś"
+          ],
+          "explanation": "Nic + nie przy czasowniku.",
+          "grammar_point": "nikt-nic-odmiana"
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -771,158 +876,158 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Switłana: Ira, cześć. To ja. Dobrze, że odebrałaś.\n\nIra: Cześć. {el1-1} Czekałam na ten telefon dwa tygodnie.\n\nOlena: {el1-2} Zapomniałam o twoich urodzinach i było mi strasznie głupio.\n\nIra: {el1-3} Ale rozumiem, że miałaś dużo pracy.\n\nOlena: {el1-4} Powinnam była zadzwonić od razu.\n\nIra: Nie ma sprawy. {el1-5}\n\nOlena: {el1-6} Może porozmawiamy w niedzielę o czternastej?\n\nIra: {el1-7} O ósmej rano będę już po śniadaniu.\n\nOlena: {el1-8} Do usłyszenia!\n\nIra: Ja też. Do niedzieli!",
       "bank": [
-        "a) Cieszę się, że się pogodziłyśmy.",
-        "b) Rzeczywiście było mi przykro.",
-        "c) Dobrze słyszeć twój głos.",
-        "d) To dla mnie bardzo ważne.",
-        "e) Przepraszam cię.",
-        "f) Masz rację.",
+        "a) Masz rację.",
+        "b) Już się na ciebie nie gniewam.",
+        "c) To dla mnie bardzo ważne.",
+        "d) Zgoda, to mi odpowiada.",
+        "e) Dobrze słyszeć twój głos.",
+        "f) Przepraszam cię.",
         "g) Proszę nie dzwonić o tej porze.",
-        "h) Zgoda, to mi odpowiada.",
-        "i) Już się na ciebie nie gniewam.",
-        "j) Nie mam teraz czasu na rozmowę."
+        "h) Cieszę się, że się pogodziłyśmy.",
+        "i) Nie mam teraz czasu na rozmowę.",
+        "j) Rzeczywiście było mi przykro."
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "c) Dobrze słyszeć twój głos.",
+          "answer": "e) Dobrze słyszeć twój głos.",
           "options": [
-            "a) Cieszę się, że się pogodziłyśmy.",
-            "b) Rzeczywiście było mi przykro.",
-            "c) Dobrze słyszeć twój głos.",
-            "d) To dla mnie bardzo ważne.",
-            "e) Przepraszam cię.",
-            "f) Masz rację.",
+            "a) Masz rację.",
+            "b) Już się na ciebie nie gniewam.",
+            "c) To dla mnie bardzo ważne.",
+            "d) Zgoda, to mi odpowiada.",
+            "e) Dobrze słyszeć twój głos.",
+            "f) Przepraszam cię.",
             "g) Proszę nie dzwonić o tej porze.",
-            "h) Zgoda, to mi odpowiada.",
-            "i) Już się na ciebie nie gniewam.",
-            "j) Nie mam teraz czasu na rozmowę."
+            "h) Cieszę się, że się pogodziłyśmy.",
+            "i) Nie mam teraz czasu na rozmowę.",
+            "j) Rzeczywiście było mi przykro."
           ],
           "explanation": "Ira jest zadowolona z telefonu, więc zaczyna od miłej reakcji. „Nie mam czasu na rozmowę” przeczy temu, że czekała na telefon.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "e) Przepraszam cię.",
+          "answer": "f) Przepraszam cię.",
           "options": [
-            "a) Cieszę się, że się pogodziłyśmy.",
-            "b) Rzeczywiście było mi przykro.",
-            "c) Dobrze słyszeć twój głos.",
-            "d) To dla mnie bardzo ważne.",
-            "e) Przepraszam cię.",
-            "f) Masz rację.",
+            "a) Masz rację.",
+            "b) Już się na ciebie nie gniewam.",
+            "c) To dla mnie bardzo ważne.",
+            "d) Zgoda, to mi odpowiada.",
+            "e) Dobrze słyszeć twój głos.",
+            "f) Przepraszam cię.",
             "g) Proszę nie dzwonić o tej porze.",
-            "h) Zgoda, to mi odpowiada.",
-            "i) Już się na ciebie nie gniewam.",
-            "j) Nie mam teraz czasu na rozmowę."
+            "h) Cieszę się, że się pogodziłyśmy.",
+            "i) Nie mam teraz czasu na rozmowę.",
+            "j) Rzeczywiście było mi przykro."
           ],
           "explanation": "Switłana mówi, że zapomniała o urodzinach, więc zaczyna od przeprosin. „Przepraszam cię” to najprostsza formuła.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "b) Rzeczywiście było mi przykro.",
+          "answer": "j) Rzeczywiście było mi przykro.",
           "options": [
-            "a) Cieszę się, że się pogodziłyśmy.",
-            "b) Rzeczywiście było mi przykro.",
-            "c) Dobrze słyszeć twój głos.",
-            "d) To dla mnie bardzo ważne.",
-            "e) Przepraszam cię.",
-            "f) Masz rację.",
+            "a) Masz rację.",
+            "b) Już się na ciebie nie gniewam.",
+            "c) To dla mnie bardzo ważne.",
+            "d) Zgoda, to mi odpowiada.",
+            "e) Dobrze słyszeć twój głos.",
+            "f) Przepraszam cię.",
             "g) Proszę nie dzwonić o tej porze.",
-            "h) Zgoda, to mi odpowiada.",
-            "i) Już się na ciebie nie gniewam.",
-            "j) Nie mam teraz czasu na rozmowę."
+            "h) Cieszę się, że się pogodziłyśmy.",
+            "i) Nie mam teraz czasu na rozmowę.",
+            "j) Rzeczywiście było mi przykro."
           ],
           "explanation": "Ira przyznaje, że było jej przykro, a potem mówi, że rozumie sytuację. „Rzeczywiście” potwierdza przeprosiny.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "f) Masz rację.",
+          "answer": "a) Masz rację.",
           "options": [
-            "a) Cieszę się, że się pogodziłyśmy.",
-            "b) Rzeczywiście było mi przykro.",
-            "c) Dobrze słyszeć twój głos.",
-            "d) To dla mnie bardzo ważne.",
-            "e) Przepraszam cię.",
-            "f) Masz rację.",
+            "a) Masz rację.",
+            "b) Już się na ciebie nie gniewam.",
+            "c) To dla mnie bardzo ważne.",
+            "d) Zgoda, to mi odpowiada.",
+            "e) Dobrze słyszeć twój głos.",
+            "f) Przepraszam cię.",
             "g) Proszę nie dzwonić o tej porze.",
-            "h) Zgoda, to mi odpowiada.",
-            "i) Już się na ciebie nie gniewam.",
-            "j) Nie mam teraz czasu na rozmowę."
+            "h) Cieszę się, że się pogodziłyśmy.",
+            "i) Nie mam teraz czasu na rozmowę.",
+            "j) Rzeczywiście było mi przykro."
           ],
           "explanation": "Switłana zgadza się z tym, że Ira miała powód do żalu. Potem dodaje, że powinna była zadzwonić wcześniej.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "i) Już się na ciebie nie gniewam.",
+          "answer": "b) Już się na ciebie nie gniewam.",
           "options": [
-            "a) Cieszę się, że się pogodziłyśmy.",
-            "b) Rzeczywiście było mi przykro.",
-            "c) Dobrze słyszeć twój głos.",
-            "d) To dla mnie bardzo ważne.",
-            "e) Przepraszam cię.",
-            "f) Masz rację.",
+            "a) Masz rację.",
+            "b) Już się na ciebie nie gniewam.",
+            "c) To dla mnie bardzo ważne.",
+            "d) Zgoda, to mi odpowiada.",
+            "e) Dobrze słyszeć twój głos.",
+            "f) Przepraszam cię.",
             "g) Proszę nie dzwonić o tej porze.",
-            "h) Zgoda, to mi odpowiada.",
-            "i) Już się na ciebie nie gniewam.",
-            "j) Nie mam teraz czasu na rozmowę."
+            "h) Cieszę się, że się pogodziłyśmy.",
+            "i) Nie mam teraz czasu na rozmowę.",
+            "j) Rzeczywiście było mi przykro."
           ],
           "explanation": "Ira kończy sprawę i mówi, że nie ma już żalu. To zamyka temat kłótni.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "d) To dla mnie bardzo ważne.",
+          "answer": "c) To dla mnie bardzo ważne.",
           "options": [
-            "a) Cieszę się, że się pogodziłyśmy.",
-            "b) Rzeczywiście było mi przykro.",
-            "c) Dobrze słyszeć twój głos.",
-            "d) To dla mnie bardzo ważne.",
-            "e) Przepraszam cię.",
-            "f) Masz rację.",
+            "a) Masz rację.",
+            "b) Już się na ciebie nie gniewam.",
+            "c) To dla mnie bardzo ważne.",
+            "d) Zgoda, to mi odpowiada.",
+            "e) Dobrze słyszeć twój głos.",
+            "f) Przepraszam cię.",
             "g) Proszę nie dzwonić o tej porze.",
-            "h) Zgoda, to mi odpowiada.",
-            "i) Już się na ciebie nie gniewam.",
-            "j) Nie mam teraz czasu na rozmowę."
+            "h) Cieszę się, że się pogodziłyśmy.",
+            "i) Nie mam teraz czasu na rozmowę.",
+            "j) Rzeczywiście było mi przykro."
           ],
           "explanation": "Switłana reaguje na słowa Iry i mówi, że ta zgoda jest dla niej ważna. Potem proponuje termin rozmowy.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "h) Zgoda, to mi odpowiada.",
+          "answer": "d) Zgoda, to mi odpowiada.",
           "options": [
-            "a) Cieszę się, że się pogodziłyśmy.",
-            "b) Rzeczywiście było mi przykro.",
-            "c) Dobrze słyszeć twój głos.",
-            "d) To dla mnie bardzo ważne.",
-            "e) Przepraszam cię.",
-            "f) Masz rację.",
+            "a) Masz rację.",
+            "b) Już się na ciebie nie gniewam.",
+            "c) To dla mnie bardzo ważne.",
+            "d) Zgoda, to mi odpowiada.",
+            "e) Dobrze słyszeć twój głos.",
+            "f) Przepraszam cię.",
             "g) Proszę nie dzwonić o tej porze.",
-            "h) Zgoda, to mi odpowiada.",
-            "i) Już się na ciebie nie gniewam.",
-            "j) Nie mam teraz czasu na rozmowę."
+            "h) Cieszę się, że się pogodziłyśmy.",
+            "i) Nie mam teraz czasu na rozmowę.",
+            "j) Rzeczywiście było mi przykro."
           ],
           "explanation": "Ira przyjmuje propozycję terminu i dodaje szczegół o godzinie. „Zgoda” wyraża akceptację.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "a) Cieszę się, że się pogodziłyśmy.",
+          "answer": "h) Cieszę się, że się pogodziłyśmy.",
           "options": [
-            "a) Cieszę się, że się pogodziłyśmy.",
-            "b) Rzeczywiście było mi przykro.",
-            "c) Dobrze słyszeć twój głos.",
-            "d) To dla mnie bardzo ważne.",
-            "e) Przepraszam cię.",
-            "f) Masz rację.",
+            "a) Masz rację.",
+            "b) Już się na ciebie nie gniewam.",
+            "c) To dla mnie bardzo ważne.",
+            "d) Zgoda, to mi odpowiada.",
+            "e) Dobrze słyszeć twój głos.",
+            "f) Przepraszam cię.",
             "g) Proszę nie dzwonić o tej porze.",
-            "h) Zgoda, to mi odpowiada.",
-            "i) Już się na ciebie nie gniewam.",
-            "j) Nie mam teraz czasu na rozmowę."
+            "h) Cieszę się, że się pogodziłyśmy.",
+            "i) Nie mam teraz czasu na rozmowę.",
+            "j) Rzeczywiście było mi przykro."
           ],
           "explanation": "Na końcu Switłana cieszy się z pojednania. To naturalna formuła przed pożegnaniem.",
           "grammar_point": "slownictwo"
@@ -952,8 +1057,8 @@
           "id": "el2-2",
           "answer": "c) od",
           "options": [
-            "b) przez",
             "a) z",
+            "b) przez",
             "c) od"
           ],
           "explanation": "„Od wielu lat” oznacza czas trwania do dziś. „Z wielu lat” i „przez wielu lat” są błędne.",
@@ -975,8 +1080,8 @@
           "answer": "a) czy",
           "options": [
             "a) czy",
-            "c) że",
-            "b) żeby"
+            "b) żeby",
+            "c) że"
           ],
           "explanation": "Pytanie pośrednie po „zapytać” wymaga „czy”. „Że” i „żeby” nie pasują.",
           "grammar_point": "rejestr-formalny"
@@ -1008,8 +1113,8 @@
           "answer": "a) za",
           "options": [
             "a) za",
-            "c) na",
-            "b) o"
+            "b) o",
+            "c) na"
           ],
           "explanation": "Jesteśmy wdzięczni „za” coś. „Wdzięczna o odpowiedź” i „na odpowiedź” są niepoprawne.",
           "grammar_point": "rejestr-formalny"
@@ -1029,8 +1134,8 @@
           "id": "el2-9",
           "answer": "c) Z góry",
           "options": [
-            "b) Z boku",
             "a) Z dołu",
+            "b) Z boku",
             "c) Z góry"
           ],
           "explanation": "„Z góry dziękuję” to stała formuła, gdy prosimy o pomoc. Pozostałe wyrażenia nie są formułami listu.",
@@ -1040,8 +1145,8 @@
           "id": "el2-10",
           "answer": "a) Z poważaniem",
           "options": [
-            "c) W poważaniu",
             "b) Za poważaniem",
+            "c) W poważaniu",
             "a) Z poważaniem"
           ],
           "explanation": "List oficjalny kończymy „Z poważaniem”. Pozostałe warianty są błędne.",

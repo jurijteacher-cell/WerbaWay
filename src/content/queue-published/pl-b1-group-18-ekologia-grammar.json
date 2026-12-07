@@ -625,6 +625,111 @@
       ]
     },
     {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "gz · Wszystko razem (zadania zbiorcze)",
+      "instruction": "Mieszane zadania ze wszystkich porcji lekcji. Wybierz właściwą formę.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Maksym jeździ rowerem, ___ Taras skodą.",
+          "answer": "a",
+          "options": [
+            "ale",
+            "i",
+            "a"
+          ],
+          "explanation": "Zestawienie dwóch osób: a.",
+          "grammar_point": "a-ale-i"
+        },
+        {
+          "id": "gz-2",
+          "text": "Chciał jechać trolejbusem, ___ wybrał samochód.",
+          "answer": "ale",
+          "options": [
+            "natomiast",
+            "ale",
+            "i"
+          ],
+          "explanation": "Przeciwieństwo oczekiwania: ale.",
+          "grammar_point": "a-ale-i"
+        },
+        {
+          "id": "gz-3",
+          "text": "Taras narzeka na torbę. ___ co sobotę niesie ją do butelkomatu.",
+          "answer": "Mimo to",
+          "options": [
+            "Natomiast",
+            "Mimo to",
+            "Chociaż"
+          ],
+          "explanation": "Mimo to — na początku zdania.",
+          "grammar_point": "natomiast-jednak"
+        },
+        {
+          "id": "gz-4",
+          "text": "Ja segreguję śmieci. Mój sąsiad ___ wyrzuca wszystko do jednego worka.",
+          "answer": "natomiast",
+          "options": [
+            "natomiast",
+            "mimo że",
+            "chociaż"
+          ],
+          "explanation": "Kontrast: natomiast.",
+          "grammar_point": "natomiast-jednak"
+        },
+        {
+          "id": "gz-5",
+          "text": "___ jest zimno, Maksym jedzie rowerem.",
+          "answer": "Chociaż",
+          "options": [
+            "Chociaż",
+            "Natomiast",
+            "Mimo"
+          ],
+          "explanation": "Chociaż + zdanie.",
+          "grammar_point": "chociaz-mimo-ze"
+        },
+        {
+          "id": "gz-6",
+          "text": "Mimo ___ (deszcz) poszliśmy na spacer.",
+          "answer": "deszczu",
+          "options": [
+            "deszcz",
+            "deszczu",
+            "deszczem"
+          ],
+          "explanation": "Mimo + dopełniacz.",
+          "grammar_point": "mimo-dopelniacz"
+        },
+        {
+          "id": "gz-7",
+          "text": "Mimo że ___ zmęczona, pani Monika podlała ogródek.",
+          "answer": "była",
+          "options": [
+            "być",
+            "zmęczenia",
+            "była"
+          ],
+          "explanation": "Mimo że + forma osobowa.",
+          "grammar_point": "chociaz-mimo-ze"
+        },
+        {
+          "id": "gz-8",
+          "text": "Chociaż protestowali kierowcy → Mimo ___ kierowców",
+          "answer": "protestów",
+          "options": [
+            "protesty",
+            "protestami",
+            "protestów"
+          ],
+          "explanation": "Zdanie → mimo + dopełniacz.",
+          "grammar_point": "zdanie-rzeczownik-przyzwolenie"
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -632,158 +737,158 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Marta: Dzień dobry, w czym mogę pomóc?\n\nOlena: Dzień dobry. {el1-1} Nie przyjmuje moich butelek.\n\nMarta: {el1-2}\n\nOlena: To plastikowe butelki po wodzie. Zwracam je co sobotę i zawsze było dobrze.\n\nMarta: Widzę, że etykieta jest zniszczona. {el1-3}\n\nOlena: Paragonu nie mam, ale butelki są puste i całe. {el1-4}\n\nMarta: {el1-5} Może pani zapytać w biurze obsługi klienta.\n\nOlena: Rozumiem. {el1-6}\n\nMarta: Puszki przyjmujemy bez problemu, tylko muszą być puste.\n\nOlena: {el1-7} {el1-8}\n\nMarta: Nie ma sprawy. Miłego dnia!",
       "bank": [
-        "a) W takim razie przyniosę same puszki.",
-        "b) Dziękuję za pomoc, do widzenia!",
-        "c) Mam problem z butelkomatem.",
-        "d) Czy mogę zapłacić kartą?",
-        "e) To naprawdę nie wystarczy?",
-        "f) Czy ma pani paragon?",
-        "g) Proszę pokazać, o jakie butelki chodzi.",
-        "h) Niestety nie, automat musi odczytać kod.",
-        "i) A co z puszkami?",
-        "j) Niestety nie mam dziś czasu."
+        "a) Niestety nie, automat musi odczytać kod.",
+        "b) Mam problem z butelkomatem.",
+        "c) To naprawdę nie wystarczy?",
+        "d) Proszę pokazać, o jakie butelki chodzi.",
+        "e) Niestety nie mam dziś czasu.",
+        "f) Dziękuję za pomoc, do widzenia!",
+        "g) Czy mogę zapłacić kartą?",
+        "h) A co z puszkami?",
+        "i) W takim razie przyniosę same puszki.",
+        "j) Czy ma pani paragon?"
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "c) Mam problem z butelkomatem.",
+          "answer": "b) Mam problem z butelkomatem.",
           "options": [
-            "a) W takim razie przyniosę same puszki.",
-            "b) Dziękuję za pomoc, do widzenia!",
-            "c) Mam problem z butelkomatem.",
-            "d) Czy mogę zapłacić kartą?",
-            "e) To naprawdę nie wystarczy?",
-            "f) Czy ma pani paragon?",
-            "g) Proszę pokazać, o jakie butelki chodzi.",
-            "h) Niestety nie, automat musi odczytać kod.",
-            "i) A co z puszkami?",
-            "j) Niestety nie mam dziś czasu."
+            "a) Niestety nie, automat musi odczytać kod.",
+            "b) Mam problem z butelkomatem.",
+            "c) To naprawdę nie wystarczy?",
+            "d) Proszę pokazać, o jakie butelki chodzi.",
+            "e) Niestety nie mam dziś czasu.",
+            "f) Dziękuję za pomoc, do widzenia!",
+            "g) Czy mogę zapłacić kartą?",
+            "h) A co z puszkami?",
+            "i) W takim razie przyniosę same puszki.",
+            "j) Czy ma pani paragon?"
           ],
           "explanation": "Switłana zaczyna od opisu problemu, a dalej mówi, że automat nie przyjmuje butelek. Reszta zdań to pytania lub odpowiedzi pracownika.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "g) Proszę pokazać, o jakie butelki chodzi.",
+          "answer": "d) Proszę pokazać, o jakie butelki chodzi.",
           "options": [
-            "a) W takim razie przyniosę same puszki.",
-            "b) Dziękuję za pomoc, do widzenia!",
-            "c) Mam problem z butelkomatem.",
-            "d) Czy mogę zapłacić kartą?",
-            "e) To naprawdę nie wystarczy?",
-            "f) Czy ma pani paragon?",
-            "g) Proszę pokazać, o jakie butelki chodzi.",
-            "h) Niestety nie, automat musi odczytać kod.",
-            "i) A co z puszkami?",
-            "j) Niestety nie mam dziś czasu."
+            "a) Niestety nie, automat musi odczytać kod.",
+            "b) Mam problem z butelkomatem.",
+            "c) To naprawdę nie wystarczy?",
+            "d) Proszę pokazać, o jakie butelki chodzi.",
+            "e) Niestety nie mam dziś czasu.",
+            "f) Dziękuję za pomoc, do widzenia!",
+            "g) Czy mogę zapłacić kartą?",
+            "h) A co z puszkami?",
+            "i) W takim razie przyniosę same puszki.",
+            "j) Czy ma pani paragon?"
           ],
           "explanation": "Pracownik prosi o pokazanie butelek, a Switłana w następnej wypowiedzi je opisuje. Dlatego pasuje prośba, a nie pytanie o paragon.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "f) Czy ma pani paragon?",
+          "answer": "j) Czy ma pani paragon?",
           "options": [
-            "a) W takim razie przyniosę same puszki.",
-            "b) Dziękuję za pomoc, do widzenia!",
-            "c) Mam problem z butelkomatem.",
-            "d) Czy mogę zapłacić kartą?",
-            "e) To naprawdę nie wystarczy?",
-            "f) Czy ma pani paragon?",
-            "g) Proszę pokazać, o jakie butelki chodzi.",
-            "h) Niestety nie, automat musi odczytać kod.",
-            "i) A co z puszkami?",
-            "j) Niestety nie mam dziś czasu."
+            "a) Niestety nie, automat musi odczytać kod.",
+            "b) Mam problem z butelkomatem.",
+            "c) To naprawdę nie wystarczy?",
+            "d) Proszę pokazać, o jakie butelki chodzi.",
+            "e) Niestety nie mam dziś czasu.",
+            "f) Dziękuję za pomoc, do widzenia!",
+            "g) Czy mogę zapłacić kartą?",
+            "h) A co z puszkami?",
+            "i) W takim razie przyniosę same puszki.",
+            "j) Czy ma pani paragon?"
           ],
           "explanation": "Marta zauważa zniszczoną etykietę i pyta o paragon. Switłana odpowiada: „Paragonu nie mam”, więc to pytanie pasuje.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "e) To naprawdę nie wystarczy?",
+          "answer": "c) To naprawdę nie wystarczy?",
           "options": [
-            "a) W takim razie przyniosę same puszki.",
-            "b) Dziękuję za pomoc, do widzenia!",
-            "c) Mam problem z butelkomatem.",
-            "d) Czy mogę zapłacić kartą?",
-            "e) To naprawdę nie wystarczy?",
-            "f) Czy ma pani paragon?",
-            "g) Proszę pokazać, o jakie butelki chodzi.",
-            "h) Niestety nie, automat musi odczytać kod.",
-            "i) A co z puszkami?",
-            "j) Niestety nie mam dziś czasu."
+            "a) Niestety nie, automat musi odczytać kod.",
+            "b) Mam problem z butelkomatem.",
+            "c) To naprawdę nie wystarczy?",
+            "d) Proszę pokazać, o jakie butelki chodzi.",
+            "e) Niestety nie mam dziś czasu.",
+            "f) Dziękuję za pomoc, do widzenia!",
+            "g) Czy mogę zapłacić kartą?",
+            "h) A co z puszkami?",
+            "i) W takim razie przyniosę same puszki.",
+            "j) Czy ma pani paragon?"
           ],
           "explanation": "Switłana jest zdziwiona, że puste i całe butelki nie wystarczą, i pyta o to wprost. Marta odpowiada „Niestety nie”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "h) Niestety nie, automat musi odczytać kod.",
+          "answer": "a) Niestety nie, automat musi odczytać kod.",
           "options": [
-            "a) W takim razie przyniosę same puszki.",
-            "b) Dziękuję za pomoc, do widzenia!",
-            "c) Mam problem z butelkomatem.",
-            "d) Czy mogę zapłacić kartą?",
-            "e) To naprawdę nie wystarczy?",
-            "f) Czy ma pani paragon?",
-            "g) Proszę pokazać, o jakie butelki chodzi.",
-            "h) Niestety nie, automat musi odczytać kod.",
-            "i) A co z puszkami?",
-            "j) Niestety nie mam dziś czasu."
+            "a) Niestety nie, automat musi odczytać kod.",
+            "b) Mam problem z butelkomatem.",
+            "c) To naprawdę nie wystarczy?",
+            "d) Proszę pokazać, o jakie butelki chodzi.",
+            "e) Niestety nie mam dziś czasu.",
+            "f) Dziękuję za pomoc, do widzenia!",
+            "g) Czy mogę zapłacić kartą?",
+            "h) A co z puszkami?",
+            "i) W takim razie przyniosę same puszki.",
+            "j) Czy ma pani paragon?"
           ],
           "explanation": "Marta zaprzecza i tłumaczy powód: automat czyta kod. „Czy mogę zapłacić kartą?” w ogóle nie pasuje do tej sytuacji.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "i) A co z puszkami?",
+          "answer": "h) A co z puszkami?",
           "options": [
-            "a) W takim razie przyniosę same puszki.",
-            "b) Dziękuję za pomoc, do widzenia!",
-            "c) Mam problem z butelkomatem.",
-            "d) Czy mogę zapłacić kartą?",
-            "e) To naprawdę nie wystarczy?",
-            "f) Czy ma pani paragon?",
-            "g) Proszę pokazać, o jakie butelki chodzi.",
-            "h) Niestety nie, automat musi odczytać kod.",
-            "i) A co z puszkami?",
-            "j) Niestety nie mam dziś czasu."
+            "a) Niestety nie, automat musi odczytać kod.",
+            "b) Mam problem z butelkomatem.",
+            "c) To naprawdę nie wystarczy?",
+            "d) Proszę pokazać, o jakie butelki chodzi.",
+            "e) Niestety nie mam dziś czasu.",
+            "f) Dziękuję za pomoc, do widzenia!",
+            "g) Czy mogę zapłacić kartą?",
+            "h) A co z puszkami?",
+            "i) W takim razie przyniosę same puszki.",
+            "j) Czy ma pani paragon?"
           ],
           "explanation": "Switłana kończy temat butelek i pyta o puszki, a Marta odpowiada, że puszki są przyjmowane.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "a) W takim razie przyniosę same puszki.",
+          "answer": "i) W takim razie przyniosę same puszki.",
           "options": [
-            "a) W takim razie przyniosę same puszki.",
-            "b) Dziękuję za pomoc, do widzenia!",
-            "c) Mam problem z butelkomatem.",
-            "d) Czy mogę zapłacić kartą?",
-            "e) To naprawdę nie wystarczy?",
-            "f) Czy ma pani paragon?",
-            "g) Proszę pokazać, o jakie butelki chodzi.",
-            "h) Niestety nie, automat musi odczytać kod.",
-            "i) A co z puszkami?",
-            "j) Niestety nie mam dziś czasu."
+            "a) Niestety nie, automat musi odczytać kod.",
+            "b) Mam problem z butelkomatem.",
+            "c) To naprawdę nie wystarczy?",
+            "d) Proszę pokazać, o jakie butelki chodzi.",
+            "e) Niestety nie mam dziś czasu.",
+            "f) Dziękuję za pomoc, do widzenia!",
+            "g) Czy mogę zapłacić kartą?",
+            "h) A co z puszkami?",
+            "i) W takim razie przyniosę same puszki.",
+            "j) Czy ma pani paragon?"
           ],
           "explanation": "Skoro puszki są przyjmowane, Switłana decyduje się przynieść tylko puszki. Zwrot „w takim razie” pokazuje wniosek z rozmowy.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "b) Dziękuję za pomoc, do widzenia!",
+          "answer": "f) Dziękuję za pomoc, do widzenia!",
           "options": [
-            "a) W takim razie przyniosę same puszki.",
-            "b) Dziękuję za pomoc, do widzenia!",
-            "c) Mam problem z butelkomatem.",
-            "d) Czy mogę zapłacić kartą?",
-            "e) To naprawdę nie wystarczy?",
-            "f) Czy ma pani paragon?",
-            "g) Proszę pokazać, o jakie butelki chodzi.",
-            "h) Niestety nie, automat musi odczytać kod.",
-            "i) A co z puszkami?",
-            "j) Niestety nie mam dziś czasu."
+            "a) Niestety nie, automat musi odczytać kod.",
+            "b) Mam problem z butelkomatem.",
+            "c) To naprawdę nie wystarczy?",
+            "d) Proszę pokazać, o jakie butelki chodzi.",
+            "e) Niestety nie mam dziś czasu.",
+            "f) Dziękuję za pomoc, do widzenia!",
+            "g) Czy mogę zapłacić kartą?",
+            "h) A co z puszkami?",
+            "i) W takim razie przyniosę same puszki.",
+            "j) Czy ma pani paragon?"
           ],
           "explanation": "Switłana kończy rozmowę podziękowaniem. Marta odpowiada „Nie ma sprawy”, a „Niestety nie mam dziś czasu” nie pasuje do pożegnania.",
           "grammar_point": "slownictwo"
@@ -814,8 +919,8 @@
           "answer": "b) Zwracam się z prośbą",
           "options": [
             "b) Zwracam się z prośbą",
-            "c) Zwracam się na prośbę",
-            "a) Zwracam się o prośbę"
+            "a) Zwracam się o prośbę",
+            "c) Zwracam się na prośbę"
           ],
           "explanation": "W oficjalnym piśmie mówimy „zwracam się z prośbą o coś”. W pozostałych opcjach przyimek nie pasuje.",
           "grammar_point": "rejestr-formalny"
@@ -835,8 +940,8 @@
           "id": "el2-4",
           "answer": "c) przeciwko",
           "options": [
-            "b) za",
             "a) o",
+            "b) za",
             "c) przeciwko"
           ],
           "explanation": "Czasownik „protestować” łączy się z „przeciwko” i dopełniaczem. „Za” oznaczałoby poparcie, a nie protest.",
@@ -847,8 +952,8 @@
           "answer": "b) na",
           "options": [
             "b) na",
-            "c) w",
-            "a) o"
+            "a) o",
+            "c) w"
           ],
           "explanation": "Stałe wyrażenie to „zależy nam na czymś”. „O” i „w” nie pasują.",
           "grammar_point": "rejestr-formalny"
@@ -857,9 +962,9 @@
           "id": "el2-6",
           "answer": "a) zapytać",
           "options": [
-            "c) powiedzieć",
+            "b) poprosić",
             "a) zapytać",
-            "b) poprosić"
+            "c) powiedzieć"
           ],
           "explanation": "Pytanie pośrednie z „czy” wprowadza czasownik „zapytać”: „zapytać Państwa, czy…”. Po „poprosić” albo „powiedzieć” nie stawiamy „czy”.",
           "grammar_point": "rejestr-formalny"
@@ -869,8 +974,8 @@
           "answer": "b) za",
           "options": [
             "b) za",
-            "c) na",
-            "a) o"
+            "a) o",
+            "c) na"
           ],
           "explanation": "Mówimy „dziękować za coś”, tu za współpracę. „O” i „na” tworzą inne wyrażenia.",
           "grammar_point": "rejestr-formalny"
@@ -890,8 +995,8 @@
           "id": "el2-9",
           "answer": "c) W razie",
           "options": [
-            "b) Na razie",
             "a) Z powodu",
+            "b) Na razie",
             "c) W razie"
           ],
           "explanation": "„W razie pytań” to stała formuła, gdy ktoś może mieć pytania. „Z powodu pytań” zmienia sens, a „na razie” oznacza „teraz”.",

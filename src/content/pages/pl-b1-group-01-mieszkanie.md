@@ -119,7 +119,7 @@ Zadania komunikacyjne
 
 ---
 
-## 🧩 5. Gramatyka: narzędnik — część 1
+## 🧩 5. Gramatyka: narzędnik
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -163,6 +163,10 @@ O mieszkaniu nie opowiesz bez dwóch przypadków: <b>narzędnika</b> (<i>kim? cz
 
 📌 W liczbie mnogiej rodzaj nie zmienia końcówki: sąsiad<b>ami</b>, okn<b>ami</b>, wind<b>ami</b>; przymiotnik <b>-ymi / -imi</b>.
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-01-mieszkanie/grammar?blocks=g2">
+1. Z kim? Czym? Formy narzędnika
+</embed>
+
 ### 🙋 Zaimki: ze mną, z nim
 
 | Kto? | Z kim? | Kto? | Z kim? |
@@ -198,6 +202,10 @@ O mieszkaniu nie opowiesz bez dwóch przypadków: <b>narzędnika</b> (<i>kim? cz
 
 📌 <i>Interesuję się sportem</i> = <i>Interesuje mnie sport</i> — w drugim zdaniu sport jest podmiotem.
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-01-mieszkanie/grammar?blocks=g3">
+2. Kim jest? Z kim? Wybierz formę
+</embed>
+
 ### 📐 Nad, pod, przed, za, między — gdzie?
 
 | Przyimek | Przykład |
@@ -212,13 +220,13 @@ O mieszkaniu nie opowiesz bez dwóch przypadków: <b>narzędnika</b> (<i>kim? cz
 
 ✍️ <b>Ćwiczenia 2–4</b> — formy narzędnika, „jest kim” czy „to jest”, poprawianie zdań.
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-01-mieszkanie/grammar?blocks=g2-g4">
-Ćwiczenia gramatyczne — część 1
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-01-mieszkanie/grammar?blocks=g4">
+3. Popraw zdanie
 </embed>
 
 ---
 
-## 🧩 6. Gramatyka: miejscownik, gdzie i dokąd — część 2
+## 🧩 6. Gramatyka: miejscownik, gdzie i dokąd
 
 ### 📍 Miejscownik: o kim? o czym? gdzie?
 
@@ -257,6 +265,10 @@ O mieszkaniu nie opowiesz bez dwóch przypadków: <b>narzędnika</b> (<i>kim? cz
 
 📌 Często zmienia się też samogłoska: ogr<b>ó</b>d → ogr<b>o</b>dzie, st<b>ó</b>ł → st<b>o</b>le, m<b>ia</b>sto → m<b>ie</b>ście.
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-01-mieszkanie/grammar?blocks=g5">
+4. Gdzie? Formy miejscownika
+</embed>
+
 ### 🧭 Gdzie? Dokąd? Skąd?
 
 | Gdzie? | Dokąd? | Skąd? |
@@ -281,6 +293,10 @@ O mieszkaniu nie opowiesz bez dwóch przypadków: <b>narzędnika</b> (<i>kim? cz
 
 📌 Nad, pod, przed, za, między: gdzie? → <b>narzędnik</b>, dokąd? → <b>biernik</b>.
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-01-mieszkanie/grammar?blocks=g6">
+5. Gdzie, dokąd czy skąd?
+</embed>
+
 ### ⚠️ Wyjątki
 
 | Wyjątek | Przykłady | ↳ do bloku |
@@ -289,6 +305,10 @@ O mieszkaniu nie opowiesz bez dwóch przypadków: <b>narzędnika</b> (<i>kim? cz
 | <b>ze, we</b> zamiast z, w | <b>ze</b> mną, <b>ze</b> szkoły, <b>we</b> Wrocławiu, <b>we</b> wtorek | Zaimki: ze mną, z nim |
 | miejscownik na <b>-u</b> mimo twardej końcówki | w dom<b>u</b>, o syn<b>u</b>, o pan<b>u</b> | Końcówki miejscownika |
 | <b>na</b> zamiast w | na poczcie, na osiedlu, na parterze, na uczelni | Miejscownik: o kim? o czym? gdzie? |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-01-mieszkanie/grammar?blocks=g7">
+6. Wiadomość w grupie sąsiedzkiej
+</embed>
 
 ### 🇺🇦 Pułapki z ukraińskiego
 
@@ -306,8 +326,14 @@ O mieszkaniu nie opowiesz bez dwóch przypadków: <b>narzędnika</b> (<i>kim? cz
 
 ✍️ <b>Ćwiczenia 5–8</b> — formy miejscownika, gdzie / dokąd / skąd, wiadomość w grupie sąsiedzkiej i pułapki na koniec.
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-01-mieszkanie/grammar?blocks=g5-g8">
-Ćwiczenia gramatyczne — część 2
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-01-mieszkanie/grammar?blocks=g8">
+7. Pułapki z ukraińskiego
+</embed>
+
+### 🧮 Wszystko razem
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-01-mieszkanie/grammar?blocks=gz">
+Zadania zbiorcze
 </embed>
 
 ### 🧩 Elementy języka — jak na egzaminie telc

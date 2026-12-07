@@ -345,9 +345,9 @@
           "answer": "Dzięki",
           "grammar_point": "dzieki-przez-z-powodu",
           "options": [
-            "Przez",
+            "Z powodu",
             "Dzięki",
-            "Z powodu"
+            "Przez"
           ],
           "explanation": "Dobra przyczyna → dzięki + celownik (pomocy)."
         },
@@ -370,8 +370,8 @@
           "grammar_point": "dzieki-przez-z-powodu",
           "options": [
             "przez",
-            "z powodu",
-            "dzięki"
+            "dzięki",
+            "z powodu"
           ],
           "explanation": "Pretensja, zła przyczyna → przez + biernik (ciebie)."
         },
@@ -381,8 +381,8 @@
           "answer": "Dzięki",
           "grammar_point": "dzieki-przez-z-powodu",
           "options": [
-            "Z powodu",
             "Przez",
+            "Z powodu",
             "Dzięki"
           ],
           "explanation": "Dobra przyczyna → dzięki pracy (celownik)."
@@ -406,8 +406,8 @@
           "grammar_point": "dzieki-przez-z-powodu",
           "options": [
             "przez",
-            "dzięki",
-            "z powodu"
+            "z powodu",
+            "dzięki"
           ],
           "explanation": "Biernik (hałas) i zła przyczyna → przez."
         },
@@ -417,8 +417,8 @@
           "answer": "Dzięki",
           "grammar_point": "dzieki-przez-z-powodu",
           "options": [
-            "Z powodu",
             "Przez",
+            "Z powodu",
             "Dzięki"
           ],
           "explanation": "Celownik (temu) i dobry skutek → dzięki temu, że…"
@@ -430,8 +430,8 @@
           "grammar_point": "dzieki-przez-z-powodu",
           "options": [
             "przez",
-            "z powodu",
-            "dzięki"
+            "dzięki",
+            "z powodu"
           ],
           "explanation": "Biernik (to) i zła przyczyna → przez to, że…"
         }
@@ -650,6 +650,111 @@
       ]
     },
     {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "gz · Wszystko razem (zadania zbiorcze)",
+      "instruction": "Mieszane zadania ze wszystkich porcji lekcji. Wybierz właściwą formę.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Wyjechał do Warszawy, ___ tam miał pracę.",
+          "answer": "bo",
+          "options": [
+            "bo",
+            "dlatego",
+            "więc"
+          ],
+          "explanation": "Przyczyna: bo.",
+          "grammar_point": "kierunek-przyczyna-skutek"
+        },
+        {
+          "id": "gz-2",
+          "text": "Autobus jeździ rzadko, ___ młodzi wyjeżdżają.",
+          "answer": "dlatego",
+          "options": [
+            "ponieważ",
+            "bo",
+            "dlatego"
+          ],
+          "explanation": "Skutek: dlatego.",
+          "grammar_point": "kierunek-przyczyna-skutek"
+        },
+        {
+          "id": "gz-3",
+          "text": "___ się zapisałeś na kurs? — Żeby znaleźć lepszą pracę.",
+          "answer": "Po co",
+          "options": [
+            "Ponieważ",
+            "Po co",
+            "Dlaczego"
+          ],
+          "explanation": "Cel: po co.",
+          "grammar_point": "dlaczego-po-co"
+        },
+        {
+          "id": "gz-4",
+          "text": "Sklep zamknięto z powodu ___ (brak) klientów.",
+          "answer": "braku",
+          "options": [
+            "brak",
+            "brakiem",
+            "braku"
+          ],
+          "explanation": "Z powodu + dopełniacz.",
+          "grammar_point": "dzieki-przez-z-powodu"
+        },
+        {
+          "id": "gz-5",
+          "text": "Dzięki ___ (światłowód) pracuje z domu.",
+          "answer": "światłowodowi",
+          "options": [
+            "światłowodem",
+            "światłowodu",
+            "światłowodowi"
+          ],
+          "explanation": "Dzięki + celownik.",
+          "grammar_point": "dzieki-przez-z-powodu"
+        },
+        {
+          "id": "gz-6",
+          "text": "Spóźniliśmy się przez ___ (korek).",
+          "answer": "korek",
+          "options": [
+            "korka",
+            "korek",
+            "korkiem"
+          ],
+          "explanation": "Przez + biernik.",
+          "grammar_point": "dzieki-przez-z-powodu"
+        },
+        {
+          "id": "gz-7",
+          "text": "Ponieważ padał deszcz → Z powodu ___",
+          "answer": "deszczu",
+          "options": [
+            "deszczem",
+            "deszcz",
+            "deszczu"
+          ],
+          "explanation": "Zdanie → rzeczownik w dopełniaczu.",
+          "grammar_point": "rzeczownik-zamiast-zdania"
+        },
+        {
+          "id": "gz-8",
+          "text": "Babcia nie przeprowadzi się, ___ tu ma kury i sąsiadów.",
+          "answer": "ponieważ",
+          "options": [
+            "ponieważ",
+            "więc",
+            "dlatego"
+          ],
+          "explanation": "Przyczyna: ponieważ.",
+          "grammar_point": "kierunek-przyczyna-skutek"
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -657,158 +762,158 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Adam: Informacja dworca autobusowego, słucham.\n\nOlena: Dzień dobry. {el1-1} Chciałabym zapytać o autobus do Zalesia.\n\nAdam: Proszę bardzo. Kiedy chce pani jechać?\n\nOlena: W niedzielę rano. {el1-2}\n\nAdam: {el1-3} Sprawdzam rozkład. Niestety w niedzielę jest tylko jeden kurs, o szesnastej.\n\nOlena: {el1-4} Moja babcia czeka na nas od południa.\n\nAdam: Rozumiem. A może pojedzie pani w sobotę? Autobus odjeżdża o ósmej.\n\nOlena: {el1-5} {el1-6}\n\nAdam: Tak, ale tylko gotówką. Lepiej kupić bilet przez internet, bo w sobotę jest dużo ludzi.\n\nOlena: Dobrze, kupię przez internet. {el1-7}\n\nAdam: {el1-8} Miłego dnia!\n\nOlena: Do widzenia.",
       "bank": [
-        "a) Z przyjemnością, dziękuję.",
-        "b) W takim razie pojedziemy w sobotę.",
-        "c) Bardzo dziękuję za pomoc.",
-        "d) Czy mogę prosić o numer telefonu?",
-        "e) Czy jest jakieś połączenie?",
-        "f) Nie ma za co.",
-        "g) To niestety za późno.",
-        "h) Przepraszam, że przeszkadzam.",
-        "i) Proszę chwilę poczekać.",
-        "j) Czy można kupić bilet u kierowcy?"
+        "a) Nie ma za co.",
+        "b) Z przyjemnością, dziękuję.",
+        "c) Czy mogę prosić o numer telefonu?",
+        "d) Bardzo dziękuję za pomoc.",
+        "e) Proszę chwilę poczekać.",
+        "f) Przepraszam, że przeszkadzam.",
+        "g) Czy można kupić bilet u kierowcy?",
+        "h) Czy jest jakieś połączenie?",
+        "i) W takim razie pojedziemy w sobotę.",
+        "j) To niestety za późno."
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "h) Przepraszam, że przeszkadzam.",
+          "answer": "f) Przepraszam, że przeszkadzam.",
           "options": [
-            "a) Z przyjemnością, dziękuję.",
-            "b) W takim razie pojedziemy w sobotę.",
-            "c) Bardzo dziękuję za pomoc.",
-            "d) Czy mogę prosić o numer telefonu?",
-            "e) Czy jest jakieś połączenie?",
-            "f) Nie ma za co.",
-            "g) To niestety za późno.",
-            "h) Przepraszam, że przeszkadzam.",
-            "i) Proszę chwilę poczekać.",
-            "j) Czy można kupić bilet u kierowcy?"
+            "a) Nie ma za co.",
+            "b) Z przyjemnością, dziękuję.",
+            "c) Czy mogę prosić o numer telefonu?",
+            "d) Bardzo dziękuję za pomoc.",
+            "e) Proszę chwilę poczekać.",
+            "f) Przepraszam, że przeszkadzam.",
+            "g) Czy można kupić bilet u kierowcy?",
+            "h) Czy jest jakieś połączenie?",
+            "i) W takim razie pojedziemy w sobotę.",
+            "j) To niestety za późno."
           ],
           "explanation": "To grzeczna formuła na początku telefonu, gdy dzwonimy z prośbą o informację. „Proszę chwilę poczekać” mówi pracownik, a nie osoba, która dzwoni.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "e) Czy jest jakieś połączenie?",
+          "answer": "h) Czy jest jakieś połączenie?",
           "options": [
-            "a) Z przyjemnością, dziękuję.",
-            "b) W takim razie pojedziemy w sobotę.",
-            "c) Bardzo dziękuję za pomoc.",
-            "d) Czy mogę prosić o numer telefonu?",
-            "e) Czy jest jakieś połączenie?",
-            "f) Nie ma za co.",
-            "g) To niestety za późno.",
-            "h) Przepraszam, że przeszkadzam.",
-            "i) Proszę chwilę poczekać.",
-            "j) Czy można kupić bilet u kierowcy?"
+            "a) Nie ma za co.",
+            "b) Z przyjemnością, dziękuję.",
+            "c) Czy mogę prosić o numer telefonu?",
+            "d) Bardzo dziękuję za pomoc.",
+            "e) Proszę chwilę poczekać.",
+            "f) Przepraszam, że przeszkadzam.",
+            "g) Czy można kupić bilet u kierowcy?",
+            "h) Czy jest jakieś połączenie?",
+            "i) W takim razie pojedziemy w sobotę.",
+            "j) To niestety za późno."
           ],
           "explanation": "Switłana pyta o autobus w niedzielę rano, więc pasuje pytanie o połączenie. Pytanie o bilet byłoby za wcześnie.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "i) Proszę chwilę poczekać.",
+          "answer": "e) Proszę chwilę poczekać.",
           "options": [
-            "a) Z przyjemnością, dziękuję.",
-            "b) W takim razie pojedziemy w sobotę.",
-            "c) Bardzo dziękuję za pomoc.",
-            "d) Czy mogę prosić o numer telefonu?",
-            "e) Czy jest jakieś połączenie?",
-            "f) Nie ma za co.",
-            "g) To niestety za późno.",
-            "h) Przepraszam, że przeszkadzam.",
-            "i) Proszę chwilę poczekać.",
-            "j) Czy można kupić bilet u kierowcy?"
+            "a) Nie ma za co.",
+            "b) Z przyjemnością, dziękuję.",
+            "c) Czy mogę prosić o numer telefonu?",
+            "d) Bardzo dziękuję za pomoc.",
+            "e) Proszę chwilę poczekać.",
+            "f) Przepraszam, że przeszkadzam.",
+            "g) Czy można kupić bilet u kierowcy?",
+            "h) Czy jest jakieś połączenie?",
+            "i) W takim razie pojedziemy w sobotę.",
+            "j) To niestety za późno."
           ],
           "explanation": "Pracownik prosi o cierpliwość, bo „sprawdza rozkład”. „Nie ma za co” pasuje dopiero po podziękowaniu.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "g) To niestety za późno.",
+          "answer": "j) To niestety za późno.",
           "options": [
-            "a) Z przyjemnością, dziękuję.",
-            "b) W takim razie pojedziemy w sobotę.",
-            "c) Bardzo dziękuję za pomoc.",
-            "d) Czy mogę prosić o numer telefonu?",
-            "e) Czy jest jakieś połączenie?",
-            "f) Nie ma za co.",
-            "g) To niestety za późno.",
-            "h) Przepraszam, że przeszkadzam.",
-            "i) Proszę chwilę poczekać.",
-            "j) Czy można kupić bilet u kierowcy?"
+            "a) Nie ma za co.",
+            "b) Z przyjemnością, dziękuję.",
+            "c) Czy mogę prosić o numer telefonu?",
+            "d) Bardzo dziękuję za pomoc.",
+            "e) Proszę chwilę poczekać.",
+            "f) Przepraszam, że przeszkadzam.",
+            "g) Czy można kupić bilet u kierowcy?",
+            "h) Czy jest jakieś połączenie?",
+            "i) W takim razie pojedziemy w sobotę.",
+            "j) To niestety za późno."
           ],
           "explanation": "Kurs o szesnastej to dla Switłany zbyt późna godzina, bo babcia czeka od południa. Dlatego mówi, że jest za późno.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "b) W takim razie pojedziemy w sobotę.",
+          "answer": "i) W takim razie pojedziemy w sobotę.",
           "options": [
-            "a) Z przyjemnością, dziękuję.",
-            "b) W takim razie pojedziemy w sobotę.",
-            "c) Bardzo dziękuję za pomoc.",
-            "d) Czy mogę prosić o numer telefonu?",
-            "e) Czy jest jakieś połączenie?",
-            "f) Nie ma za co.",
-            "g) To niestety za późno.",
-            "h) Przepraszam, że przeszkadzam.",
-            "i) Proszę chwilę poczekać.",
-            "j) Czy można kupić bilet u kierowcy?"
+            "a) Nie ma za co.",
+            "b) Z przyjemnością, dziękuję.",
+            "c) Czy mogę prosić o numer telefonu?",
+            "d) Bardzo dziękuję za pomoc.",
+            "e) Proszę chwilę poczekać.",
+            "f) Przepraszam, że przeszkadzam.",
+            "g) Czy można kupić bilet u kierowcy?",
+            "h) Czy jest jakieś połączenie?",
+            "i) W takim razie pojedziemy w sobotę.",
+            "j) To niestety za późno."
           ],
           "explanation": "Pracownik proponuje sobotę, więc Switłana się zgadza zwrotem „w takim razie”. „Z przyjemnością” nie pasuje do takiej zmiany planów.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "j) Czy można kupić bilet u kierowcy?",
+          "answer": "g) Czy można kupić bilet u kierowcy?",
           "options": [
-            "a) Z przyjemnością, dziękuję.",
-            "b) W takim razie pojedziemy w sobotę.",
-            "c) Bardzo dziękuję za pomoc.",
-            "d) Czy mogę prosić o numer telefonu?",
-            "e) Czy jest jakieś połączenie?",
-            "f) Nie ma za co.",
-            "g) To niestety za późno.",
-            "h) Przepraszam, że przeszkadzam.",
-            "i) Proszę chwilę poczekać.",
-            "j) Czy można kupić bilet u kierowcy?"
+            "a) Nie ma za co.",
+            "b) Z przyjemnością, dziękuję.",
+            "c) Czy mogę prosić o numer telefonu?",
+            "d) Bardzo dziękuję za pomoc.",
+            "e) Proszę chwilę poczekać.",
+            "f) Przepraszam, że przeszkadzam.",
+            "g) Czy można kupić bilet u kierowcy?",
+            "h) Czy jest jakieś połączenie?",
+            "i) W takim razie pojedziemy w sobotę.",
+            "j) To niestety za późno."
           ],
           "explanation": "Odpowiedź „Tak, ale tylko gotówką” dotyczy płacenia za bilet u kierowcy. Pytanie o numer telefonu nie ma związku z biletem.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "c) Bardzo dziękuję za pomoc.",
+          "answer": "d) Bardzo dziękuję za pomoc.",
           "options": [
-            "a) Z przyjemnością, dziękuję.",
-            "b) W takim razie pojedziemy w sobotę.",
-            "c) Bardzo dziękuję za pomoc.",
-            "d) Czy mogę prosić o numer telefonu?",
-            "e) Czy jest jakieś połączenie?",
-            "f) Nie ma za co.",
-            "g) To niestety za późno.",
-            "h) Przepraszam, że przeszkadzam.",
-            "i) Proszę chwilę poczekać.",
-            "j) Czy można kupić bilet u kierowcy?"
+            "a) Nie ma za co.",
+            "b) Z przyjemnością, dziękuję.",
+            "c) Czy mogę prosić o numer telefonu?",
+            "d) Bardzo dziękuję za pomoc.",
+            "e) Proszę chwilę poczekać.",
+            "f) Przepraszam, że przeszkadzam.",
+            "g) Czy można kupić bilet u kierowcy?",
+            "h) Czy jest jakieś połączenie?",
+            "i) W takim razie pojedziemy w sobotę.",
+            "j) To niestety za późno."
           ],
           "explanation": "Switłana kończy rozmowę podziękowaniem za informacje. To naturalne zakończenie telefonu do biura.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "f) Nie ma za co.",
+          "answer": "a) Nie ma za co.",
           "options": [
-            "a) Z przyjemnością, dziękuję.",
-            "b) W takim razie pojedziemy w sobotę.",
-            "c) Bardzo dziękuję za pomoc.",
-            "d) Czy mogę prosić o numer telefonu?",
-            "e) Czy jest jakieś połączenie?",
-            "f) Nie ma za co.",
-            "g) To niestety za późno.",
-            "h) Przepraszam, że przeszkadzam.",
-            "i) Proszę chwilę poczekać.",
-            "j) Czy można kupić bilet u kierowcy?"
+            "a) Nie ma za co.",
+            "b) Z przyjemnością, dziękuję.",
+            "c) Czy mogę prosić o numer telefonu?",
+            "d) Bardzo dziękuję za pomoc.",
+            "e) Proszę chwilę poczekać.",
+            "f) Przepraszam, że przeszkadzam.",
+            "g) Czy można kupić bilet u kierowcy?",
+            "h) Czy jest jakieś połączenie?",
+            "i) W takim razie pojedziemy w sobotę.",
+            "j) To niestety za późno."
           ],
           "explanation": "To zwykła odpowiedź na „Bardzo dziękuję za pomoc”. „Proszę chwilę poczekać” nie pasuje, bo rozmowa się kończy.",
           "grammar_point": "slownictwo"
@@ -861,8 +966,8 @@
           "answer": "b) z powodu",
           "options": [
             "b) z powodu",
-            "c) dzięki",
-            "a) przez"
+            "a) przez",
+            "c) dzięki"
           ],
           "explanation": "Po „z powodu” stoi dopełniacz: „z powodu braku”. „Przez” wymaga biernika, a „dzięki” brzmi pozytywnie.",
           "grammar_point": "rejestr-formalny"
@@ -872,8 +977,8 @@
           "answer": "a) czy",
           "options": [
             "a) czy",
-            "c) że",
-            "b) żeby"
+            "b) żeby",
+            "c) że"
           ],
           "explanation": "W pytaniu pośrednim używamy „czy”: „zapytać, czy planują”. „Żeby” i „że” nie tworzą pytania.",
           "grammar_point": "rejestr-formalny"
@@ -882,8 +987,8 @@
           "id": "el2-6",
           "answer": "c) na",
           "options": [
-            "b) z",
             "a) o",
+            "b) z",
             "c) na"
           ],
           "explanation": "Stałe wyrażenie to „zależy mi na czymś”. „O” i „z” nie pasują do tego czasownika.",
@@ -893,8 +998,8 @@
           "id": "el2-7",
           "answer": "b) za",
           "options": [
-            "c) na",
             "a) o",
+            "c) na",
             "b) za"
           ],
           "explanation": "Mówimy „być wdzięcznym za coś”. „O” i „na” tworzą inne wyrażenia.",
@@ -904,9 +1009,9 @@
           "id": "el2-8",
           "answer": "c) w",
           "options": [
-            "b) na",
+            "a) po",
             "c) w",
-            "a) po"
+            "b) na"
           ],
           "explanation": "Pytamy „w jakich dniach?”, czyli kiedy autobus nie jeździ. „Po jakich dniach” i „na jakich dniach” nie mają sensu.",
           "grammar_point": "rejestr-formalny"

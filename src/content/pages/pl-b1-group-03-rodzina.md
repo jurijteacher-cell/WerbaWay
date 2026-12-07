@@ -115,7 +115,7 @@ Zadania komunikacyjne
 
 ---
 
-## 🧩 5. Gramatyka: liczba mnoga — oni i one, część 1
+## 🧩 5. Gramatyka: liczba mnoga — oni i one
 
 ---
 
@@ -162,6 +162,10 @@ W liczbie mnogiej polski ma dwa światy. <b>Oni</b> — grupa, w której jest co
 
 📌 Kot, pies, dom w liczbie mnogiej to zawsze <b>one</b>: <i>nasze koty spały</i>.
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-rodzina/grammar?blocks=g3">
+3. Rzeczowniki w liczbie mnogiej
+</embed>
+
 ### 🎨 Przymiotniki i zaimki
 
 |   | oni | one |
@@ -187,6 +191,10 @@ W liczbie mnogiej polski ma dwa światy. <b>Oni</b> — grupa, w której jest co
 
 📌 Te same zmiany co w rzeczownikach: <i>sąsiad → sąsiedzi, młody → młodzi</i>.
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-rodzina/grammar?blocks=g4">
+4. Przymiotniki i zaimki: oni czy one?
+</embed>
+
 ### ⏳ Czasownik: byli czy były?
 
 | Czasownik | oni | one |
@@ -201,13 +209,17 @@ W liczbie mnogiej polski ma dwa światy. <b>Oni</b> — grupa, w której jest co
 
 ✍️ <b>Ćwiczenia 2–5</b> — czasownik, rzeczowniki, przymiotniki i całe zdania w liczbie mnogiej.
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-rodzina/grammar?blocks=g2-g5">
-Ćwiczenia gramatyczne — część 1
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-rodzina/grammar?blocks=g2">
+2. Oni czy one? Czasownik
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-rodzina/grammar?blocks=g5">
+5. Zmień na liczbę mnogą
 </embed>
 
 ---
 
-## 🧩 6. Gramatyka: przypadki w liczbie mnogiej — część 2
+## 🧩 6. Gramatyka: przypadki w liczbie mnogiej
 
 ### 🗂️ Wszystkie przypadki
 
@@ -234,6 +246,10 @@ W liczbie mnogiej polski ma dwa światy. <b>Oni</b> — grupa, w której jest co
 
 📌 Dzieci to <b>one</b>: <i>widzę je, kocham je</i>.
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-rodzina/grammar?blocks=g7">
+7. Biernik: moich czy moje?
+</embed>
+
 ### 📉 Dopełniacz liczby mnogiej w rodzinie
 
 | Mianownik lm. | Dopełniacz lm. | Końcówka |
@@ -258,6 +274,10 @@ W liczbie mnogiej polski ma dwa światy. <b>Oni</b> — grupa, w której jest co
 
 📌 Przymiotnik w liczbie mnogiej: <b>-ych / -ich</b>, <b>-ym / -im</b>, <b>-ymi / -imi</b> — tak samo dla „oni” i „one”.
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-rodzina/grammar?blocks=g6">
+6. Przypadki w liczbie mnogiej
+</embed>
+
 ### ⚠️ Wyjątki
 
 | Słowo | Dopełniacz · Celownik | Narzędnik · Miejscownik | Uwaga |
@@ -268,6 +288,10 @@ W liczbie mnogiej polski ma dwa światy. <b>Oni</b> — grupa, w której jest co
 | <b>bracia</b> | <b>braci</b> · braciom | z <b>braćmi</b> · o braciach | lp.: brat; oni |
 | <b>przyjaciele</b> | <b>przyjaciół</b> · przyjaciołom | z przyjaciółmi · o przyjaciołach | lp.: przyjaciel |
 | <b>mężczyźni</b> | mężczyzn · mężczyznom | z mężczyznami · o mężczyznach | lp. jak kobieta, ale oni |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-rodzina/grammar?blocks=g8">
+8. Wyjątki: ludzie, dzieci, pieniądze, bracia
+</embed>
 
 ### 🇺🇦 Pułapki z ukraińskiego
 
@@ -285,8 +309,14 @@ W liczbie mnogiej polski ma dwa światy. <b>Oni</b> — grupa, w której jest co
 
 ✍️ <b>Ćwiczenia 6–9</b> — przypadki, biernik, wyjątki i pułapki na koniec.
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-rodzina/grammar?blocks=g6-g9">
-Ćwiczenia gramatyczne — część 2
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-rodzina/grammar?blocks=g9">
+9. Pułapki z ukraińskiego
+</embed>
+
+### 🧮 Wszystko razem
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-rodzina/grammar?blocks=gz">
+Zadania zbiorcze
 </embed>
 
 ### 🧩 Elementy języka — jak na egzaminie telc

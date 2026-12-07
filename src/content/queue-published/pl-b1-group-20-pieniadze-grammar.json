@@ -593,6 +593,111 @@
       ]
     },
     {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "gz · Wszystko razem (zadania zbiorcze)",
+      "instruction": "Mieszane zadania ze wszystkich porcji lekcji. Wybierz właściwą formę.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Zależy mi ___ dobrej pracy.",
+          "answer": "na",
+          "options": [
+            "na",
+            "o",
+            "od"
+          ],
+          "explanation": "Zależy mi na + miejscownik.",
+          "grammar_point": "przyimek-wybor"
+        },
+        {
+          "id": "gz-2",
+          "text": "Martwię się ___ syna.",
+          "answer": "o",
+          "options": [
+            "o",
+            "na",
+            "za"
+          ],
+          "explanation": "Martwić się o + biernik.",
+          "grammar_point": "przyimek-wybor"
+        },
+        {
+          "id": "gz-3",
+          "text": "Dziękuję ___ pomoc.",
+          "answer": "za",
+          "options": [
+            "na",
+            "za",
+            "o"
+          ],
+          "explanation": "Dziękować za + biernik.",
+          "grammar_point": "przyimek-wybor"
+        },
+        {
+          "id": "gz-4",
+          "text": "Korzystam ___ aplikacji banku codziennie.",
+          "answer": "z",
+          "options": [
+            "do",
+            "na",
+            "z"
+          ],
+          "explanation": "Korzystać z + dopełniacz.",
+          "grammar_point": "przyimek-wybor"
+        },
+        {
+          "id": "gz-5",
+          "text": "Szukam ___ (tańsze konto).",
+          "answer": "tańszego konta",
+          "options": [
+            "tańszego konta",
+            "tańsze konto",
+            "tańszym kontem"
+          ],
+          "explanation": "Szukać + dopełniacz bez przyimka.",
+          "grammar_point": "bez-przyimka-dopelniacz"
+        },
+        {
+          "id": "gz-6",
+          "text": "Nie ufam ___ (takie SMS-y).",
+          "answer": "takim SMS-om",
+          "options": [
+            "takie SMS-y",
+            "takich SMS-ów",
+            "takim SMS-om"
+          ],
+          "explanation": "Ufać + celownik.",
+          "grammar_point": "bez-przyimka-celownik"
+        },
+        {
+          "id": "gz-7",
+          "text": "Interesuję się ___ (finanse).",
+          "answer": "finansami",
+          "options": [
+            "finanse",
+            "finansów",
+            "finansami"
+          ],
+          "explanation": "Interesować się + narzędnik.",
+          "grammar_point": "bez-przyimka-narzednik"
+        },
+        {
+          "id": "gz-8",
+          "text": "___ myślisz? — O wakacjach.",
+          "answer": "O czym",
+          "options": [
+            "Czym",
+            "O czym",
+            "O co"
+          ],
+          "explanation": "Myśleć o + miejscownik: o czym.",
+          "grammar_point": "pytanie-z-przyimkiem"
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -600,86 +705,86 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Katarzyna: Dzień dobry, w czym mogę pomóc?\n\nOlena: Dzień dobry. {el1-1} Ma szesnaście lat.\n\nKatarzyna: {el1-2} Potrzebny jest dowód osobisty i zgoda rodzica.\n\nOlena: Zgodę podpiszę na miejscu. {el1-3}\n\nKatarzyna: Dla osób poniżej osiemnastego roku życia konto jest bezpłatne. Karta też.\n\nOlena: {el1-4} {el1-5}\n\nKatarzyna: Tak, wystarczy zainstalować aplikację. Pokażę mu, jak to zrobić.\n\nMaksym: Super! {el1-6}\n\nKatarzyna: Oczywiście, saldo i wszystkie wydatki są w aplikacji. {el1-7}\n\nOlena: {el1-8}\n\nKatarzyna: Proszę bardzo, miłego dnia!",
       "bank": [
-        "a) Chciałabym zgłosić reklamację.",
-        "b) Chciałabym założyć konto dla syna.",
-        "c) To bardzo dobra wiadomość.",
-        "d) Ile kosztuje prowadzenie konta?",
-        "e) Przykro mi, ale to niemożliwe.",
-        "f) Dziękuję za pomoc i do widzenia.",
+        "a) Przykro mi, ale to niemożliwe.",
+        "b) Proszę tu podpisać.",
+        "c) Chciałabym założyć konto dla syna.",
+        "d) Dziękuję za pomoc i do widzenia.",
+        "e) A czy w aplikacji będę widział historię rachunku?",
+        "f) Ile kosztuje prowadzenie konta?",
         "g) Czy syn może płacić kodem BLIK?",
-        "h) Proszę tu podpisać.",
-        "i) A czy w aplikacji będę widział historię rachunku?",
-        "j) Nie ma problemu."
+        "h) Chciałabym zgłosić reklamację.",
+        "i) Nie ma problemu.",
+        "j) To bardzo dobra wiadomość."
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "b) Chciałabym założyć konto dla syna.",
+          "answer": "c) Chciałabym założyć konto dla syna.",
           "options": [
-            "a) Chciałabym zgłosić reklamację.",
-            "b) Chciałabym założyć konto dla syna.",
-            "c) To bardzo dobra wiadomość.",
-            "d) Ile kosztuje prowadzenie konta?",
-            "e) Przykro mi, ale to niemożliwe.",
-            "f) Dziękuję za pomoc i do widzenia.",
+            "a) Przykro mi, ale to niemożliwe.",
+            "b) Proszę tu podpisać.",
+            "c) Chciałabym założyć konto dla syna.",
+            "d) Dziękuję za pomoc i do widzenia.",
+            "e) A czy w aplikacji będę widział historię rachunku?",
+            "f) Ile kosztuje prowadzenie konta?",
             "g) Czy syn może płacić kodem BLIK?",
-            "h) Proszę tu podpisać.",
-            "i) A czy w aplikacji będę widział historię rachunku?",
-            "j) Nie ma problemu."
+            "h) Chciałabym zgłosić reklamację.",
+            "i) Nie ma problemu.",
+            "j) To bardzo dobra wiadomość."
           ],
           "explanation": "Switłana opisuje, po co przyszła do banku. Informacja o wieku syna wyjaśnia, dlaczego potrzebna jest zgoda rodzica.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "j) Nie ma problemu.",
+          "answer": "i) Nie ma problemu.",
           "options": [
-            "a) Chciałabym zgłosić reklamację.",
-            "b) Chciałabym założyć konto dla syna.",
-            "c) To bardzo dobra wiadomość.",
-            "d) Ile kosztuje prowadzenie konta?",
-            "e) Przykro mi, ale to niemożliwe.",
-            "f) Dziękuję za pomoc i do widzenia.",
+            "a) Przykro mi, ale to niemożliwe.",
+            "b) Proszę tu podpisać.",
+            "c) Chciałabym założyć konto dla syna.",
+            "d) Dziękuję za pomoc i do widzenia.",
+            "e) A czy w aplikacji będę widział historię rachunku?",
+            "f) Ile kosztuje prowadzenie konta?",
             "g) Czy syn może płacić kodem BLIK?",
-            "h) Proszę tu podpisać.",
-            "i) A czy w aplikacji będę widział historię rachunku?",
-            "j) Nie ma problemu."
+            "h) Chciałabym zgłosić reklamację.",
+            "i) Nie ma problemu.",
+            "j) To bardzo dobra wiadomość."
           ],
           "explanation": "Pracownica zgadza się założyć konto i od razu mówi, jakie dokumenty są potrzebne. „Przykro mi, ale to niemożliwe” przeczyłoby dalszym słowom.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "d) Ile kosztuje prowadzenie konta?",
+          "answer": "f) Ile kosztuje prowadzenie konta?",
           "options": [
-            "a) Chciałabym zgłosić reklamację.",
-            "b) Chciałabym założyć konto dla syna.",
-            "c) To bardzo dobra wiadomość.",
-            "d) Ile kosztuje prowadzenie konta?",
-            "e) Przykro mi, ale to niemożliwe.",
-            "f) Dziękuję za pomoc i do widzenia.",
+            "a) Przykro mi, ale to niemożliwe.",
+            "b) Proszę tu podpisać.",
+            "c) Chciałabym założyć konto dla syna.",
+            "d) Dziękuję za pomoc i do widzenia.",
+            "e) A czy w aplikacji będę widział historię rachunku?",
+            "f) Ile kosztuje prowadzenie konta?",
             "g) Czy syn może płacić kodem BLIK?",
-            "h) Proszę tu podpisać.",
-            "i) A czy w aplikacji będę widział historię rachunku?",
-            "j) Nie ma problemu."
+            "h) Chciałabym zgłosić reklamację.",
+            "i) Nie ma problemu.",
+            "j) To bardzo dobra wiadomość."
           ],
           "explanation": "Switłana pyta o koszt, a Katarzyna odpowiada, że konto jest bezpłatne. Pytanie o BLIK pasuje dopiero później.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "c) To bardzo dobra wiadomość.",
+          "answer": "j) To bardzo dobra wiadomość.",
           "options": [
-            "a) Chciałabym zgłosić reklamację.",
-            "b) Chciałabym założyć konto dla syna.",
-            "c) To bardzo dobra wiadomość.",
-            "d) Ile kosztuje prowadzenie konta?",
-            "e) Przykro mi, ale to niemożliwe.",
-            "f) Dziękuję za pomoc i do widzenia.",
+            "a) Przykro mi, ale to niemożliwe.",
+            "b) Proszę tu podpisać.",
+            "c) Chciałabym założyć konto dla syna.",
+            "d) Dziękuję za pomoc i do widzenia.",
+            "e) A czy w aplikacji będę widział historię rachunku?",
+            "f) Ile kosztuje prowadzenie konta?",
             "g) Czy syn może płacić kodem BLIK?",
-            "h) Proszę tu podpisać.",
-            "i) A czy w aplikacji będę widział historię rachunku?",
-            "j) Nie ma problemu."
+            "h) Chciałabym zgłosić reklamację.",
+            "i) Nie ma problemu.",
+            "j) To bardzo dobra wiadomość."
           ],
           "explanation": "Switłana reaguje na dobrą informację o darmowym koncie. To krótka ocena, po której następuje kolejne pytanie.",
           "grammar_point": "slownictwo"
@@ -688,70 +793,70 @@
           "id": "el1-5",
           "answer": "g) Czy syn może płacić kodem BLIK?",
           "options": [
-            "a) Chciałabym zgłosić reklamację.",
-            "b) Chciałabym założyć konto dla syna.",
-            "c) To bardzo dobra wiadomość.",
-            "d) Ile kosztuje prowadzenie konta?",
-            "e) Przykro mi, ale to niemożliwe.",
-            "f) Dziękuję za pomoc i do widzenia.",
+            "a) Przykro mi, ale to niemożliwe.",
+            "b) Proszę tu podpisać.",
+            "c) Chciałabym założyć konto dla syna.",
+            "d) Dziękuję za pomoc i do widzenia.",
+            "e) A czy w aplikacji będę widział historię rachunku?",
+            "f) Ile kosztuje prowadzenie konta?",
             "g) Czy syn może płacić kodem BLIK?",
-            "h) Proszę tu podpisać.",
-            "i) A czy w aplikacji będę widział historię rachunku?",
-            "j) Nie ma problemu."
+            "h) Chciałabym zgłosić reklamację.",
+            "i) Nie ma problemu.",
+            "j) To bardzo dobra wiadomość."
           ],
           "explanation": "Pracownica odpowiada „Tak, wystarczy zainstalować aplikację”, więc musiało paść pytanie o płatności. „Chciałabym zgłosić reklamację” nie pasuje do otwierania konta.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "i) A czy w aplikacji będę widział historię rachunku?",
+          "answer": "e) A czy w aplikacji będę widział historię rachunku?",
           "options": [
-            "a) Chciałabym zgłosić reklamację.",
-            "b) Chciałabym założyć konto dla syna.",
-            "c) To bardzo dobra wiadomość.",
-            "d) Ile kosztuje prowadzenie konta?",
-            "e) Przykro mi, ale to niemożliwe.",
-            "f) Dziękuję za pomoc i do widzenia.",
+            "a) Przykro mi, ale to niemożliwe.",
+            "b) Proszę tu podpisać.",
+            "c) Chciałabym założyć konto dla syna.",
+            "d) Dziękuję za pomoc i do widzenia.",
+            "e) A czy w aplikacji będę widział historię rachunku?",
+            "f) Ile kosztuje prowadzenie konta?",
             "g) Czy syn może płacić kodem BLIK?",
-            "h) Proszę tu podpisać.",
-            "i) A czy w aplikacji będę widział historię rachunku?",
-            "j) Nie ma problemu."
+            "h) Chciałabym zgłosić reklamację.",
+            "i) Nie ma problemu.",
+            "j) To bardzo dobra wiadomość."
           ],
           "explanation": "Maksym pyta o historię rachunku, a Katarzyna odpowiada, że saldo i wydatki są w aplikacji.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "h) Proszę tu podpisać.",
+          "answer": "b) Proszę tu podpisać.",
           "options": [
-            "a) Chciałabym zgłosić reklamację.",
-            "b) Chciałabym założyć konto dla syna.",
-            "c) To bardzo dobra wiadomość.",
-            "d) Ile kosztuje prowadzenie konta?",
-            "e) Przykro mi, ale to niemożliwe.",
-            "f) Dziękuję za pomoc i do widzenia.",
+            "a) Przykro mi, ale to niemożliwe.",
+            "b) Proszę tu podpisać.",
+            "c) Chciałabym założyć konto dla syna.",
+            "d) Dziękuję za pomoc i do widzenia.",
+            "e) A czy w aplikacji będę widział historię rachunku?",
+            "f) Ile kosztuje prowadzenie konta?",
             "g) Czy syn może płacić kodem BLIK?",
-            "h) Proszę tu podpisać.",
-            "i) A czy w aplikacji będę widział historię rachunku?",
-            "j) Nie ma problemu."
+            "h) Chciałabym zgłosić reklamację.",
+            "i) Nie ma problemu.",
+            "j) To bardzo dobra wiadomość."
           ],
           "explanation": "Gdy wszystkie sprawy są wyjaśnione, pracownica prosi o podpis. To typowy ostatni krok przy zakładaniu konta.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "f) Dziękuję za pomoc i do widzenia.",
+          "answer": "d) Dziękuję za pomoc i do widzenia.",
           "options": [
-            "a) Chciałabym zgłosić reklamację.",
-            "b) Chciałabym założyć konto dla syna.",
-            "c) To bardzo dobra wiadomość.",
-            "d) Ile kosztuje prowadzenie konta?",
-            "e) Przykro mi, ale to niemożliwe.",
-            "f) Dziękuję za pomoc i do widzenia.",
+            "a) Przykro mi, ale to niemożliwe.",
+            "b) Proszę tu podpisać.",
+            "c) Chciałabym założyć konto dla syna.",
+            "d) Dziękuję za pomoc i do widzenia.",
+            "e) A czy w aplikacji będę widział historię rachunku?",
+            "f) Ile kosztuje prowadzenie konta?",
             "g) Czy syn może płacić kodem BLIK?",
-            "h) Proszę tu podpisać.",
-            "i) A czy w aplikacji będę widział historię rachunku?",
-            "j) Nie ma problemu."
+            "h) Chciałabym zgłosić reklamację.",
+            "i) Nie ma problemu.",
+            "j) To bardzo dobra wiadomość."
           ],
           "explanation": "Switłana kończy rozmowę podziękowaniem i pożegnaniem. Katarzyna odpowiada „Proszę bardzo”.",
           "grammar_point": "slownictwo"
@@ -770,8 +875,8 @@
           "id": "el2-1",
           "answer": "c) Składam",
           "options": [
-            "b) Przekładam",
             "a) Zakładam",
+            "b) Przekładam",
             "c) Składam"
           ],
           "explanation": "Mówimy „składać reklamację”. „Zakładać” używamy np. przy koncie, a „przekładać” znaczy coś innego.",
@@ -837,8 +942,8 @@
           "answer": "c) na",
           "options": [
             "c) na",
-            "b) w",
-            "a) o"
+            "a) o",
+            "b) w"
           ],
           "explanation": "Stałe wyrażenie to „zależy mi na czymś”. „O” i „w” nie pasują do tego wyrażenia.",
           "grammar_point": "rejestr-formalny"

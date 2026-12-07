@@ -102,7 +102,7 @@ Słownictwo — karty
 
 ---
 
-## 🧩 4. Gramatyka: siebie, sobie, sobą — część 1
+## 🧩 4. Gramatyka: siebie, sobie, sobą
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -133,6 +133,10 @@ Zaimek <b>siebie</b> oznacza tę samą osobę, która coś robi: <i>kupiłam sob
 
 📌 <b>Siebie, sobie, sobą</b> zawsze wracają do tego, kto jest podmiotem zdania. Gdy to ktoś inny, używamy <i>go, jej, mu, im…</i>.
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-23-internet/grammar?blocks=g2">
+2. Sobie, siebie czy sobą?
+</embed>
+
 ### 📍 Siebie po przyimkach
 
 | Przypadek | Przyimki | Przykład |
@@ -143,6 +147,10 @@ Zaimek <b>siebie</b> oznacza tę samą osobę, która coś robi: <i>kupiłam sob
 | miejscownik → <b>sobie</b> | o (myśleć o), przy, w | Myślę o <b>sobie</b>. Mam przy <b>sobie</b> ładowarkę. |
 
 📌 Przyimek <i>o</i> ma dwa przypadki (jak w lekcji „Pieniądze i bank”): <i>myśleć, mówić o sobie</i> (miejscownik), ale <i>dbać, martwić się o siebie</i> (biernik).
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-23-internet/grammar?blocks=g3">
+3. Wpisz zaimek po przyimku
+</embed>
 
 ### 🔑 Stałe połączenia
 
@@ -160,13 +168,13 @@ Zaimek <b>siebie</b> oznacza tę samą osobę, która coś robi: <i>kupiłam sob
 
 ✍️ <b>Ćwiczenia 2–4</b> — wybierz zaimek; wpisz zaimek po przyimku; ułóż zdanie.
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-23-internet/grammar?blocks=g2-g4">
-Ćwiczenia gramatyczne — część 1
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-23-internet/grammar?blocks=g4">
+4. Ułóż zdanie
 </embed>
 
 ---
 
-## 🧩 5. Gramatyka: się i nawzajem — część 2
+## 🧩 5. Gramatyka: się i nawzajem
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -184,6 +192,10 @@ Zaimek <b>siebie</b> oznacza tę samą osobę, która coś robi: <i>kupiłam sob
 
 📌 Nie istnieje „do się”, „z się”, „o się”. Po przyimku zawsze: <i>siebie, sobie, sobą</i>.
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-23-internet/grammar?blocks=g5">
+5. Się czy siebie?
+</embed>
+
 ### 🔁 Wzajemność: jedna osoba — druga osoba
 
 | Czasownik | Forma | Przykład |
@@ -199,6 +211,10 @@ Zaimek <b>siebie</b> oznacza tę samą osobę, która coś robi: <i>kupiłam sob
 
 📌 Wzajemność potrzebuje dwóch osób lub liczby mnogiej: <i>my, wy, oni, Ira i babcia</i>. O jednej osobie mówimy: <i>Rozmawiam z siostrą</i> (nie „ze sobą”).
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-23-internet/grammar?blocks=g6">
+6. Jedna osoba dla drugiej: nawzajem
+</embed>
+
 ### ⚠️ Trzy znaczenia jednego czasownika
 
 | Zdanie | Co to znaczy |
@@ -206,6 +222,10 @@ Zaimek <b>siebie</b> oznacza tę samą osobę, która coś robi: <i>kupiłam sob
 | Oni <b>widzą się</b> co tydzień. | wzajemność: jedna osoba widzi drugą |
 | Babcia <b>widzi siebie</b> na ekranie. | babcia widzi samą siebie |
 | Babcia <b>widzi ją</b> na ekranie. | babcia widzi inną kobietę |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-23-internet/grammar?blocks=g7">
+7. Popraw zdanie
+</embed>
 
 ### 🇺🇦 Pułapki z ukraińskiego
 
@@ -223,8 +243,14 @@ Zaimek <b>siebie</b> oznacza tę samą osobę, która coś robi: <i>kupiłam sob
 
 ✍️ <b>Ćwiczenia 5–8</b> — się czy siebie; nawzajem; popraw zdanie; pułapki na koniec.
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-23-internet/grammar?blocks=g5-g8">
-Ćwiczenia gramatyczne — część 2
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-23-internet/grammar?blocks=g8">
+8. Pułapki z ukraińskiego
+</embed>
+
+### 🧮 Wszystko razem
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-23-internet/grammar?blocks=gz">
+Zadania zbiorcze
 </embed>
 
 ---

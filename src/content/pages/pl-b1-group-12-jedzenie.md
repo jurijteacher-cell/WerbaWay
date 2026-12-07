@@ -103,7 +103,7 @@ Słownictwo — karty
 
 ---
 
-## 🧩 4. Gramatyka: komu? Celownik — część 1
+## 🧩 4. Gramatyka: komu? Celownik
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -123,6 +123,10 @@ Celownik odpowiada na pytanie <b>komu? czemu?</b> To osoba, która coś dostaje,
 | oni, one | <b>im</b> | <b>im</b> | dzięki <b>nim</b> |
 
 📌 Krótka forma — w środku zdania: <i>Daj mi.</i> Długa — na początku albo w kontraście: <i>Mnie to smakuje, a tobie?</i>
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-12-jedzenie/grammar?blocks=g2">
+2. Komu? Zaimki
+</embed>
 
 ### 👤 Rzeczowniki: liczba pojedyncza
 
@@ -145,6 +149,10 @@ Celownik odpowiada na pytanie <b>komu? czemu?</b> To osoba, która coś dostaje,
 | przykład | Kupiłam prezent mojemu bratu. | Pomagam tej starszej pani. | Dziękujemy wszystkim gościom. |
 
 📌 W liczbie mnogiej zawsze <b>-om</b>: <i>sąsiadom, dzieciom, ludziom.</i>
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-12-jedzenie/grammar?blocks=g3">
+3. Komu? Rzeczowniki
+</embed>
 
 ### 🎁 Czasowniki z celownikiem
 
@@ -169,13 +177,9 @@ Celownik odpowiada na pytanie <b>komu? czemu?</b> To osoba, która coś dostaje,
 
 ✍️ <b>Ćwiczenia 2–4</b> — zaimki, rzeczowniki, smakuje czy smakują.
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-12-jedzenie/grammar?blocks=g2-g4">
-Ćwiczenia gramatyczne — część 1
-</embed>
-
 ---
 
-## 🧩 5. Gramatyka: smakuje mi, podoba mi się, chce mi się — część 2
+## 🧩 5. Gramatyka: smakuje mi, podoba mi się, chce mi się
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -195,6 +199,10 @@ W tych zdaniach osoba stoi w <b>celowniku</b>, a nie w mianowniku: <i>Smakuje </
 
 📌 Pytaj: <i>co smakuje?</i> Zupa → <i>smakowała</i>. Osoba w celowniku nie zmienia formy czasownika.
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-12-jedzenie/grammar?blocks=g4">
+4. Smakuje czy smakują?
+</embed>
+
 ### 🤔 Lubię, smakuje mi czy podoba mi się?
 
 | Słowo | Kiedy? | Przykład |
@@ -205,6 +213,10 @@ W tych zdaniach osoba stoi w <b>celowniku</b>, a nie w mianowniku: <i>Smakuje </
 | <b>spodobał mi się</b> | nowe wrażenie, od razu | Kuba od razu spodobał się babci. |
 
 📌 O jedzeniu Polak mówi <i>smakuje</i>, nie <i>podoba się</i>.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-12-jedzenie/grammar?blocks=g5">
+5. Lubię, smakuje czy podoba się?
+</embed>
 
 ### 😴 Chce mi się — ochota
 
@@ -227,6 +239,10 @@ W tych zdaniach osoba stoi w <b>celowniku</b>, a nie w mianowniku: <i>Smakuje </
 | <b>robi mi się</b> z przysłówkiem | Po obiedzie robi mi się ciężko. |
 
 📌 Przeszłość i przyszłość — przez <i>było / będzie</i>: <i>było mi zimno, będzie ci gorąco.</i>
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-12-jedzenie/grammar?blocks=g6">
+6. Chce mi się, było mi zimno — trzy czasy
+</embed>
 
 ### 🧺 Inne zdania z celownikiem
 
@@ -251,6 +267,10 @@ W tych zdaniach osoba stoi w <b>celowniku</b>, a nie w mianowniku: <i>Smakuje </
 | po przyimku forma z n- | dzięki niemu | <s>dzięki mu</s> |
 
 📌 Krótkie słówka <i>mi, ci, się</i> lubią stać w środku zdania, blisko czasownika. <i>Mi smakuje</i> słychać w mowie potocznej, ale na egzaminie lepiej <i>Smakuje mi</i>.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-12-jedzenie/grammar?blocks=g7">
+7. Gdzie stoi „mi” i „się”?
+</embed>
 
 ### ⚠️ Wyjątki
 
@@ -278,8 +298,14 @@ W tych zdaniach osoba stoi w <b>celowniku</b>, a nie w mianowniku: <i>Smakuje </
 
 ✍️ <b>Ćwiczenia 5–8</b> — lubię czy smakuje, trzy czasy, szyk zdania, pułapki na koniec.
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-12-jedzenie/grammar?blocks=g5-g8">
-Ćwiczenia gramatyczne — część 2
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-12-jedzenie/grammar?blocks=g8">
+8. Pułapki z ukraińskiego
+</embed>
+
+### 🧮 Wszystko razem
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-12-jedzenie/grammar?blocks=gz">
+Zadania zbiorcze
 </embed>
 
 ---

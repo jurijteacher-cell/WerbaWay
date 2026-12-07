@@ -189,8 +189,8 @@
           "answer": "z mamą",
           "grammar_point": "z-kim",
           "options": [
-            "z mamy",
             "mamą",
+            "z mamy",
             "z mamą"
           ],
           "explanation": "Z kim? — z + narzędnik. Bez „z” zdanie znaczy coś innego."
@@ -213,9 +213,9 @@
           "answer": "tobą",
           "grammar_point": "zaimki-narzednik",
           "options": [
-            "ty",
+            "ciebie",
             "tobą",
-            "ciebie"
+            "ty"
           ],
           "explanation": "Z + narzędnik zaimka: ze mną, z tobą, z nim, z nią."
         },
@@ -226,8 +226,8 @@
           "grammar_point": "zaimki-narzednik",
           "options": [
             "nimi",
-            "ich",
-            "nich"
+            "nich",
+            "ich"
           ],
           "explanation": "Po przyimku zaimek ma formę z „n-”: z nimi, z nim, z nią."
         },
@@ -463,8 +463,8 @@
           "grammar_point": "u-do-od",
           "options": [
             "do sąsiada",
-            "w sąsiada",
-            "u sąsiada"
+            "u sąsiada",
+            "w sąsiada"
           ],
           "explanation": "Do osoby idziemy „do”: do sąsiada. Jesteśmy „u” niego."
         },
@@ -474,8 +474,8 @@
           "answer": "u sąsiadki",
           "grammar_point": "u-do-od",
           "options": [
-            "w sąsiadki",
             "do sąsiadki",
+            "w sąsiadki",
             "u sąsiadki"
           ],
           "explanation": "Gdzie, jeśli chodzi o osobę? — u + dopełniacz: u sąsiadki."
@@ -486,9 +486,9 @@
           "answer": "na balkon",
           "grammar_point": "gdzie-dokad",
           "options": [
-            "do balkonu",
+            "na balkonie",
             "na balkon",
-            "na balkonie"
+            "do balkonu"
           ],
           "explanation": "Dokąd? — na + biernik: na balkon. Gdzie? — na balkonie."
         },
@@ -543,8 +543,8 @@
           "grammar_point": "skad",
           "options": [
             "z pracy",
-            "z pracą",
-            "od pracy"
+            "od pracy",
+            "z pracą"
           ],
           "explanation": "Jestem w pracy → wracam z pracy."
         }
@@ -649,8 +649,8 @@
           "answer": "u Marka",
           "grammar_point": "kalki-uk",
           "options": [
-            "do Marka",
             "w Marka",
+            "do Marka",
             "u Marka"
           ],
           "explanation": "Gdzie, jeśli chodzi o osobę? — u + dopełniacz."
@@ -715,6 +715,111 @@
       ]
     },
     {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "gz · Wszystko razem (zadania zbiorcze)",
+      "instruction": "Mieszane zadania ze wszystkich porcji lekcji. Wybierz właściwą formę.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Pan Henryk mieszka w tym bloku z ___ (żona).",
+          "answer": "żoną",
+          "options": [
+            "żoną",
+            "żonie",
+            "żony"
+          ],
+          "explanation": "Z + narzędnik: z żoną.",
+          "grammar_point": "narzednik-przymiotnik"
+        },
+        {
+          "id": "gz-2",
+          "text": "Taras jest dobrym ___ (elektryk).",
+          "answer": "elektrykiem",
+          "options": [
+            "elektryk",
+            "elektrykiem",
+            "elektryka"
+          ],
+          "explanation": "Być + rzeczownik → narzędnik.",
+          "grammar_point": "byc-narzednik"
+        },
+        {
+          "id": "gz-3",
+          "text": "Rower stoi w ___ (piwnica).",
+          "answer": "piwnicy",
+          "options": [
+            "piwnicę",
+            "piwnica",
+            "piwnicy"
+          ],
+          "explanation": "Gdzie? W + miejscownik.",
+          "grammar_point": "miejscownik-formy"
+        },
+        {
+          "id": "gz-4",
+          "text": "Jutro jedziemy ___ morze.",
+          "answer": "nad",
+          "options": [
+            "w",
+            "na",
+            "nad"
+          ],
+          "explanation": "Dokąd? nad + biernik: nad morze.",
+          "grammar_point": "gdzie-dokad"
+        },
+        {
+          "id": "gz-5",
+          "text": "Wracam ___ pracy o szóstej.",
+          "answer": "z",
+          "options": [
+            "z",
+            "do",
+            "od"
+          ],
+          "explanation": "Skąd? z + dopełniacz (praca).",
+          "grammar_point": "gdzie-dokad"
+        },
+        {
+          "id": "gz-6",
+          "text": "Kot śpi pod ___ (stół).",
+          "answer": "stołem",
+          "options": [
+            "stole",
+            "stołem",
+            "stół"
+          ],
+          "explanation": "Gdzie? pod + narzędnik.",
+          "grammar_point": "narzednik-przymiotnik"
+        },
+        {
+          "id": "gz-7",
+          "text": "Rozmawialiśmy o ___ (nowy sąsiad).",
+          "answer": "nowym sąsiedzie",
+          "options": [
+            "nowym sąsiadem",
+            "nowego sąsiada",
+            "nowym sąsiedzie"
+          ],
+          "explanation": "O + miejscownik; d → dzi: sąsiedzie.",
+          "grammar_point": "miejscownik-formy"
+        },
+        {
+          "id": "gz-8",
+          "text": "Chodź ___ mną do sklepu!",
+          "answer": "ze",
+          "options": [
+            "do",
+            "z",
+            "ze"
+          ],
+          "explanation": "Przed „mną” zawsze „ze”.",
+          "grammar_point": "kalki-uk"
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -722,158 +827,158 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Zawadzki: Administracja osiedla, Zawadzki, słucham.\n\nOlena: Dzień dobry, mówi Switłana Kovalenko z trzeciego piętra w bloku przy Lipowej. {el1-1}\n\nZawadzki: Słucham, o co chodzi?\n\nOlena: Od trzech dni na klatce schodowej nie świeci się światło. Na schodach można się łatwo przewrócić. {el1-2}\n\nZawadzki: {el1-3} Sprawdzę, czy elektryk ma wolny termin w tym tygodniu.\n\nOlena: Mój mąż jest elektrykiem i może od razu wymienić lampę.\n\nZawadzki: {el1-4} Wspólne instalacje musi naprawiać firma z uprawnieniami.\n\nOlena: {el1-5}\n\nZawadzki: Elektryk przyjdzie najpóźniej w czwartek.\n\nOlena: {el1-6} Czy może mnie pan poinformować, jeśli termin się zmieni?\n\nZawadzki: {el1-7}\n\nOlena: {el1-8}",
       "bank": [
-        "a) Rozumiem, że to uciążliwe.",
-        "b) Czy może pan powtórzyć numer mieszkania?",
-        "c) Oczywiście, wyślę pani wiadomość.",
-        "d) Czy mógłby pan podać mi przybliżony termin?",
-        "e) Proszę mi podać numer telefonu elektryka.",
+        "a) W takim razie poczekam do czwartku.",
+        "b) Dziękuję za pomoc i miłego dnia.",
+        "c) Proszę mi podać numer telefonu elektryka.",
+        "d) Rozumiem, że to uciążliwe.",
+        "e) Czy mógłby pan podać mi przybliżony termin?",
         "f) Dzwonię, żeby zgłosić usterkę.",
-        "g) Dziękuję za pomoc i miłego dnia.",
-        "h) Moim zdaniem to naprawdę niebezpieczne.",
-        "i) W takim razie poczekam do czwartku.",
-        "j) Dziękuję za propozycję, ale to zadanie dla firmy."
+        "g) Dziękuję za propozycję, ale to zadanie dla firmy.",
+        "h) Oczywiście, wyślę pani wiadomość.",
+        "i) Moim zdaniem to naprawdę niebezpieczne.",
+        "j) Czy może pan powtórzyć numer mieszkania?"
       ],
       "items": [
         {
           "id": "el1-1",
           "answer": "f) Dzwonię, żeby zgłosić usterkę.",
           "options": [
-            "a) Rozumiem, że to uciążliwe.",
-            "b) Czy może pan powtórzyć numer mieszkania?",
-            "c) Oczywiście, wyślę pani wiadomość.",
-            "d) Czy mógłby pan podać mi przybliżony termin?",
-            "e) Proszę mi podać numer telefonu elektryka.",
+            "a) W takim razie poczekam do czwartku.",
+            "b) Dziękuję za pomoc i miłego dnia.",
+            "c) Proszę mi podać numer telefonu elektryka.",
+            "d) Rozumiem, że to uciążliwe.",
+            "e) Czy mógłby pan podać mi przybliżony termin?",
             "f) Dzwonię, żeby zgłosić usterkę.",
-            "g) Dziękuję za pomoc i miłego dnia.",
-            "h) Moim zdaniem to naprawdę niebezpieczne.",
-            "i) W takim razie poczekam do czwartku.",
-            "j) Dziękuję za propozycję, ale to zadanie dla firmy."
+            "g) Dziękuję za propozycję, ale to zadanie dla firmy.",
+            "h) Oczywiście, wyślę pani wiadomość.",
+            "i) Moim zdaniem to naprawdę niebezpieczne.",
+            "j) Czy może pan powtórzyć numer mieszkania?"
           ],
           "explanation": "Switłana przedstawia się i od razu mówi, po co dzwoni. Administrator odpowiada „Słucham, o co chodzi?”, więc fragment musi zawierać powód telefonu.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "h) Moim zdaniem to naprawdę niebezpieczne.",
+          "answer": "i) Moim zdaniem to naprawdę niebezpieczne.",
           "options": [
-            "a) Rozumiem, że to uciążliwe.",
-            "b) Czy może pan powtórzyć numer mieszkania?",
-            "c) Oczywiście, wyślę pani wiadomość.",
-            "d) Czy mógłby pan podać mi przybliżony termin?",
-            "e) Proszę mi podać numer telefonu elektryka.",
+            "a) W takim razie poczekam do czwartku.",
+            "b) Dziękuję za pomoc i miłego dnia.",
+            "c) Proszę mi podać numer telefonu elektryka.",
+            "d) Rozumiem, że to uciążliwe.",
+            "e) Czy mógłby pan podać mi przybliżony termin?",
             "f) Dzwonię, żeby zgłosić usterkę.",
-            "g) Dziękuję za pomoc i miłego dnia.",
-            "h) Moim zdaniem to naprawdę niebezpieczne.",
-            "i) W takim razie poczekam do czwartku.",
-            "j) Dziękuję za propozycję, ale to zadanie dla firmy."
+            "g) Dziękuję za propozycję, ale to zadanie dla firmy.",
+            "h) Oczywiście, wyślę pani wiadomość.",
+            "i) Moim zdaniem to naprawdę niebezpieczne.",
+            "j) Czy może pan powtórzyć numer mieszkania?"
           ],
           "explanation": "Switłana ocenia sytuację i podkreśla powagę problemu, bo na ciemnych schodach łatwo o wypadek. „Moim zdaniem” to formuła wyrażająca opinię.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "a) Rozumiem, że to uciążliwe.",
+          "answer": "d) Rozumiem, że to uciążliwe.",
           "options": [
-            "a) Rozumiem, że to uciążliwe.",
-            "b) Czy może pan powtórzyć numer mieszkania?",
-            "c) Oczywiście, wyślę pani wiadomość.",
-            "d) Czy mógłby pan podać mi przybliżony termin?",
-            "e) Proszę mi podać numer telefonu elektryka.",
+            "a) W takim razie poczekam do czwartku.",
+            "b) Dziękuję za pomoc i miłego dnia.",
+            "c) Proszę mi podać numer telefonu elektryka.",
+            "d) Rozumiem, że to uciążliwe.",
+            "e) Czy mógłby pan podać mi przybliżony termin?",
             "f) Dzwonię, żeby zgłosić usterkę.",
-            "g) Dziękuję za pomoc i miłego dnia.",
-            "h) Moim zdaniem to naprawdę niebezpieczne.",
-            "i) W takim razie poczekam do czwartku.",
-            "j) Dziękuję za propozycję, ale to zadanie dla firmy."
+            "g) Dziękuję za propozycję, ale to zadanie dla firmy.",
+            "h) Oczywiście, wyślę pani wiadomość.",
+            "i) Moim zdaniem to naprawdę niebezpieczne.",
+            "j) Czy może pan powtórzyć numer mieszkania?"
           ],
           "explanation": "Administrator okazuje zrozumienie dla problemu, zanim obieca sprawdzić termin elektryka. Fragment o numerze telefonu elektryka nie pasuje do tej reakcji.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "j) Dziękuję za propozycję, ale to zadanie dla firmy.",
+          "answer": "g) Dziękuję za propozycję, ale to zadanie dla firmy.",
           "options": [
-            "a) Rozumiem, że to uciążliwe.",
-            "b) Czy może pan powtórzyć numer mieszkania?",
-            "c) Oczywiście, wyślę pani wiadomość.",
-            "d) Czy mógłby pan podać mi przybliżony termin?",
-            "e) Proszę mi podać numer telefonu elektryka.",
+            "a) W takim razie poczekam do czwartku.",
+            "b) Dziękuję za pomoc i miłego dnia.",
+            "c) Proszę mi podać numer telefonu elektryka.",
+            "d) Rozumiem, że to uciążliwe.",
+            "e) Czy mógłby pan podać mi przybliżony termin?",
             "f) Dzwonię, żeby zgłosić usterkę.",
-            "g) Dziękuję za pomoc i miłego dnia.",
-            "h) Moim zdaniem to naprawdę niebezpieczne.",
-            "i) W takim razie poczekam do czwartku.",
-            "j) Dziękuję za propozycję, ale to zadanie dla firmy."
+            "g) Dziękuję za propozycję, ale to zadanie dla firmy.",
+            "h) Oczywiście, wyślę pani wiadomość.",
+            "i) Moim zdaniem to naprawdę niebezpieczne.",
+            "j) Czy może pan powtórzyć numer mieszkania?"
           ],
           "explanation": "Administrator uprzejmie odmawia propozycji męża Switłany. Uzasadnia to następnym zdaniem: wspólne instalacje naprawia firma z uprawnieniami.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "d) Czy mógłby pan podać mi przybliżony termin?",
+          "answer": "e) Czy mógłby pan podać mi przybliżony termin?",
           "options": [
-            "a) Rozumiem, że to uciążliwe.",
-            "b) Czy może pan powtórzyć numer mieszkania?",
-            "c) Oczywiście, wyślę pani wiadomość.",
-            "d) Czy mógłby pan podać mi przybliżony termin?",
-            "e) Proszę mi podać numer telefonu elektryka.",
+            "a) W takim razie poczekam do czwartku.",
+            "b) Dziękuję za pomoc i miłego dnia.",
+            "c) Proszę mi podać numer telefonu elektryka.",
+            "d) Rozumiem, że to uciążliwe.",
+            "e) Czy mógłby pan podać mi przybliżony termin?",
             "f) Dzwonię, żeby zgłosić usterkę.",
-            "g) Dziękuję za pomoc i miłego dnia.",
-            "h) Moim zdaniem to naprawdę niebezpieczne.",
-            "i) W takim razie poczekam do czwartku.",
-            "j) Dziękuję za propozycję, ale to zadanie dla firmy."
+            "g) Dziękuję za propozycję, ale to zadanie dla firmy.",
+            "h) Oczywiście, wyślę pani wiadomość.",
+            "i) Moim zdaniem to naprawdę niebezpieczne.",
+            "j) Czy może pan powtórzyć numer mieszkania?"
           ],
           "explanation": "Po odmowie Switłana pyta o termin naprawy, a administrator odpowiada „najpóźniej w czwartek”. Prośba o powtórzenie numeru mieszkania nie pasuje do jego odpowiedzi.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "i) W takim razie poczekam do czwartku.",
+          "answer": "a) W takim razie poczekam do czwartku.",
           "options": [
-            "a) Rozumiem, że to uciążliwe.",
-            "b) Czy może pan powtórzyć numer mieszkania?",
-            "c) Oczywiście, wyślę pani wiadomość.",
-            "d) Czy mógłby pan podać mi przybliżony termin?",
-            "e) Proszę mi podać numer telefonu elektryka.",
+            "a) W takim razie poczekam do czwartku.",
+            "b) Dziękuję za pomoc i miłego dnia.",
+            "c) Proszę mi podać numer telefonu elektryka.",
+            "d) Rozumiem, że to uciążliwe.",
+            "e) Czy mógłby pan podać mi przybliżony termin?",
             "f) Dzwonię, żeby zgłosić usterkę.",
-            "g) Dziękuję za pomoc i miłego dnia.",
-            "h) Moim zdaniem to naprawdę niebezpieczne.",
-            "i) W takim razie poczekam do czwartku.",
-            "j) Dziękuję za propozycję, ale to zadanie dla firmy."
+            "g) Dziękuję za propozycję, ale to zadanie dla firmy.",
+            "h) Oczywiście, wyślę pani wiadomość.",
+            "i) Moim zdaniem to naprawdę niebezpieczne.",
+            "j) Czy może pan powtórzyć numer mieszkania?"
           ],
           "explanation": "Switłana akceptuje termin i zapowiada, że poczeka. Formuła „W takim razie” pokazuje, że wyciąga wniosek z poprzedniej wypowiedzi.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "c) Oczywiście, wyślę pani wiadomość.",
+          "answer": "h) Oczywiście, wyślę pani wiadomość.",
           "options": [
-            "a) Rozumiem, że to uciążliwe.",
-            "b) Czy może pan powtórzyć numer mieszkania?",
-            "c) Oczywiście, wyślę pani wiadomość.",
-            "d) Czy mógłby pan podać mi przybliżony termin?",
-            "e) Proszę mi podać numer telefonu elektryka.",
+            "a) W takim razie poczekam do czwartku.",
+            "b) Dziękuję za pomoc i miłego dnia.",
+            "c) Proszę mi podać numer telefonu elektryka.",
+            "d) Rozumiem, że to uciążliwe.",
+            "e) Czy mógłby pan podać mi przybliżony termin?",
             "f) Dzwonię, żeby zgłosić usterkę.",
-            "g) Dziękuję za pomoc i miłego dnia.",
-            "h) Moim zdaniem to naprawdę niebezpieczne.",
-            "i) W takim razie poczekam do czwartku.",
-            "j) Dziękuję za propozycję, ale to zadanie dla firmy."
+            "g) Dziękuję za propozycję, ale to zadanie dla firmy.",
+            "h) Oczywiście, wyślę pani wiadomość.",
+            "i) Moim zdaniem to naprawdę niebezpieczne.",
+            "j) Czy może pan powtórzyć numer mieszkania?"
           ],
           "explanation": "Administrator odpowiada na prośbę o informowanie i obiecuje wysłać wiadomość. Prośba o numer telefonu elektryka nie jest odpowiedzią na to pytanie.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "g) Dziękuję za pomoc i miłego dnia.",
+          "answer": "b) Dziękuję za pomoc i miłego dnia.",
           "options": [
-            "a) Rozumiem, że to uciążliwe.",
-            "b) Czy może pan powtórzyć numer mieszkania?",
-            "c) Oczywiście, wyślę pani wiadomość.",
-            "d) Czy mógłby pan podać mi przybliżony termin?",
-            "e) Proszę mi podać numer telefonu elektryka.",
+            "a) W takim razie poczekam do czwartku.",
+            "b) Dziękuję za pomoc i miłego dnia.",
+            "c) Proszę mi podać numer telefonu elektryka.",
+            "d) Rozumiem, że to uciążliwe.",
+            "e) Czy mógłby pan podać mi przybliżony termin?",
             "f) Dzwonię, żeby zgłosić usterkę.",
-            "g) Dziękuję za pomoc i miłego dnia.",
-            "h) Moim zdaniem to naprawdę niebezpieczne.",
-            "i) W takim razie poczekam do czwartku.",
-            "j) Dziękuję za propozycję, ale to zadanie dla firmy."
+            "g) Dziękuję za propozycję, ale to zadanie dla firmy.",
+            "h) Oczywiście, wyślę pani wiadomość.",
+            "i) Moim zdaniem to naprawdę niebezpieczne.",
+            "j) Czy może pan powtórzyć numer mieszkania?"
           ],
           "explanation": "Switłana kończy rozmowę podziękowaniem i grzecznym życzeniem, co jest typowym zakończeniem rozmowy z urzędnikiem.",
           "grammar_point": "slownictwo"
@@ -914,8 +1019,8 @@
           "id": "el2-3",
           "answer": "b) ale",
           "options": [
-            "c) ponieważ",
             "a) dlatego",
+            "c) ponieważ",
             "b) ale"
           ],
           "explanation": "Zdanie wyraża przeciwieństwo: rura jest naprawiona, a plama nadal jest. Potrzebny jest więc spójnik „ale”, a nie „dlatego” ani „ponieważ”.",
@@ -969,9 +1074,9 @@
           "id": "el2-8",
           "answer": "a) bardzo",
           "options": [
-            "c) wiele",
+            "b) dużo",
             "a) bardzo",
-            "b) dużo"
+            "c) wiele"
           ],
           "explanation": "W formułach grzecznościowych mówimy „byłabym bardzo wdzięczna”. „Dużo” i „wiele” nie łączą się z przymiotnikiem „wdzięczny”.",
           "grammar_point": "rejestr-formalny"
@@ -981,8 +1086,8 @@
           "answer": "b) do",
           "options": [
             "b) do",
-            "c) pod",
-            "a) z"
+            "a) z",
+            "c) pod"
           ],
           "explanation": "Stały zwrot to „być do dyspozycji”. Pozostałe przyimki nie tworzą tej formuły.",
           "grammar_point": "rejestr-formalny"
@@ -991,8 +1096,8 @@
           "id": "el2-10",
           "answer": "a) Z",
           "options": [
-            "c) Dla",
             "b) Pod",
+            "c) Dla",
             "a) Z"
           ],
           "explanation": "Oficjalny list kończymy formułą „Z poważaniem”. Przyimki „pod” i „dla” nie tworzą tego zwrotu.",

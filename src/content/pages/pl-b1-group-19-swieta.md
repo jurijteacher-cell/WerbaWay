@@ -105,7 +105,7 @@ Słownictwo — karty
 
 ---
 
-## 🧩 4. Gramatyka: powiedział, że… zapytała, czy… — część 1
+## 🧩 4. Gramatyka: powiedział, że… zapytała, czy…
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -123,6 +123,10 @@ Kiedy przekazujemy cudze słowa, słowo łączące zależy od tego, <b>co</b> kt
 | „Przyjedź przed trzecią!” | Poprosiła, <b>żeby</b> przyjechał. | <b>żeby</b> |
 
 📌 Słowo <i>że</i> jest obowiązkowe: <i>Powiedział, że przyjdzie</i> — nie można go pominąć.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-19-swieta/grammar?blocks=g2">
+2. Że, czy czy gdzie?
+</embed>
 
 ### ⏳ Czas się nie zmienia
 
@@ -144,6 +148,10 @@ Kiedy przekazujemy cudze słowa, słowo łączące zależy od tego, <b>co</b> kt
 | Kuba: „Gdzie kupiliście choinkę?” | Kuba zapytał, gdzie <b>kupiliśmy</b> choinkę. |
 
 📌 Zadaj sobie pytanie: <i>kto</i> to mówi i <i>o kim</i>? „Wy” w pytaniu często zmienia się w „my”.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-19-swieta/grammar?blocks=g3">
+3. Kto mówi? Zmień osobę
+</embed>
 
 ### 📅 Jeśli opowiadasz dużo później
 
@@ -169,13 +177,13 @@ Kiedy przekazujemy cudze słowa, słowo łączące zależy od tego, <b>co</b> kt
 
 ✍️ <b>Ćwiczenia 2–4</b> — że, czy czy gdzie; zmień osobę; przekaż pytanie.
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-19-swieta/grammar?blocks=g2-g4">
-Ćwiczenia gramatyczne — część 1
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-19-swieta/grammar?blocks=g4">
+4. Przekaż pytanie
 </embed>
 
 ---
 
-## 🧩 5. Gramatyka: poprosiła, żebym… kazał mi… — część 2
+## 🧩 5. Gramatyka: poprosiła, żebym… kazał mi…
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -195,6 +203,10 @@ Prośbę, radę i polecenie przekazujemy przez <b>żeby</b> + formę przeszłą 
 | oni, one | <b>żeby</b> | Prosi, żeby nie otwierali / nie otwierały prezentów. |
 
 📌 Osoba jest w końcówce <i>żeby-</i>, a czasownik ma formę przeszłą z rodzajem: <i>żebym kupił</i> (on) / <i>żebym kupiła</i> (ona).
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-19-swieta/grammar?blocks=g6">
+6. Prośba → żeby + forma przeszła
+</embed>
 
 ### 🧰 Czasowniki mówienia
 
@@ -218,6 +230,10 @@ Prośbę, radę i polecenie przekazujemy przez <b>żeby</b> + formę przeszłą 
 
 📌 Ten sam czasownik, inny sens. Pytaj: to <b>fakt</b> czy <b>prośba</b>?
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-19-swieta/grammar?blocks=g5">
+5. Że czy żeby?
+</embed>
+
 ### 💌 Życzenia
 
 | Mówimy | Przekazujemy |
@@ -227,6 +243,10 @@ Prośbę, radę i polecenie przekazujemy przez <b>żeby</b> + formę przeszłą 
 | Życzę ci, żebyś mniej pracowała. | Życzył mi, <b>żebym</b> mniej pracowała. |
 
 📌 <i>Życzyć</i> — komu? (celownik) czego? (dopełniacz): <i>życzę babci spokoju</i>.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-19-swieta/grammar?blocks=g7">
+7. Przekaż całe zdanie
+</embed>
 
 ### ⚠️ Wyjątki
 
@@ -253,8 +273,14 @@ Prośbę, radę i polecenie przekazujemy przez <b>żeby</b> + formę przeszłą 
 
 ✍️ <b>Ćwiczenia 5–8</b> — że czy żeby; prośba → żeby; przekaż całe zdanie; pułapki na koniec.
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-19-swieta/grammar?blocks=g5-g8">
-Ćwiczenia gramatyczne — część 2
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-19-swieta/grammar?blocks=g8">
+8. Pułapki z ukraińskiego
+</embed>
+
+### 🧮 Wszystko razem
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-19-swieta/grammar?blocks=gz">
+Zadania zbiorcze
 </embed>
 
 ---

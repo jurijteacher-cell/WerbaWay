@@ -688,6 +688,111 @@
       ]
     },
     {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "gz · Wszystko razem (zadania zbiorcze)",
+      "instruction": "Mieszane zadania ze wszystkich porcji lekcji. Wybierz właściwą formę.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Babcia dała ___ (Maksym) przepis na cebularze.",
+          "answer": "Maksymowi",
+          "options": [
+            "Maksymem",
+            "Maksymowi",
+            "Maksyma"
+          ],
+          "explanation": "Dać komu? — celownik.",
+          "grammar_point": "celownik-rzeczowniki"
+        },
+        {
+          "id": "gz-2",
+          "text": "Pomagam ___ (mama) w kuchni.",
+          "answer": "mamie",
+          "options": [
+            "mamę",
+            "mamie",
+            "mamy"
+          ],
+          "explanation": "Pomagać komu? — celownik.",
+          "grammar_point": "celownik-rzeczowniki"
+        },
+        {
+          "id": "gz-3",
+          "text": "Ta zupa bardzo ___ smakuje.",
+          "answer": "mi",
+          "options": [
+            "mi",
+            "ja",
+            "mnie"
+          ],
+          "explanation": "Smakować komu? — mi.",
+          "grammar_point": "celownik-zaimki"
+        },
+        {
+          "id": "gz-4",
+          "text": "Pierogi ___ wszystkim.",
+          "answer": "smakowały",
+          "options": [
+            "smakowało",
+            "smakował",
+            "smakowały"
+          ],
+          "explanation": "Pierogi (lm) — smakowały.",
+          "grammar_point": "smakuje-zgoda"
+        },
+        {
+          "id": "gz-5",
+          "text": "Dziękuję ___ (pani Monika) za radę.",
+          "answer": "pani Monice",
+          "options": [
+            "panią Monikę",
+            "pani Moniki",
+            "pani Monice"
+          ],
+          "explanation": "Dziękować komu? — celownik; k → c.",
+          "grammar_point": "celownik-rzeczowniki"
+        },
+        {
+          "id": "gz-6",
+          "text": "Ten film mi się ___ .",
+          "answer": "podobał",
+          "options": [
+            "podobał",
+            "lubił",
+            "smakował"
+          ],
+          "explanation": "O filmie: podobać się.",
+          "grammar_point": "lubie-smakuje-podoba"
+        },
+        {
+          "id": "gz-7",
+          "text": "Dziś nie chce ___ się gotować.",
+          "answer": "mi",
+          "options": [
+            "mnie",
+            "ja",
+            "mi"
+          ],
+          "explanation": "Chce mi się.",
+          "grammar_point": "celownik-szyk"
+        },
+        {
+          "id": "gz-8",
+          "text": "Wieczorem zrobiło się ___ zimno.",
+          "answer": "nam",
+          "options": [
+            "my",
+            "nas",
+            "nam"
+          ],
+          "explanation": "Jest / robi się komu zimno — celownik.",
+          "grammar_point": "celownik-zaimki"
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -695,158 +800,158 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Anna: Halo, słucham.\n\nOlena: Dzień dobry, tu Switłana, mama Maksyma. {el1-1}\n\nAnna: {el1-2}\n\nOlena: Chciałabym zaprosić Kubę w niedzielę na obiad. {el1-3}\n\nAnna: {el1-4}\n\nOlena: {el1-5} Może ma jeszcze jakieś alergie?\n\nAnna: {el1-6} Alergii nie ma, ale nie lubi bardzo ostrych potraw.\n\nOlena: Dobrze, zapamiętam. {el1-7}\n\nAnna: {el1-8}\n\nOlena: Do zobaczenia w niedzielę!\n\nAnna: Do widzenia.",
       "bank": [
-        "a) W takim razie przygotuję coś wegetariańskiego.",
-        "b) Niestety Kuba jest chory.",
-        "c) Czy mogę zająć pani chwilę?",
-        "d) Czy jest coś, czego on nie je?",
-        "e) Bardzo pani dziękuję za zaproszenie.",
-        "f) Kuba na pewno się ucieszy.",
-        "g) Oczywiście, słucham panią.",
-        "h) Zapraszam o dwunastej.",
-        "i) Proszę zadzwonić jutro rano.",
-        "j) Tak, od roku nie je mięsa."
+        "a) Proszę zadzwonić jutro rano.",
+        "b) W takim razie przygotuję coś wegetariańskiego.",
+        "c) Kuba na pewno się ucieszy.",
+        "d) Niestety Kuba jest chory.",
+        "e) Zapraszam o dwunastej.",
+        "f) Tak, od roku nie je mięsa.",
+        "g) Czy jest coś, czego on nie je?",
+        "h) Czy mogę zająć pani chwilę?",
+        "i) Oczywiście, słucham panią.",
+        "j) Bardzo pani dziękuję za zaproszenie."
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "c) Czy mogę zająć pani chwilę?",
+          "answer": "h) Czy mogę zająć pani chwilę?",
           "options": [
-            "a) W takim razie przygotuję coś wegetariańskiego.",
-            "b) Niestety Kuba jest chory.",
-            "c) Czy mogę zająć pani chwilę?",
-            "d) Czy jest coś, czego on nie je?",
-            "e) Bardzo pani dziękuję za zaproszenie.",
-            "f) Kuba na pewno się ucieszy.",
-            "g) Oczywiście, słucham panią.",
-            "h) Zapraszam o dwunastej.",
-            "i) Proszę zadzwonić jutro rano.",
-            "j) Tak, od roku nie je mięsa."
+            "a) Proszę zadzwonić jutro rano.",
+            "b) W takim razie przygotuję coś wegetariańskiego.",
+            "c) Kuba na pewno się ucieszy.",
+            "d) Niestety Kuba jest chory.",
+            "e) Zapraszam o dwunastej.",
+            "f) Tak, od roku nie je mięsa.",
+            "g) Czy jest coś, czego on nie je?",
+            "h) Czy mogę zająć pani chwilę?",
+            "i) Oczywiście, słucham panią.",
+            "j) Bardzo pani dziękuję za zaproszenie."
           ],
           "explanation": "Switłana dzwoni do obcej osoby, więc na początku grzecznie pyta o chwilę rozmowy. Anna odpowiada na to pytanie.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "g) Oczywiście, słucham panią.",
+          "answer": "i) Oczywiście, słucham panią.",
           "options": [
-            "a) W takim razie przygotuję coś wegetariańskiego.",
-            "b) Niestety Kuba jest chory.",
-            "c) Czy mogę zająć pani chwilę?",
-            "d) Czy jest coś, czego on nie je?",
-            "e) Bardzo pani dziękuję za zaproszenie.",
-            "f) Kuba na pewno się ucieszy.",
-            "g) Oczywiście, słucham panią.",
-            "h) Zapraszam o dwunastej.",
-            "i) Proszę zadzwonić jutro rano.",
-            "j) Tak, od roku nie je mięsa."
+            "a) Proszę zadzwonić jutro rano.",
+            "b) W takim razie przygotuję coś wegetariańskiego.",
+            "c) Kuba na pewno się ucieszy.",
+            "d) Niestety Kuba jest chory.",
+            "e) Zapraszam o dwunastej.",
+            "f) Tak, od roku nie je mięsa.",
+            "g) Czy jest coś, czego on nie je?",
+            "h) Czy mogę zająć pani chwilę?",
+            "i) Oczywiście, słucham panią.",
+            "j) Bardzo pani dziękuję za zaproszenie."
           ],
           "explanation": "To odpowiedź na pytanie o chwilę: Anna zgadza się wysłuchać. „Proszę zadzwonić jutro rano” zablokowałoby dalszą rozmowę.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "d) Czy jest coś, czego on nie je?",
+          "answer": "g) Czy jest coś, czego on nie je?",
           "options": [
-            "a) W takim razie przygotuję coś wegetariańskiego.",
-            "b) Niestety Kuba jest chory.",
-            "c) Czy mogę zająć pani chwilę?",
-            "d) Czy jest coś, czego on nie je?",
-            "e) Bardzo pani dziękuję za zaproszenie.",
-            "f) Kuba na pewno się ucieszy.",
-            "g) Oczywiście, słucham panią.",
-            "h) Zapraszam o dwunastej.",
-            "i) Proszę zadzwonić jutro rano.",
-            "j) Tak, od roku nie je mięsa."
+            "a) Proszę zadzwonić jutro rano.",
+            "b) W takim razie przygotuję coś wegetariańskiego.",
+            "c) Kuba na pewno się ucieszy.",
+            "d) Niestety Kuba jest chory.",
+            "e) Zapraszam o dwunastej.",
+            "f) Tak, od roku nie je mięsa.",
+            "g) Czy jest coś, czego on nie je?",
+            "h) Czy mogę zająć pani chwilę?",
+            "i) Oczywiście, słucham panią.",
+            "j) Bardzo pani dziękuję za zaproszenie."
           ],
           "explanation": "Switłana zaprasza chłopca na obiad i od razu pyta o jego dietę. Anna odpowiada na to pytanie.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "j) Tak, od roku nie je mięsa.",
+          "answer": "f) Tak, od roku nie je mięsa.",
           "options": [
-            "a) W takim razie przygotuję coś wegetariańskiego.",
-            "b) Niestety Kuba jest chory.",
-            "c) Czy mogę zająć pani chwilę?",
-            "d) Czy jest coś, czego on nie je?",
-            "e) Bardzo pani dziękuję za zaproszenie.",
-            "f) Kuba na pewno się ucieszy.",
-            "g) Oczywiście, słucham panią.",
-            "h) Zapraszam o dwunastej.",
-            "i) Proszę zadzwonić jutro rano.",
-            "j) Tak, od roku nie je mięsa."
+            "a) Proszę zadzwonić jutro rano.",
+            "b) W takim razie przygotuję coś wegetariańskiego.",
+            "c) Kuba na pewno się ucieszy.",
+            "d) Niestety Kuba jest chory.",
+            "e) Zapraszam o dwunastej.",
+            "f) Tak, od roku nie je mięsa.",
+            "g) Czy jest coś, czego on nie je?",
+            "h) Czy mogę zająć pani chwilę?",
+            "i) Oczywiście, słucham panią.",
+            "j) Bardzo pani dziękuję za zaproszenie."
           ],
           "explanation": "Odpowiedź na pytanie o to, czego Kuba nie je. Informacja o mięsie tłumaczy późniejsze słowa Switłany.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "a) W takim razie przygotuję coś wegetariańskiego.",
+          "answer": "b) W takim razie przygotuję coś wegetariańskiego.",
           "options": [
-            "a) W takim razie przygotuję coś wegetariańskiego.",
-            "b) Niestety Kuba jest chory.",
-            "c) Czy mogę zająć pani chwilę?",
-            "d) Czy jest coś, czego on nie je?",
-            "e) Bardzo pani dziękuję za zaproszenie.",
-            "f) Kuba na pewno się ucieszy.",
-            "g) Oczywiście, słucham panią.",
-            "h) Zapraszam o dwunastej.",
-            "i) Proszę zadzwonić jutro rano.",
-            "j) Tak, od roku nie je mięsa."
+            "a) Proszę zadzwonić jutro rano.",
+            "b) W takim razie przygotuję coś wegetariańskiego.",
+            "c) Kuba na pewno się ucieszy.",
+            "d) Niestety Kuba jest chory.",
+            "e) Zapraszam o dwunastej.",
+            "f) Tak, od roku nie je mięsa.",
+            "g) Czy jest coś, czego on nie je?",
+            "h) Czy mogę zająć pani chwilę?",
+            "i) Oczywiście, słucham panią.",
+            "j) Bardzo pani dziękuję za zaproszenie."
           ],
           "explanation": "Switłana reaguje na informację o diecie i mówi, co zrobi. „W takim razie” wskazuje wniosek z wypowiedzi Anny.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "e) Bardzo pani dziękuję za zaproszenie.",
+          "answer": "j) Bardzo pani dziękuję za zaproszenie.",
           "options": [
-            "a) W takim razie przygotuję coś wegetariańskiego.",
-            "b) Niestety Kuba jest chory.",
-            "c) Czy mogę zająć pani chwilę?",
-            "d) Czy jest coś, czego on nie je?",
-            "e) Bardzo pani dziękuję za zaproszenie.",
-            "f) Kuba na pewno się ucieszy.",
-            "g) Oczywiście, słucham panią.",
-            "h) Zapraszam o dwunastej.",
-            "i) Proszę zadzwonić jutro rano.",
-            "j) Tak, od roku nie je mięsa."
+            "a) Proszę zadzwonić jutro rano.",
+            "b) W takim razie przygotuję coś wegetariańskiego.",
+            "c) Kuba na pewno się ucieszy.",
+            "d) Niestety Kuba jest chory.",
+            "e) Zapraszam o dwunastej.",
+            "f) Tak, od roku nie je mięsa.",
+            "g) Czy jest coś, czego on nie je?",
+            "h) Czy mogę zająć pani chwilę?",
+            "i) Oczywiście, słucham panią.",
+            "j) Bardzo pani dziękuję za zaproszenie."
           ],
           "explanation": "Anna dziękuje za zaproszenie, a potem odpowiada na pytanie o alergie. To grzeczna reakcja na zaproszenie.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "h) Zapraszam o dwunastej.",
+          "answer": "e) Zapraszam o dwunastej.",
           "options": [
-            "a) W takim razie przygotuję coś wegetariańskiego.",
-            "b) Niestety Kuba jest chory.",
-            "c) Czy mogę zająć pani chwilę?",
-            "d) Czy jest coś, czego on nie je?",
-            "e) Bardzo pani dziękuję za zaproszenie.",
-            "f) Kuba na pewno się ucieszy.",
-            "g) Oczywiście, słucham panią.",
-            "h) Zapraszam o dwunastej.",
-            "i) Proszę zadzwonić jutro rano.",
-            "j) Tak, od roku nie je mięsa."
+            "a) Proszę zadzwonić jutro rano.",
+            "b) W takim razie przygotuję coś wegetariańskiego.",
+            "c) Kuba na pewno się ucieszy.",
+            "d) Niestety Kuba jest chory.",
+            "e) Zapraszam o dwunastej.",
+            "f) Tak, od roku nie je mięsa.",
+            "g) Czy jest coś, czego on nie je?",
+            "h) Czy mogę zająć pani chwilę?",
+            "i) Oczywiście, słucham panią.",
+            "j) Bardzo pani dziękuję za zaproszenie."
           ],
           "explanation": "Switłana kończy ustalenia i podaje godzinę zaproszenia. To praktyczna informacja o obiedzie.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "f) Kuba na pewno się ucieszy.",
+          "answer": "c) Kuba na pewno się ucieszy.",
           "options": [
-            "a) W takim razie przygotuję coś wegetariańskiego.",
-            "b) Niestety Kuba jest chory.",
-            "c) Czy mogę zająć pani chwilę?",
-            "d) Czy jest coś, czego on nie je?",
-            "e) Bardzo pani dziękuję za zaproszenie.",
-            "f) Kuba na pewno się ucieszy.",
-            "g) Oczywiście, słucham panią.",
-            "h) Zapraszam o dwunastej.",
-            "i) Proszę zadzwonić jutro rano.",
-            "j) Tak, od roku nie je mięsa."
+            "a) Proszę zadzwonić jutro rano.",
+            "b) W takim razie przygotuję coś wegetariańskiego.",
+            "c) Kuba na pewno się ucieszy.",
+            "d) Niestety Kuba jest chory.",
+            "e) Zapraszam o dwunastej.",
+            "f) Tak, od roku nie je mięsa.",
+            "g) Czy jest coś, czego on nie je?",
+            "h) Czy mogę zająć pani chwilę?",
+            "i) Oczywiście, słucham panią.",
+            "j) Bardzo pani dziękuję za zaproszenie."
           ],
           "explanation": "Anna jest zadowolona z zaproszenia i mówi o reakcji syna. „Niestety Kuba jest chory” przeczy dalszej rozmowie.",
           "grammar_point": "slownictwo"
@@ -866,8 +971,8 @@
           "answer": "a) aby",
           "options": [
             "a) aby",
-            "c) lub",
-            "b) ale"
+            "b) ale",
+            "c) lub"
           ],
           "explanation": "„Piszę, aby złożyć zamówienie” wyraża cel listu. „Ale” i „lub” nie tworzą takiego zdania.",
           "grammar_point": "rejestr-formalny"
@@ -887,9 +992,9 @@
           "id": "el2-3",
           "answer": "b) na",
           "options": [
-            "c) do",
+            "a) z",
             "b) na",
-            "a) z"
+            "c) do"
           ],
           "explanation": "Mówimy „uważać na sól”. „Z” i „do” nie tworzą poprawnej frazy.",
           "grammar_point": "rejestr-formalny"
@@ -899,8 +1004,8 @@
           "answer": "b) bez",
           "options": [
             "b) bez",
-            "c) dla",
-            "a) z"
+            "a) z",
+            "c) dla"
           ],
           "explanation": "„Bez dodatku soli” znaczy, że soli nie ma. Pozostałe przyimki zmieniają sens albo wymagają innej formy.",
           "grammar_point": "rejestr-formalny"
@@ -920,8 +1025,8 @@
           "id": "el2-6",
           "answer": "b) na",
           "options": [
-            "c) o",
             "a) w",
+            "c) o",
             "b) na"
           ],
           "explanation": "Mówimy „zależy mi na czymś”. „W” i „o” nie pasują do tego wyrażenia.",
@@ -931,9 +1036,9 @@
           "id": "el2-7",
           "answer": "c) przy",
           "options": [
-            "b) na",
+            "a) po",
             "c) przy",
-            "a) po"
+            "b) na"
           ],
           "explanation": "Płacimy „przy odbiorze”, czyli w momencie odbioru. „Na odbiorze” i „po odbiorze” nie pasują do tej formuły.",
           "grammar_point": "rejestr-formalny"
@@ -942,8 +1047,8 @@
           "id": "el2-8",
           "answer": "a) przez",
           "options": [
-            "c) w",
             "b) na",
+            "c) w",
             "a) przez"
           ],
           "explanation": "Potwierdzenie wysyłamy „przez wiadomość e-mail”. „Na wiadomość” i „w wiadomość” brzmią błędnie.",
@@ -953,9 +1058,9 @@
           "id": "el2-9",
           "answer": "b) Z góry",
           "options": [
-            "c) Z boku",
+            "a) Z dołu",
             "b) Z góry",
-            "a) Z dołu"
+            "c) Z boku"
           ],
           "explanation": "„Z góry dziękuję” to stała formuła, gdy prosimy o pomoc. Pozostałe wyrażenia nie są formułami listu.",
           "grammar_point": "rejestr-formalny"

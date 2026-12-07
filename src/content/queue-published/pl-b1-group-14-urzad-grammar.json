@@ -685,6 +685,111 @@
       ]
     },
     {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "gz · Wszystko razem (zadania zbiorcze)",
+      "instruction": "Mieszane zadania ze wszystkich porcji lekcji. Wybierz właściwą formę.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Wczoraj Taras ___ jechać do urzędu.",
+          "answer": "musiał",
+          "options": [
+            "musiał",
+            "musiałem",
+            "musi"
+          ],
+          "explanation": "Przeszłość, on: musiał.",
+          "grammar_point": "musiec-odmiana"
+        },
+        {
+          "id": "gz-2",
+          "text": "Maksym ___ znaleźć w internecie wszystko.",
+          "answer": "umie",
+          "options": [
+            "wolno",
+            "umie",
+            "może"
+          ],
+          "explanation": "Umiejętność: umie.",
+          "grammar_point": "umiec-moc"
+        },
+        {
+          "id": "gz-3",
+          "text": "Bez ubezpieczenia nie ___ jeździć.",
+          "answer": "wolno",
+          "options": [
+            "warto",
+            "trzeba",
+            "wolno"
+          ],
+          "explanation": "Zakaz: nie wolno.",
+          "grammar_point": "nie-musisz-nie-wolno"
+        },
+        {
+          "id": "gz-4",
+          "text": "Nie ___ stać w kolejce — możesz to załatwić online.",
+          "answer": "musisz",
+          "options": [
+            "wolno ci",
+            "musisz",
+            "można"
+          ],
+          "explanation": "Brak konieczności: nie musisz.",
+          "grammar_point": "nie-musisz-nie-wolno"
+        },
+        {
+          "id": "gz-5",
+          "text": "Jutro ___ zapłacić podatek.",
+          "answer": "trzeba będzie",
+          "options": [
+            "trzeba jest",
+            "trzeba było",
+            "trzeba będzie"
+          ],
+          "explanation": "Przyszłość: trzeba będzie.",
+          "grammar_point": "bezosobowe-wybor"
+        },
+        {
+          "id": "gz-6",
+          "text": "Powinieneś ___ wcześniej zarejestrować auto.",
+          "answer": "był",
+          "options": [
+            "jest",
+            "był",
+            "będziesz"
+          ],
+          "explanation": "Żal o przeszłość: powinieneś był.",
+          "grammar_point": "powinien-odmiana"
+        },
+        {
+          "id": "gz-7",
+          "text": "Według przepisów kupujący ___ zarejestrować auto w ciągu 30 dni.",
+          "answer": "ma",
+          "options": [
+            "ma",
+            "umie",
+            "może"
+          ],
+          "explanation": "Mieć + bezokolicznik: obowiązek z przepisu.",
+          "grammar_point": "miec-bezokolicznik"
+        },
+        {
+          "id": "gz-8",
+          "text": "Rada Switłany: ___ najpierw zarezerwować wizytę przez internet.",
+          "answer": "warto",
+          "options": [
+            "warto",
+            "umie",
+            "wolno"
+          ],
+          "explanation": "Rada: warto.",
+          "grammar_point": "bezosobowe-wybor"
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -692,158 +797,158 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Zofia: Wydział Komunikacji, słucham pana.\n\nTaras: Dzień dobry. Kupiłem samochód i chciałbym go zarejestrować. {el1-1}\n\nZofia: Potrzebny jest wniosek, umowa kupna-sprzedaży i dowód rejestracyjny. Ma pan to wszystko?\n\nTaras: {el1-2}\n\nZofia: A potwierdzenie zapłaty podatku od kupna?\n\nTaras: {el1-3}\n\nZofia: {el1-4}\n\nTaras: {el1-5}\n\nZofia: {el1-6}\n\nTaras: {el1-7}\n\nZofia: {el1-8}",
       "bank": [
-        "a) W takim razie proszę je dosłać e-mailem.",
-        "b) Czy muszę zapłacić za nowe tablice?",
-        "c) Tak, ale najpóźniej do końca dnia roboczego.",
+        "a) Numerek można pobrać przy wejściu.",
+        "b) W takim razie proszę je dosłać e-mailem.",
+        "c) Niestety zostawiłem je w domu.",
         "d) Jakie dokumenty muszę przynieść?",
-        "e) Nie musi pan, jeśli zachowa pan stare.",
-        "f) Niestety zostawiłem je w domu.",
-        "g) Czy mogę to zrobić jeszcze dzisiaj?",
-        "h) Tak, mam wszystko w teczce.",
-        "i) Numerek można pobrać przy wejściu.",
-        "j) Płacę kartą, bez problemu."
+        "e) Tak, mam wszystko w teczce.",
+        "f) Nie musi pan, jeśli zachowa pan stare.",
+        "g) Płacę kartą, bez problemu.",
+        "h) Tak, ale najpóźniej do końca dnia roboczego.",
+        "i) Czy muszę zapłacić za nowe tablice?",
+        "j) Czy mogę to zrobić jeszcze dzisiaj?"
       ],
       "items": [
         {
           "id": "el1-1",
           "answer": "d) Jakie dokumenty muszę przynieść?",
           "options": [
-            "a) W takim razie proszę je dosłać e-mailem.",
-            "b) Czy muszę zapłacić za nowe tablice?",
-            "c) Tak, ale najpóźniej do końca dnia roboczego.",
+            "a) Numerek można pobrać przy wejściu.",
+            "b) W takim razie proszę je dosłać e-mailem.",
+            "c) Niestety zostawiłem je w domu.",
             "d) Jakie dokumenty muszę przynieść?",
-            "e) Nie musi pan, jeśli zachowa pan stare.",
-            "f) Niestety zostawiłem je w domu.",
-            "g) Czy mogę to zrobić jeszcze dzisiaj?",
-            "h) Tak, mam wszystko w teczce.",
-            "i) Numerek można pobrać przy wejściu.",
-            "j) Płacę kartą, bez problemu."
+            "e) Tak, mam wszystko w teczce.",
+            "f) Nie musi pan, jeśli zachowa pan stare.",
+            "g) Płacę kartą, bez problemu.",
+            "h) Tak, ale najpóźniej do końca dnia roboczego.",
+            "i) Czy muszę zapłacić za nowe tablice?",
+            "j) Czy mogę to zrobić jeszcze dzisiaj?"
           ],
           "explanation": "Zofia wymienia dokumenty, więc Taras zapytał o to, co ma przynieść. „Numerek można pobrać” nie odpowiada na jej wyliczenie.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "h) Tak, mam wszystko w teczce.",
+          "answer": "e) Tak, mam wszystko w teczce.",
           "options": [
-            "a) W takim razie proszę je dosłać e-mailem.",
-            "b) Czy muszę zapłacić za nowe tablice?",
-            "c) Tak, ale najpóźniej do końca dnia roboczego.",
+            "a) Numerek można pobrać przy wejściu.",
+            "b) W takim razie proszę je dosłać e-mailem.",
+            "c) Niestety zostawiłem je w domu.",
             "d) Jakie dokumenty muszę przynieść?",
-            "e) Nie musi pan, jeśli zachowa pan stare.",
-            "f) Niestety zostawiłem je w domu.",
-            "g) Czy mogę to zrobić jeszcze dzisiaj?",
-            "h) Tak, mam wszystko w teczce.",
-            "i) Numerek można pobrać przy wejściu.",
-            "j) Płacę kartą, bez problemu."
+            "e) Tak, mam wszystko w teczce.",
+            "f) Nie musi pan, jeśli zachowa pan stare.",
+            "g) Płacę kartą, bez problemu.",
+            "h) Tak, ale najpóźniej do końca dnia roboczego.",
+            "i) Czy muszę zapłacić za nowe tablice?",
+            "j) Czy mogę to zrobić jeszcze dzisiaj?"
           ],
           "explanation": "Zofia pyta, czy Taras ma wszystkie dokumenty. „Tak, mam wszystko w teczce” bezpośrednio odpowiada na to pytanie.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "f) Niestety zostawiłem je w domu.",
+          "answer": "c) Niestety zostawiłem je w domu.",
           "options": [
-            "a) W takim razie proszę je dosłać e-mailem.",
-            "b) Czy muszę zapłacić za nowe tablice?",
-            "c) Tak, ale najpóźniej do końca dnia roboczego.",
+            "a) Numerek można pobrać przy wejściu.",
+            "b) W takim razie proszę je dosłać e-mailem.",
+            "c) Niestety zostawiłem je w domu.",
             "d) Jakie dokumenty muszę przynieść?",
-            "e) Nie musi pan, jeśli zachowa pan stare.",
-            "f) Niestety zostawiłem je w domu.",
-            "g) Czy mogę to zrobić jeszcze dzisiaj?",
-            "h) Tak, mam wszystko w teczce.",
-            "i) Numerek można pobrać przy wejściu.",
-            "j) Płacę kartą, bez problemu."
+            "e) Tak, mam wszystko w teczce.",
+            "f) Nie musi pan, jeśli zachowa pan stare.",
+            "g) Płacę kartą, bez problemu.",
+            "h) Tak, ale najpóźniej do końca dnia roboczego.",
+            "i) Czy muszę zapłacić za nowe tablice?",
+            "j) Czy mogę to zrobić jeszcze dzisiaj?"
           ],
           "explanation": "Taras nie ma potwierdzenia zapłaty podatku. Przyznaje to uprzejmie słowem „niestety”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "a) W takim razie proszę je dosłać e-mailem.",
+          "answer": "b) W takim razie proszę je dosłać e-mailem.",
           "options": [
-            "a) W takim razie proszę je dosłać e-mailem.",
-            "b) Czy muszę zapłacić za nowe tablice?",
-            "c) Tak, ale najpóźniej do końca dnia roboczego.",
+            "a) Numerek można pobrać przy wejściu.",
+            "b) W takim razie proszę je dosłać e-mailem.",
+            "c) Niestety zostawiłem je w domu.",
             "d) Jakie dokumenty muszę przynieść?",
-            "e) Nie musi pan, jeśli zachowa pan stare.",
-            "f) Niestety zostawiłem je w domu.",
-            "g) Czy mogę to zrobić jeszcze dzisiaj?",
-            "h) Tak, mam wszystko w teczce.",
-            "i) Numerek można pobrać przy wejściu.",
-            "j) Płacę kartą, bez problemu."
+            "e) Tak, mam wszystko w teczce.",
+            "f) Nie musi pan, jeśli zachowa pan stare.",
+            "g) Płacę kartą, bez problemu.",
+            "h) Tak, ale najpóźniej do końca dnia roboczego.",
+            "i) Czy muszę zapłacić za nowe tablice?",
+            "j) Czy mogę to zrobić jeszcze dzisiaj?"
           ],
           "explanation": "Zofia reaguje na brak dokumentu i proponuje rozwiązanie. „W takim razie” wskazuje wniosek z poprzedniej wypowiedzi.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "g) Czy mogę to zrobić jeszcze dzisiaj?",
+          "answer": "j) Czy mogę to zrobić jeszcze dzisiaj?",
           "options": [
-            "a) W takim razie proszę je dosłać e-mailem.",
-            "b) Czy muszę zapłacić za nowe tablice?",
-            "c) Tak, ale najpóźniej do końca dnia roboczego.",
+            "a) Numerek można pobrać przy wejściu.",
+            "b) W takim razie proszę je dosłać e-mailem.",
+            "c) Niestety zostawiłem je w domu.",
             "d) Jakie dokumenty muszę przynieść?",
-            "e) Nie musi pan, jeśli zachowa pan stare.",
-            "f) Niestety zostawiłem je w domu.",
-            "g) Czy mogę to zrobić jeszcze dzisiaj?",
-            "h) Tak, mam wszystko w teczce.",
-            "i) Numerek można pobrać przy wejściu.",
-            "j) Płacę kartą, bez problemu."
+            "e) Tak, mam wszystko w teczce.",
+            "f) Nie musi pan, jeśli zachowa pan stare.",
+            "g) Płacę kartą, bez problemu.",
+            "h) Tak, ale najpóźniej do końca dnia roboczego.",
+            "i) Czy muszę zapłacić za nowe tablice?",
+            "j) Czy mogę to zrobić jeszcze dzisiaj?"
           ],
           "explanation": "Taras pyta, czy zdąży dosłać potwierdzenie jeszcze dziś. Zofia odpowiada na to pytanie.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "c) Tak, ale najpóźniej do końca dnia roboczego.",
+          "answer": "h) Tak, ale najpóźniej do końca dnia roboczego.",
           "options": [
-            "a) W takim razie proszę je dosłać e-mailem.",
-            "b) Czy muszę zapłacić za nowe tablice?",
-            "c) Tak, ale najpóźniej do końca dnia roboczego.",
+            "a) Numerek można pobrać przy wejściu.",
+            "b) W takim razie proszę je dosłać e-mailem.",
+            "c) Niestety zostawiłem je w domu.",
             "d) Jakie dokumenty muszę przynieść?",
-            "e) Nie musi pan, jeśli zachowa pan stare.",
-            "f) Niestety zostawiłem je w domu.",
-            "g) Czy mogę to zrobić jeszcze dzisiaj?",
-            "h) Tak, mam wszystko w teczce.",
-            "i) Numerek można pobrać przy wejściu.",
-            "j) Płacę kartą, bez problemu."
+            "e) Tak, mam wszystko w teczce.",
+            "f) Nie musi pan, jeśli zachowa pan stare.",
+            "g) Płacę kartą, bez problemu.",
+            "h) Tak, ale najpóźniej do końca dnia roboczego.",
+            "i) Czy muszę zapłacić za nowe tablice?",
+            "j) Czy mogę to zrobić jeszcze dzisiaj?"
           ],
           "explanation": "To odpowiedź na pytanie o dzisiejszy termin: tak, ale z ograniczeniem czasowym. „Płacę kartą” nie pasuje do tej sytuacji.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "b) Czy muszę zapłacić za nowe tablice?",
+          "answer": "i) Czy muszę zapłacić za nowe tablice?",
           "options": [
-            "a) W takim razie proszę je dosłać e-mailem.",
-            "b) Czy muszę zapłacić za nowe tablice?",
-            "c) Tak, ale najpóźniej do końca dnia roboczego.",
+            "a) Numerek można pobrać przy wejściu.",
+            "b) W takim razie proszę je dosłać e-mailem.",
+            "c) Niestety zostawiłem je w domu.",
             "d) Jakie dokumenty muszę przynieść?",
-            "e) Nie musi pan, jeśli zachowa pan stare.",
-            "f) Niestety zostawiłem je w domu.",
-            "g) Czy mogę to zrobić jeszcze dzisiaj?",
-            "h) Tak, mam wszystko w teczce.",
-            "i) Numerek można pobrać przy wejściu.",
-            "j) Płacę kartą, bez problemu."
+            "e) Tak, mam wszystko w teczce.",
+            "f) Nie musi pan, jeśli zachowa pan stare.",
+            "g) Płacę kartą, bez problemu.",
+            "h) Tak, ale najpóźniej do końca dnia roboczego.",
+            "i) Czy muszę zapłacić za nowe tablice?",
+            "j) Czy mogę to zrobić jeszcze dzisiaj?"
           ],
           "explanation": "Taras pyta o koszt tablic rejestracyjnych. Zofia odpowiada na to pytanie w ostatniej replice.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "e) Nie musi pan, jeśli zachowa pan stare.",
+          "answer": "f) Nie musi pan, jeśli zachowa pan stare.",
           "options": [
-            "a) W takim razie proszę je dosłać e-mailem.",
-            "b) Czy muszę zapłacić za nowe tablice?",
-            "c) Tak, ale najpóźniej do końca dnia roboczego.",
+            "a) Numerek można pobrać przy wejściu.",
+            "b) W takim razie proszę je dosłać e-mailem.",
+            "c) Niestety zostawiłem je w domu.",
             "d) Jakie dokumenty muszę przynieść?",
-            "e) Nie musi pan, jeśli zachowa pan stare.",
-            "f) Niestety zostawiłem je w domu.",
-            "g) Czy mogę to zrobić jeszcze dzisiaj?",
-            "h) Tak, mam wszystko w teczce.",
-            "i) Numerek można pobrać przy wejściu.",
-            "j) Płacę kartą, bez problemu."
+            "e) Tak, mam wszystko w teczce.",
+            "f) Nie musi pan, jeśli zachowa pan stare.",
+            "g) Płacę kartą, bez problemu.",
+            "h) Tak, ale najpóźniej do końca dnia roboczego.",
+            "i) Czy muszę zapłacić za nowe tablice?",
+            "j) Czy mogę to zrobić jeszcze dzisiaj?"
           ],
           "explanation": "To odpowiedź na pytanie o opłatę za tablice: nie trzeba płacić, jeśli zostają stare. Zdanie jest zamknięte warunkiem.",
           "grammar_point": "slownictwo"
@@ -862,8 +967,8 @@
           "id": "el2-1",
           "answer": "c) z",
           "options": [
-            "b) na",
             "a) o",
+            "b) na",
             "c) z"
           ],
           "explanation": "Stała fraza: „zwracam się z pytaniem”. Bez „z” zdanie jest niepoprawne.",
@@ -907,8 +1012,8 @@
           "answer": "b) za",
           "options": [
             "b) za",
-            "c) na",
-            "a) o"
+            "a) o",
+            "c) na"
           ],
           "explanation": "Płacimy opłatę „za” coś: „opłata za pozwolenie”. „O” i „na” nie pasują.",
           "grammar_point": "rejestr-formalny"
@@ -918,8 +1023,8 @@
           "answer": "c) za",
           "options": [
             "c) za",
-            "b) na",
-            "a) o"
+            "a) o",
+            "b) na"
           ],
           "explanation": "Jesteśmy wdzięczni „za” coś. „Wdzięczny o odpowiedź” i „na odpowiedź” są niepoprawne.",
           "grammar_point": "rejestr-formalny"
@@ -939,8 +1044,8 @@
           "id": "el2-8",
           "answer": "a) na",
           "options": [
-            "c) za",
             "b) o",
+            "c) za",
             "a) na"
           ],
           "explanation": "Czekamy „na” coś: „czekam na wiadomość”. „O” i „za” nie pasują do tego czasownika.",
@@ -961,8 +1066,8 @@
           "id": "el2-10",
           "answer": "b) Z poważaniem",
           "options": [
-            "c) W poważaniu",
             "a) Za poważaniem",
+            "c) W poważaniu",
             "b) Z poważaniem"
           ],
           "explanation": "List oficjalny kończymy „Z poważaniem”. Pozostałe warianty są błędne.",

@@ -127,7 +127,7 @@ Zadania komunikacyjne
 
 ---
 
-## 🧩 5. Gramatyka: dopełniacz — formy, część 1
+## 🧩 5. Gramatyka: dopełniacz — formy
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -161,6 +161,10 @@ U lekarza dopełniacz jest wszędzie: kiedy czegoś <b>nie ma</b>, kiedy liczymy
 
 📌 Po k, g piszemy -i: tablet<b>ki</b>, no<b>gi</b>; po innych twardych -y: gło<b>wy</b>, wizy<b>ty</b>.
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-u-lekarza/grammar?blocks=g2">
+1. Nie ma czego? Formy w liczbie pojedynczej
+</embed>
+
 ### ⚖️ Męski rodzaj: -a czy -u?
 
 | Grupa | Końcówka | Przykłady |
@@ -172,6 +176,10 @@ U lekarza dopełniacz jest wszędzie: kiedy czegoś <b>nie ma</b>, kiedy liczymy
 | substancje | zwykle <b>-u</b> | cukru, alkoholu, syropu |
 
 📌 To tendencja, nie reguła: szpital<b>a</b>, ale telefon<b>u</b>. Kiedy nie wiesz — sprawdź w słowniku.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-u-lekarza/grammar?blocks=g3">
+2. -a, -u czy inny przypadek?
+</embed>
 
 ### 👥 Liczba mnoga
 
@@ -199,13 +207,13 @@ U lekarza dopełniacz jest wszędzie: kiedy czegoś <b>nie ma</b>, kiedy liczymy
 
 ✍️ <b>Ćwiczenia 2–4</b> — formy w liczbie pojedynczej, -a czy -u, liczba mnoga.
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-u-lekarza/grammar?blocks=g2-g4">
-Ćwiczenia gramatyczne — część 1
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-u-lekarza/grammar?blocks=g4">
+3. Ile? Dopełniacz w liczbie mnogiej
 </embed>
 
 ---
 
-## 🧩 6. Gramatyka: dopełniacz w akcji — część 2
+## 🧩 6. Gramatyka: dopełniacz w akcji
 
 ### 🚫 „Nie” zmienia biernik w dopełniacz
 
@@ -243,6 +251,10 @@ U lekarza dopełniacz jest wszędzie: kiedy czegoś <b>nie ma</b>, kiedy liczymy
 
 📌 Kupuję <b>syrop</b> (biernik), ale szukam <b>syropu</b> (dopełniacz) — decyduje czasownik.
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-u-lekarza/grammar?blocks=g5">
+4. Biernik czy dopełniacz?
+</embed>
+
 ### 📍 Przyimki z dopełniaczem
 
 | Przyimek | Pytanie | Przykład |
@@ -269,6 +281,10 @@ U lekarza dopełniacz jest wszędzie: kiedy czegoś <b>nie ma</b>, kiedy liczymy
 
 📌 Po przyimku zaimek dostaje <b>n-</b>, tak jak w narzędniku: <i>u niego, dla niej, bez nich</i> — jak <i>z nim, z nią</i>.
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-u-lekarza/grammar?blocks=g6">
+5. Popraw zdanie
+</embed>
+
 ### ⚠️ Wyjątki
 
 | Wyjątek | Przykłady | ↳ do bloku |
@@ -277,6 +293,10 @@ U lekarza dopełniacz jest wszędzie: kiedy czegoś <b>nie ma</b>, kiedy liczymy
 | części ciała w lm. | oczy → <b>oczu</b>, uszy → <b>uszu</b>, ręce → <b>rąk</b>, nogi → <b>nóg</b> | Liczba mnoga |
 | <b>plecy</b> — tylko lm. | <b>bolą</b> mnie plecy, ból <b>pleców</b> | Liczba mnoga |
 | znika „e” w temacie | kaszel → <b>kaszlu</b>, palec → <b>palca</b>, dzień → <b>dnia</b>, tydzień → <b>tygodnia</b> | Końcówki: liczba pojedyncza |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-u-lekarza/grammar?blocks=g7">
+6. Wiadomość do przychodni
+</embed>
 
 ### 🇺🇦 Pułapki z ukraińskiego
 
@@ -294,8 +314,14 @@ U lekarza dopełniacz jest wszędzie: kiedy czegoś <b>nie ma</b>, kiedy liczymy
 
 ✍️ <b>Ćwiczenia 5–8</b> — biernik czy dopełniacz, poprawianie zdań, wiadomość do przychodni i pułapki na koniec.
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-u-lekarza/grammar?blocks=g5-g8">
-Ćwiczenia gramatyczne — część 2
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-u-lekarza/grammar?blocks=g8">
+7. Pułapki z ukraińskiego
+</embed>
+
+### 🧮 Wszystko razem
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-u-lekarza/grammar?blocks=gz">
+Zadania zbiorcze
 </embed>
 
 ### 🧩 Elementy języka — jak na egzaminie telc

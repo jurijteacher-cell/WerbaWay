@@ -233,8 +233,8 @@
           "answer": "okulisty",
           "grammar_point": "dopelniacz-m-a-u",
           "options": [
-            "okulistę",
             "okulista",
+            "okulistę",
             "okulisty"
           ],
           "explanation": "Okulista to mężczyzna, ale kończy się na -a i odmienia się jak kobieta: do okulisty."
@@ -669,6 +669,111 @@
       ]
     },
     {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "gz · Wszystko razem (zadania zbiorcze)",
+      "instruction": "Mieszane zadania ze wszystkich porcji lekcji. Wybierz właściwą formę.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Nie mam ___ (czas) na lekarza.",
+          "answer": "czasu",
+          "options": [
+            "czasem",
+            "czasu",
+            "czas"
+          ],
+          "explanation": "Nie + dopełniacz; czas → czasu.",
+          "grammar_point": "dopelniacz-m-a-u"
+        },
+        {
+          "id": "gz-2",
+          "text": "Kupiłam dwa kilo ___ (ziemniaki).",
+          "answer": "ziemniaków",
+          "options": [
+            "ziemniaków",
+            "ziemniakach",
+            "ziemniaki"
+          ],
+          "explanation": "Ilość + dopełniacz lm.",
+          "grammar_point": "dopelniacz-lm"
+        },
+        {
+          "id": "gz-3",
+          "text": "Szukam dobrego ___ (lekarz).",
+          "answer": "lekarza",
+          "options": [
+            "lekarza",
+            "lekarz",
+            "lekarzu"
+          ],
+          "explanation": "Szukać + dopełniacz; osoba → -a.",
+          "grammar_point": "czasowniki-dopelniacz"
+        },
+        {
+          "id": "gz-4",
+          "text": "Taras bał się ___ (zastrzyki).",
+          "answer": "zastrzyków",
+          "options": [
+            "zastrzyki",
+            "zastrzykach",
+            "zastrzyków"
+          ],
+          "explanation": "Bać się + dopełniacz.",
+          "grammar_point": "czasowniki-dopelniacz"
+        },
+        {
+          "id": "gz-5",
+          "text": "Byłam wczoraj u ___ (dentysta).",
+          "answer": "dentysty",
+          "options": [
+            "dentyście",
+            "dentysty",
+            "dentystę"
+          ],
+          "explanation": "U + dopełniacz; dentysta → dentysty.",
+          "grammar_point": "dopelniacz-m-a-u"
+        },
+        {
+          "id": "gz-6",
+          "text": "Wyszedł z domu bez ___ (parasol).",
+          "answer": "parasola",
+          "options": [
+            "parasol",
+            "parasolu",
+            "parasola"
+          ],
+          "explanation": "Bez + dopełniacz.",
+          "grammar_point": "dopelniacz-m-a-u"
+        },
+        {
+          "id": "gz-7",
+          "text": "W aptece nie było tego ___ (lek).",
+          "answer": "leku",
+          "options": [
+            "lekiem",
+            "leku",
+            "lek"
+          ],
+          "explanation": "Nie było + dopełniacz; lek → leku.",
+          "grammar_point": "dopelniacz-m-a-u"
+        },
+        {
+          "id": "gz-8",
+          "text": "To recepta dla ___ (mój mąż).",
+          "answer": "mojego męża",
+          "options": [
+            "mój mąż",
+            "mojego męża",
+            "mojemu mężowi"
+          ],
+          "explanation": "Dla + dopełniacz.",
+          "grammar_point": "dopelniacz-popraw"
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -676,50 +781,50 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Rejestracja: Przychodnia Zdrowie, słucham.\n\nOlena: Dzień dobry, mówi Switłana. Chciałabym zapisać męża do doktor Zawadzkiej. {el1-1}\n\nRejestracja: Rozumiem. {el1-2}\n\nOlena: {el1-3}\n\nRejestracja: {el1-4} Tak, mamy jeden termin na jutro, na ósmą rano.\n\nOlena: {el1-5}\n\nRejestracja: Poproszę jeszcze o numer PESEL pacjenta.\n\nOlena: Oczywiście, już podaję. A czy mąż musi przynieść jakieś dokumenty?\n\nRejestracja: Wystarczy dowód osobisty. {el1-6}\n\nOlena: {el1-7}\n\nRejestracja: Proszę bardzo. {el1-8}",
       "bank": [
-        "a) Dobrze, będziemy punktualnie. Dziękuję bardzo.",
-        "b) Proszę być w przychodni dziesięć minut wcześniej.",
-        "c) Do widzenia i życzę szybkiego powrotu do zdrowia.",
-        "d) Niestety na dziś nie mamy już wolnych terminów.",
-        "e) Bardzo dobrze, poproszę ten termin.",
-        "f) Czy to pierwsza wizyta w naszej przychodni?",
+        "a) Wizyta u neurologa kosztuje dwieście złotych.",
+        "b) Dobrze, będziemy punktualnie. Dziękuję bardzo.",
+        "c) Czy to pierwsza wizyta w naszej przychodni?",
+        "d) Proszę być w przychodni dziesięć minut wcześniej.",
+        "e) Niestety na dziś nie mamy już wolnych terminów.",
+        "f) Do widzenia i życzę szybkiego powrotu do zdrowia.",
         "g) A czy jest coś wolnego na jutro?",
-        "h) Proszę poczekać, sprawdzę w systemie.",
-        "i) Wizyta u neurologa kosztuje dwieście złotych.",
-        "j) To dość pilne, mąż ma silny ból pleców."
+        "h) To dość pilne, mąż ma silny ból pleców.",
+        "i) Proszę poczekać, sprawdzę w systemie.",
+        "j) Bardzo dobrze, poproszę ten termin."
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "j) To dość pilne, mąż ma silny ból pleców.",
+          "answer": "h) To dość pilne, mąż ma silny ból pleców.",
           "options": [
-            "a) Dobrze, będziemy punktualnie. Dziękuję bardzo.",
-            "b) Proszę być w przychodni dziesięć minut wcześniej.",
-            "c) Do widzenia i życzę szybkiego powrotu do zdrowia.",
-            "d) Niestety na dziś nie mamy już wolnych terminów.",
-            "e) Bardzo dobrze, poproszę ten termin.",
-            "f) Czy to pierwsza wizyta w naszej przychodni?",
+            "a) Wizyta u neurologa kosztuje dwieście złotych.",
+            "b) Dobrze, będziemy punktualnie. Dziękuję bardzo.",
+            "c) Czy to pierwsza wizyta w naszej przychodni?",
+            "d) Proszę być w przychodni dziesięć minut wcześniej.",
+            "e) Niestety na dziś nie mamy już wolnych terminów.",
+            "f) Do widzenia i życzę szybkiego powrotu do zdrowia.",
             "g) A czy jest coś wolnego na jutro?",
-            "h) Proszę poczekać, sprawdzę w systemie.",
-            "i) Wizyta u neurologa kosztuje dwieście złotych.",
-            "j) To dość pilne, mąż ma silny ból pleców."
+            "h) To dość pilne, mąż ma silny ból pleców.",
+            "i) Proszę poczekać, sprawdzę w systemie.",
+            "j) Bardzo dobrze, poproszę ten termin."
           ],
           "explanation": "Switłana tłumaczy, dlaczego wizyta jest ważna. Fraza o bólu pleców pasuje do pierwszej prośby o zapis, a pytanie o pierwszą wizytę padłoby od rejestracji.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "d) Niestety na dziś nie mamy już wolnych terminów.",
+          "answer": "e) Niestety na dziś nie mamy już wolnych terminów.",
           "options": [
-            "a) Dobrze, będziemy punktualnie. Dziękuję bardzo.",
-            "b) Proszę być w przychodni dziesięć minut wcześniej.",
-            "c) Do widzenia i życzę szybkiego powrotu do zdrowia.",
-            "d) Niestety na dziś nie mamy już wolnych terminów.",
-            "e) Bardzo dobrze, poproszę ten termin.",
-            "f) Czy to pierwsza wizyta w naszej przychodni?",
+            "a) Wizyta u neurologa kosztuje dwieście złotych.",
+            "b) Dobrze, będziemy punktualnie. Dziękuję bardzo.",
+            "c) Czy to pierwsza wizyta w naszej przychodni?",
+            "d) Proszę być w przychodni dziesięć minut wcześniej.",
+            "e) Niestety na dziś nie mamy już wolnych terminów.",
+            "f) Do widzenia i życzę szybkiego powrotu do zdrowia.",
             "g) A czy jest coś wolnego na jutro?",
-            "h) Proszę poczekać, sprawdzę w systemie.",
-            "i) Wizyta u neurologa kosztuje dwieście złotych.",
-            "j) To dość pilne, mąż ma silny ból pleców."
+            "h) To dość pilne, mąż ma silny ból pleców.",
+            "i) Proszę poczekać, sprawdzę w systemie.",
+            "j) Bardzo dobrze, poproszę ten termin."
           ],
           "explanation": "„Niestety” zapowiada złą wiadomość. Dopiero po niej Switłana może zapytać o inny dzień.",
           "grammar_point": "slownictwo"
@@ -728,106 +833,106 @@
           "id": "el1-3",
           "answer": "g) A czy jest coś wolnego na jutro?",
           "options": [
-            "a) Dobrze, będziemy punktualnie. Dziękuję bardzo.",
-            "b) Proszę być w przychodni dziesięć minut wcześniej.",
-            "c) Do widzenia i życzę szybkiego powrotu do zdrowia.",
-            "d) Niestety na dziś nie mamy już wolnych terminów.",
-            "e) Bardzo dobrze, poproszę ten termin.",
-            "f) Czy to pierwsza wizyta w naszej przychodni?",
+            "a) Wizyta u neurologa kosztuje dwieście złotych.",
+            "b) Dobrze, będziemy punktualnie. Dziękuję bardzo.",
+            "c) Czy to pierwsza wizyta w naszej przychodni?",
+            "d) Proszę być w przychodni dziesięć minut wcześniej.",
+            "e) Niestety na dziś nie mamy już wolnych terminów.",
+            "f) Do widzenia i życzę szybkiego powrotu do zdrowia.",
             "g) A czy jest coś wolnego na jutro?",
-            "h) Proszę poczekać, sprawdzę w systemie.",
-            "i) Wizyta u neurologa kosztuje dwieście złotych.",
-            "j) To dość pilne, mąż ma silny ból pleców."
+            "h) To dość pilne, mąż ma silny ból pleców.",
+            "i) Proszę poczekać, sprawdzę w systemie.",
+            "j) Bardzo dobrze, poproszę ten termin."
           ],
           "explanation": "Switłana reaguje na brak terminów i szuka innej daty. Następna odpowiedź rejestracji mówi o terminie na jutro.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "h) Proszę poczekać, sprawdzę w systemie.",
+          "answer": "i) Proszę poczekać, sprawdzę w systemie.",
           "options": [
-            "a) Dobrze, będziemy punktualnie. Dziękuję bardzo.",
-            "b) Proszę być w przychodni dziesięć minut wcześniej.",
-            "c) Do widzenia i życzę szybkiego powrotu do zdrowia.",
-            "d) Niestety na dziś nie mamy już wolnych terminów.",
-            "e) Bardzo dobrze, poproszę ten termin.",
-            "f) Czy to pierwsza wizyta w naszej przychodni?",
+            "a) Wizyta u neurologa kosztuje dwieście złotych.",
+            "b) Dobrze, będziemy punktualnie. Dziękuję bardzo.",
+            "c) Czy to pierwsza wizyta w naszej przychodni?",
+            "d) Proszę być w przychodni dziesięć minut wcześniej.",
+            "e) Niestety na dziś nie mamy już wolnych terminów.",
+            "f) Do widzenia i życzę szybkiego powrotu do zdrowia.",
             "g) A czy jest coś wolnego na jutro?",
-            "h) Proszę poczekać, sprawdzę w systemie.",
-            "i) Wizyta u neurologa kosztuje dwieście złotych.",
-            "j) To dość pilne, mąż ma silny ból pleców."
+            "h) To dość pilne, mąż ma silny ból pleców.",
+            "i) Proszę poczekać, sprawdzę w systemie.",
+            "j) Bardzo dobrze, poproszę ten termin."
           ],
           "explanation": "Pracownica potrzebuje chwili na sprawdzenie terminów, dlatego prosi o cierpliwość. Zdanie „Tak, mamy jeden termin” jest już wynikiem tego sprawdzania.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "e) Bardzo dobrze, poproszę ten termin.",
+          "answer": "j) Bardzo dobrze, poproszę ten termin.",
           "options": [
-            "a) Dobrze, będziemy punktualnie. Dziękuję bardzo.",
-            "b) Proszę być w przychodni dziesięć minut wcześniej.",
-            "c) Do widzenia i życzę szybkiego powrotu do zdrowia.",
-            "d) Niestety na dziś nie mamy już wolnych terminów.",
-            "e) Bardzo dobrze, poproszę ten termin.",
-            "f) Czy to pierwsza wizyta w naszej przychodni?",
+            "a) Wizyta u neurologa kosztuje dwieście złotych.",
+            "b) Dobrze, będziemy punktualnie. Dziękuję bardzo.",
+            "c) Czy to pierwsza wizyta w naszej przychodni?",
+            "d) Proszę być w przychodni dziesięć minut wcześniej.",
+            "e) Niestety na dziś nie mamy już wolnych terminów.",
+            "f) Do widzenia i życzę szybkiego powrotu do zdrowia.",
             "g) A czy jest coś wolnego na jutro?",
-            "h) Proszę poczekać, sprawdzę w systemie.",
-            "i) Wizyta u neurologa kosztuje dwieście złotych.",
-            "j) To dość pilne, mąż ma silny ból pleców."
+            "h) To dość pilne, mąż ma silny ból pleców.",
+            "i) Proszę poczekać, sprawdzę w systemie.",
+            "j) Bardzo dobrze, poproszę ten termin."
           ],
           "explanation": "Switłana przyjmuje proponowaną wizytę. Rejestracja od razu prosi o PESEL, czyli zapis dochodzi do skutku.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "b) Proszę być w przychodni dziesięć minut wcześniej.",
+          "answer": "d) Proszę być w przychodni dziesięć minut wcześniej.",
           "options": [
-            "a) Dobrze, będziemy punktualnie. Dziękuję bardzo.",
-            "b) Proszę być w przychodni dziesięć minut wcześniej.",
-            "c) Do widzenia i życzę szybkiego powrotu do zdrowia.",
-            "d) Niestety na dziś nie mamy już wolnych terminów.",
-            "e) Bardzo dobrze, poproszę ten termin.",
-            "f) Czy to pierwsza wizyta w naszej przychodni?",
+            "a) Wizyta u neurologa kosztuje dwieście złotych.",
+            "b) Dobrze, będziemy punktualnie. Dziękuję bardzo.",
+            "c) Czy to pierwsza wizyta w naszej przychodni?",
+            "d) Proszę być w przychodni dziesięć minut wcześniej.",
+            "e) Niestety na dziś nie mamy już wolnych terminów.",
+            "f) Do widzenia i życzę szybkiego powrotu do zdrowia.",
             "g) A czy jest coś wolnego na jutro?",
-            "h) Proszę poczekać, sprawdzę w systemie.",
-            "i) Wizyta u neurologa kosztuje dwieście złotych.",
-            "j) To dość pilne, mąż ma silny ból pleców."
+            "h) To dość pilne, mąż ma silny ból pleców.",
+            "i) Proszę poczekać, sprawdzę w systemie.",
+            "j) Bardzo dobrze, poproszę ten termin."
           ],
           "explanation": "To typowa prośba po wyjaśnieniu, jakie dokumenty są potrzebne. Informacja o cenie neurologa nie pasuje do wizyty u lekarza rodzinnego.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "a) Dobrze, będziemy punktualnie. Dziękuję bardzo.",
+          "answer": "b) Dobrze, będziemy punktualnie. Dziękuję bardzo.",
           "options": [
-            "a) Dobrze, będziemy punktualnie. Dziękuję bardzo.",
-            "b) Proszę być w przychodni dziesięć minut wcześniej.",
-            "c) Do widzenia i życzę szybkiego powrotu do zdrowia.",
-            "d) Niestety na dziś nie mamy już wolnych terminów.",
-            "e) Bardzo dobrze, poproszę ten termin.",
-            "f) Czy to pierwsza wizyta w naszej przychodni?",
+            "a) Wizyta u neurologa kosztuje dwieście złotych.",
+            "b) Dobrze, będziemy punktualnie. Dziękuję bardzo.",
+            "c) Czy to pierwsza wizyta w naszej przychodni?",
+            "d) Proszę być w przychodni dziesięć minut wcześniej.",
+            "e) Niestety na dziś nie mamy już wolnych terminów.",
+            "f) Do widzenia i życzę szybkiego powrotu do zdrowia.",
             "g) A czy jest coś wolnego na jutro?",
-            "h) Proszę poczekać, sprawdzę w systemie.",
-            "i) Wizyta u neurologa kosztuje dwieście złotych.",
-            "j) To dość pilne, mąż ma silny ból pleców."
+            "h) To dość pilne, mąż ma silny ból pleców.",
+            "i) Proszę poczekać, sprawdzę w systemie.",
+            "j) Bardzo dobrze, poproszę ten termin."
           ],
           "explanation": "Switłana potwierdza, że zastosuje się do prośby, i dziękuje. Rejestracja odpowiada „Proszę bardzo”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "c) Do widzenia i życzę szybkiego powrotu do zdrowia.",
+          "answer": "f) Do widzenia i życzę szybkiego powrotu do zdrowia.",
           "options": [
-            "a) Dobrze, będziemy punktualnie. Dziękuję bardzo.",
-            "b) Proszę być w przychodni dziesięć minut wcześniej.",
-            "c) Do widzenia i życzę szybkiego powrotu do zdrowia.",
-            "d) Niestety na dziś nie mamy już wolnych terminów.",
-            "e) Bardzo dobrze, poproszę ten termin.",
-            "f) Czy to pierwsza wizyta w naszej przychodni?",
+            "a) Wizyta u neurologa kosztuje dwieście złotych.",
+            "b) Dobrze, będziemy punktualnie. Dziękuję bardzo.",
+            "c) Czy to pierwsza wizyta w naszej przychodni?",
+            "d) Proszę być w przychodni dziesięć minut wcześniej.",
+            "e) Niestety na dziś nie mamy już wolnych terminów.",
+            "f) Do widzenia i życzę szybkiego powrotu do zdrowia.",
             "g) A czy jest coś wolnego na jutro?",
-            "h) Proszę poczekać, sprawdzę w systemie.",
-            "i) Wizyta u neurologa kosztuje dwieście złotych.",
-            "j) To dość pilne, mąż ma silny ból pleców."
+            "h) To dość pilne, mąż ma silny ból pleców.",
+            "i) Proszę poczekać, sprawdzę w systemie.",
+            "j) Bardzo dobrze, poproszę ten termin."
           ],
           "explanation": "To uprzejme zakończenie rozmowy z pacjentem. Pasuje po „Proszę bardzo”, bo kończy całą rozmowę.",
           "grammar_point": "slownictwo"
@@ -846,9 +951,9 @@
           "id": "el2-1",
           "answer": "a) Piszę, aby",
           "options": [
-            "c) Piszę, bo",
+            "b) Piszę, że",
             "a) Piszę, aby",
-            "b) Piszę, że"
+            "c) Piszę, bo"
           ],
           "explanation": "„Piszę, aby zapytać” to typowy początek formalnego e-maila: cel listu. „Piszę, że zapytać” lub „Piszę, bo zapytać” nie tworzą poprawnego zdania.",
           "grammar_point": "rejestr-formalny"
@@ -868,8 +973,8 @@
           "id": "el2-3",
           "answer": "c) czy",
           "options": [
-            "b) jeśli",
             "a) że",
+            "b) jeśli",
             "c) czy"
           ],
           "explanation": "Po „zapytać” pytamy „czy” coś jest możliwe. „Że” wprowadza informację, a „jeśli” oznacza warunek, nie pytanie.",
@@ -890,8 +995,8 @@
           "id": "el2-5",
           "answer": "c) na",
           "options": [
-            "b) o",
             "a) w",
+            "b) o",
             "c) na"
           ],
           "explanation": "Mówimy „zależy nam na czymś”. Przyimki „w” i „o” nie pasują do czasownika „zależeć”.",
@@ -901,8 +1006,8 @@
           "id": "el2-6",
           "answer": "a) do",
           "options": [
-            "c) po",
             "b) od",
+            "c) po",
             "a) do"
           ],
           "explanation": "„Do końca tygodnia” oznacza ostateczny termin odpowiedzi. „Od końca” lub „po końca” nie mają tu sensu.",
@@ -913,8 +1018,8 @@
           "answer": "c) Za",
           "options": [
             "c) Za",
-            "b) Na",
-            "a) O"
+            "a) O",
+            "b) Na"
           ],
           "explanation": "Mówimy „być wdzięcznym za coś”. „Na pomoc” lub „o pomoc” nie pasują do słowa „wdzięczni”.",
           "grammar_point": "rejestr-formalny"

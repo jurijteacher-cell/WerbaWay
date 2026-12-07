@@ -103,7 +103,7 @@ Słownictwo — karty
 
 ---
 
-## 🧩 4. Gramatyka: muszę, mogę, umiem, powinienem — część 1
+## 🧩 4. Gramatyka: muszę, mogę, umiem, powinienem
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -144,6 +144,10 @@ Czasownik modalny + <b>bezokolicznik</b>: <i>muszę iść, mogę zapłacić, umi
 
 📌 <i>Umiem pływać, ale dziś nie mogę</i> — to po polsku dwa różne czasowniki. Po ukraińsku często mówimy w obu przypadkach «можу».
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-14-urzad/grammar?blocks=g3">
+3. Umiem, potrafię czy mogę?
+</embed>
+
 ### 💬 Powinien — rada
 
 | Osoba | mężczyzna | kobieta |
@@ -167,6 +171,10 @@ Czasownik modalny + <b>bezokolicznik</b>: <i>muszę iść, mogę zapłacić, umi
 
 📌 Najpierw <i>powinien</i>, potem <i>był</i>. Znaczy: trzeba było, ale tego nie zrobiłeś.
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-14-urzad/grammar?blocks=g2">
+2. Muszę, mogę, powinienem
+</embed>
+
 ### 📋 Mieć + bezokolicznik
 
 | Znaczenie | Przykład |
@@ -178,13 +186,13 @@ Czasownik modalny + <b>bezokolicznik</b>: <i>muszę iść, mogę zapłacić, umi
 
 ✍️ <b>Ćwiczenia 2–4</b> — formy czasowników, umiem czy mogę, co mam zrobić.
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-14-urzad/grammar?blocks=g2-g4">
-Ćwiczenia gramatyczne — część 1
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-14-urzad/grammar?blocks=g4">
+4. Co mam zrobić?
 </embed>
 
 ---
 
-## 🧩 5. Gramatyka: trzeba, można, wolno, warto — część 2
+## 🧩 5. Gramatyka: trzeba, można, wolno, warto
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -202,6 +210,10 @@ Te słowa się nie odmieniają — nie ma w nich osoby: <i>trzeba iść, można 
 | <b>wolno</b> | pozwolenie (prawo, zasady) | Tu wolno parkować do 18:00. |
 | <b>warto</b> | rada, „to się opłaca” | Warto przyjść rano. |
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-14-urzad/grammar?blocks=g5">
+5. Trzeba, można, wolno, warto
+</embed>
+
 ### ⏳ Wczoraj, dziś, jutro
 
 | Dziś | Wczoraj (+ było) | Jutro (+ będzie) |
@@ -213,6 +225,10 @@ Te słowa się nie odmieniają — nie ma w nich osoby: <i>trzeba iść, można 
 
 📌 Zawsze <i>było</i> i <i>będzie</i> — jak „ono”: <i>trzeba było</i>, nie <i>trzeba był</i>.
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-14-urzad/grammar?blocks=g6">
+6. Wczoraj, dziś, jutro
+</embed>
+
 ### 🚦 Nie musisz czy nie wolno?
 
 | Forma | Znaczenie | Przykład |
@@ -222,6 +238,10 @@ Te słowa się nie odmieniają — nie ma w nich osoby: <i>trzeba iść, można 
 | <b>nie warto</b> | to się nie opłaca | Nie warto czekać do ostatniego dnia. |
 
 📌 Po <i>nie</i> przy dopełnieniu — dopełniacz (jak w lekcji „U lekarza”): <i>nie wolno palić papierosów</i>.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-14-urzad/grammar?blocks=g7">
+7. Nie musisz czy nie wolno ci?
+</embed>
 
 ### 🙋 Pytamy grzecznie
 
@@ -257,8 +277,14 @@ Te słowa się nie odmieniają — nie ma w nich osoby: <i>trzeba iść, można 
 
 ✍️ <b>Ćwiczenia 5–8</b> — trzeba czy warto, wczoraj i jutro, nie musisz czy nie wolno, pułapki na koniec.
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-14-urzad/grammar?blocks=g5-g8">
-Ćwiczenia gramatyczne — część 2
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-14-urzad/grammar?blocks=g8">
+8. Pułapki z ukraińskiego
+</embed>
+
+### 🧮 Wszystko razem
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-14-urzad/grammar?blocks=gz">
+Zadania zbiorcze
 </embed>
 
 ---

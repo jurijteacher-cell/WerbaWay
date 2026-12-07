@@ -101,7 +101,7 @@ Słownictwo — karty
 
 ---
 
-## 🧩 4. Gramatyka: zależy mi na, myślę o, dziękuję za — część 1
+## 🧩 4. Gramatyka: zależy mi na, myślę o, dziękuję za
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -140,6 +140,10 @@ Każdy czasownik „wybiera” sobie przyimek i przypadek. Tego trzeba się uczy
 | <b>przepraszać za</b> | Przepraszam <b>za spóźnienie</b>. |
 | <b>odpowiadać za</b> | Kto odpowiada <b>za ten błąd</b>? |
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-20-pieniadze/grammar?blocks=g2">
+2. Który przyimek?
+</embed>
+
 ### 🔄 Z i do + dopełniacz
 
 | Czasownik | Przykład |
@@ -158,6 +162,10 @@ Każdy czasownik „wybiera” sobie przyimek i przypadek. Tego trzeba się uczy
 | <b>zależeć od</b>  • dopełniacz | być skutkiem czegoś | Cena zależy od banku. |
 | <b>To zależy.</b> | «Залежить.» | — Opłaca się? — To zależy. |
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-20-pieniadze/grammar?blocks=g3">
+3. Jaka forma po przyimku?
+</embed>
+
 ### ❓ Pytanie z przyimkiem
 
 | Zdanie | Pytanie |
@@ -171,13 +179,13 @@ Każdy czasownik „wybiera” sobie przyimek i przypadek. Tego trzeba się uczy
 
 ✍️ <b>Ćwiczenia 2–4</b> — który przyimek; jaka forma; zadaj pytanie.
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-20-pieniadze/grammar?blocks=g2-g4">
-Ćwiczenia gramatyczne — część 1
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-20-pieniadze/grammar?blocks=g4">
+4. Zadaj pytanie
 </embed>
 
 ---
 
-## 🧩 5. Gramatyka: szukam czego? ufam komu? interesuję się czym? — część 2
+## 🧩 5. Gramatyka: szukam czego? ufam komu? interesuję się czym?
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -218,6 +226,14 @@ Wiele czasowników łączy się z przypadkiem <b>bez przyimka</b>. Po ukraińsku
 
 📌 Narzędnik po <i>interesować się</i> — jak po ukraińsku «цікавитися чим?». Tu jest łatwo.
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-20-pieniadze/grammar?blocks=g5">
+5. Bez przyimka: jaki przypadek?
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-20-pieniadze/grammar?blocks=g6">
+6. Wybierz formę
+</embed>
+
 ### ⚠️ Wyjątki
 
 | Co? | Przykład | Uwaga |
@@ -226,6 +242,10 @@ Wiele czasowników łączy się z przypadkiem <b>bez przyimka</b>. Po ukraińsku
 | myśleć <b>nad</b>  • narzędnik | Myślę nad tą ofertą. | = zastanawiam się, analizuję |
 | pytać <b>kogoś o coś</b> | Zapytałam doradcę o opłatę. | osoba w bierniku, rzecz z „o” + biernik |
 | uczyć się <b>czegoś</b> | Uczę się polskiego. | dopełniacz, bez przyimka |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-20-pieniadze/grammar?blocks=g7">
+7. Popraw zdanie
+</embed>
 
 ### 🇺🇦 Pułapki z ukraińskiego
 
@@ -243,8 +263,14 @@ Wiele czasowników łączy się z przypadkiem <b>bez przyimka</b>. Po ukraińsku
 
 ✍️ <b>Ćwiczenia 5–8</b> — jaki przypadek bez przyimka; wybierz formę; popraw zdanie; pułapki na koniec.
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-20-pieniadze/grammar?blocks=g5-g8">
-Ćwiczenia gramatyczne — część 2
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-20-pieniadze/grammar?blocks=g8">
+8. Pułapki z ukraińskiego
+</embed>
+
+### 🧮 Wszystko razem
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-20-pieniadze/grammar?blocks=gz">
+Zadania zbiorcze
 </embed>
 
 ---
