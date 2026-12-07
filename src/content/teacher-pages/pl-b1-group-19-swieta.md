@@ -73,7 +73,7 @@ Kochani, Wigilia u mnie o 17:00, nie o 18:00! Wujek Staszek przyjedzie z Krakowa
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">🎙️</span><div class="lp-callout-body">
 
-<b>Maksym:</b> Mamo, dzwoniłaś? Byłem na treningu.<br><b>Olena:</b> Tak. Dzwoniła babcia Hanna i prosiła, żebym ci wszystko przekazała.<br><b>Maksym:</b> Coś się stało?<br><b>Olena:</b> Nie, spokojnie. Powiedziała, że tata ma po nią przyjechać przed trzecią, a nie o czwartej.<br><b>Maksym:</b> A ja? Mam coś zrobić?<br><b>Olena:</b> Tak. Babcia pytała, czy już ubrałeś choinkę. I prosiła, żebyś kupił sianko na targu, bo ona nie zdąży.<br><b>Maksym:</b> Sianko? Gdzie ja kupię sianko?<br><b>Olena:</b> Babcia mówiła, że na targu przy Ruskiej sprzedają je przed świętami. Kazała ci też zadzwonić do Kuby.<br><b>Maksym:</b> Do Kuby? Po co?<br><b>Olena:</b> Żeby zapytać, czy przyjedzie w drugi dzień świąt. Babcia chce wiedzieć, ile pierogów lepić.<br><b>Maksym:</b> Dobra, zadzwonię wieczorem. Co jeszcze?<br><b>Olena:</b> Obiecała, że w tym roku nauczy cię robić uszka. I powiedziała, żebyś się nie śmiał, bo to wcale nie jest łatwe!
+<b>Maksym:</b> Mamo, dzwoniłaś? Byłem na treningu.<br><b>Switłana:</b> Tak. Dzwoniła babcia Hanna i prosiła, żebym ci wszystko przekazała.<br><b>Maksym:</b> Coś się stało?<br><b>Switłana:</b> Nie, spokojnie. Powiedziała, że tata ma po nią przyjechać przed trzecią, a nie o czwartej.<br><b>Maksym:</b> A ja? Mam coś zrobić?<br><b>Switłana:</b> Tak. Babcia pytała, czy już ubrałeś choinkę. I prosiła, żebyś kupił sianko na targu, bo ona nie zdąży.<br><b>Maksym:</b> Sianko? Gdzie ja kupię sianko?<br><b>Switłana:</b> Babcia mówiła, że na targu przy Ruskiej sprzedają je przed świętami. Kazała ci też zadzwonić do Kuby.<br><b>Maksym:</b> Do Kuby? Po co?<br><b>Switłana:</b> Żeby zapytać, czy przyjedzie w drugi dzień świąt. Babcia chce wiedzieć, ile pierogów lepić.<br><b>Maksym:</b> Dobra, zadzwonię wieczorem. Co jeszcze?<br><b>Switłana:</b> Obiecała, że w tym roku nauczy cię robić uszka. I powiedziała, żebyś się nie śmiał, bo to wcale nie jest łatwe!
 
 </div></aside>
 
@@ -112,7 +112,7 @@ Kochani, Wigilia u mnie o 17:00, nie o 18:00! Wujek Staszek przyjedzie z Krakowa
 - <i>Zapytała, że…</i> → <b>Zapytała, czy…</b>
 - <i>zapytać u mamy, poprosić u sąsiada</i> → <b>zapytać mamę, poprosić sąsiada</b>.
 - <i>Powiedział, że przyszedł</i> (у сенсі прохання) → <b>żeby przyszedł</b>.
-- <i>Zapytał, gdzie kupiliście</i> (переказує Олена) → <b>gdzie kupiliśmy</b> — не змінена особа.
+- <i>Zapytał, gdzie kupiliście</i> (переказує Світлана) → <b>gdzie kupiliśmy</b> — не змінена особа.
 - <i>przywitać ze świętami</i> → <b>złożyć życzenia</b>; <i>życzę ci zdrowie</i> → <b>zdrowia</b> (родовий).
 - <i>Pytał się</i> — у розмові нормально, у листі краще <b>pytał</b>.
 
@@ -124,7 +124,7 @@ Kochani, Wigilia u mnie o 17:00, nie o 18:00! Wujek Staszek przyjedzie z Krakowa
 - <b>Слова з №18 Ekologia:</b> <i>z drugiej ręki, mimo wszystko, korki</i> (текст, діалог 2), <i>nie warto</i>; <b>граматика №18:</b> <i>chociaż</i> (текст: пані Моніка; ДЗ h3-5), <i>a / natomiast</i> у порівнянні традицій (Praktyka mówienia).
 - <b>№16 і №13:</b> <i>żeby</i> + форма минулого — основа другої частини; наказовий спосіб — у прямій мові вправ 6–7.
 - <b>№12 Jedzenie:</b> давальний після <i>życzyć</i> (<i>życzę babci</i>); Куба-вегетаріанець — котлети з грибів замість коропа.
-- <b>Сюжет:</b> Іра в Торонто (№8) — прилетить улітку; Куба (№8, №12) приїде 26 грудня із сирником; мама Олени в Києві; бабуся Ганна вчить Максима ліпити вушка. Нитка для №20: Іра купує квитки, Тарас рахує, скільки коштує авто.
+- <b>Сюжет:</b> Іра в Торонто (№8) — прилетить улітку; Куба (№8, №12) приїде 26 грудня із сирником; мама Світлани в Києві; бабуся Ганна вчить Максима ліпити вушка. Нитка для №20: Іра купує квитки, Тарас рахує, скільки коштує авто.
 
 ---
 
@@ -153,7 +153,7 @@ Cześć, Ola!<br>Szkoda, że nie było Cię z nami na święta. Spędziliśmy je
 ## 📌 Факти й джерела
 
 - 24 грудня — вихідний з 2025 р.; торгові — три неділі перед Віґілією — [Dz.U. 2024 poz. 1965](https://api.sejm.gov.pl/eli/acts/DU/2024/1965/text.html) (ustawa z 6.12.2024, чинна з 1.02.2025). Магазини 24.12 зачинені як у державне свято — це наслідок закону про обмеження торгівлі; у діалозі 1 подано як слова продавця.
-- Україна святкує Різдво 25 грудня з 2023 р. — [Bankier.pl](https://www.bankier.pl/wiadomosc/Nowa-data-swiat-Bozego-Narodzenia-w-Ukrainie-Prezydent-Zelenski-podpisal-ustawe-8586690.html). Олена каже «świętujemy razem z sąsiadami, a nie dwa tygodnie później» — для сімей, які й далі святкують 7 січня, варто проговорити, що в Україні обидві традиції ще живуть.
+- Україна святкує Різдво 25 грудня з 2023 р. — [Bankier.pl](https://www.bankier.pl/wiadomosc/Nowa-data-swiat-Bozego-Narodzenia-w-Ukrainie-Prezydent-Zelenski-podpisal-ustawe-8586690.html). Світлана каже «świętujemy razem z sąsiadami, a nie dwa tygodnie później» — для сімей, які й далі святкують 7 січня, варто проговорити, що в Україні обидві традиції ще живуть.
 - Звичаї (12 страв, сіно, додаткова тарілка, перша зірка, облатка, пастерка, піст у Віґілію) подано як традицію («według tradycji»), а не як обов'язок. Церковний піст у Віґілію в Польщі сьогодні — радше звичай, ніж вимога; учневі це не потрібно.
 - Час Торонто vs Люблін (−6 год) у діалозі 3: 7:00 у Торонто = 13:00 у Польщі («po obiedzie») — зимовий час, перевіряв за поясами EST/CET.
 - Фото в тексті: Zoshua Colah, Vitaly Gariev / Unsplash.

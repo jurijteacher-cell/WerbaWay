@@ -33,7 +33,7 @@ cover: https://images.unsplash.com/photo-1794217901627-79dd9763ac30?w=1600&h=900
 
 ### 🐕 Lord jedzie do Zalesia
 
-<b>Olena znowu pisze na blogu. Czytaj i zauważ: bo, dlatego, dzięki, przez; chociaż, mimo że, natomiast; zdania z że, czy, żeby; czasowniki z przyimkami; formy został, zostało, -no / -to i rzeczowniki na -nie, -cie.</b>
+<b>Switłana znowu pisze na blogu. Czytaj i zauważ: bo, dlatego, dzięki, przez; chociaż, mimo że, natomiast; zdania z że, czy, żeby; czasowniki z przyimkami; formy został, zostało, -no / -to i rzeczowniki na -nie, -cie.</b>
 
 W pierwszą sobotę marca pojechaliśmy z Maksymem do schroniska na spacer z psami. Maksym od razu pobiegł do boksu Lorda, ale boks był pusty. — Lord został adoptowany w środę — powiedziała pani Ania. Wyjaśniła, że psa wziął młody mężczyzna spod Lublina, i zapytała, czy Maksym chce wyprowadzić innego psa. Maksym odpowiedział, że nie ma dziś ochoty. Przez cały weekend prawie się nie odzywał.
 

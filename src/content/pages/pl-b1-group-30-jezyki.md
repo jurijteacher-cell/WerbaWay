@@ -39,7 +39,7 @@ W styczniu w końcu się przełamał i zapisał na egzamin na czerwiec. Od tego 
 
 Pani Monika przyniosła mu stare testy po koleżance ze szpitala, pielęgniarce z Charkowa, która zdawała egzamin trzy lata temu. — Niech się pan nie stresuje — powiedziała. — Nie trzeba pamiętać każdej końcówki. Niech pan powtarza zwroty na głos, <b>dopóki</b> strach <b>nie</b> minie. Egzaminatorzy patrzą przede wszystkim, czy pan się porozumie. Koleżanka też miała tremę, a zdała za pierwszym razem.
 
-Taras uczy się wszędzie: <b>jadąc</b> tramwajem, słucha podcastów, a <b>pijąc</b> rano kawę, czyta wiadomości po polsku. Wieczorem, <b>zanim</b> zaśnie, powtarza dziesięć słówek. Olena mówi, że przez sen mówi już tylko po polsku.
+Taras uczy się wszędzie: <b>jadąc</b> tramwajem, słucha podcastów, a <b>pijąc</b> rano kawę, czyta wiadomości po polsku. Wieczorem, <b>zanim</b> zaśnie, powtarza dziesięć słówek. Switłana mówi, że przez sen mówi już tylko po polsku.
 
 Babcia Hanna z Zalesia też się uczy — angielskiego. <b>Oglądając</b> serial o lekarzach z napisami, zapisuje w kalendarzu słówka: „emergency”, „nurse”, „don't worry”. — Jak przyjedzie Ira z Toronto, będę miała z kim pogadać — mówi.
 
@@ -47,9 +47,9 @@ Babcia Hanna z Zalesia też się uczy — angielskiego. <b>Oglądając</b> seria
 
 Kuba ze Szczecina napisał do Maksyma, że chce nauczyć się trochę ukraińskiego, <b>zanim</b> przyjedzie latem do Lublina. Maksym zgodził się dawać mu lekcje przez internet — za darmo, ale pod warunkiem, że Kuba będzie go uczył grać na gitarze.
 
-Olena patrzy na to wszystko z uśmiechem. Ona uczyła się polskiego inaczej: <b>rozmawiając</b> z ludźmi w pracy od pierwszego dnia, <b>zanim</b> skończyła jakikolwiek kurs. — Najpierw strasznie się wstydziłam — wspomina. — Dopiero <b>kiedy</b> pewna starsza pani powiedziała mi, że mówię ładniej niż jej wnuczka, przestałam się bać. Od tamtej pory poprawiam tylko te błędy, które przeszkadzają w rozmowie, a reszta przychodzi sama. Maksym ma jeszcze inną metodę: <b>odkąd</b> gra w siatkówkę w polskiej drużynie, w ogóle nie myśli o gramatyce. Po prostu mówi.
+Switłana patrzy na to wszystko z uśmiechem. Ona uczyła się polskiego inaczej: <b>rozmawiając</b> z ludźmi w pracy od pierwszego dnia, <b>zanim</b> skończyła jakikolwiek kurs. — Najpierw strasznie się wstydziłam — wspomina. — Dopiero <b>kiedy</b> pewna starsza pani powiedziała mi, że mówię ładniej niż jej wnuczka, przestałam się bać. Od tamtej pory poprawiam tylko te błędy, które przeszkadzają w rozmowie, a reszta przychodzi sama. Maksym ma jeszcze inną metodę: <b>odkąd</b> gra w siatkówkę w polskiej drużynie, w ogóle nie myśli o gramatyce. Po prostu mówi.
 
-Najtrudniejszy był dla Tarasa pierwszy telefon do urzędu bez pomocy syna. <b>Czekając</b> na połączenie, miał tremę jak przed meczem. Urzędniczka mówiła szybko, ale Taras poprosił, żeby powtórzyła, i wszystko załatwił sam. <b>Odkładając</b> telefon, uśmiechnął się do Oleny. — Do czerwca jeszcze pięć miesięcy — powiedział. — <b>Dopóki</b> mam taką rodzinę, zdam.
+Najtrudniejszy był dla Tarasa pierwszy telefon do urzędu bez pomocy syna. <b>Czekając</b> na połączenie, miał tremę jak przed meczem. Urzędniczka mówiła szybko, ale Taras poprosił, żeby powtórzyła, i wszystko załatwił sam. <b>Odkładając</b> telefon, uśmiechnął się do Switłany. — Do czerwca jeszcze pięć miesięcy — powiedział. — <b>Dopóki</b> mam taką rodzinę, zdam.
 
 ### ❓ Pytania do tekstu
 

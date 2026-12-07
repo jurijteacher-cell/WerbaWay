@@ -32,7 +32,7 @@ notion: https://app.notion.com/p/U-lekarza-plecy-czyli-m-ska-duma-40696e03c7c881
 
 ### 🩺 Plecy, czyli męska duma
 
-Olena znowu pisze na blogu. Tym razem o tym, jak jej mąż Taras pierwszy raz poszedł do lekarza w Polsce. Czytaj i zauważ, ile razy ktoś mówi „nie” albo „bez”.
+Switłana znowu pisze na blogu. Tym razem o tym, jak jej mąż Taras pierwszy raz poszedł do lekarza w Polsce. Czytaj i zauważ, ile razy ktoś mówi „nie” albo „bez”.
 
 Mój mąż jest elektrykiem i od lat nosi ciężkie rzeczy. Nigdy nie narzekał. W październiku pomagał sąsiadom z parteru przy przeprowadzce. Wniósł na trzecie piętro pięć <b>kartonów książek</b>, szafę i lodówkę — oczywiście <b>bez windy</b>, bo w naszym bloku <b>jej nie ma</b>. Następnego ranka nie mógł wstać <b>z łóżka</b>.
 

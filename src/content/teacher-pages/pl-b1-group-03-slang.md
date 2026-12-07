@@ -140,7 +140,7 @@ Bardzo się cieszę, że przeprowadzasz się do mojego miasta. Wieczorami młodz
 
 Do zobaczenia!
 
-Olena
+Switłana
 
 ## 7. Домашнє читання
 

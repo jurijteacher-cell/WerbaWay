@@ -26,7 +26,7 @@ cover: https://images.unsplash.com/photo-1792118965491-abea7e8451f1?w=1600&h=900
 
 ### 🌷 Maj przed egzaminem
 
-Do egzaminu został miesiąc. Olena wymyśliła plan: przez cały tydzień każdy domownik rozmawia z Tarasem tylko po polsku i tylko na jeden temat. — Tydzień próbny — ogłosiła przy kolacji. — Kto powie choć słowo po ukraińsku, zmywa naczynia.
+Do egzaminu został miesiąc. Switłana wymyśliła plan: przez cały tydzień każdy domownik rozmawia z Tarasem tylko po polsku i tylko na jeden temat. — Tydzień próbny — ogłosiła przy kolacji. — Kto powie choć słowo po ukraińsku, zmywa naczynia.
 
 W poniedziałek zadzwoniła babcia Hanna. Od pół roku ma smartfon i przez wideorozmowę widzą się co tydzień. — Widzisz mnie? Słyszysz mnie? — pytała, a Taras musiał jej opowiedzieć o sobie: jaki jest, co lubi i czego nie znosi. Babcia była wyrozumiała i poprawiała tylko końcówki.
 
@@ -36,7 +36,7 @@ We wtorek pani Monika zabrała go do parku. — Niech pan biegnie i mówi jednoc
 
 W środę od rana padało, a po południu przyszła ulewa. Z powodu pogody Taras został w domu i zrobił wszystko, co było w grafiku: odkurzył, wyniósł śmieci i — przecież ktoś musiał — wyprasował koszule Maksyma. Nikt nie powiedział, że byle jak.
 
-W sobotę była Noc Muzeów. Olena i Taras stali w kolejce prawie godzinę, ale obejrzeli całą wystawę o historii Lublina. Przewodniczka mówiła szybko, a Taras rozumiał prawie wszystko. — Bardzo mi się podobało — powiedział po polsku, zanim zdążył pomyśleć.
+W sobotę była Noc Muzeów. Switłana i Taras stali w kolejce prawie godzinę, ale obejrzeli całą wystawę o historii Lublina. Przewodniczka mówiła szybko, a Taras rozumiał prawie wszystko. — Bardzo mi się podobało — powiedział po polsku, zanim zdążył pomyśleć.
 
 ![Ludzie oglądają obrazy w sali muzeum. Fot. Amy-Leigh Barnard / Unsplash](https://images.unsplash.com/photo-1572953109213-3be62398eb95?w=1200&q=80&fm=jpg&fit=max)
 

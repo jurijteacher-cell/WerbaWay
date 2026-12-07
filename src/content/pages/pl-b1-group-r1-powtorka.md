@@ -34,7 +34,7 @@ cover: https://images.unsplash.com/photo-1653762381632-2945469edb7b?w=1600&h=900
 
 ### ☕ Kawa bez ekranu
 
-<b>Olena znowu pisze na blogu — tym razem z Kanady. Czytaj i zauważ: gdzie? dokąd? skąd? — formy liczby mnogiej i zaimki jej, ją, niej.</b>
+<b>Switłana znowu pisze na blogu — tym razem z Kanady. Czytaj i zauważ: gdzie? dokąd? skąd? — formy liczby mnogiej i zaimki jej, ją, niej.</b>
 
 Piszę ten wpis w kuchni Iry, w Toronto. Tak, w końcu się udało! Bilet kupiłam miesiąc temu i nikomu nic nie powiedziałam — oprócz Tarasa. W środę o czwartej rano wyszłam z domu. Taras odprowadził mnie na dworzec, stamtąd pojechałam autobusem na lotnisko w Warszawie, a potem był długi lot nad oceanem. Podczas lotu nie spałam ani minuty: czytałam, oglądałam film i myślałam o tym, co powiem Irze.
 
@@ -54,9 +54,9 @@ Ira odwiezie mnie na lotnisko. Już teraz wiem, że będzie płakać. Ja też. A
 
 ### ❓ Pytania do tekstu
 
-1. Jak Olena dojechała z Lublina do domu Iry?
+1. Jak Switłana dojechała z Lublina do domu Iry?
 1. Jak Ira zareagowała, kiedy zobaczyła przyjaciółkę?
-1. O czym Olena opowiedziała Irze i co Ira powiedziała o dziadkach?
+1. O czym Switłana opowiedziała Irze i co Ira powiedziała o dziadkach?
 1. Jak wygląda życie Iry w Toronto: pasja, droga do pracy?
 
 ✍️ <b>Jak na egzaminie</b> — prawda czy fałsz? Odpowiadaj tylko na podstawie tekstu.
@@ -213,7 +213,7 @@ Osiem tematów z lekcji 1–8 na jednej mapie. Każdy blok: zasada, przykłady i
 Ćwiczenia mieszane — g3-g4
 </embed>
 
-✍️ <b>Ćwiczenie 5</b> — kartka, którą Olena zostawiła na lodówce.
+✍️ <b>Ćwiczenie 5</b> — kartka, którą Switłana zostawiła na lodówce.
 
 <embed source="https://werba-way.vercel.app/embed/pl-b1-group-r1-powtorka/grammar?blocks=g5">
 Ćwiczenia mieszane — g5

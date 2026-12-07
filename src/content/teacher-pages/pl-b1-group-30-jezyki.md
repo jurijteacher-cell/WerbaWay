@@ -99,12 +99,12 @@ teacherOf: pl-b1-group-30-jezyki
 **Зразок на 10 (не показувати до перевірки):**
 
 > Szanowni Państwo,<br>
-> nazywam się Olena Kowal i uczę się polskiego, odkąd przyjechałam do Lublina cztery lata temu. Pracując w szpitalu, codziennie rozmawiam z pacjentami, więc mówię dość płynnie. Najwięcej trudności sprawia mi pisanie: mylę końcówki i nie wiem, kiedy użyć aspektu dokonanego.<br>
+> nazywam się Switłana Kowal i uczę się polskiego, odkąd przyjechałam do Lublina cztery lata temu. Pracując w szpitalu, codziennie rozmawiam z pacjentami, więc mówię dość płynnie. Najwięcej trudności sprawia mi pisanie: mylę końcówki i nie wiem, kiedy użyć aspektu dokonanego.<br>
 > Chciałabym zdawać egzamin B1 w czerwcu. Zanim się zapiszę, chciałabym zapytać, kiedy rozpoczyna się najbliższy kurs, ile godzin tygodniowo trwają zajęcia i ile kosztuje cały semestr. Pracuję na zmiany, więc interesują mnie zajęcia wieczorne albo w soboty.<br>
 > Czy przed kursem trzeba napisać test poziomujący? Jeśli tak, chętnie zrobię go przez internet, jak tylko dostanę link.<br>
 > Będę wdzięczna za odpowiedź.<br>
 > Z poważaniem<br>
-> Olena Kowal
+> Switłana Kowal
 
 ## 🎬 Відео в ДЗ
 

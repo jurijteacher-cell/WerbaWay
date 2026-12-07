@@ -118,7 +118,7 @@ Prezentacja krok po kroku: odmiana, przyimki po i przed, proces czy wynik, słow
 Slajdy gramatyczne — część 2
 </embed>
 
-<b>Ćwiczenia do części 2</b> — historia Oleny, aspekt, słowa-rzeczy i pułapki.
+<b>Ćwiczenia do części 2</b> — historia Switłany, aspekt, słowa-rzeczy i pułapki.
 
 <embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-praca/grammar?blocks=g5-g8">
 Ćwiczenia gramatyczne — część 2

@@ -85,7 +85,7 @@ teacherOf: pl-b1-group-20-pieniadze
 <b>Pytania do tekstu</b>
 
 1. Понад 500 zł/міс. (страховка, техогляд, шини, пальне, паркінг); квиток — у кілька разів дешевше; авто не продадуть, але з січня Тарас на роботу тролейбусом, авто — лише на вихідні до бабусі.
-2. 16 років; з 13 років можна мати рахунок за згодою батьків — Олена пішла з ним у відділення й підписала; відкладає кишенькові на вживаний велосипед, платить телефоном / BLIK, у додатку бачить усі витрати.
+2. 16 років; з 13 років можна мати рахунок за згодою батьків — Світлана пішла з ним у відділення й підписала; відкладає кишенькові на вживаний велосипед, платить телефоном / BLIK, у додатку бачить усі витрати.
 3. Фальшивий SMS про доплату 1,99 zł за посилку; майже клікнула, згадала поради Максима; у банку: це шахрайство, нікому не давати код BLIK і пароль (код — 6 цифр, 2 хвилини).
 4. Банк двічі зняв плату за картку → рекламація в додатку; банк має 30 днів (у складних справах до 60), інакше рекламація вважається прийнятою; відповідь за тиждень — вибачилися й повернули гроші.
 
@@ -129,7 +129,7 @@ teacherOf: pl-b1-group-20-pieniadze
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧾</span><div class="lp-callout-body">
 
-Szanowni Państwo,<br>nazywam się Olena Kowalenko, mój numer klienta to 40 23 118. Zwracam się z prośbą o korektę rachunku za prąd za listopad (nr rachunku F/11/2026/5521).<br>Kwota na rachunku jest trzy razy wyższa niż zwykle. Na rachunku jest informacja, że to odczyt szacunkowy. Tymczasem od 3 do 17 listopada byłam z rodziną na urlopie, więc w mieszkaniu prawie nie korzystaliśmy z prądu. Moim zdaniem kwota została naliczona niesłusznie.<br>Zależy mi na tym, żeby rachunek został poprawiony według prawdziwego odczytu. Załączam zdjęcie licznika z dzisiejszą datą. Proszę też o informację, czy nadpłata zostanie mi zwrócona, czy zaliczona na następny miesiąc.<br>Liczę na szybką odpowiedź i z góry dziękuję za pomoc.<br>Z poważaniem<br>Olena Kowalenko
+Szanowni Państwo,<br>nazywam się Switłana Kowalenko, mój numer klienta to 40 23 118. Zwracam się z prośbą o korektę rachunku za prąd za listopad (nr rachunku F/11/2026/5521).<br>Kwota na rachunku jest trzy razy wyższa niż zwykle. Na rachunku jest informacja, że to odczyt szacunkowy. Tymczasem od 3 do 17 listopada byłam z rodziną na urlopie, więc w mieszkaniu prawie nie korzystaliśmy z prądu. Moim zdaniem kwota została naliczona niesłusznie.<br>Zależy mi na tym, żeby rachunek został poprawiony według prawdziwego odczytu. Załączam zdjęcie licznika z dzisiejszą datą. Proszę też o informację, czy nadpłata zostanie mi zwrócona, czy zaliczona na następny miesiąc.<br>Liczę na szybką odpowiedź i z góry dziękuję za pomoc.<br>Z poważaniem<br>Switłana Kowalenko
 
 </div></aside>
 

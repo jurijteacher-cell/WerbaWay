@@ -29,9 +29,9 @@ cover: https://images.unsplash.com/photo-1674142954137-3555e46e4790?w=1600&h=900
 
 </div></aside>
 
-### 🚆 Lipiec u Oleny: kto jedzie, a kto jeździ
+### 🚆 Lipiec u Switłany: kto jedzie, a kto jeździ
 
-Olena pisze na blogu o planach na lipiec. Czytaj i zauważ, kiedy pojawia się forma <i>jadę</i>, a kiedy <i>jeżdżę</i>.
+Switłana pisze na blogu o planach na lipiec. Czytaj i zauważ, kiedy pojawia się forma <i>jadę</i>, a kiedy <i>jeżdżę</i>.
 
 Co roku <b>jeździmy</b> nad morze na dwa tygodnie — w tym roku też, tylko inaczej. Zwykle <b>jedziemy</b> samochodem, ale skoda Tarasa ma już swoje lata, więc w lipcu <b>jedziemy</b> pociągiem. Bilety kupiliśmy w kwietniu: odjazd z Lublina o szóstej dwadzieścia, jedna przesiadka w Warszawie, przyjazd do Gdyni po południu.
 
@@ -55,7 +55,7 @@ Ja mam tylko jedno marzenie: żeby w tym roku nikt nie spóźnił się na przesi
 
 ### ❓ Pytania do tekstu
 
-1. Dlaczego rodzina Oleny w tym roku zmieniła sposób podróżowania?
+1. Dlaczego rodzina Switłany w tym roku zmieniła sposób podróżowania?
 1. Czym różnią się plany pani Moniki i plany Tarasa na te same dwa tygodnie?
 1. Jak babcia Hanna uzasadnia to, że nie lata samolotem? Zgadzasz się z nią?
 1. Które zdanie z tekstu najlepiej opisuje Twoje podejście do podróży?

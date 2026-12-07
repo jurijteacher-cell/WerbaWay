@@ -87,7 +87,7 @@ teacherOf: pl-b1-group-12-jedzenie
 
 <b>Pytania do tekstu</b>
 
-1. Олена, Тарас, Максим, бабуся Ганна, пані Моніка і Куба — шестеро. Куба приїхав до Любліна на екскурсію з класом.
+1. Світлана, Тарас, Максим, бабуся Ганна, пані Моніка і Куба — шестеро. Куба приїхав до Любліна на екскурсію з класом.
 1. Куба вегетаріанець, а для бабусі обід без м'яса — не обід (росул + шабовий). Тарас після лікаря має їсти менше жирного й солоного; після шабового йому важко і хочеться спати.
 1. Моніка: половина тарілки — овочі й фрукти, менше солі (менше 5 г, а ми їмо вдвічі більше). Два росули (курячий і овочевий), хумус, запечені овочі, сурувка без солі; бабуся принесла цебуляжі.
 1. Бабуся довго мовчала, потім визнала, що смакує, але «нікому не казати». Після обіду всі пішли гуляти над Земборжицьке водосховище.
@@ -116,7 +116,7 @@ teacherOf: pl-b1-group-12-jedzenie
 - <b>Слова з №11 Slang:</b> <i>wpaść, ogarnąć, spoko, masakra(-cznie), kozak</i> (текст), <i>zrzucić się, ogarnąć</i> (ДЗ).
 - <b>Слова з №10 Ciekawe miejsca:</b> <i>wycieczka</i> (текст), <i>nocleg, agroturystyka, śniadanie w cenie</i> (ДЗ).
 - <b>Граматика:</b> <i>który</i> з №10 — у тексті (<i>pani Monika, która jest pielęgniarką; obiad, który smakował wszystkim</i>); збірні числівники з №11 — <i>sześcioro, we trójkę</i> (текст), <i>ilu gości</i> (письмо ДЗ). Родовий з №2 — <i>brakuje + D.</i>, <i>nie lubi ostrych potraw</i>; займенники з №8 — форми з <i>n-</i> після прийменника; місцевий з №1 — жіночий давальний.
-- <b>Сюжет:</b> блог Олени (Люблін), Тарас (після лікаря з №2), Максим, бабуся Ганна, пані Моніка (медсестра), Куба зі Щецина (друг Максима з №8). Нове: Куба — вегетаріанець, бабуся «підсіла» на хумус.
+- <b>Сюжет:</b> блог Світлани (Люблін), Тарас (після лікаря з №2), Максим, бабуся Ганна, пані Моніка (медсестра), Куба зі Щецина (друг Максима з №8). Нове: Куба — вегетаріанець, бабуся «підсіла» на хумус.
 
 ---
 
@@ -134,7 +134,7 @@ teacherOf: pl-b1-group-12-jedzenie
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">✉️</span><div class="lp-callout-body">
 
-Cześć Ewo,<br>w końcu się przeprowadziłam! Nowe mieszkanie bardzo mi się podoba, więc chcę to uczcić. Zapraszam cię na kolację w sobotę 22 listopada o osiemnastej.<br>Będzie nas pięcioro: ja, mój mąż, Ola i Bartek z naszego kursu i ty. Mąż obiecał, że pomoże mi w kuchni, ale zwykle nie chce mu się gotować, więc zobaczymy.<br>Na przekąskę planuję hummus z warzywami, a na danie główne pierogi z kapustą i grzybami. Na deser upiekę sernik — wydaje mi się, że zawsze ci smakował. Czy jest coś, czego nie jesz? Masz na coś alergię? Napisz mi, proszę, bo chcę przygotować coś, co będzie smakowało wszystkim.<br>Daj mi znać do czwartku, czy przyjdziesz. Mieszkam przy ulicy Lipowej 5, mieszkanie 12. Najłatwiej dojechać autobusem 18, przystanek jest pod blokiem.<br>Do zobaczenia!<br>Olena
+Cześć Ewo,<br>w końcu się przeprowadziłam! Nowe mieszkanie bardzo mi się podoba, więc chcę to uczcić. Zapraszam cię na kolację w sobotę 22 listopada o osiemnastej.<br>Będzie nas pięcioro: ja, mój mąż, Ola i Bartek z naszego kursu i ty. Mąż obiecał, że pomoże mi w kuchni, ale zwykle nie chce mu się gotować, więc zobaczymy.<br>Na przekąskę planuję hummus z warzywami, a na danie główne pierogi z kapustą i grzybami. Na deser upiekę sernik — wydaje mi się, że zawsze ci smakował. Czy jest coś, czego nie jesz? Masz na coś alergię? Napisz mi, proszę, bo chcę przygotować coś, co będzie smakowało wszystkim.<br>Daj mi znać do czwartku, czy przyjdziesz. Mieszkam przy ulicy Lipowej 5, mieszkanie 12. Najłatwiej dojechać autobusem 18, przystanek jest pod blokiem.<br>Do zobaczenia!<br>Switłana
 
 </div></aside>
 

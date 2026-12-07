@@ -32,7 +32,7 @@ notion: https://app.notion.com/p/41796e03c7c881228888de7086838896
 
 ### 💳 Ile naprawdę kosztuje nasza skoda?
 
-Olena znowu pisze na blogu — tym razem o pieniądzach. Czytaj i zauważ czasowniki z przyimkami i przypadkami: <i>zależy mi na, myśleć o, dziękować za, korzystać z, ufać, używać</i>.
+Switłana znowu pisze na blogu — tym razem o pieniądzach. Czytaj i zauważ czasowniki z przyimkami i przypadkami: <i>zależy mi na, myśleć o, dziękować za, korzystać z, ufać, używać</i>.
 
 Od kiedy Taras pierwszy raz pojechał do pracy trolejbusem, w naszym domu ciągle rozmawia się <b>o pieniądzach</b>. W sobotę usiadł przy stole z kalkulatorem i oznajmił, że musimy porozmawiać <b>o budżecie</b> domowym. — <b>Zależy mi na tym</b>, żebyśmy wiedzieli, na co wydajemy pieniądze — powiedział.
 
@@ -55,7 +55,7 @@ Wieczorem Ira przysłała zdjęcie biletów: przylatuje pod koniec czerwca. — 
 1. Ile kosztuje rodzinę samochód i co postanowił Taras?
 2. Jak Maksym założył konto i do czego go używa?
 3. Co się stało z panią Moniką i czego dowiedziała się w banku?
-4. Jak Olena załatwiła sprawę z podwójną opłatą?
+4. Jak Switłana załatwiła sprawę z podwójną opłatą?
 
 🎓 <b>Jak na egzaminie:</b> sześć zdań — prawda czy fałsz?
 

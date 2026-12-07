@@ -76,7 +76,7 @@ teacherOf: pl-b1-group-14-urzad
 
 1. Щоб відвідувати бабусю Ганну на селі; купив стару шкоду в сусіда з партеру, пана Весьова.
 1. Зареєструвати авто — 30 днів; сплатити податок 2% — 14 днів; мати OC — до виїзду на дорогу.
-1. Разом із Максимом через e-Urząd Skarbowy + переказ; за порадою Олени зарезервував візит онлайн (термін через 2 тижні).
+1. Разом із Максимом через e-Urząd Skarbowy + переказ; за порадою Світлани зарезервував візит онлайн (термін через 2 тижні).
 1. Моніка: добре, що не прострочили, її брат платив штраф; продавець теж має заявити про продаж. Бабуся: колись усе в одному віконці, але треба було «сто довідок»; сама не вміє користуватися комп'ютером.<br><b>e1:</b> F · P · P · P · F · P.<br><b>e2:</b> C · A · B · C.<br><b>Podsumowanie</b> — відкриті відповіді; слухай <i>trzeba było</i> (не <i>trzeba był</i>), жіночі форми <i>powinnam</i>, розрізнення <i>nie musisz / nie wolno</i>.
 
 ---
@@ -100,7 +100,7 @@ teacherOf: pl-b1-group-14-urzad
 - <b>Слова з №13 Pies:</b> <i>szczepienie, wścieklizna</i> (словник, ćw. 5), <i>zostawiać samego</i> (ćw. 7), <i>smycz, weterynarz</i> (ДЗ).
 - <b>Слова з №11 Slang:</b> <i>fura, zawalić, ogarniać</i> (текст), <i>kasa, stówa, ogarnąć, zawalić</i> (ДЗ). Лекція №12 Jedzenie ще не написана, тому повторення взяте з №11 і №13.
 - <b>Граматика:</b> наказовий з №13 — у порадах c3 (<i>pamiętaj, nie jedź</i>) — добре порівняти: <i>Nie jedź bez OC = Nie wolno ci jeździć bez OC</i>. Родовий з №2 — винятки і пастка <i>potrzebuję zaświadczenia</i>. Минулий час <i>-eć</i> з №4 — <i>musieli, musiały</i>.
-- <b>Сюжет:</b> блог Олени (Люблін), Тарас, Максим, пані Моніка, бабуся Ганна. Новий персонаж: сусід пан Весьов (&#126;70 років, партер). У родини тепер стара шкода — можна підхопити в №17 (поїздки на село до бабусі) і №20 (страхування, рахунки).
+- <b>Сюжет:</b> блог Світлани (Люблін), Тарас, Максим, пані Моніка, бабуся Ганна. Новий персонаж: сусід пан Весьов (&#126;70 років, партер). У родини тепер стара шкода — можна підхопити в №17 (поїздки на село до бабусі) і №20 (страхування, рахунки).
 
 ---
 
@@ -118,7 +118,7 @@ teacherOf: pl-b1-group-14-urzad
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">✉️</span><div class="lp-callout-body">
 
-Szanowni Państwo,<br>nazywam się Olena Kowalenko i mieszkam przy ulicy Lipowej w Lublinie. Razem z sąsiadami chcemy w sobotę 16 maja zorganizować piknik na podwórku naszego osiedla, od piętnastej do dwudziestej. Przyjdzie około sześdziesięciu osób, także dzieci.<br>Mam kilka pytań. Czy na taki piknik trzeba mieć pozwolenie? Jeśli tak, jakie dokumenty mamy złożyć i w jakim terminie? Czy możemy to załatwić przez internet?<br>Chcemy też wiedzieć, czy wolno grać muzykę i do której godziny. Czy możemy postawić namiot i grill, czy powinniśmy o tym poinformować spółdzielnię?<br>Bardzo proszę o odpowiedź do 20 kwietnia, bo potem chcemy zaprosić sąsiadów. Najlepiej skontaktować się ze mną mailowo albo telefonicznie.<br>Z poważaniem<br>Olena Kowalenko
+Szanowni Państwo,<br>nazywam się Switłana Kowalenko i mieszkam przy ulicy Lipowej w Lublinie. Razem z sąsiadami chcemy w sobotę 16 maja zorganizować piknik na podwórku naszego osiedla, od piętnastej do dwudziestej. Przyjdzie około sześdziesięciu osób, także dzieci.<br>Mam kilka pytań. Czy na taki piknik trzeba mieć pozwolenie? Jeśli tak, jakie dokumenty mamy złożyć i w jakim terminie? Czy możemy to załatwić przez internet?<br>Chcemy też wiedzieć, czy wolno grać muzykę i do której godziny. Czy możemy postawić namiot i grill, czy powinniśmy o tym poinformować spółdzielnię?<br>Bardzo proszę o odpowiedź do 20 kwietnia, bo potem chcemy zaprosić sąsiadów. Najlepiej skontaktować się ze mną mailowo albo telefonicznie.<br>Z poważaniem<br>Switłana Kowalenko
 
 </div></aside>
 

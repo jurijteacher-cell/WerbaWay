@@ -32,7 +32,7 @@ cover: https://images.unsplash.com/photo-1758525862263-af89b090fb56?w=1600&h=900
 
 ### 🍕 Ranking w naszym salonie
 
-<b>Olena znowu pisze na blogu. Tym razem o piątkowym wieczorze, kiedy salon zamienił się w kino. Czytaj i zauważ: porównania, słowo „który” i formy mi, mu, jej.</b>
+<b>Switłana znowu pisze na blogu. Tym razem o piątkowym wieczorze, kiedy salon zamienił się w kino. Czytaj i zauważ: porównania, słowo „który” i formy mi, mu, jej.</b>
 
 W piątek o szóstej zadzwonił domofon i do mieszkania weszło sześcioro nastolatków: czterech kolegów Maksyma z klasy i dwie koleżanki. — Spoko, mamo, nie będziemy hałasować — obiecał Maksym. Pani Monika akurat pracowała na dziennej zmianie, więc mieliśmy szczęście.
 

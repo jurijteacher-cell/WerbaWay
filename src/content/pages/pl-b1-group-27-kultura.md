@@ -31,17 +31,17 @@ cover: https://images.unsplash.com/photo-1610890690846-5149750c8634?w=1600&h=900
 
 ### 🎭 Bilety na czwartek
 
-W grudniu w Lublinie zawsze coś się dzieje, ale Olena zwykle nic z tego nie widzi. Wraca z pracy, gotuje, sprawdza lekcje — i wieczór się kończy. W tym roku postanowiła to zmienić. W listopadzie <b>kupiła</b> dwa bilety do teatru na czwartek, na komedię, o której mówi całe miasto. — Biletów zwykle nie <b>kupuję</b> z wyprzedzeniem — przyznaje — ale tym razem nie chciałam znowu <b>przegapić</b> spektaklu.
+W grudniu w Lublinie zawsze coś się dzieje, ale Switłana zwykle nic z tego nie widzi. Wraca z pracy, gotuje, sprawdza lekcje — i wieczór się kończy. W tym roku postanowiła to zmienić. W listopadzie <b>kupiła</b> dwa bilety do teatru na czwartek, na komedię, o której mówi całe miasto. — Biletów zwykle nie <b>kupuję</b> z wyprzedzeniem — przyznaje — ale tym razem nie chciałam znowu <b>przegapić</b> spektaklu.
 
-Taras najpierw marudził. — Teatr? W czwartek? Nie <b>podoba mi się</b> ten pomysł, w piątek wstaję o szóstej. Ale kiedy <b>przeczytał</b> recenzję, zmienił zdanie. <b>Kupił</b> nawet kwiaty dla Oleny, chociaż nikt <b>mu</b> tego nie kazał.
+Taras najpierw marudził. — Teatr? W czwartek? Nie <b>podoba mi się</b> ten pomysł, w piątek wstaję o szóstej. Ale kiedy <b>przeczytał</b> recenzję, zmienił zdanie. <b>Kupił</b> nawet kwiaty dla Switłany, chociaż nikt <b>mu</b> tego nie kazał.
 
-Spektakl trwał dwie godziny i nikt na widowni nie <b>zasnął</b>. Aktorzy grali tak, że ludzie śmiali się co chwilę. W przerwie Olena <b>zrobiła</b> zdjęcie sceny i <b>wysłała</b> je Irze do Toronto. Ira <b>odpisała</b> po minucie: „Zazdroszczę! <b>Opowiesz mi</b> wszystko w niedzielę?”
+Spektakl trwał dwie godziny i nikt na widowni nie <b>zasnął</b>. Aktorzy grali tak, że ludzie śmiali się co chwilę. W przerwie Switłana <b>zrobiła</b> zdjęcie sceny i <b>wysłała</b> je Irze do Toronto. Ira <b>odpisała</b> po minucie: „Zazdroszczę! <b>Opowiesz mi</b> wszystko w niedzielę?”
 
 ![Scena teatralna w niebieskim świetle. Fot. stefano stacchini / Unsplash](https://images.unsplash.com/photo-1558970439-add78fc68990?w=1200&q=80&fm=jpg&fit=max)
 
-Maksym ma inne plany. W sobotę idzie z Kubą — który przyjeżdża na weekend ze Szczecina — na koncert zespołu, o którym Olena nigdy nie <b>słyszała</b>. Bilety <b>kupowali</b> przez trzy tygodnie, bo co tydzień <b>odkładali</b> po trochę z kieszonkowego. — Mamo, nie <b>martw się</b> — mówi. — <b>Zadzwonię</b> po koncercie i od razu <b>wrócę</b>. Kuba <b>obiecał</b>, że <b>kupi</b> dla Oleny płytę zespołu — „żeby pani zrozumiała”.
+Maksym ma inne plany. W sobotę idzie z Kubą — który przyjeżdża na weekend ze Szczecina — na koncert zespołu, o którym Switłana nigdy nie <b>słyszała</b>. Bilety <b>kupowali</b> przez trzy tygodnie, bo co tydzień <b>odkładali</b> po trochę z kieszonkowego. — Mamo, nie <b>martw się</b> — mówi. — <b>Zadzwonię</b> po koncercie i od razu <b>wrócę</b>. Kuba <b>obiecał</b>, że <b>kupi</b> dla Switłany płytę zespołu — „żeby pani zrozumiała”.
 
-Babcia Hanna w Zalesiu nie chodzi do teatru, bo najbliższy jest w Lublinie. Za to co wieczór <b>ogląda</b> serial o lekarzach i przez telefon <b>opowiada</b> Olenie każdy odcinek ze szczegółami. — Wczoraj <b>obejrzałam</b> dwa odcinki naraz — mówi — i nie <b>powiem ci</b>, jak się skończył, bo sama <b>zobaczysz</b>. Olena kiedyś próbowała oglądać ten serial razem z babcią, ale po trzech odcinkach się poddała. — Za dużo lekarzy, za mało pacjentów — <b>powiedziała</b>.
+Babcia Hanna w Zalesiu nie chodzi do teatru, bo najbliższy jest w Lublinie. Za to co wieczór <b>ogląda</b> serial o lekarzach i przez telefon <b>opowiada</b> Switłanie każdy odcinek ze szczegółami. — Wczoraj <b>obejrzałam</b> dwa odcinki naraz — mówi — i nie <b>powiem ci</b>, jak się skończył, bo sama <b>zobaczysz</b>. Switłana kiedyś próbowała oglądać ten serial razem z babcią, ale po trzech odcinkach się poddała. — Za dużo lekarzy, za mało pacjentów — <b>powiedziała</b>.
 
 Pan Wiesław z parteru od trzydziestu lat śpiewa w chórze przy kościele. W tym roku chór <b>przygotował</b> kolędy w czterech językach i <b>zaprosił</b> sąsiadów na koncert. Pani Monika <b>obiecała</b>, że przyjdzie, i <b>weźmie</b> ze sobą koleżanki ze szpitala. — Pan Wiesław przez pół roku <b>brał</b> lekcje śpiewu — śmieje się — więc teraz musimy go posłuchać.
 
@@ -53,7 +53,7 @@ W piątek rano Taras przy śniadaniu był dziwnie wesoły. — Wiesz co? — <b>
 
 ### ❓ Pytania do tekstu
 
-1. Dlaczego Olena tym razem kupiła bilety z wyprzedzeniem?
+1. Dlaczego Switłana tym razem kupiła bilety z wyprzedzeniem?
 1. Co sprawiło, że Taras zmienił zdanie o teatrze?
 1. Czym różni się czas wolny babci Hanny od czasu wolnego Bartka?
 1. Po czym poznać, że Tarasowi spektakl się podobał?

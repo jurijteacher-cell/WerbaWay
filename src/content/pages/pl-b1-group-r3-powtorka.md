@@ -32,7 +32,7 @@ cover: https://images.unsplash.com/photo-1594004844563-536a03a6e532?w=1600&h=900
 
 ### 📦 Karma, koce i kartka na klatce
 
-<b>Olena znowu pisze na blogu. Tym razem o zbiórce, którą zorganizował nasz blok. Czytaj i zauważ: tryb rozkazujący, słowa muszę, trzeba, wolno, formy z -by i słowo żeby.</b>
+<b>Switłana znowu pisze na blogu. Tym razem o zbiórce, którą zorganizował nasz blok. Czytaj i zauważ: tryb rozkazujący, słowa muszę, trzeba, wolno, formy z -by i słowo żeby.</b>
 
 Wszystko zaczęło się od pani Moniki. W październiku wróciła z dyżuru i powiedziała przy kawie: — W schronisku pod Lublinem brakuje karmy i koców. Gdybyśmy zrobili zbiórkę w bloku, moglibyśmy im pomóc przed zimą. Maksym od razu się zgłosił: — Ja zrobię plakat! Tylko powiedzcie mi, co mam napisać.
 

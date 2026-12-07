@@ -31,29 +31,29 @@ cover: https://images.unsplash.com/photo-1761839258568-fd466a93f68b?w=1600&h=900
 
 ### 🧽 Strajk w kuchni
 
-W poniedziałek rano na lodówce wisiała kartka: „STRAJK. Od dziś nic nie robię sama. Olena”. Taras przeczytał ją dwa razy, a Maksym zrobił zdjęcie i wysłał <b>komuś</b> z klasy. — Mamo, <b>chyba</b> żartujesz? — zapytał. Ale Olena nie żartowała. Miała dość bałaganu, wymówek i brudnych kubków, które <b>ktoś</b> zawsze zostawiał przy komputerze.
+W poniedziałek rano na lodówce wisiała kartka: „STRAJK. Od dziś nic nie robię sama. Switłana”. Taras przeczytał ją dwa razy, a Maksym zrobił zdjęcie i wysłał <b>komuś</b> z klasy. — Mamo, <b>chyba</b> żartujesz? — zapytał. Ale Switłana nie żartowała. Miała dość bałaganu, wymówek i brudnych kubków, które <b>ktoś</b> zawsze zostawiał przy komputerze.
 
-Wieczorem <b>wszyscy</b> usiedli przy stole i ułożyli grafik. <b>Każdy</b> dostał swoje obowiązki: Maksym — śmieci, zmywarkę i swój pokój, Taras — odkurzanie, zakupy i prasowanie, Olena — gotowanie trzy razy w tygodniu. W pozostałe dni gotują na zmianę. — <b>Przecież</b> ja zawsze odkurzam! — oburzył się Taras. — Ostatnio odkurzałeś w październiku — odpowiedziała spokojnie Olena. Taras nic nie powiedział.
+Wieczorem <b>wszyscy</b> usiedli przy stole i ułożyli grafik. <b>Każdy</b> dostał swoje obowiązki: Maksym — śmieci, zmywarkę i swój pokój, Taras — odkurzanie, zakupy i prasowanie, Switłana — gotowanie trzy razy w tygodniu. W pozostałe dni gotują na zmianę. — <b>Przecież</b> ja zawsze odkurzam! — oburzył się Taras. — Ostatnio odkurzałeś w październiku — odpowiedziała spokojnie Switłana. Taras nic nie powiedział.
 
 ![Mycie naczyń w kuchennym zlewie. Fot. Marek Studzinski / Unsplash](https://images.unsplash.com/photo-1579716035750-92c059fe9f21?w=1200&q=80&fm=jpg&fit=max)
 
-Pierwszy tydzień był trudny. Maksym umył podłogę w kuchni <b>byle jak</b>, bo spieszył się na trening, i <b>nawet</b> nie wyniósł wiadra. Taras kupił na obiad <b>cokolwiek</b>, co było w promocji, a koszule zaczął prasować <b>dopiero</b> w niedzielę wieczorem. Ale <b>nikt</b> nie zostawił brudnych naczyń w zlewie — i to był sukces. Olena musiała dwa razy przypominać o śmieciach, a raz wyniosła je <b>sama</b>, chociaż obiecała sobie, że tego nie zrobi.
+Pierwszy tydzień był trudny. Maksym umył podłogę w kuchni <b>byle jak</b>, bo spieszył się na trening, i <b>nawet</b> nie wyniósł wiadra. Taras kupił na obiad <b>cokolwiek</b>, co było w promocji, a koszule zaczął prasować <b>dopiero</b> w niedzielę wieczorem. Ale <b>nikt</b> nie zostawił brudnych naczyń w zlewie — i to był sukces. Switłana musiała dwa razy przypominać o śmieciach, a raz wyniosła je <b>sama</b>, chociaż obiecała sobie, że tego nie zrobi.
 
 Babcia Hanna, kiedy usłyszała o strajku przez telefon, długo się śmiała. — Kiedyś <b>wszystko</b> robiły kobiety — powiedziała. — Mój mąż przez czterdzieści lat ani razu nie ugotował zupy. Ale <b>nawet</b> on umiał naprawić <b>każdy</b> kran w domu. Teraz <b>wszyscy</b> robią wszystko i to <b>chyba</b> dobrze.
 
 Bartek, który od miesiąca mieszka w Warszawie z nowym współlokatorem, przysłał długą wiadomość. Filip jest miły i punktualny, ale <b>nigdy nic nie</b> zmywa. W zlewie od trzech dni stoją jego garnki. — Może też zrobię strajk? — pisał Bartek. — Tylko że <b>nikt</b> tego nie zauważy, bo Filip w ogóle nie patrzy na zlew.
 
-Olena odpisała mu, że <b>każdy</b> strajk zaczyna się od kartki na lodówce, a kończy na kompromisie. Poradziła, żeby najpierw porozmawiał z Filipem przy kolacji, a <b>dopiero</b> potem pisał ogłoszenia. — Ludzie czasem naprawdę nie widzą bałaganu — napisała. — <b>Nawet</b> ci porządni.
+Switłana odpisała mu, że <b>każdy</b> strajk zaczyna się od kartki na lodówce, a kończy na kompromisie. Poradziła, żeby najpierw porozmawiał z Filipem przy kolacji, a <b>dopiero</b> potem pisał ogłoszenia. — Ludzie czasem naprawdę nie widzą bałaganu — napisała. — <b>Nawet</b> ci porządni.
 
 ![Dziewczynki pieką ciasto w kuchni. Fot. Annie Spratt / Unsplash](https://images.unsplash.com/photo-1605433246995-23f532d1e001?w=1200&q=80&fm=jpg&fit=max)
 
-W sobotę Maksym pierwszy raz sam ugotował obiad: makaron z sosem, którego przepis znalazł <b>gdzieś</b> w internecie. Sos był za słony, ale <b>wszyscy</b> zjedli <b>wszystko</b> i <b>nikt</b> nie narzekał. Taras poprosił <b>nawet</b> o dokładkę, a Olena zrobiła zdjęcie pustych talerzy i wysłała je <b>komuś</b> — chyba babci.
+W sobotę Maksym pierwszy raz sam ugotował obiad: makaron z sosem, którego przepis znalazł <b>gdzieś</b> w internecie. Sos był za słony, ale <b>wszyscy</b> zjedli <b>wszystko</b> i <b>nikt</b> nie narzekał. Taras poprosił <b>nawet</b> o dokładkę, a Switłana zrobiła zdjęcie pustych talerzy i wysłała je <b>komuś</b> — chyba babci.
 
-W niedzielę wieczorem Olena zdjęła kartkę z lodówki. — Strajk <b>chyba</b> się udał — powiedziała. — Ale grafik zostaje. Na wszelki wypadek. Maksym jęknął, a Taras <b>właśnie</b> wtedy przypomniał sobie, że w szafie czekają jeszcze trzy koszule.
+W niedzielę wieczorem Switłana zdjęła kartkę z lodówki. — Strajk <b>chyba</b> się udał — powiedziała. — Ale grafik zostaje. Na wszelki wypadek. Maksym jęknął, a Taras <b>właśnie</b> wtedy przypomniał sobie, że w szafie czekają jeszcze trzy koszule.
 
 ### ❓ Pytania do tekstu
 
-1. Dlaczego Olena ogłosiła strajk?
+1. Dlaczego Switłana ogłosiła strajk?
 1. Jak rodzina podzieliła obowiązki?
 1. Co według babci Hanny zmieniło się w podziale prac domowych?
 1. Dlaczego strajk Bartka mógłby się nie udać?

@@ -31,7 +31,7 @@ cover: https://images.unsplash.com/photo-1758686254417-593fc1af9a04?w=1600&q=80&
 
 ### 📱 Babcia Hanna ma smartfon
 
-Olena pisze na blogu o tym, jak jej rodzina uczy się internetu. Czytaj i zauważ zaimki <i>siebie, sobie, sobą</i> oraz wyrażenia <i>do siebie, nawzajem, się</i>.
+Switłana pisze na blogu o tym, jak jej rodzina uczy się internetu. Czytaj i zauważ zaimki <i>siebie, sobie, sobą</i> oraz wyrażenia <i>do siebie, nawzajem, się</i>.
 
 W zeszłym tygodniu zadzwoniła do nas babcia Hanna. — Kupiłam <b>sobie</b> smartfon! — oznajmiła z dumą. — Sprzedawca mówił, że to bardzo prosty telefon, a ja i tak nic nie rozumiem. Przyjedźcie i pokażcie mi, jak się go używa.
 

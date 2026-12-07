@@ -32,7 +32,7 @@ notion: https://app.notion.com/p/Trzy-pokolenia-przy-jednym-stole-rodzina-dawnie
 
 ### 👵 Trzy pokolenia przy jednym stole
 
-Olena znowu pisze na blogu. Tym razem o tym, jak babcia Hanna przyjechała do Lublina i jak Maksym robił szkolny projekt. Czytaj i zauważ, kiedy mówimy „oni”, a kiedy „one”.
+Switłana znowu pisze na blogu. Tym razem o tym, jak babcia Hanna przyjechała do Lublina i jak Maksym robił szkolny projekt. Czytaj i zauważ, kiedy mówimy „oni”, a kiedy „one”.
 
 W listopadzie Maksym dostał w szkole projekt „Rodzina dawniej i dziś”. Wszyscy <b>uczniowie</b> w jego klasie mieli porozmawiać z najstarszą osobą w rodzinie. U nas to babcia Hanna, mama mojej mamy. Ma siedemdziesiąt siedem lat i całe życie mieszka w Zalesiu, czterdzieści kilometrów od Lublina. Do nas na cały weekend przyjechała pierwszy raz. Trzecie piętro bez windy? — W moim wieku schody to najlepszy lekarz rodzinny — śmiała się na klatce schodowej.
 
@@ -130,7 +130,7 @@ W liczbie mnogiej polski ma dwa światy. <b>Oni</b> — grupa, w której jest co
 | Kto w grupie? | Forma | Przykład |
 | --- | --- | --- |
 | sami mężczyźni | <b>oni</b> | bracia, synowie, panowie |
-| mężczyźni i kobiety | <b>oni</b> | rodzice, dziadkowie, Olena i Taras |
+| mężczyźni i kobiety | <b>oni</b> | rodzice, dziadkowie, Switłana i Taras |
 | same kobiety | <b>one</b> | siostry, córki, panie |
 | dzieci | <b>one</b> | dzieci, wnuczki, bliźniaczki |
 | zwierzęta i rzeczy | <b>one</b> | psy, koty, domy |

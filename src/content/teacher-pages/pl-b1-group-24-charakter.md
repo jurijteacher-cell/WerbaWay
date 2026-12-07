@@ -228,8 +228,8 @@ teacherOf: pl-b1-group-24-charakter
 | № | Odpowiedź | Dlaczego |
 | --- | --- | --- |
 | 1 | **f) Mam do ciebie pytanie o ogłoszenie.** | Bartek otwiera rozmowę i mówi, w jakiej sprawie dzwoni. |
-| 2 | **g) Czy to dobrze brzmi?** | Bartek czyta fragment ogłoszenia i prosi o ocenę. Odpowiedź Oleny („Trochę tak”) pasuje tylko do pytania. |
-| 3 | **h) To, co napisałeś, brzmi zbyt surowo.** | Olena ocenia tekst ogłoszenia: „to, co napisałeś”. |
+| 2 | **g) Czy to dobrze brzmi?** | Bartek czyta fragment ogłoszenia i prosi o ocenę. Odpowiedź Switłany („Trochę tak”) pasuje tylko do pytania. |
+| 3 | **h) To, co napisałeś, brzmi zbyt surowo.** | Switłana ocenia tekst ogłoszenia: „to, co napisałeś”. |
 | 4 | **i) W takim razie dopiszę jedno zdanie.** | Bartek przyjmuje uwagę i mówi, co zrobi. |
 | 5 | **a) Szukam kogoś, kto jest spokojny po dziesiątej.** | To właśnie zdanie, które Bartek dopisuje do ogłoszenia. |
 | 6 | **c) A czy wygląd ma dla ciebie znaczenie?** | Odpowiedź Bartka („Właściwie nie”) dotyczy wyglądu, więc w luce stoi pytanie o wygląd. |

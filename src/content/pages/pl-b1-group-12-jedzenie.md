@@ -32,7 +32,7 @@ notion: https://app.notion.com/p/Jedzenie-i-styl-ycia-ros-dla-babci-hummus-dla-K
 
 ### 🍲 Rosół dla babci, hummus dla Kuby
 
-Olena znowu pisze na blogu. Tym razem o niedzielnym obiedzie, który prawie się nie udał. Czytaj i zauważ słowa: <i>smakuje mi, podoba się, chce mi się, robi mi się, brakuje</i>.
+Switłana znowu pisze na blogu. Tym razem o niedzielnym obiedzie, który prawie się nie udał. Czytaj i zauważ słowa: <i>smakuje mi, podoba się, chce mi się, robi mi się, brakuje</i>.
 
 W piątek wieczorem Maksym przyszedł do kuchni z telefonem. — Mamo, Kuba przyjeżdża w weekend do Lublina na wycieczkę z klasą. Może wpaść do nas w niedzielę na obiad? Oczywiście się zgodziłam, ale szczerze mówiąc, w niedzielę rano rzadko <b>chce mi się</b> gotować. — Spoko, mamo, zakupy ogarnę ja — obiecał Maksym. Zaprosiliśmy też babcię Hannę i naszą sąsiadkę, panią Monikę. Razem było nas sześcioro.
 
@@ -130,7 +130,7 @@ Celownik odpowiada na pytanie <b>komu? czemu?</b> To osoba, która coś dostaje,
 | --- | --- | --- |
 | męski | <b>-owi</b> | Tarasowi, synowi, lekarzowi |
 | męski na -a | jak żeński | Kubie, koledze |
-| żeński na -a | <b>-e</b> (z wymianą) | Olenie, mamie, córce |
+| żeński na -a | <b>-e</b> (z wymianą) | Switłanie, mamie, córce |
 | żeński na -ia, -i, -l | <b>-i</b> | babci, pani, Oli |
 | nijaki | <b>-u</b> | dziecku, zwierzęciu |
 

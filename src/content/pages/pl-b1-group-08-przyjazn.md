@@ -32,7 +32,7 @@ notion: https://app.notion.com/p/Przyja-na-odleg-o-kawa-o-smej-kawa-o-czternaste
 
 ### ☕ Kawa o ósmej, kawa o czternastej
 
-Olena znowu pisze na blogu. Tym razem o przyjaźni, którą dzieli ocean. Czytaj i zauważ zaimki: <i>go, jego, niego</i> — i słowa z <i>ni-</i>: <i>nikt, nic, nigdy</i>.
+Switłana znowu pisze na blogu. Tym razem o przyjaźni, którą dzieli ocean. Czytaj i zauważ zaimki: <i>go, jego, niego</i> — i słowa z <i>ni-</i>: <i>nikt, nic, nigdy</i>.
 
 Z Iryną znamy się od pierwszej klasy. W Łucku siedziałyśmy w jednej ławce, razem uciekałyśmy z matematyki i razem płakałyśmy po pierwszej nieszczęśliwej miłości. Dziś Ira mieszka w Toronto, a ja w Lublinie. Dzieli nas ocean i sześć godzin różnicy czasu. Kiedy rano piję kawę, ona jeszcze śpi. Kiedy ona wraca z pracy, ja już śpię.
 
@@ -58,7 +58,7 @@ W piątek kupiłam bilet do Toronto. Ira jeszcze <b>nic</b> o tym <b>nie</b> wie
 
 ### ❓ Pytania do tekstu
 
-1. Skąd Olena zna Irynę i dlaczego trudno im się spotkać?
+1. Skąd Switłana zna Irynę i dlaczego trudno im się spotkać?
 1. Jak wygląda ich rytuał i jak kontaktują się w tygodniu?
 1. Dlaczego Ira się obraziła i jak się pogodziły?
 1. Czym różni się przyjaźń Tarasa od przyjaźni Maksyma?

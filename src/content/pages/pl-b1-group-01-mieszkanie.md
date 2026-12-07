@@ -32,7 +32,7 @@ notion: https://app.notion.com/p/Mieszkanie-i-s-siedzi-trzecie-pi-tro-bez-windy-
 
 ### 🏢 Trzecie piętro bez windy
 
-Olena z Ukrainy od ośmiu miesięcy mieszka z mężem i synem w Lublinie. Przeczytaj jej wpis na blogu i zaznacz w myślach wszystkie osoby, które poznała w nowym bloku.
+Switłana z Ukrainy od ośmiu miesięcy mieszka z mężem i synem w Lublinie. Przeczytaj jej wpis na blogu i zaznacz w myślach wszystkie osoby, które poznała w nowym bloku.
 
 Kiedy w marcu przeprowadzaliśmy się do Lublina, myślałam tylko o jednym: żeby mieszkanie było blisko szkoły syna. Znaleźliśmy je w starym bloku <b>na osiedlu za parkiem</b>. Trzy pokoje <b>na trzecim piętrze</b>, bez windy, <b>z małym balkonem nad podwórkiem</b>. Właścicielka, pani Barbara, pokazała nam wszystko i od razu ostrzegła: „Ściany są tu cienkie. Usłyszycie wszystko, co się dzieje <b>u sąsiadów</b>”.
 
@@ -51,9 +51,9 @@ Dziś, po ośmiu miesiącach, czuję się w tym bloku jak u siebie. Wiem, że <b
 ### ❓ Pytania do tekstu
 
 1. Dlaczego rodzina wybrała akurat to mieszkanie i przed czym ostrzegła ich właścicielka?
-1. Jak Olena rozwiązała problem z sąsiadką z góry?
+1. Jak Switłana rozwiązała problem z sąsiadką z góry?
 1. Co się stało w lipcu i jak zareagowali sąsiedzi?
-1. Dlaczego Olena wybrałaby to mieszkanie jeszcze raz?
+1. Dlaczego Switłana wybrałaby to mieszkanie jeszcze raz?
 
 🎓 <b>Jak na egzaminie:</b> sześć zdań — prawda czy fałsz?
 

@@ -31,7 +31,7 @@ cover: https://images.unsplash.com/photo-1543269865-cbf427effbad?w=1600&h=900&fi
 
 ### 📷 Album babci Hanny i ogłoszenie Bartka
 
-Olena pisze na blogu o jednym sobotnim wieczorze. Czytaj i zauważ, jak opisujemy ludzi: przymiotniki, <i>ten, kto</i>, <i>to, co</i>, <i>jaki</i> i <i>który</i>.
+Switłana pisze na blogu o jednym sobotnim wieczorze. Czytaj i zauważ, jak opisujemy ludzi: przymiotniki, <i>ten, kto</i>, <i>to, co</i>, <i>jaki</i> i <i>który</i>.
 
 W sobotę babcia Hanna przyjechała z Zalesia i przywiozła stary album. Siedzieliśmy przy stole cały wieczór, a ona opowiadała o ludziach ze zdjęć.
 
@@ -49,7 +49,7 @@ Tego samego wieczoru zadzwonił Bartek. Od listopada znowu będzie pracował w b
 
 — Napisałem tak: „Szukam spokojnej, <b>uczciwej</b> osoby, <b>która</b> pracuje i nie imprezuje w tygodniu” — przeczytał. — Tylko nie wiem, <b>jaki</b> powinien być taki tekst.
 
-— Napisz <b>to, co</b> jest dla ciebie naprawdę ważne — powiedziała Olena. — Ty jesteś <b>punktualny</b> i poukładany, więc szukaj kogoś, <b>kto</b> też taki jest. Nieważne, jak wygląda. Ważne, czy można mu zaufać.
+— Napisz <b>to, co</b> jest dla ciebie naprawdę ważne — powiedziała Switłana. — Ty jesteś <b>punktualny</b> i poukładany, więc szukaj kogoś, <b>kto</b> też taki jest. Nieważne, jak wygląda. Ważne, czy można mu zaufać.
 
 Maksym miał inne zdanie: — Ja bym wybrał kogoś, <b>kto</b> dobrze wygląda na zdjęciu i ma poczucie humoru.
 

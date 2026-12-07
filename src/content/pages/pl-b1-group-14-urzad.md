@@ -32,7 +32,7 @@ notion: https://app.notion.com/p/W-urz-dzie-trzydzie-ci-dni-dwa-urz-dy-i-jeden-n
 
 ### 🚗 Trzydzieści dni, dwa urzędy i jeden numerek
 
-Olena znowu pisze na blogu. Tym razem o tym, jak Taras kupił samochód. Czytaj i zauważ słowa: <i>muszę, mogę, powinien, trzeba, wolno, warto</i>.
+Switłana znowu pisze na blogu. Tym razem o tym, jak Taras kupił samochód. Czytaj i zauważ słowa: <i>muszę, mogę, powinien, trzeba, wolno, warto</i>.
 
 Taras od dawna marzył o samochodzie. W Lublinie <b>można</b> żyć bez auta, ale bez auta trudno odwiedzać babcię Hannę na wsi. W październiku nasz sąsiad z parteru, pan Wiesław, powiedział, że sprzedaje swoją starą skodę. — Wnuczka kupiła mi nową furę, a dwóch samochodów nie potrzebuję — śmiał się. Taras <b>nie musiał</b> długo myśleć. Podpisali umowę kupna-sprzedaży przy naszym kuchennym stole, a pan Wiesław dał mu kluczyki i dowód rejestracyjny.
 

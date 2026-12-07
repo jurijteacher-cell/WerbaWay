@@ -89,7 +89,7 @@ teacherOf: pl-b1-group-02-u-lekarza
 
 - <b>Слова (≥6):</b> у тексті — <i>sąsiad / sąsiadka, parter, piętro, winda, klatka schodowa, przeprowadzka, karton</i>; у ДЗ — <i>przeprowadzka</i>.
 - <b>Граматика:</b> стовпчик «Skąd?» (<i>z, od + dopełniacz</i>) і <i>u + dopełniacz</i> розгорнуто в блоці «Przyimki z dopełniaczem»; орудний після «nie» не змінюється — ćw. 5 (<i>nie interesuję się medycyną</i>); займенники з <i>n-</i> (<i>z nim → u niego</i>).
-- <b>Сюжет:</b> та сама родина Олени з Любліна, пані Моніка (медсестра, сусідка зверху), блок без ліфта.
+- <b>Сюжет:</b> та сама родина Світлани з Любліна, пані Моніка (медсестра, сусідка зверху), блок без ліфта.
 
 ---
 

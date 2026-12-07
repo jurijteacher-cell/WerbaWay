@@ -64,11 +64,11 @@ teacherOf: pl-b1-group-18-ekologia
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">🎙️</span><div class="lp-callout-body">
 
-<b>Olena:</b> Dzień dobry, panie Karolu. Ma pan chwilę?<br><b>Sąsiad:</b> Dzień dobry. No, mam. O co chodzi?<br><b>Olena:</b> Wspólnota przysłała pismo. Napisali, że w naszym bloku śmieci są źle segregowane i że od marca opłata może wzrosnąć dla wszystkich.<br><b>Sąsiad:</b> Czytałem. Ale ja nie mam czasu na pięć pojemników. Wrzucam wszystko do jednego i po sprawie.<br><b>Olena:</b> Rozumiem, wszyscy jesteśmy zajęci. Chociaż to zajmuje chwilę, naprawdę się opłaca — nam wszystkim.<br><b>Sąsiad:</b> Wprawdzie pieniądze to argument, ale ja się po prostu mylę. Nie wiem, gdzie co wyrzucić.<br><b>Olena:</b> To proste. Papier do niebieskiego, plastik i metal do żółtego, szkło do zielonego, a resztki jedzenia do brązowego. Natomiast na przykład pieluchy — do zmieszanych.<br><b>Sąsiad:</b> A kartony po mleku? Zawsze wrzucam je do papieru.<br><b>Olena:</b> Ja też tak robiłam, mimo że to błąd. Kartony idą do żółtego.<br><b>Sąsiad:</b> No proszę. A butelki?<br><b>Olena:</b> Butelki i puszki najlepiej oddać do sklepu — za każdą jest pięćdziesiąt groszy. Mimo że to niewiele, mój syn zbiera już na nowy rower.<br><b>Sąsiad:</b> Dobrze, przekonała mnie pani. Spróbuję.<br><b>Olena:</b> Świetnie! Przyniosę panu kartkę z kolorami. Można ją powiesić na lodówce.
+<b>Switłana:</b> Dzień dobry, panie Karolu. Ma pan chwilę?<br><b>Sąsiad:</b> Dzień dobry. No, mam. O co chodzi?<br><b>Switłana:</b> Wspólnota przysłała pismo. Napisali, że w naszym bloku śmieci są źle segregowane i że od marca opłata może wzrosnąć dla wszystkich.<br><b>Sąsiad:</b> Czytałem. Ale ja nie mam czasu na pięć pojemników. Wrzucam wszystko do jednego i po sprawie.<br><b>Switłana:</b> Rozumiem, wszyscy jesteśmy zajęci. Chociaż to zajmuje chwilę, naprawdę się opłaca — nam wszystkim.<br><b>Sąsiad:</b> Wprawdzie pieniądze to argument, ale ja się po prostu mylę. Nie wiem, gdzie co wyrzucić.<br><b>Switłana:</b> To proste. Papier do niebieskiego, plastik i metal do żółtego, szkło do zielonego, a resztki jedzenia do brązowego. Natomiast na przykład pieluchy — do zmieszanych.<br><b>Sąsiad:</b> A kartony po mleku? Zawsze wrzucam je do papieru.<br><b>Switłana:</b> Ja też tak robiłam, mimo że to błąd. Kartony idą do żółtego.<br><b>Sąsiad:</b> No proszę. A butelki?<br><b>Switłana:</b> Butelki i puszki najlepiej oddać do sklepu — za każdą jest pięćdziesiąt groszy. Mimo że to niewiele, mój syn zbiera już na nowy rower.<br><b>Sąsiad:</b> Dobrze, przekonała mnie pani. Spróbuję.<br><b>Switłana:</b> Świetnie! Przyniosę panu kartkę z kolorami. Można ją powiesić na lodówce.
 
 </div></aside>
 
-Питання після прослуховування (усно): Що написала wspólnota? (сміття погано сортують, з березня може зрости оплата для всіх) · Які дві причини називає сусід? (немає часу; плутається) · Куди йде картон від молока? (у жовтий) · Що пообіцяла Олена? (картку з кольорами на холодильник). Потім учень грає c1 з іншими деталями.
+Питання після прослуховування (усно): Що написала wspólnota? (сміття погано сортують, з березня може зрости оплата для всіх) · Які дві причини називає сусід? (немає часу; плутається) · Куди йде картон від молока? (у жовтий) · Що пообіцяла Світлана? (картку з кольорами на холодильник). Потім учень грає c1 з іншими деталями.
 
 ---
 
@@ -114,7 +114,7 @@ teacherOf: pl-b1-group-18-ekologia
 - <b>Слова з №16 Wolontariat:</b> <i>namówić, zbiórka, przekonywać / przekonać</i> (текст, діалог c1). <b>Граматика №16:</b> <i>żeby</i> — ДЗ h3-5, завдання на письмо («żeby poszerzyć drogę»).
 - <b>Слова з №17 Migracje:</b> <i>dojeżdżać, korek, decyzja, korzyść</i> (текст, c2, письмо); <b>граматика №17:</b> <i>przez</i> + B («przez jedną starą skodę»), <i>bo, więc</i> (текст), дистрактор <i>dlatego</i> у ćw. 3, ДЗ h3-4 (<i>z powodu, że</i> → <i>ponieważ</i>).
 - <b>З №14 Urząd:</b> <i>warto</i> (текст), <i>spółdzielnia, pismo, opłata</i> (c1). <b>З №2:</b> родовий після <i>mimo</i>.
-- <b>Сюжет:</b> блог Олени; Максим захопився екологією; пан Весьов (70 р., партер, продав Тарасові шкоду в №14) заклав город на подвір'ї; пані Моніка — медсестра на чергуваннях. Тарас уперше поїхав тролейбусом — можна підхопити в №20 (гроші: скільки коштує авто vs квиток).
+- <b>Сюжет:</b> блог Світлани; Максим захопився екологією; пан Весьов (70 р., партер, продав Тарасові шкоду в №14) заклав город на подвір'ї; пані Моніка — медсестра на чергуваннях. Тарас уперше поїхав тролейбусом — можна підхопити в №20 (гроші: скільки коштує авто vs квиток).
 
 ---
 
@@ -132,7 +132,7 @@ teacherOf: pl-b1-group-18-ekologia
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🌳</span><div class="lp-callout-body">
 
-Szanowni Państwo,<br>nazywam się Olena Kowalenko i mieszkam przy ulicy Lipowej w Lublinie. Z ogłoszenia na tablicy osiedlowej dowiedziałam się, że miasto planuje wyciąć sześć starych lip na naszej ulicy, żeby zrobić nowe miejsca parkingowe.<br>Chociaż rozumiem, że kierowcom brakuje miejsc, jestem przeciwna temu planowi. Lipy rosną tu od kilkudziesięciu lat. Latem dają cień i mimo upałów pod nimi jest chłodno. Nowe drzewa natomiast będą duże dopiero za wiele lat.<br>Wprawdzie parking jest potrzebny, ale można go zbudować gdzie indziej, na przykład na pustym placu przy szkole. Wiem, że to decyzja miasta. Mimo to bardzo proszę o spotkanie z mieszkańcami, zanim zapadnie decyzja.<br>Proszę o odpowiedź do 15 stycznia.<br>Z poważaniem<br>Olena Kowalenko
+Szanowni Państwo,<br>nazywam się Switłana Kowalenko i mieszkam przy ulicy Lipowej w Lublinie. Z ogłoszenia na tablicy osiedlowej dowiedziałam się, że miasto planuje wyciąć sześć starych lip na naszej ulicy, żeby zrobić nowe miejsca parkingowe.<br>Chociaż rozumiem, że kierowcom brakuje miejsc, jestem przeciwna temu planowi. Lipy rosną tu od kilkudziesięciu lat. Latem dają cień i mimo upałów pod nimi jest chłodno. Nowe drzewa natomiast będą duże dopiero za wiele lat.<br>Wprawdzie parking jest potrzebny, ale można go zbudować gdzie indziej, na przykład na pustym placu przy szkole. Wiem, że to decyzja miasta. Mimo to bardzo proszę o spotkanie z mieszkańcami, zanim zapadnie decyzja.<br>Proszę o odpowiedź do 15 stycznia.<br>Z poważaniem<br>Switłana Kowalenko
 
 </div></aside>
 

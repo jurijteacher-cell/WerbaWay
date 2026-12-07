@@ -39,7 +39,7 @@ Najgorzej było w Zalesiu. Autobus do Lublina nie przyjechał <b>z powodu</b> za
 
 W Lublinie na chodnikach <b>zrobiło się ślisko</b>. Pan Wiesław z parteru przeczytał w telefonie ostrzeżenie przed gołoledzią i od rana czytał je wszystkim sąsiadom na klatce. — <b>Zgodnie z</b> prognozą do południa ma być minus osiem — mówił. — Niech nikt nie wychodzi bez potrzeby! Sam jednak wyszedł o szóstej i posypał schody piaskiem, bo, jak mówi, „po operacji kolana człowiek szanuje lód”.
 
-Taras biegał w sobotę mimo mrozu. Wrócił czerwony, przemarznięty i bardzo dumny. — <b>Na dworze</b> jest pięknie — opowiadał. — Tylko po trzech kilometrach <b>zrobiło mi się</b> tak zimno w ręce, że nie czułem palców. Olena bez słowa położyła na stole rękawiczki, które kupiła mu na Mikołaja.
+Taras biegał w sobotę mimo mrozu. Wrócił czerwony, przemarznięty i bardzo dumny. — <b>Na dworze</b> jest pięknie — opowiadał. — Tylko po trzech kilometrach <b>zrobiło mi się</b> tak zimno w ręce, że nie czułem palców. Switłana bez słowa położyła na stole rękawiczki, które kupiła mu na Mikołaja.
 
 ![Zaśnieżony park z ławkami. Fot. FELIXFELIX FELIX / Unsplash](https://images.unsplash.com/photo-1772485801580-30905c981ae3?w=1200&q=80&fm=jpg&fit=max)
 
@@ -47,7 +47,7 @@ Maksym był zachwycony: szkołę zamknięto na jeden dzień. Razem z kolegami ul
 
 Pani Monika wróciła rano z nocnego dyżuru zmęczona. W szpitalu <b>podczas</b> takiej pogody zawsze jest ruch: ludzie przewracają się na lodzie i łamią ręce i nogi. — <b>W ciągu</b> jednej nocy mieliśmy piętnaście złamań — opowiadała. — <b>Mówi się</b>, że zima to zdrowa pora roku. Nie na ortopedii.
 
-Ira napisała z Toronto: „U nas od tygodnia minus dwadzieścia pięć. Wasze minus osiem to dla mnie wiosna!”. Olena odpisała, że w Lublinie <b>podczas</b> takiego mrozu wszyscy chodzą ubrani na cebulkę i i tak narzekają.
+Ira napisała z Toronto: „U nas od tygodnia minus dwadzieścia pięć. Wasze minus osiem to dla mnie wiosna!”. Switłana odpisała, że w Lublinie <b>podczas</b> takiego mrozu wszyscy chodzą ubrani na cebulkę i i tak narzekają.
 
 W środę przyszło ocieplenie. <b>Przejaśniło się</b>, zaświeciło słońce i śnieg zaczął topnieć. Z dachów kapały sople, a na ulicach zrobiły się ogromne kałuże. — No i po zimie — westchnął pan Wiesław. — Za tydzień znowu będziemy mówić o suszy.
 

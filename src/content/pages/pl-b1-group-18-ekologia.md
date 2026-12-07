@@ -32,7 +32,7 @@ notion: https://app.notion.com/p/41796e03c7c881c98088de2170b78b16
 
 ### ♻️ Pięćdziesiąt groszy za butelkę
 
-Olena znowu pisze na blogu — tym razem o tym, jak jej rodzina została „eko”. Czytaj i zauważ słowa, które zestawiają różne rzeczy albo mówią „wbrew czemuś”: <i>a, natomiast, za to, chociaż, mimo że, mimo, jednak, mimo to</i>.
+Switłana znowu pisze na blogu — tym razem o tym, jak jej rodzina została „eko”. Czytaj i zauważ słowa, które zestawiają różne rzeczy albo mówią „wbrew czemuś”: <i>a, natomiast, za to, chociaż, mimo że, mimo, jednak, mimo to</i>.
 
 Od kiedy w Polsce działa system kaucyjny, w naszym przedpokoju stoi wielka torba z pustymi butelkami. To pomysł Maksyma. — Za każdą plastikową butelkę i każdą puszkę płacimy pięćdziesiąt groszy kaucji, więc warto je zwracać — tłumaczy. — <b>Chociaż</b> to mało, w miesiącu robi się z tego kilka złotych. Taras narzeka, że torba zajmuje pół przedpokoju. <b>Mimo to</b> co sobotę niesie ją do butelkomatu w supermarkecie. Paragonu nie trzeba, <b>natomiast</b> butelka musi być pusta i cała.
 
@@ -52,7 +52,7 @@ Wczoraj przy kolacji Maksym pokazał nam artykuł o tym, ile jedzenia marnują p
 
 ### ❓ Pytania do tekstu
 
-1. Jak działa system kaucyjny w rodzinie Oleny i co myśli o nim Taras?
+1. Jak działa system kaucyjny w rodzinie Switłany i co myśli o nim Taras?
 2. Co zmieniło się w kuchni, odkąd Maksym interesuje się ekologią?
 3. Dlaczego Taras jeździ do pracy samochodem, a Maksym rowerem?
 4. Co zrobili pan Wiesław i pani Monika i jak skończyła się rozmowa przy kolacji?

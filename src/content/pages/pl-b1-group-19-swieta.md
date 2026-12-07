@@ -32,7 +32,7 @@ notion: https://app.notion.com/p/41796e03c7c881c79da5c20a6d271f78
 
 ### 🎄 Opłatek, karp i telefon z Toronto
 
-Olena pisze na blogu dzień po Wigilii i opowiada, kto co powiedział przy stole. Czytaj i zauważ, jak przekazuje cudze słowa: <i>powiedziała, że…, zapytał, czy…, poprosiła, żeby…, kazała…</i>
+Switłana pisze na blogu dzień po Wigilii i opowiada, kto co powiedział przy stole. Czytaj i zauważ, jak przekazuje cudze słowa: <i>powiedziała, że…, zapytał, czy…, poprosiła, żeby…, kazała…</i>
 
 W tym roku Wigilia była u nas wyjątkowa. Od zeszłego roku dwudziesty czwarty grudnia jest w Polsce dniem wolnym od pracy, więc Taras nie musiał brać urlopu. A od kiedy w Ukrainie Boże Narodzenie obchodzi się dwudziestego piątego grudnia, świętujemy razem z polskimi sąsiadami, a nie dwa tygodnie później.
 
@@ -56,8 +56,8 @@ O północy babcia i pani Monika poszły na pasterkę, a my zostaliśmy w domu i
 
 ### ❓ Pytania do tekstu
 
-1. Dlaczego Wigilia była w tym roku wyjątkowa dla rodziny Oleny?
-2. O co pytały i o co prosiły mama Oleny i babcia Hanna?
+1. Dlaczego Wigilia była w tym roku wyjątkowa dla rodziny Switłany?
+2. O co pytały i o co prosiły mama Switłany i babcia Hanna?
 3. Jakie tradycje przypomniała pani Monika i dlaczego ważny jest dodatkowy talerz?
 4. Co powiedziała Ira i co napisał Kuba?
 

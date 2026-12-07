@@ -39,7 +39,7 @@ Taras przyszedł. Za pierwszym razem połowę trasy przeszedł, a drugą połow�
 
 ![Trzy osoby biegną w słoneczny dzień. Fot. Nathan Nuyda / Unsplash](https://images.unsplash.com/photo-1762169786069-be5b81cd42b9?w=1200&q=80&fm=jpg&fit=max)
 
-Maksym śmieje się z ojca, ale sam trenuje trzy razy w tygodniu. Gra w siatkówkę w szkolnej drużynie, a w niedziele gra z <b>przyjaciółmi</b> na boisku za blokiem. Trener powtarza im: — Patrzcie <b>oczami</b>, nie tylko <b>rękami</b>! — bo chłopcy widzą piłkę, ale nie widzą siebie nawzajem. W grudniu jadą na turniej do Rzeszowa. <b>Pieniądze</b> na autokar zbierają rodzice. Olena dała dwieście złotych i powiedziała: — <b>Niech wygra</b> lepsza drużyna. Byle wasza.
+Maksym śmieje się z ojca, ale sam trenuje trzy razy w tygodniu. Gra w siatkówkę w szkolnej drużynie, a w niedziele gra z <b>przyjaciółmi</b> na boisku za blokiem. Trener powtarza im: — Patrzcie <b>oczami</b>, nie tylko <b>rękami</b>! — bo chłopcy widzą piłkę, ale nie widzą siebie nawzajem. W grudniu jadą na turniej do Rzeszowa. <b>Pieniądze</b> na autokar zbierają rodzice. Switłana dała dwieście złotych i powiedziała: — <b>Niech wygra</b> lepsza drużyna. Byle wasza.
 
 Babcia Hanna w Zalesiu chodzi z kijkami. Ma siedemdziesiąt osiem <b>lat</b> i koleżanki z koła gospodyń, z którymi co rano idzie szlakiem do lasu i z powrotem. — Kiedyś <b>ludzie</b> nie chodzili na spacery, bo mieli robotę w polu — mówi. — Teraz roboty nie ma, to <b>niech</b> chociaż nogi <b>pracują</b>. Koleżanki twierdzą, że odkąd chodzą razem, mniej bolą je <b>ręce</b> i kolana, a na zebraniach koła wszystkie mówią sobie po imieniu.
 
@@ -49,14 +49,14 @@ Pan Wiesław z parteru od <b>lat</b> pływa na basenie we wtorki i czwartki. Mó
 
 Po trzech <b>tygodniach</b> Taras ma zakwasy, nowe buty i nowych znajomych. Zna z imienia kilkunastu <b>ludzi</b> z parku: emerytowanego nauczyciela, który biega od czterdziestu <b>lat</b>, dwóch <b>braci</b> z Charkowa i panią z kawiarni na rogu. Po biegu wszyscy idą razem na kawę. — Najtrudniej jest wyjść z domu — mówi Taras. — Reszta to już tylko pięć kilometrów.
 
-Tylko Olena nie ma czasu na sport. Pracuje, gotuje, sprawdza z Maksymem lekcje. W poniedziałek Taras przyniósł jej buty do biegania. — Sobota, dziewiąta — powiedział. — <b>Niech pomyślę</b> — odpowiedziała. Ale buty już stoją w przedpokoju, obok jego butów.
+Tylko Switłana nie ma czasu na sport. Pracuje, gotuje, sprawdza z Maksymem lekcje. W poniedziałek Taras przyniósł jej buty do biegania. — Sobota, dziewiąta — powiedział. — <b>Niech pomyślę</b> — odpowiedziała. Ale buty już stoją w przedpokoju, obok jego butów.
 
 ### ❓ Pytania do tekstu
 
 1. Jak pani Monika przekonała Tarasa do sobotniego biegu?
 1. Co trener mówi chłopcom i dlaczego?
 1. Czym różni się ruch babci Hanny od ruchu pana Wiesława?
-1. Czy Olena zacznie biegać? Po czym to poznajesz?
+1. Czy Switłana zacznie biegać? Po czym to poznajesz?
 
 <embed source="https://werba-way.vercel.app/embed/pl-b1-group-26-sport/exam?blocks=e1">
 Czytanie jak na egzaminie

@@ -106,7 +106,7 @@ teacherOf: pl-b1-group-27-kultura
 > A teraz zabawna historia: w przerwie wzięłam z szatni nie swój płaszcz! Zauważyłam to dopiero w tramwaju. Pani z szatni powiedziała, że zdarza się to co tydzień.<br>
 > W przyszłym miesiącu grają w filharmonii koncert muzyki filmowej. Może pójdziemy razem? Tym razem bilety kupię wcześniej. Powiem ci, kiedy ruszy sprzedaż.<br>
 > Ściskam,<br>
-> Olena
+> Switłana
 
 ## 🎬 Відео в ДЗ
 

@@ -32,7 +32,7 @@ notion: https://app.notion.com/p/41796e03c7c881dfa5e9ff1f8d7f7bff
 
 ### 🚌 Ostatni autobus z Zalesia
 
-Olena znowu pisze na blogu. Tym razem o wsi babci Hanny. Czytaj i zauważ słowa, które mówią „dlaczego” i „co z tego wynika”: <i>bo, ponieważ, dlatego, więc, z powodu, dzięki, przez</i>.
+Switłana znowu pisze na blogu. Tym razem o wsi babci Hanny. Czytaj i zauważ słowa, które mówią „dlaczego” i „co z tego wynika”: <i>bo, ponieważ, dlatego, więc, z powodu, dzięki, przez</i>.
 
 W niedzielę pojechaliśmy do babci Hanny skodą, którą Taras kupił od pana Wiesława. Babcia mieszka w Zalesiu, czterdzieści kilometrów od Lublina. Kiedyś jeździliśmy tam autobusem, ale od wiosny autobus kursuje tylko dwa razy dziennie, <b>więc</b> bez samochodu trudno tam dojechać. — <b>Przez</b> te nowe rozkłady nie mogę nawet pojechać do lekarza, kiedy chcę — narzeka babcia.
 
