@@ -60,7 +60,7 @@ Pozdrawiam serdecznie<br>Anna Mróz, recepcja
 
 </div></aside>
 
-![Rowerzysta czeka na skrzyżowaniu w mieście. Fot. Paul Müller / Unsplash](https://images.unsplash.com/photo-1755372726597-93df5bba0c5c?w=1400&q=80&fm=jpg&fit=max)
+![Drewniany dom w górach, w tle śnieg. Fot. Mohammed Ajwad / Unsplash](https://images.unsplash.com/photo-1601971080428-9233d1751f09?w=1400&q=80&fm=jpg&fit=max)
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-76-kontrolna-podroze/exam?blocks=e1">
 Test — czytanie

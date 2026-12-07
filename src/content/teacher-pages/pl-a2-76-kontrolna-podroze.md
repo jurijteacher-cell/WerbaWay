@@ -11,7 +11,7 @@ teacherOf: pl-a2-76-kontrolna-podroze
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 76 (M4 · Miasto i podróże, cid 4.7, тип <i>kontrolna</i>).</b> Тест 13 завдань (граматика 7, слова 3, читання 3) + усне 10 хв + письмо вдома. Теорії й підказок на сторінці учня немає — мапа модуля є в уроці 75. Теги: `przyimki-kierunku`, `warunkowy-prosby`, `mnoga-przypadki`, `isc-jechac-przedrostki`, `ktory-podstawy`. Сторінка учня: <a href="/learn/pl-a2-76-kontrolna-podroze">76 · Kontrolna: podróże</a><br>Обкладинка: Douglas Schneiders / Unsplash (photo-1779200534309). Фото в тексті: Paul Müller / Unsplash (photo-1755372726597).
+<b>Курс «Польська A2», урок 76 (M4 · Miasto i podróże, cid 4.7, тип <i>kontrolna</i>).</b> Тест 13 завдань (граматика 7, слова 3, читання 3) + усне 10 хв + письмо вдома. Теорії й підказок на сторінці учня немає — мапа модуля є в уроці 75. Теги: `przyimki-kierunku`, `warunkowy-prosby`, `mnoga-przypadki`, `isc-jechac-przedrostki`, `ktory-podstawy`. Сторінка учня: <a href="/learn/pl-a2-76-kontrolna-podroze">76 · Kontrolna: podróże</a><br>Обкладинка: Douglas Schneiders / Unsplash (photo-1779200534309). Фото в тексті: Mohammed Ajwad / Unsplash (photo-1755372726597).
 
 </div></aside>
 
@@ -93,7 +93,7 @@ Dzień dobry,<br>bardzo dziękuję za miły pobyt w Państwa hotelu. Byłam u Pa
 ## 📷 Фото
 
 - Обкладинка: Fot. Douglas Schneiders / Unsplash (photo-1779200534309).
-- Фото в тексті: Fot. Paul Müller / Unsplash (photo-1755372726597).
+- Фото в тексті: Fot. Mohammed Ajwad / Unsplash (photo-1755372726597).
 
 ## 🎬 Відео в ДЗ (додано 07.12.2026)
 
