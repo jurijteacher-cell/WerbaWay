@@ -16,9 +16,9 @@
           "text": "Mój dziadek przez czterdzieści lat był ___.",
           "answer": "rolnikiem",
           "options": [
-            "rolnika",
+            "rolnik",
             "rolnikiem",
-            "rolnik"
+            "rolnika"
           ],
           "grammar_point": "zawod-narzednik",
           "explanation": "Był kim? → narzędnik: rolnikiem."
@@ -28,8 +28,8 @@
           "text": "Hotel szuka osoby do pracy jako ___.",
           "answer": "recepcjonista",
           "options": [
-            "recepcjonistę",
             "recepcjonistą",
+            "recepcjonistę",
             "recepcjonista"
           ],
           "grammar_point": "zawod-narzednik",
@@ -53,8 +53,8 @@
           "answer": "bibliotekarką",
           "options": [
             "bibliotekarką",
-            "bibliotekarkę",
-            "bibliotekarka"
+            "bibliotekarka",
+            "bibliotekarkę"
           ],
           "grammar_point": "zawod-narzednik",
           "explanation": "Jest kim? → narzędnik: bibliotekarką."
@@ -77,8 +77,8 @@
           "answer": "na uczelni",
           "options": [
             "na uczelni",
-            "na uczelnię",
-            "w uczelni"
+            "w uczelni",
+            "na uczelnię"
           ],
           "grammar_point": "gdzie-dokad-uslugi",
           "explanation": "Uczelnia, podobnie jak poczta, łączy się z „na”: na uczelni, na uniwersytecie."
@@ -188,6 +188,140 @@
           "text": "Bardzo ___ spotkać się z Panią na rozmowie. Z poważaniem, Iryna Tkaczuk",
           "answer": "chciałabym",
           "grammar_point": "prosba-grzeczna"
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Jestem, pracuję jako, od, przez",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "Mój mąż jest ___.",
+          "answer": "lekarzem",
+          "options": [
+            "lekarz",
+            "lekarzem",
+            "lekarza"
+          ],
+          "grammar_point": "zawod-narzednik",
+          "explanation": "Jestem + N."
+        },
+        {
+          "id": "h4-2",
+          "text": "Pracuję jako ___ w szpitalu.",
+          "answer": "pielęgniarka",
+          "options": [
+            "pielęgniarka",
+            "pielęgniarki",
+            "pielęgniarką"
+          ],
+          "grammar_point": "zawod-narzednik",
+          "explanation": "Jako + M."
+        },
+        {
+          "id": "h4-3",
+          "text": "Mieszkam w Polsce ___ dwóch lat.",
+          "answer": "od",
+          "options": [
+            "przez",
+            "temu",
+            "od"
+          ],
+          "grammar_point": "zawod-narzednik",
+          "explanation": "Od kiedy?"
+        },
+        {
+          "id": "h4-4",
+          "text": "___ rok pracowałem w Niemczech.",
+          "answer": "Przez",
+          "options": [
+            "Od",
+            "Temu",
+            "Przez"
+          ],
+          "grammar_point": "zawod-narzednik",
+          "explanation": "Jak długo?"
+        },
+        {
+          "id": "h4-5",
+          "text": "Pani Ewo, powinna ___ odpocząć.",
+          "answer": "pani",
+          "options": [
+            "ty",
+            "pani",
+            "pan"
+          ],
+          "grammar_point": "zawod-narzednik",
+          "explanation": "Do pani: powinna pani."
+        },
+        {
+          "id": "h4-6",
+          "text": "Mam dość ___ szefa.",
+          "answer": "mojego",
+          "options": [
+            "moim",
+            "mój",
+            "mojego"
+          ],
+          "grammar_point": "zawod-narzednik",
+          "explanation": "Mam dość + D."
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "sentence-building",
+      "title": "5. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h5-1",
+          "prompt": "Pracuję kierowcą.",
+          "answer": "Pracuję jako kierowca.",
+          "accept": [
+            "Jestem kierowcą."
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "Pracuję jako + M. albo jestem + N."
+        },
+        {
+          "id": "h5-2",
+          "prompt": "Spóźniłam się na pracę.",
+          "answer": "Spóźniłam się do pracy.",
+          "accept": [],
+          "grammar_point": "kalki-uk",
+          "explanation": "Do pracy."
+        },
+        {
+          "id": "h5-3",
+          "prompt": "W lipcu biorę wakacje.",
+          "answer": "W lipcu biorę urlop.",
+          "accept": [],
+          "grammar_point": "kalki-uk",
+          "explanation": "Pracownik ma urlop."
+        },
+        {
+          "id": "h5-4",
+          "prompt": "Moja zarpłata jest niska.",
+          "answer": "Moja pensja jest niska.",
+          "accept": [
+            "Moja wypłata jest niska."
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "Pensja / wypłata."
+        },
+        {
+          "id": "h5-5",
+          "prompt": "Przepraszam o spóźnienie.",
+          "answer": "Przepraszam za spóźnienie.",
+          "accept": [],
+          "grammar_point": "przeprosiny",
+          "explanation": "Przepraszam za + B."
         }
       ]
     }

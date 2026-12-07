@@ -3,8 +3,123 @@
   "exercise_type": "fill-in-blank",
   "title": "Szukam pracy: dopełniacz po przyimkach i czasownikach",
   "instruction": "Pięć krótkich bloków. Na lekcji robimy bloki 1–3, bloki 4 i 5 — jeśli zostanie czas albo w domu.",
-  "estimated_minutes": 15,
+  "estimated_minutes": 40,
   "blocks": [
+    {
+      "block_id": "t1",
+      "exercise_type": "matching",
+      "title": "Tekst. Połącz",
+      "instruction": "Kliknij początek po lewej, a potem koniec po prawej — jak w tekście.",
+      "part": 1,
+      "items": [
+        {
+          "id": "t1-1",
+          "left": "Olena od roku pracuje",
+          "right": "jako kelnerka w kawiarni obok Rynku.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "left": "Wiadomość jest od Tomka,",
+          "right": "kolegi z zajęć wspinaczki.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "left": "Biuro podróży szuka osoby",
+          "right": "do obsługi klientów z Polski i z Ukrainy.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "left": "Olena nie ma jeszcze",
+          "right": "listu motywacyjnego.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "left": "W niedzielę wysyła dokumenty",
+          "right": "do pani Agnieszki z działu HR.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Tekst. Wybierz formę",
+      "instruction": "Wybierz formę z tekstu.",
+      "part": 1,
+      "text": "Olena szuka {t2-1} nowego. Dostaje wiadomość {t2-2} Tomka. Biuro jest na Kazimierzu, a kawiarnia — obok {t2-3}. Można się zgłosić bez {t2-4}. Olena skończyła filologię we {t2-5}. Wieczorem idzie z laptopem {t2-6} Tomka.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "czegoś",
+          "options": [
+            "czegoś",
+            "czymś",
+            "coś"
+          ],
+          "grammar_point": "czasowniki-z-dopelniaczem",
+          "explanation": "Szukać + dopełniacz."
+        },
+        {
+          "id": "t2-2",
+          "answer": "od",
+          "options": [
+            "z",
+            "od",
+            "u"
+          ],
+          "grammar_point": "dopelniacz-przyimki",
+          "explanation": "Osoba — od: wiadomość od Tomka."
+        },
+        {
+          "id": "t2-3",
+          "answer": "Rynku",
+          "options": [
+            "Rynek",
+            "Rynkiem",
+            "Rynku"
+          ],
+          "grammar_point": "dopelniacz-przyimki",
+          "explanation": "Obok + dopełniacz."
+        },
+        {
+          "id": "t2-4",
+          "answer": "doświadczenia",
+          "options": [
+            "doświadczeniem",
+            "doświadczenia",
+            "doświadczenie"
+          ],
+          "grammar_point": "dopelniacz-przyimki",
+          "explanation": "Bez + dopełniacz."
+        },
+        {
+          "id": "t2-5",
+          "answer": "Lwowie",
+          "options": [
+            "Lwowie",
+            "Lwów",
+            "Lwowa"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Gdzie? — we + miejscownik (powtórka)."
+        },
+        {
+          "id": "t2-6",
+          "answer": "do",
+          "options": [
+            "od",
+            "do",
+            "u"
+          ],
+          "grammar_point": "dopelniacz-przyimki",
+          "explanation": "Dokąd? do kogo? — do Tomka."
+        }
+      ]
+    },
     {
       "block_id": "g1",
       "part": 1,
@@ -138,6 +253,86 @@
       ]
     },
     {
+      "block_id": "g4",
+      "part": 1,
+      "exercise_type": "sentence-building",
+      "title": "4. Ułóż zdanie",
+      "instruction": "Ułóż zdanie z kafelków.",
+      "items": [
+        {
+          "id": "g4-1",
+          "words": [
+            "pracuję",
+            "od",
+            "poniedziałku",
+            "do",
+            "piątku"
+          ],
+          "answer": "Pracuję od poniedziałku do piątku.",
+          "accept": [
+            "Od poniedziałku do piątku pracuję."
+          ],
+          "grammar_point": "dopelniacz-przyimki"
+        },
+        {
+          "id": "g4-2",
+          "words": [
+            "to",
+            "oferta",
+            "dla",
+            "osoby",
+            "bez",
+            "doświadczenia"
+          ],
+          "answer": "To oferta dla osoby bez doświadczenia.",
+          "grammar_point": "dopelniacz-przyimki"
+        },
+        {
+          "id": "g4-3",
+          "words": [
+            "czy",
+            "mogę",
+            "wysłać",
+            "CV",
+            "do",
+            "pani"
+          ],
+          "answer": "Czy mogę wysłać CV do pani?",
+          "accept": [
+            "Czy mogę wysłać do pani CV?"
+          ],
+          "grammar_point": "dopelniacz-przyimki"
+        },
+        {
+          "id": "g4-4",
+          "words": [
+            "kawiarnia",
+            "jest",
+            "obok",
+            "dworca"
+          ],
+          "answer": "Kawiarnia jest obok dworca.",
+          "accept": [
+            "Obok dworca jest kawiarnia."
+          ],
+          "grammar_point": "dopelniacz-przyimki"
+        },
+        {
+          "id": "g4-5",
+          "words": [
+            "dzwonię",
+            "w",
+            "sprawie",
+            "pracy",
+            "od",
+            "zaraz"
+          ],
+          "answer": "Dzwonię w sprawie pracy od zaraz.",
+          "grammar_point": "dopelniacz-przyimki"
+        }
+      ]
+    },
+    {
       "block_id": "g3",
       "part": 1,
       "exercise_type": "fill-in-blank",
@@ -237,82 +432,83 @@
       ]
     },
     {
-      "block_id": "g4",
+      "block_id": "g6",
+      "exercise_type": "fill-in-blank",
+      "title": "6. Szukam, potrzebuję, nie mam",
+      "instruction": "Wybierz poprawną formę.",
       "part": 1,
-      "exercise_type": "sentence-building",
-      "title": "4. Ułóż zdanie",
-      "instruction": "Ułóż zdanie z kafelków.",
       "items": [
         {
-          "id": "g4-1",
-          "words": [
-            "pracuję",
-            "od",
-            "poniedziałku",
-            "do",
-            "piątku"
+          "id": "g6-1",
+          "text": "Potrzebuję ___ z CV.",
+          "answer": "pomocy",
+          "options": [
+            "pomocą",
+            "pomocy",
+            "pomoc"
           ],
-          "answer": "Pracuję od poniedziałku do piątku.",
-          "accept": [
-            "Od poniedziałku do piątku pracuję."
-          ],
-          "grammar_point": "dopelniacz-przyimki"
+          "grammar_point": "czasowniki-z-dopelniaczem",
+          "explanation": "Potrzebować + D."
         },
         {
-          "id": "g4-2",
-          "words": [
-            "to",
-            "oferta",
-            "dla",
-            "osoby",
-            "bez",
-            "doświadczenia"
+          "id": "g6-2",
+          "text": "Szukamy ___ w centrum.",
+          "answer": "mieszkania",
+          "options": [
+            "mieszkaniem",
+            "mieszkanie",
+            "mieszkania"
           ],
-          "answer": "To oferta dla osoby bez doświadczenia.",
-          "grammar_point": "dopelniacz-przyimki"
+          "grammar_point": "czasowniki-z-dopelniaczem",
+          "explanation": "Szukać + D."
         },
         {
-          "id": "g4-3",
-          "words": [
-            "czy",
-            "mogę",
-            "wysłać",
-            "CV",
-            "do",
-            "pani"
+          "id": "g6-3",
+          "text": "Wreszcie znaleźliśmy ___!",
+          "answer": "mieszkanie",
+          "options": [
+            "mieszkanie",
+            "mieszkaniem",
+            "mieszkania"
           ],
-          "answer": "Czy mogę wysłać CV do pani?",
-          "accept": [
-            "Czy mogę wysłać do pani CV?"
-          ],
-          "grammar_point": "dopelniacz-przyimki"
+          "grammar_point": "czasowniki-z-dopelniaczem",
+          "explanation": "Znaleźć + B."
         },
         {
-          "id": "g4-4",
-          "words": [
-            "kawiarnia",
-            "jest",
-            "obok",
-            "dworca"
+          "id": "g6-4",
+          "text": "Uczę się ___ od roku.",
+          "answer": "polskiego",
+          "options": [
+            "polskim",
+            "polski",
+            "polskiego"
           ],
-          "answer": "Kawiarnia jest obok dworca.",
-          "accept": [
-            "Obok dworca jest kawiarnia."
-          ],
-          "grammar_point": "dopelniacz-przyimki"
+          "grammar_point": "czasowniki-z-dopelniaczem",
+          "explanation": "Uczyć się + D."
         },
         {
-          "id": "g4-5",
-          "words": [
-            "dzwonię",
-            "w",
-            "sprawie",
-            "pracy",
-            "od",
-            "zaraz"
+          "id": "g6-5",
+          "text": "Znam ___ dobrze.",
+          "answer": "angielski",
+          "options": [
+            "angielskim",
+            "angielski",
+            "angielskiego"
           ],
-          "answer": "Dzwonię w sprawie pracy od zaraz.",
-          "grammar_point": "dopelniacz-przyimki"
+          "grammar_point": "czasowniki-z-dopelniaczem",
+          "explanation": "Znać + B."
+        },
+        {
+          "id": "g6-6",
+          "text": "Niestety nie mam ___ jazdy.",
+          "answer": "prawa",
+          "options": [
+            "prawo",
+            "prawa",
+            "prawem"
+          ],
+          "grammar_point": "czasowniki-z-dopelniaczem",
+          "explanation": "Nie mam + D."
         }
       ]
     },
@@ -374,6 +570,135 @@
       ]
     },
     {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, która to porcja.",
+      "part": 1,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Jadę ___ na rozmowę.",
+          "answer": "do Gdańska",
+          "options": [
+            "do Gdańsk",
+            "w Gdańsk",
+            "do Gdańska"
+          ],
+          "grammar_point": "dopelniacz-przyimki",
+          "explanation": "Porcja 1: do + D."
+        },
+        {
+          "id": "gz-2",
+          "text": "Mam e-mail od ___.",
+          "answer": "nowego szefa",
+          "options": [
+            "nowym szefem",
+            "nowego szefa",
+            "nowy szef"
+          ],
+          "grammar_point": "dopelniacz-przyimki",
+          "explanation": "Porcja 1: od + D., -ego."
+        },
+        {
+          "id": "gz-3",
+          "text": "Pracuję w tej firmie od ___.",
+          "answer": "stycznia",
+          "options": [
+            "styczeń",
+            "styczniu",
+            "stycznia"
+          ],
+          "grammar_point": "dopelniacz-przyimki",
+          "explanation": "Porcja 1: od kiedy? — od + D."
+        },
+        {
+          "id": "gz-4",
+          "text": "Jestem dziś ___ mamy.",
+          "answer": "u",
+          "options": [
+            "w",
+            "od",
+            "u"
+          ],
+          "grammar_point": "dopelniacz-przyimki",
+          "explanation": "Porcja 1: u + osoba."
+        },
+        {
+          "id": "gz-5",
+          "text": "To praca dla ___ bez doświadczenia.",
+          "answer": "osoby",
+          "options": [
+            "osoby",
+            "osoba",
+            "osobę"
+          ],
+          "grammar_point": "dopelniacz-przyimki",
+          "explanation": "Porcja 1: dla + D."
+        },
+        {
+          "id": "gz-6",
+          "text": "Mieszkam obok ___.",
+          "answer": "dworca",
+          "options": [
+            "dworcu",
+            "dworzec",
+            "dworca"
+          ],
+          "grammar_point": "dopelniacz-przyimki",
+          "explanation": "Porcja 1: obok + D."
+        },
+        {
+          "id": "gz-7",
+          "text": "Szukam ___ na pół etatu.",
+          "answer": "pracy",
+          "options": [
+            "pracy",
+            "praca",
+            "pracę"
+          ],
+          "grammar_point": "dopelniacz-przyimki",
+          "explanation": "Porcja 2: szukać + D."
+        },
+        {
+          "id": "gz-8",
+          "text": "Znalazłem ___ blisko domu.",
+          "answer": "pracę",
+          "options": [
+            "pracę",
+            "praca",
+            "pracy"
+          ],
+          "grammar_point": "dopelniacz-przyimki",
+          "explanation": "Porcja 2: znaleźć + B."
+        },
+        {
+          "id": "gz-9",
+          "text": "Nie mam ___ w turystyce.",
+          "answer": "doświadczenia",
+          "options": [
+            "doświadczenie",
+            "doświadczenia",
+            "doświadczeniem"
+          ],
+          "grammar_point": "dopelniacz-przyimki",
+          "explanation": "Porcja 2: nie mam + D."
+        },
+        {
+          "id": "gz-10",
+          "text": "Potrzebuję ___ laptopa.",
+          "answer": "nowego",
+          "options": [
+            "nowego",
+            "nowym",
+            "nowy"
+          ],
+          "grammar_point": "dopelniacz-przyimki",
+          "explanation": "Porcja 2: potrzebować + D."
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -382,103 +707,103 @@
       "text": "Agnieszka: Biuro podróży Kazimierz, słucham.\n\nOlena: Dzień dobry, nazywam się Olena Kowalenko. {el1-1} Dzwonię w sprawie ogłoszenia o pracę konsultanta.\n\nAgnieszka: {el1-2} To oferta dla osoby, która zna angielski i polski.\n\nOlena: Czy muszę mieć doświadczenie w turystyce?\n\nAgnieszka: {el1-3} Można się zgłosić także bez doświadczenia.\n\nOlena: {el1-4} Do kiedy mogę wysłać CV?\n\nAgnieszka: Do środy. {el1-5}\n\nOlena: Nie mam jeszcze listu motywacyjnego. {el1-6}\n\nAgnieszka: {el1-7} Wystarczy samo CV.\n\nOlena: Dziękuję bardzo. {el1-8}\n\nAgnieszka: Świetnie. Do widzenia!\n\nOlena: Do widzenia!",
       "bank": [
         "a) Nie szkodzi.",
-        "b) Wyślę dokumenty jeszcze dzisiaj.",
-        "c) Doświadczenie jest mile widziane.",
-        "d) To bardzo dobrze.",
-        "e) Tak, ogłoszenie jest nadal aktualne.",
-        "f) Proszę wysłać dokumenty mailem.",
-        "g) Niestety to ogłoszenie jest już nieaktualne.",
+        "b) To bardzo dobrze.",
+        "c) Niestety to ogłoszenie jest już nieaktualne.",
+        "d) Czy dobrze trafiłam?",
+        "e) Doświadczenie jest mile widziane.",
+        "f) Bardzo mi przykro.",
+        "g) Tak, ogłoszenie jest nadal aktualne.",
         "h) Czy to duży problem?",
-        "i) Czy dobrze trafiłam?",
-        "j) Bardzo mi przykro."
+        "i) Proszę wysłać dokumenty mailem.",
+        "j) Wyślę dokumenty jeszcze dzisiaj."
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "i) Czy dobrze trafiłam?",
+          "answer": "d) Czy dobrze trafiłam?",
           "options": [
             "a) Nie szkodzi.",
-            "b) Wyślę dokumenty jeszcze dzisiaj.",
-            "c) Doświadczenie jest mile widziane.",
-            "d) To bardzo dobrze.",
-            "e) Tak, ogłoszenie jest nadal aktualne.",
-            "f) Proszę wysłać dokumenty mailem.",
-            "g) Niestety to ogłoszenie jest już nieaktualne.",
+            "b) To bardzo dobrze.",
+            "c) Niestety to ogłoszenie jest już nieaktualne.",
+            "d) Czy dobrze trafiłam?",
+            "e) Doświadczenie jest mile widziane.",
+            "f) Bardzo mi przykro.",
+            "g) Tak, ogłoszenie jest nadal aktualne.",
             "h) Czy to duży problem?",
-            "i) Czy dobrze trafiłam?",
-            "j) Bardzo mi przykro."
+            "i) Proszę wysłać dokumenty mailem.",
+            "j) Wyślę dokumenty jeszcze dzisiaj."
           ],
           "explanation": "Olena sprawdza, czy zadzwoniła pod właściwy numer, zanim zapyta o ogłoszenie. Fragment „Nie szkodzi.” nie jest pytaniem i tu nie pasuje.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "e) Tak, ogłoszenie jest nadal aktualne.",
+          "answer": "g) Tak, ogłoszenie jest nadal aktualne.",
           "options": [
             "a) Nie szkodzi.",
-            "b) Wyślę dokumenty jeszcze dzisiaj.",
-            "c) Doświadczenie jest mile widziane.",
-            "d) To bardzo dobrze.",
-            "e) Tak, ogłoszenie jest nadal aktualne.",
-            "f) Proszę wysłać dokumenty mailem.",
-            "g) Niestety to ogłoszenie jest już nieaktualne.",
+            "b) To bardzo dobrze.",
+            "c) Niestety to ogłoszenie jest już nieaktualne.",
+            "d) Czy dobrze trafiłam?",
+            "e) Doświadczenie jest mile widziane.",
+            "f) Bardzo mi przykro.",
+            "g) Tak, ogłoszenie jest nadal aktualne.",
             "h) Czy to duży problem?",
-            "i) Czy dobrze trafiłam?",
-            "j) Bardzo mi przykro."
+            "i) Proszę wysłać dokumenty mailem.",
+            "j) Wyślę dokumenty jeszcze dzisiaj."
           ],
           "explanation": "Pani Agnieszka potwierdza, że oferta jest ważna, i dopiero potem opisuje stanowisko. „Niestety… nieaktualne” nie pasuje, bo dalej mówi o ofercie.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "c) Doświadczenie jest mile widziane.",
+          "answer": "e) Doświadczenie jest mile widziane.",
           "options": [
             "a) Nie szkodzi.",
-            "b) Wyślę dokumenty jeszcze dzisiaj.",
-            "c) Doświadczenie jest mile widziane.",
-            "d) To bardzo dobrze.",
-            "e) Tak, ogłoszenie jest nadal aktualne.",
-            "f) Proszę wysłać dokumenty mailem.",
-            "g) Niestety to ogłoszenie jest już nieaktualne.",
+            "b) To bardzo dobrze.",
+            "c) Niestety to ogłoszenie jest już nieaktualne.",
+            "d) Czy dobrze trafiłam?",
+            "e) Doświadczenie jest mile widziane.",
+            "f) Bardzo mi przykro.",
+            "g) Tak, ogłoszenie jest nadal aktualne.",
             "h) Czy to duży problem?",
-            "i) Czy dobrze trafiłam?",
-            "j) Bardzo mi przykro."
+            "i) Proszę wysłać dokumenty mailem.",
+            "j) Wyślę dokumenty jeszcze dzisiaj."
           ],
           "explanation": "Olena pyta o doświadczenie, więc odpowiedź to informacja o wymaganiach. Zdanie „Doświadczenie jest mile widziane” pasuje do dalszego „Można się zgłosić także bez doświadczenia”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "d) To bardzo dobrze.",
+          "answer": "b) To bardzo dobrze.",
           "options": [
             "a) Nie szkodzi.",
-            "b) Wyślę dokumenty jeszcze dzisiaj.",
-            "c) Doświadczenie jest mile widziane.",
-            "d) To bardzo dobrze.",
-            "e) Tak, ogłoszenie jest nadal aktualne.",
-            "f) Proszę wysłać dokumenty mailem.",
-            "g) Niestety to ogłoszenie jest już nieaktualne.",
+            "b) To bardzo dobrze.",
+            "c) Niestety to ogłoszenie jest już nieaktualne.",
+            "d) Czy dobrze trafiłam?",
+            "e) Doświadczenie jest mile widziane.",
+            "f) Bardzo mi przykro.",
+            "g) Tak, ogłoszenie jest nadal aktualne.",
             "h) Czy to duży problem?",
-            "i) Czy dobrze trafiłam?",
-            "j) Bardzo mi przykro."
+            "i) Proszę wysłać dokumenty mailem.",
+            "j) Wyślę dokumenty jeszcze dzisiaj."
           ],
           "explanation": "Olena cieszy się, że doświadczenie nie jest konieczne. „Bardzo mi przykro” nie pasuje, bo to dobra wiadomość.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "f) Proszę wysłać dokumenty mailem.",
+          "answer": "i) Proszę wysłać dokumenty mailem.",
           "options": [
             "a) Nie szkodzi.",
-            "b) Wyślę dokumenty jeszcze dzisiaj.",
-            "c) Doświadczenie jest mile widziane.",
-            "d) To bardzo dobrze.",
-            "e) Tak, ogłoszenie jest nadal aktualne.",
-            "f) Proszę wysłać dokumenty mailem.",
-            "g) Niestety to ogłoszenie jest już nieaktualne.",
+            "b) To bardzo dobrze.",
+            "c) Niestety to ogłoszenie jest już nieaktualne.",
+            "d) Czy dobrze trafiłam?",
+            "e) Doświadczenie jest mile widziane.",
+            "f) Bardzo mi przykro.",
+            "g) Tak, ogłoszenie jest nadal aktualne.",
             "h) Czy to duży problem?",
-            "i) Czy dobrze trafiłam?",
-            "j) Bardzo mi przykro."
+            "i) Proszę wysłać dokumenty mailem.",
+            "j) Wyślę dokumenty jeszcze dzisiaj."
           ],
           "explanation": "Po terminie „do środy” pani Agnieszka mówi, jak wysłać dokumenty. „Wyślę dokumenty jeszcze dzisiaj” mówi Olena, a nie pani Agnieszka.",
           "grammar_point": "slownictwo"
@@ -488,15 +813,15 @@
           "answer": "h) Czy to duży problem?",
           "options": [
             "a) Nie szkodzi.",
-            "b) Wyślę dokumenty jeszcze dzisiaj.",
-            "c) Doświadczenie jest mile widziane.",
-            "d) To bardzo dobrze.",
-            "e) Tak, ogłoszenie jest nadal aktualne.",
-            "f) Proszę wysłać dokumenty mailem.",
-            "g) Niestety to ogłoszenie jest już nieaktualne.",
+            "b) To bardzo dobrze.",
+            "c) Niestety to ogłoszenie jest już nieaktualne.",
+            "d) Czy dobrze trafiłam?",
+            "e) Doświadczenie jest mile widziane.",
+            "f) Bardzo mi przykro.",
+            "g) Tak, ogłoszenie jest nadal aktualne.",
             "h) Czy to duży problem?",
-            "i) Czy dobrze trafiłam?",
-            "j) Bardzo mi przykro."
+            "i) Proszę wysłać dokumenty mailem.",
+            "j) Wyślę dokumenty jeszcze dzisiaj."
           ],
           "explanation": "Olena mówi o braku listu motywacyjnego i pyta, czy to kłopot. Pytanie „Czy dobrze trafiłam?” pasuje tylko na początku rozmowy.",
           "grammar_point": "slownictwo"
@@ -506,33 +831,33 @@
           "answer": "a) Nie szkodzi.",
           "options": [
             "a) Nie szkodzi.",
-            "b) Wyślę dokumenty jeszcze dzisiaj.",
-            "c) Doświadczenie jest mile widziane.",
-            "d) To bardzo dobrze.",
-            "e) Tak, ogłoszenie jest nadal aktualne.",
-            "f) Proszę wysłać dokumenty mailem.",
-            "g) Niestety to ogłoszenie jest już nieaktualne.",
+            "b) To bardzo dobrze.",
+            "c) Niestety to ogłoszenie jest już nieaktualne.",
+            "d) Czy dobrze trafiłam?",
+            "e) Doświadczenie jest mile widziane.",
+            "f) Bardzo mi przykro.",
+            "g) Tak, ogłoszenie jest nadal aktualne.",
             "h) Czy to duży problem?",
-            "i) Czy dobrze trafiłam?",
-            "j) Bardzo mi przykro."
+            "i) Proszę wysłać dokumenty mailem.",
+            "j) Wyślę dokumenty jeszcze dzisiaj."
           ],
           "explanation": "„Nie szkodzi” znaczy „to nie jest problem” i dobrze łączy się z „Wystarczy samo CV”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "b) Wyślę dokumenty jeszcze dzisiaj.",
+          "answer": "j) Wyślę dokumenty jeszcze dzisiaj.",
           "options": [
             "a) Nie szkodzi.",
-            "b) Wyślę dokumenty jeszcze dzisiaj.",
-            "c) Doświadczenie jest mile widziane.",
-            "d) To bardzo dobrze.",
-            "e) Tak, ogłoszenie jest nadal aktualne.",
-            "f) Proszę wysłać dokumenty mailem.",
-            "g) Niestety to ogłoszenie jest już nieaktualne.",
+            "b) To bardzo dobrze.",
+            "c) Niestety to ogłoszenie jest już nieaktualne.",
+            "d) Czy dobrze trafiłam?",
+            "e) Doświadczenie jest mile widziane.",
+            "f) Bardzo mi przykro.",
+            "g) Tak, ogłoszenie jest nadal aktualne.",
             "h) Czy to duży problem?",
-            "i) Czy dobrze trafiłam?",
-            "j) Bardzo mi przykro."
+            "i) Proszę wysłać dokumenty mailem.",
+            "j) Wyślę dokumenty jeszcze dzisiaj."
           ],
           "explanation": "Na koniec Olena obiecuje szybko wysłać dokumenty. Fragment „To bardzo dobrze” byłby tu dziwny, bo Olena nie reaguje na nową informację.",
           "grammar_point": "slownictwo"

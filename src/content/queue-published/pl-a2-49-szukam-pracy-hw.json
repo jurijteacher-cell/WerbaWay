@@ -186,6 +186,138 @@
           "explanation": "Idę dokąd? Do Tomka. U Tomka — gdzie jestem."
         }
       ]
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Szukam czy znalazłam?",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "Od miesiąca szukam ___.",
+          "answer": "mieszkania",
+          "options": [
+            "mieszkania",
+            "mieszkanie",
+            "mieszkaniu"
+          ],
+          "grammar_point": "dopelniacz-przyimki",
+          "explanation": "Szukać + D."
+        },
+        {
+          "id": "h4-2",
+          "text": "Mój brat znalazł ___ w Krakowie.",
+          "answer": "pracę",
+          "options": [
+            "praca",
+            "pracę",
+            "pracy"
+          ],
+          "grammar_point": "dopelniacz-przyimki",
+          "explanation": "Znaleźć + B."
+        },
+        {
+          "id": "h4-3",
+          "text": "Potrzebujemy ___ kierowcy.",
+          "answer": "dobrego",
+          "options": [
+            "dobry",
+            "dobrego",
+            "dobrym"
+          ],
+          "grammar_point": "dopelniacz-przyimki",
+          "explanation": "Potrzebować + D."
+        },
+        {
+          "id": "h4-4",
+          "text": "Wracam ___ Lwowa w niedzielę.",
+          "answer": "ze",
+          "options": [
+            "ze",
+            "od",
+            "do"
+          ],
+          "grammar_point": "dopelniacz-przyimki",
+          "explanation": "Skąd? — ze Lwowa."
+        },
+        {
+          "id": "h4-5",
+          "text": "Mam list ___ babci.",
+          "answer": "od",
+          "options": [
+            "od",
+            "u",
+            "z"
+          ],
+          "grammar_point": "dopelniacz-przyimki",
+          "explanation": "Osoba — od."
+        },
+        {
+          "id": "h4-6",
+          "text": "Pracuję ___ dziewiątej do piątej.",
+          "answer": "od",
+          "options": [
+            "u",
+            "z",
+            "od"
+          ],
+          "grammar_point": "dopelniacz-przyimki",
+          "explanation": "Od … do …"
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "sentence-building",
+      "title": "5. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h5-1",
+          "prompt": "Szukam nową pracę.",
+          "answer": "Szukam nowej pracy.",
+          "accept": [],
+          "grammar_point": "czasowniki-z-dopelniaczem",
+          "explanation": "Szukać + D."
+        },
+        {
+          "id": "h5-2",
+          "prompt": "U mnie nie ma czasu.",
+          "answer": "Nie mam czasu.",
+          "accept": [],
+          "grammar_point": "dopelniacz-nie-ma",
+          "explanation": "Po polsku: nie mam."
+        },
+        {
+          "id": "h5-3",
+          "prompt": "Jadę w Gdańsk.",
+          "answer": "Jadę do Gdańska.",
+          "accept": [],
+          "grammar_point": "dopelniacz-przyimki",
+          "explanation": "Do + D."
+        },
+        {
+          "id": "h5-4",
+          "prompt": "Byłam wczoraj w Tomka.",
+          "answer": "Byłam wczoraj u Tomka.",
+          "accept": [
+            "Wczoraj byłam u Tomka."
+          ],
+          "grammar_point": "dopelniacz-przyimki",
+          "explanation": "U + osoba."
+        },
+        {
+          "id": "h5-5",
+          "prompt": "To prezent dla moją mamę.",
+          "answer": "To prezent dla mojej mamy.",
+          "accept": [],
+          "grammar_point": "dopelniacz-przyimki",
+          "explanation": "Dla + D.: mojej mamy."
+        }
+      ]
     }
   ]
 }

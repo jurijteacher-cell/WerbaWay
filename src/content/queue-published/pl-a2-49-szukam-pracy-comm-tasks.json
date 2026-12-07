@@ -7,15 +7,67 @@
   "items": [
     {
       "id": "c1",
-      "mode": "play",
+      "mode": "read-then-play",
       "front_title": "Dzwonię w sprawie ogłoszenia",
-      "back_scenario": "W internecie jest ogłoszenie: „Piekarnia na Kazimierzu zatrudni od zaraz sprzedawcę / sprzedawczynię. Praca zmianowa, także w soboty.” Dzwonisz do piekarni. Nauczyciel to kierowniczka piekarni.",
+      "back_scenario": "Najpierw przeczytajcie w rolach rozmowę Oleny z panią Agnieszką. Potem Twoja kolej: w internecie jest ogłoszenie „Piekarnia na Kazimierzu zatrudni od zaraz sprzedawcę / sprzedawczynię. Praca zmianowa, także w soboty.” Dzwonisz do piekarni. Nauczyciel to kierowniczka piekarni.",
       "back_checklist": [
         "Przywitaj się, przedstaw się i powiedz: Dzwonię w sprawie…",
         "Powiedz, skąd wiesz o ofercie: z internetu, od kolegi, od koleżanki…",
         "Powiedz o swoim doświadczeniu — albo że jesteś bez doświadczenia, ale szybko się uczysz.",
         "Zapytaj o dwa szczegóły: etat, godziny pracy, wynagrodzenie, od kiedy.",
         "Zapytaj, do kogo wysłać CV i jaki jest termin."
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Pani Agnieszka",
+          "voice": "pl-PL-female",
+          "line": "Biuro podróży „Kazimierz Travel”, Agnieszka Sowa, słucham."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Dzień dobry, nazywam się Olena Kowalenko. Dzwonię w sprawie ogłoszenia o pracę."
+        },
+        {
+          "speaker": "Pani Agnieszka",
+          "voice": "pl-PL-female",
+          "line": "Dzień dobry. Chodzi o pracę konsultanta? Skąd Pani wie o ofercie?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Od kolegi, Tomka Bielaka. On pracuje u Państwa."
+        },
+        {
+          "speaker": "Pani Agnieszka",
+          "voice": "pl-PL-female",
+          "line": "Ach, od Tomka! Ma Pani doświadczenie w turystyce?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Nie mam doświadczenia w biurze podróży, ale pół roku pracowałam w hotelu na recepcji."
+        },
+        {
+          "speaker": "Pani Agnieszka",
+          "voice": "pl-PL-female",
+          "line": "To dobrze. Proszę wysłać CV do środy na mój adres e-mail."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Dobrze. Mam jeszcze pytanie: czy to praca od poniedziałku do piątku?"
+        },
+        {
+          "speaker": "Pani Agnieszka",
+          "voice": "pl-PL-female",
+          "line": "Tak, od dziewiątej do siedemnastej, bez weekendów."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Świetnie. Dziękuję bardzo, do widzenia!"
+        }
       ]
     },
     {

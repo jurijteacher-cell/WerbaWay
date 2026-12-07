@@ -7,15 +7,67 @@
   "items": [
     {
       "id": "c1",
-      "mode": "play",
+      "mode": "read-then-play",
       "front_title": "Rozmowa kwalifikacyjna",
-      "back_scenario": "Szukasz pracy jako recepcjonista / recepcjonistka w hotelu (albo w swoim zawodzie). Nauczyciel to pani Agnieszka Sowa z działu HR.",
+      "back_scenario": "Najpierw przeczytajcie w rolach drugą rozmowę Oleny — z panem Piotrem Mazurem, kierownikiem działu. Potem Twoja kolej: Szukasz pracy jako recepcjonista / recepcjonistka w hotelu (albo w swoim zawodzie). Nauczyciel to pani Agnieszka Sowa z działu HR.",
       "back_checklist": [
         "Przywitaj się i powiedz, jakie masz wykształcenie: Skończyłem / Skończyłam…",
         "Opowiedz o doświadczeniu: gdzie i od kiedy albo przez ile lat pracowałeś / pracowałaś.",
         "Wyjaśnij, dlaczego chcesz zmienić pracę.",
         "Powiedz o dwóch swoich mocnych stronach.",
         "Zadaj dwa pytania o warunki: umowa, godziny, urlop albo praca zdalna."
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Pan Piotr",
+          "voice": "pl-PL-male",
+          "line": "Dzień dobry, pani Oleno. Piotr Mazur, kierownik działu. Proszę usiąść."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Dzień dobry. Dziękuję, że mogę przyjść jeszcze raz."
+        },
+        {
+          "speaker": "Pan Piotr",
+          "voice": "pl-PL-male",
+          "line": "Gdzie pani teraz pracuje?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Od roku pracuję jako kelnerka w kawiarni obok Rynku."
+        },
+        {
+          "speaker": "Pan Piotr",
+          "voice": "pl-PL-male",
+          "line": "A wcześniej?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Przez pół roku byłam recepcjonistką w hotelu we Lwowie."
+        },
+        {
+          "speaker": "Pan Piotr",
+          "voice": "pl-PL-male",
+          "line": "Dlaczego chce pani zmienić pracę?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Mam dość pracy w weekendy. A podróże to moja pasja."
+        },
+        {
+          "speaker": "Pan Piotr",
+          "voice": "pl-PL-male",
+          "line": "Rozumiem. Od kiedy mogłaby pani zacząć?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Od pierwszego grudnia. Wcześniej powinnam skończyć pracę w kawiarni."
+        }
       ]
     },
     {
