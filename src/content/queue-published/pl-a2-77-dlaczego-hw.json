@@ -155,7 +155,10 @@
           "prompt": "Wiem, co masz rację.",
           "answer": "Wiem, że masz rację.",
           "grammar_point": "kalki-uk",
-          "explanation": "Wiem, że…"
+          "explanation": "Wiem, że…",
+          "accept": [
+            "Wiem że masz rację."
+          ]
         },
         {
           "id": "h3-2",
@@ -192,7 +195,10 @@
           "prompt": "Mama myśli, co jestem chora.",
           "answer": "Mama myśli, że jestem chora.",
           "grammar_point": "kalki-uk",
-          "explanation": "Myśli, że…"
+          "explanation": "Myśli, że…",
+          "accept": [
+            "Mama myśli że jestem chora."
+          ]
         }
       ]
     },
@@ -299,7 +305,9 @@
           "id": "h5-2",
           "prompt": "Słyszałeś, co przenosimy się na Zabłocie?",
           "answer": "Słyszałeś, że przenosimy się na Zabłocie?",
-          "accept": [],
+          "accept": [
+            "Słyszałeś że przenosimy się na Zabłocie?"
+          ],
           "grammar_point": "kalki-uk",
           "explanation": "Co — pytanie, że — spójnik."
         },
@@ -328,7 +336,9 @@
           "id": "h5-5",
           "prompt": "Cieszę się, co mamy nową kuchnię.",
           "answer": "Cieszę się, że mamy nową kuchnię.",
-          "accept": [],
+          "accept": [
+            "Cieszę się że mamy nową kuchnię."
+          ],
           "grammar_point": "kalki-uk",
           "explanation": "Cieszę się, że…"
         }

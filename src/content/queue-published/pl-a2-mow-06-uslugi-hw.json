@@ -314,7 +314,9 @@
           "id": "h5-4",
           "prompt": "Czy mógłby pani powtórzyć?",
           "answer": "Czy mogłaby pani powtórzyć?",
-          "accept": [],
+          "accept": [
+            "Czy mógłby pan powtórzyć?"
+          ],
           "grammar_point": "prosba-grzeczna",
           "explanation": "Do kobiety — mogłaby pani."
         },
@@ -322,7 +324,9 @@
           "id": "h5-5",
           "prompt": "Złamał mi się laptop.",
           "answer": "Zepsuł mi się laptop.",
-          "accept": [],
+          "accept": [
+            "Laptop mi się zepsuł."
+          ],
           "grammar_point": "kalki-uk",
           "explanation": "Sprzęt się psuje; złamać można nogę."
         }

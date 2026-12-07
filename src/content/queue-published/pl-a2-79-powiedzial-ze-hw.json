@@ -146,7 +146,10 @@
           "prompt": "Zapytała, że lubię kawę.",
           "answer": "Zapytała, czy lubię kawę.",
           "grammar_point": "mowa-zalezna-podstawy",
-          "explanation": "Tak / nie → czy."
+          "explanation": "Tak / nie → czy.",
+          "accept": [
+            "Zapytała czy lubię kawę"
+          ]
         },
         {
           "id": "h3-2",
@@ -167,7 +170,10 @@
           "prompt": "Nie wiem, że sklep jest otwarty.",
           "answer": "Nie wiem, czy sklep jest otwarty.",
           "grammar_point": "mowa-zalezna-podstawy",
-          "explanation": "Nie wiem + pytanie → czy."
+          "explanation": "Nie wiem + pytanie → czy.",
+          "accept": [
+            "Nie wiem czy sklep jest otwarty"
+          ]
         },
         {
           "id": "h3-5",
@@ -270,7 +276,9 @@
           "id": "h5-1",
           "prompt": "Tomek zapytał, że mam czas.",
           "answer": "Tomek zapytał, czy mam czas.",
-          "accept": [],
+          "accept": [
+            "Tomek zapytał czy mam czas"
+          ],
           "grammar_point": "mowa-zalezna-podstawy",
           "explanation": "Pytanie tak / nie → czy."
         },
@@ -302,7 +310,9 @@
           "id": "h5-5",
           "prompt": "Mama zapytała, gdzie jestem?",
           "answer": "Mama zapytała, gdzie jestem.",
-          "accept": [],
+          "accept": [
+            "Mama zapytała gdzie jestem"
+          ],
           "grammar_point": "mowa-zalezna-podstawy",
           "explanation": "Pytanie zależne kończy się kropką."
         }

@@ -527,7 +527,10 @@
           "prompt": "Myślę, co to dobry pomysł.",
           "answer": "Myślę, że to dobry pomysł.",
           "grammar_point": "kalki-uk",
-          "explanation": "Myślę, że… — nie „co”."
+          "explanation": "Myślę, że… — nie „co”.",
+          "accept": [
+            "Myślę że to dobry pomysł."
+          ]
         },
         {
           "id": "g5-2",
@@ -577,7 +580,10 @@
           "prompt": "Pan Piotr powiedział, co zebranie jest o trzeciej.",
           "answer": "Pan Piotr powiedział, że zebranie jest o trzeciej.",
           "grammar_point": "kalki-uk",
-          "explanation": "Powiedział, że… — nie „co”."
+          "explanation": "Powiedział, że… — nie „co”.",
+          "accept": [
+            "Pan Piotr powiedział że zebranie jest o trzeciej."
+          ]
         }
       ]
     },

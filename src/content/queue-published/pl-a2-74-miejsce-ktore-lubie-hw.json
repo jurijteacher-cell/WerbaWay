@@ -146,35 +146,51 @@
           "prompt": "To jest kawiarnia, który lubię.",
           "answer": "To jest kawiarnia, którą lubię.",
           "grammar_point": "ktory-podstawy",
-          "explanation": "Lubię co? Kawiarnia — biernik: którą."
+          "explanation": "Lubię co? Kawiarnia — biernik: którą.",
+          "accept": [
+            "To jest kawiarnia którą lubię"
+          ]
         },
         {
           "id": "h3-2",
           "prompt": "Mam brata, która mieszka w Warszawie.",
           "answer": "Mam brata, który mieszka w Warszawie.",
           "grammar_point": "ktory-podstawy",
-          "explanation": "Brat — męski: który."
+          "explanation": "Brat — męski: który.",
+          "accept": [
+            "Mam brata który mieszka w Warszawie"
+          ]
         },
         {
           "id": "h3-3",
           "prompt": "Poznaliśmy górali, które grali w karczmie.",
           "answer": "Poznaliśmy górali, którzy grali w karczmie.",
           "grammar_point": "ktory-podstawy",
-          "explanation": "Mężczyźni: którzy."
+          "explanation": "Mężczyźni: którzy.",
+          "accept": [
+            "Poznaliśmy górali którzy grali w karczmie"
+          ]
         },
         {
           "id": "h3-4",
           "prompt": "Zdjęcie, który zrobiłam, jest na stole.",
           "answer": "Zdjęcie, które zrobiłam, jest na stole.",
           "grammar_point": "ktory-podstawy",
-          "explanation": "Zdjęcie — nijaki: które."
+          "explanation": "Zdjęcie — nijaki: które.",
+          "accept": [
+            "Zdjęcie które zrobiłam jest na stole",
+            "Zdjęcie, które zrobiłam jest na stole"
+          ]
         },
         {
           "id": "h3-5",
           "prompt": "To jest pan, co prowadzi karczmę.",
           "answer": "To jest pan, który prowadzi karczmę.",
           "grammar_point": "kalki-uk",
-          "explanation": "W piśmie: który, nie „co”."
+          "explanation": "W piśmie: który, nie „co”.",
+          "accept": [
+            "To jest pan który prowadzi karczmę"
+          ]
         }
       ]
     },
@@ -270,7 +286,9 @@
           "id": "h5-1",
           "prompt": "To jest góra, który widać z okna.",
           "answer": "To jest góra, którą widać z okna.",
-          "accept": [],
+          "accept": [
+            "To jest góra którą widać z okna"
+          ],
           "grammar_point": "ktory-podstawy",
           "explanation": "Góra — żeński; widać co? → którą."
         },
@@ -278,7 +296,9 @@
           "id": "h5-2",
           "prompt": "Znam przewodnika, który polecasz.",
           "answer": "Znam przewodnika, którego polecasz.",
-          "accept": [],
+          "accept": [
+            "Znam przewodnika którego polecasz"
+          ],
           "grammar_point": "ktory-podstawy",
           "explanation": "Przewodnik to osoba: polecasz kogo? → którego."
         },
@@ -286,7 +306,9 @@
           "id": "h5-3",
           "prompt": "To są dziewczyny, którzy grają w kapeli.",
           "answer": "To są dziewczyny, które grają w kapeli.",
-          "accept": [],
+          "accept": [
+            "To są dziewczyny które grają w kapeli"
+          ],
           "grammar_point": "ktory-podstawy",
           "explanation": "Kobiety → które."
         },
@@ -294,7 +316,9 @@
           "id": "h5-4",
           "prompt": "To jest karczma, w którym jedliśmy kolację.",
           "answer": "To jest karczma, w której jedliśmy kolację.",
-          "accept": [],
+          "accept": [
+            "To jest karczma w której jedliśmy kolację"
+          ],
           "grammar_point": "miejscownik-pelny",
           "explanation": "Karczma — żeński: w której."
         },
@@ -302,7 +326,9 @@
           "id": "h5-5",
           "prompt": "Pokażę ci pamiątki, co kupiłam w Zakopanem.",
           "answer": "Pokażę ci pamiątki, które kupiłam w Zakopanem.",
-          "accept": [],
+          "accept": [
+            "Pokażę ci pamiątki które kupiłam w Zakopanem"
+          ],
           "grammar_point": "kalki-uk",
           "explanation": "W piśmie: który, nie „co”."
         }

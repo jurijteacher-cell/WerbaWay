@@ -66,7 +66,10 @@
           "prompt": "Wsiadłam w tramwaj numer 8.",
           "answer": "Wsiadłam do tramwaju numer 8.",
           "grammar_point": "isc-jechac-przedrostki",
-          "explanation": "Wsiąść do + dopełniacz."
+          "explanation": "Wsiąść do + dopełniacz.",
+          "accept": [
+            "Wsiadłam do tramwaju nr 8"
+          ]
         },
         {
           "id": "h2-2",
@@ -90,7 +93,10 @@
           "prompt": "To są koleżanki, którzy pracują ze mną.",
           "answer": "To są koleżanki, które pracują ze mną.",
           "grammar_point": "ktory-podstawy",
-          "explanation": "Kobiety: które."
+          "explanation": "Kobiety: które.",
+          "accept": [
+            "To są koleżanki które pracują ze mną"
+          ]
         },
         {
           "id": "h2-5",

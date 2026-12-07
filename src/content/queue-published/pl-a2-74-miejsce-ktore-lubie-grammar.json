@@ -515,42 +515,60 @@
           "prompt": "To jest miasto, który bardzo lubię.",
           "answer": "To jest miasto, które bardzo lubię.",
           "grammar_point": "ktory-podstawy",
-          "explanation": "Miasto — nijaki: które."
+          "explanation": "Miasto — nijaki: które.",
+          "accept": [
+            "To jest miasto które bardzo lubię"
+          ]
         },
         {
           "id": "g5-2",
           "prompt": "To jest pan, który znam z pracy.",
           "answer": "To jest pan, którego znam z pracy.",
           "grammar_point": "ktory-podstawy",
-          "explanation": "Znam kogo? Mężczyzna → którego."
+          "explanation": "Znam kogo? Mężczyzna → którego.",
+          "accept": [
+            "To jest pan którego znam z pracy"
+          ]
         },
         {
           "id": "g5-3",
           "prompt": "Mam koleżankę, którą mieszka w Gdańsku.",
           "answer": "Mam koleżankę, która mieszka w Gdańsku.",
           "grammar_point": "ktory-podstawy",
-          "explanation": "Kto mieszka? — mianownik: która."
+          "explanation": "Kto mieszka? — mianownik: która.",
+          "accept": [
+            "Mam koleżankę która mieszka w Gdańsku"
+          ]
         },
         {
           "id": "g5-4",
           "prompt": "To są turyści, które przyjechali z Niemiec.",
           "answer": "To są turyści, którzy przyjechali z Niemiec.",
           "grammar_point": "ktory-podstawy",
-          "explanation": "Mężczyźni w liczbie mnogiej: którzy."
+          "explanation": "Mężczyźni w liczbie mnogiej: którzy.",
+          "accept": [
+            "To są turyści którzy przyjechali z Niemiec"
+          ]
         },
         {
           "id": "g5-5",
           "prompt": "Kupiłam pamiątkę, co mi się podobała.",
           "answer": "Kupiłam pamiątkę, która mi się podobała.",
           "grammar_point": "kalki-uk",
-          "explanation": "W piśmie: który / która, nie „co”."
+          "explanation": "W piśmie: który / która, nie „co”.",
+          "accept": [
+            "Kupiłam pamiątkę która mi się podobała"
+          ]
         },
         {
           "id": "g5-6",
           "prompt": "Pokaż mi zdjęcia, który zrobiłeś.",
           "answer": "Pokaż mi zdjęcia, które zrobiłeś.",
           "grammar_point": "ktory-podstawy",
-          "explanation": "Zdjęcia — liczba mnoga: które."
+          "explanation": "Zdjęcia — liczba mnoga: które.",
+          "accept": [
+            "Pokaż mi zdjęcia które zrobiłeś"
+          ]
         }
       ]
     },

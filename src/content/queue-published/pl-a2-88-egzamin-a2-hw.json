@@ -147,7 +147,11 @@
           "id": "h2-4",
           "prompt": "Jutro będę napisać raport.",
           "answer": "Jutro napiszę raport.",
-          "accept": [],
+          "accept": [
+            "Jutro będę pisać raport",
+            "Jutro będę pisał raport",
+            "Jutro będę pisała raport"
+          ],
           "grammar_point": "czas-przyszly-dk",
           "explanation": "Po będę — niedokonany; wynik: napiszę."
         },

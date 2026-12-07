@@ -149,14 +149,20 @@
           "prompt": "Przyjechałam do Polski, że pracować.",
           "answer": "Przyjechałam do Polski, żeby pracować.",
           "grammar_point": "zdania-celu-zeby",
-          "explanation": "Cel → żeby."
+          "explanation": "Cel → żeby.",
+          "accept": [
+            "Przyjechałam do Polski żeby pracować"
+          ]
         },
         {
           "id": "h3-2",
           "prompt": "Uczę się, bo zdać egzamin.",
           "answer": "Uczę się, żeby zdać egzamin.",
           "grammar_point": "zdania-celu-zeby",
-          "explanation": "Cel + bezokolicznik → żeby."
+          "explanation": "Cel + bezokolicznik → żeby.",
+          "accept": [
+            "Uczę się żeby zdać egzamin"
+          ]
         },
         {
           "id": "h3-3",
@@ -276,7 +282,9 @@
           "id": "h5-1",
           "prompt": "Biorę parasol, że nie zmoknąć.",
           "answer": "Biorę parasol, żeby nie zmoknąć.",
-          "accept": [],
+          "accept": [
+            "Biorę parasol żeby nie zmoknąć"
+          ],
           "grammar_point": "zdania-celu-zeby",
           "explanation": "Cel — żeby, nie że."
         },
@@ -310,7 +318,9 @@
           "id": "h5-5",
           "prompt": "Oszczędzam, żeby kupię mieszkanie.",
           "answer": "Oszczędzam, żeby kupić mieszkanie.",
-          "accept": [],
+          "accept": [
+            "Oszczędzam żeby kupić mieszkanie"
+          ],
           "grammar_point": "zdania-celu-zeby",
           "explanation": "Po żeby — bezokolicznik."
         }

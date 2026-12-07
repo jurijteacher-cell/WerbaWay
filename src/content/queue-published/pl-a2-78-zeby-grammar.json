@@ -521,14 +521,20 @@
           "prompt": "Idę do sklepu, że kupić chleb.",
           "answer": "Idę do sklepu, żeby kupić chleb.",
           "grammar_point": "zdania-celu-zeby",
-          "explanation": "Cel → żeby, nie że."
+          "explanation": "Cel → żeby, nie że.",
+          "accept": [
+            "Idę do sklepu żeby kupić chleb"
+          ]
         },
         {
           "id": "g5-2",
           "prompt": "Przyszłam, żebym pomóc.",
           "answer": "Przyszłam, żeby pomóc.",
           "grammar_point": "zdania-celu-zeby",
-          "explanation": "Ta sama osoba → żeby + bezokolicznik."
+          "explanation": "Ta sama osoba → żeby + bezokolicznik.",
+          "accept": [
+            "Przyszłam żeby pomóc"
+          ]
         },
         {
           "id": "g5-3",
@@ -555,14 +561,20 @@
           "prompt": "Wyszedłem wcześniej, bo zdążyć na autobus.",
           "answer": "Wyszedłem wcześniej, żeby zdążyć na autobus.",
           "grammar_point": "zdania-celu-zeby",
-          "explanation": "Cel + bezokolicznik → żeby."
+          "explanation": "Cel + bezokolicznik → żeby.",
+          "accept": [
+            "Wyszedłem wcześniej żeby zdążyć na autobus"
+          ]
         },
         {
           "id": "g5-6",
           "prompt": "Uczę się, żeby dobrze zdam egzamin.",
           "answer": "Uczę się, żeby dobrze zdać egzamin.",
           "grammar_point": "zdania-celu-zeby",
-          "explanation": "Po żeby — bezokolicznik: zdać."
+          "explanation": "Po żeby — bezokolicznik: zdać.",
+          "accept": [
+            "Uczę się żeby dobrze zdać egzamin"
+          ]
         }
       ]
     },

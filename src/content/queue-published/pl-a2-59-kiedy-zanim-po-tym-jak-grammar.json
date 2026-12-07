@@ -399,7 +399,12 @@
           "prompt": "Po tego, jak wróciłam z pracy, ugotowałam obiad.",
           "answer": "Po tym, jak wróciłam z pracy, ugotowałam obiad.",
           "grammar_point": "zdania-czasowe",
-          "explanation": "Po + miejscownik: po tym, jak."
+          "explanation": "Po + miejscownik: po tym, jak.",
+          "accept": [
+            "Po tym jak wróciłam z pracy ugotowałam obiad.",
+            "Po tym jak wróciłam z pracy, ugotowałam obiad.",
+            "Po tym, jak wróciłam z pracy ugotowałam obiad."
+          ]
         },
         {
           "id": "g5-4",

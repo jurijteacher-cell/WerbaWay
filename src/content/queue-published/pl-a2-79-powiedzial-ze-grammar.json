@@ -527,21 +527,30 @@
           "prompt": "Zapytał, że mogę zacząć w maju.",
           "answer": "Zapytał, czy mogę zacząć w maju.",
           "grammar_point": "mowa-zalezna-podstawy",
-          "explanation": "Pytanie tak / nie → czy."
+          "explanation": "Pytanie tak / nie → czy.",
+          "accept": [
+            "Zapytał czy mogę zacząć w maju"
+          ]
         },
         {
           "id": "g5-2",
           "prompt": "Mama zapytała u mnie, czy jestem zdrowa.",
           "answer": "Mama zapytała mnie, czy jestem zdrowa.",
           "grammar_point": "kalki-uk",
-          "explanation": "Zapytać kogo? — mnie."
+          "explanation": "Zapytać kogo? — mnie.",
+          "accept": [
+            "Mama zapytała mnie czy jestem zdrowa"
+          ]
         },
         {
           "id": "g5-3",
           "prompt": "Szef zapytał, co chcę prowadzić projekt.",
           "answer": "Szef zapytał, czy chcę prowadzić projekt.",
           "grammar_point": "mowa-zalezna-podstawy",
-          "explanation": "Pytanie tak / nie → czy, nie „co”."
+          "explanation": "Pytanie tak / nie → czy, nie „co”.",
+          "accept": [
+            "Szef zapytał czy chcę prowadzić projekt"
+          ]
         },
         {
           "id": "g5-4",

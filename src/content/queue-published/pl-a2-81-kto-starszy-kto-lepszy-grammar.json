@@ -458,7 +458,10 @@
             "poprzedni"
           ],
           "answer": "Ten projekt jest tak samo ważny jak poprzedni.",
-          "grammar_point": "porownania"
+          "grammar_point": "porownania",
+          "accept": [
+            "Ten projekt jest ważny tak samo jak poprzedni."
+          ]
         },
         {
           "id": "g5-4",
@@ -491,7 +494,11 @@
             "tygodniu"
           ],
           "answer": "Moim zdaniem to była najlepsza rozmowa w tym tygodniu.",
-          "grammar_point": "porownania"
+          "grammar_point": "porownania",
+          "accept": [
+            "To była moim zdaniem najlepsza rozmowa w tym tygodniu.",
+            "To moim zdaniem była najlepsza rozmowa w tym tygodniu."
+          ]
         }
       ]
     },
@@ -507,7 +514,10 @@
           "prompt": "Gdańsk jest bardziej dobry niż Kraków.",
           "answer": "Gdańsk jest lepszy niż Kraków.",
           "grammar_point": "stopniowanie",
-          "explanation": "Dobry stopniuje się nieregularnie: lepszy, nie „bardziej dobry”."
+          "explanation": "Dobry stopniuje się nieregularnie: lepszy, nie „bardziej dobry”.",
+          "accept": [
+            "Gdańsk jest lepszy od Krakowa."
+          ]
         },
         {
           "id": "g6-2",
@@ -538,7 +548,10 @@
           "prompt": "Moim zdaniu Kraków jest ciekawszy.",
           "answer": "Moim zdaniem Kraków jest ciekawszy.",
           "grammar_point": "porownania",
-          "explanation": "Wyrażenie: moim zdaniem (narzędnik), nie „moim zdaniu”."
+          "explanation": "Wyrażenie: moim zdaniem (narzędnik), nie „moim zdaniu”.",
+          "accept": [
+            "Moim zdaniem, Kraków jest ciekawszy."
+          ]
         }
       ]
     },

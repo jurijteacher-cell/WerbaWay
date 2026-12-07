@@ -506,7 +506,10 @@
           "prompt": "Ja powinien zadzwonić do mamy.",
           "answer": "Powinienem zadzwonić do mamy.",
           "grammar_point": "kalki-uk",
-          "explanation": "Forma powinien łączy się z osobą: powinienem (ja, mężczyzna), powinnam (ja, kobieta)."
+          "explanation": "Forma powinien łączy się z osobą: powinienem (ja, mężczyzna), powinnam (ja, kobieta).",
+          "accept": [
+            "Ja powinienem zadzwonić do mamy."
+          ]
         },
         {
           "id": "g6-2",
@@ -543,7 +546,10 @@
           "prompt": "Ona powinna wziąć powerbanka, bo telefon jej się rozładuje.",
           "answer": "Ona powinna wziąć powerbank, bo telefon jej się rozładuje.",
           "grammar_point": "biernik-rzeczownik",
-          "explanation": "Powerbank to rzecz, więc w bierniku forma się nie zmienia: wziąć powerbank."
+          "explanation": "Powerbank to rzecz, więc w bierniku forma się nie zmienia: wziąć powerbank.",
+          "accept": [
+            "Ona powinna wziąć powerbank bo telefon jej się rozładuje."
+          ]
         }
       ]
     },

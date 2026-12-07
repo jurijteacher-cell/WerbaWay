@@ -230,7 +230,10 @@
           "prompt": "Jutro jadę na Gdańsk.",
           "answer": "Jutro jadę do Gdańska.",
           "grammar_point": "przyimki-kierunku",
-          "explanation": "Dokąd? Do + miasto: do Gdańska."
+          "explanation": "Dokąd? Do + miasto: do Gdańska.",
+          "accept": [
+            "Jadę jutro do Gdańska"
+          ]
         },
         {
           "id": "g4-2",
@@ -264,7 +267,10 @@
           "prompt": "To jest pan, który znam z pociągu.",
           "answer": "To jest pan, którego znam z pociągu.",
           "grammar_point": "ktory-podstawy",
-          "explanation": "Znam kogo? → którego."
+          "explanation": "Znam kogo? → którego.",
+          "accept": [
+            "To jest pan którego znam z pociągu"
+          ]
         }
       ]
     },

@@ -483,7 +483,11 @@
           "id": "g5-1",
           "prompt": "Ta zupa bardzo mi się podoba, jest pyszna.",
           "answer": "Ta zupa bardzo mi smakuje, jest pyszna.",
-          "accept": [],
+          "accept": [
+            "Ta zupa bardzo mi smakuje jest pyszna.",
+            "Ta zupa mi bardzo smakuje, jest pyszna.",
+            "Ta zupa mi bardzo smakuje jest pyszna."
+          ],
           "grammar_point": "kalki-uk",
           "explanation": "O jedzeniu — smakować."
         },
@@ -499,7 +503,11 @@
           "id": "g5-3",
           "prompt": "Przepraszam, gdzie jest oficjant?",
           "answer": "Przepraszam, gdzie jest kelner?",
-          "accept": [],
+          "accept": [
+            "Przepraszam gdzie jest kelner?",
+            "Przepraszam, gdzie jest kelnerka?",
+            "Przepraszam gdzie jest kelnerka?"
+          ],
           "grammar_point": "kalki-uk",
           "explanation": "Kelner, nie oficjant."
         },
@@ -507,7 +515,10 @@
           "id": "g5-4",
           "prompt": "Na targu kupiłam owoce: marchewkę i kapustę.",
           "answer": "Na targu kupiłam warzywa: marchewkę i kapustę.",
-          "accept": [],
+          "accept": [
+            "Na targu kupiłam warzywa marchewkę i kapustę.",
+            "Na targu kupiłam warzywa, marchewkę i kapustę."
+          ],
           "grammar_point": "kalki-uk",
           "explanation": "Marchewka, kapusta — warzywa."
         },
