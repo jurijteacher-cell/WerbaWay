@@ -57,6 +57,14 @@ Wieczorem pisze do Tomka: „Od wtorku, pierwszego grudnia, jesteśmy kolegami z
 1. W jakich godzinach pracuje Olena i kiedy przychodzi pensja?
 1. Kiedy Olena chce wziąć urlop i dlaczego?
 
+<embed source="https://werba-way.vercel.app/embed/pl-a2-51-umowa-i-urlop/grammar?blocks=t1">
+Tekst — daty i liczby
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-51-umowa-i-urlop/grammar?blocks=t2">
+Tekst — wybierz formę
+</embed>
+
 ✍️ <b>Jak na egzaminie</b> — prawda czy fałsz? Odpowiadaj tylko na podstawie tekstu.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-51-umowa-i-urlop/exam">
@@ -81,7 +89,7 @@ Słownictwo — karty
 
 ---
 
-## 🧩 3. Gramatyka: daty i liczebniki porządkowe
+## 🧩 3. Gramatyka: który? jaki dziś dzień?
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -112,6 +120,16 @@ Data i godzina to po polsku <b>liczebniki porządkowe</b>: <i>pierwszy, drugi, t
 
 📌 Od 21: <b>obie</b> części są porządkowe — dwudziesty <b>pierwszy</b>, nie „dwadzieścia pierwszy”.
 
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> Як і українською: «п'ятого липня», «перше вересня» — порядковий числівник + місяць у родовому. Відмінність одна: польською <i>dzień</i> чоловічого роду, тому <i><b>pierwszy</b> grudnia</i>, а не «pierwsze».
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-51-umowa-i-urlop/grammar?blocks=g1">
+1. Ile? czy który?
+</embed>
+
 ### ❓ Jaki jest dzień? Kiedy?
 
 | Pytanie | Forma | Przykład |
@@ -135,6 +153,41 @@ Data i godzina to po polsku <b>liczebniki porządkowe</b>: <i>pierwszy, drugi, t
 
 📌 Uwaga na <i>luty</i>: to przymiotnik, więc <b>lutego</b>, jak <i>dobrego</i>.
 
+<embed source="https://werba-way.vercel.app/embed/pl-a2-51-umowa-i-urlop/grammar?blocks=g2">
+2. Jaki dzień? Kiedy?
+</embed>
+
+### ⚠️ Wyjątki: formy, które się zmieniają
+
+| Liczba | Porządkowy | Kiedy? |
+| --- | --- | --- |
+| 2 dwa | <b>drugi</b> | drug<b>iego</b> maja |
+| 3 trzy | <b>trzeci</b> | trzec<b>iego</b> maja |
+| 7 siedem | <b>siódmy</b> | siódmego maja |
+| 8 osiem | <b>ósmy</b> | ósmego maja |
+
+📌 Zapis daty: <b>1.12.2026</b> albo <b>1 grudnia 2026 r.</b> — czytamy tak samo.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-51-umowa-i-urlop/grammar?blocks=g6">
+6. Drugiego, trzeciego, siódmego, lutego
+</embed>
+
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
+
+<b>Пастка:</b> «сьогодні перше грудня» → ✓ <i>dziś jest <b>pierwszy</b> grudnia</i>. «1-го грудня» → ✓ <i>1 grudnia</i> — після цифри закінчення не пишемо.
+
+</div></aside>
+
+### 📌 Ściąga: porcja 1
+
+- Ile? — <i>trzy, pięć</i>; który? — <i>trzeci, piąty</i> (jak przymiotnik).
+- Jaki dziś dzień? — <i>pierwszy grudnia</i> (M.); kiedy? — <i>pierwszego grudnia</i> (D.).
+- Miesiąc po dniu — zawsze dopełniacz: <i>grudnia, lutego, lipca</i>.
+
+---
+
+## 🧩 4. Gramatyka: w lipcu, w 2026 roku, od… do…
+
 ### 🔀 Z dniem czy bez dnia?
 
 | Mówimy | Forma | Przykład |
@@ -155,6 +208,16 @@ Data i godzina to po polsku <b>liczebniki porządkowe</b>: <i>pierwszy, drugi, t
 
 📌 Porządkowe są tylko <b>dziesiątki i jedności</b>. <i>W … roku</i> — końcówka <b>-ym</b>; pełna data — <b>-ego</b>.
 
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> «У 2026 році» — і польською порядковий числівник у місцевому: <i>w dwa tysiące <b>dwudziestym szóstym</b> roku</i>. А «з 5 по 16 липня» польською — тільки <i><b>od</b>… <b>do</b>…</i>.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-51-umowa-i-urlop/grammar?blocks=g3">
+3. Grudnia czy w grudniu? Rok
+</embed>
+
 ### ⏱️ Od kiedy do kiedy? O której?
 
 | Pytanie | Przykład |
@@ -166,44 +229,37 @@ Data i godzina to po polsku <b>liczebniki porządkowe</b>: <i>pierwszy, drugi, t
 
 📌 Godzina to też liczebnik porządkowy, w rodzaju żeńskim: (godzina) dziewiąta → <b>o dziewiątej</b>, <b>od dziewiątej</b>.
 
-### ⚠️ Wyjątki: formy, które się zmieniają
-
-| Liczba | Porządkowy | Kiedy? |
-| --- | --- | --- |
-| 2 dwa | <b>drugi</b> | drug<b>iego</b> maja |
-| 3 trzy | <b>trzeci</b> | trzec<b>iego</b> maja |
-| 7 siedem | <b>siódmy</b> | siódmego maja |
-| 8 osiem | <b>ósmy</b> | ósmego maja |
-
-📌 Zapis daty: <b>1.12.2026</b> albo <b>1 grudnia 2026 r.</b> — czytamy tak samo.
-
-### 🇺🇦 Pułapki z ukraińskiego
-
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| сьогодні перше грудня | dziś jest pierwsze grudnia | dziś jest <b>pierwszy</b> grudnia | dzień — rodzaj męski |
-| з 5 по 16 липня | z piątego po szesnasty lipca | <b>od</b> piątego <b>do</b> szesnastego lipca | granice okresu: od… do… |
-
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| у 2026 році | w dwa tysiące dwadzieścia sześć roku | w dwa tysiące <b>dwudziestym szóstym</b> roku | rok — liczebnik porządkowy |
-| 1-го грудня | 1-go grudnia | <b>1 grudnia</b> | po cyfrze nie piszemy końcówki |
-
-✍️ <b>Ćwiczenia</b> — <i>ile</i> czy <i>który</i>, daty słowami, <i>grudnia</i> czy <i>w grudniu</i>, rok.
-
-<embed source="https://werba-way.vercel.app/embed/pl-a2-51-umowa-i-urlop/grammar?blocks=g1-g3">
-Ćwiczenia gramatyczne — g1-g3
+<embed source="https://werba-way.vercel.app/embed/pl-a2-51-umowa-i-urlop/grammar?blocks=g4">
+4. Od kiedy? Jak długo? O której?
 </embed>
 
-✍️ <b>Jeśli zostanie czas</b> — <i>od, przez, za, temu, o</i> i poprawianie błędów.
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
 
-<embed source="https://werba-way.vercel.app/embed/pl-a2-51-umowa-i-urlop/grammar?blocks=g4-g5">
-Ćwiczenia gramatyczne — g4-g5
+<b>Пастка:</b> «з 5 по 16 липня» → ✓ <i><b>od</b> piątego <b>do</b> szesnastego lipca</i>. «У 2026 році» → ✓ <i>w dwa tysiące <b>dwudziestym szóstym</b> roku</i> (не «dwadzieścia sześć»).
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-51-umowa-i-urlop/grammar?blocks=g5">
+5. Popraw błąd
+</embed>
+
+### 📌 Ściąga: porcja 2
+
+- Dzień + miesiąc — D. bez przyimka: <i>szesnastego lipca</i>; tylko miesiąc — <i>w lipcu</i>; dzień tygodnia — <i>w piątek</i>.
+- Rok: <i>w … -ym roku</i>; pełna data — <i>… -ego roku</i>.
+- <i>od … do …</i>, <i>o dziewiątej</i>, <i>na trzy miesiące</i>.
+
+### 🔁 Ćwiczenia zbiorcze
+
+Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-51-umowa-i-urlop/grammar?blocks=gz">
+Ćwiczenia zbiorcze
 </embed>
 
 ---
 
-## 🎭 4. Zadania komunikacyjne
+## 🎭 5. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -232,7 +288,7 @@ Elementy języka
 
 ---
 
-## ✅ 5. Podsumowanie
+## ✅ 6. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -248,7 +304,7 @@ Elementy języka
 
 ---
 
-## 🏠 6. Praca domowa
+## 🏠 7. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>wiadomość do przyjaciela</b>.
 

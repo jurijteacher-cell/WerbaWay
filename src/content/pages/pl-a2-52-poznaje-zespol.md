@@ -67,6 +67,14 @@ O trzynastej Tomek i Magda idą z nią na lunch. Olena jeszcze ich dobrze nie zn
 1. Kim jest Magda? Jak w zespole mówią do siebie, a jak do szefa?
 1. Co mówi pan Piotr? Do kogo Olena dzwoni wieczorem?
 
+<embed source="https://werba-way.vercel.app/embed/pl-a2-52-poznaje-zespol/grammar?blocks=t1">
+Tekst — kto co robi?
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-52-poznaje-zespol/grammar?blocks=t2">
+Tekst — wybierz zaimek
+</embed>
+
 ✍️ <b>Jak na egzaminie</b> — prawda czy fałsz? Odpowiadaj tylko na podstawie tekstu.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-52-poznaje-zespol/exam?blocks=e1">
@@ -91,7 +99,7 @@ Słownictwo — karty
 
 ---
 
-## 🧩 3. Gramatyka: zaimki osobowe w przypadkach
+## 🧩 3. Gramatyka: kogo? komu? — go, jej, im
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -123,6 +131,12 @@ Zaimki <i>ja, ty, on, ona…</i> zmieniają formę jak rzeczowniki. Dziś trzy p
 
 📌 <i>oni → ich, one → je</i> — ten sam podział jak w czasie przeszłym: <i>byli / były</i>.
 
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> Як і українською: «знаю його» — <i>znam go</i>, «допомагаю їй» — <i>pomagam jej</i>. Різниця в одному місці: «бачу <b>її</b>» польською — <i>widzę <b>ją</b></i> (знахідний), а <i>jej</i> — лише «їй» і «немає її».
+
+</div></aside>
+
 ### 🎁 Komu?
 
 | Kto? | Komu? | Kto? | Komu? |
@@ -134,6 +148,10 @@ Zaimki <i>ja, ty, on, ona…</i> zmieniają formę jak rzeczowniki. Dziś trzy p
 
 📌 Komu? — po <i>pomóc, pokazać, dać, powiedzieć</i>: <i>Możesz mi pomóc? Tomek pokazuje jej biuro.</i>
 
+<embed source="https://werba-way.vercel.app/embed/pl-a2-52-poznaje-zespol/grammar?blocks=g1">
+1. Kogo? Komu? Kogo nie ma?
+</embed>
+
 ### 🔍 Krótka czy długa forma?
 
 | Zwykle — krótka | Akcent albo początek zdania — długa |
@@ -143,6 +161,37 @@ Zaimki <i>ja, ty, on, ona…</i> zmieniają formę jak rzeczowniki. Dziś trzy p
 | Pomóż <b>mi</b>! | <b>Mnie</b> pomóż, nie jemu! |
 
 📌 Krótka forma (<i>go, cię, mi, mu</i>) nie stoi na początku zdania: <i>Nie ma go w biurze.</i>
+
+### 🚫 Widzę ją — nie widzę jej
+
+| Tak | Nie |
+| --- | --- |
+| Widzę <b>ją</b>. | Nie widzę <b>jej</b>. |
+| Koleżanki? Widzę <b>je</b>. | Nie widzę <b>ich</b>. |
+| Znam <b>go</b>. | Nie znam <b>go</b>. |
+| Jest w biurze. | Nie ma <b>go</b> w biurze. |
+
+📌 Po <i>nie</i> jest dopełniacz. W zaimkach zmienia się tylko <i>ona</i>: ją → <b>jej</b> i <i>one</i>: je → <b>ich</b>.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-52-poznaje-zespol/grammar?blocks=g2">
+2. Rzeczownik czy zaimek?
+</embed>
+
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
+
+<b>Пастка:</b> «я її бачу» → ✓ <i>widzę <b>ją</b></i> (не ✗ <i>widzę jej</i>). <i>Jej</i> — тільки «їй» (<i>pomagam jej</i>) і після <i>nie</i> (<i>nie widzę jej</i>).
+
+</div></aside>
+
+### 📌 Ściąga: porcja 1
+
+- Kogo? — <i>mnie, cię, go, ją, nas, was, ich / je</i>.
+- Komu? — <i>mi, ci, mu, jej, nam, wam, im</i>.
+- Po <i>nie</i>: <i>ją → jej</i>, <i>je → ich</i>. Akcent — długa forma: <i>jego, ciebie, mnie</i>.
+
+---
+
+## 🧩 4. Gramatyka: z nim, dla niej, pan i pani
 
 ### 🔗 Po przyimku: z nim, dla niej
 
@@ -156,28 +205,6 @@ Zaimki <i>ja, ty, on, ona…</i> zmieniają formę jak rzeczowniki. Dziś trzy p
 
 📌 Po przyimku <i>on, ona, oni, one</i> dostają <b>n-</b>: nie „dla go”, tylko <b>dla niego</b>.
 
-### 🎩 Pan i Pani w zdaniu
-
-| Pytanie | Pan | Pani |
-| --- | --- | --- |
-| Kogo? | Znam <b>Pana</b>. | Znam <b>Panią</b>. |
-| Komu? | Pomagam <b>Panu</b>. | Pomagam <b>Pani</b>. |
-| Do kogo? | Piszę do <b>Pana</b>. | Piszę do <b>Pani</b>. |
-| Z kim? | Idę z <b>Panem</b>. | Idę z <b>Panią</b>. |
-
-📌 <i>Pani</i> ma w liczbie pojedynczej tylko dwie formy: <b>Pani</b> i <b>Panią</b>.
-
-### 🚫 Widzę ją — nie widzę jej
-
-| Tak | Nie |
-| --- | --- |
-| Widzę <b>ją</b>. | Nie widzę <b>jej</b>. |
-| Koleżanki? Widzę <b>je</b>. | Nie widzę <b>ich</b>. |
-| Znam <b>go</b>. | Nie znam <b>go</b>. |
-| Jest w biurze. | Nie ma <b>go</b> w biurze. |
-
-📌 Po <i>nie</i> jest dopełniacz. W zaimkach zmienia się tylko <i>ona</i>: ją → <b>jej</b> i <i>one</i>: je → <b>ich</b>.
-
 ### ⚠️ Wyjątki: ze mną, ode mnie
 
 | Przyimek | Przed mną / mnie | Przykład |
@@ -188,33 +215,54 @@ Zaimki <i>ja, ty, on, ona…</i> zmieniają formę jak rzeczowniki. Dziś trzy p
 
 📌 Przed <i>mną / mnie</i> te przyimki dostają <b>-e</b> — tak łatwiej powiedzieć.
 
-### 🇺🇦 Pułapki z ukraińskiego
-
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| я її бачу | Widzę jej. | Widzę <b>ją</b>. | kogo? — biernik: ją |
-| дзвоню йому | Dzwonię mu. | Dzwonię <b>do niego</b>. | dzwonić <b>do</b> kogo |
-
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| приємно з вами познайомитися | Miło mi z Panią poznać się. | Miło mi <b>Panią</b> poznać. | poznać kogo — bez z |
-| дякую вам (до однієї особи) | Dziękuję wam. | Dziękuję <b>Panu / Pani</b>. | wy = kilka osób |
-
-✍️ <b>Ćwiczenia</b> — <i>kogo</i> czy <i>komu</i>, rzeczownik czy zaimek, forma po przyimku.
-
-<embed source="https://werba-way.vercel.app/embed/pl-a2-52-poznaje-zespol/grammar?blocks=g1-g3">
-Ćwiczenia gramatyczne — g1-g3
+<embed source="https://werba-way.vercel.app/embed/pl-a2-52-poznaje-zespol/grammar?blocks=g3">
+3. Z nim, dla niej, do nich
 </embed>
 
-✍️ <b>Jeśli zostanie czas</b> — Pan i Pani w zdaniu i poprawianie błędów.
+### 🎩 Pan i pani w zdaniu
 
-<embed source="https://werba-way.vercel.app/embed/pl-a2-52-poznaje-zespol/grammar?blocks=g4-g5">
-Ćwiczenia gramatyczne — g4-g5
+| Pytanie | pan | pani |
+| --- | --- | --- |
+| Kogo? | Znam <b>pana</b>. | Znam <b>panią</b>. |
+| Komu? | Pomagam <b>panu</b>. | Pomagam <b>pani</b>. |
+| Do kogo? | Piszę do <b>pana</b>. | Piszę do <b>pani</b>. |
+| Z kim? | Idę z <b>panem</b>. | Idę z <b>panią</b>. |
+
+📌 Słowo <i>pani</i> ma w liczbie pojedynczej tylko dwie formy: <b>pani</b> i <b>panią</b>.
+
+📌 W rozmowie piszemy <i>pan / pani</i> małą literą, w liście i w e-mailu do adresata — wielką: <i>Szanowna Pani, dziękuję Panu</i>.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-52-poznaje-zespol/grammar?blocks=g4">
+4. Pan i pani w zdaniu
+</embed>
+
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
+
+<b>Пастка:</b> «дзвоню йому» → ✓ <i>dzwonię <b>do niego</b></i>. «Приємно з вами познайомитися» → ✓ <i>miło mi <b>panią</b> poznać</i> (без <i>z</i>). «Дякую вам» до однієї людини → ✓ <i>dziękuję <b>panu / pani</b></i> — <i>wam</i> = кільком людям.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-52-poznaje-zespol/grammar?blocks=g5">
+5. Popraw błąd
+</embed>
+
+### 📌 Ściąga: porcja 2
+
+- Po przyimku <i>on, ona, oni</i> dostają <b>n-</b>: <i>do niego, z nią, dla nich</i>.
+- <i>ze mną, ode mnie, beze mnie</i>.
+- <i>pan</i>: pana, panu, panem; <i>pani</i>: pani, panią.
+
+### 🔁 Ćwiczenia zbiorcze
+
+Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-52-poznaje-zespol/grammar?blocks=gz">
+Ćwiczenia zbiorcze
 </embed>
 
 ---
 
-## 🎭 4. Zadania komunikacyjne
+## 🎭 5. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -244,7 +292,7 @@ Elementy języka
 
 ---
 
-## ✅ 5. Podsumowanie
+## ✅ 6. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -260,7 +308,7 @@ Elementy języka
 
 ---
 
-## 🏠 6. Praca domowa
+## 🏠 7. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>wiadomość do przyjaciela</b>.
 
