@@ -34,7 +34,7 @@ teacherOf: pl-b1-group-12-jedzenie
 | --- | --- | --- |
 | 0–5 | Розігрів | Учень каже 3 речення про вчорашній день: <i>smakowało mi…, nie chciało mi się…, pomogłem / pomogłam…</i> |
 | 5–35 | 5. Gramatyka cz. 2 + ćw. 5–8 | Узгодження <i>smakuje / smakują</i> → <i>lubię / smakuje / podoba się</i> → <i>chce mi się</i> → стани → інші конструкції → порядок <i>mi / się</i> → винятки → пастки; вправи 5–8. |
-| 45–80 | 6. c1–c4 | c1: спершу прочитай діалог-зразок нижче (учень слухає), потім учень грає зі своїми деталями, ти — офіціант. c2: ти — знайомий з обмеженням у їжі (напр. не їси свинини). c3: ти — втомлений колега, що на все каже «nie chce mi się». c4: монолог 2–3 хв + твої питання нижче. |
+| 45–80 | 6. c1–c4 | c1: спершу учень читає діалог-зразок на картці, потім учень грає зі своїми деталями, ти — офіціант. c2: ти — знайомий з обмеженням у їжі (напр. не їси свинини). c3: ти — втомлений колега, що на все каже «nie chce mi się». c4: монолог 2–3 хв + твої питання нижче. |
 | 80–90 | 8–9. Podsumowanie + ДЗ | Чекліст, повернення до страви з розминки, пояснити ДЗ (запрошення на вечерю). |
 
 <b>Формат 3 × 60:</b> ① Czytanie, Pytania, e1, Słownictwo, ćw. 1, Praktyka mówienia · ② Gramatyka cz. 1, ćw. 2–4, c1, c2 · ③ Gramatyka cz. 2, ćw. 5–8, c3, c4, Podsumowanie, ДЗ.
@@ -60,7 +60,7 @@ teacherOf: pl-b1-group-12-jedzenie
 
 ---
 
-## 🎙️ c1: діалог-зразок (читаєш ти, учень слухає)
+## 🎙️ c1: діалог-зразок (учень читає на картці c1)
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">🎙️</span><div class="lp-callout-body">
 
@@ -68,7 +68,7 @@ teacherOf: pl-b1-group-12-jedzenie
 
 </div></aside>
 
-Після слухання: учень називає 4 форми з давальним (<i>ser mi szkodzi, wydaje mi się, pani smakują, dziękuję panu</i>), потім грає свою версію з іншою алергією.
+Після читання діалогу: учень називає 4 форми з давальним (<i>ser mi szkodzi, wydaje mi się, pani smakują, dziękuję panu</i>), потім грає свою версію з іншою алергією.
 
 ---
 
@@ -92,7 +92,7 @@ teacherOf: pl-b1-group-12-jedzenie
 1. Моніка: половина тарілки — овочі й фрукти, менше солі (менше 5 г, а ми їмо вдвічі більше). Два росули (курячий і овочевий), хумус, запечені овочі, сурувка без солі; бабуся принесла цебуляжі.
 1. Бабуся довго мовчала, потім визнала, що смакує, але «нікому не казати». Після обіду всі пішли гуляти над Земборжицьке водосховище.
 
-<b>e1:</b> F · P · P · F · F · P. <b>e2:</b> C · B · B · A.<br><b>Podsumowanie</b> — відкриті відповіді; слухай узгодження (<i>smakowały mi pierogi</i>), <i>chciało mi się</i>, порядок <i>mi się</i>.
+<b>e1:</b> F · P · P · F · F · P.<br><b>Podsumowanie</b> — відкриті відповіді; слухай узгодження (<i>smakowały mi pierogi</i>), <i>chciało mi się</i>, порядок <i>mi się</i>.
 
 ---
 
@@ -147,5 +147,5 @@ Cześć Ewo,<br>w końcu się przeprowadziłam! Nowe mieszkanie bardzo mi się p
 - WHO: дорослим — менше 5 г солі на день; у 2021 р. середнє споживання в світі ≈ 11 г, тобто більш ніж удвічі більше. У тексті — «przeciętnie jemy ponad dwa razy więcej» (середнє світове; для Польщі окремої цифри не наводимо) — <a href="https://www.who.int/news-room/fact-sheets/detail/sodium-reduction">WHO — Sodium reduction</a>.
 - «Половина тарілки — овочі й фрукти» — Talerz Zdrowego Żywienia NIZP PZH — <a href="https://www.gov.pl/web/psse-pyrzyce/talerz-zdrowego-zywienia--trzy-kroki-do-zdrowia">gov.pl, PSSE Pyrzyce</a>.
 - Cebularz lubelski — ChOG (PGI) з 2014 р., регламент (UE) 844/2014 — <a href="https://eur-lex.europa.eu/eli/reg_impl/2014/844/oj">EUR-Lex</a>; є в переліку Мінсільгоспу поруч з оскипеком — <a href="https://www.gov.pl/rolnictwo/produkty-zarejestrowane-jako-chronione-nazwy-pochodzenia-chronione-oznaczenia-geograficzne-oraz-gwarantowane-tradycyjne-specjalnosci">gov.pl</a>. Тому в тексті лише «chroni Unia Europejska, tak samo jak oscypka», без назви статусу.
-- Zalew Zemborzycki — справжнє водосховище в Любліні. Діалоги e2 і c1 вигадані.
+- Zalew Zemborzycki — справжнє водосховище в Любліні. Діалог c1 вигаданий.
 - Фото в тексті: Nicolas Houdayer, Brooke Lark / Unsplash. Фото підібрано за описами на Unsplash — подивитися очима в цій сесії не вдалося.

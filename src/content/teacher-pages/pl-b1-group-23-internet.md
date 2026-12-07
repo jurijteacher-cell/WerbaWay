@@ -56,7 +56,7 @@ teacherOf: pl-b1-group-23-internet
 
 ---
 
-## 🎙️ c1: діалог-зразок (читаєш ти, дві ролі)
+## 🎙️ c1: діалог-зразок (учень читає на картці c1, потім ролі)
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">🎙️</span><div class="lp-callout-body">
 

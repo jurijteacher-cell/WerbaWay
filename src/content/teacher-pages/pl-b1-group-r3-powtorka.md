@@ -41,7 +41,7 @@ teacherOf: pl-b1-group-r3-powtorka
 
 ### Учень швидший / повільніший
 
-- <b>Швидший:</b> у c3 і c4 вимагай <i>powinieneś był</i> і змішаний умовний (<i>Gdybym wtedy wziął psa, dziś miałbym…</i>); e2 — одне прослуховування.
+- <b>Швидший:</b> у c3 і c4 вимагай <i>powinieneś był</i> і змішаний умовний (<i>Gdybym wtedy wziął psa, dziś miałbym…</i>).
 - <b>Повільніший:</b> наказовий — лише <i>ty / wy</i>; умовний — лише <i>ja / my</i>; <i>żeby</i> — лише мета з інфінітивом і <i>proszę, żebyś</i>; ćw. 4–5 — у домашку.
 
 ---

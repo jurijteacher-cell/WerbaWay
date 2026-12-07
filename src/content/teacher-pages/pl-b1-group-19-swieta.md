@@ -53,7 +53,7 @@ teacherOf: pl-b1-group-19-swieta
 - <b>Часові слова.</b> Не роби з цього трагедії: лише коли переказуєш через дні. У тексті такий приклад — <i>Dzień wcześniej zadzwoniła moja mama</i>.
 - <b>Żeby + форма минулого.</b> Це та сама конструкція, що в №16 (<i>Proszę, żebym…</i>) — нагадай це вголос. Нове: наказовий спосіб (№13) → <i>żeby</i>. <i>Nie spóźnijcie się! → żebyśmy się nie spóźnili.</i>
 - <b>Kazać.</b> Це відповідь на українське «сказала мені прийти». У польській <i>powiedzieć</i> + інфінітив не буває.
-- <b>Że / żeby.</b> Тест на слух: «Powiedział, że przyjdzie» vs «Powiedział, żebym przyszedł» — хто прийде?
+- <b>Że / żeby.</b> Тест: «Powiedział, że przyjdzie» vs «Powiedział, żebym przyszedł» — хто прийде?
 - <b>Керування.</b> <i>Zapytać / poprosić kogoś</i> — знахідний без «u». Це місток до №20 (керування дієслів).
 - <b>Пастки.</b> Найбільше «ого» — <i>przywitać ze świętami</i> (= привітатися) і <i>żeby ja</i>.
 
@@ -69,7 +69,7 @@ Kochani, Wigilia u mnie o 17:00, nie o 18:00! Wujek Staszek przyjedzie z Krakowa
 
 Що учень має передати (зразок): <i>Ciocia napisała, że Wigilia jest o siedemnastej, a nie o osiemnastej. Powiedziała, że wujek przyjedzie, a Ania nie, bo ma dyżur. Pytała, czy ktoś może przyjechać po babcię na dworzec. Prosiła, żebyśmy przynieśli krzesła, i kazała nam nie kupować ryby.</i>
 
-## 🎙️ c1: діалог-зразок (читаєш ти, дві ролі)
+## 🎙️ c1: діалог-зразок (учень читає на картці c1, потім ролі)
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">🎙️</span><div class="lp-callout-body">
 
@@ -77,7 +77,7 @@ Kochani, Wigilia u mnie o 17:00, nie o 18:00! Wujek Staszek przyjedzie z Krakowa
 
 </div></aside>
 
-Питання після прослуховування: О котрій Тарас має приїхати? (до 15:00) · Що має купити Максим і де? (сіно, ринок) · Навіщо дзвонити Кубі? (скільки вареників) · Що пообіцяла бабуся? (навчити вушка). Тарг при вул. Руській — реальний ринок у Любліні; те, що там продають сіно, — припущення сюжету.
+Питання після читання діалогу: О котрій Тарас має приїхати? (до 15:00) · Що має купити Максим і де? (сіно, ринок) · Навіщо дзвонити Кубі? (скільки вареників) · Що пообіцяла бабуся? (навчити вушка). Тарг при вул. Руській — реальний ринок у Любліні; те, що там продають сіно, — припущення сюжету.
 
 ---
 

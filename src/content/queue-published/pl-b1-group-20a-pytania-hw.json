@@ -1,0 +1,361 @@
+{
+  "lesson_id": "pl-b1-group-20a-pytania",
+  "exercise_type": "mixed",
+  "title": "Praca domowa: pytania",
+  "instruction": "Pięć ćwiczeń. Każde sprawdzasz przyciskiem „Sprawdź”.",
+  "estimated_minutes": 40,
+  "blocks": [
+    {
+      "block_id": "h1",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "h1 · Jakie pytanie?",
+      "instruction": "Część w nawiasie [ ] to odpowiedź. Wybierz pytanie.",
+      "items": [
+        {
+          "id": "h1-1",
+          "text": "Urzędniczka pyta [o numer PESEL]. → ___ pyta urzędniczka?",
+          "answer": "O co",
+          "options": [
+            "O czym",
+            "Co",
+            "O co"
+          ],
+          "explanation": "Pytać o + biernik: o co.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "h1-2",
+          "text": "Sklep zamykają [o dwudziestej drugiej]. → ___ zamykają sklep?",
+          "answer": "O której",
+          "options": [
+            "Od kiedy",
+            "Jak długo",
+            "O której"
+          ],
+          "explanation": "Godzina: o której.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "h1-3",
+          "text": "Ten parasol należy [do pani Anny]. → Do ___ należy ten parasol?",
+          "answer": "kogo",
+          "options": [
+            "kim",
+            "kogo",
+            "komu"
+          ],
+          "explanation": "Należeć do + dopełniacz: do kogo.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "h1-4",
+          "text": "Wyjechaliśmy [w góry]. → ___ wyjechaliście?",
+          "answer": "Dokąd",
+          "options": [
+            "Dokąd",
+            "Skąd",
+            "Gdzie"
+          ],
+          "explanation": "Kierunek: dokąd.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "h1-5",
+          "text": "Interesuję się [historią]. → ___ się interesujesz?",
+          "answer": "Czym",
+          "options": [
+            "Czego",
+            "Co",
+            "Czym"
+          ],
+          "explanation": "Interesować się + narzędnik: czym.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "h1-6",
+          "text": "Dziecko boi się [psa sąsiadów]. → ___ boi się dziecko?",
+          "answer": "Czego",
+          "options": [
+            "Komu",
+            "Czego",
+            "Kogo"
+          ],
+          "explanation": "Pies — zwierzę, ale pytamy „czego?”. W polskim o zwierzęta pytamy „co / czego”, nie „kto / kogo”.",
+          "grammar_point": "pytania-szczegolowe"
+        }
+      ]
+    },
+    {
+      "block_id": "h2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "h2 · Jaki? Który? Czyj? Ile?",
+      "instruction": "Wpisz słowo pytające w dobrej formie.",
+      "items": [
+        {
+          "id": "h2-1",
+          "text": "Kupiłem [czarny] płaszcz. → ___ płaszcz kupiłeś?",
+          "answer": "Jaki",
+          "hint": "(jaki)",
+          "explanation": "Płaszcz — rodzaj męski, rzecz: jaki.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "h2-2",
+          "text": "To jest [Kasi] torebka. → ___ to jest torebka?",
+          "answer": "Czyja",
+          "hint": "(czyj)",
+          "explanation": "Torebka — rodzaj żeński: czyja.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "h2-3",
+          "text": "Szukam [tańszego] mieszkania. → ___ mieszkania szukasz?",
+          "answer": "Jakiego",
+          "hint": "(jaki)",
+          "explanation": "Szukać + dopełniacz, rodzaj nijaki: jakiego.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "h2-4",
+          "text": "Pojedziemy [czerwonym] autem. → ___ autem pojedziemy?",
+          "answer": "Którym",
+          "hint": "(który)",
+          "accept": [
+            "Jakim"
+          ],
+          "explanation": "Wybór z kilku aut, narzędnik: którym.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "h2-5",
+          "text": "To są [moi] koledzy. → ___ to są koledzy?",
+          "answer": "Czyi",
+          "hint": "(czyj)",
+          "explanation": "Koledzy — męskoosobowe: czyi.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "h2-6",
+          "text": "Zaprosiłam [ośmioro] dzieci. → ___ dzieci zaprosiłaś?",
+          "answer": "Ile",
+          "hint": "(ile / ilu)",
+          "explanation": "Dzieci — niemęskoosobowe: ile.",
+          "grammar_point": "pytania-szczegolowe"
+        }
+      ]
+    },
+    {
+      "block_id": "h3",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "h3 · Pytania o czas",
+      "instruction": "Wybierz pytanie do części w nawiasie [ ].",
+      "items": [
+        {
+          "id": "h3-1",
+          "text": "Pracuję w tej firmie [od maja]. → ___ pracujesz w tej firmie?",
+          "answer": "Od kiedy",
+          "options": [
+            "Kiedy",
+            "Od kiedy",
+            "Na jak długo"
+          ],
+          "explanation": "Od momentu do dziś.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "h3-2",
+          "text": "Bierzemy mieszkanie [na rok]. → ___ bierzecie mieszkanie?",
+          "answer": "Na jak długo",
+          "options": [
+            "Jak długo",
+            "Na jak długo",
+            "Do kiedy"
+          ],
+          "explanation": "Plan: na jak długo.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "h3-3",
+          "text": "Lekarz przyjmuje [od ósmej do czternastej]. → ___ przyjmuje lekarz?",
+          "answer": "Od której do której",
+          "options": [
+            "Od której do której",
+            "Jak często",
+            "Od kiedy do kiedy"
+          ],
+          "explanation": "Godziny: od której do której.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "h3-4",
+          "text": "Chodzę na basen [dwa razy w tygodniu]. → ___ chodzisz na basen?",
+          "answer": "Jak często",
+          "options": [
+            "O której",
+            "Ile czasu",
+            "Jak często"
+          ],
+          "explanation": "Częstotliwość.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "h3-5",
+          "text": "Film trwał [trzy godziny]. → ___ trwał film?",
+          "answer": "Jak długo",
+          "options": [
+            "Jak długo",
+            "Kiedy",
+            "Na jak długo"
+          ],
+          "explanation": "Długość: jak długo (albo ile czasu).",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "h3-6",
+          "text": "Promocja trwa [do niedzieli]. → ___ trwa promocja?",
+          "answer": "Do kiedy",
+          "options": [
+            "Od kiedy",
+            "Na jak długo",
+            "Do kiedy"
+          ],
+          "explanation": "Granica: do kiedy.",
+          "grammar_point": "pytania-szczegolowe"
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "part": 2,
+      "exercise_type": "sentence-building",
+      "title": "h4 · Ułóż pytanie",
+      "instruction": "Ułóż pytanie ze słów. Pamiętaj: słowo pytające na początku.",
+      "items": [
+        {
+          "id": "h4-1",
+          "words": [
+            "z",
+            "kim",
+            "jutro",
+            "idziesz",
+            "do",
+            "kina"
+          ],
+          "answer": "Z kim idziesz jutro do kina?",
+          "accept": [
+            "Z kim jutro idziesz do kina?",
+            "Z kim idziesz do kina jutro?"
+          ],
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "h4-2",
+          "words": [
+            "od",
+            "kiedy",
+            "pani",
+            "tu",
+            "pracuje"
+          ],
+          "answer": "Od kiedy pani tu pracuje?",
+          "accept": [
+            "Od kiedy tu pani pracuje?",
+            "Od kiedy pracuje pani tu?"
+          ],
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "h4-3",
+          "words": [
+            "o",
+            "czym",
+            "wczoraj",
+            "rozmawialiście"
+          ],
+          "answer": "O czym wczoraj rozmawialiście?",
+          "accept": [
+            "O czym rozmawialiście wczoraj?"
+          ],
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "h4-4",
+          "words": [
+            "czyje",
+            "są",
+            "te",
+            "klucze"
+          ],
+          "answer": "Czyje są te klucze?",
+          "accept": [
+            "Czyje te klucze są?"
+          ],
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "h4-5",
+          "words": [
+            "do",
+            "kogo",
+            "napisałeś",
+            "tego",
+            "maila"
+          ],
+          "answer": "Do kogo napisałeś tego maila?",
+          "accept": [
+            "Do kogo tego maila napisałeś?"
+          ],
+          "grammar_point": "pytania-szczegolowe"
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "part": 2,
+      "exercise_type": "matching",
+      "title": "h5 · Pytanie i odpowiedź",
+      "instruction": "Połącz pytanie z odpowiedzią.",
+      "items": [
+        {
+          "id": "h5-1",
+          "left": "Z kim mieszkasz?",
+          "right": "Ze współlokatorem.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "h5-2",
+          "left": "Którędy dojdę na dworzec?",
+          "right": "Prosto, a potem przez most.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "h5-3",
+          "left": "Po co ci ta drabina?",
+          "right": "Żeby zmienić żarówkę.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "h5-4",
+          "left": "Ile kosztuje bilet?",
+          "right": "Pięć złotych.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "h5-5",
+          "left": "Dla kogo jest ten prezent?",
+          "right": "Dla mojej siostry.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "h5-6",
+          "left": "Na czym ci zależy?",
+          "right": "Na spokoju.",
+          "grammar_point": "pytania-szczegolowe"
+        }
+      ]
+    }
+  ]
+}

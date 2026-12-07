@@ -1,0 +1,1130 @@
+{
+  "lesson_id": "pl-b1-group-20a-pytania",
+  "exercise_type": "mixed",
+  "title": "Ćwiczenia: wywiad i pytania szczegółowe",
+  "instruction": "Ćwiczenia do tekstu, słownictwa i gramatyki lekcji 20a.",
+  "estimated_minutes": 95,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "t1 · Kolejność wydarzeń w tekście",
+      "instruction": "Ułóż zdania w takiej kolejności, w jakiej pojawiają się w tekście.",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Szkolna gazetka ogłasza konkurs „Ludzie z mojego osiedla”.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Maksym przygotowuje pytania i pyta mamę o różnicę między „kiedy” a „od kiedy”.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Pan Henryk opowiada, z kim się wprowadził.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "Pan Henryk pokazuje stare zdjęcie placu zabaw.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "Pan Wiesław pyta Maksyma, o której wstaje w sobotę.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "prompt": "Artykuł wisi na tablicy przy wejściu do szkoły.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "t2 · Luki w streszczeniu",
+      "instruction": "Uzupełnij streszczenie tekstu. Wybierz właściwe słowo.",
+      "text": "Szkolna gazetka ogłosiła konkurs i Maksym musiał {t2-1} wywiad z sąsiadem. Nie wiedział, {t2-2} wybrać, więc mama poradziła mu rozmowę z obydwoma. Pan Henryk opowiedział, {t2-3} mieszka w bloku i z {t2-4} się wprowadził. Na starym zdjęciu Maksym zobaczył dzieci i zapytał, {t2-5} to są dzieci. Pan Wiesław zapytał go, o {t2-6} godzinie wstaje w sobotę. Potem opowiedział, dla {t2-7} chór śpiewa najchętniej. W artykule Maksym mógł użyć tylko kilku {t2-8}.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "przeprowadzić",
+          "options": [
+            "udzielić",
+            "odpowiedzieć",
+            "przeprowadzić"
+          ],
+          "hint": "(czasownik)",
+          "explanation": "Przeprowadzić wywiad = pytać. Udzielić wywiadu = odpowiadać.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "t2-2",
+          "answer": "kogo",
+          "options": [
+            "kto",
+            "kogo",
+            "komu"
+          ],
+          "hint": "(wybrać kogo?)",
+          "explanation": "Wybrać kogo? — biernik: kogo.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "t2-3",
+          "answer": "od kiedy",
+          "options": [
+            "kiedy",
+            "na jak długo",
+            "od kiedy"
+          ],
+          "hint": "(czas do dziś)",
+          "explanation": "Mieszka do dziś — od kiedy.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "t2-4",
+          "answer": "kim",
+          "options": [
+            "kogo",
+            "kto",
+            "kim"
+          ],
+          "hint": "(z + narzędnik)",
+          "explanation": "Z kim? — narzędnik.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "t2-5",
+          "answer": "czyje",
+          "options": [
+            "czyje",
+            "czyja",
+            "kogo"
+          ],
+          "hint": "(właściciel)",
+          "explanation": "Dzieci — liczba mnoga, niemęskoosobowa: czyje.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "t2-6",
+          "answer": "której",
+          "options": [
+            "której",
+            "którym",
+            "którą"
+          ],
+          "hint": "(godzina)",
+          "explanation": "O której godzinie — miejscownik.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "t2-7",
+          "answer": "kogo",
+          "options": [
+            "komu",
+            "kogo",
+            "kim"
+          ],
+          "hint": "(dla + dopełniacz)",
+          "explanation": "Dla kogo? — dopełniacz.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "t2-8",
+          "answer": "cytatów",
+          "options": [
+            "cytatach",
+            "cytatów",
+            "cytaty"
+          ],
+          "hint": "(kilku + ?)",
+          "explanation": "Kilku + dopełniacz liczby mnogiej.",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "part": 1,
+      "exercise_type": "matching",
+      "title": "g1 · Połącz słowo z opisem",
+      "instruction": "Połącz słowo z jego znaczeniem.",
+      "items": [
+        {
+          "id": "g1-1",
+          "left": "rozmówca",
+          "right": "osoba, z którą rozmawiamy",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-2",
+          "left": "cytat",
+          "right": "dokładne słowa kogoś w cudzysłowie",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-3",
+          "left": "egzemplarz",
+          "right": "jedna sztuka gazety",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-4",
+          "left": "autoryzacja",
+          "right": "zgoda rozmówcy na tekst przed drukiem",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-5",
+          "left": "udzielić wywiadu",
+          "right": "odpowiadać na pytania dziennikarza",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-6",
+          "left": "piaskownica",
+          "right": "skrzynia z piaskiem dla dzieci",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-7",
+          "left": "próba",
+          "right": "ćwiczenie przed koncertem",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-8",
+          "left": "ciekawski",
+          "right": "chce wiedzieć wszystko o innych",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "g2 · Kto? Kogo? Z kim? O czym?",
+      "instruction": "Część zdania w nawiasie [ ] to odpowiedź. Wybierz pytanie, które do niej pasuje.",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "[Pan Henryk] zna historię bloku. → ___ zna historię bloku?",
+          "answer": "Kto",
+          "options": [
+            "Kto",
+            "Kogo",
+            "Komu"
+          ],
+          "explanation": "Podmiot — mianownik: kto.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g2-2",
+          "text": "Maksym szuka [ciekawego rozmówcy]. → ___ szuka Maksym?",
+          "answer": "Kogo",
+          "options": [
+            "Kim",
+            "Kto",
+            "Kogo"
+          ],
+          "explanation": "Szukać kogo? — dopełniacz.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g2-3",
+          "text": "Pan Wiesław pomaga [sąsiadom]. → ___ pomaga pan Wiesław?",
+          "answer": "Komu",
+          "options": [
+            "Kogo",
+            "Komu",
+            "Kim"
+          ],
+          "explanation": "Pomagać komu? — celownik.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g2-4",
+          "text": "Babcia boi się [burzy]. → ___ boi się babcia?",
+          "answer": "Czego",
+          "options": [
+            "Czego",
+            "Co",
+            "Czym"
+          ],
+          "explanation": "Bać się czego? — dopełniacz.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g2-5",
+          "text": "Sąsiedzi rozmawiali [o dawnych czasach]. → ___ rozmawiali sąsiedzi?",
+          "answer": "O czym",
+          "options": [
+            "Co",
+            "O co",
+            "O czym"
+          ],
+          "explanation": "Rozmawiać o + miejscownik: o czym.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g2-6",
+          "text": "Taras jeździ do pracy [trolejbusem]. → ___ Taras jeździ do pracy?",
+          "answer": "Czym",
+          "options": [
+            "Co",
+            "Czym",
+            "Czego"
+          ],
+          "explanation": "Transport — narzędnik: czym.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g2-7",
+          "text": "Maksym poszedł na koncert [z Kubą]. → ___ Maksym poszedł na koncert?",
+          "answer": "Z kim",
+          "options": [
+            "Z kim",
+            "Z kogo",
+            "Kim"
+          ],
+          "explanation": "Z + narzędnik: z kim. Przyimek przechodzi do pytania.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g2-8",
+          "text": "Pani Monika czyta [szpitalny biuletyn]. → ___ czyta pani Monika?",
+          "answer": "Co",
+          "options": [
+            "Czym",
+            "Co",
+            "Czego"
+          ],
+          "explanation": "Czytać co? — biernik rzeczy = mianownik: co.",
+          "grammar_point": "pytania-szczegolowe"
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "part": 1,
+      "exercise_type": "sentence-building",
+      "title": "g3 · Popraw błąd",
+      "instruction": "W każdym pytaniu jest jeden błąd typowy dla osób mówiących po ukraińsku. Napisz pytanie poprawnie.",
+      "items": [
+        {
+          "id": "g3-1",
+          "prompt": "O co myślisz, kiedy nie możesz zasnąć?",
+          "answer": "O czym myślisz, kiedy nie możesz zasnąć?",
+          "explanation": "Myśleć o + miejscownik: o czym. „Про що” to nie „o co”.",
+          "grammar_point": "pytania-szczegolowe",
+          "accept": [
+            "O czym myślisz kiedy nie możesz zasnąć?",
+            "O czym myślisz, gdy nie możesz zasnąć?",
+            "O czym myślisz gdy nie możesz zasnąć?"
+          ]
+        },
+        {
+          "id": "g3-2",
+          "prompt": "Komu dzwonisz tak późno?",
+          "answer": "Do kogo dzwonisz tak późno?",
+          "accept": [
+            "Do kogo tak późno dzwonisz?"
+          ],
+          "explanation": "Dzwonić do + dopełniacz: do kogo.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g3-3",
+          "prompt": "O co rozmawialiście na zebraniu?",
+          "answer": "O czym rozmawialiście na zebraniu?",
+          "accept": [
+            "O czym na zebraniu rozmawialiście?"
+          ],
+          "explanation": "Rozmawiać o + miejscownik: o czym.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g3-4",
+          "prompt": "Komu zadzwoniła babcia?",
+          "answer": "Do kogo zadzwoniła babcia?",
+          "accept": [
+            "Do kogo babcia zadzwoniła?"
+          ],
+          "explanation": "Zadzwonić do + dopełniacz.",
+          "grammar_point": "pytania-szczegolowe"
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "g4 · Jaki? Który? Czyj? Ile?",
+      "instruction": "Część zdania w nawiasie [ ] to odpowiedź. Wybierz pytanie, które do niej pasuje.",
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "Maksym kupił [nowy] dyktafon. → ___ dyktafon kupił Maksym?",
+          "answer": "Jaki",
+          "options": [
+            "Jaki",
+            "Jakiego",
+            "Jaka"
+          ],
+          "explanation": "Dyktafon — rodzaj męski, rzecz; biernik = mianownik: jaki.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g4-2",
+          "text": "Pan Henryk pokazał [stare] zdjęcie. → ___ zdjęcie pokazał pan Henryk?",
+          "answer": "Jakie",
+          "options": [
+            "Jaką",
+            "Jaki",
+            "Jakie"
+          ],
+          "explanation": "Zdjęcie — rodzaj nijaki: jakie.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g4-3",
+          "text": "Rozmawiali o [ostatnim] koncercie. → O ___ koncercie rozmawiali?",
+          "answer": "jakim",
+          "options": [
+            "jakim",
+            "jaki",
+            "jakiego"
+          ],
+          "explanation": "O + miejscownik, rodzaj męski: o jakim.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g4-4",
+          "text": "To jest dom [pana Henryka]. → ___ to jest dom?",
+          "answer": "Czyj",
+          "options": [
+            "Czyja",
+            "Czyj",
+            "Czyje"
+          ],
+          "explanation": "Dom — rodzaj męski: czyj.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g4-5",
+          "text": "To są [Maksyma] notatki. → ___ to są notatki?",
+          "answer": "Czyje",
+          "options": [
+            "Czyja",
+            "Czyi",
+            "Czyje"
+          ],
+          "explanation": "Notatki — liczba mnoga, niemęskoosobowa: czyje.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g4-6",
+          "text": "Mieszkam w [trzecim] bloku od lewej. → W ___ bloku mieszkasz?",
+          "answer": "którym",
+          "options": [
+            "którym",
+            "który",
+            "którego"
+          ],
+          "explanation": "Wybór z kilku bloków — który; w + miejscownik: w którym.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g4-7",
+          "text": "Na próbę przyszło [pięciu] panów. → ___ panów przyszło na próbę?",
+          "answer": "Ilu",
+          "options": [
+            "Ile",
+            "Ilu",
+            "Iloma"
+          ],
+          "explanation": "Panowie — męskoosobowe: ilu.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g4-8",
+          "text": "Kupiłam [dwie] gazety. → ___ gazet kupiłaś?",
+          "answer": "Ile",
+          "options": [
+            "Iloma",
+            "Ile",
+            "Ilu"
+          ],
+          "explanation": "Gazety — niemęskoosobowe, biernik: ile.",
+          "grammar_point": "pytania-szczegolowe"
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "g5 · Kiedy? Od kiedy? Na jak długo?",
+      "instruction": "Część zdania w nawiasie [ ] to odpowiedź. Wybierz pytanie, które do niej pasuje.",
+      "items": [
+        {
+          "id": "g5-1",
+          "text": "Pan Henryk wprowadził się [w 1986 roku]. → ___ pan Henryk się wprowadził?",
+          "answer": "Kiedy",
+          "options": [
+            "Kiedy",
+            "Od kiedy",
+            "Na jak długo"
+          ],
+          "explanation": "Jeden moment w przeszłości: kiedy.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g5-2",
+          "text": "Pan Henryk mieszka tu [od 1986 roku]. → ___ pan Henryk tu mieszka?",
+          "answer": "Od kiedy",
+          "options": [
+            "Od kiedy",
+            "Kiedy",
+            "Do kiedy"
+          ],
+          "explanation": "Od momentu w przeszłości do dziś: od kiedy.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g5-3",
+          "text": "Pan Wiesław jedzie do sanatorium [na trzy tygodnie]. → ___ pan Wiesław jedzie do sanatorium?",
+          "answer": "Na jak długo",
+          "options": [
+            "O której",
+            "Od kiedy",
+            "Na jak długo"
+          ],
+          "explanation": "Zaplanowany czas: na jak długo.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g5-4",
+          "text": "Próby trwają [dwie godziny]. → ___ trwają próby?",
+          "answer": "Ile czasu",
+          "options": [
+            "Na jak długo",
+            "Ile czasu",
+            "O której"
+          ],
+          "explanation": "Długość — ile czasu (albo jak długo).",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g5-5",
+          "text": "Chór śpiewa [od osiemnastej do dwudziestej]. → ___ śpiewa chór?",
+          "answer": "Od której do której",
+          "options": [
+            "Od której do której",
+            "Jak często",
+            "Od jakiej do jakiej"
+          ],
+          "explanation": "Godziny: od której do której. „Od jakiej” to kalka.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g5-6",
+          "text": "Gazetka wychodzi [raz w miesiącu]. → ___ wychodzi gazetka?",
+          "answer": "Jak często",
+          "options": [
+            "Od kiedy",
+            "Jak często",
+            "Na jak długo"
+          ],
+          "explanation": "Częstotliwość: jak często.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g5-7",
+          "text": "(з якого часу?) ___ uczysz się polskiego? — Od dwóch lat.",
+          "answer": "Od kiedy",
+          "options": [
+            "Kiedy",
+            "Z jakiego czasu",
+            "Od kiedy"
+          ],
+          "explanation": "„З якого часу” — po polsku od kiedy (albo od jakiego czasu), nie „z jakiego czasu”.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g5-8",
+          "text": "Biblioteka jest otwarta [do soboty]. → ___ jest otwarta biblioteka?",
+          "answer": "Do kiedy",
+          "options": [
+            "Od kiedy",
+            "Do kiedy",
+            "Na jak długo"
+          ],
+          "explanation": "Granica w czasie: do kiedy.",
+          "grammar_point": "pytania-szczegolowe"
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "g6 · Gdzie? Którędy? Po co? Dlaczego?",
+      "instruction": "Część zdania w nawiasie [ ] to odpowiedź. Wybierz pytanie, które do niej pasuje.",
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "Pan Wiesław jedzie [do sanatorium]. → ___ jedzie pan Wiesław?",
+          "answer": "Dokąd",
+          "options": [
+            "Skąd",
+            "Gdzie",
+            "Dokąd"
+          ],
+          "explanation": "Kierunek: dokąd.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g6-2",
+          "text": "Córka pana Henryka przyjechała [z Gdańska]. → ___ przyjechała córka pana Henryka?",
+          "answer": "Skąd",
+          "options": [
+            "Gdzie",
+            "Skąd",
+            "Dokąd"
+          ],
+          "explanation": "Początek drogi: skąd.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g6-3",
+          "text": "Chodzę do szkoły [przez park]. → ___ chodzisz do szkoły?",
+          "answer": "Którędy",
+          "options": [
+            "Dokąd",
+            "Jak często",
+            "Którędy"
+          ],
+          "explanation": "Droga: którędy.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g6-4",
+          "text": "Maksym poszedł do kiosku [po gazetę]. → ___ Maksym poszedł do kiosku?",
+          "answer": "Po co",
+          "options": [
+            "Po co",
+            "Na czym",
+            "Dlaczego"
+          ],
+          "explanation": "Cel: po co.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g6-5",
+          "text": "Autobus się spóźnił, [bo spadł śnieg]. → ___ autobus się spóźnił?",
+          "answer": "Dlaczego",
+          "options": [
+            "Jak",
+            "Dlaczego",
+            "Po co"
+          ],
+          "explanation": "Przyczyna: dlaczego.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g6-6",
+          "text": "Pan Henryk opowiadał [z humorem]. → ___ opowiadał pan Henryk?",
+          "answer": "Jak",
+          "options": [
+            "Jak",
+            "Czym",
+            "Jaki"
+          ],
+          "explanation": "Sposób: jak.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g6-7",
+          "text": "Próba odbywa się [w sali parafialnej]. → ___ odbywa się próba?",
+          "answer": "Gdzie",
+          "options": [
+            "Dokąd",
+            "Gdzie",
+            "Którędy"
+          ],
+          "explanation": "Miejsce: gdzie.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g6-8",
+          "text": "Zapisaliśmy się [przez internet]. → ___ się zapisaliście?",
+          "answer": "W jaki sposób",
+          "options": [
+            "Którędy",
+            "W jaki sposób",
+            "Po co"
+          ],
+          "explanation": "Sposób: w jaki sposób (albo jak).",
+          "grammar_point": "pytania-szczegolowe"
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "g7 · Wyjątek: Kto przyszedł? Ile osób przyszło?",
+      "instruction": "Pytamy o podmiot. Wybierz formę czasownika.",
+      "items": [
+        {
+          "id": "g7-1",
+          "text": "Kto ___ dziś na próbę? — Przyszły trzy panie.",
+          "answer": "przyszedł",
+          "options": [
+            "przyszedł",
+            "przyszła",
+            "przyszły"
+          ],
+          "explanation": "Po „kto” — zawsze rodzaj męski, liczba pojedyncza, nawet gdy w odpowiedzi są kobiety.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g7-2",
+          "text": "Co ___ w nowej gazetce?",
+          "answer": "było",
+          "options": [
+            "był",
+            "było",
+            "były"
+          ],
+          "explanation": "Po „co” — rodzaj nijaki.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g7-3",
+          "text": "Ile osób ___ na zebranie?",
+          "answer": "przyszło",
+          "options": [
+            "przyszły",
+            "przyszli",
+            "przyszło"
+          ],
+          "explanation": "Ile + dopełniacz → 3. osoba l. poj., rodzaj nijaki.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g7-4",
+          "text": "Ilu sąsiadów ___ artykuł?",
+          "answer": "przeczytało",
+          "options": [
+            "przeczytało",
+            "przeczytał",
+            "przeczytali"
+          ],
+          "explanation": "Ilu + dopełniacz → rodzaj nijaki: przeczytało.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g7-5",
+          "text": "Kto z was ___ już wywiad? — Ja, Ola!",
+          "answer": "przeprowadził",
+          "options": [
+            "przeprowadziła",
+            "przeprowadził",
+            "przeprowadzili"
+          ],
+          "explanation": "Pytanie z „kto” — rodzaj męski. Odpowiedź może być w żeńskim: Ja przeprowadziłam.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g7-6",
+          "text": "Co się ___ z tą brzozą?",
+          "answer": "stało",
+          "options": [
+            "stała",
+            "stało",
+            "stał"
+          ],
+          "explanation": "Po „co” — rodzaj nijaki.",
+          "grammar_point": "pytania-szczegolowe"
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "gz · Wszystko razem (zadania zbiorcze)",
+      "instruction": "Jak na egzaminie: napisz pytanie do części w nawiasie [ ]. Wpisz tylko słowo pytające (z przyimkiem, jeśli jest potrzebny).",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Zależy mi [na dobrej ocenie]. → ___ ci zależy?",
+          "answer": "Na czym",
+          "accept": [
+            "Na czym ci zależy"
+          ],
+          "explanation": "Zależeć na + miejscownik (lekcja 20): na czym.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "gz-2",
+          "text": "Pan Henryk mieszka tu [od 1986 roku]. → ___ pan Henryk tu mieszka?",
+          "answer": "Od kiedy",
+          "accept": [
+            "Jak długo",
+            "Od którego roku",
+            "Od jakiego czasu"
+          ],
+          "explanation": "Czas do dziś: od kiedy.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "gz-3",
+          "text": "To jest [mój] dyktafon. → ___ to jest dyktafon?",
+          "answer": "Czyj",
+          "explanation": "Właściciel, rodzaj męski: czyj.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "gz-4",
+          "text": "Maksym rozmawiał [z panem Wiesławem]. → ___ rozmawiał Maksym?",
+          "answer": "Z kim",
+          "explanation": "Z + narzędnik: z kim.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "gz-5",
+          "text": "Wyjeżdżam [na trzy tygodnie]. → ___ wyjeżdżasz?",
+          "answer": "Na jak długo",
+          "accept": [
+            "Na ile"
+          ],
+          "explanation": "Zaplanowany czas: na jak długo.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "gz-6",
+          "text": "Kupiłam [niebieską] kurtkę. → ___ kurtkę kupiłaś?",
+          "answer": "Jaką",
+          "explanation": "Kurtka — rodzaj żeński, biernik: jaką.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "gz-7",
+          "text": "[Trzech] chłopców przyszło na próbę. → ___ chłopców przyszło na próbę?",
+          "answer": "Ilu",
+          "explanation": "Chłopcy — męskoosobowe: ilu.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "gz-8",
+          "text": "Dziękuję ci [za pomoc]. → ___ mi dziękujesz?",
+          "answer": "Za co",
+          "explanation": "Dziękować za + biernik: za co.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "gz-9",
+          "text": "Próba zaczyna się [o osiemnastej]. → ___ zaczyna się próba?",
+          "answer": "O której",
+          "accept": [
+            "O której godzinie"
+          ],
+          "explanation": "Godzina: o której.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "gz-10",
+          "text": "Na koncert pojechali [autobusem]. → ___ pojechali na koncert?",
+          "answer": "Czym",
+          "explanation": "Transport: czym.",
+          "grammar_point": "pytania-szczegolowe"
+        }
+      ]
+    },
+    {
+      "block_id": "el1",
+      "part": 2,
+      "exercise_type": "cloze-text",
+      "title": "el1 · Elementy języka: rozmowa",
+      "instruction": "Uzupełnij rozmowę. Wybierz z listy brakujące zdanie. Dwie odpowiedzi są niepotrzebne.",
+      "text": "Maksym: Dzień dobry, panie Wiesławie. {el1-1}\n\nPan Wiesław: Dzień dobry, Maksym. Słucham cię.\n\nMaksym: Piszę artykuł do szkolnej gazetki. {el1-2}\n\nPan Wiesław: Wywiad? Ze mną? A o czym?\n\nMaksym: {el1-3}\n\nPan Wiesław: No, o chórze mogę mówić godzinami. Kiedy chcesz się spotkać?\n\nMaksym: {el1-4}\n\nPan Wiesław: W sobotę rano nie mogę, idę na basen. {el1-5}\n\nMaksym: Po południu też mi pasuje. O której?\n\nPan Wiesław: {el1-6}\n\nMaksym: Świetnie. Czy mogę nagrywać rozmowę?\n\nPan Wiesław: {el1-7}\n\nMaksym: Oczywiście, przed drukiem pokażę panu tekst.\n\nPan Wiesław: To umowa. {el1-8}\n\nMaksym: Obiecuję. Do zobaczenia w sobotę!",
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "h) Ma pan chwilę?",
+          "options": [
+            "a) Gdzie pan kupił taki ładny płaszcz?",
+            "b) Tak, ale najpierw chcę przeczytać artykuł.",
+            "c) Tylko nie pytaj mnie o wiek!",
+            "d) Chciałbym przeprowadzić z panem wywiad.",
+            "e) A może po południu?",
+            "f) Nie mam czasu na takie rzeczy.",
+            "g) Może w sobotę rano?",
+            "h) Ma pan chwilę?",
+            "i) Może być o szesnastej.",
+            "j) O chórze i o tym, jak zmieniło się osiedle."
+          ],
+          "explanation": "Grzeczny początek rozmowy telefonicznej.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-2",
+          "answer": "d) Chciałbym przeprowadzić z panem wywiad.",
+          "options": [
+            "a) Gdzie pan kupił taki ładny płaszcz?",
+            "b) Tak, ale najpierw chcę przeczytać artykuł.",
+            "c) Tylko nie pytaj mnie o wiek!",
+            "d) Chciałbym przeprowadzić z panem wywiad.",
+            "e) A może po południu?",
+            "f) Nie mam czasu na takie rzeczy.",
+            "g) Może w sobotę rano?",
+            "h) Ma pan chwilę?",
+            "i) Może być o szesnastej.",
+            "j) O chórze i o tym, jak zmieniło się osiedle."
+          ],
+          "explanation": "Maksym mówi, czego chce: wywiadu.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-3",
+          "answer": "j) O chórze i o tym, jak zmieniło się osiedle.",
+          "options": [
+            "a) Gdzie pan kupił taki ładny płaszcz?",
+            "b) Tak, ale najpierw chcę przeczytać artykuł.",
+            "c) Tylko nie pytaj mnie o wiek!",
+            "d) Chciałbym przeprowadzić z panem wywiad.",
+            "e) A może po południu?",
+            "f) Nie mam czasu na takie rzeczy.",
+            "g) Może w sobotę rano?",
+            "h) Ma pan chwilę?",
+            "i) Może być o szesnastej.",
+            "j) O chórze i o tym, jak zmieniło się osiedle."
+          ],
+          "explanation": "Odpowiedź na pytanie „o czym?”.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-4",
+          "answer": "g) Może w sobotę rano?",
+          "options": [
+            "a) Gdzie pan kupił taki ładny płaszcz?",
+            "b) Tak, ale najpierw chcę przeczytać artykuł.",
+            "c) Tylko nie pytaj mnie o wiek!",
+            "d) Chciałbym przeprowadzić z panem wywiad.",
+            "e) A może po południu?",
+            "f) Nie mam czasu na takie rzeczy.",
+            "g) Może w sobotę rano?",
+            "h) Ma pan chwilę?",
+            "i) Może być o szesnastej.",
+            "j) O chórze i o tym, jak zmieniło się osiedle."
+          ],
+          "explanation": "Propozycja terminu — pan Wiesław odpowiada „w sobotę rano nie mogę”.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-5",
+          "answer": "e) A może po południu?",
+          "options": [
+            "a) Gdzie pan kupił taki ładny płaszcz?",
+            "b) Tak, ale najpierw chcę przeczytać artykuł.",
+            "c) Tylko nie pytaj mnie o wiek!",
+            "d) Chciałbym przeprowadzić z panem wywiad.",
+            "e) A może po południu?",
+            "f) Nie mam czasu na takie rzeczy.",
+            "g) Może w sobotę rano?",
+            "h) Ma pan chwilę?",
+            "i) Może być o szesnastej.",
+            "j) O chórze i o tym, jak zmieniło się osiedle."
+          ],
+          "explanation": "Nowa propozycja — Maksym odpowiada „po południu też mi pasuje”.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-6",
+          "answer": "i) Może być o szesnastej.",
+          "options": [
+            "a) Gdzie pan kupił taki ładny płaszcz?",
+            "b) Tak, ale najpierw chcę przeczytać artykuł.",
+            "c) Tylko nie pytaj mnie o wiek!",
+            "d) Chciałbym przeprowadzić z panem wywiad.",
+            "e) A może po południu?",
+            "f) Nie mam czasu na takie rzeczy.",
+            "g) Może w sobotę rano?",
+            "h) Ma pan chwilę?",
+            "i) Może być o szesnastej.",
+            "j) O chórze i o tym, jak zmieniło się osiedle."
+          ],
+          "explanation": "Odpowiedź na pytanie „o której?”.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-7",
+          "answer": "b) Tak, ale najpierw chcę przeczytać artykuł.",
+          "options": [
+            "a) Gdzie pan kupił taki ładny płaszcz?",
+            "b) Tak, ale najpierw chcę przeczytać artykuł.",
+            "c) Tylko nie pytaj mnie o wiek!",
+            "d) Chciałbym przeprowadzić z panem wywiad.",
+            "e) A może po południu?",
+            "f) Nie mam czasu na takie rzeczy.",
+            "g) Może w sobotę rano?",
+            "h) Ma pan chwilę?",
+            "i) Może być o szesnastej.",
+            "j) O chórze i o tym, jak zmieniło się osiedle."
+          ],
+          "explanation": "Zgoda z warunkiem — Maksym obiecuje pokazać tekst.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-8",
+          "answer": "c) Tylko nie pytaj mnie o wiek!",
+          "options": [
+            "a) Gdzie pan kupił taki ładny płaszcz?",
+            "b) Tak, ale najpierw chcę przeczytać artykuł.",
+            "c) Tylko nie pytaj mnie o wiek!",
+            "d) Chciałbym przeprowadzić z panem wywiad.",
+            "e) A może po południu?",
+            "f) Nie mam czasu na takie rzeczy.",
+            "g) Może w sobotę rano?",
+            "h) Ma pan chwilę?",
+            "i) Może być o szesnastej.",
+            "j) O chórze i o tym, jak zmieniło się osiedle."
+          ],
+          "explanation": "Żart na koniec — Maksym odpowiada „obiecuję”.",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "part": 2,
+      "exercise_type": "cloze-text",
+      "title": "el2 · Elementy języka: list do rozmówcy",
+      "instruction": "Uzupełnij list. Wybierz a, b albo c.",
+      "text": "Szanowny Panie,\n\n{el2-1} w imieniu redakcji szkolnej gazetki „Nasza Ławka”. Bardzo dziękujemy {el2-2} rozmowę z naszym redaktorem, Maksymem z klasy trzeciej. Pana wspomnienia o osiedlu bardzo nam się {el2-3}.\n\nZgodnie z {el2-4} przesyłamy w załączniku tekst wywiadu do autoryzacji. Prosimy o sprawdzenie, {el2-5} wszystkie daty i imiona są poprawne. Jeśli chce Pan coś zmienić, {el2-6} poprawki w tekście albo zadzwonić do naszej opiekunki, pani Joanny Nowak.\n\nChcielibyśmy też zapytać, {el2-7} możemy opublikować zdjęcie placu zabaw z 1987 roku. Oczywiście podpiszemy je Pana {el2-8}.\n\nNa odpowiedź czekamy {el2-9} piątku, ponieważ gazetka idzie do druku w poniedziałek.\n\n{el2-10}\nRedakcja „Naszej Ławki”",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "a) Piszemy",
+          "options": [
+            "a) Piszemy",
+            "c) Pisaliśmy",
+            "b) Napiszemy"
+          ],
+          "explanation": "Teraz, w tym liście: piszemy.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-2",
+          "answer": "c) za",
+          "options": [
+            "b) na",
+            "a) o",
+            "c) za"
+          ],
+          "explanation": "Dziękować za coś.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-3",
+          "answer": "b) podobały",
+          "options": [
+            "b) podobały",
+            "a) podobał",
+            "c) podobało"
+          ],
+          "explanation": "Wspomnienia (lm.) — podobały się.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-4",
+          "answer": "c) naszą umową",
+          "options": [
+            "c) naszą umową",
+            "a) naszą umowę",
+            "b) naszej umowy"
+          ],
+          "explanation": "Zgodnie z + narzędnik.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-5",
+          "answer": "a) czy",
+          "options": [
+            "b) że",
+            "a) czy",
+            "c) żeby"
+          ],
+          "explanation": "Pytanie zależne tak/nie: czy.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-6",
+          "answer": "b) może Pan wpisać",
+          "options": [
+            "a) może Pan wpisał",
+            "c) może Pan wpisuje",
+            "b) może Pan wpisać"
+          ],
+          "explanation": "Móc + bezokolicznik.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-7",
+          "answer": "b) czy",
+          "options": [
+            "a) żeby",
+            "b) czy",
+            "c) że"
+          ],
+          "explanation": "Zapytać, czy…",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-8",
+          "answer": "a) nazwiskiem",
+          "options": [
+            "b) nazwisko",
+            "c) nazwiska",
+            "a) nazwiskiem"
+          ],
+          "explanation": "Podpisać czym? — narzędnik.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-9",
+          "answer": "c) do",
+          "options": [
+            "b) na",
+            "c) do",
+            "a) od"
+          ],
+          "explanation": "Czekać do piątku — granica w czasie.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-10",
+          "answer": "b) Z poważaniem",
+          "options": [
+            "a) Buziaki",
+            "c) Do zobaczenia",
+            "b) Z poważaniem"
+          ],
+          "explanation": "Oficjalne zakończenie listu.",
+          "grammar_point": "rejestr-formalny"
+        }
+      ]
+    }
+  ]
+}

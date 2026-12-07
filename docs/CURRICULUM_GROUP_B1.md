@@ -4,6 +4,8 @@
 Теги `grammar_point` — лише з `docs/GRAMMAR_REGISTRY.md`.
 Героїня — **Світлана (Switłana)** (з 08.12.2026; до того — Олена). Статус на 2026-12-05: **22 лекції курсу + лекції 23 (Internet), 24 (Wygląd i charakter), 25 (Podróże), 26 (Sport), 27 (Kultura), 28 (Pogoda), 29 (Obowiązki) і 30 (Języki) готові**, **R1–R5 готові** (лише на сайті), **пробний іспит курсу готовий** (`pl-b1-group-egzamin`, 05.12). Курс закрито.
 
+**v4.1 (2026-12-08) — аудит, фаза 2:** опубліковано вставні **20a** `pl-b1-group-20a-pytania` («Wywiad do gazetki: z kim, od kiedy, czyje?», `number: 20.5`; січень 2027, Максим бере інтерв'ю в пана Генрика й пана Веслава; порції: kto/co у відмінках → jaki/który/czyj/ile → час → місце, спосіб, мета, причина + виняток «Kto przyszedł? Ile osób przyszło?»; gz — формат завд. 5) і **29a** `pl-b1-group-29a-inaczej` («Powiedz to inaczej: stres przed egzaminem», `number: 29.5`; січень 2028, стрес Максима перед матурою, шкільна психологиня пані Евеліна; порції: lubię → podoba mi się / nie stać mnie / zadowolony z → trzeba / należy / warto → zdanie → rzeczownik (przed, po, z powodu, mimo) + виняток dzięki + C → пасив і непряма мова; gz — формат завд. 6). Довідник `docs/ref/pytania.md`. Відео ДЗ в обох немає (YouTube у сесії лише через oEmbed).
+
 **v4.0 (2026-12-08)** — рішення Юри: героїня курсу B1 тепер **Світлана (Switłana)**, а не Олена, щоб не плутати з Оленою з A2. Ім'я замінено в усіх сторінках, вправах, TEACHER і перекладах `pl-b1-group-*`.
 
 **v3.9 (2026-12-08) — аудит B1, фаза 1** (`B1_AUDIT_TASK.md`). Тексти всього курсу зведені до одного канону (§3a нижче). Виправлено:
@@ -106,7 +108,7 @@
 | 18 | ✅ | Ekologia w mieście: pięćdziesiąt groszy za butelkę · `18-ekologia` | допуст і протиставлення: *chociaż, mimo że, a / natomiast / jednak* | лист до мерії |
 | 19 | ✅ | Święta w polskim domu: opłatek, karp i telefon z Toronto · `19-swieta` | непряма мова: *że, czy, żeby*, непрямі питання | переказ розмови з родиною |
 | 20 | ✅ | Pieniądze i bank: ile naprawdę kosztuje nasza skoda? · `20-pieniadze` | керування дієслів (*zależy mi na, myśleć o, dziękować za*) | скарга на рахунок |
-| 20a | 🆕 | Wywiad do gazetki: z kim, od kiedy, czyje? · `20a-pytania` (`number: 20.5`) | питання до частини речення (`pytania-szczegolowe`): *kto / kogo / komu / z kim / o czym / czyj / jaki / który / ile / od kiedy / na jak długo / od której* — вибір питального слова за відмінком і прийменником, порядок слів у питанні; спирається на керування (20). Сюжет: Максим для шкільної газети бере інтерв'ю в пана Генрика (40 років у блоці) і в пана Веслава | лист-запит на інтерв'ю |
+| 20a | ✅ | Wywiad do gazetki: z kim, od kiedy, czyje? · `20a-pytania` (`number: 20.5`) | питання до частини речення (`pytania-szczegolowe`): *kto / kogo / komu / z kim / o czym / czyj / jaki / który / ile / od kiedy / na jak długo / od której* — вибір питального слова за відмінком і прийменником, порядок слів у питанні; спирається на керування (20). Сюжет: Максим для шкільної газети бере інтерв'ю в пана Генрика (40 років у блоці) і в пана Веслава | лист-запит на інтерв'ю |
 
 ### Блок 5 — Styl bezosobowy i praca (екзаменаційний мінімум)
 
@@ -158,7 +160,7 @@
 | № | Статус | Лекція | Граматика | Письмо (ДЗ) |
 |---|---|---|---|---|
 | 29 | ✅ | Strajk w kuchni: ktoś, coś, przecież · `29-obowiazki` | неозначені займенники *-ś / -kolwiek / byle*, *każdy, wszyscy / wszystkie*, частки *przecież, chyba, dopiero, aż* | e-mail do współlokatora |
-| 29a | 🆕 | Powiedz to inaczej: stres przed egzaminem · `29a-inaczej` (`number: 29.5`) | трансформації (`transformacje`): *nie podoba mi się → nie jestem zadowolony z*, *nie ma pieniędzy → nie stać go na*, *trzeba → należy / musi*, *chce mi się → mam ochotę na*, *zanim → przed + rzeczownik*, активне → пасив, *że → żeby*; тема іспиту «zdrowie psychiczne / stres». Сюжет: січень 2028, Тарас нервує перед іспитом, пані Моніка й Світлана переказують його скарги іншими словами | лист-порада другові перед іспитом |
+| 29a | ✅ | Powiedz to inaczej: stres przed egzaminem · `29a-inaczej` (`number: 29.5`) | трансформації (`transformacje`): *nie podoba mi się → nie jestem zadowolony z*, *nie ma pieniędzy → nie stać go na*, *trzeba → należy / musi*, *chce mi się → mam ochotę na*, *zanim → przed + rzeczownik*, активне → пасив, *że → żeby*; тема іспиту «zdrowie psychiczne / stres». Сюжет: січень 2028, Тарас нервує перед іспитом, пані Моніка й Світлана переказують його скарги іншими словами | лист-порада другові перед іспитом |
 
 ### Блок 13 — Nauka
 
@@ -168,7 +170,7 @@
 | R5 | ✅ | **Powtórka 5** + міні-тест з курсу · `r5-powtorka` (лише сайт) | лекції 23–30 (+ e3: 1–30) | SMS 35 слів + допис на форум 160 слів |
 
 
-**Разом:** 30 лекцій + 2 вставні (20a, 29a, 🆕) + 5 повторень = 37 одиниць (готово 35) × 3 год ≈ 105 год контакту. Темп 1 лекція на тиждень (2 заняття по 90 хв) — 35 тижнів. Лекції 23–30 стоять після R4 і повторюються в R5.
+**Разом:** 30 лекцій + 2 вставні (20a, 29a) + 5 повторень = 37 одиниць × 3 год ≈ 105 год контакту. Темп 1 лекція на тиждень (2 заняття по 90 хв) — 35 тижнів. Лекції 23–30 стоять після R4 і повторюються в R5.
 
 ## 2. Перевірка покриття B1
 
@@ -203,8 +205,8 @@
 | **Безособові *mówi się / zrobiło się*, прийменники *z powodu, dzięki, podczas, w ciągu*** | **28** (причина — також 17) |
 | **Неозначені займенники, *wszyscy / wszystkie*, частки** | **29** (*nikt / nic* — також 8) |
 | **Речення часу, дієприслівник на *-ąc*** | **30** |
-| **Питання до частини речення** (державний B1, граматика, завд. 5) | **20a** 🆕 |
-| **Трансформації речень** (державний B1, граматика, завд. 6) | **29a** 🆕 |
+| **Питання до частини речення** (державний B1, граматика, завд. 5) | **20a** |
+| **Трансформації речень** (державний B1, граматика, завд. 6) | **29a** |
 
 Кличний відмінок (`wolacz`) у B1 не вводиться — він стоїть на A1 (урок 09) і тут лише вживається у зверненнях листів.
 

@@ -1,0 +1,1145 @@
+{
+  "lesson_id": "pl-b1-group-29a-inaczej",
+  "exercise_type": "mixed",
+  "title": "Ćwiczenia: przekształcenia zdań",
+  "instruction": "Ćwiczenia do tekstu, słownictwa i gramatyki lekcji 29a.",
+  "estimated_minutes": 95,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "t1 · Kolejność wydarzeń w tekście",
+      "instruction": "Ułóż zdania w takiej kolejności, w jakiej pojawiają się w tekście.",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Maksym uczy się do północy i przestaje spać.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Pani Monika poleca szkolną psycholożkę.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Maksym wraca z kartką „Powiedz to inaczej”.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "Taras pokazuje stary test z egzaminu B1.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "Babcia Hanna oburza się przez telefon.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "prompt": "Maksym pierwszy raz od miesiąca gra w siatkówkę.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "t2 · Luki w streszczeniu",
+      "instruction": "Uzupełnij streszczenie tekstu. Wybierz właściwe słowo.",
+      "text": "Przed maturą Maksym przestał {t2-1}. Mówił, że nie stać {t2-2} na przerwę. Pani Monika poleciła rodzinie szkolną {t2-3}. Psycholożka uczyła go, jak zmieniać zdania: zamiast „Muszę się uczyć całą noc” — „{t2-4} się wyspać”. Taras zauważył, że na egzaminie B1 też trzeba mówić to samo innymi {t2-5}. W domu powstała zabawa: „Zanim wyjdę, zjem śniadanie” zmienia się w „Przed {t2-6} zjesz śniadanie”. Babcia powiedziała, że lubi, kiedy dzwonią, a Maksym — że jej się to {t2-7}. W sobotę Maksym powiedział, że nie jest zadowolony {t2-8} swoich wyników, ale ma znowu na wszystko ochotę.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "spać",
+          "options": [
+            "śpi",
+            "spać",
+            "spania"
+          ],
+          "hint": "(bezokolicznik)",
+          "explanation": "Przestać + bezokolicznik.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "t2-2",
+          "answer": "mnie",
+          "options": [
+            "mi",
+            "ja",
+            "mnie"
+          ],
+          "hint": "(stać kogo?)",
+          "explanation": "Nie stać mnie — biernik.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "t2-3",
+          "answer": "psycholożkę",
+          "options": [
+            "psycholożkę",
+            "psycholożki",
+            "psycholożce"
+          ],
+          "hint": "(polecić kogo?)",
+          "explanation": "Polecić kogo? — biernik.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "t2-4",
+          "answer": "Należy",
+          "options": [
+            "Należą",
+            "Należy",
+            "Należę"
+          ],
+          "hint": "(bezosobowo)",
+          "explanation": "Należy + bezokolicznik.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "t2-5",
+          "answer": "słowami",
+          "options": [
+            "słowami",
+            "słowa",
+            "słowach"
+          ],
+          "hint": "(czym?)",
+          "explanation": "Innymi słowami — narzędnik.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "t2-6",
+          "answer": "wyjściem",
+          "options": [
+            "wyjście",
+            "wyjściem",
+            "wyjścia"
+          ],
+          "hint": "(przed + ?)",
+          "explanation": "Przed + narzędnik.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "t2-7",
+          "answer": "podoba",
+          "options": [
+            "podobam",
+            "podobają",
+            "podoba"
+          ],
+          "hint": "(podobać się)",
+          "explanation": "To, że dzwonicie — podoba się (3 os. l. poj.).",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "t2-8",
+          "answer": "ze",
+          "options": [
+            "z",
+            "ze",
+            "od"
+          ],
+          "hint": "(zadowolony + ?)",
+          "explanation": "Zadowolony z + dopełniacz; przed „sw-” mówimy „ze”.",
+          "grammar_point": "transformacje"
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "part": 1,
+      "exercise_type": "matching",
+      "title": "g1 · Połącz słowo z opisem",
+      "instruction": "Połącz słowo z jego znaczeniem.",
+      "items": [
+        {
+          "id": "g1-1",
+          "left": "bezsenność",
+          "right": "problem ze spaniem w nocy",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-2",
+          "left": "wypalenie",
+          "right": "brak siły do pracy po długim stresie",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-3",
+          "left": "ściąga",
+          "right": "kartka z notatkami na test",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-4",
+          "left": "arkusz",
+          "right": "kartki z zadaniami na egzaminie",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-5",
+          "left": "zamartwiać się",
+          "right": "ciągle się martwić",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-6",
+          "left": "przekształcić",
+          "right": "zmienić formę, ale nie sens",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-7",
+          "left": "spięty",
+          "right": "taki, który nie umie się rozluźnić",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-8",
+          "left": "wsparcie",
+          "right": "pomoc w trudnej chwili",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "g2 · Lubię → podoba mi się",
+      "instruction": "Drugie zdanie ma znaczyć to samo co pierwsze. Wybierz brakujące słowo.",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "Lubię ten serial. (podobać się) → Ten serial ___ się podoba.",
+          "answer": "mi",
+          "options": [
+            "mi",
+            "mnie",
+            "ja"
+          ],
+          "explanation": "Podobać się komu? — celownik: mi.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g2-2",
+          "text": "Lubimy kuchnię gruzińską. (smakować) → Kuchnia gruzińska nam ___.",
+          "answer": "smakuje",
+          "options": [
+            "smakują",
+            "smakujemy",
+            "smakuje"
+          ],
+          "explanation": "Podmiotem jest kuchnia (l. poj.): smakuje.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g2-3",
+          "text": "Nie mamy pieniędzy na nowe auto. (stać) → Nie stać ___ na nowe auto.",
+          "answer": "nas",
+          "options": [
+            "nam",
+            "my",
+            "nas"
+          ],
+          "explanation": "Stać kogo? — biernik: nas.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g2-4",
+          "text": "Maksym nie chce się uczyć. (chcieć się) → ___ nie chce się uczyć.",
+          "answer": "Maksymowi",
+          "options": [
+            "Maksymowi",
+            "Maksym",
+            "Maksyma"
+          ],
+          "explanation": "Chce się komu? — celownik.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g2-5",
+          "text": "Taras chce iść na spacer. (ochota) → Taras ma ochotę ___ spacer.",
+          "answer": "na",
+          "options": [
+            "na",
+            "w",
+            "do"
+          ],
+          "explanation": "Mieć ochotę na + biernik.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g2-6",
+          "text": "Nie podoba mi się mój wynik. (zadowolony) → Nie jestem zadowolony ___ swojego wyniku.",
+          "answer": "ze",
+          "options": [
+            "od",
+            "ze",
+            "z"
+          ],
+          "explanation": "Zadowolony z + dopełniacz; przed „sw-” — ze.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g2-7",
+          "text": "Interesuję się psychologią. (interesować) → Psychologia ___ interesuje.",
+          "answer": "mnie",
+          "options": [
+            "mi",
+            "mnie",
+            "mną"
+          ],
+          "explanation": "Interesować kogo? — biernik: mnie.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g2-8",
+          "text": "Lubię, kiedy dzwonicie. (podobać się) → ___ mi się, kiedy dzwonicie.",
+          "answer": "Podoba",
+          "options": [
+            "Podobają",
+            "Podobam",
+            "Podoba"
+          ],
+          "explanation": "Podmiotem jest całe zdanie „kiedy dzwonicie” → 3. osoba l. poj.",
+          "grammar_point": "transformacje"
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "part": 1,
+      "exercise_type": "sentence-building",
+      "title": "g3 · Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd typowy dla osób mówiących po ukraińsku. Napisz zdanie poprawnie.",
+      "items": [
+        {
+          "id": "g3-1",
+          "prompt": "Jestem bardzo zadowolony wynikiem.",
+          "answer": "Jestem bardzo zadowolony z wyniku.",
+          "explanation": "Zadowolony z + dopełniacz, nie narzędnik.",
+          "grammar_point": "transformacje",
+          "accept": [
+            "Jestem bardzo zadowolona z wyniku.",
+            "Z wyniku jestem bardzo zadowolony.",
+            "Z wyniku jestem bardzo zadowolona."
+          ]
+        },
+        {
+          "id": "g3-2",
+          "prompt": "Mi chce się spać.",
+          "answer": "Chce mi się spać.",
+          "explanation": "Krótkie „mi” nie stoi na początku zdania (lekcja 27).",
+          "grammar_point": "transformacje",
+          "accept": [
+            "Spać mi się chce."
+          ]
+        },
+        {
+          "id": "g3-3",
+          "prompt": "Mi się podoba twój pomysł.",
+          "answer": "Podoba mi się twój pomysł.",
+          "accept": [
+            "Twój pomysł mi się podoba.",
+            "Twój pomysł podoba mi się."
+          ],
+          "explanation": "„Mi” nie zaczyna zdania.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g3-4",
+          "prompt": "Szef nie był zadowolony moim raportem.",
+          "answer": "Szef nie był zadowolony z mojego raportu.",
+          "explanation": "Zadowolony z + dopełniacz: z mojego raportu.",
+          "grammar_point": "transformacje",
+          "accept": [
+            "Z mojego raportu szef nie był zadowolony."
+          ]
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "g4 · Musisz → trzeba, należy, warto",
+      "instruction": "Drugie zdanie ma znaczyć to samo co pierwsze. Wybierz brakujące słowo.",
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "Musisz się wyspać przed egzaminem. (trzeba) → ___ się wyspać przed egzaminem.",
+          "answer": "Trzeba",
+          "options": [
+            "Należysz",
+            "Trzebasz",
+            "Trzeba"
+          ],
+          "explanation": "Trzeba + bezokolicznik, bez osoby.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g4-2",
+          "text": "Trzeba wypełnić formularz. (należy) → ___ wypełnić formularz.",
+          "answer": "Należy",
+          "options": [
+            "Należ",
+            "Należy",
+            "Należą"
+          ],
+          "explanation": "Należy + bezokolicznik — styl urzędowy.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g4-3",
+          "text": "Tu można parkować. (wolno) → Tu ___ parkować.",
+          "answer": "wolno",
+          "options": [
+            "wolni",
+            "wolno",
+            "wolny"
+          ],
+          "explanation": "Wolno = jest pozwolone.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g4-4",
+          "text": "Nie da się tego zrobić w godzinę. (można) → Nie ___ tego zrobić w godzinę.",
+          "answer": "można",
+          "options": [
+            "można",
+            "możesz",
+            "może"
+          ],
+          "explanation": "Bez osoby: nie można.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g4-5",
+          "text": "Nie musisz przychodzić. (trzeba) → Nie ___ przychodzić.",
+          "answer": "trzeba",
+          "options": [
+            "wolno",
+            "trzeba",
+            "można"
+          ],
+          "explanation": "Nie trzeba = nie musisz. „Nie wolno” to zakaz (lekcja 14).",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g4-6",
+          "text": "Powinieneś odpocząć. (warto) → ___ odpocząć.",
+          "answer": "Warto",
+          "options": [
+            "Warty",
+            "Warto",
+            "Wartość"
+          ],
+          "explanation": "Warto + bezokolicznik — rada.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g4-7",
+          "text": "Powinieneś odpocząć. (radzić) → ___ ci odpocząć.",
+          "answer": "Radzę",
+          "options": [
+            "Radzę",
+            "Radzisz",
+            "Rada"
+          ],
+          "explanation": "Radzę ci + bezokolicznik.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g4-8",
+          "text": "Nie wolno tu palić. (zabronione) → Palenie jest tu ___.",
+          "answer": "zabronione",
+          "options": [
+            "zabroniony",
+            "zabroniona",
+            "zabronione"
+          ],
+          "explanation": "Palenie — rodzaj nijaki: zabronione.",
+          "grammar_point": "transformacje"
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "g5 · Zdanie → rzeczownik: przed, po, podczas, mimo",
+      "instruction": "Drugie zdanie ma znaczyć to samo co pierwsze. Wybierz brakujące słowo.",
+      "items": [
+        {
+          "id": "g5-1",
+          "text": "Zanim wyjdziesz, zjedz śniadanie. (przed) → Przed ___ zjedz śniadanie.",
+          "answer": "wyjściem",
+          "options": [
+            "wyjściem",
+            "wyjścia",
+            "wyjście"
+          ],
+          "explanation": "Przed + narzędnik: przed wyjściem.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g5-2",
+          "text": "Po tym, jak skończył kurs, znalazł pracę. (po) → Po ___ kursu znalazł pracę.",
+          "answer": "skończeniu",
+          "options": [
+            "skończenia",
+            "skończeniu",
+            "skończeniem"
+          ],
+          "explanation": "Po + miejscownik: po skończeniu.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g5-3",
+          "text": "Kiedy jechał, słuchał podcastu. (podczas) → Podczas ___ słuchał podcastu.",
+          "answer": "jazdy",
+          "options": [
+            "jazdy",
+            "jazda",
+            "jazdą"
+          ],
+          "explanation": "Podczas + dopełniacz.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g5-4",
+          "text": "Nie biegam, bo pada deszcz. (z powodu) → Nie biegam z powodu ___.",
+          "answer": "deszczu",
+          "options": [
+            "deszczu",
+            "deszczem",
+            "deszcz"
+          ],
+          "explanation": "Z powodu + dopełniacz (lekcja 17).",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g5-5",
+          "text": "Zdał, bo pomogła mu siostra. (dzięki) → Zdał dzięki ___.",
+          "answer": "siostrze",
+          "options": [
+            "siostrą",
+            "siostry",
+            "siostrze"
+          ],
+          "explanation": "Dzięki + celownik (lekcja 17, 28).",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g5-6",
+          "text": "Chociaż był zmęczony, poszedł na trening. (mimo) → Mimo ___ poszedł na trening.",
+          "answer": "zmęczenia",
+          "options": [
+            "zmęczeniem",
+            "zmęczenia",
+            "zmęczenie"
+          ],
+          "explanation": "Mimo + dopełniacz (lekcja 18).",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g5-7",
+          "text": "Kiedy byłam dzieckiem, mieszkałam na wsi. (dzieciństwo) → W ___ mieszkałam na wsi.",
+          "answer": "dzieciństwie",
+          "options": [
+            "dzieciństwie",
+            "dzieciństwa",
+            "dzieciństwo"
+          ],
+          "explanation": "W + miejscownik.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g5-8",
+          "text": "Zapisałem się na kurs, żeby zdać egzamin. (cel) → Zapisałem się na kurs w celu ___ egzaminu.",
+          "answer": "zdania",
+          "options": [
+            "zdaniu",
+            "zdanie",
+            "zdania"
+          ],
+          "explanation": "W celu + dopełniacz — styl urzędowy.",
+          "grammar_point": "transformacje"
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "g6 · Wyjątek: dzięki + celownik",
+      "instruction": "Wpisz formę po przyimku. Uwaga: „dzięki” łączy się z celownikiem, inne przyimki z tej porcji — z dopełniaczem albo narzędnikiem.",
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "Dzięki ___ (pomoc) sąsiadów skończyliśmy szybciej.",
+          "answer": "pomocy",
+          "options": [
+            "pomoc",
+            "pomocy",
+            "pomocą"
+          ],
+          "explanation": "Dzięki + celownik: pomocy (celownik = dopełniacz w tym słowie).",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g6-2",
+          "text": "Zdałem dzięki ___ (nauczycielka).",
+          "answer": "nauczycielce",
+          "options": [
+            "nauczycielce",
+            "nauczycielki",
+            "nauczycielką"
+          ],
+          "explanation": "Dzięki + celownik: nauczycielce.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g6-3",
+          "text": "Dzięki ___ (ten kurs) mówię płynniej.",
+          "answer": "temu kursowi",
+          "options": [
+            "temu kursowi",
+            "tego kursu",
+            "tym kursem"
+          ],
+          "explanation": "Dzięki + celownik: temu kursowi.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g6-4",
+          "text": "Z powodu ___ (choroba) nie przyszedł.",
+          "answer": "choroby",
+          "options": [
+            "chorobą",
+            "chorobie",
+            "choroby"
+          ],
+          "explanation": "Z powodu + dopełniacz — dla porównania.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g6-5",
+          "text": "Mimo ___ (stres) zdał za pierwszym razem.",
+          "answer": "stresu",
+          "options": [
+            "stresowi",
+            "stresu",
+            "stresem"
+          ],
+          "explanation": "Mimo + dopełniacz.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g6-6",
+          "text": "Dzięki ___ (wy) wszystko się udało.",
+          "answer": "wam",
+          "options": [
+            "wami",
+            "wam",
+            "was"
+          ],
+          "explanation": "Dzięki + celownik: wam.",
+          "grammar_point": "transformacje"
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "g7 · Strona bierna i mowa zależna",
+      "instruction": "Drugie zdanie ma znaczyć to samo co pierwsze. Wybierz brakujące słowo.",
+      "items": [
+        {
+          "id": "g7-1",
+          "text": "Zbudowano nowy plac zabaw. (zostać) → Nowy plac zabaw ___ zbudowany.",
+          "answer": "został",
+          "options": [
+            "została",
+            "zostało",
+            "został"
+          ],
+          "explanation": "Plac — rodzaj męski: został.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g7-2",
+          "text": "Ktoś ukradł mi rower. (zostać) → Mój rower został ___.",
+          "answer": "ukradziony",
+          "options": [
+            "ukradziony",
+            "ukradziona",
+            "ukradzione"
+          ],
+          "explanation": "Rower — rodzaj męski: ukradziony.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g7-3",
+          "text": "Lekarz bada pacjentkę. (być) → Pacjentka jest ___ przez lekarza.",
+          "answer": "badana",
+          "options": [
+            "badane",
+            "badana",
+            "badany"
+          ],
+          "explanation": "Pacjentka — rodzaj żeński; przez + biernik.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g7-4",
+          "text": "Szkoła organizuje konkurs. (być) → Konkurs jest organizowany ___ szkołę.",
+          "answer": "przez",
+          "options": [
+            "od",
+            "dla",
+            "przez"
+          ],
+          "explanation": "Sprawca: przez + biernik (lekcja 21).",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g7-5",
+          "text": "„Przyjdę jutro” — mówi Kuba. (że) → Kuba mówi, że ___ jutro.",
+          "answer": "przyjdzie",
+          "options": [
+            "przyszedł",
+            "przyjdę",
+            "przyjdzie"
+          ],
+          "explanation": "W mowie zależnej zmienia się osoba (lekcja 19).",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g7-6",
+          "text": "„Zamknij okno!” — mówi mama do mnie. (żeby) → Mama prosi, ___ zamknął okno.",
+          "answer": "żebym",
+          "options": [
+            "żeby",
+            "żebym",
+            "że"
+          ],
+          "explanation": "Prośba: żeby + osoba (lekcja 16, 19).",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g7-7",
+          "text": "„Czy masz czas?” — pyta Ira. (czy) → Ira pyta, ___ mam czas.",
+          "answer": "czy",
+          "options": [
+            "czy",
+            "żeby",
+            "że"
+          ],
+          "explanation": "Pytanie tak/nie: czy.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g7-8",
+          "text": "„Gdzie mieszkasz?” — pyta sąsiad. (gdzie) → Sąsiad pyta, ___ mieszkam.",
+          "answer": "gdzie",
+          "options": [
+            "czy",
+            "gdzie",
+            "że"
+          ],
+          "explanation": "Pytanie z zaimkiem — zaimek zostaje.",
+          "grammar_point": "transformacje"
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "sentence-building",
+      "title": "gz · Wszystko razem (zadania zbiorcze)",
+      "instruction": "Jak na egzaminie: przekształć zdanie, używając słowa w nawiasie. Sens nie może się zmienić.",
+      "items": [
+        {
+          "id": "gz-1",
+          "prompt": "Nie mam pieniędzy na nowy laptop. (stać)",
+          "answer": "Nie stać mnie na nowy laptop.",
+          "accept": [
+            "Nie stać mnie na nowego laptopa."
+          ],
+          "explanation": "Nie mieć pieniędzy → nie stać kogo (biernik).",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "gz-2",
+          "prompt": "Lubię polską kuchnię. (smakować)",
+          "answer": "Polska kuchnia mi smakuje.",
+          "accept": [
+            "Smakuje mi polska kuchnia."
+          ],
+          "explanation": "Lubić (jedzenie) → smakować komu.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "gz-3",
+          "prompt": "Nie podobał mi się ten hotel. (zadowolony)",
+          "answer": "Nie byłem zadowolony z tego hotelu.",
+          "accept": [
+            "Nie byłam zadowolona z tego hotelu.",
+            "Z tego hotelu nie byłem zadowolony.",
+            "Z tego hotelu nie byłam zadowolona."
+          ],
+          "explanation": "Nie podobać się → nie być zadowolonym z + dopełniacz.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "gz-4",
+          "prompt": "Zanim pójdziesz spać, wyłącz telefon. (przed)",
+          "answer": "Przed snem wyłącz telefon.",
+          "accept": [
+            "Przed pójściem spać wyłącz telefon.",
+            "Wyłącz telefon przed snem.",
+            "Wyłącz telefon przed pójściem spać."
+          ],
+          "explanation": "Zanim → przed + narzędnik.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "gz-5",
+          "prompt": "Tu nie można palić. (wolno)",
+          "answer": "Tu nie wolno palić.",
+          "accept": [
+            "Nie wolno tu palić."
+          ],
+          "explanation": "Można → wolno.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "gz-6",
+          "prompt": "Nie poszliśmy na spacer, bo padał deszcz. (z powodu)",
+          "answer": "Nie poszliśmy na spacer z powodu deszczu.",
+          "accept": [
+            "Z powodu deszczu nie poszliśmy na spacer."
+          ],
+          "explanation": "Bo → z powodu + dopełniacz.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "gz-7",
+          "prompt": "Zbudowano nowy plac zabaw. (zostać)",
+          "answer": "Nowy plac zabaw został zbudowany.",
+          "accept": [
+            "Został zbudowany nowy plac zabaw."
+          ],
+          "explanation": "-no / -to → zostać + imiesłów.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "gz-8",
+          "prompt": "„Zadzwoń do mnie wieczorem” — prosi babcia. (żeby)",
+          "answer": "Babcia prosi, żebym zadzwonił do niej wieczorem.",
+          "accept": [
+            "Babcia prosi, żebym zadzwoniła do niej wieczorem.",
+            "Babcia prosi, żebym wieczorem do niej zadzwonił.",
+            "Babcia prosi, żebym wieczorem do niej zadzwoniła.",
+            "Babcia prosi, abym zadzwonił do niej wieczorem.",
+            "Babcia prosi, abym zadzwoniła do niej wieczorem.",
+            "Babcia prosi, żebym do niej zadzwonił wieczorem.",
+            "Babcia prosi, żebym do niej zadzwoniła wieczorem.",
+            "Babcia prosi żebym zadzwonił do niej wieczorem.",
+            "Babcia prosi żebym zadzwoniła do niej wieczorem.",
+            "Babcia prosi żebym wieczorem do niej zadzwonił.",
+            "Babcia prosi żebym wieczorem do niej zadzwoniła.",
+            "Babcia prosi abym zadzwonił do niej wieczorem.",
+            "Babcia prosi abym zadzwoniła do niej wieczorem.",
+            "Babcia prosi żebym do niej zadzwonił wieczorem.",
+            "Babcia prosi żebym do niej zadzwoniła wieczorem."
+          ],
+          "explanation": "Prośba → żeby + osoba; „mnie” → „niej”.",
+          "grammar_point": "transformacje"
+        }
+      ]
+    },
+    {
+      "block_id": "el1",
+      "part": 2,
+      "exercise_type": "cloze-text",
+      "title": "el1 · Elementy języka: rozmowa",
+      "instruction": "Uzupełnij rozmowę. Wybierz z listy brakujące zdanie. Dwie odpowiedzi są niepotrzebne.",
+      "text": "Kuba: Cześć, Maksym! Słabo wyglądasz. {el1-1}\n\nMaksym: Matura. {el1-2}\n\nKuba: Rozumiem. Ja też się stresuję. {el1-3}\n\nMaksym: {el1-4}\n\nKuba: To za dużo. Mózg też musi odpocząć. {el1-5}\n\nMaksym: Psycholożka mówiła to samo. A co robisz z telefonem wieczorem?\n\nKuba: {el1-6}\n\nMaksym: {el1-7}\n\nKuba: I jeszcze jedno. {el1-8}\n\nMaksym: Jasne, o której?\n\nKuba: O dziewiątej, przy parku.",
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "g) Co się stało?",
+          "options": [
+            "a) Moim zdaniem lepiej odłożyć telefon godzinę przed snem.",
+            "b) Dzięki, to dobry pomysł.",
+            "c) Ile kosztuje bilet na koncert?",
+            "d) W sobotę idę biegać. Pójdziesz ze mną?",
+            "e) Nie stać mnie na taki wyjazd.",
+            "f) Nie mogę się skupić i źle śpię.",
+            "g) Co się stało?",
+            "h) Tak, ale zawsze do drugiej w nocy.",
+            "i) A uczysz się codziennie?",
+            "j) Może spróbujesz robić przerwy co godzinę?"
+          ],
+          "explanation": "Reakcja na „Słabo wyglądasz” — pytanie o problem.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-2",
+          "answer": "f) Nie mogę się skupić i źle śpię.",
+          "options": [
+            "a) Moim zdaniem lepiej odłożyć telefon godzinę przed snem.",
+            "b) Dzięki, to dobry pomysł.",
+            "c) Ile kosztuje bilet na koncert?",
+            "d) W sobotę idę biegać. Pójdziesz ze mną?",
+            "e) Nie stać mnie na taki wyjazd.",
+            "f) Nie mogę się skupić i źle śpię.",
+            "g) Co się stało?",
+            "h) Tak, ale zawsze do drugiej w nocy.",
+            "i) A uczysz się codziennie?",
+            "j) Może spróbujesz robić przerwy co godzinę?"
+          ],
+          "explanation": "Maksym opisuje skutki stresu.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-3",
+          "answer": "i) A uczysz się codziennie?",
+          "options": [
+            "a) Moim zdaniem lepiej odłożyć telefon godzinę przed snem.",
+            "b) Dzięki, to dobry pomysł.",
+            "c) Ile kosztuje bilet na koncert?",
+            "d) W sobotę idę biegać. Pójdziesz ze mną?",
+            "e) Nie stać mnie na taki wyjazd.",
+            "f) Nie mogę się skupić i źle śpię.",
+            "g) Co się stało?",
+            "h) Tak, ale zawsze do drugiej w nocy.",
+            "i) A uczysz się codziennie?",
+            "j) Może spróbujesz robić przerwy co godzinę?"
+          ],
+          "explanation": "Kuba dopytuje o naukę.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-4",
+          "answer": "h) Tak, ale zawsze do drugiej w nocy.",
+          "options": [
+            "a) Moim zdaniem lepiej odłożyć telefon godzinę przed snem.",
+            "b) Dzięki, to dobry pomysł.",
+            "c) Ile kosztuje bilet na koncert?",
+            "d) W sobotę idę biegać. Pójdziesz ze mną?",
+            "e) Nie stać mnie na taki wyjazd.",
+            "f) Nie mogę się skupić i źle śpię.",
+            "g) Co się stało?",
+            "h) Tak, ale zawsze do drugiej w nocy.",
+            "i) A uczysz się codziennie?",
+            "j) Może spróbujesz robić przerwy co godzinę?"
+          ],
+          "explanation": "Odpowiedź na pytanie „codziennie?”.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-5",
+          "answer": "j) Może spróbujesz robić przerwy co godzinę?",
+          "options": [
+            "a) Moim zdaniem lepiej odłożyć telefon godzinę przed snem.",
+            "b) Dzięki, to dobry pomysł.",
+            "c) Ile kosztuje bilet na koncert?",
+            "d) W sobotę idę biegać. Pójdziesz ze mną?",
+            "e) Nie stać mnie na taki wyjazd.",
+            "f) Nie mogę się skupić i źle śpię.",
+            "g) Co się stało?",
+            "h) Tak, ale zawsze do drugiej w nocy.",
+            "i) A uczysz się codziennie?",
+            "j) Może spróbujesz robić przerwy co godzinę?"
+          ],
+          "explanation": "Rada po słowach „mózg musi odpocząć”.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-6",
+          "answer": "a) Moim zdaniem lepiej odłożyć telefon godzinę przed snem.",
+          "options": [
+            "a) Moim zdaniem lepiej odłożyć telefon godzinę przed snem.",
+            "b) Dzięki, to dobry pomysł.",
+            "c) Ile kosztuje bilet na koncert?",
+            "d) W sobotę idę biegać. Pójdziesz ze mną?",
+            "e) Nie stać mnie na taki wyjazd.",
+            "f) Nie mogę się skupić i źle śpię.",
+            "g) Co się stało?",
+            "h) Tak, ale zawsze do drugiej w nocy.",
+            "i) A uczysz się codziennie?",
+            "j) Może spróbujesz robić przerwy co godzinę?"
+          ],
+          "explanation": "Odpowiedź na pytanie o telefon.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-7",
+          "answer": "b) Dzięki, to dobry pomysł.",
+          "options": [
+            "a) Moim zdaniem lepiej odłożyć telefon godzinę przed snem.",
+            "b) Dzięki, to dobry pomysł.",
+            "c) Ile kosztuje bilet na koncert?",
+            "d) W sobotę idę biegać. Pójdziesz ze mną?",
+            "e) Nie stać mnie na taki wyjazd.",
+            "f) Nie mogę się skupić i źle śpię.",
+            "g) Co się stało?",
+            "h) Tak, ale zawsze do drugiej w nocy.",
+            "i) A uczysz się codziennie?",
+            "j) Może spróbujesz robić przerwy co godzinę?"
+          ],
+          "explanation": "Reakcja na radę.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-8",
+          "answer": "d) W sobotę idę biegać. Pójdziesz ze mną?",
+          "options": [
+            "a) Moim zdaniem lepiej odłożyć telefon godzinę przed snem.",
+            "b) Dzięki, to dobry pomysł.",
+            "c) Ile kosztuje bilet na koncert?",
+            "d) W sobotę idę biegać. Pójdziesz ze mną?",
+            "e) Nie stać mnie na taki wyjazd.",
+            "f) Nie mogę się skupić i źle śpię.",
+            "g) Co się stało?",
+            "h) Tak, ale zawsze do drugiej w nocy.",
+            "i) A uczysz się codziennie?",
+            "j) Może spróbujesz robić przerwy co godzinę?"
+          ],
+          "explanation": "Propozycja, na którą Maksym odpowiada „o której?”.",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "part": 2,
+      "exercise_type": "cloze-text",
+      "title": "el2 · Elementy języka: list do psycholożki",
+      "instruction": "Uzupełnij list. Wybierz a, b albo c.",
+      "text": "Szanowna Pani,\n\n{el2-1} do Pani {el2-2} o radę. Mój syn Maksym jest w klasie maturalnej i od kilku tygodni nie radzi sobie ze {el2-3}. Źle śpi, mało je i uczy się do późna. Prywatna terapia jest droga i na razie nas na nią nie {el2-4}.\n\nChciałabym zapytać, {el2-5} w szkole są zajęcia z radzenia sobie ze stresem {el2-6} maturą. Jeśli tak, w jakie dni i o której?\n\n{el2-7} Pani radom syn zaczął już robić przerwy w nauce i jest trochę spokojniejszy. Jako rodzice jesteśmy z tego bardzo {el2-8}.\n\nZ góry dziękuję {el2-9} odpowiedź.\n\n{el2-10}\nSwitłana, mama Maksyma z klasy 4b",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "a) Zwracam się",
+          "options": [
+            "b) Zwracam",
+            "a) Zwracam się",
+            "c) Zwraca się"
+          ],
+          "explanation": "Formuła: zwracam się do Państwa.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-2",
+          "answer": "b) z prośbą",
+          "options": [
+            "c) w prośbie",
+            "a) na prośbę",
+            "b) z prośbą"
+          ],
+          "explanation": "Zwracać się z prośbą o…",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-3",
+          "answer": "c) stresem",
+          "options": [
+            "b) stres",
+            "c) stresem",
+            "a) stresu"
+          ],
+          "explanation": "Radzić sobie z + narzędnik.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-4",
+          "answer": "a) stać",
+          "options": [
+            "b) można",
+            "c) da",
+            "a) stać"
+          ],
+          "explanation": "Nie stać nas na… — nie mamy pieniędzy.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-5",
+          "answer": "b) czy",
+          "options": [
+            "c) żeby",
+            "b) czy",
+            "a) że"
+          ],
+          "explanation": "Pytanie zależne tak/nie.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-6",
+          "answer": "b) przed",
+          "options": [
+            "a) przez",
+            "b) przed",
+            "c) po"
+          ],
+          "explanation": "Przed + narzędnik: przed maturą.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-7",
+          "answer": "c) Dzięki",
+          "options": [
+            "c) Dzięki",
+            "a) Z powodu",
+            "b) Mimo"
+          ],
+          "explanation": "Pozytywna przyczyna: dzięki + celownik.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-8",
+          "answer": "a) zadowoleni",
+          "options": [
+            "a) zadowoleni",
+            "c) zadowolonych",
+            "b) zadowolone"
+          ],
+          "explanation": "Rodzice (męskoosobowe): zadowoleni.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-9",
+          "answer": "a) za",
+          "options": [
+            "b) na",
+            "c) o",
+            "a) za"
+          ],
+          "explanation": "Z góry dziękuję za…",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-10",
+          "answer": "b) Z wyrazami szacunku",
+          "options": [
+            "a) Pozdrawiam serdecznie, buziaki",
+            "c) Na razie",
+            "b) Z wyrazami szacunku"
+          ],
+          "explanation": "Oficjalne zakończenie.",
+          "grammar_point": "rejestr-formalny"
+        }
+      ]
+    }
+  ]
+}

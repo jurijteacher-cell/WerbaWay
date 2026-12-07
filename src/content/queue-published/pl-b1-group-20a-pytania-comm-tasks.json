@@ -1,0 +1,123 @@
+{
+  "lesson_id": "pl-b1-group-20a-pytania",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: pytania i wywiad",
+  "instruction": "Odwróć kartę, przeczytaj sytuację i odegraj rozmowę z nauczycielem.",
+  "estimated_minutes": 40,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Wywiad z sąsiadem",
+      "back_scenario": "Najpierw przeczytaj przykładową rozmowę. Potem odegraj swoją: piszesz artykuł do gazetki osiedlowej i przeprowadzasz wywiad z sąsiadem (gra nauczyciel). Sam wybierasz, o co pytasz.",
+      "back_checklist": [
+        "Przywitaj się i powiedz, po co dzwonisz.",
+        "Zadaj co najmniej sześć różnych pytań: od kiedy, z kim, czym, czyje, o której, dlaczego.",
+        "Dopytaj o jeden szczegół.",
+        "Poproś o zgodę na nagrywanie i na zdjęcie.",
+        "Podziękuj i powiedz, kiedy pokażesz tekst."
+      ],
+      "model_dialogue": [
+        {
+          "role": "Ty",
+          "text": "Dzień dobry, piszę artykuł do gazetki osiedlowej. Czy mogę zadać panu kilka pytań?"
+        },
+        {
+          "role": "Sąsiad",
+          "text": "Proszę bardzo. A o czym będzie ten artykuł?"
+        },
+        {
+          "role": "Ty",
+          "text": "O ludziach z naszego bloku. Od kiedy pan tu mieszka?"
+        },
+        {
+          "role": "Sąsiad",
+          "text": "Od dwa tysiące piątego roku. Prawie dwadzieścia lat."
+        },
+        {
+          "role": "Ty",
+          "text": "A z kim pan się wprowadził?"
+        },
+        {
+          "role": "Sąsiad",
+          "text": "Z żoną i z psem. Pies już nie żyje, ale żona na szczęście tak."
+        },
+        {
+          "role": "Ty",
+          "text": "Czyj to rower na parterze? Stoi tam od lat."
+        },
+        {
+          "role": "Sąsiad",
+          "text": "Mój! Jeżdżę nim do pracy, kiedy jest ciepło."
+        },
+        {
+          "role": "Ty",
+          "text": "Którędy pan jeździ?"
+        },
+        {
+          "role": "Sąsiad",
+          "text": "Przez park, a potem wzdłuż rzeki. Dwadzieścia minut."
+        },
+        {
+          "role": "Ty",
+          "text": "Co się najbardziej zmieniło na osiedlu?"
+        },
+        {
+          "role": "Sąsiad",
+          "text": "Ludzie. Kiedyś wszyscy się znali, a dziś mówimy sobie tylko „dzień dobry”."
+        },
+        {
+          "role": "Ty",
+          "text": "Czy mogę nagrać naszą rozmowę i zrobić panu zdjęcie?"
+        },
+        {
+          "role": "Sąsiad",
+          "text": "Nagrać tak, zdjęcie — tylko z rowerem!"
+        }
+      ],
+      "grammar_point": "pytania-szczegolowe"
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Na koniec rozmowy o pracę",
+      "back_scenario": "Rekruter (gra nauczyciel) mówi: „Ma pan / pani jakieś pytania?”. Masz pięć minut, żeby dowiedzieć się wszystkiego o nowej pracy.",
+      "back_checklist": [
+        "Zapytaj, od kiedy możesz zacząć i na jak długo jest umowa.",
+        "Zapytaj, z kim będziesz pracować i ile osób jest w zespole.",
+        "Zapytaj, od której do której się pracuje i jak często są dyżury.",
+        "Zapytaj, czym najlepiej dojechać do biura.",
+        "Używaj formy pan / pani."
+      ],
+      "grammar_point": "pytania-szczegolowe"
+    },
+    {
+      "id": "c3",
+      "mode": "play",
+      "front_title": "Gdzie jest moja paczka?",
+      "back_scenario": "Paczka nie przyszła. Dzwonisz na infolinię firmy kurierskiej (gra nauczyciel). Pracownik odpowiada krótko, więc musisz dopytywać.",
+      "back_checklist": [
+        "Podaj numer przesyłki i zapytaj, gdzie jest teraz paczka.",
+        "Zapytaj, kiedy przyjdzie i do której godziny kurier pracuje.",
+        "Zapytaj, czyje dane są na przesyłce i dlaczego nie było awiza.",
+        "Zapytaj, co możesz zrobić, jeśli nie będzie cię w domu.",
+        "Podziękuj i powtórz najważniejsze informacje."
+      ],
+      "grammar_point": "pytania-szczegolowe"
+    },
+    {
+      "id": "c4",
+      "mode": "play",
+      "front_title": "Kim jestem?",
+      "back_scenario": "Nauczyciel myśli o jednej osobie z lekcji kursu (Taras, Maksym, pani Monika, pan Henryk, pan Wiesław, babcia Hanna, Kuba, Ira…). Zadawaj pytania. Nauczyciel odpowiada pełnym zdaniem, ale nie mówi imienia.",
+      "back_checklist": [
+        "Pytaj o miejsce: gdzie mieszka, skąd jest.",
+        "Pytaj o czas: od kiedy, jak często.",
+        "Pytaj o ludzi: z kim, dla kogo, czyj.",
+        "Zgadnij najwyżej trzy razy.",
+        "Na koniec zamieńcie się rolami."
+      ],
+      "grammar_point": "pytania-szczegolowe"
+    }
+  ]
+}

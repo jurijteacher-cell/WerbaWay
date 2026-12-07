@@ -19,7 +19,7 @@ notion: https://app.notion.com/p/Wolontariat-i-pomoc-innym-3ec96e03c7c8811696e3c
 | Хв | Розділ | Що робимо |
 | --- | --- | --- |
 | 5 | Cele + розминка | Читаємо цілі. Кожен записує одне дієслово: кому й чим допоміг останнім часом. |
-| 20 | 1. Czytanie | Перше прослуховування з текстом, потім читання вголос по абзацах. Виписуємо на дошку всі <i>żeby / aby / po to, żeby</i> з тексту — це міст до граматики. |
+| 20 | 1. Czytanie | Читання вголос по абзацах. Виписуємо на дошку всі <i>żeby / aby / po to, żeby</i> з тексту — це міст до граматики. |
 | 12 | 2. Pytania + e1 | Відкриті питання усно в парах, потім e1 індивідуально, розбір хибних тверджень з опорою на рядок тексту. |
 | 20 | 3. Słownictwo | Картки по групах. Групи «Zgłoszenie», «Namawianie», «Pieniądze i zaufanie» відпрацьовуємо реченнями, бо вони потрібні в c1–c4. |
 | 15 | 4. Praktyka mówienia | 3–4 питання на вибір групи, пари змінюються. Викладач ловить <i>bo / żeby</i>. |
@@ -82,7 +82,7 @@ notion: https://app.notion.com/p/Wolontariat-i-pomoc-innym-3ec96e03c7c8811696e3c
 
 <b>e1:</b> 1 F · 2 P · 3 F · 4 P · 5 F · 6 F
 
-<b>e2:</b> 1 w sobotę o dziesiątej · 2 uczą się, jak bezpiecznie wyprowadzać psy · 3 trzy godziny · 4 dowód osobisty
+
 
 <b>Podsumowanie — зразки</b>
 

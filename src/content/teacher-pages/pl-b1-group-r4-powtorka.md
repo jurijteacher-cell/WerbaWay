@@ -41,7 +41,7 @@ teacherOf: pl-b1-group-r4-powtorka
 
 ### Учень швидший / повільніший
 
-- <b>Швидший:</b> у c1 і c5 вимагай <i>z jednej strony…, z drugiej strony…</i> і пасив у трьох часах (<i>był / jest / będzie używany</i>); e2 — одне прослуховування; у mini-teście — пояснити кожну відповідь.
+- <b>Швидший:</b> у c1 і c5 вимагай <i>z jednej strony…, z drugiej strony…</i> і пасив у трьох часах (<i>był / jest / będzie używany</i>); у mini-teście — пояснити кожну відповідь.
 - <b>Повільніший:</b> причина — лише <i>bo / dlatego</i> + <i>dzięki / przez</i>; допуст — лише <i>chociaż</i>; пасив — лише <i>został / została / zostało</i>; ćw. 4–5 — у домашку; mini-test — 15 хв.
 
 ---
