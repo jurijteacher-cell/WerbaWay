@@ -7,15 +7,67 @@
   "items": [
     {
       "id": "c1",
-      "mode": "play",
+      "mode": "read-then-play",
       "front_title": "Stare zdjęcie",
-      "back_scenario": "Pokaż swoje zdjęcie z dzieciństwa (z telefonu albo opisz je z pamięci). Nauczyciel jest kolegą z pracy i zadaje pytania. Jesteście na ty.",
+      "back_scenario": "Najpierw przeczytajcie w rolach rozmowę Oleny z Tomkiem. Potem Twoja kolej: pokaż swoje zdjęcie z dzieciństwa (z telefonu albo opisz je z pamięci). Nauczyciel jest kolegą z pracy i zadaje pytania. Jesteście na ty.",
       "back_checklist": [
         "Powiedz, kto jest na zdjęciu i ile miałeś / miałaś wtedy lat",
         "Powiedz, gdzie to było: w…, na…, przy… (z przymiotnikiem: w starym…, na małej…)",
         "Opowiedz, co robiliście tam zwykle, a co zdarzyło się raz: Pewnego dnia…",
         "Powiedz, o kim albo o czym myślisz, kiedy oglądasz to zdjęcie",
         "Zapytaj kolegę: A ty? Opowiedz mi o swoim dzieciństwie!"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Tomek, zobacz, jakie stare zdjęcie znalazłam w szafie!"
+        },
+        {
+          "speaker": "Tomek",
+          "voice": "pl-PL-male",
+          "line": "Ta mała dziewczynka na ławce to ty?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Tak, a obok mnie siedzi moja babcia Wira. To było w kuchni we Lwowie."
+        },
+        {
+          "speaker": "Tomek",
+          "voice": "pl-PL-male",
+          "line": "Ile miałaś wtedy lat?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Sześć. Dziadek zrobił to zdjęcie po niedzielnym obiedzie."
+        },
+        {
+          "speaker": "Tomek",
+          "voice": "pl-PL-male",
+          "line": "A co robiłaś u babci?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Codziennie chodziłam do niej po szkole. Przy stole opowiadała mi o swojej młodości."
+        },
+        {
+          "speaker": "Tomek",
+          "voice": "pl-PL-male",
+          "line": "Pamiętasz jakiś szczególny dzień?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Tak! Pewnego dnia nauczyła mnie piec sernik. A ty? O czym myślisz, kiedy oglądasz stare zdjęcia?"
+        },
+        {
+          "speaker": "Tomek",
+          "voice": "pl-PL-male",
+          "line": "O wakacjach u dziadków na wsi. Ale to były czasy!"
+        }
       ]
     },
     {

@@ -2,7 +2,7 @@
   "lesson_id": "pl-a2-60-wspomnienia",
   "exercise_type": "fill-in-blank",
   "title": "Praca domowa: miejscownik w nowych zdaniach",
-  "instruction": "Trzy bloki ćwiczeń. Potem napisz wiadomość o swoim pierwszym domu — zadanie jest na stronie lekcji.",
+  "instruction": "Pięć bloków ćwiczeń. Potem napisz wiadomość o swoim pierwszym domu — zadanie jest na stronie lekcji.",
   "estimated_minutes": 20,
   "blocks": [
     {
@@ -66,8 +66,8 @@
           "answer": "chleb",
           "options": [
             "chleb",
-            "chleba",
-            "chlebie"
+            "chlebie",
+            "chleba"
           ],
           "grammar_point": "miejscownik-pelny",
           "explanation": "Po + biernik = cel (po co idę?): po chleb."
@@ -191,6 +191,146 @@
           ],
           "grammar_point": "miejscownik-pelny",
           "explanation": "Przy + miejscownik: przy śniadaniu."
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Gdzie? O kim? O czym?",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "Moi rodzice poznali się w ___.",
+          "answer": "pociągu",
+          "options": [
+            "pociągu",
+            "pociągie",
+            "pociąg"
+          ],
+          "grammar_point": "miejscownik-pelny",
+          "explanation": "Po -g — -u: w pociągu."
+        },
+        {
+          "id": "h4-2",
+          "text": "Dzieci bawiły się na ___.",
+          "answer": "podwórku",
+          "options": [
+            "podwórku",
+            "podwórka",
+            "podwórko"
+          ],
+          "grammar_point": "miejscownik-pelny",
+          "explanation": "Po -k — -u: na podwórku."
+        },
+        {
+          "id": "h4-3",
+          "text": "Po ___ zawsze piliśmy herbatę.",
+          "answer": "spacerze",
+          "options": [
+            "spaceru",
+            "spacerze",
+            "spacer"
+          ],
+          "grammar_point": "miejscownik-pelny",
+          "explanation": "Po (= потім) + miejscownik; r → rz."
+        },
+        {
+          "id": "h4-4",
+          "text": "Mieszkam w ___ kamienicy.",
+          "answer": "starej",
+          "options": [
+            "stara",
+            "starym",
+            "starej"
+          ],
+          "grammar_point": "miejscownik-pelny",
+          "explanation": "Żeński przymiotnik — -ej."
+        },
+        {
+          "id": "h4-5",
+          "text": "Babcia często pyta o ___.",
+          "answer": "moją pracę",
+          "options": [
+            "moją pracę",
+            "mojej pracy",
+            "moja praca"
+          ],
+          "grammar_point": "miejscownik-pelny",
+          "explanation": "Pytać o + biernik."
+        },
+        {
+          "id": "h4-6",
+          "text": "Rodzice? Często o ___ myślę.",
+          "answer": "nich",
+          "options": [
+            "nimi",
+            "ich",
+            "nich"
+          ],
+          "grammar_point": "miejscownik-pelny",
+          "explanation": "O + miejscownik, po przyimku n-: o nich."
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "sentence-building",
+      "title": "5. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h5-1",
+          "prompt": "Mieszkałem w małym mieszkaniem.",
+          "answer": "Mieszkałem w małym mieszkaniu.",
+          "accept": [
+            "W małym mieszkaniu mieszkałem."
+          ],
+          "grammar_point": "miejscownik-pelny",
+          "explanation": "W (gdzie?) + miejscownik: w mieszkaniu."
+        },
+        {
+          "id": "h5-2",
+          "prompt": "Rozmawialiśmy o naszym dzieciństwo.",
+          "answer": "Rozmawialiśmy o naszym dzieciństwie.",
+          "accept": [
+            "O naszym dzieciństwie rozmawialiśmy."
+          ],
+          "grammar_point": "miejscownik-pelny",
+          "explanation": "O + miejscownik: o dzieciństwie."
+        },
+        {
+          "id": "h5-3",
+          "prompt": "Przy stół siedziała cała rodzina.",
+          "answer": "Przy stole siedziała cała rodzina.",
+          "accept": [
+            "Cała rodzina siedziała przy stole."
+          ],
+          "grammar_point": "miejscownik-pelny",
+          "explanation": "Przy + miejscownik: stół → przy stole."
+        },
+        {
+          "id": "h5-4",
+          "prompt": "Babcia mieszka w Lwowie.",
+          "answer": "Babcia mieszka we Lwowie.",
+          "accept": [
+            "We Lwowie mieszka babcia."
+          ],
+          "grammar_point": "miejscownik-pelny",
+          "explanation": "We przed Lw-: we Lwowie."
+        },
+        {
+          "id": "h5-5",
+          "prompt": "Sąsiadka pytała o mojej siostrze.",
+          "answer": "Sąsiadka pytała o moją siostrę.",
+          "accept": [
+            "O moją siostrę pytała sąsiadka."
+          ],
+          "grammar_point": "miejscownik-pelny",
+          "explanation": "Pytać o + biernik."
         }
       ]
     }

@@ -3,8 +3,129 @@
   "exercise_type": "fill-in-blank",
   "title": "Przymiotnik w przypadkach: jaki? jakiego? jakim?",
   "instruction": "Pięć krótkich bloków. Na lekcji robimy bloki 1–3, bloki 4 i 5 — jeśli zostanie czas albo w domu.",
-  "estimated_minutes": 20,
+  "estimated_minutes": 40,
   "blocks": [
+    {
+      "block_id": "t1",
+      "exercise_type": "matching",
+      "title": "Tekst. Co do czego pasuje?",
+      "instruction": "Kliknij osobę albo rzecz po lewej, a potem opis z tekstu po prawej.",
+      "part": 1,
+      "items": [
+        {
+          "id": "t1-1",
+          "left": "Pan w tramwaju",
+          "right": "w szarym płaszczu i zielonej czapce",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "left": "Torba",
+          "right": "duża, czarna, ze skóry",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "left": "Kieszeń torby",
+          "right": "mała, złota, z przodu",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "left": "Okulary",
+          "right": "w niebieskim etui",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "left": "Portfel",
+          "right": "czerwony, bez żadnego dokumentu",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "left": "Paszport",
+          "right": "w domu",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Tekst. Wybierz formę",
+      "instruction": "Wybierz formę z tekstu.",
+      "part": 1,
+      "text": "W środę pani Halina wróciła do domu bez swojej {t2-1} torby. Obok niej w tramwaju siedział pan z {t2-2} brodą, w {t2-3} płaszczu i zielonej czapce. Olena napisała: „To duża czarna torba z {t2-4} paskiem. W środku jest {t2-5} portfel i okulary w niebieskim etui”. Mama westchnęła: „Jak wyglądam bez mojego {t2-6} szalika?”",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "czarnej",
+          "options": [
+            "czarną",
+            "czarnej",
+            "czarna"
+          ],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Bez + dopełniacz, rodzaj żeński: bez czarnej torby."
+        },
+        {
+          "id": "t2-2",
+          "answer": "siwą",
+          "options": [
+            "siwą",
+            "siwa",
+            "siwej"
+          ],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Z + narzędnik, rodzaj żeński: z siwą brodą."
+        },
+        {
+          "id": "t2-3",
+          "answer": "szarym",
+          "options": [
+            "szary",
+            "szarym",
+            "szarego"
+          ],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Być w czym? — miejscownik, rodzaj męski: w szarym płaszczu."
+        },
+        {
+          "id": "t2-4",
+          "answer": "długim",
+          "options": [
+            "długim",
+            "długiego",
+            "długi"
+          ],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Z + narzędnik; po -g- piszemy -im: z długim paskiem."
+        },
+        {
+          "id": "t2-5",
+          "answer": "czerwony",
+          "options": [
+            "czerwonym",
+            "czerwonego",
+            "czerwony"
+          ],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Co jest w środku? — mianownik: czerwony portfel."
+        },
+        {
+          "id": "t2-6",
+          "answer": "ulubionego",
+          "options": [
+            "ulubionego",
+            "ulubiony",
+            "ulubionym"
+          ],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Bez + dopełniacz, rodzaj męski: bez mojego ulubionego szalika."
+        }
+      ]
+    },
     {
       "block_id": "g1",
       "part": 1,
@@ -128,6 +249,87 @@
       ]
     },
     {
+      "block_id": "g6",
+      "exercise_type": "fill-in-blank",
+      "title": "6. Etui, sweter, kieszeń, spodnie",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "Okulary są w ___ etui.",
+          "answer": "niebieskim",
+          "options": [
+            "niebieskie",
+            "niebieskiej",
+            "niebieskim"
+          ],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Etui się nie zmienia, ale przymiotnik — tak: w niebieskim etui."
+        },
+        {
+          "id": "g6-2",
+          "text": "Wczoraj byłam w ___ muzeum.",
+          "answer": "starym",
+          "options": [
+            "starym",
+            "starej",
+            "stare"
+          ],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Muzeum się nie zmienia; w + miejscownik: w starym muzeum."
+        },
+        {
+          "id": "g6-3",
+          "text": "Mama siedzi w ___ swetrze.",
+          "answer": "zielonym",
+          "options": [
+            "zielonej",
+            "zielonym",
+            "zielony"
+          ],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Sweter → w swetrze (znika -e-), rodzaj męski: w zielonym swetrze."
+        },
+        {
+          "id": "g6-4",
+          "text": "Telefon mam w ___ kieszeni kurtki.",
+          "answer": "lewej",
+          "options": [
+            "lewą",
+            "lewym",
+            "lewej"
+          ],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Kieszeń jest rodzaju żeńskiego: w lewej kieszeni."
+        },
+        {
+          "id": "g6-5",
+          "text": "Kupiłam w sobotę ___ spodnie.",
+          "answer": "nowe",
+          "options": [
+            "nowy",
+            "nową",
+            "nowe"
+          ],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Spodnie — zawsze liczba mnoga: nowe spodnie."
+        },
+        {
+          "id": "g6-6",
+          "text": "To plecak bez ___ zamka, tylko z paskami.",
+          "answer": "żadnego",
+          "options": [
+            "żadnego",
+            "żadnym",
+            "żaden"
+          ],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Zamek → bez zamka (znika -e-); bez + dopełniacz: bez żadnego zamka."
+        }
+      ]
+    },
+    {
       "block_id": "g3",
       "part": 1,
       "exercise_type": "fill-in-blank",
@@ -139,8 +341,8 @@
           "text": "Jak wygląda twój brat? — Jest ___ i szczupły.",
           "answer": "wysoki",
           "options": [
-            "wysokim",
             "wysokiego",
+            "wysokim",
             "wysoki"
           ],
           "grammar_point": "przymiotnik-przypadki",
@@ -152,8 +354,8 @@
           "answer": "żółtą",
           "options": [
             "żółtą",
-            "żółta",
-            "żółtej"
+            "żółtej",
+            "żółta"
           ],
           "grammar_point": "przymiotnik-przypadki",
           "explanation": "Mieć co? — biernik: żółtą kurtkę."
@@ -164,8 +366,8 @@
           "answer": "swojego",
           "options": [
             "swojego",
-            "swój",
-            "swoim"
+            "swoim",
+            "swój"
           ],
           "grammar_point": "przymiotnik-przypadki",
           "explanation": "Bez + dopełniacz: bez swojego krawata."
@@ -211,9 +413,9 @@
           "text": "Od rana szukam ___ dużego plecaka.",
           "answer": "mojego",
           "options": [
-            "mój",
+            "moim",
             "mojego",
-            "moim"
+            "mój"
           ],
           "grammar_point": "przymiotnik-przypadki",
           "explanation": "Szukać + dopełniacz: szukam mojego plecaka."
@@ -332,6 +534,135 @@
       ]
     },
     {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, która to porcja.",
+      "part": 1,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Nie mam ___ parasola.",
+          "answer": "żadnego",
+          "options": [
+            "żadnego",
+            "żaden",
+            "żadnym"
+          ],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Porcja 1: nie mam + dopełniacz, rodzaj męski: -ego."
+        },
+        {
+          "id": "gz-2",
+          "text": "Mieszkam w ___ kamienicy.",
+          "answer": "starej",
+          "options": [
+            "starą",
+            "stara",
+            "starej"
+          ],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Porcja 1: w + miejscownik, rodzaj żeński: -ej."
+        },
+        {
+          "id": "gz-3",
+          "text": "Jeżdżę do pracy ___ rowerem.",
+          "answer": "nowym",
+          "options": [
+            "nowym",
+            "nowego",
+            "nowy"
+          ],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Porcja 1: narzędnik, rodzaj męski: -ym."
+        },
+        {
+          "id": "gz-4",
+          "text": "Kasia kupiła ___ kurtkę.",
+          "answer": "zieloną",
+          "options": [
+            "zieloną",
+            "zielona",
+            "zielonej"
+          ],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Porcja 1: biernik, rodzaj żeński: -ą."
+        },
+        {
+          "id": "gz-5",
+          "text": "Ten pan zawsze nosi ___ spodnie.",
+          "answer": "szare",
+          "options": [
+            "szarą",
+            "szare",
+            "szary"
+          ],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Porcja 1: spodnie — liczba mnoga."
+        },
+        {
+          "id": "gz-6",
+          "text": "Jak wygląda Bartek? — Jest ___ i ma krótkie włosy.",
+          "answer": "niski",
+          "options": [
+            "niskim",
+            "niskiego",
+            "niski"
+          ],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Porcja 2: jest jaki? — mianownik."
+        },
+        {
+          "id": "gz-7",
+          "text": "Szukam pani w ___ sukience.",
+          "answer": "czerwonej",
+          "options": [
+            "czerwona",
+            "czerwoną",
+            "czerwonej"
+          ],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Porcja 2: być w czym? — miejscownik."
+        },
+        {
+          "id": "gz-8",
+          "text": "To ten pan z ___ psem.",
+          "answer": "małym",
+          "options": [
+            "małego",
+            "małym",
+            "mały"
+          ],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Porcja 2: pan z czym? — narzędnik."
+        },
+        {
+          "id": "gz-9",
+          "text": "— ___ koloru jest twoja czapka? — Zielonego.",
+          "answer": "Jakiego",
+          "options": [
+            "Jakim",
+            "Jakiego",
+            "Jaki"
+          ],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Porcja 2: koloru — dopełniacz, więc pytanie też: jakiego?"
+        },
+        {
+          "id": "gz-10",
+          "text": "Pan Piotr ma ___ oczy.",
+          "answer": "niebieskie",
+          "options": [
+            "niebieskie",
+            "niebieski",
+            "sine"
+          ],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Porcja 2: «сині очі» → niebieskie oczy (siny = od zimna); oczy — liczba mnoga."
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -339,86 +670,86 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Pracownik: Biuro Rzeczy Znalezionych, dzień dobry.\n\nOlena: Dzień dobry. {el1-1} Zgubiłam torbę w tramwaju numer 8.\n\nPracownik: {el1-2} Jak ta torba wygląda?\n\nOlena: To duża czarna torba z długim paskiem i małą złotą kieszenią.\n\nPracownik: {el1-3} Co jest w środku?\n\nOlena: Czerwony portfel i zielony szalik. {el1-4}\n\nPracownik: Proszę chwilę poczekać. Sprawdzam… {el1-5}\n\nOlena: Naprawdę? To wspaniale! {el1-6}\n\nPracownik: Od ósmej do szesnastej, ale w piątek tylko do czternastej.\n\nOlena: {el1-7} Czy będę potrzebować jakiegoś dokumentu?\n\nPracownik: Tak, proszę wziąć dowód osobisty. {el1-8}",
       "bank": [
-        "a) Chciałabym coś zgłosić.",
-        "b) Nie ma tam żadnych dokumentów.",
-        "c) Kiedy mogę ją odebrać?",
-        "d) W takim razie przyjdę jutro rano.",
+        "a) Kiedy mogę ją odebrać?",
+        "b) Nie mamy żadnej torby.",
+        "c) W takim razie przyjdę jutro rano.",
+        "d) Do zobaczenia jutro!",
         "e) Mamy taką torbę!",
-        "f) Dobrze, już wszystko zapisałem.",
-        "g) Dziękuję, nie trzeba.",
-        "h) Do zobaczenia jutro!",
-        "i) Nie mamy żadnej torby.",
-        "j) Bardzo mi przykro."
+        "f) Chciałabym coś zgłosić.",
+        "g) Nie ma tam żadnych dokumentów.",
+        "h) Bardzo mi przykro.",
+        "i) Dobrze, już wszystko zapisałem.",
+        "j) Dziękuję, nie trzeba."
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "a) Chciałabym coś zgłosić.",
+          "answer": "f) Chciałabym coś zgłosić.",
           "options": [
-            "a) Chciałabym coś zgłosić.",
-            "b) Nie ma tam żadnych dokumentów.",
-            "c) Kiedy mogę ją odebrać?",
-            "d) W takim razie przyjdę jutro rano.",
+            "a) Kiedy mogę ją odebrać?",
+            "b) Nie mamy żadnej torby.",
+            "c) W takim razie przyjdę jutro rano.",
+            "d) Do zobaczenia jutro!",
             "e) Mamy taką torbę!",
-            "f) Dobrze, już wszystko zapisałem.",
-            "g) Dziękuję, nie trzeba.",
-            "h) Do zobaczenia jutro!",
-            "i) Nie mamy żadnej torby.",
-            "j) Bardzo mi przykro."
+            "f) Chciałabym coś zgłosić.",
+            "g) Nie ma tam żadnych dokumentów.",
+            "h) Bardzo mi przykro.",
+            "i) Dobrze, już wszystko zapisałem.",
+            "j) Dziękuję, nie trzeba."
           ],
           "explanation": "Olena zaczyna rozmowę formułą „Chciałabym coś zgłosić”, bo zaraz mówi o zgubionej torbie. Inne fragmenty nie otwierają rozmowy.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "j) Bardzo mi przykro.",
+          "answer": "h) Bardzo mi przykro.",
           "options": [
-            "a) Chciałabym coś zgłosić.",
-            "b) Nie ma tam żadnych dokumentów.",
-            "c) Kiedy mogę ją odebrać?",
-            "d) W takim razie przyjdę jutro rano.",
+            "a) Kiedy mogę ją odebrać?",
+            "b) Nie mamy żadnej torby.",
+            "c) W takim razie przyjdę jutro rano.",
+            "d) Do zobaczenia jutro!",
             "e) Mamy taką torbę!",
-            "f) Dobrze, już wszystko zapisałem.",
-            "g) Dziękuję, nie trzeba.",
-            "h) Do zobaczenia jutro!",
-            "i) Nie mamy żadnej torby.",
-            "j) Bardzo mi przykro."
+            "f) Chciałabym coś zgłosić.",
+            "g) Nie ma tam żadnych dokumentów.",
+            "h) Bardzo mi przykro.",
+            "i) Dobrze, już wszystko zapisałem.",
+            "j) Dziękuję, nie trzeba."
           ],
           "explanation": "Pracownik reaguje na złą wiadomość: „Bardzo mi przykro”. Dopiero potem pyta o wygląd torby.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "f) Dobrze, już wszystko zapisałem.",
+          "answer": "i) Dobrze, już wszystko zapisałem.",
           "options": [
-            "a) Chciałabym coś zgłosić.",
-            "b) Nie ma tam żadnych dokumentów.",
-            "c) Kiedy mogę ją odebrać?",
-            "d) W takim razie przyjdę jutro rano.",
+            "a) Kiedy mogę ją odebrać?",
+            "b) Nie mamy żadnej torby.",
+            "c) W takim razie przyjdę jutro rano.",
+            "d) Do zobaczenia jutro!",
             "e) Mamy taką torbę!",
-            "f) Dobrze, już wszystko zapisałem.",
-            "g) Dziękuję, nie trzeba.",
-            "h) Do zobaczenia jutro!",
-            "i) Nie mamy żadnej torby.",
-            "j) Bardzo mi przykro."
+            "f) Chciałabym coś zgłosić.",
+            "g) Nie ma tam żadnych dokumentów.",
+            "h) Bardzo mi przykro.",
+            "i) Dobrze, już wszystko zapisałem.",
+            "j) Dziękuję, nie trzeba."
           ],
           "explanation": "Olena opisała już torbę, więc pracownik mówi, że wszystko zapisał. Dopiero potem pyta o środek.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "b) Nie ma tam żadnych dokumentów.",
+          "answer": "g) Nie ma tam żadnych dokumentów.",
           "options": [
-            "a) Chciałabym coś zgłosić.",
-            "b) Nie ma tam żadnych dokumentów.",
-            "c) Kiedy mogę ją odebrać?",
-            "d) W takim razie przyjdę jutro rano.",
+            "a) Kiedy mogę ją odebrać?",
+            "b) Nie mamy żadnej torby.",
+            "c) W takim razie przyjdę jutro rano.",
+            "d) Do zobaczenia jutro!",
             "e) Mamy taką torbę!",
-            "f) Dobrze, już wszystko zapisałem.",
-            "g) Dziękuję, nie trzeba.",
-            "h) Do zobaczenia jutro!",
-            "i) Nie mamy żadnej torby.",
-            "j) Bardzo mi przykro."
+            "f) Chciałabym coś zgłosić.",
+            "g) Nie ma tam żadnych dokumentów.",
+            "h) Bardzo mi przykro.",
+            "i) Dobrze, już wszystko zapisałem.",
+            "j) Dziękuję, nie trzeba."
           ],
           "explanation": "Olena mówi, co jest w torbie, i dodaje, że nie ma tam dokumentów. To pasuje do informacji z portfela.",
           "grammar_point": "slownictwo"
@@ -427,70 +758,70 @@
           "id": "el1-5",
           "answer": "e) Mamy taką torbę!",
           "options": [
-            "a) Chciałabym coś zgłosić.",
-            "b) Nie ma tam żadnych dokumentów.",
-            "c) Kiedy mogę ją odebrać?",
-            "d) W takim razie przyjdę jutro rano.",
+            "a) Kiedy mogę ją odebrać?",
+            "b) Nie mamy żadnej torby.",
+            "c) W takim razie przyjdę jutro rano.",
+            "d) Do zobaczenia jutro!",
             "e) Mamy taką torbę!",
-            "f) Dobrze, już wszystko zapisałem.",
-            "g) Dziękuję, nie trzeba.",
-            "h) Do zobaczenia jutro!",
-            "i) Nie mamy żadnej torby.",
-            "j) Bardzo mi przykro."
+            "f) Chciałabym coś zgłosić.",
+            "g) Nie ma tam żadnych dokumentów.",
+            "h) Bardzo mi przykro.",
+            "i) Dobrze, już wszystko zapisałem.",
+            "j) Dziękuję, nie trzeba."
           ],
           "explanation": "Pracownik sprawdził i ma dobrą wiadomość. „Nie mamy żadnej torby” przeczy słowom Oleny „Naprawdę? To wspaniale!”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "c) Kiedy mogę ją odebrać?",
+          "answer": "a) Kiedy mogę ją odebrać?",
           "options": [
-            "a) Chciałabym coś zgłosić.",
-            "b) Nie ma tam żadnych dokumentów.",
-            "c) Kiedy mogę ją odebrać?",
-            "d) W takim razie przyjdę jutro rano.",
+            "a) Kiedy mogę ją odebrać?",
+            "b) Nie mamy żadnej torby.",
+            "c) W takim razie przyjdę jutro rano.",
+            "d) Do zobaczenia jutro!",
             "e) Mamy taką torbę!",
-            "f) Dobrze, już wszystko zapisałem.",
-            "g) Dziękuję, nie trzeba.",
-            "h) Do zobaczenia jutro!",
-            "i) Nie mamy żadnej torby.",
-            "j) Bardzo mi przykro."
+            "f) Chciałabym coś zgłosić.",
+            "g) Nie ma tam żadnych dokumentów.",
+            "h) Bardzo mi przykro.",
+            "i) Dobrze, już wszystko zapisałem.",
+            "j) Dziękuję, nie trzeba."
           ],
           "explanation": "Olena pyta o termin odbioru, a pracownik odpowiada godzinami otwarcia. Pytanie „Kiedy mogę ją odebrać?” pasuje do tej odpowiedzi.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "d) W takim razie przyjdę jutro rano.",
+          "answer": "c) W takim razie przyjdę jutro rano.",
           "options": [
-            "a) Chciałabym coś zgłosić.",
-            "b) Nie ma tam żadnych dokumentów.",
-            "c) Kiedy mogę ją odebrać?",
-            "d) W takim razie przyjdę jutro rano.",
+            "a) Kiedy mogę ją odebrać?",
+            "b) Nie mamy żadnej torby.",
+            "c) W takim razie przyjdę jutro rano.",
+            "d) Do zobaczenia jutro!",
             "e) Mamy taką torbę!",
-            "f) Dobrze, już wszystko zapisałem.",
-            "g) Dziękuję, nie trzeba.",
-            "h) Do zobaczenia jutro!",
-            "i) Nie mamy żadnej torby.",
-            "j) Bardzo mi przykro."
+            "f) Chciałabym coś zgłosić.",
+            "g) Nie ma tam żadnych dokumentów.",
+            "h) Bardzo mi przykro.",
+            "i) Dobrze, już wszystko zapisałem.",
+            "j) Dziękuję, nie trzeba."
           ],
           "explanation": "Po informacji o godzinach Olena podejmuje decyzję: „W takim razie przyjdę jutro rano”. Taka formuła podsumowuje rozmowę.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "h) Do zobaczenia jutro!",
+          "answer": "d) Do zobaczenia jutro!",
           "options": [
-            "a) Chciałabym coś zgłosić.",
-            "b) Nie ma tam żadnych dokumentów.",
-            "c) Kiedy mogę ją odebrać?",
-            "d) W takim razie przyjdę jutro rano.",
+            "a) Kiedy mogę ją odebrać?",
+            "b) Nie mamy żadnej torby.",
+            "c) W takim razie przyjdę jutro rano.",
+            "d) Do zobaczenia jutro!",
             "e) Mamy taką torbę!",
-            "f) Dobrze, już wszystko zapisałem.",
-            "g) Dziękuję, nie trzeba.",
-            "h) Do zobaczenia jutro!",
-            "i) Nie mamy żadnej torby.",
-            "j) Bardzo mi przykro."
+            "f) Chciałabym coś zgłosić.",
+            "g) Nie ma tam żadnych dokumentów.",
+            "h) Bardzo mi przykro.",
+            "i) Dobrze, już wszystko zapisałem.",
+            "j) Dziękuję, nie trzeba."
           ],
           "explanation": "To grzeczne pożegnanie po umówieniu wizyty na jutro. „Dziękuję, nie trzeba” nie pasuje do pożegnania.",
           "grammar_point": "slownictwo"
@@ -509,8 +840,8 @@
           "id": "el2-1",
           "answer": "a) Szanowni",
           "options": [
-            "c) Kochani",
             "b) Drodzy",
+            "c) Kochani",
             "a) Szanowni"
           ],
           "explanation": "To formalne zwroty do urzędu: „Szanowni Państwo”. „Drodzy” i „Kochani” są zbyt prywatne.",
@@ -531,9 +862,9 @@
           "id": "el2-3",
           "answer": "c) około",
           "options": [
-            "b) wśród",
+            "a) obok",
             "c) około",
-            "a) obok"
+            "b) wśród"
           ],
           "explanation": "„Około piętnastej” oznacza mniej więcej o tej godzinie. „Obok” i „wśród” nie mówią o czasie.",
           "grammar_point": "rejestr-formalny"
@@ -553,9 +884,9 @@
           "id": "el2-5",
           "answer": "b) czy",
           "options": [
-            "c) gdy",
+            "a) że",
             "b) czy",
-            "a) że"
+            "c) gdy"
           ],
           "explanation": "W pytaniu zależnym „zapytać, czy…” używamy słowa „czy”. „Że” i „gdy” nie tworzą pytania.",
           "grammar_point": "rejestr-formalny"
@@ -565,8 +896,8 @@
           "answer": "c) o",
           "options": [
             "c) o",
-            "b) na",
-            "a) za"
+            "a) za",
+            "b) na"
           ],
           "explanation": "Prosimy o coś: „Proszę o kontakt”. „Za” i „na” nie łączą się z czasownikiem „prosić” w tym znaczeniu.",
           "grammar_point": "rejestr-formalny"
@@ -586,8 +917,8 @@
           "id": "el2-8",
           "answer": "b) od",
           "options": [
-            "c) po",
             "a) z",
+            "c) po",
             "b) od"
           ],
           "explanation": "Zakres godzin: „od ósmej do osiemnastej”. „Z” i „po” nie tworzą takiego zakresu.",
@@ -598,8 +929,8 @@
           "answer": "c) za",
           "options": [
             "c) za",
-            "b) dla",
-            "a) o"
+            "a) o",
+            "b) dla"
           ],
           "explanation": "Dziękujemy za coś: „dziękuję za pomoc”. „O” i „dla” nie pasują do czasownika „dziękować”.",
           "grammar_point": "rejestr-formalny"
@@ -608,9 +939,9 @@
           "id": "el2-10",
           "answer": "a) Z poważaniem",
           "options": [
-            "c) Buziaki",
+            "b) Na razie",
             "a) Z poważaniem",
-            "b) Na razie"
+            "c) Buziaki"
           ],
           "explanation": "To formalne pożegnanie na końcu listu do urzędu. „Na razie” i „Buziaki” są potoczne.",
           "grammar_point": "rejestr-formalny"

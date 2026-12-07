@@ -66,8 +66,8 @@
           "text": "To jest przewodnik, ___ wszyscy polecają.",
           "answer": "którego",
           "options": [
-            "którym",
             "który",
+            "którym",
             "którego"
           ],
           "grammar_point": "ktory-podstawy",
@@ -79,8 +79,8 @@
           "answer": "Który",
           "options": [
             "Który",
-            "Które",
-            "Którego"
+            "Którego",
+            "Które"
           ],
           "grammar_point": "ktory-podstawy",
           "explanation": "Szlak — męski, mianownik: który?"
@@ -91,8 +91,8 @@
           "answer": "który",
           "options": [
             "który",
-            "którym",
-            "które"
+            "które",
+            "którym"
           ],
           "grammar_point": "ktory-podstawy",
           "explanation": "Co ma ogród? — mianownik: który."
@@ -102,9 +102,9 @@
           "text": "To są góry, ___ widać z okna.",
           "answer": "które",
           "options": [
-            "której",
+            "którzy",
             "które",
-            "którzy"
+            "której"
           ],
           "grammar_point": "ktory-podstawy",
           "explanation": "Góry — nie osoby: które."
@@ -114,8 +114,8 @@
           "text": "To jest ulica, na ___ mieszka moja babcia.",
           "answer": "której",
           "options": [
-            "która",
             "którą",
+            "która",
             "której"
           ],
           "grammar_point": "miejscownik-pelny",
@@ -173,6 +173,136 @@
           "id": "h3-5",
           "prompt": "To jest pan, co prowadzi karczmę.",
           "answer": "To jest pan, który prowadzi karczmę.",
+          "grammar_point": "kalki-uk",
+          "explanation": "W piśmie: który, nie „co”."
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Który, która, które, w którym",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "Wrocław to miasto, ___ ma dużo mostów.",
+          "answer": "które",
+          "options": [
+            "który",
+            "które",
+            "która"
+          ],
+          "grammar_point": "ktory-podstawy",
+          "explanation": "Miasto — nijaki: które."
+        },
+        {
+          "id": "h4-2",
+          "text": "To jest pani, ___ prowadzi pensjonat.",
+          "answer": "która",
+          "options": [
+            "które",
+            "którą",
+            "która"
+          ],
+          "grammar_point": "ktory-podstawy",
+          "explanation": "Kto prowadzi? — M.: która."
+        },
+        {
+          "id": "h4-3",
+          "text": "To jest pani, ___ poznałam w górach.",
+          "answer": "którą",
+          "options": [
+            "którą",
+            "która",
+            "której"
+          ],
+          "grammar_point": "ktory-podstawy",
+          "explanation": "Poznałam kogo? — B.: którą."
+        },
+        {
+          "id": "h4-4",
+          "text": "Mam kolegów, ___ lubią chodzić po górach.",
+          "answer": "którzy",
+          "options": [
+            "którzy",
+            "które",
+            "których"
+          ],
+          "grammar_point": "ktory-podstawy",
+          "explanation": "Mężczyźni, kto lubi? — którzy."
+        },
+        {
+          "id": "h4-5",
+          "text": "To jest hotel, w ___ mieszkaliśmy w zeszłym roku.",
+          "answer": "którym",
+          "options": [
+            "który",
+            "której",
+            "którym"
+          ],
+          "grammar_point": "miejscownik-pelny",
+          "explanation": "Hotel — męski: w którym."
+        },
+        {
+          "id": "h4-6",
+          "text": "___ zdjęcie wysłać Kasi?",
+          "answer": "Które",
+          "options": [
+            "Który",
+            "Którą",
+            "Które"
+          ],
+          "grammar_point": "ktory-podstawy",
+          "explanation": "Zdjęcie — nijaki: które."
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "sentence-building",
+      "title": "5. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h5-1",
+          "prompt": "To jest góra, który widać z okna.",
+          "answer": "To jest góra, którą widać z okna.",
+          "accept": [],
+          "grammar_point": "ktory-podstawy",
+          "explanation": "Góra — żeński; widać co? → którą."
+        },
+        {
+          "id": "h5-2",
+          "prompt": "Znam przewodnika, który polecasz.",
+          "answer": "Znam przewodnika, którego polecasz.",
+          "accept": [],
+          "grammar_point": "ktory-podstawy",
+          "explanation": "Przewodnik to osoba: polecasz kogo? → którego."
+        },
+        {
+          "id": "h5-3",
+          "prompt": "To są dziewczyny, którzy grają w kapeli.",
+          "answer": "To są dziewczyny, które grają w kapeli.",
+          "accept": [],
+          "grammar_point": "ktory-podstawy",
+          "explanation": "Kobiety → które."
+        },
+        {
+          "id": "h5-4",
+          "prompt": "To jest karczma, w którym jedliśmy kolację.",
+          "answer": "To jest karczma, w której jedliśmy kolację.",
+          "accept": [],
+          "grammar_point": "miejscownik-pelny",
+          "explanation": "Karczma — żeński: w której."
+        },
+        {
+          "id": "h5-5",
+          "prompt": "Pokażę ci pamiątki, co kupiłam w Zakopanem.",
+          "answer": "Pokażę ci pamiątki, które kupiłam w Zakopanem.",
+          "accept": [],
           "grammar_point": "kalki-uk",
           "explanation": "W piśmie: który, nie „co”."
         }

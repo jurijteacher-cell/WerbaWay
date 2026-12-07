@@ -7,16 +7,68 @@
   "items": [
     {
       "id": "c1",
-      "mode": "play",
+      "mode": "read-then-play",
       "front_title": "U lekarza",
-      "back_scenario": "Od dwóch dni źle się czujesz. Przychodzisz do przychodni. Nauczyciel jest lekarzem albo lekarką — mówicie na Pan / Pani doktor.",
+      "back_scenario": "Najpierw przeczytajcie w rolach rozmowę pani Haliny z doktor Nowicką. Potem Twoja kolej: od dwóch dni źle się czujesz. Przychodzisz do przychodni. Nauczyciel jest lekarzem albo lekarką — mówicie na „pan doktor / pani doktor”.",
       "back_checklist": [
-        "Odpowiedz na pytanie: Co Panu / Pani dolega?",
+        "Odpowiedz na pytanie: Co panu / pani dolega?",
         "Powiedz, co Cię boli: Boli mnie gardło, głowa…",
         "Powiedz, jak się czujesz: Jest mi zimno, słabo… Nie chce mi się jeść.",
         "Powiedz, od kiedy: od wczoraj, od dwóch dni…",
-        "Zapytaj: Co mi Pani przepisze? Ile razy dziennie?",
-        "Podziękuj: Dziękuję Panu / Pani doktor!"
+        "Zapytaj: Co mi pani przepisze? Ile razy dziennie?",
+        "Podziękuj: Dziękuję panu / pani doktor!"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Doktor Nowicka",
+          "voice": "pl-PL-female",
+          "line": "Dzień dobry. Co pani dolega?"
+        },
+        {
+          "speaker": "Pani Halina",
+          "voice": "pl-PL-female",
+          "line": "Dzień dobry, pani doktor. Od wczoraj źle się czuję. Jest mi raz zimno, raz gorąco."
+        },
+        {
+          "speaker": "Doktor Nowicka",
+          "voice": "pl-PL-female",
+          "line": "A co panią boli?"
+        },
+        {
+          "speaker": "Pani Halina",
+          "voice": "pl-PL-female",
+          "line": "Bardzo boli mnie gardło. I nie chce mi się nic jeść."
+        },
+        {
+          "speaker": "Doktor Nowicka",
+          "voice": "pl-PL-female",
+          "line": "Dobrze, zbadam panią. Proszę otworzyć usta."
+        },
+        {
+          "speaker": "Pani Halina",
+          "voice": "pl-PL-female",
+          "line": "Czy to coś poważnego?"
+        },
+        {
+          "speaker": "Doktor Nowicka",
+          "voice": "pl-PL-female",
+          "line": "Nie, to przeziębienie. Przepiszę pani syrop i tabletki na gardło."
+        },
+        {
+          "speaker": "Pani Halina",
+          "voice": "pl-PL-female",
+          "line": "Ile razy dziennie mam brać syrop?"
+        },
+        {
+          "speaker": "Doktor Nowicka",
+          "voice": "pl-PL-female",
+          "line": "Trzy razy dziennie. Proszę dużo pić i leżeć w łóżku trzy dni."
+        },
+        {
+          "speaker": "Pani Halina",
+          "voice": "pl-PL-female",
+          "line": "Dziękuję pani doktor!"
+        }
       ]
     },
     {

@@ -2,7 +2,7 @@
   "lesson_id": "pl-a2-53-z-kim-pracuje",
   "exercise_type": "fill-in-blank",
   "title": "Praca domowa: narzędnik w domu, w mieście i w rodzinie",
-  "instruction": "Trzy bloki ćwiczeń. Potem napisz wiadomość — zadanie jest na stronie lekcji.",
+  "instruction": "Pięć bloków ćwiczeń. Potem napisz wiadomość — zadanie jest na stronie lekcji.",
   "estimated_minutes": 20,
   "blocks": [
     {
@@ -199,6 +199,147 @@
           ],
           "grammar_point": "kalki-uk",
           "explanation": "Rozmawiać przez telefon."
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Narzędnik w rodzinie i w mieście",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "Mój tata jest ___ szkoły.",
+          "answer": "dyrektorem",
+          "options": [
+            "dyrektora",
+            "dyrektor",
+            "dyrektorem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Być kim? — narzędnik: dyrektorem."
+        },
+        {
+          "id": "h4-2",
+          "text": "Moja babcia jest ___ emerytką.",
+          "answer": "szczęśliwą",
+          "options": [
+            "szczęśliwym",
+            "szczęśliwa",
+            "szczęśliwą"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Żeński — oba słowa na -ą."
+        },
+        {
+          "id": "h4-3",
+          "text": "Piekarnia jest za ___.",
+          "answer": "rogiem",
+          "options": [
+            "róg",
+            "rogiem",
+            "rogem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Za (gdzie?) + narzędnik; po -g — -iem."
+        },
+        {
+          "id": "h4-4",
+          "text": "Lampa wisi nad ___ łóżkiem.",
+          "answer": "moim",
+          "options": [
+            "moim",
+            "moje",
+            "mojem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Nijaki — jak męski: moim łóżkiem."
+        },
+        {
+          "id": "h4-5",
+          "text": "W sobotę idę do kina z ___.",
+          "answer": "siostrą",
+          "options": [
+            "siostrę",
+            "siostrą",
+            "siostra"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Z kim? — z siostrą."
+        },
+        {
+          "id": "h4-6",
+          "text": "Brat interesuje się ___ kuchnią.",
+          "answer": "włoską",
+          "options": [
+            "włoskim",
+            "włoską",
+            "włoska"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Interesować się czym? — żeński: -ą."
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "sentence-building",
+      "title": "5. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h5-1",
+          "prompt": "Moja siostra jest dobra lekarką.",
+          "answer": "Moja siostra jest dobrą lekarką.",
+          "accept": [
+            "Moja siostra to dobra lekarka."
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Oba słowa w narzędniku: dobrą lekarką."
+        },
+        {
+          "id": "h5-2",
+          "prompt": "Jeżdżę do pracy autobusom.",
+          "answer": "Jeżdżę do pracy autobusem.",
+          "accept": [
+            "Do pracy jeżdżę autobusem."
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Narzędnik: -em, nie -om."
+        },
+        {
+          "id": "h5-3",
+          "prompt": "Mieszkam z moim kolegiem.",
+          "answer": "Mieszkam z moim kolegą.",
+          "accept": [
+            "Mieszkam z kolegą."
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Kolega → z kolegą."
+        },
+        {
+          "id": "h5-4",
+          "prompt": "Idę na spacer z on.",
+          "answer": "Idę na spacer z nim.",
+          "accept": [
+            "Z nim idę na spacer.",
+            "Idę z nim na spacer."
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Z + narzędnik, po przyimku n-: z nim."
+        },
+        {
+          "id": "h5-5",
+          "prompt": "Nad stołom wisi zegar.",
+          "answer": "Nad stołem wisi zegar.",
+          "accept": [
+            "Zegar wisi nad stołem."
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Nad + narzędnik: stołem."
         }
       ]
     }

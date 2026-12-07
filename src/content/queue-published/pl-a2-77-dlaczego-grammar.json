@@ -3,7 +3,7 @@
   "exercise_type": "fill-in-blank",
   "title": "Że, bo, ponieważ, dlatego, więc",
   "instruction": "Pięć krótkich bloków. Na lekcji robimy bloki 1–3, bloki 4 i 5 — jeśli zostanie czas albo w domu.",
-  "estimated_minutes": 20,
+  "estimated_minutes": 40,
   "blocks": [
     {
       "block_id": "g1",
@@ -59,6 +59,127 @@
           "left": "korek",
           "right": "dużo samochodów, które stoją",
           "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "t1",
+      "exercise_type": "matching",
+      "title": "Tekst. Co i dlaczego?",
+      "instruction": "Kliknij początek zdania po lewej, a potem jego koniec po prawej.",
+      "part": 1,
+      "items": [
+        {
+          "id": "t1-1",
+          "left": "Firma przenosi się na Zabłocie,",
+          "right": "bo stare biuro jest za małe",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "left": "W zeszłym roku w firmie pracowało",
+          "right": "sześć osób",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "left": "Teraz w zespole jest",
+          "right": "dwanaście osób",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "left": "Od maja każdy może",
+          "right": "pracować dwa dni w tygodniu z domu",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "left": "Dni pracy z domu trzeba wybrać",
+          "right": "do piętnastego kwietnia",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "left": "W piątki zespół kończy o piętnastej,",
+          "right": "bo wiele osób dojeżdża z daleka",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Tekst. Wybierz spójnik",
+      "instruction": "Wybierz spójnik, który pasuje do tekstu.",
+      "part": 1,
+      "text": "Firma przenosi się na Zabłocie, {t2-1} stare biuro jest za małe. Teraz w zespole jest dwanaście osób, {t2-2} potrzebują więcej miejsca. Pan Piotr wie, {t2-3} dla niektórych to daleko od domu. {t2-4} od maja każdy może pracować dwa dni z domu. W piątki kończą o piętnastej, {t2-5} wiele osób dojeżdża z daleka. Pan Piotr myśli, {t2-6} te zmiany są dobre.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "ponieważ",
+          "options": [
+            "że",
+            "ponieważ",
+            "więc"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Najpierw skutek, potem przyczyna: ponieważ."
+        },
+        {
+          "id": "t2-2",
+          "answer": "więc",
+          "options": [
+            "bo",
+            "więc",
+            "że"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Przyczyna → skutek: więc."
+        },
+        {
+          "id": "t2-3",
+          "answer": "że",
+          "options": [
+            "bo",
+            "co",
+            "że"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Wie co? — treść: że."
+        },
+        {
+          "id": "t2-4",
+          "answer": "Dlatego",
+          "options": [
+            "Ponieważ",
+            "Dlatego",
+            "Bo"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "To skutek poprzedniego zdania: dlatego."
+        },
+        {
+          "id": "t2-5",
+          "answer": "bo",
+          "options": [
+            "bo",
+            "dlatego",
+            "więc"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Dlaczego kończą wcześniej? — bo…"
+        },
+        {
+          "id": "t2-6",
+          "answer": "że",
+          "options": [
+            "co",
+            "więc",
+            "że"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Myśli co? — że."
         }
       ]
     },
@@ -156,6 +277,168 @@
       ]
     },
     {
+      "block_id": "g4",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "4. Ta sama myśl — dwa razy",
+      "instruction": "Wybierz spójnik. Uwaga na kolejność: przyczyna — skutek.",
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "Spóźniłam się, ___ autobus nie przyjechał.",
+          "answer": "ponieważ",
+          "options": [
+            "dlatego",
+            "więc",
+            "ponieważ"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Najpierw skutek, potem przyczyna → ponieważ."
+        },
+        {
+          "id": "g4-2",
+          "text": "Autobus nie przyjechał, ___ spóźniłam się.",
+          "answer": "więc",
+          "options": [
+            "ponieważ",
+            "więc",
+            "bo"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Najpierw przyczyna, potem skutek → więc."
+        },
+        {
+          "id": "g4-3",
+          "text": "Lubię nowe biuro, ___ że jest blisko domu.",
+          "answer": "dlatego",
+          "options": [
+            "bo",
+            "więc",
+            "dlatego"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Dlatego że = bo."
+        },
+        {
+          "id": "g4-4",
+          "text": "Pracuję z domu, ___ mam małe dziecko.",
+          "answer": "bo",
+          "options": [
+            "bo",
+            "więc",
+            "dlatego"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Przyczyna → bo."
+        },
+        {
+          "id": "g4-5",
+          "text": "Mam małe dziecko, ___ pracuję z domu.",
+          "answer": "dlatego",
+          "options": [
+            "bo",
+            "dlatego",
+            "ponieważ"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Skutek → dlatego."
+        },
+        {
+          "id": "g4-6",
+          "text": "Tomek mówi, ___ nowe biuro jest daleko.",
+          "answer": "że",
+          "options": [
+            "że",
+            "czy",
+            "bo"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Mówi, że…"
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "exercise_type": "fill-in-blank",
+      "title": "6. Bo czy dlatego?",
+      "instruction": "Przyczyna czy skutek? Wybierz spójnik.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "Nie przyjdę na zebranie, ___ jestem chory.",
+          "answer": "bo",
+          "options": [
+            "bo",
+            "dlatego",
+            "więc"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Najpierw skutek, potem przyczyna — bo. «Тому що» ≠ dlatego."
+        },
+        {
+          "id": "g6-2",
+          "text": "Jestem chory, ___ nie przyjdę na zebranie.",
+          "answer": "dlatego",
+          "options": [
+            "dlatego",
+            "bo",
+            "ponieważ"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Przyczyna → skutek: dlatego («тому»)."
+        },
+        {
+          "id": "g6-3",
+          "text": "___ jestem chora, zostaję w domu.",
+          "answer": "Ponieważ",
+          "options": [
+            "Więc",
+            "Ponieważ",
+            "Dlatego"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Przyczyna na początku zdania — ponieważ."
+        },
+        {
+          "id": "g6-4",
+          "text": "Biuro jest za małe, ___ szukamy nowego.",
+          "answer": "więc",
+          "options": [
+            "bo",
+            "ponieważ",
+            "więc"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Przyczyna → skutek: więc."
+        },
+        {
+          "id": "g6-5",
+          "text": "Kasia jedzie tramwajem, ___ jej samochód jest w serwisie.",
+          "answer": "ponieważ",
+          "options": [
+            "ponieważ",
+            "dlatego",
+            "więc"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Dlaczego tramwajem? — ponieważ…"
+        },
+        {
+          "id": "g6-6",
+          "text": "Tomek mieszka daleko, ___ pracuje dwa dni z domu.",
+          "answer": "dlatego",
+          "options": [
+            "ponieważ",
+            "dlatego",
+            "bo"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Przyczyna → skutek: dlatego."
+        }
+      ]
+    },
+    {
       "block_id": "g3",
       "part": 1,
       "exercise_type": "fill-in-blank",
@@ -233,87 +516,6 @@
       ]
     },
     {
-      "block_id": "g4",
-      "part": 2,
-      "exercise_type": "fill-in-blank",
-      "title": "4. Ta sama myśl — dwa razy",
-      "instruction": "Wybierz spójnik. Uwaga na kolejność: przyczyna — skutek.",
-      "items": [
-        {
-          "id": "g4-1",
-          "text": "Spóźniłam się, ___ autobus nie przyjechał.",
-          "answer": "ponieważ",
-          "options": [
-            "więc",
-            "dlatego",
-            "ponieważ"
-          ],
-          "grammar_point": "zdania-zlozone-ze",
-          "explanation": "Najpierw skutek, potem przyczyna → ponieważ."
-        },
-        {
-          "id": "g4-2",
-          "text": "Autobus nie przyjechał, ___ spóźniłam się.",
-          "answer": "więc",
-          "options": [
-            "bo",
-            "więc",
-            "ponieważ"
-          ],
-          "grammar_point": "zdania-zlozone-ze",
-          "explanation": "Najpierw przyczyna, potem skutek → więc."
-        },
-        {
-          "id": "g4-3",
-          "text": "Lubię nowe biuro, ___ że jest blisko domu.",
-          "answer": "dlatego",
-          "options": [
-            "więc",
-            "bo",
-            "dlatego"
-          ],
-          "grammar_point": "zdania-zlozone-ze",
-          "explanation": "Dlatego że = bo."
-        },
-        {
-          "id": "g4-4",
-          "text": "Pracuję z domu, ___ mam małe dziecko.",
-          "answer": "bo",
-          "options": [
-            "bo",
-            "więc",
-            "dlatego"
-          ],
-          "grammar_point": "zdania-zlozone-ze",
-          "explanation": "Przyczyna → bo."
-        },
-        {
-          "id": "g4-5",
-          "text": "Mam małe dziecko, ___ pracuję z domu.",
-          "answer": "dlatego",
-          "options": [
-            "bo",
-            "dlatego",
-            "ponieważ"
-          ],
-          "grammar_point": "zdania-zlozone-ze",
-          "explanation": "Skutek → dlatego."
-        },
-        {
-          "id": "g4-6",
-          "text": "Tomek mówi, ___ nowe biuro jest daleko.",
-          "answer": "że",
-          "options": [
-            "że",
-            "czy",
-            "bo"
-          ],
-          "grammar_point": "zdania-zlozone-ze",
-          "explanation": "Mówi, że…"
-        }
-      ]
-    },
-    {
       "block_id": "g5",
       "part": 2,
       "exercise_type": "sentence-building",
@@ -380,6 +582,135 @@
       ]
     },
     {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem. Wybierz spójnik i powiedz, która to porcja.",
+      "part": 1,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Zostaję w domu, ___ jestem chora.",
+          "answer": "bo",
+          "options": [
+            "więc",
+            "bo",
+            "dlatego"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Porcja 1: skutek → przyczyna: bo."
+        },
+        {
+          "id": "gz-2",
+          "text": "Jest korek, ___ jadę tramwajem.",
+          "answer": "więc",
+          "options": [
+            "ponieważ",
+            "bo",
+            "więc"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Porcja 1: przyczyna → skutek: więc."
+        },
+        {
+          "id": "gz-3",
+          "text": "___ biuro jest daleko, pracuję dwa dni z domu.",
+          "answer": "Ponieważ",
+          "options": [
+            "Dlatego",
+            "Więc",
+            "Ponieważ"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Porcja 1: przyczyna na początku — ponieważ."
+        },
+        {
+          "id": "gz-4",
+          "text": "Nowe biuro jest daleko, ___ wstaję wcześniej.",
+          "answer": "dlatego",
+          "options": [
+            "bo",
+            "dlatego",
+            "ponieważ"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Porcja 1: przyczyna → skutek: dlatego."
+        },
+        {
+          "id": "gz-5",
+          "text": "— Dlaczego się spóźniłeś? — ___ autobus nie przyjechał.",
+          "answer": "Bo",
+          "options": [
+            "Bo",
+            "Dlatego",
+            "Więc"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Porcja 1: odpowiedź na „dlaczego?” w rozmowie — bo."
+        },
+        {
+          "id": "gz-6",
+          "text": "Pracuję dziś do piętnastej, ___ że jest piątek.",
+          "answer": "dlatego",
+          "options": [
+            "więc",
+            "dlatego",
+            "bo"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Porcja 1: dlatego że = bo."
+        },
+        {
+          "id": "gz-7",
+          "text": "Myślę, ___ nowe biuro jest ładne.",
+          "answer": "że",
+          "options": [
+            "co",
+            "bo",
+            "że"
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "Porcja 2: myślę, że… (co — tylko pytanie)."
+        },
+        {
+          "id": "gz-8",
+          "text": "Słyszałaś, ___ w piątki kończymy o piętnastej?",
+          "answer": "że",
+          "options": [
+            "że",
+            "co",
+            "więc"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Porcja 2: słyszałaś, że…"
+        },
+        {
+          "id": "gz-9",
+          "text": "Cieszę się, ___ mamy salę konferencyjną.",
+          "answer": "że",
+          "options": [
+            "więc",
+            "że",
+            "co"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Porcja 2: cieszę się, że…"
+        },
+        {
+          "id": "gz-10",
+          "text": "Nie wiedziałam, ___ Kasia też się przenosi.",
+          "answer": "że",
+          "options": [
+            "dlatego",
+            "co",
+            "że"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Porcja 2: nie wiedziałam, że…"
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -388,15 +719,15 @@
       "text": "Tomek: Cześć, Kasiu! Czytałaś e-mail od pana Piotra o nowym biurze?\n\nKasia: Tak, czytałam. {el1-1} Dla mnie to bardzo daleko.\n\nTomek: {el1-2} Przecież w nowym biurze są dwie sale i duża kuchnia.\n\nKasia: Bo mieszkam w Bronowicach i dojazd zajmie mi prawie godzinę. {el1-3}\n\nTomek: {el1-4} Ale od maja możemy pracować z domu dwa dni w tygodniu.\n\nKasia: {el1-5} Czy każdy może wybrać dni?\n\nTomek: {el1-6} Trzeba tylko napisać do pani Agnieszki do piętnastego.\n\nKasia: {el1-7} Wybieram wtorek i czwartek.\n\nTomek: Dobrze. A w piątek jest zebranie o piętnastej.\n\nKasia: {el1-8} Dziękuję, że mi przypomniałeś.",
       "bank": [
         "a) Naprawdę?",
-        "b) Przykro mi, to nie moja wina.",
+        "b) To dobra wiadomość.",
         "c) Nie jestem zadowolona.",
-        "d) To dobra wiadomość.",
+        "d) Niestety nie mam czasu.",
         "e) Dlaczego tak mówisz?",
-        "f) Niestety nie mam czasu.",
+        "f) Przykro mi, to nie moja wina.",
         "g) Rozumiem cię.",
-        "h) Będę na pewno.",
+        "h) Tak, każdy.",
         "i) Szkoda, że nikt nas nie zapytał.",
-        "j) Tak, każdy."
+        "j) Będę na pewno."
       ],
       "items": [
         {
@@ -404,15 +735,15 @@
           "answer": "c) Nie jestem zadowolona.",
           "options": [
             "a) Naprawdę?",
-            "b) Przykro mi, to nie moja wina.",
+            "b) To dobra wiadomość.",
             "c) Nie jestem zadowolona.",
-            "d) To dobra wiadomość.",
+            "d) Niestety nie mam czasu.",
             "e) Dlaczego tak mówisz?",
-            "f) Niestety nie mam czasu.",
+            "f) Przykro mi, to nie moja wina.",
             "g) Rozumiem cię.",
-            "h) Będę na pewno.",
+            "h) Tak, każdy.",
             "i) Szkoda, że nikt nas nie zapytał.",
-            "j) Tak, każdy."
+            "j) Będę na pewno."
           ],
           "explanation": "Kasia mówi, że nowe biuro jest dla niej daleko, więc nie jest zadowolona. To pasuje do zdania „Dla mnie to bardzo daleko”.",
           "grammar_point": "slownictwo"
@@ -422,15 +753,15 @@
           "answer": "e) Dlaczego tak mówisz?",
           "options": [
             "a) Naprawdę?",
-            "b) Przykro mi, to nie moja wina.",
+            "b) To dobra wiadomość.",
             "c) Nie jestem zadowolona.",
-            "d) To dobra wiadomość.",
+            "d) Niestety nie mam czasu.",
             "e) Dlaczego tak mówisz?",
-            "f) Niestety nie mam czasu.",
+            "f) Przykro mi, to nie moja wina.",
             "g) Rozumiem cię.",
-            "h) Będę na pewno.",
+            "h) Tak, każdy.",
             "i) Szkoda, że nikt nas nie zapytał.",
-            "j) Tak, każdy."
+            "j) Będę na pewno."
           ],
           "explanation": "Tomek pyta o przyczynę, bo nie zgadza się z Kasią. Potem podaje argument: „Przecież…”.",
           "grammar_point": "slownictwo"
@@ -440,15 +771,15 @@
           "answer": "i) Szkoda, że nikt nas nie zapytał.",
           "options": [
             "a) Naprawdę?",
-            "b) Przykro mi, to nie moja wina.",
+            "b) To dobra wiadomość.",
             "c) Nie jestem zadowolona.",
-            "d) To dobra wiadomość.",
+            "d) Niestety nie mam czasu.",
             "e) Dlaczego tak mówisz?",
-            "f) Niestety nie mam czasu.",
+            "f) Przykro mi, to nie moja wina.",
             "g) Rozumiem cię.",
-            "h) Będę na pewno.",
+            "h) Tak, każdy.",
             "i) Szkoda, że nikt nas nie zapytał.",
-            "j) Tak, każdy."
+            "j) Będę na pewno."
           ],
           "explanation": "Kasia jest rozczarowana, bo decyzję podjęto bez niej. To reakcja na jej opis problemu z dojazdem.",
           "grammar_point": "slownictwo"
@@ -458,15 +789,15 @@
           "answer": "g) Rozumiem cię.",
           "options": [
             "a) Naprawdę?",
-            "b) Przykro mi, to nie moja wina.",
+            "b) To dobra wiadomość.",
             "c) Nie jestem zadowolona.",
-            "d) To dobra wiadomość.",
+            "d) Niestety nie mam czasu.",
             "e) Dlaczego tak mówisz?",
-            "f) Niestety nie mam czasu.",
+            "f) Przykro mi, to nie moja wina.",
             "g) Rozumiem cię.",
-            "h) Będę na pewno.",
+            "h) Tak, każdy.",
             "i) Szkoda, że nikt nas nie zapytał.",
-            "j) Tak, każdy."
+            "j) Będę na pewno."
           ],
           "explanation": "Tomek okazuje zrozumienie i dodaje „ale” z dobrą informacją. „Rozumiem cię” pasuje do tej struktury.",
           "grammar_point": "slownictwo"
@@ -476,69 +807,69 @@
           "answer": "a) Naprawdę?",
           "options": [
             "a) Naprawdę?",
-            "b) Przykro mi, to nie moja wina.",
+            "b) To dobra wiadomość.",
             "c) Nie jestem zadowolona.",
-            "d) To dobra wiadomość.",
+            "d) Niestety nie mam czasu.",
             "e) Dlaczego tak mówisz?",
-            "f) Niestety nie mam czasu.",
+            "f) Przykro mi, to nie moja wina.",
             "g) Rozumiem cię.",
-            "h) Będę na pewno.",
+            "h) Tak, każdy.",
             "i) Szkoda, że nikt nas nie zapytał.",
-            "j) Tak, każdy."
+            "j) Będę na pewno."
           ],
           "explanation": "Kasia jest zaskoczona informacją o pracy z domu. „Naprawdę?” wprowadza jej pytanie.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "j) Tak, każdy.",
+          "answer": "h) Tak, każdy.",
           "options": [
             "a) Naprawdę?",
-            "b) Przykro mi, to nie moja wina.",
+            "b) To dobra wiadomość.",
             "c) Nie jestem zadowolona.",
-            "d) To dobra wiadomość.",
+            "d) Niestety nie mam czasu.",
             "e) Dlaczego tak mówisz?",
-            "f) Niestety nie mam czasu.",
+            "f) Przykro mi, to nie moja wina.",
             "g) Rozumiem cię.",
-            "h) Będę na pewno.",
+            "h) Tak, każdy.",
             "i) Szkoda, że nikt nas nie zapytał.",
-            "j) Tak, każdy."
+            "j) Będę na pewno."
           ],
           "explanation": "Tomek odpowiada na pytanie Kasi: każdy może wybrać dni. Wystarczy krótkie „Tak, każdy”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "d) To dobra wiadomość.",
+          "answer": "b) To dobra wiadomość.",
           "options": [
             "a) Naprawdę?",
-            "b) Przykro mi, to nie moja wina.",
+            "b) To dobra wiadomość.",
             "c) Nie jestem zadowolona.",
-            "d) To dobra wiadomość.",
+            "d) Niestety nie mam czasu.",
             "e) Dlaczego tak mówisz?",
-            "f) Niestety nie mam czasu.",
+            "f) Przykro mi, to nie moja wina.",
             "g) Rozumiem cię.",
-            "h) Będę na pewno.",
+            "h) Tak, każdy.",
             "i) Szkoda, że nikt nas nie zapytał.",
-            "j) Tak, każdy."
+            "j) Będę na pewno."
           ],
           "explanation": "Kasia ocenia informację o pracy z domu i zaraz wybiera dni. „To dobra wiadomość” pasuje do jej decyzji.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "h) Będę na pewno.",
+          "answer": "j) Będę na pewno.",
           "options": [
             "a) Naprawdę?",
-            "b) Przykro mi, to nie moja wina.",
+            "b) To dobra wiadomość.",
             "c) Nie jestem zadowolona.",
-            "d) To dobra wiadomość.",
+            "d) Niestety nie mam czasu.",
             "e) Dlaczego tak mówisz?",
-            "f) Niestety nie mam czasu.",
+            "f) Przykro mi, to nie moja wina.",
             "g) Rozumiem cię.",
-            "h) Będę na pewno.",
+            "h) Tak, każdy.",
             "i) Szkoda, że nikt nas nie zapytał.",
-            "j) Tak, każdy."
+            "j) Będę na pewno."
           ],
           "explanation": "Kasia potwierdza, że przyjdzie na zebranie. „Będę na pewno” pasuje do przypomnienia o piątku.",
           "grammar_point": "slownictwo"
@@ -557,8 +888,8 @@
           "id": "el2-1",
           "answer": "c) Piszę, aby",
           "options": [
-            "b) Piszę, ponieważ",
             "a) Piszę, bo",
+            "b) Piszę, ponieważ",
             "c) Piszę, aby"
           ],
           "explanation": "Po „aby” używamy bezokolicznika: „aby poinformować”. Po „bo” i „ponieważ” potrzebne jest całe zdanie.",
@@ -602,8 +933,8 @@
           "answer": "a) o",
           "options": [
             "a) o",
-            "c) na",
-            "b) za"
+            "b) za",
+            "c) na"
           ],
           "explanation": "Mówimy „zapytać o coś”. Przyimki „za” i „na” nie pasują do czasownika „zapytać”.",
           "grammar_point": "rejestr-formalny"
@@ -623,8 +954,8 @@
           "id": "el2-7",
           "answer": "a) o",
           "options": [
-            "c) za",
             "b) na",
+            "c) za",
             "a) o"
           ],
           "explanation": "Mówimy „prosić o odpowiedź”. Inne przyimki nie pasują do czasownika „prosić”.",
@@ -634,9 +965,9 @@
           "id": "el2-8",
           "answer": "c) żebym",
           "options": [
-            "b) dlatego",
+            "a) ponieważ",
             "c) żebym",
-            "a) ponieważ"
+            "b) dlatego"
           ],
           "explanation": "Po „żebym” (cel) następuje „mogła”. „Ponieważ” i „dlatego” nie pasują do konstrukcji celu.",
           "grammar_point": "rejestr-formalny"

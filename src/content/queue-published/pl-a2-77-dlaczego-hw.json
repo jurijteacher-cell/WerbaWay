@@ -112,8 +112,8 @@
           "answer": "Ponieważ",
           "options": [
             "Ponieważ",
-            "Więc",
-            "Dlatego"
+            "Dlatego",
+            "Więc"
           ],
           "grammar_point": "zdania-zlozone-ze",
           "explanation": "Przyczyna na początku → ponieważ."
@@ -193,6 +193,144 @@
           "answer": "Mama myśli, że jestem chora.",
           "grammar_point": "kalki-uk",
           "explanation": "Myśli, że…"
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Że, bo, dlatego, więc",
+      "instruction": "Wybierz spójnik.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "Wiem, ___ jutro jest zebranie.",
+          "answer": "że",
+          "options": [
+            "bo",
+            "co",
+            "że"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Wiem co? — że."
+        },
+        {
+          "id": "h4-2",
+          "text": "Biorę parasol, ___ pada deszcz.",
+          "answer": "bo",
+          "options": [
+            "więc",
+            "dlatego",
+            "bo"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Skutek → przyczyna: bo."
+        },
+        {
+          "id": "h4-3",
+          "text": "Pada deszcz, ___ biorę parasol.",
+          "answer": "dlatego",
+          "options": [
+            "bo",
+            "dlatego",
+            "ponieważ"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Przyczyna → skutek: dlatego."
+        },
+        {
+          "id": "h4-4",
+          "text": "___ mieszkam daleko, wstaję o szóstej.",
+          "answer": "Ponieważ",
+          "options": [
+            "Ponieważ",
+            "Dlatego",
+            "Więc"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Przyczyna na początku — ponieważ."
+        },
+        {
+          "id": "h4-5",
+          "text": "Nie mam samochodu, ___ jeżdżę tramwajem.",
+          "answer": "więc",
+          "options": [
+            "ponieważ",
+            "więc",
+            "bo"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Przyczyna → skutek: więc."
+        },
+        {
+          "id": "h4-6",
+          "text": "Mam nadzieję, ___ nowe biuro będzie ładne.",
+          "answer": "że",
+          "options": [
+            "co",
+            "że",
+            "bo"
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Mam nadzieję, że…"
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "sentence-building",
+      "title": "5. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h5-1",
+          "prompt": "Nie przyjdę, dlatego jestem chora.",
+          "answer": "Nie przyjdę, bo jestem chora.",
+          "accept": [
+            "Nie przyjdę, ponieważ jestem chora.",
+            "Nie przyjdę, dlatego że jestem chora."
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Przyczyna po skutku: bo / ponieważ. Dlatego = «тому»."
+        },
+        {
+          "id": "h5-2",
+          "prompt": "Słyszałeś, co przenosimy się na Zabłocie?",
+          "answer": "Słyszałeś, że przenosimy się na Zabłocie?",
+          "accept": [],
+          "grammar_point": "kalki-uk",
+          "explanation": "Co — pytanie, że — spójnik."
+        },
+        {
+          "id": "h5-3",
+          "prompt": "Bo pada deszcz, jedziemy tramwajem.",
+          "answer": "Ponieważ pada deszcz, jedziemy tramwajem.",
+          "accept": [
+            "Jedziemy tramwajem, bo pada deszcz.",
+            "Jedziemy tramwajem, ponieważ pada deszcz."
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Na początku zdania — ponieważ."
+        },
+        {
+          "id": "h5-4",
+          "prompt": "Mam dużo pracy, bo zostaję w biurze dłużej.",
+          "answer": "Mam dużo pracy, więc zostaję w biurze dłużej.",
+          "accept": [
+            "Mam dużo pracy, dlatego zostaję w biurze dłużej."
+          ],
+          "grammar_point": "zdania-zlozone-ze",
+          "explanation": "Przyczyna → skutek: więc / dlatego."
+        },
+        {
+          "id": "h5-5",
+          "prompt": "Cieszę się, co mamy nową kuchnię.",
+          "answer": "Cieszę się, że mamy nową kuchnię.",
+          "accept": [],
+          "grammar_point": "kalki-uk",
+          "explanation": "Cieszę się, że…"
         }
       ]
     }

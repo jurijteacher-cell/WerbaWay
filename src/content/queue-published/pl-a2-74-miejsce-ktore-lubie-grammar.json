@@ -3,7 +3,7 @@
   "exercise_type": "fill-in-blank",
   "title": "Który, która, które: łączę zdania",
   "instruction": "Pięć krótkich bloków. Na lekcji robimy bloki 1–3, bloki 4 i 5 — jeśli zostanie czas albo w domu.",
-  "estimated_minutes": 20,
+  "estimated_minutes": 40,
   "blocks": [
     {
       "block_id": "g1",
@@ -63,6 +63,127 @@
       ]
     },
     {
+      "block_id": "t1",
+      "exercise_type": "matching",
+      "title": "Tekst. Co jest czym?",
+      "instruction": "Kliknij miejsce albo osobę po lewej, a potem informację z tekstu po prawej.",
+      "part": 1,
+      "items": [
+        {
+          "id": "t1-1",
+          "left": "Zakopane",
+          "right": "tu mieszka babcia Kasi",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "left": "Kościół",
+          "right": "stoi na początku Krupówek",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "left": "Kawiarnia „Pod Smrekiem”",
+          "right": "prowadzi ją przyjaciółka babci Kasi",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "left": "Gubałówka",
+          "right": "widać ją z okna pensjonatu",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "left": "Oscypek",
+          "right": "ser, który robią górale",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "left": "Pan Józek",
+          "right": "przewodnik, którego Kasia zna od dziecka",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Tekst. Wybierz formę",
+      "instruction": "Wybierz formę z tekstu.",
+      "part": 1,
+      "text": "Zakopane to miasto, {t2-1} Kasia zna od dziecka. O dziesiątej zespół spotyka się przy kościele, {t2-2} stoi na początku Krupówek. „Pod Smrekiem” to kawiarnia, {t2-3} prowadzi przyjaciółka babci. Z Gubałówki widać Tatry — szczyty, {t2-4} zimą są całe białe. W karczmie gra kapela, {t2-5} zna wszystkie góralskie piosenki. Pan Józek to przewodnik, {t2-6} Kasia zna od dziecka.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "które",
+          "options": [
+            "który",
+            "które",
+            "która"
+          ],
+          "grammar_point": "ktory-podstawy",
+          "explanation": "Miasto — rodzaj nijaki: które."
+        },
+        {
+          "id": "t2-2",
+          "answer": "który",
+          "options": [
+            "które",
+            "którego",
+            "który"
+          ],
+          "grammar_point": "ktory-podstawy",
+          "explanation": "Kościół stoi — kto? co? → M., męski: który."
+        },
+        {
+          "id": "t2-3",
+          "answer": "którą",
+          "options": [
+            "który",
+            "która",
+            "którą"
+          ],
+          "grammar_point": "ktory-podstawy",
+          "explanation": "Prowadzi co? → B., kawiarnia: którą."
+        },
+        {
+          "id": "t2-4",
+          "answer": "które",
+          "options": [
+            "które",
+            "którzy",
+            "która"
+          ],
+          "grammar_point": "ktory-podstawy",
+          "explanation": "Szczyty — rzeczy w l.mn.: które."
+        },
+        {
+          "id": "t2-5",
+          "answer": "która",
+          "options": [
+            "którą",
+            "która",
+            "które"
+          ],
+          "grammar_point": "ktory-podstawy",
+          "explanation": "Kapela zna — kto? → M.: która."
+        },
+        {
+          "id": "t2-6",
+          "answer": "którego",
+          "options": [
+            "którzy",
+            "który",
+            "którego"
+          ],
+          "grammar_point": "ktory-podstawy",
+          "explanation": "Zna kogo? Przewodnik to osoba → którego."
+        }
+      ]
+    },
+    {
       "block_id": "g2",
       "part": 1,
       "exercise_type": "fill-in-blank",
@@ -98,8 +219,8 @@
           "text": "Zakopane to miasto, ___ znam od dziecka.",
           "answer": "które",
           "options": [
-            "którą",
             "który",
+            "którą",
             "które"
           ],
           "grammar_point": "ktory-podstawy",
@@ -122,9 +243,9 @@
           "text": "Pan Józek to przewodnik, ___ znam od dziecka.",
           "answer": "którego",
           "options": [
-            "którym",
+            "który",
             "którego",
-            "który"
+            "którym"
           ],
           "grammar_point": "ktory-podstawy",
           "explanation": "Znam kogo? Mężczyzna → biernik: którego."
@@ -135,8 +256,8 @@
           "answer": "którzy",
           "options": [
             "którzy",
-            "których",
-            "które"
+            "które",
+            "których"
           ],
           "grammar_point": "ktory-podstawy",
           "explanation": "Mężczyźni w liczbie mnogiej, mianownik: którzy."
@@ -232,9 +353,9 @@
           "text": "___ pociąg jedzie do Zakopanego?",
           "answer": "Który",
           "options": [
-            "Które",
+            "Która",
             "Który",
-            "Która"
+            "Które"
           ],
           "grammar_point": "ktory-podstawy",
           "explanation": "Pociąg — męski: który?"
@@ -244,8 +365,8 @@
           "text": "___ zdjęcie wysłać pani Agnieszce?",
           "answer": "Które",
           "options": [
-            "Która",
             "Który",
+            "Która",
             "Które"
           ],
           "grammar_point": "ktory-podstawy",
@@ -280,9 +401,9 @@
           "text": "To jest karczma, w ___ jedliśmy kolację.",
           "answer": "której",
           "options": [
-            "która",
+            "którą",
             "której",
-            "którą"
+            "która"
           ],
           "grammar_point": "miejscownik-pelny",
           "explanation": "W + miejscownik żeński: w której (jak: w nowej)."
@@ -298,6 +419,87 @@
           ],
           "grammar_point": "ktory-podstawy",
           "explanation": "Koledzy — mężczyźni: którzy?"
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "exercise_type": "fill-in-blank",
+      "title": "6. W którym, w której, który?",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "To jest pensjonat, w ___ mieszkamy.",
+          "answer": "którym",
+          "options": [
+            "którym",
+            "której",
+            "który"
+          ],
+          "grammar_point": "miejscownik-pelny",
+          "explanation": "Pensjonat — męski: w którym (jak w nowym)."
+        },
+        {
+          "id": "g6-2",
+          "text": "To jest ulica, na ___ jest dużo straganów.",
+          "answer": "której",
+          "options": [
+            "którym",
+            "której",
+            "która"
+          ],
+          "grammar_point": "miejscownik-pelny",
+          "explanation": "Ulica — żeński: na której (jak na nowej)."
+        },
+        {
+          "id": "g6-3",
+          "text": "To jest miasto, w ___ urodziła się moja mama.",
+          "answer": "którym",
+          "options": [
+            "której",
+            "które",
+            "którym"
+          ],
+          "grammar_point": "miejscownik-pelny",
+          "explanation": "Miasto — nijaki: w którym."
+        },
+        {
+          "id": "g6-4",
+          "text": "___ szlak jest łatwiejszy?",
+          "answer": "Który",
+          "options": [
+            "Która",
+            "Który",
+            "Którego"
+          ],
+          "grammar_point": "ktory-podstawy",
+          "explanation": "Pytanie: szlak jest — M., męski: który."
+        },
+        {
+          "id": "g6-5",
+          "text": "___ przewodnika polecasz?",
+          "answer": "Którego",
+          "options": [
+            "Którym",
+            "Który",
+            "Którego"
+          ],
+          "grammar_point": "ktory-podstawy",
+          "explanation": "Polecasz kogo? Osoba → którego."
+        },
+        {
+          "id": "g6-6",
+          "text": "To jest góra, na ___ byliśmy wczoraj.",
+          "answer": "której",
+          "options": [
+            "którą",
+            "której",
+            "którym"
+          ],
+          "grammar_point": "miejscownik-pelny",
+          "explanation": "Gdzie? Góra — żeński: na której."
         }
       ]
     },
@@ -353,6 +555,135 @@
       ]
     },
     {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, która to porcja.",
+      "part": 1,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Gdańsk to miasto, ___ bardzo lubię.",
+          "answer": "które",
+          "options": [
+            "którą",
+            "które",
+            "który"
+          ],
+          "grammar_point": "ktory-podstawy",
+          "explanation": "Porcja 1: miasto — nijaki, B.: które."
+        },
+        {
+          "id": "gz-2",
+          "text": "To jest ulica, ___ zawsze jest tłoczna.",
+          "answer": "która",
+          "options": [
+            "która",
+            "które",
+            "którą"
+          ],
+          "grammar_point": "ktory-podstawy",
+          "explanation": "Porcja 1: kto? co? jest — M.: która."
+        },
+        {
+          "id": "gz-3",
+          "text": "To jest ulica, ___ dobrze znam.",
+          "answer": "którą",
+          "options": [
+            "której",
+            "która",
+            "którą"
+          ],
+          "grammar_point": "ktory-podstawy",
+          "explanation": "Porcja 1: znam co? — B.: którą."
+        },
+        {
+          "id": "gz-4",
+          "text": "To jest góral, ___ znam od dziecka.",
+          "answer": "którego",
+          "options": [
+            "którym",
+            "którego",
+            "który"
+          ],
+          "grammar_point": "ktory-podstawy",
+          "explanation": "Porcja 1: osoba, B.: którego."
+        },
+        {
+          "id": "gz-5",
+          "text": "Kupiłam sweter, ___ sprzedają na straganie.",
+          "answer": "który",
+          "options": [
+            "którą",
+            "który",
+            "którego"
+          ],
+          "grammar_point": "ktory-podstawy",
+          "explanation": "Porcja 1: rzecz męska, B. = M.: który."
+        },
+        {
+          "id": "gz-6",
+          "text": "Turyści, ___ przyjechali wczoraj, są z Niemiec.",
+          "answer": "którzy",
+          "options": [
+            "którzy",
+            "które",
+            "których"
+          ],
+          "grammar_point": "ktory-podstawy",
+          "explanation": "Porcja 1: mężczyźni, M.: którzy."
+        },
+        {
+          "id": "gz-7",
+          "text": "Mam koleżanki, ___ mieszkają w Gdańsku.",
+          "answer": "które",
+          "options": [
+            "która",
+            "którzy",
+            "które"
+          ],
+          "grammar_point": "ktory-podstawy",
+          "explanation": "Porcja 1: kobiety, l.mn.: które."
+        },
+        {
+          "id": "gz-8",
+          "text": "To jest schronisko, w ___ jedliśmy zupę.",
+          "answer": "którym",
+          "options": [
+            "którym",
+            "której",
+            "które"
+          ],
+          "grammar_point": "ktory-podstawy",
+          "explanation": "Porcja 2: schronisko — nijaki: w którym."
+        },
+        {
+          "id": "gz-9",
+          "text": "To jest karczma, w ___ gra kapela.",
+          "answer": "której",
+          "options": [
+            "której",
+            "którą",
+            "którym"
+          ],
+          "grammar_point": "ktory-podstawy",
+          "explanation": "Porcja 2: karczma — żeński: w której."
+        },
+        {
+          "id": "gz-10",
+          "text": "___ pamiątkę kupiłeś dla mamy?",
+          "answer": "Którą",
+          "options": [
+            "Która",
+            "Którą",
+            "Który"
+          ],
+          "grammar_point": "ktory-podstawy",
+          "explanation": "Porcja 2: pytanie; kupiłeś co? — B.: którą."
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -360,158 +691,158 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Kelnerka: Karczma „Pod Gubałką”, dzień dobry.\n\nKasia: Dzień dobry. {el1-1} Chciałabym zarezerwować stolik na dzisiaj wieczorem.\n\nKelnerka: {el1-2} Na ile osób?\n\nKasia: Na dziewięć osób, na dziewiętnastą.\n\nKelnerka: Niestety o dziewiętnastej mamy tylko stolik dla sześciu osób. {el1-3}\n\nKasia: {el1-4} Czy może być o dwudziestej?\n\nKelnerka: Tak, o dwudziestej mamy duży stół. {el1-5}\n\nKasia: Dobrze. A czy dziś gra kapela góralska?\n\nKelnerka: {el1-6} Gra od dwudziestej pierwszej.\n\nKasia: Świetnie. {el1-7}\n\nKelnerka: {el1-8}",
       "bank": [
-        "a) Tak, kapela gra dzisiaj.",
-        "b) Mogę zaproponować inną godzinę.",
-        "c) Proszę przyjść punktualnie.",
-        "d) Mam do Państwa prośbę.",
-        "e) Czekamy na Państwa wieczorem.",
-        "f) Niestety dzisiaj jest zamknięte.",
-        "g) Oczywiście, to możliwe.",
-        "h) Bardzo dziękuję za pomoc.",
-        "i) Niestety to za mało miejsca.",
-        "j) Nie lubię takiej muzyki."
+        "a) Niestety to za mało miejsca.",
+        "b) Proszę przyjść punktualnie.",
+        "c) Nie lubię takiej muzyki.",
+        "d) Mogę zaproponować inną godzinę.",
+        "e) Bardzo dziękuję za pomoc.",
+        "f) Tak, kapela gra dzisiaj.",
+        "g) Niestety dzisiaj jest zamknięte.",
+        "h) Mam do Państwa prośbę.",
+        "i) Oczywiście, to możliwe.",
+        "j) Czekamy na Państwa wieczorem."
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "d) Mam do Państwa prośbę.",
+          "answer": "h) Mam do Państwa prośbę.",
           "options": [
-            "a) Tak, kapela gra dzisiaj.",
-            "b) Mogę zaproponować inną godzinę.",
-            "c) Proszę przyjść punktualnie.",
-            "d) Mam do Państwa prośbę.",
-            "e) Czekamy na Państwa wieczorem.",
-            "f) Niestety dzisiaj jest zamknięte.",
-            "g) Oczywiście, to możliwe.",
-            "h) Bardzo dziękuję za pomoc.",
-            "i) Niestety to za mało miejsca.",
-            "j) Nie lubię takiej muzyki."
+            "a) Niestety to za mało miejsca.",
+            "b) Proszę przyjść punktualnie.",
+            "c) Nie lubię takiej muzyki.",
+            "d) Mogę zaproponować inną godzinę.",
+            "e) Bardzo dziękuję za pomoc.",
+            "f) Tak, kapela gra dzisiaj.",
+            "g) Niestety dzisiaj jest zamknięte.",
+            "h) Mam do Państwa prośbę.",
+            "i) Oczywiście, to możliwe.",
+            "j) Czekamy na Państwa wieczorem."
           ],
           "explanation": "Kasia zaczyna od zapowiedzi prośby: „Mam do Państwa prośbę”. Potem mówi, o co prosi.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "g) Oczywiście, to możliwe.",
+          "answer": "i) Oczywiście, to możliwe.",
           "options": [
-            "a) Tak, kapela gra dzisiaj.",
-            "b) Mogę zaproponować inną godzinę.",
-            "c) Proszę przyjść punktualnie.",
-            "d) Mam do Państwa prośbę.",
-            "e) Czekamy na Państwa wieczorem.",
-            "f) Niestety dzisiaj jest zamknięte.",
-            "g) Oczywiście, to możliwe.",
-            "h) Bardzo dziękuję za pomoc.",
-            "i) Niestety to za mało miejsca.",
-            "j) Nie lubię takiej muzyki."
+            "a) Niestety to za mało miejsca.",
+            "b) Proszę przyjść punktualnie.",
+            "c) Nie lubię takiej muzyki.",
+            "d) Mogę zaproponować inną godzinę.",
+            "e) Bardzo dziękuję za pomoc.",
+            "f) Tak, kapela gra dzisiaj.",
+            "g) Niestety dzisiaj jest zamknięte.",
+            "h) Mam do Państwa prośbę.",
+            "i) Oczywiście, to możliwe.",
+            "j) Czekamy na Państwa wieczorem."
           ],
           "explanation": "Kelnerka zgadza się przyjąć rezerwację: „Oczywiście, to możliwe”. Potem pyta o liczbę osób.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "b) Mogę zaproponować inną godzinę.",
+          "answer": "d) Mogę zaproponować inną godzinę.",
           "options": [
-            "a) Tak, kapela gra dzisiaj.",
-            "b) Mogę zaproponować inną godzinę.",
-            "c) Proszę przyjść punktualnie.",
-            "d) Mam do Państwa prośbę.",
-            "e) Czekamy na Państwa wieczorem.",
-            "f) Niestety dzisiaj jest zamknięte.",
-            "g) Oczywiście, to możliwe.",
-            "h) Bardzo dziękuję za pomoc.",
-            "i) Niestety to za mało miejsca.",
-            "j) Nie lubię takiej muzyki."
+            "a) Niestety to za mało miejsca.",
+            "b) Proszę przyjść punktualnie.",
+            "c) Nie lubię takiej muzyki.",
+            "d) Mogę zaproponować inną godzinę.",
+            "e) Bardzo dziękuję za pomoc.",
+            "f) Tak, kapela gra dzisiaj.",
+            "g) Niestety dzisiaj jest zamknięte.",
+            "h) Mam do Państwa prośbę.",
+            "i) Oczywiście, to możliwe.",
+            "j) Czekamy na Państwa wieczorem."
           ],
           "explanation": "Kelnerka nie ma stolika dla dziewięciu osób o tej godzinie, więc proponuje inną porę. „Niestety dzisiaj jest zamknięte” przeczy temu, że lokal przyjmuje gości.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "i) Niestety to za mało miejsca.",
+          "answer": "a) Niestety to za mało miejsca.",
           "options": [
-            "a) Tak, kapela gra dzisiaj.",
-            "b) Mogę zaproponować inną godzinę.",
-            "c) Proszę przyjść punktualnie.",
-            "d) Mam do Państwa prośbę.",
-            "e) Czekamy na Państwa wieczorem.",
-            "f) Niestety dzisiaj jest zamknięte.",
-            "g) Oczywiście, to możliwe.",
-            "h) Bardzo dziękuję za pomoc.",
-            "i) Niestety to za mało miejsca.",
-            "j) Nie lubię takiej muzyki."
+            "a) Niestety to za mało miejsca.",
+            "b) Proszę przyjść punktualnie.",
+            "c) Nie lubię takiej muzyki.",
+            "d) Mogę zaproponować inną godzinę.",
+            "e) Bardzo dziękuję za pomoc.",
+            "f) Tak, kapela gra dzisiaj.",
+            "g) Niestety dzisiaj jest zamknięte.",
+            "h) Mam do Państwa prośbę.",
+            "i) Oczywiście, to możliwe.",
+            "j) Czekamy na Państwa wieczorem."
           ],
           "explanation": "Kasia odpowiada na ofertę sześciu miejsc: „Niestety to za mało miejsca”. Potem pyta o późniejszą godzinę.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "c) Proszę przyjść punktualnie.",
+          "answer": "b) Proszę przyjść punktualnie.",
           "options": [
-            "a) Tak, kapela gra dzisiaj.",
-            "b) Mogę zaproponować inną godzinę.",
-            "c) Proszę przyjść punktualnie.",
-            "d) Mam do Państwa prośbę.",
-            "e) Czekamy na Państwa wieczorem.",
-            "f) Niestety dzisiaj jest zamknięte.",
-            "g) Oczywiście, to możliwe.",
-            "h) Bardzo dziękuję za pomoc.",
-            "i) Niestety to za mało miejsca.",
-            "j) Nie lubię takiej muzyki."
+            "a) Niestety to za mało miejsca.",
+            "b) Proszę przyjść punktualnie.",
+            "c) Nie lubię takiej muzyki.",
+            "d) Mogę zaproponować inną godzinę.",
+            "e) Bardzo dziękuję za pomoc.",
+            "f) Tak, kapela gra dzisiaj.",
+            "g) Niestety dzisiaj jest zamknięte.",
+            "h) Mam do Państwa prośbę.",
+            "i) Oczywiście, to możliwe.",
+            "j) Czekamy na Państwa wieczorem."
           ],
           "explanation": "Kelnerka potwierdza stół i dodaje prośbę: „Proszę przyjść punktualnie”. Taka prośba pasuje do rezerwacji.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "a) Tak, kapela gra dzisiaj.",
+          "answer": "f) Tak, kapela gra dzisiaj.",
           "options": [
-            "a) Tak, kapela gra dzisiaj.",
-            "b) Mogę zaproponować inną godzinę.",
-            "c) Proszę przyjść punktualnie.",
-            "d) Mam do Państwa prośbę.",
-            "e) Czekamy na Państwa wieczorem.",
-            "f) Niestety dzisiaj jest zamknięte.",
-            "g) Oczywiście, to możliwe.",
-            "h) Bardzo dziękuję za pomoc.",
-            "i) Niestety to za mało miejsca.",
-            "j) Nie lubię takiej muzyki."
+            "a) Niestety to za mało miejsca.",
+            "b) Proszę przyjść punktualnie.",
+            "c) Nie lubię takiej muzyki.",
+            "d) Mogę zaproponować inną godzinę.",
+            "e) Bardzo dziękuję za pomoc.",
+            "f) Tak, kapela gra dzisiaj.",
+            "g) Niestety dzisiaj jest zamknięte.",
+            "h) Mam do Państwa prośbę.",
+            "i) Oczywiście, to możliwe.",
+            "j) Czekamy na Państwa wieczorem."
           ],
           "explanation": "Kasia pyta o kapelę, a kelnerka odpowiada: „Tak, kapela gra dzisiaj”. „Nie lubię takiej muzyki” nie pasuje do roli kelnerki.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "h) Bardzo dziękuję za pomoc.",
+          "answer": "e) Bardzo dziękuję za pomoc.",
           "options": [
-            "a) Tak, kapela gra dzisiaj.",
-            "b) Mogę zaproponować inną godzinę.",
-            "c) Proszę przyjść punktualnie.",
-            "d) Mam do Państwa prośbę.",
-            "e) Czekamy na Państwa wieczorem.",
-            "f) Niestety dzisiaj jest zamknięte.",
-            "g) Oczywiście, to możliwe.",
-            "h) Bardzo dziękuję za pomoc.",
-            "i) Niestety to za mało miejsca.",
-            "j) Nie lubię takiej muzyki."
+            "a) Niestety to za mało miejsca.",
+            "b) Proszę przyjść punktualnie.",
+            "c) Nie lubię takiej muzyki.",
+            "d) Mogę zaproponować inną godzinę.",
+            "e) Bardzo dziękuję za pomoc.",
+            "f) Tak, kapela gra dzisiaj.",
+            "g) Niestety dzisiaj jest zamknięte.",
+            "h) Mam do Państwa prośbę.",
+            "i) Oczywiście, to możliwe.",
+            "j) Czekamy na Państwa wieczorem."
           ],
           "explanation": "Kasia dziękuje za pomoc po załatwieniu rezerwacji. To grzeczne zakończenie jej części rozmowy.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "e) Czekamy na Państwa wieczorem.",
+          "answer": "j) Czekamy na Państwa wieczorem.",
           "options": [
-            "a) Tak, kapela gra dzisiaj.",
-            "b) Mogę zaproponować inną godzinę.",
-            "c) Proszę przyjść punktualnie.",
-            "d) Mam do Państwa prośbę.",
-            "e) Czekamy na Państwa wieczorem.",
-            "f) Niestety dzisiaj jest zamknięte.",
-            "g) Oczywiście, to możliwe.",
-            "h) Bardzo dziękuję za pomoc.",
-            "i) Niestety to za mało miejsca.",
-            "j) Nie lubię takiej muzyki."
+            "a) Niestety to za mało miejsca.",
+            "b) Proszę przyjść punktualnie.",
+            "c) Nie lubię takiej muzyki.",
+            "d) Mogę zaproponować inną godzinę.",
+            "e) Bardzo dziękuję za pomoc.",
+            "f) Tak, kapela gra dzisiaj.",
+            "g) Niestety dzisiaj jest zamknięte.",
+            "h) Mam do Państwa prośbę.",
+            "i) Oczywiście, to możliwe.",
+            "j) Czekamy na Państwa wieczorem."
           ],
           "explanation": "Kelnerka żegna się i zaprasza gości: „Czekamy na Państwa wieczorem”. Kasia nie mogłaby tak powiedzieć o karczmie.",
           "grammar_point": "slownictwo"
@@ -542,8 +873,8 @@
           "answer": "c) w",
           "options": [
             "c) w",
-            "b) o",
-            "a) na"
+            "a) na",
+            "b) o"
           ],
           "explanation": "Mówimy „w imieniu zespołu”. „Na imieniu” i „o imieniu” są niepoprawne.",
           "grammar_point": "rejestr-formalny"
@@ -564,8 +895,8 @@
           "answer": "b) o",
           "options": [
             "b) o",
-            "c) za",
-            "a) na"
+            "a) na",
+            "c) za"
           ],
           "explanation": "Opowiadamy o czymś: „opowiedzieć o miejscach”. „Na” i „za” nie łączą się z czasownikiem „opowiedzieć”.",
           "grammar_point": "rejestr-formalny"
@@ -597,8 +928,8 @@
           "answer": "c) do",
           "options": [
             "c) do",
-            "b) od",
-            "a) po"
+            "a) po",
+            "b) od"
           ],
           "explanation": "Termin odpowiedzi: „do piątku”. „Po piątku” lub „od piątku” oznaczają inny czas.",
           "grammar_point": "rejestr-formalny"
@@ -629,8 +960,8 @@
           "id": "el2-10",
           "answer": "a) Z wyrazami szacunku",
           "options": [
-            "c) Cześć",
             "b) Do zobaczenia",
+            "c) Cześć",
             "a) Z wyrazami szacunku"
           ],
           "explanation": "To oficjalne zakończenie e-maila do przewodnika. „Do zobaczenia” i „Cześć” są potoczne.",

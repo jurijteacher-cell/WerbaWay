@@ -3,7 +3,7 @@
   "exercise_type": "fill-in-blank",
   "title": "Liczba mnoga w przypadkach: ile pokoi, w pokojach, z dziećmi",
   "instruction": "Pięć krótkich bloków. Na lekcji robimy bloki 1–3, bloki 4 i 5 — jeśli zostanie czas albo w domu.",
-  "estimated_minutes": 20,
+  "estimated_minutes": 40,
   "blocks": [
     {
       "block_id": "g1",
@@ -63,6 +63,223 @@
       ]
     },
     {
+      "block_id": "t1",
+      "exercise_type": "matching",
+      "title": "Tekst. Ile? Kiedy? Za ile?",
+      "instruction": "Kliknij informację po lewej, a potem po prawej — co piszą w e-mailach.",
+      "part": 1,
+      "items": [
+        {
+          "id": "t1-1",
+          "left": "Wyjazd integracyjny",
+          "right": "od piątku 12 do niedzieli 14 marca",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "left": "Na wyjazd jedzie",
+          "right": "dziewięć osób",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "left": "Pokój dwuosobowy kosztuje",
+          "right": "280 złotych za noc",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "left": "Pokój trzyosobowy kosztuje",
+          "right": "350 złotych za noc",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "left": "Zniżka dla grup",
+          "right": "dziesięć procent",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "left": "Kolacje są",
+          "right": "od osiemnastej do dwudziestej",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Tekst. Wybierz formę",
+      "instruction": "Wybierz formę z tekstu.",
+      "part": 1,
+      "text": "Olena chce zarezerwować noclegi dla dziewięciu {t2-1} na dwie {t2-2}. Potrzebuje trzech {t2-3} dwuosobowych. Recepcja odpowiada, że w {t2-4} są łazienki. Kolacje pensjonat podaje {t2-5} gościom. Zimą w {t2-6} jest dużo śniegu.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "osób",
+          "options": [
+            "osoby",
+            "osób",
+            "osobom"
+          ],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Dla dziewięciu — 5+ → dopełniacz: osób."
+        },
+        {
+          "id": "t2-2",
+          "answer": "noce",
+          "options": [
+            "noce",
+            "nocami",
+            "nocy"
+          ],
+          "grammar_point": "liczebnik-rzeczownik",
+          "explanation": "Dwie (2–4) → mianownik: noce."
+        },
+        {
+          "id": "t2-3",
+          "answer": "pokoi",
+          "options": [
+            "pokoje",
+            "pokojami",
+            "pokoi"
+          ],
+          "accept": [
+            "pokojów"
+          ],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Trzech (dla) → dopełniacz: pokoi."
+        },
+        {
+          "id": "t2-4",
+          "answer": "pokojach",
+          "options": [
+            "pokojach",
+            "pokojami",
+            "pokoje"
+          ],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Gdzie? — w + -ach."
+        },
+        {
+          "id": "t2-5",
+          "answer": "naszym",
+          "options": [
+            "naszymi",
+            "naszym",
+            "naszych"
+          ],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Komu? — przymiotnik -ym: naszym gościom."
+        },
+        {
+          "id": "t2-6",
+          "answer": "Tatrach",
+          "options": [
+            "Tatry",
+            "Tatrach",
+            "Tatrami"
+          ],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Gdzie? — w Tatrach (-ach)."
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "exercise_type": "fill-in-blank",
+      "title": "6. Gościom, z biletami, w pokojach",
+      "instruction": "Wpisz słowo z nawiasu: -om, -ami albo -ach.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "Recepcjonistka daje ___ klucze. (turyści)",
+          "answer": "turystom",
+          "options": [
+            "turystami",
+            "turystom",
+            "turystach"
+          ],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Komu? — -om."
+        },
+        {
+          "id": "g6-2",
+          "text": "Jedziemy do Zakopanego z ___. (koleżanki)",
+          "answer": "koleżankami",
+          "options": [
+            "koleżankach",
+            "koleżankami",
+            "koleżankom"
+          ],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Z kim? — -ami."
+        },
+        {
+          "id": "g6-3",
+          "text": "W ___ są ręczniki i czajniki. (pokoje)",
+          "answer": "pokojach",
+          "options": [
+            "pokojach",
+            "pokojom",
+            "pokojami"
+          ],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Gdzie? — -ach."
+        },
+        {
+          "id": "g6-4",
+          "text": "Wszystkie pokoje są z ___. (balkony)",
+          "answer": "balkonami",
+          "options": [
+            "balkonom",
+            "balkonach",
+            "balkonami"
+          ],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Z czym? — -ami."
+        },
+        {
+          "id": "g6-5",
+          "text": "Przy kolacji rozmawiamy o ___. (wakacje)",
+          "answer": "wakacjach",
+          "options": [
+            "wakacjami",
+            "wakacjach",
+            "wakacjom"
+          ],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "O czym? — -ach."
+        },
+        {
+          "id": "g6-6",
+          "text": "Pomagamy ___ z bagażem. (klienci)",
+          "answer": "klientom",
+          "options": [
+            "klientom",
+            "klientami",
+            "klientach"
+          ],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Komu? — -om."
+        },
+        {
+          "id": "g6-7",
+          "text": "W ___ zimą jest dużo turystów. (hotele)",
+          "answer": "hotelach",
+          "options": [
+            "hotelami",
+            "hotelom",
+            "hotelach"
+          ],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Gdzie? — -ach."
+        }
+      ]
+    },
+    {
       "block_id": "g2",
       "part": 1,
       "exercise_type": "fill-in-blank",
@@ -74,9 +291,9 @@
           "text": "Rezerwuję na weekend dwa ___.",
           "answer": "pokoje",
           "options": [
-            "pokój",
+            "pokoi",
             "pokoje",
-            "pokoi"
+            "pokój"
           ],
           "grammar_point": "liczebnik-rzeczownik",
           "explanation": "2, 3, 4 + mianownik liczby mnogiej: dwa pokoje."
@@ -86,8 +303,8 @@
           "text": "W tym hotelu jest pięćdziesiąt ___.",
           "answer": "miejsc",
           "options": [
-            "miejscach",
             "miejsca",
+            "miejscach",
             "miejsc"
           ],
           "grammar_point": "mnoga-przypadki",
@@ -123,8 +340,8 @@
           "answer": "biletów",
           "options": [
             "biletów",
-            "biletach",
-            "bilety"
+            "bilety",
+            "biletach"
           ],
           "grammar_point": "mnoga-przypadki",
           "explanation": "5 + dopełniacz. Rodzaj męski: -ów — biletów."
@@ -134,8 +351,8 @@
           "text": "Ten pokój kosztuje sto dwadzieścia ___.",
           "answer": "złotych",
           "options": [
-            "złoty",
             "złote",
+            "złoty",
             "złotych"
           ],
           "grammar_point": "liczebnik-rzeczownik",
@@ -152,6 +369,57 @@
           ],
           "grammar_point": "mnoga-przypadki",
           "explanation": "Dużo + dopełniacz liczby mnogiej. Ludzie → ludzi."
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "4. Przymiotnik i rzeczownik w liczbie mnogiej",
+      "instruction": "Wpisz słowa z nawiasu w dobrej formie.",
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "Mamy pokoje z ___. (duże balkony)",
+          "answer": "dużymi balkonami",
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Z + narzędnik: przymiotnik -ymi / -imi, rzeczownik -ami."
+        },
+        {
+          "id": "g4-2",
+          "text": "Przy kolacji rozmawialiśmy o ___. (polskie góry)",
+          "answer": "polskich górach",
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "O + miejscownik: przymiotnik -ich / -ych, rzeczownik -ach."
+        },
+        {
+          "id": "g4-3",
+          "text": "Przepraszamy, nie ma już ___. (tanie bilety)",
+          "answer": "tanich biletów",
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Nie ma + dopełniacz: tanich biletów."
+        },
+        {
+          "id": "g4-4",
+          "text": "Dziękujemy ___ za wizytę! (nasi goście)",
+          "answer": "naszym gościom",
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Komu? — przymiotnik -ym / -im, rzeczownik -om."
+        },
+        {
+          "id": "g4-5",
+          "text": "Jedziemy w góry z ___. (nowi koledzy)",
+          "answer": "nowymi kolegami",
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Z + narzędnik: nowymi kolegami."
+        },
+        {
+          "id": "g4-6",
+          "text": "W ___ często nie ma windy. (stare pensjonaty)",
+          "answer": "starych pensjonatach",
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "W + miejscownik: starych pensjonatach."
         }
       ]
     },
@@ -224,57 +492,6 @@
       ]
     },
     {
-      "block_id": "g4",
-      "part": 2,
-      "exercise_type": "fill-in-blank",
-      "title": "4. Przymiotnik i rzeczownik w liczbie mnogiej",
-      "instruction": "Wpisz słowa z nawiasu w dobrej formie.",
-      "items": [
-        {
-          "id": "g4-1",
-          "text": "Mamy pokoje z ___. (duże balkony)",
-          "answer": "dużymi balkonami",
-          "grammar_point": "mnoga-przypadki",
-          "explanation": "Z + narzędnik: przymiotnik -ymi / -imi, rzeczownik -ami."
-        },
-        {
-          "id": "g4-2",
-          "text": "Przy kolacji rozmawialiśmy o ___. (polskie góry)",
-          "answer": "polskich górach",
-          "grammar_point": "mnoga-przypadki",
-          "explanation": "O + miejscownik: przymiotnik -ich / -ych, rzeczownik -ach."
-        },
-        {
-          "id": "g4-3",
-          "text": "Przepraszamy, nie ma już ___. (tanie bilety)",
-          "answer": "tanich biletów",
-          "grammar_point": "mnoga-przypadki",
-          "explanation": "Nie ma + dopełniacz: tanich biletów."
-        },
-        {
-          "id": "g4-4",
-          "text": "Dziękujemy ___ za wizytę! (nasi goście)",
-          "answer": "naszym gościom",
-          "grammar_point": "mnoga-przypadki",
-          "explanation": "Komu? — przymiotnik -ym / -im, rzeczownik -om."
-        },
-        {
-          "id": "g4-5",
-          "text": "Jedziemy w góry z ___. (nowi koledzy)",
-          "answer": "nowymi kolegami",
-          "grammar_point": "mnoga-przypadki",
-          "explanation": "Z + narzędnik: nowymi kolegami."
-        },
-        {
-          "id": "g4-6",
-          "text": "W ___ często nie ma windy. (stare pensjonaty)",
-          "answer": "starych pensjonatach",
-          "grammar_point": "mnoga-przypadki",
-          "explanation": "W + miejscownik: starych pensjonatach."
-        }
-      ]
-    },
-    {
       "block_id": "g5",
       "part": 2,
       "exercise_type": "sentence-building",
@@ -341,23 +558,164 @@
       ]
     },
     {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, która to porcja.",
+      "part": 1,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Rezerwuję na weekend dwa ___.",
+          "answer": "pokoje",
+          "options": [
+            "pokojach",
+            "pokoje",
+            "pokoi"
+          ],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Porcja 1: 2–4 → mianownik."
+        },
+        {
+          "id": "gz-2",
+          "text": "Zostaniemy w górach pięć ___.",
+          "answer": "nocy",
+          "options": [
+            "nocy",
+            "nocami",
+            "noce"
+          ],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Porcja 1: 5+ → dopełniacz."
+        },
+        {
+          "id": "gz-3",
+          "text": "Ile ___ jedzie na wycieczkę?",
+          "answer": "osób",
+          "options": [
+            "osobom",
+            "osób",
+            "osoby"
+          ],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Porcja 1: ile + dopełniacz."
+        },
+        {
+          "id": "gz-4",
+          "text": "Bilet kosztuje dwadzieścia dwa ___.",
+          "answer": "złote",
+          "options": [
+            "złoty",
+            "złotych",
+            "złote"
+          ],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Porcja 1: 22 → jak 2: złote."
+        },
+        {
+          "id": "gz-5",
+          "text": "Przewodnik pokazuje ___ stare miasto. (turyści)",
+          "answer": "turystom",
+          "options": [
+            "turystami",
+            "turystów",
+            "turystom"
+          ],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Porcja 1: komu? — -om."
+        },
+        {
+          "id": "gz-6",
+          "text": "Byliśmy w ___ cały tydzień.",
+          "answer": "górach",
+          "options": [
+            "górach",
+            "gór",
+            "górami"
+          ],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Porcja 1: gdzie? — -ach."
+        },
+        {
+          "id": "gz-7",
+          "text": "Mamy pokoje z ___ balkonami.",
+          "answer": "dużymi",
+          "options": [
+            "dużym",
+            "dużych",
+            "dużymi"
+          ],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Porcja 2: z czym? — przymiotnik -ymi."
+        },
+        {
+          "id": "gz-8",
+          "text": "Zapraszam na kolację moich ___.",
+          "answer": "kolegów",
+          "options": [
+            "kolegi",
+            "kolegów",
+            "koledzy"
+          ],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Porcja 2: mężczyźni — kogo? = dopełniacz."
+        },
+        {
+          "id": "gz-9",
+          "text": "Zapraszam na kolację moje ___.",
+          "answer": "koleżanki",
+          "options": [
+            "koleżanek",
+            "koleżankami",
+            "koleżanki"
+          ],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Porcja 2: kobiety — kogo? = mianownik."
+        },
+        {
+          "id": "gz-10",
+          "text": "Jadę w góry z ___.",
+          "answer": "przyjaciółmi",
+          "options": [
+            "przyjacielami",
+            "przyjaciółmi",
+            "przyjaciół"
+          ],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Porcja 2: wyjątek — z przyjaciółmi."
+        },
+        {
+          "id": "gz-11",
+          "text": "Szukamy ___ hoteli w Zakopanem.",
+          "answer": "tanich",
+          "options": [
+            "tanich",
+            "tanie",
+            "tanimi"
+          ],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Porcja 2: szukać + dopełniacz, przymiotnik -ich."
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
       "title": "Elementy języka 1 — rozmowa",
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
-      "text": "Anna: Pensjonat „Pod Jodłami”, dzień dobry.\n\nOlena: Dzień dobry. {el1-1} Chciałabym zarezerwować pokoje na marzec.\n\nAnna: {el1-2} Na ile osób?\n\nOlena: Na dziewięć osób, na dwie noce.\n\nAnna: Od kiedy do kiedy?\n\nOlena: Od piątku dwunastego do niedzieli. {el1-3}\n\nAnna: Chwileczkę, sprawdzam… Tak, mamy wolne pokoje w tym terminie. {el1-4}\n\nOlena: Czy w pokojach są łazienki?\n\nAnna: {el1-5} Śniadanie jest w cenie.\n\nOlena: {el1-6} Czy dają Państwo zniżkę dla grup?\n\nAnna: Tak, dziesięć procent. {el1-7}\n\nOlena: {el1-8}",
+      "text": "Anna: Pensjonat „Pod Jodłami”, dzień dobry.\n\nOlena: Dzień dobry. {el1-1} Chciałabym zarezerwować pokoje na marzec.\n\nAnna: {el1-2} Na ile osób?\n\nOlena: Na dziewięć osób, na dwie noce.\n\nAnna: Od kiedy do kiedy?\n\nOlena: Od piątku dwunastego do niedzieli. {el1-3}\n\nAnna: Chwileczkę, sprawdzam… Tak, mamy wolne pokoje w tym terminie. {el1-4}\n\nOlena: Czy w pokojach są łazienki?\n\nAnna: {el1-5} Śniadanie jest w cenie.\n\nOlena: {el1-6} Czy dają państwo zniżkę dla grup?\n\nAnna: Tak, dziesięć procent. {el1-7}\n\nOlena: {el1-8}",
       "bank": [
         "a) Dzwonię w sprawie rezerwacji.",
-        "b) Proszę potwierdzić rezerwację do środy.",
-        "c) Tak, w każdym pokoju.",
-        "d) Niestety wszystkie pokoje są zajęte.",
-        "e) Bardzo proszę, słucham.",
-        "f) Dziękuję za pomoc, do widzenia!",
-        "g) Pokój dwuosobowy kosztuje 280 złotych.",
-        "h) Czy mają Państwo wtedy wolne pokoje?",
+        "b) Tak, w każdym pokoju.",
+        "c) Pokój dwuosobowy kosztuje 280 złotych.",
+        "d) Dziękuję za pomoc, do widzenia!",
+        "e) Czy mają państwo wtedy wolne pokoje?",
+        "f) Nie, śniadanie jest dodatkowo płatne.",
+        "g) Bardzo proszę, słucham.",
+        "h) Niestety wszystkie pokoje są zajęte.",
         "i) To bardzo dobrze.",
-        "j) Nie, śniadanie jest dodatkowo płatne."
+        "j) Proszę potwierdzić rezerwację do środy."
       ],
       "items": [
         {
@@ -365,87 +723,87 @@
           "answer": "a) Dzwonię w sprawie rezerwacji.",
           "options": [
             "a) Dzwonię w sprawie rezerwacji.",
-            "b) Proszę potwierdzić rezerwację do środy.",
-            "c) Tak, w każdym pokoju.",
-            "d) Niestety wszystkie pokoje są zajęte.",
-            "e) Bardzo proszę, słucham.",
-            "f) Dziękuję za pomoc, do widzenia!",
-            "g) Pokój dwuosobowy kosztuje 280 złotych.",
-            "h) Czy mają Państwo wtedy wolne pokoje?",
+            "b) Tak, w każdym pokoju.",
+            "c) Pokój dwuosobowy kosztuje 280 złotych.",
+            "d) Dziękuję za pomoc, do widzenia!",
+            "e) Czy mają państwo wtedy wolne pokoje?",
+            "f) Nie, śniadanie jest dodatkowo płatne.",
+            "g) Bardzo proszę, słucham.",
+            "h) Niestety wszystkie pokoje są zajęte.",
             "i) To bardzo dobrze.",
-            "j) Nie, śniadanie jest dodatkowo płatne."
+            "j) Proszę potwierdzić rezerwację do środy."
           ],
           "explanation": "Olena zaczyna od celu telefonu: „Dzwonię w sprawie rezerwacji”. Dopiero potem mówi, co chce zarezerwować.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "e) Bardzo proszę, słucham.",
+          "answer": "g) Bardzo proszę, słucham.",
           "options": [
             "a) Dzwonię w sprawie rezerwacji.",
-            "b) Proszę potwierdzić rezerwację do środy.",
-            "c) Tak, w każdym pokoju.",
-            "d) Niestety wszystkie pokoje są zajęte.",
-            "e) Bardzo proszę, słucham.",
-            "f) Dziękuję za pomoc, do widzenia!",
-            "g) Pokój dwuosobowy kosztuje 280 złotych.",
-            "h) Czy mają Państwo wtedy wolne pokoje?",
+            "b) Tak, w każdym pokoju.",
+            "c) Pokój dwuosobowy kosztuje 280 złotych.",
+            "d) Dziękuję za pomoc, do widzenia!",
+            "e) Czy mają państwo wtedy wolne pokoje?",
+            "f) Nie, śniadanie jest dodatkowo płatne.",
+            "g) Bardzo proszę, słucham.",
+            "h) Niestety wszystkie pokoje są zajęte.",
             "i) To bardzo dobrze.",
-            "j) Nie, śniadanie jest dodatkowo płatne."
+            "j) Proszę potwierdzić rezerwację do środy."
           ],
           "explanation": "Pracownica zaprasza do rozmowy: „Bardzo proszę, słucham”. Potem pyta o liczbę osób.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "h) Czy mają Państwo wtedy wolne pokoje?",
+          "answer": "e) Czy mają państwo wtedy wolne pokoje?",
           "options": [
             "a) Dzwonię w sprawie rezerwacji.",
-            "b) Proszę potwierdzić rezerwację do środy.",
-            "c) Tak, w każdym pokoju.",
-            "d) Niestety wszystkie pokoje są zajęte.",
-            "e) Bardzo proszę, słucham.",
-            "f) Dziękuję za pomoc, do widzenia!",
-            "g) Pokój dwuosobowy kosztuje 280 złotych.",
-            "h) Czy mają Państwo wtedy wolne pokoje?",
+            "b) Tak, w każdym pokoju.",
+            "c) Pokój dwuosobowy kosztuje 280 złotych.",
+            "d) Dziękuję za pomoc, do widzenia!",
+            "e) Czy mają państwo wtedy wolne pokoje?",
+            "f) Nie, śniadanie jest dodatkowo płatne.",
+            "g) Bardzo proszę, słucham.",
+            "h) Niestety wszystkie pokoje są zajęte.",
             "i) To bardzo dobrze.",
-            "j) Nie, śniadanie jest dodatkowo płatne."
+            "j) Proszę potwierdzić rezerwację do środy."
           ],
           "explanation": "Olena podała termin i pyta, czy są wolne pokoje. Anna odpowiada: „Tak, mamy wolne pokoje”. „Niestety wszystkie pokoje są zajęte” przeczy tej odpowiedzi.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "g) Pokój dwuosobowy kosztuje 280 złotych.",
+          "answer": "c) Pokój dwuosobowy kosztuje 280 złotych.",
           "options": [
             "a) Dzwonię w sprawie rezerwacji.",
-            "b) Proszę potwierdzić rezerwację do środy.",
-            "c) Tak, w każdym pokoju.",
-            "d) Niestety wszystkie pokoje są zajęte.",
-            "e) Bardzo proszę, słucham.",
-            "f) Dziękuję za pomoc, do widzenia!",
-            "g) Pokój dwuosobowy kosztuje 280 złotych.",
-            "h) Czy mają Państwo wtedy wolne pokoje?",
+            "b) Tak, w każdym pokoju.",
+            "c) Pokój dwuosobowy kosztuje 280 złotych.",
+            "d) Dziękuję za pomoc, do widzenia!",
+            "e) Czy mają państwo wtedy wolne pokoje?",
+            "f) Nie, śniadanie jest dodatkowo płatne.",
+            "g) Bardzo proszę, słucham.",
+            "h) Niestety wszystkie pokoje są zajęte.",
             "i) To bardzo dobrze.",
-            "j) Nie, śniadanie jest dodatkowo płatne."
+            "j) Proszę potwierdzić rezerwację do środy."
           ],
           "explanation": "Anna podaje cenę, bo Olena pewnie o nią zapyta. „Niestety wszystkie pokoje są zajęte” nie pasuje do wolnych pokoi.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "c) Tak, w każdym pokoju.",
+          "answer": "b) Tak, w każdym pokoju.",
           "options": [
             "a) Dzwonię w sprawie rezerwacji.",
-            "b) Proszę potwierdzić rezerwację do środy.",
-            "c) Tak, w każdym pokoju.",
-            "d) Niestety wszystkie pokoje są zajęte.",
-            "e) Bardzo proszę, słucham.",
-            "f) Dziękuję za pomoc, do widzenia!",
-            "g) Pokój dwuosobowy kosztuje 280 złotych.",
-            "h) Czy mają Państwo wtedy wolne pokoje?",
+            "b) Tak, w każdym pokoju.",
+            "c) Pokój dwuosobowy kosztuje 280 złotych.",
+            "d) Dziękuję za pomoc, do widzenia!",
+            "e) Czy mają państwo wtedy wolne pokoje?",
+            "f) Nie, śniadanie jest dodatkowo płatne.",
+            "g) Bardzo proszę, słucham.",
+            "h) Niestety wszystkie pokoje są zajęte.",
             "i) To bardzo dobrze.",
-            "j) Nie, śniadanie jest dodatkowo płatne."
+            "j) Proszę potwierdzić rezerwację do środy."
           ],
           "explanation": "Olena pyta o łazienki, więc odpowiedź to „Tak, w każdym pokoju”. „Nie, śniadanie jest dodatkowo płatne” przeczy zdaniu o śniadaniu w cenie.",
           "grammar_point": "slownictwo"
@@ -455,51 +813,51 @@
           "answer": "i) To bardzo dobrze.",
           "options": [
             "a) Dzwonię w sprawie rezerwacji.",
-            "b) Proszę potwierdzić rezerwację do środy.",
-            "c) Tak, w każdym pokoju.",
-            "d) Niestety wszystkie pokoje są zajęte.",
-            "e) Bardzo proszę, słucham.",
-            "f) Dziękuję za pomoc, do widzenia!",
-            "g) Pokój dwuosobowy kosztuje 280 złotych.",
-            "h) Czy mają Państwo wtedy wolne pokoje?",
+            "b) Tak, w każdym pokoju.",
+            "c) Pokój dwuosobowy kosztuje 280 złotych.",
+            "d) Dziękuję za pomoc, do widzenia!",
+            "e) Czy mają państwo wtedy wolne pokoje?",
+            "f) Nie, śniadanie jest dodatkowo płatne.",
+            "g) Bardzo proszę, słucham.",
+            "h) Niestety wszystkie pokoje są zajęte.",
             "i) To bardzo dobrze.",
-            "j) Nie, śniadanie jest dodatkowo płatne."
+            "j) Proszę potwierdzić rezerwację do środy."
           ],
           "explanation": "Olena reaguje na dobrą wiadomość o śniadaniu: „To bardzo dobrze”. Potem zadaje następne pytanie.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "b) Proszę potwierdzić rezerwację do środy.",
+          "answer": "j) Proszę potwierdzić rezerwację do środy.",
           "options": [
             "a) Dzwonię w sprawie rezerwacji.",
-            "b) Proszę potwierdzić rezerwację do środy.",
-            "c) Tak, w każdym pokoju.",
-            "d) Niestety wszystkie pokoje są zajęte.",
-            "e) Bardzo proszę, słucham.",
-            "f) Dziękuję za pomoc, do widzenia!",
-            "g) Pokój dwuosobowy kosztuje 280 złotych.",
-            "h) Czy mają Państwo wtedy wolne pokoje?",
+            "b) Tak, w każdym pokoju.",
+            "c) Pokój dwuosobowy kosztuje 280 złotych.",
+            "d) Dziękuję za pomoc, do widzenia!",
+            "e) Czy mają państwo wtedy wolne pokoje?",
+            "f) Nie, śniadanie jest dodatkowo płatne.",
+            "g) Bardzo proszę, słucham.",
+            "h) Niestety wszystkie pokoje są zajęte.",
             "i) To bardzo dobrze.",
-            "j) Nie, śniadanie jest dodatkowo płatne."
+            "j) Proszę potwierdzić rezerwację do środy."
           ],
           "explanation": "Anna prosi o potwierdzenie rezerwacji z terminem: „do środy”. To praktyczna prośba na koniec rozmowy.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "f) Dziękuję za pomoc, do widzenia!",
+          "answer": "d) Dziękuję za pomoc, do widzenia!",
           "options": [
             "a) Dzwonię w sprawie rezerwacji.",
-            "b) Proszę potwierdzić rezerwację do środy.",
-            "c) Tak, w każdym pokoju.",
-            "d) Niestety wszystkie pokoje są zajęte.",
-            "e) Bardzo proszę, słucham.",
-            "f) Dziękuję za pomoc, do widzenia!",
-            "g) Pokój dwuosobowy kosztuje 280 złotych.",
-            "h) Czy mają Państwo wtedy wolne pokoje?",
+            "b) Tak, w każdym pokoju.",
+            "c) Pokój dwuosobowy kosztuje 280 złotych.",
+            "d) Dziękuję za pomoc, do widzenia!",
+            "e) Czy mają państwo wtedy wolne pokoje?",
+            "f) Nie, śniadanie jest dodatkowo płatne.",
+            "g) Bardzo proszę, słucham.",
+            "h) Niestety wszystkie pokoje są zajęte.",
             "i) To bardzo dobrze.",
-            "j) Nie, śniadanie jest dodatkowo płatne."
+            "j) Proszę potwierdzić rezerwację do środy."
           ],
           "explanation": "Olena dziękuje i żegna się. Pasuje to do końca rozmowy.",
           "grammar_point": "slownictwo"
@@ -518,8 +876,8 @@
           "id": "el2-1",
           "answer": "c) Szanowni",
           "options": [
-            "b) Mili",
             "a) Drodzy",
+            "b) Mili",
             "c) Szanowni"
           ],
           "explanation": "W e-mailu do pensjonatu piszemy „Szanowni Państwo”. „Drodzy” i „Mili” są zbyt prywatne.",
@@ -529,9 +887,9 @@
           "id": "el2-2",
           "answer": "b) w",
           "options": [
-            "c) o",
+            "a) na",
             "b) w",
-            "a) na"
+            "c) o"
           ],
           "explanation": "Mówimy „w sprawie czegoś”. „Na sprawie” i „o sprawie” są niepoprawne.",
           "grammar_point": "rejestr-formalny"
@@ -540,8 +898,8 @@
           "id": "el2-3",
           "answer": "a) mają",
           "options": [
-            "c) robią",
             "b) stają",
+            "c) robią",
             "a) mają"
           ],
           "explanation": "Pytamy, co ktoś ma: „czy mają Państwo pokój”. „Stają” i „robią” nie pasują do słowa „pokój”.",
@@ -551,9 +909,9 @@
           "id": "el2-4",
           "answer": "a) o",
           "options": [
-            "c) za",
+            "b) na",
             "a) o",
-            "b) na"
+            "c) za"
           ],
           "explanation": "Pytamy o coś: „zapytać o dodatkową noc”. „Na” i „za” nie łączą się z czasownikiem „zapytać”.",
           "grammar_point": "rejestr-formalny"
@@ -563,8 +921,8 @@
           "answer": "c) za",
           "options": [
             "c) za",
-            "b) z",
-            "a) od"
+            "a) od",
+            "b) z"
           ],
           "explanation": "Cena za pokój to stały zwrot. „Od pokój” i „z pokój” są niepoprawne.",
           "grammar_point": "rejestr-formalny"
@@ -573,8 +931,8 @@
           "id": "el2-6",
           "answer": "b) o",
           "options": [
-            "c) na",
             "a) w",
+            "c) na",
             "b) o"
           ],
           "explanation": "Godzinę podajemy przyimkiem „o”: „o dziewiętnastej”. „W” i „na” nie pasują do godziny.",
@@ -585,8 +943,8 @@
           "answer": "c) do",
           "options": [
             "c) do",
-            "b) po",
-            "a) od"
+            "a) od",
+            "b) po"
           ],
           "explanation": "Termin: „potwierdzenie do środy”. „Od środy” i „po środzie” mają inny sens.",
           "grammar_point": "rejestr-formalny"

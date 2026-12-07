@@ -7,9 +7,9 @@
   "items": [
     {
       "id": "c1",
-      "mode": "play",
+      "mode": "read-then-play",
       "front_title": "Rezerwacja przez telefon",
-      "back_scenario": "Dzwonisz do pensjonatu w górach. Chcesz zarezerwować nocleg dla rodziny albo przyjaciół. Nauczyciel pracuje w recepcji — mówicie na Pan / Pani.",
+      "back_scenario": "Najpierw przeczytajcie w rolach rozmowę Oleny z recepcją pensjonatu. Potem Twoja kolej: dzwonisz do pensjonatu w górach. Chcesz zarezerwować nocleg dla rodziny albo przyjaciół. Nauczyciel pracuje w recepcji — mówicie na „pan / pani”.",
       "back_checklist": [
         "Powiedz, kiedy przyjedziecie i na ile nocy",
         "Powiedz, ile osób: dorośli i dzieci",
@@ -17,13 +17,65 @@
         "Zapytaj o cenę i zniżkę: Ile kosztuje…? Czy jest zniżka dla…?",
         "Zapytaj o śniadania, parking i zwierzęta",
         "Potwierdź rezerwację i podaj e-mail"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Pani Anna",
+          "voice": "pl-PL-female",
+          "line": "Pensjonat „Pod Jodłami”, dzień dobry, słucham."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Dzień dobry, tu Olena z Krakowa. Pisałam do państwa w sprawie rezerwacji dla grupy."
+        },
+        {
+          "speaker": "Pani Anna",
+          "voice": "pl-PL-female",
+          "line": "Tak, pamiętam. Dziewięć osób, od dwunastego do czternastego marca, prawda?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Tak, na dwie noce. Chcę potwierdzić trzy pokoje dwuosobowe i jeden trzyosobowy."
+        },
+        {
+          "speaker": "Pani Anna",
+          "voice": "pl-PL-female",
+          "line": "Dobrze. Czy potrzebuje pani łóżeczka dla dziecka?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Tak, jedna koleżanka przyjedzie z synkiem. Czy śniadania są w cenie?"
+        },
+        {
+          "speaker": "Pani Anna",
+          "voice": "pl-PL-female",
+          "line": "Tak, śniadania podajemy wszystkim gościom od ósmej do dziesiątej."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "A w sobotę chcielibyśmy zjeść razem kolację, o osiemnastej. Czy to możliwe?"
+        },
+        {
+          "speaker": "Pani Anna",
+          "voice": "pl-PL-female",
+          "line": "Oczywiście. Zarezerwuję stół dla dziewięciu osób."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Dziękuję! Proszę o potwierdzenie e-mailem."
+        }
       ]
     },
     {
       "id": "c2",
       "mode": "play",
       "front_title": "Bilety dla grupy",
-      "back_scenario": "Jesteś w kasie na dworcu. Kupujesz bilety dla siebie i kolegów z pracy. Nauczyciel pracuje w kasie — mówicie na Pan / Pani.",
+      "back_scenario": "Jesteś w kasie na dworcu. Kupujesz bilety dla siebie i kolegów z pracy. Nauczyciel pracuje w kasie — mówicie na „pan / pani”.",
       "back_checklist": [
         "Powiedz, dokąd, kiedy i ile biletów: Poproszę sześć biletów do…",
         "Powiedz, ile biletów normalnych, a ile ulgowych",

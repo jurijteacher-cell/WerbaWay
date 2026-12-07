@@ -7,15 +7,67 @@
   "items": [
     {
       "id": "c1",
-      "mode": "play",
+      "mode": "read-then-play",
       "front_title": "Głuchy telefon",
-      "back_scenario": "Kolega zostawił Ci karteczkę z czterema zdaniami: „Jutro mamy zebranie o dziewiątej. Czy masz klucz do sali? Ile osób przyjdzie? Przynieś laptopa.” Potem „dzwonisz” do koleżanki (gra nauczyciel) i mówisz, co kolega napisał.",
+      "back_scenario": "Najpierw przeczytajcie w rolach rozmowę Oleny z Magdą. Potem Twoja kolej: Kolega zostawił Ci karteczkę z czterema zdaniami: „Jutro mamy zebranie o dziewiątej. Czy masz klucz do sali? Ile osób przyjdzie? Przynieś laptopa.” Potem „dzwonisz” do koleżanki (gra nauczyciel) i mówisz, co kolega napisał.",
       "back_checklist": [
         "Informacja: Powiedział, że…",
         "Pytanie tak / nie: Zapytał, czy…",
         "Pytanie ze słowem: Zapytał, kiedy / gdzie / ile…",
         "Polecenie: Kazał mi… / Poprosił o…",
         "Zmień osobę: ja → on / ona, ty → ja"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Magda",
+          "voice": "pl-PL-female",
+          "line": "Cześć, Olena! Nie było mnie rano w biurze. Coś się stało?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Cześć! Tomek zostawił dla ciebie karteczkę. Napisał, że jutro mamy zebranie o dziesiątej."
+        },
+        {
+          "speaker": "Magda",
+          "voice": "pl-PL-female",
+          "line": "O dziesiątej? A gdzie?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Napisał, że w małej sali obok kuchni."
+        },
+        {
+          "speaker": "Magda",
+          "voice": "pl-PL-female",
+          "line": "Dobrze. Coś jeszcze?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Tak. Zapytał, czy masz klucz do tej sali."
+        },
+        {
+          "speaker": "Magda",
+          "voice": "pl-PL-female",
+          "line": "Mam. A pytał, ile osób przyjdzie?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Nie. Zapytał, kiedy wracasz od klienta. I kazał ci przynieść laptopa."
+        },
+        {
+          "speaker": "Magda",
+          "voice": "pl-PL-female",
+          "line": "Jasne. Powiedz mu, że wracam o trzeciej i że przyniosę laptopa."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Dobrze, powiem mu. Do jutra!"
+        }
       ]
     },
     {

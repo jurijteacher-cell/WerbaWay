@@ -2,9 +2,130 @@
   "lesson_id": "pl-a2-53-z-kim-pracuje",
   "exercise_type": "fill-in-blank",
   "title": "Z kim pracuję: narzędnik z przymiotnikiem i przyimkami",
-  "instruction": "Pięć krótkich bloków. Na lekcji robimy bloki 1–3, bloki 4 i 5 — jeśli zostanie czas albo w domu.",
-  "estimated_minutes": 18,
+  "instruction": "Ćwiczenia do tekstu, do słów i do dwóch porcji gramatyki. Na końcu ćwiczenia zbiorcze.",
+  "estimated_minutes": 40,
   "blocks": [
+    {
+      "block_id": "t1",
+      "exercise_type": "matching",
+      "title": "Tekst. Kto jest kim?",
+      "instruction": "Kliknij osobę albo rzecz po lewej, a potem informację z tekstu po prawej.",
+      "part": 1,
+      "items": [
+        {
+          "id": "t1-1",
+          "left": "Pan Piotr Mazur",
+          "right": "jest kierownikiem działu wycieczek",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "left": "Tomek",
+          "right": "jest przewodnikiem górskim",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "left": "Magda",
+          "right": "jest bardzo dobrą sprzedawczynią",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "left": "Pani Danuta",
+          "right": "jest główną księgową",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "left": "Olena",
+          "right": "jest młodszą konsultantką",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "left": "Mapa Europy",
+          "right": "wisi nad dużym stołem",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Tekst. Wybierz formę",
+      "instruction": "Wybierz formę z tekstu.",
+      "part": 1,
+      "text": "W poniedziałek Olena miała pierwszą naradę z całym {t2-1}. Nad dużym {t2-2} wisi mapa Europy. Olena siedziała między Tomkiem a {t2-3}. Pan Piotr jest {t2-4} działu wycieczek. Tomek często jeździ służbowym {t2-5} do Zakopanego. W środy Olena pracuje z Tomkiem nad nową {t2-6} internetową.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "zespołem",
+          "options": [
+            "zespołem",
+            "zespołom",
+            "zespół"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Z kim? — narzędnik: z całym zespołem (-em, nie -om)."
+        },
+        {
+          "id": "t2-2",
+          "answer": "stołem",
+          "options": [
+            "stołem",
+            "stołom",
+            "stół"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Nad + narzędnik: nad dużym stołem."
+        },
+        {
+          "id": "t2-3",
+          "answer": "Magdą",
+          "options": [
+            "Magdę",
+            "Magdą",
+            "Magda"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Między … a … + narzędnik: a Magdą."
+        },
+        {
+          "id": "t2-4",
+          "answer": "kierownikiem",
+          "options": [
+            "kierownikiem",
+            "kierownik",
+            "kierownikem"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Jest kim? — narzędnik; po -k piszemy -iem."
+        },
+        {
+          "id": "t2-5",
+          "answer": "samochodem",
+          "options": [
+            "samochodom",
+            "samochód",
+            "samochodem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Jeździć czym? — samochodem."
+        },
+        {
+          "id": "t2-6",
+          "answer": "stroną",
+          "options": [
+            "stronę",
+            "strona",
+            "stroną"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Pracować nad czym? — nad nową stroną."
+        }
+      ]
+    },
     {
       "block_id": "g1",
       "part": 1,
@@ -62,8 +183,8 @@
           "text": "Mapa Europy wisi nad ___ stołem.",
           "answer": "dużym",
           "options": [
-            "duży",
             "dużą",
+            "duży",
             "dużym"
           ],
           "grammar_point": "narzednik-pelny",
@@ -111,8 +232,8 @@
           "answer": "szafką",
           "options": [
             "szafką",
-            "szafkę",
-            "szafki"
+            "szafki",
+            "szafkę"
           ],
           "grammar_point": "narzednik-pelny",
           "explanation": "Między … a … — oba słowa w narzędniku: między szafką a oknem."
@@ -122,8 +243,8 @@
           "text": "Często rozmawiam z ___ z działu IT.",
           "answer": "nowym kolegą",
           "options": [
-            "nowy kolega",
             "nowym kolegiem",
+            "nowy kolega",
             "nowym kolegą"
           ],
           "grammar_point": "narzednik-pelny",
@@ -134,9 +255,9 @@
           "text": "Kim chcesz zostać? — Chcę zostać ___.",
           "answer": "dobrym przewodnikiem",
           "options": [
-            "dobry przewodnik",
+            "dobrym przewodnikem",
             "dobrym przewodnikiem",
-            "dobrym przewodnikem"
+            "dobry przewodnik"
           ],
           "grammar_point": "narzednik-pelny",
           "explanation": "Po -k piszemy -iem: przewodnikiem, kierownikiem, Tomkiem."
@@ -209,6 +330,168 @@
       ]
     },
     {
+      "block_id": "g6",
+      "exercise_type": "fill-in-blank",
+      "title": "6. Gdzie? Czym się zajmujesz?",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "Torba leży pod ___.",
+          "answer": "biurkiem",
+          "options": [
+            "biurko",
+            "biurkiem",
+            "biurkom"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Pod (gdzie?) + narzędnik; po -k — -iem."
+        },
+        {
+          "id": "g6-2",
+          "text": "Apteka jest między pocztą a ___.",
+          "answer": "bankiem",
+          "options": [
+            "bankiem",
+            "bankem",
+            "bank"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Między … a … + narzędnik; po -k — -iem."
+        },
+        {
+          "id": "g6-3",
+          "text": "Tomek zajmuje się ___ katalogiem.",
+          "answer": "zimowym",
+          "options": [
+            "zimowy",
+            "zimowym",
+            "zimową"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Zajmować się czym? — męski: -ym."
+        },
+        {
+          "id": "g6-4",
+          "text": "Interesuję się ___ historią.",
+          "answer": "polską",
+          "options": [
+            "polska",
+            "polską",
+            "polskim"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Interesować się czym? — żeński: oba słowa na -ą."
+        },
+        {
+          "id": "g6-5",
+          "text": "Do pracy jeżdżę ___.",
+          "answer": "tramwajem",
+          "options": [
+            "tramwaj",
+            "tramwajom",
+            "tramwajem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Jeździć czym? — -em, nie -om."
+        },
+        {
+          "id": "g6-6",
+          "text": "Pracujemy teraz nad ___ projektem.",
+          "answer": "nowym",
+          "options": [
+            "nowym",
+            "nową",
+            "nowy"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Pracować nad czym? — nad nowym projektem."
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "exercise_type": "fill-in-blank",
+      "title": "7. Z kim? Kolega, ze, księgowa",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g7-1",
+          "text": "Idę na lunch z ___ z działu IT.",
+          "answer": "kolegą",
+          "options": [
+            "kolega",
+            "kolegiem",
+            "kolegą"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Kolega — męski na -a, ale końcówka jak w żeńskim: z kolegą."
+        },
+        {
+          "id": "g7-2",
+          "text": "Na naradzie siedzę obok Kuby i rozmawiam z ___.",
+          "answer": "Kubą",
+          "options": [
+            "Kuba",
+            "Kubem",
+            "Kubą"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Kuba — męski na -a: z Kubą."
+        },
+        {
+          "id": "g7-3",
+          "text": "Dziś pracuję ___ stażystką.",
+          "answer": "ze",
+          "options": [
+            "od",
+            "ze",
+            "z"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Przed z-, s- + spółgłoska mówimy ze: ze stażystką."
+        },
+        {
+          "id": "g7-4",
+          "text": "Muszę porozmawiać z ___ księgową.",
+          "answer": "główną",
+          "options": [
+            "główną",
+            "główna",
+            "głównym"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Księgowa odmienia się jak przymiotnik: z główną księgową."
+        },
+        {
+          "id": "g7-5",
+          "text": "Pani Danuta? Jutro idę z ___ do banku.",
+          "answer": "nią",
+          "options": [
+            "niej",
+            "ją",
+            "nią"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Z + narzędnik, po przyimku n-: z nią."
+        },
+        {
+          "id": "g7-6",
+          "text": "Na naradzie rozmawiam z panem ___.",
+          "answer": "Piotrem",
+          "options": [
+            "Piotrom",
+            "Piotrem",
+            "Piotr"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Z kim? — z panem Piotrem (-em)."
+        }
+      ]
+    },
+    {
       "block_id": "g4",
       "part": 1,
       "exercise_type": "fill-in-blank",
@@ -220,8 +503,8 @@
           "text": "Kto to jest? — To jest ___, nasz nowy kierownik.",
           "answer": "pan Piotr",
           "options": [
-            "pana Piotra",
             "panem Piotrem",
+            "pana Piotra",
             "pan Piotr"
           ],
           "grammar_point": "narzednik-zawod-z",
@@ -232,9 +515,9 @@
           "text": "Po pierwszym tygodniu Olena jest bardzo ___.",
           "answer": "zmęczona",
           "options": [
-            "zmęczonej",
+            "zmęczoną",
             "zmęczona",
-            "zmęczoną"
+            "zmęczonej"
           ],
           "grammar_point": "narzednik-zawod-z",
           "explanation": "Sam przymiotnik po „być” — mianownik: jestem zmęczona. Narzędnik — gdy jest rzeczownik: jestem zmęczoną konsultantką."
@@ -268,8 +551,8 @@
           "text": "Tomek? Na lunch zawsze chodzę z ___.",
           "answer": "nim",
           "options": [
-            "jego",
             "go",
+            "jego",
             "nim"
           ],
           "grammar_point": "zaimki-osobowe-przypadki",
@@ -278,14 +561,14 @@
         {
           "id": "g4-6",
           "text": "Pani Danuto, czy mogę pójść z ___ do banku?",
-          "answer": "Panią",
+          "answer": "panią",
           "options": [
-            "Panią",
-            "Panem",
-            "Pani"
+            "panią",
+            "pani",
+            "panem"
           ],
           "grammar_point": "pan-pani",
-          "explanation": "Z kim? Do kobiety oficjalnie — z Panią."
+          "explanation": "Z kim? Do kobiety oficjalnie — z panią."
         },
         {
           "id": "g4-7",
@@ -372,6 +655,135 @@
       ]
     },
     {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, która to porcja.",
+      "part": 1,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Pan Piotr jest ___ działu.",
+          "answer": "kierownikiem",
+          "options": [
+            "kierownik",
+            "kierownikem",
+            "kierownikiem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Porcja 1: być kim? — narzędnik, po -k — -iem."
+        },
+        {
+          "id": "gz-2",
+          "text": "Magda jest ___ sprzedawczynią.",
+          "answer": "dobrą",
+          "options": [
+            "dobra",
+            "dobrą",
+            "dobrym"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Porcja 1: żeński — oba słowa na -ą."
+        },
+        {
+          "id": "gz-3",
+          "text": "To jest ___, nasz przewodnik.",
+          "answer": "Tomek",
+          "options": [
+            "Tomka",
+            "Tomkiem",
+            "Tomek"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Porcja 1: po „to jest” — mianownik."
+        },
+        {
+          "id": "gz-4",
+          "text": "Kuba jest ___ informatykiem.",
+          "answer": "młodym",
+          "options": [
+            "młodą",
+            "młody",
+            "młodym"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Porcja 1: męski — -ym."
+        },
+        {
+          "id": "gz-5",
+          "text": "Jeżdżę do biura ___.",
+          "answer": "rowerem",
+          "options": [
+            "rowerem",
+            "rower",
+            "rowerom"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Porcja 2: jeździć czym? — -em, nie -om."
+        },
+        {
+          "id": "gz-6",
+          "text": "Kalendarz wisi nad ___.",
+          "answer": "oknem",
+          "options": [
+            "oknem",
+            "oknom",
+            "okno"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Porcja 2: nad (gdzie?) + narzędnik."
+        },
+        {
+          "id": "gz-7",
+          "text": "Moje biurko stoi między oknem a ___.",
+          "answer": "szafą",
+          "options": [
+            "szafę",
+            "szafa",
+            "szafą"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Porcja 2: między … a … + narzędnik."
+        },
+        {
+          "id": "gz-8",
+          "text": "Zajmuję się ___ pocztą.",
+          "answer": "mailową",
+          "options": [
+            "mailowa",
+            "mailową",
+            "mailowym"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Porcja 2: zajmować się czym? — żeński: -ą."
+        },
+        {
+          "id": "gz-9",
+          "text": "Tomek? Pracuję z ___ nad stroną.",
+          "answer": "nim",
+          "options": [
+            "nim",
+            "niego",
+            "go"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Porcja 2: z + narzędnik, po przyimku n-: z nim."
+        },
+        {
+          "id": "gz-10",
+          "text": "Jestem bardzo zadowolona ___.",
+          "answer": "z zespołu",
+          "options": [
+            "o zespole",
+            "z zespołu",
+            "zespołem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Porcja 2: pułapka — zadowolony z + dopełniacz."
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -379,158 +791,158 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Magda: Cześć, Olena! Dziś idziemy na obiad do baru mlecznego. Idziesz z nami?\n\nOlena: {el1-1} Z kim idziecie?\n\nMagda: Z Tomkiem i z panią Danutą z księgowości.\n\nOlena: {el1-2} Nie znam jeszcze pani Danuty dobrze.\n\nMagda: {el1-3} Pani Danuta jest bardzo miła.\n\nOlena: {el1-4} O której wychodzicie?\n\nMagda: Za dziesięć minut. {el1-5}\n\nOlena: Niestety jeszcze pracuję nad stroną internetową. {el1-6}\n\nMagda: {el1-7} Zaczekamy na ciebie przy recepcji.\n\nOlena: {el1-8}\n\nMagda: Do zobaczenia za chwilę!",
       "bank": [
-        "a) Niestety jestem dziś na urlopie.",
-        "b) Zdążysz skończyć?",
-        "c) Czy możecie chwilę poczekać?",
-        "d) To żaden problem.",
-        "e) Chętnie ją poznam.",
-        "f) Jeszcze raz przepraszam za spóźnienie.",
-        "g) Dobrze, w takim razie idę z wami.",
-        "h) Chętnie, dziękuję za zaproszenie.",
-        "i) To bardzo miło z waszej strony.",
-        "j) Nie przejmuj się."
+        "a) Czy możecie chwilę poczekać?",
+        "b) Jeszcze raz przepraszam za spóźnienie.",
+        "c) Dobrze, w takim razie idę z wami.",
+        "d) Chętnie, dziękuję za zaproszenie.",
+        "e) Zdążysz skończyć?",
+        "f) To bardzo miło z waszej strony.",
+        "g) Chętnie ją poznam.",
+        "h) Niestety jestem dziś na urlopie.",
+        "i) Nie przejmuj się.",
+        "j) To żaden problem."
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "h) Chętnie, dziękuję za zaproszenie.",
+          "answer": "d) Chętnie, dziękuję za zaproszenie.",
           "options": [
-            "a) Niestety jestem dziś na urlopie.",
-            "b) Zdążysz skończyć?",
-            "c) Czy możecie chwilę poczekać?",
-            "d) To żaden problem.",
-            "e) Chętnie ją poznam.",
-            "f) Jeszcze raz przepraszam za spóźnienie.",
-            "g) Dobrze, w takim razie idę z wami.",
-            "h) Chętnie, dziękuję za zaproszenie.",
-            "i) To bardzo miło z waszej strony.",
-            "j) Nie przejmuj się."
+            "a) Czy możecie chwilę poczekać?",
+            "b) Jeszcze raz przepraszam za spóźnienie.",
+            "c) Dobrze, w takim razie idę z wami.",
+            "d) Chętnie, dziękuję za zaproszenie.",
+            "e) Zdążysz skończyć?",
+            "f) To bardzo miło z waszej strony.",
+            "g) Chętnie ją poznam.",
+            "h) Niestety jestem dziś na urlopie.",
+            "i) Nie przejmuj się.",
+            "j) To żaden problem."
           ],
           "explanation": "Olena przyjmuje zaproszenie na obiad i dziękuje. „Niestety jestem dziś na urlopie” nie pasuje, bo Olena jest w pracy i pyta o towarzystwo.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "e) Chętnie ją poznam.",
+          "answer": "g) Chętnie ją poznam.",
           "options": [
-            "a) Niestety jestem dziś na urlopie.",
-            "b) Zdążysz skończyć?",
-            "c) Czy możecie chwilę poczekać?",
-            "d) To żaden problem.",
-            "e) Chętnie ją poznam.",
-            "f) Jeszcze raz przepraszam za spóźnienie.",
-            "g) Dobrze, w takim razie idę z wami.",
-            "h) Chętnie, dziękuję za zaproszenie.",
-            "i) To bardzo miło z waszej strony.",
-            "j) Nie przejmuj się."
+            "a) Czy możecie chwilę poczekać?",
+            "b) Jeszcze raz przepraszam za spóźnienie.",
+            "c) Dobrze, w takim razie idę z wami.",
+            "d) Chętnie, dziękuję za zaproszenie.",
+            "e) Zdążysz skończyć?",
+            "f) To bardzo miło z waszej strony.",
+            "g) Chętnie ją poznam.",
+            "h) Niestety jestem dziś na urlopie.",
+            "i) Nie przejmuj się.",
+            "j) To żaden problem."
           ],
           "explanation": "Olena mówi, że nie zna jeszcze pani Danuty, i dlatego chce ją poznać. Fraza „Chętnie ją poznam” łączy się z tym zdaniem.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "j) Nie przejmuj się.",
+          "answer": "i) Nie przejmuj się.",
           "options": [
-            "a) Niestety jestem dziś na urlopie.",
-            "b) Zdążysz skończyć?",
-            "c) Czy możecie chwilę poczekać?",
-            "d) To żaden problem.",
-            "e) Chętnie ją poznam.",
-            "f) Jeszcze raz przepraszam za spóźnienie.",
-            "g) Dobrze, w takim razie idę z wami.",
-            "h) Chętnie, dziękuję za zaproszenie.",
-            "i) To bardzo miło z waszej strony.",
-            "j) Nie przejmuj się."
+            "a) Czy możecie chwilę poczekać?",
+            "b) Jeszcze raz przepraszam za spóźnienie.",
+            "c) Dobrze, w takim razie idę z wami.",
+            "d) Chętnie, dziękuję za zaproszenie.",
+            "e) Zdążysz skończyć?",
+            "f) To bardzo miło z waszej strony.",
+            "g) Chętnie ją poznam.",
+            "h) Niestety jestem dziś na urlopie.",
+            "i) Nie przejmuj się.",
+            "j) To żaden problem."
           ],
           "explanation": "Magda uspokaja Olenę, bo ta nie zna pani Danuty. „Nie przejmuj się” znaczy „nie martw się”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "g) Dobrze, w takim razie idę z wami.",
+          "answer": "c) Dobrze, w takim razie idę z wami.",
           "options": [
-            "a) Niestety jestem dziś na urlopie.",
-            "b) Zdążysz skończyć?",
-            "c) Czy możecie chwilę poczekać?",
-            "d) To żaden problem.",
-            "e) Chętnie ją poznam.",
-            "f) Jeszcze raz przepraszam za spóźnienie.",
-            "g) Dobrze, w takim razie idę z wami.",
-            "h) Chętnie, dziękuję za zaproszenie.",
-            "i) To bardzo miło z waszej strony.",
-            "j) Nie przejmuj się."
+            "a) Czy możecie chwilę poczekać?",
+            "b) Jeszcze raz przepraszam za spóźnienie.",
+            "c) Dobrze, w takim razie idę z wami.",
+            "d) Chętnie, dziękuję za zaproszenie.",
+            "e) Zdążysz skończyć?",
+            "f) To bardzo miło z waszej strony.",
+            "g) Chętnie ją poznam.",
+            "h) Niestety jestem dziś na urlopie.",
+            "i) Nie przejmuj się.",
+            "j) To żaden problem."
           ],
           "explanation": "Olena decyduje, że idzie z koleżankami, i zaraz pyta o godzinę. „Jeszcze raz przepraszam za spóźnienie” nie pasuje, bo nikt się nie spóźnił.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "b) Zdążysz skończyć?",
+          "answer": "e) Zdążysz skończyć?",
           "options": [
-            "a) Niestety jestem dziś na urlopie.",
-            "b) Zdążysz skończyć?",
-            "c) Czy możecie chwilę poczekać?",
-            "d) To żaden problem.",
-            "e) Chętnie ją poznam.",
-            "f) Jeszcze raz przepraszam za spóźnienie.",
-            "g) Dobrze, w takim razie idę z wami.",
-            "h) Chętnie, dziękuję za zaproszenie.",
-            "i) To bardzo miło z waszej strony.",
-            "j) Nie przejmuj się."
+            "a) Czy możecie chwilę poczekać?",
+            "b) Jeszcze raz przepraszam za spóźnienie.",
+            "c) Dobrze, w takim razie idę z wami.",
+            "d) Chętnie, dziękuję za zaproszenie.",
+            "e) Zdążysz skończyć?",
+            "f) To bardzo miło z waszej strony.",
+            "g) Chętnie ją poznam.",
+            "h) Niestety jestem dziś na urlopie.",
+            "i) Nie przejmuj się.",
+            "j) To żaden problem."
           ],
           "explanation": "Za dziesięć minut to mało czasu, więc Magda pyta, czy Olena zdąży skończyć pracę. Pytanie „Zdążysz skończyć?” pasuje do dalszej odpowiedzi Oleny.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "c) Czy możecie chwilę poczekać?",
+          "answer": "a) Czy możecie chwilę poczekać?",
           "options": [
-            "a) Niestety jestem dziś na urlopie.",
-            "b) Zdążysz skończyć?",
-            "c) Czy możecie chwilę poczekać?",
-            "d) To żaden problem.",
-            "e) Chętnie ją poznam.",
-            "f) Jeszcze raz przepraszam za spóźnienie.",
-            "g) Dobrze, w takim razie idę z wami.",
-            "h) Chętnie, dziękuję za zaproszenie.",
-            "i) To bardzo miło z waszej strony.",
-            "j) Nie przejmuj się."
+            "a) Czy możecie chwilę poczekać?",
+            "b) Jeszcze raz przepraszam za spóźnienie.",
+            "c) Dobrze, w takim razie idę z wami.",
+            "d) Chętnie, dziękuję za zaproszenie.",
+            "e) Zdążysz skończyć?",
+            "f) To bardzo miło z waszej strony.",
+            "g) Chętnie ją poznam.",
+            "h) Niestety jestem dziś na urlopie.",
+            "i) Nie przejmuj się.",
+            "j) To żaden problem."
           ],
           "explanation": "Olena nie jest jeszcze gotowa i prosi o chwilę czekania. Fraza „Czy możecie chwilę poczekać?” to grzeczna prośba.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "d) To żaden problem.",
+          "answer": "j) To żaden problem.",
           "options": [
-            "a) Niestety jestem dziś na urlopie.",
-            "b) Zdążysz skończyć?",
-            "c) Czy możecie chwilę poczekać?",
-            "d) To żaden problem.",
-            "e) Chętnie ją poznam.",
-            "f) Jeszcze raz przepraszam za spóźnienie.",
-            "g) Dobrze, w takim razie idę z wami.",
-            "h) Chętnie, dziękuję za zaproszenie.",
-            "i) To bardzo miło z waszej strony.",
-            "j) Nie przejmuj się."
+            "a) Czy możecie chwilę poczekać?",
+            "b) Jeszcze raz przepraszam za spóźnienie.",
+            "c) Dobrze, w takim razie idę z wami.",
+            "d) Chętnie, dziękuję za zaproszenie.",
+            "e) Zdążysz skończyć?",
+            "f) To bardzo miło z waszej strony.",
+            "g) Chętnie ją poznam.",
+            "h) Niestety jestem dziś na urlopie.",
+            "i) Nie przejmuj się.",
+            "j) To żaden problem."
           ],
           "explanation": "Magda się zgadza: czekanie to „żaden problem”. Dopiero potem mówi, gdzie koledzy poczekają.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "i) To bardzo miło z waszej strony.",
+          "answer": "f) To bardzo miło z waszej strony.",
           "options": [
-            "a) Niestety jestem dziś na urlopie.",
-            "b) Zdążysz skończyć?",
-            "c) Czy możecie chwilę poczekać?",
-            "d) To żaden problem.",
-            "e) Chętnie ją poznam.",
-            "f) Jeszcze raz przepraszam za spóźnienie.",
-            "g) Dobrze, w takim razie idę z wami.",
-            "h) Chętnie, dziękuję za zaproszenie.",
-            "i) To bardzo miło z waszej strony.",
-            "j) Nie przejmuj się."
+            "a) Czy możecie chwilę poczekać?",
+            "b) Jeszcze raz przepraszam za spóźnienie.",
+            "c) Dobrze, w takim razie idę z wami.",
+            "d) Chętnie, dziękuję za zaproszenie.",
+            "e) Zdążysz skończyć?",
+            "f) To bardzo miło z waszej strony.",
+            "g) Chętnie ją poznam.",
+            "h) Niestety jestem dziś na urlopie.",
+            "i) Nie przejmuj się.",
+            "j) To żaden problem."
           ],
           "explanation": "Olena dziękuje za miły gest kolegów. „To bardzo miło z waszej strony” to częsta reakcja na uprzejmość.",
           "grammar_point": "slownictwo"
@@ -549,8 +961,8 @@
           "id": "el2-1",
           "answer": "a) w sprawie",
           "options": [
-            "c) na sprawę",
             "b) o sprawie",
+            "c) na sprawę",
             "a) w sprawie"
           ],
           "explanation": "Formuła „Piszę do Pani w sprawie + dopełniacz” otwiera półoficjalny list. Pozostałe wyrażenia nie są używane.",
@@ -560,8 +972,8 @@
           "id": "el2-2",
           "answer": "c) do",
           "options": [
-            "b) w",
             "a) na",
+            "b) w",
             "c) do"
           ],
           "explanation": "Mówimy „zwrócić się do kogoś” z prośbą. „Zwrócić się na” i „w” są błędne.",
@@ -593,9 +1005,9 @@
           "id": "el2-5",
           "answer": "b) na",
           "options": [
-            "c) z",
+            "a) do",
             "b) na",
-            "a) do"
+            "c) z"
           ],
           "explanation": "Mówimy „bilet na pociąg”. „Bilet do pociąg” i „bilet z pociąg” są niepoprawne.",
           "grammar_point": "rejestr-formalny"
@@ -604,9 +1016,9 @@
           "id": "el2-6",
           "answer": "c) przesyłam",
           "options": [
-            "b) przyjmuję",
+            "a) przynoszę",
             "c) przesyłam",
-            "a) przynoszę"
+            "b) przyjmuję"
           ],
           "explanation": "W e-mailu coś dołączamy i „przesyłamy”. „Przynoszę” i „przyjmuję” nie pasują do załącznika.",
           "grammar_point": "rejestr-formalny"
@@ -616,8 +1028,8 @@
           "answer": "a) wdzięczna",
           "options": [
             "a) wdzięczna",
-            "c) miła",
-            "b) zadowolona"
+            "b) zadowolona",
+            "c) miła"
           ],
           "explanation": "„Być wdzięcznym za coś” to stała formuła w liście z prośbą. „Zadowolona” łączy się z „z”, a „miła” nie pasuje do tego zdania.",
           "grammar_point": "rejestr-formalny"
@@ -638,8 +1050,8 @@
           "answer": "c) Z góry",
           "options": [
             "c) Z góry",
-            "b) Na górze",
-            "a) Od góry"
+            "a) Od góry",
+            "b) Na górze"
           ],
           "explanation": "„Z góry dziękuję” to stała formuła końcowa listu z prośbą. Inne wyrażenia mówią o położeniu.",
           "grammar_point": "rejestr-formalny"

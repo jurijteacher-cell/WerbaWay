@@ -79,8 +79,8 @@
           "answer": "im",
           "options": [
             "im",
-            "nim",
-            "ich"
+            "ich",
+            "nim"
           ],
           "grammar_point": "celownik-bezosobowe",
           "explanation": "Chce się komu? — im."
@@ -123,15 +123,15 @@
         },
         {
           "id": "h2-6",
-          "text": "Słyszałam, że jest Pan chory. Życzę ___ zdrowia!",
-          "answer": "Panu",
+          "text": "Słyszałam, że jest pan chory. Życzę ___ zdrowia!",
+          "answer": "panu",
           "options": [
-            "Panu",
-            "Pana",
-            "Pan"
+            "panu",
+            "pana",
+            "pan"
           ],
           "grammar_point": "celownik-osoby",
-          "explanation": "Życzyć komu? — Panu."
+          "explanation": "Życzyć komu? — panu."
         }
       ]
     },
@@ -188,6 +188,144 @@
           ],
           "grammar_point": "celownik-bezosobowe",
           "explanation": "Głowa — liczba pojedyncza: boli. Bolą — kiedy boli więcej rzeczy: bolą mnie nogi."
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Komu? Jak się czujesz?",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "Zrobiłam ___ obiad. (mój mąż)",
+          "answer": "mojemu mężowi",
+          "options": [
+            "mojemu mężowi",
+            "mojego męża",
+            "moim mężu"
+          ],
+          "grammar_point": "celownik-osoby",
+          "explanation": "Mąż → mężowi, przymiotnik -emu."
+        },
+        {
+          "id": "h4-2",
+          "text": "Kup ___ syrop na kaszel. (babcia)",
+          "answer": "babci",
+          "options": [
+            "babcią",
+            "babci",
+            "babcię"
+          ],
+          "grammar_point": "celownik-osoby",
+          "explanation": "Babcia → babci (= miejscownik)."
+        },
+        {
+          "id": "h4-3",
+          "text": "Jest ___ gorąco, otwórz okno. (my)",
+          "answer": "nam",
+          "options": [
+            "nas",
+            "nam",
+            "my"
+          ],
+          "grammar_point": "celownik-osoby",
+          "explanation": "Jest nam gorąco — celownik."
+        },
+        {
+          "id": "h4-4",
+          "text": "Czy smakuje ___ zupa? (ty)",
+          "answer": "ci",
+          "options": [
+            "tobą",
+            "cię",
+            "ci"
+          ],
+          "grammar_point": "celownik-osoby",
+          "explanation": "Smakuje komu? — ci."
+        },
+        {
+          "id": "h4-5",
+          "text": "Pokażę ___ moje zdjęcia. (koleżanki)",
+          "answer": "koleżankom",
+          "options": [
+            "koleżankom",
+            "koleżankami",
+            "koleżanki"
+          ],
+          "grammar_point": "celownik-osoby",
+          "explanation": "Liczba mnoga — -om."
+        },
+        {
+          "id": "h4-6",
+          "text": "Tomek źle się czuje. Boli ___ ucho.",
+          "answer": "go",
+          "options": [
+            "jego",
+            "mu",
+            "go"
+          ],
+          "grammar_point": "celownik-osoby",
+          "explanation": "Boli + biernik: boli go."
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "sentence-building",
+      "title": "5. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h5-1",
+          "prompt": "Mnie jest zimna.",
+          "answer": "Jest mi zimno.",
+          "accept": [
+            "Mnie jest zimno."
+          ],
+          "grammar_point": "celownik-bezosobowe",
+          "explanation": "Po „jest mi” — przysłówek: zimno."
+        },
+        {
+          "id": "h5-2",
+          "prompt": "Boli mi głowa od rana.",
+          "answer": "Boli mnie głowa od rana.",
+          "accept": [
+            "Od rana boli mnie głowa."
+          ],
+          "grammar_point": "celownik-bezosobowe",
+          "explanation": "Boli + biernik: boli mnie."
+        },
+        {
+          "id": "h5-3",
+          "prompt": "Dziękuję pana za pomoc.",
+          "answer": "Dziękuję panu za pomoc.",
+          "accept": [],
+          "grammar_point": "celownik-osoby",
+          "explanation": "Dziękować komu? — panu."
+        },
+        {
+          "id": "h5-4",
+          "prompt": "Daj ten koc twoja siostra.",
+          "answer": "Daj ten koc twojej siostrze.",
+          "accept": [
+            "Daj twojej siostrze ten koc."
+          ],
+          "grammar_point": "celownik-osoby",
+          "explanation": "Dać komu? — twojej siostrze."
+        },
+        {
+          "id": "h5-5",
+          "prompt": "Zadzwoń Tomkowi wieczorem.",
+          "answer": "Zadzwoń do Tomka wieczorem.",
+          "accept": [
+            "Wieczorem zadzwoń do Tomka."
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "Zadzwonić do + dopełniacz."
         }
       ]
     }

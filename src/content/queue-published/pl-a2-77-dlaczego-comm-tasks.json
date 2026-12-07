@@ -7,15 +7,67 @@
   "items": [
     {
       "id": "c1",
-      "mode": "play",
+      "mode": "read-then-play",
       "front_title": "Dlaczego tak, a nie inaczej?",
-      "back_scenario": "Nauczyciel zadaje Ci pytania „dlaczego?” o Twoje życie: miasto, pracę, język, hobby. Odpowiadaj pełnym zdaniem i dodaj, co z tego wynika.",
+      "back_scenario": "Najpierw przeczytajcie w rolach rozmowę Tomka i Oleny. Potem Twoja kolej: Nauczyciel zadaje Ci pytania „dlaczego?” o Twoje życie: miasto, pracę, język, hobby. Odpowiadaj pełnym zdaniem i dodaj, co z tego wynika.",
       "back_checklist": [
         "Dlaczego mieszkasz w tym mieście? — Bo / ponieważ…",
         "Dlaczego uczysz się polskiego?",
         "Dlaczego lubisz albo nie lubisz swojej pracy?",
         "Dodaj skutek: …, dlatego / więc…",
         "Powiedz, co myślisz: Myślę, że…"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Tomek",
+          "voice": "pl-PL-male",
+          "line": "Oleno, dlaczego właściwie mieszkasz w Krakowie, a nie w Warszawie?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Bo Kraków jest bliżej Lwowa. Mama może przyjechać do mnie autobusem."
+        },
+        {
+          "speaker": "Tomek",
+          "voice": "pl-PL-male",
+          "line": "A dlaczego pracujesz w biurze podróży?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Ponieważ lubię ludzi i podróże. Znam też angielski, więc mogę pomagać turystom."
+        },
+        {
+          "speaker": "Tomek",
+          "voice": "pl-PL-male",
+          "line": "Słyszałaś, że od maja przenosimy się na Zabłocie?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Tak, pan Piotr napisał, że stare biuro jest za małe."
+        },
+        {
+          "speaker": "Tomek",
+          "voice": "pl-PL-male",
+          "line": "Ja trochę się martwię, bo będę jechał z przesiadką."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "A ja mieszkam na Kazimierzu, więc pójdę pieszo przez kładkę."
+        },
+        {
+          "speaker": "Tomek",
+          "voice": "pl-PL-male",
+          "line": "Masz szczęście! Dlatego dwa dni w tygodniu będę pracował z domu."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Dobry pomysł. Myślę, że te zmiany są dobre dla nas wszystkich."
+        }
       ]
     },
     {

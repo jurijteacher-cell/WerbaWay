@@ -7,9 +7,9 @@
   "items": [
     {
       "id": "c1",
-      "mode": "play",
+      "mode": "read-then-play",
       "front_title": "Biuro Rzeczy Znalezionych",
-      "back_scenario": "Wczoraj zgubiłeś / zgubiłaś w autobusie albo w tramwaju torbę, plecak albo kurtkę. Przychodzisz do Biura Rzeczy Znalezionych. Nauczyciel jest pracownikiem biura — mówicie na Pan / Pani.",
+      "back_scenario": "Najpierw przeczytajcie w rolach rozmowę Oleny i mamy w Biurze Rzeczy Znalezionych. Potem Twoja kolej: wczoraj zgubiłeś / zgubiłaś w autobusie albo w tramwaju torbę, plecak albo kurtkę. Przychodzisz do Biura Rzeczy Znalezionych. Nauczyciel jest pracownikiem biura — mówicie na pan / pani.",
       "back_checklist": [
         "Powiedz, co zgubiłeś / zgubiłaś, gdzie i kiedy",
         "Opisz rzecz: kolor, wielkość, z czego jest (ze skóry…)",
@@ -17,6 +17,58 @@
         "Powiedz, co jest w środku: w małej kieszeni, w czerwonym portfelu…",
         "Odpowiedz na pytania pracownika: Jakiego koloru? Z jakim…?",
         "Podaj numer telefonu i podziękuj"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Pracownik biura",
+          "voice": "pl-PL-male",
+          "line": "Dzień dobry, w czym mogę pomóc?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Dzień dobry. Wczoraj moja mama zgubiła torbę w tramwaju numer osiem. Wieczorem wysłałam formularz."
+        },
+        {
+          "speaker": "Pracownik biura",
+          "voice": "pl-PL-male",
+          "line": "Rozumiem. Jak wygląda ta torba?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "To duża czarna torba ze skóry, z długim paskiem i z małą złotą kieszenią z przodu."
+        },
+        {
+          "speaker": "Pracownik biura",
+          "voice": "pl-PL-male",
+          "line": "A co jest w środku?"
+        },
+        {
+          "speaker": "Pani Halina",
+          "voice": "pl-PL-female",
+          "line": "Czerwony portfel, okulary w niebieskim etui i zielony szalik."
+        },
+        {
+          "speaker": "Pracownik biura",
+          "voice": "pl-PL-male",
+          "line": "Proszę chwilę poczekać… Czy to ta torba? Kierowca przyniósł ją wczoraj wieczorem."
+        },
+        {
+          "speaker": "Pani Halina",
+          "voice": "pl-PL-female",
+          "line": "Tak, to moja torba! I mój ulubiony szalik! Bardzo panu dziękuję."
+        },
+        {
+          "speaker": "Pracownik biura",
+          "voice": "pl-PL-male",
+          "line": "Proszę jeszcze pokazać dokument i podpisać tutaj."
+        },
+        {
+          "speaker": "Pani Halina",
+          "voice": "pl-PL-female",
+          "line": "Proszę, to mój paszport. Do widzenia!"
+        }
       ]
     },
     {

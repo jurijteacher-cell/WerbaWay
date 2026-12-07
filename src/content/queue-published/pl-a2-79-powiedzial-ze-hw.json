@@ -2,7 +2,7 @@
   "lesson_id": "pl-a2-79-powiedzial-ze",
   "exercise_type": "fill-in-blank",
   "title": "Praca domowa: co powiedział, o co zapytał",
-  "instruction": "Trzy bloki ćwiczeń. Potem napisz o ważnej rozmowie — zadanie jest na stronie lekcji.",
+  "instruction": "Pięć bloków ćwiczeń. Potem napisz o ważnej rozmowie — zadanie jest na stronie lekcji.",
   "estimated_minutes": 20,
   "blocks": [
     {
@@ -66,8 +66,8 @@
           "text": "Zapytałam, ___ sklep jest otwarty w niedzielę.",
           "answer": "czy",
           "options": [
-            "co",
             "że",
+            "co",
             "czy"
           ],
           "grammar_point": "mowa-zalezna-podstawy",
@@ -103,8 +103,8 @@
           "answer": "mnie",
           "options": [
             "mnie",
-            "mi",
-            "u mnie"
+            "u mnie",
+            "mi"
           ],
           "grammar_point": "kalki-uk",
           "explanation": "Zapytać kogo? — mnie."
@@ -175,6 +175,136 @@
           "answer": "Poprosiłam o pomoc.",
           "grammar_point": "mowa-zalezna-podstawy",
           "explanation": "Poprosić o."
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Co powiedział? O co zapytał?",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "„Kiedy przyjedziesz?” (mama do mnie) → Mama zapytała, kiedy ___.",
+          "answer": "przyjadę",
+          "options": [
+            "przyjedzie",
+            "przyjadę",
+            "przyjedziesz"
+          ],
+          "grammar_point": "mowa-zalezna-podstawy",
+          "explanation": "Ty (do mnie) → ja: przyjadę."
+        },
+        {
+          "id": "h4-2",
+          "text": "„Jestem w pracy.” → Tomek napisał, że ___ w pracy.",
+          "answer": "jest",
+          "options": [
+            "jest",
+            "jesteś",
+            "jestem"
+          ],
+          "grammar_point": "mowa-zalezna-podstawy",
+          "explanation": "Ja (Tomek) → on: jest."
+        },
+        {
+          "id": "h4-3",
+          "text": "Pani Agnieszka zapytała, ___ mam już umowę.",
+          "answer": "czy",
+          "options": [
+            "że",
+            "co",
+            "czy"
+          ],
+          "grammar_point": "mowa-zalezna-podstawy",
+          "explanation": "Pytanie tak / nie → czy."
+        },
+        {
+          "id": "h4-4",
+          "text": "Doktor Nowicka kazała mi ___ trzy dni w domu.",
+          "answer": "zostać",
+          "options": [
+            "została",
+            "zostanę",
+            "zostać"
+          ],
+          "grammar_point": "mowa-zalezna-podstawy",
+          "explanation": "Kazać + bezokolicznik."
+        },
+        {
+          "id": "h4-5",
+          "text": "Kasia poprosiła mnie ___ pomoc.",
+          "answer": "o",
+          "options": [
+            "o",
+            "za",
+            "na"
+          ],
+          "grammar_point": "mowa-zalezna-podstawy",
+          "explanation": "Poprosić o + biernik."
+        },
+        {
+          "id": "h4-6",
+          "text": "„Dlaczego się nie zgadzasz?” → Tata zapytał, ___ się nie zgadzam.",
+          "answer": "dlaczego",
+          "options": [
+            "czy",
+            "że",
+            "dlaczego"
+          ],
+          "grammar_point": "mowa-zalezna-podstawy",
+          "explanation": "Pytanie ze słowem → dlaczego."
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "sentence-building",
+      "title": "5. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h5-1",
+          "prompt": "Tomek zapytał, że mam czas.",
+          "answer": "Tomek zapytał, czy mam czas.",
+          "accept": [],
+          "grammar_point": "mowa-zalezna-podstawy",
+          "explanation": "Pytanie tak / nie → czy."
+        },
+        {
+          "id": "h5-2",
+          "prompt": "Kasia zapytała u mnie o projekt.",
+          "answer": "Kasia zapytała mnie o projekt.",
+          "accept": [],
+          "grammar_point": "kalki-uk",
+          "explanation": "Zapytać kogo? — mnie (bez „u”)."
+        },
+        {
+          "id": "h5-3",
+          "prompt": "Szefowa kazała mi, że napiszę raport.",
+          "answer": "Szefowa kazała mi napisać raport.",
+          "accept": [],
+          "grammar_point": "mowa-zalezna-podstawy",
+          "explanation": "Kazać komu + bezokolicznik."
+        },
+        {
+          "id": "h5-4",
+          "prompt": "Sąsiad poprosił na klucze.",
+          "answer": "Sąsiad poprosił o klucze.",
+          "accept": [],
+          "grammar_point": "mowa-zalezna-podstawy",
+          "explanation": "Poprosić o + biernik."
+        },
+        {
+          "id": "h5-5",
+          "prompt": "Mama zapytała, gdzie jestem?",
+          "answer": "Mama zapytała, gdzie jestem.",
+          "accept": [],
+          "grammar_point": "mowa-zalezna-podstawy",
+          "explanation": "Pytanie zależne kończy się kropką."
         }
       ]
     }

@@ -90,8 +90,8 @@
           "text": "Na wycieczkę jedziemy z ___.",
           "answer": "przyjaciółmi",
           "options": [
-            "przyjaciół",
             "przyjacielami",
+            "przyjaciół",
             "przyjaciółmi"
           ],
           "grammar_point": "mnoga-przypadki",
@@ -103,8 +103,8 @@
           "answer": "górach",
           "options": [
             "górach",
-            "gór",
-            "górami"
+            "górami",
+            "gór"
           ],
           "grammar_point": "mnoga-przypadki",
           "explanation": "W + miejscownik: w górach."
@@ -115,8 +115,8 @@
           "answer": "rezerwacje",
           "options": [
             "rezerwacje",
-            "rezerwacjach",
-            "rezerwacji"
+            "rezerwacji",
+            "rezerwacjach"
           ],
           "grammar_point": "liczebnik-rzeczownik",
           "explanation": "Dwie + mianownik liczby mnogiej: dwie rezerwacje."
@@ -184,6 +184,138 @@
           "answer": "Zapraszam wszystkich kolegów z pracy.",
           "grammar_point": "mnoga-przypadki",
           "explanation": "Mężczyźni w bierniku liczby mnogiej: wszystkich kolegów."
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Ile? Z kim? Gdzie?",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "Rezerwuję w pociągu cztery ___.",
+          "answer": "miejsca",
+          "options": [
+            "miejsc",
+            "miejscach",
+            "miejsca"
+          ],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "2–4 → mianownik: miejsca."
+        },
+        {
+          "id": "h4-2",
+          "text": "Na parkingu stoi dwanaście ___.",
+          "answer": "samochodów",
+          "options": [
+            "samochodach",
+            "samochody",
+            "samochodów"
+          ],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "12 → jak 5: dopełniacz."
+        },
+        {
+          "id": "h4-3",
+          "text": "W pociągu rozmawialiśmy z ___ z Niemiec.",
+          "answer": "turystami",
+          "options": [
+            "turystach",
+            "turystami",
+            "turystom"
+          ],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Z kim? — -ami."
+        },
+        {
+          "id": "h4-4",
+          "text": "Jedziemy na wycieczkę z ___.",
+          "answer": "dziećmi",
+          "options": [
+            "dziećmi",
+            "dzieci",
+            "dzieciami"
+          ],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Wyjątek: z dziećmi."
+        },
+        {
+          "id": "h4-5",
+          "text": "Na zdjęciu widzę twoje ___.",
+          "answer": "koleżanki",
+          "options": [
+            "koleżankami",
+            "koleżanek",
+            "koleżanki"
+          ],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Kobiety — kogo? = mianownik."
+        },
+        {
+          "id": "h4-6",
+          "text": "Dziękujemy ___ gościom za wizytę!",
+          "answer": "wszystkim",
+          "options": [
+            "wszystkich",
+            "wszystkim",
+            "wszystkimi"
+          ],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Komu? — przymiotnik -im."
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "sentence-building",
+      "title": "5. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h5-1",
+          "prompt": "Zarezerwowałam dwa noce w pensjonacie.",
+          "answer": "Zarezerwowałam dwie noce w pensjonacie.",
+          "accept": [],
+          "grammar_point": "liczebnik-rzeczownik",
+          "explanation": "Noc — rodzaj żeński: dwie."
+        },
+        {
+          "id": "h5-2",
+          "prompt": "W hotelu jest dwadzieścia pokoje.",
+          "answer": "W hotelu jest dwadzieścia pokoi.",
+          "accept": [
+            "W hotelu jest dwadzieścia pokojów."
+          ],
+          "grammar_point": "liczebnik-rzeczownik",
+          "explanation": "20 → dopełniacz: pokoi."
+        },
+        {
+          "id": "h5-3",
+          "prompt": "Byłam w Zakopanem z moimi przyjacielami.",
+          "answer": "Byłam w Zakopanem z moimi przyjaciółmi.",
+          "accept": [],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Wyjątek: z przyjaciółmi."
+        },
+        {
+          "id": "h5-4",
+          "prompt": "Szukamy tanie noclegi.",
+          "answer": "Szukamy tanich noclegów.",
+          "accept": [],
+          "grammar_point": "kalki-uk",
+          "explanation": "Szukać + dopełniacz."
+        },
+        {
+          "id": "h5-5",
+          "prompt": "Na wycieczce rozmawiałem z ciekawymi ludziami.",
+          "answer": "Na wycieczce rozmawiałem z ciekawymi ludźmi.",
+          "accept": [],
+          "grammar_point": "mnoga-przypadki",
+          "explanation": "Wyjątek: z ludźmi."
         }
       ]
     }

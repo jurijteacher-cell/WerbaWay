@@ -7,15 +7,62 @@
   "items": [
     {
       "id": "c1",
-      "mode": "play",
+      "mode": "read-then-play",
       "front_title": "Kto czym się zajmuje?",
-      "back_scenario": "Pracujesz od tygodnia w nowej firmie — wybierz: hotel, szkoła językowa albo sklep internetowy. Po pierwszej naradzie rozmawiasz z kierownikiem (gra nauczyciel). Mówisz do niego „Pan”.",
+      "back_scenario": "Najpierw przeczytajcie w rolach rozmowę Oleny z panem Piotrem. Potem Twoja kolej: pracujesz od tygodnia w nowej firmie — wybierz: hotel, szkoła językowa albo sklep internetowy. Po pierwszej naradzie rozmawiasz z kierownikiem (gra nauczyciel). Mówisz do niego „pan”.",
       "back_checklist": [
-        "Zacznij grzecznie: Ma Pan chwilę? Mam kilka pytań po naradzie.",
+        "Zacznij grzecznie: Ma pan chwilę? Mam kilka pytań po naradzie.",
         "Zapytaj, z kim będziesz pracować i nad czym.",
         "Zapytaj, gdzie siedzi ta osoba: przed…, za…, między… a…",
         "Zapytaj, kto zajmuje się stroną internetową, a kto grafikiem urlopów.",
         "Zapytaj o termin następnej narady i powtórz dzień i godzinę."
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Panie Piotrze, ma pan chwilę? Mam kilka pytań po naradzie."
+        },
+        {
+          "speaker": "Pan Piotr",
+          "voice": "pl-PL-male",
+          "line": "Oczywiście, pani Oleno. Słucham."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Z kim będę pracować nad nową stroną internetową?"
+        },
+        {
+          "speaker": "Pan Piotr",
+          "voice": "pl-PL-male",
+          "line": "Z Tomkiem. On zajmuje się też zimowym katalogiem."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "A kto zajmuje się grafikiem urlopów?"
+        },
+        {
+          "speaker": "Pan Piotr",
+          "voice": "pl-PL-male",
+          "line": "Pani Agnieszka. Jej biurko stoi przed recepcją, między oknem a szafką."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Dobrze. A kiedy jest następna narada?"
+        },
+        {
+          "speaker": "Pan Piotr",
+          "voice": "pl-PL-male",
+          "line": "W poniedziałek o dziewiątej, w sali konferencyjnej."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "W poniedziałek o dziewiątej, tak? Dobrze, zapisuję. Dziękuję!"
+        }
       ]
     },
     {

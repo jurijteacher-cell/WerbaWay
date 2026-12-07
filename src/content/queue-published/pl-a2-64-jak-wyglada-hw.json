@@ -90,8 +90,8 @@
           "text": "Kot śpi na ___ fotelu.",
           "answer": "starym",
           "options": [
-            "stary",
             "starego",
+            "stary",
             "starym"
           ],
           "grammar_point": "przymiotnik-przypadki",
@@ -114,8 +114,8 @@
           "text": "Wieczorem lubię słuchać ___ muzyki.",
           "answer": "spokojnej",
           "options": [
-            "spokojna",
             "spokojną",
+            "spokojna",
             "spokojnej"
           ],
           "grammar_point": "przymiotnik-przypadki",
@@ -126,8 +126,8 @@
           "text": "Kupiłam bilet i ___ przewodnik po Krakowie.",
           "answer": "dobry",
           "options": [
-            "dobrym",
             "dobrego",
+            "dobrym",
             "dobry"
           ],
           "grammar_point": "przymiotnik-przypadki",
@@ -188,6 +188,136 @@
           "answer": "Interesuję się polską historią.",
           "grammar_point": "narzednik-pelny",
           "explanation": "Interesować się + narzędnik: polską historią."
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Wybierz formę przymiotnika",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "Wyszłam z domu bez ___ czapki.",
+          "answer": "ciepłej",
+          "options": [
+            "ciepła",
+            "ciepłej",
+            "ciepłą"
+          ],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Bez + dopełniacz, rodzaj żeński: bez ciepłej czapki."
+        },
+        {
+          "id": "h4-2",
+          "text": "Tomek przyszedł z ___ plecakiem.",
+          "answer": "dużym",
+          "options": [
+            "duży",
+            "dużego",
+            "dużym"
+          ],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Z + narzędnik: z dużym plecakiem."
+        },
+        {
+          "id": "h4-3",
+          "text": "W ___ portfelu nie ma pieniędzy.",
+          "answer": "moim",
+          "options": [
+            "moim",
+            "mojego",
+            "mój"
+          ],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "W + miejscownik: w moim portfelu."
+        },
+        {
+          "id": "h4-4",
+          "text": "Kasia nosi ___ okulary.",
+          "answer": "czarne",
+          "options": [
+            "czarny",
+            "czarną",
+            "czarne"
+          ],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Okulary — liczba mnoga: czarne okulary."
+        },
+        {
+          "id": "h4-5",
+          "text": "Pani Agnieszka ma ___ torebkę.",
+          "answer": "skórzaną",
+          "options": [
+            "skórzaną",
+            "skórzanej",
+            "skórzana"
+          ],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Mieć co? — biernik, rodzaj żeński: skórzaną torebkę."
+        },
+        {
+          "id": "h4-6",
+          "text": "Z ___ kieszeni wypadły mi klucze.",
+          "answer": "małej",
+          "options": [
+            "mały",
+            "małą",
+            "małej"
+          ],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Z (= skąd?) + dopełniacz; kieszeń — rodzaj żeński: z małej kieszeni."
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "sentence-building",
+      "title": "5. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h5-1",
+          "prompt": "Mama była w zielony płaszcz.",
+          "answer": "Mama była w zielonym płaszczu.",
+          "accept": [],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Być w czym? — miejscownik: w zielonym płaszczu."
+        },
+        {
+          "id": "h5-2",
+          "prompt": "Nie mam ciepły szalik.",
+          "answer": "Nie mam ciepłego szalika.",
+          "accept": [],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Nie mam + dopełniacz: ciepłego szalika."
+        },
+        {
+          "id": "h5-3",
+          "prompt": "Szukam torby z długi pasek.",
+          "answer": "Szukam torby z długim paskiem.",
+          "accept": [],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Z + narzędnik: z długim paskiem."
+        },
+        {
+          "id": "h5-4",
+          "prompt": "Mój brat ma siwy włosy.",
+          "answer": "Mój brat ma siwe włosy.",
+          "accept": [],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "Włosy — liczba mnoga: siwe włosy."
+        },
+        {
+          "id": "h5-5",
+          "prompt": "Olena ma nową siną sukienkę.",
+          "answer": "Olena ma nową niebieską sukienkę.",
+          "accept": [],
+          "grammar_point": "kalki-uk",
+          "explanation": "Укр. «синій» = niebieski; siny — od zimna."
         }
       ]
     }

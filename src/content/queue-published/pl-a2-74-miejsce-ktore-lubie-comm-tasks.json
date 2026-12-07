@@ -7,15 +7,67 @@
   "items": [
     {
       "id": "c1",
-      "mode": "play",
+      "mode": "read-then-play",
       "front_title": "Moje ulubione miejsce",
-      "back_scenario": "Pokaż nauczycielowi zdjęcie (albo opisz) miejsce w Twoim mieście, które bardzo lubisz. Nauczyciel pyta o szczegóły.",
+      "back_scenario": "Najpierw przeczytajcie w rolach rozmowę Kasi i Oleny. Potem Twoja kolej: Pokaż nauczycielowi zdjęcie (albo opisz) miejsce w Twoim mieście, które bardzo lubisz. Nauczyciel pyta o szczegóły.",
       "back_checklist": [
         "Powiedz, co to jest: To jest kawiarnia / park, który / która…",
         "Powiedz, dlaczego je lubisz: …, które…",
         "Powiedz, kogo tam spotykasz: ludzie, którzy…",
         "Powiedz, co tam robisz albo kupujesz: …, który kupuję zawsze",
         "Powiedz, kiedy tam jest tłoczno, a kiedy spokojnie"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Kasia",
+          "voice": "pl-PL-female",
+          "line": "Oleno, pokazałam Wam moje Zakopane. A które miejsce w Krakowie lubisz najbardziej?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Bulwary nad Wisłą. To miejsce, które jest blisko mojego mieszkania na Kazimierzu."
+        },
+        {
+          "speaker": "Kasia",
+          "voice": "pl-PL-female",
+          "line": "A dlaczego akurat bulwary?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Rano jest tam spokojnie, a z bulwarów jest piękny widok na Wawel."
+        },
+        {
+          "speaker": "Kasia",
+          "voice": "pl-PL-female",
+          "line": "Kogo tam spotykasz?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Ludzi, którzy biegają albo jeżdżą na rowerze. I pana z psem, którego znam z mojej ulicy."
+        },
+        {
+          "speaker": "Kasia",
+          "voice": "pl-PL-female",
+          "line": "A w sobotę też jest spokojnie?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Nie, w sobotę bulwary są pełne ludzi. Wtedy idę do kawiarni, w której zawsze piję kawę z cynamonem."
+        },
+        {
+          "speaker": "Kasia",
+          "voice": "pl-PL-female",
+          "line": "Którą kawiarnię polecasz?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "„Pod Zegarem” — kawiarnię, w której kiedyś pracowałam. Pokażę ci ją, jak wrócimy!"
+        }
       ]
     },
     {
