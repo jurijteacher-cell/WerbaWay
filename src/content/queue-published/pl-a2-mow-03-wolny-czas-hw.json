@@ -11,12 +11,42 @@
       "title": "1. Słowa z lekcji",
       "instruction": "Połącz słowo z opisem.",
       "items": [
-        {"id": "h1-1", "left": "zniżka", "right": "płacisz mniej, bo jesteś studentem albo emerytem", "grammar_point": "slownictwo"},
-        {"id": "h1-2", "left": "karnet", "right": "wejściówka na cały miesiąc treningów", "grammar_point": "slownictwo"},
-        {"id": "h1-3", "left": "rozgrzewka", "right": "pięć minut skakania i kręcenia rękami przed treningiem", "grammar_point": "slownictwo"},
-        {"id": "h1-4", "left": "nudzić się", "right": "patrzeć w sufit, bo nie ma nic do roboty", "grammar_point": "slownictwo"},
-        {"id": "h1-5", "left": "dać znać", "right": "wysłać komuś SMS z ważną informacją", "grammar_point": "slownictwo"},
-        {"id": "h1-6", "left": "przyjęcie", "right": "wieczór z gośćmi, tortem i prezentami", "grammar_point": "slownictwo"}
+        {
+          "id": "h1-1",
+          "left": "zniżka",
+          "right": "płacisz mniej, bo jesteś studentem albo emerytem",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h1-2",
+          "left": "karnet",
+          "right": "wejściówka na cały miesiąc treningów",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h1-3",
+          "left": "rozgrzewka",
+          "right": "pięć minut skakania i kręcenia rękami przed treningiem",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h1-4",
+          "left": "nudzić się",
+          "right": "patrzeć w sufit, bo nie ma nic do roboty",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h1-5",
+          "left": "dać znać",
+          "right": "wysłać komuś SMS z ważną informacją",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h1-6",
+          "left": "przyjęcie",
+          "right": "wieczór z gośćmi, tortem i prezentami",
+          "grammar_point": "slownictwo"
+        }
       ]
     },
     {
@@ -25,14 +55,54 @@
       "title": "2. Pełna forma",
       "instruction": "Wpisz słowo z nawiasu w poprawnej formie.",
       "items": [
-        {"id": "h2-1", "text": "Babcia ___ (woleć) seriale niż wiadomości.", "answer": "woli", "grammar_point": "wolec-odmiana"},
-        {"id": "h2-2", "text": "Czy wy też ___ (woleć) lato od zimy?", "answer": "wolicie", "grammar_point": "wolec-odmiana"},
-        {"id": "h2-3", "text": "Wolę książki ___ (od / niż) filmów.", "answer": "od", "grammar_point": "wolec-niz-od"},
-        {"id": "h2-4", "text": "Mój kolega z pracy interesuje się ___ (astronomia).", "answer": "astronomią", "grammar_point": "interesowac-sie-grac"},
-        {"id": "h2-5", "text": "Nasz syn uczy się grać na ___ (skrzypce).", "answer": "skrzypcach", "grammar_point": "interesowac-sie-grac"},
-        {"id": "h2-6", "text": "W niedzielę gramy w ___ (siatkówka) na plaży.", "answer": "siatkówkę", "grammar_point": "interesowac-sie-grac"},
-        {"id": "h2-7", "text": "Wieczorem wychodzimy do ___ (kawiarnia) na rogu.", "answer": "kawiarni", "grammar_point": "chodzic-do-na"},
-        {"id": "h2-8", "text": "Szczerze mówiąc, nie lubię ___ (poniedziałki).", "answer": "poniedziałków", "grammar_point": "lubic-uwielbiac"}
+        {
+          "id": "h2-1",
+          "text": "Babcia ___ (woleć) seriale niż wiadomości.",
+          "answer": "woli",
+          "grammar_point": "wolec-odmiana"
+        },
+        {
+          "id": "h2-2",
+          "text": "Czy wy też ___ (woleć) lato od zimy?",
+          "answer": "wolicie",
+          "grammar_point": "wolec-odmiana"
+        },
+        {
+          "id": "h2-3",
+          "text": "Wolę książki ___ (od / niż) filmów.",
+          "answer": "od",
+          "grammar_point": "wolec-niz-od"
+        },
+        {
+          "id": "h2-4",
+          "text": "Mój kolega z pracy interesuje się ___ (astronomia).",
+          "answer": "astronomią",
+          "grammar_point": "interesowac-sie-grac"
+        },
+        {
+          "id": "h2-5",
+          "text": "Nasz syn uczy się grać na ___ (skrzypce).",
+          "answer": "skrzypcach",
+          "grammar_point": "interesowac-sie-grac"
+        },
+        {
+          "id": "h2-6",
+          "text": "W niedzielę gramy w ___ (siatkówka) na plaży.",
+          "answer": "siatkówkę",
+          "grammar_point": "interesowac-sie-grac"
+        },
+        {
+          "id": "h2-7",
+          "text": "Wieczorem wychodzimy do ___ (kawiarnia) na rogu.",
+          "answer": "kawiarni",
+          "grammar_point": "chodzic-do-na"
+        },
+        {
+          "id": "h2-8",
+          "text": "Szczerze mówiąc, nie lubię ___ (poniedziałki).",
+          "answer": "poniedziałków",
+          "grammar_point": "lubic-uwielbiac"
+        }
       ]
     },
     {
@@ -40,14 +110,186 @@
       "exercise_type": "drag-and-drop",
       "title": "3. Historia Igora",
       "instruction": "Przeciągnij słowa w luki. Trzy słowa są niepotrzebne.",
-      "bank": ["wolnym", "na", "od", "nudzić", "karnet", "interesuje", "wolny", "do", "niż"],
+      "bank": [
+        "wolnym",
+        "na",
+        "od",
+        "nudzić",
+        "karnet",
+        "interesuje",
+        "wolny",
+        "do",
+        "niż"
+      ],
       "items": [
-        {"id": "h3-1", "text": "Igor pracuje w biurze i w ___ czasie zwykle siedzi przed telewizorem.", "answer": "wolnym", "grammar_point": "kalki-uk"},
-        {"id": "h3-2", "text": "Pewnego dnia kolega powiedział: — Chodź ze mną ___ basen!", "answer": "na", "grammar_point": "chodzic-do-na"},
-        {"id": "h3-3", "text": "Igor odpowiedział, że woli kanapę ___ zimnej wody.", "answer": "od", "grammar_point": "wolec-niz-od"},
-        {"id": "h3-4", "text": "Ale po miesiącu zaczął się ___ w domu i poszedł.", "answer": "nudzić", "grammar_point": "slownictwo"},
-        {"id": "h3-5", "text": "Teraz ma miesięczny ___ i pływa trzy razy w tygodniu.", "answer": "karnet", "grammar_point": "slownictwo"},
-        {"id": "h3-6", "text": "A od niedawna ___ się też ratownictwem wodnym.", "answer": "interesuje", "grammar_point": "interesowac-sie-grac"}
+        {
+          "id": "h3-1",
+          "text": "Igor pracuje w biurze i w ___ czasie zwykle siedzi przed telewizorem.",
+          "answer": "wolnym",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "h3-2",
+          "text": "Pewnego dnia kolega powiedział: — Chodź ze mną ___ basen!",
+          "answer": "na",
+          "grammar_point": "chodzic-do-na"
+        },
+        {
+          "id": "h3-3",
+          "text": "Igor odpowiedział, że woli kanapę ___ zimnej wody.",
+          "answer": "od",
+          "grammar_point": "wolec-niz-od"
+        },
+        {
+          "id": "h3-4",
+          "text": "Ale po miesiącu zaczął się ___ w domu i poszedł.",
+          "answer": "nudzić",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h3-5",
+          "text": "Teraz ma miesięczny ___ i pływa trzy razy w tygodniu.",
+          "answer": "karnet",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h3-6",
+          "text": "A od niedawna ___ się też ratownictwem wodnym.",
+          "answer": "interesuje",
+          "grammar_point": "interesowac-sie-grac"
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Woleć, grać, chodzić",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "Czy wy ___ kino czy teatr?",
+          "answer": "wolicie",
+          "options": [
+            "wolą",
+            "wolisz",
+            "wolicie"
+          ],
+          "grammar_point": "wolec-niz-od",
+          "explanation": "Wy wolicie."
+        },
+        {
+          "id": "h4-2",
+          "text": "Wolę lato ___ zimy.",
+          "answer": "od",
+          "options": [
+            "od",
+            "do",
+            "niż"
+          ],
+          "grammar_point": "wolec-niz-od",
+          "explanation": "Od + D."
+        },
+        {
+          "id": "h4-3",
+          "text": "Mój syn gra w ___.",
+          "answer": "piłkę nożną",
+          "options": [
+            "piłkę nożną",
+            "piłce nożnej",
+            "piłka nożna"
+          ],
+          "grammar_point": "wolec-niz-od",
+          "explanation": "Grać w + B."
+        },
+        {
+          "id": "h4-4",
+          "text": "Moja żona gra na ___.",
+          "answer": "pianinie",
+          "options": [
+            "pianinem",
+            "pianinie",
+            "pianino"
+          ],
+          "grammar_point": "wolec-niz-od",
+          "explanation": "Grać na + Ms."
+        },
+        {
+          "id": "h4-5",
+          "text": "W sobotę idziemy ___ koncert.",
+          "answer": "na",
+          "options": [
+            "w",
+            "na",
+            "do"
+          ],
+          "grammar_point": "wolec-niz-od",
+          "explanation": "Na koncert."
+        },
+        {
+          "id": "h4-6",
+          "text": "Nie lubię ___.",
+          "answer": "biegać",
+          "options": [
+            "biegać",
+            "biegam",
+            "biegania się"
+          ],
+          "grammar_point": "wolec-niz-od",
+          "explanation": "Nie lubię + bezokolicznik."
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "sentence-building",
+      "title": "5. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h5-1",
+          "prompt": "Wolę herbata niż kawa.",
+          "answer": "Wolę herbatę niż kawę.",
+          "accept": [],
+          "grammar_point": "wolec-niz-od",
+          "explanation": "Biernik po obu stronach niż."
+        },
+        {
+          "id": "h5-2",
+          "prompt": "Chodzę w sportzal.",
+          "answer": "Chodzę na siłownię.",
+          "accept": [],
+          "grammar_point": "kalki-uk",
+          "explanation": "Siłownia; na + B."
+        },
+        {
+          "id": "h5-3",
+          "prompt": "Nie lubię sport.",
+          "answer": "Nie lubię sportu.",
+          "accept": [],
+          "grammar_point": "lubic-uwielbiac",
+          "explanation": "Nie + D."
+        },
+        {
+          "id": "h5-4",
+          "prompt": "W wolny czas czytam.",
+          "answer": "W wolnym czasie czytam.",
+          "accept": [
+            "Czytam w wolnym czasie."
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "W + Ms."
+        },
+        {
+          "id": "h5-5",
+          "prompt": "Ona wolę góry.",
+          "answer": "Ona woli góry.",
+          "accept": [],
+          "grammar_point": "wolec-odmiana",
+          "explanation": "Ona woli."
+        }
       ]
     }
   ]

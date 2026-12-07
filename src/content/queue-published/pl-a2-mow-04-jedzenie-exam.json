@@ -1,0 +1,49 @@
+{
+  "lesson_id": "pl-a2-mow-04-jedzenie",
+  "exercise_type": "exam",
+  "title": "Czytanie",
+  "instruction": "Przeczytaj opinie i zaznacz: prawda czy fałsz.",
+  "estimated_minutes": 5,
+  "blocks": [
+    {
+      "block_id": "e1",
+      "exam_skill": "czytanie",
+      "source": "section:1",
+      "exercise_type": "true-false",
+      "title": "Czytanie: prawda czy fałsz?",
+      "instruction": "Pięć zdań o opiniach. Zaznacz: prawda czy fałsz.",
+      "items": [
+        {
+          "id": "e1-1",
+          "statement": "W barze „Pod Kogutem” zamawiasz u kelnera przy stoliku.",
+          "answer": false,
+          "explanation": "Nie ma kelnerów: zamawiasz przy kasie."
+        },
+        {
+          "id": "e1-2",
+          "statement": "Kamil przychodzi przed dwunastą, bo potem jest kolejka.",
+          "answer": true,
+          "explanation": "„…przychodzę przed dwunastą.”"
+        },
+        {
+          "id": "e1-3",
+          "statement": "Kevin dostał małą porcję.",
+          "answer": false,
+          "explanation": "Porcja była dla dwóch osób."
+        },
+        {
+          "id": "e1-4",
+          "statement": "Robert dostał zwrot pieniędzy.",
+          "answer": false,
+          "explanation": "Pani tylko wzruszyła ramionami."
+        },
+        {
+          "id": "e1-5",
+          "statement": "Monika przychodzi do baru z rodziną w soboty.",
+          "answer": true,
+          "explanation": "„W soboty przychodzimy tu z mężem i dziećmi.”"
+        }
+      ]
+    }
+  ]
+}

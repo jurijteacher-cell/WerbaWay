@@ -1,0 +1,49 @@
+{
+  "lesson_id": "pl-a2-mow-03-wolny-czas",
+  "exercise_type": "exam",
+  "title": "Czytanie",
+  "instruction": "Przeczytaj sondę i zaznacz: prawda czy fałsz.",
+  "estimated_minutes": 5,
+  "blocks": [
+    {
+      "block_id": "e1",
+      "exam_skill": "czytanie",
+      "source": "section:1",
+      "exercise_type": "true-false",
+      "title": "Czytanie: prawda czy fałsz?",
+      "instruction": "Pięć zdań o sondzie. Zaznacz: prawda czy fałsz.",
+      "items": [
+        {
+          "id": "e1-1",
+          "statement": "Żona Zbigniewa woli warzywa niż kwiaty.",
+          "answer": false,
+          "explanation": "Woli kwiaty niż warzywa."
+        },
+        {
+          "id": "e1-2",
+          "statement": "Mama Marty uważa, że jej hobby to szaleństwo.",
+          "answer": true,
+          "explanation": "„Mama mówi, że to szaleństwo.”"
+        },
+        {
+          "id": "e1-3",
+          "statement": "Wojtek i koledzy grają w piątki do północy.",
+          "answer": true,
+          "explanation": "„…gramy do północy.”"
+        },
+        {
+          "id": "e1-4",
+          "statement": "Mąż Oli chodzi na kurs do dziś.",
+          "answer": false,
+          "explanation": "Zrezygnował po miesiącu; Ola chodzi do dziś."
+        },
+        {
+          "id": "e1-5",
+          "statement": "Pani Krystyna uczy się na emeryturze hiszpańskiego.",
+          "answer": true,
+          "explanation": "„…w tym semestrze uczę się hiszpańskiego.”"
+        }
+      ]
+    }
+  ]
+}

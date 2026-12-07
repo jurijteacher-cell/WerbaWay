@@ -3,8 +3,129 @@
   "exercise_type": "fill-in-blank",
   "title": "Lubię, wolę, chodzę na…: ćwiczenia",
   "instruction": "Trzy krótkie bloki. Na lekcji robimy blok 1, bloki 2 i 3 — jeśli zostanie czas albo w domu.",
-  "estimated_minutes": 10,
+  "estimated_minutes": 40,
   "blocks": [
+    {
+      "block_id": "t1",
+      "exercise_type": "matching",
+      "title": "Sonda. Kto co robi?",
+      "instruction": "Kliknij osobę po lewej, a potem jej hobby po prawej.",
+      "part": 1,
+      "items": [
+        {
+          "id": "t1-1",
+          "left": "Zbigniew, 63 lata",
+          "right": "ogródek: pomidory i ogórki",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "left": "Marta, 29 lat",
+          "right": "zimą wchodzi do lodowatej wody",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "left": "Wojtek, 34 lata",
+          "right": "gry planszowe z kolegami",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "left": "Ola, 41 lat",
+          "right": "kurs tańca, kubańska muzyka",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "left": "Filip, 22 lata",
+          "right": "zdjęcia ptaków i przyrody",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "left": "Pani Krystyna, 70 lat",
+          "right": "spacery z kijkami i Uniwersytet Trzeciego Wieku",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Sonda. Wybierz słowo",
+      "instruction": "Wybierz formę z sondy.",
+      "part": 1,
+      "text": "Żona Zbigniewa {t2-1} kwiaty niż warzywa. Marta {t2-2} to uczucie, kiedy wychodzi z wody. Wojtek woli wieczory przy stole {t2-3} komputera. Ola chodzi {t2-4} zajęcia we wtorki i czwartki. Filip interesuje się {t2-5} od dziecka. Pani Krystyna rano chodzi z koleżankami {t2-6} parku.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "woli",
+          "options": [
+            "wolę",
+            "wolą",
+            "woli"
+          ],
+          "grammar_point": "wolec-odmiana",
+          "explanation": "Ona woli."
+        },
+        {
+          "id": "t2-2",
+          "answer": "uwielbia",
+          "options": [
+            "uwielbiam",
+            "lubi się",
+            "uwielbia"
+          ],
+          "grammar_point": "lubic-uwielbiac",
+          "explanation": "Marta (ona) uwielbia."
+        },
+        {
+          "id": "t2-3",
+          "answer": "od",
+          "options": [
+            "niż",
+            "od",
+            "do"
+          ],
+          "grammar_point": "wolec-niz-od",
+          "explanation": "Wolę coś od + dopełniacz: od komputera."
+        },
+        {
+          "id": "t2-4",
+          "answer": "na",
+          "options": [
+            "na",
+            "w",
+            "do"
+          ],
+          "grammar_point": "chodzic-do-na",
+          "explanation": "Chodzić na zajęcia."
+        },
+        {
+          "id": "t2-5",
+          "answer": "przyrodą",
+          "options": [
+            "przyrody",
+            "przyrodą",
+            "przyrodę"
+          ],
+          "grammar_point": "interesowac-sie-grac",
+          "explanation": "Interesować się + narzędnik."
+        },
+        {
+          "id": "t2-6",
+          "answer": "po",
+          "options": [
+            "w",
+            "na",
+            "po"
+          ],
+          "grammar_point": "chodzic-do-na",
+          "explanation": "Chodzić po parku — po + miejscownik."
+        }
+      ]
+    },
     {
       "block_id": "g1",
       "part": 1,
@@ -21,9 +142,9 @@
           "id": "g1-1",
           "text": "Moja siostra ___ herbatę niż kawę.",
           "options": [
-            "wolą",
+            "wolę",
             "woli",
-            "wolę"
+            "wolą"
           ],
           "answer": "woli",
           "grammar_point": "wolec-odmiana"
@@ -104,6 +225,87 @@
           "answer": "gór",
           "grammar_point": "wolec-niz-od",
           "explanation": "Od + dopełniacz: od gór."
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Lubię, nie lubię, wolę",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "Nie lubię ___ — wolę herbatę.",
+          "answer": "kawy",
+          "options": [
+            "kawy",
+            "kawa",
+            "kawę"
+          ],
+          "grammar_point": "wolec-niz-od",
+          "explanation": "Po „nie” — dopełniacz."
+        },
+        {
+          "id": "g4-2",
+          "text": "Uwielbiam ___ w górach.",
+          "answer": "chodzić",
+          "options": [
+            "chodzenia",
+            "chodzić",
+            "chodzę"
+          ],
+          "grammar_point": "wolec-niz-od",
+          "explanation": "Uwielbiam + bezokolicznik."
+        },
+        {
+          "id": "g4-3",
+          "text": "Lubię ___ i jazz.",
+          "answer": "rock",
+          "options": [
+            "rock",
+            "rocka",
+            "rockiem"
+          ],
+          "grammar_point": "wolec-niz-od",
+          "explanation": "Lubię + biernik (jak mianownik)."
+        },
+        {
+          "id": "g4-4",
+          "text": "Moi rodzice ___ spokojne wakacje.",
+          "answer": "wolą",
+          "options": [
+            "woli",
+            "wolimy",
+            "wolą"
+          ],
+          "grammar_point": "wolec-niz-od",
+          "explanation": "Oni wolą."
+        },
+        {
+          "id": "g4-5",
+          "text": "Wolę czytać ___ oglądać telewizję.",
+          "answer": "niż",
+          "options": [
+            "jak",
+            "od",
+            "niż"
+          ],
+          "grammar_point": "wolec-niz-od",
+          "explanation": "Z bezokolicznikiem — tylko niż."
+        },
+        {
+          "id": "g4-6",
+          "text": "Wolę psy ___ kotów.",
+          "answer": "od",
+          "options": [
+            "od",
+            "jak",
+            "niż"
+          ],
+          "grammar_point": "wolec-niz-od",
+          "explanation": "Od + dopełniacz: od kotów."
         }
       ]
     },
@@ -232,8 +434,8 @@
           "text": "W sobotę idziemy ___ kina.",
           "options": [
             "do",
-            "na",
-            "w"
+            "w",
+            "na"
           ],
           "answer": "do",
           "grammar_point": "kalki-uk",
@@ -264,6 +466,196 @@
       ]
     },
     {
+      "block_id": "g5",
+      "exercise_type": "sentence-building",
+      "title": "5. Popraw błąd — pułapki",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g5-1",
+          "prompt": "W wolny czas gram na gitarze.",
+          "answer": "W wolnym czasie gram na gitarze.",
+          "accept": [
+            "Gram na gitarze w wolnym czasie."
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "Kiedy? — w wolnym czasie (Ms.)."
+        },
+        {
+          "id": "g5-2",
+          "prompt": "Zajmuję się sportem trzy razy w tygodniu.",
+          "answer": "Uprawiam sport trzy razy w tygodniu.",
+          "accept": [],
+          "grammar_point": "kalki-uk",
+          "explanation": "Sport się uprawia."
+        },
+        {
+          "id": "g5-3",
+          "prompt": "W piątek idę w kino.",
+          "answer": "W piątek idę do kina.",
+          "accept": [
+            "Idę do kina w piątek."
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "Do + dopełniacz."
+        },
+        {
+          "id": "g5-4",
+          "prompt": "Odwiedzam zajęcia z tańca.",
+          "answer": "Chodzę na zajęcia z tańca.",
+          "accept": [],
+          "grammar_point": "kalki-uk",
+          "explanation": "Na zajęcia się chodzi."
+        },
+        {
+          "id": "g5-5",
+          "prompt": "Gram w gitarze.",
+          "answer": "Gram na gitarze.",
+          "accept": [],
+          "grammar_point": "interesowac-sie-grac",
+          "explanation": "Instrument — grać na + Ms."
+        },
+        {
+          "id": "g5-6",
+          "prompt": "Interesuję się fotografię.",
+          "answer": "Interesuję się fotografią.",
+          "accept": [],
+          "grammar_point": "interesowac-sie-grac",
+          "explanation": "Interesować się + narzędnik."
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, która to porcja.",
+      "part": 1,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Mój mąż ___ góry niż morze.",
+          "answer": "woli",
+          "options": [
+            "woli",
+            "wolą",
+            "wolę"
+          ],
+          "grammar_point": "wolec-niz-od",
+          "explanation": "Porcja 1: on woli."
+        },
+        {
+          "id": "gz-2",
+          "text": "Wolę rower ___ samochodu.",
+          "answer": "od",
+          "options": [
+            "do",
+            "niż",
+            "od"
+          ],
+          "grammar_point": "wolec-niz-od",
+          "explanation": "Porcja 1: od + D."
+        },
+        {
+          "id": "gz-3",
+          "text": "Nie lubię ___.",
+          "answer": "zimy",
+          "options": [
+            "zimy",
+            "zimę",
+            "zimą"
+          ],
+          "grammar_point": "wolec-niz-od",
+          "explanation": "Porcja 1: nie + D."
+        },
+        {
+          "id": "gz-4",
+          "text": "Wolę gotować ___ sprzątać.",
+          "answer": "niż",
+          "options": [
+            "od",
+            "niż",
+            "jak"
+          ],
+          "grammar_point": "wolec-niz-od",
+          "explanation": "Porcja 1: bezokolicznik → niż."
+        },
+        {
+          "id": "gz-5",
+          "text": "Interesuję się ___.",
+          "answer": "historią",
+          "options": [
+            "historią",
+            "historię",
+            "historii"
+          ],
+          "grammar_point": "wolec-niz-od",
+          "explanation": "Porcja 2: + N."
+        },
+        {
+          "id": "gz-6",
+          "text": "W niedzielę gramy w ___.",
+          "answer": "siatkówkę",
+          "options": [
+            "siatkówka",
+            "siatkówce",
+            "siatkówkę"
+          ],
+          "grammar_point": "wolec-niz-od",
+          "explanation": "Porcja 2: grać w + B."
+        },
+        {
+          "id": "gz-7",
+          "text": "Córka gra na ___.",
+          "answer": "skrzypcach",
+          "options": [
+            "skrzypcami",
+            "skrzypcach",
+            "skrzypce"
+          ],
+          "grammar_point": "wolec-niz-od",
+          "explanation": "Porcja 2: grać na + Ms."
+        },
+        {
+          "id": "gz-8",
+          "text": "Wieczorem idziemy ___ teatru.",
+          "answer": "do",
+          "options": [
+            "do",
+            "na",
+            "w"
+          ],
+          "grammar_point": "wolec-niz-od",
+          "explanation": "Porcja 2: do + budynek."
+        },
+        {
+          "id": "gz-9",
+          "text": "Chodzę ___ basen w środy.",
+          "answer": "na",
+          "options": [
+            "w",
+            "na",
+            "do"
+          ],
+          "grammar_point": "wolec-niz-od",
+          "explanation": "Porcja 2: na basen."
+        },
+        {
+          "id": "gz-10",
+          "text": "Latem jeżdżę na ___.",
+          "answer": "rolkach",
+          "options": [
+            "rolki",
+            "rolkami",
+            "rolkach"
+          ],
+          "grammar_point": "wolec-niz-od",
+          "explanation": "Porcja 2: na czym? — Ms."
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -271,140 +663,140 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Ania: Szkoła tańca „Salsa”, słucham.\n\nOla: Dzień dobry. {el1-1} Chciałabym zapisać się na kurs salsy.\n\nAnia: {el1-2} Czy tańczyła Pani już kiedyś?\n\nOla: {el1-3} Dlatego szukam grupy dla początkujących.\n\nAnia: Mamy grupę we wtorki i czwartki o osiemnastej. {el1-4}\n\nOla: {el1-5} Pracuję do szesnastej, więc zdążę.\n\nAnia: Kurs kosztuje dwieście złotych miesięcznie.\n\nOla: {el1-6} Czy są zniżki dla studentów?\n\nAnia: {el1-7} Studenci płacą sto czterdzieści złotych.\n\nOla: {el1-8} Zapisuję się na wtorki i czwartki.",
       "bank": [
-        "a) Tak, to dobry termin.",
-        "b) Aha, rozumiem.",
-        "c) Czy ten termin Pani pasuje?",
-        "d) Niestety nie lubię tańczyć.",
+        "a) Czy ten termin Pani pasuje?",
+        "b) Niestety nie lubię tańczyć.",
+        "c) Tak, oczywiście.",
+        "d) Bardzo się cieszę.",
         "e) Świetnie, bardzo dziękuję.",
-        "f) Przepraszam, mam teraz mało czasu.",
-        "g) Tak, oczywiście.",
-        "h) Bardzo się cieszę.",
-        "i) Nie, jeszcze nigdy.",
-        "j) Dzwonię w sprawie kursu."
+        "f) Dzwonię w sprawie kursu.",
+        "g) Nie, jeszcze nigdy.",
+        "h) Przepraszam, mam teraz mało czasu.",
+        "i) Tak, to dobry termin.",
+        "j) Aha, rozumiem."
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "j) Dzwonię w sprawie kursu.",
+          "answer": "f) Dzwonię w sprawie kursu.",
           "options": [
-            "a) Tak, to dobry termin.",
-            "b) Aha, rozumiem.",
-            "c) Czy ten termin Pani pasuje?",
-            "d) Niestety nie lubię tańczyć.",
+            "a) Czy ten termin Pani pasuje?",
+            "b) Niestety nie lubię tańczyć.",
+            "c) Tak, oczywiście.",
+            "d) Bardzo się cieszę.",
             "e) Świetnie, bardzo dziękuję.",
-            "f) Przepraszam, mam teraz mało czasu.",
-            "g) Tak, oczywiście.",
-            "h) Bardzo się cieszę.",
-            "i) Nie, jeszcze nigdy.",
-            "j) Dzwonię w sprawie kursu."
+            "f) Dzwonię w sprawie kursu.",
+            "g) Nie, jeszcze nigdy.",
+            "h) Przepraszam, mam teraz mało czasu.",
+            "i) Tak, to dobry termin.",
+            "j) Aha, rozumiem."
           ],
           "explanation": "Ola od razu mówi, po co dzwoni. „Dzwonię w sprawie…” to typowa formuła rozmowy telefonicznej.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "h) Bardzo się cieszę.",
+          "answer": "d) Bardzo się cieszę.",
           "options": [
-            "a) Tak, to dobry termin.",
-            "b) Aha, rozumiem.",
-            "c) Czy ten termin Pani pasuje?",
-            "d) Niestety nie lubię tańczyć.",
+            "a) Czy ten termin Pani pasuje?",
+            "b) Niestety nie lubię tańczyć.",
+            "c) Tak, oczywiście.",
+            "d) Bardzo się cieszę.",
             "e) Świetnie, bardzo dziękuję.",
-            "f) Przepraszam, mam teraz mało czasu.",
-            "g) Tak, oczywiście.",
-            "h) Bardzo się cieszę.",
-            "i) Nie, jeszcze nigdy.",
-            "j) Dzwonię w sprawie kursu."
+            "f) Dzwonię w sprawie kursu.",
+            "g) Nie, jeszcze nigdy.",
+            "h) Przepraszam, mam teraz mało czasu.",
+            "i) Tak, to dobry termin.",
+            "j) Aha, rozumiem."
           ],
           "explanation": "Pracownica cieszy się, że Ola chce tańczyć. Potem zadaje pytanie o doświadczenie.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "i) Nie, jeszcze nigdy.",
+          "answer": "g) Nie, jeszcze nigdy.",
           "options": [
-            "a) Tak, to dobry termin.",
-            "b) Aha, rozumiem.",
-            "c) Czy ten termin Pani pasuje?",
-            "d) Niestety nie lubię tańczyć.",
+            "a) Czy ten termin Pani pasuje?",
+            "b) Niestety nie lubię tańczyć.",
+            "c) Tak, oczywiście.",
+            "d) Bardzo się cieszę.",
             "e) Świetnie, bardzo dziękuję.",
-            "f) Przepraszam, mam teraz mało czasu.",
-            "g) Tak, oczywiście.",
-            "h) Bardzo się cieszę.",
-            "i) Nie, jeszcze nigdy.",
-            "j) Dzwonię w sprawie kursu."
+            "f) Dzwonię w sprawie kursu.",
+            "g) Nie, jeszcze nigdy.",
+            "h) Przepraszam, mam teraz mało czasu.",
+            "i) Tak, to dobry termin.",
+            "j) Aha, rozumiem."
           ],
           "explanation": "Ola odpowiada na pytanie o doświadczenie. „Nie, jeszcze nigdy” pasuje do zdania „Dlatego szukam grupy dla początkujących”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "c) Czy ten termin Pani pasuje?",
+          "answer": "a) Czy ten termin Pani pasuje?",
           "options": [
-            "a) Tak, to dobry termin.",
-            "b) Aha, rozumiem.",
-            "c) Czy ten termin Pani pasuje?",
-            "d) Niestety nie lubię tańczyć.",
+            "a) Czy ten termin Pani pasuje?",
+            "b) Niestety nie lubię tańczyć.",
+            "c) Tak, oczywiście.",
+            "d) Bardzo się cieszę.",
             "e) Świetnie, bardzo dziękuję.",
-            "f) Przepraszam, mam teraz mało czasu.",
-            "g) Tak, oczywiście.",
-            "h) Bardzo się cieszę.",
-            "i) Nie, jeszcze nigdy.",
-            "j) Dzwonię w sprawie kursu."
+            "f) Dzwonię w sprawie kursu.",
+            "g) Nie, jeszcze nigdy.",
+            "h) Przepraszam, mam teraz mało czasu.",
+            "i) Tak, to dobry termin.",
+            "j) Aha, rozumiem."
           ],
           "explanation": "Ania podaje termin i pyta, czy Ola może przyjść. To pytanie pasuje do informacji o wtorkach i czwartkach.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "a) Tak, to dobry termin.",
+          "answer": "i) Tak, to dobry termin.",
           "options": [
-            "a) Tak, to dobry termin.",
-            "b) Aha, rozumiem.",
-            "c) Czy ten termin Pani pasuje?",
-            "d) Niestety nie lubię tańczyć.",
+            "a) Czy ten termin Pani pasuje?",
+            "b) Niestety nie lubię tańczyć.",
+            "c) Tak, oczywiście.",
+            "d) Bardzo się cieszę.",
             "e) Świetnie, bardzo dziękuję.",
-            "f) Przepraszam, mam teraz mało czasu.",
-            "g) Tak, oczywiście.",
-            "h) Bardzo się cieszę.",
-            "i) Nie, jeszcze nigdy.",
-            "j) Dzwonię w sprawie kursu."
+            "f) Dzwonię w sprawie kursu.",
+            "g) Nie, jeszcze nigdy.",
+            "h) Przepraszam, mam teraz mało czasu.",
+            "i) Tak, to dobry termin.",
+            "j) Aha, rozumiem."
           ],
           "explanation": "Ola odpowiada na pytanie Ani i potwierdza termin. Wyjaśnia: pracuje do szesnastej.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "b) Aha, rozumiem.",
+          "answer": "j) Aha, rozumiem.",
           "options": [
-            "a) Tak, to dobry termin.",
-            "b) Aha, rozumiem.",
-            "c) Czy ten termin Pani pasuje?",
-            "d) Niestety nie lubię tańczyć.",
+            "a) Czy ten termin Pani pasuje?",
+            "b) Niestety nie lubię tańczyć.",
+            "c) Tak, oczywiście.",
+            "d) Bardzo się cieszę.",
             "e) Świetnie, bardzo dziękuję.",
-            "f) Przepraszam, mam teraz mało czasu.",
-            "g) Tak, oczywiście.",
-            "h) Bardzo się cieszę.",
-            "i) Nie, jeszcze nigdy.",
-            "j) Dzwonię w sprawie kursu."
+            "f) Dzwonię w sprawie kursu.",
+            "g) Nie, jeszcze nigdy.",
+            "h) Przepraszam, mam teraz mało czasu.",
+            "i) Tak, to dobry termin.",
+            "j) Aha, rozumiem."
           ],
           "explanation": "Ola słyszy cenę i przyjmuje informację. „Aha, rozumiem” pasuje przed następnym pytaniem.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "g) Tak, oczywiście.",
+          "answer": "c) Tak, oczywiście.",
           "options": [
-            "a) Tak, to dobry termin.",
-            "b) Aha, rozumiem.",
-            "c) Czy ten termin Pani pasuje?",
-            "d) Niestety nie lubię tańczyć.",
+            "a) Czy ten termin Pani pasuje?",
+            "b) Niestety nie lubię tańczyć.",
+            "c) Tak, oczywiście.",
+            "d) Bardzo się cieszę.",
             "e) Świetnie, bardzo dziękuję.",
-            "f) Przepraszam, mam teraz mało czasu.",
-            "g) Tak, oczywiście.",
-            "h) Bardzo się cieszę.",
-            "i) Nie, jeszcze nigdy.",
-            "j) Dzwonię w sprawie kursu."
+            "f) Dzwonię w sprawie kursu.",
+            "g) Nie, jeszcze nigdy.",
+            "h) Przepraszam, mam teraz mało czasu.",
+            "i) Tak, to dobry termin.",
+            "j) Aha, rozumiem."
           ],
           "explanation": "Ola pyta o zniżki, więc Ania odpowiada „Tak, oczywiście” i podaje cenę dla studentów.",
           "grammar_point": "slownictwo"
@@ -413,16 +805,16 @@
           "id": "el1-8",
           "answer": "e) Świetnie, bardzo dziękuję.",
           "options": [
-            "a) Tak, to dobry termin.",
-            "b) Aha, rozumiem.",
-            "c) Czy ten termin Pani pasuje?",
-            "d) Niestety nie lubię tańczyć.",
+            "a) Czy ten termin Pani pasuje?",
+            "b) Niestety nie lubię tańczyć.",
+            "c) Tak, oczywiście.",
+            "d) Bardzo się cieszę.",
             "e) Świetnie, bardzo dziękuję.",
-            "f) Przepraszam, mam teraz mało czasu.",
-            "g) Tak, oczywiście.",
-            "h) Bardzo się cieszę.",
-            "i) Nie, jeszcze nigdy.",
-            "j) Dzwonię w sprawie kursu."
+            "f) Dzwonię w sprawie kursu.",
+            "g) Nie, jeszcze nigdy.",
+            "h) Przepraszam, mam teraz mało czasu.",
+            "i) Tak, to dobry termin.",
+            "j) Aha, rozumiem."
           ],
           "explanation": "Ola dziękuje za informację i decyduje się na kurs. „Świetnie, bardzo dziękuję” pasuje przed „Zapisuję się”.",
           "grammar_point": "slownictwo"
@@ -441,9 +833,9 @@
           "id": "el2-1",
           "answer": "c) Piszę, aby",
           "options": [
-            "b) Piszę, że",
+            "a) Piszę, bo",
             "c) Piszę, aby",
-            "a) Piszę, bo"
+            "b) Piszę, że"
           ],
           "explanation": "Po „aby” używamy bezokolicznika: „aby zapytać”. Po „bo” i „że” potrzebne jest całe zdanie.",
           "grammar_point": "rejestr-formalny"
@@ -463,8 +855,8 @@
           "id": "el2-3",
           "answer": "b) w",
           "options": [
-            "c) do",
             "a) na",
+            "c) do",
             "b) w"
           ],
           "explanation": "Mówimy „miejsce w grupie”. Przyimki „na” i „do” nie pasują do tego wyrażenia.",
@@ -496,9 +888,9 @@
           "id": "el2-6",
           "answer": "a) mogę",
           "options": [
-            "c) wiem",
+            "b) umiem",
             "a) mogę",
-            "b) umiem"
+            "c) wiem"
           ],
           "explanation": "Mówimy „mogę dostać zniżkę”, czyli „czy to możliwe”. „Umiem” i „wiem” nie pasują do tego zdania.",
           "grammar_point": "rejestr-formalny"
@@ -518,9 +910,9 @@
           "id": "el2-8",
           "answer": "b) W razie",
           "options": [
-            "c) Na razie",
+            "a) Z powodu",
             "b) W razie",
-            "a) Z powodu"
+            "c) Na razie"
           ],
           "explanation": "„W razie pytań” to stała formuła w e-mailu. „Z powodu” i „na razie” mają inne znaczenie.",
           "grammar_point": "rejestr-formalny"
@@ -530,8 +922,8 @@
           "answer": "c) Z góry",
           "options": [
             "c) Z góry",
-            "b) Na górze",
-            "a) Od góry"
+            "a) Od góry",
+            "b) Na górze"
           ],
           "explanation": "„Z góry dziękuję” to stała formuła w e-mailu. Pozostałe wyrażenia mają inne znaczenie.",
           "grammar_point": "rejestr-formalny"
@@ -540,9 +932,9 @@
           "id": "el2-10",
           "answer": "a) za",
           "options": [
-            "c) na",
+            "b) o",
             "a) za",
-            "b) o"
+            "c) na"
           ],
           "explanation": "Mówimy „dziękować za odpowiedź”. Przyimek „za” łączy się z czasownikiem „dziękować”.",
           "grammar_point": "rejestr-formalny"

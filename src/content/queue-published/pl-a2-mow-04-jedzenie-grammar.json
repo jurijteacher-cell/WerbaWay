@@ -3,8 +3,129 @@
   "exercise_type": "fill-in-blank",
   "title": "Poproszę, nie jem, smakuje mi: ćwiczenia",
   "instruction": "Trzy krótkie bloki. Na lekcji robimy blok 1, bloki 2 i 3 — jeśli zostanie czas albo w domu.",
-  "estimated_minutes": 10,
+  "estimated_minutes": 40,
   "blocks": [
+    {
+      "block_id": "t1",
+      "exercise_type": "matching",
+      "title": "Opinie. Kto co napisał?",
+      "instruction": "Kliknij gościa po lewej, a potem jego opinię po prawej.",
+      "part": 1,
+      "items": [
+        {
+          "id": "t1-1",
+          "left": "Kamil",
+          "right": "najlepsze pierogi ruskie, ale w porze obiadu kolejka",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "left": "Pani Grażyna",
+          "right": "szkoda, że nie ma już naleśników z serem",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "left": "Kevin",
+          "right": "pokazał palcem talerz sąsiada",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "left": "Ania",
+          "right": "zupa pomidorowa była na rosole",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "left": "Robert",
+          "right": "zimna zupa i błąd na paragonie",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "left": "Monika",
+          "right": "obiad dla czterech osób za około 80 złotych",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Opinie. Wybierz formę",
+      "instruction": "Wybierz formę z opinii gości.",
+      "part": 1,
+      "text": "Ania nie je {t2-1}. Zamówiła {t2-2} pomidorową. Kevin dostał {t2-3} schabowego z ziemniakami. Pani Grażynie szkoda, że nie ma już {t2-4} z serem. Żurek {t2-5} jak u jej mamy. Dzieci Moniki uwielbiają {t2-6} z truskawkami.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "mięsa",
+          "options": [
+            "mięso",
+            "mięsa",
+            "mięsem"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "Nie jem + dopełniacz."
+        },
+        {
+          "id": "t2-2",
+          "answer": "zupę",
+          "options": [
+            "zupy",
+            "zupa",
+            "zupę"
+          ],
+          "grammar_point": "biernik-zamawianie",
+          "explanation": "Zamówić + biernik: -a → -ę."
+        },
+        {
+          "id": "t2-3",
+          "answer": "kotleta",
+          "options": [
+            "kotleta",
+            "kotlet",
+            "kotletem"
+          ],
+          "grammar_point": "biernik-zamawianie",
+          "explanation": "Wyjątek: dostał kotleta (biernik -a)."
+        },
+        {
+          "id": "t2-4",
+          "answer": "naleśników",
+          "options": [
+            "naleśnikami",
+            "naleśników",
+            "naleśniki"
+          ],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "Nie ma + dopełniacz."
+        },
+        {
+          "id": "t2-5",
+          "answer": "smakuje",
+          "options": [
+            "smakują",
+            "smakuje",
+            "podoba się"
+          ],
+          "grammar_point": "celownik-bezosobowe",
+          "explanation": "Żurek (jedna rzecz) smakuje."
+        },
+        {
+          "id": "t2-6",
+          "answer": "naleśniki",
+          "options": [
+            "naleśniki",
+            "naleśników",
+            "naleśnikami"
+          ],
+          "grammar_point": "biernik-zamawianie",
+          "explanation": "Uwielbiać + biernik."
+        }
+      ]
+    },
     {
       "block_id": "g1",
       "part": 1,
@@ -32,8 +153,8 @@
           "text": "Poproszę jeszcze jedną ___.",
           "options": [
             "herbatę",
-            "herbaty",
-            "herbata"
+            "herbata",
+            "herbaty"
           ],
           "answer": "herbatę",
           "grammar_point": "biernik-zamawianie"
@@ -206,8 +327,8 @@
           "text": "Mamo, czy ___ smakuje sałatka?",
           "options": [
             "ci",
-            "cię",
-            "ty"
+            "ty",
+            "cię"
           ],
           "answer": "ci",
           "grammar_point": "celownik-bezosobowe",
@@ -217,9 +338,9 @@
           "id": "g3-4",
           "text": "Coś ___ picia?",
           "options": [
-            "na",
+            "dla",
             "do",
-            "dla"
+            "na"
           ],
           "answer": "do",
           "grammar_point": "dla-do-na"
@@ -228,8 +349,8 @@
           "id": "g3-5",
           "text": "Co zwykle jesz ___ śniadanie?",
           "options": [
-            "dla",
             "do",
+            "dla",
             "na"
           ],
           "answer": "na",
@@ -271,6 +392,275 @@
       ]
     },
     {
+      "block_id": "g4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Smakuje, na, do, dla, z, bez",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "Czy ___ wam pierogi?",
+          "answer": "smakują",
+          "options": [
+            "smakujecie",
+            "smakują",
+            "smakuje"
+          ],
+          "grammar_point": "celownik-bezosobowe",
+          "explanation": "Pierogi (dużo) — smakują."
+        },
+        {
+          "id": "g4-2",
+          "text": "Mojemu tacie nie ___ ryba.",
+          "answer": "smakuje",
+          "options": [
+            "smakuje",
+            "smakuję",
+            "smakują"
+          ],
+          "grammar_point": "celownik-bezosobowe",
+          "explanation": "Ryba — smakuje."
+        },
+        {
+          "id": "g4-3",
+          "text": "___ smakuje ta zupa? — Tak, bardzo!",
+          "answer": "Czy ci",
+          "options": [
+            "Czy cię",
+            "Czy ty",
+            "Czy ci"
+          ],
+          "grammar_point": "celownik-bezosobowe",
+          "explanation": "Komu? — ci (celownik)."
+        },
+        {
+          "id": "g4-4",
+          "text": "Na ___ jemy dziś szarlotkę.",
+          "answer": "deser",
+          "options": [
+            "deseru",
+            "deser",
+            "deserze"
+          ],
+          "grammar_point": "celownik-bezosobowe",
+          "explanation": "Na + biernik."
+        },
+        {
+          "id": "g4-5",
+          "text": "Macie coś ___ dziecka?",
+          "answer": "dla",
+          "options": [
+            "do",
+            "na",
+            "dla"
+          ],
+          "grammar_point": "celownik-bezosobowe",
+          "explanation": "Dla + dopełniacz."
+        },
+        {
+          "id": "g4-6",
+          "text": "Poproszę herbatę ___ cytryną.",
+          "answer": "z",
+          "options": [
+            "bez",
+            "z",
+            "do"
+          ],
+          "grammar_point": "celownik-bezosobowe",
+          "explanation": "Z + narzędnik."
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "exercise_type": "sentence-building",
+      "title": "5. Popraw błąd — pułapki",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g5-1",
+          "prompt": "Ta zupa bardzo mi się podoba, jest pyszna.",
+          "answer": "Ta zupa bardzo mi smakuje, jest pyszna.",
+          "accept": [],
+          "grammar_point": "kalki-uk",
+          "explanation": "O jedzeniu — smakować."
+        },
+        {
+          "id": "g5-2",
+          "prompt": "Nie jem mięso.",
+          "answer": "Nie jem mięsa.",
+          "accept": [],
+          "grammar_point": "przeczenie-dopelniacz",
+          "explanation": "Nie + dopełniacz."
+        },
+        {
+          "id": "g5-3",
+          "prompt": "Przepraszam, gdzie jest oficjant?",
+          "answer": "Przepraszam, gdzie jest kelner?",
+          "accept": [],
+          "grammar_point": "kalki-uk",
+          "explanation": "Kelner, nie oficjant."
+        },
+        {
+          "id": "g5-4",
+          "prompt": "Na targu kupiłam owoce: marchewkę i kapustę.",
+          "answer": "Na targu kupiłam warzywa: marchewkę i kapustę.",
+          "accept": [],
+          "grammar_point": "kalki-uk",
+          "explanation": "Marchewka, kapusta — warzywa."
+        },
+        {
+          "id": "g5-5",
+          "prompt": "Pani dała mi czek z kasy.",
+          "answer": "Pani dała mi paragon z kasy.",
+          "accept": [],
+          "grammar_point": "kalki-uk",
+          "explanation": "Z kasy — paragon."
+        },
+        {
+          "id": "g5-6",
+          "prompt": "Na deser poproszę dynię.",
+          "answer": "Na deser poproszę melona.",
+          "accept": [
+            "Na deser poproszę melon."
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "Диня = melon; dynia = гарбуз."
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, która to porcja.",
+      "part": 1,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Poproszę ___ jabłkową.",
+          "answer": "szarlotkę",
+          "options": [
+            "szarlotki",
+            "szarlotka",
+            "szarlotkę"
+          ],
+          "grammar_point": "biernik-zamawianie",
+          "explanation": "Porcja 1: biernik -ę."
+        },
+        {
+          "id": "gz-2",
+          "text": "Dla mnie ___ bez gazu.",
+          "answer": "wodę",
+          "options": [
+            "wody",
+            "woda",
+            "wodę"
+          ],
+          "grammar_point": "biernik-zamawianie",
+          "explanation": "Porcja 1: poproszę wodę."
+        },
+        {
+          "id": "gz-3",
+          "text": "Poproszę ___ z marmoladą.",
+          "answer": "pączka",
+          "options": [
+            "pączka",
+            "pączkiem",
+            "pączek"
+          ],
+          "grammar_point": "biernik-zamawianie",
+          "explanation": "Porcja 1: wyjątek -a."
+        },
+        {
+          "id": "gz-4",
+          "text": "Szklankę ___, proszę.",
+          "answer": "soku",
+          "options": [
+            "sokiem",
+            "soku",
+            "sok"
+          ],
+          "grammar_point": "biernik-zamawianie",
+          "explanation": "Porcja 1: ile? — D."
+        },
+        {
+          "id": "gz-5",
+          "text": "Nie piję ___.",
+          "answer": "kawy",
+          "options": [
+            "kawy",
+            "kawa",
+            "kawę"
+          ],
+          "grammar_point": "biernik-zamawianie",
+          "explanation": "Porcja 1: nie + D."
+        },
+        {
+          "id": "gz-6",
+          "text": "Kilo ___, proszę.",
+          "answer": "pomidorów",
+          "options": [
+            "pomidory",
+            "pomidorami",
+            "pomidorów"
+          ],
+          "grammar_point": "biernik-zamawianie",
+          "explanation": "Porcja 1: kilo + D. lm."
+        },
+        {
+          "id": "gz-7",
+          "text": "Dzieciom ___ lody.",
+          "answer": "smakują",
+          "options": [
+            "smakują",
+            "smakuję",
+            "smakuje"
+          ],
+          "grammar_point": "biernik-zamawianie",
+          "explanation": "Porcja 2: lody — smakują."
+        },
+        {
+          "id": "gz-8",
+          "text": "Coś ___ picia?",
+          "answer": "do",
+          "options": [
+            "do",
+            "dla",
+            "na"
+          ],
+          "grammar_point": "biernik-zamawianie",
+          "explanation": "Porcja 2: do picia."
+        },
+        {
+          "id": "gz-9",
+          "text": "Co jesz ___ kolację?",
+          "answer": "na",
+          "options": [
+            "dla",
+            "na",
+            "do"
+          ],
+          "grammar_point": "biernik-zamawianie",
+          "explanation": "Porcja 2: na kolację."
+        },
+        {
+          "id": "gz-10",
+          "text": "Przepraszam, gdzie jest ___?",
+          "answer": "kelner",
+          "options": [
+            "oficjant",
+            "kelner",
+            "kelnera"
+          ],
+          "grammar_point": "biernik-zamawianie",
+          "explanation": "Porcja 2: pułapka — kelner."
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -279,139 +669,139 @@
       "text": "Paweł: Dobry wieczór. Proszę, oto menu.\n\nAnna: Dziękuję. {el1-1} Co dziś Pan poleca?\n\nPaweł: Polecam żurek i pierogi ruskie. {el1-2}\n\nAnna: {el1-3} Czy ruskie są z mięsem?\n\nPaweł: Nie, z serem i ziemniakami. {el1-4}\n\nAnna: {el1-5} A do picia poproszę wodę bez gazu.\n\nPaweł: {el1-6}\n\nAnna: {el1-7} Pierogi są zimne.\n\nPaweł: {el1-8} Zaraz przyniosę gorące.",
       "bank": [
         "a) Bardzo przepraszam.",
-        "b) W takim razie poproszę pierogi.",
-        "c) Nie wiem, co wybrać.",
-        "d) Są dziś bardzo dobre.",
-        "e) Przepraszam, mam problem.",
-        "f) Na pewno będą Pani smakować.",
-        "g) Poproszę rachunek.",
-        "h) Mam jedno pytanie.",
-        "i) Dziękuję, jestem już najedzona.",
-        "j) Dobrze, zaraz przyniosę."
+        "b) Dziękuję, jestem już najedzona.",
+        "c) Na pewno będą Pani smakować.",
+        "d) W takim razie poproszę pierogi.",
+        "e) Dobrze, zaraz przyniosę.",
+        "f) Mam jedno pytanie.",
+        "g) Przepraszam, mam problem.",
+        "h) Poproszę rachunek.",
+        "i) Są dziś bardzo dobre.",
+        "j) Nie wiem, co wybrać."
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "c) Nie wiem, co wybrać.",
+          "answer": "j) Nie wiem, co wybrać.",
           "options": [
             "a) Bardzo przepraszam.",
-            "b) W takim razie poproszę pierogi.",
-            "c) Nie wiem, co wybrać.",
-            "d) Są dziś bardzo dobre.",
-            "e) Przepraszam, mam problem.",
-            "f) Na pewno będą Pani smakować.",
-            "g) Poproszę rachunek.",
-            "h) Mam jedno pytanie.",
-            "i) Dziękuję, jestem już najedzona.",
-            "j) Dobrze, zaraz przyniosę."
+            "b) Dziękuję, jestem już najedzona.",
+            "c) Na pewno będą Pani smakować.",
+            "d) W takim razie poproszę pierogi.",
+            "e) Dobrze, zaraz przyniosę.",
+            "f) Mam jedno pytanie.",
+            "g) Przepraszam, mam problem.",
+            "h) Poproszę rachunek.",
+            "i) Są dziś bardzo dobre.",
+            "j) Nie wiem, co wybrać."
           ],
           "explanation": "Anna czyta menu i nie wie, co zamówić. „Nie wiem, co wybrać” pasuje do pytania „Co dziś Pan poleca?”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "d) Są dziś bardzo dobre.",
+          "answer": "i) Są dziś bardzo dobre.",
           "options": [
             "a) Bardzo przepraszam.",
-            "b) W takim razie poproszę pierogi.",
-            "c) Nie wiem, co wybrać.",
-            "d) Są dziś bardzo dobre.",
-            "e) Przepraszam, mam problem.",
-            "f) Na pewno będą Pani smakować.",
-            "g) Poproszę rachunek.",
-            "h) Mam jedno pytanie.",
-            "i) Dziękuję, jestem już najedzona.",
-            "j) Dobrze, zaraz przyniosę."
+            "b) Dziękuję, jestem już najedzona.",
+            "c) Na pewno będą Pani smakować.",
+            "d) W takim razie poproszę pierogi.",
+            "e) Dobrze, zaraz przyniosę.",
+            "f) Mam jedno pytanie.",
+            "g) Przepraszam, mam problem.",
+            "h) Poproszę rachunek.",
+            "i) Są dziś bardzo dobre.",
+            "j) Nie wiem, co wybrać."
           ],
           "explanation": "Kelner chwali swoją propozycję. „Są dziś bardzo dobre” pasuje do zdania „Polecam…”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "h) Mam jedno pytanie.",
+          "answer": "f) Mam jedno pytanie.",
           "options": [
             "a) Bardzo przepraszam.",
-            "b) W takim razie poproszę pierogi.",
-            "c) Nie wiem, co wybrać.",
-            "d) Są dziś bardzo dobre.",
-            "e) Przepraszam, mam problem.",
-            "f) Na pewno będą Pani smakować.",
-            "g) Poproszę rachunek.",
-            "h) Mam jedno pytanie.",
-            "i) Dziękuję, jestem już najedzona.",
-            "j) Dobrze, zaraz przyniosę."
+            "b) Dziękuję, jestem już najedzona.",
+            "c) Na pewno będą Pani smakować.",
+            "d) W takim razie poproszę pierogi.",
+            "e) Dobrze, zaraz przyniosę.",
+            "f) Mam jedno pytanie.",
+            "g) Przepraszam, mam problem.",
+            "h) Poproszę rachunek.",
+            "i) Są dziś bardzo dobre.",
+            "j) Nie wiem, co wybrać."
           ],
           "explanation": "Anna chce zadać pytanie o skład dania. „Mam jedno pytanie” wprowadza pytanie o mięso.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "f) Na pewno będą Pani smakować.",
+          "answer": "c) Na pewno będą Pani smakować.",
           "options": [
             "a) Bardzo przepraszam.",
-            "b) W takim razie poproszę pierogi.",
-            "c) Nie wiem, co wybrać.",
-            "d) Są dziś bardzo dobre.",
-            "e) Przepraszam, mam problem.",
-            "f) Na pewno będą Pani smakować.",
-            "g) Poproszę rachunek.",
-            "h) Mam jedno pytanie.",
-            "i) Dziękuję, jestem już najedzona.",
-            "j) Dobrze, zaraz przyniosę."
+            "b) Dziękuję, jestem już najedzona.",
+            "c) Na pewno będą Pani smakować.",
+            "d) W takim razie poproszę pierogi.",
+            "e) Dobrze, zaraz przyniosę.",
+            "f) Mam jedno pytanie.",
+            "g) Przepraszam, mam problem.",
+            "h) Poproszę rachunek.",
+            "i) Są dziś bardzo dobre.",
+            "j) Nie wiem, co wybrać."
           ],
           "explanation": "Kelner uspokaja klientkę i chwali danie. „Na pewno będą Pani smakować” pasuje po opisie pierogów.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "b) W takim razie poproszę pierogi.",
+          "answer": "d) W takim razie poproszę pierogi.",
           "options": [
             "a) Bardzo przepraszam.",
-            "b) W takim razie poproszę pierogi.",
-            "c) Nie wiem, co wybrać.",
-            "d) Są dziś bardzo dobre.",
-            "e) Przepraszam, mam problem.",
-            "f) Na pewno będą Pani smakować.",
-            "g) Poproszę rachunek.",
-            "h) Mam jedno pytanie.",
-            "i) Dziękuję, jestem już najedzona.",
-            "j) Dobrze, zaraz przyniosę."
+            "b) Dziękuję, jestem już najedzona.",
+            "c) Na pewno będą Pani smakować.",
+            "d) W takim razie poproszę pierogi.",
+            "e) Dobrze, zaraz przyniosę.",
+            "f) Mam jedno pytanie.",
+            "g) Przepraszam, mam problem.",
+            "h) Poproszę rachunek.",
+            "i) Są dziś bardzo dobre.",
+            "j) Nie wiem, co wybrać."
           ],
           "explanation": "Anna decyduje się na pierogi i zaraz zamawia napój. Reakcja pasuje do zdania „A do picia poproszę…”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "j) Dobrze, zaraz przyniosę.",
+          "answer": "e) Dobrze, zaraz przyniosę.",
           "options": [
             "a) Bardzo przepraszam.",
-            "b) W takim razie poproszę pierogi.",
-            "c) Nie wiem, co wybrać.",
-            "d) Są dziś bardzo dobre.",
-            "e) Przepraszam, mam problem.",
-            "f) Na pewno będą Pani smakować.",
-            "g) Poproszę rachunek.",
-            "h) Mam jedno pytanie.",
-            "i) Dziękuję, jestem już najedzona.",
-            "j) Dobrze, zaraz przyniosę."
+            "b) Dziękuję, jestem już najedzona.",
+            "c) Na pewno będą Pani smakować.",
+            "d) W takim razie poproszę pierogi.",
+            "e) Dobrze, zaraz przyniosę.",
+            "f) Mam jedno pytanie.",
+            "g) Przepraszam, mam problem.",
+            "h) Poproszę rachunek.",
+            "i) Są dziś bardzo dobre.",
+            "j) Nie wiem, co wybrać."
           ],
           "explanation": "Kelner przyjmuje zamówienie. „Dobrze, zaraz przyniosę” to typowa odpowiedź kelnera.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "e) Przepraszam, mam problem.",
+          "answer": "g) Przepraszam, mam problem.",
           "options": [
             "a) Bardzo przepraszam.",
-            "b) W takim razie poproszę pierogi.",
-            "c) Nie wiem, co wybrać.",
-            "d) Są dziś bardzo dobre.",
-            "e) Przepraszam, mam problem.",
-            "f) Na pewno będą Pani smakować.",
-            "g) Poproszę rachunek.",
-            "h) Mam jedno pytanie.",
-            "i) Dziękuję, jestem już najedzona.",
-            "j) Dobrze, zaraz przyniosę."
+            "b) Dziękuję, jestem już najedzona.",
+            "c) Na pewno będą Pani smakować.",
+            "d) W takim razie poproszę pierogi.",
+            "e) Dobrze, zaraz przyniosę.",
+            "f) Mam jedno pytanie.",
+            "g) Przepraszam, mam problem.",
+            "h) Poproszę rachunek.",
+            "i) Są dziś bardzo dobre.",
+            "j) Nie wiem, co wybrać."
           ],
           "explanation": "Anna zgłasza problem z jedzeniem. „Przepraszam, mam problem” to grzeczny początek skargi.",
           "grammar_point": "slownictwo"
@@ -421,15 +811,15 @@
           "answer": "a) Bardzo przepraszam.",
           "options": [
             "a) Bardzo przepraszam.",
-            "b) W takim razie poproszę pierogi.",
-            "c) Nie wiem, co wybrać.",
-            "d) Są dziś bardzo dobre.",
-            "e) Przepraszam, mam problem.",
-            "f) Na pewno będą Pani smakować.",
-            "g) Poproszę rachunek.",
-            "h) Mam jedno pytanie.",
-            "i) Dziękuję, jestem już najedzona.",
-            "j) Dobrze, zaraz przyniosę."
+            "b) Dziękuję, jestem już najedzona.",
+            "c) Na pewno będą Pani smakować.",
+            "d) W takim razie poproszę pierogi.",
+            "e) Dobrze, zaraz przyniosę.",
+            "f) Mam jedno pytanie.",
+            "g) Przepraszam, mam problem.",
+            "h) Poproszę rachunek.",
+            "i) Są dziś bardzo dobre.",
+            "j) Nie wiem, co wybrać."
           ],
           "explanation": "Kelner przeprasza za zimne pierogi i obiecuje gorące. „Bardzo przepraszam” pasuje przed „Zaraz przyniosę”.",
           "grammar_point": "slownictwo"
@@ -481,9 +871,9 @@
           "id": "el2-4",
           "answer": "a) ale",
           "options": [
-            "c) bo",
+            "b) więc",
             "a) ale",
-            "b) więc"
+            "c) bo"
           ],
           "explanation": "„Ale” łączy dwie przeciwne informacje: kelner był miły, ale nie chciał wymienić pierogów. „Więc” i „bo” nie pasują.",
           "grammar_point": "rejestr-formalny"
@@ -525,8 +915,8 @@
           "id": "el2-8",
           "answer": "a) Z góry",
           "options": [
-            "c) Na górze",
             "b) Od góry",
+            "c) Na górze",
             "a) Z góry"
           ],
           "explanation": "„Z góry dziękuję” to stała formuła w e-mailu. Pozostałe wyrażenia mają inne znaczenie.",
@@ -537,8 +927,8 @@
           "answer": "b) za",
           "options": [
             "b) za",
-            "c) na",
-            "a) o"
+            "a) o",
+            "c) na"
           ],
           "explanation": "Mówimy „dziękować za pomoc”. Przyimek „za” łączy się z czasownikiem „dziękować”.",
           "grammar_point": "rejestr-formalny"
@@ -547,8 +937,8 @@
           "id": "el2-10",
           "answer": "c) Z poważaniem",
           "options": [
-            "b) Z przyjemnością",
             "a) Z uczuciem",
+            "b) Z przyjemnością",
             "c) Z poważaniem"
           ],
           "explanation": "„Z poważaniem” to typowe zakończenie oficjalnego listu. Pozostałe formuły nie pasują do reklamacji.",
