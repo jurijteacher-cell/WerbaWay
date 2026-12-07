@@ -44,6 +44,12 @@ Powtórka: miękkie głoski i ł
 Rozmowy: na klatce schodowej i przez telefon
 </embed>
 
+👉 <b>Teraz Twoja kolej.</b> Przeczytaj rozmowę w rolach, potem odegraj swoją.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a0-02-glosk/comm-tasks">
+Twoja rozmowa
+</embed>
+
 👉 <b>Teraz Twoja kolej.</b> Прочитай чотири дрібні тексти — форма, SMS, візитка, листівка. Що в них спільного?
 
 <embed source="https://werba-way.vercel.app/embed/pl-a0-02-glosk/czytanie">

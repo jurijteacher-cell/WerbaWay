@@ -132,6 +132,12 @@ Trenażer: liczby 1–10
 Rozmowy: na kursie i w sklepie
 </embed>
 
+👉 <b>Teraz Twoja kolej.</b> Przeczytaj rozmowę w rolach, potem odegraj swoją.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a0-01-alfabet/comm-tasks">
+Twoja rozmowa
+</embed>
+
 ---
 
 ## 🃏 5. Słownictwo

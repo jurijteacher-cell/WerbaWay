@@ -80,7 +80,7 @@ Czytanie — prawda czy fałsz
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">⚖️</span><div class="lp-callout-body">
 
-<b>30 słów</b> w czterech grupach: <b>porównujemy miasta</b> · <b>lepszy czy gorszy?</b> · <b>dzieci i charakter</b> · <b>moim zdaniem</b>.
+<b>22 słowa</b> w czterech grupach: <b>porównujemy miasta</b> · <b>lepszy czy gorszy?</b> · <b>dzieci i charakter</b> · <b>moim zdaniem</b>.
 
 Odwróć kartę, przeczytaj przykład na głos i porównaj dwie rzeczy albo dwie osoby, które znasz. Pełna lista z tłumaczeniami jest na końcu lekcji, w części <b>Słowniczek</b>.
 
@@ -367,19 +367,17 @@ Użyj <b>co najmniej pięciu form</b> stopnia wyższego albo najwyższego i <b>j
 
 ## 📒 Słowniczek
 
-<i>Wszystkie 30 słów lekcji w jednym miejscu. Wracaj tu przed pracą domową i przed następnymi zajęciami.</i>
+<i>Wszystkie 22 słowa lekcji w jednym miejscu. Wracaj tu przed pracą domową i przed następnymi zajęciami.</i>
 
 ### 🗺️ Porównujemy miasta
 
 | Słowo | Tłumaczenie | W zdaniu |
 | --- | --- | --- |
-| <b>miasto (jakie?)</b> | місто | Kraków jest starym miastem w południowej Polsce. |
 | <b>wybrzeże</b> | побережжя | Gdańsk leży na wybrzeżu Morza Bałtyckiego. |
 | <b>zabytek (l.mn. zabytki)</b> | пам'ятка (архітектури) | Wawel to najbardziej znany zabytek Krakowa. |
 | <b>zatłoczony</b> | переповнений, людний | W lipcu centrum jest bardzo zatłoczone. |
 | <b>malowniczy</b> | живописний | Stare Miasto w Gdańsku jest bardzo malownicze. |
 | <b>turystyczny (ruch turystyczny)</b> | туристичний | W sezonie turystycznym hotele są pełne. |
-| <b>mieszkaniec · mieszkanka</b> | мешканець · мешканка | Kraków ma prawie osiemset tysięcy mieszkańców. |
 
 ### 🏆 Lepszy czy gorszy?
 
@@ -396,14 +394,10 @@ Użyj <b>co najmniej pięciu form</b> stopnia wyższego albo najwyższego i <b>j
 
 | Słowo | Tłumaczenie | W zdaniu |
 | --- | --- | --- |
-| <b>syn · córka</b> | син · донька | Pani Ewa ma syna i córkę. |
-| <b>bliźniaki</b> | близнюки | Moi sąsiedzi mają bliźniaki. |
-| <b>charakter</b> | характер | Moje dzieci mają bardzo różny charakter. |
 | <b>podobny (do kogo?) · różnić się (od kogo?)</b> | схожий (на когось) · відрізнятися (від когось) | Syn jest podobny do ojca. |
 | <b>towarzyski</b> | товариський | Moja córka jest bardzo towarzyska. |
 | <b>zdolny (z czego?)</b> | здібний (до чогось) | Mój syn jest bardzo zdolny z matematyki. |
 | <b>uparty</b> | впертий | Moja córka jest uparta jak osioł. |
-| <b>spokojny</b> | спокійний | Starszy syn jest spokojniejszy niż córka. |
 | <b>wygrywać / wygrać (z kim? w czym?)</b> | вигравати / виграти (у кого? в чому?) | W naszej rodzinie zawsze wygrywa najmłodszy. |
 
 ### 💬 Moim zdaniem
@@ -415,6 +409,4 @@ Użyj <b>co najmniej pięciu form</b> stopnia wyższego albo najwyższego i <b>j
 | <b>mieć rację (co do czego?)</b> | бути правим (щодо чогось) | Może masz rację co do tych zabytków. |
 | <b>wydaje mi się, że…</b> | мені здається, що… | Wydaje mi się, że ona jest bardziej towarzyska. |
 | <b>z jednej strony… z drugiej strony…</b> | з одного боку… з іншого боку… | Z jednej strony Kraków ma zabytki, z drugiej jest zatłoczony. |
-| <b>obrazić się (na kogo?)</b> | образитися (на когось) | Nikt się nie obraził, choć mieliśmy różne zdania. |
 | <b>negocjacje</b> | переговори | Kasia jest dobra w negocjacjach z klientami. |
-| <b>zresztą</b> | до того ж, зрештою | Zresztą, im więcej turystów, tym gorzej dla mieszkańców. |
