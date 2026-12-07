@@ -1,0 +1,177 @@
+{
+  "lesson_id": "pl-a2-88-egzamin-a2",
+  "exercise_type": "hw",
+  "title": "Egzamin A2 — praca domowa",
+  "instruction": "Typowe błędy z całego kursu A2.",
+  "estimated_minutes": 20,
+  "blocks": [
+    {
+      "block_id": "h1",
+      "exercise_type": "fill-in-blank",
+      "title": "1. Typowe błędy: wybierz",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h1-1",
+          "text": "Wczoraj ___ do mamy.",
+          "answer": "zadzwoniłam",
+          "options": [
+            "podzwoniłam",
+            "dzwoniłam się",
+            "zadzwoniłam"
+          ],
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Zadzwonić do kogo — nie „podzwonić”."
+        },
+        {
+          "id": "h1-2",
+          "text": "Kiedy jutro ___, napiszę do ciebie.",
+          "answer": "wrócę",
+          "options": [
+            "wróciłam",
+            "wracam",
+            "wrócę"
+          ],
+          "grammar_point": "zdania-czasowe",
+          "explanation": "Kiedy + przyszłość: wrócę."
+        },
+        {
+          "id": "h1-3",
+          "text": "___ lotu oglądałam film.",
+          "answer": "Podczas",
+          "options": [
+            "Podczas",
+            "Kiedy",
+            "Pod czas"
+          ],
+          "grammar_point": "zdania-czasowe",
+          "explanation": "Podczas — jedno słowo, + D."
+        },
+        {
+          "id": "h1-4",
+          "text": "Nikt nic ___ widział.",
+          "answer": "nie",
+          "options": [
+            "—",
+            "nie",
+            "ni"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Dwa przeczenia + nie."
+        },
+        {
+          "id": "h1-5",
+          "text": "Z ___ nie rozmawiałam.",
+          "answer": "nikim",
+          "options": [
+            "nikt",
+            "nikogo",
+            "nikim"
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Z kim? — z nikim."
+        },
+        {
+          "id": "h1-6",
+          "text": "W pokoju było dwóch ___.",
+          "answer": "panów",
+          "options": [
+            "panów",
+            "pany",
+            "panowie"
+          ],
+          "grammar_point": "liczebniki-meskoosobowe",
+          "explanation": "Dwóch + D. lm."
+        },
+        {
+          "id": "h1-7",
+          "text": "Czy ___ Pani mi pomóc?",
+          "answer": "mogłaby",
+          "options": [
+            "mogła by",
+            "mogłaby",
+            "mógłby"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Do pani: mogłaby (razem)."
+        },
+        {
+          "id": "h1-8",
+          "text": "Zaczęłam ___ książkę o Krakowie.",
+          "answer": "czytać",
+          "options": [
+            "czytam",
+            "przeczytać",
+            "czytać"
+          ],
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Zacząć + niedokonany."
+        }
+      ]
+    },
+    {
+      "block_id": "h2",
+      "exercise_type": "sentence-building",
+      "title": "2. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h2-1",
+          "prompt": "Wczoraj skazałam szefowi o urlopie.",
+          "answer": "Wczoraj powiedziałam szefowi o urlopie.",
+          "accept": [],
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Сказала = powiedziałam."
+        },
+        {
+          "id": "h2-2",
+          "prompt": "Zadzwonię tobie wieczorem.",
+          "answer": "Zadzwonię do ciebie wieczorem.",
+          "accept": [
+            "Wieczorem zadzwonię do ciebie."
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Zadzwonić do kogo."
+        },
+        {
+          "id": "h2-3",
+          "prompt": "Jestem nauczyciel.",
+          "answer": "Jestem nauczycielem.",
+          "accept": [],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Być + N."
+        },
+        {
+          "id": "h2-4",
+          "prompt": "Jutro będę napisać raport.",
+          "answer": "Jutro napiszę raport.",
+          "accept": [],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Po będę — niedokonany; wynik: napiszę."
+        },
+        {
+          "id": "h2-5",
+          "prompt": "Ni z kim o tym nie mówiłem.",
+          "answer": "Z nikim o tym nie mówiłem.",
+          "accept": [
+            "O tym z nikim nie mówiłem."
+          ],
+          "grammar_point": "przeczenie-nikt-nic",
+          "explanation": "Z nikim."
+        },
+        {
+          "id": "h2-6",
+          "prompt": "Kraków jest więcej niż Wrocław.",
+          "answer": "Kraków jest większy niż Wrocław.",
+          "accept": [
+            "Kraków jest większy od Wrocławia."
+          ],
+          "grammar_point": "stopniowanie",
+          "explanation": "Duży → większy."
+        }
+      ]
+    }
+  ]
+}
