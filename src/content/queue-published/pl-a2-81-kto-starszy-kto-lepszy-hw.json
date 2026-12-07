@@ -2,7 +2,7 @@
   "lesson_id": "pl-a2-81-kto-starszy-kto-lepszy",
   "exercise_type": "fill-in-blank",
   "title": "Praca domowa: stopniowanie i porównania",
-  "instruction": "Trzy ćwiczenia z nowymi zdaniami.",
+  "instruction": "Pięć ćwiczeń z nowymi zdaniami. Potem napisz tekst — zadanie jest na stronie lekcji.",
   "estimated_minutes": 20,
   "blocks": [
     {
@@ -19,12 +19,8 @@
         },
         {
           "id": "h1-2",
-          "text": "Dzisiaj jest ___ (ciepły) niż wczoraj.",
+          "text": "Dzisiaj jest ___ (ciepło) niż wczoraj.",
           "answer": "cieplej",
-          "accept": [
-            "cieplejszy",
-            "ciepliej"
-          ],
           "grammar_point": "stopniowanie",
           "explanation": "Przysłówek: ciepło → cieplej."
         },
@@ -42,10 +38,10 @@
         },
         {
           "id": "h1-5",
-          "text": "Ten sklep jest ___ (daleki) od domu niż tamten.",
-          "answer": "dalszy",
+          "text": "Ten sklep jest ___ (daleko) od domu niż tamten.",
+          "answer": "dalej",
           "grammar_point": "stopniowanie",
-          "explanation": "Daleki → dalszy (nieregularne, jak stary → starszy bez g)."
+          "explanation": "Przysłówek: daleko → dalej."
         }
       ]
     },
@@ -60,8 +56,8 @@
           "text": "Autobus jest wolniejszy ___ pociąg.",
           "answer": "niż",
           "options": [
-            "niż",
-            "od"
+            "od",
+            "niż"
           ],
           "grammar_point": "porownania"
         },
@@ -70,8 +66,8 @@
           "text": "Mój kolega jest wyższy ___ mnie o głowę.",
           "answer": "od",
           "options": [
-            "niż",
-            "od"
+            "od",
+            "niż"
           ],
           "grammar_point": "porownania"
         },
@@ -83,8 +79,8 @@
             "od"
           ],
           "options": [
-            "niż",
-            "od"
+            "od",
+            "niż"
           ],
           "grammar_point": "porownania"
         },
@@ -93,8 +89,8 @@
           "text": "Styczeń jest zimniejszy ___ listopad.",
           "answer": "niż",
           "options": [
-            "niż",
-            "od"
+            "od",
+            "niż"
           ],
           "grammar_point": "porownania"
         },
@@ -103,8 +99,8 @@
           "text": "Moja szefowa jest młodsza ___ mojego szefa z poprzedniej pracy.",
           "answer": "od",
           "options": [
-            "niż",
-            "od"
+            "od",
+            "niż"
           ],
           "grammar_point": "porownania"
         }
@@ -148,6 +144,142 @@
           "prompt": "On gotuje tak dobrze tak moja mama.",
           "answer": "On gotuje tak dobrze jak moja mama.",
           "grammar_point": "porownania"
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Wybierz formę",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "Mój dom jest ___ (mały) niż dom rodziców.",
+          "answer": "mniejszy",
+          "options": [
+            "najmniejszy",
+            "mały",
+            "mniejszy"
+          ],
+          "grammar_point": "stopniowanie",
+          "explanation": "Mały → mniejszy (nieregularne)."
+        },
+        {
+          "id": "h4-2",
+          "text": "Marcin jest ___ (wysoki) niż Zosia.",
+          "answer": "wyższy",
+          "options": [
+            "najwyższy",
+            "bardziej wysoki",
+            "wyższy"
+          ],
+          "grammar_point": "stopniowanie",
+          "explanation": "Wysoki → wyższy."
+        },
+        {
+          "id": "h4-3",
+          "text": "Kraków jest starszy ___ Gdańska.",
+          "answer": "od",
+          "options": [
+            "niż",
+            "od",
+            "jak"
+          ],
+          "grammar_point": "porownania",
+          "explanation": "Od + dopełniacz: od Gdańska."
+        },
+        {
+          "id": "h4-4",
+          "text": "To najciekawsza książka, jaką czytałam. Jest ___ niż tamta.",
+          "answer": "ciekawsza",
+          "options": [
+            "ciekawsza",
+            "ciekawszy",
+            "najciekawsza"
+          ],
+          "grammar_point": "stopniowanie",
+          "explanation": "Porównujemy dwie książki → stopień wyższy, ż.: ciekawsza."
+        },
+        {
+          "id": "h4-5",
+          "text": "Kasia gotuje tak samo dobrze ___ jej mama.",
+          "answer": "jak",
+          "options": [
+            "jak",
+            "niż",
+            "tak"
+          ],
+          "grammar_point": "porownania",
+          "explanation": "Tak samo … jak."
+        },
+        {
+          "id": "h4-6",
+          "text": "Im dłużej mieszkam w Krakowie, ___ bardziej go lubię.",
+          "answer": "tym",
+          "options": [
+            "to",
+            "im",
+            "tym"
+          ],
+          "grammar_point": "porownania",
+          "explanation": "Im …, tym …"
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "sentence-building",
+      "title": "5. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h5-1",
+          "prompt": "Mój brat jest bardziej młody niż ja.",
+          "answer": "Mój brat jest młodszy niż ja.",
+          "accept": [
+            "Mój brat jest młodszy ode mnie."
+          ],
+          "grammar_point": "stopniowanie",
+          "explanation": "Młody → młodszy."
+        },
+        {
+          "id": "h5-2",
+          "prompt": "Ta zupa jest smaczniejsza czym tamta.",
+          "answer": "Ta zupa jest smaczniejsza niż tamta.",
+          "accept": [
+            "Ta zupa jest smaczniejsza od tamtej."
+          ],
+          "grammar_point": "porownania",
+          "explanation": "Niż albo od, nie „czym”."
+        },
+        {
+          "id": "h5-3",
+          "prompt": "Gdańsk jest spokojniejszy od Kraków.",
+          "answer": "Gdańsk jest spokojniejszy od Krakowa.",
+          "accept": [
+            "Gdańsk jest spokojniejszy niż Kraków."
+          ],
+          "grammar_point": "porownania",
+          "explanation": "Od + dopełniacz: od Krakowa."
+        },
+        {
+          "id": "h5-4",
+          "prompt": "W moim zdaniu to najlepszy film roku.",
+          "answer": "Moim zdaniem to najlepszy film roku.",
+          "accept": [],
+          "grammar_point": "porownania",
+          "explanation": "Moim zdaniem — narzędnik bez przyimka."
+        },
+        {
+          "id": "h5-5",
+          "prompt": "Mam taki ten sam telefon jak ty.",
+          "answer": "Mam taki sam telefon jak ty.",
+          "accept": [],
+          "grammar_point": "porownania",
+          "explanation": "Taki sam … jak."
         }
       ]
     }

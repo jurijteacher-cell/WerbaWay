@@ -7,15 +7,67 @@
   "items": [
     {
       "id": "c1",
-      "mode": "play",
+      "mode": "read-then-play",
       "front_title": "Poznaj moją mamę",
-      "back_scenario": "Ktoś z Twojej rodziny przyjechał do Polski. Przychodzicie razem do Twojej pracy. Nauczyciel gra Twojego szefa albo szefową — mówicie na Pan / Pani.",
+      "back_scenario": "Najpierw przeczytajcie w rolach rozmowę Oleny, jej mamy i pana Piotra. Potem Twoja kolej: ktoś z Twojej rodziny przyjechał do Polski. Przychodzicie razem do Twojej pracy. Nauczyciel gra Twojego szefa albo szefową — mówicie na pan / pani.",
       "back_checklist": [
         "Przedstaw tę osobę: Panie Piotrze, to jest mój tata… · Tato, poznaj…",
-        "Użyj grzecznego zwrotu: Bardzo mi miło · Dużo o Panu słyszałam",
+        "Użyj grzecznego zwrotu: Bardzo mi miło · Dużo o panu słyszałam",
         "Szef pyta o rodzinę: powiedz, kogo jeszcze masz (brata, siostrę, syna…)",
         "Powiedz, kogo ta osoba już zna w Polsce, a kogo chce poznać",
-        "Zaproś szefa na kawę albo na kolację: Zapraszam Pana / Panią na…"
+        "Zaproś szefa na kawę albo na kolację: Zapraszam pana / panią na…"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Panie Piotrze, to jest moja mama, Halina Kowalenko."
+        },
+        {
+          "speaker": "Pan Piotr",
+          "voice": "pl-PL-male",
+          "line": "Dzień dobry! Bardzo mi miło panią poznać."
+        },
+        {
+          "speaker": "Pani Halina",
+          "voice": "pl-PL-female",
+          "line": "Mnie też. Dużo o panu słyszałam od córki."
+        },
+        {
+          "speaker": "Pan Piotr",
+          "voice": "pl-PL-male",
+          "line": "Mam nadzieję, że tylko dobre rzeczy! Zna pani już Tomka?"
+        },
+        {
+          "speaker": "Pani Halina",
+          "voice": "pl-PL-female",
+          "line": "Tak, już go znam. To bardzo miły chłopak."
+        },
+        {
+          "speaker": "Pan Piotr",
+          "voice": "pl-PL-male",
+          "line": "Ma pani jeszcze dzieci?"
+        },
+        {
+          "speaker": "Pani Halina",
+          "voice": "pl-PL-female",
+          "line": "Mam też syna, Andrija. Mieszka w Kijowie, więc rzadko go widzę."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "A w Gdańsku mama ma młodszego brata."
+        },
+        {
+          "speaker": "Pan Piotr",
+          "voice": "pl-PL-male",
+          "line": "Często go pani odwiedza?"
+        },
+        {
+          "speaker": "Pani Halina",
+          "voice": "pl-PL-female",
+          "line": "Niestety rzadko, ale w tym roku chcę go odwiedzić."
+        }
       ]
     },
     {

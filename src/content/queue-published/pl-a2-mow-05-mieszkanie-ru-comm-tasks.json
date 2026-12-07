@@ -7,15 +7,67 @@
   "items": [
     {
       "id": "c1",
-      "mode": "play",
+      "mode": "read-then-play",
       "front_title": "Dzwonię w sprawie ogłoszenia",
-      "back_scenario": "Szukasz mieszkania i znalazłeś / znalazłaś ogłoszenie w internecie. Nauczyciel jest właścicielem. Zadzwoń sam / sama w sprawie mieszkania z tekstu albo swojego wymarzonego.",
+      "back_scenario": "Najpierw przeczytajcie w rolach rozmowę Kasi z panem Leszkiem, właścicielem mieszkania. Potem Twoja kolej: Szukasz mieszkania i znalazłeś / znalazłaś ogłoszenie w internecie. Nauczyciel jest właścicielem. Zadzwoń sam / sama w sprawie mieszkania z tekstu albo swojego wymarzonego.",
       "back_checklist": [
         "Przywitaj się i zapytaj, czy ogłoszenie jest jeszcze aktualne.",
         "Zapytaj, gdzie jest mieszkanie i co jest w okolicy.",
         "Zapytaj o piętro i o windę.",
         "Zapytaj, jakie meble i sprzęty są w mieszkaniu.",
         "Zapytaj o czynsz, opłaty i kaucję, a potem umów się na oglądanie."
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Kasia",
+          "voice": "pl-PL-female",
+          "line": "Dzień dobry, dzwonię w sprawie ogłoszenia. Czy mieszkanie na Podgórzu jest jeszcze aktualne?"
+        },
+        {
+          "speaker": "Pan Leszek",
+          "voice": "pl-PL-male",
+          "line": "Dzień dobry. Tak, jest jeszcze wolne."
+        },
+        {
+          "speaker": "Kasia",
+          "voice": "pl-PL-female",
+          "line": "Na którym piętrze jest mieszkanie? Czy w bloku jest winda?"
+        },
+        {
+          "speaker": "Pan Leszek",
+          "voice": "pl-PL-male",
+          "line": "Na trzecim piętrze. Tak, winda jest nowa."
+        },
+        {
+          "speaker": "Kasia",
+          "voice": "pl-PL-female",
+          "line": "A jakie meble są w mieszkaniu?"
+        },
+        {
+          "speaker": "Pan Leszek",
+          "voice": "pl-PL-male",
+          "line": "W pokoju są szafa, kanapa i biurko przy oknie. W kuchni jest lodówka, a w łazience — pralka."
+        },
+        {
+          "speaker": "Kasia",
+          "voice": "pl-PL-female",
+          "line": "Świetnie. A co jest w okolicy?"
+        },
+        {
+          "speaker": "Pan Leszek",
+          "voice": "pl-PL-male",
+          "line": "Naprzeciwko bloku jest przystanek tramwajowy, a obok bloku — sklep i apteka."
+        },
+        {
+          "speaker": "Kasia",
+          "voice": "pl-PL-female",
+          "line": "Ile wynosi czynsz? Czy opłaty są w cenie? I czy mogę obejrzeć mieszkanie w sobotę?"
+        },
+        {
+          "speaker": "Pan Leszek",
+          "voice": "pl-PL-male",
+          "line": "Dwa tysiące sto złotych plus opłaty, kaucja — jeden czynsz. Zapraszam w sobotę o jedenastej."
+        }
       ]
     },
     {

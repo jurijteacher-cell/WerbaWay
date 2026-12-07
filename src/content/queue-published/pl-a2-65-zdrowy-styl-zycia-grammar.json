@@ -3,8 +3,129 @@
   "exercise_type": "fill-in-blank",
   "title": "Zdrowy styl życia: tryb rozkazujący",
   "instruction": "Sześć krótkich bloków. Pierwszy jest na słowa, kolejne na formy. Na lekcji robimy bloki 1–4, bloki 5 i 6 — w domu albo jeśli zostanie czas.",
-  "estimated_minutes": 22,
+  "estimated_minutes": 40,
   "blocks": [
+    {
+      "block_id": "t1",
+      "exercise_type": "matching",
+      "title": "Tekst. Fakty z tekstu",
+      "instruction": "Kliknij początek zdania po lewej, a potem koniec po prawej.",
+      "part": 1,
+      "items": [
+        {
+          "id": "t1-1",
+          "left": "Tomek śpi",
+          "right": "pięć godzin",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "left": "Tomek pije dziennie",
+          "right": "sześć kaw",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "left": "Kartkę na lodówce napisała",
+          "right": "trenerka",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "left": "Olena chodzi na siłownię",
+          "right": "dwa razy w tygodniu",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "left": "Olena i Tomek idą na basen",
+          "right": "w czwartek po pracy",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "left": "W pierwszym tygodniu Tomek pije",
+          "right": "wodę zamiast trzeciej kawy",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Tekst. Rady z kartki",
+      "instruction": "Wybierz formę z tekstu.",
+      "part": 1,
+      "text": "„{t2-1} pieszo, kiedy masz mniej niż dwa kilometry. Nie {t2-2} przy biurku dwie godziny bez przerwy — wstań i {t2-3} kilka kroków. {t2-4} wodę, nie tylko kawę. Nie {t2-5} obiadu przy komputerze”.\n\n— To {t2-6} razem — odpowiedziała Olena Tomkowi.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "Chodź",
+          "options": [
+            "Chodź",
+            "Chodzi",
+            "Chodzić"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Rada na ty: chodzi → chodź."
+        },
+        {
+          "id": "t2-2",
+          "answer": "siedź",
+          "options": [
+            "siedzieć",
+            "siedzi",
+            "siedź"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Zakaz: nie + forma niedokonana — nie siedź."
+        },
+        {
+          "id": "t2-3",
+          "answer": "zrób",
+          "options": [
+            "zróbcie",
+            "zrobi",
+            "zrób"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Jeden raz, do jednej osoby: zrób kilka kroków."
+        },
+        {
+          "id": "t2-4",
+          "answer": "Pij",
+          "options": [
+            "Pij",
+            "Pijcie",
+            "Pije"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Rada do jednej osoby: pije → pij."
+        },
+        {
+          "id": "t2-5",
+          "answer": "jedz",
+          "options": [
+            "jedz",
+            "je",
+            "jeść"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Wyjątek: jeść → jedz."
+        },
+        {
+          "id": "t2-6",
+          "answer": "zacznijmy",
+          "options": [
+            "zacznijcie",
+            "zacznijmy",
+            "zacznij"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Propozycja razem — forma na my: zacznijmy."
+        }
+      ]
+    },
     {
       "block_id": "g1",
       "exercise_type": "drag-and-drop",
@@ -71,80 +192,6 @@
       ]
     },
     {
-      "block_id": "g2",
-      "exercise_type": "fill-in-blank",
-      "title": "2. Do kogo mówisz?",
-      "instruction": "Wybierz formę, która pasuje do osoby w zdaniu.",
-      "items": [
-        {
-          "id": "g2-1",
-          "text": "Tomek, ___ dziś wcześniej spać, jutro masz trening o siódmej.",
-          "options": [
-            "kładź się",
-            "kładźcie się"
-          ],
-          "answer": "kładź się",
-          "grammar_point": "rozkaznik-pelny",
-          "explanation": "Mówimy do jednej osoby na ty: kładź się."
-        },
-        {
-          "id": "g2-2",
-          "text": "Dziewczyny, ___ butelki z wodą, na sali jest gorąco.",
-          "options": [
-            "weźcie",
-            "weź"
-          ],
-          "answer": "weźcie",
-          "grammar_point": "rozkaznik-pelny",
-          "explanation": "Zwracamy się do grupy, więc końcówka -cie."
-        },
-        {
-          "id": "g2-3",
-          "text": "Oboje jesteśmy zmęczeni. ___ na spacer po lunchu.",
-          "options": [
-            "Idź",
-            "Idźmy"
-          ],
-          "answer": "Idźmy",
-          "grammar_point": "rozkaznik-pelny",
-          "explanation": "Propozycja dla nas obojga: forma na my, końcówka -my."
-        },
-        {
-          "id": "g2-4",
-          "text": "Niech pani ___ spokojnie i nie trzyma oddechu.",
-          "options": [
-            "oddycha",
-            "oddychaj"
-          ],
-          "answer": "oddycha",
-          "grammar_point": "rozkaznik-pelny",
-          "explanation": "Po niech stoi zwykła forma on / ona, nie rozkazująca."
-        },
-        {
-          "id": "g2-5",
-          "text": "Proszę ___ obuwie sportowe na pierwszy trening.",
-          "options": [
-            "zabrać",
-            "zabierz"
-          ],
-          "answer": "zabrać",
-          "grammar_point": "rozkaznik-pelny",
-          "explanation": "Po proszę zawsze bezokolicznik."
-        },
-        {
-          "id": "g2-6",
-          "text": "Panowie, ___ o przerwie co godzinę — to nie żart.",
-          "options": [
-            "pamiętaj",
-            "pamiętajcie"
-          ],
-          "answer": "pamiętajcie",
-          "grammar_point": "rozkaznik-pelny",
-          "explanation": "Mówimy do kilku osób: pamiętajcie."
-        }
-      ]
-    },
-    {
       "block_id": "g3",
       "exercise_type": "fill-in-blank",
       "title": "3. Zbuduj formę",
@@ -197,62 +244,95 @@
       ]
     },
     {
-      "block_id": "g4",
-      "exercise_type": "sentence-building",
-      "title": "4. Z grzecznego na zwykłe",
-      "instruction": "Zamień polecenie z proszę na zwykłą formę na ty.",
+      "block_id": "g7",
+      "exercise_type": "fill-in-blank",
+      "title": "7. Bądź, miej, jedz, weź, daj, idź",
+      "instruction": "Wybierz formę rozkazującą.",
+      "part": 1,
       "items": [
         {
-          "id": "g4-1",
-          "prompt": "Proszę pić więcej wody w ciągu dnia.",
-          "answer": "Pij więcej wody w ciągu dnia.",
-          "accept": [
-            "W ciągu dnia pij więcej wody."
+          "id": "g7-1",
+          "text": "___ cierpliwy, pierwszy miesiąc jest najtrudniejszy.",
+          "answer": "Bądź",
+          "options": [
+            "Jest",
+            "Być",
+            "Bądź"
           ],
-          "grammar_point": "rozkaznik-pelny"
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Wyjątek: być → bądź."
         },
         {
-          "id": "g4-2",
-          "prompt": "Proszę nie siedzieć cały dzień przy biurku.",
-          "answer": "Nie siedź cały dzień przy biurku.",
+          "id": "g7-2",
+          "text": "Kasiu, ___ zawsze butelkę wody w torbie.",
+          "answer": "miej",
+          "options": [
+            "miej",
+            "ma",
+            "mieć"
+          ],
           "grammar_point": "rozkaznik-pelny",
-          "explanation": "Po nie zostaje forma niedokonana: nie siedź.",
-          "accept": [
-            "Nie siedź przy biurku cały dzień."
-          ]
+          "explanation": "Wyjątek: mieć → miej."
         },
         {
-          "id": "g4-3",
-          "prompt": "Proszę zrobić rozgrzewkę przed treningiem.",
-          "answer": "Zrób rozgrzewkę przed treningiem.",
+          "id": "g7-3",
+          "text": "Tomek, nie ___ słodyczy wieczorem!",
+          "answer": "jedz",
+          "options": [
+            "je",
+            "jedz",
+            "jeść"
+          ],
           "grammar_point": "rozkaznik-pelny",
-          "accept": [
-            "Przed treningiem zrób rozgrzewkę."
-          ]
+          "explanation": "Wyjątek: jeść → jedz."
         },
         {
-          "id": "g4-4",
-          "prompt": "Proszę kłaść się spać o tej samej godzinie.",
-          "answer": "Kładź się spać o tej samej godzinie.",
+          "id": "g7-4",
+          "text": "Kasiu, ___ ręcznik, na basenie go nie ma.",
+          "answer": "weź",
+          "options": [
+            "weź",
+            "weźmie",
+            "wziąć"
+          ],
           "grammar_point": "rozkaznik-pelny",
-          "explanation": "Kłaść się ma zawsze się: kładź się."
+          "explanation": "Wyjątek: wziąć → weź."
         },
         {
-          "id": "g4-5",
-          "prompt": "Proszę nie jeść obiadu przy komputerze.",
-          "answer": "Nie jedz obiadu przy komputerze.",
+          "id": "g7-5",
+          "text": "Mamo, ___ sobie tydzień na odpoczynek.",
+          "answer": "daj",
+          "options": [
+            "daj",
+            "da",
+            "dać"
+          ],
           "grammar_point": "rozkaznik-pelny",
-          "explanation": "jeść → jedz, forma nieregularna."
+          "explanation": "Wyjątek: dać → daj."
         },
         {
-          "id": "g4-6",
-          "prompt": "Proszę być na sali pięć minut wcześniej.",
-          "answer": "Bądź na sali pięć minut wcześniej.",
+          "id": "g7-6",
+          "text": "Tomek, basen jest blisko — ___ pieszo.",
+          "answer": "idź",
+          "options": [
+            "iść",
+            "idź",
+            "idzie"
+          ],
           "grammar_point": "rozkaznik-pelny",
-          "explanation": "być → bądź.",
-          "accept": [
-            "Bądź pięć minut wcześniej na sali."
-          ]
+          "explanation": "Wyjątek: iść → idź."
+        },
+        {
+          "id": "g7-7",
+          "text": "Panowie, ___ ręczniki na basen!",
+          "answer": "weźcie",
+          "options": [
+            "wziąć",
+            "weź",
+            "weźcie"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Do grupy: weź → weźcie."
         }
       ]
     },
@@ -331,6 +411,189 @@
       ]
     },
     {
+      "block_id": "g2",
+      "exercise_type": "fill-in-blank",
+      "title": "2. Do kogo mówisz?",
+      "instruction": "Wybierz formę, która pasuje do osoby w zdaniu.",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "Tomek, ___ dziś wcześniej spać, jutro masz trening o siódmej.",
+          "options": [
+            "kładź się",
+            "kładźcie się"
+          ],
+          "answer": "kładź się",
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Mówimy do jednej osoby na ty: kładź się."
+        },
+        {
+          "id": "g2-2",
+          "text": "Dziewczyny, ___ butelki z wodą, na sali jest gorąco.",
+          "options": [
+            "weźcie",
+            "weź"
+          ],
+          "answer": "weźcie",
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Zwracamy się do grupy, więc końcówka -cie."
+        },
+        {
+          "id": "g2-3",
+          "text": "Oboje jesteśmy zmęczeni. ___ na spacer po lunchu.",
+          "options": [
+            "Idź",
+            "Idźmy"
+          ],
+          "answer": "Idźmy",
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Propozycja dla nas obojga: forma na my, końcówka -my."
+        },
+        {
+          "id": "g2-4",
+          "text": "Niech pani ___ spokojnie i nie trzyma oddechu.",
+          "options": [
+            "oddycha",
+            "oddychaj"
+          ],
+          "answer": "oddycha",
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Po niech stoi zwykła forma on / ona, nie rozkazująca."
+        },
+        {
+          "id": "g2-5",
+          "text": "Proszę ___ obuwie sportowe na pierwszy trening.",
+          "options": [
+            "zabrać",
+            "zabierz"
+          ],
+          "answer": "zabrać",
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Po proszę zawsze bezokolicznik."
+        },
+        {
+          "id": "g2-6",
+          "text": "Panowie, ___ o przerwie co godzinę — to nie żart.",
+          "options": [
+            "pamiętaj",
+            "pamiętajcie"
+          ],
+          "answer": "pamiętajcie",
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Mówimy do kilku osób: pamiętajcie."
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "exercise_type": "sentence-building",
+      "title": "4. Z grzecznego na zwykłe",
+      "instruction": "Zamień polecenie z proszę na zwykłą formę na ty.",
+      "items": [
+        {
+          "id": "g4-1",
+          "prompt": "Proszę pić więcej wody w ciągu dnia.",
+          "answer": "Pij więcej wody w ciągu dnia.",
+          "accept": [
+            "W ciągu dnia pij więcej wody."
+          ],
+          "grammar_point": "rozkaznik-pelny"
+        },
+        {
+          "id": "g4-2",
+          "prompt": "Proszę nie siedzieć cały dzień przy biurku.",
+          "answer": "Nie siedź cały dzień przy biurku.",
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Po nie zostaje forma niedokonana: nie siedź.",
+          "accept": [
+            "Nie siedź przy biurku cały dzień."
+          ]
+        },
+        {
+          "id": "g4-3",
+          "prompt": "Proszę zrobić rozgrzewkę przed treningiem.",
+          "answer": "Zrób rozgrzewkę przed treningiem.",
+          "grammar_point": "rozkaznik-pelny",
+          "accept": [
+            "Przed treningiem zrób rozgrzewkę."
+          ]
+        },
+        {
+          "id": "g4-4",
+          "prompt": "Proszę kłaść się spać o tej samej godzinie.",
+          "answer": "Kładź się spać o tej samej godzinie.",
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Kłaść się ma zawsze się: kładź się."
+        },
+        {
+          "id": "g4-5",
+          "prompt": "Proszę nie jeść obiadu przy komputerze.",
+          "answer": "Nie jedz obiadu przy komputerze.",
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "jeść → jedz, forma nieregularna."
+        },
+        {
+          "id": "g4-6",
+          "prompt": "Proszę być na sali pięć minut wcześniej.",
+          "answer": "Bądź na sali pięć minut wcześniej.",
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "być → bądź.",
+          "accept": [
+            "Bądź pięć minut wcześniej na sali."
+          ]
+        }
+      ]
+    },
+    {
+      "block_id": "g8",
+      "exercise_type": "sentence-building",
+      "title": "8. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g8-1",
+          "prompt": "Proszę usiądźcie na matach.",
+          "answer": "Proszę usiąść na matach.",
+          "accept": [],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Po proszę — bezokolicznik: proszę usiąść."
+        },
+        {
+          "id": "g8-2",
+          "prompt": "Niech pani oddychaj spokojnie.",
+          "answer": "Niech pani oddycha spokojnie.",
+          "accept": [],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Po niech — forma on / ona: oddycha."
+        },
+        {
+          "id": "g8-3",
+          "prompt": "Niech pan weź ręcznik z szatni.",
+          "answer": "Niech pan weźmie ręcznik z szatni.",
+          "accept": [],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Po niech — forma on / ona: weźmie."
+        },
+        {
+          "id": "g8-4",
+          "prompt": "Nie zrób wszystkiego naraz.",
+          "answer": "Nie rób wszystkiego naraz.",
+          "accept": [],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Rada z nie — forma niedokonana: nie rób."
+        },
+        {
+          "id": "g8-5",
+          "prompt": "Nie wstań tak szybko po treningu.",
+          "answer": "Nie wstawaj tak szybko po treningu.",
+          "accept": [],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Rada z nie — forma niedokonana: nie wstawaj."
+        }
+      ]
+    },
+    {
       "block_id": "g6",
       "exercise_type": "drag-and-drop",
       "title": "6. Kartka na lodówce",
@@ -380,6 +643,135 @@
       ]
     },
     {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, która to porcja.",
+      "part": 1,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Tomek, ___ więcej wody!",
+          "answer": "pij",
+          "options": [
+            "pije",
+            "pij",
+            "pijcie"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Porcja 1: pije → pij."
+        },
+        {
+          "id": "gz-2",
+          "text": "Dzieci, ___ na mnie przy wyjściu!",
+          "answer": "czekajcie",
+          "options": [
+            "czekajcie",
+            "czekajmy",
+            "czekaj"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Porcja 1: do grupy — -cie."
+        },
+        {
+          "id": "gz-3",
+          "text": "Jesteśmy zmęczeni. ___ przerwę!",
+          "answer": "Zróbmy",
+          "options": [
+            "Zróbmy",
+            "Zrób",
+            "Zróbcie"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Porcja 1: razem ze mną — -my."
+        },
+        {
+          "id": "gz-4",
+          "text": "Kasiu, ___ cierpliwa!",
+          "answer": "bądź",
+          "options": [
+            "być",
+            "jest",
+            "bądź"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Porcja 1: wyjątek być → bądź."
+        },
+        {
+          "id": "gz-5",
+          "text": "___ mi, jeśli coś cię boli.",
+          "answer": "Mów",
+          "options": [
+            "Mówić",
+            "Mów",
+            "Mówi"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Porcja 1: mówi → mów (o → ó)."
+        },
+        {
+          "id": "gz-6",
+          "text": "Nie ___ kawy po osiemnastej.",
+          "answer": "pij",
+          "options": [
+            "wypij",
+            "pije",
+            "pij"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Porcja 2: rada z nie — forma niedokonana."
+        },
+        {
+          "id": "gz-7",
+          "text": "Proszę ___ spokojnie.",
+          "answer": "oddychać",
+          "options": [
+            "oddychaj",
+            "oddychać",
+            "oddycha"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Porcja 2: proszę + bezokolicznik."
+        },
+        {
+          "id": "gz-8",
+          "text": "Niech pan ___ chwilę w korytarzu.",
+          "answer": "poczeka",
+          "options": [
+            "poczekać",
+            "poczekaj",
+            "poczeka"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Porcja 2: niech + forma on / ona."
+        },
+        {
+          "id": "gz-9",
+          "text": "Nie ___ się, wszystko będzie dobrze.",
+          "answer": "martw",
+          "options": [
+            "martwi",
+            "martw",
+            "martwić"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Porcja 2: nie + forma niedokonana."
+        },
+        {
+          "id": "gz-10",
+          "text": "Niech pani ___ od rozgrzewki.",
+          "answer": "zacznie",
+          "options": [
+            "zacznij",
+            "zacząć",
+            "zacznie"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Porcja 2: niech + forma on / ona."
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -389,29 +781,29 @@
       "bank": [
         "a) Zacznę od jutra.",
         "b) Nie pij kawy wieczorem.",
-        "c) Nie siedź tyle przy komputerze.",
-        "d) Świetny pomysł!",
-        "e) Umowa stoi.",
-        "f) Nie mam dzisiaj czasu na basen.",
-        "g) Cztery kawy?!",
-        "h) Oj, to niedobrze.",
-        "i) Dzięki za rady, bardzo mi pomagasz.",
+        "c) Oj, to niedobrze.",
+        "d) Umowa stoi.",
+        "e) Dzięki za rady, bardzo mi pomagasz.",
+        "f) Świetny pomysł!",
+        "g) Nie mam dzisiaj czasu na basen.",
+        "h) Nie siedź tyle przy komputerze.",
+        "i) Cztery kawy?!",
         "j) Dziękuję, nie piję kawy."
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "h) Oj, to niedobrze.",
+          "answer": "c) Oj, to niedobrze.",
           "options": [
             "a) Zacznę od jutra.",
             "b) Nie pij kawy wieczorem.",
-            "c) Nie siedź tyle przy komputerze.",
-            "d) Świetny pomysł!",
-            "e) Umowa stoi.",
-            "f) Nie mam dzisiaj czasu na basen.",
-            "g) Cztery kawy?!",
-            "h) Oj, to niedobrze.",
-            "i) Dzięki za rady, bardzo mi pomagasz.",
+            "c) Oj, to niedobrze.",
+            "d) Umowa stoi.",
+            "e) Dzięki za rady, bardzo mi pomagasz.",
+            "f) Świetny pomysł!",
+            "g) Nie mam dzisiaj czasu na basen.",
+            "h) Nie siedź tyle przy komputerze.",
+            "i) Cztery kawy?!",
             "j) Dziękuję, nie piję kawy."
           ],
           "explanation": "Olena reaguje na słowa o zmęczeniu: „Oj, to niedobrze”. Dopiero potem pyta o sen.",
@@ -419,17 +811,17 @@
         },
         {
           "id": "el1-2",
-          "answer": "g) Cztery kawy?!",
+          "answer": "i) Cztery kawy?!",
           "options": [
             "a) Zacznę od jutra.",
             "b) Nie pij kawy wieczorem.",
-            "c) Nie siedź tyle przy komputerze.",
-            "d) Świetny pomysł!",
-            "e) Umowa stoi.",
-            "f) Nie mam dzisiaj czasu na basen.",
-            "g) Cztery kawy?!",
-            "h) Oj, to niedobrze.",
-            "i) Dzięki za rady, bardzo mi pomagasz.",
+            "c) Oj, to niedobrze.",
+            "d) Umowa stoi.",
+            "e) Dzięki za rady, bardzo mi pomagasz.",
+            "f) Świetny pomysł!",
+            "g) Nie mam dzisiaj czasu na basen.",
+            "h) Nie siedź tyle przy komputerze.",
+            "i) Cztery kawy?!",
             "j) Dziękuję, nie piję kawy."
           ],
           "explanation": "Tomek wypił cztery kawy, więc Olena jest zdziwiona: „Cztery kawy?!”. Zaraz potem mówi, że to za dużo.",
@@ -437,17 +829,17 @@
         },
         {
           "id": "el1-3",
-          "answer": "c) Nie siedź tyle przy komputerze.",
+          "answer": "h) Nie siedź tyle przy komputerze.",
           "options": [
             "a) Zacznę od jutra.",
             "b) Nie pij kawy wieczorem.",
-            "c) Nie siedź tyle przy komputerze.",
-            "d) Świetny pomysł!",
-            "e) Umowa stoi.",
-            "f) Nie mam dzisiaj czasu na basen.",
-            "g) Cztery kawy?!",
-            "h) Oj, to niedobrze.",
-            "i) Dzięki za rady, bardzo mi pomagasz.",
+            "c) Oj, to niedobrze.",
+            "d) Umowa stoi.",
+            "e) Dzięki za rady, bardzo mi pomagasz.",
+            "f) Świetny pomysł!",
+            "g) Nie mam dzisiaj czasu na basen.",
+            "h) Nie siedź tyle przy komputerze.",
+            "i) Cztery kawy?!",
             "j) Dziękuję, nie piję kawy."
           ],
           "explanation": "Tomek ma dużo zadań i siedzi przy komputerze, więc rada „Nie siedź tyle przy komputerze” pasuje. Rada o kawie nie łączy się z przerwą co dwie godziny.",
@@ -459,13 +851,13 @@
           "options": [
             "a) Zacznę od jutra.",
             "b) Nie pij kawy wieczorem.",
-            "c) Nie siedź tyle przy komputerze.",
-            "d) Świetny pomysł!",
-            "e) Umowa stoi.",
-            "f) Nie mam dzisiaj czasu na basen.",
-            "g) Cztery kawy?!",
-            "h) Oj, to niedobrze.",
-            "i) Dzięki za rady, bardzo mi pomagasz.",
+            "c) Oj, to niedobrze.",
+            "d) Umowa stoi.",
+            "e) Dzięki za rady, bardzo mi pomagasz.",
+            "f) Świetny pomysł!",
+            "g) Nie mam dzisiaj czasu na basen.",
+            "h) Nie siedź tyle przy komputerze.",
+            "i) Cztery kawy?!",
             "j) Dziękuję, nie piję kawy."
           ],
           "explanation": "Po radzie o wodzie Olena dodaje radę o piciu: „Nie pij kawy wieczorem”. Rada o siedzeniu byłaby tu nie na temat.",
@@ -477,13 +869,13 @@
           "options": [
             "a) Zacznę od jutra.",
             "b) Nie pij kawy wieczorem.",
-            "c) Nie siedź tyle przy komputerze.",
-            "d) Świetny pomysł!",
-            "e) Umowa stoi.",
-            "f) Nie mam dzisiaj czasu na basen.",
-            "g) Cztery kawy?!",
-            "h) Oj, to niedobrze.",
-            "i) Dzięki za rady, bardzo mi pomagasz.",
+            "c) Oj, to niedobrze.",
+            "d) Umowa stoi.",
+            "e) Dzięki za rady, bardzo mi pomagasz.",
+            "f) Świetny pomysł!",
+            "g) Nie mam dzisiaj czasu na basen.",
+            "h) Nie siedź tyle przy komputerze.",
+            "i) Cztery kawy?!",
             "j) Dziękuję, nie piję kawy."
           ],
           "explanation": "Tomek godzi się na rady i obiecuje zmianę: „Zacznę od jutra”. To naturalna odpowiedź po radach.",
@@ -491,17 +883,17 @@
         },
         {
           "id": "el1-6",
-          "answer": "d) Świetny pomysł!",
+          "answer": "f) Świetny pomysł!",
           "options": [
             "a) Zacznę od jutra.",
             "b) Nie pij kawy wieczorem.",
-            "c) Nie siedź tyle przy komputerze.",
-            "d) Świetny pomysł!",
-            "e) Umowa stoi.",
-            "f) Nie mam dzisiaj czasu na basen.",
-            "g) Cztery kawy?!",
-            "h) Oj, to niedobrze.",
-            "i) Dzięki za rady, bardzo mi pomagasz.",
+            "c) Oj, to niedobrze.",
+            "d) Umowa stoi.",
+            "e) Dzięki za rady, bardzo mi pomagasz.",
+            "f) Świetny pomysł!",
+            "g) Nie mam dzisiaj czasu na basen.",
+            "h) Nie siedź tyle przy komputerze.",
+            "i) Cztery kawy?!",
             "j) Dziękuję, nie piję kawy."
           ],
           "explanation": "Olena zaprasza na basen, a Tomek się zgadza: „Świetny pomysł!”. Zdanie „Nie mam czasu na basen” przeczy temu, że przyjdzie po pracy.",
@@ -509,17 +901,17 @@
         },
         {
           "id": "el1-7",
-          "answer": "e) Umowa stoi.",
+          "answer": "d) Umowa stoi.",
           "options": [
             "a) Zacznę od jutra.",
             "b) Nie pij kawy wieczorem.",
-            "c) Nie siedź tyle przy komputerze.",
-            "d) Świetny pomysł!",
-            "e) Umowa stoi.",
-            "f) Nie mam dzisiaj czasu na basen.",
-            "g) Cztery kawy?!",
-            "h) Oj, to niedobrze.",
-            "i) Dzięki za rady, bardzo mi pomagasz.",
+            "c) Oj, to niedobrze.",
+            "d) Umowa stoi.",
+            "e) Dzięki za rady, bardzo mi pomagasz.",
+            "f) Świetny pomysł!",
+            "g) Nie mam dzisiaj czasu na basen.",
+            "h) Nie siedź tyle przy komputerze.",
+            "i) Cztery kawy?!",
             "j) Dziękuję, nie piję kawy."
           ],
           "explanation": "Olena potwierdza ustalenie: „Umowa stoi”. Dopiero potem zapisuje termin w kalendarzu.",
@@ -527,17 +919,17 @@
         },
         {
           "id": "el1-8",
-          "answer": "i) Dzięki za rady, bardzo mi pomagasz.",
+          "answer": "e) Dzięki za rady, bardzo mi pomagasz.",
           "options": [
             "a) Zacznę od jutra.",
             "b) Nie pij kawy wieczorem.",
-            "c) Nie siedź tyle przy komputerze.",
-            "d) Świetny pomysł!",
-            "e) Umowa stoi.",
-            "f) Nie mam dzisiaj czasu na basen.",
-            "g) Cztery kawy?!",
-            "h) Oj, to niedobrze.",
-            "i) Dzięki za rady, bardzo mi pomagasz.",
+            "c) Oj, to niedobrze.",
+            "d) Umowa stoi.",
+            "e) Dzięki za rady, bardzo mi pomagasz.",
+            "f) Świetny pomysł!",
+            "g) Nie mam dzisiaj czasu na basen.",
+            "h) Nie siedź tyle przy komputerze.",
+            "i) Cztery kawy?!",
             "j) Dziękuję, nie piję kawy."
           ],
           "explanation": "Tomek dziękuje za pomoc i za rady. „Dziękuję, nie piję kawy” nie pasuje, bo nikt nie proponuje mu kawy.",
@@ -569,8 +961,8 @@
           "answer": "a) w",
           "options": [
             "a) w",
-            "c) o",
-            "b) na"
+            "b) na",
+            "c) o"
           ],
           "explanation": "Mówimy „w sprawie czegoś”. „Na sprawie” i „o sprawie” nie tworzą tej formuły.",
           "grammar_point": "rejestr-formalny"
@@ -591,8 +983,8 @@
           "answer": "c) o",
           "options": [
             "c) o",
-            "b) na",
-            "a) za"
+            "a) za",
+            "b) na"
           ],
           "explanation": "Pytamy o coś: „zapytać o cenę”. „Za” i „na” nie łączą się z czasownikiem „zapytać”.",
           "grammar_point": "rejestr-formalny"
@@ -623,8 +1015,8 @@
           "id": "el2-7",
           "answer": "b) dają",
           "options": [
-            "c) stają",
             "a) robią",
+            "c) stają",
             "b) dają"
           ],
           "explanation": "Firma „daje zniżkę”. „Robią” i „stają” nie pasują do słowa „zniżki”.",
@@ -645,9 +1037,9 @@
           "id": "el2-9",
           "answer": "a) na",
           "options": [
-            "c) do",
+            "b) w",
             "a) na",
-            "b) w"
+            "c) do"
           ],
           "explanation": "Wysyłamy na adres: „przesłać na adres e-mail”. „W” i „do” nie pasują do słowa „adres” w tym zdaniu.",
           "grammar_point": "rejestr-formalny"

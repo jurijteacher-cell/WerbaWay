@@ -166,6 +166,138 @@
           "grammar_point": "modalne-obowiazek"
         }
       ]
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Powinien, nie wolno, nie musisz, warto",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "(ty — mężczyzna) ___ więcej odpoczywać.",
+          "answer": "Powinieneś",
+          "options": [
+            "Powinieneś",
+            "Powinnaś",
+            "Powinien"
+          ],
+          "grammar_point": "modalne-obowiazek",
+          "explanation": "Ty (mężczyzna): powinieneś."
+        },
+        {
+          "id": "h4-2",
+          "text": "Kasia ___ zadzwonić do babci.",
+          "answer": "powinna",
+          "options": [
+            "powinny",
+            "powinna",
+            "powinien"
+          ],
+          "grammar_point": "modalne-obowiazek",
+          "explanation": "Ona: powinna."
+        },
+        {
+          "id": "h4-3",
+          "text": "(wy — sami mężczyźni) ___ zarezerwować hotel.",
+          "answer": "Powinniście",
+          "options": [
+            "Powinni",
+            "Powinnyście",
+            "Powinniście"
+          ],
+          "grammar_point": "modalne-obowiazek",
+          "explanation": "Wy z mężczyznami: powinniście."
+        },
+        {
+          "id": "h4-4",
+          "text": "W samolocie ___ palić.",
+          "answer": "nie wolno",
+          "options": [
+            "nie wolno",
+            "nie musisz",
+            "warto"
+          ],
+          "grammar_point": "modalne-obowiazek",
+          "explanation": "Zakaz: nie wolno."
+        },
+        {
+          "id": "h4-5",
+          "text": "Tomek, jutro jest sobota, nie ___ wstawać o szóstej.",
+          "answer": "musisz",
+          "options": [
+            "wolno",
+            "musi",
+            "musisz"
+          ],
+          "grammar_point": "modalne-obowiazek",
+          "explanation": "Brak obowiązku, do Tomka na ty: nie musisz."
+        },
+        {
+          "id": "h4-6",
+          "text": "Ten film jest świetny, ___ go zobaczyć.",
+          "answer": "warto",
+          "options": [
+            "warto",
+            "nie wolno",
+            "nie musisz"
+          ],
+          "grammar_point": "modalne-obowiazek",
+          "explanation": "Dobra rada: warto."
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "sentence-building",
+      "title": "5. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h5-1",
+          "prompt": "Ja powinna odpocząć.",
+          "answer": "Powinnam odpocząć.",
+          "accept": [],
+          "grammar_point": "modalne-obowiazek",
+          "explanation": "Osoba jest w samej formie: powinnam."
+        },
+        {
+          "id": "h5-2",
+          "prompt": "Mi trzeba iść do urzędu.",
+          "answer": "Muszę iść do urzędu.",
+          "accept": [
+            "Trzeba iść do urzędu."
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "Trzeba nie łączy się z osobą: muszę."
+        },
+        {
+          "id": "h5-3",
+          "prompt": "Powinieneś weźmiesz parasol.",
+          "answer": "Powinieneś wziąć parasol.",
+          "accept": [],
+          "grammar_point": "modalne-obowiazek",
+          "explanation": "Po powinien — bezokolicznik."
+        },
+        {
+          "id": "h5-4",
+          "prompt": "W muzeum nie musisz robić zdjęć z lampą.",
+          "answer": "W muzeum nie wolno robić zdjęć z lampą.",
+          "accept": [],
+          "grammar_point": "kalki-uk",
+          "explanation": "Zakaz — nie wolno; nie musisz = brak obowiązku."
+        },
+        {
+          "id": "h5-5",
+          "prompt": "Moje siostry powinni przyjechać w piątek.",
+          "answer": "Moje siostry powinny przyjechać w piątek.",
+          "accept": [],
+          "grammar_point": "modalne-obowiazek",
+          "explanation": "Same kobiety: powinny."
+        }
+      ]
     }
   ]
 }

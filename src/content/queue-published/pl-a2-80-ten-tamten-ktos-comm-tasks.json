@@ -7,15 +7,67 @@
   "items": [
     {
       "id": "c1",
-      "mode": "play",
+      "mode": "read-then-play",
       "front_title": "Czyje to?",
-      "back_scenario": "Po przeprowadzce w biurze został karton z rzeczami: kubek, szalik, ładowarka, parasol, klucze, okulary. Nauczyciel jest panią Agnieszką i pokazuje rzeczy. Ty pytasz, czyje one są, i mówisz, co jest Twoje.",
+      "back_scenario": "Najpierw przeczytajcie w rolach rozmowę Oleny z panią Agnieszką. Potem Twoja kolej: Po przeprowadzce w biurze został karton z rzeczami: kubek, szalik, ładowarka, parasol, klucze, okulary. Nauczyciel jest panią Agnieszką i pokazuje rzeczy. Ty pytasz, czyje one są, i mówisz, co jest Twoje.",
       "back_checklist": [
         "Czyj jest ten kubek? · Czyja jest ta ładowarka? · Czyje są te klucze?",
         "Ten jest mój, a tamten — Tomka.",
         "To chyba Kasi. · To na pewno nie moje.",
         "Gdzie to położyć? — Na tamtej półce.",
-        "Dziękuję, że Pani o to dba!"
+        "Dziękuję, że pani o to dba!"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Pani Agnieszka",
+          "voice": "pl-PL-female",
+          "line": "Dzień dobry! Po przeprowadzce został jeszcze ten karton. Pomoże mi pani?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Oczywiście. Co tu jest?"
+        },
+        {
+          "speaker": "Pani Agnieszka",
+          "voice": "pl-PL-female",
+          "line": "Kubek, szalik, ładowarka i klucze. Czyj jest ten czerwony kubek?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Ten? To chyba Kuby z IT. On pije dużo kawy."
+        },
+        {
+          "speaker": "Pani Agnieszka",
+          "voice": "pl-PL-female",
+          "line": "A czyja jest ta ładowarka?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Ta jest moja, dziękuję! Szukałam jej od piątku."
+        },
+        {
+          "speaker": "Pani Agnieszka",
+          "voice": "pl-PL-female",
+          "line": "A te klucze? Czyje są?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Nie wiem. Może to klucze kogoś z drugiego piętra."
+        },
+        {
+          "speaker": "Pani Agnieszka",
+          "voice": "pl-PL-female",
+          "line": "Dobrze, położę je na tamtej półce przy drzwiach."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Dziękuję, że pani o to dba!"
+        }
       ]
     },
     {

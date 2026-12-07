@@ -181,6 +181,138 @@
           "explanation": "Po proszę bezokolicznik: proszę wstawać."
         }
       ]
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Ty, wy, my, proszę, niech",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "Ola, ___ okno, w pokoju jest gorąco.",
+          "answer": "otwórz",
+          "options": [
+            "otwórz",
+            "otwiera",
+            "otworzyć"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Jeden raz, na ty: otworzy → otwórz (o → ó)."
+        },
+        {
+          "id": "h4-2",
+          "text": "Dzieci, ___ zęby przed snem!",
+          "answer": "myjcie",
+          "options": [
+            "myj",
+            "myjcie",
+            "myć"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Do grupy: myje → myj → myjcie."
+        },
+        {
+          "id": "h4-3",
+          "text": "___ razem do kina w sobotę!",
+          "answer": "Chodźmy",
+          "options": [
+            "Chodzić",
+            "Chodź",
+            "Chodźmy"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Propozycja razem — forma na my."
+        },
+        {
+          "id": "h4-4",
+          "text": "Proszę ___ formularz do piątku.",
+          "answer": "wypełnić",
+          "options": [
+            "wypełnia",
+            "wypełnij",
+            "wypełnić"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Proszę + bezokolicznik."
+        },
+        {
+          "id": "h4-5",
+          "text": "Niech pani ___ tabletkę po jedzeniu.",
+          "answer": "weźmie",
+          "options": [
+            "weźmie",
+            "wziąć",
+            "weź"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Niech + forma on / ona."
+        },
+        {
+          "id": "h4-6",
+          "text": "Nie ___ obiadu przed telewizorem.",
+          "answer": "jedz",
+          "options": [
+            "jedz",
+            "jeść",
+            "je"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Wyjątek: jeść → jedz."
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "sentence-building",
+      "title": "5. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h5-1",
+          "prompt": "Dawaj pójdziemy na basen.",
+          "answer": "Chodźmy na basen.",
+          "accept": [
+            "Idźmy na basen."
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "Propozycja — forma na my: chodźmy."
+        },
+        {
+          "id": "h5-2",
+          "prompt": "Proszę zamknijcie okno.",
+          "answer": "Proszę zamknąć okno.",
+          "accept": [],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Po proszę — bezokolicznik."
+        },
+        {
+          "id": "h5-3",
+          "prompt": "Niech pani usiądź tutaj.",
+          "answer": "Niech pani usiądzie tutaj.",
+          "accept": [],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Po niech — forma on / ona."
+        },
+        {
+          "id": "h5-4",
+          "prompt": "Nie zacznij od ciężarów.",
+          "answer": "Nie zaczynaj od ciężarów.",
+          "accept": [],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Rada z nie — forma niedokonana."
+        },
+        {
+          "id": "h5-5",
+          "prompt": "Mieć butelkę wody w torbie.",
+          "answer": "Miej butelkę wody w torbie.",
+          "accept": [],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Wyjątek: mieć → miej."
+        }
+      ]
     }
   ]
 }

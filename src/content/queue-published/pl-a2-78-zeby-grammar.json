@@ -3,7 +3,7 @@
   "exercise_type": "fill-in-blank",
   "title": "Po co? Żeby + bezokolicznik",
   "instruction": "Pięć krótkich bloków. Na lekcji robimy bloki 1–3, bloki 4 i 5 — jeśli zostanie czas albo w domu.",
-  "estimated_minutes": 20,
+  "estimated_minutes": 40,
   "blocks": [
     {
       "block_id": "g1",
@@ -63,6 +63,127 @@
       ]
     },
     {
+      "block_id": "t1",
+      "exercise_type": "matching",
+      "title": "Tekst. Kto co robi?",
+      "instruction": "Kliknij osobę albo rzecz po lewej, a potem informację z tekstu po prawej.",
+      "part": 1,
+      "items": [
+        {
+          "id": "t1-1",
+          "left": "Zespół zostaje do siódmej,",
+          "right": "żeby spakować wszystkie rzeczy",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "left": "Tomek",
+          "right": "przyniesie kartony z supermarketu",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "left": "Kasia",
+          "right": "kupi kolorowe naklejki",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "left": "Komputery",
+          "right": "pakują osobno, do czarnych toreb",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "left": "Pan Piotr",
+          "right": "zamówił firmę przeprowadzkową",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "left": "Olena",
+          "right": "idzie jutro do sklepu po taśmę",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Tekst. Wybierz formę",
+      "instruction": "Wybierz formę z tekstu.",
+      "part": 1,
+      "text": "Zespół zostaje do siódmej, {t2-1} spakować wszystkie rzeczy. Tomek przyniesie kartony, żeby {t2-2} dokumenty i książki. Kasia kupi naklejki, żeby {t2-3} kartony. Komputery pakują osobno, żeby ich nie {t2-4}. W poniedziałek wszyscy przychodzą o dziesiątej, {t2-5} wszystko rozpakować. Olena idzie jutro do sklepu, {t2-6} kupić taśmę.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "żeby",
+          "options": [
+            "bo",
+            "żeby",
+            "że"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Po co zostają? — cel: żeby."
+        },
+        {
+          "id": "t2-2",
+          "answer": "zapakować",
+          "options": [
+            "zapakować",
+            "zapakuje",
+            "pakował"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Po żeby — bezokolicznik."
+        },
+        {
+          "id": "t2-3",
+          "answer": "podpisać",
+          "options": [
+            "podpisze",
+            "podpisać",
+            "podpisuje"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Po żeby — bezokolicznik."
+        },
+        {
+          "id": "t2-4",
+          "answer": "uszkodzić",
+          "options": [
+            "uszkodzą",
+            "uszkodzić",
+            "uszkodzili"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Żeby nie + bezokolicznik dokonany."
+        },
+        {
+          "id": "t2-5",
+          "answer": "żeby",
+          "options": [
+            "więc",
+            "że",
+            "żeby"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Po co przychodzą? — żeby."
+        },
+        {
+          "id": "t2-6",
+          "answer": "żeby",
+          "options": [
+            "dlatego",
+            "bo",
+            "żeby"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Po co idzie do sklepu? — żeby."
+        }
+      ]
+    },
+    {
       "block_id": "g2",
       "part": 1,
       "exercise_type": "fill-in-blank",
@@ -86,8 +207,8 @@
           "text": "Zostajemy do siódmej, ___ w sobotę przyjedzie firma.",
           "answer": "bo",
           "options": [
-            "więc",
             "żeby",
+            "więc",
             "bo"
           ],
           "grammar_point": "zdania-zlozone-ze",
@@ -99,8 +220,8 @@
           "answer": "Po",
           "options": [
             "Po",
-            "Bo",
-            "Dla"
+            "Dla",
+            "Bo"
           ],
           "grammar_point": "zdania-celu-zeby",
           "explanation": "Pytanie o cel: Po co?"
@@ -122,8 +243,8 @@
           "text": "Wiem, ___ jutro jest przeprowadzka.",
           "answer": "że",
           "options": [
-            "bo",
             "żeby",
+            "bo",
             "że"
           ],
           "grammar_point": "zdania-zlozone-ze",
@@ -134,9 +255,9 @@
           "text": "Wyszłam wcześniej, ___ się nie spóźnić na pociąg.",
           "answer": "żeby",
           "options": [
-            "więc",
+            "bo",
             "żeby",
-            "bo"
+            "więc"
           ],
           "grammar_point": "zdania-celu-zeby",
           "explanation": "Cel → żeby się nie spóźnić."
@@ -227,6 +348,87 @@
       ]
     },
     {
+      "block_id": "g6",
+      "exercise_type": "fill-in-blank",
+      "title": "6. Żeby nie… — jedna czynność",
+      "instruction": "Wybierz dobrą formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "Biorę parasol, żeby nie ___.",
+          "answer": "zmoknąć",
+          "options": [
+            "moknę",
+            "zmoknąć",
+            "zmoknę"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Żeby nie + bezokolicznik."
+        },
+        {
+          "id": "g6-2",
+          "text": "Kładę klucze na stole, żeby ich nie ___.",
+          "answer": "zgubić",
+          "options": [
+            "zgubić",
+            "zgubiłam",
+            "gubię"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Jedna czynność — dokonany: zgubić."
+        },
+        {
+          "id": "g6-3",
+          "text": "Jadę taksówką, żeby się nie ___ na pociąg.",
+          "answer": "spóźnić",
+          "options": [
+            "spóźnię",
+            "spóźnić",
+            "spóźniam"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Żeby się nie spóźnić."
+        },
+        {
+          "id": "g6-4",
+          "text": "Przyszłam wcześniej po to, ___ pomóc.",
+          "answer": "żeby",
+          "options": [
+            "bo",
+            "że",
+            "żeby"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Po to, żeby…"
+        },
+        {
+          "id": "g6-5",
+          "text": "Pakujemy szklanki w gazety, żeby ich nie ___.",
+          "answer": "rozbić",
+          "options": [
+            "rozbijemy",
+            "rozbijamy",
+            "rozbić"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Żeby nie + bezokolicznik dokonany."
+        },
+        {
+          "id": "g6-6",
+          "text": "Mówię cicho, żeby nie ___ dziecka.",
+          "answer": "obudzić",
+          "options": [
+            "obudzić",
+            "budzę",
+            "obudzę"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Żeby nie + bezokolicznik."
+        }
+      ]
+    },
+    {
       "block_id": "g4",
       "part": 2,
       "exercise_type": "fill-in-blank",
@@ -263,8 +465,8 @@
           "answer": "uszkodzić",
           "options": [
             "uszkodzić",
-            "uszkodzili",
-            "uszkodzimy"
+            "uszkodzimy",
+            "uszkodzili"
           ],
           "grammar_point": "zdania-celu-zeby",
           "explanation": "Żeby + bezokolicznik."
@@ -286,9 +488,9 @@
           "text": "Tomku, czy ___ mi pożyczyć taśmę?",
           "answer": "mógłbyś",
           "options": [
-            "mogłabyś",
+            "mógłby pan",
             "mógłbyś",
-            "mógłby Pan"
+            "mogłabyś"
           ],
           "grammar_point": "warunkowy-prosby",
           "explanation": "Do kolegi na ty: mógłbyś."
@@ -298,9 +500,9 @@
           "text": "Proszę cię ___ pomoc.",
           "answer": "o",
           "options": [
-            "za",
+            "na",
             "o",
-            "na"
+            "za"
           ],
           "grammar_point": "kalki-uk",
           "explanation": "Prosić kogo? o co? — o pomoc."
@@ -365,6 +567,135 @@
       ]
     },
     {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, która to porcja.",
+      "part": 1,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Idę na pocztę, ___ nadać paczkę.",
+          "answer": "żeby",
+          "options": [
+            "że",
+            "bo",
+            "żeby"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Porcja 1: cel — żeby + bezokolicznik."
+        },
+        {
+          "id": "gz-2",
+          "text": "Idę na pocztę, ___ muszę nadać paczkę.",
+          "answer": "bo",
+          "options": [
+            "że",
+            "bo",
+            "żeby"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Porcja 1: przyczyna — bo."
+        },
+        {
+          "id": "gz-3",
+          "text": "___ ci te kartony? — Żeby spakować książki.",
+          "answer": "Po co",
+          "options": [
+            "Po co",
+            "Dlatego",
+            "Dlaczego"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Porcja 1: pytanie o cel — po co?"
+        },
+        {
+          "id": "gz-4",
+          "text": "Kasia kupi naklejki, żeby ___ kartony.",
+          "answer": "podpisać",
+          "options": [
+            "podpisać",
+            "podpisała",
+            "podpisze"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Porcja 1: po żeby — bezokolicznik."
+        },
+        {
+          "id": "gz-5",
+          "text": "___ zdążyć na zebranie, wzięłam taksówkę.",
+          "answer": "Żeby",
+          "options": [
+            "Bo",
+            "Że",
+            "Żeby"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Porcja 1: cel na początku zdania."
+        },
+        {
+          "id": "gz-6",
+          "text": "Zapisuję to w telefonie, żeby nie ___.",
+          "answer": "zapomnieć",
+          "options": [
+            "zapomnę",
+            "zapomnieć",
+            "zapominam"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Porcja 2: żeby nie + bezokolicznik dokonany."
+        },
+        {
+          "id": "gz-7",
+          "text": "Pakujemy kubki osobno, żeby ich nie ___.",
+          "answer": "rozbić",
+          "options": [
+            "rozbijamy",
+            "rozbić",
+            "rozbijemy"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Porcja 2: żeby nie…"
+        },
+        {
+          "id": "gz-8",
+          "text": "Zostałam dłużej po to, ___ skończyć raport.",
+          "answer": "żeby",
+          "options": [
+            "żeby",
+            "bo",
+            "że"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Porcja 2: po to, żeby…"
+        },
+        {
+          "id": "gz-9",
+          "text": "Proszę cię ___ pomoc z kartonami.",
+          "answer": "o",
+          "options": [
+            "na",
+            "o",
+            "za"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Porcja 2: prosić o + B."
+        },
+        {
+          "id": "gz-10",
+          "text": "Kasiu, czy ___ mi pożyczyć taśmę?",
+          "answer": "mogłabyś",
+          "options": [
+            "mogłabyś",
+            "mógłbyś",
+            "mogłaby"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Porcja 2: do koleżanki na ty — mogłabyś."
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -372,86 +703,86 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Olena: Cześć, Tomek, tu Olena. {el1-1} Mam do Ciebie małą prośbę.\n\nTomek: {el1-2} O co chodzi?\n\nOlena: W piątek pakujemy biuro. Czy mógłbyś przynieść kartony z supermarketu?\n\nTomek: {el1-3} Ile kartonów potrzebujesz?\n\nOlena: {el1-4} Myślę, że z dwadzieścia.\n\nTomek: {el1-5} Mam samochód, więc mogę przywieźć dużo.\n\nOlena: {el1-6} A mógłbyś też wziąć taśmę?\n\nTomek: {el1-7} Ale Kasia kupiła już dwie.\n\nOlena: {el1-8} W takim razie zapytam Kasię.\n\nTomek: Dobrze. Do zobaczenia w piątek!",
       "bank": [
-        "a) Słucham Cię.",
-        "b) Niestety, taśmy nie mam.",
-        "c) Nie wiem dokładnie.",
-        "d) Przepraszam, że przeszkadzam.",
-        "e) Przykro mi, jestem w pracy.",
+        "a) Dziękuję, nie trzeba.",
+        "b) Super, dziękuję!",
+        "c) Dobrze, nie szkodzi.",
+        "d) Oczywiście, to nie problem.",
+        "e) Przepraszam, że przeszkadzam.",
         "f) Nie ma sprawy.",
-        "g) Super, dziękuję!",
-        "h) Oczywiście, to nie problem.",
-        "i) Dobrze, nie szkodzi.",
-        "j) Dziękuję, nie trzeba."
+        "g) Słucham Cię.",
+        "h) Niestety, taśmy nie mam.",
+        "i) Nie wiem dokładnie.",
+        "j) Przykro mi, jestem w pracy."
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "d) Przepraszam, że przeszkadzam.",
+          "answer": "e) Przepraszam, że przeszkadzam.",
           "options": [
-            "a) Słucham Cię.",
-            "b) Niestety, taśmy nie mam.",
-            "c) Nie wiem dokładnie.",
-            "d) Przepraszam, że przeszkadzam.",
-            "e) Przykro mi, jestem w pracy.",
+            "a) Dziękuję, nie trzeba.",
+            "b) Super, dziękuję!",
+            "c) Dobrze, nie szkodzi.",
+            "d) Oczywiście, to nie problem.",
+            "e) Przepraszam, że przeszkadzam.",
             "f) Nie ma sprawy.",
-            "g) Super, dziękuję!",
-            "h) Oczywiście, to nie problem.",
-            "i) Dobrze, nie szkodzi.",
-            "j) Dziękuję, nie trzeba."
+            "g) Słucham Cię.",
+            "h) Niestety, taśmy nie mam.",
+            "i) Nie wiem dokładnie.",
+            "j) Przykro mi, jestem w pracy."
           ],
           "explanation": "Olena dzwoni do kolegi i prosi o przysługę. Na początku grzecznie przeprasza za kłopot.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "a) Słucham Cię.",
+          "answer": "g) Słucham Cię.",
           "options": [
-            "a) Słucham Cię.",
-            "b) Niestety, taśmy nie mam.",
-            "c) Nie wiem dokładnie.",
-            "d) Przepraszam, że przeszkadzam.",
-            "e) Przykro mi, jestem w pracy.",
+            "a) Dziękuję, nie trzeba.",
+            "b) Super, dziękuję!",
+            "c) Dobrze, nie szkodzi.",
+            "d) Oczywiście, to nie problem.",
+            "e) Przepraszam, że przeszkadzam.",
             "f) Nie ma sprawy.",
-            "g) Super, dziękuję!",
-            "h) Oczywiście, to nie problem.",
-            "i) Dobrze, nie szkodzi.",
-            "j) Dziękuję, nie trzeba."
+            "g) Słucham Cię.",
+            "h) Niestety, taśmy nie mam.",
+            "i) Nie wiem dokładnie.",
+            "j) Przykro mi, jestem w pracy."
           ],
           "explanation": "Tomek jest gotowy wysłuchać prośby. „Słucham Cię” pasuje do pytania „O co chodzi?”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "h) Oczywiście, to nie problem.",
+          "answer": "d) Oczywiście, to nie problem.",
           "options": [
-            "a) Słucham Cię.",
-            "b) Niestety, taśmy nie mam.",
-            "c) Nie wiem dokładnie.",
-            "d) Przepraszam, że przeszkadzam.",
-            "e) Przykro mi, jestem w pracy.",
+            "a) Dziękuję, nie trzeba.",
+            "b) Super, dziękuję!",
+            "c) Dobrze, nie szkodzi.",
+            "d) Oczywiście, to nie problem.",
+            "e) Przepraszam, że przeszkadzam.",
             "f) Nie ma sprawy.",
-            "g) Super, dziękuję!",
-            "h) Oczywiście, to nie problem.",
-            "i) Dobrze, nie szkodzi.",
-            "j) Dziękuję, nie trzeba."
+            "g) Słucham Cię.",
+            "h) Niestety, taśmy nie mam.",
+            "i) Nie wiem dokładnie.",
+            "j) Przykro mi, jestem w pracy."
           ],
           "explanation": "Tomek zgadza się przynieść kartony. „Oczywiście, to nie problem” to naturalna odpowiedź na prośbę.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "c) Nie wiem dokładnie.",
+          "answer": "i) Nie wiem dokładnie.",
           "options": [
-            "a) Słucham Cię.",
-            "b) Niestety, taśmy nie mam.",
-            "c) Nie wiem dokładnie.",
-            "d) Przepraszam, że przeszkadzam.",
-            "e) Przykro mi, jestem w pracy.",
+            "a) Dziękuję, nie trzeba.",
+            "b) Super, dziękuję!",
+            "c) Dobrze, nie szkodzi.",
+            "d) Oczywiście, to nie problem.",
+            "e) Przepraszam, że przeszkadzam.",
             "f) Nie ma sprawy.",
-            "g) Super, dziękuję!",
-            "h) Oczywiście, to nie problem.",
-            "i) Dobrze, nie szkodzi.",
-            "j) Dziękuję, nie trzeba."
+            "g) Słucham Cię.",
+            "h) Niestety, taśmy nie mam.",
+            "i) Nie wiem dokładnie.",
+            "j) Przykro mi, jestem w pracy."
           ],
           "explanation": "Olena nie zna dokładnej liczby kartonów. Mówi więc „Nie wiem dokładnie” i podaje przybliżenie.",
           "grammar_point": "slownictwo"
@@ -460,70 +791,70 @@
           "id": "el1-5",
           "answer": "f) Nie ma sprawy.",
           "options": [
-            "a) Słucham Cię.",
-            "b) Niestety, taśmy nie mam.",
-            "c) Nie wiem dokładnie.",
-            "d) Przepraszam, że przeszkadzam.",
-            "e) Przykro mi, jestem w pracy.",
+            "a) Dziękuję, nie trzeba.",
+            "b) Super, dziękuję!",
+            "c) Dobrze, nie szkodzi.",
+            "d) Oczywiście, to nie problem.",
+            "e) Przepraszam, że przeszkadzam.",
             "f) Nie ma sprawy.",
-            "g) Super, dziękuję!",
-            "h) Oczywiście, to nie problem.",
-            "i) Dobrze, nie szkodzi.",
-            "j) Dziękuję, nie trzeba."
+            "g) Słucham Cię.",
+            "h) Niestety, taśmy nie mam.",
+            "i) Nie wiem dokładnie.",
+            "j) Przykro mi, jestem w pracy."
           ],
           "explanation": "Tomek uspokaja Olenę: ma samochód, więc przywiezie dużo kartonów. „Nie ma sprawy” pasuje do jego zdania.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "g) Super, dziękuję!",
+          "answer": "b) Super, dziękuję!",
           "options": [
-            "a) Słucham Cię.",
-            "b) Niestety, taśmy nie mam.",
-            "c) Nie wiem dokładnie.",
-            "d) Przepraszam, że przeszkadzam.",
-            "e) Przykro mi, jestem w pracy.",
+            "a) Dziękuję, nie trzeba.",
+            "b) Super, dziękuję!",
+            "c) Dobrze, nie szkodzi.",
+            "d) Oczywiście, to nie problem.",
+            "e) Przepraszam, że przeszkadzam.",
             "f) Nie ma sprawy.",
-            "g) Super, dziękuję!",
-            "h) Oczywiście, to nie problem.",
-            "i) Dobrze, nie szkodzi.",
-            "j) Dziękuję, nie trzeba."
+            "g) Słucham Cię.",
+            "h) Niestety, taśmy nie mam.",
+            "i) Nie wiem dokładnie.",
+            "j) Przykro mi, jestem w pracy."
           ],
           "explanation": "Olena dziękuje za pomoc i zaraz prosi o coś jeszcze. „Super, dziękuję!” pasuje przed drugą prośbą.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "b) Niestety, taśmy nie mam.",
+          "answer": "h) Niestety, taśmy nie mam.",
           "options": [
-            "a) Słucham Cię.",
-            "b) Niestety, taśmy nie mam.",
-            "c) Nie wiem dokładnie.",
-            "d) Przepraszam, że przeszkadzam.",
-            "e) Przykro mi, jestem w pracy.",
+            "a) Dziękuję, nie trzeba.",
+            "b) Super, dziękuję!",
+            "c) Dobrze, nie szkodzi.",
+            "d) Oczywiście, to nie problem.",
+            "e) Przepraszam, że przeszkadzam.",
             "f) Nie ma sprawy.",
-            "g) Super, dziękuję!",
-            "h) Oczywiście, to nie problem.",
-            "i) Dobrze, nie szkodzi.",
-            "j) Dziękuję, nie trzeba."
+            "g) Słucham Cię.",
+            "h) Niestety, taśmy nie mam.",
+            "i) Nie wiem dokładnie.",
+            "j) Przykro mi, jestem w pracy."
           ],
           "explanation": "Tomek odmawia, bo nie ma taśmy, ale podaje inną możliwość. „Niestety” wprowadza odmowę, a „ale” — rozwiązanie.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "i) Dobrze, nie szkodzi.",
+          "answer": "c) Dobrze, nie szkodzi.",
           "options": [
-            "a) Słucham Cię.",
-            "b) Niestety, taśmy nie mam.",
-            "c) Nie wiem dokładnie.",
-            "d) Przepraszam, że przeszkadzam.",
-            "e) Przykro mi, jestem w pracy.",
+            "a) Dziękuję, nie trzeba.",
+            "b) Super, dziękuję!",
+            "c) Dobrze, nie szkodzi.",
+            "d) Oczywiście, to nie problem.",
+            "e) Przepraszam, że przeszkadzam.",
             "f) Nie ma sprawy.",
-            "g) Super, dziękuję!",
-            "h) Oczywiście, to nie problem.",
-            "i) Dobrze, nie szkodzi.",
-            "j) Dziękuję, nie trzeba."
+            "g) Słucham Cię.",
+            "h) Niestety, taśmy nie mam.",
+            "i) Nie wiem dokładnie.",
+            "j) Przykro mi, jestem w pracy."
           ],
           "explanation": "Olena nie ma pretensji do Tomka i decyduje się zapytać Kasię. „Nie szkodzi” oznacza „to nic”.",
           "grammar_point": "slownictwo"
@@ -575,8 +906,8 @@
           "id": "el2-4",
           "answer": "c) żeby",
           "options": [
-            "b) że",
             "a) bo",
+            "b) że",
             "c) żeby"
           ],
           "explanation": "„Żeby” wyraża cel i łączy się z bezokolicznikiem: „żeby przewieźć”. „Bo” i „że” wymagają całego zdania.",
@@ -586,9 +917,9 @@
           "id": "el2-5",
           "answer": "a) W razie",
           "options": [
-            "c) Na razie",
+            "b) Z powodu",
             "a) W razie",
-            "b) Z powodu"
+            "c) Na razie"
           ],
           "explanation": "„W razie pytań” to stała formuła w e-mailu. „Z powodu” i „na razie” mają inne znaczenie.",
           "grammar_point": "rejestr-formalny"
@@ -597,8 +928,8 @@
           "id": "el2-6",
           "answer": "b) o",
           "options": [
-            "c) za",
             "a) na",
+            "c) za",
             "b) o"
           ],
           "explanation": "Mówimy „prosić o ofertę”. Inne przyimki nie pasują do czasownika „prosić”.",
@@ -609,8 +940,8 @@
           "answer": "b) za",
           "options": [
             "b) za",
-            "c) do",
-            "a) na"
+            "a) na",
+            "c) do"
           ],
           "explanation": "Cenę podajemy „za godzinę”. Przyimki „na” i „do” nie pasują do tej konstrukcji.",
           "grammar_point": "rejestr-formalny"
@@ -641,9 +972,9 @@
           "id": "el2-10",
           "answer": "c) Z poważaniem",
           "options": [
-            "b) Z przyjemnością",
+            "a) Z uczuciem",
             "c) Z poważaniem",
-            "a) Z uczuciem"
+            "b) Z przyjemnością"
           ],
           "explanation": "„Z poważaniem” to typowe zakończenie oficjalnego listu. Pozostałe formuły nie pasują do listu do firmy.",
           "grammar_point": "rejestr-formalny"

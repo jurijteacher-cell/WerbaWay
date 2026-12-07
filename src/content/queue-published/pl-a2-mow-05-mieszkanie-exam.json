@@ -1,0 +1,49 @@
+{
+  "lesson_id": "pl-a2-mow-05-mieszkanie",
+  "exercise_type": "exam",
+  "title": "Czytanie",
+  "instruction": "Przeczytaj ogłoszenia i zaznacz: prawda czy fałsz.",
+  "estimated_minutes": 5,
+  "blocks": [
+    {
+      "block_id": "e1",
+      "exam_skill": "czytanie",
+      "source": "section:1",
+      "exercise_type": "true-false",
+      "title": "Czytanie: prawda czy fałsz?",
+      "instruction": "Pięć zdań o ogłoszeniach. Zaznacz: prawda czy fałsz.",
+      "items": [
+        {
+          "id": "e1-1",
+          "statement": "W kamienicy na Kazimierzu jest winda.",
+          "answer": false,
+          "explanation": "„Minus: w kamienicy nie ma windy.”"
+        },
+        {
+          "id": "e1-2",
+          "statement": "Pokój na Ruczaju kosztuje 1100 zł razem z opłatami.",
+          "answer": true,
+          "explanation": "„1100 zł razem z opłatami.”"
+        },
+        {
+          "id": "e1-3",
+          "statement": "Dziewczyny z Ruczaju lubią imprezy do rana.",
+          "answer": false,
+          "explanation": "„Nie palimy i nie lubimy imprez do rana.”"
+        },
+        {
+          "id": "e1-4",
+          "statement": "Z domu pod Krakowem do centrum jedzie się autobusem prawie godzinę.",
+          "answer": true,
+          "explanation": "„…do centrum Krakowa jedzie się autobusem prawie godzinę.”"
+        },
+        {
+          "id": "e1-5",
+          "statement": "Paweł często zostawia rower na ulicy.",
+          "answer": false,
+          "explanation": "„…nigdy nie zostawiam go na ulicy.”"
+        }
+      ]
+    }
+  ]
+}

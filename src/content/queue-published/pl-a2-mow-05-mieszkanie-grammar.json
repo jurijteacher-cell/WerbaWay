@@ -3,8 +3,129 @@
   "exercise_type": "fill-in-blank",
   "title": "Ćwiczenia: gdzie to jest?",
   "instruction": "Rób ćwiczenia po kolei. Po każdej odpowiedzi kliknij „Sprawdź”.",
-  "estimated_minutes": 20,
+  "estimated_minutes": 40,
   "blocks": [
+    {
+      "block_id": "t1",
+      "exercise_type": "matching",
+      "title": "Ogłoszenia. Co do kogo pasuje?",
+      "instruction": "Kliknij ofertę albo osobę po lewej, a potem informację po prawej.",
+      "part": 1,
+      "items": [
+        {
+          "id": "t1-1",
+          "left": "Kawalerka na Kazimierzu",
+          "right": "czwarte piętro, ale nie ma windy",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "left": "Pokój na Ruczaju",
+          "right": "kuchnia i łazienka są wspólne",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "left": "Dom pod Krakowem",
+          "right": "ogród z huśtawką i garaż na dwa samochody",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "left": "Paweł",
+          "right": "pracuje w domu i potrzebuje biurka",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "left": "Daria",
+          "right": "może płacić najwyżej 1200 zł z opłatami",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "left": "Oksana i Michał",
+          "right": "mają dwoje dzieci i dużego psa",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Ogłoszenia. Wybierz formę",
+      "instruction": "Wybierz formę z tekstu.",
+      "part": 1,
+      "text": "Kawalerka jest na czwartym {t2-1} w starej kamienicy. Biurko stoi {t2-2} dużym oknie. {t2-3} bramy jest piekarnia. Pokój na Ruczaju jest w bloku na dużym {t2-4}. Blok stoi między {t2-5} a centrum handlowym. Za {t2-6} jest ogród, a w ogrodzie — huśtawka.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "piętrze",
+          "options": [
+            "piętrze",
+            "piętro",
+            "piętra"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Na którym? — na czwartym piętrze (Ms., r → rz)."
+        },
+        {
+          "id": "t2-2",
+          "answer": "przy",
+          "options": [
+            "pod",
+            "obok",
+            "przy"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Przy + miejscownik: przy dużym oknie."
+        },
+        {
+          "id": "t2-3",
+          "answer": "Obok",
+          "options": [
+            "Nad",
+            "Obok",
+            "Przed"
+          ],
+          "grammar_point": "przyimki-dopelniacz-miejsce",
+          "explanation": "Obok + dopełniacz: obok bramy."
+        },
+        {
+          "id": "t2-4",
+          "answer": "osiedlu",
+          "options": [
+            "osiedle",
+            "osiedlem",
+            "osiedlu"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Na + Ms.: osiedle → na osiedlu (-u)."
+        },
+        {
+          "id": "t2-5",
+          "answer": "parkiem",
+          "options": [
+            "park",
+            "parku",
+            "parkiem"
+          ],
+          "grammar_point": "przyimki-narzednik-miejsce",
+          "explanation": "Między … a … + narzędnik."
+        },
+        {
+          "id": "t2-6",
+          "answer": "domem",
+          "options": [
+            "domu",
+            "domem",
+            "dom"
+          ],
+          "grammar_point": "przyimki-narzednik-miejsce",
+          "explanation": "Za + narzędnik: za domem."
+        }
+      ]
+    },
     {
       "block_id": "g1",
       "exercise_type": "matching",
@@ -112,6 +233,168 @@
       ]
     },
     {
+      "block_id": "g6",
+      "exercise_type": "fill-in-blank",
+      "title": "6. W domu, w mieście, w ogrodzie, w centrum",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "Wieczorem jestem zawsze w ___.",
+          "answer": "domu",
+          "options": [
+            "domu",
+            "domie",
+            "dom"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Dom → w domu: końcówka -u, nie -e."
+        },
+        {
+          "id": "g6-2",
+          "text": "Mieszkamy w tym ___ od pięciu lat.",
+          "answer": "mieście",
+          "options": [
+            "miasto",
+            "mieście",
+            "miaście"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Miasto → w mieście: a → e, st → ś."
+        },
+        {
+          "id": "g6-3",
+          "text": "Pomidory rosną w ___ za domem.",
+          "answer": "ogrodzie",
+          "options": [
+            "ogrodzie",
+            "ogrodu",
+            "ogródzie"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Ogród → w ogrodzie: ó → o, d → dz."
+        },
+        {
+          "id": "g6-4",
+          "text": "Pracuję w ___ Krakowa.",
+          "answer": "centrum",
+          "options": [
+            "centrum",
+            "centrze",
+            "centra"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Centrum się nie odmienia: w centrum."
+        },
+        {
+          "id": "g6-5",
+          "text": "Klucze zostawiłam w ___ mamy.",
+          "answer": "domu",
+          "options": [
+            "domem",
+            "domie",
+            "domu"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "W domu — wyjątek z -u."
+        },
+        {
+          "id": "g6-6",
+          "text": "W naszym ___ jest nowy park.",
+          "answer": "mieście",
+          "options": [
+            "miaście",
+            "mieście",
+            "miastem"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "W mieście — st → ś."
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "exercise_type": "fill-in-blank",
+      "title": "7. W dużym pokoju, na wsi",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g7-1",
+          "text": "Mieszkam w ___.",
+          "answer": "nowym bloku",
+          "options": [
+            "nowym bloku",
+            "nowej bloku",
+            "nowy blok"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Blok — on: w nowym bloku."
+        },
+        {
+          "id": "g7-2",
+          "text": "Pracuję w ___.",
+          "answer": "małej firmie",
+          "options": [
+            "małym firmie",
+            "mała firma",
+            "małej firmie"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Firma — ona: w małej firmie."
+        },
+        {
+          "id": "g7-3",
+          "text": "Biuro jest na ___ piętrze.",
+          "answer": "trzecim",
+          "options": [
+            "trzeciej",
+            "trzecie",
+            "trzecim"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Piętro — ono: na trzecim."
+        },
+        {
+          "id": "g7-4",
+          "text": "Moi dziadkowie mieszkają ___ wsi.",
+          "answer": "na",
+          "options": [
+            "do",
+            "na",
+            "w"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Gotowe połączenie: na wsi."
+        },
+        {
+          "id": "g7-5",
+          "text": "Mieszkamy ___ osiedlu Ruczaj.",
+          "answer": "na",
+          "options": [
+            "w",
+            "do",
+            "na"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Gotowe połączenie: na osiedlu."
+        },
+        {
+          "id": "g7-6",
+          "text": "Mieszkanie jest na ___, więc winda nie jest potrzebna.",
+          "answer": "parterze",
+          "options": [
+            "parter",
+            "parterze",
+            "parteru"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Na + Ms.: na parterze."
+        }
+      ]
+    },
+    {
       "block_id": "g3",
       "exercise_type": "fill-in-blank",
       "title": "3. Obok, nad, w… — jaki przypadek?",
@@ -123,9 +406,9 @@
           "answer": "Krakowa",
           "grammar_point": "przyimki-dopelniacz-miejsce",
           "options": [
-            "Kraków",
+            "Krakowie",
             "Krakowa",
-            "Krakowie"
+            "Kraków"
           ],
           "explanation": "Blisko, obok, naprzeciwko + dopełniacz: blisko Krakowa."
         },
@@ -169,9 +452,9 @@
           "answer": "starym",
           "grammar_point": "przymiotnik-miejscownik",
           "options": [
-            "starej",
+            "stary",
             "starym",
-            "stary"
+            "starej"
           ],
           "explanation": "Dom to on → w starym domu. -ej jest dla ona: w starej kamienicy."
         },
@@ -181,8 +464,8 @@
           "answer": "piątym",
           "grammar_point": "przymiotnik-miejscownik",
           "options": [
-            "piąte",
             "piątej",
+            "piąte",
             "piątym"
           ]
         },
@@ -349,6 +632,135 @@
       ]
     },
     {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, która to porcja.",
+      "part": 1,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Kawa stoi na ___.",
+          "answer": "stole",
+          "options": [
+            "stole",
+            "stołem",
+            "stół"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Porcja 1: na + Ms.: stół → na stole."
+        },
+        {
+          "id": "gz-2",
+          "text": "Ręczniki są w ___.",
+          "answer": "łazience",
+          "options": [
+            "łazienki",
+            "łazience",
+            "łazienka"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Porcja 1: k → c."
+        },
+        {
+          "id": "gz-3",
+          "text": "Mieszkam w ___ domu.",
+          "answer": "starym",
+          "options": [
+            "starym",
+            "starej",
+            "stary"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Porcja 1: przymiotnik, on — -ym."
+        },
+        {
+          "id": "gz-4",
+          "text": "Mamy biuro w ___ miasta.",
+          "answer": "centrum",
+          "options": [
+            "centrum",
+            "centrze",
+            "centra"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Porcja 1: wyjątek — centrum się nie zmienia."
+        },
+        {
+          "id": "gz-5",
+          "text": "Latem jesteśmy na ___.",
+          "answer": "wsi",
+          "options": [
+            "wieś",
+            "wsi",
+            "wsią"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Porcja 1: na wsi — gotowe połączenie."
+        },
+        {
+          "id": "gz-6",
+          "text": "Piekarnia jest obok ___.",
+          "answer": "bloku",
+          "options": [
+            "blok",
+            "bloku",
+            "blokiem"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Porcja 2: obok + dopełniacz."
+        },
+        {
+          "id": "gz-7",
+          "text": "Kot śpi pod ___.",
+          "answer": "łóżkiem",
+          "options": [
+            "łóżka",
+            "łóżku",
+            "łóżkiem"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Porcja 2: pod + narzędnik."
+        },
+        {
+          "id": "gz-8",
+          "text": "Idę ___ kuchni zrobić herbatę.",
+          "answer": "do",
+          "options": [
+            "w",
+            "do",
+            "na"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Porcja 2: dokąd? — do + dopełniacz."
+        },
+        {
+          "id": "gz-9",
+          "text": "W tym mieszkaniu brakuje mi ___.",
+          "answer": "balkonu",
+          "options": [
+            "balkon",
+            "balkonie",
+            "balkonu"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Porcja 2: brakuje + dopełniacz."
+        },
+        {
+          "id": "gz-10",
+          "text": "Podoba ___ się ta kuchnia.",
+          "answer": "mi",
+          "options": [
+            "mnie",
+            "ja",
+            "mi"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Porcja 2: podoba mi się — krótka forma mi."
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -356,158 +768,158 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Bożena: Dzień dobry, słucham.\n\nPaweł: Dzień dobry, dzwonię w sprawie ogłoszenia o kawalerce na Kazimierzu. {el1-1}\n\nBożena: Tak, jest jeszcze wolna. To czwarte piętro, 28 metrów.\n\nPaweł: {el1-2} Czy w kamienicy jest winda?\n\nBożena: Niestety nie ma windy.\n\nPaweł: {el1-3} Pracuję w domu, więc potrzebuję biurka. Czy jest w pokoju biurko?\n\nBożena: Tak, stoi przy dużym oknie.\n\nPaweł: Świetnie. A ile wynoszą opłaty?\n\nBożena: {el1-4} Zimą jest drożej, latem taniej. Zwykle około trzystu złotych.\n\nPaweł: Dobrze. {el1-5}\n\nBożena: {el1-6} Jutro po szesnastej jestem w domu.\n\nPaweł: To mi pasuje. {el1-7}\n\nBożena: Ulica Kossaka 8, mieszkanie 12. {el1-8}",
       "bank": [
-        "a) Niestety jest już wynajęte.",
-        "b) To dobra wiadomość.",
+        "a) Proszę jeszcze o dokładny adres.",
+        "b) To zależy od miesiąca.",
         "c) Czy mieszkanie jest jeszcze wolne?",
-        "d) Proszę jeszcze o dokładny adres.",
-        "e) Szkoda, ale to nie problem.",
-        "f) Do zobaczenia jutro!",
-        "g) To zależy od miesiąca.",
-        "h) Zaraz do pana zadzwonię.",
-        "i) Oczywiście, to możliwe.",
-        "j) Czy można obejrzeć mieszkanie jutro?"
+        "d) Zaraz do pana zadzwonię.",
+        "e) Niestety jest już wynajęte.",
+        "f) Szkoda, ale to nie problem.",
+        "g) Do zobaczenia jutro!",
+        "h) Oczywiście, to możliwe.",
+        "i) Czy można obejrzeć mieszkanie jutro?",
+        "j) To dobra wiadomość."
       ],
       "items": [
         {
           "id": "el1-1",
           "answer": "c) Czy mieszkanie jest jeszcze wolne?",
           "options": [
-            "a) Niestety jest już wynajęte.",
-            "b) To dobra wiadomość.",
+            "a) Proszę jeszcze o dokładny adres.",
+            "b) To zależy od miesiąca.",
             "c) Czy mieszkanie jest jeszcze wolne?",
-            "d) Proszę jeszcze o dokładny adres.",
-            "e) Szkoda, ale to nie problem.",
-            "f) Do zobaczenia jutro!",
-            "g) To zależy od miesiąca.",
-            "h) Zaraz do pana zadzwonię.",
-            "i) Oczywiście, to możliwe.",
-            "j) Czy można obejrzeć mieszkanie jutro?"
+            "d) Zaraz do pana zadzwonię.",
+            "e) Niestety jest już wynajęte.",
+            "f) Szkoda, ale to nie problem.",
+            "g) Do zobaczenia jutro!",
+            "h) Oczywiście, to możliwe.",
+            "i) Czy można obejrzeć mieszkanie jutro?",
+            "j) To dobra wiadomość."
           ],
           "explanation": "Paweł zaczyna od pytania o ogłoszenie, a Bożena odpowiada „Tak, jest jeszcze wolna”. Fragment „Niestety jest już wynajęte.” przeczy jej odpowiedzi.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "b) To dobra wiadomość.",
+          "answer": "j) To dobra wiadomość.",
           "options": [
-            "a) Niestety jest już wynajęte.",
-            "b) To dobra wiadomość.",
+            "a) Proszę jeszcze o dokładny adres.",
+            "b) To zależy od miesiąca.",
             "c) Czy mieszkanie jest jeszcze wolne?",
-            "d) Proszę jeszcze o dokładny adres.",
-            "e) Szkoda, ale to nie problem.",
-            "f) Do zobaczenia jutro!",
-            "g) To zależy od miesiąca.",
-            "h) Zaraz do pana zadzwonię.",
-            "i) Oczywiście, to możliwe.",
-            "j) Czy można obejrzeć mieszkanie jutro?"
+            "d) Zaraz do pana zadzwonię.",
+            "e) Niestety jest już wynajęte.",
+            "f) Szkoda, ale to nie problem.",
+            "g) Do zobaczenia jutro!",
+            "h) Oczywiście, to możliwe.",
+            "i) Czy można obejrzeć mieszkanie jutro?",
+            "j) To dobra wiadomość."
           ],
           "explanation": "Paweł reaguje na dobrą informację, że mieszkanie jest wolne. „Szkoda, ale to nie problem.” pasuje do złej wiadomości, a tu jej nie ma.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "e) Szkoda, ale to nie problem.",
+          "answer": "f) Szkoda, ale to nie problem.",
           "options": [
-            "a) Niestety jest już wynajęte.",
-            "b) To dobra wiadomość.",
+            "a) Proszę jeszcze o dokładny adres.",
+            "b) To zależy od miesiąca.",
             "c) Czy mieszkanie jest jeszcze wolne?",
-            "d) Proszę jeszcze o dokładny adres.",
-            "e) Szkoda, ale to nie problem.",
-            "f) Do zobaczenia jutro!",
-            "g) To zależy od miesiąca.",
-            "h) Zaraz do pana zadzwonię.",
-            "i) Oczywiście, to możliwe.",
-            "j) Czy można obejrzeć mieszkanie jutro?"
+            "d) Zaraz do pana zadzwonię.",
+            "e) Niestety jest już wynajęte.",
+            "f) Szkoda, ale to nie problem.",
+            "g) Do zobaczenia jutro!",
+            "h) Oczywiście, to możliwe.",
+            "i) Czy można obejrzeć mieszkanie jutro?",
+            "j) To dobra wiadomość."
           ],
           "explanation": "Bożena mówi, że nie ma windy, więc Paweł odpowiada z lekkim żalem, ale spokojnie. „To dobra wiadomość.” nie pasuje do braku windy.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "g) To zależy od miesiąca.",
+          "answer": "b) To zależy od miesiąca.",
           "options": [
-            "a) Niestety jest już wynajęte.",
-            "b) To dobra wiadomość.",
+            "a) Proszę jeszcze o dokładny adres.",
+            "b) To zależy od miesiąca.",
             "c) Czy mieszkanie jest jeszcze wolne?",
-            "d) Proszę jeszcze o dokładny adres.",
-            "e) Szkoda, ale to nie problem.",
-            "f) Do zobaczenia jutro!",
-            "g) To zależy od miesiąca.",
-            "h) Zaraz do pana zadzwonię.",
-            "i) Oczywiście, to możliwe.",
-            "j) Czy można obejrzeć mieszkanie jutro?"
+            "d) Zaraz do pana zadzwonię.",
+            "e) Niestety jest już wynajęte.",
+            "f) Szkoda, ale to nie problem.",
+            "g) Do zobaczenia jutro!",
+            "h) Oczywiście, to możliwe.",
+            "i) Czy można obejrzeć mieszkanie jutro?",
+            "j) To dobra wiadomość."
           ],
           "explanation": "Na pytanie o wysokość opłat Bożena odpowiada „To zależy od miesiąca”, bo zimą płaci się więcej. Dalej wyjaśnia różnicę między zimą a latem.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "j) Czy można obejrzeć mieszkanie jutro?",
+          "answer": "i) Czy można obejrzeć mieszkanie jutro?",
           "options": [
-            "a) Niestety jest już wynajęte.",
-            "b) To dobra wiadomość.",
+            "a) Proszę jeszcze o dokładny adres.",
+            "b) To zależy od miesiąca.",
             "c) Czy mieszkanie jest jeszcze wolne?",
-            "d) Proszę jeszcze o dokładny adres.",
-            "e) Szkoda, ale to nie problem.",
-            "f) Do zobaczenia jutro!",
-            "g) To zależy od miesiąca.",
-            "h) Zaraz do pana zadzwonię.",
-            "i) Oczywiście, to możliwe.",
-            "j) Czy można obejrzeć mieszkanie jutro?"
+            "d) Zaraz do pana zadzwonię.",
+            "e) Niestety jest już wynajęte.",
+            "f) Szkoda, ale to nie problem.",
+            "g) Do zobaczenia jutro!",
+            "h) Oczywiście, to możliwe.",
+            "i) Czy można obejrzeć mieszkanie jutro?",
+            "j) To dobra wiadomość."
           ],
           "explanation": "Paweł chce zobaczyć mieszkanie, więc pyta o oglądanie jutro. Pytanie „Czy mieszkanie jest jeszcze wolne?” już padło na początku rozmowy.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "i) Oczywiście, to możliwe.",
+          "answer": "h) Oczywiście, to możliwe.",
           "options": [
-            "a) Niestety jest już wynajęte.",
-            "b) To dobra wiadomość.",
+            "a) Proszę jeszcze o dokładny adres.",
+            "b) To zależy od miesiąca.",
             "c) Czy mieszkanie jest jeszcze wolne?",
-            "d) Proszę jeszcze o dokładny adres.",
-            "e) Szkoda, ale to nie problem.",
-            "f) Do zobaczenia jutro!",
-            "g) To zależy od miesiąca.",
-            "h) Zaraz do pana zadzwonię.",
-            "i) Oczywiście, to możliwe.",
-            "j) Czy można obejrzeć mieszkanie jutro?"
+            "d) Zaraz do pana zadzwonię.",
+            "e) Niestety jest już wynajęte.",
+            "f) Szkoda, ale to nie problem.",
+            "g) Do zobaczenia jutro!",
+            "h) Oczywiście, to możliwe.",
+            "i) Czy można obejrzeć mieszkanie jutro?",
+            "j) To dobra wiadomość."
           ],
           "explanation": "Bożena zgadza się na oglądanie i podaje godzinę. „Zaraz do pana zadzwonię.” nie pasuje, bo Bożena od razu proponuje termin.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "d) Proszę jeszcze o dokładny adres.",
+          "answer": "a) Proszę jeszcze o dokładny adres.",
           "options": [
-            "a) Niestety jest już wynajęte.",
-            "b) To dobra wiadomość.",
+            "a) Proszę jeszcze o dokładny adres.",
+            "b) To zależy od miesiąca.",
             "c) Czy mieszkanie jest jeszcze wolne?",
-            "d) Proszę jeszcze o dokładny adres.",
-            "e) Szkoda, ale to nie problem.",
-            "f) Do zobaczenia jutro!",
-            "g) To zależy od miesiąca.",
-            "h) Zaraz do pana zadzwonię.",
-            "i) Oczywiście, to możliwe.",
-            "j) Czy można obejrzeć mieszkanie jutro?"
+            "d) Zaraz do pana zadzwonię.",
+            "e) Niestety jest już wynajęte.",
+            "f) Szkoda, ale to nie problem.",
+            "g) Do zobaczenia jutro!",
+            "h) Oczywiście, to możliwe.",
+            "i) Czy można obejrzeć mieszkanie jutro?",
+            "j) To dobra wiadomość."
           ],
           "explanation": "Paweł zgadza się na termin i prosi o adres, który Bożena podaje w następnej wypowiedzi. Bez adresu nie trafi do kamienicy.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "f) Do zobaczenia jutro!",
+          "answer": "g) Do zobaczenia jutro!",
           "options": [
-            "a) Niestety jest już wynajęte.",
-            "b) To dobra wiadomość.",
+            "a) Proszę jeszcze o dokładny adres.",
+            "b) To zależy od miesiąca.",
             "c) Czy mieszkanie jest jeszcze wolne?",
-            "d) Proszę jeszcze o dokładny adres.",
-            "e) Szkoda, ale to nie problem.",
-            "f) Do zobaczenia jutro!",
-            "g) To zależy od miesiąca.",
-            "h) Zaraz do pana zadzwonię.",
-            "i) Oczywiście, to możliwe.",
-            "j) Czy można obejrzeć mieszkanie jutro?"
+            "d) Zaraz do pana zadzwonię.",
+            "e) Niestety jest już wynajęte.",
+            "f) Szkoda, ale to nie problem.",
+            "g) Do zobaczenia jutro!",
+            "h) Oczywiście, to możliwe.",
+            "i) Czy można obejrzeć mieszkanie jutro?",
+            "j) To dobra wiadomość."
           ],
           "explanation": "Bożena podała adres i kończy rozmowę, więc żegna się i przypomina o jutrzejszym spotkaniu.",
           "grammar_point": "slownictwo"
@@ -538,8 +950,8 @@
           "answer": "b) aby",
           "options": [
             "b) aby",
-            "c) że",
-            "a) bo"
+            "a) bo",
+            "c) że"
           ],
           "explanation": "Cel pisma wyrażamy formułą „Piszę, aby + bezokolicznik”. „Bo” podaje przyczynę, a „że” wymaga osobnego zdania.",
           "grammar_point": "rejestr-formalny"
@@ -592,8 +1004,8 @@
           "id": "el2-7",
           "answer": "a) że",
           "options": [
-            "c) czy",
             "b) aby",
+            "c) czy",
             "a) że"
           ],
           "explanation": "Po „Mam nadzieję” używamy spójnika „że”. „Aby” i „czy” nie tworzą poprawnego zdania po tej frazie.",
@@ -604,8 +1016,8 @@
           "answer": "c) bardzo",
           "options": [
             "c) bardzo",
-            "b) wiele",
-            "a) dużo"
+            "a) dużo",
+            "b) wiele"
           ],
           "explanation": "Mówimy „będę bardzo wdzięczny”. „Dużo” i „wiele” nie łączą się z przymiotnikiem „wdzięczny”.",
           "grammar_point": "rejestr-formalny"

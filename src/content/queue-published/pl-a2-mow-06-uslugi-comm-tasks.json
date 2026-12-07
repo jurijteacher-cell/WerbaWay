@@ -7,15 +7,67 @@
   "items": [
     {
       "id": "c1",
-      "mode": "play",
+      "mode": "read-then-play",
       "front_title": "Awaria w mieszkaniu",
-      "back_scenario": "Spod zlewu w kuchni leci woda, a jutro rano wyjeżdżasz. Dzwonisz do hydraulika (nauczyciel). Hydraulik ma dużo pracy i proponuje dopiero piątek.",
+      "back_scenario": "Najpierw przeczytajcie w rolach rozmowę Oleny z hydraulikiem. Potem Twoja kolej: Spod zlewu w kuchni leci woda, a jutro rano wyjeżdżasz. Dzwonisz do hydraulika (nauczyciel). Hydraulik ma dużo pracy i proponuje dopiero piątek.",
       "back_checklist": [
         "Przywitaj się i powiedz, kto mówi i gdzie mieszkasz (ulica, piętro).",
         "Wyjaśnij, co się stało i od kiedy jest problem.",
         "Powiedz, co już zrobiłeś / zrobiłaś (na przykład zakręciłeś / zakręciłaś wodę).",
         "Grzecznie poproś o szybszy termin: Czy mógłby pan…?",
         "Zapytaj, ile mniej więcej będzie kosztować naprawa, i umów się na konkretną godzinę."
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Dzień dobry, mówi Olena Kowalenko. Mam awarię: od rana spod pralki leci woda."
+        },
+        {
+          "speaker": "Hydraulik",
+          "voice": "pl-PL-male",
+          "line": "Dzień dobry. Zakręciła pani już wodę?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Tak, ale na podłodze w łazience jest dużo wody. Mieszkam przy ulicy Miodowej czternaście, mieszkanie sześć."
+        },
+        {
+          "speaker": "Hydraulik",
+          "voice": "pl-PL-male",
+          "line": "Dzisiaj mam bardzo dużo pracy. Mogę przyjechać jutro rano."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Czy mógłby pan przyjechać dzisiaj? Bardzo proszę."
+        },
+        {
+          "speaker": "Hydraulik",
+          "voice": "pl-PL-male",
+          "line": "No dobrze, mogę być o piętnastej."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "O piętnastej? Dobrze, przełożę wizytę u fryzjera. Ile będzie kosztować naprawa?"
+        },
+        {
+          "speaker": "Hydraulik",
+          "voice": "pl-PL-male",
+          "line": "Najpierw muszę zobaczyć pralkę. Zwykle to około stu pięćdziesięciu złotych."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "W porządku. Czy mogę zapłacić kartą?"
+        },
+        {
+          "speaker": "Hydraulik",
+          "voice": "pl-PL-male",
+          "line": "Tak, mam terminal. Do zobaczenia o piętnastej!"
+        }
       ]
     },
     {

@@ -2,8 +2,8 @@
   "lesson_id": "pl-a2-80-ten-tamten-ktos",
   "exercise_type": "fill-in-blank",
   "title": "Ten, tamten, ktoś — tekst i gramatyka",
-  "instruction": "Zadania do tekstu i pięć bloków gramatyki. Na lekcji: t1, t2, g1–g3; g4–g5 — jeśli zostanie czas albo w domu.",
-  "estimated_minutes": 25,
+  "instruction": "Zadania do tekstu, dwie porcje gramatyki i ćwiczenia zbiorcze. Na lekcji: t1, t2, g1–g6; gz — jeśli zostanie czas albo w domu.",
+  "estimated_minutes": 40,
   "blocks": [
     {
       "block_id": "t1",
@@ -68,8 +68,8 @@
           "text": "Dlaczego to nie mógł być pan Piotr?",
           "answer": "W tym tygodniu jest w Gdańsku.",
           "options": [
-            "Jest na urlopie w górach.",
             "Nigdy nie pisze kartek.",
+            "Jest na urlopie w górach.",
             "W tym tygodniu jest w Gdańsku."
           ],
           "grammar_point": "czytanie",
@@ -81,8 +81,8 @@
           "answer": "Przyszła dopiero o dziewiątej i była zdziwiona.",
           "options": [
             "Przyszła dopiero o dziewiątej i była zdziwiona.",
-            "Ma alergię na kaktusy.",
-            "Siedzi na drugim piętrze."
+            "Siedzi na drugim piętrze.",
+            "Ma alergię na kaktusy."
           ],
           "grammar_point": "czytanie",
           "explanation": "Kasia przyszła dopiero o dziewiątej i też była bardzo zdziwiona."
@@ -106,8 +106,8 @@
           "options": [
             "Tomek",
             "pani Agnieszka",
-            "Kasia",
-            "pan Piotr"
+            "pan Piotr",
+            "Kasia"
           ],
           "grammar_point": "czytanie",
           "explanation": "Pani Agnieszka dba o kwiatki w kuchni — i jednego kwiatka brakuje."
@@ -127,8 +127,8 @@
           "answer": "zmienić miejsce",
           "options": [
             "zmienić miejsce",
-            "zamknąć drzwi",
-            "kupić coś nowego"
+            "kupić coś nowego",
+            "zamknąć drzwi"
           ],
           "grammar_point": "slownictwo",
           "explanation": "Przenieść się = zmienić pokój, biuro, mieszkanie."
@@ -163,8 +163,8 @@
           "answer": "nie spodziewała się kaktusa",
           "options": [
             "nie spodziewała się kaktusa",
-            "była zła na Olenę",
-            "była bardzo zmęczona"
+            "była bardzo zmęczona",
+            "była zła na Olenę"
           ],
           "grammar_point": "slownictwo",
           "explanation": "Zdziwiony = coś nas zaskoczyło."
@@ -186,8 +186,8 @@
           "text": "„Wszędzie stały kartony po przeprowadzce.” Po przeprowadzce, czyli…",
           "answer": "po tym, jak firma zmieniła biuro",
           "options": [
-            "po zakupach w supermarkecie",
             "przed świętami",
+            "po zakupach w supermarkecie",
             "po tym, jak firma zmieniła biuro"
           ],
           "grammar_point": "slownictwo",
@@ -207,8 +207,8 @@
           "text": "___ krzesło jest bardzo wygodne.",
           "answer": "To",
           "options": [
-            "Te",
             "Ten",
+            "Te",
             "To"
           ],
           "grammar_point": "zaimki-wskazujace",
@@ -232,8 +232,8 @@
           "answer": "Ci",
           "options": [
             "Ci",
-            "Ten",
-            "Te"
+            "Te",
+            "Ten"
           ],
           "grammar_point": "zaimki-wskazujace",
           "explanation": "Panowie — mężczyźni → ci."
@@ -255,9 +255,9 @@
           "text": "Ten długopis jest mój, a ___ przy telefonie — Tomka.",
           "answer": "tamten",
           "options": [
-            "tamto",
+            "tamta",
             "tamten",
-            "tamta"
+            "tamto"
           ],
           "grammar_point": "zaimki-wskazujace",
           "explanation": "Długopis — rodzaj męski; daleko → tamten."
@@ -391,8 +391,8 @@
           "answer": "kogoś",
           "options": [
             "kogoś",
-            "czegoś",
-            "ktoś"
+            "ktoś",
+            "czegoś"
           ],
           "grammar_point": "zaimki-wskazujace",
           "explanation": "Szukać + dopełniacz; osoba → kogoś."
@@ -402,8 +402,8 @@
           "text": "Zjem ___ słodkiego do kawy.",
           "answer": "coś",
           "options": [
-            "kogoś",
             "czegoś",
+            "kogoś",
             "coś"
           ],
           "grammar_point": "zaimki-wskazujace",
@@ -444,6 +444,87 @@
           ],
           "grammar_point": "zaimki-wskazujace",
           "explanation": "Biurko — nijaki → takie samo."
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "exercise_type": "fill-in-blank",
+      "title": "6. Czyj? Czyja? Czyje?",
+      "instruction": "Wybierz formę. Pomyśl: jaki rodzaj ma rzecz?",
+      "part": 1,
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "___ to parasol? — Szefa.",
+          "answer": "Czyj",
+          "options": [
+            "Czyje",
+            "Czyj",
+            "Czyja"
+          ],
+          "grammar_point": "zaimek-dzierzawczy",
+          "explanation": "Parasol — rodzaj męski → czyj."
+        },
+        {
+          "id": "g6-2",
+          "text": "___ jest ta kurtka? — Moja.",
+          "answer": "Czyja",
+          "options": [
+            "Czyja",
+            "Czyj",
+            "Czyje"
+          ],
+          "grammar_point": "zaimek-dzierzawczy",
+          "explanation": "Kurtka — rodzaj żeński → czyja."
+        },
+        {
+          "id": "g6-3",
+          "text": "___ są te klucze? — Tomka.",
+          "answer": "Czyje",
+          "options": [
+            "Czyj",
+            "Czyje",
+            "Czyja"
+          ],
+          "grammar_point": "zaimek-dzierzawczy",
+          "explanation": "Klucze — liczba mnoga (rzeczy) → czyje."
+        },
+        {
+          "id": "g6-4",
+          "text": "___ jest to biurko przy oknie? — Oleny.",
+          "answer": "Czyje",
+          "options": [
+            "Czyja",
+            "Czyj",
+            "Czyje"
+          ],
+          "grammar_point": "zaimek-dzierzawczy",
+          "explanation": "Biurko — rodzaj nijaki → czyje."
+        },
+        {
+          "id": "g6-5",
+          "text": "Na krześle leży ___ szalik. Nie wiem czyj.",
+          "answer": "czyjś",
+          "options": [
+            "czyjaś",
+            "czyjeś",
+            "czyjś"
+          ],
+          "grammar_point": "zaimek-dzierzawczy",
+          "explanation": "Szalik (m.), nie wiemy czyj → czyjś."
+        },
+        {
+          "id": "g6-6",
+          "text": "Na półce stoją ___ stare książki.",
+          "answer": "czyjeś",
+          "options": [
+            "czyjeś",
+            "czyjaś",
+            "czyjś"
+          ],
+          "grammar_point": "zaimek-dzierzawczy",
+          "explanation": "Książki — l. mn. (rzeczy) → czyjeś."
         }
       ]
     },
@@ -503,147 +584,276 @@
       ]
     },
     {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, która to porcja.",
+      "part": 1,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "___ kubki są czyste.",
+          "answer": "Te",
+          "options": [
+            "Ci",
+            "Te",
+            "Ta"
+          ],
+          "grammar_point": "zaimki-wskazujace",
+          "explanation": "Porcja 1: rzeczy → te."
+        },
+        {
+          "id": "gz-2",
+          "text": "___ panowie są z Gdańska.",
+          "answer": "Ci",
+          "options": [
+            "Ten",
+            "Te",
+            "Ci"
+          ],
+          "grammar_point": "zaimki-wskazujace",
+          "explanation": "Porcja 1: mężczyźni → ci."
+        },
+        {
+          "id": "gz-3",
+          "text": "Pracuję w ___ budynku od maja.",
+          "answer": "tym",
+          "options": [
+            "tym",
+            "tego",
+            "ten"
+          ],
+          "grammar_point": "zaimki-wskazujace",
+          "explanation": "Porcja 1: w + miejscownik → w tym."
+        },
+        {
+          "id": "gz-4",
+          "text": "Idę na lunch z ___ koleżanką.",
+          "answer": "tą",
+          "options": [
+            "tą",
+            "tę",
+            "tej"
+          ],
+          "grammar_point": "zaimki-wskazujace",
+          "explanation": "Porcja 1: z + narzędnik, ż. → z tą."
+        },
+        {
+          "id": "gz-5",
+          "text": "Widzisz ___ lampę przy oknie?",
+          "answer": "tę",
+          "options": [
+            "tej",
+            "tę",
+            "ta"
+          ],
+          "grammar_point": "zaimki-wskazujace",
+          "explanation": "Porcja 1: biernik, ż. → tę."
+        },
+        {
+          "id": "gz-6",
+          "text": "Ten długopis jest mój, a ___ — Kasi.",
+          "answer": "tamten",
+          "options": [
+            "tamto",
+            "tamten",
+            "tamta"
+          ],
+          "grammar_point": "zaimki-wskazujace",
+          "explanation": "Porcja 1: długopis (m.), daleko → tamten."
+        },
+        {
+          "id": "gz-7",
+          "text": "Czekasz na ___?",
+          "answer": "kogoś",
+          "options": [
+            "kogoś",
+            "czegoś",
+            "ktoś"
+          ],
+          "grammar_point": "zaimki-wskazujace",
+          "explanation": "Porcja 2: czekać na kogo? — kogoś."
+        },
+        {
+          "id": "gz-8",
+          "text": "Zjem coś ___.",
+          "answer": "słodkiego",
+          "options": [
+            "słodki",
+            "słodkie",
+            "słodkiego"
+          ],
+          "grammar_point": "zaimki-wskazujace",
+          "explanation": "Porcja 2: coś + -ego."
+        },
+        {
+          "id": "gz-9",
+          "text": "___ to telefon? — Kuby.",
+          "answer": "Czyj",
+          "options": [
+            "Czyja",
+            "Czyje",
+            "Czyj"
+          ],
+          "grammar_point": "zaimek-dzierzawczy",
+          "explanation": "Porcja 2: telefon (m.) → czyj."
+        },
+        {
+          "id": "gz-10",
+          "text": "Mam ___ samą torbę jak ty.",
+          "answer": "taką",
+          "options": [
+            "taka",
+            "taką",
+            "takie"
+          ],
+          "grammar_point": "zaimki-wskazujace",
+          "explanation": "Porcja 2: mam (biernik), torba (ż.) → taką samą."
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
       "title": "Elementy języka 1 — rozmowa",
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
-      "text": "Olena: Przepraszam, pani Agnieszko. {el1-1} Znalazłam w kuchni jakiś zielony kubek.\n\nAgnieszka: {el1-2} Proszę pokazać.\n\nOlena: Proszę, to ten. Czy wie Pani, czyj jest?\n\nAgnieszka: {el1-3} Chyba widziałam go u Tomka.\n\nOlena: {el1-4} Tomek jest dziś w Gdańsku u klienta.\n\nAgnieszka: {el1-5} To kubek Kasi z drugiego piętra!\n\nOlena: {el1-6} Zaraz do niej pójdę.\n\nAgnieszka: {el1-7} Kasia zawsze pije kawę z tego kubka.\n\nOlena: {el1-8} Do widzenia!",
+      "text": "Olena: Przepraszam, pani Agnieszko. {el1-1} Znalazłam w kuchni jakiś zielony kubek.\n\nAgnieszka: {el1-2} Proszę pokazać.\n\nOlena: Proszę, to ten. Czy wie pani, czyj jest?\n\nAgnieszka: {el1-3} Chyba widziałam go u Tomka.\n\nOlena: {el1-4} Tomek jest dziś w Gdańsku u klienta.\n\nAgnieszka: {el1-5} To kubek Kasi z drugiego piętra!\n\nOlena: {el1-6} Zaraz do niej pójdę.\n\nAgnieszka: {el1-7} Kasia zawsze pije kawę z tego kubka.\n\nOlena: {el1-8} Do widzenia!",
       "bank": [
-        "a) Ach, już wiem!",
-        "b) Jestem pewna.",
-        "c) Hm, niech pomyślę.",
-        "d) Świetnie, dziękuję.",
-        "e) Przykro mi, to nie mój kubek.",
+        "a) Świetnie, dziękuję.",
+        "b) Przykro mi, to nie mój kubek.",
+        "c) Jestem pewna.",
+        "d) Oczywiście, chętnie pomogę.",
+        "e) Przepraszam, to nie ten pokój.",
         "f) Jeszcze raz dziękuję.",
         "g) Czy mogę o coś zapytać?",
-        "h) Nie sądzę.",
-        "i) Przepraszam, to nie ten pokój.",
-        "j) Oczywiście, chętnie pomogę."
+        "h) Hm, niech pomyślę.",
+        "i) Nie sądzę.",
+        "j) Ach, już wiem!"
       ],
       "items": [
         {
           "id": "el1-1",
           "answer": "g) Czy mogę o coś zapytać?",
           "options": [
-            "a) Ach, już wiem!",
-            "b) Jestem pewna.",
-            "c) Hm, niech pomyślę.",
-            "d) Świetnie, dziękuję.",
-            "e) Przykro mi, to nie mój kubek.",
+            "a) Świetnie, dziękuję.",
+            "b) Przykro mi, to nie mój kubek.",
+            "c) Jestem pewna.",
+            "d) Oczywiście, chętnie pomogę.",
+            "e) Przepraszam, to nie ten pokój.",
             "f) Jeszcze raz dziękuję.",
             "g) Czy mogę o coś zapytać?",
-            "h) Nie sądzę.",
-            "i) Przepraszam, to nie ten pokój.",
-            "j) Oczywiście, chętnie pomogę."
+            "h) Hm, niech pomyślę.",
+            "i) Nie sądzę.",
+            "j) Ach, już wiem!"
           ],
           "explanation": "Olena zaczyna rozmowę i prosi o chwilę uwagi. „Czy mogę o coś zapytać?” to grzeczne wprowadzenie pytania.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "j) Oczywiście, chętnie pomogę.",
+          "answer": "d) Oczywiście, chętnie pomogę.",
           "options": [
-            "a) Ach, już wiem!",
-            "b) Jestem pewna.",
-            "c) Hm, niech pomyślę.",
-            "d) Świetnie, dziękuję.",
-            "e) Przykro mi, to nie mój kubek.",
+            "a) Świetnie, dziękuję.",
+            "b) Przykro mi, to nie mój kubek.",
+            "c) Jestem pewna.",
+            "d) Oczywiście, chętnie pomogę.",
+            "e) Przepraszam, to nie ten pokój.",
             "f) Jeszcze raz dziękuję.",
             "g) Czy mogę o coś zapytać?",
-            "h) Nie sądzę.",
-            "i) Przepraszam, to nie ten pokój.",
-            "j) Oczywiście, chętnie pomogę."
+            "h) Hm, niech pomyślę.",
+            "i) Nie sądzę.",
+            "j) Ach, już wiem!"
           ],
           "explanation": "Pani Agnieszka chce pomóc, więc mówi „Oczywiście, chętnie pomogę”. Potem prosi o pokazanie kubka.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "c) Hm, niech pomyślę.",
+          "answer": "h) Hm, niech pomyślę.",
           "options": [
-            "a) Ach, już wiem!",
-            "b) Jestem pewna.",
-            "c) Hm, niech pomyślę.",
-            "d) Świetnie, dziękuję.",
-            "e) Przykro mi, to nie mój kubek.",
+            "a) Świetnie, dziękuję.",
+            "b) Przykro mi, to nie mój kubek.",
+            "c) Jestem pewna.",
+            "d) Oczywiście, chętnie pomogę.",
+            "e) Przepraszam, to nie ten pokój.",
             "f) Jeszcze raz dziękuję.",
             "g) Czy mogę o coś zapytać?",
-            "h) Nie sądzę.",
-            "i) Przepraszam, to nie ten pokój.",
-            "j) Oczywiście, chętnie pomogę."
+            "h) Hm, niech pomyślę.",
+            "i) Nie sądzę.",
+            "j) Ach, już wiem!"
           ],
           "explanation": "Pani Agnieszka zastanawia się, czyj to kubek. „Hm, niech pomyślę” pasuje do jej niepewnego „Chyba widziałam…”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "h) Nie sądzę.",
+          "answer": "i) Nie sądzę.",
           "options": [
-            "a) Ach, już wiem!",
-            "b) Jestem pewna.",
-            "c) Hm, niech pomyślę.",
-            "d) Świetnie, dziękuję.",
-            "e) Przykro mi, to nie mój kubek.",
+            "a) Świetnie, dziękuję.",
+            "b) Przykro mi, to nie mój kubek.",
+            "c) Jestem pewna.",
+            "d) Oczywiście, chętnie pomogę.",
+            "e) Przepraszam, to nie ten pokój.",
             "f) Jeszcze raz dziękuję.",
             "g) Czy mogę o coś zapytać?",
-            "h) Nie sądzę.",
-            "i) Przepraszam, to nie ten pokój.",
-            "j) Oczywiście, chętnie pomogę."
+            "h) Hm, niech pomyślę.",
+            "i) Nie sądzę.",
+            "j) Ach, już wiem!"
           ],
           "explanation": "Olena nie zgadza się z propozycją, bo Tomka dziś nie ma. „Nie sądzę” to grzeczna wersja „to niemożliwe”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "a) Ach, już wiem!",
+          "answer": "j) Ach, już wiem!",
           "options": [
-            "a) Ach, już wiem!",
-            "b) Jestem pewna.",
-            "c) Hm, niech pomyślę.",
-            "d) Świetnie, dziękuję.",
-            "e) Przykro mi, to nie mój kubek.",
+            "a) Świetnie, dziękuję.",
+            "b) Przykro mi, to nie mój kubek.",
+            "c) Jestem pewna.",
+            "d) Oczywiście, chętnie pomogę.",
+            "e) Przepraszam, to nie ten pokój.",
             "f) Jeszcze raz dziękuję.",
             "g) Czy mogę o coś zapytać?",
-            "h) Nie sądzę.",
-            "i) Przepraszam, to nie ten pokój.",
-            "j) Oczywiście, chętnie pomogę."
+            "h) Hm, niech pomyślę.",
+            "i) Nie sądzę.",
+            "j) Ach, już wiem!"
           ],
           "explanation": "Pani Agnieszka nagle przypomina sobie, kto jest właścicielem. „Ach, już wiem!” pasuje do zdania o Kasi.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "d) Świetnie, dziękuję.",
+          "answer": "a) Świetnie, dziękuję.",
           "options": [
-            "a) Ach, już wiem!",
-            "b) Jestem pewna.",
-            "c) Hm, niech pomyślę.",
-            "d) Świetnie, dziękuję.",
-            "e) Przykro mi, to nie mój kubek.",
+            "a) Świetnie, dziękuję.",
+            "b) Przykro mi, to nie mój kubek.",
+            "c) Jestem pewna.",
+            "d) Oczywiście, chętnie pomogę.",
+            "e) Przepraszam, to nie ten pokój.",
             "f) Jeszcze raz dziękuję.",
             "g) Czy mogę o coś zapytać?",
-            "h) Nie sądzę.",
-            "i) Przepraszam, to nie ten pokój.",
-            "j) Oczywiście, chętnie pomogę."
+            "h) Hm, niech pomyślę.",
+            "i) Nie sądzę.",
+            "j) Ach, już wiem!"
           ],
           "explanation": "Olena dziękuje za informację i od razu mówi, co zrobi. „Świetnie, dziękuję” pasuje do „Zaraz do niej pójdę”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "b) Jestem pewna.",
+          "answer": "c) Jestem pewna.",
           "options": [
-            "a) Ach, już wiem!",
-            "b) Jestem pewna.",
-            "c) Hm, niech pomyślę.",
-            "d) Świetnie, dziękuję.",
-            "e) Przykro mi, to nie mój kubek.",
+            "a) Świetnie, dziękuję.",
+            "b) Przykro mi, to nie mój kubek.",
+            "c) Jestem pewna.",
+            "d) Oczywiście, chętnie pomogę.",
+            "e) Przepraszam, to nie ten pokój.",
             "f) Jeszcze raz dziękuję.",
             "g) Czy mogę o coś zapytać?",
-            "h) Nie sądzę.",
-            "i) Przepraszam, to nie ten pokój.",
-            "j) Oczywiście, chętnie pomogę."
+            "h) Hm, niech pomyślę.",
+            "i) Nie sądzę.",
+            "j) Ach, już wiem!"
           ],
           "explanation": "Pani Agnieszka potwierdza swoje słowa o Kasi. „Jestem pewna” pasuje do zdania „Kasia zawsze pije…”.",
           "grammar_point": "slownictwo"
@@ -652,16 +862,16 @@
           "id": "el1-8",
           "answer": "f) Jeszcze raz dziękuję.",
           "options": [
-            "a) Ach, już wiem!",
-            "b) Jestem pewna.",
-            "c) Hm, niech pomyślę.",
-            "d) Świetnie, dziękuję.",
-            "e) Przykro mi, to nie mój kubek.",
+            "a) Świetnie, dziękuję.",
+            "b) Przykro mi, to nie mój kubek.",
+            "c) Jestem pewna.",
+            "d) Oczywiście, chętnie pomogę.",
+            "e) Przepraszam, to nie ten pokój.",
             "f) Jeszcze raz dziękuję.",
             "g) Czy mogę o coś zapytać?",
-            "h) Nie sądzę.",
-            "i) Przepraszam, to nie ten pokój.",
-            "j) Oczywiście, chętnie pomogę."
+            "h) Hm, niech pomyślę.",
+            "i) Nie sądzę.",
+            "j) Ach, już wiem!"
           ],
           "explanation": "Na końcu rozmowy Olena dziękuje jeszcze raz i się żegna. To naturalne zakończenie przed „Do widzenia”.",
           "grammar_point": "slownictwo"
@@ -680,8 +890,8 @@
           "id": "el2-1",
           "answer": "a) za",
           "options": [
-            "c) na",
             "b) o",
+            "c) na",
             "a) za"
           ],
           "explanation": "Mówimy „dziękować za coś”. Przyimki „o” i „na” nie pasują do czasownika „dziękować”.",
@@ -691,9 +901,9 @@
           "id": "el2-2",
           "answer": "c) z",
           "options": [
-            "b) bez",
+            "a) na",
             "c) z",
-            "a) na"
+            "b) bez"
           ],
           "explanation": "Kaktus leżał razem z kartką, więc mówimy „kaktus z kartką”. „Bez” oznaczałoby, że kartki nie było.",
           "grammar_point": "rejestr-formalny"
@@ -714,8 +924,8 @@
           "answer": "a) ten",
           "options": [
             "a) ten",
-            "c) tamta",
-            "b) ta"
+            "b) ta",
+            "c) tamta"
           ],
           "explanation": "Słowo „kaktus” jest rodzaju męskiego, więc używamy „ten kaktus”. „Ta” i „tamta” pasują do rodzaju żeńskiego.",
           "grammar_point": "rejestr-formalny"
@@ -725,8 +935,8 @@
           "answer": "c) o",
           "options": [
             "c) o",
-            "b) na",
-            "a) za"
+            "a) za",
+            "b) na"
           ],
           "explanation": "Mówimy „zapytać o coś”. Przyimki „za” i „na” nie pasują do czasownika „zapytać”.",
           "grammar_point": "rejestr-formalny"
@@ -735,8 +945,8 @@
           "id": "el2-6",
           "answer": "b) na",
           "options": [
-            "c) w",
             "a) o",
+            "c) w",
             "b) na"
           ],
           "explanation": "Mówimy „znać się na czymś”, czyli mieć wiedzę o czymś. Inne przyimki nie pasują.",
@@ -747,8 +957,8 @@
           "answer": "b) ktoś",
           "options": [
             "b) ktoś",
-            "c) kto",
-            "a) coś"
+            "a) coś",
+            "c) kto"
           ],
           "explanation": "W pytaniu o nieznaną osobę używamy „ktoś”. „Coś” dotyczy rzeczy, a „kto” nie pasuje do „czy … jeszcze wie”.",
           "grammar_point": "rejestr-formalny"
@@ -757,9 +967,9 @@
           "id": "el2-8",
           "answer": "a) na",
           "options": [
-            "c) za",
+            "b) o",
             "a) na",
-            "b) o"
+            "c) za"
           ],
           "explanation": "Mówimy „czekać na odpowiedź”. Przyimki „o” i „za” nie pasują do czasownika „czekać”.",
           "grammar_point": "rejestr-formalny"
@@ -768,8 +978,8 @@
           "id": "el2-9",
           "answer": "c) Z góry",
           "options": [
-            "b) Na górze",
             "a) Od góry",
+            "b) Na górze",
             "c) Z góry"
           ],
           "explanation": "„Z góry dziękuję” to stała formuła w e-mailu. Pozostałe wyrażenia mają inne znaczenie.",
@@ -780,8 +990,8 @@
           "answer": "b) Z poważaniem",
           "options": [
             "b) Z poważaniem",
-            "c) Z przyjemnością",
-            "a) Z uczuciem"
+            "a) Z uczuciem",
+            "c) Z przyjemnością"
           ],
           "explanation": "„Z poważaniem” to typowe zakończenie półoficjalnego e-maila. Pozostałe formuły nie pasują do listu w pracy.",
           "grammar_point": "rejestr-formalny"

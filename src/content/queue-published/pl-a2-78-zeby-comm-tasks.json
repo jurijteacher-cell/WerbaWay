@@ -7,15 +7,67 @@
   "items": [
     {
       "id": "c1",
-      "mode": "play",
+      "mode": "read-then-play",
       "front_title": "Mam do ciebie prośbę",
-      "back_scenario": "Przeprowadzasz się w sobotę. Poproś kolegę (nauczyciel, na ty) o dwie przysługi. Powiedz, po co, i podziękuj.",
+      "back_scenario": "Najpierw przeczytajcie w rolach rozmowę Oleny i Tomka. Potem Twoja kolej: Przeprowadzasz się w sobotę. Poproś kolegę (nauczyciel, na ty) o dwie przysługi. Powiedz, po co, i podziękuj.",
       "back_checklist": [
         "Zacznij: Mam do ciebie prośbę…",
         "Poproś: Czy mógłbyś / mogłabyś…?",
         "Powiedz, po co: …, żeby…",
         "Odpowiedz na pytanie kolegi: Bo… / Żeby…",
         "Podziękuj: Dzięki! Jestem ci winien / winna…"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Tomku, mam do ciebie prośbę."
+        },
+        {
+          "speaker": "Tomek",
+          "voice": "pl-PL-male",
+          "line": "Jasne, słucham."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Czy mógłbyś w piątek przynieść kartony z supermarketu? Potrzebujemy ich dużo, żeby zapakować dokumenty."
+        },
+        {
+          "speaker": "Tomek",
+          "voice": "pl-PL-male",
+          "line": "Nie ma sprawy. Ile ich potrzebujesz?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Może dwadzieścia. I jeszcze jedno: mógłbyś zostać do siódmej, żeby spakować książki z regału?"
+        },
+        {
+          "speaker": "Tomek",
+          "voice": "pl-PL-male",
+          "line": "Mogę zostać do szóstej, bo o siódmej idę na ściankę."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Dobrze, to wystarczy. A po co idziesz na ściankę w piątek wieczorem?"
+        },
+        {
+          "speaker": "Tomek",
+          "voice": "pl-PL-male",
+          "line": "Żeby odpocząć po tygodniu! A kwiaty z kuchni wezmę do domu, żeby je podlać w weekend."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Super! Dzięki za pomoc, jestem ci winna kawę."
+        },
+        {
+          "speaker": "Tomek",
+          "voice": "pl-PL-male",
+          "line": "Trzymam cię za słowo!"
+        }
       ]
     },
     {
@@ -28,7 +80,7 @@
         "Po co wstajesz rano? Po co oszczędzasz?",
         "Dlaczego mieszkasz tam, gdzie mieszkasz?",
         "Powiedz jeden plan: W przyszłym roku pojadę do…, żeby…",
-        "Zapytaj nauczyciela: A ty / A Pan / A Pani po co…?"
+        "Zapytaj nauczyciela: A ty / a pan / a pani po co…?"
       ]
     }
   ]

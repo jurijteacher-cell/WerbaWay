@@ -2,9 +2,130 @@
   "lesson_id": "pl-a2-63-znam-go-widze-ja",
   "exercise_type": "fill-in-blank",
   "title": "Biernik osobowy: znam brata, widzę go",
-  "instruction": "Pięć krótkich bloków. Na lekcji robimy bloki 1–3, bloki 4 i 5 — jeśli zostanie czas albo w domu.",
-  "estimated_minutes": 20,
+  "instruction": "Ćwiczenia do tekstu, do słów i do dwóch porcji gramatyki. Na końcu ćwiczenia zbiorcze.",
+  "estimated_minutes": 40,
   "blocks": [
+    {
+      "block_id": "t1",
+      "exercise_type": "matching",
+      "title": "Tekst. Kto? Co? Gdzie?",
+      "instruction": "Kliknij początek zdania po lewej, a potem jego koniec z tekstu po prawej.",
+      "part": 1,
+      "items": [
+        {
+          "id": "t1-1",
+          "left": "Olena odebrała mamę",
+          "right": "z dworca autobusowego",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "left": "Tomek to",
+          "right": "kolega Oleny z pokoju",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "left": "Mama od razu poznała pana Piotra,",
+          "right": "bo widziała go na zdjęciu",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "left": "Syn pana Piotra ma",
+          "right": "nowego psa",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "left": "Pani Agnieszka zaprosiła mamę",
+          "right": "na kawę",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "left": "Brat pani Haliny mieszka",
+          "right": "w Gdańsku",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Tekst. Wybierz formę",
+      "instruction": "Wybierz formę z tekstu.",
+      "part": 1,
+      "text": "W sobotę Olena odebrała {t2-1} z dworca. W biurze powiedziała: „Mamo, poznaj {t2-2}”. Mama od razu poznała pana Piotra, bo widziała {t2-3} na zdjęciu. Pan Piotr ma {t2-4} syna, a syn ma nowego psa. Pani Halina ma w Polsce młodszego {t2-5}. W piątek Olena zaprasza Tomka i {t2-6} na kolację.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "mamę",
+          "options": [
+            "mamę",
+            "mamy",
+            "mama"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Odebrać kogo? — żeński: -ę."
+        },
+        {
+          "id": "t2-2",
+          "answer": "Tomka",
+          "options": [
+            "Tomka",
+            "Tomek",
+            "Tomkiem"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Poznaj kogo? — osoba: -a, znika -e-."
+        },
+        {
+          "id": "t2-3",
+          "answer": "go",
+          "options": [
+            "jego",
+            "jej",
+            "go"
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Widzieć kogo? (on) — w środku zdania krótko: go."
+        },
+        {
+          "id": "t2-4",
+          "answer": "małego",
+          "options": [
+            "mały",
+            "małego",
+            "małym"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Mieć kogo? — przymiotnik przy osobie: -ego."
+        },
+        {
+          "id": "t2-5",
+          "answer": "brata",
+          "options": [
+            "brat",
+            "bratem",
+            "brata"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Mieć kogo? — osoba: brata."
+        },
+        {
+          "id": "t2-6",
+          "answer": "Kasię",
+          "options": [
+            "Kasię",
+            "Kasi",
+            "Kasia"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Zapraszać kogo? — żeński: -ę."
+        }
+      ]
+    },
     {
       "block_id": "g1",
       "part": 1,
@@ -151,8 +272,8 @@
           "text": "Znasz już ___ szefa?",
           "answer": "naszego",
           "options": [
-            "naszą",
             "nasz",
+            "naszą",
             "naszego"
           ],
           "grammar_point": "biernik-osobowy",
@@ -163,9 +284,9 @@
           "text": "Wczoraj kupiłam ___ rower.",
           "answer": "nowy",
           "options": [
-            "nową",
+            "nowego",
             "nowy",
-            "nowego"
+            "nową"
           ],
           "grammar_point": "biernik-rzeczownik",
           "explanation": "Rower to rzecz → biernik = mianownik: nowy rower."
@@ -175,9 +296,9 @@
           "text": "Na zdjęciu widzę ___ mężczyznę w okularach.",
           "answer": "wysokiego",
           "options": [
-            "wysoką",
+            "wysoki",
             "wysokiego",
-            "wysoki"
+            "wysoką"
           ],
           "grammar_point": "biernik-osobowy",
           "explanation": "Mężczyzna ma -ę jak mama, ale to osoba męska, więc przymiotnik ma -ego: wysokiego mężczyznę."
@@ -217,6 +338,87 @@
           ],
           "grammar_point": "biernik-osobowy",
           "explanation": "Pan to osoba → tego pana."
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "exercise_type": "fill-in-blank",
+      "title": "6. Wyjątki: męża, ojca, Tomka, tatę",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "Na dworcu czekam na ___.",
+          "answer": "męża",
+          "options": [
+            "mąż",
+            "mąża",
+            "męża"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Mąż → męża: ą → ę."
+        },
+        {
+          "id": "g6-2",
+          "text": "Bardzo kocham mojego ___.",
+          "answer": "ojca",
+          "options": [
+            "ojca",
+            "ojciec",
+            "ojcu"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Ojciec → ojca: znika -ie-."
+        },
+        {
+          "id": "g6-3",
+          "text": "Znasz ___? To mój kolega z pokoju.",
+          "answer": "Tomka",
+          "options": [
+            "Tomka",
+            "Tomek",
+            "Tomeka"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Tomek → Tomka: znika -e-."
+        },
+        {
+          "id": "g6-4",
+          "text": "Widzę na zdjęciu twojego ___.",
+          "answer": "tatę",
+          "options": [
+            "taty",
+            "tata",
+            "tatę"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Tata — męski na -a: końcówka jak mama → tatę."
+        },
+        {
+          "id": "g6-5",
+          "text": "Na zdjęciu stoi starszy pan. Znasz tego ___?",
+          "answer": "mężczyznę",
+          "options": [
+            "mężczyzna",
+            "mężczyzny",
+            "mężczyznę"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Mężczyzna — męski na -a: mężczyznę."
+        },
+        {
+          "id": "g6-6",
+          "text": "Znasz ___ kolegę Kubę?",
+          "answer": "naszego",
+          "options": [
+            "nasz",
+            "naszego",
+            "naszą"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Kolegę ma -ę, ale przymiotnik i zaimek — -ego."
         }
       ]
     },
@@ -275,6 +477,87 @@
           "answer": "nią",
           "grammar_point": "zaimki-osobowe-przypadki",
           "explanation": "Po przyimku: ją → nią. Iść po kogo = iść i odebrać kogoś."
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "exercise_type": "fill-in-blank",
+      "title": "7. Ich czy je? Na niego, po nią",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g7-1",
+          "text": "Bracia? Odwiedzam ___ w lipcu.",
+          "answer": "ich",
+          "options": [
+            "je",
+            "ich",
+            "nich"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Mężczyźni — ich."
+        },
+        {
+          "id": "g7-2",
+          "text": "Koleżanki z pracy? Bardzo ___ lubię.",
+          "answer": "je",
+          "options": [
+            "je",
+            "ich",
+            "nie"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Kobiety — je."
+        },
+        {
+          "id": "g7-3",
+          "text": "Moje córki? Idę po ___ do szkoły.",
+          "answer": "nie",
+          "options": [
+            "nie",
+            "nich",
+            "je"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Po przyimku: je → nie (idę po nie)."
+        },
+        {
+          "id": "g7-4",
+          "text": "Rodzice przyjeżdżają w sobotę. Czekam na ___.",
+          "answer": "nich",
+          "options": [
+            "ich",
+            "nimi",
+            "nich"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Po przyimku: ich → nich."
+        },
+        {
+          "id": "g7-5",
+          "text": "Pan Piotr? Czekam na ___ już dziesięć minut.",
+          "answer": "niego",
+          "options": [
+            "niego",
+            "jego",
+            "go"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Po przyimku: on → niego."
+        },
+        {
+          "id": "g7-6",
+          "text": "Tomek i Kasia? Zapraszam ___ w piątek na kolację.",
+          "answer": "ich",
+          "options": [
+            "je",
+            "im",
+            "ich"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Grupa z mężczyzną — ich."
         }
       ]
     },
@@ -346,6 +629,135 @@
       ]
     },
     {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, która to porcja.",
+      "part": 1,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Mam ___ syna.",
+          "answer": "małego",
+          "options": [
+            "małym",
+            "małego",
+            "mały"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Porcja 1: osoba męska — przymiotnik -ego."
+        },
+        {
+          "id": "gz-2",
+          "text": "Kupiłam ___ komputer.",
+          "answer": "nowy",
+          "options": [
+            "nowy",
+            "nowym",
+            "nowego"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Porcja 1: rzecz męska — bez zmiany."
+        },
+        {
+          "id": "gz-3",
+          "text": "Zaprosiłam na kawę ___.",
+          "answer": "Kasię",
+          "options": [
+            "Kasi",
+            "Kasia",
+            "Kasię"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Porcja 1: żeński — -ę."
+        },
+        {
+          "id": "gz-4",
+          "text": "Pani Halina ma w Gdańsku młodszego ___.",
+          "answer": "brata",
+          "options": [
+            "brat",
+            "brata",
+            "bratem"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Porcja 1: osoba — -a."
+        },
+        {
+          "id": "gz-5",
+          "text": "Wieczorem zabieram na spacer ___.",
+          "answer": "psa",
+          "options": [
+            "pies",
+            "piesa",
+            "psa"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Porcja 1: zwierzę — -a; wyjątek: znika -e-."
+        },
+        {
+          "id": "gz-6",
+          "text": "Pan Piotr? Mama widziała ___ na zdjęciu.",
+          "answer": "go",
+          "options": [
+            "go",
+            "jego",
+            "niego"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Porcja 2: w środku zdania — go."
+        },
+        {
+          "id": "gz-7",
+          "text": "Kasia? Poznasz ___ w piątek.",
+          "answer": "ją",
+          "options": [
+            "ją",
+            "jej",
+            "nią"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Porcja 2: ona → ją."
+        },
+        {
+          "id": "gz-8",
+          "text": "Twoje siostry? Znam ___ ze studiów.",
+          "answer": "je",
+          "options": [
+            "im",
+            "je",
+            "ich"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Porcja 2: kobiety — je."
+        },
+        {
+          "id": "gz-9",
+          "text": "Tomek się spóźnia. Czekamy na ___.",
+          "answer": "niego",
+          "options": [
+            "go",
+            "jego",
+            "niego"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Porcja 2: po przyimku — niego."
+        },
+        {
+          "id": "gz-10",
+          "text": "Nie ___, tylko ją zaprosiłam.",
+          "answer": "jego",
+          "options": [
+            "jego",
+            "go",
+            "niego"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Porcja 2: kontrast — długa forma jego."
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -354,15 +766,15 @@
       "text": "Kasia: Cześć, Olena! Dzwonisz w jakiejś sprawie?\n\nOlena: Tak, w piątek zapraszam cię na kolację. {el1-1}\n\nKasia: {el1-2} Kto jeszcze przyjdzie?\n\nOlena: Tomek i moja mama. {el1-3}\n\nKasia: Twojej mamy jeszcze nie znam, ale Tomka znam od lat. {el1-4}\n\nOlena: Super. Przyjdź o siódmej. {el1-5}\n\nKasia: {el1-6} Czy mam coś przynieść?\n\nOlena: {el1-7} Wystarczy dobry humor.\n\nKasia: {el1-8} Do piątku!\n\nOlena: Pa, pa!",
       "bank": [
         "a) Mama bardzo chce cię poznać.",
-        "b) Niestety w piątek mam pracę do późna.",
-        "c) Nie, nic nie trzeba.",
-        "d) Tak, wiem, gdzie mieszkasz.",
-        "e) Ona już dużo o tobie wie.",
-        "f) Nie, nie znam tego pana.",
-        "g) Znasz mój adres?",
-        "h) Dziękuję za zaproszenie!",
-        "i) W takim razie wszystko jasne.",
-        "j) Lubię go."
+        "b) W takim razie wszystko jasne.",
+        "c) Znasz mój adres?",
+        "d) Nie, nie znam tego pana.",
+        "e) Nie, nic nie trzeba.",
+        "f) Lubię go.",
+        "g) Ona już dużo o tobie wie.",
+        "h) Niestety w piątek mam pracę do późna.",
+        "i) Dziękuję za zaproszenie!",
+        "j) Tak, wiem, gdzie mieszkasz."
       ],
       "items": [
         {
@@ -370,141 +782,141 @@
           "answer": "a) Mama bardzo chce cię poznać.",
           "options": [
             "a) Mama bardzo chce cię poznać.",
-            "b) Niestety w piątek mam pracę do późna.",
-            "c) Nie, nic nie trzeba.",
-            "d) Tak, wiem, gdzie mieszkasz.",
-            "e) Ona już dużo o tobie wie.",
-            "f) Nie, nie znam tego pana.",
-            "g) Znasz mój adres?",
-            "h) Dziękuję za zaproszenie!",
-            "i) W takim razie wszystko jasne.",
-            "j) Lubię go."
+            "b) W takim razie wszystko jasne.",
+            "c) Znasz mój adres?",
+            "d) Nie, nie znam tego pana.",
+            "e) Nie, nic nie trzeba.",
+            "f) Lubię go.",
+            "g) Ona już dużo o tobie wie.",
+            "h) Niestety w piątek mam pracę do późna.",
+            "i) Dziękuję za zaproszenie!",
+            "j) Tak, wiem, gdzie mieszkasz."
           ],
           "explanation": "Olena zaprasza na kolację i mówi, że mama chce poznać Kasię. „Niestety w piątek mam pracę do późna” nie pasuje, bo Kasia zaraz pyta o gości.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "h) Dziękuję za zaproszenie!",
+          "answer": "i) Dziękuję za zaproszenie!",
           "options": [
             "a) Mama bardzo chce cię poznać.",
-            "b) Niestety w piątek mam pracę do późna.",
-            "c) Nie, nic nie trzeba.",
-            "d) Tak, wiem, gdzie mieszkasz.",
-            "e) Ona już dużo o tobie wie.",
-            "f) Nie, nie znam tego pana.",
-            "g) Znasz mój adres?",
-            "h) Dziękuję za zaproszenie!",
-            "i) W takim razie wszystko jasne.",
-            "j) Lubię go."
+            "b) W takim razie wszystko jasne.",
+            "c) Znasz mój adres?",
+            "d) Nie, nie znam tego pana.",
+            "e) Nie, nic nie trzeba.",
+            "f) Lubię go.",
+            "g) Ona już dużo o tobie wie.",
+            "h) Niestety w piątek mam pracę do późna.",
+            "i) Dziękuję za zaproszenie!",
+            "j) Tak, wiem, gdzie mieszkasz."
           ],
           "explanation": "Kasia dziękuje za zaproszenie i od razu pyta o innych gości. „Nie, nie znam tego pana” nie jest reakcją na zaproszenie.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "e) Ona już dużo o tobie wie.",
+          "answer": "g) Ona już dużo o tobie wie.",
           "options": [
             "a) Mama bardzo chce cię poznać.",
-            "b) Niestety w piątek mam pracę do późna.",
-            "c) Nie, nic nie trzeba.",
-            "d) Tak, wiem, gdzie mieszkasz.",
-            "e) Ona już dużo o tobie wie.",
-            "f) Nie, nie znam tego pana.",
-            "g) Znasz mój adres?",
-            "h) Dziękuję za zaproszenie!",
-            "i) W takim razie wszystko jasne.",
-            "j) Lubię go."
+            "b) W takim razie wszystko jasne.",
+            "c) Znasz mój adres?",
+            "d) Nie, nie znam tego pana.",
+            "e) Nie, nic nie trzeba.",
+            "f) Lubię go.",
+            "g) Ona już dużo o tobie wie.",
+            "h) Niestety w piątek mam pracę do późna.",
+            "i) Dziękuję za zaproszenie!",
+            "j) Tak, wiem, gdzie mieszkasz."
           ],
           "explanation": "Olena mówi, że mama zna już Kasię z opowieści. Fraza „Ona już dużo o tobie wie” łączy się z kolejnym zdaniem Kasi o poznawaniu mamy.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "j) Lubię go.",
+          "answer": "f) Lubię go.",
           "options": [
             "a) Mama bardzo chce cię poznać.",
-            "b) Niestety w piątek mam pracę do późna.",
-            "c) Nie, nic nie trzeba.",
-            "d) Tak, wiem, gdzie mieszkasz.",
-            "e) Ona już dużo o tobie wie.",
-            "f) Nie, nie znam tego pana.",
-            "g) Znasz mój adres?",
-            "h) Dziękuję za zaproszenie!",
-            "i) W takim razie wszystko jasne.",
-            "j) Lubię go."
+            "b) W takim razie wszystko jasne.",
+            "c) Znasz mój adres?",
+            "d) Nie, nie znam tego pana.",
+            "e) Nie, nic nie trzeba.",
+            "f) Lubię go.",
+            "g) Ona już dużo o tobie wie.",
+            "h) Niestety w piątek mam pracę do późna.",
+            "i) Dziękuję za zaproszenie!",
+            "j) Tak, wiem, gdzie mieszkasz."
           ],
           "explanation": "Kasia mówi o Tomku, którego zna od lat, i dodaje krótką opinię. Fraza „Lubię go” pasuje do takiej sytuacji.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "g) Znasz mój adres?",
+          "answer": "c) Znasz mój adres?",
           "options": [
             "a) Mama bardzo chce cię poznać.",
-            "b) Niestety w piątek mam pracę do późna.",
-            "c) Nie, nic nie trzeba.",
-            "d) Tak, wiem, gdzie mieszkasz.",
-            "e) Ona już dużo o tobie wie.",
-            "f) Nie, nie znam tego pana.",
-            "g) Znasz mój adres?",
-            "h) Dziękuję za zaproszenie!",
-            "i) W takim razie wszystko jasne.",
-            "j) Lubię go."
+            "b) W takim razie wszystko jasne.",
+            "c) Znasz mój adres?",
+            "d) Nie, nie znam tego pana.",
+            "e) Nie, nic nie trzeba.",
+            "f) Lubię go.",
+            "g) Ona już dużo o tobie wie.",
+            "h) Niestety w piątek mam pracę do późna.",
+            "i) Dziękuję za zaproszenie!",
+            "j) Tak, wiem, gdzie mieszkasz."
           ],
           "explanation": "Olena podaje godzinę i pyta, czy Kasia zna adres. Dzięki temu Kasia może odpowiedzieć, że wie, gdzie Olena mieszka.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "d) Tak, wiem, gdzie mieszkasz.",
+          "answer": "j) Tak, wiem, gdzie mieszkasz.",
           "options": [
             "a) Mama bardzo chce cię poznać.",
-            "b) Niestety w piątek mam pracę do późna.",
-            "c) Nie, nic nie trzeba.",
-            "d) Tak, wiem, gdzie mieszkasz.",
-            "e) Ona już dużo o tobie wie.",
-            "f) Nie, nie znam tego pana.",
-            "g) Znasz mój adres?",
-            "h) Dziękuję za zaproszenie!",
-            "i) W takim razie wszystko jasne.",
-            "j) Lubię go."
+            "b) W takim razie wszystko jasne.",
+            "c) Znasz mój adres?",
+            "d) Nie, nie znam tego pana.",
+            "e) Nie, nic nie trzeba.",
+            "f) Lubię go.",
+            "g) Ona już dużo o tobie wie.",
+            "h) Niestety w piątek mam pracę do późna.",
+            "i) Dziękuję za zaproszenie!",
+            "j) Tak, wiem, gdzie mieszkasz."
           ],
           "explanation": "Kasia odpowiada na pytanie o adres. Dopiero potem pyta, czy ma coś przynieść.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "c) Nie, nic nie trzeba.",
+          "answer": "e) Nie, nic nie trzeba.",
           "options": [
             "a) Mama bardzo chce cię poznać.",
-            "b) Niestety w piątek mam pracę do późna.",
-            "c) Nie, nic nie trzeba.",
-            "d) Tak, wiem, gdzie mieszkasz.",
-            "e) Ona już dużo o tobie wie.",
-            "f) Nie, nie znam tego pana.",
-            "g) Znasz mój adres?",
-            "h) Dziękuję za zaproszenie!",
-            "i) W takim razie wszystko jasne.",
-            "j) Lubię go."
+            "b) W takim razie wszystko jasne.",
+            "c) Znasz mój adres?",
+            "d) Nie, nie znam tego pana.",
+            "e) Nie, nic nie trzeba.",
+            "f) Lubię go.",
+            "g) Ona już dużo o tobie wie.",
+            "h) Niestety w piątek mam pracę do późna.",
+            "i) Dziękuję za zaproszenie!",
+            "j) Tak, wiem, gdzie mieszkasz."
           ],
           "explanation": "Olena odpowiada na pytanie „Czy mam coś przynieść?” przecząco. Zdanie „Wystarczy dobry humor” to dalszy ciąg tej odpowiedzi.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "i) W takim razie wszystko jasne.",
+          "answer": "b) W takim razie wszystko jasne.",
           "options": [
             "a) Mama bardzo chce cię poznać.",
-            "b) Niestety w piątek mam pracę do późna.",
-            "c) Nie, nic nie trzeba.",
-            "d) Tak, wiem, gdzie mieszkasz.",
-            "e) Ona już dużo o tobie wie.",
-            "f) Nie, nie znam tego pana.",
-            "g) Znasz mój adres?",
-            "h) Dziękuję za zaproszenie!",
-            "i) W takim razie wszystko jasne.",
-            "j) Lubię go."
+            "b) W takim razie wszystko jasne.",
+            "c) Znasz mój adres?",
+            "d) Nie, nie znam tego pana.",
+            "e) Nie, nic nie trzeba.",
+            "f) Lubię go.",
+            "g) Ona już dużo o tobie wie.",
+            "h) Niestety w piątek mam pracę do późna.",
+            "i) Dziękuję za zaproszenie!",
+            "j) Tak, wiem, gdzie mieszkasz."
           ],
           "explanation": "Kasia kończy rozmowę i potwierdza, że wszystko jest ustalone. Fraza „W takim razie wszystko jasne” zwykle poprzedza pożegnanie.",
           "grammar_point": "slownictwo"
@@ -534,9 +946,9 @@
           "id": "el2-2",
           "answer": "b) na",
           "options": [
-            "c) w",
+            "a) do",
             "b) na",
-            "a) do"
+            "c) w"
           ],
           "explanation": "Zapraszamy „na kolację”, „na kawę”, „na urodziny”. „Zaprosić do kolację” i „w kolację” są błędne.",
           "grammar_point": "rejestr-formalny"
@@ -545,9 +957,9 @@
           "id": "el2-3",
           "answer": "c) Pana",
           "options": [
-            "b) Pan",
+            "a) Panu",
             "c) Pana",
-            "a) Panu"
+            "b) Pan"
           ],
           "explanation": "Po „chce poznać” potrzebny jest biernik, czyli „Pana”. „Panu” i „Pan” nie pasują do tego czasownika.",
           "grammar_point": "rejestr-formalny"
@@ -568,8 +980,8 @@
           "answer": "b) że",
           "options": [
             "b) że",
-            "c) żeby",
-            "a) czy"
+            "a) czy",
+            "c) żeby"
           ],
           "explanation": "Po „Mam nadzieję,” stoi „że”. „Czy” zmienia sens na pytanie, a „żeby” nie pasuje do nadziei.",
           "grammar_point": "rejestr-formalny"
@@ -589,9 +1001,9 @@
           "id": "el2-7",
           "answer": "a) przesyła",
           "options": [
-            "c) daje",
+            "b) robi",
             "a) przesyła",
-            "b) robi"
+            "c) daje"
           ],
           "explanation": "Pozdrowienia „przesyłamy”. „Robić pozdrowienia” i „dawać pozdrowienia” nie są poprawne.",
           "grammar_point": "rejestr-formalny"

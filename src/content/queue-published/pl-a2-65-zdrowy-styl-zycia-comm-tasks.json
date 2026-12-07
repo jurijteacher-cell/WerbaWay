@@ -9,7 +9,7 @@
       "id": "c1",
       "mode": "read-then-play",
       "front_title": "Pierwszy trening",
-      "back_scenario": "Najpierw przeczytaj rozmowę pod kartą. Potem Twoja kolej: przychodzisz pierwszy raz na siłownię albo na basen. Nauczyciel to trener. Zapytaj, od czego zacząć, i zapisz się na dwa dni w tygodniu.",
+      "back_scenario": "Najpierw przeczytajcie w rolach rozmowę Oleny z trenerem. Potem Twoja kolej: przychodzisz pierwszy raz na siłownię albo na basen. Nauczyciel to trener. Zapytaj, od czego zacząć, i zapisz się na dwa dni w tygodniu.",
       "back_checklist": [
         "Przywitaj się i powiedz, po co przyszedłeś / przyszłaś: Mam dziś pierwszy trening.",
         "Powiedz, jak było wcześniej: Ćwiczyłem / ćwiczyłam…, ale potem przestałem / przestałam.",
@@ -20,52 +20,52 @@
       "model_dialogue": [
         {
           "speaker": "Olena",
-          "voice": "W1",
+          "voice": "pl-PL-female",
           "line": "Dzień dobry, jestem Olena. Umówiłam się dziś na pierwszy trening."
         },
         {
           "speaker": "Trener Marek",
-          "voice": "M1",
+          "voice": "pl-PL-male",
           "line": "Dzień dobry. Proszę zostawić kurtkę w szatni po lewej stronie i wrócić tutaj."
         },
         {
           "speaker": "Olena",
-          "voice": "W1",
+          "voice": "pl-PL-female",
           "line": "Już jestem. Od czego zaczynamy?"
         },
         {
           "speaker": "Trener Marek",
-          "voice": "M1",
+          "voice": "pl-PL-male",
           "line": "Na sali jesteśmy na ty, dobrze? Zacznijmy od rozgrzewki — dziesięć minut na rowerze. I nigdy nie zaczynaj od ciężarów."
         },
         {
           "speaker": "Olena",
-          "voice": "W1",
+          "voice": "pl-PL-female",
           "line": "Dziesięć minut? Koleżanka mówiła, że pięć wystarczy."
         },
         {
           "speaker": "Trener Marek",
-          "voice": "M1",
+          "voice": "pl-PL-male",
           "line": "Na zimne mięśnie pięć to za mało. I oddychaj spokojnie, nie trzymaj oddechu."
         },
         {
           "speaker": "Olena",
-          "voice": "W1",
+          "voice": "pl-PL-female",
           "line": "Dobrze. A jak często mam tu przychodzić?"
         },
         {
           "speaker": "Trener Marek",
-          "voice": "M1",
+          "voice": "pl-PL-male",
           "line": "Na początku dwa razy w tygodniu, nie trzy. I nie przychodź dwa dni pod rząd, mięśnie muszą odpocząć."
         },
         {
           "speaker": "Olena",
-          "voice": "W1",
+          "voice": "pl-PL-female",
           "line": "To może wtorek i sobota?"
         },
         {
           "speaker": "Trener Marek",
-          "voice": "M1",
+          "voice": "pl-PL-male",
           "line": "We wtorek mam grupę… nie, przepraszam, grupa jest w poniedziałek. Wtorek jest wolny. Zapiszę cię na wtorek i sobotę, a w domu pij więcej wody."
         }
       ]

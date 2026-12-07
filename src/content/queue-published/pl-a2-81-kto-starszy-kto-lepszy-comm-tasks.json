@@ -7,14 +7,66 @@
   "items": [
     {
       "id": "c1",
-      "mode": "play",
+      "mode": "read-then-play",
       "front_title": "Dwa miasta",
-      "back_scenario": "Porównaj swoje miasto rodzinne z Krakowem albo Warszawą — rozmawiasz z osobą, która nigdy tam nie była.",
+      "back_scenario": "Najpierw przeczytajcie w rolach rozmowę Oleny z Tomkiem. Potem Twoja kolej: Porównaj swoje miasto rodzinne z Krakowem albo Warszawą — rozmawiasz z osobą, która nigdy tam nie była.",
       "back_checklist": [
         "Powiedz, które miasto jest większe/mniejsze.",
         "Powiedz, które jest starsze i dlaczego.",
         "Użyj co najmniej dwóch form niż/od.",
         "Powiedz swoje zdanie: moim zdaniem…"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Tomek",
+          "voice": "pl-PL-male",
+          "line": "Olena, jak myślisz, które miasto jest ładniejsze — Lwów czy Kraków?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Trudne pytanie! Kraków jest większy i starszy, ale Lwów jest mi bliższy."
+        },
+        {
+          "speaker": "Tomek",
+          "voice": "pl-PL-male",
+          "line": "Dlaczego?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Tam mieszkają moi rodzice. I moim zdaniem kawa we Lwowie jest lepsza niż tutaj."
+        },
+        {
+          "speaker": "Tomek",
+          "voice": "pl-PL-male",
+          "line": "Nie zgadzam się! Najlepsza kawa jest w kawiarni „Pod Zegarem”."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Masz rację co do „Pod Zegarem” — tam pracowałam! Ale Lwów jest spokojniejszy."
+        },
+        {
+          "speaker": "Tomek",
+          "voice": "pl-PL-male",
+          "line": "A które miasto jest tańsze?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Lwów, na pewno. Mieszkania są dużo tańsze niż w Krakowie."
+        },
+        {
+          "speaker": "Tomek",
+          "voice": "pl-PL-male",
+          "line": "To może pojedziemy kiedyś razem? Chcę zobaczyć to najlepsze miasto!"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Chętnie! Tylko nie latem — wtedy Lwów jest tak samo zatłoczony jak Kraków."
+        }
       ]
     },
     {

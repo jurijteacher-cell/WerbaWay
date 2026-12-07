@@ -3,8 +3,129 @@
   "exercise_type": "fill-in-blank",
   "title": "Ćwiczenia: sprawy, awarie i reklamacje",
   "instruction": "Rób ćwiczenia po kolei. Po każdej odpowiedzi kliknij „Sprawdź”.",
-  "estimated_minutes": 22,
+  "estimated_minutes": 40,
   "blocks": [
+    {
+      "block_id": "t1",
+      "exercise_type": "matching",
+      "title": "Tekst. Gdzie co się dzieje?",
+      "instruction": "Kliknij miejsce albo osobę po lewej, a potem informację po prawej.",
+      "part": 1,
+      "items": [
+        {
+          "id": "t1-1",
+          "left": "Na poczcie",
+          "right": "Olena czeka w kolejce dwadzieścia minut",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "left": "Pani w okienku",
+          "right": "mówi, że trzeba wypełnić formularz",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "left": "W serwisie",
+          "right": "pan może wymienić ekran",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "left": "W łazience",
+          "right": "na podłodze jest woda",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "left": "Sąsiadka z drugiego piętra",
+          "right": "pożycza Olenie komórkę",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "left": "Wieczorem",
+          "right": "Olena kupuje bilet przez internet",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Tekst. Wybierz formę",
+      "instruction": "Wybierz formę z tekstu.",
+      "part": 1,
+      "text": "Olena idzie na {t2-1}, bo chce wysłać paczkę do mamy. Potem idzie do {t2-2}. W serwisie mówi: „Dzień dobry, {t2-3} mi się telefon. Czy {t2-4} pan go naprawić?”. W domu na podłodze w łazience jest woda — pralka też się {t2-5}! Wieczorem Olena kupuje przez internet bilet {t2-6} Gdańska.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "pocztę",
+          "options": [
+            "poczcie",
+            "poczty",
+            "pocztę"
+          ],
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Dokąd? — na pocztę (na + biernik)."
+        },
+        {
+          "id": "t2-2",
+          "answer": "pralni",
+          "options": [
+            "pralnia",
+            "pralni",
+            "pralnię"
+          ],
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Do + dopełniacz: do pralni."
+        },
+        {
+          "id": "t2-3",
+          "answer": "zepsuł",
+          "options": [
+            "zepsuł",
+            "zepsuła",
+            "zepsuło"
+          ],
+          "grammar_point": "czas-przeszly-rodzaj",
+          "explanation": "Telefon — on: zepsuł się."
+        },
+        {
+          "id": "t2-4",
+          "answer": "mógłby",
+          "options": [
+            "mógłbym",
+            "mogłaby",
+            "mógłby"
+          ],
+          "grammar_point": "prosba-grzeczna",
+          "explanation": "Do mężczyzny: czy mógłby pan…?"
+        },
+        {
+          "id": "t2-5",
+          "answer": "zepsuła",
+          "options": [
+            "zepsuła",
+            "zepsuł",
+            "zepsuły"
+          ],
+          "grammar_point": "czas-przeszly-rodzaj",
+          "explanation": "Pralka — ona: zepsuła się."
+        },
+        {
+          "id": "t2-6",
+          "answer": "do",
+          "options": [
+            "w",
+            "na",
+            "do"
+          ],
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Bilet do + miasto (dopełniacz)."
+        }
+      ]
+    },
     {
       "block_id": "g1",
       "exercise_type": "matching",
@@ -73,9 +194,9 @@
           "answer": "w banku",
           "grammar_point": "gdzie-dokad-uslugi",
           "options": [
-            "do banku",
+            "u banku",
             "w banku",
-            "u banku"
+            "do banku"
           ],
           "explanation": "Instytucja → w + miejscownik. „U” stawiamy tylko przed osobą: u fryzjera, u lekarza."
         },
@@ -85,8 +206,8 @@
           "answer": "do fryzjera",
           "grammar_point": "gdzie-dokad-uslugi",
           "options": [
-            "na fryzjera",
             "u fryzjera",
+            "na fryzjera",
             "do fryzjera"
           ],
           "explanation": "Dokąd? do osoby → do + dopełniacz: do fryzjera."
@@ -110,8 +231,8 @@
           "grammar_point": "gdzie-dokad-uslugi",
           "options": [
             "na dworcu",
-            "na dworzec",
-            "w dworcu"
+            "w dworcu",
+            "na dworzec"
           ],
           "explanation": "Dworzec jak poczta: na dworcu (gdzie?), na dworzec (dokąd?)."
         },
@@ -134,147 +255,115 @@
           "grammar_point": "gdzie-dokad-uslugi",
           "options": [
             "w serwisie",
-            "na serwisie",
-            "do serwisu"
+            "do serwisu",
+            "na serwisie"
           ],
           "explanation": "Zostawiłem gdzie? → w serwisie. Oddałem dokąd? → do serwisu."
         }
       ]
     },
     {
-      "block_id": "g3",
+      "block_id": "g7",
       "exercise_type": "fill-in-blank",
-      "title": "3. Co się zepsuło?",
-      "instruction": "Wpisz czasownik z nawiasu w czasie przeszłym. Uważaj na rodzaj.",
-      "items": [
-        {
-          "id": "g3-1",
-          "text": "Wczoraj wieczorem ___ się pralka. (zepsuć)",
-          "answer": "zepsuła",
-          "grammar_point": "czas-przeszly-rodzaj",
-          "explanation": "Pralka — ona → -ła: zepsuła się."
-        },
-        {
-          "id": "g3-2",
-          "text": "W drodze nad morze ___ nam się samochód. (zepsuć)",
-          "answer": "zepsuł",
-          "grammar_point": "czas-przeszly-rodzaj",
-          "explanation": "Samochód — on → -ł: zepsuł się."
-        },
-        {
-          "id": "g3-3",
-          "text": "Radio w kuchni ___ się po burzy. (zepsuć)",
-          "answer": "zepsuło",
-          "grammar_point": "czas-przeszly-rodzaj",
-          "explanation": "Radio — ono → -ło: zepsuło się."
-        },
-        {
-          "id": "g3-4",
-          "text": "Drzwi do garażu ___ się i nie można ich zamknąć. (zepsuć)",
-          "answer": "zepsuły",
-          "grammar_point": "czas-przeszly-rodzaj",
-          "explanation": "Drzwi mają tylko liczbę mnogą → -ły: zepsuły się."
-        },
-        {
-          "id": "g3-5",
-          "text": "Okulary spadły na podłogę i szkło ___. (pęknąć)",
-          "answer": "pękło",
-          "grammar_point": "czas-przeszly-rodzaj",
-          "explanation": "Szkło — ono → pękło. On pękł, ona pękła."
-        },
-        {
-          "id": "g3-6",
-          "text": "Nowe słuchawki ___ tylko tydzień. (działać)",
-          "answer": "działały",
-          "grammar_point": "czas-przeszly-rodzaj",
-          "explanation": "Słuchawki — liczba mnoga, rzeczy → -ły: działały."
-        },
-        {
-          "id": "g3-7",
-          "text": "Kiedy kawa była gotowa, ekspres sam ___ się. (wyłączyć)",
-          "answer": "wyłączył",
-          "grammar_point": "czas-przeszly-rodzaj",
-          "explanation": "Ekspres — on → wyłączył się."
-        }
-      ]
-    },
-    {
-      "block_id": "g4",
-      "exercise_type": "fill-in-blank",
-      "title": "4. Polecam, nie polecam, mam problem z…",
+      "title": "7. Do serwisu, z pralni; muszę, trzeba, można",
       "instruction": "Wybierz poprawną formę.",
+      "part": 1,
       "items": [
         {
-          "id": "g4-1",
-          "text": "Nie polecam tego ___ — czekałam na naprawę dwa tygodnie.",
-          "answer": "serwisu",
-          "grammar_point": "polecac-przypadek",
+          "id": "g7-1",
+          "text": "Muszę oddać laptopa ___ serwisu.",
+          "answer": "do",
           "options": [
-            "serwis",
-            "serwisem",
-            "serwisu"
+            "w",
+            "do",
+            "na"
           ],
-          "explanation": "Nie polecam + dopełniacz — jak „nie lubię”, „nie mam”."
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Oddać do + dopełniacz."
         },
         {
-          "id": "g4-2",
-          "text": "Polecam Ci ___ na rogu — mają świetne bułki.",
-          "answer": "tę piekarnię",
-          "grammar_point": "polecac-przypadek",
+          "id": "g7-2",
+          "text": "Kurtkę odbieram ___ pralni w czwartek.",
+          "answer": "z",
           "options": [
-            "tej piekarni",
-            "tę piekarnię",
-            "ta piekarnia"
+            "do",
+            "z",
+            "od"
           ],
-          "explanation": "Polecam + biernik: polecam tę piekarnię."
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Odebrać z + dopełniacz."
         },
         {
-          "id": "g4-3",
-          "text": "Jestem bardzo zadowolona z ___.",
-          "answer": "nowej fryzjerki",
-          "grammar_point": "polecac-przypadek",
+          "id": "g7-3",
+          "text": "Paczkę odbiorę ___ poczty po pracy.",
+          "answer": "z",
           "options": [
-            "nową fryzjerką",
-            "nowa fryzjerka",
-            "nowej fryzjerki"
+            "z",
+            "na",
+            "w"
           ],
-          "explanation": "Zadowolony z + dopełniacz: z nowej fryzjerki."
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Odebrać z poczty."
         },
         {
-          "id": "g4-4",
-          "text": "Mam problem z ___ — nie chce się włączyć.",
-          "answer": "laptopem",
-          "grammar_point": "polecac-przypadek",
+          "id": "g7-4",
+          "text": "Zegarek oddałem ___ naprawy.",
+          "answer": "do",
           "options": [
-            "laptop",
-            "laptopem",
-            "laptopa"
+            "w",
+            "do",
+            "na"
           ],
-          "explanation": "Problem z czym? → z + narzędnik: z laptopem."
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Oddać do naprawy."
         },
         {
-          "id": "g4-5",
-          "text": "Dzień dobry, chciałbym zareklamować ___.",
-          "answer": "tę kurtkę",
-          "grammar_point": "polecac-przypadek",
+          "id": "g7-5",
+          "text": "Tu nie ___ parkować — to wjazd do garażu.",
+          "answer": "można",
           "options": [
-            "ta kurtka",
-            "tej kurtki",
-            "tę kurtkę"
+            "można",
+            "musi",
+            "trzeba"
           ],
-          "explanation": "Zareklamować co? → biernik: tę kurtkę."
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Zakaz dla wszystkich: nie można."
         },
         {
-          "id": "g4-6",
-          "text": "Niestety, nie mam ___. Czy mogę oddać buty?",
-          "answer": "paragonu",
-          "grammar_point": "polecac-przypadek",
+          "id": "g7-6",
+          "text": "Jutro ___ iść do banku — nie mam karty.",
+          "answer": "muszę",
           "options": [
-            "paragonu",
-            "paragonem",
-            "paragon"
+            "trzeba",
+            "musi",
+            "muszę"
           ],
-          "explanation": "Nie mam + dopełniacz: nie mam paragonu."
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Ja — muszę."
+        },
+        {
+          "id": "g7-7",
+          "text": "Na poczcie ___ wypełnić formularz — bez niego nie wyślesz paczki.",
+          "answer": "trzeba",
+          "options": [
+            "musi",
+            "trzeba",
+            "można"
+          ],
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Obowiązek dla wszystkich — trzeba."
+        },
+        {
+          "id": "g7-8",
+          "text": "Nie ___ iść do banku — przelew zrobisz w aplikacji.",
+          "answer": "musisz",
+          "options": [
+            "musi",
+            "można",
+            "musisz"
+          ],
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Nie musisz — brak obowiązku, nie zakaz."
         }
       ]
     },
@@ -377,6 +466,224 @@
       ]
     },
     {
+      "block_id": "g3",
+      "exercise_type": "fill-in-blank",
+      "title": "3. Co się zepsuło?",
+      "instruction": "Wpisz czasownik z nawiasu w czasie przeszłym. Uważaj na rodzaj.",
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "Wczoraj wieczorem ___ się pralka. (zepsuć)",
+          "answer": "zepsuła",
+          "grammar_point": "czas-przeszly-rodzaj",
+          "explanation": "Pralka — ona → -ła: zepsuła się."
+        },
+        {
+          "id": "g3-2",
+          "text": "W drodze nad morze ___ nam się samochód. (zepsuć)",
+          "answer": "zepsuł",
+          "grammar_point": "czas-przeszly-rodzaj",
+          "explanation": "Samochód — on → -ł: zepsuł się."
+        },
+        {
+          "id": "g3-3",
+          "text": "Radio w kuchni ___ się po burzy. (zepsuć)",
+          "answer": "zepsuło",
+          "grammar_point": "czas-przeszly-rodzaj",
+          "explanation": "Radio — ono → -ło: zepsuło się."
+        },
+        {
+          "id": "g3-4",
+          "text": "Drzwi do garażu ___ się i nie można ich zamknąć. (zepsuć)",
+          "answer": "zepsuły",
+          "grammar_point": "czas-przeszly-rodzaj",
+          "explanation": "Drzwi mają tylko liczbę mnogą → -ły: zepsuły się."
+        },
+        {
+          "id": "g3-5",
+          "text": "Okulary spadły na podłogę i szkło ___. (pęknąć)",
+          "answer": "pękło",
+          "grammar_point": "czas-przeszly-rodzaj",
+          "explanation": "Szkło — ono → pękło. On pękł, ona pękła."
+        },
+        {
+          "id": "g3-6",
+          "text": "Nowe słuchawki ___ tylko tydzień. (działać)",
+          "answer": "działały",
+          "grammar_point": "czas-przeszly-rodzaj",
+          "explanation": "Słuchawki — liczba mnoga, rzeczy → -ły: działały."
+        },
+        {
+          "id": "g3-7",
+          "text": "Kiedy kawa była gotowa, ekspres sam ___ się. (wyłączyć)",
+          "answer": "wyłączył",
+          "grammar_point": "czas-przeszly-rodzaj",
+          "explanation": "Ekspres — on → wyłączył się."
+        }
+      ]
+    },
+    {
+      "block_id": "g8",
+      "exercise_type": "fill-in-blank",
+      "title": "8. Drzwi, słuchawki, poczta, pękł",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g8-1",
+          "text": "Drzwi do łazienki ___ się.",
+          "answer": "zepsuły",
+          "options": [
+            "zepsuły",
+            "zepsuło",
+            "zepsuł"
+          ],
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Drzwi — tylko liczba mnoga: zepsuły się."
+        },
+        {
+          "id": "g8-2",
+          "text": "Moje nowe słuchawki już nie ___.",
+          "answer": "działają",
+          "options": [
+            "działają",
+            "działało",
+            "działa"
+          ],
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Słuchawki — liczba mnoga: działają."
+        },
+        {
+          "id": "g8-3",
+          "text": "Muszę iść ___ pocztę.",
+          "answer": "na",
+          "options": [
+            "do",
+            "w",
+            "na"
+          ],
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Poczta: na pocztę, na poczcie."
+        },
+        {
+          "id": "g8-4",
+          "text": "Jutro mam wizytę ___ przychodni.",
+          "answer": "w",
+          "options": [
+            "u",
+            "w",
+            "na"
+          ],
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Przychodnia to miejsce: w przychodni."
+        },
+        {
+          "id": "g8-5",
+          "text": "Wczoraj byłem ___ lekarza rodzinnego.",
+          "answer": "u",
+          "options": [
+            "do",
+            "w",
+            "u"
+          ],
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Lekarz to osoba: u lekarza."
+        },
+        {
+          "id": "g8-6",
+          "text": "Telefon spadł i ekran ___.",
+          "answer": "pękł",
+          "options": [
+            "pękł",
+            "pęknął",
+            "pękło"
+          ],
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Krótka forma: ekran pękł."
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Polecam, nie polecam, mam problem z…",
+      "instruction": "Wybierz poprawną formę.",
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "Nie polecam tego ___ — czekałam na naprawę dwa tygodnie.",
+          "answer": "serwisu",
+          "grammar_point": "polecac-przypadek",
+          "options": [
+            "serwis",
+            "serwisem",
+            "serwisu"
+          ],
+          "explanation": "Nie polecam + dopełniacz — jak „nie lubię”, „nie mam”."
+        },
+        {
+          "id": "g4-2",
+          "text": "Polecam Ci ___ na rogu — mają świetne bułki.",
+          "answer": "tę piekarnię",
+          "grammar_point": "polecac-przypadek",
+          "options": [
+            "tej piekarni",
+            "tę piekarnię",
+            "ta piekarnia"
+          ],
+          "explanation": "Polecam + biernik: polecam tę piekarnię."
+        },
+        {
+          "id": "g4-3",
+          "text": "Jestem bardzo zadowolona z ___.",
+          "answer": "nowej fryzjerki",
+          "grammar_point": "polecac-przypadek",
+          "options": [
+            "nową fryzjerką",
+            "nowa fryzjerka",
+            "nowej fryzjerki"
+          ],
+          "explanation": "Zadowolony z + dopełniacz: z nowej fryzjerki."
+        },
+        {
+          "id": "g4-4",
+          "text": "Mam problem z ___ — nie chce się włączyć.",
+          "answer": "laptopem",
+          "grammar_point": "polecac-przypadek",
+          "options": [
+            "laptopa",
+            "laptopem",
+            "laptop"
+          ],
+          "explanation": "Problem z czym? → z + narzędnik: z laptopem."
+        },
+        {
+          "id": "g4-5",
+          "text": "Dzień dobry, chciałbym zareklamować ___.",
+          "answer": "tę kurtkę",
+          "grammar_point": "polecac-przypadek",
+          "options": [
+            "tej kurtki",
+            "ta kurtka",
+            "tę kurtkę"
+          ],
+          "explanation": "Zareklamować co? → biernik: tę kurtkę."
+        },
+        {
+          "id": "g4-6",
+          "text": "Niestety, nie mam ___. Czy mogę oddać buty?",
+          "answer": "paragonu",
+          "grammar_point": "polecac-przypadek",
+          "options": [
+            "paragonu",
+            "paragon",
+            "paragonem"
+          ],
+          "explanation": "Nie mam + dopełniacz: nie mam paragonu."
+        }
+      ]
+    },
+    {
       "block_id": "g6",
       "exercise_type": "sentence-building",
       "title": "6. Popraw zdanie",
@@ -438,6 +745,135 @@
       ]
     },
     {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, która to porcja.",
+      "part": 1,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Moja siostra pracuje ___.",
+          "answer": "w banku",
+          "options": [
+            "do banku",
+            "w banku",
+            "u banku"
+          ],
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Porcja 1: instytucja — w + miejscownik."
+        },
+        {
+          "id": "gz-2",
+          "text": "Jutro idę ___.",
+          "answer": "na pocztę",
+          "options": [
+            "na pocztę",
+            "do poczty",
+            "na poczcie"
+          ],
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Porcja 1: dokąd? — na pocztę."
+        },
+        {
+          "id": "gz-3",
+          "text": "W piątek mam wizytę ___.",
+          "answer": "u dentysty",
+          "options": [
+            "w dentyście",
+            "u dentysty",
+            "na dentystę"
+          ],
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Porcja 1: osoba — u + dopełniacz."
+        },
+        {
+          "id": "gz-4",
+          "text": "Odbieram kurtkę ___ pralni.",
+          "answer": "z",
+          "options": [
+            "do",
+            "od",
+            "z"
+          ],
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Porcja 1: skąd? — z + dopełniacz."
+        },
+        {
+          "id": "gz-5",
+          "text": "W sobotę idę ___ fryzjera.",
+          "answer": "do",
+          "options": [
+            "do",
+            "u",
+            "na"
+          ],
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Porcja 1: dokąd? — do + osoba."
+        },
+        {
+          "id": "gz-6",
+          "text": "Czy ___ pani powtórzyć?",
+          "answer": "mogłaby",
+          "options": [
+            "mógłby",
+            "mogłabym",
+            "mogłaby"
+          ],
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Porcja 2: do kobiety — mogłaby pani."
+        },
+        {
+          "id": "gz-7",
+          "text": "Anna: „___ nadać list polecony.”",
+          "answer": "Chciałabym",
+          "options": [
+            "Chciałabym",
+            "Chciałaby",
+            "Chciałbym"
+          ],
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Porcja 2: kobieta o sobie — chciałabym."
+        },
+        {
+          "id": "gz-8",
+          "text": "Wczoraj ___ mi się lodówka.",
+          "answer": "zepsuła",
+          "options": [
+            "zepsuło",
+            "zepsuła",
+            "zepsuł"
+          ],
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Porcja 2: lodówka — ona."
+        },
+        {
+          "id": "gz-9",
+          "text": "Moje słuchawki nie ___.",
+          "answer": "działają",
+          "options": [
+            "działało",
+            "działa",
+            "działają"
+          ],
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Porcja 2: słuchawki — liczba mnoga."
+        },
+        {
+          "id": "gz-10",
+          "text": "Nie polecam ___ fryzjera.",
+          "answer": "tego",
+          "options": [
+            "ten",
+            "tym",
+            "tego"
+          ],
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Porcja 2: nie polecam + dopełniacz."
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -445,31 +881,31 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Marek: Serwis Marek, słucham.\n\nOlena: Dzień dobry, mówi Olena Kowalenko. {el1-1}\n\nMarek: Co się stało?\n\nOlena: Pralka nie działa i na podłodze jest woda. {el1-2}\n\nMarek: {el1-3} Mogę być u pani jutro rano.\n\nOlena: {el1-4} Wychodzę do pracy o ósmej. {el1-5}\n\nMarek: {el1-6} Ale spróbuję być o wpół do ósmej.\n\nOlena: Bardzo dziękuję. {el1-7}\n\nMarek: {el1-8} Dopiero wtedy będę mógł powiedzieć, ile to kosztuje.\n\nOlena: Rozumiem. Do widzenia.",
       "bank": [
-        "a) To zależy od korków.",
-        "b) Niestety dzisiaj nie mogę.",
-        "c) Dzwonię w sprawie pralki.",
-        "d) W takim razie poproszę na jutro rano.",
-        "e) Czy może pan przyjechać dzisiaj?",
-        "f) Najpierw muszę zobaczyć pralkę.",
-        "g) Ile to będzie kosztować?",
-        "h) Dziękuję, mam już hydraulika.",
-        "i) Czy mogę zapłacić kartą?",
+        "a) Niestety dzisiaj nie mogę.",
+        "b) Czy mogę zapłacić kartą?",
+        "c) Ile to będzie kosztować?",
+        "d) Czy może pan przyjechać dzisiaj?",
+        "e) To zależy od korków.",
+        "f) Dzwonię w sprawie pralki.",
+        "g) Dziękuję, mam już hydraulika.",
+        "h) W takim razie poproszę na jutro rano.",
+        "i) Najpierw muszę zobaczyć pralkę.",
         "j) Czy może pan przyjechać przed ósmą?"
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "c) Dzwonię w sprawie pralki.",
+          "answer": "f) Dzwonię w sprawie pralki.",
           "options": [
-            "a) To zależy od korków.",
-            "b) Niestety dzisiaj nie mogę.",
-            "c) Dzwonię w sprawie pralki.",
-            "d) W takim razie poproszę na jutro rano.",
-            "e) Czy może pan przyjechać dzisiaj?",
-            "f) Najpierw muszę zobaczyć pralkę.",
-            "g) Ile to będzie kosztować?",
-            "h) Dziękuję, mam już hydraulika.",
-            "i) Czy mogę zapłacić kartą?",
+            "a) Niestety dzisiaj nie mogę.",
+            "b) Czy mogę zapłacić kartą?",
+            "c) Ile to będzie kosztować?",
+            "d) Czy może pan przyjechać dzisiaj?",
+            "e) To zależy od korków.",
+            "f) Dzwonię w sprawie pralki.",
+            "g) Dziękuję, mam już hydraulika.",
+            "h) W takim razie poproszę na jutro rano.",
+            "i) Najpierw muszę zobaczyć pralkę.",
             "j) Czy może pan przyjechać przed ósmą?"
           ],
           "explanation": "Olena podaje powód telefonu, a Marek pyta „Co się stało?”. Pytanie o płatność kartą nie pasuje na początek rozmowy.",
@@ -477,17 +913,17 @@
         },
         {
           "id": "el1-2",
-          "answer": "e) Czy może pan przyjechać dzisiaj?",
+          "answer": "d) Czy może pan przyjechać dzisiaj?",
           "options": [
-            "a) To zależy od korków.",
-            "b) Niestety dzisiaj nie mogę.",
-            "c) Dzwonię w sprawie pralki.",
-            "d) W takim razie poproszę na jutro rano.",
-            "e) Czy może pan przyjechać dzisiaj?",
-            "f) Najpierw muszę zobaczyć pralkę.",
-            "g) Ile to będzie kosztować?",
-            "h) Dziękuję, mam już hydraulika.",
-            "i) Czy mogę zapłacić kartą?",
+            "a) Niestety dzisiaj nie mogę.",
+            "b) Czy mogę zapłacić kartą?",
+            "c) Ile to będzie kosztować?",
+            "d) Czy może pan przyjechać dzisiaj?",
+            "e) To zależy od korków.",
+            "f) Dzwonię w sprawie pralki.",
+            "g) Dziękuję, mam już hydraulika.",
+            "h) W takim razie poproszę na jutro rano.",
+            "i) Najpierw muszę zobaczyć pralkę.",
             "j) Czy może pan przyjechać przed ósmą?"
           ],
           "explanation": "Po opisie awarii Olena prosi o szybką wizytę, bo woda leje się na podłogę. Fragment „Czy może pan przyjechać przed ósmą?” dotyczy dopiero jutrzejszego poranka.",
@@ -495,17 +931,17 @@
         },
         {
           "id": "el1-3",
-          "answer": "b) Niestety dzisiaj nie mogę.",
+          "answer": "a) Niestety dzisiaj nie mogę.",
           "options": [
-            "a) To zależy od korków.",
-            "b) Niestety dzisiaj nie mogę.",
-            "c) Dzwonię w sprawie pralki.",
-            "d) W takim razie poproszę na jutro rano.",
-            "e) Czy może pan przyjechać dzisiaj?",
-            "f) Najpierw muszę zobaczyć pralkę.",
-            "g) Ile to będzie kosztować?",
-            "h) Dziękuję, mam już hydraulika.",
-            "i) Czy mogę zapłacić kartą?",
+            "a) Niestety dzisiaj nie mogę.",
+            "b) Czy mogę zapłacić kartą?",
+            "c) Ile to będzie kosztować?",
+            "d) Czy może pan przyjechać dzisiaj?",
+            "e) To zależy od korków.",
+            "f) Dzwonię w sprawie pralki.",
+            "g) Dziękuję, mam już hydraulika.",
+            "h) W takim razie poproszę na jutro rano.",
+            "i) Najpierw muszę zobaczyć pralkę.",
             "j) Czy może pan przyjechać przed ósmą?"
           ],
           "explanation": "Marek odmawia na dziś i od razu proponuje jutro. „Czy może pan przyjechać dzisiaj?” to pytanie klienta, a nie odpowiedź fachowca.",
@@ -513,17 +949,17 @@
         },
         {
           "id": "el1-4",
-          "answer": "d) W takim razie poproszę na jutro rano.",
+          "answer": "h) W takim razie poproszę na jutro rano.",
           "options": [
-            "a) To zależy od korków.",
-            "b) Niestety dzisiaj nie mogę.",
-            "c) Dzwonię w sprawie pralki.",
-            "d) W takim razie poproszę na jutro rano.",
-            "e) Czy może pan przyjechać dzisiaj?",
-            "f) Najpierw muszę zobaczyć pralkę.",
-            "g) Ile to będzie kosztować?",
-            "h) Dziękuję, mam już hydraulika.",
-            "i) Czy mogę zapłacić kartą?",
+            "a) Niestety dzisiaj nie mogę.",
+            "b) Czy mogę zapłacić kartą?",
+            "c) Ile to będzie kosztować?",
+            "d) Czy może pan przyjechać dzisiaj?",
+            "e) To zależy od korków.",
+            "f) Dzwonię w sprawie pralki.",
+            "g) Dziękuję, mam już hydraulika.",
+            "h) W takim razie poproszę na jutro rano.",
+            "i) Najpierw muszę zobaczyć pralkę.",
             "j) Czy może pan przyjechać przed ósmą?"
           ],
           "explanation": "Olena przyjmuje propozycję jutrzejszej wizyty. „W takim razie” pokazuje, że rezygnuje z dzisiejszego terminu.",
@@ -533,15 +969,15 @@
           "id": "el1-5",
           "answer": "j) Czy może pan przyjechać przed ósmą?",
           "options": [
-            "a) To zależy od korków.",
-            "b) Niestety dzisiaj nie mogę.",
-            "c) Dzwonię w sprawie pralki.",
-            "d) W takim razie poproszę na jutro rano.",
-            "e) Czy może pan przyjechać dzisiaj?",
-            "f) Najpierw muszę zobaczyć pralkę.",
-            "g) Ile to będzie kosztować?",
-            "h) Dziękuję, mam już hydraulika.",
-            "i) Czy mogę zapłacić kartą?",
+            "a) Niestety dzisiaj nie mogę.",
+            "b) Czy mogę zapłacić kartą?",
+            "c) Ile to będzie kosztować?",
+            "d) Czy może pan przyjechać dzisiaj?",
+            "e) To zależy od korków.",
+            "f) Dzwonię w sprawie pralki.",
+            "g) Dziękuję, mam już hydraulika.",
+            "h) W takim razie poproszę na jutro rano.",
+            "i) Najpierw muszę zobaczyć pralkę.",
             "j) Czy może pan przyjechać przed ósmą?"
           ],
           "explanation": "Olena wychodzi o ósmej, więc prosi o przyjazd przed tą godziną. Fragment „na jutro rano” już padł w poprzedniej wypowiedzi.",
@@ -549,17 +985,17 @@
         },
         {
           "id": "el1-6",
-          "answer": "a) To zależy od korków.",
+          "answer": "e) To zależy od korków.",
           "options": [
-            "a) To zależy od korków.",
-            "b) Niestety dzisiaj nie mogę.",
-            "c) Dzwonię w sprawie pralki.",
-            "d) W takim razie poproszę na jutro rano.",
-            "e) Czy może pan przyjechać dzisiaj?",
-            "f) Najpierw muszę zobaczyć pralkę.",
-            "g) Ile to będzie kosztować?",
-            "h) Dziękuję, mam już hydraulika.",
-            "i) Czy mogę zapłacić kartą?",
+            "a) Niestety dzisiaj nie mogę.",
+            "b) Czy mogę zapłacić kartą?",
+            "c) Ile to będzie kosztować?",
+            "d) Czy może pan przyjechać dzisiaj?",
+            "e) To zależy od korków.",
+            "f) Dzwonię w sprawie pralki.",
+            "g) Dziękuję, mam już hydraulika.",
+            "h) W takim razie poproszę na jutro rano.",
+            "i) Najpierw muszę zobaczyć pralkę.",
             "j) Czy może pan przyjechać przed ósmą?"
           ],
           "explanation": "Marek nie może zagwarantować godziny, bo ruch uliczny jest nieprzewidywalny. Dlatego mówi „To zależy od korków” i dodaje, że spróbuje.",
@@ -567,17 +1003,17 @@
         },
         {
           "id": "el1-7",
-          "answer": "g) Ile to będzie kosztować?",
+          "answer": "c) Ile to będzie kosztować?",
           "options": [
-            "a) To zależy od korków.",
-            "b) Niestety dzisiaj nie mogę.",
-            "c) Dzwonię w sprawie pralki.",
-            "d) W takim razie poproszę na jutro rano.",
-            "e) Czy może pan przyjechać dzisiaj?",
-            "f) Najpierw muszę zobaczyć pralkę.",
-            "g) Ile to będzie kosztować?",
-            "h) Dziękuję, mam już hydraulika.",
-            "i) Czy mogę zapłacić kartą?",
+            "a) Niestety dzisiaj nie mogę.",
+            "b) Czy mogę zapłacić kartą?",
+            "c) Ile to będzie kosztować?",
+            "d) Czy może pan przyjechać dzisiaj?",
+            "e) To zależy od korków.",
+            "f) Dzwonię w sprawie pralki.",
+            "g) Dziękuję, mam już hydraulika.",
+            "h) W takim razie poproszę na jutro rano.",
+            "i) Najpierw muszę zobaczyć pralkę.",
             "j) Czy może pan przyjechać przed ósmą?"
           ],
           "explanation": "Olena chce znać koszt naprawy, a Marek odpowiada, że powie to po obejrzeniu pralki. „Czy mogę zapłacić kartą?” jest innym pytaniem.",
@@ -585,17 +1021,17 @@
         },
         {
           "id": "el1-8",
-          "answer": "f) Najpierw muszę zobaczyć pralkę.",
+          "answer": "i) Najpierw muszę zobaczyć pralkę.",
           "options": [
-            "a) To zależy od korków.",
-            "b) Niestety dzisiaj nie mogę.",
-            "c) Dzwonię w sprawie pralki.",
-            "d) W takim razie poproszę na jutro rano.",
-            "e) Czy może pan przyjechać dzisiaj?",
-            "f) Najpierw muszę zobaczyć pralkę.",
-            "g) Ile to będzie kosztować?",
-            "h) Dziękuję, mam już hydraulika.",
-            "i) Czy mogę zapłacić kartą?",
+            "a) Niestety dzisiaj nie mogę.",
+            "b) Czy mogę zapłacić kartą?",
+            "c) Ile to będzie kosztować?",
+            "d) Czy może pan przyjechać dzisiaj?",
+            "e) To zależy od korków.",
+            "f) Dzwonię w sprawie pralki.",
+            "g) Dziękuję, mam już hydraulika.",
+            "h) W takim razie poproszę na jutro rano.",
+            "i) Najpierw muszę zobaczyć pralkę.",
             "j) Czy może pan przyjechać przed ósmą?"
           ],
           "explanation": "Marek tłumaczy, dlaczego nie podaje ceny od razu: najpierw musi sprawdzić, co się zepsuło.",
@@ -616,8 +1052,8 @@
           "answer": "a) Szanowni",
           "options": [
             "a) Szanowni",
-            "c) Szanowny",
-            "b) Szanowne"
+            "b) Szanowne",
+            "c) Szanowny"
           ],
           "explanation": "Do firmy lub grupy osób piszemy „Szanowni Państwo”. „Szanowne” i „Szanowny” nie pasują do słowa „Państwo”.",
           "grammar_point": "rejestr-formalny"
@@ -626,9 +1062,9 @@
           "id": "el2-2",
           "answer": "a) w sprawie",
           "options": [
-            "c) do sprawy",
+            "b) o sprawie",
             "a) w sprawie",
-            "b) o sprawie"
+            "c) do sprawy"
           ],
           "explanation": "Formuła „Piszę w sprawie + dopełniacz” to stały zwrot w listach. Pozostałe warianty brzmią nienaturalnie.",
           "grammar_point": "rejestr-formalny"
@@ -648,8 +1084,8 @@
           "id": "el2-4",
           "answer": "a) z",
           "options": [
-            "c) do",
             "b) na",
+            "c) do",
             "a) z"
           ],
           "explanation": "Mówimy „zgodnie z warunkami”. Z przyimkami „na” i „do” to wyrażenie jest błędne.",
@@ -703,8 +1139,8 @@
           "id": "el2-9",
           "answer": "a) za",
           "options": [
-            "c) na",
             "b) o",
+            "c) na",
             "a) za"
           ],
           "explanation": "Dziękujemy „za pomoc”. Przyimki „o” i „na” nie pasują do czasownika „dziękować”.",

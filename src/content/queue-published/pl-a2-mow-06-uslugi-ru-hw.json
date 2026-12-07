@@ -2,7 +2,7 @@
   "lesson_id": "pl-a2-mow-06-uslugi-ru",
   "exercise_type": "fill-in-blank",
   "title": "Praca domowa: sprawy i naprawy",
-  "instruction": "Trzy bloki: miejsca, formy i jeden e-mail.",
+  "instruction": "Pięć bloków: miejsca, formy, e-mail i poprawianie błędów.",
   "estimated_minutes": 20,
   "blocks": [
     {
@@ -191,6 +191,140 @@
           "text": "Z góry dziękuję za szybką ___. Anna Kowalczyk",
           "answer": "odpowiedź",
           "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Gdzie? Co się zepsuło?",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "Jutro rano idę ___ urzędu.",
+          "answer": "do",
+          "options": [
+            "do",
+            "na",
+            "w"
+          ],
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Dokąd? — do + dopełniacz."
+        },
+        {
+          "id": "h4-2",
+          "text": "Mój tata jest teraz ___ fryzjera.",
+          "answer": "u",
+          "options": [
+            "w",
+            "u",
+            "do"
+          ],
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Osoba: u + dopełniacz."
+        },
+        {
+          "id": "h4-3",
+          "text": "Kuchenka ___ się w niedzielę.",
+          "answer": "zepsuła",
+          "options": [
+            "zepsuł",
+            "zepsuło",
+            "zepsuła"
+          ],
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Kuchenka — ona."
+        },
+        {
+          "id": "h4-4",
+          "text": "Lustro w łazience ___.",
+          "answer": "pękło",
+          "options": [
+            "pękło",
+            "pękła",
+            "pękł"
+          ],
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Lustro — ono: pękło."
+        },
+        {
+          "id": "h4-5",
+          "text": "Czy ___ pan przyjechać jutro rano?",
+          "answer": "mógłby",
+          "options": [
+            "mogłaby",
+            "mógłby",
+            "mógłbym"
+          ],
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Do mężczyzny — mógłby pan."
+        },
+        {
+          "id": "h4-6",
+          "text": "Polecam ___ serwis.",
+          "answer": "ten",
+          "options": [
+            "tego",
+            "tym",
+            "ten"
+          ],
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Polecam + biernik."
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "sentence-building",
+      "title": "5. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h5-1",
+          "prompt": "Byłam wczoraj do lekarza.",
+          "answer": "Byłam wczoraj u lekarza.",
+          "accept": [
+            "Wczoraj byłam u lekarza."
+          ],
+          "grammar_point": "gdzie-dokad-uslugi",
+          "explanation": "Gdzie? — u + osoba."
+        },
+        {
+          "id": "h5-2",
+          "prompt": "Pralka zepsuł się w nocy.",
+          "answer": "Pralka zepsuła się w nocy.",
+          "accept": [
+            "W nocy zepsuła się pralka."
+          ],
+          "grammar_point": "czas-przeszly-rodzaj",
+          "explanation": "Pralka — ona."
+        },
+        {
+          "id": "h5-3",
+          "prompt": "Nie polecam ten warsztat.",
+          "answer": "Nie polecam tego warsztatu.",
+          "accept": [],
+          "grammar_point": "polecac-przypadek",
+          "explanation": "Nie + dopełniacz."
+        },
+        {
+          "id": "h5-4",
+          "prompt": "Czy mógłby pani powtórzyć?",
+          "answer": "Czy mogłaby pani powtórzyć?",
+          "accept": [],
+          "grammar_point": "prosba-grzeczna",
+          "explanation": "Do kobiety — mogłaby pani."
+        },
+        {
+          "id": "h5-5",
+          "prompt": "Złamał mi się laptop.",
+          "answer": "Zepsuł mi się laptop.",
+          "accept": [],
+          "grammar_point": "kalki-ru",
+          "explanation": "Sprzęt się psuje; złamać można nogę."
         }
       ]
     }

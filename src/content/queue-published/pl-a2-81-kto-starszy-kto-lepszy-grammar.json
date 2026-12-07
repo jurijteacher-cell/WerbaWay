@@ -2,7 +2,7 @@
   "lesson_id": "pl-a2-81-kto-starszy-kto-lepszy",
   "exercise_type": "fill-in-blank",
   "title": "Stopniowanie i porównania: kto starszy, kto lepszy",
-  "instruction": "Dwa teksty i sześć ćwiczeń gramatycznych w dwóch częściach.",
+  "instruction": "Zadania do tekstu, dwie porcje gramatyki i ćwiczenia zbiorcze. Na lekcji: t1, t2, g1–g7; gz — jeśli zostanie czas albo w domu.",
   "estimated_minutes": 45,
   "blocks": [
     {
@@ -56,9 +56,9 @@
           "text": "Dlaczego pani Ewa myśli, że Gdańsk jest lepszy od Krakowa?",
           "answer": "Jest starszy i ma morze, a latem jest spokojniejszy.",
           "options": [
-            "Ma lepsze restauracje i tańsze mieszkania.",
+            "Jest większy i ma więcej zabytków.",
             "Jest starszy i ma morze, a latem jest spokojniejszy.",
-            "Jest większy i ma więcej zabytków."
+            "Ma lepsze restauracje i tańsze mieszkania."
           ],
           "grammar_point": "czytanie",
           "explanation": "Pani Ewa: „Jest starszy niż Kraków i ma morze… jest spokojniejszy i mniej zatłoczony.”"
@@ -80,9 +80,9 @@
           "text": "Kto jest starszy — syn czy córka pani Ewy?",
           "answer": "syn, Marcin",
           "options": [
-            "są bliźniakami",
+            "córka, Zosia",
             "syn, Marcin",
-            "córka, Zosia"
+            "są bliźniakami"
           ],
           "grammar_point": "czytanie",
           "explanation": "Marcin ma czternaście lat, Zosia dziesięć — Marcin jest starszy."
@@ -93,8 +93,8 @@
           "answer": "Marcin jest spokojniejszy, Zosia jest bardziej towarzyska i zdolniejsza z matematyki.",
           "options": [
             "Marcin jest spokojniejszy, Zosia jest bardziej towarzyska i zdolniejsza z matematyki.",
-            "Zosia jest wyższa i starsza niż Marcin.",
-            "Oboje są bardzo podobni i spokojni."
+            "Oboje są bardzo podobni i spokojni.",
+            "Zosia jest wyższa i starsza niż Marcin."
           ],
           "grammar_point": "czytanie",
           "explanation": "„Marcin jest wyższy i spokojniejszy niż Zosia, ale ona jest bardziej towarzyska i zdolniejsza z matematyki.”"
@@ -105,8 +105,8 @@
           "answer": "Kasia",
           "options": [
             "Kasia",
-            "oboje wygrywają razem",
-            "jej brat"
+            "jej brat",
+            "oboje wygrywają razem"
           ],
           "grammar_point": "czytanie",
           "explanation": "Kasia: „ja jestem lepsza w negocjacjach… to ja wygrywam w domu.”"
@@ -148,7 +148,7 @@
         },
         {
           "id": "g1-5",
-          "text": "Mój pokój jest ___ (zatłoczony) niż Twój, bo mam dwa biurka.",
+          "text": "Mój pokój jest ___ (zatłoczony) niż twój, bo mam dwa biurka.",
           "answer": "bardziej zatłoczony",
           "grammar_point": "stopniowanie",
           "explanation": "Długie przymiotniki (3+ sylaby, np. -ony, -owy) stopniujemy przez bardziej."
@@ -191,13 +191,94 @@
           "text": "Gdańsk jest ___ (stary) niż Zabłocie w Krakowie.",
           "answer": "starszy",
           "grammar_point": "stopniowanie",
-          "explanation": "Stary → starszy (g wypada, zostaje tylko -szy)."
+          "explanation": "Stary → starszy: zwykła końcówka -szy."
         },
         {
           "id": "g2-6",
           "text": "Mój brat jest ___ (młody) od Kasi o trzy lata.",
           "answer": "młodszy",
           "grammar_point": "stopniowanie"
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "exercise_type": "fill-in-blank",
+      "title": "7. Naj- i przysłówki",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g7-1",
+          "text": "To jest ___ (dobry) pizzeria w mieście.",
+          "answer": "najlepsza",
+          "options": [
+            "najlepszy",
+            "lepsza",
+            "najlepsza"
+          ],
+          "grammar_point": "stopniowanie",
+          "explanation": "Stopień najwyższy: naj- + lepsza (pizzeria — ż.)."
+        },
+        {
+          "id": "g7-2",
+          "text": "Wawel to ___ (znany) zabytek Krakowa.",
+          "answer": "najbardziej znany",
+          "options": [
+            "najbardziej znany",
+            "bardziej znany",
+            "znany"
+          ],
+          "grammar_point": "stopniowanie",
+          "explanation": "Znany → bardziej znany → najbardziej znany."
+        },
+        {
+          "id": "g7-3",
+          "text": "Zosia jest ___ (zdolny) w klasie.",
+          "answer": "najzdolniejsza",
+          "options": [
+            "najzdolniejsza",
+            "zdolniejsza",
+            "najzdolniejszy"
+          ],
+          "grammar_point": "stopniowanie",
+          "explanation": "Zdolny → zdolniejszy → najzdolniejszy; Zosia — ż."
+        },
+        {
+          "id": "g7-4",
+          "text": "Dziś czuję się ___ (dobrze) niż wczoraj.",
+          "answer": "lepiej",
+          "options": [
+            "lepszy",
+            "najlepiej",
+            "lepiej"
+          ],
+          "grammar_point": "stopniowanie",
+          "explanation": "Przysłówek: dobrze → lepiej."
+        },
+        {
+          "id": "g7-5",
+          "text": "W styczniu w Krakowie jest ___ (mało) turystów niż w lipcu.",
+          "answer": "mniej",
+          "options": [
+            "mniej",
+            "najmniej",
+            "mniejszy"
+          ],
+          "grammar_point": "stopniowanie",
+          "explanation": "Przysłówek: mało → mniej."
+        },
+        {
+          "id": "g7-6",
+          "text": "Mam ___ (dużo) pracy niż w zeszłym miesiącu.",
+          "answer": "więcej",
+          "options": [
+            "większy",
+            "więcej",
+            "najwięcej"
+          ],
+          "grammar_point": "stopniowanie",
+          "explanation": "Przysłówek: dużo → więcej."
         }
       ]
     },
@@ -255,12 +336,13 @@
         },
         {
           "id": "g3-8",
-          "answer": "bardziej ciekawy",
+          "answer": "ciekawszy",
           "accept": [
-            "ciekawszy"
+            "bardziej ciekawy"
           ],
           "hint": "ciekawy",
-          "grammar_point": "stopniowanie"
+          "grammar_point": "stopniowanie",
+          "explanation": "Ciekawy → ciekawszy (krótki przymiotnik, -szy)."
         }
       ]
     },
@@ -446,8 +528,8 @@
         },
         {
           "id": "g6-4",
-          "prompt": "Ten hotel jest tak samo drogi tak Twój.",
-          "answer": "Ten hotel jest tak samo drogi jak Twój.",
+          "prompt": "Ten hotel jest tak samo drogi tak twój.",
+          "answer": "Ten hotel jest tak samo drogi jak twój.",
           "grammar_point": "porownania",
           "explanation": "Konstrukcja to „tak samo … jak”, nie „tak”."
         },
@@ -461,6 +543,135 @@
       ]
     },
     {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, która to porcja.",
+      "part": 1,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Autobus jest ___ niż pociąg.",
+          "answer": "tańszy",
+          "options": [
+            "tańszy",
+            "tani",
+            "najtańszy"
+          ],
+          "grammar_point": "stopniowanie",
+          "explanation": "Porcja 1: tani → tańszy."
+        },
+        {
+          "id": "gz-2",
+          "text": "Ta kawiarnia jest ___ niż tamta.",
+          "answer": "lepsza",
+          "options": [
+            "lepsza",
+            "bardziej dobra",
+            "najlepsza"
+          ],
+          "grammar_point": "stopniowanie",
+          "explanation": "Porcja 1: dobry → lepszy (nieregularne)."
+        },
+        {
+          "id": "gz-3",
+          "text": "Moja siostra jest ___ niż ja.",
+          "answer": "bardziej towarzyska",
+          "options": [
+            "najbardziej towarzyska",
+            "towarzyska",
+            "bardziej towarzyska"
+          ],
+          "grammar_point": "stopniowanie",
+          "explanation": "Porcja 1: długi przymiotnik → bardziej."
+        },
+        {
+          "id": "gz-4",
+          "text": "To był ___ dzień w tym tygodniu.",
+          "answer": "najgorszy",
+          "options": [
+            "najbardziej zły",
+            "gorszy",
+            "najgorszy"
+          ],
+          "grammar_point": "stopniowanie",
+          "explanation": "Porcja 1: zły → gorszy → najgorszy."
+        },
+        {
+          "id": "gz-5",
+          "text": "Mówisz po polsku coraz ___!",
+          "answer": "lepiej",
+          "options": [
+            "dobrze",
+            "lepiej",
+            "lepszy"
+          ],
+          "grammar_point": "stopniowanie",
+          "explanation": "Porcja 1: przysłówek dobrze → lepiej."
+        },
+        {
+          "id": "gz-6",
+          "text": "Kraków jest większy ___ Gdańska.",
+          "answer": "od",
+          "options": [
+            "niż",
+            "od",
+            "jak"
+          ],
+          "grammar_point": "porownania",
+          "explanation": "Porcja 2: od + dopełniacz (Gdańska)."
+        },
+        {
+          "id": "gz-7",
+          "text": "Mój brat jest wyższy ___ ja.",
+          "answer": "niż",
+          "options": [
+            "jak",
+            "od",
+            "niż"
+          ],
+          "grammar_point": "porownania",
+          "explanation": "Porcja 2: niż + mianownik (ja)."
+        },
+        {
+          "id": "gz-8",
+          "text": "Ten projekt jest tak samo ważny ___ poprzedni.",
+          "answer": "jak",
+          "options": [
+            "jak",
+            "tak",
+            "niż"
+          ],
+          "grammar_point": "porownania",
+          "explanation": "Porcja 2: tak samo … jak."
+        },
+        {
+          "id": "gz-9",
+          "text": "___ więcej turystów, tym gorzej dla mieszkańców.",
+          "answer": "Im",
+          "options": [
+            "Im",
+            "Czym",
+            "Tym"
+          ],
+          "grammar_point": "porownania",
+          "explanation": "Porcja 2: im …, tym …"
+        },
+        {
+          "id": "gz-10",
+          "text": "___ zdaniem Gdańsk jest ciekawszy.",
+          "answer": "Moim",
+          "options": [
+            "W moim",
+            "Mój",
+            "Moim"
+          ],
+          "grammar_point": "porownania",
+          "explanation": "Porcja 2: moim zdaniem — bez przyimka."
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -468,31 +679,31 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Kasia: Olena, gdzie dzisiaj jemy lunch? W barze mlecznym czy w nowej restauracji?\n\nOlena: {el1-1} Bar jest tańszy niż restauracja.\n\nKasia: {el1-2} Restauracja jest ładniejsza, a jedzenie ciekawsze.\n\nOlena: {el1-3} Ale w barze jest szybciej, a mamy tylko godzinę.\n\nKasia: {el1-4} Ona zna Gdańsk i Kraków najlepiej z nas wszystkich.\n\nOlena: {el1-5} Ona wybierze coś trzeciego!\n\nKasia: {el1-6} Spróbujmy!\n\nEwa: {el1-7} Dla mnie oba miejsca są tak samo dobre. Idźmy do baru, bo jest bliżej.\n\nKasia: {el1-8} Niech będzie bar.",
       "bank": [
-        "a) Dlaczego nie?",
-        "b) Przykro mi, nie mam czasu.",
-        "c) Nie wiem, czy to dobry pomysł.",
-        "d) Dziękuję za pytanie.",
-        "e) Nie zgadzam się.",
-        "f) Moim zdaniem bar.",
-        "g) Może masz rację.",
-        "h) No dobrze, zgadzam się.",
-        "i) Zapytajmy panią Ewę.",
+        "a) Może masz rację.",
+        "b) No dobrze, zgadzam się.",
+        "c) Nie zgadzam się.",
+        "d) Moim zdaniem bar.",
+        "e) Dlaczego nie?",
+        "f) Zapytajmy panią Ewę.",
+        "g) Przykro mi, nie mam czasu.",
+        "h) Nie wiem, czy to dobry pomysł.",
+        "i) Dziękuję za pytanie.",
         "j) Nie, dziękuję, nie jestem głodna."
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "f) Moim zdaniem bar.",
+          "answer": "d) Moim zdaniem bar.",
           "options": [
-            "a) Dlaczego nie?",
-            "b) Przykro mi, nie mam czasu.",
-            "c) Nie wiem, czy to dobry pomysł.",
-            "d) Dziękuję za pytanie.",
-            "e) Nie zgadzam się.",
-            "f) Moim zdaniem bar.",
-            "g) Może masz rację.",
-            "h) No dobrze, zgadzam się.",
-            "i) Zapytajmy panią Ewę.",
+            "a) Może masz rację.",
+            "b) No dobrze, zgadzam się.",
+            "c) Nie zgadzam się.",
+            "d) Moim zdaniem bar.",
+            "e) Dlaczego nie?",
+            "f) Zapytajmy panią Ewę.",
+            "g) Przykro mi, nie mam czasu.",
+            "h) Nie wiem, czy to dobry pomysł.",
+            "i) Dziękuję za pytanie.",
             "j) Nie, dziękuję, nie jestem głodna."
           ],
           "explanation": "Olena wyraża swoją opinię i podaje powód: bar jest tańszy. „Moim zdaniem…” wprowadza opinię.",
@@ -500,17 +711,17 @@
         },
         {
           "id": "el1-2",
-          "answer": "e) Nie zgadzam się.",
+          "answer": "c) Nie zgadzam się.",
           "options": [
-            "a) Dlaczego nie?",
-            "b) Przykro mi, nie mam czasu.",
-            "c) Nie wiem, czy to dobry pomysł.",
-            "d) Dziękuję za pytanie.",
-            "e) Nie zgadzam się.",
-            "f) Moim zdaniem bar.",
-            "g) Może masz rację.",
-            "h) No dobrze, zgadzam się.",
-            "i) Zapytajmy panią Ewę.",
+            "a) Może masz rację.",
+            "b) No dobrze, zgadzam się.",
+            "c) Nie zgadzam się.",
+            "d) Moim zdaniem bar.",
+            "e) Dlaczego nie?",
+            "f) Zapytajmy panią Ewę.",
+            "g) Przykro mi, nie mam czasu.",
+            "h) Nie wiem, czy to dobry pomysł.",
+            "i) Dziękuję za pytanie.",
             "j) Nie, dziękuję, nie jestem głodna."
           ],
           "explanation": "Kasia ma inne zdanie niż Olena i podaje argumenty za restauracją. „Nie zgadzam się” pasuje do jej odpowiedzi.",
@@ -518,17 +729,17 @@
         },
         {
           "id": "el1-3",
-          "answer": "g) Może masz rację.",
+          "answer": "a) Może masz rację.",
           "options": [
-            "a) Dlaczego nie?",
-            "b) Przykro mi, nie mam czasu.",
-            "c) Nie wiem, czy to dobry pomysł.",
-            "d) Dziękuję za pytanie.",
-            "e) Nie zgadzam się.",
-            "f) Moim zdaniem bar.",
-            "g) Może masz rację.",
-            "h) No dobrze, zgadzam się.",
-            "i) Zapytajmy panią Ewę.",
+            "a) Może masz rację.",
+            "b) No dobrze, zgadzam się.",
+            "c) Nie zgadzam się.",
+            "d) Moim zdaniem bar.",
+            "e) Dlaczego nie?",
+            "f) Zapytajmy panią Ewę.",
+            "g) Przykro mi, nie mam czasu.",
+            "h) Nie wiem, czy to dobry pomysł.",
+            "i) Dziękuję za pytanie.",
             "j) Nie, dziękuję, nie jestem głodna."
           ],
           "explanation": "Olena częściowo przyznaje rację Kasi, ale dodaje „ale” z argumentem. „Może masz rację” pasuje do tej struktury.",
@@ -536,17 +747,17 @@
         },
         {
           "id": "el1-4",
-          "answer": "i) Zapytajmy panią Ewę.",
+          "answer": "f) Zapytajmy panią Ewę.",
           "options": [
-            "a) Dlaczego nie?",
-            "b) Przykro mi, nie mam czasu.",
-            "c) Nie wiem, czy to dobry pomysł.",
-            "d) Dziękuję za pytanie.",
-            "e) Nie zgadzam się.",
-            "f) Moim zdaniem bar.",
-            "g) Może masz rację.",
-            "h) No dobrze, zgadzam się.",
-            "i) Zapytajmy panią Ewę.",
+            "a) Może masz rację.",
+            "b) No dobrze, zgadzam się.",
+            "c) Nie zgadzam się.",
+            "d) Moim zdaniem bar.",
+            "e) Dlaczego nie?",
+            "f) Zapytajmy panią Ewę.",
+            "g) Przykro mi, nie mam czasu.",
+            "h) Nie wiem, czy to dobry pomysł.",
+            "i) Dziękuję za pytanie.",
             "j) Nie, dziękuję, nie jestem głodna."
           ],
           "explanation": "Kasia proponuje, żeby ktoś rozstrzygnął spór. „Zapytajmy panią Ewę” pasuje do zdania o jej wiedzy.",
@@ -554,17 +765,17 @@
         },
         {
           "id": "el1-5",
-          "answer": "c) Nie wiem, czy to dobry pomysł.",
+          "answer": "h) Nie wiem, czy to dobry pomysł.",
           "options": [
-            "a) Dlaczego nie?",
-            "b) Przykro mi, nie mam czasu.",
-            "c) Nie wiem, czy to dobry pomysł.",
-            "d) Dziękuję za pytanie.",
-            "e) Nie zgadzam się.",
-            "f) Moim zdaniem bar.",
-            "g) Może masz rację.",
-            "h) No dobrze, zgadzam się.",
-            "i) Zapytajmy panią Ewę.",
+            "a) Może masz rację.",
+            "b) No dobrze, zgadzam się.",
+            "c) Nie zgadzam się.",
+            "d) Moim zdaniem bar.",
+            "e) Dlaczego nie?",
+            "f) Zapytajmy panią Ewę.",
+            "g) Przykro mi, nie mam czasu.",
+            "h) Nie wiem, czy to dobry pomysł.",
+            "i) Dziękuję za pytanie.",
             "j) Nie, dziękuję, nie jestem głodna."
           ],
           "explanation": "Olena ma wątpliwości, bo pani Ewa może wybrać trzecie miejsce. „Nie wiem, czy to dobry pomysł” to grzeczne wyrażenie wątpliwości.",
@@ -572,17 +783,17 @@
         },
         {
           "id": "el1-6",
-          "answer": "a) Dlaczego nie?",
+          "answer": "e) Dlaczego nie?",
           "options": [
-            "a) Dlaczego nie?",
-            "b) Przykro mi, nie mam czasu.",
-            "c) Nie wiem, czy to dobry pomysł.",
-            "d) Dziękuję za pytanie.",
-            "e) Nie zgadzam się.",
-            "f) Moim zdaniem bar.",
-            "g) Może masz rację.",
-            "h) No dobrze, zgadzam się.",
-            "i) Zapytajmy panią Ewę.",
+            "a) Może masz rację.",
+            "b) No dobrze, zgadzam się.",
+            "c) Nie zgadzam się.",
+            "d) Moim zdaniem bar.",
+            "e) Dlaczego nie?",
+            "f) Zapytajmy panią Ewę.",
+            "g) Przykro mi, nie mam czasu.",
+            "h) Nie wiem, czy to dobry pomysł.",
+            "i) Dziękuję za pytanie.",
             "j) Nie, dziękuję, nie jestem głodna."
           ],
           "explanation": "Kasia odpowiada na wątpliwości Oleny i zachęca do próby. „Dlaczego nie?” oznacza „zgadzam się”.",
@@ -590,17 +801,17 @@
         },
         {
           "id": "el1-7",
-          "answer": "d) Dziękuję za pytanie.",
+          "answer": "i) Dziękuję za pytanie.",
           "options": [
-            "a) Dlaczego nie?",
-            "b) Przykro mi, nie mam czasu.",
-            "c) Nie wiem, czy to dobry pomysł.",
-            "d) Dziękuję za pytanie.",
-            "e) Nie zgadzam się.",
-            "f) Moim zdaniem bar.",
-            "g) Może masz rację.",
-            "h) No dobrze, zgadzam się.",
-            "i) Zapytajmy panią Ewę.",
+            "a) Może masz rację.",
+            "b) No dobrze, zgadzam się.",
+            "c) Nie zgadzam się.",
+            "d) Moim zdaniem bar.",
+            "e) Dlaczego nie?",
+            "f) Zapytajmy panią Ewę.",
+            "g) Przykro mi, nie mam czasu.",
+            "h) Nie wiem, czy to dobry pomysł.",
+            "i) Dziękuję za pytanie.",
             "j) Nie, dziękuję, nie jestem głodna."
           ],
           "explanation": "Pani Ewa dziękuje za pytanie, a potem wyraża opinię. To grzeczna reakcja na pytanie koleżanek.",
@@ -608,17 +819,17 @@
         },
         {
           "id": "el1-8",
-          "answer": "h) No dobrze, zgadzam się.",
+          "answer": "b) No dobrze, zgadzam się.",
           "options": [
-            "a) Dlaczego nie?",
-            "b) Przykro mi, nie mam czasu.",
-            "c) Nie wiem, czy to dobry pomysł.",
-            "d) Dziękuję za pytanie.",
-            "e) Nie zgadzam się.",
-            "f) Moim zdaniem bar.",
-            "g) Może masz rację.",
-            "h) No dobrze, zgadzam się.",
-            "i) Zapytajmy panią Ewę.",
+            "a) Może masz rację.",
+            "b) No dobrze, zgadzam się.",
+            "c) Nie zgadzam się.",
+            "d) Moim zdaniem bar.",
+            "e) Dlaczego nie?",
+            "f) Zapytajmy panią Ewę.",
+            "g) Przykro mi, nie mam czasu.",
+            "h) Nie wiem, czy to dobry pomysł.",
+            "i) Dziękuję za pytanie.",
             "j) Nie, dziękuję, nie jestem głodna."
           ],
           "explanation": "Kasia na końcu zgadza się z panią Ewą i wybiera bar. „No dobrze, zgadzam się” pasuje do „Niech będzie bar”.",
@@ -649,9 +860,9 @@
           "id": "el2-2",
           "answer": "b) w",
           "options": [
-            "c) na",
+            "a) o",
             "b) w",
-            "a) o"
+            "c) na"
           ],
           "explanation": "Formuła „w sprawie” wprowadza temat listu. Pozostałe przyimki nie tworzą tej formuły.",
           "grammar_point": "rejestr-formalny"
@@ -693,8 +904,8 @@
           "id": "el2-6",
           "answer": "a) o",
           "options": [
-            "c) w",
             "b) na",
+            "c) w",
             "a) o"
           ],
           "explanation": "Godzinę podajemy przyimkiem „o”: „o dziesiątej”. „Na dziesiątej” i „w dziesiątej” są niepoprawne.",
@@ -705,8 +916,8 @@
           "answer": "a) czy",
           "options": [
             "a) czy",
-            "c) bo",
-            "b) że"
+            "b) że",
+            "c) bo"
           ],
           "explanation": "W pytaniu z wyborem używamy „czy”: o dziesiątej czy później. „Że” i „bo” nie pasują do pytania o wybór.",
           "grammar_point": "rejestr-formalny"
@@ -727,8 +938,8 @@
           "answer": "c) Z góry",
           "options": [
             "c) Z góry",
-            "b) Na górze",
-            "a) Od góry"
+            "a) Od góry",
+            "b) Na górze"
           ],
           "explanation": "„Z góry dziękuję” to stała formuła w e-mailu. Pozostałe wyrażenia mają inne znaczenie.",
           "grammar_point": "rejestr-formalny"

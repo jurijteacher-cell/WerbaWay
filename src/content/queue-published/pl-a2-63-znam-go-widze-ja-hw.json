@@ -2,7 +2,7 @@
   "lesson_id": "pl-a2-63-znam-go-widze-ja",
   "exercise_type": "fill-in-blank",
   "title": "Praca domowa: kogo znam, kogo widzę",
-  "instruction": "Trzy bloki ćwiczeń. Potem napisz wiadomość o swojej rodzinie — zadanie jest na stronie lekcji.",
+  "instruction": "Pięć bloków ćwiczeń. Potem napisz wiadomość o swojej rodzinie — zadanie jest na stronie lekcji.",
   "estimated_minutes": 20,
   "blocks": [
     {
@@ -78,9 +78,9 @@
           "text": "Mama ma nowy ___.",
           "answer": "telefon",
           "options": [
-            "telefonie",
+            "telefonu",
             "telefon",
-            "telefonu"
+            "telefonie"
           ],
           "grammar_point": "biernik-rzeczownik",
           "explanation": "Telefon to rzecz → biernik = mianownik."
@@ -91,8 +91,8 @@
           "answer": "Pawła",
           "options": [
             "Pawła",
-            "Pawłem",
-            "Paweł"
+            "Paweł",
+            "Pawłem"
           ],
           "grammar_point": "biernik-osobowy",
           "explanation": "Paweł → Pawła: -e- znika."
@@ -103,20 +103,20 @@
           "answer": "mojego dziadka",
           "options": [
             "mojego dziadka",
-            "moim dziadkiem",
-            "mój dziadek"
+            "mój dziadek",
+            "moim dziadkiem"
           ],
           "grammar_point": "biernik-osobowy",
           "explanation": "Widać kogo? — mojego dziadka."
         },
         {
           "id": "h2-5",
-          "text": "Czy zna Pani ___ Zielińskiego?",
+          "text": "Czy zna pani ___ Zielińskiego?",
           "answer": "pana",
           "options": [
-            "panem",
+            "pan",
             "pana",
-            "pan"
+            "panem"
           ],
           "grammar_point": "biernik-osobowy",
           "explanation": "Znać kogo? — pana Zielińskiego."
@@ -192,6 +192,147 @@
           ],
           "grammar_point": "biernik-osobowy",
           "explanation": "Poznać kogo? — mojego przyjaciela Marka: wszystkie trzy słowa zmieniają formę."
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Kogo masz? Kogo znasz?",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "Mam ___ siostrę.",
+          "answer": "młodszą",
+          "options": [
+            "młodsza",
+            "młodszą",
+            "młodszego"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Żeński — przymiotnik -ą."
+        },
+        {
+          "id": "h4-2",
+          "text": "W niedzielę odwiedzam ___ dziadka.",
+          "answer": "mojego",
+          "options": [
+            "mój",
+            "mojego",
+            "moim"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Osoba męska — zaimek -ego."
+        },
+        {
+          "id": "h4-3",
+          "text": "Kupiłem ___ samochód.",
+          "answer": "nowy",
+          "options": [
+            "nowym",
+            "nowego",
+            "nowy"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Rzecz męska — bez zmiany."
+        },
+        {
+          "id": "h4-4",
+          "text": "Babcia? Odwiedzam ___ w każdą niedzielę.",
+          "answer": "ją",
+          "options": [
+            "nią",
+            "jej",
+            "ją"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Ona → ją."
+        },
+        {
+          "id": "h4-5",
+          "text": "Moi koledzy? Znam ___ od szkoły.",
+          "answer": "ich",
+          "options": [
+            "ich",
+            "im",
+            "je"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Mężczyźni — ich."
+        },
+        {
+          "id": "h4-6",
+          "text": "Sąsiad ma ___ psa.",
+          "answer": "dużego",
+          "options": [
+            "duży",
+            "dużym",
+            "dużego"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Zwierzę — przymiotnik -ego."
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "sentence-building",
+      "title": "5. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h5-1",
+          "prompt": "Mam młodszy brat w Kijowie.",
+          "answer": "Mam młodszego brata w Kijowie.",
+          "accept": [
+            "W Kijowie mam młodszego brata."
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Osoba: młodszego brata."
+        },
+        {
+          "id": "h5-2",
+          "prompt": "Czekam na go.",
+          "answer": "Czekam na niego.",
+          "accept": [
+            "Na niego czekam."
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Po przyimku: niego."
+        },
+        {
+          "id": "h5-3",
+          "prompt": "Moje córki? Bardzo kocham ich.",
+          "answer": "Moje córki? Bardzo je kocham.",
+          "accept": [
+            "Moje córki? Bardzo kocham je."
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Kobiety — je."
+        },
+        {
+          "id": "h5-4",
+          "prompt": "Znasz mój kolega Kuba?",
+          "answer": "Znasz mojego kolegę Kubę?",
+          "accept": [
+            "Znasz Kubę, mojego kolegę?"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Kolegę, Kubę: -ę; zaimek: mojego."
+        },
+        {
+          "id": "h5-5",
+          "prompt": "Wczoraj widziałam twój tata w sklepie.",
+          "answer": "Wczoraj widziałam twojego tatę w sklepie.",
+          "accept": [
+            "Widziałam wczoraj twojego tatę w sklepie.",
+            "W sklepie wczoraj widziałam twojego tatę."
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Tata → tatę, twój → twojego."
         }
       ]
     }

@@ -102,7 +102,7 @@
         },
         {
           "id": "h2-4",
-          "text": "Mam do Pani ___.",
+          "text": "Mam do pani ___.",
           "answer": "prośbę",
           "options": [
             "prośbę",
@@ -110,11 +110,11 @@
             "prosić"
           ],
           "grammar_point": "slownictwo",
-          "explanation": "Mam do Pani prośbę."
+          "explanation": "Mam do pani prośbę."
         },
         {
           "id": "h2-5",
-          "text": "Czy ___ Pani mi pomóc?",
+          "text": "Czy ___ pani mi pomóc?",
           "answer": "mogłaby",
           "options": [
             "mogłaby",
@@ -122,15 +122,15 @@
             "mogłabyś"
           ],
           "grammar_point": "warunkowy-prosby",
-          "explanation": "Do kobiety na Pani: mogłaby Pani."
+          "explanation": "Do kobiety na pani: mogłaby pani."
         },
         {
           "id": "h2-6",
           "text": "Dziękuję ci ___ pomoc!",
           "answer": "za",
           "options": [
-            "na",
             "o",
+            "na",
             "za"
           ],
           "grammar_point": "kalki-uk",
@@ -160,8 +160,8 @@
         },
         {
           "id": "h3-3",
-          "prompt": "Proszę Panią pomóc.",
-          "answer": "Proszę Panią o pomoc.",
+          "prompt": "Proszę panią pomóc.",
+          "answer": "Proszę panią o pomoc.",
           "grammar_point": "kalki-uk",
           "explanation": "Prosić o + biernik."
         },
@@ -181,6 +181,138 @@
           "answer": "Dziękuję za pomoc.",
           "grammar_point": "kalki-uk",
           "explanation": "Dziękować za."
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Żeby, po co, prośba",
+      "instruction": "Wybierz dobrą formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "Wstaję wcześnie, ___ zdążyć na autobus.",
+          "answer": "żeby",
+          "options": [
+            "bo",
+            "że",
+            "żeby"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Cel — żeby."
+        },
+        {
+          "id": "h4-2",
+          "text": "— Po co ci klucze? — ___ otworzyć piwnicę.",
+          "answer": "Żeby",
+          "options": [
+            "Żeby",
+            "Bo",
+            "Że"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Na „po co?” — żeby."
+        },
+        {
+          "id": "h4-3",
+          "text": "Oszczędzam, żeby ___ nowy rower.",
+          "answer": "kupić",
+          "options": [
+            "kupię",
+            "kupić",
+            "kupuję"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Po żeby — bezokolicznik."
+        },
+        {
+          "id": "h4-4",
+          "text": "Biorę kurtkę, żeby nie ___.",
+          "answer": "zmarznąć",
+          "options": [
+            "zmarznąć",
+            "zmarznę",
+            "marznę"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Żeby nie + bezokolicznik."
+        },
+        {
+          "id": "h4-5",
+          "text": "Mam do ciebie ___: możesz podlać moje kwiaty?",
+          "answer": "prośbę",
+          "options": [
+            "prośba",
+            "prosić",
+            "prośbę"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Mieć prośbę — B.: prośbę."
+        },
+        {
+          "id": "h4-6",
+          "text": "Dziękuję ___ pomoc przy przeprowadzce!",
+          "answer": "za",
+          "options": [
+            "na",
+            "za",
+            "o"
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Dziękować za + B."
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "sentence-building",
+      "title": "5. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h5-1",
+          "prompt": "Biorę parasol, że nie zmoknąć.",
+          "answer": "Biorę parasol, żeby nie zmoknąć.",
+          "accept": [],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Cel — żeby, nie że."
+        },
+        {
+          "id": "h5-2",
+          "prompt": "Dlaczego ci ten karton?",
+          "answer": "Po co ci ten karton?",
+          "accept": [],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Pytanie o cel — po co?"
+        },
+        {
+          "id": "h5-3",
+          "prompt": "Proszę cię pomoc z kartonami.",
+          "answer": "Proszę cię o pomoc z kartonami.",
+          "accept": [],
+          "grammar_point": "kalki-uk",
+          "explanation": "Prosić o + B."
+        },
+        {
+          "id": "h5-4",
+          "prompt": "Wyszłam wcześniej, żeby nie spóźniać się.",
+          "answer": "Wyszłam wcześniej, żeby się nie spóźnić.",
+          "accept": [
+            "Wyszłam wcześniej, żeby nie spóźnić się."
+          ],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Jedna czynność — dokonany: spóźnić się."
+        },
+        {
+          "id": "h5-5",
+          "prompt": "Oszczędzam, żeby kupię mieszkanie.",
+          "answer": "Oszczędzam, żeby kupić mieszkanie.",
+          "accept": [],
+          "grammar_point": "zdania-celu-zeby",
+          "explanation": "Po żeby — bezokolicznik."
         }
       ]
     }

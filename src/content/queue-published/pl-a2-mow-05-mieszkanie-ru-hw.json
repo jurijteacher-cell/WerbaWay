@@ -2,7 +2,7 @@
   "lesson_id": "pl-a2-mow-05-mieszkanie-ru",
   "exercise_type": "fill-in-blank",
   "title": "Praca domowa: dom i okolica",
-  "instruction": "Trzy bloki: formy, zdania i jedna wiadomość.",
+  "instruction": "Pięć bloków: formy, zdania, wiadomość i poprawianie błędów.",
   "estimated_minutes": 20,
   "blocks": [
     {
@@ -212,6 +212,138 @@
           "text": "Przyjedź w sobotę! Mieszkam ___ ulicy Polnej 5.",
           "answer": "przy",
           "grammar_point": "miejscownik-miejsce"
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Gdzie? Obok czego? Pod czym?",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "Mój samochód stoi przed ___.",
+          "answer": "domem",
+          "options": [
+            "domu",
+            "dom",
+            "domem"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Przed + narzędnik."
+        },
+        {
+          "id": "h4-2",
+          "text": "Apteka jest naprzeciwko ___.",
+          "answer": "poczty",
+          "options": [
+            "poczcie",
+            "poczty",
+            "pocztą"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Naprzeciwko + dopełniacz."
+        },
+        {
+          "id": "h4-3",
+          "text": "Obraz wisi nad ___.",
+          "answer": "kanapą",
+          "options": [
+            "kanapie",
+            "kanapą",
+            "kanapy"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Nad + narzędnik."
+        },
+        {
+          "id": "h4-4",
+          "text": "Wieczorem siedzimy na ___.",
+          "answer": "tarasie",
+          "options": [
+            "taras",
+            "tarasem",
+            "tarasie"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Gdzie? — na + miejscownik."
+        },
+        {
+          "id": "h4-5",
+          "text": "Po pracy idę ___ sklepu.",
+          "answer": "do",
+          "options": [
+            "do",
+            "w",
+            "na"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Dokąd? — do + dopełniacz."
+        },
+        {
+          "id": "h4-6",
+          "text": "W tym mieszkaniu przeszkadza mi ___.",
+          "answer": "hałas",
+          "options": [
+            "hałasu",
+            "hałas",
+            "hałasem"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Przeszkadza mi + mianownik."
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "sentence-building",
+      "title": "5. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h5-1",
+          "prompt": "Mieszkamy w centrze miasta.",
+          "answer": "Mieszkamy w centrum miasta.",
+          "accept": [],
+          "grammar_point": "kalki-ru",
+          "explanation": "Centrum się nie odmienia."
+        },
+        {
+          "id": "h5-2",
+          "prompt": "Rower stoi przed domu.",
+          "answer": "Rower stoi przed domem.",
+          "accept": [],
+          "grammar_point": "przyimki-narzednik-miejsce",
+          "explanation": "Przed + narzędnik."
+        },
+        {
+          "id": "h5-3",
+          "prompt": "Mieszkam w dużej pokoju.",
+          "answer": "Mieszkam w dużym pokoju.",
+          "accept": [],
+          "grammar_point": "przymiotnik-miejscownik",
+          "explanation": "Pokój — on: w dużym pokoju."
+        },
+        {
+          "id": "h5-4",
+          "prompt": "Idę w kuchnię.",
+          "answer": "Idę do kuchni.",
+          "accept": [],
+          "grammar_point": "gdzie-dokad",
+          "explanation": "Dokąd? — do + dopełniacz."
+        },
+        {
+          "id": "h5-5",
+          "prompt": "Podoba mnie się ten balkon.",
+          "answer": "Podoba mi się ten balkon.",
+          "accept": [
+            "Ten balkon mi się podoba."
+          ],
+          "grammar_point": "celownik-podoba-sie",
+          "explanation": "Podoba mi się — krótka forma mi."
         }
       ]
     }

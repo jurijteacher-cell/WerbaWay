@@ -2,7 +2,7 @@
   "lesson_id": "pl-a2-80-ten-tamten-ktos",
   "exercise_type": "fill-in-blank",
   "title": "Praca domowa: czyje to, ktoś, coś",
-  "instruction": "Cztery bloki: list z lukami, kolejność zdarzeń, wybór formy i poprawianie błędów. Potem napisz zagadkę — zadanie jest na stronie lekcji.",
+  "instruction": "Pięć bloków: list z lukami, kolejność zdarzeń, wybór formy, poprawianie błędów i SMS z lukami. Potem napisz zagadkę — zadanie jest na stronie lekcji.",
   "estimated_minutes": 20,
   "blocks": [
     {
@@ -52,8 +52,8 @@
           "id": "h1-5",
           "answer": "taki",
           "options": [
-            "taka",
             "takie",
+            "taka",
             "taki"
           ],
           "grammar_point": "zaimki-wskazujace",
@@ -63,9 +63,9 @@
           "id": "h1-6",
           "answer": "coś",
           "options": [
-            "ktoś",
+            "czegoś",
             "coś",
-            "czegoś"
+            "ktoś"
           ],
           "grammar_point": "zaimki-wskazujace",
           "explanation": "Zjem co? → coś dobrego."
@@ -164,8 +164,8 @@
           "answer": "coś",
           "options": [
             "coś",
-            "kogoś",
-            "czegoś"
+            "czegoś",
+            "kogoś"
           ],
           "grammar_point": "zaimki-wskazujace",
           "explanation": "Mam co? → coś małego."
@@ -175,9 +175,9 @@
           "text": "Znasz ___ z działu sprzedaży? Potrzebuję pomocy.",
           "answer": "kogoś",
           "options": [
-            "czegoś",
+            "ktoś",
             "kogoś",
-            "ktoś"
+            "czegoś"
           ],
           "grammar_point": "zaimki-wskazujace",
           "explanation": "Znać kogo? → kogoś."
@@ -188,8 +188,8 @@
           "answer": "takiego",
           "options": [
             "takiego",
-            "takim",
-            "takie"
+            "takie",
+            "takim"
           ],
           "grammar_point": "zaimki-wskazujace",
           "explanation": "Nie miałam + dopełniacz → takiego krzesła."
@@ -252,6 +252,82 @@
           "answer": "Widziałaś tamtą szafkę w kuchni?",
           "grammar_point": "zaimki-wskazujace",
           "explanation": "Biernik, ż.: tamta → tamtą."
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "cloze-text",
+      "title": "5. SMS od Kasi",
+      "instruction": "Wybierz formę.",
+      "part": 1,
+      "text": "Olena, w kuchni na krześle leży {h5-1} kurtka. Nie wiem, czyja. {h5-2} jest — twoja? Pan Piotr pytał też o {h5-3} nowego kierowcę z Tarnowa. Znasz {h5-4} panów z drugiego piętra? Ja nie. Aha, kupiłam dla nas {h5-5} słodkiego! Czekam przy {h5-6} oknie w kuchni.",
+      "items": [
+        {
+          "id": "h5-1",
+          "answer": "czyjaś",
+          "options": [
+            "czyjaś",
+            "czyjś",
+            "czyjeś"
+          ],
+          "grammar_point": "zaimek-dzierzawczy",
+          "explanation": "Kurtka (ż.), nie wiemy czyja → czyjaś."
+        },
+        {
+          "id": "h5-2",
+          "answer": "Czyja",
+          "options": [
+            "Czyje",
+            "Czyja",
+            "Czyj"
+          ],
+          "grammar_point": "zaimek-dzierzawczy",
+          "explanation": "Kurtka — rodzaj żeński → czyja."
+        },
+        {
+          "id": "h5-3",
+          "answer": "tego",
+          "options": [
+            "ten",
+            "tego",
+            "tym"
+          ],
+          "grammar_point": "zaimki-wskazujace",
+          "explanation": "Pytać o + biernik, osoba (m.) → o tego kierowcę."
+        },
+        {
+          "id": "h5-4",
+          "answer": "tych",
+          "options": [
+            "ci",
+            "te",
+            "tych"
+          ],
+          "grammar_point": "zaimki-wskazujace",
+          "explanation": "Znać + biernik, mężczyźni → tych panów."
+        },
+        {
+          "id": "h5-5",
+          "answer": "coś",
+          "options": [
+            "coś",
+            "kogoś",
+            "czegoś"
+          ],
+          "grammar_point": "zaimki-wskazujace",
+          "explanation": "Kupić co? → coś słodkiego."
+        },
+        {
+          "id": "h5-6",
+          "answer": "tamtym",
+          "options": [
+            "tamten",
+            "tamtego",
+            "tamtym"
+          ],
+          "grammar_point": "zaimki-wskazujace",
+          "explanation": "Przy + miejscownik → przy tamtym oknie."
         }
       ]
     }
