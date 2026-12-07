@@ -18,19 +18,29 @@ teacherOf: pl-a2-mow-07-praca
 | Хв | Блок | Що робимо |
 | --- | --- | --- |
 | 0–3 | Розминка | Учень записує одне слово — ким хотів бути в дитинстві. Не коментуйте, повернемось у Podsumowaniu. |
-| 3–13 | 1. Czytanie | Читання + «чому Олена хоче змінити роботу і чи вдалася співбесіда» + 4 питання. Головне — помітити фінал: Олена вперше відмовляє шефу. |
+| 3–13 | 1. Czytanie | Читання + «чому Олена хоче змінити роботу і чи вдалася співбесіда» + 4 питання + t1, t2, e1. Головне — помітити фінал: Олена вперше відмовляє шефу. |
 | 13–18 | 2. Słownictwo | Картки вибірково (групи 2–4 обов'язково) + вправа g1. |
-| 18–33 | 3. Gramatyka | Теорія — 10 хв, кожен блок одразу в мовлення. На уроці g2 і g4 (5 хв), g3, g5, g6 — якщо є час, інакше вдома. |
-| 33–40 | 4. Praktyka | A — 2 хв бліцом. B — 2–3 питання з аргументами. C («Jaki to zawód?») — замість B, якщо учень втомився. |
-| 40–52 | 5. Zadania | Діалог-зразок + 3 питання → c1 (6 хв). Потім c2 або c3 на вибір учня (6 хв). |
-| 52–56 | 6. Egzamin | Одне питання + «Minuta bez przerwy». |
-| 56–60 | 7–8 | Podsumowanie (чекбокси вголос) + пояснення ДЗ. |
+| 18–30 | 3. Porcja 1 | <i>jestem + N. / pracuję jako + M.</i>, жіночі назви, <i>w / na / u</i> → g2; <i>od / przez / temu</i> → g3; винятки → g7. |
+| 30–40 | 4. Porcja 2 | <i>mam dość, przeszkadza mi, powinieneś, na twoim miejscu</i> → g4; <i>przepraszam za / że</i> → g5; пастки → g6; gz — якщо є час. |
+| 40–52 | 5. Zadania | c1: спершу друга співбесіда Олени з паном Пйотром у ролях (ти — pan Piotr), потім своя співбесіда (6 хв). Потім c2 або c3 на вибір учня (6 хв). |
+| 52–56 | 5. Elementy języka | el1 на уроці, el2 — у ДЗ. |
+| 56–60 | 6–7 | Podsumowanie (чекбокси вголос) + пояснення ДЗ. |
 
 <b>Варіант 2 × 45 хв.</b> Урок 1: читання, слова, уся граматика з g2–g6, Praktyka A і C. Урок 2: Praktyka B, усі три задачі c1–c3, екзаменаційні питання, Podsumowanie.
 
 <b>Учень швидший:</b> додайте c3 і Praktyka C; попросіть усно розповісти про роботу когось із родини (5 речень, обов'язково <i>jest + narzędnik, pracuje jako, od / przez</i>). <b>Учень повільніший:</b> з граматики беріть «Kim jesteś z zawodu?», «Rada: powinieneś, warto», «Przepraszam za…» і пастки; «Od kiedy?» і «Na twoim miejscu» — коротко, вправи g3, g5, g6 — у ДЗ; із задач лише c1 з діалогом-зразком; з екзамену — тільки «Minuta bez przerwy».
 
 ---
+
+## 🧩 Порції граматики (уніфіковано 07.12.2026)
+
+| Хв | Порція | Теорія (озвучити) | Вправи | Винятки / пастка |
+| --- | --- | --- | --- | --- |
+| 18–30 | 1. Jestem kelnerką, pracuję od roku | <i>jestem + N. / jako + M. / zajmuję się + N.</i>; він / вона; <i>w / na / u</i>; <i>od / przez / temu</i> | g2 (7), g3 (6), g7 (6) | <i>kierowcą, księgową, CV</i>; «spóźnić się do pracy / na rozmowę» |
+| 30–40 | 2. Mam dość, powinnaś, przepraszam | <i>mam dość + D.</i>; <i>przeszkadza mi</i>; <i>powinieneś / powinnaś</i>; <i>na twoim miejscu -łbym / -łabym</i>; <i>przepraszam za / że</i> | g4 (7), g5 (5), g6 (6) | пастки «pracuję nauczycielem», «na pracę», «wakacje», «zarpłata», «naczelnik», «współrozmowa» |
+| — | Zbiorcze | | gz (10) | |
+
+Прибрано зі сторінки учня (07.12): «Praktyka mówienia» (A — бліц «Gdzie pracuje…?», B — «Porozmawiajmy», C — «Jaki to zawód?») і «Jak na egzaminie» (3 питання + «Minuta bez przerwy: Moja pierwsza praca») — використовуй для швидшого учня; голосове повідомлення в ДЗ прибрано. t2: kelnerka · od · przez · Powinnaś · za · nadgodzin. e1: F · P · P · F · F.
 
 ## 📖 Ключі до читання
 

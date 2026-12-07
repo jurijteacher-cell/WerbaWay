@@ -108,8 +108,8 @@
 
 | n | cid | Статус | Урок | Джерело | new | rec | Тема |
 |---|---|---|---|---|---|---|---|
-| 49 | 1.1 | ✅ | 49 · Szukam pracy | `pl-a2-49-szukam-pracy` (2026-11-04); граматика з `pl-preg-07-zakupy-i-budzet` | `dopelniacz-przyimki` (+ *szukać, potrzebować, uczyć się* + D.) | родовий з 48 | оголошення, CV, дзвінок у справі оголошення |
-| 50 | 1.2 | ✅ | 07 · Moja praca to moja pasja! Zawody, warunki i rozmowa o pracę | `pl-a2-mow-07-praca` | `przyimki-czasu` (od kiedy, jak długo), *pracuję jako*, *powinienem* (вступ) | `narzednik-zawod-z`, `dopelniacz-przyimki` | професії, співбесіда |
+| 49 | 1.1 | ✅ | 49 · Szukam pracy | `pl-a2-49-szukam-pracy` (2026-11-04, уніфіковано 2026-12-07); граматика з `pl-preg-07-zakupy-i-budzet` | `dopelniacz-przyimki` (+ *szukać, potrzebować, uczyć się* + D.) | родовий з 48 | оголошення, CV, дзвінок у справі оголошення |
+| 50 | 1.2 | ✅ | 07 · Moja praca to moja pasja! Zawody, warunki i rozmowa o pracę | `pl-a2-mow-07-praca` (уніфіковано 2026-12-07) | `przyimki-czasu` (od kiedy, jak długo), *pracuję jako*, *powinienem* (вступ) | `narzednik-zawod-z`, `dopelniacz-przyimki` | професії, співбесіда |
 | 51 | 1.3 | ✅ | 51 · Umowa i urlop | `pl-a2-51-umowa-i-urlop` (2026-11-05); граматика `pl-b1-group-02-wydarzenia`, спрощена до A2 (порядкові, повна дата, *od … do*) | `liczebniki-porzadkowe`, `data-pelna` | `przyimki-czasu`, `godzina` | договір, графік, відпустка |
 | 52 | 1.4 | ✅ | 52 · Poznaję zespół | `pl-a2-52-poznaje-zespol` (2026-11-09) | `zaimki-osobowe-przypadki` | `biernik-rzeczownik`, `pan-pani` | перший день, офіс, колеги |
 | 53 | 1.5 | ✅ | Z kim pracuję | `pl-a2-53-z-kim-pracuje` (2026-11-10); граматика `pl-preg-06-wizyta-po-pologu` (орудний: прикметник, *być kimś*, прийменники) | `narzednik-pelny` | `zaimki-osobowe-przypadki`, `narzednik-zawod-z` | відділи, посади, наради |

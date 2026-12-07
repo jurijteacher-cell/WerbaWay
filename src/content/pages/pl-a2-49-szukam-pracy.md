@@ -53,6 +53,14 @@ Termin mija w środę. W niedzielę wieczorem Olena wysyła dokumenty do pani Ag
 1. Czego firma wymaga, a co oferuje?
 1. Czego Olena jeszcze nie ma? Do kogo idzie wieczorem?
 
+<embed source="https://werba-way.vercel.app/embed/pl-a2-49-szukam-pracy/grammar?blocks=t1">
+Tekst — połącz
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-49-szukam-pracy/grammar?blocks=t2">
+Tekst — wybierz formę
+</embed>
+
 ✍️ <b>Jak na egzaminie</b> — prawda czy fałsz? Odpowiadaj tylko na podstawie tekstu.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-49-szukam-pracy/exam">
@@ -77,7 +85,7 @@ Słownictwo — karty
 
 ---
 
-## 🧩 3. Gramatyka: dopełniacz po przyimkach i czasownikach
+## 🧩 3. Gramatyka: do, od, u, bez + dopełniacz
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -97,6 +105,12 @@ Dopełniacz już znasz z lekcji o jedzeniu: <i>nie mam czasu, dużo pierogów</i
 | po czasowniku | Szukam <b>pracy</b>. |
 
 📌 Dwa pierwsze wiersze już znasz. Dziś ćwiczymy dwa ostatnie.
+
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> Тут польська майже як українська: <i>do Krakowa</i> — до Кракова, <i>od mamy</i> — від мами, <i>u Tomka</i> — у Томка, <i>bez doświadczenia</i> — без досвіду. Нове — лише <i>z</i> (місце) vs <i>od</i> (людина, час).
+
+</div></aside>
 
 ### 🔤 Rzeczownik: końcówki
 
@@ -120,6 +134,10 @@ Dopełniacz już znasz z lekcji o jedzeniu: <i>nie mam czasu, dużo pierogów</i
 
 📌 Męski i nijaki: <b>-ego</b>. Żeński: <b>-ej</b>.
 
+<embed source="https://werba-way.vercel.app/embed/pl-a2-49-szukam-pracy/grammar?blocks=g2">
+2. Przymiotnik i rzeczownik
+</embed>
+
 ### ➡️ Dokąd? Skąd? Od kogo?
 
 | Przyimek | Pytanie | Przykład |
@@ -141,15 +159,15 @@ Dopełniacz już znasz z lekcji o jedzeniu: <i>nie mam czasu, dużo pierogów</i
 
 📌 <b>U</b> stoi zwykle przy osobie: <i>u mamy, u lekarza</i>. O miejscu mówimy z <b>w</b>: <i>w biurze, w kawiarni</i>.
 
-### 🔎 Szukam pracy — znalazłam pracę
+<embed source="https://werba-way.vercel.app/embed/pl-a2-49-szukam-pracy/grammar?blocks=g1">
+1. Do, od, z, u, dla, obok
+</embed>
 
-| z dopełniaczem | z biernikiem |
-| --- | --- |
-| <b>szukać</b>: Szukam pracy. | <b>znaleźć</b>: Znalazłam pracę. |
-| <b>potrzebować</b>: Potrzebuję stażu. | <b>mieć</b>: Mam staż. |
-| <b>uczyć się</b>: Uczę się polskiego. | <b>znać</b>: Znam polski. |
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
 
-📌 Po <i>nie</i> biernik zmienia się w dopełniacz: Mam staż → Nie mam <b>stażu</b>.
+<b>Пастка:</b> «їду в Краків» → ✓ <i>jadę <b>do</b> Krakowa</i>. «Працюю з понеділка» → ✓ <i>pracuję <b>od</b> poniedziałku</i>. «Була в Томка» → ✓ <i>byłam <b>u</b> Tomka</i>.
+
+</div></aside>
 
 ### ⚠️ Wyjątki: -a czy -u?
 
@@ -161,33 +179,71 @@ Dopełniacz już znasz z lekcji o jedzeniu: <i>nie mam czasu, dużo pierogów</i
 
 📌 Miasta w rodzaju męskim mają zwykle <b>-a</b>: do Krakowa, z Gdańska.
 
-### 🇺🇦 Pułapki z ukraińskiego
-
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| шукаю роботу | szukam pracę | szukam <b>pracy</b> | szukać + dopełniacz |
-| у мене немає досвіду | u mnie nie ma doświadczenia | <b>nie mam</b> doświadczenia | po polsku: mieć |
-
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| їду в Краків | jadę w Kraków | jadę <b>do Krakowa</b> | dokąd? do miasta |
-| працюю з понеділка | pracuję z poniedziałku | pracuję <b>od</b> poniedziałku | od kiedy? — od |
-
-✍️ <b>Ćwiczenia</b> — formy po przyimkach, przymiotnik w dopełniaczu, <i>szukam</i> czy <i>znalazłam</i>, <i>od</i> czy <i>z</i>.
-
-<embed source="https://werba-way.vercel.app/embed/pl-a2-49-szukam-pracy/grammar?blocks=g1-g3">
-Ćwiczenia gramatyczne — g1-g3
+<embed source="https://werba-way.vercel.app/embed/pl-a2-49-szukam-pracy/grammar?blocks=g4">
+4. Ułóż zdanie
 </embed>
 
-✍️ <b>Jeśli zostanie czas</b> — ułóż zdania i popraw błędy.
+### 📌 Ściąga: porcja 1
 
-<embed source="https://werba-way.vercel.app/embed/pl-a2-49-szukam-pracy/grammar?blocks=g4-g5">
-Ćwiczenia gramatyczne — g4-g5
+- <i>do, z / ze, od, u, bez, dla, obok</i> + dopełniacz.
+- Rzeczownik: <i>-y / -i</i> (ż.), <i>-a / -u</i> (m.), <i>-a</i> (n.). Przymiotnik: <i>-ego</i> (m., n.), <i>-ej</i> (ż.).
+- Miejsce — <i>z biura</i>, osoba — <i>od szefa</i>, przy osobie — <i>u Tomka</i>.
+
+---
+
+## 🧩 4. Gramatyka: szukam pracy, nie mam czasu
+
+### 🔎 Szukam pracy — znalazłam pracę
+
+| z dopełniaczem | z biernikiem |
+| --- | --- |
+| <b>szukać</b>: Szukam pracy. | <b>znaleźć</b>: Znalazłam pracę. |
+| <b>potrzebować</b>: Potrzebuję stażu. | <b>mieć</b>: Mam staż. |
+| <b>uczyć się</b>: Uczę się polskiego. | <b>znać</b>: Znam polski. |
+
+📌 Po <i>nie</i> biernik zmienia się w dopełniacz: Mam staż → Nie mam <b>stażu</b>.
+
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> Українською «шукаю роботу» — знахідний, а польською <i>szukam <b>pracy</b></i> — родовий. Так само <i>potrzebuję pomocy, uczę się polskiego</i>. А «у мене немає» польською — <i><b>nie mam</b></i>.
+
+</div></aside>
+
+### 📌 Ściąga: porcja 2
+
+- <i>szukać, potrzebować, uczyć się</i> + dopełniacz: <i>szukam pracy</i>.
+- <i>znaleźć, mieć, znać</i> + biernik: <i>znalazłam pracę</i>.
+- <i>nie mam</i> + dopełniacz: <i>nie mam stażu</i>.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-49-szukam-pracy/grammar?blocks=g3">
+3. Szukam czy znalazłam?
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-49-szukam-pracy/grammar?blocks=g6">
+6. Szukam, potrzebuję, nie mam
+</embed>
+
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
+
+<b>Пастка:</b> «шукаю роботу» → ✓ <i>szukam <b>pracy</b></i> (не ✗ <i>szukam pracę</i>). «У мене немає досвіду» → ✓ <i><b>nie mam</b> doświadczenia</i> (не ✗ <i>u mnie nie ma</i>).
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-49-szukam-pracy/grammar?blocks=g5">
+5. Popraw błąd
+</embed>
+
+### 🔁 Ćwiczenia zbiorcze
+
+Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-49-szukam-pracy/grammar?blocks=gz">
+Ćwiczenia zbiorcze
 </embed>
 
 ---
 
-## 🎭 4. Zadania komunikacyjne
+## 🎭 5. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -200,7 +256,7 @@ Dopełniacz już znasz z lekcji o jedzeniu: <i>nie mam czasu, dużo pierogów</i
 
 </div></aside>
 
-👉 <b>Teraz Twoja kolej.</b> Dwie sytuacje — odwróć kartę i odegraj rozmowę.
+👉 <b>Teraz Twoja kolej.</b> W pierwszej karcie najpierw przeczytaj rozmowę Oleny z panią Agnieszką, potem odegraj swoją. Druga karta — rada dla kolegi.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-49-szukam-pracy/comm-tasks">
 Zadania komunikacyjne
@@ -216,7 +272,7 @@ Elementy języka
 
 ---
 
-## ✅ 5. Podsumowanie
+## ✅ 6. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -232,7 +288,7 @@ Elementy języka
 
 ---
 
-## 🏠 6. Praca domowa
+## 🏠 7. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>e-mail do pracodawcy</b>.
 

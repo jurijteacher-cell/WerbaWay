@@ -65,6 +65,18 @@ Po rozmowie Olena idzie prosto do kawiarni. Szef od razu pyta:
 1. Dlaczego Olena spóźniła się na rozmowę i co powiedziała pani Sowie?
 1. Jak myślisz, czy Olena dostanie tę pracę? O czym powinna opowiedzieć w piątek?
 
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-07-praca/grammar?blocks=t1">
+Tekst — kto co mówi?
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-07-praca/grammar?blocks=t2">
+Tekst — wybierz formę
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-07-praca/exam?blocks=e1">
+Czytanie: prawda czy fałsz?
+</embed>
+
 ---
 
 ## 📚 2. Słownictwo
@@ -89,7 +101,7 @@ Słownictwo — karty
 
 ---
 
-## 🧩 3. Gramatyka: jestem kelnerką, powinnaś, przepraszam za…
+## 🧩 3. Gramatyka: jestem kelnerką, pracuję od roku
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -109,6 +121,12 @@ Kiedy mówisz o pracy, mówisz, kim jesteś i od kiedy pracujesz, narzekasz, daj
 | <b>zajmuję się</b> → czym? | narzędnik | Zajmuję się sprzedażą. |
 
 📌 Po <i>jestem</i> — narzędnik: <i>-em</i> dla mężczyzn (nauczycielem), <i>-ą</i> dla kobiet (nauczycielką). Po <i>jako</i> — mianownik, jak w słowniku.
+
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> Українською «працюю вчителем» — орудний одразу після дієслова. Польською так не можна: або <i>jestem <b>nauczycielem</b></i> (орудний після <i>być</i>), або <i>pracuję <b>jako</b> nauczyciel</i> (називний після <i>jako</i>).
+
+</div></aside>
 
 ### 👩‍⚕️ On i ona w pracy
 
@@ -132,6 +150,10 @@ Kiedy mówisz o pracy, mówisz, kim jesteś i od kiedy pracujesz, narzekasz, daj
 
 📌 Miejscownik po <i>w / na</i> znasz z A1. Pełną tabelę końcówek poznasz w lekcji 60.
 
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-07-praca/grammar?blocks=g2">
+2. Jestem kim? Pracuję jako kto?
+</embed>
+
 ### ⏳ Od kiedy? Jak długo? Kiedy?
 
 | Pytanie | Forma | Przykład |
@@ -141,6 +163,33 @@ Kiedy mówisz o pracy, mówisz, kim jesteś i od kiedy pracujesz, narzekasz, daj
 | Kiedy? (w przeszłości) | … <b>temu</b> | Dwa lata temu zmieniłem pracę. |
 
 📌 <i>Od roku</i> + czas teraźniejszy: <i>pracuję tu od roku</i> — i dalej pracuję. <i>Przez rok</i> + czas przeszły: <i>pracowałam tam przez rok</i> — już nie pracuję.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-07-praca/grammar?blocks=g3">
+3. Od kiedy? Jak długo? Kiedy?
+</embed>
+
+### ⚠️ Wyjątki
+
+| Słowo | Uwaga | Przykład |
+| --- | --- | --- |
+| <b>kierowca, sprzedawca</b> | mężczyzna, ale końcówka -a → -ą | Jestem kierowcą (nie: kierowcem). |
+| <b>księgowy / księgowa</b> | odmiana jak przymiotnik | Jest księgowym / księgową. |
+| <b>spóźnić się</b> | do pracy, ale na spotkanie | Spóźniłam się do pracy. Spóźniłam się na rozmowę. |
+| <b>CV</b> | nie odmienia się, rodzaj nijaki | Wysłałam CV do trzech firm. |
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-07-praca/grammar?blocks=g7">
+7. Wyjątki: kierowca, księgowa, CV
+</embed>
+
+### 📌 Ściąga: porcja 1
+
+- <i>jestem</i> + narzędnik: <i>jestem kelnerką, kierowcą</i>; <i>pracuję jako</i> + mianownik: <i>pracuję jako kelnerka</i>.
+- <i>od roku</i> (trwa) · <i>przez rok</i> (skończone) · <i>rok temu</i> (kiedy).
+- <i>w biurze, na budowie, u wujka</i>.
+
+---
+
+## 🧩 4. Gramatyka: mam dość, powinnaś, przepraszam
 
 ### 😤 Mam dość, przeszkadza mi, narzekam
 
@@ -174,6 +223,16 @@ Kiedy mówisz o pracy, mówisz, kim jesteś i od kiedy pracujesz, narzekasz, daj
 
 📌 To ta sama forma co <i>chciałbym / chciałabym</i>: czas przeszły + <i>bym</i>. Liczy się, kto mówi, a nie, do kogo.
 
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> «На твоєму місці я б пошукала…» — польською так само: <i>na twoim miejscu poszukałabym</i>. Форма залежить від того, <b>хто говорить</b>: жінка — <i>-łabym</i>, чоловік — <i>-łbym</i>.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-07-praca/grammar?blocks=g4">
+4. Mam dość! Co powinienem zrobić?
+</embed>
+
 ### 🙏 Przepraszam za…, to się nie powtórzy
 
 | Co robię | Forma | Przykład |
@@ -185,14 +244,9 @@ Kiedy mówisz o pracy, mówisz, kim jesteś i od kiedy pracujesz, narzekasz, daj
 
 📌 <i>Przepraszam za spóźnienie</i> — rzeczownik. <i>Przepraszam, że się spóźniłam</i> — całe zdanie, przed <i>że</i> zawsze przecinek.
 
-### ⚠️ Wyjątki
-
-| Słowo | Uwaga | Przykład |
-| --- | --- | --- |
-| <b>kierowca, sprzedawca</b> | mężczyzna, ale końcówka -a → -ą | Jestem kierowcą (nie: kierowcem). |
-| <b>księgowy / księgowa</b> | odmiana jak przymiotnik | Jest księgowym / księgową. |
-| <b>spóźnić się</b> | do pracy, ale na spotkanie | Spóźniłam się do pracy. Spóźniłam się na rozmowę. |
-| <b>CV</b> | nie odmienia się, rodzaj nijaki | Wysłałam CV do trzech firm. |
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-07-praca/grammar?blocks=g5">
+5. Ułóż zdanie
+</embed>
 
 ### 🇺🇦 Pułapki z ukraińskiego (1)
 
@@ -210,52 +264,23 @@ Kiedy mówisz o pracy, mówisz, kim jesteś i od kiedy pracujesz, narzekasz, daj
 | начальник | naczelnik | <b>szef</b>, <b>kierownik</b> | naczelnik — szef urzędu, poczty, więzienia |
 | співбесіда | współrozmowa | <b>rozmowa kwalifikacyjna</b> | potocznie też: rozmowa o pracę |
 
-✍️ <b>Ćwiczenia</b> — zawody w narzędniku, <i>od / przez / temu</i>, rady i <i>na twoim miejscu</i>, układanie zdań i poprawianie błędów. Przełączaj zakładki 2–6.
-
-<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-07-praca/grammar?blocks=g2-g6">
-Ćwiczenia gramatyczne — g2-g6
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-07-praca/grammar?blocks=g6">
+6. Popraw zdanie
 </embed>
 
----
+### 📌 Ściąga: porcja 2
 
-## 🗣️ 4. Praktyka mówienia
+- <i>mam dość</i> + D.; <i>przeszkadza mi / denerwuje mnie</i> + M.; <i>narzekam na</i> + B.
+- <i>powinieneś / powinnaś / powinien pan / powinna pani</i> + bezokolicznik; <i>warto</i>.
+- <i>Na twoim miejscu</i> + <i>-łbym / -łabym</i>. <i>Przepraszam za</i> + B. / <i>przepraszam, że</i> + zdanie.
 
-### 📍 A. Gdzie pracuje…?
+### 🔁 Ćwiczenia zbiorcze
 
-<aside class="lp-callout" data-tone="pink"><span class="lp-callout-icon" aria-hidden="true">⚡</span><div class="lp-callout-body">
+Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
 
-Odpowiadaj szybko pełnym zdaniem: <i>Kucharz pracuje w restauracji, w kuchni.</i> — i zapytaj: <i>A ty gdzie pracujesz albo gdzie chciałbyś / chciałabyś pracować?</i>
-
-</div></aside>
-
-- 🧑‍🍳 kucharz?
-- 👩‍🏫 nauczycielka?
-- 🧑‍⚕️ pielęgniarz?
-- 👷 murarz?
-
-- 📬 listonosz?
-- 🚜 rolnik?
-- 🛟 ratownik?
-- ✈️ stewardesa?
-
-### 💬 B. Porozmawiajmy
-
-<i>Tu nie ma dobrych i złych odpowiedzi — są argumenty.</i>
-
-- Co jest dla Ciebie najważniejsze w pracy: pensja, atmosfera czy możliwość rozwoju? Dlaczego?
-- Praca zdalna czy w biurze? Co wolisz i dlaczego?
-- Lepiej mieć umowę o pracę czy pracować na własny rachunek?
-- Czy pasja może być pracą? A może hobby traci wtedy urok?
-- Jaki zawód jest dziś najbardziej potrzebny w Twoim mieście? Dlaczego tak myślisz?
-- Czy warto rzucić pewną pracę dla pracy marzeń? Kiedy tak, a kiedy nie?
-
-### 🕵️ C. Jaki to zawód?
-
-<aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🤔</span><div class="lp-callout-body">
-
-Wybierz w myślach jeden zawód i nie mów, jaki. Opowiedz o nim w trzech zdaniach: <i>Ta osoba pracuje w… Codziennie… Musi uważać, bo…</i> Druga osoba może zadać <b>najwyżej pięć pytań</b> „tak / nie”: <i>Czy ta osoba pracuje w nocy? Czy pracuje z ludźmi?</i> Kto zgadnie, mówi: <i>To jest weterynarz! On jest weterynarzem.</i> Potem zamiana.
-
-</div></aside>
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-07-praca/grammar?blocks=gz">
+Ćwiczenia zbiorcze
+</embed>
 
 ---
 
@@ -279,22 +304,6 @@ Wybierz w myślach jeden zawód i nie mów, jaki. Opowiedz o nim w trzech zdania
 Zadania komunikacyjne
 </embed>
 
----
-
-## 🎓 6. Jak na egzaminie: mówienie
-
-Odpowiedz pełnymi zdaniami, <b>minimum trzy zdania</b> na każde pytanie:
-
-1. Kim jesteś z zawodu? Co robisz w pracy albo kim chciałbyś / chciałabyś być?
-1. Jakie zawody są popularne w Twojej rodzinie?
-1. Jaki, Twoim zdaniem, powinien być dobry pracownik?
-
-<aside class="lp-callout" data-tone="red"><span class="lp-callout-icon" aria-hidden="true">⏱️</span><div class="lp-callout-body">
-
-<b>Minuta bez przerwy:</b> <i>Moja pierwsza praca</i> — gdzie pracowałeś / pracowałaś, jak długo, co robiłeś / robiłaś, co Ci się podobało, a co nie.
-
-</div></aside>
-
 ### 🧩 Elementy języka — jak na egzaminie telc
 
 <b>Dwa zadania w formacie egzaminu telc:</b> najpierw rozmowa (fragmenty a–j), potem e-mail (a, b albo c).
@@ -305,7 +314,7 @@ Elementy języka
 
 ---
 
-## ✅ 7. Podsumowanie
+## ✅ 6. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -321,9 +330,9 @@ Elementy języka
 
 ---
 
-## 🏠 8. Praca domowa
+## 🏠 7. Praca domowa
 
-Cztery części — <b>ćwiczenia</b>, <b>wideo</b>, <b>wiadomość głosowa</b> i <b>pisanie</b>.
+Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>pisanie</b>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-mow-07-praca/hw">
 Praca domowa
@@ -343,19 +352,11 @@ Odpowiedz pisemnie (po 1–2 zdania):
 1. Odpowiedz na dwa z nich, np. <i>Z zawodu jestem…, Pracuję jako… od…</i>
 1. Jaką radę daje autorka? Zapisz ją: <i>Na rozmowie powinieneś / powinnaś…</i>
 
-### 🎙️ Wiadomość głosowa
-
-<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">🤒</span><div class="lp-callout-body">
-
-Jest siódma rano, masz wysoką gorączkę i nie możesz iść do pracy. Szefowa nie odbiera telefonu. Nagraj jej wiadomość głosową (<b>około jednej minuty</b>): przedstaw się, powiedz, co się stało, że idziesz do lekarza i weźmiesz zwolnienie lekarskie, co jest dziś do zrobienia i kto może to zrobić za Ciebie.
-
-</div></aside>
-
 ### ✍️ Pisanie
 
 <aside class="lp-callout" data-tone="blue"><span class="lp-callout-icon" aria-hidden="true">💌</span><div class="lp-callout-body">
 
-Twoja koleżanka przyjeżdża do Twojego miasta i szuka pracy. Napisz do niej wiadomość.
+Twoja koleżanka przyjeżdża do Twojego miasta i szuka pracy. Napisz do niej wiadomość (<b>60–80 słów</b>).
 
 <b>W wiadomości:</b>
 
@@ -363,6 +364,8 @@ Twoja koleżanka przyjeżdża do Twojego miasta i szuka pracy. Napisz do niej wi
 - napisz, co Twoim zdaniem jest najważniejsze w pracy,
 - poradź, gdzie szukać ogłoszeń i co przygotować przed rozmową,
 - zaproponuj pomoc, na przykład sprawdzenie CV.
+
+Użyj <i>powinnaś, warto, na twoim miejscu…</i>
 
 </div></aside>
 
