@@ -57,6 +57,14 @@ W poniedziałek Tomek przyszedł do biura z butelką wody. „Pierwszy tydzień:
 1. Co Olena i Tomek postanowili zrobić razem i kiedy?
 1. Która rada z kartki jest najtrudniejsza dla Ciebie? Dlaczego?
 
+<embed source="https://werba-way.vercel.app/embed/pl-a2-65-zdrowy-styl-zycia/grammar?blocks=t1">
+Tekst — fakty z tekstu
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-65-zdrowy-styl-zycia/grammar?blocks=t2">
+Tekst — rady z kartki
+</embed>
+
 ✍️ <b>Jak na egzaminie</b> — prawda czy fałsz? Odpowiadaj tylko na podstawie tekstu.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-65-zdrowy-styl-zycia/exam?blocks=e1">
@@ -87,7 +95,7 @@ Słownictwo — karty
 
 ---
 
-## 🧩 3. Gramatyka: tryb rozkazujący
+## 🧩 3. Gramatyka: rób, czekajcie, chodźmy
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -120,27 +128,17 @@ Rada, prośba, zakaz i propozycja — wszystko to jedna forma. Robimy ją z form
 
 📌 Forma na <i>my</i> to propozycja: <i>Chodźmy na basen</i> = idziemy razem, ja też.
 
-### 🙅 Zakaz i rada: po <i>nie</i> forma niedokonana
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-| Jeden raz, teraz | Zakaz albo rada ogólna |
-| --- | --- |
-| <b>Zrób</b> przerwę. | <b>Nie rób</b> wszystkiego naraz. |
-| <b>Wstań</b> na chwilę. | <b>Nie wstawaj</b> tak szybko. |
-| <b>Wypij</b> szklankę wody. | <b>Nie pij</b> kawy po osiemnastej. |
+<b>Чому так?</b> Як і українською, наказ будуємо від теперішнього часу: «читає → читай», «пише → пиши» — <i>czyta → czytaj, pisze → pisz</i>. Форма на <i>my</i> — як українське «ходімо, зробімо»: <i>chodźmy, zróbmy</i>. Польське <i>dawaj</i> так не працює.
 
-📌 Rada i zakaz po <i>nie</i> — forma niedokonana, także wtedy, gdy chodzi o jeden raz: <i>Nie wstawaj tak szybko!</i> Inaczej jest tylko w ostrzeżeniu „uważaj, żeby to się nie stało”: tu forma dokonana — <i>Nie zapomnij wody! Nie spóźnij się! Nie zgub kluczy!</i>
+</div></aside>
 
-### 🤝 Grzecznie: <i>proszę</i> i <i>niech</i>
+<embed source="https://werba-way.vercel.app/embed/pl-a2-65-zdrowy-styl-zycia/grammar?blocks=g3">
+3. Zbuduj formę
+</embed>
 
-| Do kogo | Forma | Przykład |
-| --- | --- | --- |
-| do klienta, pacjenta, grupy | proszę + bezokolicznik | <b>Proszę oddychać</b> spokojnie. |
-| do Pana / Pani | niech + forma on / ona | <b>Niech pani zacznie</b> od rozgrzewki. |
-| do kolegi, do rodziny | forma na ty | <b>Zacznij</b> od rozgrzewki. |
-
-📌 Po <i>proszę</i> i po <i>niech</i> nigdy nie ma formy rozkazującej.
-
-### ⚠️ Krótkie formy nieregularne
+### ⚠️ Wyjątki: krótkie formy nieregularne
 
 | Bezokolicznik | Ty! | Przykład |
 | --- | --- | --- |
@@ -153,47 +151,91 @@ Rada, prośba, zakaz i propozycja — wszystko to jedna forma. Robimy ją z form
 
 📌 Tych sześciu form nie da się zrobić z formy <i>on / ona</i> — trzeba je zapamiętać.
 
-### 🇺🇦 Pułapki z ukraińskiego
-
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| давай зробимо це разом | Dawaj zrobimy to razem. | <b>Zróbmy</b> to razem. | propozycja to forma na my |
-| будь ласка, зачекайте | Proszę poczekajcie. | Proszę <b>poczekać</b>. | po proszę bezokolicznik |
-| нехай пан зачекає | Niech pan poczekaj. | Niech pan <b>poczeka</b>. | po niech forma on / ona |
-| лягай спати раніше | Kładź spać wcześniej. | <b>Kładź się</b> spać wcześniej. | kłaść się ma zawsze się |
-
-✍️ <b>Ćwiczenia</b> — do kogo mówisz, jak zrobić formę i jak powiedzieć to samo mniej oficjalnie.
-
-<embed source="https://werba-way.vercel.app/embed/pl-a2-65-zdrowy-styl-zycia/grammar?blocks=g2-g4">
-Ćwiczenia gramatyczne — g2-g4
+<embed source="https://werba-way.vercel.app/embed/pl-a2-65-zdrowy-styl-zycia/grammar?blocks=g7">
+7. Bądź, miej, jedz, weź, daj, idź
 </embed>
 
-✍️ <b>Jeśli zostanie czas</b> — zakazy, rady i kartka na lodówce.
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
 
-<embed source="https://werba-way.vercel.app/embed/pl-a2-65-zdrowy-styl-zycia/grammar?blocks=g5-g6">
-Ćwiczenia gramatyczne — g5-g6
-</embed>
-
----
-
-## 🗣️ 4. Praktyka mówienia
-
-<aside class="lp-callout" data-tone="pink"><span class="lp-callout-icon" aria-hidden="true">⚡</span><div class="lp-callout-body">
-
-<b>Szybkie odpowiedzi</b> — pełnym zdaniem, bez długiego myślenia.
-
-- Ile godzin śpisz w tygodniu, a ile w weekend?
-- Co robisz, żeby odpocząć po pracy?
-- Chodzisz pieszo czy jeździsz? Ile minut dziennie?
-- Wolisz ćwiczyć rano czy wieczorem? Dlaczego?
+<b>Пастка:</b> «давай зробимо це разом» → ✓ <i><b>Zróbmy</b> to razem</i>. «Лягай спати раніше» → ✓ <i>Kładź <b>się</b> spać wcześniej</i> — <i>kłaść się</i> завжди з <i>się</i>.
 
 </div></aside>
 
-<i>Teraz dłużej — tu nie ma dobrych i złych odpowiedzi.</i>
+### 📌 Ściąga: porcja 1
 
-1. Jaki nawyk chcesz zmienić i od kiedy? Co Ci przeszkadza?
-1. Jaką radę dasz komuś, kto mówi: „Nie mam czasu na sport”?
-1. Co powiesz koledze, który pije osiem kaw dziennie i śpi pięć godzin?
+- Ty: forma <i>on / ona</i> → <i>czeka → czekaj, pisze → pisz, robi → rób</i>.
+- Wy: <b>-cie</b> — <i>czekajcie, zróbcie</i>; my: <b>-my</b> — <i>czekajmy, chodźmy</i>.
+- Wyjątki: <i>bądź, miej, jedz, weź, daj, idź</i>.
+
+---
+
+## 🧩 4. Gramatyka: nie rób, proszę, niech
+
+### 🙅 Zakaz i rada: po <i>nie</i> forma niedokonana
+
+| Jeden raz, teraz | Zakaz albo rada ogólna |
+| --- | --- |
+| <b>Zrób</b> przerwę. | <b>Nie rób</b> wszystkiego naraz. |
+| <b>Wstań</b> na chwilę. | <b>Nie wstawaj</b> tak szybko. |
+| <b>Wypij</b> szklankę wody. | <b>Nie pij</b> kawy po osiemnastej. |
+
+📌 Rada i zakaz po <i>nie</i> — forma niedokonana, także wtedy, gdy chodzi o jeden raz: <i>Nie wstawaj tak szybko!</i> Inaczej jest tylko w ostrzeżeniu „uważaj, żeby to się nie stało”: tu forma dokonana — <i>Nie zapomnij wody! Nie spóźnij się! Nie zgub kluczy!</i>
+
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> Як і українською, у забороні — недоконаний вид: «не роби», «не вставай» — <i>nie rób, nie wstawaj</i>. А ввічливе «будь ласка, зачекайте» польською будуємо інакше: <i>proszę</i> + інфінітив (<i>proszę poczekać</i>) або <i>niech pan / pani</i> + форма <i>on / ona</i> (<i>niech pan poczeka</i>) — як українське «нехай пан зачекає».
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-65-zdrowy-styl-zycia/grammar?blocks=g5">
+5. Rada, zakaz czy jeden raz
+</embed>
+
+### 🤝 Grzecznie: <i>proszę</i> i <i>niech</i>
+
+| Do kogo | Forma | Przykład |
+| --- | --- | --- |
+| do klienta, pacjenta, grupy | proszę + bezokolicznik | <b>Proszę oddychać</b> spokojnie. |
+| do pana / pani | niech + forma on / ona | <b>Niech pani zacznie</b> od rozgrzewki. |
+| do kolegi, do rodziny | forma na ty | <b>Zacznij</b> od rozgrzewki. |
+
+📌 Po <i>proszę</i> i po <i>niech</i> nigdy nie ma formy rozkazującej.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-65-zdrowy-styl-zycia/grammar?blocks=g2">
+2. Do kogo mówisz?
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-65-zdrowy-styl-zycia/grammar?blocks=g4">
+4. Z grzecznego na zwykłe
+</embed>
+
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
+
+<b>Пастка:</b> «будь ласка, зачекайте» → ✓ <i>Proszę <b>poczekać</b></i>. «Нехай пан зачекає» → ✓ <i>Niech pan <b>poczeka</b></i> (не ✗ <i>niech pan poczekaj</i>).
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-65-zdrowy-styl-zycia/grammar?blocks=g8">
+8. Popraw błąd
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-65-zdrowy-styl-zycia/grammar?blocks=g6">
+6. Kartka na lodówce
+</embed>
+
+### 📌 Ściąga: porcja 2
+
+- Zakaz i rada z <i>nie</i> — forma niedokonana: <i>nie rób, nie wstawaj, nie pij</i>.
+- Ostrzeżenie — dokonana: <i>nie zapomnij, nie spóźnij się</i>.
+- <i>proszę</i> + bezokolicznik: <i>proszę poczekać</i>; <i>niech pan / pani</i> + on / ona: <i>niech pani zacznie</i>.
+
+### 🔁 Ćwiczenia zbiorcze
+
+Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-65-zdrowy-styl-zycia/grammar?blocks=gz">
+Ćwiczenia zbiorcze
+</embed>
 
 ---
 
@@ -236,7 +278,7 @@ Elementy języka
 - ☐ Daj mi trzy rady na ty: o śnie, o wodzie i o przerwach.
 - ☐ Powiedz trzy zdania z <i>nie</i>: czego nie robić przy biurku, wieczorem i na pierwszym treningu.
 - ☐ Zaproponuj mi coś razem na ten tydzień: <i>Chodźmy… Zróbmy… Zacznijmy od…</i>
-- ☐ Powtórz tę samą radę trzy razy: koledze, Panu / Pani i całej grupie.
+- ☐ Powtórz tę samą radę trzy razy: koledze, panu / pani i całej grupie.
 - ☐ Wróć do słowa <b>nawyk</b> z początku lekcji. Jaki nawyk zmieniasz? Daj sobie trzy rady na głos.
 
 </div></aside>

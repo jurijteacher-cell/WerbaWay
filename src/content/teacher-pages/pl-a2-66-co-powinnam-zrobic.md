@@ -20,15 +20,26 @@ teacherOf: pl-a2-66-co-powinnam-zrobic
 | Хв | Розділ | Що робимо |
 | --- | --- | --- |
 | 0–5 | Rozgrzewka | хто в родині питає в нього поради; записує слово <b>rada</b> |
-| 5–15 | Czytanie | за ролями (ти — Olena, учень — мама), питання, e1 |
-| 15–22 | Słownictwo | картки + g1; вимова <i>przeciwdeszczowa, schronisko, zdążyć</i> |
-| 22–40 | Gramatyka | таблиці + g2–g4; ядро — різниця <i>nie wolno</i> і <i>nie musisz</i> |
-| 48–58 | Zadania komunikacyjne | c1 — ти родич, що їде; c2 — ти колега в його місті |
-| 58–60 | Podsumowanie | повернення до слова <i>rada</i> + домашка |
+| 5–15 | 1. Czytanie | за ролями (ти — Olena, учень — мама), питання → t1, t2 → e1 |
+| 15–20 | 2. Słownictwo | картки + g1; вимова <i>przeciwdeszczowa, schronisko, zdążyć</i> |
+| 20–30 | 3. Porcja 1 | форми <i>powinien</i> (одна особа, більше осіб) → g3, g7 → пастка → g5 → Ściąga |
+| 30–42 | 4. Porcja 2 | <i>muszę / trzeba</i>, <i>nie wolno ≠ nie musisz</i> → g2, g4; сила поради → пастка → g6; gz — якщо є час, інакше в ДЗ |
+| 42–57 | 5. Zadania | c1 — спершу діалог Олени з мамою в ролях, потім учень радить (ти — родич); c2 — ти колега в його місті. el1 — на уроці, el2 — у ДЗ |
+| 57–60 | 6. Podsumowanie | повернення до слова <i>rada</i> + домашка |
 
 ### Учень швидший / повільніший
 
-Швидший — g5 і g6 на уроці, плюс c2 без підказок. Повільніший — g6 у домашку, c2 скорочуємо до трьох порад.
+Швидший — gz на уроці, c2 без підказок, плюс розмова з розділу «Для швидшого учня». Повільніший — g6 і gz у домашку, c2 скорочуємо до трьох порад.
+
+## 🧩 Порції граматики (уніфіковано 07.12.2026)
+
+| Хв | Порція | Теорія (озвучити) | Вправи | Винятки / пастка |
+| --- | --- | --- | --- | --- |
+| 20–30 | 1. Powinienem, powinnaś, powinni | форми <i>powinien</i> за особою й родом; після — інфінітив; рамка «чому» (особа в закінченні, як <i>byłem</i>) | g3 (7), g7 (6), g5 (6) | пастка «ja powinien», «powinnaś weźmiesz» |
+| 30–42 | 2. Muszę, trzeba, nie wolno, warto | <i>muszę</i> vs <i>trzeba</i>; <i>nie wolno ≠ nie musisz</i>; шкала <i>warto → powinien → musieć</i> | g2 (6), g4 (6), g6 (5) | пастка «mi trzeba», «nie musisz palić», «trzeba idziemy» → g6 |
+| — | Zbiorcze |  | gz (10) |  |
+
+t2: powinnam · trzeba · musisz · Warto · wolno · Trzeba.
 
 ## 🧩 Що казати на граматиці
 
@@ -38,9 +49,19 @@ teacherOf: pl-a2-66-co-powinnam-zrobic
 - <b>Warto.</b> Шкала сили поради: warto → powinien → musieć. Корисно на комунікаційній задачі.
 - <b>Блок g5</b> — місток до 65: той самий зміст двічі, розказом і порадою. Якщо учень не робив 65, дай готовий розказ усно, а він перероблює на пораду.
 
+## 🗣️ Для швидшого учня: розмова (колишня «Praktyka mówienia»)
+
+- Co trzeba mieć przy sobie, kiedy idziesz do urzędu?
+- Czego nie wolno robić w Twojej pracy albo w szkole?
+- Co warto zobaczyć w Twoim mieście w jeden dzień?
+- Co powinieneś / powinnaś zrobić jeszcze dzisiaj?
+- Kiedy ostatnio ktoś dał Ci dobrą radę? Posłuchałeś / posłuchałaś jej?
+- Jaka zasada w Twoim domu jest najświętsza? Skąd się wzięła?
+- Czego nie trzeba robić przed wyjazdem, chociaż wszyscy to robią?
+
 ## 🎭 Комунікаційні задачі
 
-<b>c1.</b> Ти родич, який їде кудись уперше сам. Став наївні питання («A muszę…?», «A czy wystarczy…?») і провокуй відповіді з <i>nie musisz</i> і <i>nie wolno</i>. Деталі давай інші, ніж в аудіо: інший напрямок, інший транспорт.
+<b>c1.</b> Ти родич, який їде кудись уперше сам. Став наївні питання («A muszę…?», «A czy wystarczy…?») і провокуй відповіді з <i>nie musisz</i> і <i>nie wolno</i>. Деталі давай інші, ніж у діалозі-зразку: інший напрямок, інший транспорт.
 
 <b>c2.</b> Ти колега, який приїхав у його місто на три дні. Питай про транспорт, їжу, правила. Мета — щонайменше дві фрази з <i>powinieneś</i>, дві з <i>warto</i>, одна з <i>nie wolno</i> і одна з <i>nie musisz</i>. Якщо зводить усе до <i>musisz</i> — перепитай: «To obowiązek czy rada?»
 

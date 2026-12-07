@@ -10,34 +10,43 @@ teacherOf: pl-a2-81-kto-starszy-kto-lepszy
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 81 (M5 · Ludzie i opinie, cid 5.5).</b> Нове: стопенювання прикметників і прислівників (`stopniowanie`) — регулярне (-szy/-ejszy, bardziej), нерегулярне (dobry/zły/duży/mały/stary/młody), найвищий ступінь (naj-); порівняння (`porownania`) — niż/od (+родовий), tak samo … jak, im … tym …, та мовні засоби для висловлення думки (moim zdaniem, zgadzać się, mieć rację). Повторення: `przymiotnik-przypadki` (64), `mnoga-przypadki` (72). Без джерела. Формат: 120–135 хв (2 заняття). Текст = вправи (21.11.2026): t1 — хронологія, t2 — детектив-цитата; окремо g3 — cloze-text (≥6 пропусків). Сторінка учня: <a href="/learn/pl-a2-81-kto-starszy-kto-lepszy">81 · Kto starszy, kto lepszy</a><br>Обкладинка: Priscilla Du Preez / Unsplash (photo-1604881988758). Фото в тексті: Brooke Cagle / Unsplash (photo-1653762378248) — обидва фото вже використовуються в репо (62), повторно перевірити кредит не вдалось: WebFetch на unsplash.com цю сесію блокований (очікує підтвердження, людина не відповіла) — підпис скопійовано з наявного, перевіреного використання тих самих фото в уроці 62.
+<b>Курс «Польська A2», урок 81 (M5 · Ludzie i opinie, cid 5.5).</b> Нове: стопенювання прикметників і прислівників (`stopniowanie`) — регулярне (-szy/-ejszy, bardziej), нерегулярне (dobry/zły/duży/mały/stary/młody), найвищий ступінь (naj-); порівняння (`porownania`) — niż/od (+родовий), tak samo … jak, im … tym …, та мовні засоби для висловлення думки (moim zdaniem, zgadzać się, mieć rację). Повторення: `przymiotnik-przypadki` (64), `mnoga-przypadki` (72). Без джерела. Формат: індивідуально, 60 хв (`light-60 A2`, уніфіковано 07.12.2026; що не вміщається — у ДЗ). Текст = вправи (21.11.2026): t1 — хронологія, t2 — детектив-цитата; окремо g3 — cloze-text (≥6 пропусків). Сторінка учня: <a href="/learn/pl-a2-81-kto-starszy-kto-lepszy">81 · Kto starszy, kto lepszy</a><br>Обкладинка: Priscilla Du Preez / Unsplash (photo-1604881988758). Фото в тексті: Brooke Cagle / Unsplash (photo-1653762378248) — обидва фото вже використовуються в репо (62), повторно перевірити кредит не вдалось: WebFetch на unsplash.com цю сесію блокований (очікує підтвердження, людина не відповіла) — підпис скопійовано з наявного, перевіреного використання тих самих фото в уроці 62.
 
 </div></aside>
 
-## ⏱️ План (2 заняття × 60–65 хв)
+## ⏱️ План (60 хв)
 
 | Хв | Розділ | Що робимо |
 | --- | --- | --- |
-| 0–5 | Cele + розминка | Цілі вголос. Учень записує одне слово — чим відрізняються дві відомі йому особи/міста. |
-| 5–20 | 1. Czytanie + t1, t2, e1 | Читання вголос по ролях (Olena / Kasia / pani Ewa). t1 (хронологія) — сам; t2 (детектив-цитата) — разом, учень цитує речення з тексту. e1. |
-| 20–28 | 2. Słownictwo + g1 | Картки по групах; одразу просимо учня порівняти дві речі в кімнаті. |
-| 28–55 | 3. Gramatyka, ч.1 + g1–g3 | Регулярне stopniowanie (-szy, bardziej) — 7 хв; nieregularne (dobry/zły/duży/mały/stary/młody) — 10 хв, вимагати вголос усі 6 пар; najwyższy — 3 хв. g1 → g2 → g3 (лист з propuskami — учень щоразу називає відмінок/форму). |
-| — | <i>Перерва / кінець заняття 1</i> | |
-| 0–20 | 3. Gramatyka, ч.2 + g4–g6 | niż/od (+ родовий!) — 8 хв з прикладами на реальних речах; tak samo … jak — 3 хв; im … tym — 4 хв (намалювати графік: більше → гірше). g4 → g5 → g6. |
-| 20–45 | 4. c1–c3 | c1 «Dwa miasta» — з реальними містами учня; c2 «Dwie osoby» — про родину учня; c3 «Zgadzasz się?» — міні-дебати. |
-| 45–60 | 5. Podsumowanie + ДЗ | Чекліст, повернення до слова з розминки. Пояснити відео й лист-порівняння. |
+| 0–3 | Cele + розминка | Цілі вголос. Учень записує одне слово — чим відрізняються дві відомі йому особи / міста. |
+| 3–14 | 1. Czytanie + t1, t2, e1 | Читання по ролях (Olena / Kasia / pani Ewa) → 4 питання → t1 (хронологія) — сам; t2 (детектив-цитата) — разом → e1. |
+| 14–19 | 2. Słownictwo | Картки по групах; одразу просимо учня порівняти дві речі в кімнаті. |
+| 19–31 | 3. Porcja 1 | <i>-szy / -ejszy</i>, <i>bardziej</i> → g1; нерегулярні (усі 6 пар уголос) → g2; <i>naj-</i>, прислівники → g7 → пастка → g3. |
+| 31–40 | 4. Porcja 2 | <i>niż / od</i> (+ родовий!) → g4; <i>tak samo … jak</i>, <i>im … tym</i> (графік «більше → гірше»), <i>moim zdaniem</i> → g5 → пастка → g6; gz — якщо є час, інакше в ДЗ. |
+| 40–55 | 5. c1, c2 + el1 | c1 — спершу діалог Олени з Томеком у ролях (ти — Томек), потім учень порівнює своє місто з Краковом; c2 — про родину учня. c3 — для швидшого учня або на початок 82. el1 — на уроці, el2 — у ДЗ. |
+| 55–60 | 6. Podsumowanie + ДЗ | Чекліст, повернення до слова з розминки. Пояснити відео й письмо. |
 
 ### Учень швидший / повільніший
 
-- <b>Швидший:</b> g4–g6 на уроці 1, якщо встигає; у c3 попросити аргументувати двома способами (niż і od); дати додаткове «im … tym» про навчання мови.
+- <b>Швидший:</b> gz і c3 на уроці; у c3 попросити аргументувати двома способами (niż і od); дати додаткове «im … tym» про навчання мови.
 - <b>Повільніший:</b> лише регулярне стопнювання + 4 нерегулярні (dobry, zły, duży, mały), без stary/młody; niż — без od; g5–g6 і im…tym — у домашку або на наступний урок.
 
 ---
 
+## 🧩 Порції граматики (уніфіковано 07.12.2026)
+
+| Хв | Порція | Теорія (озвучити) | Вправи | Винятки / пастка |
+| --- | --- | --- | --- | --- |
+| 19–31 | 1. Ciekawszy, lepszy, najlepszy | <i>-szy / -ejszy</i>; <i>bardziej</i> для довгих; нерегулярні; <i>naj-</i>; прислівники <i>lepiej, gorzej, więcej, mniej</i> | g1 (5), g2 (6), g7 (6), g3 (8) | нерегулярні <i>lepszy, gorszy, większy, mniejszy</i>; пастка «bardziej dobry», «najbardziej zdolny» |
+| 31–40 | 2. Niż / od, tak samo jak, moim zdaniem | <i>niż</i> + Н. / <i>od</i> + Р.; <i>tak samo … jak</i>, <i>taki sam jak</i>; <i>im … tym</i>; вирази думки | g4 (5), g5 (5), g6 (5) | пастка «czym», «w moim zdaniu», «taki ten sam» |
+| — | Zbiorcze |  | gz (10) |  |
+
+Таблицю «Pułapki z ukraińskiego» прибрано: її зміст — у рамках «Пастка» біля порцій. Виправлено: g3-8 → <i>ciekawszy</i>; h1-2 → <i>(ciepło) cieplej</i>; h1-5 → <i>(daleko) dalej</i>; пояснення g2-5; <i>twój</i> у розмовних реченнях з малої.
+
 ## 🧩 Що казати на граматиці
 
 - <b>Чому важливо стопенювання?</b> Без нього учень каже «Kraków jest więcej duży» — калька з російської/української. Варто одразу показати: прикметник просто <b>змінюється сам</b>, нового слова перед ним (крім bardziej для довгих) не треба.
-- <b>-szy чи bardziej?</b> Правило спрощене для A2: короткі прикметники (1–2 склади, закінчення на тверду/м'яку згідну) → -szy/-ejszy; довгі (3+ склади, особливо на -owy, -liwy, -isty, -ony) → bardziej. Якщо учень вагається — bardziej завжди звучить природно, навіть з короткими словами в розмові.
+- <b>-szy чи bardziej?</b> Правило спрощене для A2: короткі прикметники (1–2 склади, закінчення на тверду/м'яку згідну) → -szy/-ejszy; довгі, особливо на -ski / -cki, -owy і віддієслівні на -ony (towarzyski, kolorowy, zatłoczony) → bardziej. Якщо учень вагається — bardziej завжди звучить природно, навіть з короткими словами в розмові.
 - <b>Чотири «вперті» слова.</b> dobry→lepszy, zły→gorszy, duży→większy, mały→mniejszy — це треба просто заучити, таблиці тут не допоможуть. Повторюйте вголос кожен урок цього блоку.
 - <b>Niż vs od.</b> Найпростіше правило для A2: «od» працює тільки прямо перед іменником чи займенником (і тоді він у родовому); «niż» працює завжди, навіть перед цілою фразою. Коли сумніваєшся — кажи niż.
 - <b>Im … tym.</b> Нова, непроста конструкція — досить, щоб учень розпізнавав і будував 1–2 прості приклади (im więcej, tym lepiej/gorzej), без граматичних варіацій.
@@ -50,7 +59,7 @@ teacherOf: pl-a2-81-kto-starszy-kto-lepszy
 <b>t1 (хронологія):</b> 1 приходить pani Ewa → 2 lunch w kuchni → 3 Ewa: Gdańsk ciekawszy → 4 Kasia chwali Wawel → 5 Ewa pokazuje zdjęcie dzieci → 6 Kasia: wygrywa w negocjacjach.<br>
 <b>t2 (детектив):</b> 1 starszy, morze, spokojniejszy → 2 ładniejszy niż każdy zamek w Gdańsku → 3 syn Marcin (14 лет) → 4 Marcin spokojniejszy, Zosia bardziej towarzyska i zdolniejsza → 5 Kasia.<br>
 <b>e1:</b> P · F (Gdańsk, не Kraków) · F (не згодна) · P · F (син спокійніший) · F (сама Kasia виграє).<br>
-<b>g3 (SMS Oleny):</b> starszy · piękniejszy · starszy · zdolniejsza · bardziej towarzyska · lepsza · najlepszy · bardziej ciekawy.
+<b>g3 (SMS Oleny):</b> starszy · piękniejszy · starszy · zdolniejsza · bardziej towarzyska · lepsza · najlepszy · ciekawszy (приймається й bardziej ciekawy).<br><b>g7:</b> najlepsza · najbardziej znany · najzdolniejsza · lepiej · mniej · więcej.
 
 ---
 
@@ -87,13 +96,13 @@ teacherOf: pl-a2-81-kto-starszy-kto-lepszy
 | Усі 4 пункти (представлення, порівняння, хто в чому кращий/гірший, своя думка) | 0–3 |
 | ≥5 форм стопеня вищого/найвищого, правильні (включно з ≥1 нерегулярною) | 0–3 |
 | ≥1 <i>tak samo … jak</i>; правильне <i>niż</i>/<i>od + родовий</i> | 0–3 |
-| 80–100 слів, текст зв'язний | 0–1 |
+| 100–120 слів, текст зв'язний | 0–1 |
 
-<b>Зразок (91 слово):</b>
+<b>Зразок (100 слів):</b>
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">📝</span><div class="lp-callout-body">
 
-Chcę porównać moje dwie siostry, Anię i Olę. Ania ma trzydzieści lat, a Ola dwadzieścia pięć — Ania jest starsza od Oli o pięć lat. Ania jest spokojniejsza i bardziej odpowiedzialna niż Ola, ale Ola jest zdolniejsza z języków i bardziej towarzyska. Obie są tak samo ważne dla mnie, tylko inne. W pracy Ania jest lepsza od Oli — ma więcej doświadczenia i jest najlepszą księgową w swojej firmie. Moim zdaniem każda siostra ma swój talent, i to jest najlepsze w naszej rodzinie.
+Chcę porównać moje dwie siostry, Anię i Olę. Ania ma trzydzieści lat, a Ola dwadzieścia pięć — Ania jest starsza od Oli o pięć lat. Ania jest spokojniejsza i bardziej odpowiedzialna niż Ola, ale Ola jest zdolniejsza z języków i bardziej towarzyska. Obie są tak samo ważne dla mnie, tylko inne. W pracy Ania jest lepsza od Oli — ma więcej doświadczenia i jest najlepszą księgową w swojej firmie. Ola mówi, że im starsza jest Ania, tym bardziej przypomina naszą mamę, i chyba naprawdę ma rację. Moim zdaniem każda siostra ma swój talent, i to jest najlepsze w naszej rodzinie.
 
 </div></aside>
 
@@ -104,3 +113,7 @@ Chcę porównać moje dwie siostry, Anię i Olę. Ania ma trzydzieści lat, a Ol
 - Обкладинка: Fot. Priscilla Du Preez / Unsplash — „two people holding gray mugs at table” (photo-1604881988758).
 - Фото в тексті: Fot. Brooke Cagle / Unsplash — „two women sitting at a table looking at a cell phone” (photo-1653762378248).
 - <b>Примітка:</b> обидва фото вже опубліковані в репо (урок 62, у ролі обкладинки/в тексті); підпис і автор скопійовані з того наявного, перевіреного використання — нового запиту до unsplash.com цієї сесії зробити не вдалось (WebFetch чекає підтвердження, людина не відповіла).
+
+## 🎬 Відео в ДЗ (додано 07.12.2026)
+
+Pozdrowienia z Polski · «GRAMATYKA: Stopniowanie (1)» · ≈ 49 тис. · 2020 (oEmbed 200).

@@ -61,6 +61,14 @@ Kasia
 1. Co widać z Gubałówki? Co sprzedają na straganach?
 1. Kto przyjdzie wieczorem do karczmy? Co Kasia proponuje na niedzielę?
 
+<embed source="https://werba-way.vercel.app/embed/pl-a2-74-miejsce-ktore-lubie/grammar?blocks=t1">
+Tekst — co jest czym?
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-74-miejsce-ktore-lubie/grammar?blocks=t2">
+Tekst — wybierz formę
+</embed>
+
 ✍️ <b>Jak na egzaminie</b> — prawda czy fałsz? Odpowiadaj tylko na podstawie tekstu.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-74-miejsce-ktore-lubie/exam?blocks=e1">
@@ -95,7 +103,7 @@ Słownictwo — karty
 
 ---
 
-## 🧩 3. Gramatyka: który, która, które
+## 🧩 3. Gramatyka: który, która, które — kto? kogo?
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -128,6 +136,16 @@ Zamiast dwóch zdań — jedno: <i>To jest kawiarnia. Lubię tę kawiarnię.</i>
 
 📌 <i>Który</i> odmienia się jak przymiotnik <i>nowy</i>: <i>nowego → którego, nową → którą, nowych → których</i>.
 
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> Як і українською: «місто, <b>яке</b> я люблю», «чоловік, <b>якого</b> я знаю» — рід і число від іменника, відмінок — зі своєї частини речення. Різниця: польський рід часто інший (<i>miasto</i> — n., <i>ulica</i> — ż.), а для чоловіків у множині є окрема форма <i>którzy</i>.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-74-miejsce-ktore-lubie/grammar?blocks=g2">
+2. Który, która czy które?
+</embed>
+
 ### 🔗 Jak połączyć dwa zdania?
 
 | Krok | Przykład |
@@ -136,6 +154,26 @@ Zamiast dwóch zdań — jedno: <i>To jest kawiarnia. Lubię tę kawiarnię.</i>
 | 2. Rodzaj i liczba — od rzeczownika | kawiarnia → żeński, liczba pojedyncza |
 | 3. Przypadek — z drugiego zdania | lubię <b>co?</b> → biernik → <b>którą</b> |
 | 4. Przecinek przed <i>który</i> | To jest kawiarnia<b>, którą</b> lubię. |
+
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
+
+<b>Пастка:</b> «місто, яке я люблю» → ✓ <i>miasto, <b>które</b> lubię</i> (<i>miasto</i> — nijaki). «Пан, якого я знаю» → ✓ <i>pan, <b>którego</b> znam</i> (знаю кого? → B.). «Дівчина, яка живе» → ✓ <i>dziewczyna, <b>która</b> mieszka</i>, не <i>którą</i>. «Друзі, які приїхали» → ✓ <i>przyjaciele, <b>którzy</b> przyjechali</i>.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-74-miejsce-ktore-lubie/grammar?blocks=g3">
+3. Połącz dwa zdania
+</embed>
+
+### 📌 Ściąga: porcja 1
+
+- Kto? co? — <i>który, która, które</i>; mężczyźni — <i>którzy</i>; rzeczy i kobiety w l.mn. — <i>które</i>.
+- Kogo? co? — <i>którego</i> (osoba), <i>który</i> (rzecz), <i>którą, które</i>; mężczyźni — <i>których</i>.
+- Rodzaj — od rzeczownika, przypadek — z drugiego zdania; przecinek przed <i>który</i>.
+
+---
+
+## 🧩 4. Gramatyka: w którym, w której · który?
 
 ### 📍 Gdzie? — w którym, w której
 
@@ -150,34 +188,47 @@ Zamiast dwóch zdań — jedno: <i>To jest kawiarnia. Lubię tę kawiarnię.</i>
 
 <i>Który pociąg jedzie do Zakopanego? · Którą kawiarnię polecasz? · Które zdjęcie wysłać? · Którzy koledzy jadą z nami?</i>
 
-### 🇺🇦 Pułapki z ukraińskiego
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| місто, яке я люблю | miasto, który lubię | miasto, <b>które</b> lubię | miasto — rodzaj nijaki |
-| пан, якого я знаю | pan, który znam | pan, <b>którego</b> znam | znam kogo? → biernik |
-| дівчина, яка живе | dziewczyna, którą mieszka | dziewczyna, <b>która</b> mieszka | kto mieszka? → mianownik |
+<b>Чому так?</b> Українською «готель, <b>у якому</b> ми жили» — польською так само: прийменник + місцевий, <i>w <b>którym</b></i> як <i>w nowym</i>, <i>w <b>której</b></i> як <i>w nowej</i>. А питання «Яку каву?» — <i><b>Którą</b> kawę?</i>, з тими самими закінченнями.
 
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| друзі, які приїхали | przyjaciele, które przyjechali | przyjaciele, <b>którzy</b> przyjechali | mężczyźni → którzy |
-| кава, що я п'ю | kawa, co piję | kawa, <b>którą</b> piję | w piśmie: który, nie „co” |
+</div></aside>
 
-✍️ <b>Ćwiczenia</b> — najpierw formy, potem łączenie zdań.
-
-<embed source="https://werba-way.vercel.app/embed/pl-a2-74-miejsce-ktore-lubie/grammar?blocks=g2-g3">
-Ćwiczenia gramatyczne — g2-g3
+<embed source="https://werba-way.vercel.app/embed/pl-a2-74-miejsce-ktore-lubie/grammar?blocks=g4">
+4. Pytanie „który?” i miejsce „w którym”
 </embed>
 
-✍️ <b>Jeśli zostanie czas</b> — pytanie <i>który?</i>, <i>w którym</i> i poprawianie błędów.
+<embed source="https://werba-way.vercel.app/embed/pl-a2-74-miejsce-ktore-lubie/grammar?blocks=g6">
+6. W którym, w której, który?
+</embed>
 
-<embed source="https://werba-way.vercel.app/embed/pl-a2-74-miejsce-ktore-lubie/grammar?blocks=g4-g5">
-Ćwiczenia gramatyczne — g4-g5
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
+
+<b>Пастка:</b> «кава, що я п'ю» → ✓ <i>kawa, <b>którą</b> piję</i>. Українське «що» в ролі «який» у письмі не калькуємо: <i>co</i> так у польській — лише розмовне.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-74-miejsce-ktore-lubie/grammar?blocks=g5">
+5. Popraw błąd
+</embed>
+
+### 📌 Ściąga: porcja 2
+
+- Gdzie? — <i>w którym</i> (m., n.), <i>w której / na której</i> (ż.).
+- Pytanie: <i>Który szlak? Którą kawiarnię? Które zdjęcie? Którzy koledzy? Którego przewodnika?</i>
+- W piśmie zawsze <i>który</i>, nie <i>co</i>.
+
+### 🔁 Ćwiczenia zbiorcze
+
+Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-74-miejsce-ktore-lubie/grammar?blocks=gz">
+Ćwiczenia zbiorcze
 </embed>
 
 ---
 
-## 🎭 4. Zadania komunikacyjne
+## 🎭 5. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -207,7 +258,7 @@ Elementy języka
 
 ---
 
-## ✅ 5. Podsumowanie
+## ✅ 6. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -223,13 +274,27 @@ Elementy języka
 
 ---
 
-## 🏠 6. Praca domowa
+## 🏠 7. Praca domowa
 
-Dwie części — <b>ćwiczenia</b> i <b>tekst o ulubionym miejscu</b>.
+Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>tekst o ulubionym miejscu</b>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-74-miejsce-ktore-lubie/hw">
 Praca domowa
 </embed>
+
+### 🎬 Wideo
+
+Obejrzyj film <b>„ZAKOPANE — atrakcje Zakopanego. Co warto zobaczyć w Zakopanem?”</b> (Górskim Szlakiem, około 18 minut; wystarczy pierwsze 10 minut):
+
+<video source="https://www.youtube.com/watch?v=Fz_LIhYij4A">
+ZAKOPANE — atrakcje Zakopanego. Co warto zobaczyć w Zakopanem?
+</video>
+
+Odpowiedz pisemnie (po 1–2 zdania):
+
+1. Zapisz trzy miejsca z filmu.
+1. Opisz jedno z nich zdaniem z <i>który / która / które</i>: <i>To jest miejsce, które…</i>
+1. Które miejsce chcesz zobaczyć? Dlaczego?
 
 ### ✍️ Pisanie
 

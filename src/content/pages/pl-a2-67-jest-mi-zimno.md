@@ -67,6 +67,14 @@ Wieczorem Olena wysłała <b>Tomkowi</b> wiadomość: „Dziękuję <b>ci</b> za
 1. Co przepisała doktor Nowicka i co mama ma robić?
 1. Co Olena napisała wieczorem i komu?
 
+<embed source="https://werba-way.vercel.app/embed/pl-a2-67-jest-mi-zimno/grammar?blocks=t1">
+Tekst — kto co zrobił?
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-67-jest-mi-zimno/grammar?blocks=t2">
+Tekst — wybierz formę
+</embed>
+
 ✍️ <b>Jak na egzaminie</b> — prawda czy fałsz? Odpowiadaj tylko na podstawie tekstu.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-67-jest-mi-zimno/exam?blocks=e1">
@@ -99,7 +107,7 @@ Słownictwo — karty
 
 ---
 
-## 🧩 3. Gramatyka: celownik — komu?
+## 🧩 3. Gramatyka: komu? — mamie, bratu, mojej mamie
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -132,6 +140,29 @@ Celownik odpowiada na pytanie <b>komu?</b> To osoba, która coś dostaje albo co
 
 📌 Dobra wiadomość: żeński celownik ma <b>tę samą formę co miejscownik</b> z lekcji 60: <i>o mamie → mamie, o babci → babci, o córce → córce</i>.
 
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> Українською теж є давальний: «дала <b>мамі</b>, купила <b>синові</b>, допомагаю <b>батькам</b>». Польська дуже близька: <i>mamie, synowi, rodzicom</i> (-owi ≈ -ові, -om ≈ -ам). Нове — лише кілька коротких форм на <b>-u</b>: <i>bratu, panu, ojcu, psu</i>.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-67-jest-mi-zimno/grammar?blocks=g2">
+2. Komu?
+</embed>
+
+### ⚠️ Wyjątki
+
+| Kto? | Komu? | Uwaga |
+| --- | --- | --- |
+| pan, brat, ojciec, pies, chłopiec | panu, bratu, ojcu, psu, chłopcu | -u zamiast -owi |
+| tata, kolega | tacie, koledze | -a jak żeński, przymiotnik męski: mojemu tacie |
+| pani doktor | pani doktor | doktor o kobiecie się nie odmienia |
+| człowiek | człowiekowi | regularnie -owi |
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-67-jest-mi-zimno/grammar?blocks=g6">
+6. Bratu, tacie, koledze
+</embed>
+
 ### 🎨 Przymiotnik i zaimek: -emu, -ej
 
 | Rodzaj | Kto? | Komu? |
@@ -151,9 +182,29 @@ Celownik odpowiada na pytanie <b>komu?</b> To osoba, która coś dostaje albo co
 | ona | <b>jej</b> | jej · po przyimku: niej |
 | my · wy | <b>nam · wam</b> | nam · wam |
 | oni, one | <b>im</b> | im · po przyimku: nim |
-| Pan / Pani | <b>Panu / Pani</b> | Panu / Pani |
+| pan / pani | <b>panu / pani</b> | panu / pani |
 
 📌 Krótka forma — w środku zdania: <i>Powiem ci.</i> Długa — na początku albo w kontraście: <i>Tobie powiem, a jemu nie.</i> Po <b>dzięki</b> też celownik: <i>dzięki tobie, dzięki niemu</i>.
+
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
+
+<b>Пастка:</b> «братові, панові, батькові» → ✓ <i><b>bratu, panu, ojcu</b></i> (не ✗ <i>bratowi, panowi</i>). «Дякую тобі» → ✓ <i>dziękuję <b>ci</b></i> (не ✗ <i>dziękuję cię</i>).
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-67-jest-mi-zimno/grammar?blocks=g3">
+3. Zaimek i przymiotnik
+</embed>
+
+### 📌 Ściąga: porcja 1
+
+- Komu? — męski <i>-owi</i> (<i>Tomkowi</i>), ale <i>bratu, panu, ojcu, psu, chłopcu</i>.
+- Żeński = miejscownik: <i>mamie, córce, babci</i>; <i>tata → tacie, kolega → koledze</i>; nijaki <i>-u</i>; mnoga <i>-om</i>.
+- Przymiotnik: <i>mojemu bratu</i>, <i>mojej mamie</i>. Zaimki: <i>mi, ci, mu, jej, nam, wam, im</i>.
+
+---
+
+## 🧩 4. Gramatyka: jest mi zimno, boli mnie
 
 ### 🗣️ Czasowniki z celownikiem
 
@@ -178,42 +229,43 @@ Celownik odpowiada na pytanie <b>komu?</b> To osoba, która coś dostaje albo co
 
 📌 Po polsku nie mówimy <i>ja jestem zimno</i>: zimno jest <b>komuś</b>. Ale <b>boli kogo</b> — biernik: <i>boli mnie, boli go, boli ją</i>.
 
-### ⚠️ Wyjątki
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-| Kto? | Komu? | Uwaga |
-| --- | --- | --- |
-| pan, brat, ojciec, pies, chłopiec | panu, bratu, ojcu, psu, chłopcu | -u zamiast -owi |
-| tata, kolega | tacie, koledze | -a jak żeński, przymiotnik męski: mojemu tacie |
-| pani doktor | pani doktor | doktor o kobiecie się nie odmienia |
-| człowiek | człowiekowi | regularnie -owi |
+<b>Чому так?</b> Як і українською, «<b>мені</b> холодно, <b>мені</b> хочеться пити» — давальний: <i>jest <b>mi</b> zimno, chce <b>mi</b> się pić</i>; польською лише додаємо <i>jest</i>. А «<b>у мене</b> болить» польською — знахідний без прийменника: <i>boli <b>mnie</b></i>.
 
-### 🇺🇦 Pułapki z ukraińskiego
+</div></aside>
 
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| мені холодно | Ja jestem zimno. | <b>Jest mi zimno.</b> | celownik, bez „ja” |
-| у мене болить горло | Boli mi gardło. | Boli <b>mnie</b> gardło. | boli + biernik |
-
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| подзвоню мамі | Zadzwonię mamie. | Zadzwonię <b>do mamy</b>. | zadzwonić do + dopełniacz |
-| дякую тобі | Dziękuję cię. | Dziękuję <b>ci</b>. | dziękować komu |
-
-✍️ <b>Ćwiczenia</b> — rzeczownik w celowniku, potem zaimek i przymiotnik.
-
-<embed source="https://werba-way.vercel.app/embed/pl-a2-67-jest-mi-zimno/grammar?blocks=g2-g3">
-Ćwiczenia gramatyczne — g2-g3
+<embed source="https://werba-way.vercel.app/embed/pl-a2-67-jest-mi-zimno/grammar?blocks=g4">
+4. Jest mi zimno, chce mi się spać
 </embed>
 
-✍️ <b>Jeśli zostanie czas</b> — <i>jest mi zimno, chce mi się</i> i poprawianie błędów.
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
 
-<embed source="https://werba-way.vercel.app/embed/pl-a2-67-jest-mi-zimno/grammar?blocks=g4-g5">
-Ćwiczenia gramatyczne — g4-g5
+<b>Пастка:</b> «мені холодно» → ✓ <i><b>jest mi</b> zimno</i> (не ✗ <i>ja jestem zimno</i>). «У мене болить горло» → ✓ <i>boli <b>mnie</b> gardło</i> (не <i>boli mi</i>). «Подзвоню мамі» → ✓ <i>zadzwonię <b>do mamy</b></i>.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-67-jest-mi-zimno/grammar?blocks=g5">
+5. Popraw błąd
+</embed>
+
+### 📌 Ściąga: porcja 2
+
+- Komu? po czasownikach: <i>dać, kupić, powiedzieć, pomagać, dziękować, życzyć</i>.
+- <i>Jest mi zimno / lepiej</i>, <i>chce mi się</i>, <i>smakuje mi</i> — celownik + przysłówek.
+- <i>Boli mnie</i> — biernik; <i>zadzwonić do mamy</i>, <i>zapytać mamę</i> — bez celownika.
+
+### 🔁 Ćwiczenia zbiorcze
+
+Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-67-jest-mi-zimno/grammar?blocks=gz">
+Ćwiczenia zbiorcze
 </embed>
 
 ---
 
-## 🎭 4. Zadania komunikacyjne
+## 🎭 5. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -221,7 +273,7 @@ Celownik odpowiada na pytanie <b>komu?</b> To osoba, która coś dostaje albo co
 
 - <b>Jak się czuję:</b> Źle się czuję. · Jest mi zimno / słabo. · Nie chce mi się jeść.
 - <b>Co boli:</b> Boli mnie głowa / gardło / ucho. · Mam katar i kaszel. · Mam gorączkę.
-- <b>Lekarz pyta:</b> Co Panu / Pani dolega? · Od kiedy? · Przepiszę Panu…
+- <b>Lekarz pyta:</b> Co panu / pani dolega? · Od kiedy? · Przepiszę panu…
 - <b>Komu?</b> Zrobiłam mamie herbatę. · Powiedz, proszę, panu Piotrowi, że… · Kupię jej syrop.
 - <b>Życzenia:</b> Życzę mamie zdrowia! · Wracaj do zdrowia! · Dziękuję ci za pomoc.
 
@@ -243,7 +295,7 @@ Elementy języka
 
 ---
 
-## ✅ 5. Podsumowanie
+## ✅ 6. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -259,7 +311,7 @@ Elementy języka
 
 ---
 
-## 🏠 6. Praca domowa
+## 🏠 7. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>wiadomość o chorobie</b>.
 
@@ -322,7 +374,7 @@ Użyj <b>co najmniej sześciu form</b> celownika (<i>mamie, mu, jej…</i>), w t
 | --- | --- | --- |
 | <b>przychodnia</b> | поліклініка, амбулаторія | Nasza przychodnia jest otwarta do osiemnastej. |
 | <b>zbadać</b> (kogo?) | оглянути (пацієнта) | Lekarka zbadała mnie i powiedziała, że to grypa. |
-| <b>Co Panu / Pani dolega?</b> | Що вас турбує? | — Co Pani dolega? — Boli mnie ucho. |
+| <b>Co panu / pani dolega?</b> | Що вас турбує? | — Co pani dolega? — Boli mnie ucho. |
 | <b>przepisać</b> (komu? co?) | виписати (ліки) | Lekarz przepisał mi antybiotyk. |
 | <b>polecić</b> (komu? co?) | порадити, рекомендувати | Farmaceutka poleciła mi tabletki na kaszel. |
 | <b>farmaceuta · farmaceutka</b> | фармацевт · фармацевтка | Zapytaj farmaceutkę, czy to dobre dla dzieci. |

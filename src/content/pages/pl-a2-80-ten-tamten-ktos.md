@@ -98,7 +98,7 @@ Słownictwo — karty
 
 ---
 
-## 🧩 3. Gramatyka: ten, tamten, taki, ktoś, coś
+## 🧩 3. Gramatyka: ten, ta, to — tamten; w tym, z tą
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -119,6 +119,16 @@ Słownictwo — karty
 | l. mn. — reszta | <b>te</b> | <b>tamte</b> | Te dziewczyny i te kartony — wszystko do sali obok. |
 
 📌 <b>Ci</b> — tylko o grupie, w której jest mężczyzna. Kobiety, dzieci, rzeczy → <b>te</b>.
+
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> Українське «цей / ця / це» теж змінюється як прикметник: «у цьому кабінеті, з цією колегою». Польське <i>ten</i> так само: <i>w <b>tym</b> pokoju, z <b>tą</b> koleżanką</i> — закінчення ті самі, що в прикметника (<i>tego – nowego, tym – nowym, tej – nowej</i>). Нове одне: у множині, як <i>oni / one</i>, є <i>ci</i> (група з чоловіком) і <i>te</i> (усі інші).
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-80-ten-tamten-ktos/grammar?blocks=g2">
+2. Ten, ta, to, ci, te — czy tamten?
+</embed>
 
 ### 🔄 Ten w przypadkach (liczba pojedyncza)
 
@@ -142,6 +152,26 @@ Słownictwo — karty
 | Dopełniacz · Miejscownik | <b>tych</b> | <b>tych</b> | Nie mam tych płyt. Mówimy o tych sprawach. |
 | Narzędnik (z…) | <b>tymi</b> | <b>tymi</b> | Pracuję z tymi ludźmi. |
 
+<embed source="https://werba-way.vercel.app/embed/pl-a2-80-ten-tamten-ktos/grammar?blocks=g3">
+3. Wiadomość Kasi: odmień ten / ta / to
+</embed>
+
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
+
+<b>Пастка:</b> «ці дівчата» → ✓ <i><b>te</b> dziewczyny</i>, а «ці хлопці» → ✓ <i><b>ci</b> chłopcy</i>: <i>ci</i> — лише група з чоловіком. «Бачу ту лампу» → ✓ <i>widzę <b>tę</b> lampę</i> (знахідний ж. р.), «з цією сусідкою» → ✓ <i>z <b>tą</b> sąsiadką</i> (орудний).
+
+</div></aside>
+
+### 📌 Ściąga: porcja 1
+
+- Blisko — <i>ten, ta, to</i>; daleko — <i>tamten, tamta, tamto</i>. L. mn.: <i>ci</i> (mężczyźni), <i>te</i> (reszta).
+- Przypadki jak przymiotnik: <i>tego, temu, tym, tej</i>; biernik ż. — <i>tę</i> (ale <i>tamtą</i>), narzędnik ż. — <i>tą</i>.
+- L. mn.: <i>tych</i> (D., Ms., B. mężczyzn), <i>tymi</i> (N.).
+
+---
+
+## 🧩 4. Gramatyka: ktoś, coś, taki, czyj
+
 ### 🧩 Taki · ktoś · coś
 
 | Słowo | Kiedy? | Przykład |
@@ -152,6 +182,16 @@ Słownictwo — karty
 | <b>kogoś · czegoś</b> | dopełniacz / biernik osoby | Czekasz na kogoś? Szukam czegoś do pisania. |
 | <b>o kimś · o czymś</b> | miejscownik | Myślę o kimś z pracy. |
 | <b>coś + -ego</b> | coś jakiego? | coś ciepłego · coś nowego · coś miłego |
+
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> «Хтось, щось, чийсь» — польською <i>ktoś, coś, czyjś</i>: частка <i>-ś</i> працює як українське «-сь». <i>Czyj / czyja / czyje</i>, як і «чий / чия / чиє», узгоджується з річчю, а не з власником. Відмінність одна: після <i>coś</i> прикметник стоїть у родовому — <i>coś ciep<b>łego</b></i>, а не «щось тепле».
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-80-ten-tamten-ktos/grammar?blocks=g4">
+4. Ktoś, coś, taki
+</embed>
 
 ### 🏷️ Czyj? Czyja? Czyje?
 
@@ -164,35 +204,37 @@ Słownictwo — karty
 
 📌 <i>Czyj</i> ma rodzaj rzeczy, a nie osoby: <i>czyja torba</i>, <i>czyj telefon</i>. Odpowiedź: <i>mój / moja</i> albo dopełniacz osoby — <i>szefa, Kasi, pana Piotra</i>.
 
-### 🇺🇦 Pułapki z ukraińskiego
-
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| ці дівчата | ci dziewczyny | <b>te</b> dziewczyny | ci — tylko mężczyźni |
-| ці хлопці | te chłopcy | <b>ci</b> chłopcy | mężczyźni → ci |
-| з цією сусідкою | z tej sąsiadką | z <b>tą</b> sąsiadką | narzędnik ż. → tą |
-
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| бачу ту лампу | widzę ta lampę | widzę <b>tę</b> lampę | biernik ż. → tę |
-| щось тепле | coś ciepłe | coś <b>ciepłego</b> | coś + -ego |
-| чий це телефон? | Czyje to telefon? | <b>Czyj</b> to telefon? | czyj — jak rzeczownik (m.) |
-
-✍️ <b>Ćwiczenia</b> — najpierw <i>ten, ta, to, ci, te</i>, potem cała wiadomość Kasi z lukami.
-
-<embed source="https://werba-way.vercel.app/embed/pl-a2-80-ten-tamten-ktos/grammar?blocks=g2-g3">
-Ćwiczenia gramatyczne — g2-g3
+<embed source="https://werba-way.vercel.app/embed/pl-a2-80-ten-tamten-ktos/grammar?blocks=g6">
+6. Czyj? Czyja? Czyje?
 </embed>
 
-✍️ <b>Jeśli zostanie czas</b> — <i>ktoś, coś, taki</i> i poprawianie błędów.
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
 
-<embed source="https://werba-way.vercel.app/embed/pl-a2-80-ten-tamten-ktos/grammar?blocks=g4-g5">
-Ćwiczenia gramatyczne — g4-g5
+<b>Пастка:</b> «щось тепле» → ✓ <i>coś <b>ciepłego</b></i>: після <i>coś</i> прикметник у родовому (<i>-ego</i>). «Чий це телефон?» → ✓ <i><b>Czyj</b> to telefon?</i> — <i>czyj</i> має рід речі (<i>telefon</i> — ч. р.), не ✗ <i>czyje</i>.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-80-ten-tamten-ktos/grammar?blocks=g5">
+5. Popraw błąd
+</embed>
+
+### 📌 Ściąga: porcja 2
+
+- <i>ktoś — kogoś — o kimś</i>; <i>coś — czegoś — o czymś</i>.
+- <i>coś</i> + przymiotnik w dopełniaczu: <i>coś miłego, coś ciepłego</i>.
+- <i>taki / taka / takie sam(a / o) jak…</i>; <i>czyj / czyja / czyje</i> — rodzaj rzeczy: <i>czyja torba, czyj telefon</i>; nie wiem czyj — <i>czyjś, czyjaś, czyjeś</i>.
+
+### 🔁 Ćwiczenia zbiorcze
+
+Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-80-ten-tamten-ktos/grammar?blocks=gz">
+Ćwiczenia zbiorcze
 </embed>
 
 ---
 
-## 🎭 4. Zadania komunikacyjne
+## 🎭 5. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -206,7 +248,7 @@ Słownictwo — karty
 
 </div></aside>
 
-👉 <b>Teraz Twoja kolej.</b> Dwie sytuacje — odwróć kartę i odegraj rozmowę.
+👉 <b>Teraz Twoja kolej.</b> Dwie sytuacje — w pierwszej najpierw przeczytaj rozmowę-wzór w rolach, potem odwróć kartę i odegraj swoją.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-80-ten-tamten-ktos/comm-tasks">
 Zadania komunikacyjne
@@ -222,7 +264,7 @@ Elementy języka
 
 ---
 
-## ✅ 5. Podsumowanie
+## ✅ 6. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -239,7 +281,7 @@ Elementy języka
 
 ---
 
-## 🏠 6. Praca domowa
+## 🏠 7. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>Twoja zagadka</b>.
 
@@ -257,7 +299,7 @@ Obejrzyj wideo (z napisami). Zapisz <b>trzy zwroty</b>, w których słyszysz <i>
 
 <aside class="lp-callout" data-tone="blue"><span class="lp-callout-icon" aria-hidden="true">🔎</span><div class="lp-callout-body">
 
-Napisz zagadkę o swoim pokoju albo miejscu pracy (<b>80–100 słów</b>).
+Napisz zagadkę o swoim pokoju albo miejscu pracy (<b>100–120 słów</b>).
 
 <b>W tekście:</b>
 

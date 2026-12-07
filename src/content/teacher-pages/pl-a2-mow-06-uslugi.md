@@ -18,17 +18,24 @@ teacherOf: pl-a2-mow-06-uslugi
 | Хв | Блок | Що робимо |
 | --- | --- | --- |
 | 0–3 | Розминка | Учень записує одне слово — справу, яку має залагодити цього тижня. Не коментуйте. |
-| 3–13 | 1. Czytanie | Читання + «що Олена залагодила, а що ні» + 4 питання. Головне — помітити, що куртку з pralni вона так і не забрала. |
+| 3–13 | 1. Czytanie | Читання + «що Олена залагодила, а що ні» + 4 питання → t1, t2 → e1. Головне — помітити, що куртку з pralni вона так і не забрала. |
 | 13–18 | 2. Słownictwo | Картки вибірково (групи 3–4 обов'язково) + вправа g1. |
-| 18–33 | 3. Gramatyka | Блоки теорії — 10 хв, кожен блок одразу в мовлення. На уроці g2 і g3 (5 хв), g4–g6 — якщо є час, інакше вдома. |
-| 33–40 | 4. Praktyka | A — 2 хв бліцом. B — 2–3 питання з аргументами. C («Co się zepsuło?») — замість B, якщо учень втомився. |
-| 40–52 | 5. Zadania | Діалог-зразок + 3 питання → c1 (6 хв). Потім c2 або c3 на вибір учня (6 хв). |
-| 52–56 | 6. Egzamin | Одне питання + «Minuta bez przerwy». |
-| 56–60 | 7–8 | Podsumowanie (чекбокси вголос) + пояснення ДЗ. |
+| 18–28 | 3. Porcja 1 | <i>w / na / u</i>, <i>dokąd</i> → g2; <i>do serwisu / z pralni</i>, <i>muszę / trzeba / można</i> → g7 → пастка, Ściąga. |
+| 28–40 | 4. Porcja 2 | Ввічливе прохання → g5; <i>zepsuł się / nie działa / pękł</i> → g3; винятки → g8; <i>polecam / nie polecam</i> → g4 → пастка → g6; gz — якщо є час, інакше в ДЗ. |
+| 40–55 | 5. Zadania | c1: спершу діалог Олени з гідравліком у ролях (ви — hydraulik), потім учень дзвонить сам (ви — hydraulik, пропонуєте п'ятницю). Далі c2 або c3 на вибір учня. el1 — на уроці, el2 — у ДЗ. |
+| 55–60 | 6–7 | Podsumowanie (чекбокси вголос) + пояснення ДЗ: h1–h5, відео, opinia 80–100 слів. |
 
-<b>Варіант 2 × 45 хв.</b> Урок 1: читання, слова, уся граматика з g2–g6, Praktyka A і C. Урок 2: Praktyka B, усі три задачі c1–c3, екзаменаційні питання, Podsumowanie.
+<b>Варіант 2 × 45 хв.</b> Урок 1: читання з t1, t2, e1, слова, обидві порції з gz. Урок 2: c1–c3, el1–el2, матеріал для швидшого учня, Podsumowanie.
 
-<b>Учень швидший:</b> додайте c3 і Praktyka C; попросіть усно залишити «голосове» сервісу про зламаний пристрій (5 речень, обов'язково <i>zepsuł się / nie działa / czy mógłby pan</i>). <b>Учень повільніший:</b> з граматики беріть блоки «Gdzie to załatwiam?», «Dokąd idę?», «Grzeczna prośba», «Co się zepsuło?» і пастки; g4–g6 — у ДЗ; із задач лише c1 з діалогом-зразком; з екзамену — тільки «Minuta bez przerwy».
+<b>Учень швидший</b> (зміст колишніх розділів «Praktyka mówienia» і «Jak na egzaminie: mówienie», на сторінці учня їх більше немає):
+
+- <b>Бліц «Gdzie to załatwisz?»</b> — znaczek na list, nowa fryzura, karta do bankomatu, bilet na pociąg, syrop na kaszel, paszport, ekran do telefonu, za długie spodnie. Повним реченням (<i>Znaczek kupię na poczcie</i>) + «A kiedy ty ostatnio byłeś / byłaś na poczcie?».
+- <b>Porozmawiajmy:</b> sprawy przez internet czy osobiście? · naprawiać czy kupować nowe? · sam / sama naprawiasz czy dzwonisz po fachowca? · czy wierzysz opiniom w internecie? · gdzie są dłuższe kolejki: w Polsce czy w Twoim kraju? · jaką usługę w swoim mieście polecasz?
+- <b>«Co się zepsuło?»</b> — одна людина задумує річ удома, друга вгадує (до 10 питань «так / ні»: <i>Czy to jest w kuchni? Czy to działa na prąd?</i>), потім: <i>Zepsuła ci się pralka! Zadzwoń do…</i>
+- <b>Як на іспиті:</b> по три речення — jakie sprawy załatwiasz najczęściej i gdzie? · co ostatnio Ci się zepsuło? · którą usługę polecasz, a której nie? «Minuta bez przerwy: Dzień, w którym miałem / miałam dużo na głowie».
+- Усно залишити «голосове» сервісу про зламаний пристрій (5 речень, обов'язково <i>zepsuł się / nie działa / czy mógłby pan</i>).
+
+<b>Учень повільніший:</b> Porcja 1 — g2, g7; Porcja 2 — g5, g3; g8, g4, g6 і gz — у ДЗ; із задач лише c1 з діалогом-зразком.
 
 ---
 
@@ -50,6 +57,16 @@ teacherOf: pl-a2-mow-06-uslugi
 1. Відкрите. Підштовхніть до <i>najpierw… potem… bo…</i>.
 
 ---
+
+## 🧩 Порції граматики (уніфіковано 07.12.2026)
+
+| Хв | Порція | Теорія (озвучити) | Вправи | Винятки / пастка |
+| --- | --- | --- | --- | --- |
+| 18–28 | 1. Na poczcie, u fryzjera, do banku | <i>w / na</i> + Ms., <i>u</i> + D. (osoba); <i>dokąd</i>: <i>do</i> + D., <i>na</i> + B.; <i>do / z</i> + D.; <i>muszę / trzeba / można</i> | g2 (7), g7 (8) | пастка «u banku», «idę w bank», «byłam do lekarza» |
+| 28–40 | 2. Chciałabym, zepsuł mi się, polecam | <i>chciałbym / chciałabym, czy mógłby pan / mogłaby pani</i>; <i>zepsuł / zepsuła / zepsuło / zepsuły się</i>, <i>nie działa, pękł</i>; <i>polecam</i> + B., <i>nie polecam</i> + D. | g5 (5), g3 (7), g8 (6), g4 (6), g6 (6) | винятки <i>drzwi, słuchawki; na poczcie; u lekarza / w przychodni; pękł</i>; пастка «złamał się», «posyłka», «czek», «kartką», «remont telefonu» |
+| — | Zbiorcze |  | gz (10) |  |
+
+Таблиці «Pułapki» зі сторінки учня перенесено в рамки «Пастка» біля порцій. t2: pocztę · pralni · zepsuł · mógłby · zepsuła · do. e1: P · P · F · F · F.
 
 ## 🧩 Що казати на граматиці
 

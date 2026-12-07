@@ -98,6 +98,18 @@ Mamy dwoje dzieci i dużego psa. Michał pracuje w centrum Krakowa, a ja — w d
 1. Jaki problem będzie miał Paweł w kawalerce? Co mu doradzisz?
 1. Którą ofertę wybierasz Ty? Dlaczego?
 
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-05-mieszkanie-ru/grammar?blocks=t1">
+Ogłoszenia — co do kogo pasuje?
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-05-mieszkanie-ru/grammar?blocks=t2">
+Ogłoszenia — wybierz formę
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-05-mieszkanie-ru/exam?blocks=e1">
+Czytanie: prawda czy fałsz?
+</embed>
+
 ---
 
 ## 📚 2. Słownictwo
@@ -122,7 +134,7 @@ Słownictwo — karty
 
 ---
 
-## 🧩 3. Gramatyka: gdzie? — w pokoju, obok bloku, za domem
+## 🧩 3. Gramatyka: w kuchni, na balkonie, w dużym pokoju
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -131,16 +143,6 @@ Kiedy opisujesz mieszkanie, ciągle odpowiadasz na pytanie <i>gdzie?</i> Polski 
 <b>w / na / przy + miejscownik</b>   ·   <b>obok / naprzeciwko / blisko + dopełniacz</b>   ·   <b>nad / pod / przed / za / między + narzędnik</b>
 
 </div></aside>
-
-### 🗺️ Trzy grupy przyimków
-
-| Przyimek | Przypadek | Przykład |
-| --- | --- | --- |
-| <b>w, na, przy</b> | miejscownik | w kuchni, na balkonie |
-| <b>obok, naprzeciwko, blisko, niedaleko</b> | dopełniacz | obok sklepu |
-| <b>nad, pod, przed, za, między</b> | narzędnik | pod oknem |
-
-📌 Pytanie jest zawsze to samo — <i>gdzie?</i> — ale przypadek zależy od przyimka.
 
 ### 🏠 Miejscownik: ona
 
@@ -168,6 +170,29 @@ Kiedy opisujesz mieszkanie, ciągle odpowiadasz na pytanie <i>gdzie?</i> Polski 
 
 📌 Końcówka <b>-u</b> jest po k, g, ch, po j, ż, sz, cz, rz i w słowach na -e: blok → w bloku, garaż → w garażu, osiedle → na osiedlu.
 
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Почему так?</b> В русском «в руке, на ноге» согласная не меняется, а в польском перед <i>-e</i> она смягчается: <i>łazien<b>k</b>a → w łazien<b>c</b>e</i>, <i>podło<b>g</b>a → na podło<b>dz</b>e</i>. Поэтому в таблицах выделена буква, которая меняется.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-05-mieszkanie-ru/grammar?blocks=g2">
+2. Gdzie to jest? Miejscownik
+</embed>
+
+### ⚠️ Wyjątki
+
+| Mianownik | Miejscownik | Uwaga |
+| --- | --- | --- |
+| dom | w <b>domu</b> | końcówka -u, nie -e |
+| miasto | w <b>mieście</b> | a → e, st → ś |
+| ogród | w <b>ogrodzie</b> | ó → o, d → dz |
+| centrum | w <b>centrum</b> | bez zmian |
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-05-mieszkanie-ru/grammar?blocks=g6">
+6. W domu, w mieście, w ogrodzie, w centrum
+</embed>
+
 ### 🎨 Przymiotnik w miejscowniku
 
 | Rodzaj | Mianownik | Miejscownik |
@@ -191,6 +216,37 @@ Kiedy opisujesz mieszkanie, ciągle odpowiadasz na pytanie <i>gdzie?</i> Polski 
 
 📌 Adres: <i>mieszkam przy ulicy Długiej</i> albo <i>na ulicy Długiej</i> — obie formy są poprawne.
 
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-05-mieszkanie-ru/grammar?blocks=g7">
+7. W dużym pokoju, na wsi
+</embed>
+
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
+
+<b>Ловушка:</b> «на кухне» → ✓ <i><b>w</b> kuchni</i> (<i>na kuchni</i> = на плите). «В центре» → ✓ <i>w <b>centrum</b></i> — слово не меняется. «На первом этаже» → ✓ <i>na <b>parterze</b></i>: в Польше считают parter, потом <i>pierwsze piętro</i>. «В доме» → ✓ <i>w <b>domu</b></i>.
+
+</div></aside>
+
+### 📌 Ściąga: porcja 1
+
+- Gdzie? — <i>w, na, przy</i> + miejscownik: <i>w kuchni, na balkonie, przy oknie</i>.
+- Ona: <i>-e</i> ze zmianą litery (<i>k → c, g → dz, r → rz, t → ci</i>) albo <i>-i / -y</i> (<i>w kuchni, na ulicy</i>); on, ono: <i>-e</i> albo <i>-u</i> (<i>na balkonie, w pokoju, w bloku</i>).
+- Przymiotnik: <i>w dużym pokoju, w małej kuchni, na trzecim piętrze</i>.
+- Wyjątki: <i>w domu, w mieście, w ogrodzie, w centrum</i>; zapamiętaj: <i>na wsi, na osiedlu, na parterze</i>.
+
+---
+
+## 🧩 4. Gramatyka: obok bloku, pod oknem, do kuchni
+
+### 🗺️ Trzy grupy przyimków
+
+| Przyimek | Przypadek | Przykład |
+| --- | --- | --- |
+| <b>w, na, przy</b> | miejscownik | w kuchni, na balkonie |
+| <b>obok, naprzeciwko, blisko, niedaleko</b> | dopełniacz | obok sklepu |
+| <b>nad, pod, przed, za, między</b> | narzędnik | pod oknem |
+
+📌 Pytanie jest zawsze to samo — <i>gdzie?</i> — ale przypadek zależy od przyimka.
+
 ### 📍 Obok, naprzeciwko, blisko + dopełniacz
 
 - Piekarnia jest <b>obok</b> bloku.
@@ -212,6 +268,16 @@ Kiedy opisujesz mieszkanie, ciągle odpowiadasz na pytanie <i>gdzie?</i> Polski 
 
 📌 <i>Między … a …</i> — oba słowa są w narzędniku: między parkiem a sklepem.
 
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Почему так?</b> В русском предлог тоже «решает» падеж: «около дома» (родительный), «под окном, над столом, за домом» (творительный). Польский здесь почти совпадает: <i>obok bloku, pod oknem, nad stołem, za domem</i>. Разница: <i>przy</i> («у, возле») требует местного падежа — <i>przy oknie</i>.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-05-mieszkanie-ru/grammar?blocks=g3">
+3. Obok, nad, w… — jaki przypadek?
+</embed>
+
 ### 🚪 Gdzie? czy dokąd?
 
 | Gdzie? — jestem | Dokąd? — idę, jadę |
@@ -223,6 +289,10 @@ Kiedy opisujesz mieszkanie, ciągle odpowiadasz na pytanie <i>gdzie?</i> Polski 
 
 📌 <i>Gdzie?</i> → miejscownik. <i>Dokąd?</i> → <b>do</b> + dopełniacz albo <b>na</b> + biernik.
 
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-05-mieszkanie-ru/grammar?blocks=g4">
+4. Gdzie? czy dokąd?
+</embed>
+
 ### 😊 Podoba mi się, przeszkadza mi, brakuje mi
 
 | Konstrukcja | Co dalej? | Przykład |
@@ -233,77 +303,30 @@ Kiedy opisujesz mieszkanie, ciągle odpowiadasz na pytanie <i>gdzie?</i> Polski 
 
 📌 Tak samo jak <i>smakuje mi</i>: osoba jest w celowniku — mi, ci, mu, jej, nam.
 
-### ⚠️ Wyjątki
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
 
-| Mianownik | Miejscownik | Uwaga |
-| --- | --- | --- |
-| dom | w <b>domu</b> | końcówka -u, nie -e |
-| miasto | w <b>mieście</b> | a → e, st → ś |
-| ogród | w <b>ogrodzie</b> | ó → o, d → dz |
-| centrum | w <b>centrum</b> | bez zmian |
+<b>Ловушка:</b> «диван» → ✓ <i>kanapa / sofa</i> (<i>dywan</i> = ковёр). «Квартира» → ✓ <i>mieszkanie</i> (<i>kwatera</i> = ночлег). «Снимать квартиру» → ✓ <i><b>wynająć</b> mieszkanie</i> (<i>zdjąć</i> = снять с себя: <i>zdjąć buty</i>). «Мне нравится» → ✓ <i>podoba <b>mi</b> się</i> (не <i>mnie</i>).
 
-### 🪤 Pułapki z rosyjskiego (1)
+</div></aside>
 
-| Po rosyjsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| на кухне | na kuchni | <b>w kuchni</b> | „na kuchni” = na kuchence, na płycie |
-| в центре | w centrze | <b>w centrum</b> | centrum w liczbie pojedynczej się nie odmienia |
-| на первом этаже | na pierwszym piętrze | <b>na parterze</b> | w Polsce liczymy: parter, potem 1. piętro |
-
-### 🪤 Pułapki z rosyjskiego (2)
-
-| Po rosyjsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| диван | dywan | <b>kanapa</b> / sofa | dywan = ковёр |
-| квартира | kwatera | <b>mieszkanie</b> | kwatera = nocleg, np. dla turystów |
-| снимать / арендовать квартиру | zdjąć / arendować mieszkanie | <b>wynająć</b> mieszkanie | zdjąć = снять с себя (zdjąć buty); po polsku: wynajmować / wynająć |
-
-✍️ <b>Ćwiczenia</b> — miejscownik, przyimki z różnymi przypadkami, <i>gdzie? czy dokąd?</i> i poprawianie błędów. Przełączaj zakładki 2–5.
-
-<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-05-mieszkanie-ru/grammar?blocks=g2-g5">
-Ćwiczenia gramatyczne — g2-g5
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-05-mieszkanie-ru/grammar?blocks=g5">
+5. Popraw zdanie
 </embed>
 
----
+### 📌 Ściąga: porcja 2
 
-## 🗣️ 4. Praktyka mówienia
+- <i>obok, naprzeciwko, blisko, niedaleko, koło</i> + dopełniacz: <i>obok bloku</i>.
+- <i>nad, pod, przed, za, między</i> + narzędnik: <i>pod oknem, między parkiem a sklepem</i>.
+- Gdzie? — <i>w kuchni, na balkonie</i>; dokąd? — <i>do kuchni, na balkon</i>.
+- <i>podoba mi się</i> + M., <i>przeszkadza mi</i> + M., <i>brakuje mi</i> + D.
 
-### 📍 A. Gdzie to jest u Ciebie?
+### 🔁 Ćwiczenia zbiorcze
 
-<aside class="lp-callout" data-tone="pink"><span class="lp-callout-icon" aria-hidden="true">⚡</span><div class="lp-callout-body">
+Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
 
-Odpowiadaj szybko pełnym zdaniem: <i>Pralka jest w łazience, obok umywalki.</i> — i zawsze zapytaj: <i>A u ciebie?</i>
-
-</div></aside>
-
-- 🧺 Pralka?
-- 📺 Telewizor?
-- 🔑 Klucze?
-- 🚲 Rower albo walizka?
-
-- 📚 Książki?
-- 🔌 Ładowarka do telefonu?
-- 🗑️ Kosz na śmieci?
-- ❤️ Twoje ulubione miejsce w domu?
-
-### 💬 B. Porozmawiajmy
-
-<i>Tu nie ma dobrych i złych odpowiedzi — są argumenty.</i>
-
-- Kamienica w centrum czy nowy blok na osiedlu — co wolisz i dlaczego?
-- Mieszkać samemu czy ze współlokatorami? Jakie są plusy i minusy?
-- Lepiej wynajmować mieszkanie czy kupić je na kredyt?
-- Duże mieszkanie daleko od centrum czy małe w centrum — co jest dla Ciebie ważniejsze?
-- Kuchnia czy salon — gdzie jest „serce” domu w Twojej rodzinie?
-- Bez czego nie możesz żyć w mieszkaniu? A czego nie chcesz mieć u siebie nigdy?
-
-### ✏️ C. Narysuj mój pokój
-
-<aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🤔</span><div class="lp-callout-body">
-
-Opisz swój pokój albo pokój, który wymyślisz. Druga osoba rysuje go na kartce, ale <b>przez pierwszą minutę nie może zadawać pytań</b>. Potem porównajcie rysunek z opisem: co stoi w złym miejscu? Użyj <i>nad, pod, obok, między, przy</i>. Potem zamiana.
-
-</div></aside>
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-05-mieszkanie-ru/grammar?blocks=gz">
+Ćwiczenia zbiorcze
+</embed>
 
 ---
 
@@ -327,22 +350,6 @@ Opisz swój pokój albo pokój, który wymyślisz. Druga osoba rysuje go na kart
 Zadania komunikacyjne
 </embed>
 
----
-
-## 🎓 6. Jak na egzaminie: mówienie
-
-Odpowiedz pełnymi zdaniami, <b>minimum trzy zdania</b> na każde pytanie:
-
-1. Wolisz mieszkać w mieście czy na wsi? Dlaczego?
-1. Co jest w okolicy Twojego domu? Czego Ci tam brakuje?
-1. Opowiedz o domu albo mieszkaniu z Twojego dzieciństwa. Czym różni się od miejsca, w którym mieszkasz teraz?
-
-<aside class="lp-callout" data-tone="red"><span class="lp-callout-icon" aria-hidden="true">⏱️</span><div class="lp-callout-body">
-
-<b>Minuta bez przerwy:</b> <i>Mój wymarzony dom</i> — gdzie jest, jak wygląda, co jest w środku, a co obok.
-
-</div></aside>
-
 ### 🧩 Elementy języka — jak na egzaminie telc
 
 <b>Dwa zadania w formacie egzaminu telc:</b> najpierw rozmowa (fragmenty a–j), potem e-mail (a, b albo c).
@@ -353,7 +360,7 @@ Elementy języka
 
 ---
 
-## ✅ 7. Podsumowanie
+## ✅ 6. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -369,9 +376,9 @@ Elementy języka
 
 ---
 
-## 🏠 8. Praca domowa
+## 🏠 7. Praca domowa
 
-Cztery części — <b>ćwiczenia</b>, <b>wideo</b>, <b>wiadomość głosowa</b> i <b>pisanie</b>.
+Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>pisanie</b>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-mow-05-mieszkanie-ru/hw">
 Praca domowa
@@ -391,19 +398,11 @@ Odpowiedz pisemnie (po 1–2 zdania):
 1. Opisz trzy rzeczy z filmu z przyimkami miejsca: <i>w salonie, obok okna, nad łóżkiem, za drzwiami</i>.
 1. Co w tym mieszkaniu jest inne niż w mieszkaniach w Twoim kraju?
 
-### 🎙️ Wiadomość głosowa
-
-<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">🗺️</span><div class="lp-callout-body">
-
-Nagraj wiadomość głosową (<b>około jednej minuty</b>) do znajomej osoby, która pierwszy raz przyjdzie do Ciebie w odwiedziny. Wyjaśnij, jak dojść od przystanku do Twojego domu i co jest po drodze (<i>obok, naprzeciwko, za…</i>), na którym piętrze mieszkasz i gdzie jest domofon.
-
-</div></aside>
-
 ### ✍️ Pisanie
 
 <aside class="lp-callout" data-tone="blue"><span class="lp-callout-icon" aria-hidden="true">📦</span><div class="lp-callout-body">
 
-Przeprowadziłeś się / przeprowadziłaś się. Napisz e-mail do przyjaciela albo przyjaciółki .
+Przeprowadziłeś się / przeprowadziłaś się. Napisz e-mail do przyjaciela albo przyjaciółki (<b>80–100 słów</b>).
 
 <b>W e-mailu:</b>
 

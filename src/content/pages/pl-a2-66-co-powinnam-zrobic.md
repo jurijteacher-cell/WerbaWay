@@ -34,7 +34,7 @@ notion: https://app.notion.com/p/41696e03c7c881dbb5c6c44517d70455
 
 <b>Przeczytaj tekst. Co pani Halina musi zrobić, czego nie musi, a czego nie wolno?</b>
 
-W piątek wieczór. Pani Halina stoi w kuchni z mapą. W sobotę chce pojechać w góry — pierwszy raz sama, bo Olena obiecała w sobotę pomóc Kasi w przeprowadzce.
+W piątek wieczorem. Pani Halina stoi w kuchni z mapą. W sobotę chce pojechać w góry — pierwszy raz sama, bo Olena obiecała w sobotę pomóc Kasi w przeprowadzce.
 
 — Co powinnam zrobić, żeby wszystko było dobrze? — pyta.
 
@@ -62,6 +62,14 @@ Na końcu Olena dodaje jedną zasadę: nie wolno wracać po ciemku. Trzeba zacz�
 1. Co jest na liście Oleny? Wymień cztery rzeczy.
 1. Czego mama nie musi robić, a czego nie wolno?
 1. Kto w Twojej rodzinie pisałby taką listę dla Ciebie?
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-66-co-powinnam-zrobic/grammar?blocks=t1">
+Tekst — co do czego pasuje?
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-66-co-powinnam-zrobic/grammar?blocks=t2">
+Tekst — rada, obowiązek czy zakaz?
+</embed>
 
 ✍️ <b>Jak na egzaminie</b> — prawda czy fałsz? Odpowiadaj tylko na podstawie tekstu.
 
@@ -93,7 +101,7 @@ Słownictwo — karty
 
 ---
 
-## 🧩 3. Gramatyka: rada, obowiązek i zakaz
+## 🧩 3. Gramatyka: powinienem, powinnaś, powinni
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -125,6 +133,40 @@ W poprzedniej lekcji mówiliśmy wprost: <i>Weź kurtkę!</i> Dziś to samo powi
 
 📌 Ten sam podział co w czasie przeszłym: <i>byliśmy / byłyśmy</i>, <i>powinni / powinny</i>.
 
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> Українською «я повинен, ти повинна» — особа окремим словом. Польською особа сидить у закінченні, як у минулому часі: <i>byłem → powinienem, byłaś → powinnaś, byliśmy → powinniśmy</i>. Тому <i>ja, ty</i> зазвичай не кажемо, а після форми — завжди інфінітив, як після українського «повинен піти».
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-66-co-powinnam-zrobic/grammar?blocks=g3">
+3. Powinienem czy powinnam?
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-66-co-powinnam-zrobic/grammar?blocks=g7">
+7. Kto powinien?
+</embed>
+
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
+
+<b>Пастка:</b> «я повинен зателефонувати» → ✓ <i><b>Powinienem</b> zadzwonić</i> (не ✗ <i>ja powinien</i>). «Ти повинна взяти» → ✓ <i>powinnaś <b>wziąć</b></i> (не ✗ <i>powinnaś weźmiesz</i>).
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-66-co-powinnam-zrobic/grammar?blocks=g5">
+5. Z rozkazu na radę
+</embed>
+
+### 📌 Ściąga: porcja 1
+
+- ja: <i>powinienem / powinnam</i>; ty: <i>powinieneś / powinnaś</i>; on: <i>powinien</i>; ona: <i>powinna</i>.
+- my: <i>powinniśmy / powinnyśmy</i>; wy: <i>powinniście / powinnyście</i>; oni: <i>powinni</i>; one: <i>powinny</i>.
+- Po <i>powinien</i> — bezokolicznik: <i>powinnaś wziąć</i>.
+
+---
+
+## 🧩 4. Gramatyka: muszę, trzeba, nie wolno, warto
+
 ### ⚖️ Muszę czy trzeba
 
 | Kto to robi | Forma | Przykład |
@@ -145,6 +187,20 @@ W poprzedniej lekcji mówiliśmy wprost: <i>Weź kurtkę!</i> Dziś to samo powi
 
 📌 To najczęstszy błąd na tej lekcji: „nie musisz palić” zamiast <b>nie wolno palić</b>.
 
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> Українське «треба» схоже на <i>trzeba</i>, але «мені треба» польською — <i>muszę</i>: <i>trzeba</i> не бере особу. «Не можна» — це <i>nie wolno</i>, а <i>nie musisz</i> — «не мусиш, не обов'язково».
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-66-co-powinnam-zrobic/grammar?blocks=g2">
+2. Co to znaczy?
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-66-co-powinnam-zrobic/grammar?blocks=g4">
+4. Obowiązek, brak obowiązku czy zakaz
+</embed>
+
 ### 👍 Jak mocna jest Twoja rada
 
 | Siła | Forma | Przykład |
@@ -155,47 +211,29 @@ W poprzedniej lekcji mówiliśmy wprost: <i>Weź kurtkę!</i> Dziś to samo powi
 
 📌 <i>Warto</i>, <i>trzeba</i> i <i>nie wolno</i> nigdy nie zmieniają formy — po nich zawsze bezokolicznik.
 
-### 🇺🇦 Pułapki z ukraińskiego
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
 
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| я повинен зателефонувати | Ja powinien zadzwonić. | <b>Powinienem</b> zadzwonić. | osoba jest w samej formie |
-| треба вже йти | Trzeba już idziemy. | Trzeba już <b>wyjść</b>. | po trzeba bezokolicznik |
-| мені треба купити квиток | Mi trzeba kupić bilet. | <b>Muszę</b> kupić bilet. | trzeba nie łączy się z osobą |
-| тут не можна палити | Tu nie musisz palić. | Tu <b>nie wolno</b> palić. | nie musisz = brak obowiązku |
-
-✍️ <b>Ćwiczenia</b> — co znaczy każde wyrażenie, forma <i>powinien</i> i wybór między zakazem a radą.
-
-<embed source="https://werba-way.vercel.app/embed/pl-a2-66-co-powinnam-zrobic/grammar?blocks=g2-g4">
-Ćwiczenia gramatyczne — g2-g4
-</embed>
-
-✍️ <b>Jeśli zostanie czas</b> — zamiana rozkazu na radę i poprawianie błędów.
-
-<embed source="https://werba-way.vercel.app/embed/pl-a2-66-co-powinnam-zrobic/grammar?blocks=g5-g6">
-Ćwiczenia gramatyczne — g5-g6
-</embed>
-
----
-
-## 🗣️ 4. Praktyka mówienia
-
-<aside class="lp-callout" data-tone="pink"><span class="lp-callout-icon" aria-hidden="true">⚡</span><div class="lp-callout-body">
-
-<b>Szybkie odpowiedzi</b> — pełnym zdaniem, bez długiego myślenia.
-
-- Co trzeba mieć przy sobie, kiedy idziesz do urzędu?
-- Czego nie wolno robić w Twojej pracy albo w szkole?
-- Co warto zobaczyć w Twoim mieście w jeden dzień?
-- Co powinieneś / powinnaś zrobić jeszcze dzisiaj?
+<b>Пастка:</b> «мені треба купити квиток» → ✓ <i><b>Muszę</b> kupić bilet</i>. «Тут не можна палити» → ✓ <i>Tu <b>nie wolno</b> palić</i> (<i>nie musisz palić</i> = «не мусиш палити»). «Треба вже йти» → ✓ <i>Trzeba już <b>wyjść</b></i>.
 
 </div></aside>
 
-<i>Teraz dłużej — tu nie ma dobrych i złych odpowiedzi.</i>
+<embed source="https://werba-way.vercel.app/embed/pl-a2-66-co-powinnam-zrobic/grammar?blocks=g6">
+6. Popraw błąd
+</embed>
 
-1. Kiedy ostatnio ktoś dał Ci dobrą radę? Posłuchałeś / posłuchałaś jej?
-1. Jaka zasada w Twoim domu jest najświętsza? Skąd się wzięła?
-1. Czego nie trzeba robić przed wyjazdem, chociaż wszyscy to robią?
+### 📌 Ściąga: porcja 2
+
+- Konkretna osoba — <i>muszę, musisz</i>; wszyscy — <i>trzeba</i> + bezokolicznik.
+- <i>nie wolno</i> = zakaz; <i>nie musisz / nie trzeba</i> = brak obowiązku.
+- Siła rady: <i>warto → powinieneś → musisz</i>.
+
+### 🔁 Ćwiczenia zbiorcze
+
+Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-66-co-powinnam-zrobic/grammar?blocks=gz">
+Ćwiczenia zbiorcze
+</embed>
 
 ---
 
@@ -237,7 +275,7 @@ Elementy języka
 
 - ☐ Daj mi trzy rady z <i>powinieneś / powinnaś</i> — o podróży, o nauce i o śnie.
 - ☐ Powiedz to samo ogólnie: <i>Trzeba… Warto…</i>
-- ☐ Powiedz jedno zdanie z <i>nie wolno</i> i jedno z <i>nie musisz</i> — tak, żeby różnica była widać.
+- ☐ Powiedz jedno zdanie z <i>nie wolno</i> i jedno z <i>nie musisz</i> — tak, żeby było widać różnicę.
 - ☐ Zapytaj mnie o radę w dwóch sytuacjach: wyjazd i pierwszy dzień w nowym miejscu.
 - ☐ Wróć do słowa <b>rada</b> z początku lekcji. Jaką radę dasz tej osobie dzisiaj?
 

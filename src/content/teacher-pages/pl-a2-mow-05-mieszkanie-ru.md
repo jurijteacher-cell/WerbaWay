@@ -18,17 +18,24 @@ teacherOf: pl-a2-mow-05-mieszkanie-ru
 | Хв | Блок | Що робимо |
 | --- | --- | --- |
 | 0–3 | Розминка | Учень записує слово — улюблене місце вдома. Не виправляйте, просто запам'ятайте. |
-| 3–13 | 1. Czytanie | Читання + «вгадай, для кого оферта» + 4 питання. Головне — суперечка про Томека. |
+| 3–13 | 1. Czytanie | Читання + «вгадай, для кого оферта» + 4 питання → t1, t2 → e1. Головне — суперечка про Павла. |
 | 13–18 | 2. Słownictwo | Картки вибірково (групи 3–4 обов'язково) + вправа g1. |
-| 18–33 | 3. Gramatyka | Блоки теорії — 10 хв, швидко, кожен блок відразу в мовлення. На уроці g2 і g3 (5 хв), g4–g5 — якщо є час, інакше вдома. |
-| 33–40 | 4. Praktyka | A — 2 хв бліцом. B — 2–3 питання з аргументами. C (диктант-малюнок) — замість B, якщо учень втомився від теорії. |
-| 40–52 | 5. Zadania | Діалог-зразок + 3 питання → c1 (6 хв). Потім c2 або c3 на вибір учня (6 хв). |
-| 52–56 | 6. Egzamin | Одне питання + «Minuta bez przerwy». |
-| 56–60 | 7–8 | Podsumowanie (чекбокси вголос) + пояснення ДЗ. |
+| 18–29 | 3. Porcja 1 | Місцевий <i>ona</i> → <i>on, ono</i> → g2; винятки <i>w domu, w mieście, w ogrodzie, w centrum</i> → g6; прикметник, <i>w czy na</i> → g7 → пастка, Ściąga. |
+| 29–40 | 4. Porcja 2 | Три групи прийменників, <i>obok</i> + D., <i>nad / pod / za / między</i> + N. → g3; <i>gdzie / dokąd</i> → g4; <i>podoba mi się / brakuje mi</i> → пастка → g5; gz — якщо є час, інакше в ДЗ. Для російськомовного учня пастку «zdjąć mieszkanie» (снять квартиру) проговоріть окремо. |
+| 40–55 | 5. Zadania | c1: спершу діалог Касі з паном Лешеком у ролях (ви — pan Leszek), потім учень дзвонить сам (ви — власник). Далі c2 або c3 на вибір учня. el1 — на уроці, el2 — у ДЗ. |
+| 55–60 | 6–7 | Podsumowanie (чекбокси вголос) + пояснення ДЗ: h1–h5, відео, e-mail 80–100 слів. |
 
-<b>Варіант 2 × 45 хв.</b> Урок 1: читання, слова, вся граматика з g2–g5, Praktyka A і C. Урок 2: Praktyka B, усі три задачі c1–c3, екзаменаційні питання, Podsumowanie.
+<b>Варіант 2 × 45 хв.</b> Урок 1: читання з t1, t2, e1, слова, обидві порції з gz. Урок 2: c1–c3, el1–el2, матеріал для швидшого учня, Podsumowanie.
 
-<b>Учень швидший:</b> додайте Praktyka C і c3; попросіть усно скласти оголошення про здачу свого житла (5 речень, тільки з прийменниками місця). <b>Учень повільніший:</b> з граматики беріть блоки 1, 2, 3, 6, 7, 9; g4–g5 — у ДЗ; з задач лише c1 з діалогом-зразком; з екзамену — тільки «Minuta bez przerwy».
+<b>Учень швидший</b> (зміст колишніх розділів «Praktyka mówienia» і «Jak na egzaminie: mówienie», на сторінці учня їх більше немає):
+
+- <b>Бліц «Gdzie to jest u Ciebie?»</b> — pralka, telewizor, klucze, rower / walizka, książki, ładowarka, kosz na śmieci, ulubione miejsce w domu. Повним реченням (<i>Pralka jest w łazience, obok umywalki</i>) + «A u ciebie?».
+- <b>Porozmawiajmy:</b> kamienica w centrum czy nowy blok na osiedlu? · mieszkać samemu czy ze współlokatorami? · wynajmować czy kupić na kredyt? · duże daleko od centrum czy małe w centrum? · kuchnia czy salon — gdzie jest „serce” domu? · bez czego nie możesz żyć w mieszkaniu?
+- <b>«Narysuj mój pokój»:</b> учень описує кімнату, ви малюєте (першу хвилину без питань), потім порівнюєте з описом; <i>nad, pod, obok, między, przy</i>. Потім заміна.
+- <b>Як на іспиті:</b> по три речення — miasto czy wieś? · co jest w okolicy Twojego domu, czego brakuje? · dom z dzieciństwa i teraz. «Minuta bez przerwy: Mój wymarzony dom».
+- Усно скласти оголошення про здачу свого житла (5 речень, тільки з прийменниками місця).
+
+<b>Учень повільніший:</b> Porcja 1 — g2, g6, g7 у ДЗ; Porcja 2 — g3, g4, а g5 і gz — у ДЗ; із задач лише c1 з діалогом-зразком.
 
 ---
 
@@ -37,7 +44,7 @@ teacherOf: pl-a2-mow-05-mieszkanie-ru
 <b>«Вгадай»:</b>
 
 - <b>Daria → покій на Ruczaju:</b> не хоче жити сама, 1100 zł з оплатами ≤ її 1200 zł, сусідки — дівчата, вечори з планшетками.
-- <b>Oksana i Michał → дім під Краковом:</b> сад для дітей і собаки, три спальні, Ірина працює вдома. Мінус: Марек їздить у центр — автобусом майже година (але є гараж на два авто).
+- <b>Oksana i Michał → дім під Краковом:</b> сад для дітей і собаки, три спальні, Оксана працює вдома. Мінус: Міхал їздить у центр — автобусом майже година (але є гараж на два авто).
 - <b>Paweł → немає ідеальної оферти.</b> Kawalerka підходить (сам, близько центру, більше у вікна), але 4-й поверх без ліфта — дорогий велосипед треба носити сходами. На Ruczaju є парковка для велосипедів, але шукають <i>współlokatorkę</i> (жінку), і жити сам він не зможе. Це гачок для дискусії: хай учень сам помітить форму <i>współlokatorki</i>.
 
 <b>Питання:</b>
@@ -48,6 +55,16 @@ teacherOf: pl-a2-mow-05-mieszkanie-ru
 1. Відкрите питання — вимагайте <i>bo…</i> і хоча б один прийменник місця.
 
 ---
+
+## 🧩 Порції граматики (уніфіковано 07.12.2026)
+
+| Хв | Порція | Теорія (озвучити) | Вправи | Винятки / пастка |
+| --- | --- | --- | --- | --- |
+| 18–29 | 1. W kuchni, na balkonie, w dużym pokoju | місцевий <i>ona</i> (<i>k → c, g → dz, r → rz, t → ci</i>), <i>on / ono</i> (-e / -u); прикметник -ym / -ej; <i>w czy na</i> | g2 (8), g6 (6), g7 (6) | винятки <i>w domu, w mieście, w ogrodzie, w centrum</i>; пастка «na kuchni», «w centrze», «на первом этаже», «w domie» |
+| 29–40 | 2. Obok bloku, pod oknem, do kuchni | три групи прийменників; <i>obok / naprzeciwko / blisko</i> + D.; <i>nad / pod / przed / za / między</i> + N.; <i>gdzie / dokąd</i>; <i>podoba mi się, przeszkadza mi, brakuje mi</i> | g3 (8), g4 (6), g5 (6) | пастка «dywan», «kwatera», «zdjąć / arendować mieszkanie», «podoba mnie się» |
+| — | Zbiorcze |  | gz (10) |  |
+
+Таблиці «Pułapki» зі сторінки учня перенесено в рамки «Ловушка» біля порцій. t2: piętrze · przy · Obok · osiedlu · parkiem · domem. e1: F · P · F · P · F.
 
 ## 🧩 Що казати на граматиці
 

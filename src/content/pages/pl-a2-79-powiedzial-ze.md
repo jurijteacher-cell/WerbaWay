@@ -58,6 +58,14 @@ Całuję, Olena
 1. Co Olena odpowiedziała? Do kiedy ma dać odpowiedź?
 1. Co mówi Kasia i dlaczego?
 
+<embed source="https://werba-way.vercel.app/embed/pl-a2-79-powiedzial-ze/grammar?blocks=t1">
+Tekst — kto co powiedział?
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-79-powiedzial-ze/grammar?blocks=t2">
+Tekst — że, czy, kiedy
+</embed>
+
 ✍️ <b>Jak na egzaminie</b> — prawda czy fałsz? Odpowiadaj tylko na podstawie tekstu.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-79-powiedzial-ze/exam?blocks=e1">
@@ -92,7 +100,7 @@ Słownictwo — karty
 
 ---
 
-## 🧩 3. Gramatyka: mowa zależna — powiedział, że…
+## 🧩 3. Gramatyka: powiedział, że… · zapytał, czy…
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -124,6 +132,36 @@ Kiedy przekazujemy cudze słowa, mówimy: <b>powiedział, że…</b> (informacja
 
 📌 Pytanie bez słowa pytającego → <b>czy</b>. Pytanie ze słowem (<i>kiedy, gdzie, ile, dlaczego, kto</i>) → <b>to samo słowo</b>. Na końcu — kropka, nie znak zapytania.
 
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> Як і українською: «сказав, що втомлений» — <i>powiedział, że <b>jest</b> zmęczony</i>. Час не зсувається (на відміну від англійської). «Чи» = <i>czy</i>: «запитав, чи я можу» — <i>zapytał, <b>czy</b> mogę</i>; питальне слово лишається тим самим: <i>kiedy, gdzie, ile</i>.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-79-powiedzial-ze/grammar?blocks=g2">
+2. Że, czy czy słowo pytające?
+</embed>
+
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
+
+<b>Пастка:</b> «запитав, чи я можу» → ✓ <i>zapytał, <b>czy</b> mogę</i> (не ✗ <i>zapytał, że mogę</i> і не ✗ <i>zapytał, co mogę</i>). У кінці непрямого питання — крапка, не знак питання.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-79-powiedzial-ze/grammar?blocks=g6">
+6. Czy, co, kto, dlaczego?
+</embed>
+
+### 📌 Ściąga: porcja 1
+
+- Informacja → <i>powiedział / napisała / odpowiedziałam, <b>że</b>…</i>
+- Pytanie tak / nie → <i>zapytał, <b>czy</b>…</i>; pytanie ze słowem → to samo słowo: <i>kiedy, gdzie, ile, kto, co, dlaczego</i>.
+- Czas się nie zmienia. Na końcu — kropka.
+
+---
+
+## 🧩 4. Gramatyka: zmień osobę · kazał, poprosił
+
 ### 🔄 Kto mówi? Zmień osobę
 
 | W rozmowie | W przekazie |
@@ -132,6 +170,16 @@ Kiedy przekazujemy cudze słowa, mówimy: <b>powiedział, że…</b> (informacja
 | ty, twój, ci (do mnie) | ja, mój, mi |
 | „Pomogę <b>ci</b>.” (Tomek do mnie) | Tomek powiedział, że pomoże <b>mi</b>. |
 | „To <b>mój</b> pokój.” (Kasia) | Kasia powiedziała, że to <b>jej</b> pokój. |
+
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> Як і українською, особа «переїжджає» до того, хто переказує: «Допоможу тобі» (Томек — мені) → «Томек сказав, що допоможе мені» — <i>Tomek powiedział, że <b>pomoże mi</b></i>. Відмінність одна: <i>zapytać</i> — зі знахідним без прийменника: <i>zapytać <b>mnie</b>, zapytać <b>mamę</b></i>, а не «в мене».
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-79-powiedzial-ze/grammar?blocks=g3">
+3. Kto mówi? Zmień osobę
+</embed>
 
 ### 🗣️ Czasowniki mówienia
 
@@ -142,34 +190,37 @@ Kiedy przekazujemy cudze słowa, mówimy: <b>powiedział, że…</b> (informacja
 | kazać (komu?) | + <b>bezokolicznik</b> | Kazał <b>mi zadzwonić</b> do klienta. |
 | poprosić (kogo?) | <b>o</b> + biernik | Klient poprosił <b>o odpowiedź</b>. |
 
-### 🇺🇦 Pułapki z ukraińskiego
-
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| запитав, чи я можу | zapytał, że mogę | zapytał, <b>czy</b> mogę | pytanie tak / nie → czy |
-| мама запитала в мене | Mama zapytała u mnie. | Mama zapytała <b>mnie</b>. | zapytać kogo? — biernik |
-| сказав, що подзвонить мені | Powiedział, że zadzwonię do ciebie. | Powiedział, że <b>zadzwoni do mnie</b>. | zmiana osoby |
-
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| звелів мені подзвонити | Kazał mi, że zadzwonię. | Kazał mi <b>zadzwonić</b>. | kazać + bezokolicznik |
-| попросив про відповідь | Poprosił na odpowiedź. | Poprosił <b>o</b> odpowiedź. | poprosić o + biernik |
-
-✍️ <b>Ćwiczenia</b> — najpierw że, czy czy słowo pytające, potem zmiana osoby.
-
-<embed source="https://werba-way.vercel.app/embed/pl-a2-79-powiedzial-ze/grammar?blocks=g2-g3">
-Ćwiczenia gramatyczne — g2-g3
+<embed source="https://werba-way.vercel.app/embed/pl-a2-79-powiedzial-ze/grammar?blocks=g4">
+4. Zaimki i czasowniki mówienia
 </embed>
 
-✍️ <b>Jeśli zostanie czas</b> — zaimki, czasowniki mówienia i poprawianie błędów.
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
 
-<embed source="https://werba-way.vercel.app/embed/pl-a2-79-powiedzial-ze/grammar?blocks=g4-g5">
-Ćwiczenia gramatyczne — g4-g5
+<b>Пастка:</b> «мама запитала в мене» → ✓ <i>mama zapytała <b>mnie</b></i>. «Звелів мені подзвонити» → ✓ <i>kazał mi <b>zadzwonić</b></i> (не ✗ <i>kazał mi, że zadzwonię</i>). «Попросив про відповідь» → ✓ <i>poprosił <b>o</b> odpowiedź</i>. «Сказав, що подзвонить мені» → ✓ <i>powiedział, że <b>zadzwoni do mnie</b></i>.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-79-powiedzial-ze/grammar?blocks=g5">
+5. Popraw błąd
+</embed>
+
+### 📌 Ściąga: porcja 2
+
+- Zmień osobę: <i>ja → on / ona</i>, <i>ty (do mnie) → ja</i>: „Pomogę ci.” → <i>pomoże mi</i>; „To mój pokój.” → <i>to jej pokój</i>.
+- <i>kazać</i> komu + bezokolicznik: <i>kazał mi zadzwonić</i>; <i>obiecać, że…</i>
+- <i>zapytać</i> kogo? — <i>mnie, mamę</i>; <i>poprosić o</i> + biernik: <i>o odpowiedź</i>.
+
+### 🔁 Ćwiczenia zbiorcze
+
+Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-79-powiedzial-ze/grammar?blocks=gz">
+Ćwiczenia zbiorcze
 </embed>
 
 ---
 
-## 🎭 4. Zadania komunikacyjne
+## 🎭 5. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -183,7 +234,7 @@ Kiedy przekazujemy cudze słowa, mówimy: <b>powiedział, że…</b> (informacja
 
 </div></aside>
 
-👉 <b>Teraz Twoja kolej.</b> Dwie sytuacje — odwróć kartę i odegraj rozmowę.
+👉 <b>Teraz Twoja kolej.</b> Dwie sytuacje — w pierwszej najpierw przeczytaj rozmowę-wzór w rolach, potem odwróć kartę i odegraj swoją.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-79-powiedzial-ze/comm-tasks">
 Zadania komunikacyjne
@@ -199,7 +250,7 @@ Elementy języka
 
 ---
 
-## ✅ 5. Podsumowanie
+## ✅ 6. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -215,19 +266,33 @@ Elementy języka
 
 ---
 
-## 🏠 6. Praca domowa
+## 🏠 7. Praca domowa
 
-Dwie części — <b>ćwiczenia</b> i <b>wiadomość o ważnej rozmowie</b>.
+Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>wiadomość o ważnej rozmowie</b>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-79-powiedzial-ze/hw">
 Praca domowa
 </embed>
 
+### 🎬 Wideo
+
+Obejrzyj film <b>„Mowa zależna / Reported speech — Polski na wynos”</b> (około 7 minut):
+
+<video source="https://www.youtube.com/watch?v=5NFH-mFBal0">
+Mowa zależna / Reported speech — Polski na wynos
+</video>
+
+Odpowiedz pisemnie (po 1–2 zdania):
+
+1. Zapisz dwa przykłady mowy zależnej z filmu.
+1. Co powiedział Ci ostatnio ktoś z rodziny albo z pracy? Napisz dwa zdania: <i>Powiedział, że…, Zapytała, czy…</i>
+1. Czym różni się <i>że</i> od <i>czy</i> w mowie zależnej?
+
 ### ✍️ Pisanie
 
 <aside class="lp-callout" data-tone="blue"><span class="lp-callout-icon" aria-hidden="true">💬</span><div class="lp-callout-body">
 
-Napisz wiadomość do przyjaciela o ważnej rozmowie, którą niedawno miałeś / miałaś (<b>80–100 słów</b>). Zacznij od <i>Cześć…!</i> i zakończ <i>Pozdrawiam</i>.
+Napisz wiadomość do przyjaciela o ważnej rozmowie, którą niedawno miałeś / miałaś (<b>100–120 słów</b>). Zacznij od <i>Cześć…!</i> i zakończ <i>Pozdrawiam</i>.
 
 <b>W wiadomości:</b>
 

@@ -112,7 +112,7 @@
 | 50 | 1.2 | ✅ | 07 · Moja praca to moja pasja! Zawody, warunki i rozmowa o pracę | `pl-a2-mow-07-praca` (уніфіковано 2026-12-07) | `przyimki-czasu` (od kiedy, jak długo), *pracuję jako*, *powinienem* (вступ) | `narzednik-zawod-z`, `dopelniacz-przyimki` | професії, співбесіда |
 | 51 | 1.3 | ✅ | 51 · Umowa i urlop | `pl-a2-51-umowa-i-urlop` (2026-11-05, уніфіковано 2026-12-07); граматика `pl-b1-group-02-wydarzenia`, спрощена до A2 (порядкові, повна дата, *od … do*) | `liczebniki-porzadkowe`, `data-pelna` | `przyimki-czasu`, `godzina` | договір, графік, відпустка |
 | 52 | 1.4 | ✅ | 52 · Poznaję zespół | `pl-a2-52-poznaje-zespol` (2026-11-09, уніфіковано 2026-12-07) | `zaimki-osobowe-przypadki` | `biernik-rzeczownik`, `pan-pani` | перший день, офіс, колеги |
-| 53 | 1.5 | ✅ | Z kim pracuję | `pl-a2-53-z-kim-pracuje` (2026-11-10); граматика `pl-preg-06-wizyta-po-pologu` (орудний: прикметник, *być kimś*, прийменники) | `narzednik-pelny` | `zaimki-osobowe-przypadki`, `narzednik-zawod-z` | відділи, посади, наради |
+| 53 | 1.5 | ✅ | Z kim pracuję | `pl-a2-53-z-kim-pracuje` (2026-11-10, уніфіковано 2026-12-07); граматика `pl-preg-06-wizyta-po-pologu` (орудний: прикметник, *być kimś*, прийменники) | `narzednik-pelny` | `zaimki-osobowe-przypadki`, `narzednik-zawod-z` | відділи, посади, наради |
 | 53a | 1.5a | ✅ | 53a · Chodzę czy idę? | `pl-a2-53a-chodze-czy-ide` (2026-12-06, `number: 53.5`); *iść / chodzić, jechać / jeździć*: один раз / зараз чи регулярно; *chodzę na siłownię, jeżdżę tramwajem, idę teraz do biura*; минулий *szedł / chodził*; ♻️ теорія — `docs/ref/czasowniki-ruchu.md` | `isc-chodzic` | `isc-jechac`, `narzednik-pelny` (*jeżdżę tramwajem*), `przyimki-czasu` | дорога на роботу, тиждень Олени |
 | 54 | 1.6 | ✅ | 54 · Powtórka: praca | — | — | теги M1 | перший місяць у фірмі |
 | 55 | 1.7 | ✅ | 55 · Kontrolna: praca | — | — | теги M1 | Taras питає про роботу |
@@ -126,7 +126,7 @@
 | 58 | 2.3 | ✅ | 58 · Jutro to zrobię | граматика `pl-preg-02`, блок 5 (плани) + нові блоки | `czas-przyszly-dk` | `aspekt-przeszly`, `czas-przyszly-bede` | плани, відрядження |
 | 58a | 2.3a | ✅ | 58a · Jeśli zdążę… | `pl-a2-58a-jesli-zdaze` (2026-12-06, `number: 58.5`); *jeśli / jeżeli* + майбутній (dk / ndk): *Jeśli zdążę, zadzwonię*; *kiedy* vs *jeśli*; заборона *jeśli + będę zrobić* | `jesli-przyszly` | `czas-przyszly-dk`, `czas-przyszly-bede`, `aspekt-podstawy` | плани на вихідні, погода, запасний план |
 | 59 | 2.4 | ✅ | 59 · Kiedy, zanim, po tym jak | — | `zdania-czasowe` | `przyimki-czasu`, `czas-przyszly-dk` | порядок подій, розклад |
-| 60 | 2.5 | ✅ | 60 · Wspomnienia | `pl-a2-60-wspomnienia` (2026-11-18); граматика `pl-preg-05-pierwsze-wyjscia` (місцевий: *o kim / o czym*, *po, przy*, прикметник, займенники; *pytać o* + знахідний як контраст; множина — лише рядок *-ach*) | `miejscownik-pelny` | `miejscownik-miejsce`, `aspekt-przeszly` | спогади, люди, місця |
+| 60 | 2.5 | ✅ | 60 · Wspomnienia | `pl-a2-60-wspomnienia` (2026-11-18, уніфіковано 2026-12-07); граматика `pl-preg-05-pierwsze-wyjscia` (місцевий: *o kim / o czym*, *po, przy*, прикметник, займенники; *pytać o* + знахідний як контраст; множина — лише рядок *-ach*) | `miejscownik-pelny` | `miejscownik-miejsce`, `aspekt-przeszly` | спогади, люди, місця |
 | 61 | 2.6 | ✅ | 61 · Powtórka: opowiadam | `pl-a2-61-powtorka-opowiadam` (2026-11-18) | — | теги M2 | щоденник Олени |
 | 62 | 2.7 | ✅ | 62 · Kontrolna: opowiadam | `pl-a2-62-kontrolna-opowiadam` (2026-11-18) | — | теги M2 | Kasia просить переказати подію |
 
@@ -134,12 +134,12 @@
 
 | n | cid | Статус | Урок | Джерело | new | rec | Тема |
 |---|---|---|---|---|---|---|---|
-| 63 | 3.1 | ✅ | Znam go, widzę ją | `pl-a2-63-znam-go-widze-ja` (2026-11-18); без джерела, лексика родини — як у `pl-kp-03` | `biernik-osobowy` | `zaimki-osobowe-przypadki` | мама знайомиться з колегами |
-| 64 | 3.2 | ✅ | Jak wygląda? | `pl-a2-64-jak-wyglada` (2026-11-18); без джерела, давальний прикметника — у 67 | `przymiotnik-przypadki` | `narzednik-pelny`, `miejscownik-pelny` | зовнішність, одяг, загублена сумка |
+| 63 | 3.1 | ✅ | Znam go, widzę ją | `pl-a2-63-znam-go-widze-ja` (2026-11-18, уніфіковано 2026-12-07); без джерела, лексика родини — як у `pl-kp-03` | `biernik-osobowy` | `zaimki-osobowe-przypadki` | мама знайомиться з колегами |
+| 64 | 3.2 | ✅ | Jak wygląda? | `pl-a2-64-jak-wyglada` (2026-11-18, уніфіковано 2026-12-07); без джерела, давальний прикметника — у 67 | `przymiotnik-przypadki` | `narzednik-pelny`, `miejscownik-pelny` | зовнішність, одяг, загублена сумка |
 | 64a | 3.2a | ✅ | 64a · Kogo? Z kim? Biernik i narzędnik | `pl-a2-64a-kogo-z-kim` (2026-11-28); позапланово на прохання Юри, `number: 64.5`, 120 хв: знахідний → орудний → разом (*znam Bartka / z Bartkiem, nad morze / nad morzem*) | — (закріплення: `biernik-rzeczownik`, `biernik-przymiotnik`, `narzednik-zawod-z`, `narzednik-pelny`) | `biernik-osobowy`, `przymiotnik-przypadki` | субота мами в Кракові: ринок, кав'ярня, Tomek і Bartek |
-| 65 | 3.3 | ✅ | Zdrowy styl życia | `pl-a2-65-zdrowy-styl-zycia` (2026-11-12); граматика `pl-preg-03-przygotowania-do-porodu` (наказовий: ty / wy / my, *nie* + ndk, порада чи наказ) | `rozkaznik-pelny` | `rozkaznik-podstawowy`, `modalne-bezokolicznik` | спорт, сон, харчування |
-| 66 | 3.4 | ✅ | Co powinnam zrobić? | `pl-a2-66-co-powinnam-zrobic` (2026-11-12); граматика `pl-preg-01-pierwsza-wizyta` (модальні: піраміда) | `modalne-obowiazek` | `rozkaznik-pelny`, *powinienem* з 50 | поради мамі й колезі |
-| 67 | 3.5 | ✅ | Jest mi zimno | `pl-a2-67-jest-mi-zimno` (2026-11-18); граматика `pl-preg-04-pierwsze-dni-w-domu`, блоки ①–⑪, ⑬ (давальний: *komu?*, займенники, *jest mi, chce mi się*) | `celownik-osoby`, `celownik-bezosobowe` | *smakuje mi* з 48 | мама хворіє, візит до doktor Nowickiej |
+| 65 | 3.3 | ✅ | Zdrowy styl życia | `pl-a2-65-zdrowy-styl-zycia` (2026-11-12, уніфіковано 2026-12-07); граматика `pl-preg-03-przygotowania-do-porodu` (наказовий: ty / wy / my, *nie* + ndk, порада чи наказ) | `rozkaznik-pelny` | `rozkaznik-podstawowy`, `modalne-bezokolicznik` | спорт, сон, харчування |
+| 66 | 3.4 | ✅ | Co powinnam zrobić? | `pl-a2-66-co-powinnam-zrobic` (2026-11-12, уніфіковано 2026-12-07); граматика `pl-preg-01-pierwsza-wizyta` (модальні: піраміда) | `modalne-obowiazek` | `rozkaznik-pelny`, *powinienem* з 50 | поради мамі й колезі |
+| 67 | 3.5 | ✅ | Jest mi zimno | `pl-a2-67-jest-mi-zimno` (2026-11-18, уніфіковано 2026-12-07); граматика `pl-preg-04-pierwsze-dni-w-domu`, блоки ①–⑪, ⑬ (давальний: *komu?*, займенники, *jest mi, chce mi się*) | `celownik-osoby`, `celownik-bezosobowe` | *smakuje mi* з 48 | мама хворіє, візит до doktor Nowickiej |
 | 68 | 3.6 | ✅ | Powtórka: ludzie i zdrowie | `pl-a2-68-powtorka-ludzie-i-zdrowie` (2026-11-19) | — | теги M3 | прощання з мамою |
 | 69 | 3.7 | ✅ | Kontrolna: ludzie i zdrowie | `pl-a2-69-kontrolna-ludzie-i-zdrowie` (2026-11-19) | — | теги M3 | мама вже у Львові |
 
@@ -147,13 +147,13 @@
 
 | n | cid | Статус | Урок | Джерело | new | rec | Тема |
 |---|---|---|---|---|---|---|---|
-| 70 | 4.1 | ✅ | 05 · Szukam mieszkania! Dom, pokoje i okolica | `pl-a2-mow-05-mieszkanie` (+ версія RU) | `przyimki-kierunku` (*gdzie / dokąd*, *obok, nad, w*) | `miejscownik-pelny`, `przymiotnik-przypadki` | житло, район |
-| 71 | 4.2 | ✅ | 06 · Muszę wysłać paczkę! Poczta, bank i naprawy | `pl-a2-mow-06-uslugi` | `warunkowy-prosby` (ввічливе прохання) | `czas-przeszly`, `przyimki-kierunku` | пошта, банк, сервіс |
+| 70 | 4.1 | ✅ | 05 · Szukam mieszkania! Dom, pokoje i okolica | `pl-a2-mow-05-mieszkanie` (+ версія RU, уніфіковано 2026-12-07) | `przyimki-kierunku` (*gdzie / dokąd*, *obok, nad, w*) | `miejscownik-pelny`, `przymiotnik-przypadki` | житло, район |
+| 71 | 4.2 | ✅ | 06 · Muszę wysłać paczkę! Poczta, bank i naprawy | `pl-a2-mow-06-uslugi` (уніфіковано 2026-12-07) | `warunkowy-prosby` (ввічливе прохання) | `czas-przeszly`, `przyimki-kierunku` | пошта, банк, сервіс |
 | 71a | 4.2a | ✅ | 71a · Chcielibyśmy, mógłbyś | `pl-a2-71a-chcielibysmy-moglbys` (2026-12-06, `number: 71.5`); умовний спосіб у всіх особах: *chciałbym … chcieliby*, *mógłbyś / mogłabyś*, *moglibyście*, *mogliby Państwo*; *na twoim miejscu + -łbym*; *by* після особового закінчення | `warunkowy-prosby` (повні форми) | `czas-przeszly`, `pan-pani` | прохання до колег і до готелю перед поїздкою |
-| 72 | 4.3 | ✅ | Rezerwacja: ile osób, ile nocy | `pl-a2-72-rezerwacja-ile-osob-ile-nocy` (2026-11-19); граматика множини з `pl-preg-05`, `-06`, `-07` (місцевий, орудний, родовий множини) | `mnoga-przypadki` | `liczba-mnoga-mianownik`, `liczebnik-rzeczownik`, `przyimki-kierunku` | готель, квитки, бронювання |
+| 72 | 4.3 | ✅ | Rezerwacja: ile osób, ile nocy | `pl-a2-72-rezerwacja-ile-osob-ile-nocy` (2026-11-19, уніфіковано 2026-12-07); граматика множини з `pl-preg-05`, `-06`, `-07` (місцевий, орудний, родовий множини) | `mnoga-przypadki` | `liczba-mnoga-mianownik`, `liczebnik-rzeczownik`, `przyimki-kierunku` | готель, квитки, бронювання |
 | 72a | 4.3a | ✅ | 72a · Dwóch kolegów, dwoje dzieci | `pl-a2-72a-dwoch-kolegow-dwoje-dzieci` (2026-12-06, `number: 72.5`); числівник з людьми: *dwaj / dwóch, trzech, pięciu kolegów*; *dla dziewięciu osób*; збірні *dwoje, troje dzieci*; *oboje rodzice* — розпізнати | `liczebniki-meskoosobowe` | `mnoga-przypadki`, `liczebnik-rzeczownik` | хто їде, скільки дорослих і дітей, кімнати |
-| 73 | 4.4 | ✅ | Przyjechał, wyszedł | `pl-a2-73-przyjechal-wyszedl` (2026-11-21) | `isc-jechac-przedrostki` | `przyimki-kierunku`, `aspekt-przeszly` | поїзд до Zakopanego |
-| 74 | 4.5 | ✅ | Miejsce, które lubię | `pl-a2-74-miejsce-ktore-lubie` (2026-11-21) | `ktory-podstawy` | `miejscownik-pelny`, `mnoga-przypadki` | місто, пам'ятки |
+| 73 | 4.4 | ✅ | Przyjechał, wyszedł | `pl-a2-73-przyjechal-wyszedl` (2026-11-21, уніфіковано 2026-12-07) | `isc-jechac-przedrostki` | `przyimki-kierunku`, `aspekt-przeszly` | поїзд до Zakopanego |
+| 74 | 4.5 | ✅ | Miejsce, które lubię | `pl-a2-74-miejsce-ktore-lubie` (2026-11-21, уніфіковано 2026-12-07) | `ktory-podstawy` | `miejscownik-pelny`, `mnoga-przypadki` | місто, пам'ятки |
 | 75 | 4.6 | ✅ | Powtórka: podróże | `pl-a2-75-powtorka-podroze` (2026-11-21) | — | теги M4 | — |
 | 76 | 4.7 | ✅ | Kontrolna: podróże | `pl-a2-76-kontrolna-podroze` (2026-11-21) | — | теги M4 | — |
 

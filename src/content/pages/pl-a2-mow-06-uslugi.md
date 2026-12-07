@@ -78,6 +78,18 @@ Wieczorem Olena siedzi na kanapie z laptopem. Bilet do Gdańska kupuje przez int
 1. Jak Olena dzwoni do hydraulika, kiedy jej telefon jest w serwisie?
 1. Masz taki dzień jak Olena. Którą sprawę załatwiasz najpierw i dlaczego?
 
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-06-uslugi/grammar?blocks=t1">
+Tekst — gdzie co się dzieje?
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-06-uslugi/grammar?blocks=t2">
+Tekst — wybierz formę
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-06-uslugi/exam?blocks=e1">
+Czytanie: prawda czy fałsz?
+</embed>
+
 ---
 
 ## 📚 2. Słownictwo
@@ -102,7 +114,7 @@ Słownictwo — karty
 
 ---
 
-## 🧩 3. Gramatyka: na poczcie, u fryzjera, zepsuł mi się…
+## 🧩 3. Gramatyka: na poczcie, u fryzjera, do banku
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -134,6 +146,27 @@ Kiedy załatwiasz sprawy, mówisz, gdzie jesteś i dokąd idziesz, grzecznie pro
 
 📌 Jestem <b>na</b> poczcie → idę <b>na</b> pocztę. Jestem <b>w</b> banku albo <b>u</b> fryzjera → idę <b>do</b> banku, <b>do</b> fryzjera.
 
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> Українською теж «у перукаря, у лікаря» (людина) і «в банку, на пошті» (місце) — польська логіка та сама: <i>u fryzjera, w banku, na poczcie</i>. Різниця в русі: «йду в банк» польською — тільки <i>idę <b>do</b> banku</i>, «йду до перукаря» — <i>do fryzjera</i>.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-06-uslugi/grammar?blocks=g2">
+2. Gdzie? Dokąd? U kogo?
+</embed>
+
+### 🔄 Do naprawy, z naprawy
+
+| Dokąd? — oddaję | Skąd? — odbieram |
+| --- | --- |
+| oddać <b>do</b> serwisu | odebrać <b>z</b> serwisu |
+| oddać <b>do</b> naprawy | odebrać <b>z</b> naprawy |
+| oddać kurtkę <b>do</b> pralni | odebrać kurtkę <b>z</b> pralni |
+| nadać paczkę <b>na</b> poczcie | odebrać paczkę <b>z</b> poczty |
+
+📌 Do i z — oba z dopełniaczem: do serwisu, z serwisu.
+
 ### ✅ Muszę, trzeba, można
 
 | Słowo | Kto? | Przykład |
@@ -145,6 +178,27 @@ Kiedy załatwiasz sprawy, mówisz, gdzie jesteś i dokąd idziesz, grzecznie pro
 
 📌 Po wszystkich czterech — bezokolicznik: wysłać, wypełnić, płacić. Zakaz to także <b>nie wolno</b> (lekcja 66): <i>Tu nie wolno parkować</i> = <i>Tu nie można parkować</i>. Ale <i>nie musisz</i> to nie zakaz — tylko brak obowiązku.
 
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-06-uslugi/grammar?blocks=g7">
+7. Do serwisu, z pralni; muszę, trzeba, można
+</embed>
+
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
+
+<b>Пастка:</b> «у банку» → ✓ <i><b>w</b> banku</i> — <i>u</i> лише перед людиною (<i>u fryzjera</i>). «Йду в банк» → ✓ <i>idę <b>do</b> banku</i>. «Була в лікаря» → ✓ <i>byłam <b>u</b> lekarza</i>, але <i><b>w</b> przychodni</i>.
+
+</div></aside>
+
+### 📌 Ściąga: porcja 1
+
+- Gdzie? — <i>w</i> + Ms. (<i>w banku, w urzędzie</i>), <i>na</i> + Ms. (<i>na poczcie, na dworcu</i>), <i>u</i> + D. — tylko osoba (<i>u fryzjera</i>).
+- Dokąd? — <i>do</i> + D. (<i>do banku, do fryzjera</i>), ale <i>na pocztę, na dworzec</i>.
+- <i>oddać do serwisu</i> — <i>odebrać z serwisu</i> (oba + D.).
+- <i>muszę</i> — ja; <i>trzeba, można, nie można</i> — wszyscy; + bezokolicznik.
+
+---
+
+## 🧩 4. Gramatyka: chciałabym, zepsuł mi się, polecam
+
 ### 🙏 Grzeczna prośba
 
 | Kto mówi / do kogo | Forma | Przykład |
@@ -155,6 +209,10 @@ Kiedy załatwiasz sprawy, mówisz, gdzie jesteś i dokąd idziesz, grzecznie pro
 | do kobiety | <b>czy mogłaby pani</b> | Czy mogłaby pani powtórzyć? |
 
 📌 <i>Chcę</i> i <i>czy może pan</i> też są poprawne, ale brzmią bardziej bezpośrednio. W urzędzie i w sklepie lepiej mówić <i>chciałbym / chciałabym</i>.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-06-uslugi/grammar?blocks=g5">
+5. Ułóż grzeczną prośbę
+</embed>
 
 ### 💥 Co się zepsuło?
 
@@ -176,16 +234,28 @@ Kiedy załatwiasz sprawy, mówisz, gdzie jesteś i dokąd idziesz, grzecznie pro
 
 📌 <i>Zepsuł się</i> — stało się, coś przestało działać. <i>Nie działa</i> — taka jest sytuacja teraz.
 
-### 🔄 Do naprawy, z naprawy
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-| Dokąd? — oddaję | Skąd? — odbieram |
-| --- | --- |
-| oddać <b>do</b> serwisu | odebrać <b>z</b> serwisu |
-| oddać <b>do</b> naprawy | odebrać <b>z</b> naprawy |
-| oddać kurtkę <b>do</b> pralni | odebrać kurtkę <b>z</b> pralni |
-| nadać paczkę <b>na</b> poczcie | odebrać paczkę <b>z</b> poczty |
+<b>Чому так?</b> Як і українською, минулий час узгоджується з річчю, а не з тим, хто говорить: «зламався телефон, зламалася пральна машина» — <i>zepsuł się telefon, zepsuła się pralka</i>. А <i>zepsuł <b>mi</b> się</i> — як «мені зламався»: давальний <i>mi</i>, як у <i>podoba mi się</i>.
 
-📌 Do i z — oba z dopełniaczem: do serwisu, z serwisu.
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-06-uslugi/grammar?blocks=g3">
+3. Co się zepsuło?
+</embed>
+
+### ⚠️ Wyjątki
+
+| Słowo | Uwaga | Przykład |
+| --- | --- | --- |
+| <b>drzwi, okulary, słuchawki</b> | tylko liczba mnoga | Drzwi się zepsuły. |
+| <b>poczta</b> | na, nie w | na poczcie, na pocztę |
+| <b>lekarz / przychodnia</b> | osoba / miejsce | u lekarza, ale w przychodni |
+| <b>pęknąć</b> | krótka forma on | ekran pękł (nie: pęknął) |
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-06-uslugi/grammar?blocks=g8">
+8. Drzwi, słuchawki, poczta, pękł
+</embed>
 
 ### 👍 Polecam, nie polecam, jestem zadowolony
 
@@ -198,77 +268,34 @@ Kiedy załatwiasz sprawy, mówisz, gdzie jesteś i dokąd idziesz, grzecznie pro
 
 📌 <i>Nie polecam</i> działa jak <i>nie lubię, nie mam</i>: po <i>nie</i> — dopełniacz.
 
-### ⚠️ Wyjątki
-
-| Słowo | Uwaga | Przykład |
-| --- | --- | --- |
-| <b>drzwi, okulary, słuchawki</b> | tylko liczba mnoga | Drzwi się zepsuły. |
-| <b>poczta</b> | na, nie w | na poczcie, na pocztę |
-| <b>lekarz / przychodnia</b> | osoba / miejsce | u lekarza, ale w przychodni |
-| <b>pęknąć</b> | krótka forma on | ekran pękł (nie: pęknął) |
-
-### 🇺🇦 Pułapki z ukraińskiego (1)
-
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| зламався телефон | złamał się telefon | <b>zepsuł się</b> telefon | złamać — nogę, kość; sprzęt się psuje |
-| посилка | posyłka | <b>paczka</b> | po polsku wysyłamy paczkę |
-| чек | czek | <b>paragon</b> | czek = dokument bankowy |
-
-### 🇺🇦 Pułapki z ukraińskiego (2)
-
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| карткою | kartką | <b>kartą</b> | kartka = kawałek papieru |
-| у банку | u banku | <b>w banku</b> | u — tylko przed osobą |
-| ремонт телефону | remont telefonu | <b>naprawa</b> telefonu | remont — mieszkania, domu |
-
-✍️ <b>Ćwiczenia</b> — gdzie i dokąd, czas przeszły <i>zepsuł się</i>, przypadki po <i>polecam</i>, grzeczne prośby i poprawianie błędów. Przełączaj zakładki 2–6.
-
-<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-06-uslugi/grammar?blocks=g2-g6">
-Ćwiczenia gramatyczne — g2-g6
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-06-uslugi/grammar?blocks=g4">
+4. Polecam, nie polecam, mam problem z…
 </embed>
 
----
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
 
-## 🗣️ 4. Praktyka mówienia
-
-### 📍 A. Gdzie to załatwisz?
-
-<aside class="lp-callout" data-tone="pink"><span class="lp-callout-icon" aria-hidden="true">⚡</span><div class="lp-callout-body">
-
-Odpowiadaj szybko pełnym zdaniem: <i>Znaczek kupię na poczcie.</i> — i zapytaj: <i>A kiedy ty ostatnio byłeś / byłaś na poczcie?</i>
+<b>Пастка:</b> «зламався телефон» → ✓ <i><b>zepsuł się</b> telefon</i> (<i>złamać</i> — ногу, кістку). «Посилка» → ✓ <i>paczka</i>; «чек» → ✓ <i>paragon</i> (<i>czek</i> — банківський документ). «Карткою» → ✓ <i>kartą</i> (<i>kartka</i> = аркуш паперу). «Ремонт телефону» → ✓ <i><b>naprawa</b> telefonu</i>.
 
 </div></aside>
 
-- ✉️ Znaczek na list?
-- ✂️ Nowa fryzura?
-- 💳 Nowa karta do bankomatu?
-- 🚆 Bilet na pociąg?
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-06-uslugi/grammar?blocks=g6">
+6. Popraw zdanie
+</embed>
 
-- 💊 Syrop na kaszel?
-- 🛂 Nowy paszport?
-- 📱 Nowy ekran do telefonu?
-- 👖 Za długie spodnie?
+### 📌 Ściąga: porcja 2
 
-### 💬 B. Porozmawiajmy
+- <i>chciałbym</i> (on) / <i>chciałabym</i> (ona); <i>czy mógłby pan…? / czy mogłaby pani…?</i>
+- Rodzaj rzeczy: <i>zepsuł się</i> telefon, <i>zepsuła się</i> pralka, <i>zepsuło się</i> radio, <i>zepsuły się</i> drzwi; <i>zepsuł mi się</i>.
+- <i>nie działa / nie działają</i>; <i>pękł, pękła, pękło</i>; <i>mam problem z</i> + N.
+- <i>polecam</i> + B. (<i>ten serwis</i>), <i>nie polecam</i> + D. (<i>tego serwisu</i>), <i>jestem zadowolony z</i> + D.
 
-<i>Tu nie ma dobrych i złych odpowiedzi — są argumenty.</i>
+### 🔁 Ćwiczenia zbiorcze
 
-- Załatwiać sprawy przez internet czy osobiście? Co wolisz i dlaczego?
-- Naprawiać stare rzeczy czy kupować nowe? Kiedy naprawa się nie opłaca?
-- Sam / sama naprawiasz rzeczy w domu czy od razu dzwonisz po fachowca?
-- Czy czytasz opinie w internecie, zanim wybierzesz fryzjera albo serwis? Czy im wierzysz?
-- Gdzie są dłuższe kolejki: w Polsce czy w Twoim kraju? Gdzie załatwia się sprawy łatwiej?
-- Jaka usługa w Twoim mieście jest naprawdę dobra? Komu byś ją polecił / poleciła?
+Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
 
-### 🔌 C. Co się zepsuło?
-
-<aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🤔</span><div class="lp-callout-body">
-
-Pomyśl o jednej rzeczy w domu, która mogłaby się zepsuć, i nie mów, co to jest. Druga osoba zgaduje i może zadać <b>najwyżej dziesięć pytań</b> „tak / nie”: <i>Czy to jest w kuchni? Czy to działa na prąd? Czy to ma ekran?</i> Kto zgadnie, mówi: <i>Zepsuła ci się pralka! Zadzwoń do…</i> Potem zamiana.
-
-</div></aside>
+<embed source="https://werba-way.vercel.app/embed/pl-a2-mow-06-uslugi/grammar?blocks=gz">
+Ćwiczenia zbiorcze
+</embed>
 
 ---
 
@@ -292,22 +319,6 @@ Pomyśl o jednej rzeczy w domu, która mogłaby się zepsuć, i nie mów, co to 
 Zadania komunikacyjne
 </embed>
 
----
-
-## 🎓 6. Jak na egzaminie: mówienie
-
-Odpowiedz pełnymi zdaniami, <b>minimum trzy zdania</b> na każde pytanie:
-
-1. Jakie sprawy załatwiasz najczęściej i gdzie?
-1. Co ostatnio Ci się zepsuło? Co zrobiłeś / zrobiłaś?
-1. Którą usługę w Twoim mieście polecasz, a której nie polecasz? Dlaczego?
-
-<aside class="lp-callout" data-tone="red"><span class="lp-callout-icon" aria-hidden="true">⏱️</span><div class="lp-callout-body">
-
-<b>Minuta bez przerwy:</b> <i>Dzień, w którym miałem / miałam dużo na głowie</i> — co musiałeś / musiałaś załatwić, co poszło dobrze, a co źle.
-
-</div></aside>
-
 ### 🧩 Elementy języka — jak na egzaminie telc
 
 <b>Dwa zadania w formacie egzaminu telc:</b> najpierw rozmowa (fragmenty a–j), potem e-mail (a, b albo c).
@@ -318,7 +329,7 @@ Elementy języka
 
 ---
 
-## ✅ 7. Podsumowanie
+## ✅ 6. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -334,9 +345,9 @@ Elementy języka
 
 ---
 
-## 🏠 8. Praca domowa
+## 🏠 7. Praca domowa
 
-Cztery części — <b>ćwiczenia</b>, <b>wideo</b>, <b>wiadomość głosowa</b> i <b>pisanie</b>.
+Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>pisanie</b>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-mow-06-uslugi/hw">
 Praca domowa
@@ -356,19 +367,11 @@ Odpowiedz pisemnie (po 1–2 zdania):
 1. Co to jest awizo? Wyjaśnij jednym zdaniem.
 1. Gdzie Ty nadajesz paczki: na poczcie czy w paczkomacie? Dlaczego?
 
-### 🎙️ Wiadomość głosowa
-
-<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">🚿</span><div class="lp-callout-body">
-
-W Twoim mieszkaniu nie ma ciepłej wody. Właściciel mieszkania nie odbiera telefonu. Nagraj mu wiadomość głosową (<b>około jednej minuty</b>): przedstaw się, powiedz, co się stało i od kiedy, co już sprawdziłeś / sprawdziłaś i grzecznie poproś o szybką pomoc.
-
-</div></aside>
-
 ### ✍️ Pisanie
 
 <aside class="lp-callout" data-tone="blue"><span class="lp-callout-icon" aria-hidden="true">⭐</span><div class="lp-callout-body">
 
-Napisz opinię na portalu z ocenami o miejscu, z którego niedawno korzystałeś / korzystałaś: fryzjer, mechanik, pralnia, serwis, kurier albo inny punkt.
+Napisz opinię na portalu z ocenami o miejscu, z którego niedawno korzystałeś / korzystałaś: fryzjer, mechanik, pralnia, serwis, kurier albo inny punkt. Napisz <b>80–100 słów</b>.
 
 <b>W opinii:</b>
 

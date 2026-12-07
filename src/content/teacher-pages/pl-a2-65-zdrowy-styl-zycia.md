@@ -20,15 +20,26 @@ teacherOf: pl-a2-65-zdrowy-styl-zycia
 | Хв | Розділ | Що робимо |
 | --- | --- | --- |
 | 0–5 | Rozgrzewka | який навик хоче змінити; записує слово <b>nawyk</b> — порад тут ще не даємо |
-| 5–15 | Czytanie | читання вголос по абзацу, 4 питання, e1 самостійно |
-| 15–22 | Słownictwo | картки + вправа g1; вимова <i>wysypiać się, ćwiczyć, wymówka</i> |
-| 22–40 | Gramatyka | таблиці 1–4 + вправи g2–g4; ядро — <i>nie</i> + ndk і <i>proszę</i> + інфінітив |
-| 48–58 | Zadania komunikacyjne | c1 — ти тренер; c2 — ти втомлений колега |
-| 58–60 | Podsumowanie | повернення до слова з розминки + домашка |
+| 5–15 | 1. Czytanie | читання вголос по абзацу, 4 питання → t1, t2 → e1 |
+| 15–20 | 2. Słownictwo | картки + g1; вимова <i>wysypiać się, ćwiczyć, wymówka</i> |
+| 20–30 | 3. Porcja 1 | форма на ty від <i>on / ona</i>, wy / my → g3; винятки (<i>bądź, miej, jedz, weź, daj, idź</i>) → g7 → пастка → Ściąga |
+| 30–42 | 4. Porcja 2 | <i>nie</i> + ndk → g5; <i>proszę / niech</i> → g2 → пастка → g8; g4, g6, gz — якщо є час, інакше в ДЗ |
+| 42–57 | 5. Zadania | c1 — спершу діалог Олени з тренером у ролях, потім учень (ти — тренер); c2 — ти втомлений колега. el1 — на уроці, el2 — у ДЗ |
+| 57–60 | 6. Podsumowanie | повернення до слова з розминки + домашка |
 
 ### Учень швидший / повільніший
 
-Швидший — g5 і g6 на уроці. Повільніший — g5, g6 і друга комунікаційна задача в домашку.
+Швидший — g4, g6 і gz на уроці, плюс розмова з розділу «Для швидшого учня». Повільніший — g4, g6, gz і c2 у домашку.
+
+## 🧩 Порції граматики (уніфіковано 07.12.2026)
+
+| Хв | Порція | Теорія (озвучити) | Вправи | Винятки / пастка |
+| --- | --- | --- | --- | --- |
+| 20–30 | 1. Rób, czekajcie, chodźmy | форма на ty від <i>on / ona</i>; wy <i>-cie</i>, my <i>-my</i>; рамка «чому» (укр. «читай», «ходімо») | g3 (7), g7 (7) | винятки <i>bądź, miej, jedz, weź, daj, idź</i>; пастка «dawaj zrobimy», «kładź spać» |
+| 30–42 | 2. Nie rób, proszę, niech | <i>nie</i> + ndk (і dk в остереженні); <i>proszę</i> + інфінітив; <i>niech</i> + on / ona | g5 (6), g2 (6), g4 (6), g8 (5), g6 (5) | пастка «proszę poczekajcie», «niech pan poczekaj» → g8 |
+| — | Zbiorcze |  | gz (10) |  |
+
+t2: Chodź · siedź · zrób · Pij · jedz · zacznijmy.
 
 ## 🧩 Що казати на граматиці
 
@@ -38,9 +49,19 @@ teacherOf: pl-a2-65-zdrowy-styl-zycia
 - <b>Proszę / niech.</b> Два способи бути ввічливим: <i>Proszę poczekać</i> — нейтрально, <i>Niech pan poczeka</i> — тепліше, усно.
 - <b>Нерегулярні.</b> Шість форм: bądź, miej, jedz, weź, daj, idź. Варто продиктувати як міні-диктант у кінці уроку.
 
+## 🗣️ Для швидшого учня: розмова (колишня «Praktyka mówienia»)
+
+- Ile godzin śpisz w tygodniu, a ile w weekend?
+- Co robisz, żeby odpocząć po pracy?
+- Chodzisz pieszo czy jeździsz? Ile minut dziennie?
+- Wolisz ćwiczyć rano czy wieczorem? Dlaczego?
+- Jaki nawyk chcesz zmienić i od kiedy? Co Ci przeszkadza?
+- Jaką radę dasz komuś, kto mówi: „Nie mam czasu na sport”?
+- Co powiesz koledze, który pije osiem kaw dziennie i śpi pięć godzin?
+
 ## 🎭 Комунікаційні задачі
 
-<b>c1 · Pierwszy trening.</b> Ти тренер. Спершу говори на <i>proszę + bezokolicznik</i>, потім запропонуй перейти на ty — щоб учень почув обидва регістри. Деталі давай інші, ніж в аудіо: інший час, інші дні, басейн замість ровера. Мета — три питання від учня і переказ твоєї інструкції своїми словами.
+<b>c1 · Pierwszy trening.</b> Ти тренер. Спершу говори на <i>proszę + bezokolicznik</i>, потім запропонуй перейти на ty — щоб учень почув обидва регістри. Деталі давай інші, ніж у діалозі-зразку: інший час, інші дні, басейн замість ровера. Мета — три питання від учня і переказ твоєї інструкції своїми словами.
 
 <b>c2 · Kolega bez energii.</b> Ти колега, який усе відхиляє: «nie mam czasu», «próbowałem, nie działa», «ale rano nie mogę». Учень має дати щонайменше 4 поради на ty, 2 заборони з <i>nie</i> і одну пропозицію на <i>my</i>. Якщо застрягає — підкажи мітку з «Warto użyć», не цілу фразу.
 

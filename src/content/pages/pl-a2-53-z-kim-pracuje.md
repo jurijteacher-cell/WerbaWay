@@ -40,7 +40,7 @@ Pytasz, z kim pracuję. Już opowiadam!
 
 W poniedziałek miałam pierwszą naradę <b>z całym zespołem</b>. Sala konferencyjna jest mała, ale ładna: <b>nad dużym stołem</b> wisi mapa Europy, a <b>za oknem</b> widać stare kamienice Kazimierza. Siedziałam <b>między Tomkiem a Magdą</b>.
 
-Naradę prowadzi pan Piotr Mazur. Jest <b>kierownikiem</b> działu wycieczek. To spokojny pan <b>z siwą brodą</b>. <b>Przed naradą</b> zawsze pije kawę i czyta maile. Mówimy do niego „Panie Piotrze”.
+Naradę prowadzi pan Piotr Mazur. Jest <b>kierownikiem</b> działu wycieczek. To spokojny pan <b>z siwą brodą</b>. <b>Przed naradą</b> zawsze pije kawę i czyta maile. Mówimy do niego „panie Piotrze”.
 
 Tomek jest <b>przewodnikiem górskim</b>. Teraz zajmuje się <b>zimowym katalogiem</b> i często jeździ <b>służbowym samochodem</b> do Zakopanego. Magda jest <b>bardzo dobrą sprzedawczynią</b>: <b>z każdym klientem</b> rozmawia jak <b>ze starym znajomym</b>. Pani Danuta jest <b>główną księgową</b>. Z nią nie jestem na ty.
 
@@ -58,6 +58,14 @@ Całuję,<br>Olena
 1. Kim są Tomek, Magda i pani Danuta? Czym się zajmuje Tomek?
 1. Kim jest Olena na okresie próbnym? Czym się zajmuje i z kim pracuje w środy?
 1. Co Olena zrobiła po naradzie i jak się czuje w nowej pracy?
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-53-z-kim-pracuje/grammar?blocks=t1">
+Tekst — kto jest kim?
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-53-z-kim-pracuje/grammar?blocks=t2">
+Tekst — wybierz formę
+</embed>
 
 ✍️ <b>Jak na egzaminie</b> — prawda czy fałsz? Odpowiadaj tylko na podstawie tekstu.
 
@@ -89,7 +97,7 @@ Słownictwo — karty
 
 ---
 
-## 🧩 3. Gramatyka: narzędnik z przymiotnikiem i przyimkami
+## 🧩 3. Gramatyka: dobrym kierownikiem, główną księgową
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -120,6 +128,16 @@ Narzędnik odpowiada na pytania <b>kim? czym?</b> Znasz go już z zawodów: <i>j
 
 📌 Męski i nijaki mają to samo: <b>-ym / -im</b>. W żeńskim oba słowa kończą się na <b>-ą</b>.
 
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> Як і українською: «працюю <b>вчителькою</b>», «пишу <b>ручкою</b>» — орудний відповідає на «ким? чим?». Відрізняються закінчення: українському <b>-ом</b> польською відповідає <b>-em</b> (<i>stołem, oknem</i>), а <b>-ою</b> — <b>-ą</b> (<i>kawą, dobrą konsultantką</i>).
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-53-z-kim-pracuje/grammar?blocks=g2">
+2. Rzeczownik i przymiotnik w narzędniku
+</embed>
+
 ### 💼 Kim jesteś?
 
 | Pytanie | Odpowiedź |
@@ -130,6 +148,26 @@ Narzędnik odpowiada na pytania <b>kim? czym?</b> Znasz go już z zawodów: <i>j
 | Kto to jest? | To jest <b>pan Piotr</b>, nasz kierownik. |
 
 📌 <i>Jestem + rzeczownik</i> → narzędnik. Ale <i>to jest</i> i sam przymiotnik → mianownik: <i>To jest nasz kierownik. Jestem zmęczona.</i>
+
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
+
+<b>Пастка:</b> «я консультантка» → ✓ <i>jestem <b>konsultantką</b></i> — після <i>jestem</i> + іменник польською завжди орудний. А «це наш керівник» → ✓ <i>to jest <b>nasz kierownik</b></i> (не ✗ <i>to jest naszym kierownikiem</i>): після <i>to jest</i> — називний.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-53-z-kim-pracuje/grammar?blocks=g3">
+3. Wpisz dwa słowa
+</embed>
+
+### 📌 Ściąga: porcja 1
+
+- Rzeczownik: <i>-em</i> (męski, nijaki), <i>-ą</i> (żeński); po <i>-k, -g</i> — <i>-iem</i>: <i>Tomkiem, katalogiem</i>.
+- Przymiotnik: <i>-ym / -im</i> (męski, nijaki), <i>-ą</i> (żeński): <i>dobrym kierownikiem, główną księgową</i>.
+- <i>Jestem + rzeczownik</i> → narzędnik; <i>to jest …</i> i sam przymiotnik → mianownik: <i>To jest nasz kierownik. Jestem zmęczona.</i>
+
+---
+
+## 🧩 4. Gramatyka: nad stołem, z Tomkiem, zajmuję się czym?
 
 ### 📍 Gdzie? przed, za, nad, pod, między
 
@@ -155,14 +193,24 @@ Narzędnik odpowiada na pytania <b>kim? czym?</b> Znasz go już z zawodów: <i>j
 
 📌 <i>Zajmuję się czym?</i> — bez przyimka, jak po ukraińsku «займаюся чим».
 
-### 👥 Z kim? Zaimki i Pan / Pani
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> Як і українською: «<b>над</b> столом, <b>під</b> столом, <b>перед</b> офісом, <b>за</b> вікном», «займаюся <b>чим</b>», «їду <b>трамваєм</b>» — після цих прийменників і дієслів стоїть орудний. Відмінність одна: «між … і …» польською — <i>między … <b>a</b> …</i>.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-53-z-kim-pracuje/grammar?blocks=g6">
+6. Gdzie? Czym się zajmujesz?
+</embed>
+
+### 👥 Z kim? Zaimki i pan / pani
 
 | Kto? | Z kim? | Kto? | Z kim? |
 | --- | --- | --- | --- |
 | ja | <b>ze mną</b> | my | z <b>nami</b> |
 | ty | z <b>tobą</b> | wy | z <b>wami</b> |
 | on / ona | z <b>nim</b> / z <b>nią</b> | oni / one | z <b>nimi</b> |
-| Pan | z <b>Panem</b> | Pani | z <b>Panią</b> |
+| pan | z <b>panem</b> | pani | z <b>panią</b> |
 
 📌 Pamiętasz z poprzedniej lekcji: po przyimku <i>on, ona, oni</i> mają <b>n-</b>: z nim, z nią, z nimi.
 
@@ -174,39 +222,47 @@ Narzędnik odpowiada na pytania <b>kim? czym?</b> Znasz go już z zawodów: <i>j
 | ze zamiast z | <b>ze</b> stażystką, <b>ze</b> Zbyszkiem | tak łatwiej powiedzieć |
 | księgowy, księgowa | z <b>księgową</b>, z <b>głównym księgowym</b> | odmieniają się jak przymiotnik |
 
-### 🇺🇦 Pułapki z ukraińskiego
-
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| я консультантка | Jestem konsultantka. | Jestem <b>konsultantką</b>. | być kim? — narzędnik |
-| це наш керівник | To jest naszym kierownikiem. | To jest <b>nasz kierownik</b>. | po „to jest” — mianownik |
-
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| задоволена роботою | Jestem zadowolona pracą. | Jestem zadowolona <b>z pracy</b>. | zadowolony z + dopełniacz |
-| говорити телефоном | Rozmawiam telefonem. | Rozmawiam <b>przez telefon</b>. | przez + biernik |
-
-✍️ <b>Ćwiczenia</b> — rzeczownik i przymiotnik w narzędniku, dwa słowa w nawiasie.
-
-<embed source="https://werba-way.vercel.app/embed/pl-a2-53-z-kim-pracuje/grammar?blocks=g2-g3">
-Ćwiczenia gramatyczne — g2-g3
+<embed source="https://werba-way.vercel.app/embed/pl-a2-53-z-kim-pracuje/grammar?blocks=g7">
+7. Z kim? Kolega, ze, księgowa
 </embed>
 
-✍️ <b>Jeśli zostanie czas</b> — narzędnik czy nie? I poprawianie błędów.
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
 
-<embed source="https://werba-way.vercel.app/embed/pl-a2-53-z-kim-pracuje/grammar?blocks=g4-g5">
-Ćwiczenia gramatyczne — g4-g5
+<b>Пастка:</b> «задоволена роботою» → ✓ <i>jestem zadowolona <b>z pracy</b></i> (<i>zadowolony z</i> + родовий, не орудний). «Розмовляю телефоном» → ✓ <i>rozmawiam <b>przez telefon</b></i>.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-53-z-kim-pracuje/grammar?blocks=g4">
+4. Narzędnik czy nie?
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-53-z-kim-pracuje/grammar?blocks=g5">
+5. Popraw błąd
+</embed>
+
+### 📌 Ściąga: porcja 2
+
+- <i>przed, za, nad, pod, między … a …</i> (gdzie?) + narzędnik: <i>nad stołem, między Tomkiem a Magdą</i>.
+- <i>zajmować się, interesować się, jeździć, pracować nad, współpracować z</i> + narzędnik.
+- <i>z nim, z nią, ze mną, z panem, z panią</i>; <i>z kolegą, ze stażystką, z główną księgową</i>; <b>ale</b> <i>zadowolony z pracy</i>, <i>przez telefon</i>.
+
+### 🔁 Ćwiczenia zbiorcze
+
+Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-53-z-kim-pracuje/grammar?blocks=gz">
+Ćwiczenia zbiorcze
 </embed>
 
 ---
 
-## 🎭 4. Zadania komunikacyjne
+## 🎭 5. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
 <b>Warto użyć</b>
 
-- <b>Na początku:</b> Ma Pan chwilę? · Mam kilka pytań po naradzie. · Masz chwilę?
+- <b>Na początku:</b> Ma pan chwilę? · Mam kilka pytań po naradzie. · Masz chwilę?
 - <b>Zadania:</b> Z kim będę pracować? · Nad czym teraz pracujemy? · Kto zajmuje się…? · Czym się zajmujesz?
 - <b>Gdzie?</b> Gdzie siedzi…? · Jej biurko stoi między… a… · przed oknem · pod kalendarzem · za rogiem
 - <b>Kto jest kim?</b> To jest… · Jest kierownikiem / księgową. · ten pan z brodą · ta pani w okularach
@@ -230,7 +286,7 @@ Elementy języka
 
 ---
 
-## ✅ 5. Podsumowanie
+## ✅ 6. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -246,7 +302,7 @@ Elementy języka
 
 ---
 
-## 🏠 6. Praca domowa
+## 🏠 7. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>wiadomość do przyjaciela</b>.
 

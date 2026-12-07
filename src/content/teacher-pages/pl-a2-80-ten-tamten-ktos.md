@@ -21,18 +21,31 @@ teacherOf: pl-a2-80-ten-tamten-ktos
 | 0–3 | Cele + розминка | Цілі вголос. Учень записує одну річ у кімнаті, яка не його. |
 | 3–16 | 1. Czytanie + t1, t2, e1 | Учень читає текст, потім ще раз уголос перші два абзаци. t1 (хронологія) — сам; t2 (детектив) — разом, учень пояснює кожну відповідь цитатою з тексту. e1. |
 | 16–22 | 2. Słownictwo + g1 | Картки по групах; <i>czyj / czyja / czyje</i> — на трьох речах на столі. g1 — значення з контексту. |
-| 22–40 | 3. Gramatyka + g2–g3 | <i>Ten / tamten</i> — показуй речі руками (3 хв). Таблиця відмінків — лише Ms, N, D, B (7 хв), C — одним прикладом. Множина: <i>ci</i> vs <i>te</i> (3 хв). g2 → g3 (лист Касі: учень щоразу називає відмінок). g4–g5 — якщо лишився час. |
-| 40–55 | 4. c1, c2 | c1 «Czyje to?» з реальними речами з твого столу. c2 «Zgadnij, o kim myślę» — 2 раунди. |
-| 55–60 | 5. Podsumowanie + ДЗ | Чекліст, повернення до речі з розминки. Поясни нові вправи в ДЗ і письмо-загадку. |
+| 22–31 | 3. Porcja 1 | <i>Ten / tamten</i> — показуй речі руками → g2. Відмінки — Ms, N, D, B (C — одним прикладом), множина <i>ci / te</i> → g3 (лист Касі: учень щоразу називає відмінок) → пастка. |
+| 31–40 | 4. Porcja 2 | <i>taki, ktoś / coś</i>, <i>coś + -ego</i> → g4; <i>czyj / czyjś</i> → g6 → пастка → g5; gz — якщо є час, інакше в ДЗ. |
+| 40–55 | 5. c1, c2 + el1 | c1 «Czyje to?» — спершу діалог Олени з пані Агнешкою в ролях, потім реальні речі з твого столу (ти — пані Агнешка). el1 — на уроці, el2 — у ДЗ. c2 «Zgadnij, o kim myślę» — 2 раунди. |
+| 55–60 | 6. Podsumowanie + ДЗ | Чекліст, повернення до речі з розминки. Поясни нові вправи в ДЗ і письмо-загадку. |
 
-<b>Формат 2 × 45 хв:</b> ① Czytanie, t1, t2, e1, Słownictwo, g1, <i>ten / tamten</i>, g2 · ② відмінки, g3–g5, c1, c2, Podsumowanie, ДЗ.
+<b>Формат 2 × 45 хв:</b> ① Czytanie, t1, t2, e1, Słownictwo, g1, Porcja 1 (g2, g3) · ② Porcja 2 (g4, g6, g5), gz, c1, c2, el1, Podsumowanie, ДЗ.
 
 ### Учень швидший / повільніший
 
-- <b>Швидший:</b> g4–g5 на уроці; у c2 — учень загадує, а ти питаєш тільки <i>ktoś / coś</i> у різних відмінках; попроси переказати детектив від імені пані Агнешки (<i>Zostawiłam ten kaktus, bo…</i>).
-- <b>Повільніший:</b> лише називний (<i>ten, ta, to, ci, te</i>) + Ms і N (<i>w tym, z tą</i>); <i>ktoś / coś</i> — тільки називний. g3 — разом, з підказкою відмінка; g4–g5 — у домашку, c2 — на початок 81.
+- <b>Швидший:</b> gz на уроці; у c2 — учень загадує, а ти питаєш тільки <i>ktoś / coś</i> у різних відмінках; попроси переказати детектив від імені пані Агнешки (<i>Zostawiłam ten kaktus, bo…</i>).
+- <b>Повільніший:</b> лише називний (<i>ten, ta, to, ci, te</i>) + Ms і N (<i>w tym, z tą</i>); <i>ktoś / coś</i> — тільки називний. g3 — разом, з підказкою відмінка; g5 і gz — у домашку, c2 — на початок 81.
 
 ---
+
+## 🧩 Порції граматики (уніфіковано 07.12.2026)
+
+| Хв | Порція | Теорія (озвучити) | Вправи | Винятки / пастка |
+| --- | --- | --- | --- | --- |
+| 22–31 | 1. Ten, ta, to — tamten; w tym, z tą | <i>ten / tamten</i> у називному; <i>ten</i> у відмінках (однина); множина <i>ci / te, tych, tymi</i> | g2 (8), g3 (8) | виняток <i>tę</i>, але <i>tamtą</i>; пастка «ci dziewczyny», «z tej sąsiadką», «widzę ta lampę» |
+| 31–40 | 2. Ktoś, coś, taki, czyj | <i>taki (sam) jak</i>; <i>ktoś / coś</i> у відмінках; <i>coś + -ego</i>; <i>czyj / czyjś</i> | g4 (6), g6 (6), g5 (6) | пастка «coś ciepłe», «czyje to telefon» |
+| — | Zbiorcze |  | gz (10) |  |
+
+Таблицю «Pułapki z ukraińskiego» прибрано (ERR «Dlaczego» порожнє): її зміст — у рамках «Пастка» біля порцій. g6 — нова вправа на <i>czyj / czyja / czyje</i> одразу після теорії. <i>pani</i> в розмові (el1, c1) — з малої (07.12).
+
+<b>g6:</b> Czyj · Czyja · Czyje · Czyje · czyjś · czyjeś.<br><b>h5 (SMS Kasi, ДЗ):</b> czyjaś · Czyja · tego · tych · coś · tamtym.
 
 ## 🧩 Що казати на граматиці
 
@@ -66,7 +79,7 @@ teacherOf: pl-a2-80-ten-tamten-ktos
 
 - <b>Граматика:</b> <i>powiedział, że…</i> (79) — у тексті й у ДЗ (<i>Tata pytał, czy…</i>); <i>żeby</i> (78) — <i>poszłam do kuchni, żeby zrobić kawę</i>; відмінки прикметника (64); <i>ci / te</i> як <i>oni / one</i> (72).
 - <b>Слова 78–79:</b> <i>przeprowadzka, karton, naklejka, prowadzić projekt, klient, zespół</i>; M4: <i>pociąg, dworzec</i> (ДЗ h2).
-- <b>Сюжет:</b> травень, Заблоцє. Олена веде проєкт з Гданськом і в понеділок переходить у новий кабінет на 3 поверсі (біля вікна — її стіл, біля дверей — Kasi). На столі — кактус із запискою зеленою ручкою без підпису. Томек працює з дому в понеділки (77), пан Пйотр цього тижня в Гданську, Kasia прийшла о 9:00. Пані Агнешка доглядає квітки на кухні — було 4, стало 3. Слухання: пані Агнешка зізнається (кактусу 10 років, пише лише зеленими ручками), кухоль із котом — Томка, у середу приходить пані Ева з Гданська — нова колега в проєкт. ДЗ: лист Олени мамі, середа пані Еви. Гачок на 81: порівняння людей і думок (<i>kto starszy, kto lepszy</i>) — пані Ева vs Kasia, Гданськ vs Краків.
+- <b>Сюжет:</b> травень, Заблоцє. Олена веде проєкт з Гданськом і в понеділок переходить у новий кабінет на 3 поверсі (біля вікна — її стіл, біля дверей — Kasi). На столі — кактус із запискою зеленою ручкою без підпису. Томек працює з дому в понеділки (77), пан Пйотр цього тижня в Гданську, Kasia прийшла о 9:00. Пані Агнешка доглядає квітки на кухні — було 4, стало 3. Розв'язка (історію розповідаєш ти усно, без аудіо): пані Агнешка зізнається (кактусу 10 років, пише лише зеленими ручками), кухоль із котом — Томка, у середу приходить пані Ева з Гданська — нова колега в проєкт. ДЗ: лист Олени мамі, середа пані Еви. Гачок на 81: порівняння людей і думок (<i>kto starszy, kto lepszy</i>) — пані Ева vs Kasia, Гданськ vs Краків.
 
 ---
 
@@ -83,13 +96,13 @@ Easy Polish, «Learn Polish Phrases That Natives Actually Use | Super Easy Polis
 | Усі 4 пункти (опис, чиї речі, «хтось залишив» + 2 підказки, питання) | 0–3 |
 | ≥5 форм <i>ten / tamten</i>, з них ≥2 не в називному — правильно | 0–3 |
 | ≥2 <i>czyj…</i> і ≥2 <i>ktoś / coś</i> у правильній формі; <i>coś + -ego</i> — бонус | 0–3 |
-| 80–100 слів, загадку можна розв'язати | 0–1 |
+| 100–120 слів, загадку можна розв'язати | 0–1 |
 
-<b>Зразок (92 слова):</b>
+<b>Зразок (100 слів):</b>
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">📝</span><div class="lp-callout-body">
 
-Mój pokój w pracy jest mały. To biurko przy oknie jest moje, a tamto przy szafie — Marty. Na tej półce stoją moje książki, ale ten czerwony słownik jest szefa. Czyje są te okulary na stole? Nie wiem! Wczoraj ktoś zostawił w mojej szafce coś dziwnego: stary klucz i kartkę „Otwórz tamte drzwi”. Wskazówki? Ta osoba zawsze przychodzi pierwsza. I tylko ona ma klucze do tego budynku, bo pilnuje go w nocy. Kto to był? I co jest za tamtymi drzwiami? Czekam na Twoją odpowiedź!
+Mój pokój w pracy jest mały. To biurko przy oknie jest moje, a tamto przy szafie — Marty. Na tej półce stoją moje książki, ale ten czerwony słownik jest szefa. Czyje są te okulary na stole? Nie wiem! Wczoraj ktoś zostawił w mojej szafce coś dziwnego: stary klucz i kartkę „Otwórz tamte drzwi”. Wskazówki? Ta osoba zawsze przychodzi pierwsza. I tylko ona ma klucze do tego budynku, bo pilnuje go w nocy. Rano na moim biurku stał też czyjś kubek z czymś ciepłym — kawą z mlekiem. Kto to był? I co jest za tamtymi drzwiami? Czekam na Twoją odpowiedź!
 
 </div></aside>
 

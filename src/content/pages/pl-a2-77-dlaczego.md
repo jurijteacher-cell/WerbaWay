@@ -60,6 +60,14 @@ Piotr
 1. Co może robić każdy pracownik od maja i dlaczego?
 1. Dlaczego zmieniają się godziny pracy? Kiedy jest zebranie?
 
+<embed source="https://werba-way.vercel.app/embed/pl-a2-77-dlaczego/grammar?blocks=t1">
+Tekst — co i dlaczego?
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-77-dlaczego/grammar?blocks=t2">
+Tekst — wybierz spójnik
+</embed>
+
 ✍️ <b>Jak na egzaminie</b> — prawda czy fałsz? Odpowiadaj tylko na podstawie tekstu.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-77-dlaczego/exam?blocks=e1">
@@ -94,7 +102,7 @@ Słownictwo — karty
 
 ---
 
-## 🧩 3. Gramatyka: że, bo, ponieważ, dlatego, więc
+## 🧩 3. Gramatyka: bo, ponieważ, dlatego, więc
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -126,14 +134,15 @@ Dwa zdania łączymy spójnikiem. <b>Bo / ponieważ</b> — przyczyna (dlaczego?
 
 📌 <i>Bo</i> i <i>więc</i> nie stoją na początku zdania w piśmie. W rozmowie odpowiedź na <i>Dlaczego?</i> może zacząć się od <i>Bo…</i>
 
-### 💬 Że po czasownikach
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-| Czasownik | Przykład |
-| --- | --- |
-| wiem, myślę, mam nadzieję | Mam nadzieję, <b>że</b> wszystko będzie dobrze. |
-| mówi, napisał, słyszałaś | Słyszałaś, <b>że</b> przenosimy się na Zabłocie? |
-| cieszę się, martwię się | Cieszę się, <b>że</b> będziemy mieć dużą kuchnię. |
-| nie wiedziałam | Nie wiedziałam, <b>że</b> firma za to płaci. |
+<b>Чому так?</b> Як і українською: «бо / тому що» — причина (<i>bo, ponieważ</i>), «тому / тож» — наслідок (<i>dlatego, więc</i>). Небезпека в слові «тому»: українське «тому що» — причина, а польське <i>dlatego</i> саме по собі — лише наслідок («тому»). «Тому що» = <i>bo</i> або <i>dlatego że</i>.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-77-dlaczego/grammar?blocks=g2">
+2. Przyczyna czy skutek?
+</embed>
 
 ### ❓ Dlaczego? — Bo…
 
@@ -143,34 +152,76 @@ Dwa zdania łączymy spójnikiem. <b>Bo / ponieważ</b> — przyczyna (dlaczego?
 | <b>Z jakiego powodu</b> zmieniamy godziny? | <b>Ponieważ</b> wiele osób dojeżdża z daleka. |
 | <b>Po co</b> ci biurko? | Żeby pracować w domu. → lekcja 78 |
 
-### 🇺🇦 Pułapki z ukraińskiego
-
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| думаю, що це добре | myślę, co to dobrze | myślę, <b>że</b> to dobrze | co — pytanie, że — spójnik |
-| тому що я хворий | tomu że jestem chory | <b>bo / ponieważ</b> jestem chory | przyczyna |
-| я втомився, тому йду спати | …, bo idę spać | …, <b>dlatego / więc</b> idę spać | skutek |
-
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| бо я хворий, не прийду | Bo jestem chory, nie przyjdę. | <b>Ponieważ</b> jestem chory, nie przyjdę. | bo nie na początku |
-| я знаю що… | Wiem że… | Wiem<b>,</b> że… | przecinek przed że |
-
-✍️ <b>Ćwiczenia</b> — najpierw przyczyna czy skutek, potem wpisywanie.
-
-<embed source="https://werba-way.vercel.app/embed/pl-a2-77-dlaczego/grammar?blocks=g2-g3">
-Ćwiczenia gramatyczne — g2-g3
+<embed source="https://werba-way.vercel.app/embed/pl-a2-77-dlaczego/grammar?blocks=g4">
+4. Ta sama myśl — dwa razy
 </embed>
 
-✍️ <b>Jeśli zostanie czas</b> — ta sama myśl dwa razy i poprawianie błędów.
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
 
-<embed source="https://werba-way.vercel.app/embed/pl-a2-77-dlaczego/grammar?blocks=g4-g5">
-Ćwiczenia gramatyczne — g4-g5
+<b>Пастка:</b> «не прийду, тому що хворий» → ✓ <i>nie przyjdę, <b>bo</b> jestem chory</i> (або <i>dlatego że</i>), не ✗ <i>nie przyjdę, dlatego jestem chory</i>. «Бо я хворий, не прийду» на письмі → ✓ <i><b>Ponieważ</b> jestem chory, nie przyjdę</i> — <i>bo</i> і <i>więc</i> не починають речення.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-77-dlaczego/grammar?blocks=g6">
+6. Bo czy dlatego?
+</embed>
+
+### 📌 Ściąga: porcja 1
+
+- Przyczyna (dlaczego?) — <i>bo, ponieważ, dlatego że</i>: <i>spóźniłam się, bo był korek</i>.
+- Skutek (co z tego?) — <i>dlatego, więc</i>: <i>był korek, więc się spóźniłam</i>.
+- Na początku zdania — tylko <i>ponieważ</i>; przecinek przed każdym spójnikiem.
+
+---
+
+## 🧩 4. Gramatyka: że — wiem, myślę, cieszę się
+
+### 💬 Że po czasownikach
+
+| Czasownik | Przykład |
+| --- | --- |
+| wiem, myślę, mam nadzieję | Mam nadzieję, <b>że</b> wszystko będzie dobrze. |
+| mówi, napisał, słyszałaś | Słyszałaś, <b>że</b> przenosimy się na Zabłocie? |
+| cieszę się, martwię się | Cieszę się, <b>że</b> będziemy mieć dużą kuchnię. |
+| nie wiedziałam | Nie wiedziałam, <b>że</b> firma za to płaci. |
+
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> Українське «що» має дві ролі: питання («що ти робиш?») і сполучник («думаю, що…»). Польською це два різні слова: <i>co</i> — лише питання, <i>że</i> — сполучник після <i>wiem, myślę, mówię, cieszę się</i>. Кома перед <i>że</i> — як і перед українським «що».
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-77-dlaczego/grammar?blocks=g3">
+3. Wpisz spójnik
+</embed>
+
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
+
+<b>Пастка:</b> «думаю, що це добре» → ✓ <i>myślę, <b>że</b> to dobrze</i>, не ✗ <i>myślę, co to dobrze</i>. «Він сказав, що…» → ✓ <i>powiedział, <b>że</b>…</i>
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-77-dlaczego/grammar?blocks=g5">
+5. Popraw błąd
+</embed>
+
+### 📌 Ściąga: porcja 2
+
+- <i>wiem, myślę, mam nadzieję, słyszałaś, cieszę się, nie wiedziałam</i> + <b>, że</b> …
+- <i>Co?</i> — pytanie; <i>że</i> — spójnik.
+- Przed <i>że</i> zawsze przecinek: <i>Wiem<b>,</b> że…</i>
+
+### 🔁 Ćwiczenia zbiorcze
+
+Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-77-dlaczego/grammar?blocks=gz">
+Ćwiczenia zbiorcze
 </embed>
 
 ---
 
-## 🎭 4. Zadania komunikacyjne
+## 🎭 5. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -200,7 +251,7 @@ Elementy języka
 
 ---
 
-## ✅ 5. Podsumowanie
+## ✅ 6. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -216,19 +267,33 @@ Elementy języka
 
 ---
 
-## 🏠 6. Praca domowa
+## 🏠 7. Praca domowa
 
-Dwie części — <b>ćwiczenia</b> i <b>wiadomość o zmianie</b>.
+Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>wiadomość o zmianie</b>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-77-dlaczego/hw">
 Praca domowa
 </embed>
 
+### 🎬 Wideo
+
+Obejrzyj film <b>„Conjunctions (spójniki) — Płynnie po polsku”</b> (około 13 minut):
+
+<video source="https://www.youtube.com/watch?v=pC2xWhHzMU0">
+Conjunctions (spójniki) — Płynnie po polsku
+</video>
+
+Odpowiedz pisemnie (po 1–2 zdania):
+
+1. Zapisz pięć spójników z filmu.
+1. Napisz dwa zdania o swojej pracy: jedno z <i>bo</i>, jedno z <i>dlatego</i>.
+1. Napisz jedno zdanie z <i>że</i>: <i>Myślę, że…</i>
+
 ### ✍️ Pisanie
 
 <aside class="lp-callout" data-tone="blue"><span class="lp-callout-icon" aria-hidden="true">💬</span><div class="lp-callout-body">
 
-Napisz wiadomość do przyjaciela o jednej zmianie w Twoim życiu: nowa praca, nowe mieszkanie, nowe hobby (<b>80–100 słów</b>). Zacznij od <i>Cześć…!</i> i zakończ <i>Pozdrawiam</i>.
+Napisz wiadomość do przyjaciela o jednej zmianie w Twoim życiu: nowa praca, nowe mieszkanie, nowe hobby (<b>100–120 słów</b>). Zacznij od <i>Cześć…!</i> i zakończ <i>Pozdrawiam</i>.
 
 <b>W wiadomości:</b>
 

@@ -20,20 +20,31 @@ teacherOf: pl-a2-60-wspomnienia
 | Хв | Розділ | Що робимо |
 | --- | --- | --- |
 | 0–3 | Cele + розминка | Цілі вголос. Учень записує одне слово — місце з дитинства (не показує). |
-| 3–12 | 1. Czytanie + e1 | Читає вголос по абзацах. Після кожного: «Gdzie? O kim? O czym?» — учень сам знаходить виділені форми. 4 питання усно, потім e1. |
+| 3–12 | 1. Czytanie + e1 | Читає вголос по абзацах. Після кожного: «Gdzie? O kim? O czym?» — учень сам знаходить виділені форми. 4 питання усно → t1 → t2 → e1. |
 | 12–18 | 2. Słownictwo + ćw. 1 | Картки по групах; зупинись на <i>wieś → na wsi</i>, <i>pamiętać / wspominać</i>, <i>tęsknić za</i>. Потім g1. |
-| 18–38 | 3. Gramatyka + g2–g3 | Блоки по 2 хв; зміни приголосних — учень сам дописує 2 приклади з тексту. g2–g3 разом на екрані. g4–g5 — якщо лишився час. |
-| 38–55 | 4. c1, c2 | c1 → c2, ти граєш колегу й шкільного друга. |
-| 55–60 | 5. Podsumowanie + ДЗ | Чекліст, повернення до слова з розминки (3 речення з місцевим). Поясни письмо. |
+| 18–28 | 3. Porcja 1 | Три питання, закінчення, зміни приголосних (учень сам дописує 2 приклади з тексту) → рамка «Чому так?» → g2; винятки → g6 → пастка «w Lwowie». Ściąga 1. |
+| 28–38 | 4. Porcja 2 | Прикметник, <i>po / przy</i> → g3; займенники, дієслова з <i>o</i> → g4 → пастка «o ciebie / o mamie / po obiad» → g5. Ściąga 2; gz — якщо є час, інакше в ДЗ. |
+| 38–55 | 5. c1, c2, el1 | c1: спершу діалог Олени з Томеком у ролях (ти — Tomek), потім учень показує своє фото, ти — колега. c2 — ти шкільний друг. el1 — на уроці, el2 — у ДЗ. |
+| 55–60 | 6. Podsumowanie + ДЗ | Чекліст, повернення до слова з розминки (3 речення з місцевим). Поясни письмо. |
 
-<b>Формат 2 × 45 хв:</b> ① Czytanie, e1, Słownictwo, g1, Gramatyka до «O kim? Zaimki», g2–g3 · ② решта граматики, g4–g5, c1, c2, Podsumowanie, ДЗ.
+<b>Формат 2 × 45 хв:</b> ① Czytanie, t1, t2, e1, Słownictwo, g1, Porcja 1 (g2, g6) · ② Porcja 2 (g3, g4, g5), gz, c1, c2, el1, Podsumowanie, ДЗ.
 
 ### Учень швидший / повільніший
 
-- <b>Швидший:</b> g4–g5 на уроці; у c1 вимагай двох прикметників у місцевому й одного <i>pytać o</i>; у c2 зміни роль: ти забув ім'я вчительки, учень описує її (<i>ta pani w okularach, z siwymi włosami…</i>).
-- <b>Повільніший:</b> із граматики — блоки «Trzy pytania», «Końcówki», «Przymiotnik», «O kim? Zaimki»; таблицю змін приголосних — тільки на розпізнавання. g4–g5 — у домашку. c2 перенеси на початок 61.
+- <b>Швидший:</b> gz на уроці; у c1 вимагай двох прикметників у місцевому й одного <i>pytać o</i>; у c2 зміни роль: ти забув ім'я вчительки, учень описує її (<i>ta pani w okularach, z siwymi włosami…</i>).
+- <b>Повільніший:</b> із граматики — блоки «Trzy pytania», «Końcówki», «Przymiotnik», «O kim? Zaimki»; таблицю змін приголосних — тільки на розпізнавання. g5 і gz — у домашку. c2 перенеси на початок 61.
 
 ---
+
+## 🧩 Порції граматики (уніфіковано 07.12.2026)
+
+| Хв | Порція | Теорія (озвучити) | Вправи | Винятки / пастка |
+| --- | --- | --- | --- | --- |
+| 18–28 | 1. W kuchni, o babci, we Lwowie | три питання (<i>gdzie? o kim? po / przy</i>); закінчення <i>-e / -u / -i / -y</i>; зміни приголосних | g2 (8), g6 (6) | винятки <i>w domu, o synu, na wsi, w lesie, we Lwowie, o tacie</i>; пастка «w Lwowie» |
+| 28–38 | 2. Na cichej ulicy, po szkole, o tobie | прикметник <i>-ym / -im / -ej</i>; <i>po / przy</i>; займенники; дієслова з <i>o</i>, контраст <i>pytać o</i> + знахідний | g3 (6), g4 (7), g5 (6) | пастка «o ciebie», «zapytała o mamie», «po obiad» |
+| — | Zbiorcze |  | gz (10) |  |
+
+Таблицю «Pułapki z ukraińskiego» прибрано — її зміст у двох рамках «Пастка». <i>pan / pani</i> у таблиці займенників — з малої (07.12).
 
 ## 🧩 Що казати на граматиці
 
@@ -54,7 +65,7 @@ teacherOf: pl-a2-60-wspomnienia
 1. W małym domu na cichej ulicy przy parku; codziennie chodziła do babci (na obiad), babcia opowiadała o młodości i o dziadku.
 1. O zdjęciu i o wspomnieniach (Tomek — o wakacjach u dziadków na wsi). Kiedy mama przyjedzie, Olena pokaże jej zdjęcie i upieką razem sernik.
 
-<b>e1:</b> 1 P · 2 F · 3 P · 4 F · 5 P.
+<b>e1:</b> 1 P · 2 F · 3 P · 4 F · 5 P.<br><b>t2:</b> ławce · Lwowie · obiedzie · ulicy · młodości · kawie.
 
 ---
 

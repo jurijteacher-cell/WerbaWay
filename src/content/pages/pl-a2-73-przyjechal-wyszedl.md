@@ -57,6 +57,14 @@ Całuję, Olena
 1. Jak grupa dojechała z dworca do pensjonatu?
 1. Dlaczego pan Piotr przyjechał tak późno? Co grupa robi w sobotę i w niedzielę?
 
+<embed source="https://werba-way.vercel.app/embed/pl-a2-73-przyjechal-wyszedl/grammar?blocks=t1">
+Tekst — kto co zrobił?
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-73-przyjechal-wyszedl/grammar?blocks=t2">
+Tekst — wybierz czasownik
+</embed>
+
 ✍️ <b>Jak na egzaminie</b> — prawda czy fałsz? Odpowiadaj tylko na podstawie tekstu.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-73-przyjechal-wyszedl/exam?blocks=e1">
@@ -91,7 +99,7 @@ Słownictwo — karty
 
 ---
 
-## 🧩 3. Gramatyka: przedrostki — przyjść, wyjść, dojechać
+## 🧩 3. Gramatyka: wyjść, przejść, dojechać — przedrostki
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -116,6 +124,44 @@ Słownictwo — karty
 
 📌 Przedrostek i przyimek często „pasują” do siebie: <i>wejść <b>do</b>, wyjść <b>z</b>, przejść <b>przez</b>, zejść <b>z</b>, dojść <b>do</b></i>.
 
+### 🚌 W pociągu i w autobusie
+
+| Czasownik | Przykład |
+| --- | --- |
+| <b>wsiąść do</b> + dopełniacz | Wsiadłam <b>do</b> autobusu. |
+| <b>wysiąść z</b> + dopełniacz | Wysiedliśmy <b>z</b> pociągu w Zakopanem. |
+| <b>przesiąść się do / na</b> | W Krakowie przesiadamy się <b>do</b> pociągu do Gdyni. |
+
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> Українською ті самі префікси: <i>прийти — przyjść, вийти — wyjść, увійти — wejść, дійти — dojść, відійти — odejść, перейти — przejść, зійти — zejść, піти — pójść</i>. Значення збігаються, тож таблицю вже майже знаєш. Інакші — прийменники: «в Закопане» → <i><b>do</b> Zakopanego</i>, «перейти дорогу» → <i>przejść <b>przez</b> ulicę</i>.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-73-przyjechal-wyszedl/grammar?blocks=g2">
+2. Który przedrostek?
+</embed>
+
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
+
+<b>Пастка:</b> «приїхати в Закопане» → ✓ <i>przyjechać <b>do</b> Zakopanego</i>. «Сісти в автобус» → ✓ <i><b>wsiąść do</b> autobusu</i>. «Перейти дорогу» → ✓ <i>przejść <b>przez</b> ulicę</i>. «Зайти в кафе» → ✓ <i><b>wejść do</b> kawiarni</i> (не ✗ <i>zajść w kawiarnię</i>).
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-73-przyjechal-wyszedl/grammar?blocks=g6">
+6. Do, z czy przez?
+</embed>
+
+### 📌 Ściąga: porcja 1
+
+- <i>iść</i> — pieszo, <i>jechać</i> — pojazdem; przedrostek mówi, dokąd: <i>przy-, wy-, w-, do-, od-, prze-, z-, po-</i>.
+- Pary z przyimkiem: <i>wejść do, wyjść z, przejść przez, dojść do, zejść z</i>.
+- <i>wsiąść do</i> autobusu · <i>wysiąść z</i> pociągu · <i>przesiąść się do</i>.
+
+---
+
+## 🧩 4. Gramatyka: przyszedł, przyszła, przyjdę
+
 ### 🕰️ Czas przeszły: -szedł, -szła
 
 | Kto? | przyjść | wejść | przyjechać |
@@ -138,6 +184,16 @@ Słownictwo — karty
 | my | przyjdziemy | przyjedziemy |
 | oni / one | przyjdą | przyjadą |
 
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> Як і українською «при<b>йшов</b> — при<b>йшла</b>», польська основа в минулому змінюється: <i>przy<b>szedł</b> — przy<b>szła</b></i>. І пари видів такі самі: «виходжу щодня — вийшла вчора» → <i>wychodzę — wyszłam</i>. Префіксальне дієслово (<i>wyjść</i>) — доконане, тому <i>wyjdę</i> — це вже майбутній.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-73-przyjechal-wyszedl/grammar?blocks=g3">
+3. Wpisz formę
+</embed>
+
 ### 🔁 Raz czy zwykle?
 
 | Dokonany — raz, wynik | Niedokonany — zwykle, często, proces |
@@ -148,42 +204,37 @@ Słownictwo — karty
 
 📌 Pary: <i>przyjść – przychodzić, wyjść – wychodzić, wejść – wchodzić, przyjechać – przyjeżdżać, wyjechać – wyjeżdżać</i>.
 
-### 🚌 W pociągu i w autobusie
-
-| Czasownik | Przykład |
-| --- | --- |
-| <b>wsiąść do</b> + dopełniacz | Wsiadłam <b>do</b> autobusu. |
-| <b>wysiąść z</b> + dopełniacz | Wysiedliśmy <b>z</b> pociągu w Zakopanem. |
-| <b>przesiąść się do / na</b> | W Krakowie przesiadamy się <b>do</b> pociągu do Gdyni. |
-
-### 🇺🇦 Pułapki z ukraińskiego
-
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| приїхати в Закопане | przyjechać w Zakopane | przyjechać <b>do</b> Zakopanego | do + miasto |
-| сісти в автобус | siąść w autobus | <b>wsiąść do</b> autobusu | wsiąść do + dopełniacz |
-| перейти дорогу | przejść drogę | przejść <b>przez</b> ulicę | prze- + przez |
-
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| я прийшла | przyszedłam | <b>przyszłam</b> | kobieta: -szłam |
-| зайти в кафе | zajść w kawiarnię | <b>wejść do</b> kawiarni | w- + do |
-
-✍️ <b>Ćwiczenia</b> — najpierw przedrostek, potem formy.
-
-<embed source="https://werba-way.vercel.app/embed/pl-a2-73-przyjechal-wyszedl/grammar?blocks=g2-g3">
-Ćwiczenia gramatyczne — g2-g3
+<embed source="https://werba-way.vercel.app/embed/pl-a2-73-przyjechal-wyszedl/grammar?blocks=g4">
+4. Raz czy zwykle?
 </embed>
 
-✍️ <b>Jeśli zostanie czas</b> — raz czy zwykle i poprawianie błędów.
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
 
-<embed source="https://werba-way.vercel.app/embed/pl-a2-73-przyjechal-wyszedl/grammar?blocks=g4-g5">
-Ćwiczenia gramatyczne — g4-g5
+<b>Пастка:</b> «я прийшла» → ✓ <i>przy<b>szłam</b></i> (не ✗ <i>przyszedłam</i>: у жіночому роді немає <i>-szed-</i>). «Зазвичай виходжу» → ✓ <i>zwykle <b>wychodzę</b></i> (не ✗ <i>zwykle wyjdę</i>).
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-73-przyjechal-wyszedl/grammar?blocks=g5">
+5. Popraw błąd
+</embed>
+
+### 📌 Ściąga: porcja 2
+
+- Przeszły: <i>przyszedł / przyszła / przyszli</i>; <i>przyjechał / przyjechała</i>.
+- Przyszły dokonany: <i>przyjdę, wyjdziemy, dojadę, przyjedzie</i>.
+- Raz, wynik — <i>wyszłam, przyjechał</i>; zwykle, często — <i>wychodzę, przyjeżdżają</i>.
+
+### 🔁 Ćwiczenia zbiorcze
+
+Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-73-przyjechal-wyszedl/grammar?blocks=gz">
+Ćwiczenia zbiorcze
 </embed>
 
 ---
 
-## 🎭 4. Zadania komunikacyjne
+## 🎭 5. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -213,7 +264,7 @@ Elementy języka
 
 ---
 
-## ✅ 5. Podsumowanie
+## ✅ 6. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -229,13 +280,27 @@ Elementy języka
 
 ---
 
-## 🏠 6. Praca domowa
+## 🏠 7. Praca domowa
 
-Dwie części — <b>ćwiczenia</b> i <b>relacja z podróży</b>.
+Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>relacja z podróży</b>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-73-przyjechal-wyszedl/hw">
 Praca domowa
 </embed>
+
+### 🎬 Wideo
+
+Obejrzyj film <b>„Przedrostki w czasownikach: DO-, NA-, PO-, WY-, Z-, ZA-…”</b> (Learn Polish with Monika, około 27 minut; wystarczy pierwsze 10–12 minut):
+
+<video source="https://www.youtube.com/watch?v=Nt-rO0SWmo8">
+Przedrostki w czasownikach: DO-, NA-, PO-, WY-, Z-, ZA-…
+</video>
+
+Odpowiedz pisemnie (po 1–2 zdania):
+
+1. Zapisz trzy czasowniki z przedrostkami z filmu i ich znaczenie.
+1. Napisz trzy zdania o swojej drodze do pracy albo szkoły: <i>wyszłam…, doszłam…, przeszłam…</i>
+1. Który przedrostek jest dla Ciebie najtrudniejszy? Dlaczego?
 
 ### ✍️ Pisanie
 

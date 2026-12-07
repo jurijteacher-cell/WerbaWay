@@ -61,6 +61,14 @@ W poniedziałek <b>przy kawie</b> Olena rozmawiała z Tomkiem <b>o tym zdjęciu<
 1. Gdzie mieszkała babcia i co robiła Olena po szkole?
 1. O czym rozmawiali Olena i Tomek w poniedziałek? Co Olena zrobi, kiedy przyjedzie mama?
 
+<embed source="https://werba-way.vercel.app/embed/pl-a2-60-wspomnienia/grammar?blocks=t1">
+Tekst — gdzie? o czym?
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-60-wspomnienia/grammar?blocks=t2">
+Tekst — wybierz formę
+</embed>
+
 ✍️ <b>Jak na egzaminie</b> — prawda czy fałsz? Odpowiadaj tylko na podstawie tekstu.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-60-wspomnienia/exam?blocks=e1">
@@ -93,7 +101,7 @@ Słownictwo — karty
 
 ---
 
-## 🧩 3. Gramatyka: miejscownik — gdzie? o kim? o czym?
+## 🧩 3. Gramatyka: w kuchni, o babci, we Lwowie
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -140,6 +148,45 @@ Miejscownik znasz z pytania <b>gdzie?</b>: <i>w Krakowie, na poczcie</i>. Dziś 
 
 📌 Czasem zmienia się też samogłoska: <i>stół → przy stole, obiad → po obiedzie</i>.
 
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> Як і українською: «в апте<b>ц</b>і, на доро<b>з</b>і, у мі<b>ст</b>і» — перед закінченням місцевого приголосний змінюється. Польська робить те саме, лише закінчення частіше <b>-e</b>: <i>w apte<b>c</b>e, na dro<b>dz</b>e, w mie<b>ści</b>e</i>. А там, де українською «у парку, у садку», польською теж часто <b>-u</b>: <i>w parku, w domu</i>.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-60-wspomnienia/grammar?blocks=g2">
+2. Gdzie? O kim? O czym?
+</embed>
+
+### ⚠️ Wyjątki
+
+| Słowo | Miejscownik | Uwaga |
+| --- | --- | --- |
+| dom, syn, pan | w domu, o synu, o panu | -u, chociaż nie ma -k, -g, -ch |
+| wieś, las | na wsi, w lesie | zmienia się cały temat |
+| Lwów, Wrocław | we Lwowie, we Wrocławiu | we przed w- + spółgłoska |
+| tata, kolega | o tacie, o koledze | męskie na -a — końcówka jak w żeńskim (mama → o mamie) |
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-60-wspomnienia/grammar?blocks=g6">
+6. Wyjątki: w domu, w lesie, we Lwowie
+</embed>
+
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
+
+<b>Пастка:</b> «у Львові» → ✓ <i><b>we</b> Lwowie</i> (не ✗ <i>w Lwowie</i>): перед <i>w-</i> / <i>Lw-</i> + приголосний польською кажемо <i>we</i>. Так само <i>we Wrocławiu</i>.
+
+</div></aside>
+
+### 📌 Ściąga: porcja 1
+
+- Miejscownik zawsze po przyimku: <i>w, na, o, po, przy</i>.
+- Najczęściej <i>-e</i> ze zmianą spółgłoski: <i>w aptece, przy stole, o bracie</i>; po <i>-k, -g, -ch</i>, <i>-l, -j</i> i w nijakim na <i>-e</i> — <i>-u</i>: <i>w parku, w hotelu, na zdjęciu</i>; żeński miękki i <i>-ca</i> — <i>-i / -y</i>: <i>o babci, na ulicy</i>.
+- Wyjątki: <i>w domu, o synu, na wsi, w lesie, we Lwowie, o tacie, o koledze</i>.
+
+---
+
+## 🧩 4. Gramatyka: na cichej ulicy, po szkole, o tobie
+
 ### 🎨 Przymiotnik: -ym / -im, -ej
 
 | Rodzaj | Kto? Co? | O kim? O czym? |
@@ -151,17 +198,6 @@ Miejscownik znasz z pytania <b>gdzie?</b>: <i>w Krakowie, na poczcie</i>. Dziś 
 
 📌 Męski i nijaki mają to samo: <b>-ym / -im</b>. Żeński ma <b>-ej</b>: <i>w naszej szkole, po długiej podróży</i>.
 
-### 💬 O kim? Zaimki
-
-| Kto? | O kim? | Kto? | O kim? |
-| --- | --- | --- | --- |
-| ja | o <b>mnie</b> | my | o <b>nas</b> |
-| ty | o <b>tobie</b> | wy | o <b>was</b> |
-| on, ono | o <b>nim</b> | oni, one | o <b>nich</b> |
-| ona | o <b>niej</b> | Pan / Pani | o <b>Panu</b> / o <b>Pani</b> |
-
-📌 Jak po innych przyimkach: <i>on, ona, oni</i> mają tu <b>n-</b>: <i>o nim, o niej, o nich</i>.
-
 ### ⏳ Po i przy
 
 | Przyimek | Znaczenie | Przykład |
@@ -171,6 +207,27 @@ Miejscownik znasz z pytania <b>gdzie?</b>: <i>w Krakowie, na poczcie</i>. Dziś 
 | <b>przy</b> + miejscownik | w czasie czegoś | <b>przy kawie</b> · <b>przy kolacji</b> |
 
 📌 <i>Przy kawie</i> znaczy: kiedy pijemy kawę. Tak mówimy o rozmowach: <i>Rozmawialiśmy o tym przy obiedzie.</i>
+
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> Як і українською: «у мал<b>ому</b> домі, на тих<b>ій</b> вулиці» → <i>w mał<b>ym</b> domu, na cich<b>ej</b> ulicy</i> — прикметник іде за іменником у місцевий. <i>Przy</i> — як «при» / «біля» (<i>przy stole</i>), а <i>po</i> + місцевий — це «після» (<i>po szkole</i>), а не «по».
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-60-wspomnienia/grammar?blocks=g3">
+3. Przymiotnik w miejscowniku
+</embed>
+
+### 💬 O kim? Zaimki
+
+| Kto? | O kim? | Kto? | O kim? |
+| --- | --- | --- | --- |
+| ja | o <b>mnie</b> | my | o <b>nas</b> |
+| ty | o <b>tobie</b> | wy | o <b>was</b> |
+| on, ono | o <b>nim</b> | oni, one | o <b>nich</b> |
+| ona | o <b>niej</b> | pan / pani | o <b>panu</b> / o <b>pani</b> |
+
+📌 Jak po innych przyimkach: <i>on, ona, oni</i> mają tu <b>n-</b>: <i>o nim, o niej, o nich</i>.
 
 ### 🗣️ Czasowniki z „o”
 
@@ -183,42 +240,37 @@ Miejscownik znasz z pytania <b>gdzie?</b>: <i>w Krakowie, na poczcie</i>. Dziś 
 
 📌 <i>Pytać o</i> i <i>prosić o</i> mają biernik: <i>Proszę o kawę. Rozmawiamy o kawie.</i>
 
-### ⚠️ Wyjątki
-
-| Słowo | Miejscownik | Uwaga |
-| --- | --- | --- |
-| dom, syn, pan | w domu, o synu, o panu | -u, chociaż nie ma -k, -g, -ch |
-| wieś, las | na wsi, w lesie | zmienia się cały temat |
-| Lwów, Wrocław | we Lwowie, we Wrocławiu | we przed w- + spółgłoska |
-| tata, kolega | o tacie, o koledze | męskie na -a — końcówka jak w żeńskim (mama → o mamie) |
-
-### 🇺🇦 Pułapki z ukraińskiego
-
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| думаю про тебе | Myślę o ciebie. | Myślę <b>o tobie</b>. | o + miejscownik |
-| запитала про маму | Zapytała o mamie. | Zapytała <b>o mamę</b>. | pytać o + biernik |
-
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| у Львові | w Lwowie | <b>we Lwowie</b> | trudno powiedzieć „w Lw-” |
-| після обіду | po obiad | <b>po obiedzie</b> | po (= потім) + miejscownik |
-
-✍️ <b>Ćwiczenia</b> — rzeczownik w miejscowniku, potem przymiotnik.
-
-<embed source="https://werba-way.vercel.app/embed/pl-a2-60-wspomnienia/grammar?blocks=g2-g3">
-Ćwiczenia gramatyczne — g2-g3
+<embed source="https://werba-way.vercel.app/embed/pl-a2-60-wspomnienia/grammar?blocks=g4">
+4. Myśleć o kim, pytać o kogo
 </embed>
 
-✍️ <b>Jeśli zostanie czas</b> — <i>myśleć o</i> czy <i>pytać o</i>? I poprawianie błędów.
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
 
-<embed source="https://werba-way.vercel.app/embed/pl-a2-60-wspomnienia/grammar?blocks=g4-g5">
-Ćwiczenia gramatyczne — g4-g5
+<b>Пастка:</b> «думаю про тебе» → ✓ <i>myślę <b>o tobie</b></i> (не ✗ <i>o ciebie</i>): українське «про» + знахідний, польське <i>o</i> + місцевий. Але «запитала про маму» → ✓ <i>zapytała <b>o mamę</b></i>: <i>pytać o, prosić o</i> — знахідний. «Після обіду» → ✓ <i><b>po obiedzie</b></i> (не ✗ <i>po obiad</i>): «після» + родовий, <i>po</i> + місцевий.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-60-wspomnienia/grammar?blocks=g5">
+5. Popraw błąd
+</embed>
+
+### 📌 Ściąga: porcja 2
+
+- Przymiotnik: <i>-ym / -im</i> (męski, nijaki), <i>-ej</i> (żeński): <i>w małym domu, na cichej ulicy</i>.
+- <i>po</i> + miejscownik = potem: <i>po szkole</i>; <i>przy</i> = obok albo w czasie: <i>przy oknie, przy kawie</i>.
+- <i>o mnie, o tobie, o nim, o niej, o nich, o panu, o pani</i>; <i>myśleć / mówić / rozmawiać o</i> + miejscownik, <b>ale</b> <i>pytać o, prosić o</i> + biernik.
+
+### 🔁 Ćwiczenia zbiorcze
+
+Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-60-wspomnienia/grammar?blocks=gz">
+Ćwiczenia zbiorcze
 </embed>
 
 ---
 
-## 🎭 4. Zadania komunikacyjne
+## 🎭 5. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -248,7 +300,7 @@ Elementy języka
 
 ---
 
-## ✅ 5. Podsumowanie
+## ✅ 6. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -264,7 +316,7 @@ Elementy języka
 
 ---
 
-## 🏠 6. Praca domowa
+## 🏠 7. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>wiadomość o pierwszym domu</b>.
 

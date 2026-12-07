@@ -20,20 +20,31 @@ teacherOf: pl-a2-63-znam-go-widze-ja
 | Хв | Розділ | Що робимо |
 | --- | --- | --- |
 | 0–3 | Cele + розминка | Цілі вголос. Учень записує одне слово — кого з родини хоче познайомити з колегами (не показує). |
-| 3–12 | 1. Czytanie + e1 | Читає вголос по абзацах. Після кожного: «Kogo?» — учень називає виділені форми й мовчки ділить на «osoba / zwierzę». 4 питання усно, потім e1. |
+| 3–12 | 1. Czytanie + e1 | Читає вголос по абзацах. Після кожного: «Kogo?» — учень називає виділені форми й мовчки ділить на «osoba / zwierzę». 4 питання усно → t1 → t2 → e1. |
 | 12–18 | 2. Słownictwo + ćw. 1 | Картки по групах; зупинись на двох значеннях <i>poznać</i> і на <i>odebrać kogo z dworca</i>. Потім g1. |
-| 18–38 | 3. Gramatyka + g2–g3 | «Osoba czy rzecz?» → закінчення → <i>-ego</i> → займенники → дієслова → <i>ich / je</i> → винятки → пастки. g2–g3 разом на екрані. g4–g5 — якщо лишився час. |
-| 38–55 | 4. c1, c2 | c1 → c2, ти граєш шефа й колегу. |
-| 55–60 | 5. Podsumowanie + ДЗ | Чекліст, повернення до людини з розминки (3 речення). Поясни письмо. |
+| 18–29 | 3. Porcja 1 | «Osoba czy rzecz?», закінчення → рамка «Чому так?» → g2; <i>-ego</i> → g3; винятки → g6 → пастка «mam pies / mąża». Ściąga 1. |
+| 29–38 | 4. Porcja 2 | Займенники, дієслова зі знахідним → g4; <i>ich / je</i> → g7 → пастка «znam jego / widzę ich (dzieci)» → g5. Ściąga 2; gz — якщо є час, інакше в ДЗ. |
+| 38–55 | 5. c1, c2, el1 | c1: спершу діалог Олени, мами й пана Пйотра в ролях (ти — pan Piotr), потім учень представляє свого родича, ти — шеф. c2 — ти колега. el1 — на уроці, el2 — у ДЗ. |
+| 55–60 | 6. Podsumowanie + ДЗ | Чекліст, повернення до людини з розминки (3 речення). Поясни письмо. |
 
-<b>Формат 2 × 45 хв:</b> ① Czytanie, e1, Słownictwo, g1, Gramatyka до «Zaimki», g2–g3 · ② решта граматики, g4–g5, c1, c2, Podsumowanie, ДЗ.
+<b>Формат 2 × 45 хв:</b> ① Czytanie, t1, t2, e1, Słownictwo, g1, Porcja 1 (g2, g3, g6) · ② Porcja 2 (g4, g7, g5), gz, c1, c2, el1, Podsumowanie, ДЗ.
 
 ### Учень швидший / повільніший
 
-- <b>Швидший:</b> g4–g5 на уроці; у c1 вимагай двох прикметників у знахідному (<i>mojego starszego brata</i>) і одного <i>czekać na / iść po</i>; у c2 питай «A jego żonę znasz? A ich dzieci?» — учень відповідає займенниками.
-- <b>Повільніший:</b> з граматики — «Osoba czy rzecz?», «Końcówki», «Przymiotnik», перші два рядки «Zaimki»; <i>ich / je</i> — лише впізнавати. g4–g5 — у домашку. c2 перенеси на початок 64.
+- <b>Швидший:</b> gz на уроці; у c1 вимагай двох прикметників у знахідному (<i>mojego starszego brata</i>) і одного <i>czekać na / iść po</i>; у c2 питай «A jego żonę znasz? A ich dzieci?» — учень відповідає займенниками.
+- <b>Повільніший:</b> з граматики — «Osoba czy rzecz?», «Końcówki», «Przymiotnik», перші два рядки «Zaimki»; <i>ich / je</i> — лише впізнавати. g5 і gz — у домашку. c2 перенеси на початок 64.
 
 ---
+
+## 🧩 Порції граматики (уніфіковано 07.12.2026)
+
+| Хв | Порція | Теорія (озвучити) | Вправи | Винятки / пастка |
+| --- | --- | --- | --- | --- |
+| 18–29 | 1. Mam brata, znam nowego kolegę | особа / тварина / річ; закінчення <i>-a / -ę</i>; прикметник і займенник <i>-ego</i> | g2 (8), g3 (7), g6 (6) | винятки <i>psa, Tomka, męża, ojca, tatę, mężczyznę</i>; пастка «mam pies», «kocham mąża» |
+| 29–38 | 2. Znam go, widzę je | <i>go / jego / niego</i>, <i>ją / nią</i>; дієслова зі знахідним (<i>czekać na, iść po</i>); <i>ich / je</i> | g4 (7), g7 (6), g5 (6) | пастка «znam jego», «widzę ich (dzieci)» |
+| — | Zbiorcze |  | gz (10) |  |
+
+Таблицю «Pułapki z ukraińskiego» прибрано (там була порожня колонка «Dlaczego») — її зміст у двох рамках «Пастка». <i>pan / pani</i> в усному мовленні (Warto użyć, Słowniczek, h2-5, c1) — з малої; у листі el2 — з великої. У тексті виправлено початок речення: <i>Pana Piotra też lubię</i>.
 
 ## 🧩 Що казати на граматиці
 
@@ -54,7 +65,7 @@ teacherOf: pl-a2-63-znam-go-widze-ja
 3. Młodszego brata; rzadko go widzi, bo brat mieszka w Gdańsku.
 4. Tomka od razu polubiła; pana Piotra lubi, ale trochę się go boi. W piątek Olena zaprasza Tomka i Kasię.
 
-<b>e1:</b> F · P · F · P · F.
+<b>e1:</b> F · P · F · P · F.<br><b>t2:</b> mamę · Tomka · go · małego · brata · Kasię.
 
 ---
 
@@ -72,7 +83,7 @@ teacherOf: pl-a2-63-znam-go-widze-ja
 
 ## ♻️ Що повторено
 
-- <b>Граматика:</b> займенники з 52 — <i>znam go, opowiedziała jej, idę po nią</i>; місцевий з 60 — <i>o Panu, w Gdańsku, na Kazimierzu, w tramwaju</i>; вид у минулому з 57 — <i>odebrała, przyszła, poznała, polubiłam</i>.
+- <b>Граматика:</b> займенники з 52 — <i>znam go, opowiedziała jej, idę po nią</i>; місцевий з 60 — <i>o panu, w Gdańsku, na Kazimierzu, w tramwaju</i>; вид у минулому з 57 — <i>odebrała, przyszła, poznała, polubiłam</i>.
 - <b>Слова 52–62:</b> <i>zespół, przewodnik</i> (59), <i>wycieczka, dworzec autobusowy, podobno</i>.
 - <b>Сюжет:</b> мама приїхала в суботу автобусом о 7:00 (гачок із 61). У понеділок — офіс на Kazimierzu: Tomek, pan Piotr, pani Agnieszka. У пана Пйотра малий син і новий пес. У мами — молодший брат у Гданську, син Andrij у Києві з дружиною й онуком Marek (3 роки), чоловік лишився у Львові з котом. Мама в Кракові два тижні. У п'ятницю — вечеря з Kasią й Tomkiem.
 

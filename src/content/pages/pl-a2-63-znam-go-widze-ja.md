@@ -54,7 +54,7 @@ Potem pani Agnieszka zaprosiła <b>mamę</b> na kawę. Pani Halina opowiedziała
 
 Wieczorem w tramwaju mama powiedziała:
 
-— Masz świetny zespół. <b>Tomka</b> od razu polubiłam. <b>pana Piotra</b> też lubię, ale trochę się <b>go</b> boję!
+— Masz świetny zespół. <b>Tomka</b> od razu polubiłam. <b>Pana Piotra</b> też lubię, ale trochę się <b>go</b> boję!
 
 Olena się zaśmiała:
 
@@ -68,6 +68,14 @@ Olena się zaśmiała:
 1. Dlaczego mama od razu poznała pana Piotra?
 1. Kogo pani Halina ma w Polsce i dlaczego rzadko go widzi?
 1. Co mama myśli o Tomku i o panu Piotrze? Kogo Olena zaprasza w piątek?
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-63-znam-go-widze-ja/grammar?blocks=t1">
+Tekst — kto? co? gdzie?
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-63-znam-go-widze-ja/grammar?blocks=t2">
+Tekst — wybierz formę
+</embed>
 
 ✍️ <b>Jak na egzaminie</b> — prawda czy fałsz? Odpowiadaj tylko na podstawie tekstu.
 
@@ -101,7 +109,7 @@ Słownictwo — karty
 
 ---
 
-## 🧩 3. Gramatyka: biernik osobowy — kogo znam, kogo widzę
+## 🧩 3. Gramatyka: mam brata, znam nowego kolegę
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -132,6 +140,16 @@ Biernik znasz z rzeczy: <i>mam nowy telefon, piję kawę</i>. Dziś — <b>osoby
 
 📌 W wielu słowach znika <b>-e-</b>: <i>Tomek → Tomka, dziadek → dziadka, pies → psa, Marek → Marka</i>.
 
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> Як і українською: «маю брат<b>а</b>, знаю Томек<b>а</b>, бачу кот<b>а</b>» — людина чи тварина чоловічого роду в знахідному має <b>-a</b>: <i>mam brat<b>a</b>, znam Tomk<b>a</b>, mam kot<b>a</b></i>, а річ не змінюється: «маю телефон» → <i>mam telefon</i>. Прикметник — як українське «-ого»: «нов<b>ого</b> колегу» → <i>now<b>ego</b> kolegę</i>.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-63-znam-go-widze-ja/grammar?blocks=g2">
+2. Kogo? Co?
+</embed>
+
 ### 🎨 Przymiotnik i zaimek: -ego
 
 | Rodzaj | Kto? | Kogo? |
@@ -142,6 +160,39 @@ Biernik znasz z rzeczy: <i>mam nowy telefon, piję kawę</i>. Dziś — <b>osoby
 | męski (rzecz) | mój nowy rower | <b>mój nowy</b> rower |
 
 📌 Tak samo <i>ten → tego</i>: <i>Znasz tego pana?</i> Uwaga: <i>kolegę, tatę</i> mają -ę, ale przymiotnik i tak ma <b>-ego</b>.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-63-znam-go-widze-ja/grammar?blocks=g3">
+3. Przymiotnik i zaimek: -ego
+</embed>
+
+### ⚠️ Wyjątki
+
+| Kto? | Kogo? | Uwaga |
+| --- | --- | --- |
+| pies, Tomek, dziadek | psa, Tomka, dziadka | znika -e- |
+| mąż | męża | ą → ę |
+| ojciec | ojca | znika -ie- |
+| mężczyzna, kolega, tata | mężczyznę, kolegę, tatę | końcówka jak mama, przymiotnik -ego |
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-63-znam-go-widze-ja/grammar?blocks=g6">
+6. Wyjątki: męża, ojca, Tomka, tatę
+</embed>
+
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
+
+<b>Пастка:</b> «маю собаку» → ✓ <i>mam <b>psa</b></i> (не ✗ <i>mam pies</i>): <i>pies</i> — чоловічий рід і тварина, тому <i>-a</i>, а <i>-e-</i> випадає. «Кохаю чоловіка» → ✓ <i>kocham <b>męża</b></i> (не ✗ <i>mąża</i>): у <i>mąż</i> змінюється <i>ą → ę</i>.
+
+</div></aside>
+
+### 📌 Ściąga: porcja 1
+
+- Kogo? — osoba i zwierzę męskie: <i>-a</i> (<i>brata, psa, Tomka</i>); co? — rzecz męska bez zmiany (<i>mam telefon</i>).
+- Żeński i męski na <i>-a</i>: <i>-ę</i> (<i>mamę, Kasię, kolegę, tatę</i>); nijaki bez zmiany (<i>dziecko</i>).
+- Przymiotnik i zaimek przy osobie męskiej: <i>-ego</i> (<i>mojego starszego brata, naszego nowego kolegę</i>); żeński: <i>-ą</i>.
+
+---
+
+## 🧩 4. Gramatyka: znam go, widzę je
 
 ### 💬 Zaimki: go, jego, niego
 
@@ -165,6 +216,16 @@ Biernik znasz z rzeczy: <i>mam nowy telefon, piję kawę</i>. Dziś — <b>osoby
 
 📌 <i>Czekać na</i> i <i>iść po</i> (= iść i odebrać kogoś) też mają biernik: <i>czekam na niego, idę po nią</i>.
 
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> Як і українською: «знаю <b>його</b>, бачу <b>її</b>, чекаю на <b>нього</b>» → <i>znam <b>go</b>, widzę <b>ją</b>, czekam na <b>niego</b></i>. Дві відмінності: у середині речення польською коротке <i>go</i>, а не <i>jego</i>; а українське «їх» польською має дві форми: <i>ich</i> — коли в групі є чоловік, <i>je</i> — жінки, діти, тварини, речі.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-63-znam-go-widze-ja/grammar?blocks=g4">
+4. Go, jego, niego, ich, je
+</embed>
+
 ### 👥 Liczba mnoga: ich czy je?
 
 | Kto? | Kogo? | Przykład |
@@ -174,49 +235,44 @@ Biernik znasz z rzeczy: <i>mam nowy telefon, piję kawę</i>. Dziś — <b>osoby
 
 📌 Rzeczowniki w liczbie mnogiej poznasz w lekcji 72. Teraz wystarczy zaimek: <b>ich</b> albo <b>je</b>.
 
-### ⚠️ Wyjątki
-
-| Kto? | Kogo? | Uwaga |
-| --- | --- | --- |
-| pies, Tomek, dziadek | psa, Tomka, dziadka | znika -e- |
-| mąż | męża | ą → ę |
-| ojciec | ojca | znika -ie- |
-| mężczyzna, kolega, tata | mężczyznę, kolegę, tatę | końcówka jak mama, przymiotnik -ego |
-
-### 🇺🇦 Pułapki z ukraińskiego
-
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| знаю його | Znam jego. | Znam <b>go</b>. | w środku zdania — krótka forma |
-| маю собаку | Mam pies. | Mam <b>psa</b>. | pies — rodzaj męski |
-
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| бачу їх (дітей) | Widzę ich. | Widzę <b>je</b>. | dzieci → je |
-| кохаю чоловіка | Kocham mąża. | Kocham <b>męża</b>. | ą → ę |
-
-✍️ <b>Ćwiczenia</b> — rzeczownik w bierniku, potem przymiotnik.
-
-<embed source="https://werba-way.vercel.app/embed/pl-a2-63-znam-go-widze-ja/grammar?blocks=g2-g3">
-Ćwiczenia gramatyczne — g2-g3
+<embed source="https://werba-way.vercel.app/embed/pl-a2-63-znam-go-widze-ja/grammar?blocks=g7">
+7. Ich czy je? Na niego, po nią
 </embed>
 
-✍️ <b>Jeśli zostanie czas</b> — zaimki i poprawianie błędów.
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
 
-<embed source="https://werba-way.vercel.app/embed/pl-a2-63-znam-go-widze-ja/grammar?blocks=g4-g5">
-Ćwiczenia gramatyczne — g4-g5
+<b>Пастка:</b> «знаю його» → ✓ <i>znam <b>go</b></i> (не ✗ <i>znam jego</i>): довга форма <i>jego</i> — лише для протиставлення або на початку речення. «Бачу їх (дітей)» → ✓ <i>widzę <b>je</b></i> (не ✗ <i>widzę ich</i>): у групі немає чоловіків — <i>je</i>.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-63-znam-go-widze-ja/grammar?blocks=g5">
+5. Popraw błąd
+</embed>
+
+### 📌 Ściąga: porcja 2
+
+- <i>on → go</i> (akcent: <i>jego</i>), po przyimku <i>niego</i>; <i>ona → ją</i>, po przyimku <i>nią</i>.
+- Mężczyźni albo grupa z mężczyzną — <i>ich / nich</i>; kobiety, dzieci, zwierzęta, rzeczy — <i>je / nie</i>.
+- <i>znać, poznać, lubić, kochać, widzieć, odwiedzać, zaprosić, odebrać, mieć, czekać na, iść po</i> + biernik.
+
+### 🔁 Ćwiczenia zbiorcze
+
+Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-63-znam-go-widze-ja/grammar?blocks=gz">
+Ćwiczenia zbiorcze
 </embed>
 
 ---
 
-## 🎭 4. Zadania komunikacyjne
+## 🎭 5. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
 <b>Warto użyć</b>
 
 - <b>Przedstawiam:</b> Mamo, poznaj… · Panie Piotrze, to jest mój tata. · To mój kolega z pracy.
-- <b>Witam:</b> Bardzo mi miło Pana / Panią poznać. · Dużo o Pani słyszałam.
+- <b>Witam:</b> Bardzo mi miło pana / panią poznać. · Dużo o pani słyszałam.
 - <b>Rodzina:</b> Mam starszego brata. · Mam syna i córkę. · Mam psa / kota.
 - <b>Kogo widzę?</b> Często go widzę. · Rzadko ich odwiedzam. · Widzę ją tylko przez internet.
 - <b>Gość w domu:</b> Proszę się częstować! · Czuj się jak u siebie.
@@ -239,7 +295,7 @@ Elementy języka
 
 ---
 
-## ✅ 5. Podsumowanie
+## ✅ 6. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -248,14 +304,14 @@ Elementy języka
 - ☐ Powiedz, kogo masz w rodzinie: <i>Mam starszego brata, młodszą siostrę…</i> — co najmniej trzy osoby.
 - ☐ Powiedz, kogo często widzisz, a kogo rzadko odwiedzasz, i dlaczego.
 - ☐ Odpowiedz krótko zaimkiem: <i>Znasz Tomka? Lubisz Kasię? Często widzisz rodziców?</i>
-- ☐ Przedstaw mnie komuś z rodziny i przywitaj się grzecznie na Pan / Pani.
+- ☐ Przedstaw mnie komuś z rodziny i przywitaj się grzecznie na pan / pani.
 - ☐ Wróć do osoby z początku lekcji. Powiedz trzy zdania: kim jest, kogo pozna w Twojej pracy i gdzie ją albo go zaprosisz.
 
 </div></aside>
 
 ---
 
-## 🏠 6. Praca domowa
+## 🏠 7. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>wiadomość o rodzinie</b>.
 
@@ -329,8 +385,8 @@ Użyj <b>co najmniej sześciu form</b> biernika osób i zwierząt (<i>brata, mam
 | Słowo | Tłumaczenie | W zdaniu |
 | --- | --- | --- |
 | <b>Poznaj… · To jest…</b> | Знайомся… · Це… | Mamo, poznaj Kasię. To jest moja koleżanka z kursu. |
-| <b>Bardzo mi miło (Pana / Panią poznać).</b> | Дуже приємно (з вами познайомитися). | — To jest pan Nowak. — Bardzo mi miło Pana poznać. |
-| <b>Dużo o Pani / o Panu słyszałam.</b> | Я багато про вас чула. | Dzień dobry! Dużo o Panu słyszałam od córki. |
+| <b>Bardzo mi miło (pana / panią poznać).</b> | Дуже приємно (з вами познайомитися). | — To jest pan Nowak. — Bardzo mi miło pana poznać. |
+| <b>Dużo o pani / o panu słyszałam.</b> | Я багато про вас чула. | Dzień dobry! Dużo o panu słyszałam od córki. |
 | <b>podobno</b> | кажуть, начебто | Podobno nowy szef jest bardzo miły. |
 | <b>Mam nadzieję, że…</b> | Сподіваюся, що… | Mam nadzieję, że jutro będzie ładna pogoda. |
 | <b>Proszę się częstować.</b> | Пригощайтеся. | Tu jest sernik i kawa. Proszę się częstować! |

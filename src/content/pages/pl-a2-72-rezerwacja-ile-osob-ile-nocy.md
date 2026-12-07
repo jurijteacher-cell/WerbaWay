@@ -71,6 +71,14 @@ Proszę potwierdzić rezerwację do środy.<br>Z pozdrowieniami<br>Anna Mróz, r
 1. Ile kosztują pokoje i co jest w cenie?
 1. Co pensjonat oferuje grupom? Kiedy można się zameldować?
 
+<embed source="https://werba-way.vercel.app/embed/pl-a2-72-rezerwacja-ile-osob-ile-nocy/grammar?blocks=t1">
+Tekst — ile? kiedy? za ile?
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-72-rezerwacja-ile-osob-ile-nocy/grammar?blocks=t2">
+Tekst — wybierz formę
+</embed>
+
 ✍️ <b>Jak na egzaminie</b> — prawda czy fałsz? Odpowiadaj tylko na podstawie tekstu.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-72-rezerwacja-ile-osob-ile-nocy/exam?blocks=e1">
@@ -103,7 +111,7 @@ Słownictwo — karty
 
 ---
 
-## 🧩 3. Gramatyka: liczba mnoga w przypadkach
+## 🧩 3. Gramatyka: w pokojach, z biletami, pięć nocy
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -122,6 +130,16 @@ Mianownik liczby mnogiej już znasz: <i>pokoje, osoby, bilety</i>. Dziś — poz
 | miejscownik | gdzie? o kim? o czym? | <b>-ach</b> | pokoje → w <b>pokojach</b>, góry → w <b>górach</b>, narty → na <b>nartach</b> |
 
 📌 Działa dla rodzaju męskiego, żeńskiego i nijakiego: <i>w hotelach, w łazienkach, w miastach</i>.
+
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> Українською майже те саме: «<b>гостям</b>, з <b>квитками</b>, у <b>горах</b>» — <i>gościom, z biletami, w górach</i> (-ам / -ами / -ах ≈ <i>-om / -ami / -ach</i>). І логіка з числами та сама: «два номер<b>и</b>», але «п'ять номер<b>ів</b>» — <i>dwa pokoje, pięć pokoi</i>.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-72-rezerwacja-ile-osob-ile-nocy/grammar?blocks=g6">
+6. Gościom, z biletami, w pokojach
+</embed>
 
 ### 🔢 Ile? 1 · 2–4 · 5+
 
@@ -147,6 +165,26 @@ Mianownik liczby mnogiej już znasz: <i>pokoje, osoby, bilety</i>. Dziś — poz
 
 📌 Bez końcówki często pojawia się <b>-e-</b> albo zmienia się samogłoska: <i>łóżko → łóżek, piętro → pięter, osoba → osób</i>.
 
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
+
+<b>Пастка:</b> «п'ять номерів» → ✓ <i>pięć <b>pokoi</b></i> (не ✗ <i>pięć pokoje</i>: після 5+ — родовий). «Дві ночі» → ✓ <i><b>dwie</b> noce</i> (<i>noc</i> — жіночого роду). «Скільки людей?» → ✓ <i>Ile <b>osób</b>? / Ile <b>ludzi</b>?</i> — після <i>ile</i> родовий.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-72-rezerwacja-ile-osob-ile-nocy/grammar?blocks=g2">
+2. Ile?
+</embed>
+
+### 📌 Ściąga: porcja 1
+
+- Komu? <i>-om</i> · z kim? z czym? <i>-ami</i> · gdzie? o czym? <i>-ach</i> — dla wszystkich rodzajów.
+- 1 <i>pokój</i> · 2–4 (22–24) <i>pokoje</i> · 5–21, 12–14, <i>ile, dużo</i> — <i>pokoi</i> (dopełniacz).
+- Dopełniacz l.mn.: <i>-ów</i> (biletów), <i>-i / -y</i> (pokoi, nocy), bez końcówki (osób, miejsc, łóżek).
+
+---
+
+## 🧩 4. Gramatyka: tanich biletów, z przyjaciółmi, kolegów
+
 ### 🎨 Przymiotnik w liczbie mnogiej
 
 | Pytanie | Końcówka | Przykład |
@@ -164,6 +202,16 @@ Mianownik liczby mnogiej już znasz: <i>pokoje, osoby, bilety</i>. Dziś — poz
 
 📌 To obiecaliśmy w lekcji 63: <i>znam go → znam ich → znam twoich kolegów</i>.
 
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> Прикметник — як українською: <i>-ych</i> ≈ -их (<i>tanich</i> — дешевих), <i>-ym</i> ≈ -им, <i>-ymi</i> ≈ -ими. Різниця в знахідному: українською «запрошую <b>колег</b>» і «запрошую <b>подруг</b>» — обидва як родовий, а польською родовий лише для чоловіків: <i>zapraszam <b>kolegów</b></i>, але <i>zapraszam <b>koleżanki</b></i>.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-72-rezerwacja-ile-osob-ile-nocy/grammar?blocks=g4">
+4. Przymiotnik i rzeczownik w liczbie mnogiej
+</embed>
+
 ### ⚠️ Wyjątki
 
 | Kto? | Kogo? Czego? | Komu? | Z kim? | Gdzie? O kim? |
@@ -176,34 +224,37 @@ Mianownik liczby mnogiej już znasz: <i>pokoje, osoby, bilety</i>. Dziś — poz
 
 📌 <i>Tatry</i> mają tylko liczbę mnogą: <i>jadę w Tatry, jestem w Tatrach</i>.
 
-### 🇺🇦 Pułapki z ukraińskiego
-
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| п'ять номерів | pięć pokoje | pięć <b>pokoi</b> | 5+ → dopełniacz |
-| дві ночі | dwa noce | <b>dwie</b> noce | noc — rodzaj żeński |
-| з друзями | z przyjacielami | z <b>przyjaciółmi</b> | wyjątek |
-
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| скільки людей? | Ile ludzie? | Ile <b>osób</b>? / Ile <b>ludzi</b>? | ile + dopełniacz |
-| шукаю дешеві готелі | Szukam tanie hotele. | Szukam <b>tanich hoteli</b>. | szukać + dopełniacz |
-
-✍️ <b>Ćwiczenia</b> — najpierw <i>Ile?</i>, potem przypadki.
-
-<embed source="https://werba-way.vercel.app/embed/pl-a2-72-rezerwacja-ile-osob-ile-nocy/grammar?blocks=g2-g3">
-Ćwiczenia gramatyczne — g2-g3
+<embed source="https://werba-way.vercel.app/embed/pl-a2-72-rezerwacja-ile-osob-ile-nocy/grammar?blocks=g3">
+3. W pokojach, z dziećmi, kolegów
 </embed>
 
-✍️ <b>Jeśli zostanie czas</b> — przymiotnik i poprawianie błędów.
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
 
-<embed source="https://werba-way.vercel.app/embed/pl-a2-72-rezerwacja-ile-osob-ile-nocy/grammar?blocks=g4-g5">
-Ćwiczenia gramatyczne — g4-g5
+<b>Пастка:</b> «з друзями» → ✓ <i>z <b>przyjaciółmi</b></i> (не ✗ <i>z przyjacielami</i>: у множині <i>przyjaciel</i> міняє основу — <i>przyjaciół-</i>). «Шукаю дешеві готелі» → ✓ <i>szukam <b>tanich hoteli</b></i> — <i>szukać</i> вимагає родового.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-72-rezerwacja-ile-osob-ile-nocy/grammar?blocks=g5">
+5. Popraw błąd
+</embed>
+
+### 📌 Ściąga: porcja 2
+
+- Przymiotnik l.mn.: <i>tanich</i> biletów, w <i>polskich</i> górach · <i>naszym</i> gościom · z <i>dużymi</i> balkonami.
+- Kogo? — mężczyźni = dopełniacz (<i>moich kolegów</i>); rzeczy i kobiety = mianownik (<i>pokoje, koleżanki</i>).
+- Wyjątki: <i>z dziećmi, z ludźmi, z przyjaciółmi, z gośćmi</i>; <i>przyjaciół, dni</i>.
+
+### 🔁 Ćwiczenia zbiorcze
+
+Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-72-rezerwacja-ile-osob-ile-nocy/grammar?blocks=gz">
+Ćwiczenia zbiorcze
 </embed>
 
 ---
 
-## 🎭 4. Zadania komunikacyjne
+## 🎭 5. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -233,7 +284,7 @@ Elementy języka
 
 ---
 
-## ✅ 5. Podsumowanie
+## ✅ 6. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -249,7 +300,7 @@ Elementy języka
 
 ---
 
-## 🏠 6. Praca domowa
+## 🏠 7. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>e-mail z rezerwacją</b>.
 
@@ -300,7 +351,7 @@ Użyj <b>co najmniej pięciu liczebników</b> z rzeczownikiem (<i>dwa pokoje, pi
 | --- | --- | --- |
 | <b>rezerwacja · zarezerwować</b> | бронювання · забронювати | Zarezerwowałam stolik na ósmą. |
 | <b>pokój jednoosobowy · dwuosobowy</b> | одномісний · двомісний номер | Poproszę pokój dwuosobowy z łazienką. |
-| <b>wolny pokój · wolne miejsca</b> | вільний номер · вільні місця | Czy mają Państwo wolne pokoje na sobotę? |
+| <b>wolny pokój · wolne miejsca</b> | вільний номер · вільні місця | Czy mają państwo wolne pokoje na sobotę? |
 | <b>noc · nocleg</b> | ніч · ночівля | Szukamy taniego noclegu w centrum. |
 | <b>recepcja</b> | рецепція | Klucze zostawiamy w recepcji. |
 | <b>ze śniadaniem · z wyżywieniem</b> | зі сніданком · з харчуванням | Pokój ze śniadaniem kosztuje 250 złotych. |

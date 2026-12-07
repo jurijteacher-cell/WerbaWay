@@ -19,20 +19,31 @@ teacherOf: pl-a2-78-zeby
 | Хв | Розділ | Що робимо |
 | --- | --- | --- |
 | 0–3 | Cele + розминка | Цілі вголос. Учень записує одне слово — про яку послугу недавно просив. |
-| 3–12 | 1. Czytanie + e1 | Учень читає план Олени. Після кожного пункту — «Po co?» → учень відповідає <i>Żeby…</i> без тексту. 4 питання усно, потім e1. |
+| 3–12 | 1. Czytanie + e1 | Учень читає план Олени. Після кожного пункту — «Po co?» → учень відповідає <i>Żeby…</i> без тексту. 4 питання усно → t1, t2 → e1. |
 | 12–18 | 2. Słownictwo + ćw. 1 | Картки по групах; зупинись на <i>pożyczyć komuś / od kogoś</i> і <i>Jestem ci winna</i>. Потім g1. |
-| 18–38 | 3. Gramatyka + g2–g3 | <i>Dlaczego? / Po co?</i> на одній ситуації (5 хв), потім <i>żeby</i> + інфінітив (5 хв), <i>żeby nie</i> — 3 хв. g2–g3 разом. g4–g5 — якщо лишився час. |
-| 38–55 | 4. c1, c2 | c1 → c2, ти — колега й «допитливий» співрозмовник. |
-| 55–60 | 5. Podsumowanie + ДЗ | Чекліст, повернення до розминки. Поясни письмо. |
+| 18–29 | 3. Porcja 1 | <i>Dlaczego? / Po co?</i> на одній ситуації, <i>żeby</i> + інфінітив → g2 → пастка «że kupić» → g3. |
+| 29–38 | 4. Porcja 2 | <i>żeby nie</i>, <i>po to, żeby</i> → g6; прохання й подяка → g4 → пастка «proszę cię pomóc» → g5; gz — якщо є час. |
+| 38–55 | 5. c1, c2 | c1: спершу діалог Олени й Томека в ролях (ти — Tomek), потім учень просить тебе про дві послуги → c2, ти — «допитливий» співрозмовник. el1 — на уроці, el2 — у ДЗ. |
+| 55–60 | 6. Podsumowanie + ДЗ | Чекліст, повернення до розминки. Поясни письмо. |
 
-<b>Формат 2 × 45 хв:</b> ① Czytanie, e1, Słownictwo, g1, <i>dlaczego / po co</i>, g2 · ② <i>żeby nie</i>, прохання, g3–g5, c1, c2, Podsumowanie, ДЗ.
+<b>Формат 2 × 45 хв:</b> ① Czytanie, t1, t2, e1, Słownictwo, g1, Porcja 1 (g2, g3) · ② Porcja 2 (g6, g4, g5), gz, c1, c2, Podsumowanie, ДЗ.
 
 ### Учень швидший / повільніший
 
-- <b>Швидший:</b> g4–g5 на уроці; у c1 вимагай <i>po to, żeby</i> і відмову: <i>Przykro mi, nie mogę, bo…</i>; у c2 — по одному <i>żeby nie</i> на кожне питання.
-- <b>Повільніший:</b> лише <i>żeby</i> + інфінітив і <i>Po co?</i>; <i>po to, żeby</i> — упізнавати. g4–g5 — у домашку, c2 перенеси на початок 79.
+- <b>Швидший:</b> gz на уроці; у c1 вимагай <i>po to, żeby</i> і відмову: <i>Przykro mi, nie mogę, bo…</i>; у c2 — по одному <i>żeby nie</i> на кожне питання.
+- <b>Повільніший:</b> лише <i>żeby</i> + інфінітив і <i>Po co?</i>; <i>po to, żeby</i> — упізнавати. g6 і gz — у домашку, c2 перенеси на початок 79.
 
 ---
+
+## 🧩 Порції граматики (уніфіковано 07.12.2026)
+
+| Хв | Порція | Теорія (озвучити) | Вправи | Винятки / пастка |
+| --- | --- | --- | --- | --- |
+| 18–29 | 1. Po co? Żeby + bezokolicznik | <i>dlaczego? / po co?</i>; <i>żeby</i> + інфінітив (одна особа) | g2 (7), g3 (8) | пастка «że kupić», «Dlaczego ci taśma?», «żebym pomóc» |
+| 29–38 | 2. Żeby nie…, po to, żeby · prośba | <i>żeby nie</i> + доконаний; <i>po to, żeby</i>; <i>mógłbyś / mogłabyś / mogłaby pani</i>, <i>prosić o, dziękować za</i> | g6 (6), g4 (6), g5 (6) | пастка «proszę cię pomóc», «żeby nie zapominać» |
+| — | Zbiorcze |  | gz (10) |  |
+
+Таблицю «Pułapki z ukraińskiego» прибрано — її зміст у рамках «Пастка» біля порцій. <i>pan / pani</i> в усному мовленні (теорія, «Warto użyć», вправи, словник) — з малої (07.12), у письмовому повідомленні — з великої. t2: żeby · zapakować · podpisać · uszkodzić · żeby · żeby.
 
 ## 🧩 Що казати на граматиці
 
@@ -80,13 +91,13 @@ teacherOf: pl-a2-78-zeby
 | Усі 4 пункти (що й коли; чому; навіщо; як подякуєш) | 0–3 |
 | ≥3 <i>żeby</i> + інфінітив (з них 1 <i>żeby nie</i>) — правильно | 0–3 |
 | ≥2 <i>bo / ponieważ</i>, 1 ввічлива форма, <i>prosić o / dziękować za</i> | 0–3 |
-| Форма повідомлення, 80–100 слів | 0–1 |
+| Форма повідомлення, 100–120 слів | 0–1 |
 
-<b>Зразок (93 слів):</b>
+<b>Зразок (100 слів):</b>
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">📝</span><div class="lp-callout-body">
 
-Cześć, Marek!<br>Mam do ciebie wielką prośbę. W sobotę przeprowadzam się do nowego mieszkania, ale nie mam samochodu. Czy mógłbyś przyjechać rano swoim autem, żeby przewieźć kilka kartonów i małą szafkę? Pytam ciebie, bo wiem, że masz duży bagażnik. Chcę zacząć o dziewiątej, żeby skończyć przed obiadem i żeby nie stać w korkach. Potrzebuję też twojej pomocy, żeby wnieść rzeczy na trzecie piętro, ponieważ w bloku nie ma windy. W zamian zapraszam cię wieczorem na pizzę i piwo w nowym mieszkaniu!<br>Dziękuję z góry!<br>Andrij
+Cześć, Marek!<br>Mam do ciebie wielką prośbę. W sobotę przeprowadzam się do nowego mieszkania, ale nie mam samochodu. Czy mógłbyś przyjechać rano swoim autem, żeby przewieźć kilka kartonów i małą szafkę? Pytam ciebie, bo wiem, że masz duży bagażnik. Chcę zacząć o dziewiątej, żeby skończyć przed obiadem i żeby nie stać w korkach. Potrzebuję też twojej pomocy, żeby wnieść rzeczy na trzecie piętro, ponieważ w bloku nie ma windy. Jeśli w sobotę nie możesz, daj mi znać do czwartku, bo muszę jeszcze zamówić transport. W zamian zapraszam cię wieczorem na pizzę i piwo w nowym mieszkaniu!<br>Dziękuję z góry!<br>Andrij
 
 </div></aside>
 
@@ -96,3 +107,7 @@ Cześć, Marek!<br>Mam do ciebie wielką prośbę. W sobotę przeprowadzam się 
 
 - Обкладинка: Fot. Beth Macdonald / Unsplash (photo-1609126119033).
 - Фото в тексті: Fot. Vitaly Gariev / Unsplash (photo-1714647211902).
+
+## 🎬 Відео в ДЗ (додано 07.12.2026)
+
+Pozdrowienia z Polski · «GRAMATYKA: Zdania z ŻEBY (prośby, propozycje)» · ≈ 24 тис. · 2020 (oEmbed 200).

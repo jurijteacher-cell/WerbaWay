@@ -92,7 +92,7 @@ Słownictwo — karty
 
 ---
 
-## 🧩 3. Gramatyka: stopniowanie i porównania
+## 🧩 3. Gramatyka: ciekawszy, lepszy, najlepszy
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -121,7 +121,17 @@ Słownictwo — karty
 | malowniczy | <b>bardziej</b> malowniczy | To miasteczko jest bardziej malownicze. |
 | towarzyski | <b>bardziej</b> towarzyski | Zosia jest bardziej towarzyska niż brat. |
 
-📌 Długie przymiotniki (zwykle na <i>-owy, -liwy, -isty, -ony</i> i te z czterema sylabami) stopniujemy przez <b>bardziej</b>, nie przez <i>-szy</i>.
+📌 Przez <b>bardziej</b> stopniujemy długie przymiotniki, zwłaszcza na <i>-ski, -cki</i> (<i>towarzyski</i>), <i>-owy</i> (<i>kolorowy</i>) i te od czasowników na <i>-ony</i> (<i>zatłoczony, zmęczony</i>). Nie dodajemy do nich <i>-szy</i>.
+
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> Як і українською: «цікавий → цікавіший → найцікавіший», «добрий → кращий → найкращий». Польське <i>-szy / -ejszy</i> = «-ший / -іший», <i>naj-</i> = «най-», <i>bardziej</i> = «більш». І так само, як «кращий, гірший, більший, менший», польські <i>lepszy, gorszy, większy, mniejszy</i> треба просто запам’ятати.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-81-kto-starszy-kto-lepszy/grammar?blocks=g1">
+1. Regularne stopniowanie: -szy, -ejszy
+</embed>
 
 ### ⚠️ Nieregularne: dobry, zły, duży, mały
 
@@ -135,6 +145,10 @@ Słownictwo — karty
 | młody | <b>młodszy</b> | najmłodszy |
 
 📌 <i>Dobry</i> i <i>zły</i> zmieniają się całkiem; <i>duży, mały, stary, młody</i> gubią samogłoskę albo spółgłoskę, ale mają zwykłą końcówkę <i>-szy</i>.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-81-kto-starszy-kto-lepszy/grammar?blocks=g2">
+2. Nieregularne
+</embed>
 
 ### 🏆 Stopień najwyższy: naj-
 
@@ -156,6 +170,30 @@ Słownictwo — karty
 | mało | <b>mniej</b> | W styczniu jest mniej turystów. |
 | ciekawie | ciekaw<b>iej</b> | Mówisz o tym ciekawiej niż szef. |
 
+<embed source="https://werba-way.vercel.app/embed/pl-a2-81-kto-starszy-kto-lepszy/grammar?blocks=g7">
+7. Naj- i przysłówki
+</embed>
+
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
+
+<b>Пастка:</b> «більш добрий» → ✓ <i><b>lepszy</b></i> (не ✗ <i>bardziej dobry</i>). «Найбільш здібний» → ✓ <i><b>naj</b>zdolniejszy</i>: короткий прикметник бере <i>-szy</i>, а не <i>bardziej</i>.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-81-kto-starszy-kto-lepszy/grammar?blocks=g3">
+3. SMS Oleny do mamy
+</embed>
+
+### 📌 Ściąga: porcja 1
+
+- Krótkie: <i>-szy / -ejszy</i>: <i>ciekawszy, spokojniejszy, tańszy</i>; długie: <i>bardziej towarzyski, bardziej zatłoczony</i>.
+- Nieregularne: <i>dobry → lepszy, zły → gorszy, duży → większy, mały → mniejszy</i>; przysłówki: <i>lepiej, gorzej, więcej, mniej</i>.
+- Najwyższy = <i>naj-</i> + stopień wyższy: <i>najlepszy, najbardziej towarzyski</i>.
+
+---
+
+## 🧩 4. Gramatyka: niż / od, tak samo jak, moim zdaniem
+
 ### 🔁 Niż czy od?
 
 | Konstrukcja | Jak używamy | Przykład |
@@ -164,6 +202,16 @@ Słownictwo — karty
 | <b>od</b> + dopełniacz | tylko przed rzeczownikiem/zaimkiem | Kraków jest większy od Gdańska. |
 
 📌 Po <i>od</i> rzeczownik zmienia końcówkę (dopełniacz): <i>od Gdańska, od mojej siostry, od niego</i>. Po <i>niż</i> — bez zmiany.
+
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> Як і українською: «старший, ніж я» — <i>starszy <b>niż</b> ja</i>, «старший від мене» — <i>starszy <b>od</b> mnie</i> (після <i>od</i> — родовий). «Такий самий, як» — <i><b>taki sam jak</b></i>, «чим більше…, тим краще» — <i><b>im</b> więcej…, <b>tym</b> lepiej</i>. А «на мою думку» польською — без прийменника: <i>moim zdaniem</i> (орудний).
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-81-kto-starszy-kto-lepszy/grammar?blocks=g4">
+4. Niż czy od?
+</embed>
 
 ### ⚖️ Takie samo: tak samo … jak
 
@@ -192,34 +240,37 @@ Słownictwo — karty
 | <b>wydaje mi się, że…</b> | mówię opinię, ale nie jestem na sto procent pewny |
 | <b>z jednej strony… z drugiej strony…</b> | pokazuję dwa argumenty |
 
-### 🇺🇦 Pułapki z ukraińskiego
-
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| більш добрий | bardziej dobry | <b>lepszy</b> | dobry stopniuje się nieregularnie |
-| старший чим я | starszy czym ja | starszy <b>niż</b> ja / <b>od</b> mnie | po polsku „niż” albo „od”, nie „czym” |
-| такий же, як | taki ten sam | <b>taki sam</b> jak | przymiotnik „sam”, nie zaimek „ten” |
-
-| Po ukraińsku | ✗ | ✓ | Dlaczego |
-| --- | --- | --- | --- |
-| на мою думку | w moim zdaniu | <b>moim</b> zdaniem | narzędnik bez przyimka „w” |
-| найбільш здібний | najbardziej zdolny | <b>naj</b>zdolniejszy | zdolny stopniuje się regularnie |
-
-✍️ <b>Ćwiczenie 1–3</b> — stopniowanie: od łatwego do tekstu z lukami.
-
-<embed source="https://werba-way.vercel.app/embed/pl-a2-81-kto-starszy-kto-lepszy/grammar?blocks=g1-g3">
-Ćwiczenia gramatyczne — g1-g3
+<embed source="https://werba-way.vercel.app/embed/pl-a2-81-kto-starszy-kto-lepszy/grammar?blocks=g5">
+5. Ułóż zdanie
 </embed>
 
-✍️ <b>Ćwiczenie 4–6</b> — niż / od, ułóż zdanie i popraw błąd.
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
 
-<embed source="https://werba-way.vercel.app/embed/pl-a2-81-kto-starszy-kto-lepszy/grammar?blocks=g4-g6">
-Ćwiczenia gramatyczne — g4-g6
+<b>Пастка:</b> «старший, чим я» → ✓ <i>starszy <b>niż</b> ja / <b>od</b> mnie</i>. «На мою думку» → ✓ <i><b>moim zdaniem</b></i> (не ✗ <i>w moim zdaniu</i>). «Такий же, як» → ✓ <i>taki <b>sam</b> jak</i>; «так само добре, як» → ✓ <i>tak samo dobrze <b>jak</b></i>.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-81-kto-starszy-kto-lepszy/grammar?blocks=g6">
+6. Popraw błąd
+</embed>
+
+### 📌 Ściąga: porcja 2
+
+- <i>niż</i> + mianownik (zawsze): <i>większy niż Gdańsk</i>; <i>od</i> + dopełniacz: <i>większy od Gdańska</i>.
+- <i>tak samo … jak</i>; <i>taki sam … jak</i>; <i>im więcej…, tym lepiej</i>.
+- <i>moim zdaniem, wydaje mi się, że…, zgadzam się z tobą, masz rację co do…</i>
+
+### 🔁 Ćwiczenia zbiorcze
+
+Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-81-kto-starszy-kto-lepszy/grammar?blocks=gz">
+Ćwiczenia zbiorcze
 </embed>
 
 ---
 
-## 🎭 4. Zadania komunikacyjne
+## 🎭 5. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -233,7 +284,7 @@ Słownictwo — karty
 
 </div></aside>
 
-👉 <b>Teraz Twoja kolej.</b> Trzy sytuacje — odwróć kartę i odegraj rozmowę.
+👉 <b>Teraz Twoja kolej.</b> Trzy sytuacje — w pierwszej najpierw przeczytaj rozmowę-wzór w rolach, potem odwróć kartę i odegraj swoją.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-81-kto-starszy-kto-lepszy/comm-tasks">
 Zadania komunikacyjne
@@ -249,7 +300,7 @@ Elementy języka
 
 ---
 
-## ✅ 5. Podsumowanie
+## ✅ 6. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -265,7 +316,7 @@ Elementy języka
 
 ---
 
-## 🏠 6. Praca domowa
+## 🏠 7. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>list z porównaniem</b>.
 
@@ -281,11 +332,25 @@ Obejrzyj film <b>„Kraków czy Warszawa? Porównanie miast”</b> — albo inny
 1. Wypisz trzy różnice, które pamiętasz, używając stopnia wyższego.
 1. Które miasto Tobie się bardziej podoba i dlaczego?
 
+### 🎬 Wideo
+
+Obejrzyj film <b>„GRAMATYKA: Stopniowanie (1)”</b> (Pozdrowienia z Polski, około 13 minut):
+
+<video source="https://www.youtube.com/watch?v=ip38rJUMYGk">
+GRAMATYKA: Stopniowanie (1)
+</video>
+
+Odpowiedz pisemnie (po 1–2 zdania):
+
+1. Zapisz trzy przymiotniki z filmu w trzech stopniach (<i>tani — tańszy — najtańszy</i>).
+1. Porównaj dwa miasta, które znasz: dwa zdania z <i>niż</i>.
+1. Które formy są nieregularne? Zapisz dwie.
+
 ### ✍️ Pisanie
 
 <aside class="lp-callout" data-tone="blue"><span class="lp-callout-icon" aria-hidden="true">📝</span><div class="lp-callout-body">
 
-Napisz krótki tekst (<b>80–100 słów</b>) „Dwie osoby, które znam” — porównaj dwie osoby z Twojej rodziny albo wśród znajomych.
+Napisz krótki tekst (<b>100–120 słów</b>) „Dwie osoby, które znam” — porównaj dwie osoby z Twojej rodziny albo wśród znajomych.
 
 <b>W tekście:</b>
 

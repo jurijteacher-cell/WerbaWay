@@ -19,20 +19,31 @@ teacherOf: pl-a2-77-dlaczego
 | Хв | Розділ | Що робимо |
 | --- | --- | --- |
 | 0–3 | Cele + розминка | Цілі вголос. Учень записує одне слово — що змінилося в його житті цього року. |
-| 3–12 | 1. Czytanie + e1 | Учень читає e-mail пана Пйотра. Для кожного виділеного сполучника — «причина чи наслідок?». 4 питання усно, потім e1. |
+| 3–12 | 1. Czytanie + e1 | Учень читає e-mail пана Пйотра. Для кожного виділеного сполучника — «причина чи наслідок?». 4 питання усно → t1, t2 → e1. |
 | 12–18 | 2. Słownictwo + ćw. 1 | Картки по групах; зупинись на <i>przecież</i> і <i>cieszyć się, że</i>. Потім g1. |
-| 18–38 | 3. Gramatyka + g2–g3 | Таблиця 5 сполучників (5 хв), потім «причина ↔ наслідок» — одна думка двома способами на дошці (5 хв). <i>że</i> після дієслів — 3 хв. g2–g3 разом. g4–g5 — якщо лишився час. |
-| 38–55 | 4. c1, c2 | c1 → c2, ти — працівник, що питає «dlaczego?». |
-| 55–60 | 5. Podsumowanie + ДЗ | Чекліст, повернення до розминки (3 речення: що, чому, що з цього). Поясни письмо. |
+| 18–30 | 3. Porcja 1 | 5 сполучників, «причина ↔ наслідок» на дошці → g2; <i>Dlaczego? — Bo…</i> → g4 → пастка «тому що ≠ dlatego» → g6. |
+| 30–38 | 4. Porcja 2 | <i>że</i> після дієслів → g3 → пастка «myślę, co» → g5; gz — якщо є час. |
+| 38–55 | 5. c1, c2 | c1: спершу діалог Томека й Олени в ролях (ти — Tomek), потім ти питаєш учня «dlaczego?» про його життя → c2, ти — працівник, що питає «dlaczego?». el1 — на уроці, el2 — у ДЗ. |
+| 55–60 | 6. Podsumowanie + ДЗ | Чекліст, повернення до розминки (3 речення: що, чому, що з цього). Поясни письмо. |
 
-<b>Формат 2 × 45 хв:</b> ① Czytanie, e1, Słownictwo, g1, 5 сполучників, g2 · ② причина ↔ наслідок, <i>że</i>, g3–g5, c1, c2, Podsumowanie, ДЗ.
+<b>Формат 2 × 45 хв:</b> ① Czytanie, t1, t2, e1, Słownictwo, g1, Porcja 1 (g2, g4, g6) · ② Porcja 2 (g3, g5), gz, c1, c2, Podsumowanie, ДЗ.
 
 ### Учень швидший / повільніший
 
-- <b>Швидший:</b> g4–g5 на уроці; у c1 вимагай <i>dlatego że</i> і одне <i>przecież</i>; у c2 — три причини й контраргумент: <i>Wiem, że…, ale…</i>
-- <b>Повільніший:</b> лише <i>bo, dlatego, że</i>; <i>ponieważ / więc</i> — упізнавати. g4–g5 — у домашку, c2 перенеси на початок 78.
+- <b>Швидший:</b> gz на уроці; у c1 вимагай <i>dlatego że</i> і одне <i>przecież</i>; у c2 — три причини й контраргумент: <i>Wiem, że…, ale…</i>
+- <b>Повільніший:</b> лише <i>bo, dlatego, że</i>; <i>ponieważ / więc</i> — упізнавати. g6 і gz — у домашку, c2 перенеси на початок 78.
 
 ---
+
+## 🧩 Порції граматики (уніфіковано 07.12.2026)
+
+| Хв | Порція | Теорія (озвучити) | Вправи | Винятки / пастка |
+| --- | --- | --- | --- | --- |
+| 18–30 | 1. Bo, ponieważ, dlatego, więc | 5 сполучників; причина ↔ наслідок; <i>Dlaczego? — Bo…</i> | g2 (7), g4 (6), g6 (6) | пастка «тому що» → <i>dlatego</i>; <i>bo</i> на початку речення |
+| 30–38 | 2. Że — wiem, myślę, cieszę się | <i>że</i> після дієслів; <i>co</i> ≠ <i>że</i>; кома | g3 (8), g5 (6) | пастка «myślę, co…» |
+| — | Zbiorcze |  | gz (10) |  |
+
+Таблицю «Pułapki z ukraińskiego» прибрано: її зміст — у рамках «Пастка» біля порцій (пункт «Wiem że / Wiem, że» знято: кома є і в українській, це не калька). t2: ponieważ · więc · że · Dlatego · bo · że.
 
 ## 🧩 Що казати на граматиці
 
@@ -81,13 +92,13 @@ teacherOf: pl-a2-77-dlaczego
 | Усі 4 пункти (що змінилося; 2 причини; що з цього; думка й емоції) | 0–3 |
 | ≥3 <i>bo / ponieważ</i> і ≥2 <i>dlatego / więc</i> — правильний напрямок причина / наслідок | 0–3 |
 | ≥2 <i>że</i> після дієслів, коми перед сполучниками | 0–3 |
-| Форма повідомлення, 80–100 слів | 0–1 |
+| Форма повідомлення, 100–120 слів | 0–1 |
 
-<b>Зразок (90 слів):</b>
+<b>Зразок (109 слів):</b>
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">📝</span><div class="lp-callout-body">
 
-Cześć, Ania!<br>Mam dużą nowość: od marca pracuję w nowej firmie. Zmieniłam pracę, ponieważ w starej firmie miałam bardzo mało czasu dla rodziny. Poza tym nowe biuro jest blisko mojego domu, więc nie muszę już stać w korkach. Teraz pracuję od dziewiątej do piątej, dlatego po pracy mogę odebrać syna z przedszkola. Myślę, że to była dobra decyzja, bo jestem spokojna i mam dużo energii. Trochę się martwię, że nie mam jeszcze dużego doświadczenia, ale szef mówi, że wszystko będzie dobrze. Cieszę się, że się odważyłam!<br>Pozdrawiam<br>Olha
+Cześć, Ania!<br>Mam dużą nowość: od marca pracuję w nowej firmie. Zmieniłam pracę, ponieważ w starej firmie miałam bardzo mało czasu dla rodziny. Poza tym nowe biuro jest blisko mojego domu, więc nie muszę już stać w korkach. W piątki kończymy wcześniej, dlatego mamy z mężem długi weekend. Teraz pracuję od dziewiątej do piątej, dlatego po pracy mogę odebrać syna z przedszkola. Myślę, że to była dobra decyzja, bo jestem spokojna i mam dużo energii. Trochę się martwię, że nie mam jeszcze dużego doświadczenia, ale szef mówi, że wszystko będzie dobrze. Mam też miłych kolegów, bo w zespole są sami młodzi ludzie. Cieszę się, że się odważyłam!<br>Pozdrawiam<br>Olha
 
 </div></aside>
 
@@ -97,3 +108,7 @@ Cześć, Ania!<br>Mam dużą nowość: od marca pracuję w nowej firmie. Zmieni�
 
 - Обкладинка: Fot. Flipsnack / Unsplash (photo-1637855193741).
 - Фото в тексті: Fot. Kelly Sikkema / Unsplash (photo-1507925921958).
+
+## 🎬 Відео в ДЗ (додано 07.12.2026)
+
+Płynnie po polsku · «POLISH VOCABULARY IS COOL: Conjunctions (spójniki)» · ≈ 7 тис. · 2022 (oEmbed 200). Поріг ≥ 10 тис. не виконаний; популярніші ролики — шкільна граматика для носіїв.
