@@ -90,7 +90,7 @@ notion: https://app.notion.com/p/TEACHER-Rodzina-dawniej-i-dzi-B1-40d96e03c7c881
 - <b>Слова з №1 (≥6):</b> у тексті — <i>piętro, winda, klatka schodowa, sąsiedzi, dogadać się, przeprowadzić się</i>; у вправах — <i>zebranie, klatka, parter, przeprowadzka, piętra</i>.
 - <b>Слова з №2:</b> <i>lekarz rodzinny</i> (текст), <i>lekarze</i> (ćw. 5), <i>pielęgniarki</i> (ćw. 2, ДЗ).
 - <b>Граматика:</b> родовий множини з №2 — блок «Dopełniacz liczby mnogiej w rodzinie», ćw. 6 (<i>sióstr, rodzin, pokoleń</i>), ćw. 8 (<i>ludzi, pieniędzy, braci, przyjaciół</i>); орудний з №1 — у множині (<i>z rodzicami, między ciociami, z synami</i>).
-- <b>Сюжет:</b> та сама родина Олени в Любліні (Тарас, Максим), сусіди пані Моніка і пан Генрик, блок без ліфта. Нова героїня — бабуся Ганна (87 років), батьки Олени з Луцька.
+- <b>Сюжет:</b> та сама родина Олени в Любліні (Тарас, Максим), сусіди пані Моніка і пан Генрик, блок без ліфта. Нова героїня — бабуся Ганна (77 років, мама мами Олени, живе в селі Zalesie під Любліном), батьки Олени з Луцька.
 
 ---
 
@@ -120,5 +120,5 @@ Cześć Kasiu,<br>dziękuję za list! Bardzo się cieszę, że w wakacje przyjed
 
 - Коефіцієнт народжуваності 1,99 (1990) і 1,10 (2024); медіана віку жінок, які народжують, — 26 (1990) і 31 (2024); медіана віку молодят у 2024 — 32 (чоловіки) і майже 30 (жінки) — <a href="https://ssgk.stat.gov.pl/01.2026/Ludnosc.html">GUS, Sytuacja społeczno-gospodarcza kraju, Ludność, 30.01.2026</a>. У тексті це передано як «zwykle około», бо це медіана, а не середнє; вік молодят — для всіх шлюбів, не лише перших.
 - ДЗ: сторінка <a href="http://gov.pl/">gov.pl</a> про Kartę Dużej Rodziny датована 10.01.2019 — відкрита і чинна, але стара; питання ДЗ стосуються лише того, що на ній написано.
-- Сюжетні деталі (бабуся 87 років, весілля три дні, сини пані Моніки в Гданську і Дубліні) — художні.
+- Сюжетні деталі (бабуся 77 років, весілля три дні, сини пані Моніки в Гданську і Дубліні) — художні.
 - Фото в тексті: Laura Fuhrman (<a href="https://unsplash.com/photos/person-opening-photo-album-displaying-grayscale-photos-73OJLcahQHg">album</a>), Ekaterina Shakharova (<a href="https://unsplash.com/photos/elderly-woman-hugging-young-child-L4nwL3195U0">babcia z wnuczką</a>) / Unsplash.

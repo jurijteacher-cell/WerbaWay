@@ -43,7 +43,7 @@ Potem wyjaśnił babci kilka zasad. — Nikomu nie podawaj hasła — powiedzia�
 
 Najbardziej ucieszyła się sąsiadka, babcia Bartka. Bartek pracuje zdalnie i zna się na internecie, więc usiadł z nami przy stole i pomógł też jej. Od tej pory obie panie <b>wysyłają do siebie</b> wiadomości głosowe, choć mieszkają dwa kroki <b>od siebie</b>, i <b>pomagają sobie nawzajem</b>, kiedy coś nie działa. — Kiedyś wystarczył płot — śmieje się Bartek — a teraz mają jeszcze komunikator.
 
-Najważniejszy był jednak wieczór. O ósmej zadzwoniła Ira: pierwsza rozmowa wideo od roku! Ira i babcia <b>patrzyły na siebie</b> przez ekran i przez chwilę nic nie mówiły. Potem obie zaczęły płakać, a potem się śmiać. Rozmawiały prawie godzinę. Na koniec umówiły się, że będą <b>widywać się</b> co niedzielę.
+Najważniejszy był jednak wieczór. O ósmej zadzwoniła Ira: pierwsza rozmowa wideo w życiu babci! Ira i babcia <b>patrzyły na siebie</b> przez ekran i przez chwilę nic nie mówiły. Potem obie zaczęły płakać, a potem się śmiać. Rozmawiały prawie godzinę. Na koniec umówiły się, że będą <b>widywać się</b> co niedzielę.
 
 ![Znajomi przy stole w kawiarni patrzą w telefony. Fot. Vitaly Gariev / Unsplash](https://images.unsplash.com/photo-1790749871259-c4b211810523?w=1400&q=80&fm=jpg&fit=max)
 

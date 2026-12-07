@@ -34,7 +34,7 @@ notion: https://app.notion.com/p/Trzy-pokolenia-przy-jednym-stole-rodzina-dawnie
 
 Olena znowu pisze na blogu. Tym razem o tym, jak babcia Hanna przyjechała do Lublina i jak Maksym robił szkolny projekt. Czytaj i zauważ, kiedy mówimy „oni”, a kiedy „one”.
 
-W listopadzie Maksym dostał w szkole projekt „Rodzina dawniej i dziś”. Wszyscy <b>uczniowie</b> w jego klasie mieli porozmawiać z najstarszą osobą w rodzinie. U nas to babcia Hanna, mama mojej mamy. Ma osiemdziesiąt siedem lat i pierwszy raz przyjechała do Polski. Trzecie piętro bez windy? — W moim wieku schody to najlepszy lekarz rodzinny — śmiała się na klatce schodowej.
+W listopadzie Maksym dostał w szkole projekt „Rodzina dawniej i dziś”. Wszyscy <b>uczniowie</b> w jego klasie mieli porozmawiać z najstarszą osobą w rodzinie. U nas to babcia Hanna, mama mojej mamy. Ma siedemdziesiąt siedem lat i całe życie mieszka w Zalesiu, czterdzieści kilometrów od Lublina. Do nas na cały weekend przyjechała pierwszy raz. Trzecie piętro bez windy? — W moim wieku schody to najlepszy lekarz rodzinny — śmiała się na klatce schodowej.
 
 W sobotę przy stole siedzieli wszyscy: babcia, <b>moi rodzice</b>, którzy przyjechali z Łucka, Taras, Maksym i ja. Wieczorem przyszli jeszcze <b>nasi sąsiedzi</b>, pani Monika i pan Henryk. Babcia od razu dogadała się z panią Moniką — obie lubią mocną herbatę i szczere rozmowy. Maksym położył na stole telefon, włączył nagrywanie i zaczął pytać.
 

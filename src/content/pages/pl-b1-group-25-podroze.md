@@ -35,17 +35,17 @@ Olena pisze na blogu o planach na lipiec. Czytaj i zauważ, kiedy pojawia się f
 
 Co roku <b>jeździmy</b> nad morze na dwa tygodnie — w tym roku też, tylko inaczej. Zwykle <b>jedziemy</b> samochodem, ale skoda Tarasa ma już swoje lata, więc w lipcu <b>jedziemy</b> pociągiem. Bilety kupiliśmy w kwietniu: odjazd z Lublina o szóstej dwadzieścia, jedna przesiadka w Warszawie, przyjazd do Gdyni po południu.
 
-Najbardziej czeka Maksym. On od dwóch lat <b>jeździ</b> do Kuby do Szczecina, więc dworce zna lepiej niż my. — Mamo, do wagonu <b>wchodzi się</b> od tej strony, gdzie stoi konduktor — mówi i patrzy na mnie jak na turystkę. W tym roku Kuba <b>przyjedzie</b> do nas nad morze na trzy dni, a potem obaj <b>popłyną</b> promem na Hel.
+Najbardziej czeka Maksym. On od zimy <b>jeździ</b> do Kuby do Szczecina prawie co miesiąc, więc dworce zna lepiej niż my. — Mamo, do wagonu <b>wchodzi się</b> od tej strony, gdzie stoi konduktor — mówi i patrzy na mnie jak na turystkę. W tym roku Kuba <b>przyjedzie</b> do nas nad morze na trzy dni, a potem obaj <b>popłyną</b> promem na Hel.
 
 ![Widok z okna pociągu na górską dolinę. Fot. Abby Rurenko / Unsplash](https://images.unsplash.com/photo-1603270504031-4344a08b28b6?w=1200&q=80&fm=jpg&fit=max)
 
-Babcia Hanna z Zalesia jeszcze nigdy nie <b>latała</b> samolotem i nie ma zamiaru. — Po co <b>latać</b>, jak można <b>jechać</b> pociągiem i patrzeć w okno? — pyta. Ale do Gdyni z nami nie <b>jedzie</b>. Mówi, że w sierpniu plaże są zatłoczone, a ona woli <b>chodzić</b> po swoim lesie.
+Babcia Hanna z Zalesia jeszcze nigdy nie <b>latała</b> samolotem i nie ma zamiaru. — Po co <b>latać</b>, jak można <b>jechać</b> pociągiem i patrzeć w okno? — pyta. Ale do Gdyni z nami nie <b>jedzie</b>. Mówi, że latem plaże są zatłoczone, a ona woli <b>chodzić</b> po swoim lesie.
 
-Bartek, nasz sąsiad z Zalesia, <b>jeździ</b> do Warszawy raz w miesiącu — pracuje zdalnie i <b>wozi</b> ze sobą tylko plecak i ładowarkę. Obiecał, że w lipcu <b>zawiezie</b> babcię do Kazimierza Dolnego, bo ona chciała tam pojechać od lat. Pani Monika, sąsiadka z trzeciego piętra, ma inny plan: <b>idzie</b> w góry. Nie „jedzie w góry na tydzień”, a właśnie <b>idzie</b> — szlakiem, z plecakiem, ze schroniska do schroniska. Mówi, że to jej odpoczynek.
+Bartek, sąsiad babci z Zalesia, <b>jeździ</b> do Warszawy raz w miesiącu — pracuje zdalnie i <b>wozi</b> ze sobą tylko plecak i ładowarkę. Obiecał, że w lipcu <b>zawiezie</b> babcię do Kazimierza Dolnego, bo ona chciała tam pojechać od lat. Pani Monika, nasza sąsiadka z góry, ma inny plan: <b>idzie</b> w góry. Nie „jedzie w góry na tydzień”, a właśnie <b>idzie</b> — szlakiem, z plecakiem, ze schroniska do schroniska. Mówi, że to jej odpoczynek.
 
 ![Schronisko w górach w słoneczny dzień. Fot. Kacper Borucki / Unsplash](https://images.unsplash.com/photo-1633110067105-7d5bc9ee4c50?w=1200&q=80&fm=jpg&fit=max)
 
-A Ira dzwoni z Toronto co drugi dzień. <b>Przylatuje</b> pod koniec czerwca i zostaje u nas trzy tygodnie. Zasięg w Zalesiu jest słaby, więc rozmawiamy przez wiadomości głosowe. Wczoraj przysłała listę: co chce zwiedzić, czego nie chce robić i ile razy w tygodniu chce <b>chodzić</b> na kawę. Ira jest bardzo punktualna i bardzo cierpliwa — dwadzieścia lat przyjaźni na odległość czegoś uczy.
+A Ira dzwoni z Toronto co drugi dzień. <b>Przylatuje</b> pod koniec czerwca i zostaje u nas trzy tygodnie. Zasięg w Zalesiu jest słaby, więc rozmawiamy przez wiadomości głosowe. Wczoraj przysłała listę: co chce zwiedzić, czego nie chce robić i ile razy w tygodniu chce <b>chodzić</b> na kawę. Ira jest bardzo punktualna i bardzo cierpliwa — ponad pięć lat przyjaźni na odległość czegoś uczy.
 
 Pan Wiesław z parteru też się szykuje. Co drugi rok <b>jeździ</b> z żoną do sanatorium i zawsze <b>wozi</b> ze sobą własną poduszkę. — Pociągi <b>chodzą</b> rzadziej niż kiedyś — mówi — ale ja się nie spieszę. W tym roku <b>pojadą</b> dopiero we wrześniu, kiedy plaże pustoszeją, a bilety są tańsze.
 

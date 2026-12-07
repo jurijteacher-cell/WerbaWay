@@ -104,7 +104,7 @@ Słownictwo — karty
 <b>Warto użyć</b>
 
 - <b>Zgłaszam usterkę:</b> Dzwonię w sprawie awarii w… · Od rana cieknie woda pod… · Kiedy może przyjść hydraulik?
-- <b>Proszę sąsiada:</b> Przepraszam, że przeszkadzam, ale… · Czy mógłby Pan trochę ściszyć? · Może się dogadamy?
+- <b>Proszę sąsiada:</b> Przepraszam, że przeszkadzam, ale… · Czy mógłby pan trochę ściszyć? · Może się dogadamy?
 - <b>Pytam o mieszkanie:</b> Ile wynosi czynsz? · Czy media są wliczone? · Jaka jest kaucja?
 - <b>Mówię, gdzie co jest:</b> Sklep jest za blokiem · Śmieci wynosimy pod… · Autobus odjeżdża sprzed szkoły
 - <b>Reaguję:</b> Rozumiem · Nie ma problemu · Przepraszam, to się więcej nie powtórzy

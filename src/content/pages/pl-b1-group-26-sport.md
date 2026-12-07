@@ -41,7 +41,7 @@ Taras przyszedł. Za pierwszym razem połowę trasy przeszedł, a drugą połow�
 
 Maksym śmieje się z ojca, ale sam trenuje trzy razy w tygodniu. Gra w siatkówkę w szkolnej drużynie, a w niedziele gra z <b>przyjaciółmi</b> na boisku za blokiem. Trener powtarza im: — Patrzcie <b>oczami</b>, nie tylko <b>rękami</b>! — bo chłopcy widzą piłkę, ale nie widzą siebie nawzajem. W grudniu jadą na turniej do Rzeszowa. <b>Pieniądze</b> na autokar zbierają rodzice. Olena dała dwieście złotych i powiedziała: — <b>Niech wygra</b> lepsza drużyna. Byle wasza.
 
-Babcia Hanna w Zalesiu chodzi z kijkami. Ma siedemdziesiąt osiem <b>lat</b> i koleżanki z koła gospodyń, z którymi co rano idzie szlakiem do lasu i z powrotem. — Kiedyś <b>ludzie</b> nie chodzili na spacery, bo mieli robotę w polu — mówi. — Teraz roboty nie ma, to <b>niech</b> chociaż nogi <b>pracują</b>. Koleżanki twierdzą, że odkąd chodzą razem, mniej bolą je <b>ręce</b> i kolana, a w sklepie wszystkie mówią sobie po imieniu.
+Babcia Hanna w Zalesiu chodzi z kijkami. Ma siedemdziesiąt osiem <b>lat</b> i koleżanki z koła gospodyń, z którymi co rano idzie szlakiem do lasu i z powrotem. — Kiedyś <b>ludzie</b> nie chodzili na spacery, bo mieli robotę w polu — mówi. — Teraz roboty nie ma, to <b>niech</b> chociaż nogi <b>pracują</b>. Koleżanki twierdzą, że odkąd chodzą razem, mniej bolą je <b>ręce</b> i kolana, a na zebraniach koła wszystkie mówią sobie po imieniu.
 
 Pan Wiesław z parteru od <b>lat</b> pływa na basenie we wtorki i czwartki. Mówi, że w wodzie nie czuje ani swoich <b>lat</b>, ani kolan. Po operacji kolana lekarz kazał mu ćwiczyć, a on ćwiczy sumiennie, chociaż głośno narzeka. <b>Dzieci</b> sąsiadów nazywają go „pan Delfin”.
 

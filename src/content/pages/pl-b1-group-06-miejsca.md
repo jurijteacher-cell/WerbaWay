@@ -36,25 +36,15 @@ Większość turystów, <b>którzy</b> przyjeżdżają do Polski, odwiedza te sa
 
 <b>Kanał Elbląski</b> to budowla, <b>którą</b> inżynierowie nazywają cudem techniki. Na odcinku, <b>który</b> ma tylko dziewięć kilometrów, różnica poziomów wody wynosi prawie sto metrów. Dlatego statki nie płyną tam zwykłą drogą: wjeżdżają na wózki, <b>które</b> jadą po szynach przez łąki. Kanał zaprojektował Georg Jacob Steenke, a budowę, <b>którą</b> zaczęto w 1844 roku, skończono dopiero w 1881 roku. Rejsy odbywają się od kwietnia do końca września.
 
-![Kanał Elbląski](/content/pl-b1-group-06-miejsca/n-3d096e03.png)
+![Statek na wózku na pochylni Kanału Elbląskiego](/content/pl-b1-group-06-miejsca/n-3d096e03.png)
 
 W lesie niedaleko Gryfina rośnie około stu sosen, <b>których</b> pnie tuż przy ziemi wyginają się jak litera C. Drzewa posadzono prawdopodobnie w 1934 roku. Nikt nie wie na pewno, <b>co</b> się z nimi stało. Najpopularniejsza teoria mówi, że ludzie celowo wyginali młode drzewa, <b>z których</b> chcieli potem robić części łodzi. Dziś <b>Krzywy Las</b> jest pomnikiem przyrody, <b>do którego</b> przyjeżdżają fotografowie z całego świata.
 
-![](/content/pl-b1-group-06-miejsca/n-3d096e03.png)
-
 <b>Zalipie</b> to mała wieś w Małopolsce, <b>w której</b> kobiety od ponad stu lat malują kwiaty na domach, płotach, a nawet na budach dla psów. Co roku odbywa się tu konkurs „Malowana Chata”, <b>w którym</b> gospodynie pokazują swoje prace. Jedną z najsłynniejszych malarek była Felicja Curyłowa, <b>której</b> dom jest dziś muzeum.
-
-![](/content/pl-b1-group-06-miejsca/n-3d096e03.png)
-
-![](/content/pl-b1-group-06-miejsca/n-3d096e03.png)
 
 <b>Kopalnia soli w Wieliczce</b> to miejsce, <b>gdzie</b> sól wydobywano od XIII wieku. W 1978 roku, jako jedno z pierwszych miejsc na świecie, trafiła na listę światowego dziedzictwa UNESCO. Najbardziej znana jest podziemna kaplica, <b>w której</b> wszystko — ołtarz, rzeźby, a nawet żyrandole — zrobiono z soli.
 
-![](/content/pl-b1-group-06-miejsca/n-3d096e03.png)
-
 <b>Hańcza</b> na Suwalszczyźnie to jezioro, <b>którego</b> głębokość wynosi 108,5 metra — najgłębsze jezioro w Polsce. Woda jest tak zimna i czysta, że przyjeżdżają tu nurkowie, <b>dla których</b> to jedno z najlepszych miejsc do treningu w kraju. Można tu nurkować przez cały rok, nawet pod lodem.
-
-![](/content/pl-b1-group-06-miejsca/n-3d096e03.png)
 
 Co łączy te miejsca? Żadne z nich nie jest wielkim miastem, <b>do którego</b> jeździ się na weekend. To miejsca, <b>o których</b> trzeba najpierw usłyszeć, a potem specjalnie do nich pojechać. Może właśnie dlatego zostają w pamięci najdłużej.
 

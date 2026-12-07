@@ -170,7 +170,7 @@ Ten sam człowiek — trzy formy. Wybór zależy od miejsca w zdaniu.<br><b>go �
 | Narzędnik | — | — | z <b>nim</b>, z <b>nią</b> |
 | Miejscownik | — | — | o <b>nim</b>, o <b>niej</b> |
 
-📌 Narzędnik i miejscownik zawsze stoją po przyimku, więc mają tylko formę z <b>n-</b>.
+📌 Narzędnik i miejscownik mają tylko formę z <b>n-</b> — także bez przyimka: <i>Opiekuję się nim. Interesuję się nią.</i>
 
 ### 👥 Oni i one
 

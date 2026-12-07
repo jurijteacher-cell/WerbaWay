@@ -21,7 +21,7 @@ teacherOf: pl-b1-group-25-podroze
 | Хв | Порція / розділ | Що робимо |
 | --- | --- | --- |
 | 0–5 | Cele + розминка | Цілі вголос. Учень записує одне слово про свою останню подорож і не показує. Повернемось у Podsumowaniu. |
-| 5–25 | 1. Czytanie | Читає вголос абзацами. Після кожного питай: «Czy to jedna droga czy nawyk? Po czym to wiesz?» — учень шукає сигнал (<i>co roku, w piątek, od dwóch lat</i>). |
+| 5–25 | 1. Czytanie | Читає вголос абзацами. Після кожного питай: «Czy to jedna droga czy nawyk? Po czym to wiesz?» — учень шукає сигнал (<i>co roku, w piątek, co miesiąc</i>). |
 | 25–40 | Pytania + e1 + t1 + t2 | 4 питання усно, далі e1 самостійно, потім хронологія t1 і луки t2. |
 | 40–60 | 2. Słownictwo | Картки, потім g1. Озвучити: <i>przesiadka, opóźnienie, zdążyć, kwatera, schronisko, szlak</i> — решту учень читає сам. |
 | 60–70 | 3. Praktyka mówienia | 4–5 питань із семи, по 2–3 речення. Решту лишити на заняття 2, якщо бракує часу. |

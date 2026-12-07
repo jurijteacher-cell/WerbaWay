@@ -44,7 +44,7 @@ Z transportem jest trudniej. Taras dojeżdża do pracy skodą, <b>mimo że</b> d
 
 Pani Monika, nasza sąsiadka, jest pielęgniarką i często ma dyżury do późna. — Ekologia to piękna sprawa, <b>ale</b> po dwunastu godzinach w szpitalu nie mam siły na rower — przyznaje. <b>Za to</b> od roku nie kupuje wody w butelkach: ma w domu filtr i wszędzie nosi butelkę wielorazową.
 
-Najwięcej zrobił <b>jednak</b> pan Wiesław z parteru. <b>Chociaż</b> ma siedemdziesiąt lat, razem z sąsiadami założył na naszym podwórku ogródek społeczny. Rosną tam pomidory, zioła i truskawki, <b>a</b> w rogu stoi kompostownik. — Kiedyś był tu tylko beton i parking — wspomina. — Spółdzielnia się zgodziła, <b>mimo</b> protestów kilku kierowców. Teraz w upały na podwórku jest chłodniej, bo mamy trawę zamiast asfaltu i dwa młode drzewa.
+Najwięcej zrobił <b>jednak</b> pan Wiesław z parteru. <b>Chociaż</b> ma siedemdziesiąt lat, razem z sąsiadami założył na naszym podwórku ogródek społeczny. Rosną tam pomidory, zioła i truskawki, <b>a</b> w rogu stoi kompostownik. — Kiedyś był tu tylko beton i parking — wspomina. — Wspólnota się zgodziła, <b>mimo</b> protestów kilku kierowców. Teraz w upały na podwórku jest chłodniej, bo mamy trawę zamiast asfaltu i dwa młode drzewa.
 
 ![Dwie osoby pracują przy drewnianych grządkach w ogrodzie społecznym. Fot. Zoshua Colah / Unsplash](https://images.unsplash.com/photo-1788538812809-f22af3a6993a?w=1400&q=80&fm=jpg&fit=max)
 

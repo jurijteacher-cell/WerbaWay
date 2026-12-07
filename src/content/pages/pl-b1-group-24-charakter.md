@@ -45,7 +45,7 @@ Maksym patrzył na zdjęcia i śmiał się: — Babciu, a kto to jest ten <b>ły
 
 — To twój pradziadek. Nie był łysy, tylko krótko ostrzyżony — obraziła się babcia. — I miał <b>swoje</b> zasady: nigdy nie mówił o ludziach źle za plecami.
 
-Tego samego wieczoru zadzwonił Bartek. Jego współlokator wyprowadza się z Warszawy, więc Bartek szuka kogoś na jego miejsce i pisze ogłoszenie.
+Tego samego wieczoru zadzwonił Bartek. Od listopada znowu będzie pracował w biurze w Warszawie. Lord zostaje u jego babci w Zalesiu, a Bartek wynajął mieszkanie, szuka współlokatora i pisze ogłoszenie.
 
 — Napisałem tak: „Szukam spokojnej, <b>uczciwej</b> osoby, <b>która</b> pracuje i nie imprezuje w tygodniu” — przeczytał. — Tylko nie wiem, <b>jaki</b> powinien być taki tekst.
 
@@ -255,12 +255,12 @@ Gdy mówimy o człowieku, którego nie nazywamy, zaczynamy od <b>ten, kto…</b>
 | pytanie zależne o charakter | <b>jaki</b> | Nie wiem, <b>jaki</b> on jest. |
 | pytanie zależne o wybór | <b>który</b> | Nie wiem, <b>który</b> z nich jest starszy. |
 
-### ⭐ Po stopniu najwyższym — zawsze jaki
+### ⭐ Po stopniu najwyższym — najlepiej jaki
 
 | Zdanie | Forma |
 | --- | --- |
 | To najcierpliwszy człowiek, <b>jakiego</b> znałam. | najwyższy stopień + <i>jaki</i> |
-| To najlepszy film, <b>jaki</b> widziałem. | nie „który widziałem” |
+| To najlepszy film, <b>jaki</b> widziałem. | „który widziałem” też się słyszy, ale norma i egzamin wolą jaki |
 | Jedyna osoba, <b>jaką</b> tam spotkałem. | po <i>jedyny</i> też <i>jaki</i> |
 
 📌 <b>Taki sam jak</b> — o identycznej rzeczy: <i>Mam <b>taki sam</b> płaszcz <b>jak</b> ty</i>. <b>Taki, jaki</b> — o podobnym typie: <i>Szukam takiego współlokatora, <b>jaki</b> był w akademiku</i>.

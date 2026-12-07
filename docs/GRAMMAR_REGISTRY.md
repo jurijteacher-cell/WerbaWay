@@ -124,7 +124,14 @@
 | `przeczenie-nikt-nic` | nikt / nic / nigdy / nigdzie / żaden + nie, niczyj (A2-основа; глибше — `negacja-podwojna`, B2) |
 
 ### B1
-`przypadki-funkcje` · `przypadki-przyimki` · `rzecz-lp-meski` · `rzecz-lp-zenski` · `rzecz-lp-nijaki` · `przym-lp` · `zaimki-przym` · `mn-mianownik-mos` · `mn-przypadki` · `rzecz-nieregularne` · `koniugacje` · `czasowniki-nieregularne` · `aspekt-tworzenie` · `aspekt-uzycie` · `ruch-przedrostki` · `ruch-iterat` · `zaimki-formy` · `enklityki-zaimki` · `zaimek-siebie` · `ktory-przypadki` · `wzgledne-inne` · `przyczyna-skutek` · `przyimki-przyczyny` · `przyzwolenie` · `przeciwstawienie` · `zeby-cel` · `zeby-zyczenie` · `niech` · `mowa-zalezna` · `pytania-zalezne` · `przypuszczajacy-formy` · `by-ruchome` · `warunek-realny` · `warunek-nierealny` · `modalne` · `rozkazujacy` · `rozkazujacy-aspekt`
+`przypadki-funkcje` · `przypadki-przyimki` · `rzecz-lp-meski` · `rzecz-lp-zenski` · `rzecz-lp-nijaki` · `przym-lp` · `zaimki-przym` · `mn-mianownik-mos` · `mn-przypadki` · `rzecz-nieregularne` · `koniugacje` · `czasowniki-nieregularne` · `aspekt-tworzenie` · `aspekt-uzycie` · `ruch-przedrostki` · `ruch-iterat` · `zaimki-formy` · `enklityki-zaimki` · `zaimek-siebie` · `ktory-przypadki` · `wzgledne-inne` · `przyczyna-skutek` · `przyimki-przyczyny` · `przyzwolenie` · `przeciwstawienie` · `zeby-cel` · `zeby-zyczenie` · `niech` · `mowa-zalezna` · `pytania-zalezne` · `przypuszczajacy-formy` · `by-ruchome` · `warunek-realny` · `warunek-nierealny` · `modalne` · `rozkazujacy` · `rozkazujacy-aspekt` · `pytania-szczegolowe` · `transformacje`
+
+Додано під час аудиту B1 (08.12.2026), для вставних лекцій 20a і 29a:
+
+| Тег | Що |
+|---|---|
+| `pytania-szczegolowe` | питання до підкресленої частини речення: *z kim? o czym? od której? czyje? jaką? ile czasu? na jak długo?* — державний B1, граматика, завд. 5 |
+| `transformacje` | трансформація речення зі словом у дужках: *nie podoba mi się → nie jestem zadowolony z…, nie ma pieniędzy → nie stać go na…, trzeba → należy* — державний B1, граматика, завд. 6 |
 
 ### B2
 `bierna-byc-zostac` · `bierna-czasy` · `bezosobowe-no-to` · `bezosobowe-sie` · `imieslow-czynny` · `imieslow-bierny` · `imieslow-ac` · `imieslow-wszy` · `odczasownikowe` · `liczebniki-odmiana` · `liczebniki-skladnia` · `liczebniki-zbiorowe` · `liczebniki-daty` · `przyimki-zlozone` · `rekcja` · `zaimki-nieokreslone` · `negacja-podwojna` · `slowotworstwo` · `sie-znaczenia` · `szyk` · `partykuly`

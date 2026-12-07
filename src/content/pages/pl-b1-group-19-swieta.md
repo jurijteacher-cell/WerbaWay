@@ -36,7 +36,7 @@ Olena pisze na blogu dzień po Wigilii i opowiada, kto co powiedział przy stole
 
 W tym roku Wigilia była u nas wyjątkowa. Od zeszłego roku dwudziesty czwarty grudnia jest w Polsce dniem wolnym od pracy, więc Taras nie musiał brać urlopu. A od kiedy w Ukrainie Boże Narodzenie obchodzi się dwudziestego piątego grudnia, świętujemy razem z polskimi sąsiadami, a nie dwa tygodnie później.
 
-Przez cały tydzień lepiliśmy pierogi i uszka, a Maksym ubrał choinkę — bombkami z drugiej ręki, bo jak mówi, nie warto kupować nowych. Dzień wcześniej zadzwoniła moja mama z Kijowa. <b>Zapytała, czy</b> zrobiłam kutię, i <b>przypomniała mi, żebym</b> dodała dużo maku i miodu, tak jak kiedyś robiła jej babcia.
+Przez cały tydzień lepiliśmy pierogi i uszka, a Maksym ubrał choinkę — bombkami z drugiej ręki, bo jak mówi, nie warto kupować nowych. Dzień wcześniej zadzwoniła moja mama z Łucka. <b>Zapytała, czy</b> zrobiłam kutię, i <b>przypomniała mi, żebym</b> dodała dużo maku i miodu, tak jak kiedyś robiła jej babcia.
 
 Rano w Wigilię zadzwoniła babcia Hanna. <b>Powiedziała, że</b> wszystko już przygotowała, i <b>poprosiła, żeby</b> Taras przyjechał po nią przed trzecią. <b>Zapytała</b> też, <b>czy</b> kupiliśmy karpia. Musiałam przyznać, że nie. Babcia westchnęła i powiedziała, że bez karpia to nie Wigilia. Maksym od razu <b>zapytał, dlaczego</b> Polacy jedzą w Wigilię rybę, a nie mięso. Babcia wyjaśniła, że to dawny post i że według tradycji tego dnia nie je się mięsa.
 
@@ -46,7 +46,7 @@ Po południu przyszła pani Monika z makowcem, chociaż rano miała dyżur. <b>P
 
 Kolację zaczęliśmy, kiedy Maksym zobaczył na niebie pierwszą gwiazdkę. Babcia wzięła opłatek i <b>powiedziała, że</b> teraz każdy musi się nim podzielić z każdym i złożyć życzenia. Taras <b>życzył mi, żebym</b> w nowym roku mniej pracowała. Ja życzyłam mu zdrowia i cierpliwości do naszej starej skody.
 
-Potem zadzwoniła z Toronto Ira. <b>Powiedziała, że</b> u nich spadło pół metra śniegu i że strasznie tęskni za barszczem z uszkami. <b>Zapytała, czy</b> w Lublinie też jest biało. Kiedy usłyszała, że u nas pada deszcz, zaśmiała się i <b>obiecała, że</b> przyśle nam trochę kanadyjskiej zimy. A latem przyleci do nas na cały miesiąc. Mimo wszystko nie żałuje, że wyjechała: mówi, że to była dobra decyzja, bo w Toronto ma lepsze perspektywy.
+Potem zadzwoniła z Toronto Ira. <b>Powiedziała, że</b> u nich spadło pół metra śniegu i że strasznie tęskni za barszczem z uszkami. <b>Zapytała, czy</b> w Lublinie też jest biało. Kiedy usłyszała, że u nas pada deszcz, zaśmiała się i <b>obiecała, że</b> przyśle nam trochę kanadyjskiej zimy. A latem przyleci do nas na trzy tygodnie. Mimo wszystko nie żałuje, że wyjechała: mówi, że to była dobra decyzja, bo w Toronto ma lepsze perspektywy.
 
 ![Młoda kobieta macha do kamery przy choince. Fot. Vitaly Gariev / Unsplash](https://images.unsplash.com/photo-1758521541985-911129ab92da?w=1400&q=80&fm=jpg&fit=max)
 

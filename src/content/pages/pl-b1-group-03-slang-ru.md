@@ -47,7 +47,7 @@ Wieczorem zrobiliśmy ognisko w ogrodzie. Dwóch kumpli z pracy grało na gitarz
 
 W niedzielę rano dwóch ziomków zwinęło się wcześniej, bo mieli fuchę w Krakowie. Do domu wróciło nas siedmioro. Po drodze zatrzymaliśmy się na kebsa. Marek powiedział z pełnymi ustami:
 
-![](/content/pl-b1-group-03-slang-ru/n-698bdf59.png)
+![Cztery kebaby w rękach przyjaciół](/content/pl-b1-group-03-slang-ru/n-698bdf59.png)
 
 – Wiesz co? Ten wypad był git. Następnym razem jedziemy w czterech i bez dzieci!
 

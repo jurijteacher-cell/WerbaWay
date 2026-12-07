@@ -97,7 +97,7 @@ teacherOf: pl-b1-group-24-charakter
 | 1 | Ojciec babci Hanny wydawał się surowy ludziom, którzy go nie znali. | **P** |
 | 2 | Zofia łatwo zmieniała swoje decyzje. | **F** |
 | 3 | Pradziadek Maksyma nie miał włosów. | **F** |
-| 4 | Bartek szuka współlokatora, bo poprzedni wyprowadza się z Warszawy. | **P** |
+| 4 | Bartek szuka współlokatora, bo wraca do pracy w Warszawie. | **P** |
 | 5 | Pierwszy współlokator Tarasa okazał się hojny. | **F** |
 | 6 | Bartek wybrał osobę, która pytała o rachunki i ciszę nocną. | **P** |
 
@@ -118,7 +118,7 @@ teacherOf: pl-b1-group-24-charakter
 | 2 | **barczysty** | Barczysty = o szerokich ramionach; drobny to przeciwieństwo. |
 | 3 | **uparta** | Zofia nie zmieniała decyzji — była uparta. |
 | 4 | **łysy** | Maksym powiedział „łysy pan”, a babcia go poprawiła. |
-| 5 | **współlokatora** | Szukać kogo? — współlokatora, bo poprzedni się wyprowadza. |
+| 5 | **współlokatora** | Szukać kogo? — współlokatora do nowego mieszkania. |
 | 6 | **uczciwej** | W ogłoszeniu: „spokojnej, uczciwej osoby”. |
 | 7 | **wrażenie** | Robić dobre wrażenie — stałe połączenie. |
 | 8 | **czynach** | Babcia mówi, że charakter poznasz po czynach. |

@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "note": "Канонічний реєстр grammar_point Werba Way. Джерело істини — claude/GRAMMAR_REGISTRY.md і таблиці course_grammar_points / course_grammar_aliases у Supabase. Цей файл — копія для перевірки в CI.",
   "service": [
     "slownictwo",
@@ -606,6 +606,16 @@
       "level": "B1",
       "pl": "Dk w rozkazie, ndk w zakazie",
       "uk": "вид у наказі"
+    },
+    "pytania-szczegolowe": {
+      "level": "B1",
+      "pl": "Z kim? Od której? Czyje? Ile czasu? — pytania do części zdania",
+      "uk": "питання до частини речення"
+    },
+    "transformacje": {
+      "level": "B1",
+      "pl": "Powiedz to inaczej: przekształcenia zdań (nie stać go na…, nie jestem zadowolony z…)",
+      "uk": "трансформації речень"
     },
     "bierna-byc-zostac": {
       "level": "B2",

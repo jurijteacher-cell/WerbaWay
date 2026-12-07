@@ -37,7 +37,7 @@ W styczniu w końcu się przełamał i zapisał na egzamin na czerwiec. Od tego 
 
 ![Starszy mężczyzna i chłopiec uczą się razem przy stole. Fot. Vitaly Gariev / Unsplash](https://images.unsplash.com/photo-1758612898373-1032cb4d15cf?w=1200&q=80&fm=jpg&fit=max)
 
-Pani Monika przyniosła mu stare testy po siostrze, która zdawała egzamin trzy lata temu. — Niech się pan nie stresuje — powiedziała. — Nie trzeba pamiętać każdej końcówki. Niech pan powtarza zwroty na głos, <b>dopóki</b> strach <b>nie</b> minie. Egzaminatorzy patrzą przede wszystkim, czy pan się porozumie. Siostra też miała tremę, a zdała za pierwszym razem.
+Pani Monika przyniosła mu stare testy po koleżance ze szpitala, pielęgniarce z Charkowa, która zdawała egzamin trzy lata temu. — Niech się pan nie stresuje — powiedziała. — Nie trzeba pamiętać każdej końcówki. Niech pan powtarza zwroty na głos, <b>dopóki</b> strach <b>nie</b> minie. Egzaminatorzy patrzą przede wszystkim, czy pan się porozumie. Koleżanka też miała tremę, a zdała za pierwszym razem.
 
 Taras uczy się wszędzie: <b>jadąc</b> tramwajem, słucha podcastów, a <b>pijąc</b> rano kawę, czyta wiadomości po polsku. Wieczorem, <b>zanim</b> zaśnie, powtarza dziesięć słówek. Olena mówi, że przez sen mówi już tylko po polsku.
 
