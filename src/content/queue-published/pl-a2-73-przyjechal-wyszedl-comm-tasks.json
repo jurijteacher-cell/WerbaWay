@@ -7,9 +7,9 @@
   "items": [
     {
       "id": "c1",
-      "mode": "play",
+      "mode": "read-then-play",
       "front_title": "Jak do mnie dojechać?",
-      "back_scenario": "Przyjaciel przyjeżdża do Twojego miasta pierwszy raz. Dzwoni z dworca. Wytłumacz mu, jak dojechać albo dojść do Twojego domu. Nauczyciel jest przyjacielem i pyta o szczegóły.",
+      "back_scenario": "Najpierw przeczytajcie w rolach rozmowę Oleny z panem Piotrem, który zgubił drogę do pensjonatu. Potem Twoja kolej: przyjaciel przyjeżdża do Twojego miasta pierwszy raz. Dzwoni z dworca. Wytłumacz mu, jak dojechać albo dojść do Twojego domu. Nauczyciel jest przyjacielem i pyta o szczegóły.",
       "back_checklist": [
         "Powiedz, gdzie ma wsiąść i do czego: Wsiądź do tramwaju numer…",
         "Powiedz, gdzie ma wysiąść: Wysiądź na… przystanku",
@@ -17,6 +17,58 @@
         "Powiedz, gdzie skręcić: Skręć w prawo za…",
         "Powiedz, jak wejść do budynku: Wejdź do klatki… na trzecie piętro",
         "Zapytaj, o której przyjdzie: Kiedy dojedziesz?"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Pan Piotr",
+          "voice": "pl-PL-male",
+          "line": "Pani Oleno, chyba się zgubiłem. Zjechałem z głównej drogi i nie widzę pensjonatu."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Gdzie pan teraz jest?"
+        },
+        {
+          "speaker": "Pan Piotr",
+          "voice": "pl-PL-male",
+          "line": "Stoję przy dużym kościele, obok jest stacja benzynowa."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Dobrze. Proszę zawrócić i wjechać z powrotem na główną drogę."
+        },
+        {
+          "speaker": "Pan Piotr",
+          "voice": "pl-PL-male",
+          "line": "Zawrócić i na główną drogę. A potem?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Proszę przejechać przez most i za mostem zjechać w prawo."
+        },
+        {
+          "speaker": "Pan Piotr",
+          "voice": "pl-PL-male",
+          "line": "Za mostem w prawo. I dalej?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Pensjonat jest po lewej stronie, pięćset metrów od mostu. Pani Anna czeka przed domem."
+        },
+        {
+          "speaker": "Pan Piotr",
+          "voice": "pl-PL-male",
+          "line": "Dziękuję! Za dziesięć minut dojadę."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Świetnie. Wszyscy już weszli do środka, kolacja czeka!"
+        }
       ]
     },
     {

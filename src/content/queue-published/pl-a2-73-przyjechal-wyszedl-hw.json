@@ -91,8 +91,8 @@
           "answer": "wyszedł",
           "options": [
             "wyszedł",
-            "doszedł",
-            "wszedł"
+            "wszedł",
+            "doszedł"
           ],
           "grammar_point": "isc-jechac-przedrostki",
           "explanation": "Wyjść z pokoju — na zewnątrz."
@@ -102,8 +102,8 @@
           "text": "Za mostem trzeba ___ z głównej drogi.",
           "answer": "zjechać",
           "options": [
-            "dojechać",
             "wjechać",
+            "dojechać",
             "zjechać"
           ],
           "grammar_point": "isc-jechac-przedrostki",
@@ -123,7 +123,7 @@
         },
         {
           "id": "h2-6",
-          "text": "Jak ___ do dworca? Może Pan pokazać na mapie?",
+          "text": "Jak ___ do dworca? Może pan pokazać na mapie?",
           "answer": "dojść",
           "options": [
             "dojść",
@@ -178,6 +178,138 @@
           "answer": "Weszliśmy do kawiarni na rynku.",
           "grammar_point": "isc-jechac-przedrostki",
           "explanation": "Wejść do + dopełniacz: do kawiarni."
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Wybierz formę",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "Wczoraj Kasia ___ do biura o ósmej.",
+          "answer": "przyszła",
+          "options": [
+            "przyszedł",
+            "przyszła",
+            "przyszedła"
+          ],
+          "grammar_point": "isc-jechac-przedrostki",
+          "explanation": "Ona — -szła."
+        },
+        {
+          "id": "h4-2",
+          "text": "W Krakowie ___ do pociągu do Gdyni.",
+          "answer": "przesiadamy się",
+          "options": [
+            "przesiadamy się",
+            "wsiadamy się",
+            "wysiadamy"
+          ],
+          "grammar_point": "isc-jechac-przedrostki",
+          "explanation": "Przesiąść się do — zmienić pociąg."
+        },
+        {
+          "id": "h4-3",
+          "text": "Za tydzień ___ do Lwowa.",
+          "answer": "wyjadę",
+          "options": [
+            "wyjechałem",
+            "wyjechać",
+            "wyjadę"
+          ],
+          "grammar_point": "isc-jechac-przedrostki",
+          "explanation": "Za tydzień — przyszły dokonany."
+        },
+        {
+          "id": "h4-4",
+          "text": "Proszę ___ przez most i skręcić w prawo.",
+          "answer": "przejść",
+          "options": [
+            "wyjść",
+            "wejść",
+            "przejść"
+          ],
+          "grammar_point": "isc-jechac-przedrostki",
+          "explanation": "Prze- + przez."
+        },
+        {
+          "id": "h4-5",
+          "text": "Zwykle ___ z autobusu na tym przystanku.",
+          "answer": "wysiadam",
+          "options": [
+            "wysiadam",
+            "wysiądę",
+            "wysiadłam"
+          ],
+          "grammar_point": "isc-jechac-przedrostki",
+          "explanation": "Zwykle — niedokonany."
+        },
+        {
+          "id": "h4-6",
+          "text": "Grupa ___ ze szczytu przed zmrokiem.",
+          "answer": "zeszła",
+          "options": [
+            "weszła",
+            "wsiadła",
+            "zeszła"
+          ],
+          "grammar_point": "isc-jechac-przedrostki",
+          "explanation": "Z- — w dół: zejść z."
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "sentence-building",
+      "title": "5. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h5-1",
+          "prompt": "Przyjechaliśmy w Gdańsk w piątek.",
+          "answer": "Przyjechaliśmy do Gdańska w piątek.",
+          "accept": [
+            "W piątek przyjechaliśmy do Gdańska."
+          ],
+          "grammar_point": "przyimki-kierunku",
+          "explanation": "Przyjechać do + miasto."
+        },
+        {
+          "id": "h5-2",
+          "prompt": "Ola przyszedła na lekcję za późno.",
+          "answer": "Ola przyszła na lekcję za późno.",
+          "accept": [],
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Ona — -szła."
+        },
+        {
+          "id": "h5-3",
+          "prompt": "Wsiądź w tramwaj numer 8.",
+          "answer": "Wsiądź do tramwaju numer 8.",
+          "accept": [],
+          "grammar_point": "isc-jechac-przedrostki",
+          "explanation": "Wsiąść do + dopełniacz."
+        },
+        {
+          "id": "h5-4",
+          "prompt": "Zwykle wyjdę z domu o siódmej.",
+          "answer": "Zwykle wychodzę z domu o siódmej.",
+          "accept": [],
+          "grammar_point": "isc-jechac-przedrostki",
+          "explanation": "Zwykle — niedokonany."
+        },
+        {
+          "id": "h5-5",
+          "prompt": "Jutro rano wyjdziemy w gór.",
+          "answer": "Jutro rano wyjdziemy w góry.",
+          "accept": [],
+          "grammar_point": "przyimki-kierunku",
+          "explanation": "Dokąd? — w góry (biernik)."
         }
       ]
     }

@@ -3,7 +3,7 @@
   "exercise_type": "fill-in-blank",
   "title": "Przedrostki: przyjść, wyjść, dojechać",
   "instruction": "Pięć krótkich bloków. Na lekcji robimy bloki 1–3, bloki 4 i 5 — jeśli zostanie czas albo w domu.",
-  "estimated_minutes": 20,
+  "estimated_minutes": 40,
   "blocks": [
     {
       "block_id": "g1",
@@ -63,6 +63,127 @@
       ]
     },
     {
+      "block_id": "t1",
+      "exercise_type": "matching",
+      "title": "Tekst. Kto co zrobił?",
+      "instruction": "Kliknij początek zdania po lewej, a potem koniec po prawej — jak w wiadomości Oleny.",
+      "part": 1,
+      "items": [
+        {
+          "id": "t1-1",
+          "left": "O pierwszej Olena",
+          "right": "wyszła z biura",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "left": "Tomek",
+          "right": "wsiadł do wagonu minutę przed odjazdem",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "left": "W Nowym Targu pociąg",
+          "right": "stał pół godziny",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "left": "O 17:40 grupa",
+          "right": "dojechała do Zakopanego",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "left": "Z dworca do pensjonatu grupa",
+          "right": "pojechała busem",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "left": "Pan Piotr",
+          "right": "przyjechał samochodem o wpół do ósmej",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Tekst. Wybierz czasownik",
+      "instruction": "Wybierz formę z tekstu.",
+      "part": 1,
+      "text": "Wczoraj o pierwszej Olena {t2-1} z biura. Tomek {t2-2} do wagonu minutę przed odjazdem. Pociąg {t2-3} z Krakowa punktualnie. W Zakopanem grupa {t2-4} z pociągu i przeszła {t2-5} ulicę. Pan Piotr {t2-6} samochodem dopiero o wpół do ósmej.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "wyszła",
+          "options": [
+            "wyszła",
+            "weszła",
+            "wyszedła"
+          ],
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Ona — -szła; z biura — wy-."
+        },
+        {
+          "id": "t2-2",
+          "answer": "wsiadł",
+          "options": [
+            "wysiadł",
+            "przesiadł",
+            "wsiadł"
+          ],
+          "grammar_point": "isc-jechac-przedrostki",
+          "explanation": "Do wagonu — wsiąść do."
+        },
+        {
+          "id": "t2-3",
+          "answer": "wyjechał",
+          "options": [
+            "wjechał",
+            "dojechał",
+            "wyjechał"
+          ],
+          "grammar_point": "isc-jechac-przedrostki",
+          "explanation": "Z miasta — wy- + z."
+        },
+        {
+          "id": "t2-4",
+          "answer": "wysiadła",
+          "options": [
+            "wysiadła",
+            "zsiadła",
+            "wsiadła"
+          ],
+          "grammar_point": "isc-jechac-przedrostki",
+          "explanation": "Z pociągu — wysiąść z."
+        },
+        {
+          "id": "t2-5",
+          "answer": "przez",
+          "options": [
+            "na",
+            "przez",
+            "w"
+          ],
+          "grammar_point": "isc-jechac-przedrostki",
+          "explanation": "Prze- + przez: przejść przez ulicę."
+        },
+        {
+          "id": "t2-6",
+          "answer": "przyjechał",
+          "options": [
+            "przyszedł",
+            "wyjechał",
+            "przyjechał"
+          ],
+          "grammar_point": "aspekt-przeszly",
+          "explanation": "Samochodem — jechać; jest na miejscu — przy-."
+        }
+      ]
+    },
+    {
       "block_id": "g2",
       "part": 1,
       "exercise_type": "fill-in-blank",
@@ -75,8 +196,8 @@
           "answer": "wsiadł",
           "options": [
             "wsiadł",
-            "wyszedł",
-            "wysiadł"
+            "wysiadł",
+            "wyszedł"
           ],
           "grammar_point": "isc-jechac-przedrostki",
           "explanation": "Wsiąść do pociągu — wejść do środka. Wysiąść z pociągu — wyjść."
@@ -86,9 +207,9 @@
           "text": "Proszę ___ przez ulicę na zielonym świetle.",
           "answer": "przejść",
           "options": [
-            "zejść",
+            "wejść",
             "przejść",
-            "wejść"
+            "zejść"
           ],
           "grammar_point": "isc-jechac-przedrostki",
           "explanation": "Prze- + przez: przejść przez ulicę — na drugą stronę."
@@ -123,8 +244,8 @@
           "answer": "wyjedziemy",
           "options": [
             "wyjedziemy",
-            "dojedziemy",
-            "wjedziemy"
+            "wjedziemy",
+            "dojedziemy"
           ],
           "grammar_point": "isc-jechac-przedrostki",
           "explanation": "Wy- + z: wyjechać z miasta — zostawić je."
@@ -146,12 +267,93 @@
           "text": "Autobus ___ z przystanku, zanim do niego dobiegłam.",
           "answer": "odjechał",
           "options": [
-            "wjechał",
             "przyjechał",
+            "wjechał",
             "odjechał"
           ],
           "grammar_point": "isc-jechac-przedrostki",
           "explanation": "Od-: odjechać z przystanku — zostawić to miejsce."
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "exercise_type": "fill-in-blank",
+      "title": "6. Do, z czy przez?",
+      "instruction": "Wybierz przyimek, który pasuje do czasownika.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "Wczoraj przyjechaliśmy ___ Zakopanego.",
+          "answer": "do",
+          "options": [
+            "na",
+            "do",
+            "w"
+          ],
+          "grammar_point": "isc-jechac-przedrostki",
+          "explanation": "Przyjechać do + miasto."
+        },
+        {
+          "id": "g6-2",
+          "text": "Olena wyszła ___ biura o pierwszej.",
+          "answer": "z",
+          "options": [
+            "do",
+            "od",
+            "z"
+          ],
+          "grammar_point": "isc-jechac-przedrostki",
+          "explanation": "Wyjść z."
+        },
+        {
+          "id": "g6-3",
+          "text": "Przejdź ___ most i skręć w lewo.",
+          "answer": "przez",
+          "options": [
+            "przez",
+            "po",
+            "na"
+          ],
+          "grammar_point": "isc-jechac-przedrostki",
+          "explanation": "Przejść przez."
+        },
+        {
+          "id": "g6-4",
+          "text": "Wsiadłam ___ tramwaju numer 8.",
+          "answer": "do",
+          "options": [
+            "w",
+            "do",
+            "na"
+          ],
+          "grammar_point": "isc-jechac-przedrostki",
+          "explanation": "Wsiąść do + dopełniacz."
+        },
+        {
+          "id": "g6-5",
+          "text": "Wysiądź ___ pociągu w Nowym Targu.",
+          "answer": "z",
+          "options": [
+            "do",
+            "z",
+            "od"
+          ],
+          "grammar_point": "isc-jechac-przedrostki",
+          "explanation": "Wysiąść z + dopełniacz."
+        },
+        {
+          "id": "g6-6",
+          "text": "Za mostem zjechaliśmy ___ głównej drogi.",
+          "answer": "z",
+          "options": [
+            "z",
+            "przez",
+            "od"
+          ],
+          "grammar_point": "isc-jechac-przedrostki",
+          "explanation": "Zjechać z drogi."
         }
       ]
     },
@@ -350,6 +552,135 @@
       ]
     },
     {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, która to porcja.",
+      "part": 1,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Tomek ___ do pociągu w ostatniej chwili.",
+          "answer": "wsiadł",
+          "options": [
+            "wsiadł",
+            "wysiadł",
+            "przesiadł"
+          ],
+          "grammar_point": "isc-jechac-przedrostki",
+          "explanation": "Porcja 1: wsiąść do."
+        },
+        {
+          "id": "gz-2",
+          "text": "Proszę ___ przez ulicę tutaj, na pasach.",
+          "answer": "przejść",
+          "options": [
+            "zejść",
+            "przejść",
+            "wejść"
+          ],
+          "grammar_point": "isc-jechac-przedrostki",
+          "explanation": "Porcja 1: prze- + przez."
+        },
+        {
+          "id": "gz-3",
+          "text": "Wieczorem ___ z gór do pensjonatu.",
+          "answer": "zeszliśmy",
+          "options": [
+            "weszliśmy",
+            "zeszliśmy",
+            "wsiedliśmy"
+          ],
+          "grammar_point": "isc-jechac-przedrostki",
+          "explanation": "Porcja 1: z- — w dół."
+        },
+        {
+          "id": "gz-4",
+          "text": "Do Krakowa ___ o dziewiątej wieczorem.",
+          "answer": "dojechaliśmy",
+          "options": [
+            "odjechaliśmy",
+            "wyjechaliśmy",
+            "dojechaliśmy"
+          ],
+          "grammar_point": "isc-jechac-przedrostki",
+          "explanation": "Porcja 1: do- — do końca drogi."
+        },
+        {
+          "id": "gz-5",
+          "text": "Wejdź ___ kawiarni, tam jest ciepło.",
+          "answer": "do",
+          "options": [
+            "w",
+            "do",
+            "na"
+          ],
+          "grammar_point": "isc-jechac-przedrostki",
+          "explanation": "Porcja 1: wejść do."
+        },
+        {
+          "id": "gz-6",
+          "text": "Mama ___ z domu bez parasola.",
+          "answer": "wyszła",
+          "options": [
+            "wyszła",
+            "wyszedł",
+            "wyszedła"
+          ],
+          "grammar_point": "isc-jechac-przedrostki",
+          "explanation": "Porcja 2: ona — -szła."
+        },
+        {
+          "id": "gz-7",
+          "text": "Wczoraj Tomek ___ na peron w ostatniej chwili.",
+          "answer": "przyszedł",
+          "options": [
+            "przyszedł",
+            "przyszła",
+            "przyjdzie"
+          ],
+          "grammar_point": "isc-jechac-przedrostki",
+          "explanation": "Porcja 2: on — -szedł."
+        },
+        {
+          "id": "gz-8",
+          "text": "Jutro rano ___ w góry.",
+          "answer": "wyjdziemy",
+          "options": [
+            "wyszliśmy",
+            "wychodziliśmy",
+            "wyjdziemy"
+          ],
+          "grammar_point": "isc-jechac-przedrostki",
+          "explanation": "Porcja 2: przyszły dokonany — wyjdziemy."
+        },
+        {
+          "id": "gz-9",
+          "text": "Zwykle ___ z pracy o piątej.",
+          "answer": "wychodzę",
+          "options": [
+            "wyjdę",
+            "wyszłam",
+            "wychodzę"
+          ],
+          "grammar_point": "isc-jechac-przedrostki",
+          "explanation": "Porcja 2: zwykle — niedokonany."
+        },
+        {
+          "id": "gz-10",
+          "text": "Pociągi do Zakopanego często ___ z opóźnieniem.",
+          "answer": "przyjeżdżają",
+          "options": [
+            "przyjeżdżają",
+            "przyjadą",
+            "przyjechały"
+          ],
+          "grammar_point": "isc-jechac-przedrostki",
+          "explanation": "Porcja 2: często — niedokonany."
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -357,32 +688,32 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Kasjerka: Dzień dobry, słucham.\n\nOlena: Dzień dobry. {el1-1} Potrzebuję informacji o pociągu do Krakowa.\n\nKasjerka: {el1-2} Na kiedy?\n\nOlena: Na jutro, po obiedzie. O której pociąg odjeżdża?\n\nKasjerka: O 14:05. {el1-3} Przyjeżdża do Krakowa o 17:40.\n\nOlena: {el1-4} Z którego peronu odjeżdża?\n\nKasjerka: Z peronu drugiego. {el1-5}\n\nOlena: {el1-6} Czy mogę kupić bilet teraz?\n\nKasjerka: Tak, oczywiście. Dla ilu osób?\n\nOlena: Dla dziesięciu osób. {el1-7}\n\nKasjerka: Tak, dwadzieścia procent. {el1-8}",
       "bank": [
-        "a) To dobra godzina dla nas.",
-        "b) Niestety pociąg już odjechał.",
-        "c) Na szczęście nie ma opóźnienia.",
-        "d) Przepraszam, że przeszkadzam.",
+        "a) Proszę podać nazwisko do rezerwacji.",
+        "b) To dobra godzina dla nas.",
+        "c) Dobrze, będziemy tam punktualnie.",
+        "d) Niestety pociąg już odjechał.",
         "e) Oczywiście, już sprawdzam.",
         "f) Dziękuję, wolę jechać autobusem.",
-        "g) Dobrze, będziemy tam punktualnie.",
-        "h) Czy jest zniżka dla grup?",
-        "i) Proszę podać nazwisko do rezerwacji.",
-        "j) Proszę przyjść na peron dziesięć minut wcześniej."
+        "g) Przepraszam, że przeszkadzam.",
+        "h) Na szczęście nie ma opóźnienia.",
+        "i) Proszę przyjść na peron dziesięć minut wcześniej.",
+        "j) Czy jest zniżka dla grup?"
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "d) Przepraszam, że przeszkadzam.",
+          "answer": "g) Przepraszam, że przeszkadzam.",
           "options": [
-            "a) To dobra godzina dla nas.",
-            "b) Niestety pociąg już odjechał.",
-            "c) Na szczęście nie ma opóźnienia.",
-            "d) Przepraszam, że przeszkadzam.",
+            "a) Proszę podać nazwisko do rezerwacji.",
+            "b) To dobra godzina dla nas.",
+            "c) Dobrze, będziemy tam punktualnie.",
+            "d) Niestety pociąg już odjechał.",
             "e) Oczywiście, już sprawdzam.",
             "f) Dziękuję, wolę jechać autobusem.",
-            "g) Dobrze, będziemy tam punktualnie.",
-            "h) Czy jest zniżka dla grup?",
-            "i) Proszę podać nazwisko do rezerwacji.",
-            "j) Proszę przyjść na peron dziesięć minut wcześniej."
+            "g) Przepraszam, że przeszkadzam.",
+            "h) Na szczęście nie ma opóźnienia.",
+            "i) Proszę przyjść na peron dziesięć minut wcześniej.",
+            "j) Czy jest zniżka dla grup?"
           ],
           "explanation": "Olena zaczyna rozmowę uprzejmą formułą: „Przepraszam, że przeszkadzam”. Potem mówi, czego potrzebuje.",
           "grammar_point": "slownictwo"
@@ -391,124 +722,124 @@
           "id": "el1-2",
           "answer": "e) Oczywiście, już sprawdzam.",
           "options": [
-            "a) To dobra godzina dla nas.",
-            "b) Niestety pociąg już odjechał.",
-            "c) Na szczęście nie ma opóźnienia.",
-            "d) Przepraszam, że przeszkadzam.",
+            "a) Proszę podać nazwisko do rezerwacji.",
+            "b) To dobra godzina dla nas.",
+            "c) Dobrze, będziemy tam punktualnie.",
+            "d) Niestety pociąg już odjechał.",
             "e) Oczywiście, już sprawdzam.",
             "f) Dziękuję, wolę jechać autobusem.",
-            "g) Dobrze, będziemy tam punktualnie.",
-            "h) Czy jest zniżka dla grup?",
-            "i) Proszę podać nazwisko do rezerwacji.",
-            "j) Proszę przyjść na peron dziesięć minut wcześniej."
+            "g) Przepraszam, że przeszkadzam.",
+            "h) Na szczęście nie ma opóźnienia.",
+            "i) Proszę przyjść na peron dziesięć minut wcześniej.",
+            "j) Czy jest zniżka dla grup?"
           ],
           "explanation": "Kasjerka zgadza się pomóc: „Oczywiście, już sprawdzam”. Potem pyta o termin.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "c) Na szczęście nie ma opóźnienia.",
+          "answer": "h) Na szczęście nie ma opóźnienia.",
           "options": [
-            "a) To dobra godzina dla nas.",
-            "b) Niestety pociąg już odjechał.",
-            "c) Na szczęście nie ma opóźnienia.",
-            "d) Przepraszam, że przeszkadzam.",
+            "a) Proszę podać nazwisko do rezerwacji.",
+            "b) To dobra godzina dla nas.",
+            "c) Dobrze, będziemy tam punktualnie.",
+            "d) Niestety pociąg już odjechał.",
             "e) Oczywiście, już sprawdzam.",
             "f) Dziękuję, wolę jechać autobusem.",
-            "g) Dobrze, będziemy tam punktualnie.",
-            "h) Czy jest zniżka dla grup?",
-            "i) Proszę podać nazwisko do rezerwacji.",
-            "j) Proszę przyjść na peron dziesięć minut wcześniej."
+            "g) Przepraszam, że przeszkadzam.",
+            "h) Na szczęście nie ma opóźnienia.",
+            "i) Proszę przyjść na peron dziesięć minut wcześniej.",
+            "j) Czy jest zniżka dla grup?"
           ],
           "explanation": "Kasjerka podaje dobrą informację o pociągu. „Niestety pociąg już odjechał” przeczy zdaniu, że pociąg dopiero przyjeżdża do Krakowa o 17:40.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "a) To dobra godzina dla nas.",
+          "answer": "b) To dobra godzina dla nas.",
           "options": [
-            "a) To dobra godzina dla nas.",
-            "b) Niestety pociąg już odjechał.",
-            "c) Na szczęście nie ma opóźnienia.",
-            "d) Przepraszam, że przeszkadzam.",
+            "a) Proszę podać nazwisko do rezerwacji.",
+            "b) To dobra godzina dla nas.",
+            "c) Dobrze, będziemy tam punktualnie.",
+            "d) Niestety pociąg już odjechał.",
             "e) Oczywiście, już sprawdzam.",
             "f) Dziękuję, wolę jechać autobusem.",
-            "g) Dobrze, będziemy tam punktualnie.",
-            "h) Czy jest zniżka dla grup?",
-            "i) Proszę podać nazwisko do rezerwacji.",
-            "j) Proszę przyjść na peron dziesięć minut wcześniej."
+            "g) Przepraszam, że przeszkadzam.",
+            "h) Na szczęście nie ma opóźnienia.",
+            "i) Proszę przyjść na peron dziesięć minut wcześniej.",
+            "j) Czy jest zniżka dla grup?"
           ],
           "explanation": "Olena reaguje na godzinę odjazdu: „To dobra godzina dla nas”. Potem pyta o peron.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "j) Proszę przyjść na peron dziesięć minut wcześniej.",
+          "answer": "i) Proszę przyjść na peron dziesięć minut wcześniej.",
           "options": [
-            "a) To dobra godzina dla nas.",
-            "b) Niestety pociąg już odjechał.",
-            "c) Na szczęście nie ma opóźnienia.",
-            "d) Przepraszam, że przeszkadzam.",
+            "a) Proszę podać nazwisko do rezerwacji.",
+            "b) To dobra godzina dla nas.",
+            "c) Dobrze, będziemy tam punktualnie.",
+            "d) Niestety pociąg już odjechał.",
             "e) Oczywiście, już sprawdzam.",
             "f) Dziękuję, wolę jechać autobusem.",
-            "g) Dobrze, będziemy tam punktualnie.",
-            "h) Czy jest zniżka dla grup?",
-            "i) Proszę podać nazwisko do rezerwacji.",
-            "j) Proszę przyjść na peron dziesięć minut wcześniej."
+            "g) Przepraszam, że przeszkadzam.",
+            "h) Na szczęście nie ma opóźnienia.",
+            "i) Proszę przyjść na peron dziesięć minut wcześniej.",
+            "j) Czy jest zniżka dla grup?"
           ],
           "explanation": "Kasjerka dodaje praktyczną radę o peronie. Fragment pasuje do informacji, że pociąg odjeżdża z peronu drugiego.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "g) Dobrze, będziemy tam punktualnie.",
+          "answer": "c) Dobrze, będziemy tam punktualnie.",
           "options": [
-            "a) To dobra godzina dla nas.",
-            "b) Niestety pociąg już odjechał.",
-            "c) Na szczęście nie ma opóźnienia.",
-            "d) Przepraszam, że przeszkadzam.",
+            "a) Proszę podać nazwisko do rezerwacji.",
+            "b) To dobra godzina dla nas.",
+            "c) Dobrze, będziemy tam punktualnie.",
+            "d) Niestety pociąg już odjechał.",
             "e) Oczywiście, już sprawdzam.",
             "f) Dziękuję, wolę jechać autobusem.",
-            "g) Dobrze, będziemy tam punktualnie.",
-            "h) Czy jest zniżka dla grup?",
-            "i) Proszę podać nazwisko do rezerwacji.",
-            "j) Proszę przyjść na peron dziesięć minut wcześniej."
+            "g) Przepraszam, że przeszkadzam.",
+            "h) Na szczęście nie ma opóźnienia.",
+            "i) Proszę przyjść na peron dziesięć minut wcześniej.",
+            "j) Czy jest zniżka dla grup?"
           ],
           "explanation": "Olena potwierdza radę kasjerki: „Dobrze, będziemy tam punktualnie”. „Dziękuję, wolę jechać autobusem” nie pasuje do pytania o bilet.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "h) Czy jest zniżka dla grup?",
+          "answer": "j) Czy jest zniżka dla grup?",
           "options": [
-            "a) To dobra godzina dla nas.",
-            "b) Niestety pociąg już odjechał.",
-            "c) Na szczęście nie ma opóźnienia.",
-            "d) Przepraszam, że przeszkadzam.",
+            "a) Proszę podać nazwisko do rezerwacji.",
+            "b) To dobra godzina dla nas.",
+            "c) Dobrze, będziemy tam punktualnie.",
+            "d) Niestety pociąg już odjechał.",
             "e) Oczywiście, już sprawdzam.",
             "f) Dziękuję, wolę jechać autobusem.",
-            "g) Dobrze, będziemy tam punktualnie.",
-            "h) Czy jest zniżka dla grup?",
-            "i) Proszę podać nazwisko do rezerwacji.",
-            "j) Proszę przyjść na peron dziesięć minut wcześniej."
+            "g) Przepraszam, że przeszkadzam.",
+            "h) Na szczęście nie ma opóźnienia.",
+            "i) Proszę przyjść na peron dziesięć minut wcześniej.",
+            "j) Czy jest zniżka dla grup?"
           ],
           "explanation": "Olena jedzie z grupą dziesięciu osób, więc pyta o zniżkę: „Czy jest zniżka dla grup?”. Kasjerka odpowiada na to pytanie.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "i) Proszę podać nazwisko do rezerwacji.",
+          "answer": "a) Proszę podać nazwisko do rezerwacji.",
           "options": [
-            "a) To dobra godzina dla nas.",
-            "b) Niestety pociąg już odjechał.",
-            "c) Na szczęście nie ma opóźnienia.",
-            "d) Przepraszam, że przeszkadzam.",
+            "a) Proszę podać nazwisko do rezerwacji.",
+            "b) To dobra godzina dla nas.",
+            "c) Dobrze, będziemy tam punktualnie.",
+            "d) Niestety pociąg już odjechał.",
             "e) Oczywiście, już sprawdzam.",
             "f) Dziękuję, wolę jechać autobusem.",
-            "g) Dobrze, będziemy tam punktualnie.",
-            "h) Czy jest zniżka dla grup?",
-            "i) Proszę podać nazwisko do rezerwacji.",
-            "j) Proszę przyjść na peron dziesięć minut wcześniej."
+            "g) Przepraszam, że przeszkadzam.",
+            "h) Na szczęście nie ma opóźnienia.",
+            "i) Proszę przyjść na peron dziesięć minut wcześniej.",
+            "j) Czy jest zniżka dla grup?"
           ],
           "explanation": "Kasjerka potwierdza zniżkę i prosi o dane do rezerwacji. To naturalny krok przed zakupem biletów.",
           "grammar_point": "slownictwo"
@@ -527,9 +858,9 @@
           "id": "el2-1",
           "answer": "b) Szanowni",
           "options": [
-            "c) Mili",
+            "a) Drodzy",
             "b) Szanowni",
-            "a) Drodzy"
+            "c) Mili"
           ],
           "explanation": "W e-mailu do przewoźnika piszemy „Szanowni Państwo”. „Drodzy” i „Mili” są zbyt prywatne.",
           "grammar_point": "rejestr-formalny"
@@ -583,8 +914,8 @@
           "answer": "c) z",
           "options": [
             "c) z",
-            "b) na",
-            "a) o"
+            "a) o",
+            "b) na"
           ],
           "explanation": "Skan biletu z numerem to bilet, który ma ten numer. „O numerem” i „na numerem” są niepoprawne.",
           "grammar_point": "rejestr-formalny"
@@ -593,9 +924,9 @@
           "id": "el2-7",
           "answer": "c) kiedy",
           "options": [
-            "b) który",
+            "a) kto",
             "c) kiedy",
-            "a) kto"
+            "b) który"
           ],
           "explanation": "Pytamy o czas: „kiedy otrzymam zwrot”. „Kto” i „który” nie pasują do takiego zdania.",
           "grammar_point": "rejestr-formalny"
@@ -605,8 +936,8 @@
           "answer": "a) pod",
           "options": [
             "a) pod",
-            "c) z",
-            "b) na"
+            "b) na",
+            "c) z"
           ],
           "explanation": "Mówimy „pod numerem telefonu”. „Na numerem” i „z numerem” zmieniają sens zdania.",
           "grammar_point": "rejestr-formalny"
