@@ -203,6 +203,138 @@
           "explanation": "Z kim? — z nią (ona). Ją to biernik bez przyimka."
         }
       ]
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Kogo? Komu? Z kim?",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "Moja mama? Często do ___ dzwonię.",
+          "answer": "niej",
+          "options": [
+            "nią",
+            "jej",
+            "niej"
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Do + D., n-."
+        },
+        {
+          "id": "h4-2",
+          "text": "Twój brat? Nie znam ___.",
+          "answer": "go",
+          "options": [
+            "mu",
+            "jego",
+            "go"
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Nie znam go."
+        },
+        {
+          "id": "h4-3",
+          "text": "Dzieci są głodne. Daję ___ obiad.",
+          "answer": "im",
+          "options": [
+            "je",
+            "im",
+            "ich"
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Komu? — im."
+        },
+        {
+          "id": "h4-4",
+          "text": "Przyjaciele? Czekam na ___.",
+          "answer": "nich",
+          "options": [
+            "nich",
+            "ich",
+            "im"
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Na + B., n-: na nich."
+        },
+        {
+          "id": "h4-5",
+          "text": "Kawa jest ode ___!",
+          "answer": "mnie",
+          "options": [
+            "mi",
+            "mnie",
+            "mną"
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Ode mnie."
+        },
+        {
+          "id": "h4-6",
+          "text": "Panie Piotrze, czy mogę ___ pomóc?",
+          "answer": "panu",
+          "options": [
+            "panem",
+            "panu",
+            "pana"
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Pomóc komu? — panu."
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "sentence-building",
+      "title": "5. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h5-1",
+          "prompt": "Widzę jej przy oknie.",
+          "answer": "Widzę ją przy oknie.",
+          "accept": [],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Kogo? — ją."
+        },
+        {
+          "id": "h5-2",
+          "prompt": "Dzwonię mu wieczorem.",
+          "answer": "Dzwonię do niego wieczorem.",
+          "accept": [
+            "Wieczorem dzwonię do niego."
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Dzwonić do kogo."
+        },
+        {
+          "id": "h5-3",
+          "prompt": "To kawa dla jego.",
+          "answer": "To kawa dla niego.",
+          "accept": [],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Po przyimku: niego."
+        },
+        {
+          "id": "h5-4",
+          "prompt": "Idziesz z mną?",
+          "answer": "Idziesz ze mną?",
+          "accept": [],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Ze mną."
+        },
+        {
+          "id": "h5-5",
+          "prompt": "Dziękuję wam, pani Agnieszko.",
+          "answer": "Dziękuję pani, pani Agnieszko.",
+          "accept": [],
+          "grammar_point": "pan-pani",
+          "explanation": "Do jednej osoby: pani."
+        }
+      ]
     }
   ]
 }

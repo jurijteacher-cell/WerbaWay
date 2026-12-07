@@ -196,6 +196,138 @@
           "explanation": "Kiedy? — dopełniacz: trzydziestego pierwszego (grudnia)."
         }
       ]
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Kiedy?",
+      "instruction": "Wybierz poprawną formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "Boże Narodzenie jest ___ grudnia.",
+          "answer": "dwudziestego piątego",
+          "options": [
+            "dwadzieścia piątego",
+            "dwudziestego piątego",
+            "dwudziesty piąty"
+          ],
+          "grammar_point": "liczebniki-porzadkowe",
+          "explanation": "Kiedy? — D., obie części porządkowe."
+        },
+        {
+          "id": "h4-2",
+          "text": "Dziś jest ___ listopada.",
+          "answer": "jedenasty",
+          "options": [
+            "jedenasty",
+            "jedenaście",
+            "jedenastego"
+          ],
+          "grammar_point": "liczebniki-porzadkowe",
+          "explanation": "Jaki dzień? — M."
+        },
+        {
+          "id": "h4-3",
+          "text": "Jadę na urlop ___ lipcu.",
+          "answer": "w",
+          "options": [
+            "w",
+            "do",
+            "na"
+          ],
+          "grammar_point": "liczebniki-porzadkowe",
+          "explanation": "W + Ms."
+        },
+        {
+          "id": "h4-4",
+          "text": "Biuro jest czynne od ósmej do ___.",
+          "answer": "szesnastej",
+          "options": [
+            "szesnasta",
+            "szesnaście",
+            "szesnastej"
+          ],
+          "grammar_point": "liczebniki-porzadkowe",
+          "explanation": "Do + godzina."
+        },
+        {
+          "id": "h4-5",
+          "text": "Mieszkam w Polsce ___ 2024 roku.",
+          "answer": "od",
+          "options": [
+            "z",
+            "od",
+            "w"
+          ],
+          "grammar_point": "liczebniki-porzadkowe",
+          "explanation": "Od kiedy?"
+        },
+        {
+          "id": "h4-6",
+          "text": "Urodziłam się w 2001 roku: w dwa tysiące ___ roku.",
+          "answer": "pierwszym",
+          "options": [
+            "pierwszym",
+            "pierwszego",
+            "jeden"
+          ],
+          "grammar_point": "liczebniki-porzadkowe",
+          "explanation": "W … roku — -ym."
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "sentence-building",
+      "title": "5. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "h5-1",
+          "prompt": "Dziś jest pierwsze grudnia.",
+          "answer": "Dziś jest pierwszy grudnia.",
+          "accept": [],
+          "grammar_point": "liczebniki-porzadkowe",
+          "explanation": "Dzień — rodzaj męski."
+        },
+        {
+          "id": "h5-2",
+          "prompt": "Mam urlop z piątego po szesnasty lipca.",
+          "answer": "Mam urlop od piątego do szesnastego lipca.",
+          "accept": [],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Od … do … + D."
+        },
+        {
+          "id": "h5-3",
+          "prompt": "Wracam 1-go września.",
+          "answer": "Wracam 1 września.",
+          "accept": [
+            "Wracam pierwszego września."
+          ],
+          "grammar_point": "data-pelna",
+          "explanation": "Po cyfrze bez końcówki."
+        },
+        {
+          "id": "h5-4",
+          "prompt": "Urodziłem się w dwa tysiące pięć roku.",
+          "answer": "Urodziłem się w dwa tysiące piątym roku.",
+          "accept": [],
+          "grammar_point": "data-pelna",
+          "explanation": "Rok — porządkowy."
+        },
+        {
+          "id": "h5-5",
+          "prompt": "Jadę na urlop w lipiec.",
+          "answer": "Jadę na urlop w lipcu.",
+          "accept": [],
+          "grammar_point": "data-pelna",
+          "explanation": "W + Ms."
+        }
+      ]
     }
   ]
 }

@@ -7,15 +7,62 @@
   "items": [
     {
       "id": "c1",
-      "mode": "play",
+      "mode": "read-then-play",
       "front_title": "Proszę o urlop",
-      "back_scenario": "Pracujesz w firmie od pół roku i chcesz wziąć urlop. Sam / sama wybierz termin i powód. Nauczyciel to Twój szef, pan Piotr Mazur.",
+      "back_scenario": "Najpierw przeczytajcie w rolach rozmowę Magdy z panem Piotrem. Potem Twoja kolej: Najpierw przeczytajcie w rolach rozmowę Magdy z panem Piotrem. Potem Twoja kolej: Najpierw przeczytajcie w rolach rozmowę Magdy z panem Piotrem. Potem Twoja kolej: Pracujesz w firmie od pół roku i chcesz wziąć urlop. Sam / sama wybierz termin i powód. Nauczyciel to Twój szef, pan Piotr Mazur.",
       "back_checklist": [
         "Przywitaj się i powiedz, w jakiej sprawie przychodzisz: Mam pytanie w sprawie urlopu.",
         "Powiedz dokładnie: od którego do którego dnia i jakiego miesiąca.",
         "Powiedz, ile to dni roboczych i dlaczego chcesz wolne właśnie wtedy.",
         "Powiedz, kto może mieć za Ciebie zastępstwo.",
         "Zapytaj, do kiedy i do kogo masz złożyć wniosek."
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Magda",
+          "voice": "pl-PL-female",
+          "line": "Panie Piotrze, ma Pan chwilę? Chciałabym zapytać o urlop."
+        },
+        {
+          "speaker": "Pan Piotr",
+          "voice": "pl-PL-male",
+          "line": "Oczywiście. Kiedy chce pani wziąć urlop?"
+        },
+        {
+          "speaker": "Magda",
+          "voice": "pl-PL-female",
+          "line": "Od dwunastego do dwudziestego trzeciego sierpnia."
+        },
+        {
+          "speaker": "Pan Piotr",
+          "voice": "pl-PL-male",
+          "line": "To dwa tygodnie. Ile dni urlopu jeszcze pani ma?"
+        },
+        {
+          "speaker": "Magda",
+          "voice": "pl-PL-female",
+          "line": "Mam jeszcze czternaście dni. To będzie dziesięć dni roboczych."
+        },
+        {
+          "speaker": "Pan Piotr",
+          "voice": "pl-PL-male",
+          "line": "A kto będzie miał za panią zastępstwo?"
+        },
+        {
+          "speaker": "Magda",
+          "voice": "pl-PL-female",
+          "line": "Olena. Wraca z urlopu szesnastego lipca, więc w sierpniu będzie w biurze."
+        },
+        {
+          "speaker": "Pan Piotr",
+          "voice": "pl-PL-male",
+          "line": "Dobrze. Proszę złożyć wniosek do piętnastego lipca."
+        },
+        {
+          "speaker": "Magda",
+          "voice": "pl-PL-female",
+          "line": "Dziękuję! Złożę go jeszcze w tym tygodniu."
+        }
       ]
     },
     {
