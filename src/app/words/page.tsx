@@ -4,7 +4,7 @@ import { listPages } from '@/lib/pages/pages';
 import { fetchHidden } from '@/lib/pages/trash';
 import { getLocale, t } from '@/i18n/server';
 import { loadDeck } from '@/lib/words';
-import { loadMyDecks } from '@/lib/my-words';
+import { loadMyDecks } from '@/lib/word-i18n';
 import { DeckPicker, type DeckInfo } from '@/components/words/DeckPicker';
 import { RefreshOnShow } from '@/components/ui/RefreshOnShow';
 
@@ -51,7 +51,7 @@ export default async function WordsPage() {
   decks.sort((a, b) => (b.addedAt ?? '').localeCompare(a.addedAt ?? ''));
 
   // «Мої колоди»: власні слова по 20 у колоді (викладач — свої; слова учня він додає з дока в класі)
-  const mine: DeckInfo[] = (await loadMyDecks(supabase, user.id, (n) => t('Мої слова · {n}', { n }))).map((d) => ({
+  const mine: DeckInfo[] = (await loadMyDecks(supabase, user.id, (n) => t('Мої слова · {n}', { n }), getLocale())).map((d) => ({
     slug: d.slug,
     title: d.title,
     level: null,

@@ -1,5 +1,6 @@
 import type { SupabaseClient } from '@supabase/supabase-js';
-import type { Deck, Word } from '@/lib/words';
+import type { Word } from '@/lib/words';
+import type { Locale } from '@/i18n/config';
 
 /** «Мої колоди»: слова, які додав сам власник або викладач у класі. По 20 слів у колоді; заповнилась — нова. */
 export const MY_DECK_SIZE = 20;
@@ -19,36 +20,33 @@ export type MyWord = {
   source: 'ai' | 'ai-edited' | 'manual';
   created_by: string;
   created_at: string;
+  /** переклади на всі мови сайту (міграція 0026); null — ще не перекладено */
+  i18n?: WordI18n | null;
 };
+
+/** { мова: { t: переклад слова, ex: переклад прикладу } } */
+export type WordI18n = Record<Locale, { t: string; ex: string }>;
+
+/** Переклад слова й прикладу мовою сайту; немає — мовою, якою слово вписали. */
+export function wordTr(w: Pick<MyWord, 'translation' | 'example_tr' | 'i18n'>, locale: Locale): { t: string; ex: string } {
+  const v = w.i18n?.[locale];
+  if (v?.t) return { t: v.t, ex: v.ex ?? '' };
+  return { t: w.translation, ex: w.example_tr ?? '' };
+}
 
 export const myDeckSlug = (n: number) => `my-${n}`;
 
-export const toWord = (w: MyWord): Word => ({
+export const toWord = (w: MyWord, locale: Locale): Word => ({
   key: `${myDeckSlug(w.deck_no)}:${w.id}`,
   slug: myDeckSlug(w.deck_no),
   id: w.id,
   term: w.term,
-  tr: w.translation,
+  tr: wordTr(w, locale).t,
   def: '',
   ex: w.example ?? '',
   pos: w.forms ?? '',
   group: '',
 });
-
-/** Колоди власника (student_id): `my-1`, `my-2`… у порядку номерів. */
-export async function loadMyDecks(supabase: SupabaseClient, ownerId: string, title: (n: number) => string): Promise<Deck[]> {
-  const { data } = await supabase
-    .from('student_words')
-    .select('*')
-    .eq('student_id', ownerId)
-    .is('deleted_at', null)
-    .order('deck_no', { ascending: true })
-    .order('created_at', { ascending: true })
-    .limit(2000);
-  const by = new Map<number, Word[]>();
-  for (const w of (data ?? []) as MyWord[]) by.set(w.deck_no, [...(by.get(w.deck_no) ?? []), toWord(w)]);
-  return [...by.entries()].map(([n, words]) => ({ slug: myDeckSlug(n), title: title(n), groups: [], words }));
-}
 
 /** До якої колоди піде нове слово: остання, якщо в ній < 20, інакше наступна. */
 export async function nextDeckNo(supabase: SupabaseClient, ownerId: string): Promise<number> {

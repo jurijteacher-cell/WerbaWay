@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import { nextDeckNo } from '@/lib/my-words';
 import { resolveOwner } from './owner';
+import { translateWords } from '@/lib/word-i18n';
 
 export const dynamic = 'force-dynamic';
 
@@ -18,18 +19,26 @@ export async function POST(req: Request) {
   if (!term || !translation) return NextResponse.json({ error: 'empty' }, { status: 400 });
   const source = b?.source === 'ai' || b?.source === 'ai-edited' ? b.source : 'manual';
 
-  const deck_no = await nextDeckNo(supabase, o.ownerId);
+  const forms = clip(b?.forms, 200) || null;
+  const example = clip(b?.example, 300) || null;
+  const example_tr = clip(b?.example_tr, 300) || null;
+  // переклад на всі мови сайту — паралельно з підрахунком колоди; не вийшло → null, доперекладеться при показі
+  const [deck_no, [i18n]] = await Promise.all([
+    nextDeckNo(supabase, o.ownerId),
+    translateWords([{ term, forms, translation, example, example_tr, tr_lang: o.lang }]),
+  ]);
   const { data: word, error } = await supabase
     .from('student_words')
     .insert({
       student_id: o.ownerId,
       deck_no,
       term,
-      forms: clip(b?.forms, 200) || null,
+      forms,
       translation,
       tr_lang: o.lang,
-      example: clip(b?.example, 300) || null,
-      example_tr: clip(b?.example_tr, 300) || null,
+      example,
+      example_tr,
+      i18n,
       source,
       created_by: o.userId,
     })
@@ -48,7 +57,7 @@ export async function POST(req: Request) {
         sender_role: 'teacher',
         kind: 'word',
         body: `${term} — ${translation}`,
-        meta: { word_id: word.id, example: word.example, example_tr: word.example_tr, forms: word.forms },
+        meta: { word_id: word.id, term, example: word.example, example_tr: word.example_tr, forms: word.forms, i18n: word.i18n ?? null },
       })
       .select()
       .single();
