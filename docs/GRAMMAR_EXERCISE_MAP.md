@@ -1,7 +1,7 @@
 # Карта граматики: тема → конкретні вправи на сайті
 
 Згенеровано `python3 scripts/grammar_map.py` (не правити вручну, перегенерувати після нових лекцій).
-Сторінок лекцій: 187 · вікон вправ (grammar / grammar-board / hw / exam): 1365 · тем: 143.
+Сторінок лекцій: 187 · вікон вправ (grammar / grammar-board / hw / exam): 1369 · тем: 143.
 Теги канонізовані через `docs/grammar-registry.json`. Розділ 1: лекція → блоки (gN — вікно grammar, hw:/exam:/grammar-board: — інші вікна). Розділ 2: кожне вікно embed з назвами блоків.
 Службові теги (slownictwo, kalki-*, czytanie…) не показано.
 
@@ -181,9 +181,9 @@
 - pl-a2-87-powtorka-generalna: g1
 - pl-nier-04-rodzaj-i-przymiotnik: g5, g6, g8, gz, hw:h3
 
-### `liczebnik-rzeczownik` — числівник + іменник · A1 — 61 блоків у 16 лекціях
+### `liczebnik-rzeczownik` — числівник + іменник · A1 — 62 блоків у 16 лекціях
 - pl-a0-en-03-kawiarnia: g2, hw:h3
-- pl-a2-72-rezerwacja-ile-osob-ile-nocy: t2, g2, g5, hw:h2, hw:h3, hw:h5
+- pl-a2-72-rezerwacja-ile-osob-ile-nocy: t2, g2, g7, g5, hw:h2, hw:h3, hw:h5
 - pl-a2-72a-dwoch-kolegow-dwoje-dzieci: el2
 - pl-a2-75-powtorka-podroze: g4, hw:h2
 - pl-a2-87-powtorka-generalna: hw:h3
@@ -287,7 +287,8 @@
 ### `rozkaznik-podstawowy` — наказовий спосіб · A1 — 1 блоків у 1 лекціях
 - pl-a2-65-zdrowy-styl-zycia: g3
 
-### `wolacz` — кличний відмінок · A1 — 6 блоків у 2 лекціях
+### `wolacz` — кличний відмінок · A1 — 12 блоків у 3 лекціях
+- pl-a2-84-formalny-e-mail: g9, g10, g11, g12, gz, hw:h6
 - pl-telc-b1-korekta-02-kalki-i-kolokacje: g8, gz
 - pl-gram-b2-01-przypadki: g7, g9, g10, hw:h5
 
@@ -1705,6 +1706,7 @@
 - `pl-a2-72-rezerwacja-ile-osob-ile-nocy/exam?blocks=e1` (§📖 1. Czytanie): e1 «Czytanie: prawda czy fałsz?» → —
 - `pl-a2-72-rezerwacja-ile-osob-ile-nocy/grammar?blocks=g6` (§🧩 3. Gramatyka: w pokojach, z biletami, pięć nocy): g6 «6. Gościom, z biletami, w pokojach» → `mnoga-przypadki`
 - `pl-a2-72-rezerwacja-ile-osob-ile-nocy/grammar?blocks=g2` (§🧩 3. Gramatyka: w pokojach, z biletami, pięć nocy): g2 «2. Ile?» → `mnoga-przypadki`, `liczebnik-rzeczownik`
+- `pl-a2-72-rezerwacja-ile-osob-ile-nocy/grammar?blocks=g7` (§🧩 3. Gramatyka: w pokojach, z biletami, pięć nocy): g7 «7. Jeden, jedna, jedno» → `liczebnik-rzeczownik`
 - `pl-a2-72-rezerwacja-ile-osob-ile-nocy/grammar?blocks=g4` (§🧩 4. Gramatyka: tanich biletów, z przyjaciółmi, ko): g4 «4. Przymiotnik i rzeczownik w liczbie mnogiej» → `mnoga-przypadki`
 - `pl-a2-72-rezerwacja-ile-osob-ile-nocy/grammar?blocks=g3` (§🧩 4. Gramatyka: tanich biletów, z przyjaciółmi, ko): g3 «3. W pokojach, z dziećmi, kolegów» → `mnoga-przypadki`
 - `pl-a2-72-rezerwacja-ile-osob-ile-nocy/grammar?blocks=g5` (§🧩 4. Gramatyka: tanich biletów, z przyjaciółmi, ko): g5 «5. Popraw błąd» → `liczebnik-rzeczownik`, `mnoga-przypadki`
@@ -1851,10 +1853,13 @@
 - `pl-a2-84-formalny-e-mail/grammar?blocks=g3` (§🧩 3. Gramatyka: Pan, Pani, Państwo): g3 «3. Popraw: Pan / Pani, nie „Wy”» → `pan-pani`
 - `pl-a2-84-formalny-e-mail/grammar?blocks=g4,g5` (§📝 4. Gramatyka: początek i koniec e-maila): g4 «4. Jak zacząć i jak skończyć?» → `rejestr-formalny` · g5 «5. E-mail do hotelu» → `rejestr-formalny`
 - `pl-a2-84-formalny-e-mail/grammar?blocks=g6` (§📝 4. Gramatyka: początek i koniec e-maila): g6 «6. Popraw nagłówek» → `rejestr-formalny`
+- `pl-a2-84-formalny-e-mail/grammar?blocks=g9,g10` (§📝 4. Gramatyka: początek i koniec e-maila): g9 «9. Wołacz: która grupa?» → `wolacz` · g10 «10. Wołacz: kobiety i zdrobnienia» → `wolacz`
+- `pl-a2-84-formalny-e-mail/grammar?blocks=g11` (§📝 4. Gramatyka: początek i koniec e-maila): g11 «11. Wołacz: mężczyźni i Pan / Pani» → `wolacz`
+- `pl-a2-84-formalny-e-mail/grammar?blocks=g12` (§📝 4. Gramatyka: początek i koniec e-maila): g12 «12. Wołacz w wiadomościach» → `wolacz`
 - `pl-a2-84-formalny-e-mail/grammar?blocks=g7,g8` (§🙏 5. Gramatyka: prośba i skarga): g7 «7. Proszę o… — biernik» → `rejestr-formalny` · g8 «8. Ułóż oficjalną prośbę» → `rejestr-formalny`, `warunkowy-prosby`
-- `pl-a2-84-formalny-e-mail/grammar?blocks=gz` (§🙏 5. Gramatyka: prośba i skarga): gz «Ćwiczenia zbiorcze» → `rejestr-formalny`, `pan-pani`, `warunkowy-prosby`
+- `pl-a2-84-formalny-e-mail/grammar?blocks=gz` (§🙏 5. Gramatyka: prośba i skarga): gz «Ćwiczenia zbiorcze» → `rejestr-formalny`, `pan-pani`, `wolacz`, `warunkowy-prosby`
 - `pl-a2-84-formalny-e-mail/grammar?blocks=el1-el2` (§🎭 6. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
-- `pl-a2-84-formalny-e-mail/hw` (§🏠 8. Praca domowa): h1 «1. E-mail do szkoły językowej» → `rejestr-formalny`, `zdania-zlozone-ze`, `warunkowy-prosby` · h2 «2. Wpisz Pan, Pani, Państwo w dobrej formie» → `pan-pani` · h3 «3. Oficjalnie czy nie?» → `rejestr-formalny`, `warunkowy-prosby` · h4 «4. Popraw błąd» → `rejestr-formalny`, `warunkowy-prosby` · h5 «5. Nie „Wy”, tylko Pan / Pani / Państwo» → `pan-pani`
+- `pl-a2-84-formalny-e-mail/hw` (§🏠 8. Praca domowa): h1 «1. E-mail do szkoły językowej» → `rejestr-formalny`, `zdania-zlozone-ze`, `warunkowy-prosby` · h2 «2. Wpisz Pan, Pani, Państwo w dobrej formie» → `pan-pani` · h3 «3. Oficjalnie czy nie?» → `rejestr-formalny`, `warunkowy-prosby` · h4 «4. Popraw błąd» → `rejestr-formalny`, `warunkowy-prosby` · h5 «5. Nie „Wy”, tylko Pan / Pani / Państwo» → `pan-pani` · h6 «6. Wołacz w życiu codziennym» → `wolacz`
 
 ### pl-a2-85-najpierw-potem-w-koncu — 85 · Najpierw, potem, w końcu (A2, №85)
 - `pl-a2-85-najpierw-potem-w-koncu/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Słowa, które łączą historię» → `spojniki-narracyjne`

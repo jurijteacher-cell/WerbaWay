@@ -236,6 +236,92 @@ Początek i koniec e-maila — ćwiczenia
 Popraw nagłówek
 </embed>
 
+### 👋 Wołacz: Panie Piotrze, Pani Agnieszko, Kasiu
+
+Kiedy mówimy <b>do kogoś</b> albo piszemy do niego list, imię ma formę <b>wołacza</b>: <i>Droga <b>Kasiu</b>, … · Szanowny Panie <b>Piotrze</b>, … · <b>Mamo</b>, gdzie jesteś?</i> <b>Skąd patrzeć:</b> zobacz, na co kończy się imię — na <b>-a</b> czy na <b>spółgłoskę</b> — i jaka to spółgłoska.
+
+#### 1️⃣ Imiona i słowa na -a → <b>-o</b>
+
+| Mianownik | Wołacz |
+| --- | --- |
+| Ew<b>a</b> | Ew<b>o</b> |
+| Agnieszk<b>a</b> | Agnieszk<b>o</b> |
+| Magd<b>a</b> | Magd<b>o</b> |
+| Kub<b>a</b> (mężczyzna!) | Kub<b>o</b> |
+| mam<b>a</b> · koleżank<b>a</b> | mam<b>o</b> · koleżank<b>o</b> |
+
+#### 2️⃣ Zdrobnienia na <b>-sia, -cia, -nia, -zia, -dzia, -la, -ja</b> → <b>-u</b>
+
+| Mianownik | Wołacz |
+| --- | --- |
+| Ka<b>sia</b> · Ba<b>sia</b> | Kasi<b>u</b> · Basi<b>u</b> |
+| A<b>nia</b> | Ani<b>u</b> |
+| Zu<b>zia</b> | Zuzi<b>u</b> |
+| O<b>la</b> | Ol<b>u</b> |
+| Ma<b>ja</b> | Maj<b>u</b> |
+| bab<b>cia</b> · cio<b>cia</b> | babci<b>u</b> · cioci<b>u</b> |
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-84-formalny-e-mail/grammar?blocks=g9,g10">
+Wołacz: kobiety i zdrobnienia
+</embed>
+
+#### 3️⃣ Mężczyźni: spółgłoski twarde <b>p, b, f, w, m, t, d, s, z, n, ł, r</b> → <b>-e</b> (jak w miejscowniku)
+
+| Mianownik | Wołacz | Co się zmienia |
+| --- | --- | --- |
+| Ada<b>m</b> · Ja<b>n</b> | Adam<b>ie</b> · Jan<b>ie</b> | + ie |
+| Krzyszto<b>f</b> | Krzysztof<b>ie</b> | + ie |
+| Pio<b>tr</b> | Piot<b>rze</b> | r → rz |
+| Robe<b>rt</b> · Dawi<b>d</b> | Rober<b>cie</b> · Dawi<b>dzie</b> | t → ci, d → dzi |
+| Pawe<b>ł</b> · Micha<b>ł</b> | Paw<b>le</b> · Micha<b>le</b> | ł → l (w Paweł znika też e) |
+| pa<b>n</b> | pan<b>ie</b> | + ie |
+
+#### 4️⃣ Mężczyźni: <b>k, g, ch</b> i spółgłoski miękkie / stwardniałe (<b>ś, ć, ń, ź, dź, j, l, c, cz, sz, ż, rz, dz, dż</b>) → <b>-u</b>
+
+| Mianownik | Wołacz |
+| --- | --- |
+| Mare<b>k</b> · Tome<b>k</b> · Barte<b>k</b> | Mark<b>u</b> · Tomk<b>u</b> · Bartk<b>u</b> (e znika) |
+| Toma<b>sz</b> · Łuka<b>sz</b> | Tomasz<b>u</b> · Łukasz<b>u</b> |
+| Karo<b>l</b> | Karol<b>u</b> |
+
+#### 5️⃣ Pan, Pani, Państwo + imię albo tytuł
+
+| Do kogo | Wołacz | Przykład |
+| --- | --- | --- |
+| mężczyzna | Pan<b>ie</b> + imię w wołaczu | <i>Panie Piotrze, Panie Tomku, Panie dyrektorze</i> |
+| kobieta | Pani (bez zmiany) + imię w wołaczu | <i>Pani Agnieszko, Pani Ewo, Pani doktor</i> |
+| kilka osób | Państwo (bez zmiany) | <i>Szanowni Państwo</i> |
+
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому чоловічий кличний такий «дивний»?</b> Він майже завжди збігається з місцевим відмінком: <i>o Piotrze → Piotrze!, o Adamie → Adamie!, o Marku → Marku!</i> Знаєш місцевий — знаєш кличний. Українською теж кажемо «Петре, Адаме, Олено» — польська працює так само, тільки закінчення інші. А <i>Pani</i> не змінюється, як і українське «пані».
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-84-formalny-e-mail/grammar?blocks=g11">
+Wołacz: mężczyźni i Pan / Pani
+</embed>
+
+<aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📌</span><div class="lp-callout-body">
+
+<b>Ściąga: wszystko razem</b>
+
+| Grupa | Koniec słowa | Wołacz |
+| --- | --- | --- |
+| 1️⃣ | -a | -o (Ewo, Kubo, mamo) |
+| 2️⃣ | -sia, -cia, -nia, -zia, -dzia, -la, -ja | -u (Kasiu, Olu, babciu) |
+| 3️⃣ | p, b, f, w, m, t, d, s, z, n, ł, r | -e, jak w miejscowniku (Adamie, Piotrze, Pawle) |
+| 4️⃣ | k, g, ch · ś, ć, ń, ź, dź, j, l, c, cz, sz, ż, rz, dz, dż | -u (Marku, Tomaszu, Karolu) |
+| 5️⃣ | Pan · Pani · Państwo | Panie · Pani · Państwo |
+
+</div></aside>
+
+✍️ <b>Ćwiczenia</b> — uzupełnij wiadomości i nagłówki.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-84-formalny-e-mail/grammar?blocks=g12">
+Wołacz w wiadomościach
+</embed>
+
 ---
 
 ## 🙏 5. Gramatyka: prośba i skarga

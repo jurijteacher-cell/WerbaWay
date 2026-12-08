@@ -115,3 +115,7 @@ Dzień dobry,<br>chciałabym zarezerwować noclegi dla pięciu osób od piątku 
 ## 🎬 Відео в ДЗ
 
 Відео: Górskim Szlakiem · 54 933 переглядів · 608 лайків · 05.09.2025 · ≈18 хв — «ZAKOPANE – Atrakcje Zakopanego – Co warto zobaczyć w Zakopanem?» https://www.youtube.com/watch?v=Fz_LIhYij4A. Перевірено 21.11.2026: публічне, дозволяє вставку. Довше за 15 хв — в ДЗ дано «перші 10–12 хвилин».
+
+## 1️⃣ Блок «Jeden, jedna, jedno» (додано 09.12.2026)
+
+Після g2, перед Ściągą порції 1 (≈ 5 хв): таблиця <i>jeden</i> у відмінках за родом → g7 (8 пунктів). Пасток немає: збіг з укр. («одного, одну, з одним»). Типова помилка — <i>na jedna noc</i> (називний замість знахідного) і <i>znam jeden przewodnik</i> (знахідний для особи-чоловіка = родовий: <i>jednego</i>).

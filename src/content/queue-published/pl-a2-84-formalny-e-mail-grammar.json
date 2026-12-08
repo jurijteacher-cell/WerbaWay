@@ -738,6 +738,317 @@
       "part": 1
     },
     {
+      "block_id": "g9",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "9. Wołacz: która grupa?",
+      "instruction": "Zobacz koniec imienia i wybierz grupę.",
+      "items": [
+        {
+          "id": "g9-1",
+          "text": "Ewa → ___ (grupa)",
+          "answer": "1️⃣ -o",
+          "options": [
+            "1️⃣ -o",
+            "2️⃣ -u",
+            "3️⃣ -e"
+          ],
+          "explanation": "Imię na -a → -o.",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g9-2",
+          "text": "Kasia → ___ (grupa)",
+          "answer": "2️⃣ -u",
+          "options": [
+            "1️⃣ -o",
+            "3️⃣ -e",
+            "2️⃣ -u"
+          ],
+          "explanation": "Zdrobnienie na -sia → -u.",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g9-3",
+          "text": "Piotr → ___ (grupa)",
+          "answer": "3️⃣ -e",
+          "options": [
+            "4️⃣ -u",
+            "3️⃣ -e",
+            "1️⃣ -o"
+          ],
+          "explanation": "Twarde r → -e (Piotrze).",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g9-4",
+          "text": "Marek → ___ (grupa)",
+          "answer": "4️⃣ -u",
+          "options": [
+            "4️⃣ -u",
+            "3️⃣ -e",
+            "1️⃣ -o"
+          ],
+          "explanation": "Na -k → -u (Marku).",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g9-5",
+          "text": "Kuba → ___ (grupa)",
+          "answer": "1️⃣ -o",
+          "options": [
+            "4️⃣ -u",
+            "3️⃣ -e",
+            "1️⃣ -o"
+          ],
+          "explanation": "Kuba to mężczyzna, ale kończy się na -a → Kubo.",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g9-6",
+          "text": "Ola → ___ (grupa)",
+          "answer": "2️⃣ -u",
+          "options": [
+            "2️⃣ -u",
+            "1️⃣ -o",
+            "3️⃣ -e"
+          ],
+          "explanation": "Zdrobnienie na -la → -u (Olu).",
+          "grammar_point": "wolacz"
+        }
+      ]
+    },
+    {
+      "block_id": "g10",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "10. Wołacz: kobiety i zdrobnienia",
+      "instruction": "Wybierz formę wołacza.",
+      "items": [
+        {
+          "id": "g10-1",
+          "text": "___, gdzie są moje klucze? (mama)",
+          "answer": "Mamo",
+          "options": [
+            "Mamo",
+            "Mama",
+            "Mamu"
+          ],
+          "explanation": "Grupa 1: -a → -o.",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g10-2",
+          "text": "Droga ___, dziękuję za kartkę! (Kasia)",
+          "answer": "Kasiu",
+          "options": [
+            "Kasio",
+            "Kasiu",
+            "Kasia"
+          ],
+          "explanation": "Grupa 2: -sia → -u.",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g10-3",
+          "text": "Szanowna Pani ___, piszę w sprawie urlopu. (Agnieszka)",
+          "answer": "Agnieszko",
+          "options": [
+            "Agnieszka",
+            "Agnieszku",
+            "Agnieszko"
+          ],
+          "explanation": "Grupa 1: -a → -o; Pani bez zmiany.",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g10-4",
+          "text": "___, zadzwoń do mnie wieczorem! (babcia)",
+          "answer": "Babciu",
+          "options": [
+            "Babcio",
+            "Babciu",
+            "Babcia"
+          ],
+          "explanation": "Grupa 2: -cia → -u.",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g10-5",
+          "text": "Cześć, ___! Masz chwilę? (Ania)",
+          "answer": "Aniu",
+          "options": [
+            "Anio",
+            "Aniu",
+            "Ania"
+          ],
+          "explanation": "Grupa 2: -nia → -u.",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g10-6",
+          "text": "Pani ___, mam pytanie o fakturę. (Ewa)",
+          "answer": "Ewo",
+          "options": [
+            "Ewa",
+            "Ewu",
+            "Ewo"
+          ],
+          "explanation": "Grupa 1: -a → -o.",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g10-7",
+          "text": "___, pomożesz mi z walizką? (Kuba)",
+          "answer": "Kubo",
+          "options": [
+            "Kuba",
+            "Kubo",
+            "Kubu"
+          ],
+          "explanation": "Mężczyzna na -a → -o.",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g10-8",
+          "text": "Kochana ___, wszystkiego najlepszego! (Zuzia)",
+          "answer": "Zuziu",
+          "options": [
+            "Zuziu",
+            "Zuzio",
+            "Zuzia"
+          ],
+          "explanation": "Grupa 2: -zia → -u.",
+          "grammar_point": "wolacz"
+        }
+      ]
+    },
+    {
+      "block_id": "g11",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "11. Wołacz: mężczyźni i Pan / Pani",
+      "instruction": "Wpisz formę wołacza.",
+      "items": [
+        {
+          "id": "g11-1",
+          "text": "Szanowny Panie ___, … (Piotr)",
+          "answer": "Piotrze",
+          "hint": "(Piotr)",
+          "explanation": "Grupa 3: r → rz + e.",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g11-2",
+          "text": "___, podasz mi długopis? (Tomek)",
+          "answer": "Tomku",
+          "hint": "(Tomek)",
+          "explanation": "Grupa 4: -k → -u, e znika.",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g11-3",
+          "text": "Panie ___, czy mogę wyjść wcześniej? (Adam)",
+          "answer": "Adamie",
+          "hint": "(Adam)",
+          "explanation": "Grupa 3: + ie.",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g11-4",
+          "text": "Drogi ___, dziękuję za pomoc. (Paweł)",
+          "answer": "Pawle",
+          "hint": "(Paweł)",
+          "explanation": "Grupa 3: ł → l, e znika: Pawle.",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g11-5",
+          "text": "___, gdzie jesteś? (Łukasz)",
+          "answer": "Łukaszu",
+          "hint": "(Łukasz)",
+          "explanation": "Grupa 4: sz → -u.",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g11-6",
+          "text": "Panie ___, mam prośbę. (Robert)",
+          "answer": "Robercie",
+          "hint": "(Robert)",
+          "explanation": "Grupa 3: t → ci + e.",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g11-7",
+          "text": "Szanowny Panie ___, … (dyrektor)",
+          "answer": "dyrektorze",
+          "hint": "(dyrektor)",
+          "explanation": "Grupa 3: r → rz + e; tytuł też w wołaczu.",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g11-8",
+          "text": "Szanowna Pani ___, … (doktor)",
+          "answer": "doktor",
+          "hint": "(doktor)",
+          "explanation": "Tytuł kobiety się nie zmienia: Pani doktor.",
+          "grammar_point": "wolacz"
+        }
+      ]
+    },
+    {
+      "block_id": "g12",
+      "part": 2,
+      "exercise_type": "cloze-text",
+      "title": "12. Wołacz w wiadomościach",
+      "instruction": "Wpisz formę słowa w nawiasie. Uwaga: wołacz tylko wtedy, gdy mówimy DO kogoś.",
+      "text": "Cześć {g12-1} (Kasia)!\n\nDzięki za zdjęcia z Gdańska. {g12-2} (Tomek) też je widział i mówi, że są super.\n\n{g12-3} (mama), dzwonię do Ciebie wieczorem.\n\n—\n\nSzanowny Panie {g12-4} (Piotr),\n\npiszę w sprawie urlopu w maju.\n\n—\n\nDroga Pani {g12-5} (Agnieszka),\n\nbardzo dziękuję za szybką odpowiedź.\n\n—\n\n{g12-6} (Michał), oddzwoń, proszę!",
+      "items": [
+        {
+          "id": "g12-1",
+          "answer": "Kasiu",
+          "hint": "(Kasia)",
+          "explanation": "Grupa 2: Kasiu.",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g12-2",
+          "answer": "Tomek",
+          "hint": "(Tomek)",
+          "explanation": "Tu nie mówimy DO Tomka, tylko O nim — mianownik: Tomek.",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g12-3",
+          "answer": "Mamo",
+          "hint": "(mama)",
+          "explanation": "Grupa 1: Mamo.",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g12-4",
+          "answer": "Piotrze",
+          "hint": "(Piotr)",
+          "explanation": "Grupa 3: Piotrze.",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g12-5",
+          "answer": "Agnieszko",
+          "hint": "(Agnieszka)",
+          "explanation": "Grupa 1: Agnieszko.",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g12-6",
+          "answer": "Michale",
+          "hint": "(Michał)",
+          "explanation": "Grupa 3: ł → l: Michale.",
+          "grammar_point": "wolacz"
+        }
+      ]
+    },
+    {
       "block_id": "gz",
       "exercise_type": "fill-in-blank",
       "title": "Ćwiczenia zbiorcze",
@@ -862,6 +1173,22 @@
           ],
           "grammar_point": "rejestr-formalny",
           "explanation": "Z poważaniem — bez przecinka. Porcja 2."
+        },
+        {
+          "id": "gz-11",
+          "text": "Szanowny Panie ___, (Marek)",
+          "answer": "Marku",
+          "hint": "(Marek)",
+          "explanation": "Wołacz, grupa 4: Marku.",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "gz-12",
+          "text": "Droga ___, (Ola)",
+          "answer": "Olu",
+          "hint": "(Ola)",
+          "explanation": "Wołacz, grupa 2: Olu.",
+          "grammar_point": "wolacz"
         }
       ],
       "part": 1
@@ -874,158 +1201,158 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Pan Wójcik: Administracja, Krzysztof Wójcik, słucham.\n\nOlena: {el1-1}\n\nPan Wójcik: Rozumiem. {el1-2}\n\nOlena: Ulica Miodowa czternaście, mieszkanie numer sześć. {el1-3}\n\nPan Wójcik: {el1-4} Hydraulik był chory. Może przyjść jutro o dziewiątej.\n\nOlena: {el1-5} Jestem w pracy od ósmej. Czy hydraulik może przyjść w sobotę?\n\nPan Wójcik: Tak, w sobotę o dziesiątej. {el1-6}\n\nOlena: Świetnie, dziękuję. {el1-7}\n\nPan Wójcik: Oczywiście.\n\nOlena: Czy w tym miesiącu czynsz będzie niższy?\n\nPan Wójcik: Tak, zmniejszymy go o pięćdziesiąt złotych. Do widzenia!\n\nOlena: {el1-8}",
       "bank": [
-        "a) Bardzo przepraszam za kłopot.",
-        "b) Do widzenia, życzę miłego dnia!",
-        "c) Jutro rano niestety nie mogę.",
-        "d) Czy mógłby Pan przyjść jutro rano?",
-        "e) Od poniedziałku nie mam ciepłej wody.",
-        "f) Proszę zadzwonić do hydraulika.",
-        "g) Dzień dobry, dzwonię w sprawie awarii.",
-        "h) Jaki jest Pani adres?",
-        "i) Czy mogę jeszcze o coś zapytać?",
-        "j) W takim razie zapisuję Panią na sobotę."
+        "a) Od poniedziałku nie mam ciepłej wody.",
+        "b) Dzień dobry, dzwonię w sprawie awarii.",
+        "c) Czy mogę jeszcze o coś zapytać?",
+        "d) Jutro rano niestety nie mogę.",
+        "e) Proszę zadzwonić do hydraulika.",
+        "f) Jaki jest Pani adres?",
+        "g) Czy mógłby Pan przyjść jutro rano?",
+        "h) W takim razie zapisuję Panią na sobotę.",
+        "i) Do widzenia, życzę miłego dnia!",
+        "j) Bardzo przepraszam za kłopot."
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "g) Dzień dobry, dzwonię w sprawie awarii.",
+          "answer": "b) Dzień dobry, dzwonię w sprawie awarii.",
           "options": [
-            "a) Bardzo przepraszam za kłopot.",
-            "b) Do widzenia, życzę miłego dnia!",
-            "c) Jutro rano niestety nie mogę.",
-            "d) Czy mógłby Pan przyjść jutro rano?",
-            "e) Od poniedziałku nie mam ciepłej wody.",
-            "f) Proszę zadzwonić do hydraulika.",
-            "g) Dzień dobry, dzwonię w sprawie awarii.",
-            "h) Jaki jest Pani adres?",
-            "i) Czy mogę jeszcze o coś zapytać?",
-            "j) W takim razie zapisuję Panią na sobotę."
+            "a) Od poniedziałku nie mam ciepłej wody.",
+            "b) Dzień dobry, dzwonię w sprawie awarii.",
+            "c) Czy mogę jeszcze o coś zapytać?",
+            "d) Jutro rano niestety nie mogę.",
+            "e) Proszę zadzwonić do hydraulika.",
+            "f) Jaki jest Pani adres?",
+            "g) Czy mógłby Pan przyjść jutro rano?",
+            "h) W takim razie zapisuję Panią na sobotę.",
+            "i) Do widzenia, życzę miłego dnia!",
+            "j) Bardzo przepraszam za kłopot."
           ],
           "explanation": "Olena zaczyna rozmowę i mówi, po co dzwoni.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "h) Jaki jest Pani adres?",
+          "answer": "f) Jaki jest Pani adres?",
           "options": [
-            "a) Bardzo przepraszam za kłopot.",
-            "b) Do widzenia, życzę miłego dnia!",
-            "c) Jutro rano niestety nie mogę.",
-            "d) Czy mógłby Pan przyjść jutro rano?",
-            "e) Od poniedziałku nie mam ciepłej wody.",
-            "f) Proszę zadzwonić do hydraulika.",
-            "g) Dzień dobry, dzwonię w sprawie awarii.",
-            "h) Jaki jest Pani adres?",
-            "i) Czy mogę jeszcze o coś zapytać?",
-            "j) W takim razie zapisuję Panią na sobotę."
+            "a) Od poniedziałku nie mam ciepłej wody.",
+            "b) Dzień dobry, dzwonię w sprawie awarii.",
+            "c) Czy mogę jeszcze o coś zapytać?",
+            "d) Jutro rano niestety nie mogę.",
+            "e) Proszę zadzwonić do hydraulika.",
+            "f) Jaki jest Pani adres?",
+            "g) Czy mógłby Pan przyjść jutro rano?",
+            "h) W takim razie zapisuję Panią na sobotę.",
+            "i) Do widzenia, życzę miłego dnia!",
+            "j) Bardzo przepraszam za kłopot."
           ],
           "explanation": "Pan Wójcik pyta o adres — Olena odpowiada „Ulica Miodowa…”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "e) Od poniedziałku nie mam ciepłej wody.",
+          "answer": "a) Od poniedziałku nie mam ciepłej wody.",
           "options": [
-            "a) Bardzo przepraszam za kłopot.",
-            "b) Do widzenia, życzę miłego dnia!",
-            "c) Jutro rano niestety nie mogę.",
-            "d) Czy mógłby Pan przyjść jutro rano?",
-            "e) Od poniedziałku nie mam ciepłej wody.",
-            "f) Proszę zadzwonić do hydraulika.",
-            "g) Dzień dobry, dzwonię w sprawie awarii.",
-            "h) Jaki jest Pani adres?",
-            "i) Czy mogę jeszcze o coś zapytać?",
-            "j) W takim razie zapisuję Panią na sobotę."
+            "a) Od poniedziałku nie mam ciepłej wody.",
+            "b) Dzień dobry, dzwonię w sprawie awarii.",
+            "c) Czy mogę jeszcze o coś zapytać?",
+            "d) Jutro rano niestety nie mogę.",
+            "e) Proszę zadzwonić do hydraulika.",
+            "f) Jaki jest Pani adres?",
+            "g) Czy mógłby Pan przyjść jutro rano?",
+            "h) W takim razie zapisuję Panią na sobotę.",
+            "i) Do widzenia, życzę miłego dnia!",
+            "j) Bardzo przepraszam za kłopot."
           ],
           "explanation": "Olena opisuje problem po adresie.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "a) Bardzo przepraszam za kłopot.",
+          "answer": "j) Bardzo przepraszam za kłopot.",
           "options": [
-            "a) Bardzo przepraszam za kłopot.",
-            "b) Do widzenia, życzę miłego dnia!",
-            "c) Jutro rano niestety nie mogę.",
-            "d) Czy mógłby Pan przyjść jutro rano?",
-            "e) Od poniedziałku nie mam ciepłej wody.",
-            "f) Proszę zadzwonić do hydraulika.",
-            "g) Dzień dobry, dzwonię w sprawie awarii.",
-            "h) Jaki jest Pani adres?",
-            "i) Czy mogę jeszcze o coś zapytać?",
-            "j) W takim razie zapisuję Panią na sobotę."
+            "a) Od poniedziałku nie mam ciepłej wody.",
+            "b) Dzień dobry, dzwonię w sprawie awarii.",
+            "c) Czy mogę jeszcze o coś zapytać?",
+            "d) Jutro rano niestety nie mogę.",
+            "e) Proszę zadzwonić do hydraulika.",
+            "f) Jaki jest Pani adres?",
+            "g) Czy mógłby Pan przyjść jutro rano?",
+            "h) W takim razie zapisuję Panią na sobotę.",
+            "i) Do widzenia, życzę miłego dnia!",
+            "j) Bardzo przepraszam za kłopot."
           ],
           "explanation": "Pan Wójcik przeprasza i tłumaczy, że hydraulik był chory.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "c) Jutro rano niestety nie mogę.",
+          "answer": "d) Jutro rano niestety nie mogę.",
           "options": [
-            "a) Bardzo przepraszam za kłopot.",
-            "b) Do widzenia, życzę miłego dnia!",
-            "c) Jutro rano niestety nie mogę.",
-            "d) Czy mógłby Pan przyjść jutro rano?",
-            "e) Od poniedziałku nie mam ciepłej wody.",
-            "f) Proszę zadzwonić do hydraulika.",
-            "g) Dzień dobry, dzwonię w sprawie awarii.",
-            "h) Jaki jest Pani adres?",
-            "i) Czy mogę jeszcze o coś zapytać?",
-            "j) W takim razie zapisuję Panią na sobotę."
+            "a) Od poniedziałku nie mam ciepłej wody.",
+            "b) Dzień dobry, dzwonię w sprawie awarii.",
+            "c) Czy mogę jeszcze o coś zapytać?",
+            "d) Jutro rano niestety nie mogę.",
+            "e) Proszę zadzwonić do hydraulika.",
+            "f) Jaki jest Pani adres?",
+            "g) Czy mógłby Pan przyjść jutro rano?",
+            "h) W takim razie zapisuję Panią na sobotę.",
+            "i) Do widzenia, życzę miłego dnia!",
+            "j) Bardzo przepraszam za kłopot."
           ],
           "explanation": "Olena odmawia: jest w pracy od ósmej, więc „jutro rano nie mogę”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "j) W takim razie zapisuję Panią na sobotę.",
+          "answer": "h) W takim razie zapisuję Panią na sobotę.",
           "options": [
-            "a) Bardzo przepraszam za kłopot.",
-            "b) Do widzenia, życzę miłego dnia!",
-            "c) Jutro rano niestety nie mogę.",
-            "d) Czy mógłby Pan przyjść jutro rano?",
-            "e) Od poniedziałku nie mam ciepłej wody.",
-            "f) Proszę zadzwonić do hydraulika.",
-            "g) Dzień dobry, dzwonię w sprawie awarii.",
-            "h) Jaki jest Pani adres?",
-            "i) Czy mogę jeszcze o coś zapytać?",
-            "j) W takim razie zapisuję Panią na sobotę."
+            "a) Od poniedziałku nie mam ciepłej wody.",
+            "b) Dzień dobry, dzwonię w sprawie awarii.",
+            "c) Czy mogę jeszcze o coś zapytać?",
+            "d) Jutro rano niestety nie mogę.",
+            "e) Proszę zadzwonić do hydraulika.",
+            "f) Jaki jest Pani adres?",
+            "g) Czy mógłby Pan przyjść jutro rano?",
+            "h) W takim razie zapisuję Panią na sobotę.",
+            "i) Do widzenia, życzę miłego dnia!",
+            "j) Bardzo przepraszam za kłopot."
           ],
           "explanation": "Pan Wójcik potwierdza nowy termin: zapisuje Olenę na sobotę.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "i) Czy mogę jeszcze o coś zapytać?",
+          "answer": "c) Czy mogę jeszcze o coś zapytać?",
           "options": [
-            "a) Bardzo przepraszam za kłopot.",
-            "b) Do widzenia, życzę miłego dnia!",
-            "c) Jutro rano niestety nie mogę.",
-            "d) Czy mógłby Pan przyjść jutro rano?",
-            "e) Od poniedziałku nie mam ciepłej wody.",
-            "f) Proszę zadzwonić do hydraulika.",
-            "g) Dzień dobry, dzwonię w sprawie awarii.",
-            "h) Jaki jest Pani adres?",
-            "i) Czy mogę jeszcze o coś zapytać?",
-            "j) W takim razie zapisuję Panią na sobotę."
+            "a) Od poniedziałku nie mam ciepłej wody.",
+            "b) Dzień dobry, dzwonię w sprawie awarii.",
+            "c) Czy mogę jeszcze o coś zapytać?",
+            "d) Jutro rano niestety nie mogę.",
+            "e) Proszę zadzwonić do hydraulika.",
+            "f) Jaki jest Pani adres?",
+            "g) Czy mógłby Pan przyjść jutro rano?",
+            "h) W takim razie zapisuję Panią na sobotę.",
+            "i) Do widzenia, życzę miłego dnia!",
+            "j) Bardzo przepraszam za kłopot."
           ],
           "explanation": "Odpowiedź „Oczywiście” i pytanie o czynsz pokazują, że Olena prosiła o jeszcze jedno pytanie.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "b) Do widzenia, życzę miłego dnia!",
+          "answer": "i) Do widzenia, życzę miłego dnia!",
           "options": [
-            "a) Bardzo przepraszam za kłopot.",
-            "b) Do widzenia, życzę miłego dnia!",
-            "c) Jutro rano niestety nie mogę.",
-            "d) Czy mógłby Pan przyjść jutro rano?",
-            "e) Od poniedziałku nie mam ciepłej wody.",
-            "f) Proszę zadzwonić do hydraulika.",
-            "g) Dzień dobry, dzwonię w sprawie awarii.",
-            "h) Jaki jest Pani adres?",
-            "i) Czy mogę jeszcze o coś zapytać?",
-            "j) W takim razie zapisuję Panią na sobotę."
+            "a) Od poniedziałku nie mam ciepłej wody.",
+            "b) Dzień dobry, dzwonię w sprawie awarii.",
+            "c) Czy mogę jeszcze o coś zapytać?",
+            "d) Jutro rano niestety nie mogę.",
+            "e) Proszę zadzwonić do hydraulika.",
+            "f) Jaki jest Pani adres?",
+            "g) Czy mógłby Pan przyjść jutro rano?",
+            "h) W takim razie zapisuję Panią na sobotę.",
+            "i) Do widzenia, życzę miłego dnia!",
+            "j) Bardzo przepraszam za kłopot."
           ],
           "explanation": "Na koniec Olena żegna się grzecznie.",
           "grammar_point": "slownictwo"

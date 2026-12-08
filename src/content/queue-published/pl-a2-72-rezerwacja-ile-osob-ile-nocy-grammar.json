@@ -131,8 +131,8 @@
           "answer": "noce",
           "options": [
             "noce",
-            "nocami",
-            "nocy"
+            "nocy",
+            "nocami"
           ],
           "grammar_point": "liczebnik-rzeczownik",
           "explanation": "Dwie (2–4) → mianownik: noce."
@@ -207,9 +207,9 @@
           "text": "Jedziemy do Zakopanego z ___. (koleżanki)",
           "answer": "koleżankami",
           "options": [
-            "koleżankach",
+            "koleżankom",
             "koleżankami",
-            "koleżankom"
+            "koleżankach"
           ],
           "grammar_point": "mnoga-przypadki",
           "explanation": "Z kim? — -ami."
@@ -220,8 +220,8 @@
           "answer": "pokojach",
           "options": [
             "pokojach",
-            "pokojom",
-            "pokojami"
+            "pokojami",
+            "pokojom"
           ],
           "grammar_point": "mnoga-przypadki",
           "explanation": "Gdzie? — -ach."
@@ -231,8 +231,8 @@
           "text": "Wszystkie pokoje są z ___. (balkony)",
           "answer": "balkonami",
           "options": [
-            "balkonom",
             "balkonach",
+            "balkonom",
             "balkonami"
           ],
           "grammar_point": "mnoga-przypadki",
@@ -288,9 +288,9 @@
           "text": "Rezerwuję na weekend dwa ___.",
           "answer": "pokoje",
           "options": [
-            "pokoi",
+            "pokój",
             "pokoje",
-            "pokój"
+            "pokoi"
           ],
           "grammar_point": "liczebnik-rzeczownik",
           "explanation": "2, 3, 4 + mianownik liczby mnogiej: dwa pokoje."
@@ -300,8 +300,8 @@
           "text": "W tym hotelu jest pięćdziesiąt ___.",
           "answer": "miejsc",
           "options": [
-            "miejsca",
             "miejscach",
+            "miejsca",
             "miejsc"
           ],
           "grammar_point": "mnoga-przypadki",
@@ -337,8 +337,8 @@
           "answer": "biletów",
           "options": [
             "biletów",
-            "bilety",
-            "biletach"
+            "biletach",
+            "bilety"
           ],
           "grammar_point": "mnoga-przypadki",
           "explanation": "5 + dopełniacz. Rodzaj męski: -ów — biletów."
@@ -348,8 +348,8 @@
           "text": "Ten pokój kosztuje sto dwadzieścia ___.",
           "answer": "złotych",
           "options": [
-            "złote",
             "złoty",
+            "złote",
             "złotych"
           ],
           "grammar_point": "liczebnik-rzeczownik",
@@ -366,6 +366,111 @@
           ],
           "grammar_point": "mnoga-przypadki",
           "explanation": "Dużo + dopełniacz liczby mnogiej. Ludzie → ludzi."
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "7. Jeden, jedna, jedno",
+      "instruction": "Wybierz właściwą formę.",
+      "items": [
+        {
+          "id": "g7-1",
+          "text": "Rezerwuję pokój na ___ noc.",
+          "answer": "jedną",
+          "options": [
+            "jedna",
+            "jedną",
+            "jednej"
+          ],
+          "explanation": "Na + biernik, noc (ż.): jedną.",
+          "grammar_point": "liczebnik-rzeczownik"
+        },
+        {
+          "id": "g7-2",
+          "text": "Potrzebujemy łóżeczka dla ___ dziecka.",
+          "answer": "jednego",
+          "options": [
+            "jednego",
+            "jednemu",
+            "jedno"
+          ],
+          "explanation": "Dla + dopełniacz, dziecko (n.): jednego.",
+          "grammar_point": "liczebnik-rzeczownik"
+        },
+        {
+          "id": "g7-3",
+          "text": "Śpimy w ___ pokoju, bo jest taniej.",
+          "answer": "jednym",
+          "options": [
+            "jednego",
+            "jednym",
+            "jeden"
+          ],
+          "explanation": "W + miejscownik: jednym.",
+          "grammar_point": "liczebnik-rzeczownik"
+        },
+        {
+          "id": "g7-4",
+          "text": "Nie mamy ani ___ wolnego miejsca.",
+          "answer": "jednego",
+          "options": [
+            "jednym",
+            "jednego",
+            "jedno"
+          ],
+          "explanation": "Nie mamy + dopełniacz: jednego miejsca.",
+          "grammar_point": "liczebnik-rzeczownik"
+        },
+        {
+          "id": "g7-5",
+          "text": "Przyjadę z ___ koleżanką.",
+          "answer": "jedną",
+          "options": [
+            "jednej",
+            "jedna",
+            "jedną"
+          ],
+          "explanation": "Z + narzędnik, ż.: jedną.",
+          "grammar_point": "liczebnik-rzeczownik"
+        },
+        {
+          "id": "g7-6",
+          "text": "Wysłałam e-mail tylko ___ osobie.",
+          "answer": "jednej",
+          "options": [
+            "jednej",
+            "jedna",
+            "jedną"
+          ],
+          "explanation": "Komu? Celownik, ż.: jednej.",
+          "grammar_point": "liczebnik-rzeczownik"
+        },
+        {
+          "id": "g7-7",
+          "text": "Znam w Zakopanem ___ przewodnika.",
+          "answer": "jednego",
+          "options": [
+            "jeden",
+            "jednym",
+            "jednego"
+          ],
+          "explanation": "Biernik osoby męskiej = dopełniacz: jednego.",
+          "grammar_point": "liczebnik-rzeczownik"
+        },
+        {
+          "id": "g7-8",
+          "text": "Do pokoju wstawimy ___ dodatkowe łóżko.",
+          "answer": "jedno",
+          "options": [
+            "jedną",
+            "jednego",
+            "jedno"
+          ],
+          "explanation": "Biernik, łóżko (n.): jedno.",
+          "grammar_point": "liczebnik-rzeczownik"
         }
       ]
     },
@@ -566,9 +671,9 @@
           "text": "Rezerwuję na weekend dwa ___.",
           "answer": "pokoje",
           "options": [
-            "pokojach",
+            "pokoi",
             "pokoje",
-            "pokoi"
+            "pokojach"
           ],
           "grammar_point": "mnoga-przypadki",
           "explanation": "Porcja 1: 2–4 → mianownik."
@@ -579,8 +684,8 @@
           "answer": "nocy",
           "options": [
             "nocy",
-            "nocami",
-            "noce"
+            "noce",
+            "nocami"
           ],
           "grammar_point": "mnoga-przypadki",
           "explanation": "Porcja 1: 5+ → dopełniacz."
@@ -590,9 +695,9 @@
           "text": "Ile ___ jedzie na wycieczkę?",
           "answer": "osób",
           "options": [
-            "osobom",
+            "osoby",
             "osób",
-            "osoby"
+            "osobom"
           ],
           "grammar_point": "mnoga-przypadki",
           "explanation": "Porcja 1: ile + dopełniacz."
@@ -602,8 +707,8 @@
           "text": "Bilet kosztuje dwadzieścia dwa ___.",
           "answer": "złote",
           "options": [
-            "złoty",
             "złotych",
+            "złoty",
             "złote"
           ],
           "grammar_point": "mnoga-przypadki",
@@ -614,8 +719,8 @@
           "text": "Przewodnik pokazuje ___ stare miasto. (turyści)",
           "answer": "turystom",
           "options": [
-            "turystami",
             "turystów",
+            "turystami",
             "turystom"
           ],
           "grammar_point": "mnoga-przypadki",
@@ -627,8 +732,8 @@
           "answer": "górach",
           "options": [
             "górach",
-            "gór",
-            "górami"
+            "górami",
+            "gór"
           ],
           "grammar_point": "mnoga-przypadki",
           "explanation": "Porcja 1: gdzie? — -ach."
@@ -638,8 +743,8 @@
           "text": "Mamy pokoje z ___ balkonami.",
           "answer": "dużymi",
           "options": [
-            "dużym",
             "dużych",
+            "dużym",
             "dużymi"
           ],
           "grammar_point": "mnoga-przypadki",
@@ -650,9 +755,9 @@
           "text": "Zapraszam na kolację moich ___.",
           "answer": "kolegów",
           "options": [
-            "kolegi",
+            "koledzy",
             "kolegów",
-            "koledzy"
+            "kolegi"
           ],
           "grammar_point": "mnoga-przypadki",
           "explanation": "Porcja 2: mężczyźni — kogo? = dopełniacz."
@@ -704,15 +809,15 @@
       "text": "Anna: Pensjonat „Pod Jodłami”, dzień dobry.\n\nOlena: Dzień dobry. {el1-1} Chciałabym zarezerwować pokoje na marzec.\n\nAnna: {el1-2} Na ile osób?\n\nOlena: Na dziewięć osób, na dwie noce.\n\nAnna: Od kiedy do kiedy?\n\nOlena: Od piątku dwunastego do niedzieli. {el1-3}\n\nAnna: Chwileczkę, sprawdzam… Tak, mamy wolne pokoje w tym terminie. {el1-4}\n\nOlena: Czy w pokojach są łazienki?\n\nAnna: {el1-5} Śniadanie jest w cenie.\n\nOlena: {el1-6} Czy dają państwo zniżkę dla grup?\n\nAnna: Tak, dziesięć procent. {el1-7}\n\nOlena: {el1-8}",
       "bank": [
         "a) Dzwonię w sprawie rezerwacji.",
-        "b) Tak, w każdym pokoju.",
-        "c) Pokój dwuosobowy kosztuje 280 złotych.",
-        "d) Dziękuję za pomoc, do widzenia!",
-        "e) Czy mają państwo wtedy wolne pokoje?",
-        "f) Nie, śniadanie jest dodatkowo płatne.",
-        "g) Bardzo proszę, słucham.",
-        "h) Niestety wszystkie pokoje są zajęte.",
+        "b) Pokój dwuosobowy kosztuje 280 złotych.",
+        "c) Bardzo proszę, słucham.",
+        "d) Nie, śniadanie jest dodatkowo płatne.",
+        "e) Niestety wszystkie pokoje są zajęte.",
+        "f) Proszę potwierdzić rezerwację do środy.",
+        "g) Czy mają państwo wtedy wolne pokoje?",
+        "h) Dziękuję za pomoc, do widzenia!",
         "i) To bardzo dobrze.",
-        "j) Proszę potwierdzić rezerwację do środy."
+        "j) Tak, w każdym pokoju."
       ],
       "items": [
         {
@@ -720,87 +825,87 @@
           "answer": "a) Dzwonię w sprawie rezerwacji.",
           "options": [
             "a) Dzwonię w sprawie rezerwacji.",
-            "b) Tak, w każdym pokoju.",
-            "c) Pokój dwuosobowy kosztuje 280 złotych.",
-            "d) Dziękuję za pomoc, do widzenia!",
-            "e) Czy mają państwo wtedy wolne pokoje?",
-            "f) Nie, śniadanie jest dodatkowo płatne.",
-            "g) Bardzo proszę, słucham.",
-            "h) Niestety wszystkie pokoje są zajęte.",
+            "b) Pokój dwuosobowy kosztuje 280 złotych.",
+            "c) Bardzo proszę, słucham.",
+            "d) Nie, śniadanie jest dodatkowo płatne.",
+            "e) Niestety wszystkie pokoje są zajęte.",
+            "f) Proszę potwierdzić rezerwację do środy.",
+            "g) Czy mają państwo wtedy wolne pokoje?",
+            "h) Dziękuję za pomoc, do widzenia!",
             "i) To bardzo dobrze.",
-            "j) Proszę potwierdzić rezerwację do środy."
+            "j) Tak, w każdym pokoju."
           ],
           "explanation": "Olena zaczyna od celu telefonu: „Dzwonię w sprawie rezerwacji”. Dopiero potem mówi, co chce zarezerwować.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "g) Bardzo proszę, słucham.",
+          "answer": "c) Bardzo proszę, słucham.",
           "options": [
             "a) Dzwonię w sprawie rezerwacji.",
-            "b) Tak, w każdym pokoju.",
-            "c) Pokój dwuosobowy kosztuje 280 złotych.",
-            "d) Dziękuję za pomoc, do widzenia!",
-            "e) Czy mają państwo wtedy wolne pokoje?",
-            "f) Nie, śniadanie jest dodatkowo płatne.",
-            "g) Bardzo proszę, słucham.",
-            "h) Niestety wszystkie pokoje są zajęte.",
+            "b) Pokój dwuosobowy kosztuje 280 złotych.",
+            "c) Bardzo proszę, słucham.",
+            "d) Nie, śniadanie jest dodatkowo płatne.",
+            "e) Niestety wszystkie pokoje są zajęte.",
+            "f) Proszę potwierdzić rezerwację do środy.",
+            "g) Czy mają państwo wtedy wolne pokoje?",
+            "h) Dziękuję za pomoc, do widzenia!",
             "i) To bardzo dobrze.",
-            "j) Proszę potwierdzić rezerwację do środy."
+            "j) Tak, w każdym pokoju."
           ],
           "explanation": "Pracownica zaprasza do rozmowy: „Bardzo proszę, słucham”. Potem pyta o liczbę osób.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "e) Czy mają państwo wtedy wolne pokoje?",
+          "answer": "g) Czy mają państwo wtedy wolne pokoje?",
           "options": [
             "a) Dzwonię w sprawie rezerwacji.",
-            "b) Tak, w każdym pokoju.",
-            "c) Pokój dwuosobowy kosztuje 280 złotych.",
-            "d) Dziękuję za pomoc, do widzenia!",
-            "e) Czy mają państwo wtedy wolne pokoje?",
-            "f) Nie, śniadanie jest dodatkowo płatne.",
-            "g) Bardzo proszę, słucham.",
-            "h) Niestety wszystkie pokoje są zajęte.",
+            "b) Pokój dwuosobowy kosztuje 280 złotych.",
+            "c) Bardzo proszę, słucham.",
+            "d) Nie, śniadanie jest dodatkowo płatne.",
+            "e) Niestety wszystkie pokoje są zajęte.",
+            "f) Proszę potwierdzić rezerwację do środy.",
+            "g) Czy mają państwo wtedy wolne pokoje?",
+            "h) Dziękuję za pomoc, do widzenia!",
             "i) To bardzo dobrze.",
-            "j) Proszę potwierdzić rezerwację do środy."
+            "j) Tak, w każdym pokoju."
           ],
           "explanation": "Olena podała termin i pyta, czy są wolne pokoje. Anna odpowiada: „Tak, mamy wolne pokoje”. „Niestety wszystkie pokoje są zajęte” przeczy tej odpowiedzi.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "c) Pokój dwuosobowy kosztuje 280 złotych.",
+          "answer": "b) Pokój dwuosobowy kosztuje 280 złotych.",
           "options": [
             "a) Dzwonię w sprawie rezerwacji.",
-            "b) Tak, w każdym pokoju.",
-            "c) Pokój dwuosobowy kosztuje 280 złotych.",
-            "d) Dziękuję za pomoc, do widzenia!",
-            "e) Czy mają państwo wtedy wolne pokoje?",
-            "f) Nie, śniadanie jest dodatkowo płatne.",
-            "g) Bardzo proszę, słucham.",
-            "h) Niestety wszystkie pokoje są zajęte.",
+            "b) Pokój dwuosobowy kosztuje 280 złotych.",
+            "c) Bardzo proszę, słucham.",
+            "d) Nie, śniadanie jest dodatkowo płatne.",
+            "e) Niestety wszystkie pokoje są zajęte.",
+            "f) Proszę potwierdzić rezerwację do środy.",
+            "g) Czy mają państwo wtedy wolne pokoje?",
+            "h) Dziękuję za pomoc, do widzenia!",
             "i) To bardzo dobrze.",
-            "j) Proszę potwierdzić rezerwację do środy."
+            "j) Tak, w każdym pokoju."
           ],
           "explanation": "Anna podaje cenę, bo Olena pewnie o nią zapyta. „Niestety wszystkie pokoje są zajęte” nie pasuje do wolnych pokoi.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "b) Tak, w każdym pokoju.",
+          "answer": "j) Tak, w każdym pokoju.",
           "options": [
             "a) Dzwonię w sprawie rezerwacji.",
-            "b) Tak, w każdym pokoju.",
-            "c) Pokój dwuosobowy kosztuje 280 złotych.",
-            "d) Dziękuję za pomoc, do widzenia!",
-            "e) Czy mają państwo wtedy wolne pokoje?",
-            "f) Nie, śniadanie jest dodatkowo płatne.",
-            "g) Bardzo proszę, słucham.",
-            "h) Niestety wszystkie pokoje są zajęte.",
+            "b) Pokój dwuosobowy kosztuje 280 złotych.",
+            "c) Bardzo proszę, słucham.",
+            "d) Nie, śniadanie jest dodatkowo płatne.",
+            "e) Niestety wszystkie pokoje są zajęte.",
+            "f) Proszę potwierdzić rezerwację do środy.",
+            "g) Czy mają państwo wtedy wolne pokoje?",
+            "h) Dziękuję za pomoc, do widzenia!",
             "i) To bardzo dobrze.",
-            "j) Proszę potwierdzić rezerwację do środy."
+            "j) Tak, w każdym pokoju."
           ],
           "explanation": "Olena pyta o łazienki, więc odpowiedź to „Tak, w każdym pokoju”. „Nie, śniadanie jest dodatkowo płatne” przeczy zdaniu o śniadaniu w cenie.",
           "grammar_point": "slownictwo"
@@ -810,51 +915,51 @@
           "answer": "i) To bardzo dobrze.",
           "options": [
             "a) Dzwonię w sprawie rezerwacji.",
-            "b) Tak, w każdym pokoju.",
-            "c) Pokój dwuosobowy kosztuje 280 złotych.",
-            "d) Dziękuję za pomoc, do widzenia!",
-            "e) Czy mają państwo wtedy wolne pokoje?",
-            "f) Nie, śniadanie jest dodatkowo płatne.",
-            "g) Bardzo proszę, słucham.",
-            "h) Niestety wszystkie pokoje są zajęte.",
+            "b) Pokój dwuosobowy kosztuje 280 złotych.",
+            "c) Bardzo proszę, słucham.",
+            "d) Nie, śniadanie jest dodatkowo płatne.",
+            "e) Niestety wszystkie pokoje są zajęte.",
+            "f) Proszę potwierdzić rezerwację do środy.",
+            "g) Czy mają państwo wtedy wolne pokoje?",
+            "h) Dziękuję za pomoc, do widzenia!",
             "i) To bardzo dobrze.",
-            "j) Proszę potwierdzić rezerwację do środy."
+            "j) Tak, w każdym pokoju."
           ],
           "explanation": "Olena reaguje na dobrą wiadomość o śniadaniu: „To bardzo dobrze”. Potem zadaje następne pytanie.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "j) Proszę potwierdzić rezerwację do środy.",
+          "answer": "f) Proszę potwierdzić rezerwację do środy.",
           "options": [
             "a) Dzwonię w sprawie rezerwacji.",
-            "b) Tak, w każdym pokoju.",
-            "c) Pokój dwuosobowy kosztuje 280 złotych.",
-            "d) Dziękuję za pomoc, do widzenia!",
-            "e) Czy mają państwo wtedy wolne pokoje?",
-            "f) Nie, śniadanie jest dodatkowo płatne.",
-            "g) Bardzo proszę, słucham.",
-            "h) Niestety wszystkie pokoje są zajęte.",
+            "b) Pokój dwuosobowy kosztuje 280 złotych.",
+            "c) Bardzo proszę, słucham.",
+            "d) Nie, śniadanie jest dodatkowo płatne.",
+            "e) Niestety wszystkie pokoje są zajęte.",
+            "f) Proszę potwierdzić rezerwację do środy.",
+            "g) Czy mają państwo wtedy wolne pokoje?",
+            "h) Dziękuję za pomoc, do widzenia!",
             "i) To bardzo dobrze.",
-            "j) Proszę potwierdzić rezerwację do środy."
+            "j) Tak, w każdym pokoju."
           ],
           "explanation": "Anna prosi o potwierdzenie rezerwacji z terminem: „do środy”. To praktyczna prośba na koniec rozmowy.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "d) Dziękuję za pomoc, do widzenia!",
+          "answer": "h) Dziękuję za pomoc, do widzenia!",
           "options": [
             "a) Dzwonię w sprawie rezerwacji.",
-            "b) Tak, w każdym pokoju.",
-            "c) Pokój dwuosobowy kosztuje 280 złotych.",
-            "d) Dziękuję za pomoc, do widzenia!",
-            "e) Czy mają państwo wtedy wolne pokoje?",
-            "f) Nie, śniadanie jest dodatkowo płatne.",
-            "g) Bardzo proszę, słucham.",
-            "h) Niestety wszystkie pokoje są zajęte.",
+            "b) Pokój dwuosobowy kosztuje 280 złotych.",
+            "c) Bardzo proszę, słucham.",
+            "d) Nie, śniadanie jest dodatkowo płatne.",
+            "e) Niestety wszystkie pokoje są zajęte.",
+            "f) Proszę potwierdzić rezerwację do środy.",
+            "g) Czy mają państwo wtedy wolne pokoje?",
+            "h) Dziękuję za pomoc, do widzenia!",
             "i) To bardzo dobrze.",
-            "j) Proszę potwierdzić rezerwację do środy."
+            "j) Tak, w każdym pokoju."
           ],
           "explanation": "Olena dziękuje i żegna się. Pasuje to do końca rozmowy.",
           "grammar_point": "slownictwo"
@@ -873,8 +978,8 @@
           "id": "el2-1",
           "answer": "c) Szanowni",
           "options": [
-            "a) Drodzy",
             "b) Mili",
+            "a) Drodzy",
             "c) Szanowni"
           ],
           "explanation": "W e-mailu do pensjonatu piszemy „Szanowni Państwo”. „Drodzy” i „Mili” są zbyt prywatne.",
@@ -884,9 +989,9 @@
           "id": "el2-2",
           "answer": "b) w",
           "options": [
-            "a) na",
+            "c) o",
             "b) w",
-            "c) o"
+            "a) na"
           ],
           "explanation": "Mówimy „w sprawie czegoś”. „Na sprawie” i „o sprawie” są niepoprawne.",
           "grammar_point": "rejestr-formalny"
@@ -895,8 +1000,8 @@
           "id": "el2-3",
           "answer": "a) mają",
           "options": [
-            "b) stają",
             "c) robią",
+            "b) stają",
             "a) mają"
           ],
           "explanation": "Pytamy, co ktoś ma: „czy mają Państwo pokój”. „Stają” i „robią” nie pasują do słowa „pokój”.",
@@ -906,9 +1011,9 @@
           "id": "el2-4",
           "answer": "a) o",
           "options": [
-            "b) na",
+            "c) za",
             "a) o",
-            "c) za"
+            "b) na"
           ],
           "explanation": "Pytamy o coś: „zapytać o dodatkową noc”. „Na” i „za” nie łączą się z czasownikiem „zapytać”.",
           "grammar_point": "rejestr-formalny"
@@ -918,8 +1023,8 @@
           "answer": "c) za",
           "options": [
             "c) za",
-            "a) od",
-            "b) z"
+            "b) z",
+            "a) od"
           ],
           "explanation": "Cena za pokój to stały zwrot. „Od pokój” i „z pokój” są niepoprawne.",
           "grammar_point": "rejestr-formalny"
@@ -928,8 +1033,8 @@
           "id": "el2-6",
           "answer": "b) o",
           "options": [
-            "a) w",
             "c) na",
+            "a) w",
             "b) o"
           ],
           "explanation": "Godzinę podajemy przyimkiem „o”: „o dziewiętnastej”. „W” i „na” nie pasują do godziny.",
@@ -940,8 +1045,8 @@
           "answer": "c) do",
           "options": [
             "c) do",
-            "a) od",
-            "b) po"
+            "b) po",
+            "a) od"
           ],
           "explanation": "Termin: „potwierdzenie do środy”. „Od środy” i „po środzie” mają inny sens.",
           "grammar_point": "rejestr-formalny"

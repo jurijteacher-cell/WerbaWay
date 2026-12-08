@@ -175,11 +175,35 @@ Mianownik liczby mnogiej już znasz: <i>pokoje, osoby, bilety</i>. Dziś — poz
 2. Ile?
 </embed>
 
+### 1️⃣ Jeden, jedna, jedno — też się odmienia
+
+<i>Jeden</i> zgadza się z rzeczownikiem jak przymiotnik: <b>rodzaj</b> i <b>przypadek</b> są te same. <i>Rezerwuję <b>jeden</b> pokój <b>na jedną</b> noc <b>dla jednej</b> osoby.</i>
+
+| Przypadek | męski (pokój, kolega) | żeński (noc, osoba) | nijaki (miejsce, łóżko) |
+| --- | --- | --- | --- |
+| kto? co? | jed<b>en</b> pokój | jedn<b>a</b> noc | jedn<b>o</b> miejsce |
+| kogo? czego? | jedn<b>ego</b> pokoju | jedn<b>ej</b> nocy | jedn<b>ego</b> miejsca |
+| komu? czemu? | jedn<b>emu</b> koledze | jedn<b>ej</b> osobie | jedn<b>emu</b> dziecku |
+| kogo? co? | jed<b>en</b> pokój · jedn<b>ego</b> kolegę | jedn<b>ą</b> noc | jedn<b>o</b> miejsce |
+| z kim? z czym? | z jedn<b>ym</b> kolegą | z jedn<b>ą</b> osobą | z jedn<b>ym</b> łóżkiem |
+| o kim? o czym? | w jedn<b>ym</b> pokoju | o jedn<b>ej</b> nocy | w jedn<b>ym</b> miejscu |
+
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так?</b> Як в українській: «один номер — одного номера — з одним колегою — одну ніч». Польська <i>jeden</i> змінюється так само, тільки закінчення як у прикметника: <i>-ego, -emu, -ym, -ej, -ą</i>. Для людини-чоловіка в знахідному — <i>jednego kolegę</i>, для речі — <i>jeden pokój</i>.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-72-rezerwacja-ile-osob-ile-nocy/grammar?blocks=g7">
+7. Jeden, jedna, jedno
+</embed>
+
 ### 📌 Ściąga: porcja 1
 
 - Komu? <i>-om</i> · z kim? z czym? <i>-ami</i> · gdzie? o czym? <i>-ach</i> — dla wszystkich rodzajów.
 - 1 <i>pokój</i> · 2–4 (22–24) <i>pokoje</i> · 5–21, 12–14, <i>ile, dużo</i> — <i>pokoi</i> (dopełniacz).
 - Dopełniacz l.mn.: <i>-ów</i> (biletów), <i>-i / -y</i> (pokoi, nocy), bez końcówki (osób, miejsc, łóżek).
+- <i>Jeden</i> jak przymiotnik: <i>jednego pokoju, jedną noc, z jednym kolegą, w jednym pokoju</i>.
 
 ---
 

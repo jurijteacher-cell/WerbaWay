@@ -38,8 +38,8 @@
 - **Прогалини граматики A2 / B1 (рішення Юри 09.12.2026: «це все потрібно додати»).** Звірка з офіційним переліком граматики державних іспитів A2 і B1 і з довідником `/grammar`. Порядок:
   1. ✅ **B1 26a** `pl-b1-group-26a-rzeczowniki` — опубліковано 09.12.2026. Лишилось: відео ДЗ (YouTube у сесії не перевірявся; шукати ролик про Zamek Lubelski / muzea Lublina ≥ 10 тис. переглядів, ≤ 2 роки); сторінку після деплою очима не відкривали.
   2. **A2 80b** `pl-a2-80b-przyslowki` — новий урок (утворення прислівників); спершу тег `przyslowki` (A2) у `GRAMMAR_REGISTRY.md`, `grammar-registry.json`, міграція `course_grammar_points`, група `przymiotnik` у `src/content/grammar/topics.json`; рядок — `CURRICULUM_A2.md` M5.
-  3. **A2 84** — порція «Wołacz» (`wolacz`).
-  4. **A2 72** — блок *jeden / jedna / jedno* у відмінках.
+  3. ✅ **A2 84** — порція «Wołacz» (g9–g12, gz-11/12, h6) — 09.12.2026.
+  4. ✅ **A2 72** — блок *jeden / jedna / jedno* (g7) — 09.12.2026.
   5. **A2 87, B1 R4, R5** — блоки повторення вставних (58a, 72a, 80a, 80b; 20a; 29a, 26a).
   Деталі — `CURRICULUM_A2.md` §8, `CURRICULUM_GROUP_B1.md` §2. Після кожного пункту — `build_grammar_handbook.py` і `grammar_map.py`.
 
