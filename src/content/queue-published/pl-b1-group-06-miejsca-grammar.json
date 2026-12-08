@@ -462,36 +462,42 @@
           "id": "g7-1",
           "prompt": "To jest malarka. Jej dom jest muzeum. (której)",
           "answer": "To jest malarka, której dom jest muzeum.",
+          "accept": ["To jest malarka której dom jest muzeum."],
           "grammar_point": "ktory-czyj"
         },
         {
           "id": "g7-2",
           "prompt": "Hańcza to jezioro. Jego głębokość wynosi 108,5 metra. (którego)",
           "answer": "Hańcza to jezioro, którego głębokość wynosi 108,5 metra.",
+          "accept": ["Hańcza to jezioro którego głębokość wynosi 1085 metra."],
           "grammar_point": "ktory-czyj"
         },
         {
           "id": "g7-3",
           "prompt": "To najpiękniejsze miejsce. Znam je. (jakie)",
           "answer": "To najpiękniejsze miejsce, jakie znam.",
+          "accept": ["To najpiękniejsze miejsce, które znam.", "To najpiękniejsze miejsce które znam.", "To najpiękniejsze miejsce jakie znam."],
           "grammar_point": "wzgledne-jaki"
         },
         {
           "id": "g7-4",
           "prompt": "Kanał ma pochylnie. Kanał jest unikalny. (który — w środku zdania)",
           "answer": "Kanał, który ma pochylnie, jest unikalny.",
+          "accept": ["Kanał który ma pochylnie jest unikalny."],
           "grammar_point": "przecinek"
         },
         {
           "id": "g7-5",
           "prompt": "Odwiedziłem muzeum. Muzeum jest w Zalipiu. (które)",
           "answer": "Odwiedziłem muzeum, które jest w Zalipiu.",
+          "accept": ["Odwiedziłem muzeum które jest w Zalipiu."],
           "grammar_point": "ktory-zgoda"
         },
         {
           "id": "g7-6",
           "prompt": "Spotkaliśmy mężczyznę. Mężczyzna maluje obrazy. (który)",
           "answer": "Spotkaliśmy mężczyznę, który maluje obrazy.",
+          "accept": ["Spotkaliśmy mężczyznę który maluje obrazy."],
           "grammar_point": "ktory-zgoda"
         }
       ]

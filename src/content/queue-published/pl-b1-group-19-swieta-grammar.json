@@ -235,6 +235,7 @@
           "id": "g4-2",
           "prompt": "Kuba zapytał: „Gdzie kupiliście choinkę?”",
           "answer": "Kuba zapytał, gdzie kupiliśmy choinkę.",
+          "accept": ["Kuba zapytał gdzie kupiliśmy choinkę."],
           "grammar_point": "pytanie-zalezne-zaimek",
           "explanation": "Kupiliście (wy) → kupiliśmy (my, moja rodzina)."
         },
@@ -418,6 +419,7 @@
           "id": "g6-6",
           "text": "„Nie otwierajcie prezentów przed kolacją!” — mówi babcia do wnuków. → Babcia prosi wnuków, ___ (nie otwierać) prezentów przed kolacją.",
           "answer": "żeby nie otwierali",
+          "accept": ["aby nie otwierali", "by nie otwierali"],
           "grammar_point": "prosba-zeby"
         },
         {
@@ -484,6 +486,7 @@
           "id": "g7-5",
           "prompt": "Ira zapytała: „Kiedy otwieracie prezenty?”",
           "answer": "Ira zapytała, kiedy otwieramy prezenty.",
+          "accept": ["Ira zapytała kiedy otwieramy prezenty."],
           "grammar_point": "pytanie-zalezne-zaimek"
         },
         {

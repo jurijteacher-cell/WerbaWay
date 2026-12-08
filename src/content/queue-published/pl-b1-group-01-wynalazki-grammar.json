@@ -313,6 +313,7 @@
           "id": "g5-5",
           "prompt": "Firma wymieni wszystkie liczniki.",
           "answer": "Wszystkie liczniki zostaną wymienione przez firmę.",
+          "accept": ["Wszystkie liczniki będą wymienione przez firmę."],
           "grammar_point": "przez-biernik"
         },
         {
@@ -341,6 +342,7 @@
           "id": "g6-1",
           "prompt": "Otworzyli nowe muzeum techniki.",
           "answer": "Otwarto nowe muzeum techniki.",
+          "accept": ["Nowe muzeum techniki otwarto."],
           "grammar_point": "forma-no-to"
         },
         {
@@ -353,12 +355,14 @@
           "id": "g6-3",
           "prompt": "Nie naprawili windy.",
           "answer": "Nie naprawiono windy.",
+          "accept": ["Windy nie naprawiono."],
           "grammar_point": "przeczenie-dopelniacz"
         },
         {
           "id": "g6-4",
           "prompt": "Nie znaleźli usterki.",
           "answer": "Nie znaleziono usterki.",
+          "accept": ["Usterki nie znaleziono."],
           "grammar_point": "przeczenie-dopelniacz"
         },
         {

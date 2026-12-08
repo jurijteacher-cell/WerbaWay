@@ -42,6 +42,7 @@
           "id": "h1-5",
           "text": "„Nie parkujcie przed bramą!” → Dozorca poprosił, ___ przed bramą.",
           "answer": "żebyśmy nie parkowali",
+          "accept": ["abyśmy nie parkowali"],
           "grammar_point": "prosba-zeby"
         },
         {
@@ -69,6 +70,7 @@
             "ciocia"
           ],
           "answer": "Ciocia zapytała, czy przyjdziemy na obiad.",
+          "accept": ["Ciocia zapytała czy przyjdziemy na obiad."],
           "grammar_point": "pytanie-zalezne-czy"
         },
         {
@@ -81,6 +83,7 @@
             "brat"
           ],
           "answer": "Brat poprosił, żebym mu pomogła.",
+          "accept": ["Brat poprosił żebym mu pomogła."],
           "grammar_point": "prosba-zeby"
         },
         {
@@ -105,6 +108,7 @@
             "szef"
           ],
           "answer": "Szef powiedział, że nie ma czasu.",
+          "accept": ["Szef powiedział że nie ma czasu."],
           "grammar_point": "mowa-zalezna-ze"
         },
         {
@@ -117,6 +121,7 @@
             "turysta"
           ],
           "answer": "Turysta zapytał, ile kosztuje bilet.",
+          "accept": ["Turysta zapytał ile kosztuje bilet."],
           "grammar_point": "pytanie-zalezne-zaimek"
         }
       ]
@@ -131,6 +136,7 @@
           "id": "h3-1",
           "prompt": "Zapytałam u lekarza, czy mogę pływać.",
           "answer": "Zapytałam lekarza, czy mogę pływać.",
+          "accept": ["Zapytałam lekarza czy mogę pływać."],
           "grammar_point": "kalki-uk",
           "explanation": "Zapytać kogoś (biernik), bez „u”."
         },
@@ -152,6 +158,7 @@
           "id": "h3-3",
           "prompt": "Sąsiad zapytał, że mamy drabinę.",
           "answer": "Sąsiad zapytał, czy mamy drabinę.",
+          "accept": ["Sąsiad zapytał czy mamy drabinę."],
           "grammar_point": "pytanie-zalezne-czy",
           "explanation": "Pytanie tak/nie → czy."
         },

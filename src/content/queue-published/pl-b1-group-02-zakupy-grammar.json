@@ -179,36 +179,42 @@
           "id": "g4-1",
           "prompt": "Proszę pokazać mi ten płaszcz.",
           "answer": "Czy mógłby mi pan pokazać ten płaszcz?",
+          "accept": ["Czy mógłby pan pokazać mi ten płaszcz?", "Mógłby mi pan pokazać ten płaszcz?", "Czy mogłaby mi pani pokazać ten płaszcz?", "Czy mogłaby pani pokazać mi ten płaszcz?", "Mogłaby mi pani pokazać ten płaszcz?"],
           "grammar_point": "tp-grzecznosc"
         },
         {
           "id": "g4-2",
           "prompt": "Chcę zapłacić kartą.",
           "answer": "Chciałbym zapłacić kartą.",
+          "accept": ["Chciałabym zapłacić kartą."],
           "grammar_point": "tp-grzecznosc"
         },
         {
           "id": "g4-3",
           "prompt": "Proszę sprawdzić cenę tego sera.",
           "answer": "Czy mogłaby pani sprawdzić cenę tego sera?",
+          "accept": ["Czy mógłby pan sprawdzić cenę tego sera?", "Mogłaby pani sprawdzić cenę tego sera?"],
           "grammar_point": "tp-grzecznosc"
         },
         {
           "id": "g4-4",
           "prompt": "Daj mi paragon.",
           "answer": "Poprosiłbym o paragon.",
+          "accept": ["Poprosiłabym o paragon.", "Czy mógłbyś dać mi paragon?", "Mógłbyś mi dać paragon?", "Dałbyś mi paragon?"],
           "grammar_point": "tp-grzecznosc"
         },
         {
           "id": "g4-5",
           "prompt": "Chcemy zobaczyć większy rozmiar.",
           "answer": "Chcielibyśmy zobaczyć większy rozmiar.",
+          "accept": ["Chciałybyśmy zobaczyć większy rozmiar."],
           "grammar_point": "tp-grzecznosc"
         },
         {
           "id": "g4-6",
           "prompt": "Wolę dostać zwrot pieniędzy.",
           "answer": "Wolałbym dostać zwrot pieniędzy.",
+          "accept": ["Wolałabym dostać zwrot pieniędzy."],
           "grammar_point": "tp-grzecznosc"
         }
       ],
@@ -392,30 +398,35 @@
           "id": "g8-1",
           "prompt": "Kupiłbym ten laptop bez wahania. (Chętnie)",
           "answer": "Chętnie bym kupił ten laptop bez wahania.",
+          "accept": ["Chętnie kupiłbym ten laptop bez wahania."],
           "grammar_point": "by-ruchome"
         },
         {
           "id": "g8-2",
           "prompt": "Nie zapłaciłbym za to tyle. (Nigdy)",
           "answer": "Nigdy bym za to tyle nie zapłacił.",
+          "accept": ["Nigdy bym tyle za to nie zapłacił.", "Nigdy nie zapłaciłbym za to tyle."],
           "grammar_point": "by-ruchome"
         },
         {
           "id": "g8-3",
           "prompt": "Wybralibyśmy inny sklep. (Na pewno)",
           "answer": "Na pewno byśmy wybrali inny sklep.",
+          "accept": ["Na pewno wybralibyśmy inny sklep."],
           "grammar_point": "by-ruchome"
         },
         {
           "id": "g8-4",
           "prompt": "Zrobiłabyś to inaczej? (A ty)",
           "answer": "A ty byś to zrobiła inaczej?",
+          "accept": ["A ty zrobiłabyś to inaczej?"],
           "grammar_point": "by-ruchome"
         },
         {
           "id": "g8-5",
           "prompt": "Kupiłbyś to w innym sklepie? (Gdzie)",
           "answer": "Gdzie byś to kupił?",
+          "accept": ["Gdzie kupiłbyś to?"],
           "grammar_point": "by-ruchome"
         },
         {

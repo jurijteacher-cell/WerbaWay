@@ -103,6 +103,7 @@
             "rowerem"
           ],
           "answer": "Ja jeżdżę autobusem, a ona rowerem.",
+          "accept": ["Ja jeżdżę autobusem a ona rowerem.", "Jeżdżę autobusem, a ona rowerem."],
           "grammar_point": "a-ale-i"
         },
         {
@@ -180,6 +181,7 @@
           "id": "h3-5",
           "prompt": "Poprosiłam syna, że wyniósł śmieci.",
           "answer": "Poprosiłam syna, żeby wyniósł śmieci.",
+          "accept": ["Poprosiłam syna żeby wyniósł śmieci."],
           "grammar_point": "zeby-cel",
           "explanation": "Prośba → żeby."
         },

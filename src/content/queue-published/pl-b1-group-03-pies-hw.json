@@ -137,6 +137,7 @@
      "id": "h3-1",
      "prompt": "Musisz odpisać na maila.",
      "answer": "Odpisz na maila.",
+     "accept": ["Odpisz na mail."],
      "grammar_point": "tr-ton"
     },
     {
@@ -149,12 +150,14 @@
      "id": "h3-3",
      "prompt": "Nie możesz tu parkować.",
      "answer": "Nie parkuj tutaj.",
+     "accept": ["Nie parkuj tu."],
      "grammar_point": "tr-ton"
     },
     {
      "id": "h3-4",
      "prompt": "Chcę, żeby pan podpisał dokument.",
      "answer": "Niech pan podpisze dokument.",
+     "accept": ["Proszę podpisać dokument."],
      "grammar_point": "tr-ton"
     },
     {

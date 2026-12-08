@@ -276,11 +276,27 @@ Rozmowa i list
 
 ## 🏠 10. Praca domowa
 
-Trzy części: <b>ćwiczenia</b>, <b>nagranie</b> i <b>pisanie</b>.
+Cztery części: <b>ćwiczenia</b>, <b>wideo</b>, <b>nagranie</b> i <b>pisanie</b>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-b1-group-20a-pytania/hw">
 Praca domowa
 </embed>
+
+### 🎬 Wideo
+
+Obejrzyj film <b>„What Working in Poland REALLY Looks Like | Easy Polish 245”</b> (kanał Easy Polish, około 13 minut, napisy polskie i angielskie). Reporterka pyta przechodniów o pracę:
+
+<video source="https://www.youtube.com/watch?v=t7_x9p-68x8">
+What Working in Poland REALLY Looks Like | Easy Polish 245
+</video>
+
+Odpowiedz pisemnie (po 1–2 zdania):
+
+1. Wypisz pięć pytań, które reporterka zadaje przechodniom. Jakimi słowami pytającymi się zaczynają?
+1. Wybierz jedną osobę z filmu. Z kim lub gdzie pracuje? Od kiedy?
+1. Ułóż trzy własne pytania do tej osoby: z <i>czyj / czyja</i>, z <i>od kiedy</i> i z <i>na jak długo</i>.
+
+---
 
 ### 🎙️ Nagranie
 

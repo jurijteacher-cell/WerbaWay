@@ -151,36 +151,42 @@
      "id": "hw3-1",
      "prompt": "Nasza firma wprowadziła nowy system w zeszłym miesiącu.",
      "answer": "Nowy system został wprowadzony przez naszą firmę w zeszłym miesiącu.",
+     "accept": ["Nowy system został wprowadzony w zeszłym miesiącu przez naszą firmę.", "W zeszłym miesiącu nowy system został wprowadzony przez naszą firmę."],
      "grammar_point": "bierna-byc-zostac"
     },
     {
      "id": "hw3-2",
      "prompt": "Naukowcy badają wpływ mikroplastiku na zdrowie.",
      "answer": "Wpływ mikroplastiku na zdrowie jest badany przez naukowców.",
+     "accept": ["Wpływ mikroplastiku na zdrowie jest badany."],
      "grammar_point": "bierna-byc-zostac"
     },
     {
      "id": "hw3-3",
      "prompt": "Technik wymieni baterię jutro rano.",
      "answer": "Bateria zostanie wymieniona przez technika jutro rano.",
+     "accept": ["Jutro rano bateria zostanie wymieniona przez technika.", "Bateria zostanie wymieniona jutro rano przez technika."],
      "grammar_point": "bierna-byc-zostac"
     },
     {
      "id": "hw3-4",
      "prompt": "Miasto remontuje tę ulicę co roku.",
      "answer": "Ta ulica jest remontowana co roku.",
+     "accept": ["Ta ulica jest remontowana przez miasto co roku.", "Ta ulica jest remontowana co roku przez miasto.", "Co roku ta ulica jest remontowana."],
      "grammar_point": "bierna-byc-zostac"
     },
     {
      "id": "hw3-5",
      "prompt": "Ktoś ukradł jej telefon w tramwaju.",
      "answer": "Jej telefon został ukradziony w tramwaju.",
+     "accept": ["Jej telefon został skradziony w tramwaju.", "W tramwaju został ukradziony jej telefon."],
      "grammar_point": "bierna-byc-zostac"
     },
     {
      "id": "hw3-6",
      "prompt": "Sklep rozpatrzy reklamację w ciągu czternastu dni.",
      "answer": "Reklamacja zostanie rozpatrzona w ciągu czternastu dni.",
+     "accept": ["Reklamacja zostanie rozpatrzona przez sklep w ciągu czternastu dni.", "Reklamacja zostanie rozpatrzona w ciągu 14 dni."],
      "grammar_point": "bierna-byc-zostac"
     }
    ]

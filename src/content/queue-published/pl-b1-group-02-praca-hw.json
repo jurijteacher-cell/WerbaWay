@@ -144,36 +144,42 @@
      "id": "h3-1",
      "prompt": "Kiedy skończysz sprzątać, zadzwoń do mnie.",
      "answer": "Po skończeniu sprzątania zadzwoń do mnie.",
+     "accept": ["Zadzwoń do mnie po skończeniu sprzątania."],
      "grammar_point": "ro-dopelniacz"
     },
     {
      "id": "h3-2",
      "prompt": "Zanim wyjdziesz z domu, sprawdź prognozę pogody.",
      "answer": "Przed wyjściem z domu sprawdź prognozę pogody.",
+     "accept": ["Sprawdź prognozę pogody przed wyjściem z domu."],
      "grammar_point": "ro-dopelniacz"
     },
     {
      "id": "h3-3",
      "prompt": "Nie wolno karmić zwierząt w zoo.",
      "answer": "Karmienie zwierząt w zoo jest zabronione.",
+     "accept": ["Karmienie zwierząt w zoo jest zakazane.", "W zoo karmienie zwierząt jest zabronione."],
      "grammar_point": "ro-dopelniacz"
     },
     {
      "id": "h3-4",
      "prompt": "Kiedy prasowałam koszule, słuchałam radia.",
      "answer": "W trakcie prasowania koszul słuchałam radia.",
+     "accept": ["Podczas prasowania koszul słuchałam radia."],
      "grammar_point": "ro-dopelniacz"
     },
     {
      "id": "h3-5",
      "prompt": "Nie oddałeś książki na czas, więc płacisz karę.",
      "answer": "Płacisz karę za nieoddanie książki na czas.",
+     "accept": ["Za nieoddanie książki na czas płacisz karę."],
      "grammar_point": "ro-dopelniacz"
     },
     {
      "id": "h3-6",
      "prompt": "Codziennie spaceruję z psem i to mnie uspokaja.",
      "answer": "Codzienne spacerowanie z psem mnie uspokaja.",
+     "accept": ["Codzienne spacerowanie z psem uspokaja mnie.", "Codzienne spacery z psem mnie uspokajają."],
      "grammar_point": "ro-dopelniacz"
     }
    ]

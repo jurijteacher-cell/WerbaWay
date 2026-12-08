@@ -199,6 +199,7 @@
           "id": "g3-2",
           "prompt": "To jest kolega, którego dałam książkę.",
           "answer": "To jest kolega, któremu dałam książkę.",
+          "accept": ["To jest kolega któremu dałam książkę."],
           "grammar_point": "ktory-przypadki",
           "explanation": "Dać komu? — celownik: któremu."
         },
@@ -238,6 +239,7 @@
           "id": "g3-6",
           "prompt": "Im dłużej mieszkam w Polsce, to lepiej mówię po polsku.",
           "answer": "Im dłużej mieszkam w Polsce, tym lepiej mówię po polsku.",
+          "accept": ["Im dłużej mieszkam w Polsce tym lepiej mówię po polsku."],
           "grammar_point": "porownania",
           "explanation": "Im…, tym… — nie „to”."
         }

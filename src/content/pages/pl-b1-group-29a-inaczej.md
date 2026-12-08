@@ -260,11 +260,27 @@ Rozmowa i list
 
 ## 🏠 10. Praca domowa
 
-Trzy części: <b>ćwiczenia</b>, <b>nagranie</b> i <b>pisanie</b>.
+Cztery części: <b>ćwiczenia</b>, <b>wideo</b>, <b>nagranie</b> i <b>pisanie</b>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-b1-group-29a-inaczej/hw">
 Praca domowa
 </embed>
+
+### 🎬 Wideo
+
+Obejrzyj film <b>„SZYBKIE metody na redukcję STRESU przed EGZAMINEM”</b> (kanał Michała Kuryłka, około 14 minut):
+
+<video source="https://www.youtube.com/watch?v=YIKOGy8wV1c">
+SZYBKIE metody na redukcję STRESU przed EGZAMINEM
+</video>
+
+Odpowiedz pisemnie (po 1–2 zdania):
+
+1. Wypisz trzy metody z filmu. Każdą zapisz dwa razy — drugi raz inaczej (np. <i>trzeba głęboko oddychać → warto głęboko oddychać</i>).
+1. Którą metodę wypróbujesz przed swoim egzaminem? Dlaczego?
+1. Napisz jedną radę dla kolegi w mowie zależnej: <i>Autor filmu radzi, żeby…</i>
+
+---
 
 ### 🎙️ Nagranie
 

@@ -127,36 +127,42 @@
      "id": "hw3-1",
      "prompt": "Chcę zarezerwować stolik na jutro. (grzeczniej)",
      "answer": "Chciałbym zarezerwować stolik na jutro.",
+     "accept": ["Chciałabym zarezerwować stolik na jutro."],
      "grammar_point": "tp-gdyby"
     },
     {
      "id": "hw3-2",
      "prompt": "Proszę powtórzyć ostatnie zdanie. (grzeczniej, do mężczyzny)",
      "answer": "Czy mógłby pan powtórzyć ostatnie zdanie?",
+     "accept": ["Mógłby pan powtórzyć ostatnie zdanie?"],
      "grammar_point": "tp-gdyby"
     },
     {
      "id": "hw3-3",
      "prompt": "Jeśli będę miał czas, pojadę nad morze. (zmień na sytuację nierealną)",
      "answer": "Gdybym miał czas, pojechałbym nad morze.",
+     "accept": ["Gdybym miała czas, pojechałabym nad morze.", "Gdybym miał czas pojechałbym nad morze."],
      "grammar_point": "tp-gdyby"
     },
     {
      "id": "hw3-4",
      "prompt": "Zadzwoń do mnie wieczorem. (poproś łagodnie, forma „ty”)",
      "answer": "Zadzwoniłbyś do mnie wieczorem?",
+     "accept": ["Zadzwoniłabyś do mnie wieczorem?", "Mógłbyś zadzwonić do mnie wieczorem?", "Mógłbyś do mnie zadzwonić wieczorem?"],
      "grammar_point": "tp-gdyby"
     },
     {
      "id": "hw3-5",
      "prompt": "Nie wziąłbym tego kredytu. (zacznij od: Ja)",
      "answer": "Ja bym tego kredytu nie wziął.",
+     "accept": ["Ja bym nie wziął tego kredytu.", "Ja bym tego kredytu nie wzięła.", "Ja bym nie wzięła tego kredytu."],
      "grammar_point": "tp-gdyby"
     },
     {
      "id": "hw3-6",
      "prompt": "Wolimy zapłacić gotówką. (tryb przypuszczający)",
      "answer": "Wolelibyśmy zapłacić gotówką.",
+     "accept": ["Wolałybyśmy zapłacić gotówką.", "My wolelibyśmy zapłacić gotówką."],
      "grammar_point": "tp-gdyby"
     }
    ]
