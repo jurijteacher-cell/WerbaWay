@@ -48,7 +48,7 @@ function Stat({ label, value, tone }: { label: string; value: string | number; t
   );
 }
 
-export function StudentsGrid({ rows }: { rows: StudentRow[] }) {
+export function StudentsGrid({ rows, topicTitles = {} }: { rows: StudentRow[]; topicTitles?: Record<string, string> }) {
   const t = useT();
   const [q, setQ] = useState('');
   const [f, setF] = useState<Filter>('all');
@@ -134,6 +134,16 @@ export function StudentsGrid({ rows }: { rows: StudentRow[] }) {
               {r.userId && live[classTopic(r.userId)] && (
                 <LiveBadge watchHref={`/teacher/students/${r.userId}/watch`} status={live[classTopic(r.userId)]} />
               )}
+              {r.lastTopic && topicTitles[r.lastTopic.slug] ? (
+                <Link
+                  href={`/teacher/students/${r.key}#topic-${r.lastTopic.slug}`}
+                  className="relative z-[1] -mt-1 flex items-center gap-2 rounded-xl bg-gold-fill/40 px-3 py-2 text-sm hover:bg-gold-fill/70"
+                  title={t("Остання пройдена тема")}
+                >
+                  <span aria-hidden="true">📍</span>
+                  <span className="min-w-0 flex-1 truncate text-paper">{topicTitles[r.lastTopic.slug]}</span>
+                </Link>
+              ) : null}
               <Spark data={r.spark} />
               <div className="grid grid-cols-4 gap-2 border-t border-dashed border-ink-line pt-3">
                 <Stat label={t("лекцій")} value={r.hasAccount ? r.lecturesDone : '—'} />

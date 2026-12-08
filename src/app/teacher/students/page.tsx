@@ -5,6 +5,7 @@ import { loadGuests } from '@/lib/guests';
 import { GuestsPanel } from '@/components/teacher/GuestsPanel';
 import { getLocale, t } from '@/i18n/server';
 import { InviteStudent } from '@/components/teacher/InviteStudent';
+import { listPages } from '@/lib/pages/pages';
 
 export const dynamic = 'force-dynamic';
 
@@ -44,7 +45,14 @@ export default async function StudentsPage() {
         <Tile value={avg == null ? '—' : `${avg}%`} label={t("середня оцінка")} hint={t("правильно з першої спроби")} />
       </div>
 
-      <StudentsGrid rows={rows} />
+      <StudentsGrid
+        rows={rows}
+        topicTitles={Object.fromEntries(
+          listPages()
+            .filter((p) => rows.some((r) => r.lastTopic?.slug === p.slug))
+            .map((p) => [p.slug, `${p.icon ?? ''} ${p.title}`.trim()])
+        )}
+      />
       <GuestsPanel rows={guests} />
     </main>
   );

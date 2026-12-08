@@ -14,9 +14,12 @@ export const FS_PX: Record<FontSize, number> = { S: 16, M: 20, L: 28, XL: 40 };
 
 export type BoardEl =
   | { id: string; t: 'note'; x: number; y: number; w: number; h: number; c: NoteColor; text: string; fs: FontSize; z: number }
-  | { id: string; t: 'text'; x: number; y: number; w: number; text: string; fs: FontSize; z: number };
+  | { id: string; t: 'text'; x: number; y: number; w: number; text: string; fs: FontSize; z: number }
+  /** рамка (як frame у Miro): обводить групу стікерів, тягнеться разом з усім, що всередині; text — назва */
+  | { id: string; t: 'frame'; x: number; y: number; w: number; h: number; c: NoteColor; text: string; fs: FontSize; z: number };
 
-export type Viewport = { x: number; y: number; zoom: number };
+/** w/h — розмір вікна викладача: учень за ними вписує той самий шматок дошки у свій екран */
+export type Viewport = { x: number; y: number; zoom: number; w?: number; h?: number };
 
 export const ZOOM_MIN = 0.25;
 export const ZOOM_MAX = 2;
@@ -47,7 +50,44 @@ export const clampZoom = (z: number) => Math.min(ZOOM_MAX, Math.max(ZOOM_MIN, z)
 
 export const newId = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
 
-export const elH = (e: BoardEl) => (e.t === 'note' ? e.h : Math.max(32, FS_PX[e.fs] * 1.4 * lineCount(e.text)));
+export const elH = (e: BoardEl) => (e.t === 'note' || e.t === 'frame' ? e.h : Math.max(32, FS_PX[e.fs] * 1.4 * lineCount(e.text)));
+
+/** відступ рамки навколо обведених елементів і висота її заголовка (світові px) */
+export const FRAME_PAD = 32;
+
+/** Чи лежить елемент усередині рамки (центр елемента в її межах) */
+export function inFrame(e: BoardEl, f: BoardEl): boolean {
+  if (e.id === f.id || e.t === 'frame') return e.t === 'frame' && e.id !== f.id && e.x >= f.x && e.y >= f.y && e.x + e.w <= f.x + f.w && e.y + elH(e) <= f.y + elH(f);
+  const cx = e.x + e.w / 2;
+  const cy = e.y + elH(e) / 2;
+  return cx >= f.x && cx <= f.x + f.w && cy >= f.y && cy <= f.y + elH(f);
+}
+
+/** Межі набору елементів */
+export function bbox(els: BoardEl[]): { x: number; y: number; w: number; h: number } | null {
+  if (!els.length) return null;
+  const x0 = Math.min(...els.map((e) => e.x));
+  const y0 = Math.min(...els.map((e) => e.y));
+  const x1 = Math.max(...els.map((e) => e.x + e.w));
+  const y1 = Math.max(...els.map((e) => e.y + elH(e)));
+  return { x: x0, y: y0, w: x1 - x0, h: y1 - y0 };
+}
+
+/**
+ * Учень «за викладачем»: той самий шматок дошки, що бачить викладач, уписаний у вікно учня.
+ * На телефоні вписаний цілком він був би дрібним, тож масштаб не менший за 0,5 (або за масштаб викладача, якщо той менший) —
+ * центр той самий, краї учень догортає пальцем.
+ */
+export function mapViewport(t: Viewport, sw: number, sh: number): Viewport {
+  const tw = t.w || 1280;
+  const th = t.h || 720;
+  const cx = (tw / 2 - t.x) / t.zoom;
+  const cy = (th / 2 - t.y) / t.zoom;
+  const fit = Math.min(sw / (tw / t.zoom), sh / (th / t.zoom));
+  const floor = sw < 760 ? Math.min(t.zoom, 0.5) : 0;
+  const z = clampZoom(Math.max(fit, floor));
+  return { zoom: z, x: sw / 2 - cx * z, y: sh / 2 - cy * z };
+}
 
 /** Що змінилось між двома наборами: нові/змінені → {u}, зниклі → {d} (порівняння за посиланням) */
 export function diffOps(prev: BoardEl[], next: BoardEl[]): BoardOp[] {
@@ -94,7 +134,10 @@ export function sanitizeEls(raw: unknown): BoardEl[] {
     const fs = (['S', 'M', 'L', 'XL'] as const).includes(o.fs as FontSize) ? (o.fs as FontSize) : 'M';
     const text = typeof o.text === 'string' ? clampMarkup(o.text.slice(0, MAX_MARKUP), MAX_TEXT) : '';
     const z = typeof o.z === 'number' ? o.z : 0;
-    if (o.t === 'note' && typeof o.h === 'number') {
+    if (o.t === 'frame' && typeof o.h === 'number') {
+      const c = NOTE_COLORS.includes(o.c as NoteColor) ? (o.c as NoteColor) : 'violet';
+      out.push({ id: o.id, t: 'frame', x: o.x, y: o.y, w: o.w, h: o.h, c, text, fs, z });
+    } else if (o.t === 'note' && typeof o.h === 'number') {
       const c = NOTE_COLORS.includes(o.c as NoteColor) ? (o.c as NoteColor) : 'violet';
       out.push({ id: o.id, t: 'note', x: o.x, y: o.y, w: o.w, h: o.h, c, text, fs, z });
     } else if (o.t === 'text') out.push({ id: o.id, t: 'text', x: o.x, y: o.y, w: o.w, text, fs, z });

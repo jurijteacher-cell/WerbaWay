@@ -1,7 +1,7 @@
 'use client';
 
 import { memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { FS_PX, MAX_TEXT, clampZoom, elH, type BoardEl, type Viewport } from '@/lib/board/types';
+import { FS_PX, MAX_TEXT, clampZoom, elH, inFrame, type BoardEl, type Viewport } from '@/lib/board/types';
 import { domToMarkup, plainLen, toHtml } from '@/lib/board/rich';
 
 type Gesture =
@@ -9,7 +9,7 @@ type Gesture =
   | { kind: 'pinch'; d0: number; z0: number; wx: number; wy: number }
   | { kind: 'drag'; ids: string[]; sx: number; sy: number; orig: Map<string, { x: number; y: number }>; moved: boolean }
   | { kind: 'resize'; id: string; sx: number; sy: number; w0: number; h0: number }
-  | { kind: 'band'; sx: number; sy: number };
+  | { kind: 'band'; sx: number; sy: number; add?: boolean };
 
 const DBL_MS = 400;
 
@@ -156,8 +156,8 @@ const Item = memo(function Item({ el, selected, editing, editable, onText, onDon
     fontSize: fs,
     zIndex: el.z,
     ...(el.t === 'note' ? { height: el.h, background: `var(--ww-note-${el.c})` } : {}),
+    ...(el.t === 'frame' ? { height: el.h, ['--fr' as string]: `var(--ww-note-${el.c})` } : {}),
   };
-
   // текст не вміщується в стікер (змінили шрифт, ширину) — стікер підростає
   const noteH = el.t === 'note' ? el.h : 0;
   useIsoLayoutEffect(() => {
@@ -167,6 +167,24 @@ const Item = memo(function Item({ el, selected, editing, editable, onText, onDon
     const need = Math.ceil(n.scrollHeight) + 20;
     if (need > noteH + 1) onGrow(el.id, need);
   }, [editable, editing, el.t, noteH, el.w, el.fs, el.text, el.id, onGrow]);
+
+  if (el.t === 'frame') {
+    // рамка: саме поле прозоре для кліків (крізь нього виділяють і тягнуть стікери), хапають її за назву
+    return (
+      <div data-frame={el.id} className={`ww-bel is-frame${selected ? ' is-sel' : ''}${editing ? ' is-editing' : ''}`} style={style}>
+        <div data-el={el.id} className="ww-frame-title" style={{ fontSize: Math.max(14, Math.round(fs * 0.8)) }}>
+          {editing ? (
+            <Editor el={el} onText={onText} onDone={onDone} onGrow={onGrow} />
+          ) : html ? (
+            <span dangerouslySetInnerHTML={{ __html: html }} />
+          ) : (
+            <span className="ww-frame-ph">{editable ? 'Rama' : ''}</span>
+          )}
+        </div>
+        {editable && selected && !editing && <span data-el={el.id} data-resize="1" className="ww-bel-resize" aria-hidden="true" />}
+      </div>
+    );
+  }
 
   const body = editing ? (
     <Editor el={el} onText={onText} onDone={onDone} onGrow={onGrow} />
@@ -225,6 +243,34 @@ export function Board({ els, vp, onVp, editable, sel, setSel, editing, setEditin
   const [ghost, setGhost] = useState<{ x: number; y: number } | null>(null);
   const [band, setBand] = useState<{ x: number; y: number; w: number; h: number } | null>(null);
   const [panning, setPanning] = useState(false);
+  const spaceDown = useRef(false);
+  const [spaceMode, setSpaceMode] = useState(false);
+  useEffect(() => {
+    if (!editable) return;
+    const isField = (n: EventTarget | null) => {
+      const el = n as HTMLElement | null;
+      return !!el && (el.isContentEditable || el.tagName === 'INPUT' || el.tagName === 'TEXTAREA');
+    };
+    const dn = (e: KeyboardEvent) => {
+      if (e.code !== 'Space' || isField(e.target)) return;
+      e.preventDefault();
+      if (!spaceDown.current) {
+        spaceDown.current = true;
+        setSpaceMode(true);
+      }
+    };
+    const upk = (e: KeyboardEvent) => {
+      if (e.code !== 'Space') return;
+      spaceDown.current = false;
+      setSpaceMode(false);
+    };
+    window.addEventListener('keydown', dn);
+    window.addEventListener('keyup', upk);
+    return () => {
+      window.removeEventListener('keydown', dn);
+      window.removeEventListener('keyup', upk);
+    };
+  }, [editable]);
 
   const rectOf = () => stageRef.current!.getBoundingClientRect();
   const toLocal = (e: { clientX: number; clientY: number }) => {
@@ -291,7 +337,9 @@ export function Board({ els, vp, onVp, editable, sel, setSel, editing, setEditin
       return;
     }
     if (target.closest('[contenteditable="true"]')) return;
-    if (e.pointerType === 'mouse' && e.button !== 0 && e.button !== 1) return;
+    if (e.pointerType === 'mouse' && e.button !== 0 && e.button !== 1 && e.button !== 2) return;
+    // рух полем мишею: середня чи права кнопка або затиснутий пробіл (як у Miro); лівою по порожньому — рамка виділення
+    const mousePan = e.pointerType === 'mouse' && (e.button === 1 || e.button === 2 || spaceDown.current);
     stageRef.current!.setPointerCapture(e.pointerId);
     const p = toLocal(e);
     ptrs.current.set(e.pointerId, p);
@@ -327,7 +375,13 @@ export function Board({ els, vp, onVp, editable, sel, setSel, editing, setEditin
 
     if (target.dataset.resize && id && L.editable) {
       const el = L.els.find((x) => x.id === id);
-      if (el && el.t === 'note') gest.current = { kind: 'resize', id, sx: p.x, sy: p.y, w0: el.w, h0: el.h };
+      if (el && (el.t === 'note' || el.t === 'frame')) gest.current = { kind: 'resize', id, sx: p.x, sy: p.y, w0: el.w, h0: el.h };
+      return;
+    }
+    if (mousePan && !L.lockView) {
+      if (L.editing) endEdit();
+      startPan(p, false);
+      setPanning(true);
       return;
     }
     if (id && L.editable) {
@@ -344,12 +398,19 @@ export function Board({ els, vp, onVp, editable, sel, setSel, editing, setEditin
         ids = [id];
       }
       if (L.editing && L.editing !== id) endEdit();
+      // рамка їде разом з усім, що в ній лежить
+      const frames = L.els.filter((x) => x.t === 'frame' && ids.includes(x.id));
+      if (frames.length) {
+        const inner = L.els.filter((x) => !ids.includes(x.id) && frames.some((f) => inFrame(x, f))).map((x) => x.id);
+        ids = [...ids, ...inner];
+      }
       const orig = new Map(L.els.filter((x) => ids.includes(x.id)).map((x) => [x.id, { x: x.x, y: x.y }]));
       gest.current = { kind: 'drag', ids, sx: p.x, sy: p.y, orig, moved: false };
       return;
     }
-    if (!id && L.editable && e.shiftKey) {
-      gest.current = { kind: 'band', sx: p.x, sy: p.y };
+    if (!id && L.editable && (e.shiftKey || e.pointerType === 'mouse')) {
+      if (L.editing) endEdit();
+      gest.current = { kind: 'band', sx: p.x, sy: p.y, add: e.shiftKey };
       return;
     }
     if (L.editing) endEdit();
@@ -397,7 +458,13 @@ export function Board({ els, vp, onVp, editable, sel, setSel, editing, setEditin
       const dx = (p.x - g.sx) / L.vp.zoom;
       const dy = (p.y - g.sy) / L.vp.zoom;
       L.onChange?.(
-        L.els.map((x) => (x.id === g.id && x.t === 'note' ? { ...x, w: Math.max(100, Math.round(g.w0 + dx)), h: Math.max(70, Math.round(g.h0 + dy)) } : x)),
+        L.els.map((x) =>
+          x.id === g.id && x.t === 'note'
+            ? { ...x, w: Math.max(100, Math.round(g.w0 + dx)), h: Math.max(70, Math.round(g.h0 + dy)) }
+            : x.id === g.id && x.t === 'frame'
+              ? { ...x, w: Math.max(160, Math.round(g.w0 + dx)), h: Math.max(120, Math.round(g.h0 + dy)) }
+              : x
+        ),
         false
       );
     } else if (g.kind === 'band') {
@@ -413,10 +480,23 @@ export function Board({ els, vp, onVp, editable, sel, setSel, editing, setEditin
     if (g?.kind === 'drag') {
       if (g.moved) L.onChange?.(L.els, true);
     } else if (g?.kind === 'resize') L.onChange?.(L.els, true);
-    else if (g?.kind === 'band' && band) {
-      const a = toWorld({ x: band.x, y: band.y }, L.vp);
-      const b = toWorld({ x: band.x + band.w, y: band.y + band.h }, L.vp);
-      L.setSel(new Set(L.els.filter((x) => x.x < b.x && x.x + x.w > a.x && x.y < b.y && x.y + elH(x) > a.y).map((x) => x.id)));
+    else if (g?.kind === 'band') {
+      if (!band || (band.w < 4 && band.h < 4)) {
+        // простий клік по порожньому — зняти виділення
+        if (!g.add) L.setSel(new Set());
+      } else {
+        const a = toWorld({ x: band.x, y: band.y }, L.vp);
+        const b = toWorld({ x: band.x + band.w, y: band.y + band.h }, L.vp);
+        // стікер і текст — досить зачепити; рамку — лише коли обведена повністю
+        const hit = L.els
+          .filter((x) =>
+            x.t === 'frame'
+              ? x.x >= a.x && x.y >= a.y && x.x + x.w <= b.x && x.y + elH(x) <= b.y
+              : x.x < b.x && x.x + x.w > a.x && x.y < b.y && x.y + elH(x) > a.y
+          )
+          .map((x) => x.id);
+        L.setSel(new Set(g.add ? [...L.sel, ...hit] : hit));
+      }
     } else if (g?.kind === 'pan' && !g.moved && g.onEmpty && !e.shiftKey) L.setSel(new Set());
     setBand(null);
     if (g?.kind === 'pinch' && ptrs.current.size === 1) {
@@ -464,11 +544,12 @@ export function Board({ els, vp, onVp, editable, sel, setSel, editing, setEditin
     });
   }, []);
 
-  const sorted = [...els].sort((a, b) => a.z - b.z);
+  // рамки завжди під стікерами
+  const sorted = [...els].sort((a, b) => (a.t === 'frame' ? 0 : 1) - (b.t === 'frame' ? 0 : 1) || a.z - b.z);
   return (
     <div
       ref={stageRef}
-      className={`ww-board-stage${panning ? ' is-panning' : ''}${editable ? ' is-editable' : ''}${placing ? ' is-placing' : ''}`}
+      className={`ww-board-stage${panning ? ' is-panning' : ''}${editable ? ' is-editable' : ''}${placing ? ' is-placing' : ''}${spaceMode ? ' is-space' : ''}`}
       onPointerDown={down}
       onPointerMove={move}
       onPointerLeave={() => {
@@ -476,7 +557,8 @@ export function Board({ els, vp, onVp, editable, sel, setSel, editing, setEditin
         setGhost(null);
       }}
       onContextMenu={(e) => {
-        if (live.current.placing) e.preventDefault();
+        // права кнопка рухає поле — меню браузера не потрібне
+        if (live.current.placing || live.current.editable) e.preventDefault();
       }}
       onPointerUp={up}
       onPointerCancel={up}

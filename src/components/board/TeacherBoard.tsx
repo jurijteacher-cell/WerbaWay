@@ -21,6 +21,8 @@ import {
   type FontSize,
   type NoteColor,
   type Viewport,
+  bbox,
+  FRAME_PAD,
 } from '@/lib/board/types';
 import { isAll, toggleAll } from '@/lib/board/rich';
 import type { ChatRow } from '@/lib/dock/protocol';
@@ -83,7 +85,9 @@ export function TeacherBoard({
   sendRef.current = send;
 
   /* ── збереження ── */
-  const body = () => ({ els: elsRef.current, vp: vpRef.current, follow: followRef.current, rev: rev.current });
+  /** в'юпорт разом із розміром вікна: учень за ним вписує той самий шматок дошки у свій екран */
+  const vpOut = () => ({ ...vpRef.current, w: size.current.w || undefined, h: size.current.h || undefined });
+  const body = () => ({ els: elsRef.current, vp: vpOut(), follow: followRef.current, rev: rev.current });
   const saveNow = useCallback(async () => {
     saveTimer.current = null;
     const b = body();
@@ -186,7 +190,7 @@ export function TeacherBoard({
       if (followRef.current && !vpTimer.current)
         vpTimer.current = setTimeout(() => {
           vpTimer.current = null;
-          if (peersRef.current) void sendRef.current({ k: 'bd-vp', vp: vpRef.current });
+          if (peersRef.current) void sendRef.current({ k: 'bd-vp', vp: vpOut() });
         }, 100);
       scheduleSave();
     },
@@ -196,12 +200,13 @@ export function TeacherBoard({
     followRef.current = v;
     setFollowState(v);
     void send({ k: 'bd-follow', follow: v });
-    if (v) void send({ k: 'bd-vp', vp: vpRef.current });
+    if (v) void send({ k: 'bd-vp', vp: vpOut() });
     scheduleSave();
   };
   const fit = () => onVp(fitViewport(elsRef.current, size.current.w, size.current.h));
   const onSize = useCallback((w: number, h: number) => {
     size.current = { w, h };
+    if (followRef.current && peersRef.current) void sendRef.current({ k: 'bd-vp', vp: { ...vpRef.current, w, h } });
   }, []);
 
   // новий глядач підключився → пишемо поточний стан у БД одразу (він читає знімок звідти)
@@ -209,7 +214,7 @@ export function TeacherBoard({
     if (peers.length) {
       flush();
       void saveNow();
-      if (followRef.current) void sendRef.current({ k: 'bd-vp', vp: vpRef.current });
+      if (followRef.current) void sendRef.current({ k: 'bd-vp', vp: vpOut() });
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [peers.length]);
@@ -249,6 +254,22 @@ export function TeacherBoard({
     setSel(new Set([el.id]));
     setEditing(el.id);
   };
+  /** Рамка (як frame у Miro): обводить виділене, а без виділення — порожня в центрі екрана. Лягає під стікери. */
+  const addFrame = useCallback(() => {
+    if (!canAdd()) return;
+    const inside = elsRef.current.filter((e) => sel.has(e.id) && e.t !== 'frame');
+    const box = bbox(inside);
+    const minZ = elsRef.current.reduce((m, e) => Math.min(m, e.z), 0);
+    const c = centerWorld();
+    const r = box
+      ? { x: box.x - FRAME_PAD, y: box.y - FRAME_PAD, w: box.w + FRAME_PAD * 2, h: box.h + FRAME_PAD * 2 }
+      : { x: c.x - 260, y: c.y - 170, w: 520, h: 340 };
+    const el: BoardEl = { id: newId(), t: 'frame', x: Math.round(r.x), y: Math.round(r.y), w: Math.round(r.w), h: Math.round(r.h), c: color, text: '', fs: 'M', z: minZ - 1 };
+    change([...elsRef.current, el], true);
+    setSel(new Set([el.id]));
+    setEditing(el.id);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [sel, color, change]);
   const selEls = () => elsRef.current.filter((e) => sel.has(e.id));
   const remove = useCallback(() => {
     if (!sel.size) return;
@@ -265,7 +286,7 @@ export function TeacherBoard({
   }, [sel, change]);
   const recolor = (c: NoteColor) => {
     setColor(c);
-    if (sel.size) change(elsRef.current.map((e) => (sel.has(e.id) && e.t === 'note' ? { ...e, c } : e)), true);
+    if (sel.size) change(elsRef.current.map((e) => (sel.has(e.id) && (e.t === 'note' || e.t === 'frame') ? { ...e, c } : e)), true);
   };
   const cycleSize = () => {
     const first = selEls()[0];
@@ -318,6 +339,10 @@ export function TeacherBoard({
         // N (будь-яка розкладка): стікер «прилипає» до курсора, клік на дошці кладе його
         e.preventDefault();
         setPlacing((p) => !p);
+      } else if (e.code === 'KeyF' && !mod && !e.altKey && !e.shiftKey && !e.repeat) {
+        // F: рамка навколо виділеного
+        e.preventDefault();
+        addFrame();
       } else if ((e.key === 'Enter' || e.key === 'F2') && sel.size === 1) {
         // виділений елемент — Enter відкриває текст для правки (те саме, що подвійний клік)
         e.preventDefault();
@@ -441,6 +466,21 @@ export function TeacherBoard({
       ),
     },
     { id: 'text', label: t('Текст'), node: <button type="button" className="ww-btn ww-btn-secondary ww-btn-sm" onClick={addText}>{t('Т Текст')}</button> },
+    {
+      id: 'frame',
+      label: t('Рамка'),
+      node: (
+        <button
+          type="button"
+          className="ww-btn ww-btn-secondary ww-btn-sm"
+          onClick={addFrame}
+          title={hasSel ? `${t('Обвести виділене рамкою')} (F)` : `${t('Рамка')} (F)`}
+          data-testid="board-add-frame"
+        >
+          ⬚ {hasSel && picked.some((e) => e.t !== 'frame') ? t('Обвести рамкою') : t('Рамка')}
+        </button>
+      ),
+    },
     { id: 'size', label: t('Розмір шрифту'), node: <button type="button" className="ww-btn ww-btn-secondary ww-btn-sm" disabled={!hasSel} onClick={cycleSize} title={t('Розмір шрифту')}>Aa{hasSel && selEls()[0] ? ` ${selEls()[0].fs}` : ''}</button> },
     {
       id: 'bold',

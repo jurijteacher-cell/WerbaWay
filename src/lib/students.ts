@@ -32,6 +32,8 @@ export type StudentRow = {
   activeDays7: number;
   /** непрочитані повідомлення учня в чаті */
   chatUnread: number;
+  /** остання пройдена тема: лекція, яку учень почав найпізніше (як у хронології на картці) */
+  lastTopic: { slug: string; at: string } | null;
 };
 
 const DAY = 24 * 3600 * 1000;
@@ -91,8 +93,20 @@ export async function loadStudents(supabase: SupabaseClient): Promise<{ rows: St
     for (const p of prog) perDay.set(dayKey(p.completed_at as string), (perDay.get(dayKey(p.completed_at as string)) ?? 0) + 1);
     const lastAttempt = mine.reduce<string | null>((m, a) => (!m || a.created_at > m ? a.created_at : m), null);
     const lastLesson = prog.reduce<string | null>((m, p) => (!m || (p.completed_at as string) > m ? (p.completed_at as string) : m), null);
+    const started = new Map<string, string>();
+    const mark = (slug: string, at: string) => {
+      const cur = started.get(slug);
+      if (!cur || at < cur) started.set(slug, at);
+    };
+    for (const a of mine) mark(a.lesson_id, a.created_at);
+    for (const p of prog) mark(p.lesson_slug as string, p.completed_at as string);
+    const lastTopic = [...started.entries()].reduce<{ slug: string; at: string } | null>(
+      (m, [slug, at]) => (!m || at > m.at ? { slug, at } : m),
+      null
+    );
     rows.push({
       key,
+      lastTopic,
       name: s.name,
       userId: s.userId,
       embedIds: s.embedIds,

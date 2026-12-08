@@ -762,6 +762,36 @@
   .ww-board-viewers-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 0 0 8px; }
   .ww-board-viewers-head .ww-label { margin: 0; }
   .ww-board-band { position: absolute; border: 1.5px dashed var(--ww-violet); background: rgba(122, 79, 224, .08); pointer-events: none; }
+  .ww-board-stage.is-editable { cursor: default; }
+  .ww-board-stage.is-space, .ww-board-stage.is-space .ww-bel { cursor: grab; }
+  .ww-board-stage.is-panning, .ww-board-stage.is-panning .ww-bel { cursor: grabbing; }
+  /* рамка (frame): поле прозоре для кліків, хапають за назву над нею */
+  .ww-bel.is-frame {
+    pointer-events: none; border-radius: 12px; border: 2px solid color-mix(in srgb, var(--fr) 70%, var(--ww-ink) 18%);
+    background: color-mix(in srgb, var(--fr) 26%, transparent);
+  }
+  .ww-bel.is-frame.is-sel { outline: 2px solid var(--ww-violet); outline-offset: 3px; }
+  .ww-bel.is-frame.is-editing { outline: none; }
+  .ww-frame-title {
+    position: absolute; left: -2px; bottom: 100%; margin-bottom: 6px; max-width: calc(100% + 4px); pointer-events: auto;
+    padding: 3px 10px; border-radius: 8px; background: color-mix(in srgb, var(--fr) 85%, white); color: var(--ww-ink);
+    font-weight: 700; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; box-shadow: 0 2px 0 rgba(28, 35, 72, .12);
+  }
+  .ww-board-stage.is-editable .ww-frame-title { cursor: move; }
+  .ww-bel.is-frame.is-editing .ww-frame-title { white-space: normal; min-width: 180px; padding: 0; cursor: text; outline: 2px solid var(--ww-violet); }
+  .ww-bel.is-frame.is-editing .ww-frame-title .ww-bel-edit { padding: 3px 10px; min-height: 1.3em; }
+  .ww-frame-ph { color: var(--ww-faint); font-weight: 600; font-style: italic; }
+  .ww-bel.is-frame .ww-bel-resize { pointer-events: auto; }
+  /* учень: список замість дошки (зручно читати з телефона) */
+  .ww-board-list { height: 100%; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; padding: 12px 14px 24px; display: flex; flex-direction: column; gap: 10px; }
+  .ww-board-list-frame { margin: 8px 0 0; padding: 4px 10px; border-radius: 8px; align-self: flex-start; font: 700 14px/1.3 var(--font-onest), system-ui, sans-serif; color: var(--ww-ink); }
+  .ww-board-list-note { padding: 12px 14px; border-radius: 10px; box-shadow: 0 2px 0 rgba(28, 35, 72, .15); font-size: 17px; line-height: 1.45; color: var(--ww-ink); overflow-wrap: anywhere; }
+  .ww-board-list-text { padding: 2px 4px; font-size: 18px; line-height: 1.45; color: var(--ww-ink); overflow-wrap: anywhere; }
+  .ww-board-list-group { display: flex; flex-direction: column; gap: 10px; padding-left: 10px; border-left: 3px solid var(--ww-edge); }
+  .ww-board-seg { display: inline-flex; padding: 3px; border-radius: 10px; background: var(--ww-soft); }
+  .ww-board-seg button { padding: 5px 10px; border-radius: 8px; font: 600 13px/1.1 var(--font-onest), system-ui, sans-serif; color: var(--ww-muted); }
+  .ww-board-seg button[aria-pressed='true'] { background: var(--ww-paper); color: var(--ww-violet-dark); box-shadow: 0 1px 2px rgba(28, 35, 72, .12); }
+  .ww-boardscreen-bar .ww-bar { flex-wrap: wrap; row-gap: 6px; }
 
   .ww-boardscreen { position: fixed; inset: 0; z-index: 80; display: flex; flex-direction: column; background: var(--ww-desk); font-family: var(--font-onest), system-ui, sans-serif; }
   @media (min-width: 1024px) { body.ww-dock-open .ww-boardscreen { right: var(--ww-dock-w, 380px); } }

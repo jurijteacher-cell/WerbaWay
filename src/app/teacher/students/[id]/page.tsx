@@ -5,10 +5,10 @@ import { fetchAttempts, fmtDate, summarize, type AttemptRow, type MockRow } from
 import { groupByCourse, listPages } from '@/lib/pages/pages';
 import { applyCourseOverrides, fetchCourseOverrides } from '@/lib/pages/course';
 import { fetchHidden } from '@/lib/pages/trash';
-import { lectureStats } from '@/lib/lecture-stats';
 import { loadDeck } from '@/lib/words';
 import { avatarColor, initials, relDay } from '@/lib/students';
-import { LectureCard } from '@/components/dashboard/LectureCard';
+import { LessonTimeline } from '@/components/teacher/LessonTimeline';
+import { buildTimeline } from '@/lib/lesson-timeline';
 import { Activity, Section, TopicMastery, WeakList } from '@/components/dashboard/parts';
 import { AccessEditor, type ModuleInfo } from '@/components/teacher/AccessEditor';
 import { EmailStudent } from '@/components/teacher/EmailStudent';
@@ -47,7 +47,7 @@ export default async function StudentProfilePage({ params, searchParams }: { par
     await Promise.all(embedIds.map((id) => fetchAttempts(supabase, { studentId: id })))
   ).flat();
 
-  const [{ data: progress }, { data: grants }, { data: vocab }, { data: mocks }] = await Promise.all([
+  const [{ data: progress }, { data: grants }, { data: vocab }, { data: mocks }, { data: pageRows }] = await Promise.all([
     userId
       ? supabase.from('lesson_progress').select('lesson_slug, completed_at, completed_via, homework_assigned_at, homework_done_at').eq('student_id', userId).order('completed_at', { ascending: false })
       : Promise.resolve({ data: [] as never[] }),
@@ -55,6 +55,9 @@ export default async function StudentProfilePage({ params, searchParams }: { par
     userId ? supabase.from('vocab_progress').select('lesson_slug, known').eq('student_id', userId) : Promise.resolve({ data: [] as never[] }),
     userId
       ? supabase.from('mock_results').select('*').eq('user_id', userId).order('created_at', { ascending: false }).limit(10)
+      : Promise.resolve({ data: [] as never[] }),
+    userId
+      ? supabase.from('page_progress').select('lesson_slug, page_key, done_at').eq('student_id', userId).limit(5000)
       : Promise.resolve({ data: [] as never[] }),
   ]);
 
@@ -81,19 +84,13 @@ export default async function StudentProfilePage({ params, searchParams }: { par
   const pages = applyCourseOverrides(listPages(), await fetchCourseOverrides(supabase)).filter((p) => !hidden.has(p.slug));
   const pageBySlug = new Map(pages.map((p) => [p.slug, p]));
   const done = progress ?? [];
-  const doneSet = new Set(done.map((r) => r.lesson_slug as string));
 
-  // пройдені в класі — у порядку від свіжих; «займався сам» — лекції з відповідями без проходження в класі;
-  // completed_via='share' — те, що учень подивився за публічним посиланням ще до реєстрації (claim_guest)
-  const card = (r: (typeof done)[number]) => ({ row: r, page: pageBySlug.get(r.lesson_slug as string) });
-  const together = done.filter((r) => r.completed_via !== 'share').map(card).filter((x) => x.page);
-  const viaLink = done.filter((r) => r.completed_via === 'share').map(card).filter((x) => x.page);
-  const solo = pages
-    .filter((p) => !doneSet.has(p.slug))
-    .map((p) => ({ page: p, stats: lectureStats(p.slug, attempts) }))
-    .filter((x) => x.stats.touched)
-    .sort((a, b) => (b.stats.lastAt ?? '').localeCompare(a.stats.lastAt ?? ''));
-
+  const timeline = buildTimeline({
+    attempts,
+    progress: done as never,
+    pageRows: (pageRows ?? []) as never,
+    titles: new Map(pages.map((p) => [p.slug, { title: p.title, level: p.level, icon: p.icon }])),
+  });
 
   const decks = done.map((r) => loadDeck(r.lesson_slug as string)).filter((d): d is NonNullable<typeof d> => !!d && d.words.length > 0);
   const wordsTotal = decks.reduce((n, d) => n + d.words.length, 0);
@@ -191,86 +188,14 @@ export default async function StudentProfilePage({ params, searchParams }: { par
         </Section>
       </div>
 
-      {userId && (
-        <div className="mt-10">
-          <Section title={t('Лекції, пройдені разом ({n})', { n: together.length })}>
-            {together.length ? (
-              <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-                {together.map(({ row, page }) => (
-                  <LectureCard
-                    key={page!.slug}
-                    slug={page!.slug}
-                    title={page!.title}
-                    level={page!.level}
-                    icon={page!.icon}
-                    cover={page!.cover}
-                    stats={lectureStats(page!.slug, attempts)}
-                    completedAt={row.completed_at as string}
-                    homework={{ assigned: !!row.homework_assigned_at, done: !!row.homework_done_at }}
-                    fmt={fmtDate}
-                    chat={chatLink(page!.slug)}
-                  />
-                ))}
-              </div>
-            ) : (
-              <p className="text-paper-muted">
-                {t("Ще жодної. Лекція з’явиться тут сама, щойно учень пройде хоча б 20% сторінок.")}
-              </p>
-            )}
-          </Section>
-        </div>
-      )}
-
-      {viaLink.length > 0 && (
-        <div className="mt-10">
-          <Section title={t('Переглянув за посиланням ({n})', { n: viaLink.length })}>
-            <p className="mb-4 text-sm text-paper-muted">
-              {t("Відкривав ці лекції за публічним посиланням до реєстрації — історія переїхала на акаунт.")}
-            </p>
-            <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-              {viaLink.map(({ row, page }) => (
-                <LectureCard
-                  key={page!.slug}
-                  slug={page!.slug}
-                  title={page!.title}
-                  level={page!.level}
-                  icon={page!.icon}
-                  cover={page!.cover}
-                  stats={lectureStats(page!.slug, attempts)}
-                  completedAt={row.completed_at as string}
-                  homework={null}
-                  fmt={fmtDate}
-                  chat={chatLink(page!.slug)}
-                />
-              ))}
-            </div>
-          </Section>
-        </div>
-      )}
-
-      {solo.length > 0 && (
-        <div className="mt-10">
-          <Section title={t('Займався сам ({n})', { n: solo.length })}>
-            <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-              {solo.map(({ page, stats }) => (
-                <LectureCard
-                  key={page.slug}
-                  slug={page.slug}
-                  title={page.title}
-                  level={page.level}
-                  icon={page.icon}
-                  cover={page.cover}
-                  stats={stats}
-                  completedAt={null}
-                  homework={null}
-                  fmt={fmtDate}
-                  chat={chatLink(page.slug)}
-                />
-              ))}
-            </div>
-          </Section>
-        </div>
-      )}
+      <div className="mt-10" id="topics">
+        <Section title={t('Теми, які ми проходили ({n})', { n: timeline.length })}>
+          <p className="mb-4 text-sm text-paper-muted">
+            {t('У тому порядку, в якому учень їх починав. Клік по темі — що в ній зроблено, а що ні: кожна сторінка лекції й кожне вікно вправ домашки.')}
+          </p>
+          <LessonTimeline entries={timeline} fmt={fmtDate} chat={chatLink} />
+        </Section>
+      </div>
 
       {s.recentLessons.length > 0 && (
         <div className="mt-10">

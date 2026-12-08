@@ -3,7 +3,8 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { createClient } from '@/lib/supabase/client';
 import { useT } from '@/i18n/client';
-import { fitViewport, applyOps, sanitizeEls, type BoardEl, type BoardMsg, type Viewport } from '@/lib/board/types';
+import { fitViewport, applyOps, sanitizeEls, mapViewport, inFrame, elH, type BoardEl, type BoardMsg, type Viewport } from '@/lib/board/types';
+import { toHtml } from '@/lib/board/rich';
 import { useDock } from '@/components/dock/DockChannel';
 import { Board } from './Board';
 import { useBoardChannel } from './BoardChannel';
@@ -26,6 +27,10 @@ export function StudentBoard({ studentId, name }: { studentId: string; name?: st
   const [tvp, setTvp] = useState<Viewport | null>(null);
   const [ownVp, setOwnVp] = useState<Viewport>({ x: 0, y: 0, zoom: 1 });
   const [follow, setFollow] = useState(true);
+  /** учень сам посунув / збільшив дошку — «за викладачем» на паузі, доки не натисне кнопку */
+  const [paused, setPaused] = useState(false);
+  const [mode, setMode] = useState<'board' | 'list'>('board');
+  const [stage, setStage] = useState({ w: 0, h: 0 });
   const [sel] = useState(() => new Set<string>());
   const rev = useRef(0);
   const size = useRef({ w: 0, h: 0 });
@@ -139,6 +144,7 @@ export function StudentBoard({ studentId, name }: { studentId: string; name?: st
   const onSize = useCallback(
     (w: number, h: number) => {
       size.current = { w, h };
+      setStage({ w, h });
       if (!fitted.current && w && elsRef.current.length) {
         fitted.current = true;
         setOwnVp(fitViewport(elsRef.current, w, h));
@@ -166,8 +172,13 @@ export function StudentBoard({ studentId, name }: { studentId: string; name?: st
     );
   }
   if (!isViewer) return null;
-  const following = follow && !!tvp;
-  const vp = following ? tvp! : ownVp;
+  const following = follow && !!tvp && !paused;
+  // той самий шматок дошки, що бачить викладач, уписаний у мій екран (а не його пікселі як є)
+  const vp = following && stage.w ? mapViewport(tvp!, stage.w, stage.h) : ownVp;
+  const onOwnVp = (v: Viewport) => {
+    if (following) setPaused(true);
+    setOwnVp(v);
+  };
   return (
     <>
       {!open && (
@@ -180,8 +191,21 @@ export function StudentBoard({ studentId, name }: { studentId: string; name?: st
           <div className="ww-boardscreen-bar">
             <div className="ww-bar">
               <p className="min-w-0 flex-1 truncate font-display text-base text-paper">{t('Дошка викладача')}</p>
-              {following && <span className="ww-label">{t('Слідує за викладачем')}</span>}
-              {!following && (
+              <span className="ww-board-seg" role="group" aria-label={t('Вигляд')}>
+                <button type="button" aria-pressed={mode === 'board'} onClick={() => setMode('board')}>
+                  {t('Дошка')}
+                </button>
+                <button type="button" aria-pressed={mode === 'list'} onClick={() => setMode('list')} data-testid="board-list-mode">
+                  {t('Список')}
+                </button>
+              </span>
+              {mode === 'board' && following && <span className="ww-label">{t('Слідує за викладачем')}</span>}
+              {mode === 'board' && follow && !!tvp && paused && (
+                <button type="button" className="ww-btn ww-btn-primary ww-btn-sm" onClick={() => setPaused(false)}>
+                  {t('↺ За викладачем')}
+                </button>
+              )}
+              {mode === 'board' && !following && (
                 <button type="button" className="ww-btn ww-btn-secondary ww-btn-sm" onClick={() => setOwnVp(fitViewport(els, size.current.w, size.current.h))}>
                   {t('Вмістити все')}
                 </button>
@@ -192,10 +216,45 @@ export function StudentBoard({ studentId, name }: { studentId: string; name?: st
             </div>
           </div>
           <div className="ww-boardscreen-main">
-            <Board els={els} vp={vp} onVp={setOwnVp} editable={false} sel={sel} setSel={() => undefined} editing={null} setEditing={() => undefined} smooth={following} lockView={following} onSize={onSize} />
+            {mode === 'list' ? (
+              <BoardList els={els} />
+            ) : (
+              <Board els={els} vp={vp} onVp={onOwnVp} editable={false} sel={sel} setSel={() => undefined} editing={null} setEditing={() => undefined} smooth={following} onSize={onSize} />
+            )}
           </div>
         </div>
       )}
     </>
   );
+}
+
+/**
+ * Дошка як список (для телефона): рамки — заголовки груп, стікери — картки свого кольору,
+ * порядок читання — згори вниз, зліва направо, як їх розклав викладач.
+ */
+function BoardList({ els }: { els: BoardEl[] }) {
+  const t = useT();
+  const order = (a: BoardEl, b: BoardEl) => (Math.abs(a.y - b.y) > 40 ? a.y - b.y : a.x - b.x);
+  const frames = els.filter((e) => e.t === 'frame').sort(order);
+  const loose = els.filter((e) => e.t !== 'frame' && !frames.some((f) => inFrame(e, f))).sort(order);
+  const item = (e: BoardEl) =>
+    e.t === 'note' ? (
+      <div key={e.id} className="ww-board-list-note" style={{ background: `var(--ww-note-${e.c})` }} dangerouslySetInnerHTML={{ __html: toHtml(e.text) || '…' }} />
+    ) : (
+      <div key={e.id} className="ww-board-list-text" dangerouslySetInnerHTML={{ __html: toHtml(e.text) }} />
+    );
+  // група: рамка + те, що в ній (вкладені рамки — окремими групами)
+  const groups = frames.map((f) => ({
+    f,
+    kids: els.filter((e) => e.t !== 'frame' && inFrame(e, f) && !frames.some((g) => g !== f && inFrame(e, g) && g.w * elH(g) < f.w * elH(f))).sort(order),
+  }));
+  // рамки й вільні стікери — разом у порядку читання
+  const blocks = [...groups.map((g) => ({ y: g.f.y, x: g.f.x, node: (
+    <section key={g.f.id} className="ww-board-list-group" style={{ borderLeftColor: `var(--ww-note-${g.f.c})` }}>
+      <p className="ww-board-list-frame" style={{ background: `var(--ww-note-${g.f.c})` }} dangerouslySetInnerHTML={{ __html: toHtml(g.f.text) || t('Rama') }} />
+      {g.kids.map(item)}
+    </section>
+  ) })), ...loose.map((e) => ({ y: e.y, x: e.x, node: item(e) }))].sort((a, b) => (Math.abs(a.y - b.y) > 40 ? a.y - b.y : a.x - b.x));
+  if (!els.length) return <p className="ww-board-list text-paper-muted">{t('Дошка поки порожня.')}</p>;
+  return <div className="ww-board-list" data-testid="board-list">{blocks.map((b) => b.node)}</div>;
 }
