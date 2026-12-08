@@ -3,7 +3,8 @@ import { createClient } from '@/lib/supabase/server';
 import { listPages } from '@/lib/pages/pages';
 import { getLocale } from '@/i18n/server';
 import { loadDeck, type Word, type WordStat } from '@/lib/words';
-import { loadMyDecks, MY_SLUG } from '@/lib/my-words';
+import { MY_SLUG } from '@/lib/my-words';
+import { loadMyDecks } from '@/lib/word-i18n';
 import { t } from '@/i18n/server';
 import { WordGame } from '@/components/words/WordGame';
 
@@ -26,12 +27,12 @@ export default async function PlayPage({ searchParams }: { searchParams?: { deck
   const mineAsked = asked.filter((s) => MY_SLUG.test(s));
   const lectureAsked = asked.filter((s) => !MY_SLUG.test(s));
   const slugs = [...(profile?.role === 'teacher' ? lectureAsked : lectureAsked.filter((s) => allowed.has(s))), ...mineAsked];
-  const myDecks = new Map((mineAsked.length ? await loadMyDecks(supabase, user.id, (n) => t('Мої слова · {n}', { n })) : []).map((d) => [d.slug, d]));
+  const myDecks = new Map((mineAsked.length ? await loadMyDecks(supabase, user.id, (n) => t('Мої слова · {n}', { n }), getLocale()) : []).map((d) => [d.slug, d]));
   const titles = new Map(listPages(getLocale()).map((p) => [p.slug, p.title]));
   const words: Word[] = [];
   const names: string[] = [];
   for (const s of slugs) {
-    const d = MY_SLUG.test(s) ? myDecks.get(s) ?? null : loadDeck(s, titles.get(s));
+    const d = MY_SLUG.test(s) ? myDecks.get(s) ?? null : loadDeck(s, titles.get(s), getLocale());
     if (d) {
       words.push(...d.words);
       names.push(d.title);

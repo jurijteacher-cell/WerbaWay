@@ -1,5 +1,7 @@
 import { existsSync, readFileSync } from 'fs';
 import path from 'path';
+import { localizeExercise } from '@/lib/content-locale';
+import type { Locale } from '@/i18n/config';
 
 /** Колода слів = слова однієї лекції (src/content/queue-published/<slug>-vocab.json). */
 
@@ -9,7 +11,7 @@ export type Word = {
   slug: string;
   id: string;
   term: string;
-  /** переклад (укр.) */
+  /** переклад мовою сайту (без locale — укр.) */
   tr: string;
   def: string;
   ex: string;
@@ -22,12 +24,14 @@ export type Deck = { slug: string; title: string; groups: string[]; words: Word[
 const DIR = path.join(process.cwd(), 'src/content/queue-published');
 const SLUG_RE = /^[a-z0-9][a-z0-9-]*$/;
 
-export function loadDeck(slug: string, title?: string): Deck | null {
+/** locale — мова сайту: переклади слів беруться з карти перекладів вправи (як у самій лекції). */
+export function loadDeck(slug: string, title?: string, locale?: Locale): Deck | null {
   if (!SLUG_RE.test(slug)) return null;
   const f = path.join(DIR, `${slug}-vocab.json`);
   if (!existsSync(f)) return null;
   try {
-    const d = JSON.parse(readFileSync(f, 'utf8')) as {
+    const raw = JSON.parse(readFileSync(f, 'utf8'));
+    const d = (locale ? localizeExercise(`${slug}-vocab.json`, raw, locale) : raw) as {
       title?: string;
       groups?: string[];
       items?: Record<string, string>[];

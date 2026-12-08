@@ -3,8 +3,8 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Pencil, Trash2 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
-import { useT } from '@/i18n/client';
-import { MY_DECK_SIZE, type MyWord } from '@/lib/my-words';
+import { useLocale, useT } from '@/i18n/client';
+import { MY_DECK_SIZE, wordTr, type MyWord } from '@/lib/my-words';
 import type { ChatRow } from '@/lib/dock/protocol';
 
 type Draft = { term: string; forms: string; translation: string; example: string; example_tr: string };
@@ -27,6 +27,7 @@ export function WordsPanel({
   onChanged?: () => void;
 }) {
   const t = useT();
+  const locale = useLocale();
   const supabase = useMemo(() => createClient(), []);
   const [words, setWords] = useState<MyWord[]>([]);
   const [input, setInput] = useState('');
@@ -47,8 +48,22 @@ export function WordsPanel({
       .order('deck_no', { ascending: true })
       .order('created_at', { ascending: true })
       .limit(2000);
-    if (data) setWords(data as MyWord[]);
-  }, [supabase, ownerId]);
+    if (!data) return;
+    setWords(data as MyWord[]);
+    // старі слова без перекладів на всі мови → доперекласти на сервері й підставити
+    if ((data as MyWord[]).some((w) => !w.i18n)) {
+      const r = await fetch('/api/words/i18n', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ studentId: forStudent ? ownerId : undefined }),
+      }).catch(() => null);
+      const j = (await r?.json().catch(() => null)) as { words?: MyWord[] } | null;
+      if (j?.words?.length) {
+        const by = new Map(j.words.map((w) => [w.id, w]));
+        setWords((p) => p.map((w) => by.get(w.id) ?? w));
+      }
+    }
+  }, [supabase, ownerId, forStudent]);
   useEffect(() => {
     void load();
   }, [load]);
@@ -110,7 +125,7 @@ export function WordsPanel({
   }
 
   async function saveEdit(id: string) {
-    const r = await fetch(`/api/words/${id}`, { method: 'PATCH', headers: { 'content-type': 'application/json' }, body: JSON.stringify(editDraft) });
+    const r = await fetch(`/api/words/${id}`, { method: 'PATCH', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ ...editDraft, lang: locale }) });
     const j = (await r.json().catch(() => null)) as { word?: MyWord } | null;
     if (!r.ok || !j?.word) return setNote(t('Не вдалося зберегти. Спробуй ще раз.'));
     setWords((p) => p.map((w) => (w.id === id ? j.word! : w)));
@@ -212,7 +227,7 @@ export function WordsPanel({
               ) : (
                 <li key={w.id} className="ww-words-row">
                   <span className="ww-words-text">
-                    <b>{w.term}</b> — {w.translation}
+                    <b>{w.term}</b> — {wordTr(w, locale).t}
                     {w.example && <small>{w.example}</small>}
                   </span>
                   <button
@@ -221,7 +236,8 @@ export function WordsPanel({
                     aria-label={t('Правити слово')}
                     onClick={() => {
                       setEdit(w.id);
-                      setEditDraft({ term: w.term, forms: w.forms ?? '', translation: w.translation, example: w.example ?? '', example_tr: w.example_tr ?? '' });
+                      const tr = wordTr(w, locale);
+                      setEditDraft({ term: w.term, forms: w.forms ?? '', translation: tr.t, example: w.example ?? '', example_tr: tr.ex });
                     }}
                   >
                     <Pencil size={15} aria-hidden="true" />

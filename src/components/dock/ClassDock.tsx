@@ -511,7 +511,7 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, i
           onPointerLeave={cancelPress}
           onPointerCancel={cancelPress}
         >
-          <p className="ww-dock-body">{del ? t('повідомлення видалено') : m.kind === 'word' ? <><b>{t('Нове слово')}:</b> {m.body}</> : <Linkified text={m.body} />}</p>
+          <p className="ww-dock-body">{del ? t('повідомлення видалено') : m.kind === 'word' ? <><b>{t('Нове слово')}:</b> {wordBody(m, locale)}</> : <Linkified text={m.body} />}</p>
           {!del && m.kind === 'word' && typeof m.meta?.example === 'string' && <span className="ww-dock-wordex">{m.meta.example}</span>}
           <p className="ww-dock-meta">
             <time dateTime={m.created_at}>{fmtTime.format(new Date(m.created_at))}</time>
@@ -693,4 +693,11 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, i
       )}
     </div>
   );
+}
+
+/** Картка слова в чаті мовою сайту: «термін — переклад»; перекладу цією мовою немає — як надіслано. */
+function wordBody(m: { body: string; meta?: Record<string, unknown> | null }, locale: string): string {
+  const term = m.meta?.term;
+  const tr = (m.meta?.i18n as Record<string, { t?: string }> | null | undefined)?.[locale]?.t;
+  return typeof term === 'string' && tr ? `${term} — ${tr}` : m.body;
 }
