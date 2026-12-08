@@ -241,7 +241,7 @@ create policy "words: student edits own" on public.student_words for update
   `{ мова: { t, ex } }`. Учень перемкнув мову сайту → у `/words`, у тренажері, у доку й у картці слова в чаті
   переклад іде вже цією мовою. Мова, якою слово вписали, — дослівно як вписали; правка йде мовою сайту
   того, хто править, і вона стає новим `tr_lang`. Старі слова без `i18n` доперекладаються при першому показі
-  (`/words`, `/api/words/i18n` з доку). Колоди з лекцій у тренажері теж мовою сайту (карти `src/content/i18n/exercises`).
+  (`/words`, `/api/words/i18n` з доку); масовий прогін — `scripts/translate_my_words.mjs` (08.12 усі 70 слів перекладено). Колоди з лекцій у тренажері теж мовою сайту (карти `src/content/i18n/exercises`).
   Рівень — `level` з frontmatter лекції (немає лекції → рівень з останньої пройденої, інакше A2).
 - `POST /api/words` `{ studentId?, lessonSlug?, …картка }` (учень — лише для себе) → insert + повідомлення в чат `kind='word'`
   (`body` = «term — translation», `meta.word_id`) + broadcast `{k:'chat'}`. `source`: `ai` якщо не правили, `ai-edited` якщо правили, `manual`.
