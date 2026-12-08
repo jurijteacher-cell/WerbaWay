@@ -93,36 +93,191 @@ Zadania komunikacyjne
 
 ---
 
-## 6. Gramatyka: daty i czas — część 1
+## 6. Gramatyka: daty i czas
 
-Prezentacja krok po kroku: liczebniki porządkowe, rok, data, miesiąc i wiek.
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-wydarzenia/slides?part=1">
-Slajdy gramatyczne — część 1
+<b>Kiedy? W którym roku? Jak długo?</b><br>Po tej lekcji przeczytasz każdą datę i opowiesz historię krok po kroku.
+
+</div></aside>
+
+### ⚖️ Ile? czy który?
+
+|   | ile? — liczebnik główny | który? — liczebnik porządkowy |
+| --- | --- | --- |
+| zasada | liczy | wskazuje miejsce |
+| przykłady | <b>trzy</b> lata<br><b>sto</b> lat | <b>trzeci</b> rok<br><b>pierwszy</b> września |
+
+📌 Data to zawsze liczebnik porządkowy.
+
+### 📋 Kiedy? czy jaki dziś dzień?
+
+| pytanie | przypadek | przykład |
+| --- | --- | --- |
+| Kiedy? | dopełniacz | <b>jedenastego</b> listopada |
+| Jaki dziś dzień? | mianownik | Dziś jest <b>jedenasty</b> listopada. |
+| Kiedy masz urodziny? | dopełniacz | <b>Dwudziestego piątego</b> marca. |
+
+📌 Miesiąc w obu przypadkach stoi w dopełniaczu.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-wydarzenia/grammar?blocks=g1">
+1. Jaki dzień czy kiedy?
 </embed>
 
-<b>Ćwiczenia do części 1</b> — cztery bloki: dzień, miesiąc, rok i wiek.
+### 📋 Zapis dat
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-wydarzenia/grammar?blocks=g1-g4">
-Ćwiczenia gramatyczne — część 1
+| zapis | czytamy |
+| --- | --- |
+| 11 XI 1918 r. | jedenastego listopada tysiąc dziewięćset osiemnastego roku |
+| XX w. | <b>dwudziesty wiek</b> |
+| w latach 90. | w <b>latach dziewięćdziesiątych</b> |
+
+📌 Do cyfr nie dopisujemy końcówek: piszemy 11 listopada, w latach 90.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-wydarzenia/grammar?blocks=g2">
+2. Zapis i wymowa
+</embed>
+
+### ⚖️ Miesiąc z dniem i bez dnia
+
+|   | z dniem | bez dnia |
+| --- | --- | --- |
+| zasada | dzień i miesiąc w dopełniaczu | w + miejscownik |
+| przykłady | <b>trzeciego maja</b><br><b>31 sierpnia</b> 1980 roku | <b>w maju</b><br><b>w sierpniu</b> 1980 roku |
+
+📌 Jest dzień — dopełniacz. Nie ma dnia — w + miejscownik.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-wydarzenia/grammar?blocks=g3">
+3. Miesiąc z dniem i bez
+</embed>
+
+### 📋 Rok: w … roku
+
+| zapis | czytamy |
+| --- | --- |
+| w 1989 roku | w tysiąc dziewięćset <b>osiemdziesiątym dziewiątym</b> roku |
+| w 1410 roku | w tysiąc czterysta <b>dziesiątym</b> roku |
+| w 2004 roku | w dwa tysiące <b>czwartym</b> roku |
+
+📌 Porządkowe są dziesiątki i jedności. Pełne setki i tysiące — jedno słowo: w tysiąc dziewięćsetnym roku.
+
+### 📋 Wieki
+
+| zapis | jaki wiek? | w którym wieku? |
+| --- | --- | --- |
+| X w. | dziesiąty wiek | w <b>dziesiątym</b> wieku |
+| XVIII w. | osiemnasty wiek | w <b>osiemnastym</b> wieku |
+| XX w. | dwudziesty wiek | w <b>dwudziestym</b> wieku |
+
+📌 Na początku, pod koniec + dopełniacz: pod koniec osiemnastego wieku.
+
+### ⚠️ Wyjątki: Lata z tysiącami
+
+| Wyjątek | Przykład |
+| --- | --- |
+| Rok 2000: jedno słowo | w <b>dwutysięcznym</b> roku |
+| Rok 1000: też jedno słowo | w <b>tysięcznym</b> roku |
+| Po 2000: dwa tysiące + porządkowy | w dwa tysiące <b>dwudziestym szóstym</b> roku |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-wydarzenia/grammar?blocks=g4">
+4. Rok i wiek słownie
 </embed>
 
 ---
 
-## 7. Gramatyka: daty i czas — część 2
+## 7. Gramatyka: jak długo, przed, po i kolejność
 
-Prezentacja krok po kroku: okresy, przyimki czasu, kolejność wydarzeń i zapis dat.
+### 📋 Dekady i przełomy
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-wydarzenia/slides?part=2">
-Slajdy gramatyczne — część 2
+| zapis | mówimy | to znaczy |
+| --- | --- | --- |
+| lata 80. | w <b>latach osiemdziesiątych</b> | 1980–1989 |
+| przełom XVIII i XIX w. | na <b>przełomie</b> wieków | ok. 1790–1810 |
+| połowa XX w. | w <b>połowie</b> XX wieku | ok. 1950 |
+
+📌 Lata osiemdziesiąte to dekada, nie osiemdziesiąt lat.
+
+### 📋 Jak długo?
+
+| wyrażenie | przypadek | przykład |
+| --- | --- | --- |
+| przez | biernik | <b>przez 123 lata</b> |
+| od… do | dopełniacz | <b>od 1795 do 1918</b> roku |
+| w ciągu | dopełniacz | <b>w ciągu</b> kilku dni |
+
+📌 Przez = cały ten czas. W ciągu = najpóźniej w tym czasie.
+
+### 📋 Przed · po · podczas
+
+| przyimek | przypadek | przykład |
+| --- | --- | --- |
+| przed | narzędnik | <b>przed wojną</b> |
+| po | miejscownik | <b>po wojnie</b> |
+| podczas, w czasie | dopełniacz | <b>podczas wojny</b> |
+
+📌 Ucz się przyimka razem z rzeczownikiem.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-wydarzenia/grammar?blocks=g5">
+5. Jak długo, przed czy po?
 </embed>
 
-<b>Ćwiczenia do części 2</b> — okresy, kolejność, jedna rodzinna historia i pułapki na koniec.
+### 💬 Temu · za · wcześniej · później
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-wydarzenia/grammar?blocks=g5-g8">
-Ćwiczenia gramatyczne — część 2
+|   | Przykład |
+| --- | --- |
+| przeszłość | sto lat <b>temu</b> |
+| przyszłość | <b>za</b> dziesięć lat |
+| wcześniej | rok <b>wcześniej</b> |
+| później | kilka miesięcy <b>później</b> |
+
+📌 Temu stoi po liczbie: sto lat temu.
+
+### 💬 Kolejność wydarzeń
+
+|   | Przykład |
+| --- | --- |
+| zanim | <b>Zanim</b> wybuchła wojna, Polska była wolna. |
+| po tym, jak | <b>Po tym, jak</b> upadł mur, zmieniła się Europa. |
+| kiedy | <b>Kiedy</b> wróciła niepodległość, ludzie świętowali. |
+
+📌 Po „zanim” i „po tym, jak” zwykle stoi czasownik dokonany.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-wydarzenia/grammar?blocks=g6">
+6. Kolejność i odległość w czasie
 </embed>
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-wydarzenia/grammar?blocks=g7">
+7. Jedna historia: moja babcia
+</embed>
+
+### ⚠️ Wyjątki: Raz, pierwszy raz
+
+| Wyjątek | Przykład |
+| --- | --- |
+| Pierwszy raz w życiu: po raz pierwszy | <b>Po raz pierwszy</b> byłem w Gdańsku. |
+| Potocznie też bez „po” | <b>Pierwszy raz</b> widzę takie miasto. |
+| Bez liczby: dawno temu, niedawno | To było <b>dawno temu</b>. |
+
+### 🇺🇦 Pułapki z ukraińskiego
+
+| Po ukraińsku | ✗ | ✓ | Dlaczego |
+| --- | --- | --- | --- |
+| з 1795 по 1918 | <s>z 1795 po 1918</s> | <b>od</b> 1795 <b>do</b> 1918 | Granice okresu to od… do. |
+| після війни | <s>po wojny</s> | po <b>wojnie</b> | Przyimek „po” łączy się z miejscownikiem. |
+| під час війни | <s>pod czas wojny</s> | <b>podczas</b> wojny | „Podczas” to jedno słowo. |
+| у 1989 році | <s>w osiemdziesiąt dziewięć roku</s> | w osiemdziesiątym <b>dziewiątym</b> roku | Rok to liczebnik porządkowy. |
+| вперше | <s>w pierwszy raz</s> | <b>po raz pierwszy</b> | Polski nie używa tu przyimka „w”. |
+| у 90-х | <s>w latach 90-tych</s> | w latach <b>90.</b> | Po cyfrze stawiamy kropkę, nie końcówkę. |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-wydarzenia/grammar?blocks=g8">
+8. Pułapki
+</embed>
+
+### 🧮 Wszystko razem
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-wydarzenia/grammar?blocks=gz">
+Zadania zbiorcze
+</embed>
 ### 🧩 Elementy języka — jak na egzaminie telc
 
 <b>Dwa zadania w formacie egzaminu telc:</b> najpierw rozmowa (fragmenty a–j), potem e-mail (a, b albo c).

@@ -93,36 +93,204 @@ Zadania komunikacyjne
 
 ---
 
-## 6. Gramatyka: strona bierna — część 1
+## 6. Gramatyka: strona bierna
 
-Prezentacja krok po kroku: wzór, końcówki imiesłowu, odmiana, był czy został.
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-01-wynalazki/slides?part=1">
-Slajdy gramatyczne — część 1
+<b>Kto to zrobił? Co się stało?</b><br>Po tej lekcji opowiesz historię wynalazku tak, jak w książce historycznej.
+
+</div></aside>
+
+### ⚖️ Czynna czy bierna?
+
+|   | strona czynna | strona bierna |
+| --- | --- | --- |
+| zasada | ważne: kto działa | ważne: co się stało |
+| przykłady | <b>Marconi</b> wysłał sygnał. | Sygnał <b>został wysłany</b>. |
+
+📌 Wykonawca schodzi na drugi plan albo znika.
+
+### 💬 Gdzie spotkasz stronę bierną
+
+|   | Przykład |
+| --- | --- |
+| historia | Radio <b>zostało wynalezione</b> w XIX wieku. |
+| instrukcja | Urządzenie <b>jest zasilane</b> z baterii. |
+| urząd | Wniosek <b>zostanie rozpatrzony</b> w ciągu 14 dni. |
+| wiadomości | Most <b>został otwarty</b> wczoraj. |
+
+📌 Wszędzie tam, gdzie wynik jest ważniejszy od sprawcy.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-01-wynalazki/grammar?blocks=g1">
+1. Rozgrzewka: jaki czasownik posiłkowy?
 </embed>
 
-<b>Ćwiczenia do części 1</b> — cztery bloki, od rozpoznawania do wyboru.
+### 🔧 Wzór
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-01-wynalazki/grammar?blocks=g1-g4">
-Ćwiczenia gramatyczne — część 1
+1. <b>podmiot</b> → Radio
+2. <b>być / zostać</b> → zostało
+3. <b>imiesłów bierny</b> → wynalezione
+4. <b>przez kogo</b> → przez Marconiego
+
+➡️ Radio <b>zostało</b> <b>wynalezione</b> przez Marconiego.
+
+📌 Szyk: podmiot → być / zostać → imiesłów → przez kogo.
+
+### 📋 Imiesłów bierny: trzy końcówki
+
+| czasownik | końcówka | przykład |
+| --- | --- | --- |
+| -ać, -ować | <b>-any</b> | budować → budowany |
+| -ić, -yć, -eć | <b>-ony</b> | stworzyć → stworzony |
+| -ąć, -uć, krótkie | <b>-ty</b> | zamknąć → zamknięty |
+| wymiana spółgłoski | -ony | zaprosić → <b>zaproszony</b> |
+
+📌 Imiesłów robimy od czasownika, nie od czasu przeszłego.
+
+### ⚠️ Wyjątki: Imiesłowy nieregularne
+
+| Wyjątek | Przykład |
+| --- | --- |
+| wziąć → wzięty | Paszport został <b>wzięty</b> przez pomyłkę. |
+| otworzyć → otwarty | Muzeum zostało <b>otwarte</b> w maju. |
+| znaleźć → znaleziony | Klucz został <b>znaleziony</b> w parku. |
+| jeść → jedzony | Ten chleb jest <b>jedzony</b> na śniadanie. |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-01-wynalazki/grammar?blocks=g2">
+2. Imiesłowy: od bezokolicznika do formy
+</embed>
+
+### 📋 Imiesłów odmienia się jak przymiotnik
+
+| rodzaj | forma | przykład |
+| --- | --- | --- |
+| męski | zbudowa<b>ny</b> | silnik został zbudowany |
+| żeński | zbudowa<b>na</b> | fabryka została zbudowana |
+| nijaki | zbudowa<b>ne</b> | radio zostało zbudowane |
+| rzeczy, lm | zbudowa<b>ne</b> | maszyny zostały zbudowane |
+| ludzie, lm | zaprosze<b>ni</b> | inżynierowie zostali zaproszeni |
+
+📌 Męskoosobowy: zostali zaproszeni.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-01-wynalazki/grammar?blocks=g3">
+3. Zgoda: rodzaj i liczba
+</embed>
+
+### ⚖️ Był czy został?
+
+|   | był — proces | został — fakt |
+| --- | --- | --- |
+| zasada | trwanie, powtarzanie | jedno zdarzenie, koniec |
+| przykłady | Most <b>był budowany</b> trzy lata.<br>przez rok, latami, codziennie | Most <b>został zbudowany</b> w maju.<br>w 1895 roku, wczoraj, nagle |
+
+📌 Pytaj: jak długo? — był. Kiedy się skończyło? — został.
+
+### 📋 Wszystkie czasy
+
+| czas | proces / stan | zdarzenie |
+| --- | --- | --- |
+| teraźniejszy | jest budowany | zostaje wybrany (co roku) |
+| przeszły | <b>był</b> budowany | <b>został</b> zbudowany |
+| przyszły | <b>będzie</b> budowany | <b>zostanie</b> zbudowany |
+
+📌 Stan opisuje jest: Internet jest używany.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-01-wynalazki/grammar?blocks=g4">
+4. Był, został, jest czy zostaje?
 </embed>
 
 ---
 
-## 7. Gramatyka: strona bierna — część 2
+## 7. Gramatyka: kto to zrobił i forma -no / -to
 
-Prezentacja krok po kroku: przez kogo, forma -no / -to, wersja z „się”, przeczenie.
+### 📋 Kto to zrobił: przez + biernik
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-01-wynalazki/slides?part=2">
-Slajdy gramatyczne — część 2
+| kto / co | forma | przykład |
+| --- | --- | --- |
+| sprawca | <b>przez</b> + biernik | przez Teslę |
+| narzędzie | narzędnik bez przez | długopisem |
+| siła natury | obie formy | przez wiatr / wiatrem |
+
+📌 Po „przez” zawsze biernik.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-01-wynalazki/grammar?blocks=g5">
+5. Kto to zrobił? Ze strony czynnej na bierną
 </embed>
 
-<b>Ćwiczenia do części 2</b> — sprawca, zdania bez podmiotu, jedna historia i pułapki na koniec.
+### 🔧 Forma -no / -to
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-01-wynalazki/grammar?blocks=g5-g8">
-Ćwiczenia gramatyczne — część 2
+1. <b>czas przeszły</b> → zbudował
+2. <b>końcówka</b> → -o zamiast -ł
+3. <b>forma</b> → zbudowano
+
+➡️ Elektrownię <b>uruchomiono</b> w 1895 roku.
+
+📌 Zdanie bez podmiotu, tylko w czasie przeszłym.
+
+### ⚖️ Wersja z „się”
+
+|   | rzecz jako podmiot | bez podmiotu |
+| --- | --- | --- |
+| zasada | czasownik zgadza się z rzeczą | czasownik w 3. os. lp |
+| przykłady | Tu <b>budują się</b> nowe domy. | Tu <b>buduje się</b> nowe domy. |
+
+📌 Obie wersje są poprawne.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-01-wynalazki/grammar?blocks=g6">
+6. Bez podmiotu: -no / -to i się
 </embed>
 
+### ⚖️ Przeczenie: odwrotnie niż zwykle
+
+|   | -no / -to | strona bierna |
+| --- | --- | --- |
+| zasada | dopełniacz | mianownik |
+| przykłady | Nie zbudowano <b>mostu</b>. | <b>Most</b> nie został zbudowany. |
+
+📌 W biernej most jest podmiotem, więc przeczenie go nie rusza.
+
+### 📋 Kiedy strony biernej nie ma
+
+| grupa | przykłady |
+| --- | --- |
+| nieprzechodnie | iść, spać, rosnąć |
+| zwrotne | uczyć się, bać się |
+| stan, nie czynność | mieszkać, istnieć |
+
+📌 Strona bierna potrzebuje dopełnienia w bierniku.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-01-wynalazki/grammar?blocks=g7">
+7. Jedna historia: kuchenka mikrofalowa
+</embed>
+
+### ⚠️ Wyjątki: Przechodnie, ale bez biernej
+
+| Wyjątek | Przykład |
+| --- | --- |
+| mieć, móc, chcieć | Adam <b>miał</b> rower. (nie: rower był miany) |
+| kosztować, ważyć | Bilet <b>kosztował</b> 20 złotych. |
+| potrzebować | Firma <b>potrzebuje</b> inżynierów. |
+
+### 🇺🇦 Pułapki z ukraińskiego
+
+| Po ukraińsku | ✗ | ✓ | Dlaczego |
+| --- | --- | --- | --- |
+| було збудовано | <s>było zbudowano</s> | <b>zbudowano</b> | Forma -no / -to nie ma łącznika „było”. |
+| надісланий Марконі | <s>wysłany Marconim</s> | wysłany <b>przez Marconiego</b> | Sprawca to przez + biernik. |
+| інженери були запрошені | <s>inżynierowie były zaproszone</s> | inżynierowie <b>zostali zaproszeni</b> | Ludzie wymagają formy męskoosobowej. |
+| не збудовано міст | <s>nie zbudowano most</s> | nie zbudowano <b>mostu</b> | Przeczenie przy -no / -to wymaga dopełniacza. |
+| використовується | <s>zostaje używany</s> | <b>jest</b> używany | Stan opisuje „jest”, nie „zostaje”. |
+| відкритий (музей) | <s>otworzony</s> | <b>otwarty</b> | Otworzyć daje otwarty. |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-01-wynalazki/grammar?blocks=g8">
+8. Pułapki i wyjątki
+</embed>
+
+### 🧮 Wszystko razem
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-01-wynalazki/grammar?blocks=gz">
+Zadania zbiorcze
+</embed>
 ### 🧩 Elementy języka — jak na egzaminie telc
 
 <b>Dwa zadania w formacie egzaminu telc:</b> najpierw rozmowa (fragmenty a–j), potem e-mail (a, b albo c).

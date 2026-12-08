@@ -570,6 +570,111 @@
       ]
     },
     {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "gz · Wszystko razem (zadania zbiorcze)",
+      "instruction": "Mieszane zadania ze wszystkich porcji lekcji. Wybierz właściwą formę.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Dziś jest ___ grudnia.",
+          "answer": "ósmy",
+          "options": [
+            "ósmy",
+            "ósmym",
+            "ósmego"
+          ],
+          "explanation": "Jaki dziś dzień? — mianownik.",
+          "grammar_point": "data-mianownik"
+        },
+        {
+          "id": "gz-2",
+          "text": "Babcia urodziła się ___ marca.",
+          "answer": "trzeciego",
+          "options": [
+            "trzeciego",
+            "trzecim",
+            "trzeci"
+          ],
+          "explanation": "Kiedy? — dopełniacz.",
+          "grammar_point": "data-dopelniacz"
+        },
+        {
+          "id": "gz-3",
+          "text": "Szkoła powstała w tysiąc dziewięćset ___ roku.",
+          "answer": "pięćdziesiątym",
+          "options": [
+            "pięćdziesiąty",
+            "pięćdziesiątego",
+            "pięćdziesiątym"
+          ],
+          "explanation": "W którym roku? — w + miejscownik.",
+          "grammar_point": "rok-miejscownik"
+        },
+        {
+          "id": "gz-4",
+          "text": "Zamek zbudowano w ___ wieku.",
+          "answer": "czternastym",
+          "options": [
+            "czternastego",
+            "czternastym",
+            "czternasty"
+          ],
+          "explanation": "W którym wieku? — miejscownik.",
+          "grammar_point": "wiek"
+        },
+        {
+          "id": "gz-5",
+          "text": "Wyjechałam do Polski w ___ (maj).",
+          "answer": "maju",
+          "options": [
+            "maj",
+            "maja",
+            "maju"
+          ],
+          "explanation": "Miesiąc bez dnia: w + miejscownik.",
+          "grammar_point": "miesiac-z-dniem"
+        },
+        {
+          "id": "gz-6",
+          "text": "Przeprowadziliśmy się trzy lata ___.",
+          "answer": "temu",
+          "options": [
+            "temu",
+            "za",
+            "później"
+          ],
+          "explanation": "Przeszłość od dziś: temu.",
+          "grammar_point": "temu-za"
+        },
+        {
+          "id": "gz-7",
+          "text": "___ wojny dziadek pracował na kolei.",
+          "answer": "Podczas",
+          "options": [
+            "Podczas",
+            "Przez",
+            "Na"
+          ],
+          "explanation": "W czasie wydarzenia: podczas + dopełniacz.",
+          "grammar_point": "przed-po-podczas"
+        },
+        {
+          "id": "gz-8",
+          "text": "Byliśmy w Gdańsku ___ tydzień.",
+          "answer": "przez",
+          "options": [
+            "od",
+            "przez",
+            "za"
+          ],
+          "explanation": "Jak długo? — przez + biernik.",
+          "grammar_point": "jak-dlugo"
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -577,158 +682,158 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Pracownik: Archiwum Państwowe w Lublinie, słucham.\n\nTomasz: Dzień dobry. Szukam akt mojego pradziadka, który urodził się w 1912 roku. {el1-1}\n\nPracownik: {el1-2}\n\nTomasz: Dobrze. {el1-3}\n\nPracownik: Na naszej stronie internetowej. Czy zna pan dokładną datę urodzenia?\n\nTomasz: {el1-4}\n\nPracownik: {el1-5} Archiwista wyszuka resztę.\n\nTomasz: A jak długo trzeba czekać na odpowiedź?\n\nPracownik: Zwykle około trzydziestu dni. {el1-6}\n\nTomasz: {el1-7} Dziękuję za pomoc.\n\nPracownik: {el1-8}",
       "bank": [
-        "a) Nie ma za co, do widzenia.",
-        "b) W takim razie czekam na telefon.",
-        "c) Niestety nie, wiem tylko rok i miejscowość.",
-        "d) Tak, ale najpierw musi pan złożyć wniosek.",
-        "e) Proszę o wydanie odpisu aktu małżeństwa.",
-        "f) To nie szkodzi, wystarczy nazwisko i rok.",
-        "g) Ten dokument spłonął w 1944 roku.",
-        "h) Czy mogę obejrzeć je w czytelni?",
-        "i) Zadzwonimy, kiedy akta będą gotowe.",
-        "j) Gdzie znajdę formularz wniosku?"
+        "a) Niestety nie, wiem tylko rok i miejscowość.",
+        "b) To nie szkodzi, wystarczy nazwisko i rok.",
+        "c) W takim razie czekam na telefon.",
+        "d) Ten dokument spłonął w 1944 roku.",
+        "e) Tak, ale najpierw musi pan złożyć wniosek.",
+        "f) Czy mogę obejrzeć je w czytelni?",
+        "g) Gdzie znajdę formularz wniosku?",
+        "h) Proszę o wydanie odpisu aktu małżeństwa.",
+        "i) Nie ma za co, do widzenia.",
+        "j) Zadzwonimy, kiedy akta będą gotowe."
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "h) Czy mogę obejrzeć je w czytelni?",
+          "answer": "f) Czy mogę obejrzeć je w czytelni?",
           "options": [
-            "a) Nie ma za co, do widzenia.",
-            "b) W takim razie czekam na telefon.",
-            "c) Niestety nie, wiem tylko rok i miejscowość.",
-            "d) Tak, ale najpierw musi pan złożyć wniosek.",
-            "e) Proszę o wydanie odpisu aktu małżeństwa.",
-            "f) To nie szkodzi, wystarczy nazwisko i rok.",
-            "g) Ten dokument spłonął w 1944 roku.",
-            "h) Czy mogę obejrzeć je w czytelni?",
-            "i) Zadzwonimy, kiedy akta będą gotowe.",
-            "j) Gdzie znajdę formularz wniosku?"
+            "a) Niestety nie, wiem tylko rok i miejscowość.",
+            "b) To nie szkodzi, wystarczy nazwisko i rok.",
+            "c) W takim razie czekam na telefon.",
+            "d) Ten dokument spłonął w 1944 roku.",
+            "e) Tak, ale najpierw musi pan złożyć wniosek.",
+            "f) Czy mogę obejrzeć je w czytelni?",
+            "g) Gdzie znajdę formularz wniosku?",
+            "h) Proszę o wydanie odpisu aktu małżeństwa.",
+            "i) Nie ma za co, do widzenia.",
+            "j) Zadzwonimy, kiedy akta będą gotowe."
           ],
           "explanation": "Tomasz pyta, czy może zobaczyć dokumenty na miejscu. Odpowiedź pracownika „Tak, ale najpierw…” odnosi się właśnie do takiego pytania.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "d) Tak, ale najpierw musi pan złożyć wniosek.",
+          "answer": "e) Tak, ale najpierw musi pan złożyć wniosek.",
           "options": [
-            "a) Nie ma za co, do widzenia.",
-            "b) W takim razie czekam na telefon.",
-            "c) Niestety nie, wiem tylko rok i miejscowość.",
-            "d) Tak, ale najpierw musi pan złożyć wniosek.",
-            "e) Proszę o wydanie odpisu aktu małżeństwa.",
-            "f) To nie szkodzi, wystarczy nazwisko i rok.",
-            "g) Ten dokument spłonął w 1944 roku.",
-            "h) Czy mogę obejrzeć je w czytelni?",
-            "i) Zadzwonimy, kiedy akta będą gotowe.",
-            "j) Gdzie znajdę formularz wniosku?"
+            "a) Niestety nie, wiem tylko rok i miejscowość.",
+            "b) To nie szkodzi, wystarczy nazwisko i rok.",
+            "c) W takim razie czekam na telefon.",
+            "d) Ten dokument spłonął w 1944 roku.",
+            "e) Tak, ale najpierw musi pan złożyć wniosek.",
+            "f) Czy mogę obejrzeć je w czytelni?",
+            "g) Gdzie znajdę formularz wniosku?",
+            "h) Proszę o wydanie odpisu aktu małżeństwa.",
+            "i) Nie ma za co, do widzenia.",
+            "j) Zadzwonimy, kiedy akta będą gotowe."
           ],
           "explanation": "To odpowiedź na pytanie o czytelnię i jednocześnie zapowiedź kolejnego pytania o formularz wniosku.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "j) Gdzie znajdę formularz wniosku?",
+          "answer": "g) Gdzie znajdę formularz wniosku?",
           "options": [
-            "a) Nie ma za co, do widzenia.",
-            "b) W takim razie czekam na telefon.",
-            "c) Niestety nie, wiem tylko rok i miejscowość.",
-            "d) Tak, ale najpierw musi pan złożyć wniosek.",
-            "e) Proszę o wydanie odpisu aktu małżeństwa.",
-            "f) To nie szkodzi, wystarczy nazwisko i rok.",
-            "g) Ten dokument spłonął w 1944 roku.",
-            "h) Czy mogę obejrzeć je w czytelni?",
-            "i) Zadzwonimy, kiedy akta będą gotowe.",
-            "j) Gdzie znajdę formularz wniosku?"
+            "a) Niestety nie, wiem tylko rok i miejscowość.",
+            "b) To nie szkodzi, wystarczy nazwisko i rok.",
+            "c) W takim razie czekam na telefon.",
+            "d) Ten dokument spłonął w 1944 roku.",
+            "e) Tak, ale najpierw musi pan złożyć wniosek.",
+            "f) Czy mogę obejrzeć je w czytelni?",
+            "g) Gdzie znajdę formularz wniosku?",
+            "h) Proszę o wydanie odpisu aktu małżeństwa.",
+            "i) Nie ma za co, do widzenia.",
+            "j) Zadzwonimy, kiedy akta będą gotowe."
           ],
           "explanation": "Po informacji o wniosku Tomasz pyta, gdzie jest formularz. Pracownik odpowiada: „Na naszej stronie internetowej”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "c) Niestety nie, wiem tylko rok i miejscowość.",
+          "answer": "a) Niestety nie, wiem tylko rok i miejscowość.",
           "options": [
-            "a) Nie ma za co, do widzenia.",
-            "b) W takim razie czekam na telefon.",
-            "c) Niestety nie, wiem tylko rok i miejscowość.",
-            "d) Tak, ale najpierw musi pan złożyć wniosek.",
-            "e) Proszę o wydanie odpisu aktu małżeństwa.",
-            "f) To nie szkodzi, wystarczy nazwisko i rok.",
-            "g) Ten dokument spłonął w 1944 roku.",
-            "h) Czy mogę obejrzeć je w czytelni?",
-            "i) Zadzwonimy, kiedy akta będą gotowe.",
-            "j) Gdzie znajdę formularz wniosku?"
+            "a) Niestety nie, wiem tylko rok i miejscowość.",
+            "b) To nie szkodzi, wystarczy nazwisko i rok.",
+            "c) W takim razie czekam na telefon.",
+            "d) Ten dokument spłonął w 1944 roku.",
+            "e) Tak, ale najpierw musi pan złożyć wniosek.",
+            "f) Czy mogę obejrzeć je w czytelni?",
+            "g) Gdzie znajdę formularz wniosku?",
+            "h) Proszę o wydanie odpisu aktu małżeństwa.",
+            "i) Nie ma za co, do widzenia.",
+            "j) Zadzwonimy, kiedy akta będą gotowe."
           ],
           "explanation": "Pracownik zapytał o dokładną datę urodzenia. „Niestety nie” to grzeczna odpowiedź negatywna z dodatkową informacją.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "f) To nie szkodzi, wystarczy nazwisko i rok.",
+          "answer": "b) To nie szkodzi, wystarczy nazwisko i rok.",
           "options": [
-            "a) Nie ma za co, do widzenia.",
-            "b) W takim razie czekam na telefon.",
-            "c) Niestety nie, wiem tylko rok i miejscowość.",
-            "d) Tak, ale najpierw musi pan złożyć wniosek.",
-            "e) Proszę o wydanie odpisu aktu małżeństwa.",
-            "f) To nie szkodzi, wystarczy nazwisko i rok.",
-            "g) Ten dokument spłonął w 1944 roku.",
-            "h) Czy mogę obejrzeć je w czytelni?",
-            "i) Zadzwonimy, kiedy akta będą gotowe.",
-            "j) Gdzie znajdę formularz wniosku?"
+            "a) Niestety nie, wiem tylko rok i miejscowość.",
+            "b) To nie szkodzi, wystarczy nazwisko i rok.",
+            "c) W takim razie czekam na telefon.",
+            "d) Ten dokument spłonął w 1944 roku.",
+            "e) Tak, ale najpierw musi pan złożyć wniosek.",
+            "f) Czy mogę obejrzeć je w czytelni?",
+            "g) Gdzie znajdę formularz wniosku?",
+            "h) Proszę o wydanie odpisu aktu małżeństwa.",
+            "i) Nie ma za co, do widzenia.",
+            "j) Zadzwonimy, kiedy akta będą gotowe."
           ],
           "explanation": "Pracownik uspokaja klienta, że brak daty nie jest problemem. Prośba o odpis aktu małżeństwa nie odpowiada na tę sytuację.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "i) Zadzwonimy, kiedy akta będą gotowe.",
+          "answer": "j) Zadzwonimy, kiedy akta będą gotowe.",
           "options": [
-            "a) Nie ma za co, do widzenia.",
-            "b) W takim razie czekam na telefon.",
-            "c) Niestety nie, wiem tylko rok i miejscowość.",
-            "d) Tak, ale najpierw musi pan złożyć wniosek.",
-            "e) Proszę o wydanie odpisu aktu małżeństwa.",
-            "f) To nie szkodzi, wystarczy nazwisko i rok.",
-            "g) Ten dokument spłonął w 1944 roku.",
-            "h) Czy mogę obejrzeć je w czytelni?",
-            "i) Zadzwonimy, kiedy akta będą gotowe.",
-            "j) Gdzie znajdę formularz wniosku?"
+            "a) Niestety nie, wiem tylko rok i miejscowość.",
+            "b) To nie szkodzi, wystarczy nazwisko i rok.",
+            "c) W takim razie czekam na telefon.",
+            "d) Ten dokument spłonął w 1944 roku.",
+            "e) Tak, ale najpierw musi pan złożyć wniosek.",
+            "f) Czy mogę obejrzeć je w czytelni?",
+            "g) Gdzie znajdę formularz wniosku?",
+            "h) Proszę o wydanie odpisu aktu małżeństwa.",
+            "i) Nie ma za co, do widzenia.",
+            "j) Zadzwonimy, kiedy akta będą gotowe."
           ],
           "explanation": "Po informacji o terminie pracownik obiecuje kontakt. Tomasz zaraz odpowiada „czekam na telefon”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "b) W takim razie czekam na telefon.",
+          "answer": "c) W takim razie czekam na telefon.",
           "options": [
-            "a) Nie ma za co, do widzenia.",
-            "b) W takim razie czekam na telefon.",
-            "c) Niestety nie, wiem tylko rok i miejscowość.",
-            "d) Tak, ale najpierw musi pan złożyć wniosek.",
-            "e) Proszę o wydanie odpisu aktu małżeństwa.",
-            "f) To nie szkodzi, wystarczy nazwisko i rok.",
-            "g) Ten dokument spłonął w 1944 roku.",
-            "h) Czy mogę obejrzeć je w czytelni?",
-            "i) Zadzwonimy, kiedy akta będą gotowe.",
-            "j) Gdzie znajdę formularz wniosku?"
+            "a) Niestety nie, wiem tylko rok i miejscowość.",
+            "b) To nie szkodzi, wystarczy nazwisko i rok.",
+            "c) W takim razie czekam na telefon.",
+            "d) Ten dokument spłonął w 1944 roku.",
+            "e) Tak, ale najpierw musi pan złożyć wniosek.",
+            "f) Czy mogę obejrzeć je w czytelni?",
+            "g) Gdzie znajdę formularz wniosku?",
+            "h) Proszę o wydanie odpisu aktu małżeństwa.",
+            "i) Nie ma za co, do widzenia.",
+            "j) Zadzwonimy, kiedy akta będą gotowe."
           ],
           "explanation": "„W takim razie” wyciąga wniosek z poprzedniej wypowiedzi: skoro zadzwonią, Tomasz poczeka. Pasuje do obietnicy telefonu.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "a) Nie ma za co, do widzenia.",
+          "answer": "i) Nie ma za co, do widzenia.",
           "options": [
-            "a) Nie ma za co, do widzenia.",
-            "b) W takim razie czekam na telefon.",
-            "c) Niestety nie, wiem tylko rok i miejscowość.",
-            "d) Tak, ale najpierw musi pan złożyć wniosek.",
-            "e) Proszę o wydanie odpisu aktu małżeństwa.",
-            "f) To nie szkodzi, wystarczy nazwisko i rok.",
-            "g) Ten dokument spłonął w 1944 roku.",
-            "h) Czy mogę obejrzeć je w czytelni?",
-            "i) Zadzwonimy, kiedy akta będą gotowe.",
-            "j) Gdzie znajdę formularz wniosku?"
+            "a) Niestety nie, wiem tylko rok i miejscowość.",
+            "b) To nie szkodzi, wystarczy nazwisko i rok.",
+            "c) W takim razie czekam na telefon.",
+            "d) Ten dokument spłonął w 1944 roku.",
+            "e) Tak, ale najpierw musi pan złożyć wniosek.",
+            "f) Czy mogę obejrzeć je w czytelni?",
+            "g) Gdzie znajdę formularz wniosku?",
+            "h) Proszę o wydanie odpisu aktu małżeństwa.",
+            "i) Nie ma za co, do widzenia.",
+            "j) Zadzwonimy, kiedy akta będą gotowe."
           ],
           "explanation": "To zwykła odpowiedź na „Dziękuję za pomoc” i zakończenie rozmowy. Zdanie o pożarze z 1944 roku zaprzeczałoby wcześniejszemu ustaleniu.",
           "grammar_point": "slownictwo"
@@ -759,8 +864,8 @@
           "answer": "a) za",
           "options": [
             "a) za",
-            "c) na",
-            "b) o"
+            "b) o",
+            "c) na"
           ],
           "explanation": "Mówimy „dziękować za coś”. Przyimki „o” i „na” nie pasują do czasownika „dziękować”.",
           "grammar_point": "rejestr-formalny"
@@ -792,8 +897,8 @@
           "answer": "a) na",
           "options": [
             "a) na",
-            "c) do",
-            "b) w"
+            "b) w",
+            "c) do"
           ],
           "explanation": "Mówimy „zależy mi na czymś”. „W” i „do” nie pasują do czasownika „zależeć”.",
           "grammar_point": "rejestr-formalny"
@@ -813,8 +918,8 @@
           "id": "el2-7",
           "answer": "a) w",
           "options": [
-            "c) po",
             "b) na",
+            "c) po",
             "a) w"
           ],
           "explanation": "Stałe wyrażenie to „w jaki sposób”. „Na jaki sposób” i „po jaki sposób” są błędne.",
@@ -846,8 +951,8 @@
           "id": "el2-10",
           "answer": "c) Z poważaniem",
           "options": [
-            "b) Na razie",
             "a) Cześć",
+            "b) Na razie",
             "c) Z poważaniem"
           ],
           "explanation": "„Z poważaniem” jest właściwe w oficjalnym piśmie. „Cześć” i „Na razie” są zbyt swobodne.",

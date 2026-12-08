@@ -100,36 +100,191 @@ Zadania komunikacyjne
 
 ---
 
-## 6. Gramatyka: tryb rozkazujący — część 1
+## 6. Gramatyka: tryb rozkazujący
 
-Prezentacja krok po kroku: po co, wzór, ty / my / wy, końcówki, wymiany i przeczenie.
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-pies/slides?part=1">
-Slajdy gramatyczne — część 1
+<b>Weź smycz! Nie krzycz! Niech śpi.</b><br>Po tej lekcji dasz radę, polecenie albo zakaz — do psa, do przyjaciela i grzecznie do obcej osoby.
+
+</div></aside>
+
+### ⚖️ Informacja czy rozkaz?
+
+|   | informacja | rozkaz, rada, prośba |
+| --- | --- | --- |
+| zasada | co ktoś robi | co masz zrobić |
+| przykłady | Kasia <b>wyprowadza</b> psa o siódmej. | Marek, <b>wyprowadź</b> psa!<br>Reks, <b>czekaj</b>! |
+
+📌 Tryb rozkazujący: prośba, rada, instrukcja, komenda.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-pies/grammar?blocks=g1">
+1. Rozgrzewka: rozkaz czy informacja?
 </embed>
 
-<b>Ćwiczenia do części 1</b> — rozkaz czy informacja, wzór, osoby i zakazy.
+### 🔧 Wzór
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-pies/grammar?blocks=g1-g4">
-Ćwiczenia gramatyczne — część 1
+1. <b>forma „on”</b> → on czyta / on robi
+2. <b>utnij końcówkę</b> → czyta- / rob-
+3. <b>rozkaz dla „ty”</b> → czytaj / rób
+
+➡️ on czyt<b>a</b> → <b>czytaj</b> · on rob<b>i</b> → <b>rób</b>
+
+📌 Najpierw powiedz formę „on”, potem utnij końcówkę.
+
+### 📋 Ty, my, wy
+
+| ty | my | wy |
+| --- | --- | --- |
+| czytaj | czytaj<b>my</b> | czytaj<b>cie</b> |
+| rób | rób<b>my</b> | rób<b>cie</b> |
+| idź | idźmy | idźcie |
+
+📌 Forma „my” to propozycja: Idźmy na spacer!
+
+### 📋 Końcówki
+
+| bezokolicznik | on | rozkaz |
+| --- | --- | --- |
+| czekać | czeka | czek<b>aj</b> |
+| kupować | kupuje | kup<b>uj</b> |
+| pisać, czesać | pisze, czesze | pisz, czesz |
+| zamknąć, wytrzeć | zamknie, wytrze | zamkn<b>ij</b>, wytrz<b>yj</b> |
+
+📌 -ij / -yj dodajemy tylko wtedy, kiedy bez nich nie da się wymówić.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-pies/grammar?blocks=g2">
+2. Od bezokolicznika do rozkazu
+</embed>
+
+### 💬 Wymiany
+
+|   | Przykład |
+| --- | --- |
+| o → ó | robi → <b>rób</b>, stoi → <b>stój</b> |
+| o → ó | pomoże → <b>pomóż</b> |
+| -ci → -ć | zapłaci → <b>zapłać</b>, wróci → <b>wróć</b> |
+
+📌 Końcówka znika, samogłoska się wydłuża albo spółgłoska mięknie.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-pies/grammar?blocks=g3">
+3. Przekształcenia: musisz → rozkaz
+</embed>
+
+### ⚖️ Przeczenie: nie + niedokonany
+
+|   | rada | zakaz |
+| --- | --- | --- |
+| zasada | dokonany | nie + niedokonany |
+| przykłady | <b>Kup</b> karmę!<br><b>Daj</b> mu kość! | Nie <b>kupuj</b> tej karmy!<br>Nie <b>dawaj</b> mu kości! |
+
+📌 Po „nie” biernik zmienia się w dopełniacz: karmę → karmy.
+
+### ⚠️ Wyjątki: Nie + dokonany: ostrzeżenie
+
+| Wyjątek | Przykład |
+| --- | --- |
+| przestroga przed wypadkiem | Nie <b>zgub</b> kluczy! |
+| coś, co może się stać przypadkiem | Nie <b>zapomnij</b> smyczy! |
+| troska | Uważaj, nie <b>przewróć się</b>! |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-pies/grammar?blocks=g4">
+4. Przekształcenia: rada → zakaz
 </embed>
 
 ---
 
-## 7. Gramatyka: tryb rozkazujący — część 2
+## 7. Gramatyka: niech i łagodne prośby
 
-Prezentacja krok po kroku: nieregularne, „się”, ton do obcych, niech, łagodne prośby, komendy i pułapki z ukraińskiego.
+### 📋 Nieregularne
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-pies/slides?part=2">
-Slajdy gramatyczne — część 2
+| bezokolicznik | rozkaz | przykład |
+| --- | --- | --- |
+| być | <b>bądź</b> | Bądź cierpliwy! |
+| mieć | <b>miej</b> | Miej czas dla psa! |
+| iść / jeść | idź / jedz | Idź na spacer. Jedz powoli. |
+| wziąć / zostać | weź / zostań | Weź smycz! Zostań w domu! |
+
+📌 Tych form uczymy się na pamięć.
+
+### 💬 Z „się”
+
+|   | Przykład |
+| --- | --- |
+| bać się | Nie <b>bój się</b>! |
+| uspokoić się | <b>Uspokój się</b>! |
+| martwić się | Nie <b>martwcie się</b>! |
+
+📌 „Się” stoi po czasowniku: Uspokój się! — nie: Się uspokój!
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-pies/grammar?blocks=g7">
+7. Nieregularne w praktyce
 </embed>
 
-<b>Ćwiczenia do części 2</b> — kartka dla opiekuna, ton, nieregularne formy i pułapki.
+### ⚖️ Do przyjaciela czy do obcego?
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-pies/grammar?blocks=g5-g8">
-Ćwiczenia gramatyczne — część 2
+|   | ty, wy | pan, pani |
+| --- | --- | --- |
+| zasada | tryb rozkazujący | proszę + bezokolicznik / niech pan |
+| przykłady | <b>Pokaż</b> mi tego psa. | <b>Proszę</b> mi <b>pokazać</b> tego psa.<br><b>Niech pan pokaże</b> tego psa. |
+
+📌 Do obcych prawie nigdy nie mówimy „pokaż”.
+
+### 💬 Niech on, niech oni
+
+|   | Przykład |
+| --- | --- |
+| zasada | <b>Niech</b> pies <b>śpi</b> w kuchni. |
+| zakaz | <b>Niech</b> dzieci <b>nie karmią</b> psa przy stole. |
+| plan | <b>Niech</b> Marek <b>wyjdzie</b> z nim rano. |
+
+📌 Niech + zwykła forma czasownika (on, oni).
+
+### 💬 Łagodnie
+
+|   | Przykład |
+| --- | --- |
+| proszę w środku | <b>Zamknij, proszę,</b> drzwi. |
+| pytanie | <b>Możesz</b> wyprowadzić psa? |
+| propozycja | <b>Może</b> weźmiesz smycz? |
+
+📌 Samo „Zamknij drzwi!” brzmi jak rozkaz.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-pies/grammar?blocks=g6">
+6. Kto mówi i do kogo?
 </embed>
 
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-pies/grammar?blocks=g5">
+5. Kartka dla opiekuna
+</embed>
+
+### ⚠️ Wyjątki: Rozkaz bez trybu rozkazującego
+
+| Wyjątek | Przykład |
+| --- | --- |
+| komendy dla psa | <b>Siad!</b> <b>Leżeć!</b> <b>Do mnie!</b> |
+| tablice i regulaminy | <b>Nie deptać</b> trawników. Psy <b>prowadzić</b> na smyczy. |
+| instrukcje | Karmę <b>podawać</b> dwa razy dziennie. |
+
+### 🇺🇦 Pułapki z ukraińskiego
+
+| Po ukraińsku | ✗ | ✓ | Dlaczego |
+| --- | --- | --- | --- |
+| іди сюди | <s>idź tutaj</s> | <b>chodź</b> tutaj | Idź = йди звідси, chodź = йди сюди. |
+| їж / їдь | <s>jedź to!</s> | <b>jedz</b> to! · <b>jedź</b> wolniej! | jedz = їж, jedź = їдь. |
+| давай підемо | <s>dawaj chodźmy</s> | <b>chodźmy</b> | Forma „my” już znaczy „давай”. |
+| не бійся | <s>nie boisz się</s> | nie <b>bój</b> się | Zakaz, nie pytanie. |
+| нехай подзвонить | <s>niech zadzwoń</s> | niech <b>zadzwoni</b> | Po niech forma „on”. |
+| зачини двері | <s>zamknę drzwi</s> | <b>zamknij</b> drzwi | Zamknę = зачиню (я). |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-pies/grammar?blocks=g8">
+8. Pułapki
+</embed>
+
+### 🧮 Wszystko razem
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-pies/grammar?blocks=gz">
+Zadania zbiorcze
+</embed>
 ### 🧩 Elementy języka — jak na egzaminie telc
 
 <b>Dwa zadania w formacie egzaminu telc:</b> najpierw rozmowa (fragmenty a–j), potem e-mail (a, b albo c).

@@ -549,6 +549,111 @@
       ]
     },
     {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "gz · Wszystko razem (zadania zbiorcze)",
+      "instruction": "Mieszane zadania ze wszystkich porcji lekcji. Wybierz właściwą formę.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Ten serial jest ___ niż poprzedni. (ciekawy)",
+          "answer": "ciekawszy",
+          "options": [
+            "najciekawszy",
+            "bardziej ciekawy",
+            "ciekawszy"
+          ],
+          "explanation": "Porównanie dwóch rzeczy: -szy.",
+          "grammar_point": "stopniowanie-formy"
+        },
+        {
+          "id": "gz-2",
+          "text": "To ___ film, jaki widziałem. (dobry)",
+          "answer": "najlepszy",
+          "options": [
+            "najdobrzejszy",
+            "najlepszy",
+            "lepszy"
+          ],
+          "explanation": "Nieregularne: dobry → lepszy → najlepszy.",
+          "grammar_point": "stopniowanie-nieregularne"
+        },
+        {
+          "id": "gz-3",
+          "text": "Ta komedia jest ___ niż tamta. (zabawny)",
+          "answer": "zabawniejsza",
+          "options": [
+            "zabawnieszsza",
+            "najzabawniejsza",
+            "zabawniejsza"
+          ],
+          "explanation": "zabawny → zabawniejszy (-ejszy po grupie spółgłosek).",
+          "grammar_point": "stopniowanie-formy"
+        },
+        {
+          "id": "gz-4",
+          "text": "Kino w centrum jest ___ niż nasze. (wysoki)",
+          "answer": "wyższe",
+          "options": [
+            "wyższe",
+            "wysokszy",
+            "wysokie"
+          ],
+          "explanation": "Wymiana: wysoki → wyższy.",
+          "grammar_point": "stopniowanie-wymiany"
+        },
+        {
+          "id": "gz-5",
+          "text": "Ten aktor jest ___ niż jego brat. (zmęczony)",
+          "answer": "bardziej zmęczony",
+          "options": [
+            "zmęczeńszy",
+            "bardziej zmęczony",
+            "najbardziej zmęczony"
+          ],
+          "explanation": "Imiesłowy: bardziej + forma podstawowa.",
+          "grammar_point": "bardziej-najbardziej"
+        },
+        {
+          "id": "gz-6",
+          "text": "Ira mówi po polsku ___ ode mnie. (dobrze)",
+          "answer": "lepiej",
+          "options": [
+            "lepiej",
+            "lepsza",
+            "dobrzej"
+          ],
+          "explanation": "Przysłówek: dobrze → lepiej.",
+          "grammar_point": "przyslowki-stopniowanie"
+        },
+        {
+          "id": "gz-7",
+          "text": "Maksym jest starszy ___ mnie.",
+          "answer": "od",
+          "options": [
+            "jak",
+            "niż",
+            "od"
+          ],
+          "explanation": "Od + dopełniacz (mnie).",
+          "grammar_point": "niz-od"
+        },
+        {
+          "id": "gz-8",
+          "text": "Im dłużej oglądam, ___ bardziej mi się podoba.",
+          "answer": "tym",
+          "options": [
+            "to",
+            "tym",
+            "tak"
+          ],
+          "explanation": "Im…, tym…",
+          "grammar_point": "superlatyw-im-tym"
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -556,158 +661,158 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Ewa: Kino Orzeł, dzień dobry. Słucham.\n\nMaksym: Dzień dobry. Chciałbym zarezerwować dwa bilety na sobotę. {el1-1}\n\nEwa: Tak, są. Mamy seans o osiemnastej i o dwudziestej trzydzieści.\n\nMaksym: {el1-2}\n\nEwa: Dobrze. Bilety normalne czy ulgowe?\n\nMaksym: Jeden normalny i jeden ulgowy. {el1-3}\n\nEwa: {el1-4}\n\nMaksym: Rozumiem. {el1-5}\n\nEwa: {el1-6}\n\nMaksym: Dobrze, będziemy punktualnie. {el1-7}\n\nEwa: Proszę bardzo. {el1-8}",
       "bank": [
-        "a) Czy mogę zapłacić na miejscu?",
-        "b) Można, ale proszę przyjść godzinę przed seansem.",
-        "c) W takim razie wystarczy legitymacja szkolna.",
-        "d) Niestety wszystkie miejsca są już zajęte.",
-        "e) Poproszę ten późniejszy.",
-        "f) Życzę miłego seansu.",
-        "g) Bardzo dziękuję za pomoc.",
-        "h) Proszę mówić trochę głośniej.",
-        "i) Czy są jeszcze wolne miejsca?",
-        "j) Syn ma czternaście lat."
+        "a) Czy są jeszcze wolne miejsca?",
+        "b) Życzę miłego seansu.",
+        "c) Proszę mówić trochę głośniej.",
+        "d) Można, ale proszę przyjść godzinę przed seansem.",
+        "e) Czy mogę zapłacić na miejscu?",
+        "f) Niestety wszystkie miejsca są już zajęte.",
+        "g) Syn ma czternaście lat.",
+        "h) Bardzo dziękuję za pomoc.",
+        "i) W takim razie wystarczy legitymacja szkolna.",
+        "j) Poproszę ten późniejszy."
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "i) Czy są jeszcze wolne miejsca?",
+          "answer": "a) Czy są jeszcze wolne miejsca?",
           "options": [
-            "a) Czy mogę zapłacić na miejscu?",
-            "b) Można, ale proszę przyjść godzinę przed seansem.",
-            "c) W takim razie wystarczy legitymacja szkolna.",
-            "d) Niestety wszystkie miejsca są już zajęte.",
-            "e) Poproszę ten późniejszy.",
-            "f) Życzę miłego seansu.",
-            "g) Bardzo dziękuję za pomoc.",
-            "h) Proszę mówić trochę głośniej.",
-            "i) Czy są jeszcze wolne miejsca?",
-            "j) Syn ma czternaście lat."
+            "a) Czy są jeszcze wolne miejsca?",
+            "b) Życzę miłego seansu.",
+            "c) Proszę mówić trochę głośniej.",
+            "d) Można, ale proszę przyjść godzinę przed seansem.",
+            "e) Czy mogę zapłacić na miejscu?",
+            "f) Niestety wszystkie miejsca są już zajęte.",
+            "g) Syn ma czternaście lat.",
+            "h) Bardzo dziękuję za pomoc.",
+            "i) W takim razie wystarczy legitymacja szkolna.",
+            "j) Poproszę ten późniejszy."
           ],
           "explanation": "To pytanie o dostępność biletów. Ewa odpowiada „Tak, są”, więc pasuje pytanie o wolne miejsca; „Niestety wszystkie miejsca są już zajęte” zaprzecza jej odpowiedzi.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "e) Poproszę ten późniejszy.",
+          "answer": "j) Poproszę ten późniejszy.",
           "options": [
-            "a) Czy mogę zapłacić na miejscu?",
-            "b) Można, ale proszę przyjść godzinę przed seansem.",
-            "c) W takim razie wystarczy legitymacja szkolna.",
-            "d) Niestety wszystkie miejsca są już zajęte.",
-            "e) Poproszę ten późniejszy.",
-            "f) Życzę miłego seansu.",
-            "g) Bardzo dziękuję za pomoc.",
-            "h) Proszę mówić trochę głośniej.",
-            "i) Czy są jeszcze wolne miejsca?",
-            "j) Syn ma czternaście lat."
+            "a) Czy są jeszcze wolne miejsca?",
+            "b) Życzę miłego seansu.",
+            "c) Proszę mówić trochę głośniej.",
+            "d) Można, ale proszę przyjść godzinę przed seansem.",
+            "e) Czy mogę zapłacić na miejscu?",
+            "f) Niestety wszystkie miejsca są już zajęte.",
+            "g) Syn ma czternaście lat.",
+            "h) Bardzo dziękuję za pomoc.",
+            "i) W takim razie wystarczy legitymacja szkolna.",
+            "j) Poproszę ten późniejszy."
           ],
           "explanation": "Ewa podała dwie godziny seansu, więc klient wybiera jedną z nich. „Poproszę ten późniejszy” to naturalny wybór.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "j) Syn ma czternaście lat.",
+          "answer": "g) Syn ma czternaście lat.",
           "options": [
-            "a) Czy mogę zapłacić na miejscu?",
-            "b) Można, ale proszę przyjść godzinę przed seansem.",
-            "c) W takim razie wystarczy legitymacja szkolna.",
-            "d) Niestety wszystkie miejsca są już zajęte.",
-            "e) Poproszę ten późniejszy.",
-            "f) Życzę miłego seansu.",
-            "g) Bardzo dziękuję za pomoc.",
-            "h) Proszę mówić trochę głośniej.",
-            "i) Czy są jeszcze wolne miejsca?",
-            "j) Syn ma czternaście lat."
+            "a) Czy są jeszcze wolne miejsca?",
+            "b) Życzę miłego seansu.",
+            "c) Proszę mówić trochę głośniej.",
+            "d) Można, ale proszę przyjść godzinę przed seansem.",
+            "e) Czy mogę zapłacić na miejscu?",
+            "f) Niestety wszystkie miejsca są już zajęte.",
+            "g) Syn ma czternaście lat.",
+            "h) Bardzo dziękuję za pomoc.",
+            "i) W takim razie wystarczy legitymacja szkolna.",
+            "j) Poproszę ten późniejszy."
           ],
           "explanation": "Klient tłumaczy, dlaczego chce bilet ulgowy: chodzi o wiek syna. Ewa odpowiada na tę informację w następnej replice.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "c) W takim razie wystarczy legitymacja szkolna.",
+          "answer": "i) W takim razie wystarczy legitymacja szkolna.",
           "options": [
-            "a) Czy mogę zapłacić na miejscu?",
-            "b) Można, ale proszę przyjść godzinę przed seansem.",
-            "c) W takim razie wystarczy legitymacja szkolna.",
-            "d) Niestety wszystkie miejsca są już zajęte.",
-            "e) Poproszę ten późniejszy.",
-            "f) Życzę miłego seansu.",
-            "g) Bardzo dziękuję za pomoc.",
-            "h) Proszę mówić trochę głośniej.",
-            "i) Czy są jeszcze wolne miejsca?",
-            "j) Syn ma czternaście lat."
+            "a) Czy są jeszcze wolne miejsca?",
+            "b) Życzę miłego seansu.",
+            "c) Proszę mówić trochę głośniej.",
+            "d) Można, ale proszę przyjść godzinę przed seansem.",
+            "e) Czy mogę zapłacić na miejscu?",
+            "f) Niestety wszystkie miejsca są już zajęte.",
+            "g) Syn ma czternaście lat.",
+            "h) Bardzo dziękuję za pomoc.",
+            "i) W takim razie wystarczy legitymacja szkolna.",
+            "j) Poproszę ten późniejszy."
           ],
           "explanation": "Bilet ulgowy dla dziecka wymaga dokumentu. „W takim razie” łączy się z informacją o wieku syna.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "a) Czy mogę zapłacić na miejscu?",
+          "answer": "e) Czy mogę zapłacić na miejscu?",
           "options": [
-            "a) Czy mogę zapłacić na miejscu?",
-            "b) Można, ale proszę przyjść godzinę przed seansem.",
-            "c) W takim razie wystarczy legitymacja szkolna.",
-            "d) Niestety wszystkie miejsca są już zajęte.",
-            "e) Poproszę ten późniejszy.",
-            "f) Życzę miłego seansu.",
-            "g) Bardzo dziękuję za pomoc.",
-            "h) Proszę mówić trochę głośniej.",
-            "i) Czy są jeszcze wolne miejsca?",
-            "j) Syn ma czternaście lat."
+            "a) Czy są jeszcze wolne miejsca?",
+            "b) Życzę miłego seansu.",
+            "c) Proszę mówić trochę głośniej.",
+            "d) Można, ale proszę przyjść godzinę przed seansem.",
+            "e) Czy mogę zapłacić na miejscu?",
+            "f) Niestety wszystkie miejsca są już zajęte.",
+            "g) Syn ma czternaście lat.",
+            "h) Bardzo dziękuję za pomoc.",
+            "i) W takim razie wystarczy legitymacja szkolna.",
+            "j) Poproszę ten późniejszy."
           ],
           "explanation": "Po wyjaśnieniu biletów klient pyta o płatność. Ewa odpowiada na to pytanie w kolejnej replice.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "b) Można, ale proszę przyjść godzinę przed seansem.",
+          "answer": "d) Można, ale proszę przyjść godzinę przed seansem.",
           "options": [
-            "a) Czy mogę zapłacić na miejscu?",
-            "b) Można, ale proszę przyjść godzinę przed seansem.",
-            "c) W takim razie wystarczy legitymacja szkolna.",
-            "d) Niestety wszystkie miejsca są już zajęte.",
-            "e) Poproszę ten późniejszy.",
-            "f) Życzę miłego seansu.",
-            "g) Bardzo dziękuję za pomoc.",
-            "h) Proszę mówić trochę głośniej.",
-            "i) Czy są jeszcze wolne miejsca?",
-            "j) Syn ma czternaście lat."
+            "a) Czy są jeszcze wolne miejsca?",
+            "b) Życzę miłego seansu.",
+            "c) Proszę mówić trochę głośniej.",
+            "d) Można, ale proszę przyjść godzinę przed seansem.",
+            "e) Czy mogę zapłacić na miejscu?",
+            "f) Niestety wszystkie miejsca są już zajęte.",
+            "g) Syn ma czternaście lat.",
+            "h) Bardzo dziękuję za pomoc.",
+            "i) W takim razie wystarczy legitymacja szkolna.",
+            "j) Poproszę ten późniejszy."
           ],
           "explanation": "To odpowiedź na pytanie o płatność na miejscu: rezerwację trzeba odebrać wcześniej. „Proszę mówić głośniej” nie pasuje do sensu rozmowy.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "g) Bardzo dziękuję za pomoc.",
+          "answer": "h) Bardzo dziękuję za pomoc.",
           "options": [
-            "a) Czy mogę zapłacić na miejscu?",
-            "b) Można, ale proszę przyjść godzinę przed seansem.",
-            "c) W takim razie wystarczy legitymacja szkolna.",
-            "d) Niestety wszystkie miejsca są już zajęte.",
-            "e) Poproszę ten późniejszy.",
-            "f) Życzę miłego seansu.",
-            "g) Bardzo dziękuję za pomoc.",
-            "h) Proszę mówić trochę głośniej.",
-            "i) Czy są jeszcze wolne miejsca?",
-            "j) Syn ma czternaście lat."
+            "a) Czy są jeszcze wolne miejsca?",
+            "b) Życzę miłego seansu.",
+            "c) Proszę mówić trochę głośniej.",
+            "d) Można, ale proszę przyjść godzinę przed seansem.",
+            "e) Czy mogę zapłacić na miejscu?",
+            "f) Niestety wszystkie miejsca są już zajęte.",
+            "g) Syn ma czternaście lat.",
+            "h) Bardzo dziękuję za pomoc.",
+            "i) W takim razie wystarczy legitymacja szkolna.",
+            "j) Poproszę ten późniejszy."
           ],
           "explanation": "Klient kończy załatwianie sprawy i dziękuje. Ewa odpowiada „Proszę bardzo”, czyli reaguje na podziękowanie.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "f) Życzę miłego seansu.",
+          "answer": "b) Życzę miłego seansu.",
           "options": [
-            "a) Czy mogę zapłacić na miejscu?",
-            "b) Można, ale proszę przyjść godzinę przed seansem.",
-            "c) W takim razie wystarczy legitymacja szkolna.",
-            "d) Niestety wszystkie miejsca są już zajęte.",
-            "e) Poproszę ten późniejszy.",
-            "f) Życzę miłego seansu.",
-            "g) Bardzo dziękuję za pomoc.",
-            "h) Proszę mówić trochę głośniej.",
-            "i) Czy są jeszcze wolne miejsca?",
-            "j) Syn ma czternaście lat."
+            "a) Czy są jeszcze wolne miejsca?",
+            "b) Życzę miłego seansu.",
+            "c) Proszę mówić trochę głośniej.",
+            "d) Można, ale proszę przyjść godzinę przed seansem.",
+            "e) Czy mogę zapłacić na miejscu?",
+            "f) Niestety wszystkie miejsca są już zajęte.",
+            "g) Syn ma czternaście lat.",
+            "h) Bardzo dziękuję za pomoc.",
+            "i) W takim razie wystarczy legitymacja szkolna.",
+            "j) Poproszę ten późniejszy."
           ],
           "explanation": "Na końcu rozmowy w kinie pracownica życzy klientowi przyjemnego seansu. To typowa formuła pożegnalna.",
           "grammar_point": "slownictwo"
@@ -738,8 +843,8 @@
           "answer": "b) za",
           "options": [
             "b) za",
-            "c) o",
-            "a) na"
+            "a) na",
+            "c) o"
           ],
           "explanation": "Płacimy „za” coś: „zapłaciłem za abonament”. Przyimki „na” i „o” nie tworzą tu poprawnej frazy.",
           "grammar_point": "rejestr-formalny"
@@ -759,8 +864,8 @@
           "id": "el2-4",
           "answer": "b) składam",
           "options": [
-            "c) daję",
             "a) robię",
+            "c) daję",
             "b) składam"
           ],
           "explanation": "Reklamację się „składa”. Czasowniki „robię” i „daję” nie tworzą poprawnej kolokacji.",
@@ -781,9 +886,9 @@
           "id": "el2-6",
           "answer": "c) żeby",
           "options": [
-            "b) bo",
+            "a) że",
             "c) żeby",
-            "a) że"
+            "b) bo"
           ],
           "explanation": "Po „zależy mi na tym” używamy „żeby” (cel, oczekiwanie). „Że” i „bo” zmieniają sens zdania.",
           "grammar_point": "rejestr-formalny"
@@ -793,8 +898,8 @@
           "answer": "a) w ciągu",
           "options": [
             "a) w ciągu",
-            "c) przez",
-            "b) podczas"
+            "b) podczas",
+            "c) przez"
           ],
           "explanation": "„W ciągu trzech dni” oznacza „najpóźniej po trzech dniach”. „Podczas” i „przez” wymagają innej formy rzeczownika.",
           "grammar_point": "rejestr-formalny"
@@ -815,8 +920,8 @@
           "answer": "b) Z góry",
           "options": [
             "b) Z góry",
-            "c) Z boku",
-            "a) Z dołu"
+            "a) Z dołu",
+            "c) Z boku"
           ],
           "explanation": "„Z góry dziękuję” to stała formuła na końcu listu, gdy prosimy o pomoc. Pozostałe wyrażenia nie są formułami grzecznościowymi.",
           "grammar_point": "rejestr-formalny"

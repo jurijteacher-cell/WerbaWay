@@ -529,6 +529,111 @@
       ]
     },
     {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "gz · Wszystko razem (zadania zbiorcze)",
+      "instruction": "Mieszane zadania ze wszystkich porcji lekcji. Wybierz właściwą formę.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Telefon komórkowy ___ wynaleziony w 1973 roku.",
+          "answer": "został",
+          "options": [
+            "stał",
+            "zostaje",
+            "został"
+          ],
+          "explanation": "Jednorazowe wydarzenie w przeszłości: został.",
+          "grammar_point": "bierna-byc-zostac"
+        },
+        {
+          "id": "gz-2",
+          "text": "Ta książka ___ przez miliony ludzi.",
+          "answer": "jest czytana",
+          "options": [
+            "jest czytany",
+            "jest czytana",
+            "zostaje czytać"
+          ],
+          "explanation": "Stan stały: jest + imiesłów (ż.).",
+          "grammar_point": "jest-vs-zostaje"
+        },
+        {
+          "id": "gz-3",
+          "text": "Imiesłów od „zrobić”: ___",
+          "answer": "zrobiony",
+          "options": [
+            "zrobony",
+            "zrobity",
+            "zrobiony"
+          ],
+          "explanation": "-ić → -iony.",
+          "grammar_point": "imieslow-koncowki"
+        },
+        {
+          "id": "gz-4",
+          "text": "Imiesłów od „wziąć”: ___",
+          "answer": "wzięty",
+          "options": [
+            "wziony",
+            "wzięty",
+            "wziąty"
+          ],
+          "explanation": "Nieregularny: wzięty.",
+          "grammar_point": "imieslow-nieregularny"
+        },
+        {
+          "id": "gz-5",
+          "text": "Nowe leki zostały ___ przez naukowców. (odkryć)",
+          "answer": "odkryte",
+          "options": [
+            "odkryte",
+            "odkryci",
+            "odkryty"
+          ],
+          "explanation": "Leki — niemęskoosobowe lm: -te.",
+          "grammar_point": "imieslow-odmiana"
+        },
+        {
+          "id": "gz-6",
+          "text": "Penicylina została odkryta ___ Fleminga.",
+          "answer": "przez",
+          "options": [
+            "od",
+            "z",
+            "przez"
+          ],
+          "explanation": "Wykonawca: przez + biernik.",
+          "grammar_point": "przez-biernik"
+        },
+        {
+          "id": "gz-7",
+          "text": "Most ___ w 1930 roku. (zbudować; bez podmiotu)",
+          "answer": "zbudowano",
+          "options": [
+            "zbudowano",
+            "zbudowany",
+            "zbudował"
+          ],
+          "explanation": "Forma -no / -to.",
+          "grammar_point": "forma-no-to"
+        },
+        {
+          "id": "gz-8",
+          "text": "Ta wiadomość nie została ___. (wysłać)",
+          "answer": "wysłana",
+          "options": [
+            "wysłany",
+            "wysłano",
+            "wysłana"
+          ],
+          "explanation": "Wiadomość — ż.: wysłana.",
+          "grammar_point": "imieslow-odmiana"
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -536,158 +641,158 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Joanna: Infolinia serwisu AGD, mówi Joanna. W czym mogę pomóc?\n\nAdam: Dzień dobry. {el1-1}\n\nJoanna: Kiedy kupił pan urządzenie?\n\nAdam: Trzy tygodnie temu. Z ekspresu wycieka woda, a na wyświetlaczu pojawia się błąd. {el1-2}\n\nJoanna: {el1-3} Proszę podać numer seryjny.\n\nAdam: {el1-4} Już mam. To numer 4712.\n\nJoanna: Dziękuję. {el1-5}\n\nAdam: {el1-6}\n\nJoanna: {el1-7}\n\nAdam: {el1-8}\n\nJoanna: Zapisane. Dziękuję za telefon i przepraszam za kłopot.",
       "bank": [
-        "a) Dzwonię w sprawie reklamacji ekspresu do kawy.",
-        "b) Chwileczkę, muszę poszukać.",
-        "c) To jeszcze okres gwarancji, więc naprawa będzie bezpłatna.",
-        "d) Mogę zaproponować wizytę technika albo wymianę.",
-        "e) Niestety gwarancja już się skończyła.",
-        "f) Czy mogę zapłacić za naprawę kartą?",
-        "g) W takim razie proszę o wizytę w piątek po południu.",
-        "h) Wolałbym wymianę, bo używam ekspresu codziennie.",
-        "i) Mam paragon i kartę gwarancyjną.",
-        "j) Rozumiem, ale najpierw technik musi sprawdzić urządzenie."
+        "a) To jeszcze okres gwarancji, więc naprawa będzie bezpłatna.",
+        "b) Wolałbym wymianę, bo używam ekspresu codziennie.",
+        "c) Niestety gwarancja już się skończyła.",
+        "d) Rozumiem, ale najpierw technik musi sprawdzić urządzenie.",
+        "e) W takim razie proszę o wizytę w piątek po południu.",
+        "f) Mogę zaproponować wizytę technika albo wymianę.",
+        "g) Mam paragon i kartę gwarancyjną.",
+        "h) Czy mogę zapłacić za naprawę kartą?",
+        "i) Dzwonię w sprawie reklamacji ekspresu do kawy.",
+        "j) Chwileczkę, muszę poszukać."
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "a) Dzwonię w sprawie reklamacji ekspresu do kawy.",
+          "answer": "i) Dzwonię w sprawie reklamacji ekspresu do kawy.",
           "options": [
-            "a) Dzwonię w sprawie reklamacji ekspresu do kawy.",
-            "b) Chwileczkę, muszę poszukać.",
-            "c) To jeszcze okres gwarancji, więc naprawa będzie bezpłatna.",
-            "d) Mogę zaproponować wizytę technika albo wymianę.",
-            "e) Niestety gwarancja już się skończyła.",
-            "f) Czy mogę zapłacić za naprawę kartą?",
-            "g) W takim razie proszę o wizytę w piątek po południu.",
-            "h) Wolałbym wymianę, bo używam ekspresu codziennie.",
-            "i) Mam paragon i kartę gwarancyjną.",
-            "j) Rozumiem, ale najpierw technik musi sprawdzić urządzenie."
+            "a) To jeszcze okres gwarancji, więc naprawa będzie bezpłatna.",
+            "b) Wolałbym wymianę, bo używam ekspresu codziennie.",
+            "c) Niestety gwarancja już się skończyła.",
+            "d) Rozumiem, ale najpierw technik musi sprawdzić urządzenie.",
+            "e) W takim razie proszę o wizytę w piątek po południu.",
+            "f) Mogę zaproponować wizytę technika albo wymianę.",
+            "g) Mam paragon i kartę gwarancyjną.",
+            "h) Czy mogę zapłacić za naprawę kartą?",
+            "i) Dzwonię w sprawie reklamacji ekspresu do kawy.",
+            "j) Chwileczkę, muszę poszukać."
           ],
           "explanation": "Adam przedstawia cel telefonu, a konsultantka od razu pyta o datę zakupu. „Czy mogę zapłacić za naprawę kartą?” nie pasuje do początku rozmowy.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "i) Mam paragon i kartę gwarancyjną.",
+          "answer": "g) Mam paragon i kartę gwarancyjną.",
           "options": [
-            "a) Dzwonię w sprawie reklamacji ekspresu do kawy.",
-            "b) Chwileczkę, muszę poszukać.",
-            "c) To jeszcze okres gwarancji, więc naprawa będzie bezpłatna.",
-            "d) Mogę zaproponować wizytę technika albo wymianę.",
-            "e) Niestety gwarancja już się skończyła.",
-            "f) Czy mogę zapłacić za naprawę kartą?",
-            "g) W takim razie proszę o wizytę w piątek po południu.",
-            "h) Wolałbym wymianę, bo używam ekspresu codziennie.",
-            "i) Mam paragon i kartę gwarancyjną.",
-            "j) Rozumiem, ale najpierw technik musi sprawdzić urządzenie."
+            "a) To jeszcze okres gwarancji, więc naprawa będzie bezpłatna.",
+            "b) Wolałbym wymianę, bo używam ekspresu codziennie.",
+            "c) Niestety gwarancja już się skończyła.",
+            "d) Rozumiem, ale najpierw technik musi sprawdzić urządzenie.",
+            "e) W takim razie proszę o wizytę w piątek po południu.",
+            "f) Mogę zaproponować wizytę technika albo wymianę.",
+            "g) Mam paragon i kartę gwarancyjną.",
+            "h) Czy mogę zapłacić za naprawę kartą?",
+            "i) Dzwonię w sprawie reklamacji ekspresu do kawy.",
+            "j) Chwileczkę, muszę poszukać."
           ],
           "explanation": "Po opisie usterki klient informuje o dokumentach, które potwierdzają zakup i gwarancję. To ważne przy reklamacji.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "c) To jeszcze okres gwarancji, więc naprawa będzie bezpłatna.",
+          "answer": "a) To jeszcze okres gwarancji, więc naprawa będzie bezpłatna.",
           "options": [
-            "a) Dzwonię w sprawie reklamacji ekspresu do kawy.",
-            "b) Chwileczkę, muszę poszukać.",
-            "c) To jeszcze okres gwarancji, więc naprawa będzie bezpłatna.",
-            "d) Mogę zaproponować wizytę technika albo wymianę.",
-            "e) Niestety gwarancja już się skończyła.",
-            "f) Czy mogę zapłacić za naprawę kartą?",
-            "g) W takim razie proszę o wizytę w piątek po południu.",
-            "h) Wolałbym wymianę, bo używam ekspresu codziennie.",
-            "i) Mam paragon i kartę gwarancyjną.",
-            "j) Rozumiem, ale najpierw technik musi sprawdzić urządzenie."
+            "a) To jeszcze okres gwarancji, więc naprawa będzie bezpłatna.",
+            "b) Wolałbym wymianę, bo używam ekspresu codziennie.",
+            "c) Niestety gwarancja już się skończyła.",
+            "d) Rozumiem, ale najpierw technik musi sprawdzić urządzenie.",
+            "e) W takim razie proszę o wizytę w piątek po południu.",
+            "f) Mogę zaproponować wizytę technika albo wymianę.",
+            "g) Mam paragon i kartę gwarancyjną.",
+            "h) Czy mogę zapłacić za naprawę kartą?",
+            "i) Dzwonię w sprawie reklamacji ekspresu do kawy.",
+            "j) Chwileczkę, muszę poszukać."
           ],
           "explanation": "Ekspres kupiono trzy tygodnie temu, więc konsultantka potwierdza, że naprawa będzie bezpłatna. Fragment „Niestety gwarancja już się skończyła.” przeczy temu faktowi.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "b) Chwileczkę, muszę poszukać.",
+          "answer": "j) Chwileczkę, muszę poszukać.",
           "options": [
-            "a) Dzwonię w sprawie reklamacji ekspresu do kawy.",
-            "b) Chwileczkę, muszę poszukać.",
-            "c) To jeszcze okres gwarancji, więc naprawa będzie bezpłatna.",
-            "d) Mogę zaproponować wizytę technika albo wymianę.",
-            "e) Niestety gwarancja już się skończyła.",
-            "f) Czy mogę zapłacić za naprawę kartą?",
-            "g) W takim razie proszę o wizytę w piątek po południu.",
-            "h) Wolałbym wymianę, bo używam ekspresu codziennie.",
-            "i) Mam paragon i kartę gwarancyjną.",
-            "j) Rozumiem, ale najpierw technik musi sprawdzić urządzenie."
+            "a) To jeszcze okres gwarancji, więc naprawa będzie bezpłatna.",
+            "b) Wolałbym wymianę, bo używam ekspresu codziennie.",
+            "c) Niestety gwarancja już się skończyła.",
+            "d) Rozumiem, ale najpierw technik musi sprawdzić urządzenie.",
+            "e) W takim razie proszę o wizytę w piątek po południu.",
+            "f) Mogę zaproponować wizytę technika albo wymianę.",
+            "g) Mam paragon i kartę gwarancyjną.",
+            "h) Czy mogę zapłacić za naprawę kartą?",
+            "i) Dzwonię w sprawie reklamacji ekspresu do kawy.",
+            "j) Chwileczkę, muszę poszukać."
           ],
           "explanation": "Klient musi znaleźć numer seryjny, więc prosi o chwilę. Dalej mówi „Już mam”, co potwierdza ten sens.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "d) Mogę zaproponować wizytę technika albo wymianę.",
+          "answer": "f) Mogę zaproponować wizytę technika albo wymianę.",
           "options": [
-            "a) Dzwonię w sprawie reklamacji ekspresu do kawy.",
-            "b) Chwileczkę, muszę poszukać.",
-            "c) To jeszcze okres gwarancji, więc naprawa będzie bezpłatna.",
-            "d) Mogę zaproponować wizytę technika albo wymianę.",
-            "e) Niestety gwarancja już się skończyła.",
-            "f) Czy mogę zapłacić za naprawę kartą?",
-            "g) W takim razie proszę o wizytę w piątek po południu.",
-            "h) Wolałbym wymianę, bo używam ekspresu codziennie.",
-            "i) Mam paragon i kartę gwarancyjną.",
-            "j) Rozumiem, ale najpierw technik musi sprawdzić urządzenie."
+            "a) To jeszcze okres gwarancji, więc naprawa będzie bezpłatna.",
+            "b) Wolałbym wymianę, bo używam ekspresu codziennie.",
+            "c) Niestety gwarancja już się skończyła.",
+            "d) Rozumiem, ale najpierw technik musi sprawdzić urządzenie.",
+            "e) W takim razie proszę o wizytę w piątek po południu.",
+            "f) Mogę zaproponować wizytę technika albo wymianę.",
+            "g) Mam paragon i kartę gwarancyjną.",
+            "h) Czy mogę zapłacić za naprawę kartą?",
+            "i) Dzwonię w sprawie reklamacji ekspresu do kawy.",
+            "j) Chwileczkę, muszę poszukać."
           ],
           "explanation": "Konsultantka przedstawia dwa rozwiązania: wizytę technika albo wymianę. Klient wybiera jedno z nich w następnej wypowiedzi.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "h) Wolałbym wymianę, bo używam ekspresu codziennie.",
+          "answer": "b) Wolałbym wymianę, bo używam ekspresu codziennie.",
           "options": [
-            "a) Dzwonię w sprawie reklamacji ekspresu do kawy.",
-            "b) Chwileczkę, muszę poszukać.",
-            "c) To jeszcze okres gwarancji, więc naprawa będzie bezpłatna.",
-            "d) Mogę zaproponować wizytę technika albo wymianę.",
-            "e) Niestety gwarancja już się skończyła.",
-            "f) Czy mogę zapłacić za naprawę kartą?",
-            "g) W takim razie proszę o wizytę w piątek po południu.",
-            "h) Wolałbym wymianę, bo używam ekspresu codziennie.",
-            "i) Mam paragon i kartę gwarancyjną.",
-            "j) Rozumiem, ale najpierw technik musi sprawdzić urządzenie."
+            "a) To jeszcze okres gwarancji, więc naprawa będzie bezpłatna.",
+            "b) Wolałbym wymianę, bo używam ekspresu codziennie.",
+            "c) Niestety gwarancja już się skończyła.",
+            "d) Rozumiem, ale najpierw technik musi sprawdzić urządzenie.",
+            "e) W takim razie proszę o wizytę w piątek po południu.",
+            "f) Mogę zaproponować wizytę technika albo wymianę.",
+            "g) Mam paragon i kartę gwarancyjną.",
+            "h) Czy mogę zapłacić za naprawę kartą?",
+            "i) Dzwonię w sprawie reklamacji ekspresu do kawy.",
+            "j) Chwileczkę, muszę poszukać."
           ],
           "explanation": "Klient wyraża preferencję i uzasadnia ją: „Wolałbym… bo…”. Potrzebuje ekspresu codziennie, więc woli wymianę.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "j) Rozumiem, ale najpierw technik musi sprawdzić urządzenie.",
+          "answer": "d) Rozumiem, ale najpierw technik musi sprawdzić urządzenie.",
           "options": [
-            "a) Dzwonię w sprawie reklamacji ekspresu do kawy.",
-            "b) Chwileczkę, muszę poszukać.",
-            "c) To jeszcze okres gwarancji, więc naprawa będzie bezpłatna.",
-            "d) Mogę zaproponować wizytę technika albo wymianę.",
-            "e) Niestety gwarancja już się skończyła.",
-            "f) Czy mogę zapłacić za naprawę kartą?",
-            "g) W takim razie proszę o wizytę w piątek po południu.",
-            "h) Wolałbym wymianę, bo używam ekspresu codziennie.",
-            "i) Mam paragon i kartę gwarancyjną.",
-            "j) Rozumiem, ale najpierw technik musi sprawdzić urządzenie."
+            "a) To jeszcze okres gwarancji, więc naprawa będzie bezpłatna.",
+            "b) Wolałbym wymianę, bo używam ekspresu codziennie.",
+            "c) Niestety gwarancja już się skończyła.",
+            "d) Rozumiem, ale najpierw technik musi sprawdzić urządzenie.",
+            "e) W takim razie proszę o wizytę w piątek po południu.",
+            "f) Mogę zaproponować wizytę technika albo wymianę.",
+            "g) Mam paragon i kartę gwarancyjną.",
+            "h) Czy mogę zapłacić za naprawę kartą?",
+            "i) Dzwonię w sprawie reklamacji ekspresu do kawy.",
+            "j) Chwileczkę, muszę poszukać."
           ],
           "explanation": "Konsultantka grzecznie odmawia natychmiastowej wymiany i wyjaśnia procedurę: najpierw technik musi sprawdzić sprzęt.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "g) W takim razie proszę o wizytę w piątek po południu.",
+          "answer": "e) W takim razie proszę o wizytę w piątek po południu.",
           "options": [
-            "a) Dzwonię w sprawie reklamacji ekspresu do kawy.",
-            "b) Chwileczkę, muszę poszukać.",
-            "c) To jeszcze okres gwarancji, więc naprawa będzie bezpłatna.",
-            "d) Mogę zaproponować wizytę technika albo wymianę.",
-            "e) Niestety gwarancja już się skończyła.",
-            "f) Czy mogę zapłacić za naprawę kartą?",
-            "g) W takim razie proszę o wizytę w piątek po południu.",
-            "h) Wolałbym wymianę, bo używam ekspresu codziennie.",
-            "i) Mam paragon i kartę gwarancyjną.",
-            "j) Rozumiem, ale najpierw technik musi sprawdzić urządzenie."
+            "a) To jeszcze okres gwarancji, więc naprawa będzie bezpłatna.",
+            "b) Wolałbym wymianę, bo używam ekspresu codziennie.",
+            "c) Niestety gwarancja już się skończyła.",
+            "d) Rozumiem, ale najpierw technik musi sprawdzić urządzenie.",
+            "e) W takim razie proszę o wizytę w piątek po południu.",
+            "f) Mogę zaproponować wizytę technika albo wymianę.",
+            "g) Mam paragon i kartę gwarancyjną.",
+            "h) Czy mogę zapłacić za naprawę kartą?",
+            "i) Dzwonię w sprawie reklamacji ekspresu do kawy.",
+            "j) Chwileczkę, muszę poszukać."
           ],
           "explanation": "Klient akceptuje procedurę i podaje termin wizyty. „W takim razie” pokazuje, że wyciąga wniosek z słów konsultantki.",
           "grammar_point": "slownictwo"
@@ -706,8 +811,8 @@
           "id": "el2-1",
           "answer": "a) w sprawie",
           "options": [
-            "c) na sprawę",
             "b) o sprawie",
+            "c) na sprawę",
             "a) w sprawie"
           ],
           "explanation": "Formuła „Piszę w sprawie + dopełniacz” otwiera wiele oficjalnych listów. Pozostałe warianty nie są poprawnymi kolokacjami.",
@@ -717,8 +822,8 @@
           "id": "el2-2",
           "answer": "b) a",
           "options": [
-            "c) dlatego",
             "a) żeby",
+            "c) dlatego",
             "b) a"
           ],
           "explanation": "Spójnik „a” łączy dwie równoległe informacje o usterce: wyciek wody i błąd na wyświetlaczu. „Żeby” i „dlatego” zmieniają sens zdania.",
@@ -751,8 +856,8 @@
           "answer": "b) proszę",
           "options": [
             "b) proszę",
-            "c) pragnę",
-            "a) chcę"
+            "a) chcę",
+            "c) pragnę"
           ],
           "explanation": "W formalnym piśmie zwrot „proszę o coś” jest naturalny i grzeczny. „Chcę” i „pragnę” nie łączą się z przyimkiem „o”.",
           "grammar_point": "rejestr-formalny"
@@ -784,8 +889,8 @@
           "answer": "b) pod",
           "options": [
             "b) pod",
-            "c) za",
-            "a) przy"
+            "a) przy",
+            "c) za"
           ],
           "explanation": "Mówimy „pod numerem telefonu”. „Przy” i „za” nie tworzą tej kolokacji.",
           "grammar_point": "rejestr-formalny"

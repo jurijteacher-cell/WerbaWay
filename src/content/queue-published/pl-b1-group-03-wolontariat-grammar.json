@@ -340,8 +340,8 @@
           "answer": "na",
           "options": [
             "na",
-            "do",
-            "dla"
+            "dla",
+            "do"
           ],
           "explanation": "„Na” — na co idą pieniądze.",
           "grammar_point": "dla-na-do"
@@ -398,8 +398,8 @@
           "answer": "dla",
           "options": [
             "dla",
-            "do",
-            "na"
+            "na",
+            "do"
           ],
           "explanation": "Powodzianie to odbiorcy pomocy — „dla”.",
           "grammar_point": "dla-na-do"
@@ -496,8 +496,8 @@
           "text": "Mama prosi, żebym ___ zakupy.",
           "answer": "zrobił",
           "options": [
-            "zrobię",
             "zrobiłem",
+            "zrobię",
             "zrobił"
           ],
           "explanation": "Końcówka -m jest już w „żebym”, więc czasownik zostaje bez niej: zrobił.",
@@ -508,9 +508,9 @@
           "text": "Organizujemy koncert, a pieniądze idą ___ rehabilitację.",
           "answer": "na",
           "options": [
-            "do",
+            "dla",
             "na",
-            "dla"
+            "do"
           ],
           "explanation": "Ukraińskie „для лікування” to po polsku „na leczenie”, „na rehabilitację”.",
           "grammar_point": "kalki-uk"
@@ -532,8 +532,8 @@
           "text": "Firma ___ pieniądze na nowy plac zabaw.",
           "answer": "przekazała",
           "options": [
-            "podała",
             "pożertwowała",
+            "podała",
             "przekazała"
           ],
           "explanation": "„Пожертвувати” to po polsku „przekazać” albo „ofiarować”.",
@@ -544,9 +544,9 @@
           "text": "Sąsiad pomógł mi ___ przeprowadzce.",
           "answer": "przy",
           "options": [
-            "na",
+            "z",
             "przy",
-            "z"
+            "na"
           ],
           "explanation": "„Pomóc z” słychać potocznie, ale norma to „pomóc przy” albo „w”.",
           "grammar_point": "kalki-uk"
@@ -558,6 +558,111 @@
       ]
     },
     {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "gz · Wszystko razem (zadania zbiorcze)",
+      "instruction": "Mieszane zadania ze wszystkich porcji lekcji. Wybierz właściwą formę.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Przyszłam tu, żeby ___. (pomagać)",
+          "answer": "pomagać",
+          "options": [
+            "pomagam",
+            "pomagałam",
+            "pomagać"
+          ],
+          "explanation": "Ten sam podmiot: żeby + bezokolicznik.",
+          "grammar_point": "zeby-bezokolicznik"
+        },
+        {
+          "id": "gz-2",
+          "text": "Proszę, żebyś ___ jutro wcześniej. (przyjść)",
+          "answer": "przyszedł",
+          "options": [
+            "przyszedł",
+            "przyjdziesz",
+            "przyjść"
+          ],
+          "explanation": "Inny podmiot: żeby + forma przeszła.",
+          "grammar_point": "zeby-forma-osobowa"
+        },
+        {
+          "id": "gz-3",
+          "text": "Koordynatorka chce, ___ przyszli o ósmej.",
+          "answer": "żebyśmy",
+          "options": [
+            "żeby my",
+            "że",
+            "żebyśmy"
+          ],
+          "explanation": "My: żebyśmy + forma przeszła.",
+          "grammar_point": "zeby-koncowki"
+        },
+        {
+          "id": "gz-4",
+          "text": "Wiem, ___ schronisko potrzebuje pomocy.",
+          "answer": "że",
+          "options": [
+            "że",
+            "żeby",
+            "aby"
+          ],
+          "explanation": "Informacja: że.",
+          "grammar_point": "ze-vs-zeby"
+        },
+        {
+          "id": "gz-5",
+          "text": "Zbieramy pieniądze ___ zakupu karmy.",
+          "answer": "w celu",
+          "options": [
+            "w celu",
+            "dla",
+            "żeby"
+          ],
+          "explanation": "W celu + dopełniacz (rzeczownik).",
+          "grammar_point": "w-celu"
+        },
+        {
+          "id": "gz-6",
+          "text": "Mów cicho, ___ nie obudzić psów.",
+          "answer": "żeby",
+          "options": [
+            "bo",
+            "żeby",
+            "że"
+          ],
+          "explanation": "Cel negatywny: żeby nie.",
+          "grammar_point": "zeby-nie"
+        },
+        {
+          "id": "gz-7",
+          "text": "Kupiłam karmę ___ psów ze schroniska.",
+          "answer": "dla",
+          "options": [
+            "do",
+            "dla",
+            "na"
+          ],
+          "explanation": "Dla kogo? — dla + dopełniacz.",
+          "grammar_point": "dla-na-do"
+        },
+        {
+          "id": "gz-8",
+          "text": "Zostałam dłużej, ___ było dużo pracy.",
+          "answer": "bo",
+          "options": [
+            "aby",
+            "żeby",
+            "bo"
+          ],
+          "explanation": "Przyczyna: bo; cel: żeby.",
+          "grammar_point": "bo-vs-zeby"
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -565,158 +670,158 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Koordynatorka: Bank Żywności, słucham.\n\nOla: Dzień dobry. Chciałabym zostać wolontariuszką. {el1-1}\n\nKoordynatorka: {el1-2} Ile ma pani czasu w tygodniu?\n\nOla: {el1-3}\n\nKoordynatorka: Świetnie. {el1-4} Odbywa się w czwartki o siedemnastej.\n\nOla: {el1-5} Czy jest inny termin?\n\nKoordynatorka: {el1-6} Proszę zostawić numer telefonu.\n\nOla: To numer 600 100 200. {el1-7}\n\nKoordynatorka: Tak, po szkoleniu podpiszemy porozumienie i dostanie pani identyfikator.\n\nOla: {el1-8}",
       "bank": [
-        "a) Czy dostanę identyfikator wolontariusza?",
+        "a) Dziękuję za informację, będę czekać na telefon.",
         "b) Proszę o wpłatę na konto fundacji.",
-        "c) Dziękuję za informację, będę czekać na telefon.",
-        "d) Sprawdzę i oddzwonię jutro.",
+        "c) Czy dostanę identyfikator wolontariusza?",
+        "d) Niestety w czwartek pracuję do osiemnastej.",
         "e) Czy macie jeszcze wolne miejsca?",
-        "f) Dziękuję za datek, to bardzo ważne dla nas.",
-        "g) Mogę pomagać dwa razy w tygodniu po południu.",
-        "h) Niestety w czwartek pracuję do osiemnastej.",
-        "i) Tak, zawsze potrzebujemy nowych osób.",
-        "j) Najpierw musi pani przejść krótkie szkolenie."
+        "f) Mogę pomagać dwa razy w tygodniu po południu.",
+        "g) Sprawdzę i oddzwonię jutro.",
+        "h) Tak, zawsze potrzebujemy nowych osób.",
+        "i) Najpierw musi pani przejść krótkie szkolenie.",
+        "j) Dziękuję za datek, to bardzo ważne dla nas."
       ],
       "items": [
         {
           "id": "el1-1",
           "answer": "e) Czy macie jeszcze wolne miejsca?",
           "options": [
-            "a) Czy dostanę identyfikator wolontariusza?",
+            "a) Dziękuję za informację, będę czekać na telefon.",
             "b) Proszę o wpłatę na konto fundacji.",
-            "c) Dziękuję za informację, będę czekać na telefon.",
-            "d) Sprawdzę i oddzwonię jutro.",
+            "c) Czy dostanę identyfikator wolontariusza?",
+            "d) Niestety w czwartek pracuję do osiemnastej.",
             "e) Czy macie jeszcze wolne miejsca?",
-            "f) Dziękuję za datek, to bardzo ważne dla nas.",
-            "g) Mogę pomagać dwa razy w tygodniu po południu.",
-            "h) Niestety w czwartek pracuję do osiemnastej.",
-            "i) Tak, zawsze potrzebujemy nowych osób.",
-            "j) Najpierw musi pani przejść krótkie szkolenie."
+            "f) Mogę pomagać dwa razy w tygodniu po południu.",
+            "g) Sprawdzę i oddzwonię jutro.",
+            "h) Tak, zawsze potrzebujemy nowych osób.",
+            "i) Najpierw musi pani przejść krótkie szkolenie.",
+            "j) Dziękuję za datek, to bardzo ważne dla nas."
           ],
           "explanation": "Ola pyta, czy może zostać wolontariuszką. Odpowiedź koordynatorki zaczyna się od „Tak”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "i) Tak, zawsze potrzebujemy nowych osób.",
+          "answer": "h) Tak, zawsze potrzebujemy nowych osób.",
           "options": [
-            "a) Czy dostanę identyfikator wolontariusza?",
+            "a) Dziękuję za informację, będę czekać na telefon.",
             "b) Proszę o wpłatę na konto fundacji.",
-            "c) Dziękuję za informację, będę czekać na telefon.",
-            "d) Sprawdzę i oddzwonię jutro.",
+            "c) Czy dostanę identyfikator wolontariusza?",
+            "d) Niestety w czwartek pracuję do osiemnastej.",
             "e) Czy macie jeszcze wolne miejsca?",
-            "f) Dziękuję za datek, to bardzo ważne dla nas.",
-            "g) Mogę pomagać dwa razy w tygodniu po południu.",
-            "h) Niestety w czwartek pracuję do osiemnastej.",
-            "i) Tak, zawsze potrzebujemy nowych osób.",
-            "j) Najpierw musi pani przejść krótkie szkolenie."
+            "f) Mogę pomagać dwa razy w tygodniu po południu.",
+            "g) Sprawdzę i oddzwonię jutro.",
+            "h) Tak, zawsze potrzebujemy nowych osób.",
+            "i) Najpierw musi pani przejść krótkie szkolenie.",
+            "j) Dziękuję za datek, to bardzo ważne dla nas."
           ],
           "explanation": "Koordynatorka zachęca do pomocy i od razu pyta o czas. To odpowiedź na pytanie o wolne miejsca.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "g) Mogę pomagać dwa razy w tygodniu po południu.",
+          "answer": "f) Mogę pomagać dwa razy w tygodniu po południu.",
           "options": [
-            "a) Czy dostanę identyfikator wolontariusza?",
+            "a) Dziękuję za informację, będę czekać na telefon.",
             "b) Proszę o wpłatę na konto fundacji.",
-            "c) Dziękuję za informację, będę czekać na telefon.",
-            "d) Sprawdzę i oddzwonię jutro.",
+            "c) Czy dostanę identyfikator wolontariusza?",
+            "d) Niestety w czwartek pracuję do osiemnastej.",
             "e) Czy macie jeszcze wolne miejsca?",
-            "f) Dziękuję za datek, to bardzo ważne dla nas.",
-            "g) Mogę pomagać dwa razy w tygodniu po południu.",
-            "h) Niestety w czwartek pracuję do osiemnastej.",
-            "i) Tak, zawsze potrzebujemy nowych osób.",
-            "j) Najpierw musi pani przejść krótkie szkolenie."
+            "f) Mogę pomagać dwa razy w tygodniu po południu.",
+            "g) Sprawdzę i oddzwonię jutro.",
+            "h) Tak, zawsze potrzebujemy nowych osób.",
+            "i) Najpierw musi pani przejść krótkie szkolenie.",
+            "j) Dziękuję za datek, to bardzo ważne dla nas."
           ],
           "explanation": "Ola odpowiada na pytanie o czas, który ma w tygodniu. Podaje liczbę dni i porę dnia.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "j) Najpierw musi pani przejść krótkie szkolenie.",
+          "answer": "i) Najpierw musi pani przejść krótkie szkolenie.",
           "options": [
-            "a) Czy dostanę identyfikator wolontariusza?",
+            "a) Dziękuję za informację, będę czekać na telefon.",
             "b) Proszę o wpłatę na konto fundacji.",
-            "c) Dziękuję za informację, będę czekać na telefon.",
-            "d) Sprawdzę i oddzwonię jutro.",
+            "c) Czy dostanę identyfikator wolontariusza?",
+            "d) Niestety w czwartek pracuję do osiemnastej.",
             "e) Czy macie jeszcze wolne miejsca?",
-            "f) Dziękuję za datek, to bardzo ważne dla nas.",
-            "g) Mogę pomagać dwa razy w tygodniu po południu.",
-            "h) Niestety w czwartek pracuję do osiemnastej.",
-            "i) Tak, zawsze potrzebujemy nowych osób.",
-            "j) Najpierw musi pani przejść krótkie szkolenie."
+            "f) Mogę pomagać dwa razy w tygodniu po południu.",
+            "g) Sprawdzę i oddzwonię jutro.",
+            "h) Tak, zawsze potrzebujemy nowych osób.",
+            "i) Najpierw musi pani przejść krótkie szkolenie.",
+            "j) Dziękuję za datek, to bardzo ważne dla nas."
           ],
           "explanation": "Koordynatorka informuje o pierwszym etapie. Następne zdanie opisuje termin „tego szkolenia”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "h) Niestety w czwartek pracuję do osiemnastej.",
+          "answer": "d) Niestety w czwartek pracuję do osiemnastej.",
           "options": [
-            "a) Czy dostanę identyfikator wolontariusza?",
+            "a) Dziękuję za informację, będę czekać na telefon.",
             "b) Proszę o wpłatę na konto fundacji.",
-            "c) Dziękuję za informację, będę czekać na telefon.",
-            "d) Sprawdzę i oddzwonię jutro.",
+            "c) Czy dostanę identyfikator wolontariusza?",
+            "d) Niestety w czwartek pracuję do osiemnastej.",
             "e) Czy macie jeszcze wolne miejsca?",
-            "f) Dziękuję za datek, to bardzo ważne dla nas.",
-            "g) Mogę pomagać dwa razy w tygodniu po południu.",
-            "h) Niestety w czwartek pracuję do osiemnastej.",
-            "i) Tak, zawsze potrzebujemy nowych osób.",
-            "j) Najpierw musi pani przejść krótkie szkolenie."
+            "f) Mogę pomagać dwa razy w tygodniu po południu.",
+            "g) Sprawdzę i oddzwonię jutro.",
+            "h) Tak, zawsze potrzebujemy nowych osób.",
+            "i) Najpierw musi pani przejść krótkie szkolenie.",
+            "j) Dziękuję za datek, to bardzo ważne dla nas."
           ],
           "explanation": "Ola grzecznie odmawia, bo termin jej nie pasuje. „Niestety” jest typowym wstępem do odmowy, a potem pyta o inny termin.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "d) Sprawdzę i oddzwonię jutro.",
+          "answer": "g) Sprawdzę i oddzwonię jutro.",
           "options": [
-            "a) Czy dostanę identyfikator wolontariusza?",
+            "a) Dziękuję za informację, będę czekać na telefon.",
             "b) Proszę o wpłatę na konto fundacji.",
-            "c) Dziękuję za informację, będę czekać na telefon.",
-            "d) Sprawdzę i oddzwonię jutro.",
+            "c) Czy dostanę identyfikator wolontariusza?",
+            "d) Niestety w czwartek pracuję do osiemnastej.",
             "e) Czy macie jeszcze wolne miejsca?",
-            "f) Dziękuję za datek, to bardzo ważne dla nas.",
-            "g) Mogę pomagać dwa razy w tygodniu po południu.",
-            "h) Niestety w czwartek pracuję do osiemnastej.",
-            "i) Tak, zawsze potrzebujemy nowych osób.",
-            "j) Najpierw musi pani przejść krótkie szkolenie."
+            "f) Mogę pomagać dwa razy w tygodniu po południu.",
+            "g) Sprawdzę i oddzwonię jutro.",
+            "h) Tak, zawsze potrzebujemy nowych osób.",
+            "i) Najpierw musi pani przejść krótkie szkolenie.",
+            "j) Dziękuję za datek, to bardzo ważne dla nas."
           ],
           "explanation": "Koordynatorka obiecuje poszukać innego terminu. Zaraz prosi o numer telefonu, bo zadzwoni.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "a) Czy dostanę identyfikator wolontariusza?",
+          "answer": "c) Czy dostanę identyfikator wolontariusza?",
           "options": [
-            "a) Czy dostanę identyfikator wolontariusza?",
+            "a) Dziękuję za informację, będę czekać na telefon.",
             "b) Proszę o wpłatę na konto fundacji.",
-            "c) Dziękuję za informację, będę czekać na telefon.",
-            "d) Sprawdzę i oddzwonię jutro.",
+            "c) Czy dostanę identyfikator wolontariusza?",
+            "d) Niestety w czwartek pracuję do osiemnastej.",
             "e) Czy macie jeszcze wolne miejsca?",
-            "f) Dziękuję za datek, to bardzo ważne dla nas.",
-            "g) Mogę pomagać dwa razy w tygodniu po południu.",
-            "h) Niestety w czwartek pracuję do osiemnastej.",
-            "i) Tak, zawsze potrzebujemy nowych osób.",
-            "j) Najpierw musi pani przejść krótkie szkolenie."
+            "f) Mogę pomagać dwa razy w tygodniu po południu.",
+            "g) Sprawdzę i oddzwonię jutro.",
+            "h) Tak, zawsze potrzebujemy nowych osób.",
+            "i) Najpierw musi pani przejść krótkie szkolenie.",
+            "j) Dziękuję za datek, to bardzo ważne dla nas."
           ],
           "explanation": "Ola pyta o dokument, który ma pomóc darczyńcom rozpoznać wolontariusza. Koordynatorka odpowiada: „Tak, … dostanie pani identyfikator”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "c) Dziękuję za informację, będę czekać na telefon.",
+          "answer": "a) Dziękuję za informację, będę czekać na telefon.",
           "options": [
-            "a) Czy dostanę identyfikator wolontariusza?",
+            "a) Dziękuję za informację, będę czekać na telefon.",
             "b) Proszę o wpłatę na konto fundacji.",
-            "c) Dziękuję za informację, będę czekać na telefon.",
-            "d) Sprawdzę i oddzwonię jutro.",
+            "c) Czy dostanę identyfikator wolontariusza?",
+            "d) Niestety w czwartek pracuję do osiemnastej.",
             "e) Czy macie jeszcze wolne miejsca?",
-            "f) Dziękuję za datek, to bardzo ważne dla nas.",
-            "g) Mogę pomagać dwa razy w tygodniu po południu.",
-            "h) Niestety w czwartek pracuję do osiemnastej.",
-            "i) Tak, zawsze potrzebujemy nowych osób.",
-            "j) Najpierw musi pani przejść krótkie szkolenie."
+            "f) Mogę pomagać dwa razy w tygodniu po południu.",
+            "g) Sprawdzę i oddzwonię jutro.",
+            "h) Tak, zawsze potrzebujemy nowych osób.",
+            "i) Najpierw musi pani przejść krótkie szkolenie.",
+            "j) Dziękuję za datek, to bardzo ważne dla nas."
           ],
           "explanation": "Ola kończy rozmowę podziękowaniem i potwierdza, że czeka na telefon. Prośba o wpłatę nie pasuje do tej sytuacji.",
           "grammar_point": "slownictwo"
@@ -735,8 +840,8 @@
           "id": "el2-1",
           "answer": "a) aby",
           "options": [
-            "c) więc",
             "b) bo",
+            "c) więc",
             "a) aby"
           ],
           "explanation": "Po „Piszę” podajemy cel listu: „aby zgłosić się”. „Bo” i „więc” wprowadzają przyczynę lub skutek.",
@@ -757,9 +862,9 @@
           "id": "el2-3",
           "answer": "b) wyprowadzanie",
           "options": [
-            "c) wyjeżdżanie",
+            "a) wychodzenie",
             "b) wyprowadzanie",
-            "a) wychodzenie"
+            "c) wyjeżdżanie"
           ],
           "explanation": "Psa się „wyprowadza” na spacer, więc pasuje „wyprowadzanie psów”. „Wychodzenie” i „wyjeżdżanie” oznaczają coś innego.",
           "grammar_point": "rejestr-formalny"
@@ -779,8 +884,8 @@
           "id": "el2-5",
           "answer": "b) udział",
           "options": [
-            "c) miejsce",
             "a) część",
+            "c) miejsce",
             "b) udział"
           ],
           "explanation": "Stałe wyrażenie to „wziąć udział w czymś”. „Wziąć część” i „wziąć miejsce” nie oznaczają uczestnictwa.",
@@ -801,9 +906,9 @@
           "id": "el2-7",
           "answer": "c) za",
           "options": [
-            "b) na",
+            "a) o",
             "c) za",
-            "a) o"
+            "b) na"
           ],
           "explanation": "Mówimy „być wdzięcznym za coś”. „Wdzięczna o” i „wdzięczna na” są błędne.",
           "grammar_point": "rejestr-formalny"
@@ -835,8 +940,8 @@
           "answer": "b) Z poważaniem",
           "options": [
             "b) Z poważaniem",
-            "c) Na razie",
-            "a) Cześć"
+            "a) Cześć",
+            "c) Na razie"
           ],
           "explanation": "„Z poważaniem” kończy oficjalne zgłoszenie. „Cześć” i „Na razie” są zbyt swobodne w e-mailu do organizacji.",
           "grammar_point": "rejestr-formalny"

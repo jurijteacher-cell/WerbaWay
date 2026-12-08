@@ -90,36 +90,189 @@ Zadania komunikacyjne
 
 ---
 
-## 6. Gramatyka: czas przeszły czasowników na -eć — część 1
+## 6. Gramatyka: czas przeszły czasowników na -eć
 
-Prezentacja krok po kroku: wzór -ał, liczba pojedyncza i mnoga, męskoosobowe -eli, wyjątki.
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-szkola/slides?part=1">
-Slajdy gramatyczne — część 1
+<b>Miałem, mieliśmy, miały</b><br>Po tej lekcji opowiesz o swojej szkole w czasie przeszłym bez błędów w końcówkach.
+
+</div></aside>
+
+### ⚖️ Na -ić czy na -eć?
+
+|   | robić, uczyć, mówić | mieć, chcieć, wiedzieć |
+| --- | --- | --- |
+| zasada | -ić / -yć → -ił | -eć → -ał |
+| przykłady | robić → <b>robił</b><br>uczyć → <b>uczył</b> | mieć → <b>miał</b><br>chcieć → <b>chciał</b> |
+
+📌 Najpierw sprawdź bezokolicznik, dopiero potem pisz końcówkę.
+
+### 🔧 Wzór
+
+1. <b>bezokolicznik</b> → mieć
+2. <b>odetnij -eć, dodaj a</b> → mia-
+3. <b>dodaj ł i końcówkę</b> → miałem
+
+➡️ mi<b>eć</b> → mi<b>a</b>ł<b>em</b>
+
+📌 Litery a nie ma w bezokoliczniku. Musisz ją dodać sam.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-szkola/grammar?blocks=g1">
+1. Rozgrzewka: z a czy bez a?
 </embed>
 
-<b>Ćwiczenia do części 1</b> — pięć bloków: od rozpoznawania formy do krótkiej historii z liceum.
+### 📋 Liczba pojedyncza
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-szkola/grammar?blocks=g1-g5">
-Ćwiczenia gramatyczne — część 1
+| osoba | on mówi | ona mówi |
+| --- | --- | --- |
+| ja | miał<b>em</b> | miał<b>am</b> |
+| ty | miał<b>eś</b> | miał<b>aś</b> |
+| on / ona | miał | miał<b>a</b> |
+| ono | — | miało |
+
+📌 Zaimek „ja” jest niepotrzebny: osobę widać w końcówce.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-szkola/grammar?blocks=g2">
+2. Bezokolicznik i jego forma
+</embed>
+
+### 📋 Liczba mnoga
+
+| osoba | męskoosobowe | pozostałe |
+| --- | --- | --- |
+| my | mi<b>e</b>liśmy | miałyśmy |
+| wy | mi<b>e</b>liście | miałyście |
+| oni / one | mi<b>e</b>li | miały |
+
+📌 Jeden mężczyzna w grupie wystarczy, żeby powiedzieć „mieli”.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-szkola/grammar?blocks=g3">
+3. Z jednej osoby na wiele
+</embed>
+
+### ⚖️ Ł to a, l to e
+
+|   | przed twardym ł | przed miękkim l |
+| --- | --- | --- |
+| zasada | zostaje a | wraca e |
+| przykłady | chci<b>a</b>ł, chci<b>a</b>ła, chci<b>a</b>ły | chci<b>e</b>li, chci<b>e</b>liśmy |
+
+📌 Spójrz na literę po samogłosce: ł ciągnie a, l ciągnie e.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-szkola/grammar?blocks=g4">
+4. Chłopcy czy dziewczyny
+</embed>
+
+### 💬 Szkolne czasowniki
+
+|   | Przykład |
+| --- | --- |
+| umieć | Nie <b>umiałem</b> tego wzoru. |
+| rozumieć | Uczniowie nie <b>rozumieli</b> zadania. |
+| woleć | Nauczycielki <b>wolały</b> ciszę. |
+| wiedzieć | <b>Wiedziałam</b> o kartkówce. |
+
+📌 Wszystkie działają według jednego wzoru.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-szkola/grammar?blocks=g5">
+5. Pierwszy dzień w liceum
 </embed>
 
 ---
 
-## 7. Gramatyka: czas przeszły czasowników na -eć — część 2
+## 7. Gramatyka: wiedzieć, znać i przeczenie
 
-Prezentacja krok po kroku: wiedzieć, widzieć i znać, czasowniki bez „ja”, należeć do, przeczenie i pułapki z ukraińskiego.
+### ⚖️ Wiedzieć czy widzieć?
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-szkola/slides?part=2">
-Slajdy gramatyczne — część 2
+|   | wiedzieć = знати факт | widzieć = бачити |
+| --- | --- | --- |
+| zasada | wiedziałem, że… | widziałem kogoś / coś |
+| przykłady | <b>Wiedziałem</b> o egzaminie. | <b>Widziałem</b> go na korytarzu. |
+
+📌 Jedna litera zmienia całe znaczenie.
+
+### ⚖️ Wiedzieć czy znać?
+
+|   | znać + osoba, miejsce | wiedzieć + informacja |
+| --- | --- | --- |
+| zasada | znać kogoś / coś | wiedzieć, że / o czym |
+| przykłady | <b>Znałem</b> go ze szkoły.<br><b>Znała</b> to miasto. | <b>Wiedziałem</b>, gdzie mieszka. |
+
+📌 Укр. «знати» = dwa polskie czasowniki.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-szkola/grammar?blocks=g6">
+6. Niuans: wiedzieć czy widzieć
 </embed>
 
-<b>Ćwiczenia do części 2</b> — wiedzieć czy widzieć, wyjątki i przeczenie.
+### 💬 Bez „ja”: boli mnie
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-szkola/grammar?blocks=g6-g8">
-Ćwiczenia gramatyczne — część 2
+|   | Przykład |
+| --- | --- |
+| bolał | <b>Bolał</b> mnie brzuch przed klasówką. |
+| bolała | <b>Bolała</b> mnie głowa. |
+| zależało | Wszystko <b>zależało</b> od nauczyciela. |
+
+📌 Boli część ciała, nie ty. Nie mówimy „bolałem”.
+
+### 💬 Należeć do
+
+|   | Przykład |
+| --- | --- |
+| ja | <b>Należałem do</b> kółka teatralnego. |
+| ona | Ona <b>należała do</b> najlepszych uczennic. |
+| my | <b>Należeliśmy do</b> harcerstwa. |
+
+📌 Zawsze należeć do + dopełniacz. Nigdy „należeć w”.
+
+### ⚠️ Wyjątki: Nie każde -eć daje -ał
+
+| Wyjątek | Przykład |
+| --- | --- |
+| patrzeć → patrzył, patrzyli | <b>Patrzyła</b> na mnie przez dłuższą chwilę. |
+| grupa -rzeć gubi e: -arł | Ktoś <b>starł</b> tablicę. Pies <b>umarł</b>. |
+| ale słyszeć, leżeć, krzyczeć — zwykły wzór | Nie <b>słyszałem</b> dzwonka. Tornistry <b>leżały</b> pod ścianą. |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-szkola/grammar?blocks=g7">
+7. Wyjątki i czasowniki bez „ja”
 </embed>
 
+### ⚖️ Przeczenie
+
+|   | tak | nie |
+| --- | --- | --- |
+| zasada | biernik | dopełniacz |
+| przykłady | Miałem <b>czas</b>.<br>Widziałem <b>kolegę</b>. | Nie miałem <b>czasu</b>.<br>Nie widziałem <b>kolegi</b>. |
+
+📌 Forma czasownika się nie zmienia. Zmienia się rzeczownik.
+
+### ⚠️ Wyjątki: Kiedy przeczenie nic nie zmienia
+
+| Wyjątek | Przykład |
+| --- | --- |
+| być + narzędnik zostaje | Nie byłem <b>dobrym uczniem</b>. |
+| podmiot zostaje w mianowniku | Nie bolała mnie <b>głowa</b>. |
+| czasownik już z dopełniaczem | Nie bała się <b>nauczyciela</b>. |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-szkola/grammar?blocks=g8">
+8. Przeczenie: biernik znika
+</embed>
+
+### 🇺🇦 Pułapki z ukraińskiego
+
+| Po ukraińsku | ✗ | ✓ | Dlaczego |
+| --- | --- | --- | --- |
+| я мав | <s>mełem</s> | <b>miałem</b> | -eć zwykle daje -ał (wyjątki: patrzeć → patrzył, -rzeć → -arł). |
+| я думав | <s>myślił</s> | <b>myślał</b> | myśleć kończy się na -eć. |
+| він мусив | <s>musił</s> | <b>musiał</b> | musieć → musiał, jak mieć → miał. |
+| дівчата хотіли | <s>dziewczyny chcieli</s> | dziewczyny <b>chciały</b> | Same kobiety → forma na -ały. |
+| я знав його | <s>wiedziałem go</s> | <b>znałem</b> go | Osobę znamy, informację wiemy. |
+| у мене боліла голова | <s>u mnie bolała głowa</s> | <b>bolała mnie</b> głowa | Kogo boli? Mnie — bez „u”. |
+
+### 🧮 Wszystko razem
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-szkola/grammar?blocks=gz">
+Zadania zbiorcze
+</embed>
 ### 🧩 Elementy języka — jak na egzaminie telc
 
 <b>Dwa zadania w formacie egzaminu telc:</b> najpierw rozmowa (fragmenty a–j), potem e-mail (a, b albo c).

@@ -94,36 +94,203 @@ Zadania komunikacyjne
 
 ---
 
-## 6. Gramatyka: tryb przypuszczający — część 1
+## 6. Gramatyka: tryb przypuszczający
 
-Prezentacja krok po kroku: wzór, końcówki osobowe, rodzaj, ruchome „by” i grzeczność.
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-zakupy/slides?part=1">
-Slajdy gramatyczne — część 1
+<b>Kupię czy kupiłbym?</b><br>Po tej lekcji poprosisz grzecznie w sklepie i powiesz, co zrobiłbyś w innej sytuacji.
+
+</div></aside>
+
+### ⚖️ Fakt czy możliwość?
+
+|   | decyzja | chęć, plan, marzenie |
+| --- | --- | --- |
+| zasada | tryb oznajmujący | tryb przypuszczający |
+| przykłady | <b>Kupię</b> ten płaszcz. | <b>Kupiłbym</b> ten płaszcz. |
+
+📌 Cztery zastosowania: grzeczność, warunek, rada, hipoteza.
+
+### 🔧 Wzór
+
+1. <b>czas przeszły</b> → kupił
+2. <b>cząstka</b> → by
+3. <b>końcówka osobowa</b> → m
+
+➡️ <b>kupił</b> + <b>by</b> + <b>m</b> → kupiłbym
+
+📌 Podstawą jest zawsze forma przeszła, nie bezokolicznik.
+
+### 📋 Końcówki osobowe
+
+| osoba | końcówka | przykład |
+| --- | --- | --- |
+| ja | <b>-bym</b> | kupiłbym / kupiłabym |
+| ty | <b>-byś</b> | kupiłbyś / kupiłabyś |
+| on, ona, ono | -by | kupiłby / kupiłaby |
+| my | <b>-byśmy</b> | kupilibyśmy |
+| wy | <b>-byście</b> | kupilibyście |
+| oni, one | -by | kupiliby / kupiłyby |
+
+📌 Trzecia osoba nie ma końcówki: samo „by”.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-zakupy/grammar?blocks=g1">
+1. Rozgrzewka: końcówka osobowa
 </embed>
 
-<b>Ćwiczenia do części 1</b> — cztery bloki: końcówki, osoby, rodzaj i grzeczne prośby.
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-zakupy/grammar?blocks=g2">
+2. Osoba plus czasownik
+</embed>
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-zakupy/grammar?blocks=g1-g4">
-Ćwiczenia gramatyczne — część 1
+### 📋 Rodzaj i liczba
+
+| kto? | forma | przykład |
+| --- | --- | --- |
+| on | kupił<b>by</b> | On kupiłby buty. |
+| ona | kupiła<b>by</b> | Ona kupiłaby buty. |
+| chłopaki, grupa mieszana | poszli<b>by</b> | Oni poszliby do kina. |
+| dziewczyny | poszły<b>by</b> | One poszłyby do kina. |
+
+📌 Męskoosobowy, gdy w grupie jest choć jeden mężczyzna.
+
+### ⚠️ Wyjątki: Zmiana samogłoski w liczbie mnogiej
+
+| Wyjątek | Przykład |
+| --- | --- |
+| chciałbym → chcielibyśmy | <b>Chcielibyśmy</b> zobaczyć większy rozmiar. |
+| mógłbym → moglibyśmy | <b>Moglibyśmy</b> przyjść jutro? |
+| wziąłbym → wzięlibyśmy | <b>Wzięlibyśmy</b> dwa opakowania. |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-zakupy/grammar?blocks=g3">
+3. Rodzaj i liczba
+</embed>
+
+### 💬 Grzecznie w sklepie
+
+|   | Przykład |
+| --- | --- |
+| prośba | <b>Chciałbym</b> zapłacić kartą. |
+| pytanie | Czy <b>mógłby</b> pan sprawdzić cenę? |
+| wybór | <b>Wolałbym</b> zwrot pieniędzy. |
+
+📌 „Chcę” brzmi w sklepie ostro. „Chciałbym” to standard.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-zakupy/grammar?blocks=g4">
+4. Grzecznie, nie ostro
 </embed>
 
 ---
 
-## 7. Gramatyka: tryb przypuszczający — część 2
+## 7. Gramatyka: gdyby, żeby i przeczenie
 
-Prezentacja krok po kroku: gdyby, jeśli czy gdyby, żeby, pisownia i przeczenie.
+### 🔧 Gdyby — warunek nierealny
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-zakupy/slides?part=2">
-Slajdy gramatyczne — część 2
+1. <b>gdyby + osoba</b> → Gdybym
+2. <b>czas przeszły</b> → miał czas,
+3. <b>forma z by</b> → pojechałbym
+
+➡️ <b>Gdybym</b> miał czas, <b>pojechałbym</b> do outletu.
+
+📌 Po „gdyby” stoi forma przeszła, nigdy czas przyszły.
+
+### ⚖️ Jeśli czy gdyby?
+
+|   | jeśli — realne | gdyby — nierealne |
+| --- | --- | --- |
+| zasada | czas przyszły | tryb przypuszczający |
+| przykłady | <b>Jeśli</b> będzie promocja, kupię. | <b>Gdyby</b> była promocja, kupiłbym. |
+
+📌 Mów „gdybym”, nie „jeślibym”.
+
+### 💬 Jedna forma, dwa czasy
+
+|   | Przykład |
+| --- | --- |
+| wczoraj | Gdybym wiedział, <b>nie kupiłbym</b> tego. |
+| dziś | Gdybym wiedział, <b>nie kupiłbym</b> tego. |
+| kontekst | <b>Wtedy</b> / <b>teraz</b> pokazuje czas. |
+
+📌 W mowie ta sama forma działa dla teraźniejszości i przeszłości.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-zakupy/grammar?blocks=g6">
+6. Jeśli czy gdyby
 </embed>
 
-<b>Ćwiczenia do części 2</b> — warunek, jeśli czy gdyby, żeby i ruchome „by”.
+### ⚖️ Żeby czy żebym?
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-zakupy/grammar?blocks=g5-g8">
-Ćwiczenia gramatyczne — część 2
+|   | ten sam podmiot | inny podmiot |
+| --- | --- | --- |
+| zasada | żeby + bezokolicznik | żeby + osoba + forma przeszła |
+| przykłady | Poszedłem tam, <b>żeby kupić</b> prezent. | Chcę, <b>żebyś</b> sprawdził skład. |
+
+📌 Dwa różne podmioty — żebym, żebyś, nigdy samo „żeby ty”.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-zakupy/grammar?blocks=g7">
+7. Żeby, żebym, żebyś
 </embed>
 
+### 📋 Razem czy osobno?
+
+| gdzie stoi by | pisownia | przykład |
+| --- | --- | --- |
+| z czasownikiem | razem | <b>zapłaciłbym</b> |
+| ze spójnikiem | razem | <b>gdyby</b>, <b>żeby</b>, aby |
+| po innym słowie | osobno | kto <b>by</b>, może <b>byś</b> |
+
+📌 Chyba by przyszedł. Może byś zadzwonił.
+
+### 💬 Ruchome „by”
+
+|   | Przykład |
+| --- | --- |
+| przy czasowniku | <b>Kupiłbym</b> to od razu. |
+| po słowie | Chętnie <b>bym</b> to kupił. |
+| po przeczeniu | Nigdy <b>byśmy</b> tam nie weszli. |
+
+📌 Znaczenie takie samo, zmienia się akcent.
+
+### 💬 Przeczenie
+
+|   | Przykład |
+| --- | --- |
+| zwykle | <b>Nie kupiłbym</b> tego. |
+| z ruchomym by | Nigdy <b>bym</b> tego <b>nie</b> kupił. |
+| ona | <b>Nie chciałabym</b> stać w tej kolejce. |
+
+📌 „Nie” stoi zawsze tuż przed czasownikiem.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-zakupy/grammar?blocks=g8">
+8. Ruchome „by”
+</embed>
+
+### ⚠️ Wyjątki: Rzadkie i książkowe
+
+| Wyjątek | Przykład |
+| --- | --- |
+| „Jeślibym” istnieje, ale w mowie prawie się go nie używa | <b>Gdybym</b> miał czas… (nie: jeślibym miał czas) |
+| Forma przeszła w literaturze | Gdybym <b>był wiedział</b>, nie <b>byłbym kupił</b>. |
+| Życzenie bez drugiej części | <b>Gdyby</b> tak pojechać nad morze! |
+
+### 🇺🇦 Pułapki z ukraińskiego
+
+| Po ukraińsku | ✗ | ✓ | Dlaczego |
+| --- | --- | --- | --- |
+| я б купив | <s>ja by kupił</s> | <b>kupiłbym</b> | Osoba siedzi w końcówce: -bym. |
+| ми б пішли | <s>my by poszli</s> | <b>poszlibyśmy</b> | Cząstka nie żyje osobno od osoby. |
+| ти б заплатила? | <s>ty by zapłaciła?</s> | <b>zapłaciłabyś</b>? | Końcówka -byś zastępuje zaimek. |
+| якби я мав час | <s>jeśli bym miał czas</s> | <b>gdybym</b> miał czas | Warunek nierealny zaczyna się od „gdyby”. |
+| якби я мав | <s>gdyby ja miał</s> | <b>gdybym</b> miał | Końcówka osobowa przechodzi na „gdyby”. |
+| хочу, щоб ти прийшов | <s>chcę, żeby ty przyszedł</s> | chcę, <b>żebyś</b> przyszedł | Osoba przechodzi na „żeby”. |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-zakupy/grammar?blocks=g5">
+5. Sobota w galerii
+</embed>
+
+### 🧮 Wszystko razem
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-zakupy/grammar?blocks=gz">
+Zadania zbiorcze
+</embed>
 ### 🧩 Elementy języka — jak na egzaminie telc
 
 <b>Dwa zadania w formacie egzaminu telc:</b> najpierw rozmowa (fragmenty a–j), potem e-mail (a, b albo c).

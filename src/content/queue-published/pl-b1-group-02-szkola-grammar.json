@@ -487,6 +487,111 @@
       ]
     },
     {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "gz · Wszystko razem (zadania zbiorcze)",
+      "instruction": "Mieszane zadania ze wszystkich porcji lekcji. Wybierz właściwą formę.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "W liceum ___ bardzo surową wychowawczynię. (ja, m.)",
+          "answer": "miałem",
+          "options": [
+            "miałem",
+            "miełem",
+            "miłem"
+          ],
+          "explanation": "mieć → miał-: -eć daje -ał.",
+          "grammar_point": "ec-wzor"
+        },
+        {
+          "id": "gz-2",
+          "text": "Nauczyciele ___ nam pomóc przed maturą. (chcieć)",
+          "answer": "chcieli",
+          "options": [
+            "chcieli",
+            "chciałi",
+            "chciały"
+          ],
+          "explanation": "Nauczyciele — męskoosobowe: -eli.",
+          "grammar_point": "ec-meskoosobowe"
+        },
+        {
+          "id": "gz-3",
+          "text": "Dziewczyny z mojej klasy ___ wszystko o egzaminie. (wiedzieć)",
+          "answer": "wiedziały",
+          "options": [
+            "wiedzieli",
+            "wiedziały",
+            "wiedziełi"
+          ],
+          "explanation": "Same dziewczyny: -ały.",
+          "grammar_point": "ec-liczba-mnoga"
+        },
+        {
+          "id": "gz-4",
+          "text": "Pani Barbara długo ___ na mnie i nic nie mówiła. (patrzeć)",
+          "answer": "patrzyła",
+          "options": [
+            "patrzyła",
+            "patrzała",
+            "patrzeła"
+          ],
+          "explanation": "Wyjątek: patrzeć → patrzył.",
+          "grammar_point": "ec-wyjatki"
+        },
+        {
+          "id": "gz-5",
+          "text": "Nie ___, że jutro jest kartkówka. (ty, ż.)",
+          "answer": "wiedziałaś",
+          "options": [
+            "wiedziałaś",
+            "znałaś",
+            "wiedziełaś"
+          ],
+          "explanation": "Wiedzieć, że… — informacja.",
+          "grammar_point": "wiedziec-widziec-znac"
+        },
+        {
+          "id": "gz-6",
+          "text": "Czy ___ nową dyrektorkę? (wy, m.)",
+          "answer": "znaliście",
+          "options": [
+            "znaleście",
+            "wiedzieliście",
+            "znaliście"
+          ],
+          "explanation": "Znać + osobę.",
+          "grammar_point": "wiedziec-widziec-znac"
+        },
+        {
+          "id": "gz-7",
+          "text": "Na egzaminie nie miałem ___ (kalkulator).",
+          "answer": "kalkulatora",
+          "options": [
+            "kalkulator",
+            "kalkulatorem",
+            "kalkulatora"
+          ],
+          "explanation": "Przeczenie: biernik → dopełniacz.",
+          "grammar_point": "przeczenie-dopelniacz"
+        },
+        {
+          "id": "gz-8",
+          "text": "Ktoś ___ tablicę przed lekcją. (zetrzeć)",
+          "answer": "starł",
+          "options": [
+            "zetrzał",
+            "starł",
+            "zetrzył"
+          ],
+          "explanation": "Grupa -rzeć: zetrzeć → starł.",
+          "grammar_point": "ec-wyjatki"
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -494,32 +599,32 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Halina: Dzień dobry, słucham.\n\nDaria: Dzień dobry. {el1-1}\n\nHalina: Do czego potrzebuje pani zaświadczenia?\n\nDaria: Do banku. {el1-2}\n\nHalina: {el1-3} Proszę wypełnić ten wniosek.\n\nDaria: {el1-4}\n\nHalina: Niestety nie, wniosek musi być na papierze. {el1-5}\n\nDaria: {el1-6}\n\nHalina: {el1-7} Dopiero wtedy mogę przyjąć wniosek.\n\nDaria: {el1-8} Dziękuję za pomoc.\n\nHalina: Proszę bardzo. Do widzenia.",
       "bank": [
-        "a) Dobrze, będę jutro o dziewiątej.",
-        "b) W takim razie proszę przyjść jutro.",
+        "a) Niestety nie ma już wolnych terminów.",
+        "b) Proszę jeszcze przynieść legitymację studencką.",
         "c) Czy dziekanat jest czynny w piątek?",
         "d) To dla mnie dość pilne.",
-        "e) Czy mogę wypełnić wniosek elektronicznie?",
-        "f) Niestety nie ma już wolnych terminów.",
-        "g) Zaświadczenie jest gotowe po trzech dniach roboczych.",
-        "h) Chciałabym zapytać o zaświadczenie dla banku.",
-        "i) Niestety zostawiłam ją w domu.",
-        "j) Proszę jeszcze przynieść legitymację studencką."
+        "e) Dobrze, będę jutro o dziewiątej.",
+        "f) Zaświadczenie jest gotowe po trzech dniach roboczych.",
+        "g) Niestety zostawiłam ją w domu.",
+        "h) Czy mogę wypełnić wniosek elektronicznie?",
+        "i) W takim razie proszę przyjść jutro.",
+        "j) Chciałabym zapytać o zaświadczenie dla banku."
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "h) Chciałabym zapytać o zaświadczenie dla banku.",
+          "answer": "j) Chciałabym zapytać o zaświadczenie dla banku.",
           "options": [
-            "a) Dobrze, będę jutro o dziewiątej.",
-            "b) W takim razie proszę przyjść jutro.",
+            "a) Niestety nie ma już wolnych terminów.",
+            "b) Proszę jeszcze przynieść legitymację studencką.",
             "c) Czy dziekanat jest czynny w piątek?",
             "d) To dla mnie dość pilne.",
-            "e) Czy mogę wypełnić wniosek elektronicznie?",
-            "f) Niestety nie ma już wolnych terminów.",
-            "g) Zaświadczenie jest gotowe po trzech dniach roboczych.",
-            "h) Chciałabym zapytać o zaświadczenie dla banku.",
-            "i) Niestety zostawiłam ją w domu.",
-            "j) Proszę jeszcze przynieść legitymację studencką."
+            "e) Dobrze, będę jutro o dziewiątej.",
+            "f) Zaświadczenie jest gotowe po trzech dniach roboczych.",
+            "g) Niestety zostawiłam ją w domu.",
+            "h) Czy mogę wypełnić wniosek elektronicznie?",
+            "i) W takim razie proszę przyjść jutro.",
+            "j) Chciałabym zapytać o zaświadczenie dla banku."
           ],
           "explanation": "Studentka zaczyna od zasygnalizowania sprawy, a pracownica pyta o cel. Fragment „Niestety nie ma już wolnych terminów.” nie pasuje do pierwszej wypowiedzi petenta.",
           "grammar_point": "slownictwo"
@@ -528,124 +633,124 @@
           "id": "el1-2",
           "answer": "d) To dla mnie dość pilne.",
           "options": [
-            "a) Dobrze, będę jutro o dziewiątej.",
-            "b) W takim razie proszę przyjść jutro.",
+            "a) Niestety nie ma już wolnych terminów.",
+            "b) Proszę jeszcze przynieść legitymację studencką.",
             "c) Czy dziekanat jest czynny w piątek?",
             "d) To dla mnie dość pilne.",
-            "e) Czy mogę wypełnić wniosek elektronicznie?",
-            "f) Niestety nie ma już wolnych terminów.",
-            "g) Zaświadczenie jest gotowe po trzech dniach roboczych.",
-            "h) Chciałabym zapytać o zaświadczenie dla banku.",
-            "i) Niestety zostawiłam ją w domu.",
-            "j) Proszę jeszcze przynieść legitymację studencką."
+            "e) Dobrze, będę jutro o dziewiątej.",
+            "f) Zaświadczenie jest gotowe po trzech dniach roboczych.",
+            "g) Niestety zostawiłam ją w domu.",
+            "h) Czy mogę wypełnić wniosek elektronicznie?",
+            "i) W takim razie proszę przyjść jutro.",
+            "j) Chciałabym zapytać o zaświadczenie dla banku."
           ],
           "explanation": "Daria wyjaśnia, że zaświadczenie jest jej potrzebne do banku, i zaznacza, że jej zależy na czasie. „Dość pilne” łagodnie sygnalizuje pośpiech.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "g) Zaświadczenie jest gotowe po trzech dniach roboczych.",
+          "answer": "f) Zaświadczenie jest gotowe po trzech dniach roboczych.",
           "options": [
-            "a) Dobrze, będę jutro o dziewiątej.",
-            "b) W takim razie proszę przyjść jutro.",
+            "a) Niestety nie ma już wolnych terminów.",
+            "b) Proszę jeszcze przynieść legitymację studencką.",
             "c) Czy dziekanat jest czynny w piątek?",
             "d) To dla mnie dość pilne.",
-            "e) Czy mogę wypełnić wniosek elektronicznie?",
-            "f) Niestety nie ma już wolnych terminów.",
-            "g) Zaświadczenie jest gotowe po trzech dniach roboczych.",
-            "h) Chciałabym zapytać o zaświadczenie dla banku.",
-            "i) Niestety zostawiłam ją w domu.",
-            "j) Proszę jeszcze przynieść legitymację studencką."
+            "e) Dobrze, będę jutro o dziewiątej.",
+            "f) Zaświadczenie jest gotowe po trzech dniach roboczych.",
+            "g) Niestety zostawiłam ją w domu.",
+            "h) Czy mogę wypełnić wniosek elektronicznie?",
+            "i) W takim razie proszę przyjść jutro.",
+            "j) Chciałabym zapytać o zaświadczenie dla banku."
           ],
           "explanation": "Pracownica informuje o czasie oczekiwania na dokument. To odpowiedź na pilność, o której mówiła Daria.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "e) Czy mogę wypełnić wniosek elektronicznie?",
+          "answer": "h) Czy mogę wypełnić wniosek elektronicznie?",
           "options": [
-            "a) Dobrze, będę jutro o dziewiątej.",
-            "b) W takim razie proszę przyjść jutro.",
+            "a) Niestety nie ma już wolnych terminów.",
+            "b) Proszę jeszcze przynieść legitymację studencką.",
             "c) Czy dziekanat jest czynny w piątek?",
             "d) To dla mnie dość pilne.",
-            "e) Czy mogę wypełnić wniosek elektronicznie?",
-            "f) Niestety nie ma już wolnych terminów.",
-            "g) Zaświadczenie jest gotowe po trzech dniach roboczych.",
-            "h) Chciałabym zapytać o zaświadczenie dla banku.",
-            "i) Niestety zostawiłam ją w domu.",
-            "j) Proszę jeszcze przynieść legitymację studencką."
+            "e) Dobrze, będę jutro o dziewiątej.",
+            "f) Zaświadczenie jest gotowe po trzech dniach roboczych.",
+            "g) Niestety zostawiłam ją w domu.",
+            "h) Czy mogę wypełnić wniosek elektronicznie?",
+            "i) W takim razie proszę przyjść jutro.",
+            "j) Chciałabym zapytać o zaświadczenie dla banku."
           ],
           "explanation": "Po prośbie o wypełnienie wniosku Daria pyta o formę elektroniczną. Pracownica odpowiada „Niestety nie”, co pasuje do pytania zamkniętego.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "j) Proszę jeszcze przynieść legitymację studencką.",
+          "answer": "b) Proszę jeszcze przynieść legitymację studencką.",
           "options": [
-            "a) Dobrze, będę jutro o dziewiątej.",
-            "b) W takim razie proszę przyjść jutro.",
+            "a) Niestety nie ma już wolnych terminów.",
+            "b) Proszę jeszcze przynieść legitymację studencką.",
             "c) Czy dziekanat jest czynny w piątek?",
             "d) To dla mnie dość pilne.",
-            "e) Czy mogę wypełnić wniosek elektronicznie?",
-            "f) Niestety nie ma już wolnych terminów.",
-            "g) Zaświadczenie jest gotowe po trzech dniach roboczych.",
-            "h) Chciałabym zapytać o zaświadczenie dla banku.",
-            "i) Niestety zostawiłam ją w domu.",
-            "j) Proszę jeszcze przynieść legitymację studencką."
+            "e) Dobrze, będę jutro o dziewiątej.",
+            "f) Zaświadczenie jest gotowe po trzech dniach roboczych.",
+            "g) Niestety zostawiłam ją w domu.",
+            "h) Czy mogę wypełnić wniosek elektronicznie?",
+            "i) W takim razie proszę przyjść jutro.",
+            "j) Chciałabym zapytać o zaświadczenie dla banku."
           ],
           "explanation": "Pracownica dodaje kolejny wymóg: legitymację studencką. Słowo „jeszcze” pokazuje, że to dodatkowy dokument obok wniosku.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "i) Niestety zostawiłam ją w domu.",
+          "answer": "g) Niestety zostawiłam ją w domu.",
           "options": [
-            "a) Dobrze, będę jutro o dziewiątej.",
-            "b) W takim razie proszę przyjść jutro.",
+            "a) Niestety nie ma już wolnych terminów.",
+            "b) Proszę jeszcze przynieść legitymację studencką.",
             "c) Czy dziekanat jest czynny w piątek?",
             "d) To dla mnie dość pilne.",
-            "e) Czy mogę wypełnić wniosek elektronicznie?",
-            "f) Niestety nie ma już wolnych terminów.",
-            "g) Zaświadczenie jest gotowe po trzech dniach roboczych.",
-            "h) Chciałabym zapytać o zaświadczenie dla banku.",
-            "i) Niestety zostawiłam ją w domu.",
-            "j) Proszę jeszcze przynieść legitymację studencką."
+            "e) Dobrze, będę jutro o dziewiątej.",
+            "f) Zaświadczenie jest gotowe po trzech dniach roboczych.",
+            "g) Niestety zostawiłam ją w domu.",
+            "h) Czy mogę wypełnić wniosek elektronicznie?",
+            "i) W takim razie proszę przyjść jutro.",
+            "j) Chciałabym zapytać o zaświadczenie dla banku."
           ],
           "explanation": "Daria nie ma legitymacji przy sobie i grzecznie to przyznaje. „Niestety” sygnalizuje kłopot, a zaimek „ją” odnosi się do legitymacji.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "b) W takim razie proszę przyjść jutro.",
+          "answer": "i) W takim razie proszę przyjść jutro.",
           "options": [
-            "a) Dobrze, będę jutro o dziewiątej.",
-            "b) W takim razie proszę przyjść jutro.",
+            "a) Niestety nie ma już wolnych terminów.",
+            "b) Proszę jeszcze przynieść legitymację studencką.",
             "c) Czy dziekanat jest czynny w piątek?",
             "d) To dla mnie dość pilne.",
-            "e) Czy mogę wypełnić wniosek elektronicznie?",
-            "f) Niestety nie ma już wolnych terminów.",
-            "g) Zaświadczenie jest gotowe po trzech dniach roboczych.",
-            "h) Chciałabym zapytać o zaświadczenie dla banku.",
-            "i) Niestety zostawiłam ją w domu.",
-            "j) Proszę jeszcze przynieść legitymację studencką."
+            "e) Dobrze, będę jutro o dziewiątej.",
+            "f) Zaświadczenie jest gotowe po trzech dniach roboczych.",
+            "g) Niestety zostawiłam ją w domu.",
+            "h) Czy mogę wypełnić wniosek elektronicznie?",
+            "i) W takim razie proszę przyjść jutro.",
+            "j) Chciałabym zapytać o zaświadczenie dla banku."
           ],
           "explanation": "Bez legitymacji wniosku nie można przyjąć, więc pracownica proponuje powrót jutro. Następne zdanie „Dopiero wtedy…” potwierdza ten sens.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "a) Dobrze, będę jutro o dziewiątej.",
+          "answer": "e) Dobrze, będę jutro o dziewiątej.",
           "options": [
-            "a) Dobrze, będę jutro o dziewiątej.",
-            "b) W takim razie proszę przyjść jutro.",
+            "a) Niestety nie ma już wolnych terminów.",
+            "b) Proszę jeszcze przynieść legitymację studencką.",
             "c) Czy dziekanat jest czynny w piątek?",
             "d) To dla mnie dość pilne.",
-            "e) Czy mogę wypełnić wniosek elektronicznie?",
-            "f) Niestety nie ma już wolnych terminów.",
-            "g) Zaświadczenie jest gotowe po trzech dniach roboczych.",
-            "h) Chciałabym zapytać o zaświadczenie dla banku.",
-            "i) Niestety zostawiłam ją w domu.",
-            "j) Proszę jeszcze przynieść legitymację studencką."
+            "e) Dobrze, będę jutro o dziewiątej.",
+            "f) Zaświadczenie jest gotowe po trzech dniach roboczych.",
+            "g) Niestety zostawiłam ją w domu.",
+            "h) Czy mogę wypełnić wniosek elektronicznie?",
+            "i) W takim razie proszę przyjść jutro.",
+            "j) Chciałabym zapytać o zaświadczenie dla banku."
           ],
           "explanation": "Daria zgadza się na nowy termin i podaje godzinę. Pytanie o godziny pracy dziekanatu w piątek nie pasuje do tej reakcji.",
           "grammar_point": "slownictwo"
@@ -675,9 +780,9 @@
           "id": "el2-2",
           "answer": "a) na",
           "options": [
-            "c) po",
+            "b) w",
             "a) na",
-            "b) w"
+            "c) po"
           ],
           "explanation": "Mówimy „studentka na kierunku”. Przyimki „w” i „po” nie tworzą poprawnej frazy.",
           "grammar_point": "rejestr-formalny"
@@ -698,8 +803,8 @@
           "answer": "c) ale",
           "options": [
             "c) ale",
-            "b) więc",
-            "a) dlatego"
+            "a) dlatego",
+            "b) więc"
           ],
           "explanation": "Zdanie wyraża przeciwieństwo: wniosek trzeba złożyć osobiście, ale autorka nie może przyjść. „Dlatego” i „więc” oznaczają skutek.",
           "grammar_point": "rejestr-formalny"
@@ -708,8 +813,8 @@
           "id": "el2-5",
           "answer": "a) do",
           "options": [
-            "c) w",
             "b) na",
+            "c) w",
             "a) do"
           ],
           "explanation": "Mówimy „upoważnić kogoś do odbioru”. Przyimki „na” i „w” są niepoprawne.",
@@ -719,8 +824,8 @@
           "id": "el2-6",
           "answer": "b) za",
           "options": [
-            "c) na",
             "a) o",
+            "c) na",
             "b) za"
           ],
           "explanation": "Wyrażenie „być wdzięcznym za coś” wymaga „za”. „O” i „na” nie pasują do tego przymiotnika.",
@@ -753,8 +858,8 @@
           "answer": "b) że",
           "options": [
             "b) że",
-            "c) czy",
-            "a) aby"
+            "a) aby",
+            "c) czy"
           ],
           "explanation": "Po „Mam nadzieję” używamy „że”. „Aby” i „czy” nie tworzą poprawnego zdania.",
           "grammar_point": "rejestr-formalny"

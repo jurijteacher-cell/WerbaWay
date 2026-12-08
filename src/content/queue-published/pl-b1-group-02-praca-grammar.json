@@ -495,6 +495,111 @@
       ]
     },
     {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "gz · Wszystko razem (zadania zbiorcze)",
+      "instruction": "Mieszane zadania ze wszystkich porcji lekcji. Wybierz właściwą formę.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "___ pracy zajęło mi trzy miesiące. (znaleźć)",
+          "answer": "Znalezienie",
+          "options": [
+            "Znalezione",
+            "Znaleźć",
+            "Znalezienie"
+          ],
+          "explanation": "Podmiot-czynność: rzeczownik odczasownikowy.",
+          "grammar_point": "ro-czynnosc-rzecz"
+        },
+        {
+          "id": "gz-2",
+          "text": "Rzeczownik od „pisać”: ___",
+          "answer": "pisanie",
+          "options": [
+            "pisenie",
+            "pisacie",
+            "pisanie"
+          ],
+          "explanation": "pisany → pisanie.",
+          "grammar_point": "ro-wzor"
+        },
+        {
+          "id": "gz-3",
+          "text": "Rzeczownik od „zrobić”: ___",
+          "answer": "zrobienie",
+          "options": [
+            "zrobienie",
+            "zrobicie",
+            "zrobianie"
+          ],
+          "explanation": "zrobiony → zrobienie.",
+          "grammar_point": "ro-wzor"
+        },
+        {
+          "id": "gz-4",
+          "text": "Pisanie ___ zajmuje mi godzinę. (raport)",
+          "answer": "raportu",
+          "options": [
+            "raportem",
+            "raportu",
+            "raport"
+          ],
+          "explanation": "Biernik → dopełniacz po rzeczowniku.",
+          "grammar_point": "ro-dopelniacz"
+        },
+        {
+          "id": "gz-5",
+          "text": "Zajmowanie się ___ to moja praca. (klienci)",
+          "answer": "klientami",
+          "options": [
+            "klientami",
+            "klientów",
+            "klienci"
+          ],
+          "explanation": "Rekcja zostaje: zajmować się + narzędnik.",
+          "grammar_point": "ro-rekcja-sie"
+        },
+        {
+          "id": "gz-6",
+          "text": "Po ___ umowy dostałam klucze. (podpisać)",
+          "answer": "podpisaniu",
+          "options": [
+            "podpisanie",
+            "podpisania",
+            "podpisaniu"
+          ],
+          "explanation": "Po + miejscownik.",
+          "grammar_point": "ro-przyimki"
+        },
+        {
+          "id": "gz-7",
+          "text": "___ zasad kończy się karą. (nie przestrzegać)",
+          "answer": "Nieprzestrzeganie",
+          "options": [
+            "Nie przestrzeganie",
+            "Nieprzestrzeganie",
+            "Nieprzestrzegać"
+          ],
+          "explanation": "Nie z rzeczownikiem odczasownikowym — razem.",
+          "grammar_point": "ro-pulapki"
+        },
+        {
+          "id": "gz-8",
+          "text": "Dostałam ___ na rozmowę kwalifikacyjną. (zaprosić)",
+          "answer": "zaproszenie",
+          "options": [
+            "zapraszanie",
+            "zaproszenie",
+            "zaprosienie"
+          ],
+          "explanation": "Wynik, rzecz: zaproszenie.",
+          "grammar_point": "ro-leksykalizacja"
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -502,86 +607,86 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Nowak: Dzień dobry, pani Marto. Dziękuję, że pani przyszła. Proszę usiąść.\n\nMarta: Dzień dobry. {el1-1}\n\nNowak: Oferujemy pracę na pełen etat, od poniedziałku do piątku.\n\nMarta: {el1-2}\n\nNowak: Na początku umowa zlecenia na trzy miesiące, potem umowa o pracę.\n\nMarta: {el1-3}\n\nNowak: Rozumiem. Pensja wynosi 6000 złotych brutto.\n\nMarta: {el1-4}\n\nNowak: {el1-5} Jeśli szef się zgodzi, dam pani znać.\n\nMarta: {el1-6} To dla mnie ważne ze względu na dojazdy.\n\nNowak: {el1-7}\n\nMarta: {el1-8}\n\nNowak: Odezwiemy się do końca tygodnia.",
       "bank": [
-        "a) Czy mogłabym pracować dwa dni w tygodniu z domu?",
-        "b) Dobrze, to dla mnie rozsądne rozwiązanie.",
-        "c) Pracuję obecnie w małej agencji reklamowej.",
-        "d) To dla mnie ważne, bo potrzebuję stabilności.",
-        "e) Liczyłam na trochę więcej, około 6500 złotych.",
-        "f) Czy firma zapewnia ubezpieczenie zdrowotne?",
-        "g) To możliwe, ale dopiero po okresie próbnym.",
+        "a) Na jakiej umowie byłaby to praca?",
+        "b) To możliwe, ale dopiero po okresie próbnym.",
+        "c) Czy firma zapewnia ubezpieczenie zdrowotne?",
+        "d) Dziękuję za zaproszenie.",
+        "e) Dobrze, to dla mnie rozsądne rozwiązanie.",
+        "f) Czy mogłabym pracować dwa dni w tygodniu z domu?",
+        "g) To dla mnie ważne, bo potrzebuję stabilności.",
         "h) Muszę to jeszcze omówić z kierownikiem.",
-        "i) Dziękuję za zaproszenie.",
-        "j) Na jakiej umowie byłaby to praca?"
+        "i) Pracuję obecnie w małej agencji reklamowej.",
+        "j) Liczyłam na trochę więcej, około 6500 złotych."
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "i) Dziękuję za zaproszenie.",
+          "answer": "d) Dziękuję za zaproszenie.",
           "options": [
-            "a) Czy mogłabym pracować dwa dni w tygodniu z domu?",
-            "b) Dobrze, to dla mnie rozsądne rozwiązanie.",
-            "c) Pracuję obecnie w małej agencji reklamowej.",
-            "d) To dla mnie ważne, bo potrzebuję stabilności.",
-            "e) Liczyłam na trochę więcej, około 6500 złotych.",
-            "f) Czy firma zapewnia ubezpieczenie zdrowotne?",
-            "g) To możliwe, ale dopiero po okresie próbnym.",
+            "a) Na jakiej umowie byłaby to praca?",
+            "b) To możliwe, ale dopiero po okresie próbnym.",
+            "c) Czy firma zapewnia ubezpieczenie zdrowotne?",
+            "d) Dziękuję za zaproszenie.",
+            "e) Dobrze, to dla mnie rozsądne rozwiązanie.",
+            "f) Czy mogłabym pracować dwa dni w tygodniu z domu?",
+            "g) To dla mnie ważne, bo potrzebuję stabilności.",
             "h) Muszę to jeszcze omówić z kierownikiem.",
-            "i) Dziękuję za zaproszenie.",
-            "j) Na jakiej umowie byłaby to praca?"
+            "i) Pracuję obecnie w małej agencji reklamowej.",
+            "j) Liczyłam na trochę więcej, około 6500 złotych."
           ],
           "explanation": "Marta odpowiada na powitanie i podziękowanie rekrutera uprzejmą formułą. „Pracuję obecnie w małej agencji reklamowej.” nie pasuje do tak krótkiej wymiany grzeczności.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "j) Na jakiej umowie byłaby to praca?",
+          "answer": "a) Na jakiej umowie byłaby to praca?",
           "options": [
-            "a) Czy mogłabym pracować dwa dni w tygodniu z domu?",
-            "b) Dobrze, to dla mnie rozsądne rozwiązanie.",
-            "c) Pracuję obecnie w małej agencji reklamowej.",
-            "d) To dla mnie ważne, bo potrzebuję stabilności.",
-            "e) Liczyłam na trochę więcej, około 6500 złotych.",
-            "f) Czy firma zapewnia ubezpieczenie zdrowotne?",
-            "g) To możliwe, ale dopiero po okresie próbnym.",
+            "a) Na jakiej umowie byłaby to praca?",
+            "b) To możliwe, ale dopiero po okresie próbnym.",
+            "c) Czy firma zapewnia ubezpieczenie zdrowotne?",
+            "d) Dziękuję za zaproszenie.",
+            "e) Dobrze, to dla mnie rozsądne rozwiązanie.",
+            "f) Czy mogłabym pracować dwa dni w tygodniu z domu?",
+            "g) To dla mnie ważne, bo potrzebuję stabilności.",
             "h) Muszę to jeszcze omówić z kierownikiem.",
-            "i) Dziękuję za zaproszenie.",
-            "j) Na jakiej umowie byłaby to praca?"
+            "i) Pracuję obecnie w małej agencji reklamowej.",
+            "j) Liczyłam na trochę więcej, około 6500 złotych."
           ],
           "explanation": "Rekruter przedstawił wymiar pracy, więc Marta dopytuje o rodzaj umowy. Odpowiedź „umowa zlecenia, potem umowa o pracę” pasuje do tego pytania.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "d) To dla mnie ważne, bo potrzebuję stabilności.",
+          "answer": "g) To dla mnie ważne, bo potrzebuję stabilności.",
           "options": [
-            "a) Czy mogłabym pracować dwa dni w tygodniu z domu?",
-            "b) Dobrze, to dla mnie rozsądne rozwiązanie.",
-            "c) Pracuję obecnie w małej agencji reklamowej.",
-            "d) To dla mnie ważne, bo potrzebuję stabilności.",
-            "e) Liczyłam na trochę więcej, około 6500 złotych.",
-            "f) Czy firma zapewnia ubezpieczenie zdrowotne?",
-            "g) To możliwe, ale dopiero po okresie próbnym.",
+            "a) Na jakiej umowie byłaby to praca?",
+            "b) To możliwe, ale dopiero po okresie próbnym.",
+            "c) Czy firma zapewnia ubezpieczenie zdrowotne?",
+            "d) Dziękuję za zaproszenie.",
+            "e) Dobrze, to dla mnie rozsądne rozwiązanie.",
+            "f) Czy mogłabym pracować dwa dni w tygodniu z domu?",
+            "g) To dla mnie ważne, bo potrzebuję stabilności.",
             "h) Muszę to jeszcze omówić z kierownikiem.",
-            "i) Dziękuję za zaproszenie.",
-            "j) Na jakiej umowie byłaby to praca?"
+            "i) Pracuję obecnie w małej agencji reklamowej.",
+            "j) Liczyłam na trochę więcej, około 6500 złotych."
           ],
           "explanation": "Marta reaguje na informację, że na początku będzie umowa zlecenia. Wyjaśnia, że zależy jej na stabilnym zatrudnieniu.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "e) Liczyłam na trochę więcej, około 6500 złotych.",
+          "answer": "j) Liczyłam na trochę więcej, około 6500 złotych.",
           "options": [
-            "a) Czy mogłabym pracować dwa dni w tygodniu z domu?",
-            "b) Dobrze, to dla mnie rozsądne rozwiązanie.",
-            "c) Pracuję obecnie w małej agencji reklamowej.",
-            "d) To dla mnie ważne, bo potrzebuję stabilności.",
-            "e) Liczyłam na trochę więcej, około 6500 złotych.",
-            "f) Czy firma zapewnia ubezpieczenie zdrowotne?",
-            "g) To możliwe, ale dopiero po okresie próbnym.",
+            "a) Na jakiej umowie byłaby to praca?",
+            "b) To możliwe, ale dopiero po okresie próbnym.",
+            "c) Czy firma zapewnia ubezpieczenie zdrowotne?",
+            "d) Dziękuję za zaproszenie.",
+            "e) Dobrze, to dla mnie rozsądne rozwiązanie.",
+            "f) Czy mogłabym pracować dwa dni w tygodniu z domu?",
+            "g) To dla mnie ważne, bo potrzebuję stabilności.",
             "h) Muszę to jeszcze omówić z kierownikiem.",
-            "i) Dziękuję za zaproszenie.",
-            "j) Na jakiej umowie byłaby to praca?"
+            "i) Pracuję obecnie w małej agencji reklamowej.",
+            "j) Liczyłam na trochę więcej, około 6500 złotych."
           ],
           "explanation": "Po usłyszeniu pensji Marta delikatnie zaczyna negocjować wyższą stawkę. Czasownik „liczyć na” wyraża oczekiwania, a nie żądanie.",
           "grammar_point": "slownictwo"
@@ -590,70 +695,70 @@
           "id": "el1-5",
           "answer": "h) Muszę to jeszcze omówić z kierownikiem.",
           "options": [
-            "a) Czy mogłabym pracować dwa dni w tygodniu z domu?",
-            "b) Dobrze, to dla mnie rozsądne rozwiązanie.",
-            "c) Pracuję obecnie w małej agencji reklamowej.",
-            "d) To dla mnie ważne, bo potrzebuję stabilności.",
-            "e) Liczyłam na trochę więcej, około 6500 złotych.",
-            "f) Czy firma zapewnia ubezpieczenie zdrowotne?",
-            "g) To możliwe, ale dopiero po okresie próbnym.",
+            "a) Na jakiej umowie byłaby to praca?",
+            "b) To możliwe, ale dopiero po okresie próbnym.",
+            "c) Czy firma zapewnia ubezpieczenie zdrowotne?",
+            "d) Dziękuję za zaproszenie.",
+            "e) Dobrze, to dla mnie rozsądne rozwiązanie.",
+            "f) Czy mogłabym pracować dwa dni w tygodniu z domu?",
+            "g) To dla mnie ważne, bo potrzebuję stabilności.",
             "h) Muszę to jeszcze omówić z kierownikiem.",
-            "i) Dziękuję za zaproszenie.",
-            "j) Na jakiej umowie byłaby to praca?"
+            "i) Pracuję obecnie w małej agencji reklamowej.",
+            "j) Liczyłam na trochę więcej, około 6500 złotych."
           ],
           "explanation": "Rekruter nie może od razu zmienić stawki, więc musi skonsultować to z przełożonym. Następne zdanie o zgodzie szefa potwierdza ten sens.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "a) Czy mogłabym pracować dwa dni w tygodniu z domu?",
+          "answer": "f) Czy mogłabym pracować dwa dni w tygodniu z domu?",
           "options": [
-            "a) Czy mogłabym pracować dwa dni w tygodniu z domu?",
-            "b) Dobrze, to dla mnie rozsądne rozwiązanie.",
-            "c) Pracuję obecnie w małej agencji reklamowej.",
-            "d) To dla mnie ważne, bo potrzebuję stabilności.",
-            "e) Liczyłam na trochę więcej, około 6500 złotych.",
-            "f) Czy firma zapewnia ubezpieczenie zdrowotne?",
-            "g) To możliwe, ale dopiero po okresie próbnym.",
+            "a) Na jakiej umowie byłaby to praca?",
+            "b) To możliwe, ale dopiero po okresie próbnym.",
+            "c) Czy firma zapewnia ubezpieczenie zdrowotne?",
+            "d) Dziękuję za zaproszenie.",
+            "e) Dobrze, to dla mnie rozsądne rozwiązanie.",
+            "f) Czy mogłabym pracować dwa dni w tygodniu z domu?",
+            "g) To dla mnie ważne, bo potrzebuję stabilności.",
             "h) Muszę to jeszcze omówić z kierownikiem.",
-            "i) Dziękuję za zaproszenie.",
-            "j) Na jakiej umowie byłaby to praca?"
+            "i) Pracuję obecnie w małej agencji reklamowej.",
+            "j) Liczyłam na trochę więcej, około 6500 złotych."
           ],
           "explanation": "Marta przechodzi do kolejnego warunku: pracy zdalnej. Zdanie dodatkowe o dojazdach uzasadnia jej pytanie. Pytanie o ubezpieczenie zdrowotne nie pasuje do tego uzasadnienia.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "g) To możliwe, ale dopiero po okresie próbnym.",
+          "answer": "b) To możliwe, ale dopiero po okresie próbnym.",
           "options": [
-            "a) Czy mogłabym pracować dwa dni w tygodniu z domu?",
-            "b) Dobrze, to dla mnie rozsądne rozwiązanie.",
-            "c) Pracuję obecnie w małej agencji reklamowej.",
-            "d) To dla mnie ważne, bo potrzebuję stabilności.",
-            "e) Liczyłam na trochę więcej, około 6500 złotych.",
-            "f) Czy firma zapewnia ubezpieczenie zdrowotne?",
-            "g) To możliwe, ale dopiero po okresie próbnym.",
+            "a) Na jakiej umowie byłaby to praca?",
+            "b) To możliwe, ale dopiero po okresie próbnym.",
+            "c) Czy firma zapewnia ubezpieczenie zdrowotne?",
+            "d) Dziękuję za zaproszenie.",
+            "e) Dobrze, to dla mnie rozsądne rozwiązanie.",
+            "f) Czy mogłabym pracować dwa dni w tygodniu z domu?",
+            "g) To dla mnie ważne, bo potrzebuję stabilności.",
             "h) Muszę to jeszcze omówić z kierownikiem.",
-            "i) Dziękuję za zaproszenie.",
-            "j) Na jakiej umowie byłaby to praca?"
+            "i) Pracuję obecnie w małej agencji reklamowej.",
+            "j) Liczyłam na trochę więcej, około 6500 złotych."
           ],
           "explanation": "Rekruter zgadza się na pracę zdalną, ale z zastrzeżeniem. Spójnik „ale” zapowiada ograniczenie: dopiero po okresie próbnym.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "b) Dobrze, to dla mnie rozsądne rozwiązanie.",
+          "answer": "e) Dobrze, to dla mnie rozsądne rozwiązanie.",
           "options": [
-            "a) Czy mogłabym pracować dwa dni w tygodniu z domu?",
-            "b) Dobrze, to dla mnie rozsądne rozwiązanie.",
-            "c) Pracuję obecnie w małej agencji reklamowej.",
-            "d) To dla mnie ważne, bo potrzebuję stabilności.",
-            "e) Liczyłam na trochę więcej, około 6500 złotych.",
-            "f) Czy firma zapewnia ubezpieczenie zdrowotne?",
-            "g) To możliwe, ale dopiero po okresie próbnym.",
+            "a) Na jakiej umowie byłaby to praca?",
+            "b) To możliwe, ale dopiero po okresie próbnym.",
+            "c) Czy firma zapewnia ubezpieczenie zdrowotne?",
+            "d) Dziękuję za zaproszenie.",
+            "e) Dobrze, to dla mnie rozsądne rozwiązanie.",
+            "f) Czy mogłabym pracować dwa dni w tygodniu z domu?",
+            "g) To dla mnie ważne, bo potrzebuję stabilności.",
             "h) Muszę to jeszcze omówić z kierownikiem.",
-            "i) Dziękuję za zaproszenie.",
-            "j) Na jakiej umowie byłaby to praca?"
+            "i) Pracuję obecnie w małej agencji reklamowej.",
+            "j) Liczyłam na trochę więcej, około 6500 złotych."
           ],
           "explanation": "Marta akceptuje kompromis. Zwrot „to dla mnie rozsądne rozwiązanie” pasuje do zakończenia negocjacji.",
           "grammar_point": "slownictwo"
@@ -672,8 +777,8 @@
           "id": "el2-1",
           "answer": "a) za",
           "options": [
-            "c) na",
             "b) o",
+            "c) na",
             "a) za"
           ],
           "explanation": "Czasownik „dziękować” łączy się z przyimkiem „za”: „dziękuję za rozmowę”. „O” i „na” są niepoprawne.",
@@ -683,8 +788,8 @@
           "id": "el2-2",
           "answer": "b) zainteresowana",
           "options": [
-            "c) interesująca",
             "a) ciekawa",
+            "c) interesująca",
             "b) zainteresowana"
           ],
           "explanation": "Mówimy „być zainteresowaną ofertą” — z narzędnikiem. „Ciekawa” i „interesująca” nie łączą się z tym rzeczownikiem w tej konstrukcji.",
@@ -705,9 +810,9 @@
           "id": "el2-4",
           "answer": "a) w",
           "options": [
-            "c) za",
+            "b) na",
             "a) w",
-            "b) na"
+            "c) za"
           ],
           "explanation": "Mówimy „okres wypowiedzenia w umowie”, czyli zapisany w dokumencie. „Na” i „za” nie pasują do tego wyrażenia.",
           "grammar_point": "rejestr-formalny"
@@ -727,9 +832,9 @@
           "id": "el2-6",
           "answer": "c) za",
           "options": [
-            "b) na",
+            "a) o",
             "c) za",
-            "a) o"
+            "b) na"
           ],
           "explanation": "Wyrażenie „być wdzięcznym za coś” wymaga przyimka „za”. „O” i „na” są błędne.",
           "grammar_point": "rejestr-formalny"
@@ -749,9 +854,9 @@
           "id": "el2-8",
           "answer": "b) że",
           "options": [
-            "c) czy",
+            "a) aby",
             "b) że",
-            "a) aby"
+            "c) czy"
           ],
           "explanation": "Po „Mam nadzieję” używamy „że”. „Aby” i „czy” nie tworzą poprawnego zdania.",
           "grammar_point": "rejestr-formalny"
@@ -771,9 +876,9 @@
           "id": "el2-10",
           "answer": "a) Z",
           "options": [
-            "c) Dla",
+            "b) Pod",
             "a) Z",
-            "b) Pod"
+            "c) Dla"
           ],
           "explanation": "List oficjalny kończymy formułą „Z poważaniem”. „Pod” i „dla” nie tworzą tego zwrotu.",
           "grammar_point": "rejestr-formalny"

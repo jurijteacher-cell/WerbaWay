@@ -580,6 +580,111 @@
       ]
     },
     {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "gz · Wszystko razem (zadania zbiorcze)",
+      "instruction": "Mieszane zadania ze wszystkich porcji lekcji. Wybierz właściwą formę.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Cały wieczór ___ wazon, ale go nie skończyłam.",
+          "answer": "lepiłam",
+          "options": [
+            "lepiłam",
+            "ulepiłam",
+            "lepię"
+          ],
+          "explanation": "Proces bez wyniku — niedokonany.",
+          "grammar_point": "aspekt-znaczenie"
+        },
+        {
+          "id": "gz-2",
+          "text": "Wczoraj w końcu ___ ten obraz!",
+          "answer": "skończyłem",
+          "options": [
+            "kończę",
+            "skończyłem",
+            "kończyłem"
+          ],
+          "explanation": "Wynik — dokonany.",
+          "grammar_point": "aspekt-przeszly"
+        },
+        {
+          "id": "gz-3",
+          "text": "Jutro ___ list do babci. (napisać)",
+          "answer": "napiszę",
+          "options": [
+            "będę napisać",
+            "napiszę",
+            "piszę"
+          ],
+          "explanation": "Dokonany: forma czasu teraźniejszego = przyszłość.",
+          "grammar_point": "aspekt-przyszly"
+        },
+        {
+          "id": "gz-4",
+          "text": "Para do „kupić”: ___",
+          "answer": "kupować",
+          "options": [
+            "nakupić",
+            "kupywać",
+            "kupować"
+          ],
+          "explanation": "Para przez przyrostek: kupić — kupować.",
+          "grammar_point": "aspekt-pary-przyrostki"
+        },
+        {
+          "id": "gz-5",
+          "text": "Para do „brać”: ___",
+          "answer": "wziąć",
+          "options": [
+            "zabrać",
+            "wziąć",
+            "wybrać"
+          ],
+          "explanation": "Para z innego tematu: brać — wziąć.",
+          "grammar_point": "aspekt-pary-nieregularne"
+        },
+        {
+          "id": "gz-6",
+          "text": "Codziennie ___ na gitarze godzinę.",
+          "answer": "gram",
+          "options": [
+            "gram",
+            "zagrałem",
+            "zagram"
+          ],
+          "explanation": "Codziennie — powtarzanie, niedokonany.",
+          "grammar_point": "aspekt-sygnaly"
+        },
+        {
+          "id": "gz-7",
+          "text": "Kiedy ___ obiad, zadzwonił telefon.",
+          "answer": "gotowałam",
+          "options": [
+            "ugotuję",
+            "ugotowałam",
+            "gotowałam"
+          ],
+          "explanation": "Tło — niedokonany, akcja — dokonany.",
+          "grammar_point": "aspekt-tlo-akcja"
+        },
+        {
+          "id": "gz-8",
+          "text": "Przestałam ___ dwa lata temu.",
+          "answer": "palić",
+          "options": [
+            "palić",
+            "zapalić",
+            "wypalić"
+          ],
+          "explanation": "Po przestać, zacząć, skończyć — niedokonany.",
+          "grammar_point": "aspekt-zaczac-przestac"
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -587,158 +692,158 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Joanna: Pracownia ceramiki „Glina”, dzień dobry.\n\nMarta: Dzień dobry. Dzwonię w sprawie kursu dla początkujących. {el1-1}\n\nJoanna: Tak, grupa zaczyna się w przyszłym tygodniu. Zajęcia są we wtorki i w czwartki o osiemnastej.\n\nMarta: {el1-2}\n\nJoanna: {el1-3} Mamy grupę weekendową, w soboty o dziesiątej.\n\nMarta: {el1-4} A ile kosztuje cały kurs?\n\nJoanna: Czterysta osiemdziesiąt złotych, a materiały są w cenie. {el1-5}\n\nMarta: {el1-6} Zapiszę się na pierwsze spotkanie.\n\nJoanna: Świetnie. Proszę podać imię, nazwisko i numer telefonu.\n\nMarta: Marta Zielińska, sześćset dwanaście, sto dwadzieścia, trzydzieści cztery. {el1-7}\n\nJoanna: {el1-8}\n\nMarta: Dziękuję, do zobaczenia w sobotę.",
       "bank": [
-        "a) W takim razie proponuję inny termin.",
-        "b) Mam już własny piec do wypalania.",
-        "c) To brzmi bardzo zachęcająco.",
-        "d) Zapisy skończyły się miesiąc temu.",
-        "e) Czy muszę mieć własny fartuch?",
-        "f) Nie trzeba, fartuchy są w pracowni.",
-        "g) To mi bardziej odpowiada.",
-        "h) Niestety we wtorki nie mogę.",
-        "i) Można też przyjść na zajęcia próbne.",
-        "j) Czy zapisy jeszcze trwają?"
+        "a) Czy muszę mieć własny fartuch?",
+        "b) To mi bardziej odpowiada.",
+        "c) Niestety we wtorki nie mogę.",
+        "d) Mam już własny piec do wypalania.",
+        "e) Można też przyjść na zajęcia próbne.",
+        "f) Czy zapisy jeszcze trwają?",
+        "g) W takim razie proponuję inny termin.",
+        "h) Zapisy skończyły się miesiąc temu.",
+        "i) Nie trzeba, fartuchy są w pracowni.",
+        "j) To brzmi bardzo zachęcająco."
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "j) Czy zapisy jeszcze trwają?",
+          "answer": "f) Czy zapisy jeszcze trwają?",
           "options": [
-            "a) W takim razie proponuję inny termin.",
-            "b) Mam już własny piec do wypalania.",
-            "c) To brzmi bardzo zachęcająco.",
-            "d) Zapisy skończyły się miesiąc temu.",
-            "e) Czy muszę mieć własny fartuch?",
-            "f) Nie trzeba, fartuchy są w pracowni.",
-            "g) To mi bardziej odpowiada.",
-            "h) Niestety we wtorki nie mogę.",
-            "i) Można też przyjść na zajęcia próbne.",
-            "j) Czy zapisy jeszcze trwają?"
+            "a) Czy muszę mieć własny fartuch?",
+            "b) To mi bardziej odpowiada.",
+            "c) Niestety we wtorki nie mogę.",
+            "d) Mam już własny piec do wypalania.",
+            "e) Można też przyjść na zajęcia próbne.",
+            "f) Czy zapisy jeszcze trwają?",
+            "g) W takim razie proponuję inny termin.",
+            "h) Zapisy skończyły się miesiąc temu.",
+            "i) Nie trzeba, fartuchy są w pracowni.",
+            "j) To brzmi bardzo zachęcająco."
           ],
           "explanation": "Marta pyta o możliwość zapisania się. Joanna odpowiada „Tak, grupa zaczyna się…”, więc pasuje pytanie o zapisy.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "h) Niestety we wtorki nie mogę.",
+          "answer": "c) Niestety we wtorki nie mogę.",
           "options": [
-            "a) W takim razie proponuję inny termin.",
-            "b) Mam już własny piec do wypalania.",
-            "c) To brzmi bardzo zachęcająco.",
-            "d) Zapisy skończyły się miesiąc temu.",
-            "e) Czy muszę mieć własny fartuch?",
-            "f) Nie trzeba, fartuchy są w pracowni.",
-            "g) To mi bardziej odpowiada.",
-            "h) Niestety we wtorki nie mogę.",
-            "i) Można też przyjść na zajęcia próbne.",
-            "j) Czy zapisy jeszcze trwają?"
+            "a) Czy muszę mieć własny fartuch?",
+            "b) To mi bardziej odpowiada.",
+            "c) Niestety we wtorki nie mogę.",
+            "d) Mam już własny piec do wypalania.",
+            "e) Można też przyjść na zajęcia próbne.",
+            "f) Czy zapisy jeszcze trwają?",
+            "g) W takim razie proponuję inny termin.",
+            "h) Zapisy skończyły się miesiąc temu.",
+            "i) Nie trzeba, fartuchy są w pracowni.",
+            "j) To brzmi bardzo zachęcająco."
           ],
           "explanation": "Marta nie może przyjść we wtorki, dlatego grzecznie odmawia. Joanna proponuje wtedy inną grupę.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "a) W takim razie proponuję inny termin.",
+          "answer": "g) W takim razie proponuję inny termin.",
           "options": [
-            "a) W takim razie proponuję inny termin.",
-            "b) Mam już własny piec do wypalania.",
-            "c) To brzmi bardzo zachęcająco.",
-            "d) Zapisy skończyły się miesiąc temu.",
-            "e) Czy muszę mieć własny fartuch?",
-            "f) Nie trzeba, fartuchy są w pracowni.",
-            "g) To mi bardziej odpowiada.",
-            "h) Niestety we wtorki nie mogę.",
-            "i) Można też przyjść na zajęcia próbne.",
-            "j) Czy zapisy jeszcze trwają?"
+            "a) Czy muszę mieć własny fartuch?",
+            "b) To mi bardziej odpowiada.",
+            "c) Niestety we wtorki nie mogę.",
+            "d) Mam już własny piec do wypalania.",
+            "e) Można też przyjść na zajęcia próbne.",
+            "f) Czy zapisy jeszcze trwają?",
+            "g) W takim razie proponuję inny termin.",
+            "h) Zapisy skończyły się miesiąc temu.",
+            "i) Nie trzeba, fartuchy są w pracowni.",
+            "j) To brzmi bardzo zachęcająco."
           ],
           "explanation": "Joanna reaguje na problem z terminem i od razu podaje alternatywę. „W takim razie” wprowadza nową propozycję.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "g) To mi bardziej odpowiada.",
+          "answer": "b) To mi bardziej odpowiada.",
           "options": [
-            "a) W takim razie proponuję inny termin.",
-            "b) Mam już własny piec do wypalania.",
-            "c) To brzmi bardzo zachęcająco.",
-            "d) Zapisy skończyły się miesiąc temu.",
-            "e) Czy muszę mieć własny fartuch?",
-            "f) Nie trzeba, fartuchy są w pracowni.",
-            "g) To mi bardziej odpowiada.",
-            "h) Niestety we wtorki nie mogę.",
-            "i) Można też przyjść na zajęcia próbne.",
-            "j) Czy zapisy jeszcze trwają?"
+            "a) Czy muszę mieć własny fartuch?",
+            "b) To mi bardziej odpowiada.",
+            "c) Niestety we wtorki nie mogę.",
+            "d) Mam już własny piec do wypalania.",
+            "e) Można też przyjść na zajęcia próbne.",
+            "f) Czy zapisy jeszcze trwają?",
+            "g) W takim razie proponuję inny termin.",
+            "h) Zapisy skończyły się miesiąc temu.",
+            "i) Nie trzeba, fartuchy są w pracowni.",
+            "j) To brzmi bardzo zachęcająco."
           ],
           "explanation": "Marta akceptuje weekendową grupę. „To mi bardziej odpowiada” pasuje do propozycji sobotnich zajęć.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "i) Można też przyjść na zajęcia próbne.",
+          "answer": "e) Można też przyjść na zajęcia próbne.",
           "options": [
-            "a) W takim razie proponuję inny termin.",
-            "b) Mam już własny piec do wypalania.",
-            "c) To brzmi bardzo zachęcająco.",
-            "d) Zapisy skończyły się miesiąc temu.",
-            "e) Czy muszę mieć własny fartuch?",
-            "f) Nie trzeba, fartuchy są w pracowni.",
-            "g) To mi bardziej odpowiada.",
-            "h) Niestety we wtorki nie mogę.",
-            "i) Można też przyjść na zajęcia próbne.",
-            "j) Czy zapisy jeszcze trwają?"
+            "a) Czy muszę mieć własny fartuch?",
+            "b) To mi bardziej odpowiada.",
+            "c) Niestety we wtorki nie mogę.",
+            "d) Mam już własny piec do wypalania.",
+            "e) Można też przyjść na zajęcia próbne.",
+            "f) Czy zapisy jeszcze trwają?",
+            "g) W takim razie proponuję inny termin.",
+            "h) Zapisy skończyły się miesiąc temu.",
+            "i) Nie trzeba, fartuchy są w pracowni.",
+            "j) To brzmi bardzo zachęcająco."
           ],
           "explanation": "Po podaniu ceny Joanna dodaje dodatkową informację o zajęciach próbnych. Marta reaguje na nią w następnej replice.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "c) To brzmi bardzo zachęcająco.",
+          "answer": "j) To brzmi bardzo zachęcająco.",
           "options": [
-            "a) W takim razie proponuję inny termin.",
-            "b) Mam już własny piec do wypalania.",
-            "c) To brzmi bardzo zachęcająco.",
-            "d) Zapisy skończyły się miesiąc temu.",
-            "e) Czy muszę mieć własny fartuch?",
-            "f) Nie trzeba, fartuchy są w pracowni.",
-            "g) To mi bardziej odpowiada.",
-            "h) Niestety we wtorki nie mogę.",
-            "i) Można też przyjść na zajęcia próbne.",
-            "j) Czy zapisy jeszcze trwają?"
+            "a) Czy muszę mieć własny fartuch?",
+            "b) To mi bardziej odpowiada.",
+            "c) Niestety we wtorki nie mogę.",
+            "d) Mam już własny piec do wypalania.",
+            "e) Można też przyjść na zajęcia próbne.",
+            "f) Czy zapisy jeszcze trwają?",
+            "g) W takim razie proponuję inny termin.",
+            "h) Zapisy skończyły się miesiąc temu.",
+            "i) Nie trzeba, fartuchy są w pracowni.",
+            "j) To brzmi bardzo zachęcająco."
           ],
           "explanation": "Marta wyraża zainteresowanie propozycją i zaraz mówi, że się zapisze. „To brzmi bardzo zachęcająco” jest typową reakcją.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "e) Czy muszę mieć własny fartuch?",
+          "answer": "a) Czy muszę mieć własny fartuch?",
           "options": [
-            "a) W takim razie proponuję inny termin.",
-            "b) Mam już własny piec do wypalania.",
-            "c) To brzmi bardzo zachęcająco.",
-            "d) Zapisy skończyły się miesiąc temu.",
-            "e) Czy muszę mieć własny fartuch?",
-            "f) Nie trzeba, fartuchy są w pracowni.",
-            "g) To mi bardziej odpowiada.",
-            "h) Niestety we wtorki nie mogę.",
-            "i) Można też przyjść na zajęcia próbne.",
-            "j) Czy zapisy jeszcze trwają?"
+            "a) Czy muszę mieć własny fartuch?",
+            "b) To mi bardziej odpowiada.",
+            "c) Niestety we wtorki nie mogę.",
+            "d) Mam już własny piec do wypalania.",
+            "e) Można też przyjść na zajęcia próbne.",
+            "f) Czy zapisy jeszcze trwają?",
+            "g) W takim razie proponuję inny termin.",
+            "h) Zapisy skończyły się miesiąc temu.",
+            "i) Nie trzeba, fartuchy są w pracowni.",
+            "j) To brzmi bardzo zachęcająco."
           ],
           "explanation": "Po podaniu danych Marta zadaje praktyczne pytanie o potrzebne rzeczy. Joanna odpowiada na nie w ostatniej replice.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "f) Nie trzeba, fartuchy są w pracowni.",
+          "answer": "i) Nie trzeba, fartuchy są w pracowni.",
           "options": [
-            "a) W takim razie proponuję inny termin.",
-            "b) Mam już własny piec do wypalania.",
-            "c) To brzmi bardzo zachęcająco.",
-            "d) Zapisy skończyły się miesiąc temu.",
-            "e) Czy muszę mieć własny fartuch?",
-            "f) Nie trzeba, fartuchy są w pracowni.",
-            "g) To mi bardziej odpowiada.",
-            "h) Niestety we wtorki nie mogę.",
-            "i) Można też przyjść na zajęcia próbne.",
-            "j) Czy zapisy jeszcze trwają?"
+            "a) Czy muszę mieć własny fartuch?",
+            "b) To mi bardziej odpowiada.",
+            "c) Niestety we wtorki nie mogę.",
+            "d) Mam już własny piec do wypalania.",
+            "e) Można też przyjść na zajęcia próbne.",
+            "f) Czy zapisy jeszcze trwają?",
+            "g) W takim razie proponuję inny termin.",
+            "h) Zapisy skończyły się miesiąc temu.",
+            "i) Nie trzeba, fartuchy są w pracowni.",
+            "j) To brzmi bardzo zachęcająco."
           ],
           "explanation": "To odpowiedź na pytanie o fartuch: wszystko jest na miejscu. „Mam już własny piec” nie odpowiada na to pytanie.",
           "grammar_point": "slownictwo"
@@ -835,8 +940,8 @@
           "answer": "b) za",
           "options": [
             "b) za",
-            "c) na",
-            "a) o"
+            "a) o",
+            "c) na"
           ],
           "explanation": "Jesteśmy wdzięczni „za” coś. „Będę wdzięczna za szybką odpowiedź” to poprawna formuła.",
           "grammar_point": "rejestr-formalny"
@@ -856,9 +961,9 @@
           "id": "el2-10",
           "answer": "c) Z poważaniem",
           "options": [
-            "b) W poważaniu",
+            "a) Za poważaniem",
             "c) Z poważaniem",
-            "a) Za poważaniem"
+            "b) W poważaniu"
           ],
           "explanation": "Oficjalną wiadomość kończymy „Z poważaniem”. Pozostałe warianty są błędne.",
           "grammar_point": "rejestr-formalny"

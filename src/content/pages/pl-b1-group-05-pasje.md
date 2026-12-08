@@ -90,36 +90,204 @@ Zadania komunikacyjne
 
 ---
 
-## 6. Gramatyka: aspekt czasownika — część 1
+## 6. Gramatyka: aspekt czasownika
 
-Prezentacja krok po kroku: proces i wynik, jak tworzymy pary, aspekt w czasie przeszłym i przyszłym, pary nieregularne.
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-05-pasje/slides?part=1">
-Slajdy gramatyczne — część 1
+<b>Robić czy zrobić?</b><br>Po tej lekcji opowiesz, co robiłeś i co zrobiłeś, i powiesz, co zrobisz jutro.
+
+</div></aside>
+
+### ⚖️ Proces czy wynik?
+
+|   | niedokonany | dokonany |
+| --- | --- | --- |
+| zasada | jak? jak długo? jak często? | co z wynikiem? czy się udało? |
+| przykłady | Wczoraj <b>lepiłam</b> miskę. | Wczoraj <b>ulepiłam</b> miskę. |
+
+📌 Niedokonany: czynność trwa. Dokonany: jest wynik.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-05-pasje/grammar?blocks=g1">
+1. Proces czy wynik?
 </embed>
 
-<b>Ćwiczenia do części 1</b> — proces czy wynik, pary, czas przeszły, czas przyszły i nieregularne.
+### 🔧 Para przez przedrostek
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-05-pasje/grammar?blocks=g1-g4">
-Ćwiczenia gramatyczne — część 1
+1. <b>niedokonany</b> → pisać
+2. <b>dodaj przedrostek</b> → na-
+3. <b>dokonany</b> → napisać
+
+➡️ pisać → <b>na</b>pisać, robić → <b>z</b>robić
+
+📌 Przedrostek trzeba zapamiętać razem z czasownikiem.
+
+### 📋 Najczęstsze przedrostki
+
+| niedokonany | dokonany | przedrostek |
+| --- | --- | --- |
+| pisać | <b>na</b>pisać | na- |
+| robić | <b>z</b>robić | z- |
+| czytać | <b>prze</b>czytać | prze- |
+| gotować | <b>u</b>gotować | u- |
+| dzwonić | <b>za</b>dzwonić | za- |
+
+📌 Przedrostek nie zmienia znaczenia, tylko dodaje wynik.
+
+### 📋 Para przez przyrostek
+
+| niedokonany | dokonany | co się zmienia |
+| --- | --- | --- |
+| kupować | kup<b>ić</b> | -ować → -ić |
+| zapominać | zapomn<b>ieć</b> | -ać → -eć |
+| dawać | d<b>ać</b> | -awać → -ać |
+| otwierać | otw<b>orzyć</b> | -ierać → -orzyć |
+| wstawać | wst<b>ać</b> | -awać → -ać |
+
+📌 Niedokonany jest zwykle dłuższy.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-05-pasje/grammar?blocks=g2">
+2. Znajdź parę
+</embed>
+
+### 📋 Czas przeszły: pytanie podpowiada
+
+| pytanie | aspekt | przykład |
+| --- | --- | --- |
+| Co robiłeś? | niedokonany | Cały wieczór <b>lepiłem</b>. |
+| Co zrobiłeś? | dokonany | <b>Ulepiłem</b> trzy miski. |
+| Jak często? | niedokonany | Codziennie <b>ćwiczyłem</b>. |
+| Czy się udało? | dokonany | Wreszcie <b>zdałem</b> egzamin. |
+
+📌 Oba aspekty mają czas przeszły.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-05-pasje/grammar?blocks=g3">
+3. Czas przeszły: który aspekt?
+</embed>
+
+### 📋 Czas przyszły: dwie formy
+
+| aspekt | forma | przykład |
+| --- | --- | --- |
+| niedokonany | będę + bezokolicznik | Jutro <b>będę ćwiczyć</b> cały dzień. |
+| niedokonany | będę + forma na -ł | Jutro <b>będę ćwiczył</b> cały dzień. |
+| dokonany | forma osobowa | Jutro <b>zrobię</b> kubek. |
+
+📌 Dokonany: zrobię, napiszę, kupię — to już przyszłość.
+
+### ⚠️ Wyjątki: Pary z innego tematu
+
+| Wyjątek | Przykład |
+| --- | --- |
+| brać → wziąć | Na warsztaty <b>wezmę</b> fartuch. |
+| mówić → powiedzieć | Instruktor <b>powiedział</b>, że zajęcia są odwołane. |
+| oglądać → obejrzeć | Wczoraj <b>obejrzałam</b> film. |
+| kłaść → położyć | Gdzie <b>położyłaś</b> narzędzia? |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-05-pasje/grammar?blocks=g4">
+4. Przyszłość i pary nieregularne
 </embed>
 
 ---
 
-## 7. Gramatyka: aspekt czasownika — część 2
+## 7. Gramatyka: aspekt w zdaniu
 
-Prezentacja krok po kroku: słowa-sygnały, tło i akcja, zacząć i przestać, rozkazy, przez i w, pułapki z ukraińskiego.
+### ⚖️ Słowa-sygnały
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-05-pasje/slides?part=2">
-Slajdy gramatyczne — część 2
+|   | niedokonany | dokonany |
+| --- | --- | --- |
+| zasada | jak często? jak długo? | jeden raz, wynik |
+| przykłady | <b>codziennie</b>, <b>często</b>, zwykle, zawsze, przez rok | <b>nagle</b>, <b>w końcu</b>, od razu, wreszcie |
+
+📌 Sygnał w zdaniu podpowiada aspekt.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-05-pasje/grammar?blocks=g5">
+5. Słowa-sygnały
 </embed>
 
-<b>Ćwiczenia do części 2</b> — sygnały, tło i akcja, rozkazy i pułapki na koniec.
+### 💬 Tło i akcja
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-05-pasje/grammar?blocks=g5-g8">
-Ćwiczenia gramatyczne — część 2
+|   | Przykład |
+| --- | --- |
+| tło + akcja | Kiedy <b>lepiłam</b>, <b>zadzwonił</b> telefon. |
+| jedna po drugiej | <b>Skończyłam</b> miskę i <b>wyszłam</b>. |
+| dwie naraz | <b>Słuchałam</b> muzyki i <b>lepiłam</b>. |
+
+📌 Tło trwa — niedokonany. Akcja przerywa — dokonany.
+
+### 💬 Zacząć, skończyć, przestać
+
+|   | Przykład |
+| --- | --- |
+| zacząć | Zacząłem <b>grać</b> na gitarze. |
+| skończyć | Skończyłam <b>malować</b> obraz. |
+| przestać | Przestał <b>palić</b>. |
+
+📌 Po tych czasownikach tylko bezokolicznik niedokonany.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-05-pasje/grammar?blocks=g6">
+6. Tło i akcja, zacząć i przestać
 </embed>
 
+### ⚖️ Rozkaz i zakaz
+
+|   | zrób! — dokonany | nie rób! — niedokonany |
+| --- | --- | --- |
+| zasada | prośba o wynik | zakaz |
+| przykłady | <b>Zapisz się</b> na kurs!<br><b>Przynieś</b> fartuch. | <b>Nie zapisuj się</b> tam.<br><b>Nie przynoś</b> gliny. |
+
+📌 W zakazie zwykle niedokonany.
+
+### 💬 Przez i w
+
+|   | Przykład |
+| --- | --- |
+| przez + czas | <b>Przez</b> rok uczyłam się lepić. |
+| w + czas | <b>W</b> miesiąc nauczyłam się lepić. |
+
+📌 Przez — ile trwało. W — ile czasu potrzeba do wyniku.
+
+### 💬 Dokonany nie ma teraźniejszości
+
+|   | Przykład |
+| --- | --- |
+| niedokonany: teraz | Teraz <b>robię</b> kubek. |
+| dokonany: przyszłość | Jutro <b>zrobię</b> kubek. |
+| pytanie o plany | Co <b>zrobisz</b> w weekend? |
+
+📌 Zrobię, napiszę, kupię — to zawsze przyszłość.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-05-pasje/grammar?blocks=g7">
+7. Rozkazy, przez i w, plany
+</embed>
+
+### ⚠️ Wyjątki: Bez pary
+
+| Wyjątek | Przykład |
+| --- | --- |
+| mieć, być, wiedzieć | Wtedy <b>miałem</b> dużo czasu. |
+| kosztować, ważyć | Kurs <b>kosztował</b> sześćset złotych. |
+| lubić → polubić = zacząć lubić | Szybko <b>polubiłam</b> glinę. |
+
+### 🇺🇦 Pułapki z ukraińskiego
+
+| Po ukraińsku | ✗ | ✓ | Dlaczego |
+| --- | --- | --- | --- |
+| почав грати | <s>zacząłem zagrać</s> | zacząłem <b>grać</b> | Po zacząć tylko niedokonany. |
+| буду зробити | <s>będę zrobić</s> | <b>zrobię</b> | Dokonany: forma osobowa = przyszłość. |
+| не роби цього | <s>nie zrób tego</s> | <b>nie rób</b> tego | Zakaz — niedokonany. |
+| навчилася за рік | <s>nauczyłam się za rok</s> | nauczyłam się <b>w rok</b> | Za rok = через рік. |
+| подивився фільм | <s>popatrzyłem film</s> | <b>obejrzałem</b> film | Film się ogląda. |
+| він сказав | <s>on skazał</s> | on <b>powiedział</b> | Skazać = засудити. |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-05-pasje/grammar?blocks=g8">
+8. Pułapki z ukraińskiego
+</embed>
+
+### 🧮 Wszystko razem
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-05-pasje/grammar?blocks=gz">
+Zadania zbiorcze
+</embed>
 ### 🧩 Elementy języka — jak na egzaminie telc
 
 <b>Dwa zadania w formacie egzaminu telc:</b> najpierw rozmowa (fragmenty a–j), potem e-mail (a, b albo c).

@@ -106,36 +106,219 @@ Zadania komunikacyjne
 
 ---
 
-## 6. Gramatyka: liczebniki — część 1
+## 6. Gramatyka: liczebniki
 
-Prezentacja krok po kroku: liczebniki dla mężczyzn — dwóch, trzech, pięciu — i ich odmiana.
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-slang-ru/slides?part=1">
-Slajdy gramatyczne — część 1
+<b>Ilu was jest? Ile osób? Dwóch czy dwoje?</b><br>Po tej lekcji policzysz grupę kolegów i znajomych bez błędu.
+
+</div></aside>
+
+### ⚖️ Dwa sposoby liczenia
+
+|   | dwóch, trzech, czterech | dwie, trzy, cztery |
+| --- | --- | --- |
+| zasada | sami mężczyźni | kobiety, zwierzęta, rzeczy |
+| przykłady | Mam <b>dwóch</b> kolegów. | Mam <b>dwie</b> koleżanki.<br>Mam <b>dwa</b> psy. |
+
+📌 Pytanie kontrolne: czy w grupie są sami mężczyźni?
+
+### 📋 Formy podstawowe
+
+|   | 2 | 3 | 4 | 5 | 10 |
+| --- | --- | --- | --- | --- | --- |
+| mężczyźni | <b>dwóch</b> | <b>trzech</b> | <b>czterech</b> | <b>pięciu</b> | <b>dziesięciu</b> |
+| kobiety | dwie | trzy | cztery | pięć | dziesięć |
+| psy, stoły, okna | dwa | trzy | cztery | pięć | dziesięć |
+
+📌 W tej tabeli mężczyźni mają własną formę.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-slang-ru/grammar?blocks=g1">
+1. Kto liczy się jak? Wybierz formę
 </embed>
 
-<b>Ćwiczenia do części 1</b> — dwóch, trzech, pięciu w różnych przypadkach.
+### 🔧 Formuła
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-slang-ru/grammar?blocks=g1-g4">
-Ćwiczenia gramatyczne — część 1
+1. <b>czasownik</b> → przyszło
+2. <b>liczebnik</b> → pięciu
+3. <b>rzeczownik w D. lm.</b> → kolegów
+
+➡️ Na mecz <b>przyszło</b> <b>pięciu</b> <b>kolegów</b>.
+
+📌 Po liczebniku rzeczownik stoi w dopełniaczu liczby mnogiej.
+
+### 💬 Widzę trzech, widzę trzy
+
+|   | Przykład |
+| --- | --- |
+| mężczyźni | Widzę <b>trzech</b> kolegów. |
+| kobiety | Widzę <b>trzy</b> koleżanki. |
+| zwierzęta | Widzę <b>trzy</b> psy. |
+| rzeczy | Widzę <b>trzy</b> stoły. |
+
+📌 Biernik mężczyzn jest taki sam jak dopełniacz.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-slang-ru/grammar?blocks=g2">
+2. Utwórz formę: liczba i liczebnik męskoosobowy
+</embed>
+
+### 📋 Przypadki: dwóch, trzech, czterech
+
+|   | 2 | 3 | 4 |
+| --- | --- | --- | --- |
+| M., B. | dwóch | trzech | czterech |
+| D. | dwóch | trzech | czterech |
+| C. | <b>dwóm</b> | <b>trzem</b> | <b>czterem</b> |
+| N. | <b>dwoma</b> | <b>trzema</b> | <b>czterema</b> |
+| Msc. | dwóch | trzech | czterech |
+
+📌 M., B., D. i Msc. brzmią tak samo.
+
+### 📋 Od pięciu w górę
+
+|   | poza narzędnikiem | N. |
+| --- | --- | --- |
+| 5 | pięci<b>u</b> | pięcioma |
+| 6 | sześci<b>u</b> | sześcioma |
+| 7 | siedm<b>iu</b> | siedmioma |
+| 8 | ośm<b>iu</b> | ośmioma |
+| 9 | dziewięci<b>u</b> | dziewięcioma |
+| 10 | dziesięci<b>u</b> | dziesięcioma |
+
+📌 Tak samo: jedenastu, dwunastu. Narzędnik: -oma.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-slang-ru/grammar?blocks=g3">
+3. Przypadki: wpisz właściwą formę liczebnika
+</embed>
+
+### ⚖️ Ilu czy ile?
+
+|   | Ilu | Ile |
+| --- | --- | --- |
+| zasada | mężczyźni | kobiety, rzeczy, osoby |
+| przykłady | <b>Ilu</b> kolegów przyjdzie? | <b>Ile</b> osób przyjdzie?<br><b>Ile</b> koleżanek przyjdzie? |
+
+📌 Odpowiedź: Przyjdzie trzech. Przyjdą trzy.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-slang-ru/grammar?blocks=g4">
+4. Przekształcenia: cyfry na słowa, pytania i strona bierna
 </embed>
 
 ---
 
-## 7. Gramatyka: liczebniki — część 2
+## 7. Gramatyka: liczebniki zbiorowe
 
-Prezentacja krok po kroku: dwoje, troje, czworo, osoby i pytanie <i>Ilu was jest?</i>
+### ⚖️ Dwóch czy dwoje?
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-slang-ru/slides?part=2">
-Slajdy gramatyczne — część 2
+|   | dwóch, trzech… | dwoje, troje… |
+| --- | --- | --- |
+| zasada | sami mężczyźni | dzieci albo grupa mieszana |
+| przykłady | Przyszło <b>dwóch</b> kolegów. | Przyszło <b>dwoje</b> znajomych. |
+
+📌 Ania, Piotr i Ewa to już troje.
+
+### 💬 Kiedy: dwoje, troje, czworo?
+
+|   | Przykład |
+| --- | --- |
+| dzieci | Mam <b>dwoje</b> dzieci. |
+| grupa mieszana | Przyszło <b>czworo</b> znajomych. |
+| ludzie | Było tam <b>pięcioro</b> ludzi. |
+
+📌 Chłopiec i dziewczynka to już dwoje.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-slang-ru/grammar?blocks=g5">
+5. Dwóch czy dwoje? Wybierz formę
 </embed>
 
-<b>Ćwiczenia do części 2</b> — liczebniki zbiorowe, osoby i pułapki na koniec.
+### 📋 Dwoje, troje, czworo: przypadki
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-slang-ru/grammar?blocks=g5-g8">
-Ćwiczenia gramatyczne — część 2
+|   | 2 | 3 | 4 | 5 | 10 |
+| --- | --- | --- | --- | --- | --- |
+| M., B. | <b>dwoje</b> | <b>troje</b> | <b>czworo</b> | <b>pięcioro</b> | <b>dziesięcioro</b> |
+| D. | dwojga | trojga | czworga | pięciorga | dziesięciorga |
+| C., Msc. | dwojgu | trojgu | czworgu | pięciorgu | dziesięciorgu |
+| N. | dwojgiem | trojgiem | czworgiem | pięciorgiem | dziesięciorgiem |
+
+📌 Po liczebniku: dopełniacz lm., np. dwoje dzieci.
+
+### 🔧 Formuła zbiorowa
+
+1. <b>liczebnik</b> → troje
+2. <b>rzeczownik w D. lm.</b> → dzieci
+3. <b>czasownik</b> → bawiło się
+
+➡️ <b>Troje</b> <b>dzieci</b> <b>bawiło</b> się w parku.
+
+📌 Orzeczenie najczęściej stoi w rodzaju nijakim.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-slang-ru/grammar?blocks=g6">
+6. Dwoje, troje, czworo: przypadki i konstrukcja „było nas”
 </embed>
 
+### 💬 Osoby: ile osób?
+
+|   | Przykład |
+| --- | --- |
+| 2–4 | Przyszły <b>trzy osoby</b>. |
+| 5 i więcej | Przyszło <b>pięć osób</b>. |
+| z | Jadę z <b>pięcioma osobami</b>. |
+| dla | Bilet dla <b>pięciu osób</b>. |
+
+📌 Mianownik: pięć osób. Po przyimku: dla pięciu osób.
+
+### 🔧 Było nas troje
+
+1. <b>być</b> → było
+2. <b>zaimek w D.</b> → nas
+3. <b>liczebnik</b> → troje
+
+➡️ <b>Było</b> <b>nas</b> <b>troje</b>: Ania, Piotr i ja.
+
+📌 Sami mężczyźni: było nas czterech.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-slang-ru/grammar?blocks=g7">
+7. Weekend w górach: uzupełnij opowieść
+</embed>
+
+### ⚠️ Wyjątki
+
+#### Formy książkowe i podwójne
+
+| Wyjątek | Przykład |
+| --- | --- |
+| Mianownik, styl książkowy: dwaj, trzej, czterej | <b>Dwaj</b> koledzy <b>przyszli</b> na mecz. |
+| Obaj: dwóch mężczyzn razem | <b>Obaj</b> bracia grają w koszykówkę. |
+| Ludzie: dwie poprawne formy | <b>Pięciu</b> ludzi albo <b>pięcioro</b> ludzi. |
+
+#### Liczebniki zbiorowe: nietypowe
+
+| Wyjątek | Przykład |
+| --- | --- |
+| Czworo, nie „czteroro” | Mam <b>czworo</b> wnuków. |
+| Młode zwierzęta: forma zbiorowa | <b>Pięcioro</b> szczeniąt biegało po ogrodzie. |
+| Rzeczy tylko w lm.: dwoje drzwi | Kupiliśmy <b>dwoje</b> drzwi. |
+
+### 🇷🇺 Pułapki z rosyjskiego
+
+| Po rosyjsku | ✗ | ✓ | Dlaczego |
+| --- | --- | --- | --- |
+| двое парней | <s>dwoje chłopaków</s> | <b>dwóch</b> chłopaków | Sami mężczyźni: dwóch. Dwoje to dzieci albo grupa mieszana. |
+| пять человек | <s>pięć ludzi</s> | <b>pięciu</b> ludzi | „Ludzie” to grupa męskoosobowa: pięciu ludzi albo pięć osób. |
+| нас было трое | <s>było nas trzy</s> | było nas <b>troje</b> | O osobach mówimy: troje, czworo. „Trzy” to forma rzeczy i kobiet. |
+| с тремя друзьями | <s>z trzy kolegami</s> | z <b>trzema</b> kolegami | Po „z” potrzebny jest narzędnik: trzema. |
+| было десять человек | <s>było dziesięciu osób</s> | było <b>dziesięć</b> osób | „Osoba” jest rodzaju żeńskiego: było dziesięć osób. |
+| три кота | <s>trzech kotów</s> | <b>trzy</b> koty | Zwierzęta liczymy jak rzeczy: trzy koty. |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-slang-ru/grammar?blocks=g8">
+8. Pułapki i nietypowe formy: prawda czy fałsz?
+</embed>
+
+### 🧮 Wszystko razem
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-slang-ru/grammar?blocks=gz">
+Zadania zbiorcze
+</embed>
 ### 🧩 Elementy języka — jak na egzaminie telc
 
 <b>Dwa zadania w formacie egzaminu telc:</b> najpierw rozmowa (fragmenty a–j), potem e-mail (a, b albo c).

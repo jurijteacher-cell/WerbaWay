@@ -91,36 +91,202 @@ Zadania komunikacyjne
 
 ---
 
-## 6. Gramatyka: cel i prośba — część 1
+## 6. Gramatyka: cel i prośba
 
-Prezentacja krok po kroku: żeby z bezokolicznikiem i z formą osobową, prośby, że czy żeby.
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-wolontariat/slides?part=1">
-Slajdy gramatyczne — część 1
+<b>Żeby, żebym, żebyś</b><br>Po tej lekcji powiesz, po co coś robisz i o co prosisz innych.
+
+</div></aside>
+
+### ⚖️ Dwa zadania „żeby”
+
+|   | cel | prośba, życzenie |
+| --- | --- | --- |
+| zasada | po co coś robię | czego chcę od innych |
+| przykłady | Pomagam, <b>żeby</b> czuć się potrzebnym. | Proszę, <b>żebyś</b> mi pomógł. |
+
+📌 Pytania kontrolne: Po co? W jakim celu? Czego chcesz?
+
+### 🔧 Ten sam podmiot
+
+1. <b>czasownik</b> → Zapisałam się,
+2. <b>żeby</b> → żeby
+3. <b>bezokolicznik</b> → poznać ludzi
+
+➡️ Zapisałam się, <b>żeby</b> <b>poznać</b> nowych ludzi.
+
+📌 Kto się zapisał? Ja. Kto pozna ludzi? Też ja.
+
+### 🔧 Inny podmiot
+
+1. <b>czasownik</b> → Mama chce,
+2. <b>żeby + osoba</b> → żeby syn
+3. <b>forma przeszła</b> → pomagał
+
+➡️ Mama chce, <b>żeby</b> syn <b>pomagał</b> w schronisku.
+
+📌 Forma przeszła, ale znaczenie — teraz albo w przyszłości.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-wolontariat/grammar?blocks=g1">
+1. Ten sam czy inny podmiot?
 </embed>
 
-<b>Ćwiczenia do części 1</b> — ten sam czy inny podmiot, formy osobowe, prośby i wybór „że / żeby”.
+### 📋 Osoba siedzi w „żeby”
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-wolontariat/grammar?blocks=g1-g4">
-Ćwiczenia gramatyczne — część 1
+| osoba | żeby + końcówka | czasownik |
+| --- | --- | --- |
+| ja | <b>żebym</b> | poszedł / poszła |
+| ty | <b>żebyś</b> | pomógł / pomogła |
+| on, ona | żeby | przyszedł / przyszła |
+| my | <b>żebyśmy</b> | wiedzieli / wiedziały |
+| wy | <b>żebyście</b> | przyszli / przyszły |
+| oni, one | żeby | pomagali / pomagały |
+
+📌 Końcówka osobowa jest przy „żeby”, nie przy czasowniku.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-wolontariat/grammar?blocks=g2">
+2. Kto? Dopasuj formę
+</embed>
+
+### 💬 Czasowniki, które wołają „żeby”
+
+|   | Przykład |
+| --- | --- |
+| prosić | Proszę, <b>żeby</b> pan podpisał porozumienie. |
+| radzić | Radzę ci, <b>żebyś</b> zapisał się wcześniej. |
+| namawiać | Namawiam cię, <b>żebyś</b> poszła z nami. |
+| zależy mi | Zależy mi, <b>żebyście</b> byli punktualni. |
+
+📌 Chcę pomagać — chodzi o mnie. Chcę, żebyś pomagał — o kogoś innego.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-wolontariat/grammar?blocks=g3">
+3. Prośby, rady i życzenia
+</embed>
+
+### ⚖️ Że czy żeby?
+
+|   | że | żeby |
+| --- | --- | --- |
+| zasada | informacja | prośba, cel, życzenie |
+| przykłady | Powiedział, <b>że</b> przyjdzie.<br>Wiem, że… | Powiedział, <b>żebym</b> przyszedł.<br>Chcę, żeby… |
+
+📌 Po „mówić” i „pisać” możliwe są oba — zmienia się sens.
+
+### ⚠️ Wyjątki: Kiedy bez „żeby”
+
+| Wyjątek | Przykład |
+| --- | --- |
+| Ten sam podmiot po „chcieć”: bezokolicznik | Chcę <b>pomagać</b>. (nie: chcę, żebym pomagał) |
+| „Zależy mi” — staranniej z „na tym” | Zależy mi <b>na tym</b>, żebyście byli punktualni. |
+| Prośba o rzecz: prosić o + biernik | Proszę <b>o pomoc</b>. |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-wolontariat/grammar?blocks=g4">
+4. Że czy żeby?
 </embed>
 
 ---
 
-## 7. Gramatyka: cel i prośba — część 2
+## 7. Gramatyka: aby, w celu, bo czy żeby
 
-Prezentacja krok po kroku: aby i w celu, dla / na / do, żeby nie, bo czy żeby.
+### 📋 Aby, by, po to, żeby
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-wolontariat/slides?part=2">
-Slajdy gramatyczne — część 2
+| słowo | styl | przykład |
+| --- | --- | --- |
+| żeby | rozmowa | Dzwonię, <b>żeby</b> zapytać. |
+| aby | e-mail, urząd | Prosimy, <b>aby</b> Państwo… |
+| by | krótko, w piśmie | Przyszedł, <b>by</b> pomóc. |
+| po to, żeby | mocny akcent | Robię to <b>po to, żeby</b> pomóc. |
+
+📌 Znaczenie to samo, zmienia się styl.
+
+### ⚖️ W celu: mowa i pismo
+
+|   | w rozmowie | w piśmie urzędowym |
+| --- | --- | --- |
+| zasada | żeby + bezokolicznik | w celu + dopełniacz |
+| przykłady | <b>żeby zebrać</b> pieniądze | <b>w celu zebrania</b> pieniędzy<br>w celu weryfikacji danych |
+
+📌 W celu + rzeczownik odczasownikowy w dopełniaczu.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-wolontariat/grammar?blocks=g5">
+5. Przekształć zdania
 </embed>
 
-<b>Ćwiczenia do części 2</b> — styl, „w celu”, „dla / na / do”, przyczyna i cel, jedna historia i pułapki na koniec.
+### 📋 Dla kogo? Na co? Do czego?
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-wolontariat/grammar?blocks=g5-g8">
-Ćwiczenia gramatyczne — część 2
+| pytanie | przyimek | przykład |
+| --- | --- | --- |
+| dla kogo? | dla + dopełniacz | <b>dla dzieci</b> |
+| na co idą pieniądze? | na + biernik | <b>na leczenie</b> |
+| do czego służy rzecz? | do + dopełniacz | maszyna <b>do szycia</b> |
+
+📌 Zbiórka dla Ani na operację: „dla” — komu, „na” — po co.
+
+### 💬 Żeby nie
+
+|   | Przykład |
+| --- | --- |
+| rada | Zapisz godzinę, <b>żeby nie</b> zapomnieć. |
+| inny podmiot | Zamknij furtkę, <b>żeby</b> psy <b>nie</b> uciekły. |
+| dopełniacz | żeby nie zmarnować <b>jedzenia</b> |
+
+📌 Po „nie” biernik zmienia się w dopełniacz.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-wolontariat/grammar?blocks=g6">
+6. Dla, na, do — i żeby nie
 </embed>
 
+### ⚖️ Bo czy żeby?
+
+|   | bo — przyczyna | żeby — cel |
+| --- | --- | --- |
+| zasada | dlaczego? patrzy wstecz | po co? patrzy do przodu |
+| przykłady | Pomagam, <b>bo</b> kiedyś ktoś pomógł mi. | Pomagam, <b>żeby</b> inni nie byli sami. |
+
+📌 W piśmie zamiast „bo”: ponieważ, dlatego że.
+
+### 💬 Żeby + strona bierna
+
+|   | Przykład |
+| --- | --- |
+| paczki | żeby paczki <b>zostały dostarczone</b> na czas |
+| sprzęt | żeby sprzęt <b>został kupiony</b> w tym roku |
+| nikt | żeby nikt nie <b>został pominięty</b> |
+
+📌 Imiesłów zgadza się z podmiotem: paczki dostarczone, sprzęt kupiony.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-wolontariat/grammar?blocks=g7">
+7. Historia Marka
+</embed>
+
+### ⚠️ Wyjątki: „Żeby” bez celu
+
+| Wyjątek | Przykład |
+| --- | --- |
+| „Nie żeby…” znaczy „to nie tak, że…” | <b>Nie żeby</b> mi się nie chciało — po prostu nie mam czasu. |
+| „Żeby tylko…” — życzenie, bez głównego zdania | <b>Żeby tylko</b> nie padało! |
+
+### 🇺🇦 Pułapki z ukraińskiego
+
+| Po ukraińsku | ✗ | ✓ | Dlaczego |
+| --- | --- | --- | --- |
+| щоб я допоміг | <s>żeby ja pomógł</s> | <b>żebym</b> pomógł | Osobę pokazuje końcówka przy „żeby”, zaimek jest zbędny. |
+| хочу, щоб ти прийшла | <s>chcę, że przyjdziesz</s> | chcę, <b>żebyś</b> przyszła | „Chcieć” wymaga „żeby”, nie „że”. |
+| збирати на лікування | <s>zbierać dla leczenia</s> | zbierać <b>na leczenie</b> | Na co idą pieniądze — „na” + biernik. |
+| займатися волонтерством | <s>wolontierstwo</s> | <b>wolontariat</b> | Polskie słowo ma inną końcówkę: wolontariat. |
+| пожертвувати гроші | <s>pożertwować</s> | <b>przekazać</b> pieniądze | Takiego czasownika nie ma, mówimy: przekazać, wpłacić. |
+| допомагати з ремонтом | <s>pomagać z remontem</s> | pomagać <b>przy remoncie</b> | Norma to „pomóc w” albo „przy”, „z” jest potoczne. |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-wolontariat/grammar?blocks=g8">
+8. Pułapki
+</embed>
+
+### 🧮 Wszystko razem
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-wolontariat/grammar?blocks=gz">
+Zadania zbiorcze
+</embed>
 ### 🧩 Elementy języka — jak na egzaminie telc
 
 <b>Dwa zadania w formacie egzaminu telc:</b> najpierw rozmowa (fragmenty a–j), potem e-mail (a, b albo c).

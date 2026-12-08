@@ -430,6 +430,111 @@
       ]
     },
     {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "gz · Wszystko razem (zadania zbiorcze)",
+      "instruction": "Mieszane zadania ze wszystkich porcji lekcji. Wybierz właściwą formę.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Kuba, ___ smycz! (wziąć)",
+          "answer": "weź",
+          "options": [
+            "bierz",
+            "wziąć",
+            "weź"
+          ],
+          "explanation": "Nieregularne: wziąć → weź.",
+          "grammar_point": "tr-nieregularne"
+        },
+        {
+          "id": "gz-2",
+          "text": "Proszę, ___ drzwi. (ty; zamknąć)",
+          "answer": "zamknij",
+          "options": [
+            "zamykaj",
+            "zamknij",
+            "zamknęj"
+          ],
+          "explanation": "zamkną → zamknij.",
+          "grammar_point": "tr-wzor"
+        },
+        {
+          "id": "gz-3",
+          "text": "Nie ___ na psa! (krzyczeć)",
+          "answer": "krzycz",
+          "options": [
+            "krzyknij",
+            "krzyczy",
+            "krzycz"
+          ],
+          "explanation": "Zakaz: nie + niedokonany.",
+          "grammar_point": "tr-przeczenie"
+        },
+        {
+          "id": "gz-4",
+          "text": "___ na spacer do parku! (my; iść)",
+          "answer": "Chodźmy",
+          "options": [
+            "Chodźcie",
+            "Chodź",
+            "Chodźmy"
+          ],
+          "explanation": "My: -my.",
+          "grammar_point": "tr-osoby"
+        },
+        {
+          "id": "gz-5",
+          "text": "Dzieci, ___ cicho! (być)",
+          "answer": "bądźcie",
+          "options": [
+            "bądźcie",
+            "jesteście",
+            "będźcie"
+          ],
+          "explanation": "być → bądź, bądźcie.",
+          "grammar_point": "tr-nieregularne"
+        },
+        {
+          "id": "gz-6",
+          "text": "Pies śpi — ___ śpi.",
+          "answer": "niech",
+          "options": [
+            "musi",
+            "niech",
+            "proszę"
+          ],
+          "explanation": "On / ona: niech + forma 3. osoby.",
+          "grammar_point": "tr-osoby"
+        },
+        {
+          "id": "gz-7",
+          "text": "Uważaj, nie ___ się! (przewrócić)",
+          "answer": "przewróć",
+          "options": [
+            "przewróć",
+            "przewróci",
+            "przewracaj"
+          ],
+          "explanation": "Ostrzeżenie: nie + dokonany.",
+          "grammar_point": "tr-przeczenie"
+        },
+        {
+          "id": "gz-8",
+          "text": "Bądź tak miły i ___ okno. (zamknąć)",
+          "answer": "zamknij",
+          "options": [
+            "zamykasz",
+            "zamknąć",
+            "zamknij"
+          ],
+          "explanation": "Łagodna prośba: bądź tak miły i + rozkaz.",
+          "grammar_point": "tr-ton"
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -437,158 +542,158 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Kasia: Dzień dobry, w czym mogę pomóc?\n\nAdam: Dzień dobry. Chciałbym adoptować psa. {el1-1}\n\nKasia: {el1-2} Tu mamy spokojną sukę, Lunę.\n\nAdam: {el1-3}\n\nKasia: Ma cztery lata, jest zaszczepiona i chętnie chodzi na spacery.\n\nAdam: {el1-4}\n\nKasia: {el1-5} Potem zrobimy kilka spacerów zapoznawczych.\n\nAdam: {el1-6}\n\nKasia: Tak, jutro o dziesiątej. {el1-7}\n\nAdam: {el1-8}",
       "bank": [
-        "a) Czy mogę najpierw zobaczyć kilka psów?",
-        "b) Karma dla psów jest dziś w promocji.",
-        "c) Oczywiście, zapraszam do boksów.",
-        "d) To dokładnie taki pies, jakiego szukam.",
-        "e) Dziękuję, do zobaczenia jutro.",
-        "f) Czy mogę przyjść na spacer już jutro?",
-        "g) Najpierw musi pan wypełnić ankietę adopcyjną.",
-        "h) Jaka śliczna! Ile ma lat?",
-        "i) Niestety schronisko jest dziś nieczynne.",
-        "j) Proszę zabrać dowód osobisty i smycz."
+        "a) Oczywiście, zapraszam do boksów.",
+        "b) Czy mogę przyjść na spacer już jutro?",
+        "c) Najpierw musi pan wypełnić ankietę adopcyjną.",
+        "d) Niestety schronisko jest dziś nieczynne.",
+        "e) Proszę zabrać dowód osobisty i smycz.",
+        "f) Jaka śliczna! Ile ma lat?",
+        "g) To dokładnie taki pies, jakiego szukam.",
+        "h) Dziękuję, do zobaczenia jutro.",
+        "i) Karma dla psów jest dziś w promocji.",
+        "j) Czy mogę najpierw zobaczyć kilka psów?"
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "a) Czy mogę najpierw zobaczyć kilka psów?",
+          "answer": "j) Czy mogę najpierw zobaczyć kilka psów?",
           "options": [
-            "a) Czy mogę najpierw zobaczyć kilka psów?",
-            "b) Karma dla psów jest dziś w promocji.",
-            "c) Oczywiście, zapraszam do boksów.",
-            "d) To dokładnie taki pies, jakiego szukam.",
-            "e) Dziękuję, do zobaczenia jutro.",
-            "f) Czy mogę przyjść na spacer już jutro?",
-            "g) Najpierw musi pan wypełnić ankietę adopcyjną.",
-            "h) Jaka śliczna! Ile ma lat?",
-            "i) Niestety schronisko jest dziś nieczynne.",
-            "j) Proszę zabrać dowód osobisty i smycz."
+            "a) Oczywiście, zapraszam do boksów.",
+            "b) Czy mogę przyjść na spacer już jutro?",
+            "c) Najpierw musi pan wypełnić ankietę adopcyjną.",
+            "d) Niestety schronisko jest dziś nieczynne.",
+            "e) Proszę zabrać dowód osobisty i smycz.",
+            "f) Jaka śliczna! Ile ma lat?",
+            "g) To dokładnie taki pies, jakiego szukam.",
+            "h) Dziękuję, do zobaczenia jutro.",
+            "i) Karma dla psów jest dziś w promocji.",
+            "j) Czy mogę najpierw zobaczyć kilka psów?"
           ],
           "explanation": "Adam chce poznać zwierzęta przed decyzją. Kasia odpowiada pozytywnie i prowadzi go do boksów.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "c) Oczywiście, zapraszam do boksów.",
+          "answer": "a) Oczywiście, zapraszam do boksów.",
           "options": [
-            "a) Czy mogę najpierw zobaczyć kilka psów?",
-            "b) Karma dla psów jest dziś w promocji.",
-            "c) Oczywiście, zapraszam do boksów.",
-            "d) To dokładnie taki pies, jakiego szukam.",
-            "e) Dziękuję, do zobaczenia jutro.",
-            "f) Czy mogę przyjść na spacer już jutro?",
-            "g) Najpierw musi pan wypełnić ankietę adopcyjną.",
-            "h) Jaka śliczna! Ile ma lat?",
-            "i) Niestety schronisko jest dziś nieczynne.",
-            "j) Proszę zabrać dowód osobisty i smycz."
+            "a) Oczywiście, zapraszam do boksów.",
+            "b) Czy mogę przyjść na spacer już jutro?",
+            "c) Najpierw musi pan wypełnić ankietę adopcyjną.",
+            "d) Niestety schronisko jest dziś nieczynne.",
+            "e) Proszę zabrać dowód osobisty i smycz.",
+            "f) Jaka śliczna! Ile ma lat?",
+            "g) To dokładnie taki pies, jakiego szukam.",
+            "h) Dziękuję, do zobaczenia jutro.",
+            "i) Karma dla psów jest dziś w promocji.",
+            "j) Czy mogę najpierw zobaczyć kilka psów?"
           ],
           "explanation": "„Oczywiście” potwierdza prośbę. Dopiero po tym Kasia pokazuje psa, więc „nieczynne schronisko” do tej rozmowy nie pasuje.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "h) Jaka śliczna! Ile ma lat?",
+          "answer": "f) Jaka śliczna! Ile ma lat?",
           "options": [
-            "a) Czy mogę najpierw zobaczyć kilka psów?",
-            "b) Karma dla psów jest dziś w promocji.",
-            "c) Oczywiście, zapraszam do boksów.",
-            "d) To dokładnie taki pies, jakiego szukam.",
-            "e) Dziękuję, do zobaczenia jutro.",
-            "f) Czy mogę przyjść na spacer już jutro?",
-            "g) Najpierw musi pan wypełnić ankietę adopcyjną.",
-            "h) Jaka śliczna! Ile ma lat?",
-            "i) Niestety schronisko jest dziś nieczynne.",
-            "j) Proszę zabrać dowód osobisty i smycz."
+            "a) Oczywiście, zapraszam do boksów.",
+            "b) Czy mogę przyjść na spacer już jutro?",
+            "c) Najpierw musi pan wypełnić ankietę adopcyjną.",
+            "d) Niestety schronisko jest dziś nieczynne.",
+            "e) Proszę zabrać dowód osobisty i smycz.",
+            "f) Jaka śliczna! Ile ma lat?",
+            "g) To dokładnie taki pies, jakiego szukam.",
+            "h) Dziękuję, do zobaczenia jutro.",
+            "i) Karma dla psów jest dziś w promocji.",
+            "j) Czy mogę najpierw zobaczyć kilka psów?"
           ],
           "explanation": "Adam reaguje na widok Luny i pyta o jej wiek. Odpowiedź Kasi zaczyna się od liczby lat.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "d) To dokładnie taki pies, jakiego szukam.",
+          "answer": "g) To dokładnie taki pies, jakiego szukam.",
           "options": [
-            "a) Czy mogę najpierw zobaczyć kilka psów?",
-            "b) Karma dla psów jest dziś w promocji.",
-            "c) Oczywiście, zapraszam do boksów.",
-            "d) To dokładnie taki pies, jakiego szukam.",
-            "e) Dziękuję, do zobaczenia jutro.",
-            "f) Czy mogę przyjść na spacer już jutro?",
-            "g) Najpierw musi pan wypełnić ankietę adopcyjną.",
-            "h) Jaka śliczna! Ile ma lat?",
-            "i) Niestety schronisko jest dziś nieczynne.",
-            "j) Proszę zabrać dowód osobisty i smycz."
+            "a) Oczywiście, zapraszam do boksów.",
+            "b) Czy mogę przyjść na spacer już jutro?",
+            "c) Najpierw musi pan wypełnić ankietę adopcyjną.",
+            "d) Niestety schronisko jest dziś nieczynne.",
+            "e) Proszę zabrać dowód osobisty i smycz.",
+            "f) Jaka śliczna! Ile ma lat?",
+            "g) To dokładnie taki pies, jakiego szukam.",
+            "h) Dziękuję, do zobaczenia jutro.",
+            "i) Karma dla psów jest dziś w promocji.",
+            "j) Czy mogę najpierw zobaczyć kilka psów?"
           ],
           "explanation": "Po opisie Luny Adam mówi, że mu się podoba. To naturalna reakcja po usłyszeniu informacji o psie.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "g) Najpierw musi pan wypełnić ankietę adopcyjną.",
+          "answer": "c) Najpierw musi pan wypełnić ankietę adopcyjną.",
           "options": [
-            "a) Czy mogę najpierw zobaczyć kilka psów?",
-            "b) Karma dla psów jest dziś w promocji.",
-            "c) Oczywiście, zapraszam do boksów.",
-            "d) To dokładnie taki pies, jakiego szukam.",
-            "e) Dziękuję, do zobaczenia jutro.",
-            "f) Czy mogę przyjść na spacer już jutro?",
-            "g) Najpierw musi pan wypełnić ankietę adopcyjną.",
-            "h) Jaka śliczna! Ile ma lat?",
-            "i) Niestety schronisko jest dziś nieczynne.",
-            "j) Proszę zabrać dowód osobisty i smycz."
+            "a) Oczywiście, zapraszam do boksów.",
+            "b) Czy mogę przyjść na spacer już jutro?",
+            "c) Najpierw musi pan wypełnić ankietę adopcyjną.",
+            "d) Niestety schronisko jest dziś nieczynne.",
+            "e) Proszę zabrać dowód osobisty i smycz.",
+            "f) Jaka śliczna! Ile ma lat?",
+            "g) To dokładnie taki pies, jakiego szukam.",
+            "h) Dziękuję, do zobaczenia jutro.",
+            "i) Karma dla psów jest dziś w promocji.",
+            "j) Czy mogę najpierw zobaczyć kilka psów?"
           ],
           "explanation": "Kasia opisuje pierwszy etap adopcji. Następne zdanie zaczyna się od „Potem”, więc poprzednie musi zawierać „najpierw”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "f) Czy mogę przyjść na spacer już jutro?",
+          "answer": "b) Czy mogę przyjść na spacer już jutro?",
           "options": [
-            "a) Czy mogę najpierw zobaczyć kilka psów?",
-            "b) Karma dla psów jest dziś w promocji.",
-            "c) Oczywiście, zapraszam do boksów.",
-            "d) To dokładnie taki pies, jakiego szukam.",
-            "e) Dziękuję, do zobaczenia jutro.",
-            "f) Czy mogę przyjść na spacer już jutro?",
-            "g) Najpierw musi pan wypełnić ankietę adopcyjną.",
-            "h) Jaka śliczna! Ile ma lat?",
-            "i) Niestety schronisko jest dziś nieczynne.",
-            "j) Proszę zabrać dowód osobisty i smycz."
+            "a) Oczywiście, zapraszam do boksów.",
+            "b) Czy mogę przyjść na spacer już jutro?",
+            "c) Najpierw musi pan wypełnić ankietę adopcyjną.",
+            "d) Niestety schronisko jest dziś nieczynne.",
+            "e) Proszę zabrać dowód osobisty i smycz.",
+            "f) Jaka śliczna! Ile ma lat?",
+            "g) To dokładnie taki pies, jakiego szukam.",
+            "h) Dziękuję, do zobaczenia jutro.",
+            "i) Karma dla psów jest dziś w promocji.",
+            "j) Czy mogę najpierw zobaczyć kilka psów?"
           ],
           "explanation": "Po opisie procedury Adam pyta o termin spaceru. Kasia odpowiada: „Tak, jutro o dziesiątej”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "j) Proszę zabrać dowód osobisty i smycz.",
+          "answer": "e) Proszę zabrać dowód osobisty i smycz.",
           "options": [
-            "a) Czy mogę najpierw zobaczyć kilka psów?",
-            "b) Karma dla psów jest dziś w promocji.",
-            "c) Oczywiście, zapraszam do boksów.",
-            "d) To dokładnie taki pies, jakiego szukam.",
-            "e) Dziękuję, do zobaczenia jutro.",
-            "f) Czy mogę przyjść na spacer już jutro?",
-            "g) Najpierw musi pan wypełnić ankietę adopcyjną.",
-            "h) Jaka śliczna! Ile ma lat?",
-            "i) Niestety schronisko jest dziś nieczynne.",
-            "j) Proszę zabrać dowód osobisty i smycz."
+            "a) Oczywiście, zapraszam do boksów.",
+            "b) Czy mogę przyjść na spacer już jutro?",
+            "c) Najpierw musi pan wypełnić ankietę adopcyjną.",
+            "d) Niestety schronisko jest dziś nieczynne.",
+            "e) Proszę zabrać dowód osobisty i smycz.",
+            "f) Jaka śliczna! Ile ma lat?",
+            "g) To dokładnie taki pies, jakiego szukam.",
+            "h) Dziękuję, do zobaczenia jutro.",
+            "i) Karma dla psów jest dziś w promocji.",
+            "j) Czy mogę najpierw zobaczyć kilka psów?"
           ],
           "explanation": "Kasia podaje, co trzeba przynieść na spacer. To prośba grzeczna, w formie „proszę” i bezokolicznika.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "e) Dziękuję, do zobaczenia jutro.",
+          "answer": "h) Dziękuję, do zobaczenia jutro.",
           "options": [
-            "a) Czy mogę najpierw zobaczyć kilka psów?",
-            "b) Karma dla psów jest dziś w promocji.",
-            "c) Oczywiście, zapraszam do boksów.",
-            "d) To dokładnie taki pies, jakiego szukam.",
-            "e) Dziękuję, do zobaczenia jutro.",
-            "f) Czy mogę przyjść na spacer już jutro?",
-            "g) Najpierw musi pan wypełnić ankietę adopcyjną.",
-            "h) Jaka śliczna! Ile ma lat?",
-            "i) Niestety schronisko jest dziś nieczynne.",
-            "j) Proszę zabrać dowód osobisty i smycz."
+            "a) Oczywiście, zapraszam do boksów.",
+            "b) Czy mogę przyjść na spacer już jutro?",
+            "c) Najpierw musi pan wypełnić ankietę adopcyjną.",
+            "d) Niestety schronisko jest dziś nieczynne.",
+            "e) Proszę zabrać dowód osobisty i smycz.",
+            "f) Jaka śliczna! Ile ma lat?",
+            "g) To dokładnie taki pies, jakiego szukam.",
+            "h) Dziękuję, do zobaczenia jutro.",
+            "i) Karma dla psów jest dziś w promocji.",
+            "j) Czy mogę najpierw zobaczyć kilka psów?"
           ],
           "explanation": "Adam kończy rozmowę, bo ustalili już godzinę spotkania. Informacja o promocji karmy nie pasuje do tej rozmowy.",
           "grammar_point": "slownictwo"
@@ -619,8 +724,8 @@
           "answer": "b) na",
           "options": [
             "b) na",
-            "c) w",
-            "a) o"
+            "a) o",
+            "c) w"
           ],
           "explanation": "Mówimy „zależy mi na czymś”. Przyimki „o” i „w” nie pasują do czasownika „zależeć”.",
           "grammar_point": "rejestr-formalny"
@@ -696,8 +801,8 @@
           "answer": "c) za",
           "options": [
             "c) za",
-            "b) na",
-            "a) o"
+            "a) o",
+            "b) na"
           ],
           "explanation": "Mówimy „dziękować za coś”. „Dziękować o” i „dziękować na” są niepoprawne.",
           "grammar_point": "rejestr-formalny"

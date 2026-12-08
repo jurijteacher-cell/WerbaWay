@@ -432,6 +432,111 @@
       ]
     },
     {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "gz · Wszystko razem (zadania zbiorcze)",
+      "instruction": "Mieszane zadania ze wszystkich porcji lekcji. Wybierz właściwą formę.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Chętnie ___ tę kurtkę, ale jest za droga. (ja, ż.; kupić)",
+          "answer": "kupiłabym",
+          "options": [
+            "kupię",
+            "kupiłabym",
+            "kupiłbym"
+          ],
+          "explanation": "Kobieta: kupiła + bym.",
+          "grammar_point": "tp-koncowki"
+        },
+        {
+          "id": "gz-2",
+          "text": "___ pani pokazać inny rozmiar? (móc, grzecznie)",
+          "answer": "Mogłaby",
+          "options": [
+            "Mogłaby",
+            "Może by",
+            "Mogłabym"
+          ],
+          "explanation": "Grzeczna prośba: mogłaby pani…",
+          "grammar_point": "tp-grzecznosc"
+        },
+        {
+          "id": "gz-3",
+          "text": "Gdzie ___ chcieli zjeść obiad? (wy, m.)",
+          "answer": "byście",
+          "options": [
+            "byśmy",
+            "bym",
+            "byście"
+          ],
+          "explanation": "Ruchome by: wy → byście.",
+          "grammar_point": "by-ruchome"
+        },
+        {
+          "id": "gz-4",
+          "text": "___ miał więcej pieniędzy, kupiłbym laptopa.",
+          "answer": "Gdybym",
+          "options": [
+            "Jeśli",
+            "Żebym",
+            "Gdybym"
+          ],
+          "explanation": "Warunek nierealny: gdyby + końcówka.",
+          "grammar_point": "tp-gdyby"
+        },
+        {
+          "id": "gz-5",
+          "text": "___ będzie promocja, kupię dwa.",
+          "answer": "Jeśli",
+          "options": [
+            "Gdyby",
+            "Jeśli",
+            "Żeby"
+          ],
+          "explanation": "Warunek realny: jeśli + przyszły.",
+          "grammar_point": "jesli-vs-gdyby"
+        },
+        {
+          "id": "gz-6",
+          "text": "Poszłam do sklepu, ___ kupić prezent.",
+          "answer": "żeby",
+          "options": [
+            "żebym",
+            "gdybym",
+            "żeby"
+          ],
+          "explanation": "Ten sam podmiot: żeby + bezokolicznik.",
+          "grammar_point": "zeby-forma"
+        },
+        {
+          "id": "gz-7",
+          "text": "Dziewczyny ___ do galerii, ale pada. (pójść)",
+          "answer": "poszłyby",
+          "options": [
+            "poszłyby",
+            "poszliby",
+            "poszłaby"
+          ],
+          "explanation": "Same dziewczyny, lm: poszły + by.",
+          "grammar_point": "tp-rodzaj"
+        },
+        {
+          "id": "gz-8",
+          "text": "Na twoim miejscu ___ tego nie robił. (ja)",
+          "answer": "bym",
+          "options": [
+            "byłem",
+            "będę",
+            "bym"
+          ],
+          "explanation": "Rada: na twoim miejscu bym tego nie robił.",
+          "grammar_point": "by-ruchome"
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -439,32 +544,32 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Piotr: Dzień dobry. Wczoraj kupiłem u państwa czajnik, ale nie chce się włączyć. {el1-1}\n\nPracownica: {el1-2}\n\nPiotr: {el1-3} Proszę.\n\nPracownica: Dziękuję. {el1-4}\n\nPiotr: {el1-5}\n\nPracownica: Oczywiście. Zwrot dostanie pan na kartę, którą pan płacił. {el1-6}\n\nPiotr: Dobrze. {el1-7}\n\nPracownica: Zwykle trzy do pięciu dni roboczych.\n\nPiotr: {el1-8}\n\nPracownica: Proszę bardzo, do widzenia.",
       "bank": [
-        "a) Proszę podpisać tutaj.",
-        "b) Chciałbym złożyć reklamację.",
+        "a) Czy zapakować to na prezent?",
+        "b) Mogę wymienić towar na nowy albo oddać pieniądze.",
         "c) Bardzo mi przykro. Czy ma pan paragon?",
-        "d) Czy zapakować to na prezent?",
-        "e) Mogę wymienić towar na nowy albo oddać pieniądze.",
-        "f) Ile czasu trzeba czekać na pieniądze?",
-        "g) Wolałbym zwrot pieniędzy, jeśli to możliwe.",
+        "d) Chciałbym złożyć reklamację.",
+        "e) Niestety promocja już się skończyła.",
+        "f) Tak, mam go ze sobą.",
+        "g) Proszę podpisać tutaj.",
         "h) Rozumiem, bardzo dziękuję za pomoc.",
-        "i) Niestety promocja już się skończyła.",
-        "j) Tak, mam go ze sobą."
+        "i) Ile czasu trzeba czekać na pieniądze?",
+        "j) Wolałbym zwrot pieniędzy, jeśli to możliwe."
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "b) Chciałbym złożyć reklamację.",
+          "answer": "d) Chciałbym złożyć reklamację.",
           "options": [
-            "a) Proszę podpisać tutaj.",
-            "b) Chciałbym złożyć reklamację.",
+            "a) Czy zapakować to na prezent?",
+            "b) Mogę wymienić towar na nowy albo oddać pieniądze.",
             "c) Bardzo mi przykro. Czy ma pan paragon?",
-            "d) Czy zapakować to na prezent?",
-            "e) Mogę wymienić towar na nowy albo oddać pieniądze.",
-            "f) Ile czasu trzeba czekać na pieniądze?",
-            "g) Wolałbym zwrot pieniędzy, jeśli to możliwe.",
+            "d) Chciałbym złożyć reklamację.",
+            "e) Niestety promocja już się skończyła.",
+            "f) Tak, mam go ze sobą.",
+            "g) Proszę podpisać tutaj.",
             "h) Rozumiem, bardzo dziękuję za pomoc.",
-            "i) Niestety promocja już się skończyła.",
-            "j) Tak, mam go ze sobą."
+            "i) Ile czasu trzeba czekać na pieniądze?",
+            "j) Wolałbym zwrot pieniędzy, jeśli to możliwe."
           ],
           "explanation": "Klient mówi, po co przyszedł: towar jest wadliwy, więc składa reklamację. To zwykła formuła w sklepie.",
           "grammar_point": "slownictwo"
@@ -473,106 +578,106 @@
           "id": "el1-2",
           "answer": "c) Bardzo mi przykro. Czy ma pan paragon?",
           "options": [
-            "a) Proszę podpisać tutaj.",
-            "b) Chciałbym złożyć reklamację.",
+            "a) Czy zapakować to na prezent?",
+            "b) Mogę wymienić towar na nowy albo oddać pieniądze.",
             "c) Bardzo mi przykro. Czy ma pan paragon?",
-            "d) Czy zapakować to na prezent?",
-            "e) Mogę wymienić towar na nowy albo oddać pieniądze.",
-            "f) Ile czasu trzeba czekać na pieniądze?",
-            "g) Wolałbym zwrot pieniędzy, jeśli to możliwe.",
+            "d) Chciałbym złożyć reklamację.",
+            "e) Niestety promocja już się skończyła.",
+            "f) Tak, mam go ze sobą.",
+            "g) Proszę podpisać tutaj.",
             "h) Rozumiem, bardzo dziękuję za pomoc.",
-            "i) Niestety promocja już się skończyła.",
-            "j) Tak, mam go ze sobą."
+            "i) Ile czasu trzeba czekać na pieniądze?",
+            "j) Wolałbym zwrot pieniędzy, jeśli to możliwe."
           ],
           "explanation": "Pracownica okazuje współczucie i prosi o dowód zakupu. Bez paragonu trudno przyjąć reklamację.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "j) Tak, mam go ze sobą.",
+          "answer": "f) Tak, mam go ze sobą.",
           "options": [
-            "a) Proszę podpisać tutaj.",
-            "b) Chciałbym złożyć reklamację.",
+            "a) Czy zapakować to na prezent?",
+            "b) Mogę wymienić towar na nowy albo oddać pieniądze.",
             "c) Bardzo mi przykro. Czy ma pan paragon?",
-            "d) Czy zapakować to na prezent?",
-            "e) Mogę wymienić towar na nowy albo oddać pieniądze.",
-            "f) Ile czasu trzeba czekać na pieniądze?",
-            "g) Wolałbym zwrot pieniędzy, jeśli to możliwe.",
+            "d) Chciałbym złożyć reklamację.",
+            "e) Niestety promocja już się skończyła.",
+            "f) Tak, mam go ze sobą.",
+            "g) Proszę podpisać tutaj.",
             "h) Rozumiem, bardzo dziękuję za pomoc.",
-            "i) Niestety promocja już się skończyła.",
-            "j) Tak, mam go ze sobą."
+            "i) Ile czasu trzeba czekać na pieniądze?",
+            "j) Wolałbym zwrot pieniędzy, jeśli to możliwe."
           ],
           "explanation": "To odpowiedź na pytanie o paragon. Zaraz po niej Piotr mówi „Proszę”, czyli podaje dokument.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "e) Mogę wymienić towar na nowy albo oddać pieniądze.",
+          "answer": "b) Mogę wymienić towar na nowy albo oddać pieniądze.",
           "options": [
-            "a) Proszę podpisać tutaj.",
-            "b) Chciałbym złożyć reklamację.",
+            "a) Czy zapakować to na prezent?",
+            "b) Mogę wymienić towar na nowy albo oddać pieniądze.",
             "c) Bardzo mi przykro. Czy ma pan paragon?",
-            "d) Czy zapakować to na prezent?",
-            "e) Mogę wymienić towar na nowy albo oddać pieniądze.",
-            "f) Ile czasu trzeba czekać na pieniądze?",
-            "g) Wolałbym zwrot pieniędzy, jeśli to możliwe.",
+            "d) Chciałbym złożyć reklamację.",
+            "e) Niestety promocja już się skończyła.",
+            "f) Tak, mam go ze sobą.",
+            "g) Proszę podpisać tutaj.",
             "h) Rozumiem, bardzo dziękuję za pomoc.",
-            "i) Niestety promocja już się skończyła.",
-            "j) Tak, mam go ze sobą."
+            "i) Ile czasu trzeba czekać na pieniądze?",
+            "j) Wolałbym zwrot pieniędzy, jeśli to możliwe."
           ],
           "explanation": "Pracownica przedstawia dwie możliwości po reklamacji. Pytanie o prezent dotyczy zupełnie innej sytuacji.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "g) Wolałbym zwrot pieniędzy, jeśli to możliwe.",
+          "answer": "j) Wolałbym zwrot pieniędzy, jeśli to możliwe.",
           "options": [
-            "a) Proszę podpisać tutaj.",
-            "b) Chciałbym złożyć reklamację.",
+            "a) Czy zapakować to na prezent?",
+            "b) Mogę wymienić towar na nowy albo oddać pieniądze.",
             "c) Bardzo mi przykro. Czy ma pan paragon?",
-            "d) Czy zapakować to na prezent?",
-            "e) Mogę wymienić towar na nowy albo oddać pieniądze.",
-            "f) Ile czasu trzeba czekać na pieniądze?",
-            "g) Wolałbym zwrot pieniędzy, jeśli to możliwe.",
+            "d) Chciałbym złożyć reklamację.",
+            "e) Niestety promocja już się skończyła.",
+            "f) Tak, mam go ze sobą.",
+            "g) Proszę podpisać tutaj.",
             "h) Rozumiem, bardzo dziękuję za pomoc.",
-            "i) Niestety promocja już się skończyła.",
-            "j) Tak, mam go ze sobą."
+            "i) Ile czasu trzeba czekać na pieniądze?",
+            "j) Wolałbym zwrot pieniędzy, jeśli to możliwe."
           ],
           "explanation": "Klient wybiera jedną z dwóch propozycji i robi to grzecznie („wolałbym”). Dlatego pracownica odpowiada „Oczywiście”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "a) Proszę podpisać tutaj.",
+          "answer": "g) Proszę podpisać tutaj.",
           "options": [
-            "a) Proszę podpisać tutaj.",
-            "b) Chciałbym złożyć reklamację.",
+            "a) Czy zapakować to na prezent?",
+            "b) Mogę wymienić towar na nowy albo oddać pieniądze.",
             "c) Bardzo mi przykro. Czy ma pan paragon?",
-            "d) Czy zapakować to na prezent?",
-            "e) Mogę wymienić towar na nowy albo oddać pieniądze.",
-            "f) Ile czasu trzeba czekać na pieniądze?",
-            "g) Wolałbym zwrot pieniędzy, jeśli to możliwe.",
+            "d) Chciałbym złożyć reklamację.",
+            "e) Niestety promocja już się skończyła.",
+            "f) Tak, mam go ze sobą.",
+            "g) Proszę podpisać tutaj.",
             "h) Rozumiem, bardzo dziękuję za pomoc.",
-            "i) Niestety promocja już się skończyła.",
-            "j) Tak, mam go ze sobą."
+            "i) Ile czasu trzeba czekać na pieniądze?",
+            "j) Wolałbym zwrot pieniędzy, jeśli to możliwe."
           ],
           "explanation": "Przy zwrocie pieniędzy trzeba często podpisać formularz. To krótka prośba skierowana do klienta.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "f) Ile czasu trzeba czekać na pieniądze?",
+          "answer": "i) Ile czasu trzeba czekać na pieniądze?",
           "options": [
-            "a) Proszę podpisać tutaj.",
-            "b) Chciałbym złożyć reklamację.",
+            "a) Czy zapakować to na prezent?",
+            "b) Mogę wymienić towar na nowy albo oddać pieniądze.",
             "c) Bardzo mi przykro. Czy ma pan paragon?",
-            "d) Czy zapakować to na prezent?",
-            "e) Mogę wymienić towar na nowy albo oddać pieniądze.",
-            "f) Ile czasu trzeba czekać na pieniądze?",
-            "g) Wolałbym zwrot pieniędzy, jeśli to możliwe.",
+            "d) Chciałbym złożyć reklamację.",
+            "e) Niestety promocja już się skończyła.",
+            "f) Tak, mam go ze sobą.",
+            "g) Proszę podpisać tutaj.",
             "h) Rozumiem, bardzo dziękuję za pomoc.",
-            "i) Niestety promocja już się skończyła.",
-            "j) Tak, mam go ze sobą."
+            "i) Ile czasu trzeba czekać na pieniądze?",
+            "j) Wolałbym zwrot pieniędzy, jeśli to możliwe."
           ],
           "explanation": "Piotr pyta o czas oczekiwania. Pracownica odpowiada: „Zwykle trzy do pięciu dni roboczych”.",
           "grammar_point": "slownictwo"
@@ -581,16 +686,16 @@
           "id": "el1-8",
           "answer": "h) Rozumiem, bardzo dziękuję za pomoc.",
           "options": [
-            "a) Proszę podpisać tutaj.",
-            "b) Chciałbym złożyć reklamację.",
+            "a) Czy zapakować to na prezent?",
+            "b) Mogę wymienić towar na nowy albo oddać pieniądze.",
             "c) Bardzo mi przykro. Czy ma pan paragon?",
-            "d) Czy zapakować to na prezent?",
-            "e) Mogę wymienić towar na nowy albo oddać pieniądze.",
-            "f) Ile czasu trzeba czekać na pieniądze?",
-            "g) Wolałbym zwrot pieniędzy, jeśli to możliwe.",
+            "d) Chciałbym złożyć reklamację.",
+            "e) Niestety promocja już się skończyła.",
+            "f) Tak, mam go ze sobą.",
+            "g) Proszę podpisać tutaj.",
             "h) Rozumiem, bardzo dziękuję za pomoc.",
-            "i) Niestety promocja już się skończyła.",
-            "j) Tak, mam go ze sobą."
+            "i) Ile czasu trzeba czekać na pieniądze?",
+            "j) Wolałbym zwrot pieniędzy, jeśli to możliwe."
           ],
           "explanation": "Klient kończy rozmowę uprzejmym podziękowaniem. Informacja o końcu promocji nie pasuje do zwrotu towaru.",
           "grammar_point": "slownictwo"
@@ -609,8 +714,8 @@
           "id": "el2-1",
           "answer": "c) złożyć",
           "options": [
-            "b) dać",
             "a) wykonać",
+            "b) dać",
             "c) złożyć"
           ],
           "explanation": "Mówimy „złożyć reklamację”. „Wykonać reklamację” i „dać reklamację” nie są naturalnymi połączeniami.",
@@ -631,9 +736,9 @@
           "id": "el2-3",
           "answer": "c) regulaminem",
           "options": [
-            "b) regulacją",
+            "a) regułą",
             "c) regulaminem",
-            "a) regułą"
+            "b) regulacją"
           ],
           "explanation": "Sklep ma „regulamin”, czyli zasady dotyczące zwrotów. „Reguła” i „regulacja” brzmią ogólnie i nie łączą się z „sklepu”.",
           "grammar_point": "rejestr-formalny"
@@ -642,8 +747,8 @@
           "id": "el2-4",
           "answer": "a) przesyłam",
           "options": [
-            "c) przywożę",
             "b) przekładam",
+            "c) przywożę",
             "a) przesyłam"
           ],
           "explanation": "W e-mailu coś „przesyłamy” w załączniku. „Przekładać” i „przywozić” dotyczą innych czynności.",
@@ -654,8 +759,8 @@
           "answer": "b) rozpatrzenie",
           "options": [
             "b) rozpatrzenie",
-            "c) rozliczenie",
-            "a) rozpoczęcie"
+            "a) rozpoczęcie",
+            "c) rozliczenie"
           ],
           "explanation": "Sklep „rozpatruje” reklamację, czyli sprawdza ją i podejmuje decyzję. Pozostałe słowa nie pasują do tej sytuacji.",
           "grammar_point": "rejestr-formalny"
@@ -664,8 +769,8 @@
           "id": "el2-6",
           "answer": "b) zwrot",
           "options": [
-            "c) odwrót",
             "a) powrót",
+            "c) odwrót",
             "b) zwrot"
           ],
           "explanation": "Stała fraza to „zwrot pieniędzy”. „Powrót pieniędzy” i „odwrót pieniędzy” są niepoprawne.",
@@ -676,8 +781,8 @@
           "answer": "a) zgodzić",
           "options": [
             "a) zgodzić",
-            "c) przyzwyczaić",
-            "b) zadowolić"
+            "b) zadowolić",
+            "c) przyzwyczaić"
           ],
           "explanation": "Mówimy „zgodzić się na coś”. „Zadowolić się na wymianę” i „przyzwyczaić się na wymianę” nie istnieją.",
           "grammar_point": "rejestr-formalny"
@@ -687,8 +792,8 @@
           "answer": "c) na",
           "options": [
             "c) na",
-            "b) w",
-            "a) o"
+            "a) o",
+            "b) w"
           ],
           "explanation": "Mówimy „zależy mi na czymś”. „O” i „w” nie pasują do tego czasownika.",
           "grammar_point": "rejestr-formalny"
@@ -697,9 +802,9 @@
           "id": "el2-9",
           "answer": "c) Z góry",
           "options": [
-            "b) Z boku",
+            "a) Z dołu",
             "c) Z góry",
-            "a) Z dołu"
+            "b) Z boku"
           ],
           "explanation": "„Z góry dziękuję” to stałe wyrażenie, którym dziękujemy przed otrzymaniem pomocy. Pozostałe warianty nie są używane w listach.",
           "grammar_point": "rejestr-formalny"
@@ -708,9 +813,9 @@
           "id": "el2-10",
           "answer": "c) Z poważaniem",
           "options": [
-            "b) Na razie",
+            "a) Cześć",
             "c) Z poważaniem",
-            "a) Cześć"
+            "b) Na razie"
           ],
           "explanation": "„Z poważaniem” jest właściwe w e-mailu do sklepu. „Cześć” i „Na razie” są zbyt swobodne.",
           "grammar_point": "rejestr-formalny"

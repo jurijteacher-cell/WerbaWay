@@ -616,6 +616,111 @@
       ]
     },
     {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "gz · Wszystko razem (zadania zbiorcze)",
+      "instruction": "Mieszane zadania ze wszystkich porcji lekcji. Wybierz właściwą formę.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Teraz ___ do pracy, bo autobus się spóźnia. (pieszo)",
+          "answer": "idę",
+          "options": [
+            "idę",
+            "jadę",
+            "chodzę"
+          ],
+          "explanation": "Teraz, jeden kierunek, pieszo — iść.",
+          "grammar_point": "ruch-kierunek"
+        },
+        {
+          "id": "gz-2",
+          "text": "Co roku ___ na wakacje nad morze.",
+          "answer": "jeździmy",
+          "options": [
+            "jedziemy",
+            "chodzimy",
+            "jeździmy"
+          ],
+          "explanation": "Co roku — powtarzanie: jeździć.",
+          "grammar_point": "ruch-kierunek"
+        },
+        {
+          "id": "gz-3",
+          "text": "Wczoraj Taras ___ do Krakowa pociągiem.",
+          "answer": "jechał",
+          "options": [
+            "chodził",
+            "jechał",
+            "szedł"
+          ],
+          "explanation": "Pojazdem, jeden raz w drodze — jechać.",
+          "grammar_point": "ruch-pieszo-pojazdem"
+        },
+        {
+          "id": "gz-4",
+          "text": "Ira ___ do sklepu i kupiła chleb.",
+          "answer": "poszła",
+          "options": [
+            "szła",
+            "chodziła",
+            "poszła"
+          ],
+          "explanation": "Przeszły z wynikiem: pójść → poszła.",
+          "grammar_point": "ruch-przeszly"
+        },
+        {
+          "id": "gz-5",
+          "text": "Samochód ___ z parkingu i skręcił w lewo.",
+          "answer": "wyjechał",
+          "options": [
+            "dojechał",
+            "wyjechał",
+            "przyjechał"
+          ],
+          "explanation": "Z parkingu na zewnątrz: wy-.",
+          "grammar_point": "ruch-przedrostki"
+        },
+        {
+          "id": "gz-6",
+          "text": "Zawsze ___ do pracy przed ósmą. (przyjść)",
+          "answer": "przychodzę",
+          "options": [
+            "przyjdę",
+            "przychodzę",
+            "przyjeżdżam"
+          ],
+          "explanation": "Zawsze — niedokonany: przychodzić.",
+          "grammar_point": "ruch-przedrostki-aspekt"
+        },
+        {
+          "id": "gz-7",
+          "text": "Wracam ___ dentysty o czwartej.",
+          "answer": "od",
+          "options": [
+            "do",
+            "z",
+            "od"
+          ],
+          "explanation": "Skąd? Od osoby: od dentysty.",
+          "grammar_point": "ruch-dokad-skad"
+        },
+        {
+          "id": "gz-8",
+          "text": "Do pracy jeżdżę ___.",
+          "answer": "tramwajem",
+          "options": [
+            "tramwajem",
+            "w tramwaju",
+            "tramwaj"
+          ],
+          "explanation": "Czym? — narzędnik.",
+          "grammar_point": "ruch-czym"
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -623,140 +728,140 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Adam: Kasa biletowa, dzień dobry. Słucham.\n\nKatarzyna: Dzień dobry. Chcę kupić bilet do Krakowa na jutro rano. {el1-1}\n\nAdam: Najbliższy pociąg jest o 5:50 i jedzie bezpośrednio. Drugi, o 6:10, jedzie z przesiadką w Bochni.\n\nKatarzyna: {el1-2}\n\nAdam: Dobrze. Bilet w jedną stronę czy powrotny?\n\nKatarzyna: {el1-3}\n\nAdam: To będzie trzydzieści osiem złotych. Płaci pani gotówką czy kartą?\n\nKatarzyna: {el1-4}\n\nAdam: {el1-5}\n\nKatarzyna: Proszę. {el1-6}\n\nAdam: {el1-7}\n\nKatarzyna: {el1-8}",
       "bank": [
-        "a) Nie, dziękuję, już mam bilet.",
-        "b) O której godzinie jest najbliższe połączenie?",
-        "c) Czasem się zdarzają, ale rzadko.",
-        "d) Czy pociągi często mają opóźnienia?",
-        "e) Powrotny, bo wracam jeszcze tego samego dnia.",
-        "f) Poproszę ten bezpośredni.",
-        "g) Oczywiście, proszę przyłożyć kartę do terminala.",
-        "h) Kartą, jeśli można.",
+        "a) Oczywiście, proszę przyłożyć kartę do terminala.",
+        "b) Kartą, jeśli można.",
+        "c) Poproszę ten bezpośredni.",
+        "d) Nie, dziękuję, już mam bilet.",
+        "e) Czy pociągi często mają opóźnienia?",
+        "f) Czasem się zdarzają, ale rzadko.",
+        "g) Niestety kasa jest już zamknięta.",
+        "h) Powrotny, bo wracam jeszcze tego samego dnia.",
         "i) W takim razie dziękuję i do widzenia.",
-        "j) Niestety kasa jest już zamknięta."
+        "j) O której godzinie jest najbliższe połączenie?"
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "b) O której godzinie jest najbliższe połączenie?",
+          "answer": "j) O której godzinie jest najbliższe połączenie?",
           "options": [
-            "a) Nie, dziękuję, już mam bilet.",
-            "b) O której godzinie jest najbliższe połączenie?",
-            "c) Czasem się zdarzają, ale rzadko.",
-            "d) Czy pociągi często mają opóźnienia?",
-            "e) Powrotny, bo wracam jeszcze tego samego dnia.",
-            "f) Poproszę ten bezpośredni.",
-            "g) Oczywiście, proszę przyłożyć kartę do terminala.",
-            "h) Kartą, jeśli można.",
+            "a) Oczywiście, proszę przyłożyć kartę do terminala.",
+            "b) Kartą, jeśli można.",
+            "c) Poproszę ten bezpośredni.",
+            "d) Nie, dziękuję, już mam bilet.",
+            "e) Czy pociągi często mają opóźnienia?",
+            "f) Czasem się zdarzają, ale rzadko.",
+            "g) Niestety kasa jest już zamknięta.",
+            "h) Powrotny, bo wracam jeszcze tego samego dnia.",
             "i) W takim razie dziękuję i do widzenia.",
-            "j) Niestety kasa jest już zamknięta."
+            "j) O której godzinie jest najbliższe połączenie?"
           ],
           "explanation": "Adam odpowiada, o której odjeżdża najbliższy pociąg, więc Katarzyna pytała o godzinę połączenia.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "f) Poproszę ten bezpośredni.",
+          "answer": "c) Poproszę ten bezpośredni.",
           "options": [
-            "a) Nie, dziękuję, już mam bilet.",
-            "b) O której godzinie jest najbliższe połączenie?",
-            "c) Czasem się zdarzają, ale rzadko.",
-            "d) Czy pociągi często mają opóźnienia?",
-            "e) Powrotny, bo wracam jeszcze tego samego dnia.",
-            "f) Poproszę ten bezpośredni.",
-            "g) Oczywiście, proszę przyłożyć kartę do terminala.",
-            "h) Kartą, jeśli można.",
+            "a) Oczywiście, proszę przyłożyć kartę do terminala.",
+            "b) Kartą, jeśli można.",
+            "c) Poproszę ten bezpośredni.",
+            "d) Nie, dziękuję, już mam bilet.",
+            "e) Czy pociągi często mają opóźnienia?",
+            "f) Czasem się zdarzają, ale rzadko.",
+            "g) Niestety kasa jest już zamknięta.",
+            "h) Powrotny, bo wracam jeszcze tego samego dnia.",
             "i) W takim razie dziękuję i do widzenia.",
-            "j) Niestety kasa jest już zamknięta."
+            "j) O której godzinie jest najbliższe połączenie?"
           ],
           "explanation": "Adam podał dwa pociągi: bezpośredni i z przesiadką. Katarzyna wybiera pierwszy z nich.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "e) Powrotny, bo wracam jeszcze tego samego dnia.",
+          "answer": "h) Powrotny, bo wracam jeszcze tego samego dnia.",
           "options": [
-            "a) Nie, dziękuję, już mam bilet.",
-            "b) O której godzinie jest najbliższe połączenie?",
-            "c) Czasem się zdarzają, ale rzadko.",
-            "d) Czy pociągi często mają opóźnienia?",
-            "e) Powrotny, bo wracam jeszcze tego samego dnia.",
-            "f) Poproszę ten bezpośredni.",
-            "g) Oczywiście, proszę przyłożyć kartę do terminala.",
-            "h) Kartą, jeśli można.",
+            "a) Oczywiście, proszę przyłożyć kartę do terminala.",
+            "b) Kartą, jeśli można.",
+            "c) Poproszę ten bezpośredni.",
+            "d) Nie, dziękuję, już mam bilet.",
+            "e) Czy pociągi często mają opóźnienia?",
+            "f) Czasem się zdarzają, ale rzadko.",
+            "g) Niestety kasa jest już zamknięta.",
+            "h) Powrotny, bo wracam jeszcze tego samego dnia.",
             "i) W takim razie dziękuję i do widzenia.",
-            "j) Niestety kasa jest już zamknięta."
+            "j) O której godzinie jest najbliższe połączenie?"
           ],
           "explanation": "Adam pyta o rodzaj biletu. Odpowiedź „Powrotny” z uzasadnieniem jest pełną, naturalną reakcją.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "h) Kartą, jeśli można.",
+          "answer": "b) Kartą, jeśli można.",
           "options": [
-            "a) Nie, dziękuję, już mam bilet.",
-            "b) O której godzinie jest najbliższe połączenie?",
-            "c) Czasem się zdarzają, ale rzadko.",
-            "d) Czy pociągi często mają opóźnienia?",
-            "e) Powrotny, bo wracam jeszcze tego samego dnia.",
-            "f) Poproszę ten bezpośredni.",
-            "g) Oczywiście, proszę przyłożyć kartę do terminala.",
-            "h) Kartą, jeśli można.",
+            "a) Oczywiście, proszę przyłożyć kartę do terminala.",
+            "b) Kartą, jeśli można.",
+            "c) Poproszę ten bezpośredni.",
+            "d) Nie, dziękuję, już mam bilet.",
+            "e) Czy pociągi często mają opóźnienia?",
+            "f) Czasem się zdarzają, ale rzadko.",
+            "g) Niestety kasa jest już zamknięta.",
+            "h) Powrotny, bo wracam jeszcze tego samego dnia.",
             "i) W takim razie dziękuję i do widzenia.",
-            "j) Niestety kasa jest już zamknięta."
+            "j) O której godzinie jest najbliższe połączenie?"
           ],
           "explanation": "Adam pyta, czy płaci gotówką, czy kartą. „Kartą” jest odpowiedzią, a „jeśli można” brzmi grzecznie.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "g) Oczywiście, proszę przyłożyć kartę do terminala.",
+          "answer": "a) Oczywiście, proszę przyłożyć kartę do terminala.",
           "options": [
-            "a) Nie, dziękuję, już mam bilet.",
-            "b) O której godzinie jest najbliższe połączenie?",
-            "c) Czasem się zdarzają, ale rzadko.",
-            "d) Czy pociągi często mają opóźnienia?",
-            "e) Powrotny, bo wracam jeszcze tego samego dnia.",
-            "f) Poproszę ten bezpośredni.",
-            "g) Oczywiście, proszę przyłożyć kartę do terminala.",
-            "h) Kartą, jeśli można.",
+            "a) Oczywiście, proszę przyłożyć kartę do terminala.",
+            "b) Kartą, jeśli można.",
+            "c) Poproszę ten bezpośredni.",
+            "d) Nie, dziękuję, już mam bilet.",
+            "e) Czy pociągi często mają opóźnienia?",
+            "f) Czasem się zdarzają, ale rzadko.",
+            "g) Niestety kasa jest już zamknięta.",
+            "h) Powrotny, bo wracam jeszcze tego samego dnia.",
             "i) W takim razie dziękuję i do widzenia.",
-            "j) Niestety kasa jest już zamknięta."
+            "j) O której godzinie jest najbliższe połączenie?"
           ],
           "explanation": "Adam zgadza się na płatność kartą i prosi o przyłożenie jej do terminala. „Niestety kasa jest zamknięta” nie pasuje do sytuacji.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "d) Czy pociągi często mają opóźnienia?",
+          "answer": "e) Czy pociągi często mają opóźnienia?",
           "options": [
-            "a) Nie, dziękuję, już mam bilet.",
-            "b) O której godzinie jest najbliższe połączenie?",
-            "c) Czasem się zdarzają, ale rzadko.",
-            "d) Czy pociągi często mają opóźnienia?",
-            "e) Powrotny, bo wracam jeszcze tego samego dnia.",
-            "f) Poproszę ten bezpośredni.",
-            "g) Oczywiście, proszę przyłożyć kartę do terminala.",
-            "h) Kartą, jeśli można.",
+            "a) Oczywiście, proszę przyłożyć kartę do terminala.",
+            "b) Kartą, jeśli można.",
+            "c) Poproszę ten bezpośredni.",
+            "d) Nie, dziękuję, już mam bilet.",
+            "e) Czy pociągi często mają opóźnienia?",
+            "f) Czasem się zdarzają, ale rzadko.",
+            "g) Niestety kasa jest już zamknięta.",
+            "h) Powrotny, bo wracam jeszcze tego samego dnia.",
             "i) W takim razie dziękuję i do widzenia.",
-            "j) Niestety kasa jest już zamknięta."
+            "j) O której godzinie jest najbliższe połączenie?"
           ],
           "explanation": "Po zapłaceniu Katarzyna pyta o coś, co jest dla niej ważne w dojazdach. Adam odpowiada na pytanie o opóźnienia.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "c) Czasem się zdarzają, ale rzadko.",
+          "answer": "f) Czasem się zdarzają, ale rzadko.",
           "options": [
-            "a) Nie, dziękuję, już mam bilet.",
-            "b) O której godzinie jest najbliższe połączenie?",
-            "c) Czasem się zdarzają, ale rzadko.",
-            "d) Czy pociągi często mają opóźnienia?",
-            "e) Powrotny, bo wracam jeszcze tego samego dnia.",
-            "f) Poproszę ten bezpośredni.",
-            "g) Oczywiście, proszę przyłożyć kartę do terminala.",
-            "h) Kartą, jeśli można.",
+            "a) Oczywiście, proszę przyłożyć kartę do terminala.",
+            "b) Kartą, jeśli można.",
+            "c) Poproszę ten bezpośredni.",
+            "d) Nie, dziękuję, już mam bilet.",
+            "e) Czy pociągi często mają opóźnienia?",
+            "f) Czasem się zdarzają, ale rzadko.",
+            "g) Niestety kasa jest już zamknięta.",
+            "h) Powrotny, bo wracam jeszcze tego samego dnia.",
             "i) W takim razie dziękuję i do widzenia.",
-            "j) Niestety kasa jest już zamknięta."
+            "j) O której godzinie jest najbliższe połączenie?"
           ],
           "explanation": "To odpowiedź na pytanie o opóźnienia: czasem są, ale rzadko. Pasuje do poprzedniej repliki Katarzyny.",
           "grammar_point": "slownictwo"
@@ -765,16 +870,16 @@
           "id": "el1-8",
           "answer": "i) W takim razie dziękuję i do widzenia.",
           "options": [
-            "a) Nie, dziękuję, już mam bilet.",
-            "b) O której godzinie jest najbliższe połączenie?",
-            "c) Czasem się zdarzają, ale rzadko.",
-            "d) Czy pociągi często mają opóźnienia?",
-            "e) Powrotny, bo wracam jeszcze tego samego dnia.",
-            "f) Poproszę ten bezpośredni.",
-            "g) Oczywiście, proszę przyłożyć kartę do terminala.",
-            "h) Kartą, jeśli można.",
+            "a) Oczywiście, proszę przyłożyć kartę do terminala.",
+            "b) Kartą, jeśli można.",
+            "c) Poproszę ten bezpośredni.",
+            "d) Nie, dziękuję, już mam bilet.",
+            "e) Czy pociągi często mają opóźnienia?",
+            "f) Czasem się zdarzają, ale rzadko.",
+            "g) Niestety kasa jest już zamknięta.",
+            "h) Powrotny, bo wracam jeszcze tego samego dnia.",
             "i) W takim razie dziękuję i do widzenia.",
-            "j) Niestety kasa jest już zamknięta."
+            "j) O której godzinie jest najbliższe połączenie?"
           ],
           "explanation": "Na koniec Katarzyna dziękuje za informacje i się żegna. „W takim razie” podsumowuje rozmowę.",
           "grammar_point": "slownictwo"
@@ -793,8 +898,8 @@
           "id": "el2-1",
           "answer": "b) w sprawie",
           "options": [
-            "c) za sprawą",
             "a) o sprawie",
+            "c) za sprawą",
             "b) w sprawie"
           ],
           "explanation": "„W sprawie” to stała formuła listu: „piszę w sprawie pociągu”. „O sprawie” i „za sprawą” zmieniają sens zdania.",
@@ -805,8 +910,8 @@
           "answer": "c) w",
           "options": [
             "c) w",
-            "b) na",
-            "a) od"
+            "a) od",
+            "b) na"
           ],
           "explanation": "Dzień tygodnia w dacie podajemy z „w”: „w poniedziałek”. „Od” i „na” nie pasują do odjazdu pociągu.",
           "grammar_point": "rejestr-formalny"
@@ -815,8 +920,8 @@
           "id": "el2-3",
           "answer": "a) na",
           "options": [
-            "c) przy",
             "b) w",
+            "c) przy",
             "a) na"
           ],
           "explanation": "Mówimy „na stacji”. „W stacji” i „przy stacji” nie brzmią naturalnie.",
@@ -826,9 +931,9 @@
           "id": "el2-4",
           "answer": "a) proszę",
           "options": [
-            "c) mówię",
+            "b) pytam",
             "a) proszę",
-            "b) pytam"
+            "c) mówię"
           ],
           "explanation": "Prosimy „o zwrot kosztów”. Czasowniki „pytam” i „mówię” nie tworzą tej kolokacji.",
           "grammar_point": "rejestr-formalny"
@@ -837,9 +942,9 @@
           "id": "el2-5",
           "answer": "b) Do",
           "options": [
-            "c) Na",
+            "a) Z",
             "b) Do",
-            "a) Z"
+            "c) Na"
           ],
           "explanation": "Dokumenty dołączamy „do wniosku”. „Z wniosku” i „na wniosku” mają inne znaczenie.",
           "grammar_point": "rejestr-formalny"
@@ -859,9 +964,9 @@
           "id": "el2-7",
           "answer": "a) czy",
           "options": [
-            "c) żeby",
+            "b) że",
             "a) czy",
-            "b) że"
+            "c) żeby"
           ],
           "explanation": "Pytanie pośrednie po „zapytać” wymaga „czy”. „Że” i „żeby” nie tworzą pytania.",
           "grammar_point": "rejestr-formalny"
@@ -881,8 +986,8 @@
           "id": "el2-9",
           "answer": "a) Z góry",
           "options": [
-            "c) Z boku",
             "b) Z dołu",
+            "c) Z boku",
             "a) Z góry"
           ],
           "explanation": "„Z góry dziękuję” to stała formuła, gdy prosimy o pomoc lub rozpatrzenie sprawy. Pozostałe nie są formułami listu.",

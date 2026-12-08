@@ -619,6 +619,111 @@
       ]
     },
     {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "gz · Wszystko razem (zadania zbiorcze)",
+      "instruction": "Mieszane zadania ze wszystkich porcji lekcji. Wybierz właściwą formę.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Na przystanku czekało ___ chłopaków.",
+          "answer": "dwóch",
+          "options": [
+            "dwóch",
+            "dwa",
+            "dwie"
+          ],
+          "explanation": "Mężczyźni: dwóch + dopełniacz.",
+          "grammar_point": "meskoosobowe-vs-reszta"
+        },
+        {
+          "id": "gz-2",
+          "text": "Na stole leżą ___ telefony.",
+          "answer": "trzy",
+          "options": [
+            "trzech",
+            "troje",
+            "trzy"
+          ],
+          "explanation": "Rzeczy: trzy.",
+          "grammar_point": "meskoosobowe-vs-reszta"
+        },
+        {
+          "id": "gz-3",
+          "text": "___ studentów przyszło na zajęcia. (5)",
+          "answer": "Pięciu",
+          "options": [
+            "Pięciu",
+            "Pięć",
+            "Pięciorga"
+          ],
+          "explanation": "Mężczyźni: pięciu + czasownik w 3. os. lp. n.",
+          "grammar_point": "meskoosobowe-forma"
+        },
+        {
+          "id": "gz-4",
+          "text": "Rozmawiałam z ___ kolegami. (4)",
+          "answer": "czterema",
+          "options": [
+            "czterech",
+            "czterema",
+            "cztery"
+          ],
+          "explanation": "Z + narzędnik: czterema.",
+          "grammar_point": "liczebnik-przypadki"
+        },
+        {
+          "id": "gz-5",
+          "text": "___ was jest w grupie?",
+          "answer": "Ilu",
+          "options": [
+            "Ilu",
+            "Ile",
+            "Ilo"
+          ],
+          "explanation": "Liczymy ludzi (męskoosobowo): ilu.",
+          "grammar_point": "ilu-ile"
+        },
+        {
+          "id": "gz-6",
+          "text": "Mamy ___ dzieci.",
+          "answer": "dwoje",
+          "options": [
+            "dwoje",
+            "dwóch",
+            "dwa"
+          ],
+          "explanation": "Dzieci — liczebnik zbiorowy.",
+          "grammar_point": "zbiorowe-forma"
+        },
+        {
+          "id": "gz-7",
+          "text": "Przyszło ___ przyjaciół: Ola i Marek.",
+          "answer": "dwoje",
+          "options": [
+            "dwóch",
+            "dwoje",
+            "dwie"
+          ],
+          "explanation": "Mężczyzna + kobieta: dwoje.",
+          "grammar_point": "meskoosobowe-vs-zbiorowe"
+        },
+        {
+          "id": "gz-8",
+          "text": "Było ___ troje: ja, Ira i Kuba.",
+          "answer": "nas",
+          "options": [
+            "my",
+            "nami",
+            "nas"
+          ],
+          "explanation": "Było nas troje.",
+          "grammar_point": "osoby-nas-ich"
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -626,158 +731,158 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Pracownik: Wypożyczalnia busów, słucham.\n\nMarek: Cześć. Potrzebujemy busa na weekend do Wrocławia. {el1-1}\n\nPracownik: {el1-2} Na kiedy chcieliby państwo wynająć?\n\nMarek: {el1-3}\n\nPracownik: Dobrze, bus jest wolny. Wynajem na trzy dni kosztuje osiemset złotych.\n\nMarek: {el1-4}\n\nPracownik: {el1-5}\n\nMarek: {el1-6} Czy trzeba zostawić kaucję?\n\nPracownik: Tak, tysiąc złotych. {el1-7}\n\nMarek: {el1-8}",
       "bank": [
-        "a) Od piątku wieczorem do poniedziałku rano.",
-        "b) Dziewięć osób razem z kierowcą.",
-        "c) Osiemset to trochę dużo. Czy jest jakaś zniżka?",
-        "d) Zwrócimy ją po oddaniu auta.",
-        "e) Super, ogarniemy to. Dzięki za pomoc!",
+        "a) Ile osób może jechać takim busem?",
+        "b) Mogę zrobić zniżkę sto złotych, jeśli zarezerwuje pan przez internet.",
+        "c) Bus ma klimatyzację i nawigację.",
+        "d) Osiemset to trochę dużo. Czy jest jakaś zniżka?",
+        "e) Dziewięć osób razem z kierowcą.",
         "f) Bus ma już ponad dziesięć lat.",
-        "g) Mogę zrobić zniżkę sto złotych, jeśli zarezerwuje pan przez internet.",
-        "h) W takim razie rezerwuję od razu.",
-        "i) Ile osób może jechać takim busem?",
-        "j) Bus ma klimatyzację i nawigację."
+        "g) Super, ogarniemy to. Dzięki za pomoc!",
+        "h) Od piątku wieczorem do poniedziałku rano.",
+        "i) W takim razie rezerwuję od razu.",
+        "j) Zwrócimy ją po oddaniu auta."
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "i) Ile osób może jechać takim busem?",
+          "answer": "a) Ile osób może jechać takim busem?",
           "options": [
-            "a) Od piątku wieczorem do poniedziałku rano.",
-            "b) Dziewięć osób razem z kierowcą.",
-            "c) Osiemset to trochę dużo. Czy jest jakaś zniżka?",
-            "d) Zwrócimy ją po oddaniu auta.",
-            "e) Super, ogarniemy to. Dzięki za pomoc!",
+            "a) Ile osób może jechać takim busem?",
+            "b) Mogę zrobić zniżkę sto złotych, jeśli zarezerwuje pan przez internet.",
+            "c) Bus ma klimatyzację i nawigację.",
+            "d) Osiemset to trochę dużo. Czy jest jakaś zniżka?",
+            "e) Dziewięć osób razem z kierowcą.",
             "f) Bus ma już ponad dziesięć lat.",
-            "g) Mogę zrobić zniżkę sto złotych, jeśli zarezerwuje pan przez internet.",
-            "h) W takim razie rezerwuję od razu.",
-            "i) Ile osób może jechać takim busem?",
-            "j) Bus ma klimatyzację i nawigację."
+            "g) Super, ogarniemy to. Dzięki za pomoc!",
+            "h) Od piątku wieczorem do poniedziałku rano.",
+            "i) W takim razie rezerwuję od razu.",
+            "j) Zwrócimy ją po oddaniu auta."
           ],
           "explanation": "Marek pyta o pojemność auta, bo jedzie duża ekipa. Odpowiedź pracownika podaje liczbę osób.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "b) Dziewięć osób razem z kierowcą.",
+          "answer": "e) Dziewięć osób razem z kierowcą.",
           "options": [
-            "a) Od piątku wieczorem do poniedziałku rano.",
-            "b) Dziewięć osób razem z kierowcą.",
-            "c) Osiemset to trochę dużo. Czy jest jakaś zniżka?",
-            "d) Zwrócimy ją po oddaniu auta.",
-            "e) Super, ogarniemy to. Dzięki za pomoc!",
+            "a) Ile osób może jechać takim busem?",
+            "b) Mogę zrobić zniżkę sto złotych, jeśli zarezerwuje pan przez internet.",
+            "c) Bus ma klimatyzację i nawigację.",
+            "d) Osiemset to trochę dużo. Czy jest jakaś zniżka?",
+            "e) Dziewięć osób razem z kierowcą.",
             "f) Bus ma już ponad dziesięć lat.",
-            "g) Mogę zrobić zniżkę sto złotych, jeśli zarezerwuje pan przez internet.",
-            "h) W takim razie rezerwuję od razu.",
-            "i) Ile osób może jechać takim busem?",
-            "j) Bus ma klimatyzację i nawigację."
+            "g) Super, ogarniemy to. Dzięki za pomoc!",
+            "h) Od piątku wieczorem do poniedziałku rano.",
+            "i) W takim razie rezerwuję od razu.",
+            "j) Zwrócimy ją po oddaniu auta."
           ],
           "explanation": "To dokładna odpowiedź na pytanie o liczbę miejsc. Zaraz potem pracownik pyta o termin.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "a) Od piątku wieczorem do poniedziałku rano.",
+          "answer": "h) Od piątku wieczorem do poniedziałku rano.",
           "options": [
-            "a) Od piątku wieczorem do poniedziałku rano.",
-            "b) Dziewięć osób razem z kierowcą.",
-            "c) Osiemset to trochę dużo. Czy jest jakaś zniżka?",
-            "d) Zwrócimy ją po oddaniu auta.",
-            "e) Super, ogarniemy to. Dzięki za pomoc!",
+            "a) Ile osób może jechać takim busem?",
+            "b) Mogę zrobić zniżkę sto złotych, jeśli zarezerwuje pan przez internet.",
+            "c) Bus ma klimatyzację i nawigację.",
+            "d) Osiemset to trochę dużo. Czy jest jakaś zniżka?",
+            "e) Dziewięć osób razem z kierowcą.",
             "f) Bus ma już ponad dziesięć lat.",
-            "g) Mogę zrobić zniżkę sto złotych, jeśli zarezerwuje pan przez internet.",
-            "h) W takim razie rezerwuję od razu.",
-            "i) Ile osób może jechać takim busem?",
-            "j) Bus ma klimatyzację i nawigację."
+            "g) Super, ogarniemy to. Dzięki za pomoc!",
+            "h) Od piątku wieczorem do poniedziałku rano.",
+            "i) W takim razie rezerwuję od razu.",
+            "j) Zwrócimy ją po oddaniu auta."
           ],
           "explanation": "Pracownik zapytał „na kiedy”, więc Marek podaje daty i godziny. Pasuje też do wyjazdu na weekend.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "c) Osiemset to trochę dużo. Czy jest jakaś zniżka?",
+          "answer": "d) Osiemset to trochę dużo. Czy jest jakaś zniżka?",
           "options": [
-            "a) Od piątku wieczorem do poniedziałku rano.",
-            "b) Dziewięć osób razem z kierowcą.",
-            "c) Osiemset to trochę dużo. Czy jest jakaś zniżka?",
-            "d) Zwrócimy ją po oddaniu auta.",
-            "e) Super, ogarniemy to. Dzięki za pomoc!",
+            "a) Ile osób może jechać takim busem?",
+            "b) Mogę zrobić zniżkę sto złotych, jeśli zarezerwuje pan przez internet.",
+            "c) Bus ma klimatyzację i nawigację.",
+            "d) Osiemset to trochę dużo. Czy jest jakaś zniżka?",
+            "e) Dziewięć osób razem z kierowcą.",
             "f) Bus ma już ponad dziesięć lat.",
-            "g) Mogę zrobić zniżkę sto złotych, jeśli zarezerwuje pan przez internet.",
-            "h) W takim razie rezerwuję od razu.",
-            "i) Ile osób może jechać takim busem?",
-            "j) Bus ma klimatyzację i nawigację."
+            "g) Super, ogarniemy to. Dzięki za pomoc!",
+            "h) Od piątku wieczorem do poniedziałku rano.",
+            "i) W takim razie rezerwuję od razu.",
+            "j) Zwrócimy ją po oddaniu auta."
           ],
           "explanation": "Po usłyszeniu ceny Marek negocjuje. „Trochę dużo” to łagodny sposób na powiedzenie, że cena jest wysoka.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "g) Mogę zrobić zniżkę sto złotych, jeśli zarezerwuje pan przez internet.",
+          "answer": "b) Mogę zrobić zniżkę sto złotych, jeśli zarezerwuje pan przez internet.",
           "options": [
-            "a) Od piątku wieczorem do poniedziałku rano.",
-            "b) Dziewięć osób razem z kierowcą.",
-            "c) Osiemset to trochę dużo. Czy jest jakaś zniżka?",
-            "d) Zwrócimy ją po oddaniu auta.",
-            "e) Super, ogarniemy to. Dzięki za pomoc!",
+            "a) Ile osób może jechać takim busem?",
+            "b) Mogę zrobić zniżkę sto złotych, jeśli zarezerwuje pan przez internet.",
+            "c) Bus ma klimatyzację i nawigację.",
+            "d) Osiemset to trochę dużo. Czy jest jakaś zniżka?",
+            "e) Dziewięć osób razem z kierowcą.",
             "f) Bus ma już ponad dziesięć lat.",
-            "g) Mogę zrobić zniżkę sto złotych, jeśli zarezerwuje pan przez internet.",
-            "h) W takim razie rezerwuję od razu.",
-            "i) Ile osób może jechać takim busem?",
-            "j) Bus ma klimatyzację i nawigację."
+            "g) Super, ogarniemy to. Dzięki za pomoc!",
+            "h) Od piątku wieczorem do poniedziałku rano.",
+            "i) W takim razie rezerwuję od razu.",
+            "j) Zwrócimy ją po oddaniu auta."
           ],
           "explanation": "Pracownik odpowiada na pytanie o zniżkę i podaje warunek. Informacja o wieku busa nie jest reakcją na to pytanie.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "h) W takim razie rezerwuję od razu.",
+          "answer": "i) W takim razie rezerwuję od razu.",
           "options": [
-            "a) Od piątku wieczorem do poniedziałku rano.",
-            "b) Dziewięć osób razem z kierowcą.",
-            "c) Osiemset to trochę dużo. Czy jest jakaś zniżka?",
-            "d) Zwrócimy ją po oddaniu auta.",
-            "e) Super, ogarniemy to. Dzięki za pomoc!",
+            "a) Ile osób może jechać takim busem?",
+            "b) Mogę zrobić zniżkę sto złotych, jeśli zarezerwuje pan przez internet.",
+            "c) Bus ma klimatyzację i nawigację.",
+            "d) Osiemset to trochę dużo. Czy jest jakaś zniżka?",
+            "e) Dziewięć osób razem z kierowcą.",
             "f) Bus ma już ponad dziesięć lat.",
-            "g) Mogę zrobić zniżkę sto złotych, jeśli zarezerwuje pan przez internet.",
-            "h) W takim razie rezerwuję od razu.",
-            "i) Ile osób może jechać takim busem?",
-            "j) Bus ma klimatyzację i nawigację."
+            "g) Super, ogarniemy to. Dzięki za pomoc!",
+            "h) Od piątku wieczorem do poniedziałku rano.",
+            "i) W takim razie rezerwuję od razu.",
+            "j) Zwrócimy ją po oddaniu auta."
           ],
           "explanation": "„W takim razie” oznacza decyzję po usłyszeniu oferty. Potem Marek pyta jeszcze o kaucję.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "d) Zwrócimy ją po oddaniu auta.",
+          "answer": "j) Zwrócimy ją po oddaniu auta.",
           "options": [
-            "a) Od piątku wieczorem do poniedziałku rano.",
-            "b) Dziewięć osób razem z kierowcą.",
-            "c) Osiemset to trochę dużo. Czy jest jakaś zniżka?",
-            "d) Zwrócimy ją po oddaniu auta.",
-            "e) Super, ogarniemy to. Dzięki za pomoc!",
+            "a) Ile osób może jechać takim busem?",
+            "b) Mogę zrobić zniżkę sto złotych, jeśli zarezerwuje pan przez internet.",
+            "c) Bus ma klimatyzację i nawigację.",
+            "d) Osiemset to trochę dużo. Czy jest jakaś zniżka?",
+            "e) Dziewięć osób razem z kierowcą.",
             "f) Bus ma już ponad dziesięć lat.",
-            "g) Mogę zrobić zniżkę sto złotych, jeśli zarezerwuje pan przez internet.",
-            "h) W takim razie rezerwuję od razu.",
-            "i) Ile osób może jechać takim busem?",
-            "j) Bus ma klimatyzację i nawigację."
+            "g) Super, ogarniemy to. Dzięki za pomoc!",
+            "h) Od piątku wieczorem do poniedziałku rano.",
+            "i) W takim razie rezerwuję od razu.",
+            "j) Zwrócimy ją po oddaniu auta."
           ],
           "explanation": "Pracownik wyjaśnia, co stanie się z kaucją („ją”). To logiczne dopełnienie zdania „Tak, tysiąc złotych”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "e) Super, ogarniemy to. Dzięki za pomoc!",
+          "answer": "g) Super, ogarniemy to. Dzięki za pomoc!",
           "options": [
-            "a) Od piątku wieczorem do poniedziałku rano.",
-            "b) Dziewięć osób razem z kierowcą.",
-            "c) Osiemset to trochę dużo. Czy jest jakaś zniżka?",
-            "d) Zwrócimy ją po oddaniu auta.",
-            "e) Super, ogarniemy to. Dzięki za pomoc!",
+            "a) Ile osób może jechać takim busem?",
+            "b) Mogę zrobić zniżkę sto złotych, jeśli zarezerwuje pan przez internet.",
+            "c) Bus ma klimatyzację i nawigację.",
+            "d) Osiemset to trochę dużo. Czy jest jakaś zniżka?",
+            "e) Dziewięć osób razem z kierowcą.",
             "f) Bus ma już ponad dziesięć lat.",
-            "g) Mogę zrobić zniżkę sto złotych, jeśli zarezerwuje pan przez internet.",
-            "h) W takim razie rezerwuję od razu.",
-            "i) Ile osób może jechać takim busem?",
-            "j) Bus ma klimatyzację i nawigację."
+            "g) Super, ogarniemy to. Dzięki za pomoc!",
+            "h) Od piątku wieczorem do poniedziałku rano.",
+            "i) W takim razie rezerwuję od razu.",
+            "j) Zwrócimy ją po oddaniu auta."
           ],
           "explanation": "Marek kończy rozmowę luźno i z podziękowaniem, bo wszystko jest już ustalone. Informacja o klimatyzacji busa nie pasuje do zakończenia rozmowy.",
           "grammar_point": "slownictwo"

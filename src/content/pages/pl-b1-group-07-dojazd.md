@@ -90,36 +90,224 @@ Zadania komunikacyjne
 
 ---
 
-## 6. Gramatyka: czasowniki ruchu — część 1
+## 6. Gramatyka: czasowniki ruchu
 
-Prezentacja krok po kroku: pieszo czy pojazdem, jeden kierunek czy wiele, odmiana w czasie teraźniejszym i przeszłym, słowa-sygnały, inne pary i znaczenia przenośne.
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-07-dojazd/slides?part=1">
-Slajdy gramatyczne — część 1
+<b>Iść czy chodzić? Jechać czy jeździć?</b><br>Po tej lekcji powiesz, dokąd idziesz teraz, dokąd chodzisz co dzień i jak dojechać do celu.
+
+</div></aside>
+
+### ⚖️ Pieszo czy pojazdem?
+
+|   | iść / chodzić | jechać / jeździć |
+| --- | --- | --- |
+| zasada | pieszo, na nogach | autobus, tramwaj, rower, samochód |
+| przykłady | <b>Idę</b> na przystanek.<br>Codziennie <b>chodzę</b> do pracy. | <b>Jadę</b> tramwajem.<br>Codziennie <b>jeżdżę</b> rowerem. |
+
+📌 Rower i hulajnoga to też pojazd: jadę rowerem.
+
+### ⚖️ Jeden kierunek czy wiele?
+
+|   | iść / jechać | chodzić / jeździć |
+| --- | --- | --- |
+| zasada | teraz, w jedną stronę, ten jeden raz | regularnie, często, tam i z powrotem |
+| przykłady | Teraz <b>idę</b> do pracy.<br>Jutro <b>jadę</b> do Gdańska. | Codziennie <b>chodzę</b> do pracy.<br>Często <b>jeżdżę</b> do Gdańska. |
+
+📌 Iść, jechać — jedna droga. Chodzić, jeździć — droga, która się powtarza.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-07-dojazd/grammar?blocks=g1">
+1. Pieszo czy pojazdem? Teraz czy regularnie?
 </embed>
 
-<b>Ćwiczenia do części 1</b> — iść czy chodzić, formy, sygnały, inne pary.
+### 📋 Czas teraźniejszy
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-07-dojazd/grammar?blocks=g1-g4">
-Ćwiczenia gramatyczne — część 1
+| osoba | iść | chodzić | jechać | jeździć |
+| --- | --- | --- | --- | --- |
+| ja | idę | chodzę | <b>jadę</b> | <b>jeżdżę</b> |
+| ty | idziesz | chodzisz | jedziesz | jeździsz |
+| on / ona | idzie | chodzi | jedzie | jeździ |
+| my | idziemy | chodzimy | jedziemy | jeździmy |
+| wy | idziecie | chodzicie | jedziecie | jeździcie |
+| oni / one | idą | chodzą | <b>jadą</b> | <b>jeżdżą</b> |
+
+📌 Jadę, jadą — ale jedziesz. Jeżdżę, jeżdżą — ale jeździsz.
+
+### 📋 Czas przeszły
+
+| osoba | iść | jechać | jeździć |
+| --- | --- | --- | --- |
+| ja (m.) | <b>szedłem</b> | jechałem | jeździłem |
+| ja (ż.) | <b>szłam</b> | jechałam | jeździłam |
+| on | <b>szedł</b> | jechał | jeździł |
+| ona | <b>szła</b> | jechała | jeździła |
+| oni | <b>szli</b> | jechali | jeździli |
+| one | szły | jechały | jeździły |
+
+📌 Iść ma w przeszłym inny temat: szedł, szła. Chodzić jest regularny: chodził, chodziła.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-07-dojazd/grammar?blocks=g2">
+2. Formy: teraz i w przeszłości
+</embed>
+
+### 📋 Kiedy który?
+
+| sygnał | forma | przykład |
+| --- | --- | --- |
+| teraz, właśnie | iść / jechać | Właśnie <b>jadę</b> do pracy. |
+| codziennie, często | chodzić / jeździć | Często <b>jeżdżę</b> pociągiem. |
+| jutro, w sobotę (plan) | iść / jechać | Jutro <b>idę</b> do kina. |
+| zawsze, nigdy, zwykle | chodzić / jeździć | Nigdy nie <b>chodzę</b> pieszo. |
+| umiem, lubię, uczę się | chodzić / jeździć | Umiem <b>jeździć</b> na nartach. |
+
+📌 Plan na jutro: idę, jadę — jak w ukraińskim «завтра їду».
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-07-dojazd/grammar?blocks=g3">
+3. Sygnał podpowiada
+</embed>
+
+### 📋 Inne pary
+
+| jeden kierunek | wiele kierunków | przykład |
+| --- | --- | --- |
+| lecieć | latać | Jutro <b>lecę</b> do Londynu. |
+| biec | biegać | Codziennie <b>biegam</b> w parku. |
+| płynąć | pływać | Statek <b>płynie</b> do Gdańska. |
+| nieść | nosić | <b>Niosę</b> ci kawę. |
+| wieźć | wozić | <b>Wożę</b> dzieci do szkoły. |
+
+📌 Para działa tak samo: teraz — lecę, regularnie — latam.
+
+### 💬 Znaczenia przenośne
+
+|   | Przykład |
+| --- | --- |
+| chodzić do szkoły = uczyć się tam | Syn <b>chodzi</b> do trzeciej klasy. |
+| Jak ci idzie? = czy ci się udaje? | Jak ci <b>idzie</b> w nowej pracy? |
+| chodzi o… = mowa o… | <b>Chodzi</b> o to, że się spóźnię. |
+| chodzić z kimś = być parą | Ola i Tomek <b>chodzą</b> ze sobą. |
+
+📌 Tu nie myślimy o kierunku — te zwroty zapamiętujemy w całości.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-07-dojazd/grammar?blocks=g4">
+4. Inne pary i znaczenia przenośne
 </embed>
 
 ---
 
-## 7. Gramatyka: czasowniki ruchu — część 2
+## 7. Gramatyka: przedrostki i kierunek
 
-Prezentacja krok po kroku: przedrostki i ich znaczenie, pary aspektowe, dokąd i skąd, czym jedziesz, formy, na które trzeba uważać, pułapki z ukraińskiego.
+### 🔧 Przedrostek zmienia kierunek
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-07-dojazd/slides?part=2">
-Slajdy gramatyczne — część 2
+1. <b>czasownik</b> → iść
+2. <b>dodaj przedrostek</b> → wy-
+3. <b>nowy czasownik</b> → wyjść
+
+➡️ iść → <b>wy</b>jść, jechać → <b>wy</b>jechać
+
+📌 Czasownik z przedrostkiem jest dokonany: wyjdę, wyjadę — to przyszłość.
+
+### 📋 Przedrostki: dokąd?
+
+| przedrostek | znaczenie | iść | jechać |
+| --- | --- | --- | --- |
+| w- | do środka | <b>w</b>ejść | wjechać |
+| wy- | na zewnątrz | <b>wy</b>jść | wyjechać |
+| przy- | do celu, przybyć | <b>przy</b>jść | przyjechać |
+| od- | oddalić się | <b>od</b>ejść | odjechać |
+| prze- | przez coś, obok | <b>prze</b>jść | przejechać |
+| do- | aż do końca drogi | dojść | dojechać |
+
+📌 Pociąg odjeżdża ze stacji, a potem przyjeżdża na następną.
+
+### 📋 Jeszcze pięć przedrostków
+
+| przedrostek | znaczenie | iść | jechać |
+| --- | --- | --- | --- |
+| po- | wyruszyć, zacząć drogę | <b>pó</b>jść | <b>po</b>jechać |
+| z- | w dół | <b>z</b>ejść | zjechać |
+| za- | po drodze, na chwilę | <b>za</b>jść | zajechać |
+| ob- | dookoła | <b>ob</b>ejść | objechać |
+| roz- | w różne strony | rozejść się | rozjechać się |
+
+📌 Pójść, pojechać — najczęstsza para do iść, jechać: jutro pójdę, pojadę.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-07-dojazd/grammar?blocks=g5">
+5. Który przedrostek?
 </embed>
 
-<b>Ćwiczenia do części 2</b> — przedrostki, pary, dokąd i skąd, pułapki na koniec.
+### 📋 Para aspektowa z przedrostkiem
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-07-dojazd/grammar?blocks=g5-g8">
-Ćwiczenia gramatyczne — część 2
+| dokonany | niedokonany | przykład |
+| --- | --- | --- |
+| wyjść | wy<b>chodzić</b> | Zwykle wychodzę o siódmej. |
+| przyjść | przy<b>chodzić</b> | Często przychodzi spóźniony. |
+| wjechać | w<b>jeżdżać</b> | Pociąg wjeżdża na stację. |
+| przyjechać | przy<b>jeżdżać</b> | Autobus przyjeżdża co kwadrans. |
+| dojechać | do<b>jeżdżać</b> | Codziennie dojeżdżam do pracy. |
+| przesiąść się | przesiadać się | Przesiadam się na dworcu. |
+
+📌 -chodzić, -jeżdżać: proces albo powtarzanie — jak w lekcji o aspekcie.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-07-dojazd/grammar?blocks=g6">
+6. Znajdź parę
 </embed>
 
+### 📋 Dokąd? Skąd?
+
+| dokąd? | skąd? | para przyimków |
+| --- | --- | --- |
+| <b>do</b> pracy | <b>z</b> pracy | do → z |
+| <b>na</b> dworzec | <b>z</b> dworca | na → z |
+| do lekarza | <b>od</b> lekarza | osoba: do → od |
+| nad morze | znad morza | nad → znad |
+
+📌 Dokąd? — kierunek. Skąd? — początek drogi.
+
+### 💬 Czym jedziesz?
+
+|   | Przykład |
+| --- | --- |
+| czym? — narzędnik | Jadę <b>autobusem</b> albo tramwajem. |
+| rower: dwie formy | Jadę <b>rowerem</b> / <b>na rowerze</b>. |
+| na nogach | Idę <b>pieszo</b> / <b>na piechotę</b>. |
+| gdzie? — w środku | Czytam <b>w autobusie</b>. |
+
+📌 Jadę autobusem — czym? Czytam w autobusie — gdzie?
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-07-dojazd/grammar?blocks=g7">
+7. Dokąd, skąd i czym?
+</embed>
+
+### ⚠️ Wyjątki: Uwaga na formę
+
+| Wyjątek | Przykład |
+| --- | --- |
+| po- + iść = pójść | Jutro <b>pójdę</b> do urzędu. |
+| przyjść, wyjść — przeszłość: -szedł, -szła | Wczoraj <b>przyszedłem</b> za wcześnie. |
+| w- + iść = wejść, przeszłość: wszedł, weszła | Kontroler <b>wszedł</b> do tramwaju. |
+| jechać → -jeżdżać (ż, dż) | Kiedy <b>przyjeżdża</b> pociąg? |
+
+### 🇺🇦 Pułapki z ukraińskiego
+
+| Po ukraińsku | ✗ | ✓ | Dlaczego |
+| --- | --- | --- | --- |
+| вчора ходив у кіно | <s>wczoraj chodziłem do kina</s> | wczoraj <b>byłem w kinie</b> | Jeden raz tam i z powrotem: byłem w kinie albo poszedłem do kina. |
+| їду на роботу | <s>jadę na pracę</s> | jadę <b>do pracy</b> | Praca, szkoła, miasto: do + dopełniacz. |
+| як пройти до вокзалу? | <s>jak projść do dworca?</s> | jak <b>dojść</b> do dworca? | Przy iść nie ma przedrostka pro-. Do celu: dojść. |
+| сідаю в автобус | <s>siadam do autobusu</s> | <b>wsiadam</b> do autobusu | Siadam na krześle, a do pojazdu wsiadam. |
+| прокомпостувати квиток | <s>skompostować bilet</s> | <b>skasować</b> bilet | Kompostować to robić kompost z resztek jedzenia. |
+| без пересадки | <s>bez przesadki</s> | bez <b>przesiadki</b> | Od przesiąść się — przesiadka, z literą i. |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-07-dojazd/grammar?blocks=g8">
+8. Pułapki z ukraińskiego
+</embed>
+
+### 🧮 Wszystko razem
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-07-dojazd/grammar?blocks=gz">
+Zadania zbiorcze
+</embed>
 ### 🧩 Elementy języka — jak na egzaminie telc
 
 <b>Dwa zadania w formacie egzaminu telc:</b> najpierw rozmowa (fragmenty a–j), potem e-mail (a, b albo c).

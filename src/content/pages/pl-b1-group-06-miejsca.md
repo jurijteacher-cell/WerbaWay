@@ -110,48 +110,208 @@ Zadania komunikacyjne
 
 ---
 
-## 🧩 6. Gramatyka: zdania z który — część 1
+## 🧩 6. Gramatyka: zdania z który
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-Prezentacja krok po kroku: jak połączyć dwa zdania, skąd rodzaj i skąd przypadek, który we wszystkich przypadkach, liczba mnoga.
-
-<b>który · która · które</b>   ·   <b>którego · której · którym</b>   ·   <b>którzy · które</b>
+<b>Zdania, które łączą</b><br>Po tej lekcji połączysz dwa zdania w jedno i opiszesz każde miejsce bez kalek z ukraińskiego.
 
 </div></aside>
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-06-miejsca/slides?part=1">
-Slajdy gramatyczne — część 1
+### ⚖️ Dwa zdania → jedno
+
+|   | dwa zdania | jedno zdanie |
+| --- | --- | --- |
+| zasada | rzeczownik się powtarza | który zastępuje rzeczownik |
+| przykłady | To jest jezioro.<br>Jezioro jest bardzo głębokie. | To jezioro, <b>które</b> jest bardzo głębokie. |
+
+📌 Który zastępuje powtórzony rzeczownik.
+
+### 🔧 Jak wybrać formę?
+
+1. <b>rodzaj i liczba</b> → od rzeczownika: las → który
+2. <b>przypadek</b> → od czasownika w drugim zdaniu
+3. <b>przecinek</b> → zawsze przed który
+
+➡️ las, <b>w którym</b> rosną krzywe sosny
+
+📌 Rodzaj z lewej strony, przypadek z prawej.
+
+### 📋 Mianownik: kto? co?
+
+| rodzaj | forma | przykład |
+| --- | --- | --- |
+| męski | który | kanał, <b>który</b> ma pochylnie |
+| żeński | która | wieś, <b>która</b> słynie z kwiatów |
+| nijaki | które | jezioro, <b>które</b> jest głębokie |
+| l.mn. osoby | którzy | turyści, <b>którzy</b> przyjeżdżają |
+| l.mn. rzeczy | które | sosny, <b>które</b> są krzywe |
+
+📌 Który odmienia się jak przymiotnik.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-06-miejsca/grammar?blocks=g1">
+1. Który, która czy które?
 </embed>
 
-✍️ <b>Ćwiczenia do części 1</b> — rodzaj, przypadki, liczba mnoga i którzy czy które.
+### 📋 Biernik i dopełniacz
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-06-miejsca/grammar?blocks=g1-g4">
-Ćwiczenia gramatyczne — część 1
+| przypadek | forma | przykład |
+| --- | --- | --- |
+| B, rzecz (m.) | który | kanał, <b>który</b> widzieliśmy |
+| B, osoba (m.) | którego | przewodnik, <b>którego</b> znam |
+| B (ż.) | którą | kaplica, <b>którą</b> zrobiono z soli |
+| D (m., n.) | którego | jezioro, <b>którego</b> nie znam |
+| D (ż.) | której | wieś, <b>której</b> nie ma na mapie |
+
+📌 Biernik męski: rzecz — który, osoba — którego.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-06-miejsca/grammar?blocks=g2">
+2. Jaki przypadek?
+</embed>
+
+### 📋 Celownik, narzędnik, miejscownik
+
+| przypadek | forma | przykład |
+| --- | --- | --- |
+| C (m., n.) | któremu | inżynier, <b>któremu</b> ufali |
+| C (ż.) | której | kobieta, <b>której</b> pomagam |
+| N (m., n.) | którym | przewodnik, <b>z którym</b> jadę |
+| Ms (m., n.) | którym | las, <b>w którym</b> rosną sosny |
+| Ms (ż.) | której | wieś, <b>w której</b> mieszkam |
+
+📌 Której = celownik, dopełniacz i miejscownik żeński.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-06-miejsca/grammar?blocks=g3">
+3. Komu? Z kim? Gdzie?
+</embed>
+
+### 📋 Liczba mnoga
+
+| przypadek | forma | przykład |
+| --- | --- | --- |
+| M osoby | którzy | ludzie, <b>którzy</b> malują |
+| M rzeczy | które | domy, <b>które</b> są kolorowe |
+| B osoby, D, Ms | których | miejsca, <b>o których</b> mówimy |
+| C | którym | dzieci, <b>którym</b> daję mapy |
+| N | którymi | ludzie, <b>z którymi</b> jadę |
+
+📌 Jak przymiotnik w liczbie mnogiej: nowi, nowych, nowym, nowymi.
+
+### ⚠️ Wyjątki: Którzy czy które?
+
+| Wyjątek | Przykład |
+| --- | --- |
+| ludzie, mężczyźni → którzy | Turyści, <b>którzy</b> tu przyjeżdżają… |
+| rzeczy, zwierzęta, kobiety → które | Statki, <b>które</b> jadą po szynach… |
+| kobiety i mężczyźni razem → którzy | Malarze i malarki, <b>którzy</b> tu mieszkają… |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-06-miejsca/grammar?blocks=g4">
+4. Liczba mnoga: którzy czy które?
 </embed>
 
 ---
 
-## 🧩 7. Gramatyka: zdania z który — część 2
+## 🧩 7. Gramatyka: który z przyimkiem, gdzie, co i kto
 
-<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+### 💬 Przyimek przed który
 
-Prezentacja krok po kroku: przyimek przed który, gdzie i dokąd, co i kto, jaki, przecinek, której zamiast czyj, pułapki z ukraińskiego.
+|   | Przykład |
+| --- | --- |
+| o + Ms | miejsce, <b>o którym</b> mówiłem |
+| do + D | wieś, <b>do której</b> jedziemy |
+| z + N | przyjaciel, <b>z którym</b> podróżuję |
 
-<b>w którym · o którym</b>   ·   <b>gdzie · dokąd</b>   ·   <b>to, co · ten, kto</b>
+📌 Przyimek zawsze stoi przed który.
 
-</div></aside>
-
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-06-miejsca/slides?part=2">
-Slajdy gramatyczne — część 2
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-06-miejsca/grammar?blocks=g5">
+5. Przyimek przed który
 </embed>
 
-✍️ <b>Ćwiczenia do części 2</b> — przyimki, gdzie i co, łączenie zdań i pułapki na koniec.
+### ⚖️ Gdzie, dokąd, skąd
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-06-miejsca/grammar?blocks=g5-g8">
-Ćwiczenia gramatyczne — część 2
+|   | który z przyimkiem | gdzie / dokąd / skąd |
+| --- | --- | --- |
+| zasada | w którym, do którego | dla miejsc |
+| przykłady | miasto, <b>w którym</b> mieszkam | miasto, <b>gdzie</b> mieszkam<br>wieś, <b>skąd</b> pochodzę |
+
+📌 Dla miejsc oba warianty są poprawne.
+
+### 💬 Co i kto
+
+|   | Przykład |
+| --- | --- |
+| wszystko, co | To <b>wszystko, co</b> wiem. |
+| to, co | Zrób <b>to, co</b> mówi przewodnik. |
+| kto…, ten… | <b>Kto</b> był w Wieliczce, ten wie. |
+
+📌 Po wszystko, to, nic, coś — co.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-06-miejsca/grammar?blocks=g6">
+6. Gdzie, skąd, dokąd, co, kto
 </embed>
 
+### 💬 Który czy jaki?
+
+|   | Przykład |
+| --- | --- |
+| który — konkretny | To jezioro, <b>które</b> widziałem. |
+| jaki — taki jak | Takiego lasu, <b>jaki</b> rośnie pod Gryfinem, nie ma nigdzie indziej. |
+| jaki po stopniu najwyższym | To najpiękniejsze miejsce, <b>jakie</b> znam. |
+
+📌 Który wskazuje konkretną rzecz, jaki — rodzaj rzeczy.
+
+### 💬 Przecinek
+
+|   | Przykład |
+| --- | --- |
+| na końcu zdania | To kanał<b>, który</b> ma pochylnie. |
+| w środku — dwa przecinki | Kanał<b>, który</b> ma pochylnie<b>,</b> jest unikalny. |
+| przed gdzie i co | Pokażę ci miejsce<b>, gdzie</b> nurkowałem. |
+
+📌 Przecinek stoi przed który i po całym zdaniu w środku.
+
+### 💬 Której zamiast czyj
+
+|   | Przykład |
+| --- | --- |
+| ona — której | malarka, <b>której</b> dom jest muzeum |
+| on, ono — którego | jezioro, <b>którego</b> głębokość… |
+| oni — których | turyści, <b>których</b> bagaże zginęły |
+
+📌 Forma zależy od właściciela, nie od rzeczy.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-06-miejsca/grammar?blocks=g7">
+7. Połącz zdania
+</embed>
+
+### ⚠️ Wyjątki: Uwaga na rodzaj
+
+| Wyjątek | Przykład |
+| --- | --- |
+| muzeum — rodzaj nijaki | muzeum, <b>które</b> odwiedziłem |
+| mężczyzna — rodzaj męski | mężczyzna, <b>który</b> maluje |
+| Zakopane, Zalipie — nijaki | Zalipie, <b>które</b> słynie z kwiatów |
+
+### 🇺🇦 Pułapki z ukraińskiego
+
+| Po ukraińsku | ✗ | ✓ | Dlaczego |
+| --- | --- | --- | --- |
+| місто, в якому | <s>miasto, w jakim mieszkam</s> | miasto, <b>w którym</b> mieszkam | Konkretne miejsce — który. |
+| людина, яку я знаю | <s>człowiek, który znam</s> | człowiek, <b>którego</b> znam | Znać kogo? — którego. |
+| друг, з яким | <s>przyjaciel, który z nim jadę</s> | przyjaciel, <b>z którym</b> jadę | Przyimek przed który. |
+| все, що | <s>wszystko, które wiem</s> | wszystko, <b>co</b> wiem | Po wszystko — co. |
+| жінка, чий будинок | <s>kobieta, czyj dom</s> | kobieta, <b>której</b> dom | Czyj — tylko w pytaniu. |
+| люди, які приїхали | <s>ludzie, które przyjechali</s> | ludzie, <b>którzy</b> przyjechali | Osoby — którzy. |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-06-miejsca/grammar?blocks=g8">
+8. Pułapki z ukraińskiego
+</embed>
+
+### 🧮 Wszystko razem
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-06-miejsca/grammar?blocks=gz">
+Zadania zbiorcze
+</embed>
 ### 🧩 Elementy języka — jak na egzaminie telc
 
 <b>Dwa zadania w formacie egzaminu telc:</b> najpierw rozmowa (fragmenty a–j), potem e-mail (a, b albo c).

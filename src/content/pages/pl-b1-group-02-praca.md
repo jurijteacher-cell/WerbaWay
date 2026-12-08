@@ -94,36 +94,193 @@ Zadania komunikacyjne
 
 ---
 
-## 6. Gramatyka: rzeczowniki odczasownikowe — część 1
+## 6. Gramatyka: rzeczowniki odczasownikowe
 
-Prezentacja krok po kroku: od czasownika do rzeczownika, końcówki, wyjątki, dopełnienie, rekcja i „się”.
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-praca/slides?part=1">
-Slajdy gramatyczne — część 1
+<b>Szukać → szukanie</b><br>Po tej lekcji zamienisz czynność w rzecz i zrozumiesz język ogłoszeń, umów i maili do szefa.
+
+</div></aside>
+
+### ⚖️ Czynność czy rzecz?
+
+|   | czasownik | rzeczownik odczasownikowy |
+| --- | --- | --- |
+| zasada | co robię? | czynność jako rzecz |
+| przykłady | <b>Szukam</b> pracy od marca. | <b>Szukanie</b> pracy trwa miesiącami.<br><b>Palenie</b> wzbronione. |
+
+📌 Rzeczownik może być podmiotem, stać po przyimku i mieć przypadek.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-praca/grammar?blocks=g1">
+1. Rozgrzewka: czynność czy rzecz?
 </embed>
 
-<b>Ćwiczenia do części 1</b> — czynność czy rzecz, wzór, dopełniacz i rekcja.
+### 🔧 Wzór: przez imiesłów
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-praca/grammar?blocks=g1-g4">
-Ćwiczenia gramatyczne — część 1
+1. <b>czasownik</b> → zatrudnić
+2. <b>imiesłów bierny</b> → zatrudniony
+3. <b>-ny → -nie, -ty → -cie</b> → zatrudnienie
+
+➡️ zatrudnio<b>ny</b> → zatrudnie<b>nie</b> · zamknię<b>ty</b> → zamknię<b>cie</b>
+
+📌 Znasz imiesłów bierny z lekcji o wynalazkach? Masz już połowę pracy.
+
+### 📋 Trzy końcówki
+
+| czasownik | końcówka | rzeczownik |
+| --- | --- | --- |
+| szukać, pisać | <b>-anie</b> | szukanie, pisanie |
+| rozliczyć, prosić | <b>-enie</b> | rozliczenie, proszenie |
+| pić, przyjąć, zamknąć | <b>-cie</b> | picie, przyjęcie, zamknięcie |
+
+📌 Wymiana spółgłosek jak w imiesłowie: prosić → proszony → proszenie.
+
+### ⚠️ Wyjątki: Nieregularne
+
+| Wyjątek | Przykład |
+| --- | --- |
+| jeść → jedzenie | <b>Jedzenie</b> w stołówce jest tanie. |
+| wziąć → wzięcie, znaleźć → znalezienie | <b>Znalezienie</b> mieszkania zajęło mi dwa miesiące. |
+| mieć → brak rzeczownika czynności | <b>Mienie</b> znaczy majątek, nie „posiadanie”. |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-praca/grammar?blocks=g2">
+2. Od czasownika do rzeczownika
+</embed>
+
+### ⚖️ Dopełnienie: biernik → dopełniacz
+
+|   | czasownik + biernik | rzeczownik + dopełniacz |
+| --- | --- | --- |
+| zasada | co robię? | czego? |
+| przykłady | Podpisuję <b>umowę</b>.<br>Prowadzę <b>firmę</b>. | Podpisanie <b>umowy</b><br>Prowadzenie <b>firmy</b> |
+
+📌 Kto to robi? przez + biernik: podpisanie umowy przez pracodawcę.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-praca/grammar?blocks=g3">
+3. Przekształcenia: biernik → dopełniacz
+</embed>
+
+### 💬 Rekcja zostaje
+
+|   | Przykład |
+| --- | --- |
+| narzędnik | zarządzać zespołem → <b>zarządzanie zespołem</b> |
+| celownik | pomagać klientom → <b>pomaganie klientom</b> |
+| przyimek | korzystać z auta → <b>korzystanie z auta</b> |
+
+📌 Zmienia się tylko biernik. Reszta przechodzi bez zmian.
+
+### 💬 Z „się”
+
+|   | Przykład |
+| --- | --- |
+| uczyć się | <b>uczenie się</b> języka |
+| skupić się | <b>skupienie się</b> na zadaniu |
+| zgłaszać się | <b>zgłaszanie się</b> na szkolenie |
+
+📌 Bez „się” zmienia się sens: uczenie dzieci ≠ uczenie się.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-praca/grammar?blocks=g4">
+4. Przekształcenia: rekcja i „się” zostają
 </embed>
 
 ---
 
-## 7. Gramatyka: rzeczowniki odczasownikowe — część 2
+## 7. Gramatyka: odmiana, proces i wynik
 
-Prezentacja krok po kroku: odmiana, przyimki po i przed, proces czy wynik, słowa-rzeczy, przeczenie i pułapki z ukraińskiego.
+### 📋 Odmiana jak „zdanie”
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-praca/slides?part=2">
-Slajdy gramatyczne — część 2
+| przypadek | pytanie | forma |
+| --- | --- | --- |
+| mianownik | co? | to zatrudnienie |
+| dopełniacz | czego? | bez zatrudnieni<b>a</b> |
+| narzędnik | czym? | z zatrudnienie<b>m</b> |
+| miejscownik | o czym? | o zatrudnieni<b>u</b> |
+| l. mnoga | co? | spotkani<b>a</b>, zlecenia |
+
+📌 Zawsze rodzaj nijaki.
+
+### 📋 Po, przed, w trakcie, do
+
+| przyimek | przypadek | przykład |
+| --- | --- | --- |
+| po | miejscownik | po <b>podpisaniu</b> umowy |
+| przed | narzędnik | przed <b>rozpoczęciem</b> pracy |
+| w trakcie | dopełniacz | w trakcie <b>szukania</b> pracy |
+| do | dopełniacz | wniosek do <b>wypełnienia</b> |
+
+📌 Przyimek wybiera przypadek, rzeczownik tylko się odmienia.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-praca/grammar?blocks=g5">
+5. Historia Switłany
 </embed>
 
-<b>Ćwiczenia do części 2</b> — historia Switłany, aspekt, słowa-rzeczy i pułapki.
+### ⚖️ Proces czy wynik?
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-praca/grammar?blocks=g5-g8">
-Ćwiczenia gramatyczne — część 2
+|   | niedokonany: proces | dokonany: wynik |
+| --- | --- | --- |
+| zasada | trwa, zajmuje czas | po, przed, termin |
+| przykłady | <b>Pisanie</b> raportu zajęło mi dzień. | Po <b>napisaniu</b> raportu wyślij go szefowej. |
+
+📌 Aspekt czasownika zostaje w rzeczowniku.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-praca/grammar?blocks=g6">
+6. Proces czy wynik?
 </embed>
 
+### 💬 Słowa, które stały się rzeczami
+
+|   | Przykład |
+| --- | --- |
+| zwolnienie | <b>zwolnienie lekarskie</b> (L4) |
+| wypowiedzenie | złożyć <b>wypowiedzenie</b> |
+| wynagrodzenie | <b>wynagrodzenie</b> brutto |
+| zlecenie | umowa <b>zlecenia</b> |
+
+📌 Te słowa mają już własne znaczenie, nie tylko czynność.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-praca/grammar?blocks=g7">
+7. Słowa, które stały się rzeczami
+</embed>
+
+### 💬 Przeczenie: razem
+
+|   | Przykład |
+| --- | --- |
+| czasownik | Nie <b>zapłacił</b> składek. |
+| rzeczownik | <b>Niezapłacenie</b> składek |
+| z się | <b>Niestawienie się</b> do pracy |
+
+📌 Czasownik osobno, rzeczownik razem.
+
+### ⚠️ Wyjątki: Kiedy po + niedokonany
+
+| Wyjątek | Przykład |
+| --- | --- |
+| liczy się długi proces | Po długim <b>szukaniu</b> znalazłam pracę. |
+| czasownik nie ma pary | Po <b>pływaniu</b> jestem głodny. |
+| przed + zwykle dokonany | Przed <b>podpisaniem</b> umowy przeczytaj ją. |
+
+### 🇺🇦 Pułapki z ukraińskiego
+
+| Po ukraińsku | ✗ | ✓ | Dlaczego |
+| --- | --- | --- | --- |
+| після підписання | <s>po podpisania</s> | po <b>podpisaniu</b> | Po + miejscownik. |
+| для заповнення | <s>dla wypełnienia</s> | <b>do</b> wypełnienia | Formularz do czego? Do wypełnienia. |
+| досвід роботи | <s>doświadczenie pracy</s> | doświadczenie <b>zawodowe</b> | Stałe połączenie w CV. |
+| виконання | <s>wykonannie</s> | <b>wykonanie</b> | Jedno n: wykonany → wykonanie. |
+| несплата | <s>nie zapłacenie</s> | <b>niezapłacenie</b> | Rzeczownik z nie — razem. |
+| запрошення | <s>zapraszenie</s> | <b>zaproszenie</b> | zaprosić → zaproszony → zaproszenie. |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-praca/grammar?blocks=g8">
+8. Pułapki: przeczenie, wyjątki, kalki
+</embed>
+
+### 🧮 Wszystko razem
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-praca/grammar?blocks=gz">
+Zadania zbiorcze
+</embed>
 ### 🧩 Elementy języka — jak na egzaminie telc
 
 <b>Dwa zadania w formacie egzaminu telc:</b> najpierw rozmowa (fragmenty a–j), potem e-mail (a, b albo c).

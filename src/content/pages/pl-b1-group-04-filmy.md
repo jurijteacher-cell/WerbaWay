@@ -94,36 +94,205 @@ Zadania komunikacyjne
 
 ---
 
-## 6. Gramatyka: stopniowanie i porównania — część 1
+## 6. Gramatyka: stopniowanie i porównania
 
-Prezentacja krok po kroku: trzy stopnie, końcówki -szy i -ejszy, wymiany, bardziej i najbardziej, formy nieregularne.
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-04-filmy/slides?part=1">
-Slajdy gramatyczne — część 1
+<b>Lepszy, ciekawszy, najzabawniejszy</b><br>Po tej lekcji porównasz filmy, ludzi i rzeczy bez kalek z ukraińskiego.
+
+</div></aside>
+
+### ⚖️ Trzy stopnie
+
+|   | stopień wyższy | stopień najwyższy |
+| --- | --- | --- |
+| zasada | porównujemy dwie rzeczy | najlepszy z grupy |
+| przykłady | Ten film jest <b>ciekawszy</b> od tamtego. | To <b>najciekawszy</b> film roku. |
+
+📌 Naj- dodajemy do formy stopnia wyższego.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-04-filmy/grammar?blocks=g1">
+1. Rozgrzewka: który stopień?
 </embed>
 
-<b>Ćwiczenia do części 1</b> — który stopień, wymiany, bardziej czy -szy, lepszy i gorszy.
+### 🔧 Wzór: -szy
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-04-filmy/grammar?blocks=g1-g4">
-Ćwiczenia gramatyczne — część 1
+1. <b>przymiotnik</b> → ciekawy
+2. <b>odetnij -y, dodaj -szy</b> → ciekawszy
+3. <b>dodaj naj-</b> → najciekawszy
+
+➡️ ciekaw<b>y</b> → ciekaw<b>szy</b> → <b>naj</b>ciekawszy
+
+📌 Rodzaj zmieniamy jak zwykle: ciekawsza, ciekawsze.
+
+### 📋 -szy czy -ejszy?
+
+| przymiotnik | stopień wyższy | przed końcówką |
+| --- | --- | --- |
+| młody | młod<b>szy</b> | jedna spółgłoska |
+| nowy | now<b>szy</b> | jedna spółgłoska |
+| łatwy | łatwi<b>ejszy</b> | dwie spółgłoski |
+| ciepły | ciepl<b>ejszy</b> | dwie spółgłoski |
+
+📌 Po grupie spółgłosek dodajemy -ejszy, bo łatwiej wymówić.
+
+### 📋 Wymiany przed -szy
+
+| przymiotnik | stopień wyższy | co się zmienia |
+| --- | --- | --- |
+| wysoki | wyż<b>szy</b> | k → ż |
+| niski | niż<b>szy</b> | k → ż |
+| krótki | krót<b>szy</b> | -k- znika |
+| szeroki | szer<b>szy</b> | -ok- znika |
+| tani | tań<b>szy</b> | i → ń |
+
+📌 Krótkie przymiotniki na -ki, -oki, -eki tracą część tematu.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-04-filmy/grammar?blocks=g2">
+2. Od przymiotnika do stopnia wyższego
+</embed>
+
+### 💬 Bardziej i najbardziej
+
+|   | Przykład |
+| --- | --- |
+| długi przymiotnik | <b>bardziej</b> interesujący |
+| imiesłów | <b>bardziej</b> zmęczony |
+| stopień najwyższy | <b>najbardziej</b> znany aktor |
+
+📌 Dla długich przymiotników i imiesłowów.
+
+### 📋 Odmiana jak zwykły przymiotnik
+
+| kto? co? | forma | przykład |
+| --- | --- | --- |
+| on | lepszy | lepszy film |
+| ona | lepsza | lepsza komedia |
+| ono | lepsze | lepsze zakończenie |
+| oni | lep<b>si</b> | lepsi aktorzy |
+| one | lepsze | lepsze seriale |
+
+📌 Męskoosobowe: lepsi, młodsi, wyżsi.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-04-filmy/grammar?blocks=g3">
+3. -szy czy bardziej?
+</embed>
+
+### ⚠️ Wyjątki: Nieregularne
+
+| Wyjątek | Przykład |
+| --- | --- |
+| dobry → lepszy → najlepszy | To <b>najlepszy</b> film roku. |
+| zły → gorszy → najgorszy | Drugi sezon był <b>gorszy</b>. |
+| duży → większy, mały → mniejszy | W kinie ekran jest <b>większy</b>. |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-04-filmy/grammar?blocks=g4">
+4. Lepszy, gorszy, większy, mniejszy
 </embed>
 
 ---
 
-## 7. Gramatyka: stopniowanie i porównania — część 2
+## 7. Gramatyka: przysłówki i porównania
 
-Prezentacja krok po kroku: przysłówki, niż czy od, najlepszy z…, im… tym…, coraz i jak najszybciej, pułapki z ukraińskiego.
+### ⚖️ Jaki? czy jak?
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-04-filmy/slides?part=2">
-Slajdy gramatyczne — część 2
+|   | jaki? — przymiotnik | jak? — przysłówek |
+| --- | --- | --- |
+| zasada | -szy | -iej / -ej |
+| przykłady | To <b>szybszy</b> samochód. | On mówi <b>szybciej</b> niż ja. |
+
+📌 Przysłówek: szybko → szybciej, często → częściej.
+
+### 📋 Przysłówki nieregularne
+
+| stopień równy | wyższy | najwyższy |
+| --- | --- | --- |
+| dobrze | <b>lepiej</b> | najlepiej |
+| źle | <b>gorzej</b> | najgorzej |
+| dużo | <b>więcej</b> | najwięcej |
+| mało | <b>mniej</b> | najmniej |
+| często | częściej | najczęściej |
+
+📌 Lepiej, gorzej, więcej, mniej — najczęstsze słowa w porównaniach.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-04-filmy/grammar?blocks=g5">
+5. Jak? Przysłówki w stopniu wyższym
 </embed>
 
-<b>Ćwiczenia do części 2</b> — przysłówki, niż i od, im… tym… i pułapki na koniec.
+### ⚖️ Niż czy od?
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-04-filmy/grammar?blocks=g5-g8">
-Ćwiczenia gramatyczne — część 2
+|   | niż | od |
+| --- | --- | --- |
+| zasada | + mianownik albo całe zdanie | + dopełniacz |
+| przykłady | Jest starszy <b>niż</b> ja.<br>Wolę kino <b>niż</b> dom. | Jest starszy <b>od</b> brata.<br>Starszy <b>ode</b> mnie. |
+
+📌 Przed przyimkiem i bezokolicznikiem tylko „niż”.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-04-filmy/grammar?blocks=g6">
+6. Niż czy od?
 </embed>
 
+### 💬 Najlepszy z… i w…
+
+|   | Przykład |
+| --- | --- |
+| z + dopełniacz | <b>najlepszy z</b> filmów |
+| w + miejscownik | <b>najlepszy w</b> Polsce |
+| jeden z | <b>jeden z najlepszych</b> seriali |
+
+📌 Po „jeden z” — liczba mnoga w dopełniaczu.
+
+### 💬 Im…, tym…
+
+|   | Przykład |
+| --- | --- |
+| ilość | <b>Im</b> więcej oglądam, <b>tym</b> mniej śpię. |
+| cecha | <b>Im</b> dłuższy film, <b>tym</b> nudniejszy. |
+
+📌 W obu częściach stopień wyższy.
+
+### 💬 Coraz, jak najszybciej, o wiele
+
+|   | Przykład |
+| --- | --- |
+| coraz | Seriale są <b>coraz</b> dłuższe. |
+| jak + naj- | Przyjdź <b>jak najszybciej</b>. |
+| o wiele | To <b>o wiele</b> lepszy film. |
+
+📌 Coraz + stopień wyższy, jak + stopień najwyższy.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-04-filmy/grammar?blocks=g7">
+7. Im… tym…, jeden z najlepszych, coraz
+</embed>
+
+### ⚠️ Wyjątki: Bez stopniowania
+
+| Wyjątek | Przykład |
+| --- | --- |
+| materiał i pochodzenie | <b>drewniany</b> stół, <b>polski</b> film |
+| cechy bez skali | <b>żonaty</b>, <b>martwy</b> |
+| kolejność | <b>pierwszy</b>, <b>ostatni</b> odcinek |
+
+### 🇺🇦 Pułapki z ukraińskiego
+
+| Po ukraińsku | ✗ | ✓ | Dlaczego |
+| --- | --- | --- | --- |
+| самий кращий | <s>samy najlepszy</s> | <b>najlepszy</b> | Naj- już znaczy „самий”. |
+| більш цікавіший | <s>bardziej ciekawszy</s> | <b>ciekawszy</b> | Albo -szy, albo bardziej. |
+| в два рази дорожчий | <s>w dwa razy droższy</s> | <b>dwa razy</b> droższy | Bez przyimka „w”. |
+| чим більше, тим | <s>czym więcej, tym</s> | <b>im</b> więcej, tym | Po polsku: im… tym… |
+| вищий за мене | <s>wyższy za mnie</s> | wyższy <b>ode mnie</b> | Od + dopełniacz albo niż ja. |
+| найкраще з усіх | <s>najlepsze ze wszystkich</s> | <b>najlepiej</b> ze wszystkich | Jak? — przysłówek. |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-04-filmy/grammar?blocks=g8">
+8. Pułapki z ukraińskiego
+</embed>
+
+### 🧮 Wszystko razem
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-04-filmy/grammar?blocks=gz">
+Zadania zbiorcze
+</embed>
 ### 🧩 Elementy języka — jak na egzaminie telc
 
 <b>Dwa zadania w formacie egzaminu telc:</b> najpierw rozmowa (fragmenty a–j), potem e-mail (a, b albo c).
