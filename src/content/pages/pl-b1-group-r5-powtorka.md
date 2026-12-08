@@ -124,6 +124,26 @@ Obejrzeć, mi się, pada, z powodu
 Ktoś, przecież, zanim, czytając
 </embed>
 
+### 🏛️ Amerykanie, muzea, imiona (lekcja 26a)
+
+| Typ | Przykład |
+| --- | --- |
+| -anin | <i>lublinianie, lublinian, ale Amerykanów</i> |
+| -um | <i>w muzeum, w centrum · muzea, muzeów, w muzeach</i> |
+| -ę | <i>imię → imienia, imiona · zwierzę → zwierzęcia, zwierzęta, zwierząt</i> |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-r5-powtorka/grammar?blocks=g7">
+Amerykanie, muzea, imiona
+</embed>
+
+### 🔄 Powiedz to inaczej (lekcja 29a)
+
+<i>Nie mam pieniędzy → nie stać mnie na · nie podoba mi się → nie jestem zadowolony z · trzeba → należy · chce mi się → mam ochotę na</i>
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-r5-powtorka/grammar?blocks=g8">
+Powiedz to inaczej
+</embed>
+
 ### 🧩 Wszystko razem
 
 <embed source="https://werba-way.vercel.app/embed/pl-b1-group-r5-powtorka/grammar?blocks=g5">

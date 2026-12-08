@@ -30,8 +30,8 @@
           "answer": "adoptowany",
           "options": [
             "adoptowany",
-            "adoptowanie",
-            "adoptowała"
+            "adoptowała",
+            "adoptowanie"
           ],
           "grammar_point": "bierna-byc-zostac",
           "explanation": "Zostać + imiesłów bierny w rodzaju podmiotu: pies został adoptowany."
@@ -41,9 +41,9 @@
           "text": "Sąsiadka zapytała, ___ znamy dobrego weterynarza.",
           "answer": "czy",
           "options": [
-            "żeby",
+            "że",
             "czy",
-            "że"
+            "żeby"
           ],
           "grammar_point": "pytania-zalezne",
           "explanation": "Pytanie tak / nie w mowie zależnej → czy."
@@ -102,8 +102,8 @@
           "answer": "natomiast",
           "options": [
             "natomiast",
-            "czyli",
-            "więc"
+            "więc",
+            "czyli"
           ],
           "grammar_point": "przeciwstawienie",
           "explanation": "Kontrast dwóch osób w środku zdania → natomiast. Więc wprowadza skutek, czyli — wyjaśnienie."
@@ -298,7 +298,11 @@
             "Bartek"
           ],
           "answer": "Bartek nie żałuje, mimo że zarabia mniej.",
-          "accept": ["Mimo że zarabia mniej, Bartek nie żałuje.", "Mimo że zarabia mniej Bartek nie żałuje.", "Bartek nie żałuje mimo że zarabia mniej."],
+          "accept": [
+            "Mimo że zarabia mniej, Bartek nie żałuje.",
+            "Mimo że zarabia mniej Bartek nie żałuje.",
+            "Bartek nie żałuje mimo że zarabia mniej."
+          ],
           "grammar_point": "przyzwolenie",
           "explanation": "Mimo że + całe zdanie z czasownikiem."
         },
@@ -400,6 +404,87 @@
       ]
     },
     {
+      "block_id": "g6",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "g6 · Pytanie do części zdania (lekcja 20a)",
+      "instruction": "Część zdania w nawiasie [ ] to odpowiedź. Wybierz pytanie.",
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "Bartek zawiózł Lorda [do Zalesia]. → ___ Bartek zawiózł Lorda?",
+          "answer": "Dokąd",
+          "options": [
+            "Gdzie",
+            "Dokąd",
+            "Skąd"
+          ],
+          "explanation": "Kierunek: dokąd.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g6-2",
+          "text": "Lord mieszka teraz [z Bartkiem]. → ___ mieszka teraz Lord?",
+          "answer": "Z kim",
+          "options": [
+            "Komu",
+            "Kogo",
+            "Z kim"
+          ],
+          "explanation": "Narzędnik z przyimkiem: z kim.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g6-3",
+          "text": "Bartek pracuje zdalnie [od jesieni]. → ___ Bartek pracuje zdalnie?",
+          "answer": "Od kiedy",
+          "options": [
+            "Na jak długo",
+            "Kiedy",
+            "Od kiedy"
+          ],
+          "explanation": "Od momentu do dziś: od kiedy.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g6-4",
+          "text": "To jest [Bartka] pies. → ___ to pies?",
+          "answer": "Czyj",
+          "options": [
+            "Czyja",
+            "Czyj",
+            "Kogo"
+          ],
+          "explanation": "Właściciel, pies (m.): czyj.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g6-5",
+          "text": "Bartek myśli [o przeprowadzce]. → ___ myśli Bartek?",
+          "answer": "O czym",
+          "options": [
+            "O co",
+            "Co",
+            "O czym"
+          ],
+          "explanation": "Myśleć o + miejscownik: o czym.",
+          "grammar_point": "pytania-szczegolowe"
+        },
+        {
+          "id": "g6-6",
+          "text": "Lord boi się [burzy]. → ___ boi się Lord?",
+          "answer": "Czego",
+          "options": [
+            "Czego",
+            "Czym",
+            "Co"
+          ],
+          "explanation": "Bać się + dopełniacz: czego.",
+          "grammar_point": "pytania-szczegolowe"
+        }
+      ]
+    },
+    {
       "block_id": "el1",
       "part": 1,
       "exercise_type": "cloze-text",
@@ -407,140 +492,140 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Bartek: Halo?\n\nOlena: Cześć Bartek, tu Switłana, mama Maksyma. {el1-1} Chciałabym o coś zapytać.\n\nBartek: {el1-2} Właśnie robię herbatę.\n\nOlena: Pamiętasz, jak opowiadałeś o pracy zdalnej? {el1-3} Zastanawiam się, czy to byłby dobry pomysł także dla mnie.\n\nBartek: {el1-4} Wszystko zależy od tego, czy szef się zgodzi.\n\nOlena: Mój szef mówi, że może się zgodzić, jeśli będę miała stabilny internet.\n\nBartek: {el1-5} U nas we wsi jest światłowód od zeszłego roku.\n\nOlena: To świetnie. {el1-6} Ludzie mówią, że w domu trudno się skupić.\n\nBartek: {el1-7} Muszę tylko pilnować stałych godzin pracy.\n\nOlena: Dziękuję, bardzo mi pomogłeś. {el1-8}\n\nBartek: Dobrze, do usłyszenia!",
       "bank": [
-        "a) Czy mogę zająć ci chwilę?",
-        "b) Przepraszam, to chyba pomyłka.",
-        "c) Jasne, słucham cię.",
+        "a) Jasne, słucham cię.",
+        "b) Od tamtej pory ciągle o tym myślę.",
+        "c) Teraz nie mam czasu, zadzwoń jutro.",
         "d) Odezwę się jeszcze w tym tygodniu.",
-        "e) To dobre pytanie.",
-        "f) Od tamtej pory ciągle o tym myślę.",
-        "g) Na początku było trudno, ale się przyzwyczaiłem.",
-        "h) Teraz nie mam czasu, zadzwoń jutro.",
-        "i) A jak jest z koncentracją?",
-        "j) Tego akurat nie musisz się bać."
+        "e) Tego akurat nie musisz się bać.",
+        "f) Przepraszam, to chyba pomyłka.",
+        "g) To dobre pytanie.",
+        "h) Czy mogę zająć ci chwilę?",
+        "i) Na początku było trudno, ale się przyzwyczaiłem.",
+        "j) A jak jest z koncentracją?"
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "a) Czy mogę zająć ci chwilę?",
+          "answer": "h) Czy mogę zająć ci chwilę?",
           "options": [
-            "a) Czy mogę zająć ci chwilę?",
-            "b) Przepraszam, to chyba pomyłka.",
-            "c) Jasne, słucham cię.",
+            "a) Jasne, słucham cię.",
+            "b) Od tamtej pory ciągle o tym myślę.",
+            "c) Teraz nie mam czasu, zadzwoń jutro.",
             "d) Odezwę się jeszcze w tym tygodniu.",
-            "e) To dobre pytanie.",
-            "f) Od tamtej pory ciągle o tym myślę.",
-            "g) Na początku było trudno, ale się przyzwyczaiłem.",
-            "h) Teraz nie mam czasu, zadzwoń jutro.",
-            "i) A jak jest z koncentracją?",
-            "j) Tego akurat nie musisz się bać."
+            "e) Tego akurat nie musisz się bać.",
+            "f) Przepraszam, to chyba pomyłka.",
+            "g) To dobre pytanie.",
+            "h) Czy mogę zająć ci chwilę?",
+            "i) Na początku było trudno, ale się przyzwyczaiłem.",
+            "j) A jak jest z koncentracją?"
           ],
           "explanation": "To grzeczne pytanie na początku rozmowy, gdy chcesz o coś zapytać. Bartek odpowiada na nie w następnej kwestii.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "c) Jasne, słucham cię.",
+          "answer": "a) Jasne, słucham cię.",
           "options": [
-            "a) Czy mogę zająć ci chwilę?",
-            "b) Przepraszam, to chyba pomyłka.",
-            "c) Jasne, słucham cię.",
+            "a) Jasne, słucham cię.",
+            "b) Od tamtej pory ciągle o tym myślę.",
+            "c) Teraz nie mam czasu, zadzwoń jutro.",
             "d) Odezwę się jeszcze w tym tygodniu.",
-            "e) To dobre pytanie.",
-            "f) Od tamtej pory ciągle o tym myślę.",
-            "g) Na początku było trudno, ale się przyzwyczaiłem.",
-            "h) Teraz nie mam czasu, zadzwoń jutro.",
-            "i) A jak jest z koncentracją?",
-            "j) Tego akurat nie musisz się bać."
+            "e) Tego akurat nie musisz się bać.",
+            "f) Przepraszam, to chyba pomyłka.",
+            "g) To dobre pytanie.",
+            "h) Czy mogę zająć ci chwilę?",
+            "i) Na początku było trudno, ale się przyzwyczaiłem.",
+            "j) A jak jest z koncentracją?"
           ],
           "explanation": "To zgoda na rozmowę. „Teraz nie mam czasu” nie pasuje, bo Bartek mówi dalej o herbacie i rozmawia.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "f) Od tamtej pory ciągle o tym myślę.",
+          "answer": "b) Od tamtej pory ciągle o tym myślę.",
           "options": [
-            "a) Czy mogę zająć ci chwilę?",
-            "b) Przepraszam, to chyba pomyłka.",
-            "c) Jasne, słucham cię.",
+            "a) Jasne, słucham cię.",
+            "b) Od tamtej pory ciągle o tym myślę.",
+            "c) Teraz nie mam czasu, zadzwoń jutro.",
             "d) Odezwę się jeszcze w tym tygodniu.",
-            "e) To dobre pytanie.",
-            "f) Od tamtej pory ciągle o tym myślę.",
-            "g) Na początku było trudno, ale się przyzwyczaiłem.",
-            "h) Teraz nie mam czasu, zadzwoń jutro.",
-            "i) A jak jest z koncentracją?",
-            "j) Tego akurat nie musisz się bać."
+            "e) Tego akurat nie musisz się bać.",
+            "f) Przepraszam, to chyba pomyłka.",
+            "g) To dobre pytanie.",
+            "h) Czy mogę zająć ci chwilę?",
+            "i) Na początku było trudno, ale się przyzwyczaiłem.",
+            "j) A jak jest z koncentracją?"
           ],
           "explanation": "Switłana mówi, co się stało po tamtej rozmowie. Zdanie dalej zaczyna się od „Zastanawiam się”, więc pasuje do tej myśli.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "e) To dobre pytanie.",
+          "answer": "g) To dobre pytanie.",
           "options": [
-            "a) Czy mogę zająć ci chwilę?",
-            "b) Przepraszam, to chyba pomyłka.",
-            "c) Jasne, słucham cię.",
+            "a) Jasne, słucham cię.",
+            "b) Od tamtej pory ciągle o tym myślę.",
+            "c) Teraz nie mam czasu, zadzwoń jutro.",
             "d) Odezwę się jeszcze w tym tygodniu.",
-            "e) To dobre pytanie.",
-            "f) Od tamtej pory ciągle o tym myślę.",
-            "g) Na początku było trudno, ale się przyzwyczaiłem.",
-            "h) Teraz nie mam czasu, zadzwoń jutro.",
-            "i) A jak jest z koncentracją?",
-            "j) Tego akurat nie musisz się bać."
+            "e) Tego akurat nie musisz się bać.",
+            "f) Przepraszam, to chyba pomyłka.",
+            "g) To dobre pytanie.",
+            "h) Czy mogę zająć ci chwilę?",
+            "i) Na początku było trudno, ale się przyzwyczaiłem.",
+            "j) A jak jest z koncentracją?"
           ],
           "explanation": "Bartek zyskuje chwilę na odpowiedź. Potem tłumaczy: „Wszystko zależy od…”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "j) Tego akurat nie musisz się bać.",
+          "answer": "e) Tego akurat nie musisz się bać.",
           "options": [
-            "a) Czy mogę zająć ci chwilę?",
-            "b) Przepraszam, to chyba pomyłka.",
-            "c) Jasne, słucham cię.",
+            "a) Jasne, słucham cię.",
+            "b) Od tamtej pory ciągle o tym myślę.",
+            "c) Teraz nie mam czasu, zadzwoń jutro.",
             "d) Odezwę się jeszcze w tym tygodniu.",
-            "e) To dobre pytanie.",
-            "f) Od tamtej pory ciągle o tym myślę.",
-            "g) Na początku było trudno, ale się przyzwyczaiłem.",
-            "h) Teraz nie mam czasu, zadzwoń jutro.",
-            "i) A jak jest z koncentracją?",
-            "j) Tego akurat nie musisz się bać."
+            "e) Tego akurat nie musisz się bać.",
+            "f) Przepraszam, to chyba pomyłka.",
+            "g) To dobre pytanie.",
+            "h) Czy mogę zająć ci chwilę?",
+            "i) Na początku było trudno, ale się przyzwyczaiłem.",
+            "j) A jak jest z koncentracją?"
           ],
           "explanation": "Switłana martwi się o internet, a Bartek ją uspokaja. Zdanie o światłowodzie to powód, dla którego nie trzeba się bać.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "i) A jak jest z koncentracją?",
+          "answer": "j) A jak jest z koncentracją?",
           "options": [
-            "a) Czy mogę zająć ci chwilę?",
-            "b) Przepraszam, to chyba pomyłka.",
-            "c) Jasne, słucham cię.",
+            "a) Jasne, słucham cię.",
+            "b) Od tamtej pory ciągle o tym myślę.",
+            "c) Teraz nie mam czasu, zadzwoń jutro.",
             "d) Odezwę się jeszcze w tym tygodniu.",
-            "e) To dobre pytanie.",
-            "f) Od tamtej pory ciągle o tym myślę.",
-            "g) Na początku było trudno, ale się przyzwyczaiłem.",
-            "h) Teraz nie mam czasu, zadzwoń jutro.",
-            "i) A jak jest z koncentracją?",
-            "j) Tego akurat nie musisz się bać."
+            "e) Tego akurat nie musisz się bać.",
+            "f) Przepraszam, to chyba pomyłka.",
+            "g) To dobre pytanie.",
+            "h) Czy mogę zająć ci chwilę?",
+            "i) Na początku było trudno, ale się przyzwyczaiłem.",
+            "j) A jak jest z koncentracją?"
           ],
           "explanation": "Switłana przechodzi do kolejnego pytania. Powód to jej zdanie: ludzie mówią, że w domu trudno się skupić.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "g) Na początku było trudno, ale się przyzwyczaiłem.",
+          "answer": "i) Na początku było trudno, ale się przyzwyczaiłem.",
           "options": [
-            "a) Czy mogę zająć ci chwilę?",
-            "b) Przepraszam, to chyba pomyłka.",
-            "c) Jasne, słucham cię.",
+            "a) Jasne, słucham cię.",
+            "b) Od tamtej pory ciągle o tym myślę.",
+            "c) Teraz nie mam czasu, zadzwoń jutro.",
             "d) Odezwę się jeszcze w tym tygodniu.",
-            "e) To dobre pytanie.",
-            "f) Od tamtej pory ciągle o tym myślę.",
-            "g) Na początku było trudno, ale się przyzwyczaiłem.",
-            "h) Teraz nie mam czasu, zadzwoń jutro.",
-            "i) A jak jest z koncentracją?",
-            "j) Tego akurat nie musisz się bać."
+            "e) Tego akurat nie musisz się bać.",
+            "f) Przepraszam, to chyba pomyłka.",
+            "g) To dobre pytanie.",
+            "h) Czy mogę zająć ci chwilę?",
+            "i) Na początku było trudno, ale się przyzwyczaiłem.",
+            "j) A jak jest z koncentracją?"
           ],
           "explanation": "Bartek odpowiada na problem z koncentracją. Dalej mówi, co musi robić: pilnować stałych godzin.",
           "grammar_point": "slownictwo"
@@ -549,16 +634,16 @@
           "id": "el1-8",
           "answer": "d) Odezwę się jeszcze w tym tygodniu.",
           "options": [
-            "a) Czy mogę zająć ci chwilę?",
-            "b) Przepraszam, to chyba pomyłka.",
-            "c) Jasne, słucham cię.",
+            "a) Jasne, słucham cię.",
+            "b) Od tamtej pory ciągle o tym myślę.",
+            "c) Teraz nie mam czasu, zadzwoń jutro.",
             "d) Odezwę się jeszcze w tym tygodniu.",
-            "e) To dobre pytanie.",
-            "f) Od tamtej pory ciągle o tym myślę.",
-            "g) Na początku było trudno, ale się przyzwyczaiłem.",
-            "h) Teraz nie mam czasu, zadzwoń jutro.",
-            "i) A jak jest z koncentracją?",
-            "j) Tego akurat nie musisz się bać."
+            "e) Tego akurat nie musisz się bać.",
+            "f) Przepraszam, to chyba pomyłka.",
+            "g) To dobre pytanie.",
+            "h) Czy mogę zająć ci chwilę?",
+            "i) Na początku było trudno, ale się przyzwyczaiłem.",
+            "j) A jak jest z koncentracją?"
           ],
           "explanation": "To grzeczne zakończenie rozmowy po podziękowaniu. „Do usłyszenia” w następnej linii pasuje do takiego zakończenia.",
           "grammar_point": "slownictwo"
@@ -578,8 +663,8 @@
           "answer": "c) w sprawie",
           "options": [
             "c) w sprawie",
-            "b) do sprawy",
-            "a) z sprawy"
+            "a) z sprawy",
+            "b) do sprawy"
           ],
           "explanation": "„W sprawie” to formuła na początku listu urzędowego: piszę w sprawie czegoś.",
           "grammar_point": "rejestr-formalny"
@@ -588,9 +673,9 @@
           "id": "el2-2",
           "answer": "b) zależy",
           "options": [
-            "c) zajmuje",
+            "a) chodzi",
             "b) zależy",
-            "a) chodzi"
+            "c) zajmuje"
           ],
           "explanation": "Mówimy „zależy mi na czymś”, gdy coś jest dla nas ważne. „Chodzi mi na” jest błędne.",
           "grammar_point": "rejestr-formalny"
@@ -599,8 +684,8 @@
           "id": "el2-3",
           "answer": "a) dlatego",
           "options": [
-            "c) chociaż",
             "b) ponieważ",
+            "c) chociaż",
             "a) dlatego"
           ],
           "explanation": "„Dlatego” wprowadza skutek: dojazd trwa długo, więc tracę czas. „Ponieważ” wprowadza przyczynę i tu odwraca sens.",
@@ -622,8 +707,8 @@
           "answer": "a) jednak",
           "options": [
             "a) jednak",
-            "c) ponieważ",
-            "b) dlatego"
+            "b) dlatego",
+            "c) ponieważ"
           ],
           "explanation": "„Jednak” pokazuje kontrast: część zadań wymaga biura, ale autorka jest gotowa dojeżdżać. „Dlatego” nie mówi o kontraście.",
           "grammar_point": "rejestr-formalny"
@@ -632,9 +717,9 @@
           "id": "el2-6",
           "answer": "b) czy",
           "options": [
-            "c) żeby",
+            "a) że",
             "b) czy",
-            "a) że"
+            "c) żeby"
           ],
           "explanation": "Po „zapytać” używamy „czy”, bo to pytanie pośrednie. „Że” podaje fakt, a nie pyta.",
           "grammar_point": "rejestr-formalny"
@@ -654,9 +739,9 @@
           "id": "el2-8",
           "answer": "b) za",
           "options": [
-            "c) na",
+            "a) o",
             "b) za",
-            "a) o"
+            "c) na"
           ],
           "explanation": "Dziękuje się „za coś”: za rozważenie prośby. „Dziękuję o” jest błędne.",
           "grammar_point": "rejestr-formalny"
@@ -665,8 +750,8 @@
           "id": "el2-9",
           "answer": "a) na",
           "options": [
-            "c) za",
             "b) o",
+            "c) za",
             "a) na"
           ],
           "explanation": "Czeka się „na coś”: na odpowiedź. To stała kolokacja czasownika „czekać”.",
@@ -677,8 +762,8 @@
           "answer": "c) Z poważaniem",
           "options": [
             "c) Z poważaniem",
-            "b) W poważaniu",
-            "a) Z pozdrowieniem"
+            "a) Z pozdrowieniem",
+            "b) W poważaniu"
           ],
           "explanation": "„Z poważaniem” to oficjalne zakończenie listu do przełożonego. Pozostałe wersje nie są poprawną formułą.",
           "grammar_point": "rejestr-formalny"

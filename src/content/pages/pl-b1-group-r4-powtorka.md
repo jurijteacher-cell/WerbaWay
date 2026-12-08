@@ -233,6 +233,18 @@ Sześć tematów z lekcji 17–22 na jednej mapie. Każdy blok: zasada, przykła
 Ćwiczenia mieszane — g5
 </embed>
 
+### ❓ Pytanie do części zdania (lekcja 20a)
+
+| Część zdania | Pytanie |
+| --- | --- |
+| <i>[z Bartkiem]</i> | <b>Z kim?</b> — przyimek przechodzi do pytania |
+| <i>[Bartka] pies</i> | <b>Czyj?</b> — zgadza się z rzeczownikiem: czyj, czyja, czyje |
+| <i>[od jesieni]</i> | <b>Od kiedy?</b> · <i>[w 2026]</i> — <b>Kiedy?</b> · <i>[na tydzień]</i> — <b>Na jak długo?</b> |
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-r4-powtorka/grammar?blocks=g6">
+Pytanie do części zdania
+</embed>
+
 ---
 
 ## ⏱️ 4. Speaking marathon

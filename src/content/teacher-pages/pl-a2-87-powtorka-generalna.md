@@ -65,3 +65,7 @@ teacherOf: pl-a2-87-powtorka-generalna
 ## 🎬 Відео в ДЗ (додано 07.12.2026)
 
 Storylang Polish · «Słuchaj i ucz się… Moja codzienna rutyna (A1–A2)» · ≈ 56 тис. · 11.2025 (oEmbed 200).
+
+## ➕ Блок повторення вставних уроків (додано 09.12.2026)
+
+g5 (9 пунктів) — після g4: <i>jeśli</i> + майбутній (58a), <i>pięciu / dwóch kolegów, dwoje dzieci</i> (72a), <i>nikogo / nic / nigdy + nie</i> (80a). ≈ 5 хв; якщо часу немає — у ДЗ. Коли з'явиться 80b (прислівники), додати сюди блок і на нього.

@@ -215,7 +215,7 @@
 1. **80b** «Jak? Szybko, dobrze, ciekawie» — новий вставний урок (рядок у M5): регулярного утворення прислівників на A2 немає; в 81 є лише ступені *dobrze → lepiej*.
 2. ✅ (09.12.2026) **84 Formalny e-mail** — нова порція «Wołacz»: *Panie Piotrze, Pani Agnieszko, Kasiu, Tomku, mamo, Państwo* (тепер кличний — лише рядок таблиці Pan / Pani; тег `wolacz` не має пояснення ніде на сайті) + ≥ 2 embed, `grammar_point: wolacz`.
 3. ✅ (09.12.2026) **72 Rezerwacja** — блок у порції 1 «Ile? 1 · 2–4 · 5+»: *jeden / jedna / jedno* у відмінках (*jednego pokoju, jedną noc, z jednym kolegą, w jednym pokoju*), тег `liczebnik-rzeczownik`.
-4. **87 Powtórka generalna** — по блоку на вставні 58a (`jesli-przyszly`), 72a (`liczebniki-meskoosobowe`), 80a (`przeczenie-nikt-nic`), 80b (`przyslowki`): зараз ці теми живуть лише у своєму уроці й в 88.
+4. ✅ (09.12.2026, без 80b) **87 Powtórka generalna** — по блоку на вставні 58a (`jesli-przyszly`), 72a (`liczebniki-meskoosobowe`), 80a (`przeczenie-nikt-nic`), 80b (`przyslowki`): зараз ці теми живуть лише у своєму уроці й в 88.
 Нові блоки — нові `block_id`, старі не чіпати (§5). Після кожного — `build_grammar_handbook.py`.
 
 Поточна черга (фази аудиту 06.12.2026) — у `docs/STATE.md` §2. Коротко: (1) ✅ сюжет і дати в текстах; (2) вставні 53a, 58a, 71a, 72a, 80a + сторінки 55–59 + 88; (3) уніфікація готових уроків за §2 по 2–3 за сесію, у порядку `n`.

@@ -1,7 +1,7 @@
 # Карта граматики: тема → конкретні вправи на сайті
 
 Згенеровано `python3 scripts/grammar_map.py` (не правити вручну, перегенерувати після нових лекцій).
-Сторінок лекцій: 187 · вікон вправ (grammar / grammar-board / hw / exam): 1369 · тем: 143.
+Сторінок лекцій: 187 · вікон вправ (grammar / grammar-board / hw / exam): 1373 · тем: 143.
 Теги канонізовані через `docs/grammar-registry.json`. Розділ 1: лекція → блоки (gN — вікно grammar, hw:/exam:/grammar-board: — інші вікна). Розділ 2: кожне вікно embed з назвами блоків.
 Службові теги (slownictwo, kalki-*, czytanie…) не показано.
 
@@ -423,8 +423,9 @@
 - pl-a2-76-kontrolna-podroze: g1, hw:h1, hw:h2
 - pl-a2-87-powtorka-generalna: g2, el2
 
-### `jesli-przyszly` — умова в майбутньому: jeśli · A2 — 15 блоків у 2 лекціях
+### `jesli-przyszly` — умова в майбутньому: jeśli · A2 — 16 блоків у 3 лекціях
 - pl-a2-58a-jesli-zdaze: t2, g1, g2, g3, g4, g5, g6, gz, el2, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
+- pl-a2-87-powtorka-generalna: g5
 - pl-a2-88-egzamin-a2: g1
 
 ### `ktory-podstawy` — який: називний, знахідний · A2 — 26 блоків у 5 лекціях
@@ -434,8 +435,9 @@
 - pl-a2-87-powtorka-generalna: t2, g3, hw:h1
 - pl-b1-group-06-miejsca: g1, g4, g7, gz, hw:hw2
 
-### `liczebniki-meskoosobowe` — числівники з людьми і збірні (основа) · A2 — 16 блоків у 2 лекціях
+### `liczebniki-meskoosobowe` — числівники з людьми і збірні (основа) · A2 — 17 блоків у 3 лекціях
 - pl-a2-72a-dwoch-kolegow-dwoje-dzieci: t2, g1, g2, g3, g4, g5, g6, gz, el2, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
+- pl-a2-87-powtorka-generalna: g5
 - pl-a2-88-egzamin-a2: g1, hw:h1
 
 ### `liczebniki-porzadkowe` — порядкові числівники · A2 — 17 блоків у 3 лекціях
@@ -517,8 +519,9 @@
 - pl-nier-02-opis-i-ogloszenie: g8, hw:h3
 - pl-trener-05-plecy: g3, g4, g8, hw:h2, hw:h3
 
-### `przeczenie-nikt-nic` — подвійне заперечення (основа) · A2 — 17 блоків у 2 лекціях
+### `przeczenie-nikt-nic` — подвійне заперечення (основа) · A2 — 18 блоків у 3 лекціях
 - pl-a2-80a-nikt-nic-nigdy: t2, g1, g2, g3, g4, g5, g6, gz, el2, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
+- pl-a2-87-powtorka-generalna: g5
 - pl-a2-88-egzamin-a2: g1, hw:h1, hw:h2
 
 ### `przyimki-czasu` — прийменники часу · A2 — 50 блоків у 19 лекціях
@@ -935,8 +938,9 @@
 - pl-b1-group-20-pieniadze: hw:h3
 - pl-b1-group-r4-powtorka: g1, g2, g3, g4, g5, exam:e3, hw:h2
 
-### `pytania-szczegolowe` — питання до частини речення · B1 — 13 блоків у 1 лекціях
+### `pytania-szczegolowe` — питання до частини речення · B1 — 14 блоків у 2 лекціях
 - pl-b1-group-20a-pytania: t2, g2, g3, g4, g5, g6, g7, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
+- pl-b1-group-r4-powtorka: g6
 
 ### `pytania-zalezne` — непрямі питання · B1 — 26 блоків у 6 лекціях
 - pl-b1-group-19-swieta: g2, g4, g7, gz, hw:h1, hw:h2, hw:h3
@@ -987,19 +991,20 @@
 - pl-gram-b2-01-przypadki: g5, g9, hw:h4
 - pl-nier-06-dopelniacz: t2, g2
 
-### `rzecz-nieregularne` — нерегулярні іменники · B1 — 44 блоків у 9 лекціях
+### `rzecz-nieregularne` — нерегулярні іменники · B1 — 45 блоків у 9 лекціях
 - pl-b1-group-03-rodzina: g8, gz, hw:h1
 - pl-b1-group-26-sport: t2, g2, g4, g5, g6, g8, gz, hw:h1, hw:h2, hw:h3, hw:h4
 - pl-b1-group-26a-rzeczowniki: t2, g2, g3, g4, g5, g6, g7, g8, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-b1-group-27-kultura: gz
 - pl-b1-group-28-pogoda: t2, gz
-- pl-b1-group-r5-powtorka: g2, g6, exam:e3, hw:h3
+- pl-b1-group-r5-powtorka: g2, g7, g6, exam:e3, hw:h3
 - pl-nier-04-rodzaj-i-przymiotnik: g6, g9, gz
 - pl-nier-05-biernik: g6, gz, hw:h3
 - pl-nier-06-dopelniacz: g4, g6, gz
 
-### `transformacje` — трансформації речень · B1 — 13 блоків у 1 лекціях
+### `transformacje` — трансформації речень · B1 — 14 блоків у 2 лекціях
 - pl-b1-group-29a-inaczej: t2, g2, g3, g4, g5, g6, g7, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
+- pl-b1-group-r5-powtorka: g8
 
 ### `warunek-nierealny` — нереальна умова · B1 — 19 блоків у 6 лекціях
 - pl-b1-auto-02-stluczka: g3, g4, hw:h3
@@ -1886,6 +1891,7 @@
 - `pl-a2-87-powtorka-generalna/exam?blocks=e1` (§📖 1. Czytanie): e1 «Czytanie: prawda czy fałsz?» → —
 - `pl-a2-87-powtorka-generalna/grammar?blocks=g1-g3` (§🗺️ 3. Mapa kursu A2): g1 «1. Przypadki (moduły M1–M4)» → `dopelniacz-przyimki`, `narzednik-pelny`, `miejscownik-pelny`, `celownik-osoby`, `biernik-osobowy`, `mnoga-przypadki`, `przyimki-kierunku`, `liczba-mnoga-mianownik` · g2 «2. Czasownik (moduły M2–M4)» → `rozkaznik-pelny`, `aspekt-przeszly`, `czas-przyszly-dk`, `warunkowy-prosby`, `modalne-obowiazek`, `isc-jechac-przedrostki`, `celownik-bezosobowe` · g3 «3. Zdania (moduły M5–M6)» → `zdania-zlozone-ze`, `zdania-celu-zeby`, `mowa-zalezna-podstawy`, `ktory-podstawy`, `porownania`, `zaimki-wskazujace`, `rejestr-formalny`, `spojniki-narracyjne`
 - `pl-a2-87-powtorka-generalna/grammar?blocks=g4` (§🗺️ 3. Mapa kursu A2): g4 «4. Popraw błąd» → `przyimki-kierunku`, `dopelniacz-nie-ma`, `czas-przyszly-dk`, `stopniowanie`, `warunkowy-prosby`, `zdania-celu-zeby`
+- `pl-a2-87-powtorka-generalna/grammar?blocks=g5` (§🗺️ 3. Mapa kursu A2): g5 «5. Jeśli zdążę, dwóch kolegów, nikt nie» → `jesli-przyszly`, `liczebniki-meskoosobowe`, `przeczenie-nikt-nic`
 - `pl-a2-87-powtorka-generalna/grammar?blocks=el1-el2` (§⏱️ 4. Speaking marathon): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`, `pan-pani`, `isc-jechac-przedrostki`, `mowa-zalezna-podstawy`, `przyimki-czasu`
 - `pl-a2-87-powtorka-generalna/hw` (§🏠 6. Praca domowa): h1 «1. Wybierz dobrą formę» → `dopelniacz-nie-ma`, `narzednik-pelny`, `zaimki-osobowe-przypadki`, `aspekt-przeszly`, `rozkaznik-pelny`, `ktory-podstawy`, `zdania-celu-zeby` · h2 «2. E-mail do kolegi» → `czas-przyszly-dk`, `rejestr-formalny`, `zaimki-osobowe-przypadki`, `aspekt-przeszly`, `stopniowanie` · h3 «3. Popraw błąd» → `przyimki-kierunku`, `pan-pani`, `liczebnik-rzeczownik`, `aspekt-przeszly`, `spojniki-narracyjne`
 
@@ -2261,6 +2267,7 @@
 - `pl-b1-group-r4-powtorka/grammar?blocks=g3` (§🗺️ 3. Mapa bloków 4 i 5): g3 «3. Popraw błąd» → `przyimki-przyczyny`, `przyzwolenie`, `mowa-zalezna`, `rekcja`, `bierna-byc-zostac`, `pytania-zalezne`
 - `pl-b1-group-r4-powtorka/grammar?blocks=g4` (§🗺️ 3. Mapa bloków 4 i 5): g4 «4. Ułóż zdanie» → `bierna-byc-zostac`, `pytania-zalezne`, `przyzwolenie`, `rekcja`, `odczasownikowe`
 - `pl-b1-group-r4-powtorka/grammar?blocks=g5` (§🗺️ 3. Mapa bloków 4 i 5): g5 «5. Ogłoszenie sołtysa Zalesia» → `bierna-byc-zostac`, `przyimki-przyczyny`, `przyczyna-skutek`, `przyzwolenie`, `mowa-zalezna`, `rekcja`
+- `pl-b1-group-r4-powtorka/grammar?blocks=g6` (§🗺️ 3. Mapa bloków 4 i 5): g6 «g6 · Pytanie do części zdania (lekcja 20a)» → `pytania-szczegolowe`
 - `pl-b1-group-r4-powtorka/exam?blocks=e3` (§📝 5. Mini-test z całego kursu): e3 «Mini-test: lekcje 1–22» → `narzednik-pelny`, `przeczenie-dopelniacz`, `czas-przeszly`, `przyimki-czasu`, `aspekt-uzycie`, `ktory-przypadki`, `lubic-podobac`, `rozkazujacy-aspekt`, `warunek-nierealny`, `zeby-zyczenie`, `przyimki-przyczyny`, `przyzwolenie`, `rekcja`, `bierna-byc-zostac`, `odczasownikowe`
 - `pl-b1-group-r4-powtorka/grammar?blocks=el1-el2` (§📝 5. Mini-test z całego kursu): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-b1-group-r4-powtorka/hw` (§🏠 7. Praca domowa): h1 «1. Wpisz formę» → `bierna-byc-zostac`, `pytania-zalezne`, `odczasownikowe`, `przyimki-przyczyny`, `rekcja`, `bezosobowe-no-to` · h2 «2. Popraw błąd» → `przyimki-przyczyny`, `przyzwolenie`, `mowa-zalezna`, `rekcja`, `bierna-byc-zostac` · h3 «3. Wybierz formę» → `przeciwstawienie`, `mowa-zalezna`, `bezosobowe-no-to`, `przyczyna-skutek`, `odczasownikowe`
@@ -2392,6 +2399,8 @@
 - `pl-b1-group-r5-powtorka/grammar?blocks=g2` (§🗺️ 3. Mapa bloków 6–8): g2 «2. Jadę czy jeżdżę, ludzie, niech (lekcje 25–» → `rzecz-nieregularne`, `ruch-iterat`, `niech`, `ruch-przedrostki`
 - `pl-b1-group-r5-powtorka/grammar?blocks=g3` (§🗺️ 3. Mapa bloków 6–8): g3 «3. Obejrzeć, mi się, pada, z powodu (lekcje 2» → `aspekt-tworzenie`, `przyimki-przyczyny`, `aspekt-uzycie`, `enklityki-zaimki`, `pogoda-pory-roku`, `celownik-bezosobowe`
 - `pl-b1-group-r5-powtorka/grammar?blocks=g4` (§🗺️ 3. Mapa bloków 6–8): g4 «4. Ktoś, przecież, zanim, czytając (lekcje 29» → `partykuly`, `zdania-czasowe`, `zaimki-nieokreslone`, `mn-mianownik-mos`, `negacja-podwojna`, `imieslow-ac`
+- `pl-b1-group-r5-powtorka/grammar?blocks=g7` (§🗺️ 3. Mapa bloków 6–8): g7 «g7 · Amerykanie, muzea, imiona (lekcja 26a)» → `rzecz-nieregularne`
+- `pl-b1-group-r5-powtorka/grammar?blocks=g8` (§🗺️ 3. Mapa bloków 6–8): g8 «g8 · Powiedz to inaczej (lekcja 29a)» → `transformacje`
 - `pl-b1-group-r5-powtorka/grammar?blocks=g5` (§🗺️ 3. Mapa bloków 6–8): g5 «5. Wpis Tarasa na forum» → `zdania-czasowe`, `zaimki-nieokreslone`, `mowa-zalezna`
 - `pl-b1-group-r5-powtorka/grammar?blocks=g6` (§🗺️ 3. Mapa bloków 6–8): g6 «6. Popraw błąd z ukraińskiego» → `aspekt-tworzenie`, `enklityki-zaimki`, `pogoda-pory-roku`, `mn-mianownik-mos`, `zdania-czasowe`, `partykuly`, `rzecz-nieregularne`, `imieslow-ac`
 - `pl-b1-group-r5-powtorka/exam?blocks=e3` (§📝 5. Mini-test z całego kursu): e3 «Mini-test: lekcje 1–30» → `rzecz-nieregularne`, `aspekt-uzycie`, `enklityki-zaimki`, `niech`, `ruch-iterat`, `przyimki-przyczyny`, `zaimki-nieokreslone`, `zdania-czasowe`, `zaimek-siebie`, `ktory-przypadki`, `przypuszczajacy-formy`, `mowa-zalezna`, `bierna-byc-zostac`, `rekcja`, `imieslow-ac`

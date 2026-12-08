@@ -149,6 +149,12 @@ Powtórka — g1–g3
 Popraw błąd
 </embed>
 
+✍️ <b>Lekcje dodatkowe</b> — <i>jeśli zdążę</i> (58a), <i>dwóch kolegów, dwoje dzieci</i> (72a), <i>nikt nie, nic nie</i> (80a).
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-87-powtorka-generalna/grammar?blocks=g5">
+Jeśli zdążę, dwóch kolegów, nikt nie
+</embed>
+
 ---
 
 ## ⏱️ 4. Speaking marathon

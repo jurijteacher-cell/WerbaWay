@@ -40,7 +40,7 @@
   2. **A2 80b** `pl-a2-80b-przyslowki` — новий урок (утворення прислівників); спершу тег `przyslowki` (A2) у `GRAMMAR_REGISTRY.md`, `grammar-registry.json`, міграція `course_grammar_points`, група `przymiotnik` у `src/content/grammar/topics.json`; рядок — `CURRICULUM_A2.md` M5.
   3. ✅ **A2 84** — порція «Wołacz» (g9–g12, gz-11/12, h6) — 09.12.2026.
   4. ✅ **A2 72** — блок *jeden / jedna / jedno* (g7) — 09.12.2026.
-  5. **A2 87, B1 R4, R5** — блоки повторення вставних (58a, 72a, 80a, 80b; 20a; 29a, 26a).
+  5. ✅ **A2 87 (g5), B1 R4 (g6), R5 (g7, g8)** — блоки повторення вставних — 09.12.2026. Після 80b — дописати в 87 блок на прислівники.
   Деталі — `CURRICULUM_A2.md` §8, `CURRICULUM_GROUP_B1.md` §2. Після кожного пункту — `build_grammar_handbook.py` і `grammar_map.py`.
 
 - **A2 `pl-a2` — аудит і уніфікація (рішення Юри 06.12.2026, `CURRICULUM_A2.md` шапка й §2–3).** Фаза 1 ✅: сюжет, дати й неточності теорії виправлені в усіх текстах. Далі по черзі:

@@ -18,8 +18,8 @@
           "answer": "się",
           "options": [
             "się",
-            "sobie",
-            "siebie"
+            "siebie",
+            "sobie"
           ],
           "explanation": "Wzajemność: widzimy się.",
           "grammar_point": "zaimek-siebie"
@@ -29,9 +29,9 @@
           "text": "Bartek i Filip dobrze ___ rozumieją.",
           "answer": "się",
           "options": [
-            "siebie",
+            "sobie",
             "się",
-            "sobie"
+            "siebie"
           ],
           "explanation": "Rozumieć się nawzajem.",
           "grammar_point": "zaimek-siebie"
@@ -157,8 +157,8 @@
           "answer": "ludzi",
           "options": [
             "ludzi",
-            "ludźmi",
-            "ludzie"
+            "ludzie",
+            "ludźmi"
           ],
           "explanation": "Mnóstwo + dopełniacz: ludzi.",
           "grammar_point": "rzecz-nieregularne"
@@ -168,9 +168,9 @@
           "text": "Taras uczy się polskiego od pięciu ___.",
           "answer": "lat",
           "options": [
-            "lata",
+            "roków",
             "lat",
-            "roków"
+            "lata"
           ],
           "explanation": "Od + dopełniacz l. mn. od lata: lat.",
           "grammar_point": "rzecz-nieregularne"
@@ -191,9 +191,9 @@
           "text": "Niech pan ___ się nie stresuje przed egzaminem.",
           "answer": "się",
           "options": [
-            "pan",
+            "sobie",
             "się",
-            "sobie"
+            "pan"
           ],
           "explanation": "Niech pan + się + czasownik.",
           "grammar_point": "niech"
@@ -246,8 +246,8 @@
           "text": "Co ci powiedział przewodnik? — Nic nie ___.",
           "answer": "powiedział",
           "options": [
-            "skazał",
             "mówił",
+            "skazał",
             "powiedział"
           ],
           "explanation": "Jedna wypowiedź: powiedział.",
@@ -292,8 +292,8 @@
           "answer": "Z powodu",
           "options": [
             "Z powodu",
-            "Wbrew",
-            "Dzięki"
+            "Dzięki",
+            "Wbrew"
           ],
           "explanation": "Zła przyczyna + dopełniacz.",
           "grammar_point": "przyimki-przyczyny"
@@ -358,9 +358,9 @@
           "text": "___ mówiłem, że w czerwcu mam egzamin!",
           "answer": "Przecież",
           "options": [
-            "Dopiero",
+            "Chyba",
             "Przecież",
-            "Chyba"
+            "Dopiero"
           ],
           "explanation": "Oczywiste, z wyrzutem.",
           "grammar_point": "partykuly"
@@ -370,8 +370,8 @@
           "text": "Wyniki będą ___ w lipcu.",
           "answer": "dopiero",
           "options": [
-            "aż",
             "tylko",
+            "aż",
             "dopiero"
           ],
           "explanation": "Później niż się chce: dopiero.",
@@ -407,11 +407,167 @@
           "answer": "Jadąc",
           "options": [
             "Jadąc",
-            "Jechawszy",
-            "Pojechając"
+            "Pojechając",
+            "Jechawszy"
           ],
           "explanation": "Równocześnie, ndk: jadąc.",
           "grammar_point": "imieslow-ac"
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "g7 · Amerykanie, muzea, imiona (lekcja 26a)",
+      "instruction": "Wybierz właściwą formę.",
+      "items": [
+        {
+          "id": "g7-1",
+          "text": "Na egzamin w Lublinie przyjechało też kilku ___.",
+          "answer": "Amerykanów",
+          "options": [
+            "Amerykanów",
+            "Amerykanie",
+            "Amerykan"
+          ],
+          "explanation": "Kilku + dopełniacz l. mn.; wyjątek -ów.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g7-2",
+          "text": "Taras uczył się wczoraj w ___ (centrum), w bibliotece.",
+          "answer": "centrum",
+          "options": [
+            "centra",
+            "centrum",
+            "centrze"
+          ],
+          "explanation": "-um w l. poj. bez zmiany.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g7-3",
+          "text": "W Lublinie jest kilka ciekawych ___.",
+          "answer": "muzeów",
+          "options": [
+            "muzeów",
+            "muzei",
+            "muzeum"
+          ],
+          "explanation": "Kilka + dopełniacz l. mn.: muzeów.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g7-4",
+          "text": "Egzaminator nie pamiętał mojego ___.",
+          "answer": "imienia",
+          "options": [
+            "imienia",
+            "imię",
+            "imieni"
+          ],
+          "explanation": "Nie pamiętać + dopełniacz: imienia.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g7-5",
+          "text": "Bartek opowiadał o ___ ze schroniska.",
+          "answer": "zwierzętach",
+          "options": [
+            "zwierzach",
+            "zwierzętach",
+            "zwierzęciach"
+          ],
+          "explanation": "O + miejscownik l. mn.: zwierzętach.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g7-6",
+          "text": "Wszyscy ___ czekają na lato.",
+          "answer": "lublinianie",
+          "options": [
+            "lublinianinowie",
+            "lubliniany",
+            "lublinianie"
+          ],
+          "explanation": "-anin → -anie.",
+          "grammar_point": "rzecz-nieregularne"
+        }
+      ]
+    },
+    {
+      "block_id": "g8",
+      "part": 2,
+      "exercise_type": "sentence-building",
+      "title": "g8 · Powiedz to inaczej (lekcja 29a)",
+      "instruction": "Napisz to samo inaczej. Użyj słowa w nawiasie.",
+      "items": [
+        {
+          "id": "g8-1",
+          "prompt": "Nie mam pieniędzy na nowy laptop. (stać)",
+          "answer": "Nie stać mnie na nowy laptop.",
+          "accept": [
+            "Nie stać mnie na nowy laptop",
+            "Nie stać mnie na nowego laptopa."
+          ],
+          "explanation": "Nie stać kogo (dopełniacz) na co.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g8-2",
+          "prompt": "Nie podoba mi się ta praca. (zadowolony)",
+          "answer": "Nie jestem zadowolony z tej pracy.",
+          "accept": [
+            "Nie jestem zadowolona z tej pracy.",
+            "Nie jestem zadowolony z tej pracy",
+            "Nie jestem zadowolona z tej pracy"
+          ],
+          "explanation": "Być zadowolonym z + dopełniacz.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g8-3",
+          "prompt": "Trzeba wypełnić formularz. (należy)",
+          "answer": "Należy wypełnić formularz.",
+          "accept": [
+            "Należy wypełnić formularz"
+          ],
+          "explanation": "Należy + bezokolicznik — oficjalnie.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g8-4",
+          "prompt": "Chce mi się kawy. (ochota)",
+          "answer": "Mam ochotę na kawę.",
+          "accept": [
+            "Mam ochotę na kawę"
+          ],
+          "explanation": "Mieć ochotę na + biernik.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g8-5",
+          "prompt": "Taras zna dobrze język polski. (mówić)",
+          "answer": "Taras dobrze mówi po polsku.",
+          "accept": [
+            "Taras mówi dobrze po polsku.",
+            "Taras mówi po polsku dobrze.",
+            "Taras dobrze mówi po polsku"
+          ],
+          "explanation": "Znać język → mówić po + przysłówek.",
+          "grammar_point": "transformacje"
+        },
+        {
+          "id": "g8-6",
+          "prompt": "Maksym jest wyższy od Kuby. (niski)",
+          "answer": "Kuba jest niższy od Maksyma.",
+          "accept": [
+            "Kuba jest niższy niż Maksym.",
+            "Kuba jest niższy od Maksyma"
+          ],
+          "explanation": "Odwracamy porównanie: niższy od / niż.",
+          "grammar_point": "transformacje"
         }
       ]
     },
@@ -590,126 +746,126 @@
       "items": [
         {
           "id": "el1-1",
-          "answer": "f) Co u ciebie słychać?",
+          "answer": "d) Co u ciebie słychać?",
           "options": [
-            "a) Wolę jeździć rowerem niż autobusem.",
-            "b) Masz już tremę?",
-            "c) Co tydzień, odkąd mam psa.",
-            "d) Przecież masz jeszcze miesiąc, zdążysz.",
-            "e) Do której są otwarte muzea?",
-            "f) Co u ciebie słychać?",
-            "g) Bilety do teatru są już wyprzedane.",
+            "a) Nie, ma dyżur w szpitalu do niedzieli.",
+            "b) Przecież masz jeszcze miesiąc, zdążysz.",
+            "c) Bilety do teatru są już wyprzedane.",
+            "d) Co u ciebie słychać?",
+            "e) Masz już tremę?",
+            "f) Co tydzień, odkąd mam psa.",
+            "g) Jak przyjedziesz — pociągiem czy autem?",
             "h) Tylko nie mów nikomu, że jestem wolniejszy!",
-            "i) Nie, ma dyżur w szpitalu do niedzieli.",
-            "j) Jak przyjedziesz — pociągiem czy autem?"
+            "i) Wolę jeździć rowerem niż autobusem.",
+            "j) Do której są otwarte muzea?"
           ],
           "explanation": "Taras zaczyna rozmowę.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "j) Jak przyjedziesz — pociągiem czy autem?",
+          "answer": "g) Jak przyjedziesz — pociągiem czy autem?",
           "options": [
-            "a) Wolę jeździć rowerem niż autobusem.",
-            "b) Masz już tremę?",
-            "c) Co tydzień, odkąd mam psa.",
-            "d) Przecież masz jeszcze miesiąc, zdążysz.",
-            "e) Do której są otwarte muzea?",
-            "f) Co u ciebie słychać?",
-            "g) Bilety do teatru są już wyprzedane.",
+            "a) Nie, ma dyżur w szpitalu do niedzieli.",
+            "b) Przecież masz jeszcze miesiąc, zdążysz.",
+            "c) Bilety do teatru są już wyprzedane.",
+            "d) Co u ciebie słychać?",
+            "e) Masz już tremę?",
+            "f) Co tydzień, odkąd mam psa.",
+            "g) Jak przyjedziesz — pociągiem czy autem?",
             "h) Tylko nie mów nikomu, że jestem wolniejszy!",
-            "i) Nie, ma dyżur w szpitalu do niedzieli.",
-            "j) Jak przyjedziesz — pociągiem czy autem?"
+            "i) Wolę jeździć rowerem niż autobusem.",
+            "j) Do której są otwarte muzea?"
           ],
           "explanation": "Pytanie o sposób podróży.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "i) Nie, ma dyżur w szpitalu do niedzieli.",
+          "answer": "a) Nie, ma dyżur w szpitalu do niedzieli.",
           "options": [
-            "a) Wolę jeździć rowerem niż autobusem.",
-            "b) Masz już tremę?",
-            "c) Co tydzień, odkąd mam psa.",
-            "d) Przecież masz jeszcze miesiąc, zdążysz.",
-            "e) Do której są otwarte muzea?",
-            "f) Co u ciebie słychać?",
-            "g) Bilety do teatru są już wyprzedane.",
+            "a) Nie, ma dyżur w szpitalu do niedzieli.",
+            "b) Przecież masz jeszcze miesiąc, zdążysz.",
+            "c) Bilety do teatru są już wyprzedane.",
+            "d) Co u ciebie słychać?",
+            "e) Masz już tremę?",
+            "f) Co tydzień, odkąd mam psa.",
+            "g) Jak przyjedziesz — pociągiem czy autem?",
             "h) Tylko nie mów nikomu, że jestem wolniejszy!",
-            "i) Nie, ma dyżur w szpitalu do niedzieli.",
-            "j) Jak przyjedziesz — pociągiem czy autem?"
+            "i) Wolę jeździć rowerem niż autobusem.",
+            "j) Do której są otwarte muzea?"
           ],
           "explanation": "Odpowiedź, dlaczego Filip nie jedzie.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "e) Do której są otwarte muzea?",
+          "answer": "j) Do której są otwarte muzea?",
           "options": [
-            "a) Wolę jeździć rowerem niż autobusem.",
-            "b) Masz już tremę?",
-            "c) Co tydzień, odkąd mam psa.",
-            "d) Przecież masz jeszcze miesiąc, zdążysz.",
-            "e) Do której są otwarte muzea?",
-            "f) Co u ciebie słychać?",
-            "g) Bilety do teatru są już wyprzedane.",
+            "a) Nie, ma dyżur w szpitalu do niedzieli.",
+            "b) Przecież masz jeszcze miesiąc, zdążysz.",
+            "c) Bilety do teatru są już wyprzedane.",
+            "d) Co u ciebie słychać?",
+            "e) Masz już tremę?",
+            "f) Co tydzień, odkąd mam psa.",
+            "g) Jak przyjedziesz — pociągiem czy autem?",
             "h) Tylko nie mów nikomu, że jestem wolniejszy!",
-            "i) Nie, ma dyżur w szpitalu do niedzieli.",
-            "j) Jak przyjedziesz — pociągiem czy autem?"
+            "i) Wolę jeździć rowerem niż autobusem.",
+            "j) Do której są otwarte muzea?"
           ],
           "explanation": "Bartek pyta o godziny — Taras odpowiada „do drugiej”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "b) Masz już tremę?",
+          "answer": "e) Masz już tremę?",
           "options": [
-            "a) Wolę jeździć rowerem niż autobusem.",
-            "b) Masz już tremę?",
-            "c) Co tydzień, odkąd mam psa.",
-            "d) Przecież masz jeszcze miesiąc, zdążysz.",
-            "e) Do której są otwarte muzea?",
-            "f) Co u ciebie słychać?",
-            "g) Bilety do teatru są już wyprzedane.",
+            "a) Nie, ma dyżur w szpitalu do niedzieli.",
+            "b) Przecież masz jeszcze miesiąc, zdążysz.",
+            "c) Bilety do teatru są już wyprzedane.",
+            "d) Co u ciebie słychać?",
+            "e) Masz już tremę?",
+            "f) Co tydzień, odkąd mam psa.",
+            "g) Jak przyjedziesz — pociągiem czy autem?",
             "h) Tylko nie mów nikomu, że jestem wolniejszy!",
-            "i) Nie, ma dyżur w szpitalu do niedzieli.",
-            "j) Jak przyjedziesz — pociągiem czy autem?"
+            "i) Wolę jeździć rowerem niż autobusem.",
+            "j) Do której są otwarte muzea?"
           ],
           "explanation": "Pytanie o emocje przed egzaminem — „trochę”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "d) Przecież masz jeszcze miesiąc, zdążysz.",
+          "answer": "b) Przecież masz jeszcze miesiąc, zdążysz.",
           "options": [
-            "a) Wolę jeździć rowerem niż autobusem.",
-            "b) Masz już tremę?",
-            "c) Co tydzień, odkąd mam psa.",
-            "d) Przecież masz jeszcze miesiąc, zdążysz.",
-            "e) Do której są otwarte muzea?",
-            "f) Co u ciebie słychać?",
-            "g) Bilety do teatru są już wyprzedane.",
+            "a) Nie, ma dyżur w szpitalu do niedzieli.",
+            "b) Przecież masz jeszcze miesiąc, zdążysz.",
+            "c) Bilety do teatru są już wyprzedane.",
+            "d) Co u ciebie słychać?",
+            "e) Masz już tremę?",
+            "f) Co tydzień, odkąd mam psa.",
+            "g) Jak przyjedziesz — pociągiem czy autem?",
             "h) Tylko nie mów nikomu, że jestem wolniejszy!",
-            "i) Nie, ma dyżur w szpitalu do niedzieli.",
-            "j) Jak przyjedziesz — pociągiem czy autem?"
+            "i) Wolę jeździć rowerem niż autobusem.",
+            "j) Do której są otwarte muzea?"
           ],
           "explanation": "Pocieszenie po „boję się pisania”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "c) Co tydzień, odkąd mam psa.",
+          "answer": "f) Co tydzień, odkąd mam psa.",
           "options": [
-            "a) Wolę jeździć rowerem niż autobusem.",
-            "b) Masz już tremę?",
-            "c) Co tydzień, odkąd mam psa.",
-            "d) Przecież masz jeszcze miesiąc, zdążysz.",
-            "e) Do której są otwarte muzea?",
-            "f) Co u ciebie słychać?",
-            "g) Bilety do teatru są już wyprzedane.",
+            "a) Nie, ma dyżur w szpitalu do niedzieli.",
+            "b) Przecież masz jeszcze miesiąc, zdążysz.",
+            "c) Bilety do teatru są już wyprzedane.",
+            "d) Co u ciebie słychać?",
+            "e) Masz już tremę?",
+            "f) Co tydzień, odkąd mam psa.",
+            "g) Jak przyjedziesz — pociągiem czy autem?",
             "h) Tylko nie mów nikomu, że jestem wolniejszy!",
-            "i) Nie, ma dyżur w szpitalu do niedzieli.",
-            "j) Jak przyjedziesz — pociągiem czy autem?"
+            "i) Wolę jeździć rowerem niż autobusem.",
+            "j) Do której są otwarte muzea?"
           ],
           "explanation": "Odpowiedź na pytanie o bieganie.",
           "grammar_point": "slownictwo"
@@ -718,16 +874,16 @@
           "id": "el1-8",
           "answer": "h) Tylko nie mów nikomu, że jestem wolniejszy!",
           "options": [
-            "a) Wolę jeździć rowerem niż autobusem.",
-            "b) Masz już tremę?",
-            "c) Co tydzień, odkąd mam psa.",
-            "d) Przecież masz jeszcze miesiąc, zdążysz.",
-            "e) Do której są otwarte muzea?",
-            "f) Co u ciebie słychać?",
-            "g) Bilety do teatru są już wyprzedane.",
+            "a) Nie, ma dyżur w szpitalu do niedzieli.",
+            "b) Przecież masz jeszcze miesiąc, zdążysz.",
+            "c) Bilety do teatru są już wyprzedane.",
+            "d) Co u ciebie słychać?",
+            "e) Masz już tremę?",
+            "f) Co tydzień, odkąd mam psa.",
+            "g) Jak przyjedziesz — pociągiem czy autem?",
             "h) Tylko nie mów nikomu, że jestem wolniejszy!",
-            "i) Nie, ma dyżur w szpitalu do niedzieli.",
-            "j) Jak przyjedziesz — pociągiem czy autem?"
+            "i) Wolę jeździć rowerem niż autobusem.",
+            "j) Do której są otwarte muzea?"
           ],
           "explanation": "Żartobliwa prośba przed wspólnym biegiem.",
           "grammar_point": "slownictwo"
@@ -747,8 +903,8 @@
           "answer": "b) nas",
           "options": [
             "b) nas",
-            "c) sobie",
-            "a) się"
+            "a) się",
+            "c) sobie"
           ],
           "explanation": "Zgłosić kogo? — nas.",
           "grammar_point": "rejestr-formalny"
@@ -757,9 +913,9 @@
           "id": "el2-2",
           "answer": "a) troje",
           "options": [
-            "c) trzy",
+            "b) trzech",
             "a) troje",
-            "b) trzech"
+            "c) trzy"
           ],
           "explanation": "Grupa mieszana — liczebnik zbiorowy: troje.",
           "grammar_point": "rejestr-formalny"
@@ -780,8 +936,8 @@
           "answer": "b) zrozumieć",
           "options": [
             "b) zrozumieć",
-            "c) zrozumiał",
-            "a) rozumieć się"
+            "a) rozumieć się",
+            "c) zrozumiał"
           ],
           "explanation": "Chce + bezokolicznik dk: zrozumieć.",
           "grammar_point": "rejestr-formalny"
@@ -813,8 +969,8 @@
           "answer": "b) przed",
           "options": [
             "b) przed",
-            "c) za",
-            "a) po"
+            "a) po",
+            "c) za"
           ],
           "explanation": "Wcześniej niż północ: przed północą.",
           "grammar_point": "rejestr-formalny"
@@ -823,8 +979,8 @@
           "id": "el2-8",
           "answer": "a) natomiast",
           "options": [
-            "c) bo",
             "b) więc",
+            "c) bo",
             "a) natomiast"
           ],
           "explanation": "Kontrast: natomiast.",
@@ -834,9 +990,9 @@
           "id": "el2-9",
           "answer": "b) informację",
           "options": [
-            "c) informacją",
+            "a) informacji",
             "b) informację",
-            "a) informacji"
+            "c) informacją"
           ],
           "explanation": "Dziękuję za + biernik.",
           "grammar_point": "rejestr-formalny"
@@ -845,8 +1001,8 @@
           "id": "el2-10",
           "answer": "c) serdecznie",
           "options": [
-            "b) serdeczne",
             "a) serdeczny",
+            "b) serdeczne",
             "c) serdecznie"
           ],
           "explanation": "Pozdrawiam serdecznie.",
