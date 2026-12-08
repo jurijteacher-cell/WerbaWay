@@ -142,6 +142,7 @@
 | № | Статус | Лекція | Граматика | Письмо (ДЗ) |
 |---|---|---|---|---|
 | 26 | ✅ | Sport: niech biegnie, kto chce · `26-sport` | нерегулярна множина (*ludzie, dzieci, przyjaciele, ręce, oczy, lata, pieniądze*) у відмінках, орудний на *-mi*, з числівниками; *niech* + 3 особа | e-mail do organizatora biegu |
+| 26a | 📝 | W muzeum: imię, zwierzę i lublinianie · `26a-rzeczowniki` (`number: 26.5`, план 09.12.2026) | іменники з особливою відміною: *-anin* (*Amerykanin → Amerykanie, lublinianin → lublinianie, Rosjanin*; *-anie / -an*), *-um* (*muzeum, centrum, liceum*: в однині не відмінюються, мн. *muzea, w muzeach, muzeów*), *-ę* (*imię → imienia, imiona; zwierzę → zwierzęcia, zwierzęta; ramię*); тег `rzecz-nieregularne` | e-mail do muzeum (rezerwacja oprowadzania dla grupy) |
 
 ### Блок 10 — Kultura
 
@@ -173,6 +174,12 @@
 **Разом:** 30 лекцій + 2 вставні (20a, 29a) + 5 повторень = 37 одиниць × 3 год ≈ 105 год контакту. Темп 1 лекція на тиждень (2 заняття по 90 хв) — 35 тижнів. Лекції 23–30 стоять після R4 і повторюються в R5.
 
 ## 2. Перевірка покриття B1
+
+**Прогалини (план 09.12.2026, звірка з офіційним переліком граматики державного іспиту B1: «-anin, -um, -ę»):**
+1. **26a** «W muzeum: imię, zwierzę i lublinianie» — новий вставний урок (рядок у Блоці 9): іменники на *-anin, -um, -ę* на сайті не пояснені ніде.
+2. **R4** — блок на 20a (`pytania-szczegolowe`): зараз тема лише у своєму уроці.
+3. **R5** — блоки на 29a (`transformacje`, окремий тип завдання на іспиті) і 26a (`rzecz-nieregularne`: *-anin, -um, -ę*).
+Нові блоки — нові `block_id`. Після кожного — `build_grammar_handbook.py`.
 
 | Граматика B1 | Де |
 |---|---|

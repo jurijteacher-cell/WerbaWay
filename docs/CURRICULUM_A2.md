@@ -166,6 +166,7 @@
 | 79 | 5.3 | ✅ | Powiedział, że… | — | `mowa-zalezna-podstawy` | `zdania-zlozone-ze`, `aspekt-przeszly` | переказ розмови з pan Piotrem |
 | 80 | 5.4 | ✅ | Ten, tamten, ktoś | — | `zaimki-wskazujace` | `zaimki-osobowe-przypadki`, `ktory-podstawy` | речі й люди в офісі |
 | 80a | 5.4a | ✅ | 80a · Nikt, nic, nigdy | — (`number: 80.5`); подвійне заперечення *nikt / nic / nigdy / nigdzie / żaden + nie*; відмінки *nikogo, niczego (nic), nikomu, z nikim, o niczym*; *czyj → niczyj* | `przeczenie-nikt-nic` | `zaimki-wskazujace` (*ktoś, coś*), `przeczenie-dopelniacz` | загадка в новому офісі: ніхто нічого не бачив |
+| 80b | 5.4b | 📝 | 80b · Jak? Szybko, dobrze, ciekawie | — (`number: 80.7`, план 09.12.2026); утворення прислівників від прикметників: *-o* (*szybki → szybko, tani → tanio*), *-ie* з чергуванням (*ciekawy → ciekawie, dokładny → dokładnie, miły → mile*), *dobry → dobrze, zły → źle*; прикметник чи прислівник (*Kasia jest szybka* / *Kasia pracuje szybko*; *jest mi zimno*); пастка з укр. (*добре* ≠ *dobre*) | `przyslowki` (новий тег A2 — спершу реєстр + json + міграція) | `przymiotnik-przypadki`, `zaimki-wskazujace` | новий офіс на Zabłociu: хто як працює (Kasia, Tomek, pani Ewa) — підводить до 81 |
 | 81 | 5.5 | ✅ | **Kto starszy, kto lepszy** | — | `stopniowanie`, `porownania` | `przymiotnik-przypadki`, `mnoga-przypadki` | люди, діти, порівняння думок |
 | 82 | 5.6 | ✅ | Powtórka: ludzie i opinie | `pl-a2-82-powtorka-ludzie-i-opinie` (2026-12-05) | — | теги M5 | e-mail Олени Тарасові з потяга Гданськ → Краків |
 | 83 | 5.7 | ✅ | Kontrolna: ludzie i opinie | `pl-a2-83-kontrolna-ludzie-i-opinie` (2026-12-05) | — | теги M5 | Тарас відповідає Олені: нова робота, у червні — targi в Кракові |
@@ -180,7 +181,7 @@
 | 87 | 6.4 | ✅ | Powtórka generalna | `pl-a2-87-powtorka-generalna` (2026-12-05) | — | усі A2 | Olena допомагає новачку |
 | 88 | 6.5 | ✅ | Egzamin A2 (2 × 60 хв) | `pl-a2-88-egzamin-a2` (2026-12-07); тест 30 (A 12 · B 6 · C 6 · D 6) + усне 3 картки + лист; без аудіювання | — | усі A2 | — |
 
-**Разом:** 48 одиниць: 42 за планом + 64a + п'ять вставних (53a, 58a, 71a, 72a, 80a). Контакт ≈ 49 год (48 × 60 хв + друге заняття іспиту) + домашка ~0,5 год на урок. Темп 2 уроки на тиждень — ~24 тижні.
+**Разом:** 48 одиниць: 42 за планом + 64a + п'ять вставних (53a, 58a, 71a, 72a, 80a) + запланований 80b. Контакт ≈ 49 год (48 × 60 хв + друге заняття іспиту) + домашка ~0,5 год на урок. Темп 2 уроки на тиждень — ~24 тижні.
 
 ## 5. Як переробляти уроки ♻️
 
@@ -209,6 +210,13 @@
 | M6 | Potrafię mówić 4 minuty o minionym roku. | Potrafię napisać formalny e-mail (120 słów). | `rejestr-formalny`, `spojniki-narracyjne` + powtórka |
 
 ## 8. Черга виробництва
+
+**Прогалини граматики A2 (план 09.12.2026, звірка з офіційним переліком граматики державного іспиту A2 і з `/grammar`):**
+1. **80b** «Jak? Szybko, dobrze, ciekawie» — новий вставний урок (рядок у M5): регулярного утворення прислівників на A2 немає; в 81 є лише ступені *dobrze → lepiej*.
+2. **84 Formalny e-mail** — нова порція «Wołacz»: *Panie Piotrze, Pani Agnieszko, Kasiu, Tomku, mamo, Państwo* (тепер кличний — лише рядок таблиці Pan / Pani; тег `wolacz` не має пояснення ніде на сайті) + ≥ 2 embed, `grammar_point: wolacz`.
+3. **72 Rezerwacja** — блок у порції 1 «Ile? 1 · 2–4 · 5+»: *jeden / jedna / jedno* у відмінках (*jednego pokoju, jedną noc, z jednym kolegą, w jednym pokoju*), тег `liczebnik-rzeczownik`.
+4. **87 Powtórka generalna** — по блоку на вставні 58a (`jesli-przyszly`), 72a (`liczebniki-meskoosobowe`), 80a (`przeczenie-nikt-nic`), 80b (`przyslowki`): зараз ці теми живуть лише у своєму уроці й в 88.
+Нові блоки — нові `block_id`, старі не чіпати (§5). Після кожного — `build_grammar_handbook.py`.
 
 Поточна черга (фази аудиту 06.12.2026) — у `docs/STATE.md` §2. Коротко: (1) ✅ сюжет і дати в текстах; (2) вставні 53a, 58a, 71a, 72a, 80a + сторінки 55–59 + 88; (3) уніфікація готових уроків за §2 по 2–3 за сесію, у порядку `n`.
 
