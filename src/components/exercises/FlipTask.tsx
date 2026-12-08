@@ -73,7 +73,7 @@ export function FlipTask({ title, instructions, instructionsUk, items, underCard
           const flip = () => setFlipped((prev) => ({ ...prev, [key]: !prev[key] }));
 
           return (
-            <div key={key} style={{ '--i': i, display: 'flex', flexDirection: 'column' } as CSSProperties}>
+            <div key={key} style={{ '--i': i, display: 'flex', flexDirection: 'column', alignSelf: 'start' } as CSSProperties}>
               <div
                 className={`nb-flip ${COLORS[i % COLORS.length]}`}
                 style={{ flex: 1 }}

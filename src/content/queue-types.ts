@@ -113,6 +113,8 @@ export type GrammarPyramidExercise = {
     text?: string;
     /** cloze-text: банк слів над текстом (довідка; правильні закреслюються) */
     bank?: string[];
+    /** fill-in-blank з одним банком на всі речення (drag-and-drop): використане слово зникає з інших */
+    shared_bank?: string[];
     items: GrammarPyramidItem[];
   }[];
 };

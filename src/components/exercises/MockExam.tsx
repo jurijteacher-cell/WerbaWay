@@ -1075,6 +1075,11 @@ function Cloze({ task, ctx }: { task: Task; ctx: Ctx }) {
     ? task.bank.map((b) => ({ value: b.key, label: `${b.key}. ${b.text}` }))
     : (task.bank_words ?? []).map((w) => ({ value: w, label: w }));
 
+  /** bank letters / words already chosen in some gap — shown as used (exam: no checking, only a reminder) */
+  const chosen = new Set(
+    (task.gaps ?? []).filter((g) => g.kind === 'bank').map((g) => ctx.answers[g.id] ?? '').filter(Boolean)
+  );
+
   const renderGap = (key: string): ReactNode => {
     if (key === 'ex') {
       const ans = String(ex?.answer ?? '');
@@ -1145,6 +1150,7 @@ function Cloze({ task, ctx }: { task: Task; ctx: Ctx }) {
             {bankOptions.map((o) => (
               <option key={o.value} value={o.value}>
                 {task.bank ? o.value : o.label}
+                {o.value !== v && chosen.has(o.value) ? ' · użyte' : ''}
               </option>
             ))}
           </select>
@@ -1204,7 +1210,7 @@ function Cloze({ task, ctx }: { task: Task; ctx: Ctx }) {
       {task.bank ? (
         <ul className="mx-bank">
           {task.bank.map((b) => (
-            <li key={b.key}>
+            <li key={b.key} className={chosen.has(b.key) ? 'used' : undefined}>
               <b>{b.key}.</b> {b.text}
             </li>
           ))}
@@ -1213,7 +1219,7 @@ function Cloze({ task, ctx }: { task: Task; ctx: Ctx }) {
       {task.bank_words ? (
         <div className="mx-words" aria-label="Ramka">
           {task.bank_words.map((w) => (
-            <span key={w}>{w}</span>
+            <span key={w} className={chosen.has(w) ? 'used' : undefined}>{w}</span>
           ))}
         </div>
       ) : null}

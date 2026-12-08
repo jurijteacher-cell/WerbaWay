@@ -1,7 +1,7 @@
 'use client';
 
 import { useMemo, useRef, useState } from 'react';
-import { Headphones, Lightbulb, Play } from 'lucide-react';
+import { Lightbulb, Play } from 'lucide-react';
 import { AudioTransport } from './AudioTransport';
 import { trackAttempt } from '@/lib/embed-tracker';
 import { Feedback, ResetControl, RestoredNote } from './nb-ui';
@@ -109,7 +109,7 @@ export function ExamTasks({ data, blockIds }: Props) {
           <div className="nb-tape">{block.title}</div>
           {block.instruction ? <p className="nb-note">{block.instruction}</p> : null}
 
-          {block.exercise_type === 'multiple-choice' ? (
+          {block.exercise_type === 'multiple-choice' && (block.audio_url || block.transcript?.length) ? (
             <div className="nb-panel" style={{ marginBottom: 14, background: 'var(--nb-paper-2)' }}>
               {block.audio_url ? (
                 <>
@@ -169,13 +169,9 @@ export function ExamTasks({ data, blockIds }: Props) {
                     />
                   </div>
                 </>
-              ) : block.transcript?.length ? (
+              ) : (
                 <p className="nb-note" style={{ marginTop: 0 }}>
                   Przeczytaj dialog poniżej, potem odpowiedz.
-                </p>
-              ) : (
-                <p className="nb-note" style={{ marginTop: 0, display: 'flex', gap: 8, alignItems: 'center' }}>
-                  <Headphones size={18} aria-hidden /> Słuchaj nauczyciela — bez tekstu.
                 </p>
               )}
               {block.transcript?.length &&

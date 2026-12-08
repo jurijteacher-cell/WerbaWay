@@ -263,6 +263,12 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
   if (!level) return null;
 
   const key = (id: number | string) => keyFor(level, id);
+  /** shared word bank: words already placed correctly somewhere in this level */
+  const usedShared = new Set(
+    level.shared_bank?.length
+      ? level.items.filter((it) => feedback[key(it.id)] === true).map((it) => fillAnswers[key(it.id)] ?? '')
+      : []
+  );
   const blockId = level.block_id ?? `g${level.level}`;
 
   const record = (item: GrammarPyramidItem, given: string, expected: string, ok: boolean | null) =>
@@ -514,7 +520,10 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                 })}
               </div>
               <div className="nb-match-col right">
-                {rightsForMatching.map((right) => {
+                {/* уже поєднані праві картки зникають — лишаються тільки ті, що ще в грі */}
+                {rightsForMatching
+                  .filter((right) => !Object.values(matchPairs[String(level.level)] ?? {}).includes(right))
+                  .map((right) => {
                   const used = Object.values(matchPairs[String(level.level)] ?? {}).includes(right);
                   return (
                     <button
@@ -567,6 +576,15 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
           </div>
         )}
 
+        {level.task_type === 'fill-in-blank' && level.shared_bank?.length ? (
+          <div className="nb-cloze-bank nb-shared-bank" aria-label="Słowa do wstawienia">
+            {level.shared_bank.map((w) => (
+              <span key={w} className={`nb-cloze-word${usedShared.has(w) ? ' used' : ''}`}>
+                {w}
+              </span>
+            ))}
+          </div>
+        ) : null}
         {(level.task_type === 'fill-in-blank' || level.task_type === 'true-false') &&
           level.items.map((item, idx) => {
             const k = key(item.id);
@@ -659,9 +677,17 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                         })}
                       </div>
                     </div>
-                  ) : options?.length ? (
+                  ) : options?.length && !(level.shared_bank?.length && fb === true) ? (
                     <div className="nb-opts" style={{ marginTop: 12 }}>
-                      {options.map((opt) => {
+                      {options
+                        .filter(
+                          (opt) =>
+                            !level.shared_bank?.length ||
+                            opt === value ||
+                            !usedShared.has(opt) ||
+                            answersMatch(opt, expected, accept, 'lenient', 'lenient').ok
+                        )
+                        .map((opt) => {
                         const sel = value === opt;
                         const alsoOk =
                           fb === true && !sel && answersMatch(opt, expected, accept, level.diacritics === 'strict' ? 'strict' : 'lenient', level.letter_case === 'strict' ? 'strict' : 'lenient').ok;

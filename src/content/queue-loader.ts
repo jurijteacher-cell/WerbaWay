@@ -252,6 +252,8 @@ function normalizeGrammar(raw: any): GrammarPyramidExercise {
         block_id: b.block_id,
         text: ownLayout ? b.text : undefined,
         bank: ownLayout && Array.isArray(b.bank) ? b.bank : undefined,
+        // спільний банк для всіх речень: правильно використане слово зникає з інших речень
+        shared_bank: chipBank?.length ? chipBank : undefined,
         // eslint-disable-next-line @typescript-eslint/no-explicit-any
         items: (b.items ?? []).map((it: any, j: number) => {
           const normalized = normalizeGrammarItem(it, j);
