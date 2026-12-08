@@ -553,3 +553,42 @@ export function buildHomeworkPages(page: ParsedPage): BookPage[] {
       };
     });
 }
+
+/**
+ * Шматок лекції для граматичного довідника (/grammar): розділ «## » з порядковим номером `h2`
+ * і в ньому підрозділ «### » з номером `h3` (-1 — текст до першого «### », null — увесь розділ).
+ * Рахується за рядками так само, як у scripts/build_grammar_handbook.py. Вікна вправ і відео
+ * прибираються: довідник показує вправи окремо.
+ */
+export function loadPageChunk(slug: string, h2: number, h3: number | null, locale: Locale = DEFAULT_LOCALE): PageBlock[] | null {
+  if (!SLUG_RE.test(slug)) return null;
+  const file = path.join(DIR, `${slug}.md`);
+  if (!existsSync(file)) return null;
+  const { body } = parseFrontmatter(localized(slug, readFileSync(file, 'utf8'), locale));
+  const lines = body.split('\n');
+  let n2 = -1;
+  let n3 = -1;
+  const out: string[] = [];
+  for (const line of lines) {
+    if (line.startsWith('## ')) {
+      n2++;
+      n3 = -1;
+      continue;
+    }
+    if (n2 !== h2) continue;
+    if (line.startsWith('### ')) n3++;
+    if (h3 === null || n3 === h3) out.push(line);
+  }
+  if (!out.length) return null;
+  const blocks = parseBlocks(out.join('\n')).filter((b) => b.k === 'html');
+  return blocks.length ? blocks : null;
+}
+
+/**
+ * Чи читається лекція мовою `locale`: пояснення написані цією мовою (glossLang, типово uk)
+ * або для неї є карта перекладу, яка зараз застосовується.
+ */
+export function pageSpeaks(slug: string, gloss: string, locale: Locale): boolean {
+  if (gloss === locale) return true;
+  return applyUkMap(locale) && !!pageTranslations(slug, locale);
+}

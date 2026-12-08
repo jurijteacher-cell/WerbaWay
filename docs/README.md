@@ -22,6 +22,7 @@
 | Схеми JSON вправ | `CONTENT_SPEC.md` (~4k; лише потрібні типи) |
 | Слухання, озвучення | `AUDIO_SITE.md` · формати іспитів: `AUDIO_EXAM_SPEC.md` |
 | Новий тег граматики | `GRAMMAR_REGISTRY.md` |
+| Граматичний довідник `/grammar` (теми, теорія, вправи) | `GRAMMAR_HANDBOOK.md` · карта «тема → вправи»: `GRAMMAR_EXERCISE_MAP.md` (генерується) |
 | Публікація не пройшла / новий агент | `SITE_PUBLISHING.md` (~3k) |
 | Багатомовність сайту й лекцій | `I18N.md` |
 | Переклад (для субагента) | `I18N_TRANSLATION_BRIEF.md` |

@@ -878,3 +878,48 @@
   }
   @media (prefers-reduced-motion: reduce) { .ww-cat .ww-cat-img, .ww-cat-panel { animation: none !important; } }
 }
+
+/* ── Граматичний довідник (/grammar): рівні A0 → B2, групи тем, теорія з лекцій і вправи ── */
+@layer components {
+  .ww-gr-levels { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 36px; }
+  .ww-gr-level-chip { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 99px; border: 1px solid var(--ww-line); background: var(--ww-paper); font-weight: 700; color: var(--ww-violet); transition: background .15s var(--ww-ease); }
+  .ww-gr-level-chip:hover { background: var(--ww-violet-fill); }
+  .ww-gr-level-chip span { font-size: 12px; font-weight: 600; color: var(--ww-faint); }
+  .ww-gr-level { margin-bottom: 48px; scroll-margin-top: 90px; }
+  .ww-gr-level-head { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }
+  .ww-gr-level-badge { display: inline-grid; place-items: center; min-width: 52px; height: 52px; padding: 0 10px; border-radius: var(--ww-r); background: var(--ww-violet-solid); color: #fff; font-weight: 800; font-size: 20px; letter-spacing: .02em; flex: none; }
+  .ww-gr-groups { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+  .ww-gr-group { background: var(--ww-paper); border: 1px solid var(--ww-line); border-radius: var(--ww-r-lg); padding: 16px 14px 10px; box-shadow: var(--ww-shadow-card); }
+  .ww-gr-group h2 { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--ww-muted); margin: 0 4px 8px; }
+  .ww-gr-group ol { list-style: none; margin: 0; padding: 0; }
+  .ww-gr-topic { display: flex; align-items: center; gap: 10px; padding: 8px 6px; border-radius: var(--ww-r-sm); color: var(--ww-ink); transition: background .15s var(--ww-ease); }
+  .ww-gr-topic:hover { background: var(--ww-soft); }
+  .ww-gr-num { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 99px; background: var(--ww-violet-fill); color: var(--ww-violet-dark); font-size: 12px; font-weight: 700; flex: none; }
+  .ww-gr-topic-text { display: flex; flex-direction: column; min-width: 0; flex: 1; line-height: 1.25; }
+  .ww-gr-topic-text b { font-weight: 600; font-size: 15px; }
+  .ww-gr-topic-text small { color: var(--ww-muted); font-size: 13px; }
+  .ww-gr-topic-count { font-size: 12px; color: var(--ww-faint); white-space: nowrap; }
+
+  .ww-gr-crumbs { display: flex; flex-wrap: wrap; gap: 8px; font-size: 14px; color: var(--ww-muted); margin-bottom: 18px; }
+  .ww-gr-crumbs a { color: var(--ww-violet); }
+  .ww-gr-head { display: flex; align-items: center; gap: 16px; margin-bottom: 28px; }
+  .ww-gr-section { margin-bottom: 40px; }
+  .ww-gr-section > h2 { font-size: 22px; font-weight: 700; color: var(--ww-ink); margin-bottom: 14px; }
+  .ww-gr-theory, .ww-gr-ex { background: var(--ww-paper); border: 1px solid var(--ww-line); border-radius: var(--ww-r-lg); margin-bottom: 12px; box-shadow: var(--ww-shadow-card); }
+  .ww-gr-theory > summary, .ww-gr-ex > summary { cursor: pointer; padding: 14px 18px; list-style: none; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+  .ww-gr-theory > summary::-webkit-details-marker, .ww-gr-ex > summary::-webkit-details-marker { display: none; }
+  .ww-gr-theory > summary::before, .ww-gr-ex > summary::before { content: '▸'; color: var(--ww-violet); transition: transform .15s var(--ww-ease); }
+  .ww-gr-theory[open] > summary::before, .ww-gr-ex[open] > summary::before { transform: rotate(90deg); }
+  .ww-gr-theory > summary span { color: var(--ww-muted); font-size: 14px; }
+  .ww-gr-theory > .lp-prose { padding: 0 18px 8px; }
+  .ww-gr-theory > .ww-btn { margin: 0 18px 16px; }
+  .ww-gr-ex > .lp-embed { margin: 0 12px 12px; }
+  .ww-gr-ex-lesson { font-weight: 600; }
+  .ww-gr-ex-titles { color: var(--ww-muted); font-size: 14px; flex: 1 1 200px; }
+  .ww-gr-ex-count { font-size: 12px; color: var(--ww-faint); }
+  .ww-gr-pager { display: flex; justify-content: space-between; gap: 12px; border-top: 1px solid var(--ww-line); padding-top: 20px; }
+  .ww-gr-pager-link { display: flex; flex-direction: column; max-width: 48%; padding: 10px 14px; border-radius: var(--ww-r); color: var(--ww-ink); }
+  .ww-gr-pager-link:hover { background: var(--ww-soft); }
+  .ww-gr-pager-link small { color: var(--ww-faint); }
+  .ww-gr-pager-next { text-align: right; margin-left: auto; }
+}

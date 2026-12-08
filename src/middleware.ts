@@ -19,7 +19,7 @@ function localeHeaders(request: NextRequest) {
   return headers;
 }
 
-const PROTECTED_PREFIXES = ['/lessons', '/lectures', '/teacher', '/dashboard', '/learn', '/words'];
+const PROTECTED_PREFIXES = ['/lessons', '/lectures', '/teacher', '/dashboard', '/learn', '/words', '/grammar'];
 
 /** Public surfaces opened from Notion iframes — no auth, no Supabase round-trip. */
 const PUBLIC_PREFIXES = ['/embed', '/slides', '/brand', '/api/embed', '/api/audio', '/api/unsplash'];

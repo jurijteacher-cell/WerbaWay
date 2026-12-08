@@ -87,6 +87,7 @@ python3 scripts/check_answers.py <id>          # 0 ERR
 python3 scripts/check_tags.py --changed        # 0 невідомих тегів
 python3 scripts/check_lecture.py <id>          # структура, цикл граматики, пастки, слухання
 node scripts/i18n-coverage.mjs <id>            # ✓ ru, pl, en
+python3 scripts/build_grammar_handbook.py && python3 scripts/grammar_map.py  # довідник /grammar (GRAMMAR_HANDBOOK.md)
 npm run check:embed-theme && npx tsc --noEmit  # лише якщо чіпав код
 git add src content-queue && git commit -m "lesson: <id> — сторінки, вправи, переклади"
 git -c push.negotiate=true push origin HEAD:main
