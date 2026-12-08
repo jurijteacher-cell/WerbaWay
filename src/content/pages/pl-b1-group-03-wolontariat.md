@@ -83,7 +83,7 @@ Porozmawiajmy. Tu nie ma dobrych i złych odpowiedzi — liczą się argumenty.
 
 ## 5. Zadania komunikacyjne
 
-Teraz Twoja kolej. Cztery sytuacje, w których trzeba o coś poprosić, kogoś przekonać albo zadać dobre pytanie. Odwróć kartę i wykonaj zadanie. Na pierwszej karcie jest tekst rozmowy, której słuchałeś.
+Teraz Twoja kolej. Cztery sytuacje, w których trzeba o coś poprosić, kogoś przekonać albo zadać dobre pytanie. Odwróć kartę i wykonaj zadanie. Na pierwszej karcie jest wzór rozmowy: najpierw go przeczytaj, potem odegraj w parze.
 
 <embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-wolontariat/comm-tasks">
 Zadania komunikacyjne

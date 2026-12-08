@@ -86,7 +86,7 @@ Porozmawiajmy. W każdej odpowiedzi porównuj: lepszy, gorszy, ciekawszy, najzab
 
 ## 5. Zadania komunikacyjne
 
-Teraz Twoja kolej. Cztery sytuacje z kina, z kanapy i z rozmowy o filmach. Odwróć kartę i odegraj rozmowę. Na pierwszej karcie jest tekst rozmowy, której słuchałeś.
+Teraz Twoja kolej. Cztery sytuacje z kina, z kanapy i z rozmowy o filmach. Odwróć kartę i odegraj rozmowę. Na pierwszej karcie jest wzór rozmowy: najpierw go przeczytaj, potem odegraj w parze.
 
 <embed source="https://werba-way.vercel.app/embed/pl-b1-group-04-filmy/comm-tasks">
 Zadania komunikacyjne

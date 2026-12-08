@@ -85,7 +85,7 @@ Porozmawiajmy. Tu nie chodzi o znajomość dat, tylko o argumenty.
 
 ## 5. Zadania komunikacyjne
 
-Teraz Twoja kolej. Cztery sytuacje, w których daty i terminy decydują o wszystkim. Odwróć kartę i wykonaj zadanie. Na pierwszej karcie jest tekst rozmowy, której słuchałeś.
+Teraz Twoja kolej. Cztery sytuacje, w których daty i terminy decydują o wszystkim. Odwróć kartę i wykonaj zadanie. Na pierwszej karcie jest wzór rozmowy: najpierw go przeczytaj, potem odegraj w parze.
 
 <embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-wydarzenia/comm-tasks">
 Zadania komunikacyjne

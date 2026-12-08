@@ -86,7 +86,7 @@ Rozmawiamy. Odpowiedź „nie wiem” nie jest zabroniona, ale musi mieć ciąg 
 
 ## 5. Zadania komunikacyjne
 
-Teraz Twoja kolej. Cztery sytuacje, w których trzeba zapytać, dopytać i nie dać się zbyć. Odwróć kartę i odegraj rozmowę. Na pierwszej karcie jest tekst rozmowy, której słuchałeś.
+Teraz Twoja kolej. Cztery sytuacje, w których trzeba zapytać, dopytać i nie dać się zbyć. Odwróć kartę i odegraj rozmowę. Na pierwszej karcie jest wzór rozmowy: najpierw go przeczytaj, potem odegraj w parze.
 
 <embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-zakupy/comm-tasks">
 Zadania komunikacyjne

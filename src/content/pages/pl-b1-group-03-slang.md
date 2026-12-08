@@ -97,7 +97,7 @@ Porozmawiajmy. Używaj słów z lekcji i liczebników: <i>dwóch, troje, pięcio
 
 ## 5. Zadania komunikacyjne
 
-Teraz Twoja kolej. Trzy sytuacje: plan wypadu, zrzutka na prezent i rozmowa po sesji. Odwróć kartę i odegraj rozmowę. Na pierwszej karcie jest tekst rozmowy, której słuchałeś.
+Teraz Twoja kolej. Trzy sytuacje: plan wypadu, zrzutka na prezent i rozmowa po sesji. Odwróć kartę i odegraj rozmowę. Na pierwszej karcie jest wzór rozmowy: najpierw go przeczytaj, potem odegraj w parze.
 
 <embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-slang/comm-tasks">
 Zadania komunikacyjne

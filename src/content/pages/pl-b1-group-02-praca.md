@@ -86,7 +86,7 @@ Tu nie ma dobrych odpowiedzi. Jest stanowisko, argument i kontrargument.
 
 ## 5. Zadania komunikacyjne
 
-Teraz Twoja kolej. Cztery sytuacje z rozmowy o pracę — od pierwszego pytania rekrutera do ostatecznej oferty. Odwróć kartę i odegraj rozmowę, a potem wyjdź z niej ze wszystkimi informacjami z listy. Na pierwszej karcie jest tekst rozmowy, której słuchałeś.
+Teraz Twoja kolej. Cztery sytuacje z rozmowy o pracę — od pierwszego pytania rekrutera do ostatecznej oferty. Odwróć kartę i odegraj rozmowę, a potem wyjdź z niej ze wszystkimi informacjami z listy. Na pierwszej karcie jest wzór rozmowy: najpierw go przeczytaj, potem odegraj w parze.
 
 <embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-praca/comm-tasks">
 Zadania komunikacyjne

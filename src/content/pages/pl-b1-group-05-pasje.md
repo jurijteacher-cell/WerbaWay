@@ -82,7 +82,7 @@ Porozmawiajmy. Opowiadaj, co <b>robiłeś / robiłaś</b> i co <b>zrobiłeś / z
 
 ## 5. Zadania komunikacyjne
 
-Teraz Twoja kolej. Cztery sytuacje: zapisy, namawianie, problem z zajęciami i opowieść o pasji. Odwróć kartę i odegraj rozmowę. Na pierwszej karcie jest tekst rozmowy, której słuchałeś.
+Teraz Twoja kolej. Cztery sytuacje: zapisy, namawianie, problem z zajęciami i opowieść o pasji. Odwróć kartę i odegraj rozmowę. Na pierwszej karcie jest wzór rozmowy: najpierw go przeczytaj, potem odegraj w parze.
 
 <embed source="https://werba-way.vercel.app/embed/pl-b1-group-05-pasje/comm-tasks">
 Zadania komunikacyjne

@@ -25,8 +25,8 @@ teacherOf: pl-b1-group-03-slang-ru
 
 | Хв | Розділ | Що робимо |
 | --- | --- | --- |
-| 15 | Gramatyka, część 1: слайди | s1–s8. |
-| 20 | Gramatyka, część 1: вправи | g1–g4. |
+| 15 | Gramatyka (6): теорія | порції до «Ilu czy ile?». |
+| 20 | Gramatyka (6): вправи | g1–g4. |
 | 15 | Zadanie komunikacyjne c1 + e2 | Аудіо, e2, потім розіграти з викладачем. |
 | 10 | Zadanie komunikacyjne c2 | Діалог з викладачем. |
 
@@ -34,8 +34,8 @@ teacherOf: pl-b1-group-03-slang-ru
 
 | Хв | Розділ | Що робимо |
 | --- | --- | --- |
-| 20 | Gramatyka, część 2: слайди | s9–s18 (теорія, винятки, пастки з російської). |
-| 20 | Gramatyka, część 2: вправи | g5–g8. |
+| 20 | Gramatyka (7): теорія | порції від «Dwóch czy dwoje?» до пасток (теорія, винятки, пастки з російської). |
+| 20 | Gramatyka (7): вправи | g5–g8. |
 | 10 | Zadanie komunikacyjne c3 | Діалог з викладачем. |
 | 10 | Podsumowanie | Чекліст «umiem / jeszcze nie», повернення до слова з розминки. |
 

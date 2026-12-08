@@ -21,14 +21,14 @@ notion: https://app.notion.com/p/03-TEACHER-Slang-na-co-dzie-3f396e03c7c881d8a7d
 | 10 | 2. Pytania do tekstu + e1 | Відкриті питання усно, потім блок e1 (6 тверджень). |
 | 25 | 3. Słownictwo | Картки по групах. Для кожного слова: учень каже речення зі словом, а не лише переклад. |
 | 15 | 4. Praktyka mówienia | 3–4 питання на вибір, у парах. Питання 1 і 4 обов'язкові (регістр, безпека сленгу). |
-| 20 | 6. Gramatyka, część 1 | Слайди s1–s8, вправи g1–g2. |
+| 20 | 6. Gramatyka | Порції 1–2 («Dwa sposoby liczenia», «Formy podstawowe», «Formuła»), вправи g1–g2. |
 
 ### Заняття 2 (90 хв)
 
 | Хв | Розділ | Що робимо |
 | --- | --- | --- |
 | 10 | Повторення частини 1 | Вправи g3–g4: відмінки і трансформації. |
-| 25 | 7. Gramatyka, część 2 | Слайди s9–s18 (теорія, винятки, пастки), вправи g5–g6. |
+| 25 | 7. Gramatyka | Порції «Dwóch czy dwoje?», «Dwoje, troje, czworo», винятки й пастки; вправи g5–g6. |
 | 15 | Закріплення | Вправи g7 (історія) і g8 (пастки, true-false). |
 | 30 | 5. Zadania komunikacyjne | c1 (15 хв), потім c2 (8 хв) і c3 (7 хв) у парах. |
 | 10 | 8. Podsumowanie | Чекліст «umiem / jeszcze nie», повернення до слова з розминки. |
@@ -48,8 +48,8 @@ notion: https://app.notion.com/p/03-TEACHER-Slang-na-co-dzie-3f396e03c7c881d8a7d
 
 | Хв | Розділ | Що робимо |
 | --- | --- | --- |
-| 15 | Gramatyka, część 1: слайди | s1–s8. |
-| 20 | Gramatyka, część 1: вправи | g1–g4. |
+| 15 | Gramatyka (6): теорія | порції до «Ilu czy ile?». |
+| 20 | Gramatyka (6): вправи | g1–g4. |
 | 15 | Zadanie komunikacyjne c1 + e2 | Аудіо, e2, потім розіграти. |
 | 10 | Zadanie komunikacyjne c2 | У парах. |
 
@@ -57,8 +57,8 @@ notion: https://app.notion.com/p/03-TEACHER-Slang-na-co-dzie-3f396e03c7c881d8a7d
 
 | Хв | Розділ | Що робимо |
 | --- | --- | --- |
-| 20 | Gramatyka, część 2: слайди | s9–s18. |
-| 20 | Gramatyka, część 2: вправи | g5–g8. |
+| 20 | Gramatyka (7): теорія | порції від «Dwóch czy dwoje?» до пасток. |
+| 20 | Gramatyka (7): вправи | g5–g8. |
 | 10 | Zadanie komunikacyjne c3 | У парах. |
 | 10 | Podsumowanie | Чекліст, слово з розминки. |
 

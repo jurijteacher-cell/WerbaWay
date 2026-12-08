@@ -92,7 +92,7 @@ Wyobraź sobie, że pies właśnie przyjechał do Twojego domu. Napisz pięć za
 
 ## 5. Zadania komunikacyjne
 
-Teraz Twoja kolej. Cztery rozmowy, które czekają każdego przyszłego właściciela psa: schronisko, weterynarz, sąsiad i opiekun na czas urlopu. Odwróć kartę i wykonaj zadanie. Na pierwszej karcie jest tekst rozmowy, której słuchałeś.
+Teraz Twoja kolej. Cztery rozmowy, które czekają każdego przyszłego właściciela psa: schronisko, weterynarz, sąsiad i opiekun na czas urlopu. Odwróć kartę i wykonaj zadanie. Na pierwszej karcie jest wzór rozmowy: najpierw go przeczytaj, potem odegraj w parze.
 
 <embed source="https://werba-way.vercel.app/embed/pl-b1-group-03-pies/comm-tasks">
 Zadania komunikacyjne

@@ -40,9 +40,15 @@ Większość turystów, <b>którzy</b> przyjeżdżają do Polski, odwiedza te sa
 
 W lesie niedaleko Gryfina rośnie około stu sosen, <b>których</b> pnie tuż przy ziemi wyginają się jak litera C. Drzewa posadzono prawdopodobnie w 1934 roku. Nikt nie wie na pewno, <b>co</b> się z nimi stało. Najpopularniejsza teoria mówi, że ludzie celowo wyginali młode drzewa, <b>z których</b> chcieli potem robić części łodzi. Dziś <b>Krzywy Las</b> jest pomnikiem przyrody, <b>do którego</b> przyjeżdżają fotografowie z całego świata.
 
+![Sosny z pniami wygiętymi jak litera C — takie drzewa rosną w Krzywym Lesie. Fot. Alexandr Popadin / Unsplash](https://images.unsplash.com/photo-1773429083709-9931740fcbac?w=1200&q=80&fm=jpg&fit=max)
+
 <b>Zalipie</b> to mała wieś w Małopolsce, <b>w której</b> kobiety od ponad stu lat malują kwiaty na domach, płotach, a nawet na budach dla psów. Co roku odbywa się tu konkurs „Malowana Chata”, <b>w którym</b> gospodynie pokazują swoje prace. Jedną z najsłynniejszych malarek była Felicja Curyłowa, <b>której</b> dom jest dziś muzeum.
 
+![Kwiaty malowane na drewnianej ścianie, jak w Zalipiu. Fot. Michał Robak / Unsplash](https://images.unsplash.com/photo-1705769943879-3bc7ac130561?w=1200&q=80&fm=jpg&fit=max)
+
 <b>Kopalnia soli w Wieliczce</b> to miejsce, <b>gdzie</b> sól wydobywano od XIII wieku. W 1978 roku, jako jedno z pierwszych miejsc na świecie, trafiła na listę światowego dziedzictwa UNESCO. Najbardziej znana jest podziemna kaplica, <b>w której</b> wszystko — ołtarz, rzeźby, a nawet żyrandole — zrobiono z soli.
+
+![Żyrandol w Kopalni Soli „Wieliczka”. Fot. Arca Altunsu / Unsplash](https://images.unsplash.com/photo-1689534383913-6d2ffc79797e?w=1200&q=80&fm=jpg&fit=max)
 
 <b>Hańcza</b> na Suwalszczyźnie to jezioro, <b>którego</b> głębokość wynosi 108,5 metra — najgłębsze jezioro w Polsce. Woda jest tak zimna i czysta, że przyjeżdżają tu nurkowie, <b>dla których</b> to jedno z najlepszych miejsc do treningu w kraju. Można tu nurkować przez cały rok, nawet pod lodem.
 
@@ -102,7 +108,7 @@ Porozmawiajmy. W odpowiedziach łącz zdania słowami <b>który, gdzie, co</b>.
 
 ## 🎭 5. Zadania komunikacyjne
 
-👉 <b>Teraz Twoja kolej.</b> Cztery sytuacje: nocleg, planowanie, odwołany rejs i rada dla znajomego. Odwróć kartę i odegraj rozmowę. Na pierwszej karcie jest tekst rozmowy, której słuchałeś.
+👉 <b>Teraz Twoja kolej.</b> Cztery sytuacje: nocleg, planowanie, odwołany rejs i rada dla znajomego. Odwróć kartę i odegraj rozmowę. Na pierwszej karcie jest wzór rozmowy: najpierw go przeczytaj, potem odegraj w parze.
 
 <embed source="https://werba-way.vercel.app/embed/pl-b1-group-06-miejsca/comm-tasks">
 Zadania komunikacyjne

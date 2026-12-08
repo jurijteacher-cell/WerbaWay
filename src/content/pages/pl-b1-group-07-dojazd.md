@@ -82,7 +82,7 @@ Porozmawiajmy. Zwracaj uwagę na czasowniki: <b>idę</b> czy <b>chodzę</b>, <b>
 
 ## 5. Zadania komunikacyjne
 
-Teraz Twoja kolej. Cztery sytuacje: bilet i połączenie, droga dla gościa, spóźnienie i opowieść o dojeździe. Odwróć kartę i odegraj rozmowę. Na pierwszej karcie jest tekst rozmowy, której słuchałeś.
+Teraz Twoja kolej. Cztery sytuacje: bilet i połączenie, droga dla gościa, spóźnienie i opowieść o dojeździe. Odwróć kartę i odegraj rozmowę. Na pierwszej karcie jest wzór rozmowy: najpierw go przeczytaj, potem odegraj w parze.
 
 <embed source="https://werba-way.vercel.app/embed/pl-b1-group-07-dojazd/comm-tasks">
 Zadania komunikacyjne

@@ -82,7 +82,7 @@ Wróć na chwilę do tamtej ławki. Mów długo, nie skracaj.
 
 ## 5. Zadania komunikacyjne
 
-Teraz Twoja kolej. Cztery sytuacje, w których trzeba zadzwonić, zapytać i dogadać się po polsku. Odwróć kartę i odegraj rozmowę. Na pierwszej karcie jest tekst rozmowy, której słuchałeś.
+Teraz Twoja kolej. Cztery sytuacje, w których trzeba zadzwonić, zapytać i dogadać się po polsku. Odwróć kartę i odegraj rozmowę. Na pierwszej karcie jest wzór rozmowy: najpierw go przeczytaj, potem odegraj w parze.
 
 <embed source="https://werba-way.vercel.app/embed/pl-b1-group-02-szkola/comm-tasks">
 Zadania komunikacyjne
