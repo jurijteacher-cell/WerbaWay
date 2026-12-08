@@ -1,7 +1,7 @@
 # Карта граматики: тема → конкретні вправи на сайті
 
 Згенеровано `python3 scripts/grammar_map.py` (не правити вручну, перегенерувати після нових лекцій).
-Сторінок лекцій: 186 · вікон вправ (grammar / grammar-board / hw / exam): 1351 · тем: 143.
+Сторінок лекцій: 187 · вікон вправ (grammar / grammar-board / hw / exam): 1365 · тем: 143.
 Теги канонізовані через `docs/grammar-registry.json`. Розділ 1: лекція → блоки (gN — вікно grammar, hw:/exam:/grammar-board: — інші вікна). Розділ 2: кожне вікно embed з назвами блоків.
 Службові теги (slownictwo, kalki-*, czytanie…) не показано.
 
@@ -575,7 +575,7 @@
 - pl-preg-07-zakupy-i-budzet: g3
 - pl-telc-b1-02-mieszkanie: g4, g8, hw:h2
 
-### `rejestr-formalny` — офіційний лист · A2 — 105 блоків у 90 лекціях
+### `rejestr-formalny` — офіційний лист · A2 — 106 блоків у 91 лекціях
 - pl-a2-mow-03-wolny-czas: el2
 - pl-exam-01-pasje: el2
 - pl-a2-mow-04-jedzenie: el2
@@ -654,6 +654,7 @@
 - pl-b1-group-24-charakter: el2
 - pl-b1-group-25-podroze: el2
 - pl-b1-group-26-sport: el2
+- pl-b1-group-26a-rzeczowniki: el2
 - pl-b1-group-27-kultura: el2
 - pl-b1-group-28-pogoda: el2
 - pl-b1-group-29-obowiazki: el2
@@ -985,9 +986,10 @@
 - pl-gram-b2-01-przypadki: g5, g9, hw:h4
 - pl-nier-06-dopelniacz: t2, g2
 
-### `rzecz-nieregularne` — нерегулярні іменники · B1 — 30 блоків у 8 лекціях
+### `rzecz-nieregularne` — нерегулярні іменники · B1 — 44 блоків у 9 лекціях
 - pl-b1-group-03-rodzina: g8, gz, hw:h1
 - pl-b1-group-26-sport: t2, g2, g4, g5, g6, g8, gz, hw:h1, hw:h2, hw:h3, hw:h4
+- pl-b1-group-26a-rzeczowniki: t2, g2, g3, g4, g5, g6, g7, g8, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-b1-group-27-kultura: gz
 - pl-b1-group-28-pogoda: t2, gz
 - pl-b1-group-r5-powtorka: g2, g6, exam:e3, hw:h3
@@ -2306,6 +2308,19 @@
 - `pl-b1-group-26-sport/grammar?blocks=gz` (§🧩 7. Gramatyka: niech przyjdzie, niech pan usiądzi): gz «gz · Wszystko razem (zadania zbiorcze)» → `mn-przypadki`, `ruch-iterat`, `rzecz-nieregularne`, `mn-mianownik-mos`, `niech`, `zeby-cel`, `ktory-przypadki`, `zaimek-siebie`
 - `pl-b1-group-26-sport/grammar?blocks=el1-el2` (§🎭 8. Zadania komunikacyjne): el2 «el2 · Elementy języka: prośba do basenu» → `rejestr-formalny`
 - `pl-b1-group-26-sport/hw` (§🏠 10. Praca domowa): h1 «h1 · Liczba mnoga bez reguły» → `rzecz-nieregularne`, `mn-mianownik-mos`, `mn-przypadki` · h2 «h2 · Przypadki» → `mn-przypadki`, `rzecz-nieregularne` · h3 «h3 · Liczebniki i niech» → `rzecz-nieregularne`, `niech`, `rzecz-lp-meski`, `rozkazujacy-aspekt` · h4 «h4 · Ułóż zdanie» → `rzecz-nieregularne`, `niech` · h5 «h5 · Co znaczy to zdanie z niech?» → `niech`
+
+### pl-b1-group-26a-rzeczowniki — 26a · W muzeum: imię, zwierzę i lublinianie (B1, №26.5)
+- `pl-b1-group-26a-rzeczowniki/grammar?blocks=t2` (§📖 1. Czytanie): t2 «t2 · Luki w streszczeniu» → `rzecz-nieregularne`
+- `pl-b1-group-26a-rzeczowniki/grammar?blocks=g2` (§🧩 4. Gramatyka: lublinianin, lublinianie, lublinia): g2 «g2 · Lublinianin, lublinianie, lublinian» → `rzecz-nieregularne`
+- `pl-b1-group-26a-rzeczowniki/grammar?blocks=g3` (§🧩 4. Gramatyka: lublinianin, lublinianie, lublinia): g3 «g3 · Wyjątek: Amerykanów» → `rzecz-nieregularne`
+- `pl-b1-group-26a-rzeczowniki/grammar?blocks=g4` (§🧩 5. Gramatyka: w muzeum, do liceum, dwa muzea): g4 «g4 · Muzeum, muzea, muzeów» → `rzecz-nieregularne`
+- `pl-b1-group-26a-rzeczowniki/grammar?blocks=g5` (§🧩 5. Gramatyka: w muzeum, do liceum, dwa muzea): g5 «g5 · Wyjątki: album, kostium» → `rzecz-nieregularne`
+- `pl-b1-group-26a-rzeczowniki/grammar?blocks=g6` (§🧩 5. Gramatyka: w muzeum, do liceum, dwa muzea): g6 «g6 · Popraw błąd» → `rzecz-nieregularne`
+- `pl-b1-group-26a-rzeczowniki/grammar?blocks=g7` (§🧩 6. Gramatyka: imię, zwierzę, cielęta): g7 «g7 · Imię, imienia, zwierzęta, cieląt» → `rzecz-nieregularne`
+- `pl-b1-group-26a-rzeczowniki/grammar?blocks=g8` (§🧩 6. Gramatyka: imię, zwierzę, cielęta): g8 «g8 · Popraw błąd: to zwierzę» → `rzecz-nieregularne`
+- `pl-b1-group-26a-rzeczowniki/grammar?blocks=gz` (§🧩 6. Gramatyka: imię, zwierzę, cielęta): gz «gz · Wszystko razem (zadania zbiorcze)» → `rzecz-nieregularne`
+- `pl-b1-group-26a-rzeczowniki/grammar?blocks=el1-el2` (§🎭 7. Zadania komunikacyjne): el2 «el2 · Elementy języka: list do muzeum» → `rejestr-formalny`
+- `pl-b1-group-26a-rzeczowniki/hw` (§🏠 9. Praca domowa): h1 «h1 · Mieszkańcy i narody» → `rzecz-nieregularne` · h2 «h2 · W centrum, do liceum» → `rzecz-nieregularne` · h3 «h3 · Imiona i zwierzęta» → `rzecz-nieregularne` · h4 «h4 · Ułóż zdanie» → `rzecz-nieregularne` · h5 «h5 · Liczba pojedyncza i mnoga» → `rzecz-nieregularne`
 
 ### pl-b1-group-27-kultura — 27 · Kultura po godzinach: kupować czy kupić? (B1, №27)
 - `pl-b1-group-27-kultura/grammar?blocks=t2` (§📖 1. Czytanie): t2 «t2 · Luki w streszczeniu» → `aspekt-uzycie`

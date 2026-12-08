@@ -1,0 +1,1214 @@
+{
+  "lesson_id": "pl-b1-group-26a-rzeczowniki",
+  "exercise_type": "mixed",
+  "title": "Ćwiczenia: Amerykanie, muzea, imiona",
+  "instruction": "Ćwiczenia do tekstu, słownictwa i gramatyki lekcji 26a.",
+  "estimated_minutes": 95,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "t1 · Kolejność wydarzeń w tekście",
+      "instruction": "Ułóż zdania w takiej kolejności, w jakiej pojawiają się w tekście.",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Do liceum Maksyma przyjeżdża grupa uczniów ze Stanów.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Maksym pyta mamę, jak się mówi: „w muzeum” czy „w muzeu”.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Wszyscy spotykają się w centrum pod Bramą Krakowską.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "Emily pyta, czy wszyscy lublinianie mieszkają w kamienicach.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "Przewodniczka opowiada o freskach w Kaplicy Trójcy Świętej.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "prompt": "Babcia wyjaśnia Amerykanom, co to są imieniny.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-7",
+          "prompt": "Jake pisze post na forum swojej szkoły.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "t2 · Luki w streszczeniu",
+      "instruction": "Uzupełnij streszczenie tekstu. Wybierz właściwe słowo.",
+      "text": "W listopadzie do liceum Maksyma przyjechało dwunastu {t2-1}. Maksym miał ich oprowadzić po {t2-2} na zamku. W sobotę wszyscy spotkali się w {t2-3}, a babcia Hanna przyjechała z Zalesia. Emily myślała, że wszyscy {t2-4} mieszkają w kamienicach. W kaplicy przewodniczka pokazała freski, a pod nimi datę zapisaną {t2-5}. W kawiarni goście pytali o polskie {t2-6}, a babcia opowiadała o {t2-7} w Zalesiu. Jake nigdy nie widział {t2-8} z bliska.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "Amerykanów",
+          "options": [
+            "Amerykanie",
+            "Amerykanów",
+            "Amerykan"
+          ],
+          "explanation": "Dwunastu + dopełniacz l. mn.; Amerykanin ma -ów.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "t2-2",
+          "answer": "muzeum",
+          "options": [
+            "muzeu",
+            "muzeum",
+            "muzeach"
+          ],
+          "explanation": "Oprowadzać po + miejscownik; muzeum w l. poj. się nie zmienia.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "t2-3",
+          "answer": "centrum",
+          "options": [
+            "centrze",
+            "centra",
+            "centrum"
+          ],
+          "explanation": "W + miejscownik: w centrum (bez zmiany).",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "t2-4",
+          "answer": "lublinianie",
+          "options": [
+            "lublinianie",
+            "lubliniany",
+            "lublinianinowie"
+          ],
+          "explanation": "-anin → -anie w mianowniku l. mn.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "t2-5",
+          "answer": "cyrylicą",
+          "options": [
+            "łaciną",
+            "kredą",
+            "cyrylicą"
+          ],
+          "explanation": "Tekst: datę zapisali cyrylicą.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-6",
+          "answer": "imiona",
+          "options": [
+            "imienia",
+            "imię",
+            "imiona"
+          ],
+          "explanation": "Pytać o + biernik l. mn.: imiona.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "t2-7",
+          "answer": "zwierzętach",
+          "options": [
+            "zwierzętach",
+            "zwierzach",
+            "zwierzęciach"
+          ],
+          "explanation": "Opowiadać o + miejscownik l. mn.: zwierzętach.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "t2-8",
+          "answer": "cielęcia",
+          "options": [
+            "cieląt",
+            "cielęcia",
+            "cielę"
+          ],
+          "explanation": "Nie widział + dopełniacz l. poj.: cielęcia.",
+          "grammar_point": "rzecz-nieregularne"
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "part": 1,
+      "exercise_type": "matching",
+      "title": "g1 · Połącz słowo z opisem",
+      "instruction": "Połącz słowo z jego znaczeniem.",
+      "items": [
+        {
+          "id": "g1-1",
+          "left": "przewodniczka",
+          "right": "pokazuje turystom muzeum i o nim opowiada",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-2",
+          "left": "eksponat",
+          "right": "przedmiot, który oglądamy w muzeum",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-3",
+          "left": "dziedziniec",
+          "right": "plac w środku zamku",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-4",
+          "left": "mieszczanin",
+          "right": "dawny mieszkaniec miasta, np. kupiec",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-5",
+          "left": "imieniny",
+          "right": "święto dnia z naszym imieniem w kalendarzu",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-6",
+          "left": "źrebię",
+          "right": "młody koń",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-7",
+          "left": "legitymacja",
+          "right": "dokument ucznia albo studenta",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-8",
+          "left": "z bliska",
+          "right": "z małej odległości",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "g2 · Lublinianin, lublinianie, lublinian",
+      "instruction": "Wybierz właściwą formę słowa w nawiasie.",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "Wszyscy ___ (lublinianin) znają Bramę Krakowską.",
+          "answer": "lublinianie",
+          "options": [
+            "lublinianinowie",
+            "lublinianie",
+            "lubliniany"
+          ],
+          "explanation": "Mianownik l. mn.: -anin → -anie. Końcówki -owie tu nie dodajemy.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g2-2",
+          "text": "Na starych obrazach widać bogatych ___ (mieszczanin) w futrach.",
+          "answer": "mieszczan",
+          "options": [
+            "mieszczanów",
+            "mieszczanie",
+            "mieszczan"
+          ],
+          "explanation": "Widać + biernik; osoby męskie w l. mn.: biernik = dopełniacz, a dopełniacz -anin to -an (bez końcówki).",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g2-3",
+          "text": "Wczoraj długo rozmawiałam z jednym ___ (krakowianin).",
+          "answer": "krakowianinem",
+          "options": [
+            "krakowianami",
+            "krakowianinem",
+            "krakowianem"
+          ],
+          "explanation": "W liczbie pojedynczej -in zostaje: z krakowianinem.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g2-4",
+          "text": "Ta wystawa opowiada o dawnych ___ (Słowianin).",
+          "answer": "Słowianach",
+          "options": [
+            "Słowianach",
+            "Słowianów",
+            "Słowianinach"
+          ],
+          "explanation": "O + miejscownik l. mn.: w l. mn. -in znika → Słowian-ach.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g2-5",
+          "text": "Maksym oprowadzał gości razem z dwoma ___ (lublinianin).",
+          "answer": "lublinianami",
+          "options": [
+            "lublinianinami",
+            "lublinianom",
+            "lublinianami"
+          ],
+          "explanation": "Z + narzędnik l. mn.: lublinian-ami (bez -in).",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g2-6",
+          "text": "Przewodnik dał ___ (warszawianin) mapy, bo nie znali Lublina.",
+          "answer": "warszawianom",
+          "options": [
+            "warszawian",
+            "warszawianom",
+            "warszawianinom"
+          ],
+          "explanation": "Dać komu? Celownik l. mn.: warszawian-om.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g2-7",
+          "text": "Sąsiad jest dumny, bo jego wnuk jest prawdziwym ___ (lublinianin).",
+          "answer": "lublinianinem",
+          "options": [
+            "lublinianinem",
+            "lublinianinie",
+            "lublinianem"
+          ],
+          "explanation": "Być + narzędnik l. poj.: lublinianinem.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g2-8",
+          "text": "Na festiwalu w Zalesiu nie było żadnych ___ (warszawianin).",
+          "answer": "warszawian",
+          "options": [
+            "warszawianów",
+            "warszawianie",
+            "warszawian"
+          ],
+          "explanation": "Nie było + dopełniacz l. mn.: -anin → -an.",
+          "grammar_point": "rzecz-nieregularne"
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "g3 · Wyjątek: Amerykanów",
+      "instruction": "Wybierz formę słowa „Amerykanin”. Uwaga na dopełniacz i biernik liczby mnogiej.",
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "Do naszego liceum przyjechało dwunastu ___.",
+          "answer": "Amerykanów",
+          "options": [
+            "Amerykanie",
+            "Amerykanów",
+            "Amerykan"
+          ],
+          "explanation": "Liczebnik + dopełniacz l. mn. Amerykanin to wyjątek: -ów, nie zero.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g3-2",
+          "text": "Babcia zaprosiła wszystkich ___ do Zalesia.",
+          "answer": "Amerykanów",
+          "options": [
+            "Amerykanie",
+            "Amerykanom",
+            "Amerykanów"
+          ],
+          "explanation": "Zaprosić kogo? Biernik osób męskich = dopełniacz: Amerykanów.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g3-3",
+          "text": "___ byli zachwyceni starym miastem.",
+          "answer": "Amerykanie",
+          "options": [
+            "Amerykanie",
+            "Amerykany",
+            "Amerykanów"
+          ],
+          "explanation": "Mianownik l. mn. jest regularny: Amerykanie.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g3-4",
+          "text": "Przewodniczka pokazała ___ kaplicę.",
+          "answer": "Amerykanom",
+          "options": [
+            "Amerykanów",
+            "Amerykaninom",
+            "Amerykanom"
+          ],
+          "explanation": "Pokazać komu? Celownik l. mn.: Amerykan-om (regularnie).",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g3-5",
+          "text": "W kawiarni siedzieliśmy razem z ___.",
+          "answer": "Amerykanami",
+          "options": [
+            "Amerykaninami",
+            "Amerykanami",
+            "Amerykanów"
+          ],
+          "explanation": "Z + narzędnik l. mn.: Amerykan-ami (regularnie).",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g3-6",
+          "text": "W tej grupie nie było ani jednego ___.",
+          "answer": "Amerykanina",
+          "options": [
+            "Amerykanów",
+            "Amerykana",
+            "Amerykanina"
+          ],
+          "explanation": "L. poj. jest regularna: dopełniacz Amerykanina (z -in).",
+          "grammar_point": "rzecz-nieregularne"
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "g4 · Muzeum, muzea, muzeów",
+      "instruction": "Wybierz właściwą formę słowa w nawiasie.",
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "Spotkajmy się w ___ (centrum) pod Bramą Krakowską.",
+          "answer": "centrum",
+          "options": [
+            "centrum",
+            "centrze",
+            "centru"
+          ],
+          "explanation": "W l. poj. słowa na -um mają jedną formę: w centrum.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g4-2",
+          "text": "Do ___ (liceum) Maksyma przyjechali goście z zagranicy.",
+          "answer": "liceum",
+          "options": [
+            "liceum",
+            "licea",
+            "liceumu"
+          ],
+          "explanation": "Do + dopełniacz l. poj.: liceum (bez zmiany).",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g4-3",
+          "text": "W Lublinie jest kilka ciekawych ___ (muzeum).",
+          "answer": "muzeów",
+          "options": [
+            "muzeum",
+            "muzei",
+            "muzeów"
+          ],
+          "explanation": "Kilka + dopełniacz l. mn.: muzeów.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g4-4",
+          "text": "W wakacje byliśmy w trzech ___ (muzeum).",
+          "answer": "muzeach",
+          "options": [
+            "muzeum",
+            "muzeach",
+            "muzeumach"
+          ],
+          "explanation": "W + miejscownik l. mn.: -um znika → muze-ach.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g4-5",
+          "text": "Jake napisał post na ___ (forum) swojej szkoły.",
+          "answer": "forum",
+          "options": [
+            "forach",
+            "forum",
+            "forumie"
+          ],
+          "explanation": "Na + miejscownik l. poj.: forum (bez zmiany).",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g4-6",
+          "text": "Wszystkie ___ (liceum) w mieście mają w marcu dni otwarte.",
+          "answer": "licea",
+          "options": [
+            "liceumy",
+            "liceów",
+            "licea"
+          ],
+          "explanation": "Mianownik l. mn.: -um → -a: licea.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g4-7",
+          "text": "Interesuję się starymi ___ (archiwum) i dokumentami.",
+          "answer": "archiwami",
+          "options": [
+            "archiwami",
+            "archiwum",
+            "archiwumami"
+          ],
+          "explanation": "Narzędnik l. mn.: archiw-ami.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g4-8",
+          "text": "To ___ (muzeum) było przez lata zamknięte.",
+          "answer": "muzeum",
+          "options": [
+            "muzeum",
+            "muzea",
+            "muzeumie"
+          ],
+          "explanation": "Mianownik l. poj.: muzeum; czasownik w rodzaju nijakim: było.",
+          "grammar_point": "rzecz-nieregularne"
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "g5 · Wyjątki: album, kostium",
+      "instruction": "„Album” i „kostium” są rodzaju męskiego i odmieniają się normalnie. Wybierz formę.",
+      "items": [
+        {
+          "id": "g5-1",
+          "text": "Emily wkleiła zdjęcia z Lublina do ___ (album).",
+          "answer": "albumu",
+          "options": [
+            "albumie",
+            "album",
+            "albumu"
+          ],
+          "explanation": "Do + dopełniacz; album jest męski: albumu.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g5-2",
+          "text": "Babcia trzyma stare zdjęcia w grubym ___ (album).",
+          "answer": "albumie",
+          "options": [
+            "album",
+            "albumu",
+            "albumie"
+          ],
+          "explanation": "W + miejscownik: albumie (a nie „w album”, jak „w muzeum”).",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g5-3",
+          "text": "Na półce stoi dużo starych ___ (album).",
+          "answer": "albumów",
+          "options": [
+            "album",
+            "albumów",
+            "albumy"
+          ],
+          "explanation": "Dużo + dopełniacz l. mn.: albumów.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g5-4",
+          "text": "Aktorzy grali w pięknych dawnych ___ (kostium).",
+          "answer": "kostiumach",
+          "options": [
+            "kostiumach",
+            "kostiumie",
+            "kostium"
+          ],
+          "explanation": "W + miejscownik l. mn.: kostiumach.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g5-5",
+          "text": "Zapomniałam na basen ___ (kostium) kąpielowego!",
+          "answer": "kostiumu",
+          "options": [
+            "kostiumem",
+            "kostium",
+            "kostiumu"
+          ],
+          "explanation": "Zapomnieć + dopełniacz: kostiumu.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g5-6",
+          "text": "W tym ___ (kostium) wyglądasz jak prawdziwy mieszczanin.",
+          "answer": "kostiumie",
+          "options": [
+            "kostium",
+            "kostiumie",
+            "kostiumach"
+          ],
+          "explanation": "W + miejscownik l. poj.: kostiumie.",
+          "grammar_point": "rzecz-nieregularne"
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "part": 2,
+      "exercise_type": "sentence-building",
+      "title": "g6 · Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd typowy dla osób mówiących po ukraińsku. Napisz zdanie poprawnie.",
+      "items": [
+        {
+          "id": "g6-1",
+          "prompt": "Wczoraj byłem w muzeu na zamku.",
+          "answer": "Wczoraj byłem w muzeum na zamku.",
+          "accept": [
+            "Wczoraj byłem w muzeum na zamku"
+          ],
+          "explanation": "W l. poj. muzeum się nie odmienia: w muzeum.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g6-2",
+          "prompt": "Maksym uczy się w liceu w centrum.",
+          "answer": "Maksym uczy się w liceum w centrum.",
+          "accept": [
+            "Maksym uczy się w liceum w centrum"
+          ],
+          "explanation": "W liceum — bez zmiany w l. poj.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g6-3",
+          "prompt": "Mieszkamy blisko, w centrze miasta.",
+          "answer": "Mieszkamy blisko, w centrum miasta.",
+          "accept": [
+            "Mieszkamy blisko w centrum miasta.",
+            "Mieszkamy blisko, w centrum miasta"
+          ],
+          "explanation": "Centrum (-um) w l. poj. ma jedną formę: w centrum, nie „w centrze”.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g6-4",
+          "prompt": "Idziemy do muzeja w sobotę.",
+          "answer": "Idziemy do muzeum w sobotę.",
+          "accept": [
+            "Idziemy w sobotę do muzeum.",
+            "W sobotę idziemy do muzeum."
+          ],
+          "explanation": "Do + dopełniacz: do muzeum. Formy „muzeja” po polsku nie ma.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g6-5",
+          "prompt": "Przed muzeem stoi pomnik.",
+          "answer": "Przed muzeum stoi pomnik.",
+          "accept": [
+            "Przed muzeum stoi pomnik"
+          ],
+          "explanation": "Przed + narzędnik: muzeum (bez zmiany).",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g6-6",
+          "prompt": "Spotkałam koleżankę z liceja.",
+          "answer": "Spotkałam koleżankę z liceum.",
+          "accept": [
+            "Spotkałam koleżankę z liceum"
+          ],
+          "explanation": "Z + dopełniacz: z liceum.",
+          "grammar_point": "rzecz-nieregularne"
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "g7 · Imię, imienia, zwierzęta, cieląt",
+      "instruction": "Wybierz właściwą formę słowa w nawiasie.",
+      "items": [
+        {
+          "id": "g7-1",
+          "text": "Nie pamiętam ___ (imię) tej przewodniczki.",
+          "answer": "imienia",
+          "options": [
+            "imieni",
+            "imienia",
+            "imię"
+          ],
+          "explanation": "Nie pamiętam + dopełniacz: imię → imienia (temat imieni-).",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g7-2",
+          "text": "W kalendarzu przy każdej dacie są dwa albo trzy ___ (imię).",
+          "answer": "imiona",
+          "options": [
+            "imię",
+            "imiona",
+            "imienia"
+          ],
+          "explanation": "Mianownik l. mn.: imiona.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g7-3",
+          "text": "Z takim ___ (imię) trudno ci będzie w Polsce.",
+          "answer": "imieniem",
+          "options": [
+            "imieniem",
+            "imionem",
+            "imię"
+          ],
+          "explanation": "Z + narzędnik l. poj.: imieniem.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g7-4",
+          "text": "Babcia długo opowiadała o ___ (zwierzę) w Zalesiu.",
+          "answer": "zwierzętach",
+          "options": [
+            "zwierzach",
+            "zwierzęciach",
+            "zwierzętach"
+          ],
+          "explanation": "O + miejscownik l. mn.: zwierzęt-ach.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g7-5",
+          "text": "Jake nigdy nie widział ___ (cielę) z bliska.",
+          "answer": "cielęcia",
+          "options": [
+            "cielę",
+            "cieląt",
+            "cielęcia"
+          ],
+          "explanation": "Nie widział + dopełniacz l. poj.: cielęcia (temat cielęci-).",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g7-6",
+          "text": "Na wsi babci jest więcej ___ (zwierzę) niż ludzi.",
+          "answer": "zwierząt",
+          "options": [
+            "zwierząt",
+            "zwierzęt",
+            "zwierzęta"
+          ],
+          "explanation": "Dopełniacz l. mn.: ę → ą: zwierząt.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g7-7",
+          "text": "Pod lampą w kuchni siedziało pięć małych ___ (kurczę).",
+          "answer": "kurcząt",
+          "options": [
+            "kurczęta",
+            "kurcząt",
+            "kurczęci"
+          ],
+          "explanation": "Pięć + dopełniacz l. mn.: kurcząt (ę → ą).",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g7-8",
+          "text": "Sąsiadka idzie na spacer z ___ (niemowlę).",
+          "answer": "niemowlęciem",
+          "options": [
+            "niemowlęciem",
+            "niemowlęm",
+            "niemowlętami"
+          ],
+          "explanation": "Z + narzędnik l. poj.: niemowlęciem.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g7-9",
+          "text": "Krowa sąsiadki co roku ma małe ___ (cielę).",
+          "answer": "cielę",
+          "options": [
+            "cielęcia",
+            "cielęta",
+            "cielę"
+          ],
+          "explanation": "Mieć + biernik l. poj.: biernik = mianownik: cielę.",
+          "grammar_point": "rzecz-nieregularne"
+        }
+      ]
+    },
+    {
+      "block_id": "g8",
+      "part": 2,
+      "exercise_type": "sentence-building",
+      "title": "g8 · Popraw błąd: to zwierzę",
+      "instruction": "Słowa na -ę są rodzaju nijakiego. W każdym zdaniu popraw jeden błąd.",
+      "items": [
+        {
+          "id": "g8-1",
+          "prompt": "Ta zwierzę jest bardzo głodna.",
+          "answer": "To zwierzę jest bardzo głodne.",
+          "accept": [
+            "To zwierzę jest bardzo głodne",
+            "Bardzo głodne jest to zwierzę."
+          ],
+          "explanation": "Zwierzę jest nijakie (jak „dziecko”): to … głodne.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g8-2",
+          "prompt": "Moja imię jest trudne dla Polaków.",
+          "answer": "Moje imię jest trudne dla Polaków.",
+          "accept": [
+            "Moje imię jest trudne dla Polaków",
+            "Dla Polaków moje imię jest trudne."
+          ],
+          "explanation": "Imię jest nijakie: moje imię.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g8-3",
+          "prompt": "Cielę była czarna i bardzo mała.",
+          "answer": "Cielę było czarne i bardzo małe.",
+          "accept": [
+            "Cielę było czarne i bardzo małe",
+            "Cielę było bardzo małe i czarne."
+          ],
+          "explanation": "Nijaki w czasie przeszłym: było, czarne, małe.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g8-4",
+          "prompt": "Te zwierzęta byli głodni.",
+          "answer": "Te zwierzęta były głodne.",
+          "accept": [
+            "Te zwierzęta były głodne",
+            "Te zwierzęta były głodne!"
+          ],
+          "explanation": "Zwierzęta to nie osoby męskie: były głodne (forma niemęskoosobowa).",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g8-5",
+          "prompt": "Jaka ładna imię!",
+          "answer": "Jakie ładne imię!",
+          "accept": [
+            "Jakie ładne imię",
+            "Jakie ładne imię."
+          ],
+          "explanation": "Imię jest nijakie: jakie ładne.",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "g8-6",
+          "prompt": "Niemowlę płakała całą noc.",
+          "answer": "Niemowlę płakało całą noc.",
+          "accept": [
+            "Niemowlę płakało całą noc",
+            "Niemowlę całą noc płakało."
+          ],
+          "explanation": "Niemowlę jest nijakie: płakało.",
+          "grammar_point": "rzecz-nieregularne"
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "gz · Wszystko razem (zadania zbiorcze)",
+      "instruction": "Wpisz właściwą formę słowa w nawiasie.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Nasz przewodnik jest ___ (lublinianin) od urodzenia.",
+          "answer": "lublinianinem",
+          "hint": "(lublinianin)",
+          "explanation": "Być + narzędnik l. poj.: -in zostaje (porcja 1).",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "gz-2",
+          "text": "Na koncercie było wielu ___ (Amerykanin).",
+          "answer": "Amerykanów",
+          "hint": "(Amerykanin)",
+          "explanation": "Wielu + dopełniacz l. mn.: wyjątek -ów (porcja 1).",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "gz-3",
+          "text": "Spotkajmy się w ___ (muzeum) o jedenastej.",
+          "answer": "muzeum",
+          "hint": "(muzeum)",
+          "explanation": "L. poj. -um bez zmiany (porcja 2).",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "gz-4",
+          "text": "W naszym mieście nie ma dobrych ___ (liceum).",
+          "answer": "liceów",
+          "hint": "(liceum)",
+          "explanation": "Nie ma + dopełniacz l. mn.: liceów (porcja 2).",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "gz-5",
+          "text": "Wkleiłam bilet z koncertu do ___ (album).",
+          "answer": "albumu",
+          "hint": "(album)",
+          "explanation": "Album jest męski: do albumu (wyjątek porcji 2).",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "gz-6",
+          "text": "Dzieci dały ___ (zwierzę) wody.",
+          "answer": "zwierzętom",
+          "hint": "(zwierzę, lm.)",
+          "explanation": "Dać komu? Celownik l. mn.: zwierzętom (porcja 3).",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "gz-7",
+          "text": "Jak masz na ___ (imię)?",
+          "answer": "imię",
+          "hint": "(imię)",
+          "explanation": "Mieć na imię — stałe wyrażenie, biernik = mianownik (porcja 3).",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "gz-8",
+          "text": "Na wsi babci urodziło się pięć ___ (źrebię).",
+          "answer": "źrebiąt",
+          "hint": "(źrebię)",
+          "explanation": "Pięć + dopełniacz l. mn.: ę → ą (porcja 3).",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "gz-9",
+          "text": "Forma „imienia” to:",
+          "answer": "dopełniacz liczby pojedynczej",
+          "options": [
+            "mianownik liczby mnogiej",
+            "dopełniacz liczby pojedynczej",
+            "dopełniacz liczby mnogiej"
+          ],
+          "explanation": "Imię → imienia (D. l. poj.); l. mn. to imiona, imion (porcja 3).",
+          "grammar_point": "rzecz-nieregularne"
+        },
+        {
+          "id": "gz-10",
+          "text": "Forma „mieszczan” to:",
+          "answer": "dopełniacz albo biernik liczby mnogiej",
+          "options": [
+            "dopełniacz albo biernik liczby mnogiej",
+            "dopełniacz liczby pojedynczej",
+            "mianownik liczby mnogiej"
+          ],
+          "explanation": "-anin → -an w D. i B. l. mn. (porcja 1).",
+          "grammar_point": "rzecz-nieregularne"
+        }
+      ]
+    },
+    {
+      "block_id": "el1",
+      "part": 2,
+      "exercise_type": "cloze-text",
+      "title": "el1 · Elementy języka: rozmowa",
+      "instruction": "Uzupełnij rozmowę. Wybierz z listy brakujące zdanie. Dwie odpowiedzi są niepotrzebne.",
+      "text": "Maksym: {el1-1}\n\nPracownica muzeum: Dzień dobry. Dla jakiej grupy?\n\nMaksym: {el1-2} Przyjechali do nas uczniowie ze szkoły partnerskiej w Stanach.\n\nPracownica muzeum: Rozumiem. {el1-3}\n\nMaksym: Dwunastu Amerykanów i trzech lublinian, razem z nauczycielką.\n\nPracownica muzeum: Na kiedy?\n\nMaksym: Na sobotę przed południem. {el1-4}\n\nPracownica muzeum: Tak, w sobotę o jedenastej mamy przewodniczkę, która mówi po angielsku. {el1-5}\n\nMaksym: Świetnie. A ile kosztuje wejście? {el1-6}\n\nPracownica muzeum: Tak, z legitymacją szkolną. {el1-7}\n\nMaksym: Dobrze. A czy wejdziemy też do kaplicy? Wszyscy chcą zobaczyć freski.\n\nPracownica muzeum: Wejdziecie, ale do kaplicy wchodzi się małymi grupami. {el1-8}\n\nMaksym: Nie ma problemu. Bardzo dziękuję!",
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "j) Dzień dobry, dzwonię w sprawie oprowadzania.",
+          "options": [
+            "a) Grupa podzieli się na dwie części.",
+            "b) Czy oprowadzanie może być po angielsku?",
+            "c) To będzie grupa z liceum.",
+            "d) Ile osób będzie w grupie?",
+            "e) Kaplica jest dziś zamknięta.",
+            "f) Mamy wolny termin o jedenastej.",
+            "g) Bilety kupią państwo na miejscu, w kasie.",
+            "h) Czy w sobotę muzeum jest otwarte do późna?",
+            "i) Czy uczniowie dostaną bilety ulgowe?",
+            "j) Dzień dobry, dzwonię w sprawie oprowadzania."
+          ],
+          "explanation": "Na początku rozmowy mówimy, w jakiej sprawie dzwonimy.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-2",
+          "answer": "c) To będzie grupa z liceum.",
+          "options": [
+            "a) Grupa podzieli się na dwie części.",
+            "b) Czy oprowadzanie może być po angielsku?",
+            "c) To będzie grupa z liceum.",
+            "d) Ile osób będzie w grupie?",
+            "e) Kaplica jest dziś zamknięta.",
+            "f) Mamy wolny termin o jedenastej.",
+            "g) Bilety kupią państwo na miejscu, w kasie.",
+            "h) Czy w sobotę muzeum jest otwarte do późna?",
+            "i) Czy uczniowie dostaną bilety ulgowe?",
+            "j) Dzień dobry, dzwonię w sprawie oprowadzania."
+          ],
+          "explanation": "Odpowiedź na pytanie „dla jakiej grupy?”.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-3",
+          "answer": "d) Ile osób będzie w grupie?",
+          "options": [
+            "a) Grupa podzieli się na dwie części.",
+            "b) Czy oprowadzanie może być po angielsku?",
+            "c) To będzie grupa z liceum.",
+            "d) Ile osób będzie w grupie?",
+            "e) Kaplica jest dziś zamknięta.",
+            "f) Mamy wolny termin o jedenastej.",
+            "g) Bilety kupią państwo na miejscu, w kasie.",
+            "h) Czy w sobotę muzeum jest otwarte do późna?",
+            "i) Czy uczniowie dostaną bilety ulgowe?",
+            "j) Dzień dobry, dzwonię w sprawie oprowadzania."
+          ],
+          "explanation": "Maksym odpowiada liczbą osób — więc pytanie brzmiało „ile osób?”.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-4",
+          "answer": "b) Czy oprowadzanie może być po angielsku?",
+          "options": [
+            "a) Grupa podzieli się na dwie części.",
+            "b) Czy oprowadzanie może być po angielsku?",
+            "c) To będzie grupa z liceum.",
+            "d) Ile osób będzie w grupie?",
+            "e) Kaplica jest dziś zamknięta.",
+            "f) Mamy wolny termin o jedenastej.",
+            "g) Bilety kupią państwo na miejscu, w kasie.",
+            "h) Czy w sobotę muzeum jest otwarte do późna?",
+            "i) Czy uczniowie dostaną bilety ulgowe?",
+            "j) Dzień dobry, dzwonię w sprawie oprowadzania."
+          ],
+          "explanation": "Pracownica odpowiada o przewodniczce po angielsku.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-5",
+          "answer": "f) Mamy wolny termin o jedenastej.",
+          "options": [
+            "a) Grupa podzieli się na dwie części.",
+            "b) Czy oprowadzanie może być po angielsku?",
+            "c) To będzie grupa z liceum.",
+            "d) Ile osób będzie w grupie?",
+            "e) Kaplica jest dziś zamknięta.",
+            "f) Mamy wolny termin o jedenastej.",
+            "g) Bilety kupią państwo na miejscu, w kasie.",
+            "h) Czy w sobotę muzeum jest otwarte do późna?",
+            "i) Czy uczniowie dostaną bilety ulgowe?",
+            "j) Dzień dobry, dzwonię w sprawie oprowadzania."
+          ],
+          "explanation": "Informacja o konkretnej godzinie pasuje do soboty o jedenastej.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-6",
+          "answer": "i) Czy uczniowie dostaną bilety ulgowe?",
+          "options": [
+            "a) Grupa podzieli się na dwie części.",
+            "b) Czy oprowadzanie może być po angielsku?",
+            "c) To będzie grupa z liceum.",
+            "d) Ile osób będzie w grupie?",
+            "e) Kaplica jest dziś zamknięta.",
+            "f) Mamy wolny termin o jedenastej.",
+            "g) Bilety kupią państwo na miejscu, w kasie.",
+            "h) Czy w sobotę muzeum jest otwarte do późna?",
+            "i) Czy uczniowie dostaną bilety ulgowe?",
+            "j) Dzień dobry, dzwonię w sprawie oprowadzania."
+          ],
+          "explanation": "Odpowiedź „tak, z legitymacją” pasuje do pytania o bilety ulgowe.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-7",
+          "answer": "g) Bilety kupią państwo na miejscu, w kasie.",
+          "options": [
+            "a) Grupa podzieli się na dwie części.",
+            "b) Czy oprowadzanie może być po angielsku?",
+            "c) To będzie grupa z liceum.",
+            "d) Ile osób będzie w grupie?",
+            "e) Kaplica jest dziś zamknięta.",
+            "f) Mamy wolny termin o jedenastej.",
+            "g) Bilety kupią państwo na miejscu, w kasie.",
+            "h) Czy w sobotę muzeum jest otwarte do późna?",
+            "i) Czy uczniowie dostaną bilety ulgowe?",
+            "j) Dzień dobry, dzwonię w sprawie oprowadzania."
+          ],
+          "explanation": "Po informacji o cenie: gdzie kupić bilety.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-8",
+          "answer": "a) Grupa podzieli się na dwie części.",
+          "options": [
+            "a) Grupa podzieli się na dwie części.",
+            "b) Czy oprowadzanie może być po angielsku?",
+            "c) To będzie grupa z liceum.",
+            "d) Ile osób będzie w grupie?",
+            "e) Kaplica jest dziś zamknięta.",
+            "f) Mamy wolny termin o jedenastej.",
+            "g) Bilety kupią państwo na miejscu, w kasie.",
+            "h) Czy w sobotę muzeum jest otwarte do późna?",
+            "i) Czy uczniowie dostaną bilety ulgowe?",
+            "j) Dzień dobry, dzwonię w sprawie oprowadzania."
+          ],
+          "explanation": "Maksym odpowiada „nie ma problemu” — więc była informacja o podziale na grupy.",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "part": 2,
+      "exercise_type": "cloze-text",
+      "title": "el2 · Elementy języka: list do muzeum",
+      "instruction": "Uzupełnij list. Wybierz a, b albo c.",
+      "text": "Szanowni Państwo,\n\n{el2-1} w imieniu Liceum Ogólnokształcącego w Lublinie. Bardzo dziękujemy za sobotnie oprowadzanie po {el2-2} dla naszych gości ze Stanów Zjednoczonych. Pani przewodniczka mówiła ciekawie i {el2-3}, a wszyscy uczniowie byli zachwyceni freskami w kaplicy.\n\nNasi goście przyznali, że w żadnym z amerykańskich {el2-4} nie widzieli tak starych malowideł. Kilku {el2-5} zapytało, czy można kupić album o zamku. Czy taki album jest {el2-6} w sklepie muzealnym, czy tylko przez internet?\n\nChcielibyśmy też zapytać, {el2-7} muzeum przyjmuje grupy w czasie ferii zimowych. W lutym przyjeżdżają do nas uczniowie z Wilna i {el2-8} pokazać im wystawę stałą.\n\nBędziemy wdzięczni za {el2-9} odpowiedź.\n\n{el2-10}\nAnna Wiśniewska\nnauczycielka języka angielskiego",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "a) Piszę",
+          "options": [
+            "a) Piszę",
+            "b) Pisałam",
+            "c) Napiszę"
+          ],
+          "explanation": "Teraz, w tym liście: piszę.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-2",
+          "answer": "b) muzeum",
+          "options": [
+            "c) muzeach",
+            "b) muzeum",
+            "a) muzeu"
+          ],
+          "explanation": "Po + miejscownik l. poj.: muzeum (bez zmiany).",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-3",
+          "answer": "b) zrozumiale",
+          "options": [
+            "a) zrozumiała",
+            "c) zrozumiały",
+            "b) zrozumiale"
+          ],
+          "explanation": "Jak mówiła? Przysłówek: zrozumiale.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-4",
+          "answer": "c) muzeów",
+          "options": [
+            "a) muzeum",
+            "b) muzeach",
+            "c) muzeów"
+          ],
+          "explanation": "W żadnym z + dopełniacz l. mn.: muzeów.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-5",
+          "answer": "a) Amerykanów",
+          "options": [
+            "a) Amerykanów",
+            "c) Amerykan",
+            "b) Amerykanie"
+          ],
+          "explanation": "Kilku + dopełniacz l. mn.: Amerykanów (wyjątek -ów).",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-6",
+          "answer": "a) dostępny",
+          "options": [
+            "c) dostępne",
+            "a) dostępny",
+            "b) dostępna"
+          ],
+          "explanation": "Album jest męski: dostępny.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-7",
+          "answer": "a) czy",
+          "options": [
+            "a) czy",
+            "b) że",
+            "c) żeby"
+          ],
+          "explanation": "Pytanie zależne bez słowa pytającego: czy.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-8",
+          "answer": "c) chcielibyśmy",
+          "options": [
+            "b) chcieliśmy",
+            "c) chcielibyśmy",
+            "a) chcemy"
+          ],
+          "explanation": "Grzeczna prośba w liście: chcielibyśmy.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-9",
+          "answer": "a) szybką",
+          "options": [
+            "b) szybkiej",
+            "c) szybka",
+            "a) szybką"
+          ],
+          "explanation": "Wdzięczni za + biernik: szybką odpowiedź.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-10",
+          "answer": "b) Z poważaniem",
+          "options": [
+            "a) Pozdro",
+            "b) Z poważaniem",
+            "c) Całuję"
+          ],
+          "explanation": "Oficjalny list kończymy: Z poważaniem.",
+          "grammar_point": "rejestr-formalny"
+        }
+      ]
+    }
+  ]
+}

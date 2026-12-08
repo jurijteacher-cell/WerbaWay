@@ -36,7 +36,7 @@
 ## 2. Черга нових лекцій (перевірити за `_manifest.json` і картою перед стартом)
 
 - **Прогалини граматики A2 / B1 (рішення Юри 09.12.2026: «це все потрібно додати»).** Звірка з офіційним переліком граматики державних іспитів A2 і B1 і з довідником `/grammar`. Порядок:
-  1. **B1 26a** `pl-b1-group-26a-rzeczowniki` — новий урок (*-anin, -um, -ę*), повний цикл; рядок і зміст — `CURRICULUM_GROUP_B1.md` §1 Блок 9, §2.
+  1. ✅ **B1 26a** `pl-b1-group-26a-rzeczowniki` — опубліковано 09.12.2026. Лишилось: відео ДЗ (YouTube у сесії не перевірявся; шукати ролик про Zamek Lubelski / muzea Lublina ≥ 10 тис. переглядів, ≤ 2 роки); сторінку після деплою очима не відкривали.
   2. **A2 80b** `pl-a2-80b-przyslowki` — новий урок (утворення прислівників); спершу тег `przyslowki` (A2) у `GRAMMAR_REGISTRY.md`, `grammar-registry.json`, міграція `course_grammar_points`, група `przymiotnik` у `src/content/grammar/topics.json`; рядок — `CURRICULUM_A2.md` M5.
   3. **A2 84** — порція «Wołacz» (`wolacz`).
   4. **A2 72** — блок *jeden / jedna / jedno* у відмінках.
