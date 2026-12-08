@@ -222,7 +222,7 @@ export function TaskTip({ kind }: { kind: TipKind }) {
       case 'write':
         return <>Napisz odpowiedź i wyślij ją nauczycielowi.</>;
       case 'order':
-        return <>Klikaj zdania po kolei: co było najpierw, co potem. Pomyłka? Kliknij zdanie na liście, a wróci na dół.</>;
+        return <>Klikaj zdania po kolei: co było najpierw, co potem. Dobre zdanie od razu zielenieje i staje na swoim miejscu, złe mruga na czerwono i zostaje na dole.</>;
     }
   })();
   const touch =

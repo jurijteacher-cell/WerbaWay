@@ -122,6 +122,10 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
   /** items closed after MAX_TRIES wrong tries: the right answer was shown, the item counts as not solved */
   const [revealed, setRevealed] = useState<Record<string, boolean>>({});
   const [focusKey, setFocusKey] = useState<string | null>(null);
+  /** cloze with a shared bank of fragments (Elementy języka): the gap that the next card goes into */
+  const [clozeActive, setClozeActive] = useState<string | null>(null);
+  /** ordering: the card that was just put in the wrong place (red flash, goes back) */
+  const [orderFlash, setOrderFlash] = useState<string | null>(null);
   const [also, setAlso] = useState<Record<string, string[]>>({});
   /** «ułóż» order the student got right — to show the solved line again after reopening */
   const [sbGiven, setSbGiven] = useState<Record<string, string>>({});
@@ -768,6 +772,44 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
           const usedOk = new Set(
             level.items.filter((it) => feedback[key(it.id)] === true).map((it) => fillAnswers[key(it.id)] ?? '')
           );
+          /* «Elementy języka»: один спільний банк фрагментів a–j для всіх пропусків.
+             Вибір — карткою з банку; правильно вставлений фрагмент зникає з банку. */
+          const bank = level.bank ?? [];
+          const bankMode =
+            bank.length > 0 &&
+            level.items.length > 0 &&
+            level.items.every((it) => (it.options?.length ?? 0) > 0 && it.options!.every((o) => bank.includes(o)));
+          /* усі пропуски з варіантами → пропуск-кнопка + колода карток знизу (для банку і для a/b/c) */
+          const cardMode = level.items.length > 0 && level.items.every((it) => (it.options?.length ?? 0) > 0);
+          const unsolved = order.filter((id) => feedback[key(id)] !== true);
+          const active =
+            cardMode && unsolved.length
+              ? clozeActive && unsolved.some((id) => key(id) === clozeActive)
+                ? clozeActive
+                : key(unsolved[0])
+              : null;
+          const letterOf = (o: string) => /^([a-zA-Z])\)\s*/.exec(o)?.[1]?.toLowerCase() ?? '';
+          const bodyOf = (o: string) => o.replace(/^[a-zA-Z]\)\s*/, '');
+          /** cards for a gap: shared bank minus fragments already placed correctly, or the gap's own a/b/c */
+          const deckFor = (k: string) => {
+            const it = level.items.find((x) => key(x.id) === k);
+            if (!it) return [];
+            return bankMode ? bank.filter((w) => !usedOk.has(w)) : it.options ?? [];
+          };
+          const pickCard = (card: string) => {
+            if (!active) return;
+            const id = order.find((x) => key(x) === active);
+            const item = id ? byId.get(id) : undefined;
+            if (!item) return;
+            setFillAnswers((a) => ({ ...a, [active]: card }));
+            const ok = applyCheck(active, card, String(item.answer ?? ''), item.accept, item);
+            const closed = ok || (failCounts[active] ?? 0) + 1 >= MAX_TRIES;
+            if (closed) {
+              const rest = unsolved.filter((x) => key(x) !== active);
+              const after = rest.find((x) => order.indexOf(x) > order.indexOf(id!)) ?? rest[0];
+              setClozeActive(after ? key(after) : null);
+            }
+          };
           const gapEl = (id: string) => {
             const item = byId.get(id);
             if (!item) return <span key={`miss-${id}`}>{`{${id}}`}</span>;
@@ -778,6 +820,46 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
             const n = order.indexOf(id) + 1;
             const cls = `nb-blank nb-gap${fb === true ? ' ok' : ''}${fb === false ? ' no' : ''}`;
             const check = (given = value) => applyCheck(k, given, expected, item.accept, item);
+            if (cardMode) {
+              const isActive = active === k;
+              return (
+                <button
+                  key={k}
+                  type="button"
+                  className={`nb-cloze-slot${fb === true ? ' ok' : ''}${fb === false ? ' no' : ''}${isActive ? ' active' : ''}${value ? '' : ' empty'}`}
+                  data-item-id={String(item.id)}
+                  data-k={k}
+                  data-role="answer-input"
+                  data-state={fb === true ? 'correct' : fb === false ? 'wrong' : 'pending'}
+                  disabled={fb === true}
+                  aria-label={`Luka ${n}${value ? `: ${bodyOf(value)}` : ''}`}
+                  aria-pressed={isActive}
+                  onClick={() => setClozeActive(k)}
+                  onKeyDown={(e) => {
+                    const card = deckFor(k).find((w) => letterOf(w) === e.key.toLowerCase());
+                    if (card) {
+                      e.preventDefault();
+                      pickCard(card);
+                    }
+                  }}
+                >
+                  <span className="nb-cloze-slot-n" aria-hidden>
+                    {fb === true ? <Check strokeWidth={3} /> : n}
+                  </span>
+                  {value ? (
+                    <span className="nb-cloze-slot-text">
+                      <b>{letterOf(value)}</b> {bodyOf(value)}
+                    </span>
+                  ) : (
+                    <span className="nb-cloze-slot-text">{isActive ? 'wybierz fragment…' : '…'}</span>
+                  )}
+                </button>
+              );
+            }
+            /* спільний банк без режиму карток: правильно використане слово зникає з інших списків */
+            const opts = (item.options ?? []).filter(
+              (o) => !bank.length || o === value || o === expected || !usedOk.has(o)
+            );
             return (
               <span key={k} className="nb-cloze-gap" data-item-id={String(item.id)} data-state={fb === true ? 'correct' : fb === false ? 'wrong' : 'pending'}>
                 <sup className="nb-cloze-n" aria-hidden>{fb === true ? '✓' : n}</sup>
@@ -796,7 +878,7 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                     }}
                   >
                     <option value="">…</option>
-                    {item.options.map((o) => (
+                    {opts.map((o) => (
                       <option key={o} value={o}>
                         {o}
                       </option>
@@ -831,15 +913,77 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
             );
           };
           const paragraphs = String(level.text ?? '').split(/\n\s*\n/);
+          /* лише вписані й ще не перевірені (вибір зі списку чи картки перевіряється одразу) */
           const pending = level.items.filter((it) => {
             const k = key(it.id);
-            return (fillAnswers[k] ?? '').trim() && feedback[k] !== true;
+            return (fillAnswers[k] ?? '').trim() && (feedback[k] === null || feedback[k] === undefined);
           });
-          const wrong = level.items.filter((it) => feedback[key(it.id)] === false);
+          const wrong = level.items.filter((it) => feedback[key(it.id)] === false && !(cardMode && key(it.id) === active));
+          const isDialogue = paragraphs.filter((p) => /^\s*[A-ZĄĆĘŁŃÓŚŹŻ][\p{L}.]{1,24}:\s/u.test(p)).length >= 2;
+          const renderPara = (para: string, pi: number) => {
+            const who = isDialogue ? /^\s*([A-ZĄĆĘŁŃÓŚŹŻ][\p{L}.]{1,24}):\s*/u.exec(para) : null;
+            const body = who ? para.slice(who[0].length) : para;
+            const parts = body.split(/(\{[^}\s]+\})/).map((part, i) => {
+              const m = /^\{([^}\s]+)\}$/.exec(part);
+              return m ? gapEl(m[1]) : <span key={i}>{part}</span>;
+            });
+            return who ? (
+              <p key={pi} className="nb-cloze-p nb-cloze-line">
+                <span className="nb-cloze-who">{who[1]}</span>
+                <span className="nb-cloze-say">{parts}</span>
+              </p>
+            ) : (
+              <p key={pi} className="nb-cloze-p">
+                {parts}
+              </p>
+            );
+          };
+          const cardsLeft = (active ? deckFor(active) : bankMode ? bank.filter((w) => !usedOk.has(w)) : []).slice().sort((x, y) => letterOf(x).localeCompare(letterOf(y)));
+          const activeId = active ? order.find((x) => key(x) === active) ?? null : null;
+          const deckEl = () =>
+            active ? (
+              <div className="nb-cloze-deck" aria-label="Fragmenty do wstawienia" key="deck">
+                <div className="nb-cloze-deck-head">
+                  Luka <b>{order.findIndex((x) => key(x) === active) + 1}</b> — {bankMode ? 'wybierz fragment' : 'wybierz odpowiedź'}
+                  <span className="nb-cloze-deck-sub"> · kliknij kartę albo naciśnij literę</span>
+                </div>
+                <div className="nb-cloze-deck-cards">
+                  {cardsLeft.map((w) => {
+                    const tried = fillAnswers[active] === w && feedback[active] === false;
+                    return (
+                      <button
+                        key={w}
+                        type="button"
+                        className={`nb-cloze-card${tried ? ' no' : ''}`}
+                        data-role="option"
+                        onClick={() => pickCard(w)}
+                      >
+                        <span className="nb-cloze-card-l">{letterOf(w)}</span>
+                        <span className="nb-cloze-card-t">{bodyOf(w)}</span>
+                      </button>
+                    );
+                  })}
+                </div>
+                {feedback[active] === false
+                  ? (() => {
+                      const it = level.items.find((x) => key(x.id) === active)!;
+                      const expected = String(it.answer ?? '');
+                      return (
+                        <div className="nb-cloze-deck-note">
+                          {wrongNote(active, it, expected, () => {
+                            setFillAnswers((a) => ({ ...a, [active]: expected }));
+                            setFeedback((f) => ({ ...f, [active]: null }));
+                          })}
+                        </div>
+                      );
+                    })()
+                  : null}
+              </div>
+            ) : null;
           return (
-            <div className="nb-panel nb-cloze">
+            <div className={`nb-panel nb-cloze${cardMode ? ' nb-cloze-cards' : ''}${isDialogue ? ' is-dialogue' : ''}`}>
               {/* банк над текстом — лише коли пропуски вписуються; де є випадаючі списки, варіанти вже в них */}
-              {level.bank?.length && !level.items.every((it) => it.options?.length) ? (
+              {!cardMode && level.bank?.length && !level.items.every((it) => it.options?.length) ? (
                 <div className="nb-cloze-bank" aria-label="Słowa do wstawienia">
                   {level.bank.map((w, i) => (
                     <span key={`${w}-${i}`} className={`nb-cloze-word${usedOk.has(w) ? ' used' : ''}`}>
@@ -848,14 +992,16 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                   ))}
                 </div>
               ) : null}
-              {paragraphs.map((para, pi) => (
-                <p key={pi} className="nb-cloze-p">
-                  {para.split(/(\{[^}\s]+\})/).map((part, i) => {
-                    const m = /^\{([^}\s]+)\}$/.exec(part);
-                    return m ? gapEl(m[1]) : <span key={i}>{part}</span>;
-                  })}
-                </p>
-              ))}
+              <div className="nb-cloze-text">
+                {paragraphs.map((para, pi) =>
+                  activeId && para.includes(`{${activeId}}`) ? [renderPara(para, pi), deckEl()] : renderPara(para, pi)
+                )}
+              </div>
+              {cardMode && !active && bankMode && cardsLeft.length ? (
+                <div className="nb-cloze-deck-spare">
+                  Nie pasowały: {cardsLeft.map((w) => <i key={w}>{letterOf(w)}) {bodyOf(w)} </i>)}
+                </div>
+              ) : null}
               {pending.length > 0 ? (
                 <div className="nb-row">
                   <button
@@ -898,126 +1044,101 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
           );
         })()}
 
-        {/* ── ordering: розстав події в правильній послідовності ───────────────── */}
+        {/* ── ordering: хронологія. Кожну картку перевіряємо одразу:
+             правильна стає на своє місце (зелена), неправильна блимає червоним і повертається. ── */}
         {level.task_type === 'ordering' && (() => {
           const ok = key('__order');
-          const n = level.items.length;
-          const slots: string[] = (fillAnswers[ok] ?? '').split('|');
-          while (slots.length < n) slots.push('');
-          const placed = new Set(slots.filter(Boolean));
           const ids = level.items.map((it) => String(it.id));
-          let mixed = shuffle(ids, `order-${blockId}`);
-          // перемішане не може збігтися з відповіддю (інакше вправа розв'язується «кліками підряд»)
-          if (mixed.every((id, i) => id === ids[i])) mixed = [...mixed.slice(1), mixed[0]];
-          const pool = mixed.filter((id) => !placed.has(id));
           const byId = new Map(level.items.map((it) => [String(it.id), it]));
-          const save = (next: string[]) => setFillAnswers((a) => ({ ...a, [ok]: next.join('|') }));
-          const full = slots.every(Boolean);
-          const allOk = level.items.every((it) => feedback[key(it.id)] === true);
-          const checkOrder = () => {
-            const expected = level.items.map((it) => String(it.id));
-            const given = slots;
-            level.items.forEach((it, i) => {
-              const good = given[i] === expected[i];
-              const item = byId.get(given[i]);
-              if (!item || !it) return;
-              setFeedback((f) => ({ ...f, [key(item.id)]: good }));
-              if (good) doneRef.current[key(item.id)] = true;
-            });
-            const first = level.items[0];
-            const orderOk = given.every((id, i) => id === expected[i]);
-            if (!orderOk) {
-              const n = (failCounts[ok] ?? 0) + 1;
-              setFailCounts((c) => ({ ...c, [ok]: n }));
-              if (n >= MAX_TRIES) {
-                save(expected);
-                level.items.forEach((it) => {
-                  doneRef.current[key(it.id)] = true;
-                  setFeedback((f) => ({ ...f, [key(it.id)]: true }));
-                });
-                setRevealed((r) => ({ ...r, [ok]: true }));
-              }
+          const saved = (fillAnswers[ok] ?? '').split('|');
+          let solved = 0;
+          while (solved < ids.length && saved[solved] === ids[solved] && feedback[key(ids[solved])] === true) solved++;
+          const placed = ids.slice(0, solved);
+          let mixed = shuffle(ids, `order-${blockId}`);
+          if (mixed.every((id, i) => id === ids[i])) mixed = [...mixed.slice(1), mixed[0]];
+          const pool = mixed.filter((id) => !placed.includes(id));
+          const slotKey = `${ok}-${solved}`;
+          const left = MAX_TRIES - (failCounts[slotKey] ?? 0);
+          const done = solved === ids.length;
+          const missed = ids.filter((id) => revealed[key(id)]).length;
+          const pick = (id: string) => {
+            if (done) return;
+            const want = ids[solved];
+            const target = byId.get(want)!;
+            const chosen = byId.get(id);
+            const good = id === want;
+            record(target, chosen?.prompt ?? id, target.prompt ?? '', good);
+            if (good) {
+              doneRef.current[key(want)] = true;
+              setFeedback((f) => ({ ...f, [key(want)]: true }));
+              setFillAnswers((a) => ({ ...a, [ok]: [...placed, want].join('|') }));
+              setOrderFlash(null);
+              return;
             }
-            record(
-              first,
-              given.map((id) => byId.get(id)?.prompt ?? id).join(' → '),
-              level.items.map((it) => it.prompt ?? '').join(' → '),
-              given.every((id, i) => id === expected[i])
-            );
+            const n = (failCounts[slotKey] ?? 0) + 1;
+            setFailCounts((c) => ({ ...c, [slotKey]: n }));
+            setOrderFlash(id);
+            window.setTimeout(() => setOrderFlash((f) => (f === id ? null : f)), 900);
+            if (n >= MAX_TRIES) {
+              doneRef.current[key(want)] = true;
+              setFeedback((f) => ({ ...f, [key(want)]: true }));
+              setRevealed((r) => ({ ...r, [key(want)]: true }));
+              setFillAnswers((a) => ({ ...a, [ok]: [...placed, want].join('|') }));
+            }
           };
           return (
             <div className="nb-panel nb-order">
               <ol className="nb-order-list">
-                {slots.map((id, i) => {
-                  const item = id ? byId.get(id) : undefined;
-                  const fb = item ? feedback[key(item.id)] : null;
+                {ids.map((id, i) => {
+                  const item = i < solved ? byId.get(id) : undefined;
+                  const miss = item ? revealed[key(id)] : false;
+                  const next = i === solved;
                   return (
                     <li
                       key={`slot-${i}`}
-                      className={`nb-order-slot${item ? ' filled' : ''}${fb === true ? ' ok' : ''}${fb === false ? ' no' : ''}`}
-                      data-item-id={item ? String(item.id) : undefined}
-                      data-state={fb === true ? 'correct' : fb === false ? 'wrong' : 'pending'}
+                      className={`nb-order-slot${item ? (miss ? ' filled miss' : ' filled ok') : ''}${next ? ' next' : ''}`}
+                      data-item-id={item ? id : undefined}
+                      data-state={item ? 'correct' : 'pending'}
                     >
-                      <span className="nb-order-n">{fb === true ? <Check strokeWidth={3} /> : i + 1}</span>
+                      <span className="nb-order-n">{item && !miss ? <Check strokeWidth={3} /> : i + 1}</span>
                       {item ? (
-                        <button
-                          type="button"
-                          className="nb-order-text"
-                          disabled={fb === true}
-                          title={fb === true ? undefined : 'Kliknij, żeby zdjąć'}
-                          onClick={() => {
-                            const next = [...slots];
-                            next[i] = '';
-                            save(next);
-                            setFeedback((f) => ({ ...f, [key(item.id)]: null }));
-                          }}
-                        >
-                          {item.prompt}
-                        </button>
+                        <span className="nb-order-text">{item.prompt}</span>
                       ) : (
-                        <span className="nb-order-empty">…</span>
+                        <span className="nb-order-empty">{next ? (i === 0 ? 'Co było najpierw? Wybierz kartę poniżej.' : 'Co było potem? Wybierz kartę poniżej.') : ''}</span>
                       )}
                     </li>
                   );
                 })}
               </ol>
-              {pool.length > 0 ? (
-                <div className="nb-order-pool">
-                  {pool.map((id) => (
-                    <button
-                      key={id}
-                      type="button"
-                      className="nb-chip nb-order-chip"
-                      data-role="option"
-                      onClick={() => {
-                        const next = [...slots];
-                        const free = next.findIndex((x) => !x);
-                        if (free < 0) return;
-                        next[free] = id;
-                        save(next);
-                      }}
-                    >
-                      {byId.get(id)?.prompt}
-                    </button>
-                  ))}
-                </div>
-              ) : null}
-              {full && !allOk ? (
-                <div className="nb-row">
-                  <button type="button" className="nb-btn sm nb-appear" data-role="check" onClick={checkOrder}>
-                    Sprawdź kolejność
-                  </button>
-                </div>
-              ) : null}
-              {full && !allOk && level.items.some((it) => feedback[key(it.id)] === false) ? (
-                <Feedback kind="no">
-                  Czerwone są nie na swoim miejscu. Kliknij je, a wrócą na dół — i ułóż jeszcze raz.{' '}
-                  {MAX_TRIES - (failCounts[ok] ?? 0) === 1 ? 'Ostatnia próba.' : `Zostały ${MAX_TRIES - (failCounts[ok] ?? 0)} próby.`}
+              {!done ? (
+                <>
+                  <div className="nb-order-pool">
+                    {pool.map((id) => (
+                      <button
+                        key={id}
+                        type="button"
+                        className={`nb-order-chip${orderFlash === id ? ' no' : ''}`}
+                        data-role="option"
+                        onClick={() => pick(id)}
+                      >
+                        {byId.get(id)?.prompt}
+                      </button>
+                    ))}
+                  </div>
+                  {(failCounts[slotKey] ?? 0) > 0 ? (
+                    <Feedback kind="no">
+                      {solved ? `To jeszcze nie ten moment. Co wydarzyło się zaraz po punkcie ${solved}?` : 'To jeszcze nie początek. Od czego wszystko się zaczęło?'}{' '}
+                      {left === 1 ? 'Ostatnia próba.' : `Zostały ${left} próby.`}
+                    </Feedback>
+                  ) : null}
+                </>
+              ) : (
+                <Feedback kind={missed ? 'info' : 'ok'}>
+                  {missed
+                    ? `Kolejność ułożona. ${missed === 1 ? 'Jeden punkt pokazaliśmy' : `${missed} punkty pokazaliśmy`} za ciebie (szare) — nie liczą się do wyniku.`
+                    : 'Brawo! Cała kolejność poprawna.'}
                 </Feedback>
-              ) : null}
-              {revealed[ok] ? (
-                <Feedback kind="info">Tak wygląda poprawna kolejność. Nie liczy się do wyniku — idziemy dalej.</Feedback>
-              ) : null}
+              )}
             </div>
           );
         })()}
