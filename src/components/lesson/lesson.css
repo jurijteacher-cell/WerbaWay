@@ -532,3 +532,10 @@
 /* «Дивитися»: відкриті раніше сторінки з вправами живуть поза екраном (iframe не перезавантажується) */
 .lp-book { position: relative; }
 .lp-sheet.lp-sheet-kept { position: absolute; left: 0; top: 0; width: 100%; height: 0; overflow: hidden; visibility: hidden; pointer-events: none; animation: none; margin: 0; padding-top: 0; padding-bottom: 0; border: 0; }
+
+/* «Дивитися»: де зараз учень */
+.lp-stu-eye { margin-left: auto; flex: none; display: inline-grid; place-items: center; width: 1.6em; height: 1.6em; border-radius: 999px; background: #e3f5ec; box-shadow: 0 0 0 2px #fff; font-size: .8em; line-height: 1; animation: lp-eye-pulse 2s ease-in-out infinite; }
+.lp-pagebar-title .lp-stu-eye { margin-left: .4em; }
+@keyframes lp-eye-pulse { 50% { box-shadow: 0 0 0 4px rgba(46,170,110,.18); } }
+@media (prefers-reduced-motion: reduce) { .lp-stu-eye { animation: none; } }
+.lp-pagelist-item.has-stu { grid-template-columns: 1.75rem 1fr auto; }

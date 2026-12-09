@@ -30,7 +30,10 @@ export function LessonPager({
   onPage,
   goto,
   progress,
+  student,
 }: {
+  /** «Дивитися»: сторінка учня — око в навігації */
+  student?: number | null;
   /** зовнішнє гортання без перемонтування ("Дивитися": учень перейшов, смуга сторінок); seq — щоб той самий n теж спрацював */
   goto?: { n: number; seq: number };
   /**
@@ -291,7 +294,7 @@ export function LessonPager({
   return (
     <div className="lp-pager">
       <aside className="lp-pager-rail" aria-label={t("Сторінки лекції")}>
-        <PageList pages={pages} idx={idx} visited={marks} go={go} strict={tracked} />
+        <PageList pages={pages} idx={idx} visited={marks} go={go} strict={tracked} student={student} />
       </aside>
 
       <div className="lp-pager-main">
@@ -305,6 +308,11 @@ export function LessonPager({
               {idx + 1}/{pages.length}
             </span>
             <span className="lp-pagebar-label">{page.section}</span>
+            {student === idx && (
+              <span className="lp-stu-eye" title={t('тут учень')}>
+                👁
+              </span>
+            )}
             <span aria-hidden="true">{listOpen ? '▴' : '▾'}</span>
           </button>
           <button type="button" onClick={() => go(idx + 1)} disabled={!next} aria-label={t("Наступна сторінка")}>
@@ -315,7 +323,7 @@ export function LessonPager({
           </div>
           {listOpen && (
             <div className="lp-pagebar-list">
-              <PageList pages={pages} idx={idx} visited={marks} go={go} compact strict={tracked} />
+              <PageList pages={pages} idx={idx} visited={marks} go={go} compact strict={tracked} student={student} />
             </div>
           )}
         </div>

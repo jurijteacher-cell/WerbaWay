@@ -199,23 +199,7 @@ export function LiveWatch({ topic, name, studentId }: { topic: string; name: str
           ? t('Завантажую лекцію…')
           : null;
 
-  const groups: { title: string; items: number[] }[] = [];
-  pages.forEach((p, i) => {
-    const title = p.num ? `${p.num}. ${p.section}` : p.section;
-    const g = groups[groups.length - 1];
-    if (g && g.title === title) g.items.push(i);
-    else groups.push({ title, items: [i] });
-  });
 
-  useEffect(() => {
-    // тримаємо поточну сторінку посередині смуги (лише по горизонталі — сторінку не крутимо)
-    const chip = document.querySelector<HTMLElement>('.ww-watch-chip.is-cur');
-    const strip = chip?.closest<HTMLElement>('.ww-watch-strip');
-    if (chip && strip) {
-      const d = chip.getBoundingClientRect().left - strip.getBoundingClientRect().left - strip.clientWidth / 2 + chip.offsetWidth / 2;
-      strip.scrollBy({ left: d, behavior: 'smooth' });
-    }
-  }, [cur, pages.length]);
   const initials = name
     .split(/\s+/)
     .filter(Boolean)
@@ -299,38 +283,6 @@ export function LiveWatch({ topic, name, studentId }: { topic: string; name: str
         </div>
       </section>
 
-      {pages.length > 0 && inLesson && (
-        <nav className="ww-watch-pages" aria-label={t('Сторінки лекції')}>
-          <button type="button" className="ww-watch-arrow" disabled={cur <= 0} onClick={() => jump(cur - 1)} aria-label={t('Попередня сторінка')}>
-            ‹
-          </button>
-          <div className="ww-watch-strip">
-            {groups.map((g) => (
-              <div key={`${g.title}-${g.items[0]}`} className="ww-watch-group" title={g.title}>
-                <span className="ww-watch-gtitle">{g.title}</span>
-                <span className="ww-watch-chips">
-                  {g.items.map((i) => (
-                    <button
-                      key={pages[i].key}
-                      type="button"
-                      className={`ww-watch-chip${i === cur ? ' is-cur' : ''}${i === studentPg ? ' is-stu' : ''}`}
-                      onClick={() => jump(i)}
-                      title={`${i + 1}. ${label(pages[i])}${i === studentPg ? ` — ${t('тут учень')}` : ''}`}
-                      aria-current={i === cur ? 'page' : undefined}
-                    >
-                      {i + 1}
-                    </button>
-                  ))}
-                </span>
-              </div>
-            ))}
-          </div>
-          <button type="button" className="ww-watch-arrow" disabled={cur >= pages.length - 1} onClick={() => jump(cur + 1)} aria-label={t('Наступна сторінка')}>
-            ›
-          </button>
-        </nav>
-      )}
-
       {away && inLesson && (
         <div className="ww-watch-away" role="status">
           {t('Ти на сторінці {a}, учень — на {b}.', { a: cur + 1, b: (studentPg ?? 0) + 1 })}
@@ -355,6 +307,7 @@ export function LiveWatch({ topic, name, studentId }: { topic: string; name: str
                 watch
                 onPage={(i) => setView(i)}
                 goto={goto}
+                student={studentPg}
               />
             </div>
           </div>

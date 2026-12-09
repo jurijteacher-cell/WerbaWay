@@ -24,6 +24,7 @@ export function PageList({
   go,
   compact,
   strict,
+  student,
 }: {
   pages: BookPage[];
   idx: number;
@@ -32,6 +33,8 @@ export function PageList({
   compact?: boolean;
   /** «пройдено» — лише позначене кнопкою (не все, що лишилось позаду поточної сторінки) */
   strict?: boolean;
+  /** «Дивитися»: сторінка, на якій зараз учень — позначаємо оком */
+  student?: number | null;
 }) {
   const t = useT();
   const bodyRef = useRef<HTMLDivElement>(null);
@@ -157,6 +160,11 @@ export function PageList({
                       <CheckMark />
                     </span>
                     <span className="lp-outline-label lp-rail-text">{single ? g.title : label(p)}</span>
+                    {i === student && (
+                      <span className="lp-stu-eye" title={t('тут учень')} aria-label={t('тут учень')}>
+                        👁
+                      </span>
+                    )}
                   </>
                 );
                 const ref = (el: HTMLElement | null) => {
@@ -166,14 +174,15 @@ export function PageList({
                   ref,
                   'aria-current': here ? ('page' as const) : undefined,
                   'data-passed': done(i) || undefined,
+                  'data-stu': i === student || undefined,
                   style: appear(),
                 };
                 return go ? (
-                  <button key={p.key} {...common} type="button" onClick={() => go(i)} className={cls}>
+                  <button key={p.key} {...common} type="button" onClick={() => go(i)} className={`${cls}${i === student ? ' has-stu' : ''}`}>
                     {body}
                   </button>
                 ) : (
-                  <div key={p.key} {...common} className={`${cls} is-static`}>
+                  <div key={p.key} {...common} className={`${cls} is-static${i === student ? ' has-stu' : ''}`}>
                     {body}
                   </div>
                 );
