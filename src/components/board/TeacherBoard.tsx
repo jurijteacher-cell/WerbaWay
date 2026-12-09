@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
-import { User, X } from 'lucide-react';
+import { User, UserMinus, X } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
 import { useT } from '@/i18n/client';
 import { Switch } from '@/components/ui/Switch';
@@ -593,8 +593,8 @@ export function TeacherBoard({
           <div className="ww-menu ww-board-viewers" style={{ top: 62, right: 10 }} role="dialog" aria-label={t('Глядачі')}>
             <div className="ww-board-viewers-head">
               <p className="ww-label">{t('Учні на дошці')}</p>
-              <button type="button" className="ww-btn ww-btn-ghost ww-btn-sm" onClick={() => setPanel(false)} aria-label={t('Згорнути')} title={t('Згорнути')} data-testid="board-people-close">
-                <X size={16} aria-hidden="true" />
+              <button type="button" className="ww-board-close" onClick={() => setPanel(false)} aria-label={t('Згорнути')} title={t('Згорнути')} data-testid="board-people-close">
+                <X size={18} strokeWidth={2.4} aria-hidden="true" />
               </button>
             </div>
             {viewers.length === 0 && <p className="ww-dock-menu-date">{t('Поки нікого. Запроси учня нижче.')}</p>}
@@ -614,7 +614,9 @@ export function TeacherBoard({
                     {v.status === 'declined' ? t('Запросити знову') : t('Нагадати')}
                   </button>
                 )}
-                <button type="button" className="ww-btn ww-btn-ghost ww-btn-sm" onClick={() => void removeViewer(v.id)} aria-label={t('Прибрати {name}', { name: v.name })}>✕</button>
+                <button type="button" className="ww-board-kick" onClick={() => void removeViewer(v.id)} aria-label={t('Прибрати {name}', { name: v.name })} title={t('Прибрати {name}', { name: v.name })}>
+                  <UserMinus size={16} aria-hidden="true" />
+                </button>
               </div>
             ))}
             {stale.length > 0 && <p className="ww-dock-menu-date">{t('Давно додані: {names} — прибрати?', { names: stale.map((s) => s.name).join(', ') })}</p>}

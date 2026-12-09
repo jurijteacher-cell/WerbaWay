@@ -761,6 +761,19 @@
   .ww-board-people:hover, .ww-board-people.is-open { border-color: var(--ww-violet); background: var(--ww-violet-fill); }
   .ww-board-viewers-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 0 0 8px; }
   .ww-board-viewers-head .ww-label { margin: 0; }
+  /* згорнути панель — суцільне темне коло; прибрати учня — тиха іконка, червоніє при наведенні */
+  .ww-board-close {
+    display: grid; place-items: center; width: 32px; height: 32px; flex: none; border: 0; border-radius: 99px;
+    background: var(--ww-soft); color: var(--ww-ink); cursor: pointer; transition: background .2s var(--ww-ease), color .2s var(--ww-ease);
+  }
+  .ww-board-close:hover { background: var(--ww-ink); color: var(--ww-paper); }
+  .ww-board-close:focus-visible, .ww-board-kick:focus-visible { outline: 2px solid var(--ww-violet); outline-offset: 2px; }
+  .ww-board-kick {
+    display: grid; place-items: center; width: 28px; height: 28px; flex: none; border: 0; border-radius: 8px;
+    background: transparent; color: var(--ww-faint); cursor: pointer; transition: background .2s var(--ww-ease), color .2s var(--ww-ease);
+  }
+  .ww-board-viewer-row:hover .ww-board-kick { color: var(--ww-muted); }
+  .ww-board-kick:hover { background: var(--ww-no-fill); color: var(--ww-no) !important; }
   .ww-board-band { position: absolute; border: 1.5px dashed var(--ww-violet); background: rgba(122, 79, 224, .08); pointer-events: none; }
   .ww-board-stage.is-editable { cursor: default; }
   .ww-board-stage.is-space, .ww-board-stage.is-space .ww-bel { cursor: grab; }
