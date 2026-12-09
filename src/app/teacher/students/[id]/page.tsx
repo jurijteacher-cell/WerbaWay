@@ -9,6 +9,7 @@ import { loadDeck } from '@/lib/words';
 import { avatarColor, initials, relDay } from '@/lib/students';
 import { LessonTimeline } from '@/components/teacher/LessonTimeline';
 import { buildTimeline } from '@/lib/lesson-timeline';
+import type { WritingCheck } from '@/lib/writing-check';
 import { Activity, Section, TopicMastery, WeakList } from '@/components/dashboard/parts';
 import { AccessEditor, type ModuleInfo } from '@/components/teacher/AccessEditor';
 import { EmailStudent } from '@/components/teacher/EmailStudent';
@@ -47,7 +48,7 @@ export default async function StudentProfilePage({ params, searchParams }: { par
     await Promise.all(embedIds.map((id) => fetchAttempts(supabase, { studentId: id })))
   ).flat();
 
-  const [{ data: progress }, { data: grants }, { data: vocab }, { data: mocks }, { data: pageRows }] = await Promise.all([
+  const [{ data: progress }, { data: grants }, { data: vocab }, { data: mocks }, { data: pageRows }, { data: wchecks }] = await Promise.all([
     userId
       ? supabase.from('lesson_progress').select('lesson_slug, completed_at, completed_via, homework_assigned_at, homework_done_at').eq('student_id', userId).order('completed_at', { ascending: false })
       : Promise.resolve({ data: [] as never[] }),
@@ -58,6 +59,9 @@ export default async function StudentProfilePage({ params, searchParams }: { par
       : Promise.resolve({ data: [] as never[] }),
     userId
       ? supabase.from('page_progress').select('lesson_slug, page_key, done_at').eq('student_id', userId).limit(5000)
+      : Promise.resolve({ data: [] as never[] }),
+    userId
+      ? supabase.from('writing_checks').select('id, lesson_id, answer, grade, created_at').eq('user_id', userId).order('created_at', { ascending: false }).limit(30)
       : Promise.resolve({ data: [] as never[] }),
   ]);
 
@@ -209,6 +213,46 @@ export default async function StudentProfilePage({ params, searchParams }: { par
                     {l.pct == null ? '—' : `${l.pct}%`}
                   </span>
                   <span className="w-24 text-right text-paper-muted">{fmtDate(l.lastAt)}</span>
+                </li>
+              ))}
+            </ul>
+          </Section>
+        </div>
+      )}
+
+      {(wchecks ?? []).length > 0 && (
+        <div className="mt-10">
+          <Section title={t('Письмо: AI-перевірки «як на іспиті» ({n})', { n: (wchecks ?? []).length })}>
+            <ul className="flex flex-col gap-2">
+              {((wchecks ?? []) as { id: string; lesson_id: string; answer: string; grade: WritingCheck; created_at: string }[]).map((w) => (
+                <li key={w.id} className="rounded-xl border border-ink-line bg-ink-raised">
+                  <details>
+                    <summary className="flex cursor-pointer list-none flex-wrap items-center gap-3 px-4 py-2.5 text-sm [&::-webkit-details-marker]:hidden">
+                      <span className="w-24 shrink-0 text-xs text-paper-muted">{fmtDate(w.created_at)}</span>
+                      <span className="min-w-0 flex-1 truncate text-paper">{pageBySlug.get(w.lesson_id)?.title ?? w.lesson_id}</span>
+                      <span className="text-xs text-paper-muted">{t('{n} слів', { n: w.grade.words })}</span>
+                      <span className={`rounded-full px-2 py-0.5 text-xs font-semibold ${w.grade.pass ? 'bg-correct/10 text-correct' : 'bg-incorrect/10 text-incorrect'}`}>
+                        {w.grade.points}/{w.grade.max} · {w.grade.pct}%
+                      </span>
+                    </summary>
+                    <div className="border-t border-dashed border-ink-line px-4 py-3 text-sm">
+                      <p className="whitespace-pre-wrap text-paper">{w.answer}</p>
+                      <p className="mt-2 text-paper-muted">
+                        {w.grade.criteria.map((c) => `${c.name} ${c.points}/${c.max}`).join(' · ')}
+                      </p>
+                      {w.grade.comment && <p className="mt-2 text-paper">{w.grade.comment}</p>}
+                      {w.grade.corrections.length > 0 && (
+                        <ul className="mt-2 flex flex-col gap-1">
+                          {w.grade.corrections.map((c, i) => (
+                            <li key={i}>
+                              <s className="text-incorrect">{c.wrong}</s> → <b className="text-correct">{c.right}</b>{' '}
+                              <span className="text-paper-muted">{c.why}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                    </div>
+                  </details>
                 </li>
               ))}
             </ul>

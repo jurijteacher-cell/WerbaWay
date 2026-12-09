@@ -953,3 +953,48 @@
   .ww-gr-pager-link small { color: var(--ww-faint); }
   .ww-gr-pager-next { text-align: right; margin-left: auto; }
 }
+
+/* ═══ AI-перевірка письма «як на іспиті» (AiWritingCheck) — і в лекції, і у вправах ═══ */
+.wc { margin-top: 12px; font-family: var(--font-onest), system-ui, sans-serif; color: var(--ww-ink); }
+.wc-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.wc-btn {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 38px; padding: 8px 14px; border-radius: 12px; cursor: pointer;
+  border: 1.5px solid var(--ww-violet); background: var(--ww-violet-fill, #efe9ff); color: var(--ww-violet-dark, #4b2fb0);
+  font: 700 14px/1.2 var(--font-onest), system-ui, sans-serif; transition: background .2s, transform .12s;
+}
+.wc-btn:hover:not(:disabled) { background: #e2d8ff; transform: translateY(-1px); }
+.wc-btn:disabled { opacity: .5; cursor: default; }
+.wc-hint { color: var(--ww-muted, #5b6487); font-size: 13px; }
+.wc-err { margin: 8px 0 0; color: var(--ww-no); font-size: 14px; }
+.wc-card { margin-top: 12px; padding: 16px; border: 1px solid var(--ww-line, #dfe4f3); border-radius: 16px; background: #fff; box-shadow: 0 6px 20px -16px rgba(28, 35, 72, .5); animation: wc-in .25s ease; }
+.wc-card.is-stale { opacity: .65; }
+@keyframes wc-in { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+.wc-head { display: flex; gap: 14px; align-items: center; }
+.wc-score { flex: none; display: grid; place-content: center; width: 88px; height: 88px; border-radius: 50%; text-align: center; line-height: 1.1; }
+.wc-score b { font-size: 17px; white-space: nowrap; }
+.wc-score span { font-size: 12px; font-weight: 600; }
+.wc-score.ok { background: var(--ww-ok-fill); color: var(--ww-ok); box-shadow: inset 0 0 0 3px var(--ww-ok); }
+.wc-score.no { background: var(--ww-no-fill); color: var(--ww-no); box-shadow: inset 0 0 0 3px var(--ww-no); }
+.wc-head-text { min-width: 0; }
+.wc-title { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; font-weight: 700; font-size: 16px; }
+.wc-badge { padding: 2px 8px; border-radius: 99px; font-size: 12px; font-weight: 600; }
+.wc-badge.ok { background: var(--ww-ok-fill); color: var(--ww-ok); }
+.wc-badge.no { background: var(--ww-no-fill); color: var(--ww-no); }
+.wc-meta { margin: 4px 0 0; color: var(--ww-muted, #5b6487); font-size: 13px; }
+.wc-comment { margin: 12px 0 0; font-size: 15px; line-height: 1.5; }
+.wc-crit { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 10px; }
+.wc-crit-top { display: flex; justify-content: space-between; gap: 8px; font-size: 14px; font-weight: 600; }
+.wc-crit p { margin: 4px 0 0; color: var(--ww-muted, #5b6487); font-size: 13.5px; line-height: 1.45; }
+.wc-bar { display: block; height: 6px; margin-top: 4px; border-radius: 99px; background: var(--ww-soft); overflow: hidden; }
+.wc-bar i { display: block; height: 100%; border-radius: 99px; }
+.wc-bar i.ok { background: var(--ww-ok); }
+.wc-bar i.no { background: #e8a33d; }
+.wc-sub { margin: 16px 0 6px; font-weight: 700; font-size: 14px; }
+.wc-fix { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: 14.5px; line-height: 1.45; }
+.wc-fix li { padding: 6px 10px; border-radius: 10px; background: var(--ww-soft); }
+.wc-fix s { color: var(--ww-no); }
+.wc-fix b { color: var(--ww-ok); }
+.wc-fix span { display: block; color: var(--ww-muted, #5b6487); font-size: 13px; }
+.wc-link { margin-top: 12px; padding: 0; border: 0; background: none; color: var(--ww-violet); font: 600 14px var(--font-onest), system-ui, sans-serif; cursor: pointer; text-decoration: underline; }
+.wc-improved { margin: 8px 0 0; padding: 12px 14px; border-left: 3px solid var(--ww-ok); border-radius: 8px; background: var(--ww-ok-fill); white-space: pre-wrap; font-size: 15px; line-height: 1.55; }
+@media (max-width: 520px) { .wc-score { width: 76px; height: 76px; } .wc-score b { font-size: 15px; } }

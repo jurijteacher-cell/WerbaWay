@@ -300,7 +300,18 @@ export function LessonPager({
           </section>
         </div>
 
-        {tracked && needsWriting(page) && <WrittenAnswer key={page.key} slug={slug} pageKey={page.key} title={page.section} />}
+        {tracked && needsWriting(page) && <WrittenAnswer
+            key={page.key}
+            slug={slug}
+            pageKey={page.key}
+            title={page.section}
+            prompt={page.blocks
+              .map((b) => (b.k === 'html' ? b.html.replace(/<[^>]+>/g, ' ') : ''))
+              .join(' ')
+              .replace(/\s+/g, ' ')
+              .trim()
+              .slice(0, 2500)}
+          />}
 
         {tracked && (
           <div className="lp-donebar" data-done={isDone || undefined} role="status">

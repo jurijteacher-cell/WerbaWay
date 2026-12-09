@@ -1,12 +1,13 @@
 'use client';
 
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Camera, Check, Send, X } from 'lucide-react';
 import { trackAttempt, type AttemptInput } from '@/lib/embed-tracker';
 import { getAccessToken } from '@/lib/embed-auth';
 import { usePersistentState } from '@/lib/embed-progress';
 import { MAX_PHOTOS, composeAnswer } from '@/lib/answer-photos';
 import { uploadPhoto, type UploadedPhoto } from '@/lib/image-shrink';
+import { AiWritingCheck } from './AiWritingCheck';
 
 type Props = {
   text: string;
@@ -29,6 +30,13 @@ export function SendToTeacher({ text, attempt }: Props) {
   const input = useRef<HTMLInputElement>(null);
 
   const trimmed = text.trim();
+  // письмове завдання (а не коротка відповідь на питання) — можна перевірити з AI «як на іспиті»
+  const isWriting =
+    attempt.itemType === 'writing' || /\b(napisz|opisz|list|e-?mail|wiadomoś|ogłoszeni|zaproszeni|notatk|opowiadani|recenzj)/i.test(attempt.prompt ?? '');
+  const [lessonId, setLessonId] = useState<string | null>(null);
+  useEffect(() => {
+    setLessonId(/\/embed\/([^/]+)\//.exec(window.location.pathname)?.[1] ?? null);
+  }, []);
   const composed = composeAnswer(trimmed, photos.map((x) => x.p));
   const sent = sentText !== null && sentText === composed;
 
@@ -98,6 +106,9 @@ export function SendToTeacher({ text, attempt }: Props) {
         Możesz napisać tekst i/lub dodać zdjęcie zeszytu (do {MAX_PHOTOS}). / Можна написати текст і/або додати фото зошита (до {MAX_PHOTOS}).
       </p>
       {err ? <p className="nb-note" style={{ color: 'var(--nb-no)' }}>{err}</p> : null}
+      {lessonId && isWriting ? (
+        <AiWritingCheck lessonId={lessonId} itemKey={`${attempt.blockId ?? ''}:${attempt.itemId}`} prompt={attempt.prompt ?? ''} text={trimmed} />
+      ) : null}
       <div className="nb-row">
         <button
           type="button"

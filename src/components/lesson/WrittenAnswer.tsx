@@ -6,6 +6,7 @@ import { useT } from '@/i18n/client';
 import { getAccessToken } from '@/lib/embed-auth';
 import { MAX_PHOTOS, composeAnswer } from '@/lib/answer-photos';
 import { uploadPhoto, type UploadedPhoto } from '@/lib/image-shrink';
+import { AiWritingCheck } from '@/components/exercises/AiWritingCheck';
 
 /** сторінка тексту, де учня просять щось написати («Napisz…», «Opisz…») — під нею потрібне місце для відповіді */
 const WRITE_RE = /\b(napisz|opisz|zapisz|wypisz|ułóż|przepisz|odpowiedz\s+na\s+pytani\w*|uzupełnij\s+w\s+zeszycie)/i;
@@ -23,7 +24,7 @@ const EMPTY: Draft = { text: '', photos: [], sent: null };
  * Чернетка живе в localStorage цього пристрою; надіслане лягає в embed_attempts (embed=lecture) —
  * викладач бачить його в «Усі відповіді у вправах» разом із фото.
  */
-export function WrittenAnswer({ slug, pageKey, title }: { slug: string; pageKey: string; title: string }) {
+export function WrittenAnswer({ slug, pageKey, title, prompt = '' }: { slug: string; pageKey: string; title: string; prompt?: string }) {
   const t = useT();
   const store = `ww_wa_v1|${slug}|${pageKey}`;
   const [d, setD] = useState<Draft>(EMPTY);
@@ -143,6 +144,7 @@ export function WrittenAnswer({ slug, pageKey, title }: { slug: string; pageKey:
           {busy === 'send' ? t('Надсилаю…') : sent ? t('✓ Надіслано') : t('Надіслати викладачеві')}
         </button>
       </div>
+      <AiWritingCheck lessonId={slug} itemKey={`lec:${pageKey}`} prompt={prompt || title} text={d.text} />
       {sent && <p className="lp-write-note">{t('Можна виправити й надіслати ще раз.')}</p>}
       {err && <p className="lp-donebar-err">{err}</p>}
     </section>

@@ -41,9 +41,9 @@ export type WritingGrade = {
   graded_at: string;
 };
 
-type Criterion = { id: string; name: string; max: number; hint: string };
+export type Criterion = { id: string; name: string; max: number; hint: string };
 
-const TELC: Criterion[] = [
+export const TELC: Criterion[] = [
   {
     id: 'tresc',
     name: 'Treść',
@@ -60,13 +60,13 @@ const TELC: Criterion[] = [
   { id: 'slownictwo', name: 'Słownictwo', max: 5, hint: 'range and precision of vocabulary at B1/B2, no calques from Ukrainian/Russian' },
 ];
 
-const STATE_SHORT: Criterion[] = [
+export const STATE_SHORT: Criterion[] = [
   { id: 'tresc', name: 'Realizacja zadania i forma', max: 4, hint: 'all elements of the prompt, correct text type (invitation, notice, e-mail…), proper formulas' },
   { id: 'gramatyka', name: 'Poprawność gramatyczna', max: 2, hint: 'inflection, agreement, aspect, word order' },
   { id: 'slownictwo', name: 'Słownictwo', max: 2, hint: 'adequate and varied vocabulary' },
   { id: 'ortografia', name: 'Ortografia i interpunkcja', max: 1, hint: 'Polish letters, spelling, commas' },
 ];
-const STATE_LONG: Criterion[] = [
+export const STATE_LONG: Criterion[] = [
   { id: 'tresc', name: 'Realizacja zadania i forma', max: 7, hint: 'topic, all elements of the prompt, genre conventions (opowiadanie, opis, recenzja, list…)' },
   { id: 'kompozycja', name: 'Kompozycja i spójność', max: 3, hint: 'introduction, development, ending; paragraphs; connectors' },
   { id: 'gramatyka', name: 'Poprawność gramatyczna', max: 4, hint: 'inflection, agreement, aspect, tenses, word order' },
@@ -85,8 +85,10 @@ const clamp = (n: unknown, max: number) => {
   return Number.isFinite(v) ? Math.min(max, Math.max(0, v)) : 0;
 };
 
-async function gradePart(opts: {
-  examKind: 'telc' | 'state';
+export async function gradePart(opts: {
+  examKind: 'telc' | 'state' | 'lesson';
+  /** для 'lesson': рівень уроку (A1, A2, B1…) */
+  level?: string;
   criteria: Criterion[];
   prompt: string;
   text: string;
@@ -99,7 +101,9 @@ async function gradePart(opts: {
   const exam =
     opts.examKind === 'telc'
       ? 'telc Polski B1·B2 (written expression: semi-formal e-mail)'
-      : 'Polish state certificate exam B1 (egzamin państwowy z języka polskiego jako obcego, pisanie)';
+      : opts.examKind === 'lesson'
+        ? `Polish state certificate exam, level ${opts.level || 'B1'} (pisanie), applied to a homework writing task. Judge the language against what is expected at ${opts.level || 'B1'}: do not demand structures above that level, but mark real errors`
+        : 'Polish state certificate exam B1 (egzamin państwowy z języka polskiego jako obcego, pisanie)';
   const rubric = opts.criteria.map((c) => `- "${c.id}" (${c.name}), 0–${c.max}: ${c.hint}`).join('\n');
   const sys = `You are an examiner for the ${exam}. Grade one candidate text strictly but fairly, as on the real exam.
 Criteria (integers or .5):
