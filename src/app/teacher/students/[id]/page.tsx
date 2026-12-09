@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { requireTeacher } from '@/app/teacher/results/requireTeacher';
 import { fetchAttempts, fmtDate, summarize, type AttemptRow, type MockRow } from '@/lib/analytics';
-import { groupByCourse, listPages } from '@/lib/pages/pages';
+import { groupByCourse, listPages, numberCourses } from '@/lib/pages/pages';
 import { applyCourseOverrides, fetchCourseOverrides } from '@/lib/pages/course';
 import { fetchHidden } from '@/lib/pages/trash';
 import { loadDeck } from '@/lib/words';
@@ -86,7 +86,7 @@ export default async function StudentProfilePage({ params, searchParams }: { par
 
   const s = summarize(attempts);
   const hidden = await fetchHidden(supabase);
-  const pages = applyCourseOverrides(listPages(), await fetchCourseOverrides(supabase)).filter((p) => !hidden.has(p.slug));
+  const pages = numberCourses(applyCourseOverrides(listPages(), await fetchCourseOverrides(supabase)).filter((p) => !hidden.has(p.slug)));
   const pageBySlug = new Map(pages.map((p) => [p.slug, p]));
   const done = progress ?? [];
 
