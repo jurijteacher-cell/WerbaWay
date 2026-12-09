@@ -121,6 +121,7 @@
 .lp-outline a[data-passed] .lp-outline-n { opacity: 0; transform: scale(.4); }
 .lp-outline a[data-passed] .lp-outline-check { opacity: 1; transform: none; }
 .lp-outline a[data-passed] .lp-outline-label { color: #6b7494; }
+.lp-outline-sub { display: inline-block; min-width: 2.1em; margin-right: .35em; font-weight: 600; font-size: .85em; color: var(--lp-muted); font-variant-numeric: tabular-nums; }
 
 /* телефон: стрічка під цілями */
 .lp-outline-mobile { margin: 0 0 1.5rem; position: sticky; top: .5rem; z-index: 5; }

@@ -1,4 +1,5 @@
 import { existsSync, readdirSync, readFileSync } from 'fs';
+import { stripExNum } from '@/lib/exnum';
 import path from 'path';
 import { Marked } from 'marked';
 import { applyMarkdown } from '@/i18n/segment.mjs';
@@ -359,10 +360,11 @@ export function stripEmoji(s: string): string {
 
 /**
  * Підпис вправи для учня: технічні позначки груп («Ćwiczenia gramatyczne — g2-g3», «powtórka g1–g3»)
- * потрібні авторові, а в навігації виглядають як код.
+ * потрібні авторові, а в навігації виглядають як код. Авторський номер блоку з JSON («3. Powinienem…»)
+ * теж прибираємо: у навігації сторінки нумеруються за розділом — 3.1, 3.2…
  */
 function cleanLabel(s: string): string {
-  const out = s
+  const out = stripExNum(s)
     .replace(/\s*(?:[—–-]\s*)?\bg\d+(?:\s*[-–]\s*g\d+)?\s*$/i, '')
     .replace(/\s*[—–-]\s*$/, '')
     .trim();

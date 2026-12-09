@@ -1,6 +1,7 @@
 'use client';
 
 import { useMemo, useRef, useState } from 'react';
+import { stripExNum } from '@/lib/exnum';
 import { answersMatch, type ItemState } from '@/lib/answer-match';
 import { AudioCassette } from './AudioCassette';
 
@@ -151,7 +152,7 @@ export function ExerciseBlocks({
             style={{ display: visible ? undefined : 'none' }}
           >
             <div className="nb-tape" style={{ marginBottom: 10 }}>
-              {block.title}
+              {stripExNum(block.title)}
             </div>
             {block.instruction ? <p className="nb-note">{block.instruction}</p> : null}
 

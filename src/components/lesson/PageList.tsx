@@ -148,6 +148,8 @@ export function PageList({
               {g.items.map((i) => {
                 const p = pages[i];
                 const here = i === idx;
+                // підномер сторінки в розділі: 3.1, 3.2… (лише в нумерованих розділах з кількома сторінками)
+                const sub = !single && g.num ? `${g.num}.${g.items.indexOf(i) + 1}` : null;
                 const cls = single ? 'lp-pagelist-item is-top' : 'lp-pagelist-item';
                 const body = (
                   <>
@@ -159,7 +161,10 @@ export function PageList({
                       )}
                       <CheckMark />
                     </span>
-                    <span className="lp-outline-label lp-rail-text">{single ? g.title : label(p)}</span>
+                    <span className="lp-outline-label lp-rail-text">
+                      {sub && <span className="lp-outline-sub">{sub}</span>}
+                      {single ? g.title : label(p)}
+                    </span>
                     {i === student && (
                       <span className="lp-stu-eye" title={t('тут учень')} aria-label={t('тут учень')}>
                         👁

@@ -1,6 +1,7 @@
 'use client';
 
 import { useMemo, useRef, useState } from 'react';
+import { stripExNum } from '@/lib/exnum';
 import { Lightbulb, Play } from 'lucide-react';
 import { AudioTransport } from './AudioTransport';
 import { trackAttempt } from '@/lib/embed-tracker';
@@ -106,7 +107,7 @@ export function ExamTasks({ data, blockIds }: Props) {
 
       {blocks.map((block) => (
         <section key={block.block_id} style={{ marginBottom: 28 }}>
-          <div className="nb-tape">{block.title}</div>
+          <div className="nb-tape">{stripExNum(block.title)}</div>
           {block.instruction ? <p className="nb-note">{block.instruction}</p> : null}
 
           {block.exercise_type === 'multiple-choice' && (block.audio_url || block.transcript?.length) ? (
