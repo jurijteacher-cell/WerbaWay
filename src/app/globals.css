@@ -795,6 +795,31 @@
   .ww-bel.is-frame.is-editing .ww-frame-title .ww-bel-edit { padding: 3px 10px; min-height: 1.3em; }
   .ww-frame-ph { color: var(--ww-faint); font-weight: 600; font-style: italic; }
   .ww-bel.is-frame .ww-bel-resize { pointer-events: auto; }
+  /* картинка й документ на дошці */
+  .ww-bel.is-img { border-radius: 4px; box-shadow: 0 2px 8px rgba(28, 35, 72, .14); background: var(--ww-paper); }
+  .ww-bel.is-img img { display: block; width: 100%; height: 100%; object-fit: contain; border-radius: inherit; pointer-events: none; user-select: none; -webkit-user-drag: none; }
+  .ww-bel.is-file {
+    display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 12px; background: var(--ww-paper);
+    border: 1px solid var(--ww-line); box-shadow: 0 3px 0 rgba(28, 35, 72, .12); font-size: 15px; line-height: 1.25;
+  }
+  .ww-file-ico {
+    display: grid; place-items: center; flex: none; width: 44px; height: 50px; border-radius: 6px; background: var(--ww-violet-fill); color: var(--ww-violet-dark);
+    font: 800 11px/1 var(--font-onest), system-ui, sans-serif; letter-spacing: .02em;
+  }
+  .ww-file-ico[data-ext='pdf'] { background: #fde4e1; color: #b42318; }
+  .ww-file-ico[data-ext='doc'], .ww-file-ico[data-ext='docx'], .ww-file-ico[data-ext='odt'], .ww-file-ico[data-ext='rtf'] { background: #dfeafe; color: #1d4ed8; }
+  .ww-file-ico[data-ext='xls'], .ww-file-ico[data-ext='xlsx'], .ww-file-ico[data-ext='ods'], .ww-file-ico[data-ext='csv'] { background: #dcf5e6; color: #15803d; }
+  .ww-file-ico[data-ext='ppt'], .ww-file-ico[data-ext='pptx'], .ww-file-ico[data-ext='odp'] { background: #feeadb; color: #c2410c; }
+  .ww-file-meta { display: flex; flex-direction: column; min-width: 0; flex: 1; gap: 3px; }
+  .ww-file-name { font-weight: 700; color: var(--ww-ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .ww-file-sub { font-size: 12px; color: var(--ww-muted); }
+  .ww-file-open {
+    flex: none; padding: 6px 10px; border-radius: 8px; background: var(--ww-violet-solid); color: #fff; font: 700 13px/1 var(--font-onest), system-ui, sans-serif;
+    text-decoration: none; cursor: pointer;
+  }
+  .ww-file-open:hover { filter: brightness(1.08); }
+  .ww-board-list-img { display: block; max-width: 100%; height: auto; border-radius: 8px; box-shadow: 0 2px 8px rgba(28, 35, 72, .14); background: var(--ww-paper); }
+  .ww-board-list-file { position: static; transform: none; }
   /* учень: список замість дошки (зручно читати з телефона) */
   .ww-board-list { height: 100%; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; padding: 12px 14px 24px; display: flex; flex-direction: column; gap: 10px; }
   .ww-board-list-frame { margin: 8px 0 0; padding: 4px 10px; border-radius: 8px; align-self: flex-start; font: 700 14px/1.3 var(--font-onest), system-ui, sans-serif; color: var(--ww-ink); }

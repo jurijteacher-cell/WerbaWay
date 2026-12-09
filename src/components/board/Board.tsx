@@ -1,7 +1,8 @@
 'use client';
 
 import { memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { FS_PX, MAX_TEXT, clampZoom, elH, inFrame, type BoardEl, type Viewport } from '@/lib/board/types';
+import { FS_PX, MAX_TEXT, clampZoom, elH, extOf, inFrame, openUrl, type BoardEl, type Viewport } from '@/lib/board/types';
+import { useT } from '@/i18n/client';
 import { domToMarkup, plainLen, toHtml } from '@/lib/board/rich';
 
 type Gesture =
@@ -145,6 +146,34 @@ function Editor({ el, onText, onDone, onGrow }: { el: BoardEl; onText: (id: stri
   );
 }
 
+export function fmtSize(b: number): string {
+  if (!b) return '';
+  if (b < 1024 * 1024) return `${Math.max(1, Math.round(b / 1024))} KB`;
+  return `${(b / 1024 / 1024).toFixed(1).replace(/\.0$/, '')} MB`;
+}
+
+/** Картка документа на дошці (і в списку учня): значок формату, назва, «Відкрити» в новій вкладці */
+export function FileCard({ name, src, size }: { name: string; src: string; size: number }) {
+  const t = useT();
+  const ext = extOf(name).toUpperCase() || 'FILE';
+  return (
+    <>
+      <span className="ww-file-ico" data-ext={ext.toLowerCase()} aria-hidden="true">
+        {ext.slice(0, 4)}
+      </span>
+      <span className="ww-file-meta">
+        <span className="ww-file-name" title={name}>
+          {name}
+        </span>
+        <span className="ww-file-sub">{[ext, fmtSize(size)].filter(Boolean).join(' · ')}</span>
+      </span>
+      <a data-open="1" className="ww-file-open" href={openUrl(src, name)} target="_blank" rel="noopener noreferrer">
+        {t('Відкрити')}
+      </a>
+    </>
+  );
+}
+
 /** Один елемент; перемальовується лише тоді, коли змінився він сам (React.memo) */
 const Item = memo(function Item({ el, selected, editing, editable, onText, onDone, onGrow }: ItemProps) {
   const fs = FS_PX[el.fs];
@@ -167,6 +196,21 @@ const Item = memo(function Item({ el, selected, editing, editable, onText, onDon
     const need = Math.ceil(n.scrollHeight) + 20;
     if (need > noteH + 1) onGrow(el.id, need);
   }, [editable, editing, el.t, noteH, el.w, el.fs, el.text, el.id, onGrow]);
+
+  if (el.t === 'img' || el.t === 'file') {
+    const box: React.CSSProperties = { transform: style.transform, width: el.w, height: el.h, zIndex: el.z };
+    return (
+      <div data-el={el.id} className={`ww-bel is-${el.t}${selected ? ' is-sel' : ''}`} style={box}>
+        {el.t === 'img' ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={el.src} alt={el.name} draggable={false} decoding="async" />
+        ) : (
+          <FileCard name={el.name} src={el.src} size={el.size} />
+        )}
+        {editable && selected && <span data-resize="1" className="ww-bel-resize" aria-hidden="true" />}
+      </div>
+    );
+  }
 
   if (el.t === 'frame') {
     // рамка: саме поле прозоре для кліків (крізь нього виділяють і тягнуть стікери), хапають її за назву
@@ -224,6 +268,8 @@ export type BoardProps = {
   /** заборонити рух полем (учень, що слідує за викладачем) */
   lockView?: boolean;
   onSize?: (w: number, h: number) => void;
+  /** файли, перетягнуті на дошку (світові координати точки, куди кинули) */
+  onFiles?: (files: File[], x: number, y: number) => void;
 };
 
 /**
@@ -231,7 +277,7 @@ export type BoardProps = {
  * Лише pointer events (миша, палець, стилус): 1 вказівник — рух/перетягування, 2 — пінч-масштаб,
  * Shift+рамка — виділення, подвійний клік/тап по порожньому — новий стікер, по елементу — редагування.
  */
-export function Board({ els, vp, onVp, editable, sel, setSel, editing, setEditing, onChange, onAddAt, placing, onPlace, onCancelPlace, smooth, lockView, onSize }: BoardProps) {
+export function Board({ els, vp, onVp, editable, sel, setSel, editing, setEditing, onChange, onAddAt, placing, onPlace, onCancelPlace, smooth, lockView, onSize, onFiles }: BoardProps) {
   const stageRef = useRef<HTMLDivElement>(null);
   const ptrs = useRef(new Map<number, { x: number; y: number }>());
   const gest = useRef<Gesture | null>(null);
@@ -337,6 +383,8 @@ export function Board({ els, vp, onVp, editable, sel, setSel, editing, setEditin
       return;
     }
     if (target.closest('[contenteditable="true"]')) return;
+    // «Відкрити» на картці документа — звичайне посилання, без жестів дошки
+    if (target.closest('a[data-open]')) return;
     if (e.pointerType === 'mouse' && e.button !== 0 && e.button !== 1 && e.button !== 2) return;
     // рух полем мишею: середня чи права кнопка або затиснутий пробіл (як у Miro); лівою по порожньому — рамка виділення
     const mousePan = e.pointerType === 'mouse' && (e.button === 1 || e.button === 2 || spaceDown.current);
@@ -363,7 +411,14 @@ export function Board({ els, vp, onVp, editable, sel, setSel, editing, setEditin
     const lt = last.current;
     const isDbl = now - lt.t < DBL_MS && Math.hypot(lt.x - p.x, lt.y - p.y) < 24 && lt.id === (id ?? '');
     last.current = { id: id ?? '', t: now, x: p.x, y: p.y };
-    if (isDbl && L.editable) {
+    const hitEl = id ? L.els.find((x) => x.id === id) : undefined;
+    if (isDbl && hitEl?.t === 'file') {
+      // подвійний клік по документу — відкрити його (і викладачеві, і учневі)
+      last.current.t = 0;
+      window.open(openUrl(hitEl.src, hitEl.name), '_blank', 'noopener');
+      return;
+    }
+    if (isDbl && L.editable && hitEl?.t !== 'img') {
       last.current.t = 0;
       e.preventDefault();
       if (id) {
@@ -375,7 +430,7 @@ export function Board({ els, vp, onVp, editable, sel, setSel, editing, setEditin
 
     if (target.dataset.resize && id && L.editable) {
       const el = L.els.find((x) => x.id === id);
-      if (el && (el.t === 'note' || el.t === 'frame')) gest.current = { kind: 'resize', id, sx: p.x, sy: p.y, w0: el.w, h0: el.h };
+      if (el && el.t !== 'text') gest.current = { kind: 'resize', id, sx: p.x, sy: p.y, w0: el.w, h0: el.h };
       return;
     }
     if (mousePan && !L.lockView) {
@@ -463,7 +518,16 @@ export function Board({ els, vp, onVp, editable, sel, setSel, editing, setEditin
             ? { ...x, w: Math.max(100, Math.round(g.w0 + dx)), h: Math.max(70, Math.round(g.h0 + dy)) }
             : x.id === g.id && x.t === 'frame'
               ? { ...x, w: Math.max(160, Math.round(g.w0 + dx)), h: Math.max(120, Math.round(g.h0 + dy)) }
-              : x
+              : x.id === g.id && x.t === 'img'
+                ? (() => {
+                    // картинка тягнеться без спотворення: тримаємо пропорції за більшим зсувом
+                    const r = g.h0 / g.w0;
+                    const w = Math.max(60, Math.round(Math.abs(dx) >= Math.abs(dy) ? g.w0 + dx : (g.h0 + dy) / r));
+                    return { ...x, w, h: Math.round(w * r) };
+                  })()
+                : x.id === g.id && x.t === 'file'
+                  ? { ...x, w: Math.min(640, Math.max(200, Math.round(g.w0 + dx))) }
+                  : x
         ),
         false
       );
@@ -562,6 +626,17 @@ export function Board({ els, vp, onVp, editable, sel, setSel, editing, setEditin
       }}
       onPointerUp={up}
       onPointerCancel={up}
+      onDragOver={(e) => {
+        if (!onFiles || !editable || !e.dataTransfer.types.includes('Files')) return;
+        e.preventDefault();
+        e.dataTransfer.dropEffect = 'copy';
+      }}
+      onDrop={(e) => {
+        if (!onFiles || !editable || !e.dataTransfer.files.length) return;
+        e.preventDefault();
+        const w = toWorld(toLocal(e), live.current.vp);
+        onFiles([...e.dataTransfer.files], w.x, w.y);
+      }}
       data-testid="board-stage"
     >
       <div

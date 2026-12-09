@@ -16,7 +16,33 @@ export type BoardEl =
   | { id: string; t: 'note'; x: number; y: number; w: number; h: number; c: NoteColor; text: string; fs: FontSize; z: number }
   | { id: string; t: 'text'; x: number; y: number; w: number; text: string; fs: FontSize; z: number }
   /** рамка (як frame у Miro): обводить групу стікерів, тягнеться разом з усім, що всередині; text — назва */
-  | { id: string; t: 'frame'; x: number; y: number; w: number; h: number; c: NoteColor; text: string; fs: FontSize; z: number };
+  | { id: string; t: 'frame'; x: number; y: number; w: number; h: number; c: NoteColor; text: string; fs: FontSize; z: number }
+  /** картинка (з файлу, буфера обміну чи сторінка PDF); src — публічне посилання на файл у бакеті board-files */
+  | { id: string; t: 'img'; x: number; y: number; w: number; h: number; src: string; name: string; text: string; fs: FontSize; z: number }
+  /** документ (Word, PowerPoint, Excel, PDF без перегляду…) — картка з назвою, відкривається в новій вкладці */
+  | { id: string; t: 'file'; x: number; y: number; w: number; h: number; src: string; name: string; size: number; text: string; fs: FontSize; z: number };
+
+/** Бакет Supabase Storage для файлів дошки (публічний: посилання випадкові, дошку бачать лише викладач і глядачі) */
+export const BOARD_BUCKET = 'board-files';
+/** найбільший файл, який можна покласти на дошку */
+export const MAX_FILE_BYTES = 25 * 1024 * 1024;
+/** скільки сторінок PDF розкладаємо на дошці картинками */
+export const MAX_PDF_PAGES = 30;
+
+/** розширення документів, які приймає дошка (картинки й PDF — окремо) */
+export const DOC_EXT = ['doc', 'docx', 'odt', 'rtf', 'txt', 'ppt', 'pptx', 'odp', 'xls', 'xlsx', 'ods', 'csv', 'pdf'];
+export const IMG_EXT = ['png', 'jpg', 'jpeg', 'webp', 'gif', 'avif', 'bmp'];
+export const extOf = (name: string) => (name.toLowerCase().match(/\.([a-z0-9]{1,6})$/)?.[1] ?? '');
+
+/** Посилання на файл дошки — лише https (щоб у src/href не потрапило javascript: тощо) */
+export const safeSrc = (s: unknown): string | null => (typeof s === 'string' && /^https:\/\/[^\s"'<>]+$/.test(s) && s.length <= 1000 ? s : null);
+
+/** Як відкрити документ: Office-формати — через переглядач Microsoft (учень бачить файл без завантаження), решта — напряму */
+export function openUrl(src: string, name: string): string {
+  const e = extOf(name);
+  if (['doc', 'docx', 'ppt', 'pptx', 'xls', 'xlsx'].includes(e)) return `https://view.officeapps.live.com/op/view.aspx?src=${encodeURIComponent(src)}`;
+  return src;
+}
 
 /** w/h — розмір вікна викладача: учень за ними вписує той самий шматок дошки у свій екран */
 export type Viewport = { x: number; y: number; zoom: number; w?: number; h?: number };
@@ -50,7 +76,7 @@ export const clampZoom = (z: number) => Math.min(ZOOM_MAX, Math.max(ZOOM_MIN, z)
 
 export const newId = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
 
-export const elH = (e: BoardEl) => (e.t === 'note' || e.t === 'frame' ? e.h : Math.max(32, FS_PX[e.fs] * 1.4 * lineCount(e.text)));
+export const elH = (e: BoardEl) => (e.t !== 'text' ? e.h : Math.max(32, FS_PX[e.fs] * 1.4 * lineCount(e.text)));
 
 /** відступ рамки навколо обведених елементів і висота її заголовка (світові px) */
 export const FRAME_PAD = 32;
@@ -141,6 +167,13 @@ export function sanitizeEls(raw: unknown): BoardEl[] {
       const c = NOTE_COLORS.includes(o.c as NoteColor) ? (o.c as NoteColor) : 'violet';
       out.push({ id: o.id, t: 'note', x: o.x, y: o.y, w: o.w, h: o.h, c, text, fs, z });
     } else if (o.t === 'text') out.push({ id: o.id, t: 'text', x: o.x, y: o.y, w: o.w, text, fs, z });
+    else if ((o.t === 'img' || o.t === 'file') && typeof o.h === 'number') {
+      const src = safeSrc(o.src);
+      if (!src) continue;
+      const name = typeof o.name === 'string' ? o.name.slice(0, 200) : '';
+      if (o.t === 'img') out.push({ id: o.id, t: 'img', x: o.x, y: o.y, w: o.w, h: o.h, src, name, text: '', fs, z });
+      else out.push({ id: o.id, t: 'file', x: o.x, y: o.y, w: o.w, h: o.h, src, name, size: typeof o.size === 'number' ? o.size : 0, text: '', fs, z });
+    }
   }
   return out;
 }

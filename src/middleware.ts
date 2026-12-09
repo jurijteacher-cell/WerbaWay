@@ -129,6 +129,6 @@ export const config = {
   // Файли з /public (обкладинки, аудіо, шрифти, слайди) не потребують ні сесії, ні мови:
   // без цього кожна картинка лекції чекала на запит до Supabase Auth.
   matcher: [
-    '/((?!_next/static|_next/image|favicon.ico|.*\\.(?:png|jpe?g|gif|webp|avif|svg|ico|mp3|m4a|ogg|wav|mp4|webm|woff2?|ttf|pdf|txt|xml|webmanifest)$).*)',
+    '/((?!_next/static|_next/image|favicon.ico|.*\\.(?:png|jpe?g|gif|webp|avif|svg|ico|mp3|m4a|ogg|wav|mp4|webm|woff2?|ttf|pdf|txt|xml|webmanifest|mjs|pfb)$).*)',
   ],
 };

@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
-import { User, UserMinus, X } from 'lucide-react';
+import { Paperclip, User, UserMinus, X } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
 import { useT } from '@/i18n/client';
 import { Switch } from '@/components/ui/Switch';
@@ -23,8 +23,11 @@ import {
   type Viewport,
   bbox,
   FRAME_PAD,
+  MAX_PDF_PAGES,
+  MAX_TEXT,
 } from '@/lib/board/types';
-import { isAll, toggleAll } from '@/lib/board/rich';
+import { clampMarkup, isAll, serialize, toggleAll } from '@/lib/board/rich';
+import { UploadError, uploadForBoard, type Placed } from '@/lib/board/upload';
 import type { ChatRow } from '@/lib/dock/protocol';
 import { Board } from './Board';
 import { useBoardChannel } from './BoardChannel';
@@ -35,6 +38,8 @@ type Viewer = ViewerInfo & { addedAt: string; status: ViewerStatus };
 
 const COLOR_LABEL: Record<NoteColor, string> = { violet: 'Бузковий', sky: 'Блакитний', pink: 'Рожевий', mint: 'М’ятний', lemon: 'Лимонний' };
 const SIZES: FontSize[] = ['S', 'M', 'L', 'XL'];
+/** чи є в елемента текст (картинка й документ — без тексту: їх не правлять і не форматують) */
+const hasText = (e: BoardEl) => e.t !== 'img' && e.t !== 'file';
 
 export function TeacherBoard({
   initial,
@@ -62,6 +67,9 @@ export function TeacherBoard({
   const [limitHint, setLimitHint] = useState(false);
   const [fmt, setFmt] = useState({ b: false, i: false });
   const [placing, setPlacing] = useState(false);
+  const [upload, setUpload] = useState<{ name: string; pct: number } | null>(null);
+  const [fileMsg, setFileMsg] = useState<string | null>(null);
+  const fileInput = useRef<HTMLInputElement>(null);
   const [, bump] = useState(0);
 
   const elsRef = useRef(initial.els);
@@ -289,10 +297,10 @@ export function TeacherBoard({
     if (sel.size) change(elsRef.current.map((e) => (sel.has(e.id) && (e.t === 'note' || e.t === 'frame') ? { ...e, c } : e)), true);
   };
   const cycleSize = () => {
-    const first = selEls()[0];
+    const first = selEls().find(hasText);
     if (!first) return;
     const next = SIZES[(SIZES.indexOf(first.fs) + 1) % SIZES.length];
-    change(elsRef.current.map((e) => (sel.has(e.id) ? { ...e, fs: next } : e)), true);
+    change(elsRef.current.map((e) => (sel.has(e.id) && hasText(e) ? { ...e, fs: next } : e)), true);
   };
   const clearAll = () => {
     if (!elsRef.current.length || !window.confirm(t('Стерти всю дошку? Це не можна відновити'))) return;
@@ -304,6 +312,125 @@ export function TeacherBoard({
     bump((n) => n + 1);
   };
 
+  /* ── файли: кнопка, буфер обміну, перетягування ── */
+  /** розкласти завантажене на дошці навколо точки (cx, cy); PDF — сторінки в ряд у рамці з назвою файлу */
+  const place = useCallback(
+    (items: Placed[], cx: number, cy: number, title?: string) => {
+      const v = vpRef.current;
+      let z = maxZ();
+      const made: BoardEl[] = [];
+      if (title !== undefined) {
+        const PW = 420;
+        const GAP = 24;
+        const cols = Math.min(5, items.length);
+        const rows: number[] = [];
+        const dims = items.map((it) => (it.kind === 'img' ? { w: PW, h: Math.round((PW * it.h) / Math.max(1, it.w)) } : { w: PW, h: 72 }));
+        dims.forEach((d, i) => {
+          const r = Math.floor(i / cols);
+          rows[r] = Math.max(rows[r] ?? 0, d.h);
+        });
+        const totalW = cols * PW + (cols - 1) * GAP;
+        const totalH = rows.reduce((a, b) => a + b, 0) + (rows.length - 1) * GAP;
+        const x0 = Math.round(cx - totalW / 2);
+        const y0 = Math.round(cy - totalH / 2);
+        items.forEach((it, i) => {
+          const r = Math.floor(i / cols);
+          const x = x0 + (i % cols) * (PW + GAP);
+          const y = y0 + rows.slice(0, r).reduce((a, b) => a + b + GAP, 0);
+          if (it.kind === 'img') made.push({ id: newId(), t: 'img', x, y, w: PW, h: dims[i].h, src: it.src, name: it.name, text: '', fs: 'M', z: ++z });
+        });
+        const minZ = elsRef.current.reduce((m, e) => Math.min(m, e.z), 0);
+        const name = clampMarkup(serialize([{ t: title.slice(0, 120), b: false, i: false }]), MAX_TEXT);
+        made.unshift({ id: newId(), t: 'frame', x: x0 - FRAME_PAD, y: y0 - FRAME_PAD, w: totalW + FRAME_PAD * 2, h: totalH + FRAME_PAD * 2, c: color, text: name, fs: 'M', z: minZ - 1 });
+      } else {
+        // картинка — не більша за ~60% екрана і не більша за 520×420 на дошці
+        const maxW = Math.min(520, (size.current.w * 0.6) / v.zoom || 520);
+        const maxH = Math.min(420, (size.current.h * 0.6) / v.zoom || 420);
+        items.forEach((it, i) => {
+          const off = i * 28;
+          if (it.kind === 'img') {
+            const k = Math.min(1, maxW / it.w, maxH / it.h);
+            const w = Math.max(40, Math.round(it.w * k));
+            const h = Math.max(30, Math.round(it.h * k));
+            made.push({ id: newId(), t: 'img', x: Math.round(cx - w / 2) + off, y: Math.round(cy - h / 2) + off, w, h, src: it.src, name: it.name, text: '', fs: 'M', z: ++z });
+          } else {
+            made.push({ id: newId(), t: 'file', x: Math.round(cx - 150) + off, y: Math.round(cy - 36) + off, w: 300, h: 72, src: it.src, name: it.name, size: it.size, text: '', fs: 'M', z: ++z });
+          }
+        });
+      }
+      if (elsRef.current.length + made.length > MAX_ELS) return setLimitHint(true);
+      change([...elsRef.current, ...made], true);
+      setSel(new Set(made.filter((e) => e.t !== 'frame').map((e) => e.id)));
+    },
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [change, color]
+  );
+
+  const busyRef = useRef(false);
+  const addFiles = useCallback(
+    async (files: File[], at?: { x: number; y: number }) => {
+      if (!files.length || busyRef.current) return;
+      if (!canAdd()) return;
+      busyRef.current = true;
+      setFileMsg(null);
+      let n = 0;
+      try {
+        for (const f of files.slice(0, 10)) {
+          const c = at ?? centerWorld();
+          setUpload({ name: f.name || t('картинка'), pct: 0 });
+          try {
+            const r = await uploadForBoard(supabase, f, (d, total) => setUpload({ name: f.name, pct: Math.round((d / total) * 100) }));
+            place(r.items, c.x + n * 36, c.y + n * 36, r.title);
+            if (r.truncated) setFileMsg(t('З PDF додано перші {n} сторінок.', { n: MAX_PDF_PAGES }));
+            n++;
+          } catch (err) {
+            const code = err instanceof UploadError ? err.message : 'upload';
+            setFileMsg(
+              code === 'type'
+                ? t('Такий файл не підходить: лише картинки, PDF і документи (Word, PowerPoint, Excel).')
+                : code === 'size'
+                  ? t('Файл завеликий: до 25 МБ.')
+                  : t('Не вдалося завантажити «{name}». Спробуйте ще раз.', { name: f.name || t('картинка') })
+            );
+          }
+        }
+      } finally {
+        busyRef.current = false;
+        setUpload(null);
+      }
+    },
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [supabase, place]
+  );
+  const onFiles = useCallback((files: File[], x: number, y: number) => void addFiles(files, { x, y }), [addFiles]);
+
+  // Ctrl+V на дошці: файл чи картинка з буфера → на дошку; звичайний текст → новий стікер
+  useEffect(() => {
+    const onPaste = (e: ClipboardEvent) => {
+      const tg = e.target as HTMLElement | null;
+      if (editing || tg?.isContentEditable || tg?.tagName === 'INPUT' || tg?.tagName === 'TEXTAREA') return;
+      const files = [...(e.clipboardData?.files ?? [])];
+      if (files.length) {
+        e.preventDefault();
+        void addFiles(files);
+        return;
+      }
+      const txt = e.clipboardData?.getData('text/plain')?.trim();
+      if (!txt || !canAdd()) return;
+      e.preventDefault();
+      const c = centerWorld();
+      const el: BoardEl = {
+        id: newId(), t: 'note', x: Math.round(c.x - 110), y: Math.round(c.y - 65), w: 220, h: 130, c: color,
+        text: clampMarkup(serialize([{ t: txt, b: false, i: false }]), MAX_TEXT), fs: 'M', z: maxZ() + 1,
+      };
+      change([...elsRef.current, el], true);
+      setSel(new Set([el.id]));
+    };
+    document.addEventListener('paste', onPaste);
+    return () => document.removeEventListener('paste', onPaste);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [editing, addFiles, change, color]);
+
   /* ── жирний / курсив ── */
   // у режимі редагування діє на виділений шматок (браузерна команда), інакше — на весь текст виділених елементів
   const applyFmt = useCallback(
@@ -314,7 +441,7 @@ export function TeacherBoard({
         return;
       }
       if (!sel.size) return;
-      change(elsRef.current.map((e) => (sel.has(e.id) ? { ...e, text: toggleAll(e.text, flag) } : e)), true);
+      change(elsRef.current.map((e) => (sel.has(e.id) && hasText(e) ? { ...e, text: toggleAll(e.text, flag) } : e)), true);
     },
     [editing, sel, change]
   );
@@ -345,8 +472,10 @@ export function TeacherBoard({
         addFrame();
       } else if ((e.key === 'Enter' || e.key === 'F2') && sel.size === 1) {
         // виділений елемент — Enter відкриває текст для правки (те саме, що подвійний клік)
+        const one = elsRef.current.find((x) => sel.has(x.id));
+        if (!one || !hasText(one)) return;
         e.preventDefault();
-        setEditing([...sel][0]);
+        setEditing(one.id);
       } else if (e.key === 'Delete' || e.key === 'Backspace') {
         e.preventDefault();
         remove();
@@ -481,6 +610,22 @@ export function TeacherBoard({
         </button>
       ),
     },
+    {
+      id: 'file',
+      label: t('Файл'),
+      node: (
+        <button
+          type="button"
+          className="ww-btn ww-btn-secondary ww-btn-sm"
+          onClick={() => fileInput.current?.click()}
+          disabled={!!upload}
+          title={t('Картинка, PDF чи документ. Можна й вставити з буфера: Ctrl+V')}
+          data-testid="board-add-file"
+        >
+          <Paperclip size={15} aria-hidden="true" style={{ display: 'inline', verticalAlign: '-2px' }} /> {t('Файл')}
+        </button>
+      ),
+    },
     { id: 'size', label: t('Розмір шрифту'), node: <button type="button" className="ww-btn ww-btn-secondary ww-btn-sm" disabled={!hasSel} onClick={cycleSize} title={t('Розмір шрифту')}>Aa{hasSel && selEls()[0] ? ` ${selEls()[0].fs}` : ''}</button> },
     {
       id: 'bold',
@@ -562,7 +707,35 @@ export function TeacherBoard({
           onPlace={addNote}
           onCancelPlace={() => setPlacing(false)}
           onSize={onSize}
+          onFiles={onFiles}
         />
+        <input
+          ref={fileInput}
+          type="file"
+          multiple
+          hidden
+          accept="image/*,application/pdf,.pdf,.doc,.docx,.odt,.rtf,.txt,.ppt,.pptx,.odp,.xls,.xlsx,.ods,.csv"
+          onChange={(e) => {
+            const fs = [...(e.target.files ?? [])];
+            e.target.value = '';
+            void addFiles(fs);
+          }}
+          data-testid="board-file-input"
+        />
+        {upload && (
+          <p className="ww-dock-offline ww-board-placehint" role="status" data-testid="board-upload">
+            {t('Завантажую «{name}»…', { name: upload.name })}
+            {upload.pct > 0 ? ` ${upload.pct}%` : ''}
+          </p>
+        )}
+        {!upload && fileMsg && (
+          <p className="ww-dock-offline ww-board-placehint" role="status">
+            {fileMsg}{' '}
+            <button type="button" className="underline" onClick={() => setFileMsg(null)}>
+              {t('Зрозуміло')}
+            </button>
+          </p>
+        )}
         {placing && (
           <p className="ww-dock-offline ww-board-placehint" role="status" data-testid="board-place-hint">
             {t('Клікни на дошці, щоб розмістити стікер. Esc — скасувати')}

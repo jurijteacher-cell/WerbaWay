@@ -6,7 +6,7 @@ import { useT } from '@/i18n/client';
 import { fitViewport, applyOps, sanitizeEls, mapViewport, inFrame, elH, type BoardEl, type BoardMsg, type Viewport } from '@/lib/board/types';
 import { toHtml } from '@/lib/board/rich';
 import { useDock } from '@/components/dock/DockChannel';
-import { Board } from './Board';
+import { Board, FileCard } from './Board';
 import { useBoardChannel } from './BoardChannel';
 
 type Status = 'none' | 'invited' | 'accepted' | 'declined';
@@ -238,7 +238,14 @@ function BoardList({ els }: { els: BoardEl[] }) {
   const frames = els.filter((e) => e.t === 'frame').sort(order);
   const loose = els.filter((e) => e.t !== 'frame' && !frames.some((f) => inFrame(e, f))).sort(order);
   const item = (e: BoardEl) =>
-    e.t === 'note' ? (
+    e.t === 'img' ? (
+      // eslint-disable-next-line @next/next/no-img-element
+      <img key={e.id} className="ww-board-list-img" src={e.src} alt={e.name} loading="lazy" decoding="async" />
+    ) : e.t === 'file' ? (
+      <div key={e.id} className="ww-bel is-file ww-board-list-file">
+        <FileCard name={e.name} src={e.src} size={e.size} />
+      </div>
+    ) : e.t === 'note' ? (
       <div key={e.id} className="ww-board-list-note" style={{ background: `var(--ww-note-${e.c})` }} dangerouslySetInnerHTML={{ __html: toHtml(e.text) || '…' }} />
     ) : (
       <div key={e.id} className="ww-board-list-text" dangerouslySetInnerHTML={{ __html: toHtml(e.text) }} />
