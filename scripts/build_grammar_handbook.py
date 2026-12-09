@@ -105,6 +105,7 @@ boards = collections.defaultdict(list)     # tag -> [(rank, {page,src,title})]
 exercises = collections.defaultdict(dict)  # tag -> {(page, lesson, kind): {...}}
 page_rank = {}
 page_info = {}
+page_h2s = {}  # slug -> [(label, [h3 labels])] — для theory_extra
 
 for f in sorted(glob.glob(os.path.join(PAGES, "*.md"))):
     slug = os.path.basename(f)[:-3]
@@ -136,6 +137,7 @@ for f in sorted(glob.glob(os.path.join(PAGES, "*.md"))):
         else:
             cur["intro"].append(line)
 
+    page_h2s[slug] = [(s["label"], [h["label"] for h in s["h3s"]]) for s in h2s]
     for i2, sec in enumerate(h2s):
         is_gram = bool(GRAMMAR_SEC.search(sec["label"]))
         units = [(-1, sec["label"], "\n".join(sec["intro"]))] + [
@@ -191,6 +193,26 @@ for f in sorted(glob.glob(os.path.join(PAGES, "*.md"))):
             ref = {"page": slug, "h2": i2, "h3": None if whole else i3}
             for t in tags:
                 theory[t].append((rank, ref))
+
+# ручні прив'язки теорії (topics.json → theory_extra)
+for tag, refs in topics_cfg.get("theory_extra", {}).items():
+    if tag.startswith("_"):
+        continue
+    for r in refs:
+        secs = page_h2s.get(r["page"])
+        if secs is None:
+            raise SystemExit(f"theory_extra {tag}: немає сторінки {r['page']}")
+        i2 = next((i for i, (l, _) in enumerate(secs) if r["h2"] in l), None)
+        if i2 is None:
+            raise SystemExit(f"theory_extra {tag}: у {r['page']} немає розділу «{r['h2']}»")
+        i3 = None
+        if r.get("h3"):
+            i3 = next((i for i, l in enumerate(secs[i2][1]) if r["h3"] in l), None)
+            if i3 is None:
+                raise SystemExit(f"theory_extra {tag}: у {r['page']} / {r['h2']} немає «{r['h3']}»")
+        ref = {"page": r["page"], "h2": i2, "h3": i3}
+        if ref not in [x for _, x in theory[tag]]:
+            theory[tag].append((page_rank[r["page"]], ref))
 
 # порядок і групи тем
 group_of = {}
