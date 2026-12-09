@@ -9,7 +9,12 @@ import { uploadPhoto, type UploadedPhoto } from '@/lib/image-shrink';
 import { AiWritingCheck } from '@/components/exercises/AiWritingCheck';
 
 /** сторінка тексту, де учня просять щось написати («Napisz…», «Opisz…») — під нею потрібне місце для відповіді */
-const WRITE_RE = /\b(napisz|opisz|zapisz|wypisz|ułóż|przepisz|odpowiedz\s+na\s+pytani\w*|uzupełnij\s+w\s+zeszycie)/i;
+export const WRITE_RE = /\b(napisz|opisz|zapisz|wypisz|ułóż|przepisz|odpowiedz\s+na\s+pytani\w*|uzupełnij\s+w\s+zeszycie)/i;
+
+/** текст HTML без тегів — для перевірки «чи це письмове завдання» і для промпту AI-перевірки */
+export function plainText(html: string): string {
+  return html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+}
 
 export function needsWriting(page: BookPage): boolean {
   if (page.kind !== 'text') return false;
