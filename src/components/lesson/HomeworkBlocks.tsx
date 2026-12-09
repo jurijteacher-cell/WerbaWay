@@ -1,6 +1,7 @@
 import type { PageBlock } from '@/lib/pages/pages';
 import { Blocks } from './LessonBlocks';
-import { WRITE_RE, WrittenAnswer, plainText } from './WrittenAnswer';
+import { WRITE_RE, plainText } from '@/lib/write-task';
+import { WrittenAnswer } from './WrittenAnswer';
 
 /**
  * Домашка з полем відповіді й AI-перевіркою під кожним письмовим завданням (Юра, 09.12.2026:
