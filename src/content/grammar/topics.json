@@ -16,7 +16,7 @@
   {"id": "rzeczownik", "names": {"uk": "Іменник і відмінки", "ru": "Существительное и падежи", "pl": "Rzeczownik i przypadki", "en": "Nouns and cases"},
    "tags": ["rodzaj-rzeczownika", "liczba-mnoga-mianownik", "biernik-rzeczownik", "narzednik-zawod-z", "miejscownik-miejsce", "wolacz", "dopelniacz-ilosc", "dopelniacz-nie-ma", "przeczenie-dopelniacz", "potrzebowac-dopelniacz", "boli-mnie", "dopelniacz-przyimki", "celownik-osoby", "celownik-bezosobowe", "narzednik-pelny", "miejscownik-pelny", "biernik-osobowy", "mnoga-przypadki", "przypadki-funkcje", "rzecz-lp-meski", "rzecz-lp-zenski", "rzecz-lp-nijaki", "mn-mianownik-mos", "mn-przypadki", "rzecz-nieregularne", "rekcja"]},
   {"id": "przymiotnik", "names": {"uk": "Прикметник і порівняння", "ru": "Прилагательное и сравнение", "pl": "Przymiotnik i porównanie", "en": "Adjectives and comparison"},
-   "tags": ["przymiotnik-mianownik", "biernik-przymiotnik", "przymiotnik-przypadki", "stopniowanie", "porownania", "przym-lp"]},
+   "tags": ["przymiotnik-mianownik", "biernik-przymiotnik", "przymiotnik-przypadki", "przyslowki", "stopniowanie", "porownania", "przym-lp"]},
   {"id": "zaimki", "names": {"uk": "Займенники й заперечення", "ru": "Местоимения и отрицание", "pl": "Zaimki i przeczenie", "en": "Pronouns and negation"},
    "tags": ["zaimek-dzierzawczy", "zaimki-osobowe-przypadki", "zaimki-wskazujace", "przeczenie-nikt-nic", "zaimki-przym", "zaimki-formy", "enklityki-zaimki", "zaimek-siebie", "zaimki-nieokreslone", "negacja-podwojna"]},
   {"id": "liczebniki", "names": {"uk": "Числівники, ціни, дата й час", "ru": "Числительные, цены, дата и время", "pl": "Liczebniki, ceny, data i godzina", "en": "Numbers, prices, dates and time"},
@@ -163,6 +163,7 @@
   "slowotworstwo": {"ru": "словообразование", "en": "word formation"},
   "sie-znaczenia": {"ru": "значения się", "en": "meanings of się"},
   "szyk": {"ru": "порядок слов", "en": "word order"},
-  "partykuly": {"ru": "частицы", "en": "particles"}
+  "partykuly": {"ru": "частицы", "en": "particles"},
+  "przyslowki": {"ru": "наречия от прилагательных", "en": "adverbs from adjectives"}
  }
 }

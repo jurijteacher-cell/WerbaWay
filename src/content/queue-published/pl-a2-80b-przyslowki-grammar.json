@@ -1,0 +1,1194 @@
+{
+  "lesson_id": "pl-a2-80b-przyslowki",
+  "exercise_type": "mixed",
+  "title": "Ćwiczenia: jak? szybko, dobrze, ciekawie",
+  "instruction": "Ćwiczenia do tekstu i gramatyki lekcji 80b.",
+  "estimated_minutes": 35,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "exercise_type": "matching",
+      "title": "Tekst. Kto jak pracuje?",
+      "instruction": "Połącz osobę z tym, jak pracuje.",
+      "part": 1,
+      "items": [
+        {
+          "id": "t1-1",
+          "left": "Tomek",
+          "right": "rozmawia z klientami głośno i wesoło",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "left": "Kuba",
+          "right": "pracuje cicho i spokojnie, w słuchawkach",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "left": "Kasia",
+          "right": "mówi, pisze i je szybko",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "left": "pani Danuta",
+          "right": "liczy wszystko dokładnie, dwa razy",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "left": "Olena",
+          "right": "pisała raport starannie, ale z błędami",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Tekst. Uzupełnij streszczenie",
+      "instruction": "Wybierz słowo z e-maila Oleny.",
+      "part": 1,
+      "text": "Pierwszy tydzień minął bardzo {t2-1}. Kuba pracuje {t2-2} i spokojnie. Pani Danuta liczy wszystko {t2-3}. Pan Piotr powiedział {t2-4}, że raport jest ciekawy. W biurze jest {t2-5}, ale ogólnie jest {t2-6}.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "szybko",
+          "options": [
+            "szybka",
+            "szybko",
+            "szybki"
+          ],
+          "explanation": "Jak minął? — szybko.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-2",
+          "answer": "cicho",
+          "options": [
+            "cichy",
+            "głośno",
+            "cicho"
+          ],
+          "explanation": "Kuba pracuje cicho.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-3",
+          "answer": "dokładnie",
+          "options": [
+            "dokładny",
+            "dokładnie",
+            "dokładna"
+          ],
+          "explanation": "Jak liczy? — dokładnie.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-4",
+          "answer": "spokojnie",
+          "options": [
+            "spokojny",
+            "nerwowo",
+            "spokojnie"
+          ],
+          "explanation": "Pan Piotr mówił spokojnie.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-5",
+          "answer": "zimno",
+          "options": [
+            "zimno",
+            "zimny",
+            "ciepło"
+          ],
+          "explanation": "W biurze jest zimno (klimatyzacja).",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-6",
+          "answer": "dobrze",
+          "options": [
+            "dobrze",
+            "dobry",
+            "dobre"
+          ],
+          "explanation": "Ogólnie jest dobrze.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "exercise_type": "fill-in-blank",
+      "title": "1. -o czy -ie? Rozpoznaj grupę",
+      "instruction": "Zobacz, na jaką literę kończy się przymiotnik bez -y / -i, i wybierz przysłówek.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "szybki → ___",
+          "answer": "szybko",
+          "options": [
+            "szybkie",
+            "szybko"
+          ],
+          "explanation": "szybk|i → k: grupa 1, -o.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g1-2",
+          "text": "ciekawy → ___",
+          "answer": "ciekawie",
+          "options": [
+            "ciekawie",
+            "ciekawo"
+          ],
+          "explanation": "ciekaw|y → w: twarda, grupa 3, -ie.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g1-3",
+          "text": "tani → ___",
+          "answer": "tanio",
+          "options": [
+            "tanio",
+            "tanie"
+          ],
+          "explanation": "tan|i → ni (miękka): grupa 2, -o.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g1-4",
+          "text": "dokładny → ___",
+          "answer": "dokładnie",
+          "options": [
+            "dokładno",
+            "dokładnie"
+          ],
+          "explanation": "dokładn|y → n: grupa 3, -ie.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g1-5",
+          "text": "cichy → ___",
+          "answer": "cicho",
+          "options": [
+            "cicho",
+            "cichie"
+          ],
+          "explanation": "cich|y → ch: grupa 1, -o.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g1-6",
+          "text": "spokojny → ___",
+          "answer": "spokojnie",
+          "options": [
+            "spokojno",
+            "spokojnie"
+          ],
+          "explanation": "spokojn|y → n: grupa 3, -ie.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g1-7",
+          "text": "drogi → ___",
+          "answer": "drogo",
+          "options": [
+            "drogo",
+            "drodzie"
+          ],
+          "explanation": "drog|i → g: grupa 1, -o.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g1-8",
+          "text": "gorący → ___",
+          "answer": "gorąco",
+          "options": [
+            "gorące",
+            "gorąco"
+          ],
+          "explanation": "gorąc|y → c (stwardniała): grupa 2, -o.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g1-9",
+          "text": "dobry → ___",
+          "answer": "dobrze",
+          "options": [
+            "dobrze",
+            "dobro"
+          ],
+          "explanation": "dobr|y → r: grupa 3, r → rz + e.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g1-10",
+          "text": "świeży → ___",
+          "answer": "świeżo",
+          "options": [
+            "świeżo",
+            "świeżie"
+          ],
+          "explanation": "śwież|y → ż (stwardniała): grupa 2, -o.",
+          "grammar_point": "przyslowki"
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "exercise_type": "fill-in-blank",
+      "title": "2. Jak? Utwórz przysłówek",
+      "instruction": "Wybierz przysłówek od przymiotnika w nawiasie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "Kasia mówi bardzo ___. (szybki)",
+          "answer": "szybko",
+          "options": [
+            "szybki",
+            "szybkie",
+            "szybko"
+          ],
+          "explanation": "Grupa 1: szybko.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g2-2",
+          "text": "Kuba pracuje ___ i nikomu nie przeszkadza. (spokojny)",
+          "answer": "spokojnie",
+          "options": [
+            "spokojnie",
+            "spokojny",
+            "spokojno"
+          ],
+          "explanation": "Grupa 3: n + ie.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g2-3",
+          "text": "W tym sklepie wszystko kupisz ___. (tani)",
+          "answer": "tanio",
+          "options": [
+            "tani",
+            "tanie",
+            "tanio"
+          ],
+          "explanation": "Grupa 2: -o.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g2-4",
+          "text": "Pani Danuta sprawdza faktury ___. (dokładny)",
+          "answer": "dokładnie",
+          "options": [
+            "dokładna",
+            "dokładnie",
+            "dokładno"
+          ],
+          "explanation": "Grupa 3: -ie.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g2-5",
+          "text": "Nasz szef zawsze przychodzi ___. (punktualny)",
+          "answer": "punktualnie",
+          "options": [
+            "punktualno",
+            "punktualny",
+            "punktualnie"
+          ],
+          "explanation": "Grupa 3: -ie.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g2-6",
+          "text": "Mieszkanie w centrum Krakowa kosztuje ___. (drogi)",
+          "answer": "drogo",
+          "options": [
+            "drogie",
+            "drogo",
+            "drodze"
+          ],
+          "explanation": "Grupa 1: -o.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g2-7",
+          "text": "Mów ___, dziecko śpi. (cichy)",
+          "answer": "cicho",
+          "options": [
+            "cicho",
+            "cichie",
+            "cichy"
+          ],
+          "explanation": "Grupa 1: -o.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g2-8",
+          "text": "Pan Piotr opowiada bardzo ___. (ciekawy)",
+          "answer": "ciekawie",
+          "options": [
+            "ciekawy",
+            "ciekawo",
+            "ciekawie"
+          ],
+          "explanation": "Grupa 3: w + ie.",
+          "grammar_point": "przyslowki"
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "exercise_type": "fill-in-blank",
+      "title": "3. Nowe słowa: reguła działa sama",
+      "instruction": "Tych przymiotników nie było w lekcji. Wpisz przysłówek.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "Sprzedawczyni odpowiedziała ___. (uprzejmy)",
+          "answer": "uprzejmie",
+          "hint": "(uprzejmy)",
+          "explanation": "m twarde → -ie: uprzejmie.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g3-2",
+          "text": "Kierowca jechał bardzo ___. (ostrożny)",
+          "answer": "ostrożnie",
+          "hint": "(ostrożny)",
+          "explanation": "ostrożn|y → n → -ie.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g3-3",
+          "text": "Babcia ubiera się zawsze ___. (elegancki)",
+          "answer": "elegancko",
+          "hint": "(elegancki)",
+          "explanation": "k → -o.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g3-4",
+          "text": "Syn ___ siedział przy stole. (grzeczny)",
+          "answer": "grzecznie",
+          "hint": "(grzeczny)",
+          "explanation": "n → -ie.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g3-5",
+          "text": "Kot leżał ___ na kanapie. (leniwy)",
+          "answer": "leniwie",
+          "hint": "(leniwy)",
+          "explanation": "w → -ie.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g3-6",
+          "text": "Ten film skończył się ___. (głupi)",
+          "answer": "głupio",
+          "hint": "(głupi)",
+          "explanation": "głup|i → pi (miękka): -o.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g3-7",
+          "text": "Rzeka jest tu ___. (płytki)",
+          "answer": "płytko",
+          "hint": "(płytki)",
+          "explanation": "k → -o: płytko (=niegłęboko).",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g3-8",
+          "text": "Odpowiedz ___: podoba ci się ten pomysł? (szczery)",
+          "answer": "szczerze",
+          "hint": "(szczery)",
+          "explanation": "r → rz + e: szczerze.",
+          "grammar_point": "przyslowki"
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Wyjątki: zimno, łatwo, źle",
+      "instruction": "Te przysłówki mają -o, chociaż spółgłoska jest twarda (albo całkiem inną formę). Wybierz.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "Zamknij okno, jest ___! (zimny)",
+          "answer": "zimno",
+          "options": [
+            "zimny",
+            "zimno",
+            "zimnie"
+          ],
+          "explanation": "Wyjątek: zimny → zimno.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g4-2",
+          "text": "Ten test był ___ — wszyscy zdali. (łatwy)",
+          "answer": "łatwo",
+          "options": [
+            "łatwie",
+            "łatwy",
+            "łatwo"
+          ],
+          "explanation": "Wyjątek: łatwo. (Ten test był łatwy — też dobrze, ale tu: Zdać było łatwo.)",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g4-3",
+          "text": "Tomek zawsze mówi ___ przez telefon. (głośny)",
+          "answer": "głośno",
+          "options": [
+            "głośno",
+            "głośnie",
+            "głośny"
+          ],
+          "explanation": "Wyjątek: głośno.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g4-4",
+          "text": "Proszę jechać ___, tu jest szkoła. (wolny)",
+          "answer": "wolno",
+          "options": [
+            "wolno",
+            "wolnie",
+            "wolny"
+          ],
+          "explanation": "Wyjątek: wolno.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g4-5",
+          "text": "Wczoraj wróciłam do domu bardzo ___. (późny)",
+          "answer": "późno",
+          "options": [
+            "późny",
+            "późnie",
+            "późno"
+          ],
+          "explanation": "Wyjątek: późno.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g4-6",
+          "text": "Czuję się dziś ___, boli mnie głowa. (zły)",
+          "answer": "źle",
+          "options": [
+            "złe",
+            "zło",
+            "źle"
+          ],
+          "explanation": "Zły → źle (specjalna forma).",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g4-7",
+          "text": "Zimą o piątej jest już ___. (ciemny)",
+          "answer": "ciemno",
+          "options": [
+            "ciemno",
+            "ciemny",
+            "ciemnie"
+          ],
+          "explanation": "Wyjątek: ciemno.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g4-8",
+          "text": "Na weselu bawiliśmy się bardzo ___. (wesoły)",
+          "answer": "wesoło",
+          "options": [
+            "wesole",
+            "wesoło",
+            "wesoły"
+          ],
+          "explanation": "Wyjątek: wesoło.",
+          "grammar_point": "przyslowki"
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "exercise_type": "fill-in-blank",
+      "title": "5. Jaki? czy jak?",
+      "instruction": "Przymiotnik (jaki?) czy przysłówek (jak?)? Wybierz.",
+      "part": 2,
+      "items": [
+        {
+          "id": "g5-1",
+          "text": "Kasia jest bardzo ___.",
+          "answer": "szybka",
+          "options": [
+            "szybka",
+            "szybko"
+          ],
+          "explanation": "Jaka jest? — przymiotnik: szybka.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g5-2",
+          "text": "Kasia pracuje bardzo ___.",
+          "answer": "szybko",
+          "options": [
+            "szybko",
+            "szybka"
+          ],
+          "explanation": "Jak pracuje? — przysłówek: szybko.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g5-3",
+          "text": "To był ___ raport.",
+          "answer": "ciekawy",
+          "options": [
+            "ciekawie",
+            "ciekawy"
+          ],
+          "explanation": "Jaki raport? — ciekawy.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g5-4",
+          "text": "Olena pisze ___.",
+          "answer": "ciekawie",
+          "options": [
+            "ciekawie",
+            "ciekawy"
+          ],
+          "explanation": "Jak pisze? — ciekawie.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g5-5",
+          "text": "W biurze jest ___.",
+          "answer": "zimno",
+          "options": [
+            "zimno",
+            "zimny"
+          ],
+          "explanation": "Jest + przysłówek (bez rzeczownika): zimno.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g5-6",
+          "text": "Mam ___ ręce.",
+          "answer": "zimne",
+          "options": [
+            "zimno",
+            "zimne"
+          ],
+          "explanation": "Jakie ręce? — zimne.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g5-7",
+          "text": "Jak się czujesz? — ___, dziękuję.",
+          "answer": "Dobrze",
+          "options": [
+            "Dobry",
+            "Dobrze"
+          ],
+          "explanation": "Jak? — dobrze.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g5-8",
+          "text": "Jest mi bardzo ___, że was poznałam.",
+          "answer": "miło",
+          "options": [
+            "miło",
+            "miły"
+          ],
+          "explanation": "Jest mi + przysłówek: miło.",
+          "grammar_point": "przyslowki"
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "exercise_type": "cloze-text",
+      "title": "6. Wiadomość do Kasi",
+      "instruction": "Wpisz przysłówek od przymiotnika w nawiasie.",
+      "part": 2,
+      "text": "Cześć, Kasiu! Dzięki za pomoc. Mój pierwszy raport poszedł {g6-1} (dobry) — pan Piotr powiedział, że piszę {g6-2} (ciekawy). Ale znalazł trzy błędy, więc jutro sprawdzę wszystko {g6-3} (dokładny). W biurze dalej jest {g6-4} (zimny), a Tomek dalej rozmawia {g6-5} (głośny). Może jutro przyjdę {g6-6} (wczesny) i usiądę przy oknie? 😉",
+      "items": [
+        {
+          "id": "g6-1",
+          "answer": "dobrze",
+          "hint": "(dobry)",
+          "explanation": "dobry → dobrze.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g6-2",
+          "answer": "ciekawie",
+          "hint": "(ciekawy)",
+          "explanation": "w → -ie.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g6-3",
+          "answer": "dokładnie",
+          "hint": "(dokładny)",
+          "explanation": "n → -ie.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g6-4",
+          "answer": "zimno",
+          "hint": "(zimny)",
+          "explanation": "Wyjątek: zimno.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g6-5",
+          "answer": "głośno",
+          "hint": "(głośny)",
+          "explanation": "Wyjątek: głośno.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g6-6",
+          "answer": "wcześnie",
+          "hint": "(wczesny)",
+          "explanation": "sn → śnie: wcześnie.",
+          "grammar_point": "przyslowki"
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "exercise_type": "sentence-building",
+      "title": "7. Popraw błąd: dobre czy dobrze?",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz zdanie poprawnie.",
+      "part": 2,
+      "items": [
+        {
+          "id": "g7-1",
+          "prompt": "Wszystko dobre, nie martw się!",
+          "answer": "Wszystko dobrze, nie martw się!",
+          "accept": [
+            "Wszystko dobrze, nie martw się.",
+            "Wszystko dobrze nie martw się!"
+          ],
+          "explanation": "Ukraińskie „добре” to po polsku dobrze.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g7-2",
+          "prompt": "Mówisz bardzo dobre po polsku.",
+          "answer": "Mówisz bardzo dobrze po polsku.",
+          "accept": [
+            "Mówisz bardzo dobrze po polsku"
+          ],
+          "explanation": "Jak mówisz? — dobrze.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g7-3",
+          "prompt": "Dobre, spotkajmy się o piątej.",
+          "answer": "Dobrze, spotkajmy się o piątej.",
+          "accept": [
+            "Dobrze, spotkajmy się o piątej"
+          ],
+          "explanation": "Zgoda = dobrze.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g7-4",
+          "prompt": "Ona gotuje bardzo dobra.",
+          "answer": "Ona gotuje bardzo dobrze.",
+          "accept": [
+            "Ona bardzo dobrze gotuje."
+          ],
+          "explanation": "Jak gotuje? — dobrze.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g7-5",
+          "prompt": "Czuję się dziś dobry.",
+          "answer": "Czuję się dziś dobrze.",
+          "accept": [
+            "Dziś czuję się dobrze.",
+            "Czuję się dobrze dziś."
+          ],
+          "explanation": "Czuć się + przysłówek: dobrze.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g7-6",
+          "prompt": "To jest dobrze ciasto.",
+          "answer": "To jest dobre ciasto.",
+          "accept": [
+            "To dobre ciasto."
+          ],
+          "explanation": "Jakie ciasto? — przymiotnik: dobre.",
+          "grammar_point": "przyslowki"
+        }
+      ]
+    },
+    {
+      "block_id": "g8",
+      "exercise_type": "sentence-building",
+      "title": "8. Jaki jest → jak robi",
+      "instruction": "Zamień zdanie: przymiotnik → przysłówek. Użyj czasownika w nawiasie.",
+      "part": 2,
+      "items": [
+        {
+          "id": "g8-1",
+          "prompt": "Tomek jest głośny. (mówić)",
+          "answer": "Tomek mówi głośno.",
+          "accept": [
+            "Tomek głośno mówi."
+          ],
+          "explanation": "głośny → głośno.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g8-2",
+          "prompt": "Kuba jest spokojny. (pracować)",
+          "answer": "Kuba pracuje spokojnie.",
+          "accept": [
+            "Kuba spokojnie pracuje."
+          ],
+          "explanation": "spokojny → spokojnie.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g8-3",
+          "prompt": "Kasia jest szybka. (pisać)",
+          "answer": "Kasia pisze szybko.",
+          "accept": [
+            "Kasia szybko pisze."
+          ],
+          "explanation": "szybka → szybko.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g8-4",
+          "prompt": "Pani Danuta jest dokładna. (liczyć)",
+          "answer": "Pani Danuta liczy dokładnie.",
+          "accept": [
+            "Pani Danuta dokładnie liczy."
+          ],
+          "explanation": "dokładna → dokładnie.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g8-5",
+          "prompt": "Olena jest staranna. (pisać)",
+          "answer": "Olena pisze starannie.",
+          "accept": [
+            "Olena starannie pisze."
+          ],
+          "explanation": "staranna → starannie.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "g8-6",
+          "prompt": "Pan Piotr jest punktualny. (przychodzić)",
+          "answer": "Pan Piotr przychodzi punktualnie.",
+          "accept": [
+            "Pan Piotr punktualnie przychodzi."
+          ],
+          "explanation": "punktualny → punktualnie.",
+          "grammar_point": "przyslowki"
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wpisz właściwą formę. Powiedz, która to reguła.",
+      "part": 2,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Mój brat biega bardzo ___. (szybki)",
+          "answer": "szybko",
+          "hint": "(szybki)",
+          "explanation": "Porcja 1, grupa 1: k → -o.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "gz-2",
+          "text": "Proszę odpowiedzieć ___ na każde pytanie. (dokładny)",
+          "answer": "dokładnie",
+          "hint": "(dokładny)",
+          "explanation": "Porcja 1, grupa 3: n → -ie.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "gz-3",
+          "text": "Tutaj można zjeść ___ i smacznie. (tani)",
+          "answer": "tanio",
+          "hint": "(tani)",
+          "explanation": "Porcja 1, grupa 2: ni → -o.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "gz-4",
+          "text": "Na dworze jest ___, weź kurtkę. (zimny)",
+          "answer": "zimno",
+          "hint": "(zimny)",
+          "explanation": "Porcja 1, wyjątek: zimno.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "gz-5",
+          "text": "Moja mama jest bardzo ___. (spokojny)",
+          "answer": "spokojna",
+          "hint": "(spokojny)",
+          "explanation": "Porcja 2: jaka jest? — przymiotnik.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "gz-6",
+          "text": "Moja mama mówi zawsze ___. (spokojny)",
+          "answer": "spokojnie",
+          "hint": "(spokojny)",
+          "explanation": "Porcja 2: jak mówi? — przysłówek.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "gz-7",
+          "text": "— Jak było na urlopie? — Bardzo ___! (dobry)",
+          "answer": "dobrze",
+          "hint": "(dobry)",
+          "explanation": "Porcja 2: jak było? — dobrze (pułapka: nie „dobre”).",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "gz-8",
+          "text": "To ___ pomysł! (dobry)",
+          "answer": "dobry",
+          "hint": "(dobry)",
+          "explanation": "Porcja 2: jaki pomysł? — przymiotnik.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "gz-9",
+          "text": "Pociąg przyjechał ___. (punktualny)",
+          "answer": "punktualnie",
+          "hint": "(punktualny)",
+          "explanation": "Porcja 1, grupa 3.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "gz-10",
+          "text": "Było mi bardzo ___ na tym przyjęciu. (miły)",
+          "answer": "miło",
+          "hint": "(miły)",
+          "explanation": "Porcja 2: było mi + przysłówek: miło.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "gz-11",
+          "text": "Nie śpiewaj tak ___! (głośny)",
+          "answer": "głośno",
+          "hint": "(głośny)",
+          "explanation": "Porcja 1, wyjątek: głośno.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "gz-12",
+          "text": "Dziś czuję się ___. (zły)",
+          "answer": "źle",
+          "hint": "(zły)",
+          "explanation": "Porcja 1, wyjątek: źle.",
+          "grammar_point": "przyslowki"
+        }
+      ]
+    },
+    {
+      "block_id": "el1",
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 1 — rozmowa",
+      "instruction": "Uzupełnij rozmowę. Wybierz fragment a–j. Dwa są niepotrzebne.",
+      "part": 2,
+      "text": "Kasia: Cześć, jak ci idzie w nowym biurze?\n\nOlena: {el1-1}\n\nKasia: Też dobrze. Tylko Tomek obok mnie rozmawia przez telefon… {el1-2}\n\nOlena: Wiem 😄 A Kuba? Rozumiesz, co on mówi na spotkaniach?\n\nKasia: Nie zawsze. {el1-3}\n\nOlena: A ja mam inny problem. {el1-4}\n\nKasia: Naprawdę? Mnie jest gorąco! Ale mam pomysł. {el1-5}\n\nOlena: To nie wystarczy… Klimatyzacja jest nad moim biurkiem.\n\nKasia: To usiądź przy oknie. {el1-6} Wtedy będzie wolne miejsce.\n\nOlena: Super! A wiesz, pan Piotr pochwalił mój raport.\n\nKasia: Brawo! {el1-7}\n\nOlena: Dzięki! Ale znalazł trzy błędy…\n\nKasia: {el1-8} Następnym razem będzie lepiej.",
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "e) Dobrze, a u ciebie?",
+          "options": [
+            "a) Mówi bardzo szybko.",
+            "b) Wczoraj padało.",
+            "c) Nic nie szkodzi.",
+            "d) Jest mi zimno.",
+            "e) Dobrze, a u ciebie?",
+            "f) Jutro przyjdę wcześnie.",
+            "g) Ja zawsze siedzę w swetrze.",
+            "h) Trochę za głośno.",
+            "i) Kupiłam nowy telefon.",
+            "j) Szybko się uczysz!"
+          ],
+          "explanation": "Kasia odpowiada „też dobrze” — więc Olena mówiła, że jest dobrze.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-2",
+          "answer": "h) Trochę za głośno.",
+          "options": [
+            "a) Mówi bardzo szybko.",
+            "b) Wczoraj padało.",
+            "c) Nic nie szkodzi.",
+            "d) Jest mi zimno.",
+            "e) Dobrze, a u ciebie?",
+            "f) Jutro przyjdę wcześnie.",
+            "g) Ja zawsze siedzę w swetrze.",
+            "h) Trochę za głośno.",
+            "i) Kupiłam nowy telefon.",
+            "j) Szybko się uczysz!"
+          ],
+          "explanation": "Tomek rozmawia głośno.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-3",
+          "answer": "a) Mówi bardzo szybko.",
+          "options": [
+            "a) Mówi bardzo szybko.",
+            "b) Wczoraj padało.",
+            "c) Nic nie szkodzi.",
+            "d) Jest mi zimno.",
+            "e) Dobrze, a u ciebie?",
+            "f) Jutro przyjdę wcześnie.",
+            "g) Ja zawsze siedzę w swetrze.",
+            "h) Trochę za głośno.",
+            "i) Kupiłam nowy telefon.",
+            "j) Szybko się uczysz!"
+          ],
+          "explanation": "Dlaczego nie rozumie Kuby? — mówi szybko.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-4",
+          "answer": "d) Jest mi zimno.",
+          "options": [
+            "a) Mówi bardzo szybko.",
+            "b) Wczoraj padało.",
+            "c) Nic nie szkodzi.",
+            "d) Jest mi zimno.",
+            "e) Dobrze, a u ciebie?",
+            "f) Jutro przyjdę wcześnie.",
+            "g) Ja zawsze siedzę w swetrze.",
+            "h) Trochę za głośno.",
+            "i) Kupiłam nowy telefon.",
+            "j) Szybko się uczysz!"
+          ],
+          "explanation": "Kasia odpowiada „mnie jest gorąco” — Olenie jest zimno.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-5",
+          "answer": "g) Ja zawsze siedzę w swetrze.",
+          "options": [
+            "a) Mówi bardzo szybko.",
+            "b) Wczoraj padało.",
+            "c) Nic nie szkodzi.",
+            "d) Jest mi zimno.",
+            "e) Dobrze, a u ciebie?",
+            "f) Jutro przyjdę wcześnie.",
+            "g) Ja zawsze siedzę w swetrze.",
+            "h) Trochę za głośno.",
+            "i) Kupiłam nowy telefon.",
+            "j) Szybko się uczysz!"
+          ],
+          "explanation": "Pomysł na zimno: sweter.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-6",
+          "answer": "f) Jutro przyjdę wcześnie.",
+          "options": [
+            "a) Mówi bardzo szybko.",
+            "b) Wczoraj padało.",
+            "c) Nic nie szkodzi.",
+            "d) Jest mi zimno.",
+            "e) Dobrze, a u ciebie?",
+            "f) Jutro przyjdę wcześnie.",
+            "g) Ja zawsze siedzę w swetrze.",
+            "h) Trochę za głośno.",
+            "i) Kupiłam nowy telefon.",
+            "j) Szybko się uczysz!"
+          ],
+          "explanation": "Kasia przyjdzie wcześnie i zostawi miejsce.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-7",
+          "answer": "j) Szybko się uczysz!",
+          "options": [
+            "a) Mówi bardzo szybko.",
+            "b) Wczoraj padało.",
+            "c) Nic nie szkodzi.",
+            "d) Jest mi zimno.",
+            "e) Dobrze, a u ciebie?",
+            "f) Jutro przyjdę wcześnie.",
+            "g) Ja zawsze siedzę w swetrze.",
+            "h) Trochę za głośno.",
+            "i) Kupiłam nowy telefon.",
+            "j) Szybko się uczysz!"
+          ],
+          "explanation": "Pochwała: szybko się uczysz.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-8",
+          "answer": "c) Nic nie szkodzi.",
+          "options": [
+            "a) Mówi bardzo szybko.",
+            "b) Wczoraj padało.",
+            "c) Nic nie szkodzi.",
+            "d) Jest mi zimno.",
+            "e) Dobrze, a u ciebie?",
+            "f) Jutro przyjdę wcześnie.",
+            "g) Ja zawsze siedzę w swetrze.",
+            "h) Trochę za głośno.",
+            "i) Kupiłam nowy telefon.",
+            "j) Szybko się uczysz!"
+          ],
+          "explanation": "Pocieszenie: nic nie szkodzi.",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 2 — e-mail",
+      "instruction": "Uzupełnij e-mail. Wybierz a, b albo c.",
+      "part": 2,
+      "text": "Szanowny Panie,\n\npiszę w sprawie klimatyzacji w naszym biurze na trzecim piętrze. Od poniedziałku w open space jest bardzo {el2-1}. Klimatyzacja pracuje {el2-2} i bardzo {el2-3}, dlatego trudno rozmawiać z klientami przez telefon. Kilka osób czuje się {el2-4} i pracuje w swetrach. {el2-5} prosić o sprawdzenie urządzenia. Jeśli to możliwe, proszę przyjść {el2-6}, bo od dziesiątej mamy spotkania. Będę {el2-7} za szybką odpowiedź. Mój numer telefonu to 600 214 377 — można dzwonić {el2-8} od ósmej do szesnastej.\n\n{el2-9}\nOlena Kowalenko\n\nP.S. Przepraszam, że piszę tak {el2-10}, ale sprawa jest pilna.",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "b) zimno",
+          "options": [
+            "a) zimne",
+            "b) zimno",
+            "c) zimny"
+          ],
+          "explanation": "Jest + przysłówek: zimno.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "el2-2",
+          "answer": "c) cały czas",
+          "options": [
+            "b) całą",
+            "c) cały czas",
+            "a) cały"
+          ],
+          "explanation": "Jak długo? — cały czas.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-3",
+          "answer": "a) głośno",
+          "options": [
+            "a) głośno",
+            "b) głośna",
+            "c) głośny"
+          ],
+          "explanation": "Jak pracuje? — głośno.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "el2-4",
+          "answer": "b) źle",
+          "options": [
+            "b) źle",
+            "a) zła",
+            "c) złe"
+          ],
+          "explanation": "Czuć się + przysłówek: źle.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "el2-5",
+          "answer": "b) Chciałabym",
+          "options": [
+            "c) Chciałam",
+            "a) Chcę",
+            "b) Chciałabym"
+          ],
+          "explanation": "Grzeczna prośba: chciałabym (Olena — kobieta).",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-6",
+          "answer": "a) wcześnie",
+          "options": [
+            "c) wczesna",
+            "b) wczesny",
+            "a) wcześnie"
+          ],
+          "explanation": "Kiedy? — wcześnie.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "el2-7",
+          "answer": "b) wdzięczna",
+          "options": [
+            "b) wdzięczna",
+            "c) wdzięcznie",
+            "a) wdzięczny"
+          ],
+          "explanation": "Będę wdzięczna (kobieta).",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "el2-8",
+          "answer": "b) codziennie",
+          "options": [
+            "c) codzienna",
+            "a) codzienny",
+            "b) codziennie"
+          ],
+          "explanation": "Kiedy? — codziennie.",
+          "grammar_point": "przyslowki"
+        },
+        {
+          "id": "el2-9",
+          "answer": "a) Z poważaniem",
+          "options": [
+            "b) Całuję",
+            "c) Pa",
+            "a) Z poważaniem"
+          ],
+          "explanation": "Oficjalny e-mail: Z poważaniem.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-10",
+          "answer": "a) późno",
+          "options": [
+            "a) późno",
+            "c) późna",
+            "b) późny"
+          ],
+          "explanation": "Jak piszę? Kiedy? — późno.",
+          "grammar_point": "przyslowki"
+        }
+      ]
+    }
+  ]
+}

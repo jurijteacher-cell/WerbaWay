@@ -1,0 +1,85 @@
+{
+  "lesson_id": "pl-a2-80b-przyslowki",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: jak to robisz?",
+  "instruction": "Odwróć kartę, przeczytaj sytuację i porozmawiaj.",
+  "estimated_minutes": 14,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Jak ci idzie w nowej pracy?",
+      "back_scenario": "Przeczytaj rozmowę Oleny z Tarasem. Potem odegraj swoją: kolega (nauczyciel) pyta, jak ci idzie w nowej pracy albo szkole.",
+      "back_checklist": [
+        "Powiedz, jak ci idzie (dobrze, źle, tak sobie).",
+        "Opisz dwie osoby: jak pracują albo mówią.",
+        "Powiedz, co ci przeszkadza (głośno, zimno…).",
+        "Zapytaj kolegę, jak jemu idzie."
+      ],
+      "model_dialogue": [
+        {
+          "role": "Taras",
+          "text": "Hej, Olena! Jak ci idzie w nowym biurze?"
+        },
+        {
+          "role": "Olena",
+          "text": "Dobrze, dziękuję. Ludzie są bardzo mili."
+        },
+        {
+          "role": "Taras",
+          "text": "A szef? Jest wymagający?"
+        },
+        {
+          "role": "Olena",
+          "text": "Trochę. Wszystko sprawdza dokładnie, ale mówi spokojnie."
+        },
+        {
+          "role": "Taras",
+          "text": "To dobrze. A koledzy?"
+        },
+        {
+          "role": "Olena",
+          "text": "Tomek mówi głośno, Kuba pracuje cicho, a Kasia robi wszystko szybko."
+        },
+        {
+          "role": "Taras",
+          "text": "A ty? Jak pracujesz?"
+        },
+        {
+          "role": "Olena",
+          "text": "Staram się pisać starannie. Ale czasem robię błędy."
+        },
+        {
+          "role": "Taras",
+          "text": "Nic nie szkodzi. Mówisz po polsku coraz lepiej!"
+        },
+        {
+          "role": "Olena",
+          "text": "Dzięki! Tylko w biurze jest strasznie zimno."
+        },
+        {
+          "role": "Taras",
+          "text": "To ubieraj się ciepło!"
+        },
+        {
+          "role": "Olena",
+          "text": "Już kupiłam nowy sweter 😄"
+        }
+      ],
+      "grammar_point": "przyslowki"
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Komplement i prośba",
+      "back_scenario": "Twój kolega (nauczyciel) mówi przez telefon za głośno, ale bardzo dobrze pracuje. Najpierw pochwal go, potem grzecznie poproś o zmianę.",
+      "back_checklist": [
+        "Pochwal: co i jak robi dobrze (szybko, dokładnie, ciekawie).",
+        "Powiedz grzecznie, co ci przeszkadza: mówisz trochę za głośno.",
+        "Zaproponuj rozwiązanie: sala, słuchawki, ciszej.",
+        "Zareaguj na odpowiedź: W porządku. / Dzięki, to miłe."
+      ],
+      "grammar_point": "przyslowki"
+    }
+  ]
+}

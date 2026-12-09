@@ -122,6 +122,7 @@
 | `jesli-przyszly` | jeśli / jeżeli + майбутній; kiedy чи jeśli (A2-основа; глибше — `warunek-realny`, B1) |
 | `liczebniki-meskoosobowe` | dwaj / dwóch, pięciu kolegów; dla dziewięciu osób; dwoje dzieci — основа (глибше — `liczebniki-odmiana`, `liczebniki-zbiorowe`, B2) |
 | `przeczenie-nikt-nic` | nikt / nic / nigdy / nigdzie / żaden + nie, niczyj (A2-основа; глибше — `negacja-podwojna`, B2) |
+| `przyslowki` | прислівник від прикметника: -o (szybko, tanio), -ie (ciekawie, dokładnie, mile), dobrze / źle; прикметник чи прислівник (jest szybka / pracuje szybko); jest mi zimno (A2, урок 80b; ступені — `stopniowanie`) |
 
 ### B1
 `przypadki-funkcje` · `przypadki-przyimki` · `rzecz-lp-meski` · `rzecz-lp-zenski` · `rzecz-lp-nijaki` · `przym-lp` · `zaimki-przym` · `mn-mianownik-mos` · `mn-przypadki` · `rzecz-nieregularne` · `koniugacje` · `czasowniki-nieregularne` · `aspekt-tworzenie` · `aspekt-uzycie` · `ruch-przedrostki` · `ruch-iterat` · `zaimki-formy` · `enklityki-zaimki` · `zaimek-siebie` · `ktory-przypadki` · `wzgledne-inne` · `przyczyna-skutek` · `przyimki-przyczyny` · `przyzwolenie` · `przeciwstawienie` · `zeby-cel` · `zeby-zyczenie` · `niech` · `mowa-zalezna` · `pytania-zalezne` · `przypuszczajacy-formy` · `by-ruchome` · `warunek-realny` · `warunek-nierealny` · `modalne` · `rozkazujacy` · `rozkazujacy-aspekt` · `pytania-szczegolowe` · `transformacje`

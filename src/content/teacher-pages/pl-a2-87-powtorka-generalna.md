@@ -68,4 +68,4 @@ Storylang Polish · «Słuchaj i ucz się… Moja codzienna rutyna (A1–A2)» �
 
 ## ➕ Блок повторення вставних уроків (додано 09.12.2026)
 
-g5 (9 пунктів) — після g4: <i>jeśli</i> + майбутній (58a), <i>pięciu / dwóch kolegów, dwoje dzieci</i> (72a), <i>nikogo / nic / nigdy + nie</i> (80a). ≈ 5 хв; якщо часу немає — у ДЗ. Коли з'явиться 80b (прислівники), додати сюди блок і на нього.
+g5 (9 пунктів) — після g4: <i>jeśli</i> + майбутній (58a), <i>pięciu / dwóch kolegów, dwoje dzieci</i> (72a), <i>nikogo / nic / nigdy + nie</i> (80a). ≈ 5 хв; якщо часу немає — у ДЗ. g6 (6 пунктів) — прислівники 80b, одразу після g5.

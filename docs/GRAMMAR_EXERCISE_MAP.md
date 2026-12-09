@@ -1,7 +1,7 @@
 # Карта граматики: тема → конкретні вправи на сайті
 
 Згенеровано `python3 scripts/grammar_map.py` (не правити вручну, перегенерувати після нових лекцій).
-Сторінок лекцій: 187 · вікон вправ (grammar / grammar-board / hw / exam): 1373 · тем: 143.
+Сторінок лекцій: 188 · вікон вправ (grammar / grammar-board / hw / exam): 1386 · тем: 144.
 Теги канонізовані через `docs/grammar-registry.json`. Розділ 1: лекція → блоки (gN — вікно grammar, hw:/exam:/grammar-board: — інші вікна). Розділ 2: кожне вікно embed з назвами блоків.
 Службові теги (slownictwo, kalki-*, czytanie…) не показано.
 
@@ -579,7 +579,11 @@
 - pl-preg-07-zakupy-i-budzet: g3
 - pl-telc-b1-02-mieszkanie: g4, g8, hw:h2
 
-### `rejestr-formalny` — офіційний лист · A2 — 106 блоків у 91 лекціях
+### `przyslowki` — прислівники від прикметників · A2 — 16 блоків у 2 лекціях
+- pl-a2-80b-przyslowki: g1, g2, g3, g4, g5, g6, g7, g8, gz, el2, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
+- pl-a2-87-powtorka-generalna: g6
+
+### `rejestr-formalny` — офіційний лист · A2 — 107 блоків у 92 лекціях
 - pl-a2-mow-03-wolny-czas: el2
 - pl-exam-01-pasje: el2
 - pl-a2-mow-04-jedzenie: el2
@@ -619,6 +623,7 @@
 - pl-a2-79-powiedzial-ze: el2
 - pl-a2-80-ten-tamten-ktos: el2
 - pl-a2-80a-nikt-nic-nigdy: el2
+- pl-a2-80b-przyslowki: el2
 - pl-a2-81-kto-starszy-kto-lepszy: el2
 - pl-a2-82-powtorka-ludzie-i-opinie: el2
 - pl-a2-84-formalny-e-mail: t2, g4, g5, g6, g7, g8, gz, el2, hw:h1, hw:h3, hw:h4
@@ -1825,6 +1830,17 @@
 - `pl-a2-80a-nikt-nic-nigdy/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `przeczenie-nikt-nic`, `rejestr-formalny`
 - `pl-a2-80a-nikt-nic-nigdy/hw` (§🏠 7. Praca domowa): h1 «1. Zły dzień Kuby» → `przeczenie-nikt-nic` · h2 «2. Wpisz słowo» → `przeczenie-nikt-nic` · h3 «3. Wybierz formę» → `przeczenie-nikt-nic` · h4 «4. Popraw błąd» → `przeczenie-nikt-nic` · h5 «5. Przyimek z przodu» → `przeczenie-nikt-nic`
 
+### pl-a2-80b-przyslowki — 80b · Jak? Szybko, dobrze, ciekawie (A2, №80.7)
+- `pl-a2-80b-przyslowki/grammar?blocks=g1,g2` (§🧩 3. Gramatyka: szybki → szybko, ciekawy → ciekawi): g1 «1. -o czy -ie? Rozpoznaj grupę» → `przyslowki` · g2 «2. Jak? Utwórz przysłówek» → `przyslowki`
+- `pl-a2-80b-przyslowki/grammar?blocks=g3` (§🧩 3. Gramatyka: szybki → szybko, ciekawy → ciekawi): g3 «3. Nowe słowa: reguła działa sama» → `przyslowki`
+- `pl-a2-80b-przyslowki/grammar?blocks=g4` (§🧩 3. Gramatyka: szybki → szybko, ciekawy → ciekawi): g4 «4. Wyjątki: zimno, łatwo, źle» → `przyslowki`
+- `pl-a2-80b-przyslowki/grammar?blocks=g5,g6` (§🧩 4. Gramatyka: jaki? czy jak?): g5 «5. Jaki? czy jak?» → `przyslowki` · g6 «6. Wiadomość do Kasi» → `przyslowki`
+- `pl-a2-80b-przyslowki/grammar?blocks=g7` (§🧩 4. Gramatyka: jaki? czy jak?): g7 «7. Popraw błąd: dobre czy dobrze?» → `przyslowki`
+- `pl-a2-80b-przyslowki/grammar?blocks=g8` (§🧩 4. Gramatyka: jaki? czy jak?): g8 «8. Jaki jest → jak robi» → `przyslowki`
+- `pl-a2-80b-przyslowki/grammar?blocks=gz` (§🧩 4. Gramatyka: jaki? czy jak?): gz «Ćwiczenia zbiorcze» → `przyslowki`
+- `pl-a2-80b-przyslowki/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `przyslowki`, `rejestr-formalny`
+- `pl-a2-80b-przyslowki/hw` (§🏠 7. Praca domowa): h1 «1. Mój tydzień» → `przyslowki` · h2 «2. Rada dla nowego kolegi» → `przyslowki` · h3 «3. -o czy -ie?» → `przyslowki` · h4 «4. Popraw błąd» → `przyslowki` · h5 «5. Dobre czy dobrze?» → `przyslowki`
+
 ### pl-a2-81-kto-starszy-kto-lepszy — 81 · Kto starszy, kto lepszy (A2, №81)
 - `pl-a2-81-kto-starszy-kto-lepszy/exam?blocks=e1` (§📖 1. Czytanie): e1 «Czytanie: prawda czy fałsz?» → —
 - `pl-a2-81-kto-starszy-kto-lepszy/grammar?blocks=g1` (§🧩 3. Gramatyka: ciekawszy, lepszy, najlepszy): g1 «1. Regularne stopniowanie: -szy, -ejszy» → `stopniowanie`
@@ -1892,6 +1908,7 @@
 - `pl-a2-87-powtorka-generalna/grammar?blocks=g1-g3` (§🗺️ 3. Mapa kursu A2): g1 «1. Przypadki (moduły M1–M4)» → `dopelniacz-przyimki`, `narzednik-pelny`, `miejscownik-pelny`, `celownik-osoby`, `biernik-osobowy`, `mnoga-przypadki`, `przyimki-kierunku`, `liczba-mnoga-mianownik` · g2 «2. Czasownik (moduły M2–M4)» → `rozkaznik-pelny`, `aspekt-przeszly`, `czas-przyszly-dk`, `warunkowy-prosby`, `modalne-obowiazek`, `isc-jechac-przedrostki`, `celownik-bezosobowe` · g3 «3. Zdania (moduły M5–M6)» → `zdania-zlozone-ze`, `zdania-celu-zeby`, `mowa-zalezna-podstawy`, `ktory-podstawy`, `porownania`, `zaimki-wskazujace`, `rejestr-formalny`, `spojniki-narracyjne`
 - `pl-a2-87-powtorka-generalna/grammar?blocks=g4` (§🗺️ 3. Mapa kursu A2): g4 «4. Popraw błąd» → `przyimki-kierunku`, `dopelniacz-nie-ma`, `czas-przyszly-dk`, `stopniowanie`, `warunkowy-prosby`, `zdania-celu-zeby`
 - `pl-a2-87-powtorka-generalna/grammar?blocks=g5` (§🗺️ 3. Mapa kursu A2): g5 «5. Jeśli zdążę, dwóch kolegów, nikt nie» → `jesli-przyszly`, `liczebniki-meskoosobowe`, `przeczenie-nikt-nic`
+- `pl-a2-87-powtorka-generalna/grammar?blocks=g6` (§🗺️ 3. Mapa kursu A2): g6 «6. Jak? Szybko, dobrze, ciekawie» → `przyslowki`
 - `pl-a2-87-powtorka-generalna/grammar?blocks=el1-el2` (§⏱️ 4. Speaking marathon): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`, `pan-pani`, `isc-jechac-przedrostki`, `mowa-zalezna-podstawy`, `przyimki-czasu`
 - `pl-a2-87-powtorka-generalna/hw` (§🏠 6. Praca domowa): h1 «1. Wybierz dobrą formę» → `dopelniacz-nie-ma`, `narzednik-pelny`, `zaimki-osobowe-przypadki`, `aspekt-przeszly`, `rozkaznik-pelny`, `ktory-podstawy`, `zdania-celu-zeby` · h2 «2. E-mail do kolegi» → `czas-przyszly-dk`, `rejestr-formalny`, `zaimki-osobowe-przypadki`, `aspekt-przeszly`, `stopniowanie` · h3 «3. Popraw błąd» → `przyimki-kierunku`, `pan-pani`, `liczebnik-rzeczownik`, `aspekt-przeszly`, `spojniki-narracyjne`
 

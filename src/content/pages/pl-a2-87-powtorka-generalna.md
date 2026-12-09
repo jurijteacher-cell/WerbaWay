@@ -155,6 +155,12 @@ Popraw błąd
 Jeśli zdążę, dwóch kolegów, nikt nie
 </embed>
 
+✍️ <b>Lekcja 80b</b> — <i>szybko, dobrze, ciekawie; jest mi zimno</i>.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a2-87-powtorka-generalna/grammar?blocks=g6">
+Jak? Szybko, dobrze, ciekawie
+</embed>
+
 ---
 
 ## ⏱️ 4. Speaking marathon
