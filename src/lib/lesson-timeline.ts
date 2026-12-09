@@ -189,3 +189,43 @@ export function buildTimeline(opts: {
 export function lastTopic(entries: TimelineEntry[]): TimelineEntry | null {
   return entries.length ? entries[entries.length - 1] : null;
 }
+
+export type NextLesson = {
+  slug: string;
+  title: string;
+  icon?: string;
+  level?: string;
+  number: number | null;
+  moduleTitle: string;
+  /** тема, після якої рекомендуємо */
+  after: { slug: string; title: string; pct: number } | null;
+};
+
+/**
+ * Наступна рекомендована лекція: у курсі останньої теми — перша лекція за найдальшою вже пройденою
+ * (за порядком у карті курсу), якої учень ще не торкався. Якщо курс пройдено до кінця — null.
+ */
+export function nextLesson(
+  entries: TimelineEntry[],
+  modules: { code: string; title: string; lessons: { slug: string; title: string; number: number | null; level: string | null }[] }[],
+  meta: Map<string, { icon?: string }>
+): NextLesson | null {
+  const last = entries[entries.length - 1];
+  if (!last) return null;
+  const mod = modules.find((m) => m.lessons.some((l) => l.slug === last.slug));
+  if (!mod) return null;
+  const touched = new Set(entries.map((e) => e.slug));
+  const ordered = [...mod.lessons].sort((a, b) => (a.number ?? 1e9) - (b.number ?? 1e9));
+  const frontier = ordered.reduce((m, l, i) => (touched.has(l.slug) ? i : m), -1);
+  const next = ordered.slice(frontier + 1).find((l) => !touched.has(l.slug));
+  if (!next) return null;
+  return {
+    slug: next.slug,
+    title: next.title,
+    icon: meta.get(next.slug)?.icon,
+    level: next.level ?? undefined,
+    number: next.number,
+    moduleTitle: mod.title,
+    after: { slug: last.slug, title: last.title, pct: last.stepsTotal ? Math.round((last.stepsDone / last.stepsTotal) * 100) : 0 },
+  };
+}

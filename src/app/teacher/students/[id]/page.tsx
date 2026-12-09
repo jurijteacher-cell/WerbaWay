@@ -8,7 +8,8 @@ import { fetchHidden } from '@/lib/pages/trash';
 import { loadDeck } from '@/lib/words';
 import { avatarColor, initials, relDay } from '@/lib/students';
 import { LessonTimeline } from '@/components/teacher/LessonTimeline';
-import { buildTimeline } from '@/lib/lesson-timeline';
+import { buildTimeline, nextLesson } from '@/lib/lesson-timeline';
+import { NextLessonCard } from '@/components/teacher/NextLessonCard';
 import type { WritingCheck } from '@/lib/writing-check';
 import { Activity, Section, TopicMastery, WeakList } from '@/components/dashboard/parts';
 import { AccessEditor, type ModuleInfo } from '@/components/teacher/AccessEditor';
@@ -114,6 +115,10 @@ export default async function StudentProfilePage({ params, searchParams }: { par
     .filter((g) => g.kind === 'module')
     .map((g) => byModule.get(g.ref as string)?.title ?? (g.ref as string));
 
+  const next = nextLesson(timeline, modules, new Map(pages.map((p) => [p.slug, { icon: p.icon }])));
+  const nextGranted = next
+    ? (grants ?? []).some((g) => (g.kind === 'lesson' && g.ref === next.slug) || (g.kind === 'module' && byModule.get(g.ref as string)?.lessons.some((l) => l.slug === next.slug)))
+    : false;
   const acc = s.accuracy;
   return (
     <main className="mx-auto max-w-6xl px-4 py-10">
@@ -191,6 +196,12 @@ export default async function StudentProfilePage({ params, searchParams }: { par
           <TopicMastery topics={s.topics} mastered={s.mastered} />
         </Section>
       </div>
+
+      {userId && next && (
+        <div className="mt-6">
+          <NextLessonCard studentId={userId} next={next} granted={nextGranted} />
+        </div>
+      )}
 
       <div className="mt-10" id="topics">
         <Section title={t('Теми, які ми проходили ({n})', { n: timeline.length })}>
