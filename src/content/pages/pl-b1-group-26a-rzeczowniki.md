@@ -279,11 +279,21 @@ Rozmowa i list
 
 ## 🏠 9. Praca domowa
 
-Trzy części: <b>ćwiczenia</b>, <b>nagranie</b> i <b>pisanie</b>.
+Cztery części: <b>ćwiczenia</b>, <b>wideo</b>, <b>nagranie</b> i <b>pisanie</b>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-b1-group-26a-rzeczowniki/hw">
 Praca domowa
 </embed>
+
+### 🎬 Wideo
+
+<video source="https://www.youtube.com/watch?v=2TDaCxeUklA">Co zobaczyć w Lublinie? 50 atrakcji turystycznych — Kierunek: DALEJ</video>
+
+<b>Obejrzyj wideo i odpowiedz na piśmie:</b>
+
+1. Zapisz nazwy trzech muzeów albo zabytków z filmu i powiedz, gdzie są: <i>w centrum, na Starym Mieście, na zamku…</i>
+1. Które miejsce chciałbyś / chciałabyś zobaczyć z gośćmi z zagranicy? Napisz dwa zdania z formami <i>muzeum, muzea, w muzeach</i>.
+1. Jak nazywają się mieszkańcy Lublina? Napisz zdanie z formą <i>lublinianie</i> i zdanie z formą <i>lublinian</i>.
 
 ### 🎙️ Nagranie
 

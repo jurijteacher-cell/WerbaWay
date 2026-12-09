@@ -86,7 +86,7 @@ teacherOf: pl-b1-group-26a-rzeczowniki
 
 ## 🎬 Відео
 
-Відео в ДЗ немає: у цій сесії YouTube-ролик про Люблінський замок не вдалося перевірити (перегляди, дата), а неперевірене посилання ставити не можна. Додати пізніше (`docs/STATE.md`).
+Відео: Kierunek: DALEJ · «Co zobaczyć w Lublinie? 50 atrakcji turystycznych» · 10 762 перегляди · 08.06.2025 · 9:54 (`2TDaCxeUklA`, перевірено 09.12.2026). Огляд атракцій Любліна, зокрема замку й музеїв; завдання — форми <i>muzeum / muzea / w muzeach</i> і <i>lublinianie / lublinian</i>.
 
 ## 📸 Обкладинка
 

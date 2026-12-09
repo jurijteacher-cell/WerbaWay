@@ -279,11 +279,21 @@ Elementy języka
 
 ## 🏠 7. Praca domowa
 
-Dwie części — <b>ćwiczenia</b> i <b>tekst</b>.
+Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>tekst</b>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-80b-przyslowki/hw">
 Praca domowa
 </embed>
+
+### 🎬 Wideo
+
+<video source="https://www.youtube.com/watch?v=85x221jrdCY">Przysłówek — Ania Kubica</video>
+
+<b>Obejrzyj wideo i odpowiedz na piśmie:</b>
+
+1. Na jakie pytania odpowiada przysłówek? Zapisz je i do każdego dopisz jeden przykład z filmu.
+1. Zapisz trzy przysłówki z filmu i przymiotniki, od których powstały (<i>szybko ← szybki</i>).
+1. Napisz trzy zdania o sobie z przysłówkami: jak pracujesz, jak mówisz po polsku, jak spędzasz weekend.
 
 ### ✍️ Pisanie
 
