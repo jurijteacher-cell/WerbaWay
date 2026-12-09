@@ -1,37 +1,18 @@
-'use client';
-
-import { useEffect, useRef, useState } from 'react';
-
 /**
- * Знак Werba Way. Літера W лежить у кільці завжди, а знак — картинкою поверх неї:
- * доки картинка не доїхала (або не доїде ніколи), видно W, а не порожнє кільце.
+ * Знак Werba Way: у кільці — літера W, а поверх неї знак фоновим зображенням.
  *
- * Ланцюжок webp → png → W через `onError` не рятував у двох випадках: запит падав ще до
- * гідратації, коли обробника onError на картинці не існує, і запит зависав без помилки,
- * тож onError не спрацьовував узагалі.
- *
- * Тому картинка невидима (opacity 0), доки справді не завантажиться: зависла або побита
- * картинка — це прозорий прямокутник, крізь який видно W. Раніше вона лишалася видимою
- * і разом із фоном від `className` (у шапці це `bg-white`) закривала W білим кружечком.
- * Фон на самій картинці нічого не псує лише тому, що до `onLoad` вона прозора.
- *
- * Знак у .webp і .png — без прозорості, тому завантажена картинка повністю перекриває W.
+ * Раніше знак був <img> з onLoad/onError і opacity 0 до завантаження. У Safari (і при відновленні вкладки з кешу)
+ * подія onLoad інколи не приходила, а `img.complete` у момент гідратації ще був false — картинка лишалася
+ * невидимою назавжди, і в шапці було порожнє біле кільце (Юра, 09.12.2026).
+ * Фонове зображення не потребує JS: завантажилось — перекриває W, не завантажилось — видно W.
+ * `image-set` віддає webp, а старим браузерам — png.
  */
 export function Mark({ size = 44, className = '' }: { size?: number; className?: string }) {
-  const [step, setStep] = useState(0);
-  const [loaded, setLoaded] = useState(false);
-  const ref = useRef<HTMLImageElement>(null);
-
-  // картинка могла доїхати або впасти ще до гідратації — тоді onLoad/onError уже не спрацюють
-  useEffect(() => {
-    const img = ref.current;
-    if (!img || !img.complete) return;
-    if (img.naturalWidth > 0) setLoaded(true);
-    else setStep((s) => Math.min(s + 1, 1));
-  }, [step]);
-
   return (
-    <span className={`relative grid place-items-center ${className}`}>
+    <span
+      className={`relative grid shrink-0 place-items-center overflow-hidden ${className}`}
+      style={/\bw-/.test(className) ? undefined : { width: size, height: size }}
+    >
       <span
         aria-hidden="true"
         className="absolute inset-0 grid place-items-center rounded-full bg-white font-display font-bold text-[#151c3c]"
@@ -39,20 +20,7 @@ export function Mark({ size = 44, className = '' }: { size?: number; className?:
       >
         W
       </span>
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        ref={ref}
-        key={step}
-        src={step === 0 ? '/brand/werba-mark-128.webp' : '/brand/werba-mark.png'}
-        alt=""
-        width={size}
-        height={size}
-        decoding="async"
-        fetchPriority="high"
-        onLoad={() => setLoaded(true)}
-        onError={() => setStep((s) => Math.min(s + 1, 1))}
-        className={`relative z-[1] transition-opacity duration-200 ${loaded ? 'opacity-100' : 'opacity-0'} ${className}`}
-      />
+      <span aria-hidden="true" className="ww-mark-img absolute inset-0 rounded-full" />
     </span>
   );
 }

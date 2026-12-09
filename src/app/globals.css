@@ -998,3 +998,62 @@
 .wc-link { margin-top: 12px; padding: 0; border: 0; background: none; color: var(--ww-violet); font: 600 14px var(--font-onest), system-ui, sans-serif; cursor: pointer; text-decoration: underline; }
 .wc-improved { margin: 8px 0 0; padding: 12px 14px; border-left: 3px solid var(--ww-ok); border-radius: 8px; background: var(--ww-ok-fill); white-space: pre-wrap; font-size: 15px; line-height: 1.55; }
 @media (max-width: 520px) { .wc-score { width: 76px; height: 76px; } .wc-score b { font-size: 15px; } }
+
+/* знак Werba Way (Mark): png для всіх, webp — де браузер розуміє image-set з type() */
+.ww-mark-img {
+  background: center / cover no-repeat url('/brand/werba-mark.png');
+  background-image: image-set(url('/brand/werba-mark-128.webp') type('image/webp'), url('/brand/werba-mark.png') type('image/png'));
+}
+
+/* ═══ Урок наживо (LiveWatch): панель учня, смуга сторінок ═══ */
+.ww-watch-bar {
+  display: grid; grid-template-columns: minmax(12rem, auto) 1fr auto; align-items: center; gap: 12px 20px;
+  padding: 14px 18px; border-radius: var(--ww-r-xl); border: 1px solid var(--ww-line); background: var(--ww-paper);
+  box-shadow: 0 10px 30px -24px rgba(28, 35, 72, .6); font-family: var(--font-onest), system-ui, sans-serif;
+}
+@media (max-width: 900px) { .ww-watch-bar { grid-template-columns: 1fr; } }
+.ww-watch-who { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.ww-watch-ava {
+  position: relative; flex: none; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%;
+  background: var(--ww-violet-fill); color: var(--ww-violet-dark); font-weight: 800; font-size: 16px; letter-spacing: .02em;
+}
+.ww-watch-ava i { position: absolute; right: -1px; bottom: -1px; width: 14px; height: 14px; border-radius: 50%; border: 3px solid var(--ww-paper); background: var(--ww-faint, #a3abc9); }
+.ww-watch-ava.is-site i { background: #e8a33d; }
+.ww-watch-ava.is-live i { background: var(--ww-ok); box-shadow: 0 0 0 0 rgba(15, 122, 85, .5); animation: ww-watch-pulse 1.8s ease-out infinite; }
+@keyframes ww-watch-pulse { 0% { box-shadow: 0 0 0 0 rgba(15, 122, 85, .45); } 100% { box-shadow: 0 0 0 9px rgba(15, 122, 85, 0); } }
+.ww-watch-name { margin: 0; font-weight: 700; font-size: 17px; color: var(--ww-ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ww-watch-state { margin: 2px 0 0; font-size: 13px; color: var(--ww-muted); }
+.ww-watch-lesson { min-width: 0; padding-left: 20px; border-left: 1px solid var(--ww-line); }
+@media (max-width: 900px) { .ww-watch-lesson { padding-left: 0; border-left: 0; } .ww-watch-actions { justify-content: flex-start; } }
+.ww-watch-title { margin: 0; font-weight: 700; font-size: 15.5px; color: var(--ww-ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ww-watch-where { margin: 3px 0 0; font-size: 13.5px; color: var(--ww-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ww-watch-where b { color: var(--ww-violet-dark); }
+.ww-watch-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px; }
+.ww-watch-follow { display: inline-flex; align-items: center; gap: 8px; padding: 6px 10px; border-radius: 10px; background: var(--ww-soft); font: 600 13.5px/1 var(--font-onest), system-ui, sans-serif; color: var(--ww-ink); cursor: pointer; user-select: none; }
+.ww-watch-follow input { position: absolute; opacity: 0; pointer-events: none; }
+.ww-watch-switch { position: relative; width: 34px; height: 20px; border-radius: 99px; background: #c9cfe3; transition: background .2s; }
+.ww-watch-switch::after { content: ''; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgba(0, 0, 0, .2); transition: transform .2s; }
+.ww-watch-follow input:checked + .ww-watch-switch { background: var(--ww-violet); }
+.ww-watch-follow input:checked + .ww-watch-switch::after { transform: translateX(14px); }
+.ww-watch-follow input:focus-visible + .ww-watch-switch { outline: 2px solid var(--ww-violet); outline-offset: 2px; }
+
+.ww-watch-pages { display: flex; align-items: stretch; gap: 6px; padding: 8px; border-radius: var(--ww-r-lg); border: 1px solid var(--ww-line); background: var(--ww-paper); }
+.ww-watch-arrow { flex: none; width: 34px; border-radius: 10px; background: var(--ww-soft); color: var(--ww-ink); font-size: 22px; line-height: 1; }
+.ww-watch-arrow:hover:not(:disabled) { background: var(--ww-violet-fill); color: var(--ww-violet-dark); }
+.ww-watch-arrow:disabled { opacity: .35; }
+.ww-watch-strip { flex: 1; min-width: 0; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: thin; padding-bottom: 2px; }
+.ww-watch-group { flex: none; display: flex; flex-direction: column; gap: 4px; padding: 4px 8px 6px; border-radius: 10px; background: var(--ww-desk, #f3f5fc); max-width: 16rem; }
+.ww-watch-gtitle { font-size: 11px; font-weight: 600; color: var(--ww-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-transform: uppercase; letter-spacing: .03em; }
+.ww-watch-chips { display: flex; gap: 4px; }
+.ww-watch-chip {
+  position: relative; min-width: 30px; height: 30px; padding: 0 6px; border-radius: 8px; border: 1.5px solid var(--ww-line);
+  background: var(--ww-paper); color: var(--ww-ink); font: 700 13px/1 var(--font-onest), system-ui, sans-serif; transition: all .15s;
+}
+.ww-watch-chip:hover { border-color: var(--ww-violet); }
+.ww-watch-chip.is-cur { background: var(--ww-violet); border-color: var(--ww-violet); color: #fff; }
+.ww-watch-chip.is-stu::after {
+  content: '👁'; position: absolute; top: -9px; right: -7px; display: grid; place-items: center; width: 18px; height: 18px; border-radius: 50%;
+  background: var(--ww-ok-fill); box-shadow: 0 0 0 2px var(--ww-paper); font-size: 10px;
+}
+.ww-watch-chip.is-stu:not(.is-cur) { border-color: var(--ww-ok); color: var(--ww-ok); }
+.ww-watch-away { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 12px; background: var(--ww-yellow-fill, #fff4d6); color: var(--ww-ink); font-size: 14px; }

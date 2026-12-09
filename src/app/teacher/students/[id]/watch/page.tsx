@@ -19,12 +19,15 @@ export default async function WatchStudentPage({ params, searchParams }: { param
   const name = (profile.full_name as string) || t('Учень');
 
   return (
-    <main className="mx-auto max-w-[1400px] px-4 py-6">
-      <div className="mb-4 flex flex-wrap items-center gap-x-4 gap-y-2">
+    <main className="mx-auto max-w-[1400px] px-4 py-5">
+      <div className="mb-3 flex flex-wrap items-center gap-x-3 gap-y-1">
         <Link href={`/teacher/students/${params.id}`} className="text-sm text-paper-muted hover:text-gold">
-          {t('← {name}', { name })}
+          {t('← Картка учня')}
         </Link>
-        <h1 className="font-display text-2xl text-paper">{t('Відповіді учня: {name}', { name })}</h1>
+        <span className="text-paper-muted" aria-hidden="true">
+          ·
+        </span>
+        <h1 className="font-display text-lg text-paper">{t('Урок наживо')}</h1>
         <InfoSticker
           icon="eye"
           label={t('Що бачить учень і що бачиш ти')}
@@ -32,7 +35,7 @@ export default async function WatchStudentPage({ params, searchParams }: { param
           items={[
             t('Учень бачить стікер «Викладач бачить твої відповіді».'),
             t('Ти бачиш, що він обирає й вписує у вправах.'),
-            t('Лекцією гортаєш сам — в учня нічого не змінюється.'),
+            t('Гортання сторінок у тебе не змінює нічого в учня.'),
           ]}
         />
       </div>

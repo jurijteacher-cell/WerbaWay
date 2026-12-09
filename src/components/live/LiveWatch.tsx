@@ -33,6 +33,29 @@ export function LiveWatch({ topic, name, studentId }: { topic: string; name: str
   const [pk, setPk] = useState(0);
   const viewRef = useRef<number | null>(null);
   viewRef.current = view;
+  /** «Іти за учнем»: учень перегорнув сторінку — викладача переносить туди ж, навіть якщо він гортав сам */
+  const [follow, setFollow] = useState(true);
+  useEffect(() => {
+    try {
+      if (localStorage.getItem('ww_watch_follow') === '0') setFollow(false);
+    } catch {
+      /* ignore */
+    }
+  }, []);
+  const followRef = useRef(follow);
+  followRef.current = follow;
+  const setFollowSaved = (v: boolean) => {
+    setFollow(v);
+    try {
+      localStorage.setItem('ww_watch_follow', v ? '1' : '0');
+    } catch {
+      /* ignore */
+    }
+    if (v) {
+      setView(null);
+      setPk((k) => k + 1);
+    }
+  };
   const stageRef = useRef<HTMLDivElement>(null);
   const tabRef = useRef<string | undefined>(undefined);
   /** key вікна вправи → scope → стан, який прислав учень */
@@ -73,7 +96,11 @@ export function LiveWatch({ topic, name, studentId }: { topic: string; name: str
       push(m.key, m.s ?? {}, m.full);
     },
     onPresence: (all) => {
-      const s = pickStudent(all);
+      // «липка» вкладка: якщо в учня дві видимі вкладки з лекцією (телефон + ноутбук, два монітори),
+      // pickStudent обирав найсвіжішу — і викладача перемикало туди-сюди з перезавантаженням усіх вправ.
+      // Тепер лишаємось на поточній, поки вона жива, у лекції й перед очима.
+      const keep = all.find((p) => p.role === 'student' && p.tab && p.tab === tabRef.current && p.mode === 'lesson' && p.vis !== false);
+      const s = keep ?? pickStudent(all);
       setStudent(s);
       const tab = s?.mode === 'lesson' ? s.tab : undefined;
       if (tab !== tabRef.current) {
@@ -142,9 +169,17 @@ export function LiveWatch({ topic, name, studentId }: { topic: string; name: str
     setView(n);
     setPk((k) => k + 1);
   };
-  // учень перегорнув сторінку, а викладач його «слідкує» — блокнот іде за ним
+  // учень перегорнув сторінку: з «Іти за учнем» викладача переносить туди ж (навіть якщо він гортав сам),
+  // без нього — лише коли викладач і так дивиться екран учня
+  const prevPg = useRef<number | null>(null);
   useEffect(() => {
-    if (viewRef.current === null && studentPg !== null) setPk((k) => k + 1);
+    if (studentPg === null) return;
+    const moved = prevPg.current !== null && prevPg.current !== studentPg;
+    prevPg.current = studentPg;
+    if (followRef.current && moved && viewRef.current !== null) {
+      setView(null);
+      setPk((k) => k + 1);
+    } else if (viewRef.current === null) setPk((k) => k + 1);
   }, [studentPg]);
   const label = (p: BookPage) => (p.kind === 'text' || p.kind === 'goal' ? p.section : p.label);
 
@@ -166,81 +201,143 @@ export function LiveWatch({ topic, name, studentId }: { topic: string; name: str
     else groups.push({ title, items: [i] });
   });
 
+  useEffect(() => {
+    // тримаємо поточну сторінку посередині смуги (лише по горизонталі — сторінку не крутимо)
+    const chip = document.querySelector<HTMLElement>('.ww-watch-chip.is-cur');
+    const strip = chip?.closest<HTMLElement>('.ww-watch-strip');
+    if (chip && strip) {
+      const d = chip.getBoundingClientRect().left - strip.getBoundingClientRect().left - strip.clientWidth / 2 + chip.offsetWidth / 2;
+      strip.scrollBy({ left: d, behavior: 'smooth' });
+    }
+  }, [cur, pages.length]);
+  const initials = name
+    .split(/\s+/)
+    .filter(Boolean)
+    .slice(0, 2)
+    .map((w) => w[0]?.toUpperCase())
+    .join('');
+  const live = link === 'online' && inLesson;
+  const stuPage = studentPg !== null ? pages[studentPg] : undefined;
+  const away = studentPg !== null && cur >= 0 && cur !== studentPg;
+
   return (
     <div className="flex flex-col gap-3">
-      <div className="flex flex-wrap items-center gap-3">
-        <span className="flex items-center gap-2 text-sm text-paper-muted">
-          <span className={`inline-block h-2.5 w-2.5 rounded-full ${inLesson ? 'bg-correct' : student ? 'bg-gold-fill' : 'bg-paper-muted'}`} />
-          {inLesson
-            ? t('у лекції: {title}', { title: student?.title || slug || '' })
-            : student
-              ? t('на сайті')
-              : t('не в мережі')}
-        </span>
-        <span className="flex-1" />
-        <button
-          type="button"
-          onClick={() => {
-            setGen((g) => g + 1); // вікна вправ відкриються заново й самі попросять стан
-          }}
-          disabled={!inLesson || link !== 'online'}
-          className="ww-btn ww-btn-sm ww-btn-ghost"
-          title={t('Якщо відповіді відстали від екрана учня')}
-        >
-          ⟳ {t('Оновити відповіді')}
-        </button>
-        {slug && studentId && (
-          <Link href={`/learn/${slug}`} className="ww-btn ww-btn-ghost" target="_blank">
-            {t('Відкрити лекцію ↗')}
-          </Link>
-        )}
-      </div>
-
-      {pages.length > 0 && inLesson && (
-        <div className="ww-live-nav">
-          <select
-            className="ww-live-select"
-            value={following ? 's' : String(cur)}
-            onChange={(e) => jump(e.target.value === 's' ? null : Number(e.target.value))}
-            aria-label={t('Сторінка лекції')}
+      <section className="ww-watch-bar" aria-label={t('Урок наживо')}>
+        <div className="ww-watch-who">
+          <span className={`ww-watch-ava${live ? ' is-live' : student ? ' is-site' : ''}`} aria-hidden="true">
+            {initials || '?'}
+            <i />
+          </span>
+          <div className="min-w-0">
+            <p className="ww-watch-name">{name}</p>
+            <p className="ww-watch-state">
+              {link !== 'online'
+                ? t('підключаюсь…')
+                : inLesson
+                  ? t('у лекції зараз')
+                  : student
+                    ? t('на сайті, не в лекції')
+                    : t('не в мережі')}
+            </p>
+          </div>
+        </div>
+        <div className="ww-watch-lesson">
+          {inLesson ? (
+            <>
+              <p className="ww-watch-title">{student?.title || slug || ''}</p>
+              <p className="ww-watch-where">
+                {stuPage && studentPg !== null ? (
+                  <>
+                    <span className="ww-watch-eye">👁</span> {t('учень на сторінці')} <b>{studentPg + 1}</b>/{pages.length} · {label(stuPage)}
+                  </>
+                ) : (
+                  t('сторінка учня ще невідома')
+                )}
+              </p>
+            </>
+          ) : (
+            <p className="ww-watch-where">{status}</p>
+          )}
+        </div>
+        <div className="ww-watch-actions">
+          <label className="ww-watch-follow" title={t('Учень перегорнув сторінку — тебе переносить туди ж')}>
+            <input type="checkbox" checked={follow} onChange={(e) => setFollowSaved(e.target.checked)} />
+            <span className="ww-watch-switch" aria-hidden="true" />
+            {t('Іти за учнем')}
+          </label>
+          <button
+            type="button"
+            onClick={() => setGen((g) => g + 1)}
+            disabled={!inLesson || link !== 'online'}
+            className="ww-btn ww-btn-sm ww-btn-secondary"
+            title={t('Якщо відповіді відстали від екрана учня')}
           >
-            <option value="s">
-              👁 {t('Екран учня наживо')} · {studentPg !== null ? `${studentPg + 1}/${pages.length}` : '—'}
-            </option>
-            {groups.map((g) => (
-              <optgroup key={`${g.title}-${g.items[0]}`} label={g.title}>
-                {g.items.map((i) => (
-                  <option key={pages[i].key} value={i}>
-                    {i + 1}/{pages.length} · {label(pages[i])}
-                    {i === studentPg ? ' 👁' : ''}
-                  </option>
-                ))}
-              </optgroup>
-            ))}
-          </select>
-          {studentPg !== null && (
-            <button type="button" className="ww-btn ww-btn-sm ww-btn-accent" onClick={() => jump(null)} disabled={following}>
-              👁 {t('До учня')}
-            </button>
+            ⟳ {t('Оновити')}
+          </button>
+          {slug && studentId && (
+            <Link href={`/learn/${slug}`} className="ww-btn ww-btn-sm ww-btn-secondary" target="_blank">
+              {t('Лекція ↗')}
+            </Link>
           )}
           <InfoSticker
             label={t('Підказка про гортання')}
-            title={t('Гортання в класі')}
+            title={t('Як працює урок наживо')}
             items={[
-              t('Гортай і клікай «Далі» чи список сторінок у кадрі — учень лишається, де був.'),
-              t('«👁 Екран учня наживо» — іти за сторінкою учня; «До учня» повертає до нього.'),
-              t('«Оновити відповіді» — якщо відповіді відстали від екрана учня.'),
+              t('Учень гортає лекцію — з «Іти за учнем» тебе переносить на ту саму сторінку.'),
+              t('Можеш гортати сам: учня це не чіпає. Кнопка «До учня» повертає на його сторінку.'),
+              t('Відповіді у вправах приходять наживо. «Оновити» — якщо відстали.'),
             ]}
             place="down-end"
             tone="sky"
           />
+        </div>
+      </section>
+
+      {pages.length > 0 && inLesson && (
+        <nav className="ww-watch-pages" aria-label={t('Сторінки лекції')}>
+          <button type="button" className="ww-watch-arrow" disabled={cur <= 0} onClick={() => jump(cur - 1)} aria-label={t('Попередня сторінка')}>
+            ‹
+          </button>
+          <div className="ww-watch-strip">
+            {groups.map((g) => (
+              <div key={`${g.title}-${g.items[0]}`} className="ww-watch-group" title={g.title}>
+                <span className="ww-watch-gtitle">{g.title}</span>
+                <span className="ww-watch-chips">
+                  {g.items.map((i) => (
+                    <button
+                      key={pages[i].key}
+                      type="button"
+                      className={`ww-watch-chip${i === cur ? ' is-cur' : ''}${i === studentPg ? ' is-stu' : ''}`}
+                      onClick={() => jump(i)}
+                      title={`${i + 1}. ${label(pages[i])}${i === studentPg ? ` — ${t('тут учень')}` : ''}`}
+                      aria-current={i === cur ? 'page' : undefined}
+                    >
+                      {i + 1}
+                    </button>
+                  ))}
+                </span>
+              </div>
+            ))}
+          </div>
+          <button type="button" className="ww-watch-arrow" disabled={cur >= pages.length - 1} onClick={() => jump(cur + 1)} aria-label={t('Наступна сторінка')}>
+            ›
+          </button>
+        </nav>
+      )}
+
+      {away && inLesson && (
+        <div className="ww-watch-away" role="status">
+          {t('Ти на сторінці {a}, учень — на {b}.', { a: cur + 1, b: (studentPg ?? 0) + 1 })}
+          <button type="button" className="ww-btn ww-btn-sm ww-btn-accent" onClick={() => jump(null)}>
+            👁 {t('До учня')}
+          </button>
         </div>
       )}
 
       <div className="ww-live-stage">
         {status && <p className="ww-live-status">{status}</p>}
         {own && inLesson && (
-          <div ref={stageRef} className="ww-live-own" style={{ height: '80vh' }}>
+          <div ref={stageRef} className="ww-live-own" style={{ height: '78vh' }}>
             <div className="lp-root">
               <LessonPager
                 key={`${gen}-${pk}-${lecturePath}`}
