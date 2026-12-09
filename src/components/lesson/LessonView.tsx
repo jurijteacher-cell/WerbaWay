@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { buildPages, type ParsedPage } from '@/lib/pages/pages';
 import { HomeworkDone } from './HomeworkDone';
+import { HwPageBeacon } from './HwPageBeacon';
 import { Blocks } from './LessonBlocks';
 import { LessonPager } from './LessonPager';
 import { PageList } from './PageList';
@@ -125,9 +126,12 @@ export function LessonView({ page, mode, hw, pageIndex = 0, teacherNotes, public
         <div className="lp-layout">
           <div className="lp-col">
             <article className="lp-prose">
-              {homework.map((s) => (
-                <Blocks key={s.id} blocks={s.blocks} />
+              {homework.map((s, i) => (
+                <section key={s.id} data-hw-idx={i}>
+                  <Blocks blocks={s.blocks} />
+                </section>
               ))}
+              <HwPageBeacon />
             </article>
             {hw && <HomeworkDone slug={meta.slug} assigned={hw.assigned} done={hw.done} />}
           </div>

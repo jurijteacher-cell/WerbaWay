@@ -28,8 +28,11 @@ export function LessonPager({
   doneHref = '/learn',
   watch = false,
   onPage,
+  goto,
   progress,
 }: {
+  /** зовнішнє гортання без перемонтування ("Дивитися": учень перейшов, смуга сторінок); seq — щоб той самий n теж спрацював */
+  goto?: { n: number; seq: number };
   /**
    * Прогрес учня з акаунтом: сторінка вважається пройденою лише після кнопки «Пройдено».
    * Без нього (гість за посиланням, викладач, «Дивитися») лишається проста відмітка відвіданих.
@@ -65,6 +68,34 @@ export function LessonPager({
   const [hwNew, setHwNew] = useState(false);
   const pagesRef = useRef(pages);
   pagesRef.current = pages;
+
+  // зовнішнє гортання: новий seq → на сторінку n (onPage не викликаємо — це не викладач гортав)
+  const gotoMounted = useRef(false);
+  useEffect(() => {
+    // на монтуванні сторінку задає initial; старий goto (з попереднього блокнота) не застосовуємо
+    if (!gotoMounted.current) {
+      gotoMounted.current = true;
+      return;
+    }
+    if (!goto) return;
+    const n = Math.min(Math.max(goto.n, 0), pages.length - 1);
+    setIdx((cur) => {
+      if (cur !== n) setDir(n > cur ? 'next' : 'prev');
+      return n;
+    });
+    setListOpen(false);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [goto?.seq]);
+
+  // «Дивитися»: уже відкриті сторінки з вправами не розмонтовуємо — вікна вправ лишаються живими
+  // й отримують відповіді учня у фоні, тож повернення на них миттєве (раніше кожен перехід = завантаження iframe)
+  const [kept, setKept] = useState<number[]>([]);
+  useEffect(() => {
+    if (!watch) return;
+    const p = pages[idx];
+    if (!p || p.kind === 'text' || p.kind === 'goal') return;
+    setKept((k) => [...k.filter((x) => x !== idx), idx].slice(-8));
+  }, [watch, idx, pages]);
 
   // відвідані сторінки — лише зручність на цьому пристрої
   useEffect(() => {
@@ -291,13 +322,29 @@ export function LessonPager({
 
         <div ref={bookRef} className="lp-book">
           {/* новий key → аркуш монтується заново, і анімація появи програється сама */}
-          <section
-            key={page.key}
-            className={`lp-sheet is-current${dir ? ` enter-${dir}` : ''}`}
-            data-kind={page.kind}
-          >
-            <SheetBody page={page} index={idx} total={pages.length} watch={watch} />
-          </section>
+          {watch ? (
+            <>
+              {[...new Set([...kept, idx])].sort((a, b) => a - b).map((i) =>
+                i === idx ? (
+                  <section key={pages[i].key} className="lp-sheet is-current" data-kind={pages[i].kind}>
+                    <SheetBody page={pages[i]} index={i} total={pages.length} watch />
+                  </section>
+                ) : (
+                  <section key={pages[i].key} className="lp-sheet lp-sheet-kept" data-kind={pages[i].kind} aria-hidden="true">
+                    <SheetBody page={pages[i]} index={i} total={pages.length} watch />
+                  </section>
+                )
+              )}
+            </>
+          ) : (
+            <section
+              key={page.key}
+              className={`lp-sheet is-current${dir ? ` enter-${dir}` : ''}`}
+              data-kind={page.kind}
+            >
+              <SheetBody page={page} index={idx} total={pages.length} watch={watch} />
+            </section>
+          )}
         </div>
 
         {tracked && needsWriting(page) && <WrittenAnswer

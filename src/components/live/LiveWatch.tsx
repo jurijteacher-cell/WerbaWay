@@ -29,8 +29,10 @@ export function LiveWatch({ topic, name, studentId }: { topic: string; name: str
   const [view, setView] = useState<number | null>(null);
   /** лічильник перемонтування вікон вправ: нова вкладка учня, «Оновити відповіді» */
   const [gen, setGen] = useState(0);
-  /** лічильник перемонтування блокнота: зовнішнє гортання (список, «До учня», учень перейшов) */
-  const [pk, setPk] = useState(0);
+  /** зовнішнє гортання блокнота без перемонтування (смуга сторінок, «До учня», учень перейшов) */
+  const [goto, setGoto] = useState<{ n: number; seq: number } | undefined>(undefined);
+  const gotoSeq = useRef(0);
+  const goPage = (n: number) => setGoto({ n, seq: ++gotoSeq.current });
   const viewRef = useRef<number | null>(null);
   viewRef.current = view;
   /** «Іти за учнем»: учень перегорнув сторінку — викладача переносить туди ж, навіть якщо він гортав сам */
@@ -53,7 +55,7 @@ export function LiveWatch({ topic, name, studentId }: { topic: string; name: str
     }
     if (v) {
       setView(null);
-      setPk((k) => k + 1);
+      if (studentPgRef.current !== null) goPage(studentPgRef.current);
     }
   };
   const stageRef = useRef<HTMLDivElement>(null);
@@ -145,7 +147,8 @@ export function LiveWatch({ topic, name, studentId }: { topic: string; name: str
   useEffect(() => {
     if (!lecturePath || lesson?.path === lecturePath) return;
     let off = false;
-    fetch(`/api/teacher/live-lesson?path=${encodeURIComponent(lecturePath)}`)
+    // сторінки мовою учня: переклад може сховати блок (@hide) — номери сторінок мають збігатися з його
+    fetch(`/api/teacher/live-lesson?path=${encodeURIComponent(lecturePath)}${student?.lang ? `&lang=${encodeURIComponent(student.lang)}` : ''}`)
       .then((r) => (r.ok ? r.json() : null))
       .then((d: { title?: string; pages?: BookPage[] } | null) => {
         if (off || !d?.pages?.length) return;
@@ -165,9 +168,12 @@ export function LiveWatch({ topic, name, studentId }: { topic: string; name: str
   const cur = pages.length ? Math.min(view ?? studentPg ?? 0, pages.length - 1) : -1;
   const own = cur >= 0 ? pages[cur] : undefined;
   const following = view === null;
+  const studentPgRef = useRef<number | null>(null);
+  studentPgRef.current = studentPg;
   const jump = (n: number | null) => {
     setView(n);
-    setPk((k) => k + 1);
+    const to = n ?? studentPg;
+    if (to !== null) goPage(to);
   };
   // учень перегорнув сторінку: з «Іти за учнем» викладача переносить туди ж (навіть якщо він гортав сам),
   // без нього — лише коли викладач і так дивиться екран учня
@@ -178,8 +184,8 @@ export function LiveWatch({ topic, name, studentId }: { topic: string; name: str
     prevPg.current = studentPg;
     if (followRef.current && moved && viewRef.current !== null) {
       setView(null);
-      setPk((k) => k + 1);
-    } else if (viewRef.current === null) setPk((k) => k + 1);
+      goPage(studentPg);
+    } else if (viewRef.current === null) goPage(studentPg);
   }, [studentPg]);
   const label = (p: BookPage) => (p.kind === 'text' || p.kind === 'goal' ? p.section : p.label);
 
@@ -340,7 +346,7 @@ export function LiveWatch({ topic, name, studentId }: { topic: string; name: str
           <div ref={stageRef} className="ww-live-own" style={{ height: '78vh' }}>
             <div className="lp-root">
               <LessonPager
-                key={`${gen}-${pk}-${lecturePath}`}
+                key={`${gen}-${lecturePath}`}
                 slug={slug ?? ''}
                 pages={pages}
                 initial={cur}
@@ -348,6 +354,7 @@ export function LiveWatch({ topic, name, studentId }: { topic: string; name: str
                 doneHref={null}
                 watch
                 onPage={(i) => setView(i)}
+                goto={goto}
               />
             </div>
           </div>

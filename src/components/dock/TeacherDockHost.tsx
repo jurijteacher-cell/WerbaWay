@@ -106,7 +106,8 @@ function Host({ pathname }: { pathname: string }) {
         key={target}
         studentId={target}
         name={name}
-        defaultOpen={wantOpen || (inClass && qs.dock)}
+        // «Урок наживо» (/watch): чат з учнем одразу відкритий — бачиш відповіді й пишеш в одному вікні
+        defaultOpen={wantOpen || (inClass && (qs.dock || /\/watch\/?$/.test(pathname)))}
         initialFilterLesson={inClass ? qs.lesson : undefined}
         onBack={() => {
           setPicked(null);

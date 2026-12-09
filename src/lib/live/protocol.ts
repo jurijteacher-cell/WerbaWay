@@ -61,6 +61,8 @@ export type Presence = {
   tab?: string;
   vis?: boolean;
   pg?: number;
+  /** мова сайту учня (uk/ru/pl/en): викладач будує сторінки лекції тією ж мовою, щоб номери збігались */
+  lang?: string;
   watch?: string;
   at: number;
 };

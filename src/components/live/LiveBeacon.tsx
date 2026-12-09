@@ -82,6 +82,7 @@ function BeaconInner({ topic, name }: { topic: string; name?: string }) {
     pg: isLessonPath(pathRef.current) ? pgRef.current ?? pageFromUrl() : undefined,
     tab: tabRef.current,
     vis: visRef.current,
+    lang: typeof document !== 'undefined' ? document.documentElement.lang || undefined : undefined,
     at: Date.now(),
   });
 

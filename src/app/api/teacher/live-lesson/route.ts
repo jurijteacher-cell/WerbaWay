@@ -24,7 +24,9 @@ export async function GET(req: Request) {
   const path = new URL(req.url).searchParams.get('path') ?? '';
   const token = /^\/s\/([A-Za-z0-9_-]{8,40})(\/hw)?\/?$/.exec(path)?.[1];
   const slug = token ? await sharedSlug(token) : lessonSlugOf(path);
-  const page = slug ? loadPage(slug, getLocale()) : null;
+  // мовою учня (з його присутності), інакше — мовою викладача
+  const lang = new URL(req.url).searchParams.get('lang') ?? undefined;
+  const page = slug ? loadPage(slug, getLocale({ lang })) : null;
   if (!page) return NextResponse.json({ error: 'not found' }, { status: 404 });
   // учень у домашці (/hw) — віддаємо її сторінки, а не лекції
   const hw = /\/hw\/?$/.test(path);
