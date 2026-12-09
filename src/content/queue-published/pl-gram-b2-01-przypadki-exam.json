@@ -13,12 +13,48 @@
       "title": "Czytanie: prawda czy fałsz?",
       "instruction": "Przeczytaj tekst „Rok we Wrocławiu”. Zdecyduj, czy zdanie jest zgodne z tekstem.",
       "items": [
-        { "id": "e1-1", "statement": "Oksana przyjechała do Wrocławia samolotem.", "answer": false, "explanation": "Wysiadła z pociągu na dworcu." },
-        { "id": "e1-2", "statement": "Na początku Oksana mieszkała u koleżanki ze studiów.", "answer": true, "explanation": "Pierwszy miesiąc spała u koleżanki na kanapie." },
-        { "id": "e1-3", "statement": "Oksana dostała pracę od razu po przyjeździe.", "answer": false, "explanation": "Przez pierwszy miesiąc szukała pracy i długo nikt nie odpowiadał." },
-        { "id": "e1-4", "statement": "Szef Oksany spokojnie tłumaczy jej to, czego ona nie rozumie.", "answer": true, "explanation": "Pan Marek jest wymagający, ale tłumaczy spokojnie." },
-        { "id": "e1-5", "statement": "O wolnym pokoju Oksana dowiedziała się z ogłoszenia w internecie.", "answer": false, "explanation": "Usłyszała rozmowę w tramwaju." },
-        { "id": "e1-6", "statement": "Mąż pani Haliny pracował jako kierowca autobusu.", "answer": false, "explanation": "Był motorniczym, czyli prowadził tramwaj." }
+        {
+          "id": "e1-1",
+          "statement": "Oksana przyjechała do Wrocławia samolotem.",
+          "answer": false,
+          "explanation": "Wysiadła z pociągu na dworcu.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "e1-2",
+          "statement": "Na początku Oksana mieszkała u koleżanki ze studiów.",
+          "answer": true,
+          "explanation": "Pierwszy miesiąc spała u koleżanki na kanapie.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "e1-3",
+          "statement": "Oksana dostała pracę od razu po przyjeździe.",
+          "answer": false,
+          "explanation": "Przez pierwszy miesiąc szukała pracy i długo nikt nie odpowiadał.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "e1-4",
+          "statement": "Szef Oksany spokojnie tłumaczy jej to, czego ona nie rozumie.",
+          "answer": true,
+          "explanation": "Pan Marek jest wymagający, ale tłumaczy spokojnie.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "e1-5",
+          "statement": "O wolnym pokoju Oksana dowiedziała się z ogłoszenia w internecie.",
+          "answer": false,
+          "explanation": "Usłyszała rozmowę w tramwaju.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "e1-6",
+          "statement": "Mąż pani Haliny pracował jako kierowca autobusu.",
+          "answer": false,
+          "explanation": "Był motorniczym, czyli prowadził tramwaj.",
+          "grammar_point": "czytanie"
+        }
       ]
     }
   ]

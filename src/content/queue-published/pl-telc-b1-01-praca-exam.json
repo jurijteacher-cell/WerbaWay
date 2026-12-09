@@ -13,12 +13,48 @@
       "title": "Czytanie: prawda czy fałsz?",
       "instruction": "Przeczytaj tekst jeszcze raz i zdecyduj, czy zdania są prawdziwe, czy fałszywe. Na egzaminie telc taki format ma część 4 czytania.",
       "items": [
-        {"id": "e1-1", "statement": "Marta przez dziewięć lat pracowała jako księgowa.", "answer": true, "explanation": "Tak: przez dziewięć lat była księgową w dużej firmie."},
-        {"id": "e1-2", "statement": "Marta zaczęła piec chleb dopiero po kursie.", "answer": false, "explanation": "Piekła wcześniej, w weekendy — najpierw dla rodziny, potem dla sąsiadów. Kurs zrobiła później."},
-        {"id": "e1-3", "statement": "Andrij uczył się polskiego w szkole wieczorowej.", "answer": false, "explanation": "Uczył się wieczorami, ale online, z nauczycielką."},
-        {"id": "e1-4", "statement": "Dziś Andrij prowadzi tramwaj.", "answer": true, "explanation": "Tak: kieruje tramwajem we Wrocławiu."},
-        {"id": "e1-5", "statement": "Po studiach Ewa pracowała jako adwokatka.", "answer": false, "explanation": "Skończyła prawo, ale pracowała jako asystentka w kancelarii."},
-        {"id": "e1-6", "statement": "Salon Ewy jest pod piekarnią, w której pracuje Marta.", "answer": false, "explanation": "Salon jest nad piekarnią, nie pod nią."}
+        {
+          "id": "e1-1",
+          "statement": "Marta przez dziewięć lat pracowała jako księgowa.",
+          "answer": true,
+          "explanation": "Tak: przez dziewięć lat była księgową w dużej firmie.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "e1-2",
+          "statement": "Marta zaczęła piec chleb dopiero po kursie.",
+          "answer": false,
+          "explanation": "Piekła wcześniej, w weekendy — najpierw dla rodziny, potem dla sąsiadów. Kurs zrobiła później.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "e1-3",
+          "statement": "Andrij uczył się polskiego w szkole wieczorowej.",
+          "answer": false,
+          "explanation": "Uczył się wieczorami, ale online, z nauczycielką.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "e1-4",
+          "statement": "Dziś Andrij prowadzi tramwaj.",
+          "answer": true,
+          "explanation": "Tak: kieruje tramwajem we Wrocławiu.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "e1-5",
+          "statement": "Po studiach Ewa pracowała jako adwokatka.",
+          "answer": false,
+          "explanation": "Skończyła prawo, ale pracowała jako asystentka w kancelarii.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "e1-6",
+          "statement": "Salon Ewy jest pod piekarnią, w której pracuje Marta.",
+          "answer": false,
+          "explanation": "Salon jest nad piekarnią, nie pod nią.",
+          "grammar_point": "czytanie"
+        }
       ]
     }
   ]

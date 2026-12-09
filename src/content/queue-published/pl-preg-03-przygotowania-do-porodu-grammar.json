@@ -19,7 +19,8 @@
             "oddychaj"
           ],
           "answer": "oddychaj",
-          "explanation": "Mówimy do jednej osoby, więc forma na ty."
+          "explanation": "Mówimy do jednej osoby, więc forma na ty.",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g1-2",
@@ -29,7 +30,8 @@
             "znajdź"
           ],
           "answer": "znajdźcie",
-          "explanation": "Zwracamy się do grupy, więc końcówka -cie."
+          "explanation": "Zwracamy się do grupy, więc końcówka -cie.",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g1-3",
@@ -39,7 +41,8 @@
             "Zrób"
           ],
           "answer": "Zróbmy",
-          "explanation": "Propozycja dla całej grupy razem: forma na my."
+          "explanation": "Propozycja dla całej grupy razem: forma na my.",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g1-4",
@@ -49,7 +52,8 @@
             "usiądzie"
           ],
           "answer": "usiądzie",
-          "explanation": "Po niech stoi zwykła forma on / ona, nie rozkazująca."
+          "explanation": "Po niech stoi zwykła forma on / ona, nie rozkazująca.",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g1-5",
@@ -59,7 +63,8 @@
             "czekać"
           ],
           "answer": "czekać",
-          "explanation": "Po proszę zawsze bezokolicznik."
+          "explanation": "Po proszę zawsze bezokolicznik.",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g1-6",
@@ -69,7 +74,8 @@
             "włóżcie"
           ],
           "answer": "włóż",
-          "explanation": "Jedna osoba, więc forma na ty."
+          "explanation": "Jedna osoba, więc forma na ty.",
+          "grammar_point": "rozkaznik-pelny"
         }
       ]
     },
@@ -82,42 +88,50 @@
         {
           "id": "g2-1",
           "left": "oddychać",
-          "right": "oddychaj"
+          "right": "oddychaj",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g2-2",
           "left": "wziąć",
-          "right": "weź"
+          "right": "weź",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g2-3",
           "left": "być",
-          "right": "bądź"
+          "right": "bądź",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g2-4",
           "left": "jeść",
-          "right": "jedz"
+          "right": "jedz",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g2-5",
           "left": "pić",
-          "right": "pij"
+          "right": "pij",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g2-6",
           "left": "spać",
-          "right": "śpij"
+          "right": "śpij",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g2-7",
           "left": "dać",
-          "right": "daj"
+          "right": "daj",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g2-8",
           "left": "iść",
-          "right": "idź"
+          "right": "idź",
+          "grammar_point": "rozkaznik-pelny"
         }
       ]
     },
@@ -130,37 +144,44 @@
         {
           "id": "g3-1",
           "text": "ona pisze → ___",
-          "answer": "pisz"
+          "answer": "pisz",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g3-2",
           "text": "on czeka → ___",
-          "answer": "czekaj"
+          "answer": "czekaj",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g3-3",
           "text": "ona myje → ___",
-          "answer": "myj"
+          "answer": "myj",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g3-4",
           "text": "on siada → ___",
-          "answer": "siadaj"
+          "answer": "siadaj",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g3-5",
           "text": "ona zamyka → ___",
-          "answer": "zamykaj"
+          "answer": "zamykaj",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g3-6",
           "text": "on mówi → ___",
-          "answer": "mów"
+          "answer": "mów",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g3-7",
           "text": "ona wraca → ___",
-          "answer": "wracaj"
+          "answer": "wracaj",
+          "grammar_point": "rozkaznik-pelny"
         }
       ]
     },
@@ -173,32 +194,38 @@
         {
           "id": "g4-1",
           "prompt": "Proszę się położyć na lewym boku.",
-          "answer": "Połóż się na lewym boku."
+          "answer": "Połóż się na lewym boku.",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g4-2",
           "prompt": "Proszę wypełnić formularz na miejscu.",
-          "answer": "Wypełnij formularz na miejscu."
+          "answer": "Wypełnij formularz na miejscu.",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g4-3",
           "prompt": "Proszę nie wstawać przez godzinę.",
-          "answer": "Nie wstawaj przez godzinę."
+          "answer": "Nie wstawaj przez godzinę.",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g4-4",
           "prompt": "Proszę podpisać zgodę długopisem.",
-          "answer": "Podpisz zgodę długopisem."
+          "answer": "Podpisz zgodę długopisem.",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g4-5",
           "prompt": "Proszę zabrać ze sobą dowód osobisty.",
-          "answer": "Zabierz ze sobą dowód osobisty."
+          "answer": "Zabierz ze sobą dowód osobisty.",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g4-6",
           "prompt": "Proszę nie otwierać okna na korytarzu.",
-          "answer": "Nie otwieraj okna na korytarzu."
+          "answer": "Nie otwieraj okna na korytarzu.",
+          "grammar_point": "rozkaznik-pelny"
         }
       ]
     },
@@ -216,7 +243,8 @@
             "Rób"
           ],
           "answer": "Rób",
-          "explanation": "Codziennie to zwyczaj, więc forma niedokonana."
+          "explanation": "Codziennie to zwyczaj, więc forma niedokonana.",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g5-2",
@@ -226,7 +254,8 @@
             "Rób"
           ],
           "answer": "Zrób",
-          "explanation": "Jeden raz i od razu: forma dokonana."
+          "explanation": "Jeden raz i od razu: forma dokonana.",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g5-3",
@@ -236,7 +265,8 @@
             "wstań"
           ],
           "answer": "wstawaj",
-          "explanation": "Po nie zawsze forma niedokonana, nawet gdy chodzi o jeden raz."
+          "explanation": "Po nie zawsze forma niedokonana, nawet gdy chodzi o jeden raz.",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g5-4",
@@ -246,7 +276,8 @@
             "Włóż"
           ],
           "answer": "Włóż",
-          "explanation": "Jedna konkretna czynność z wynikiem."
+          "explanation": "Jedna konkretna czynność z wynikiem.",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g5-5",
@@ -256,7 +287,8 @@
             "traktuj"
           ],
           "answer": "traktuj",
-          "explanation": "Przeczenie plus rada ogólna: forma niedokonana."
+          "explanation": "Przeczenie plus rada ogólna: forma niedokonana.",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g5-6",
@@ -266,7 +298,8 @@
             "Potrzymaj"
           ],
           "answer": "Trzymaj",
-          "explanation": "Zawsze to zwyczaj, nie jednorazowa czynność."
+          "explanation": "Zawsze to zwyczaj, nie jednorazowa czynność.",
+          "grammar_point": "rozkaznik-pelny"
         }
       ]
     },
@@ -279,37 +312,44 @@
         {
           "id": "g6-1",
           "text": "___ (spakować) torbę w trzydziestym szóstym tygodniu.",
-          "answer": "Spakuj"
+          "answer": "Spakuj",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g6-2",
           "text": "___ (postawić) ją przy drzwiach i nie chowaj do szafy.",
-          "answer": "Postaw"
+          "answer": "Postaw",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g6-3",
           "text": "Dokumenty ___ (trzymać) osobno, w jednym miejscu.",
-          "answer": "trzymaj"
+          "answer": "trzymaj",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g6-4",
           "text": "___ (zadzwonić) do nas, kiedy skurcze będą regularne.",
-          "answer": "Zadzwoń"
+          "answer": "Zadzwoń",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g6-5",
           "text": "___ (przyjechać) spokojnie, nikt się nie spieszy.",
-          "answer": "Przyjedź"
+          "answer": "Przyjedź",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g6-6",
           "text": "Nie ___ (jeść) dużego posiłku przed wyjazdem.",
-          "answer": "jedz"
+          "answer": "jedz",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g6-7",
           "text": "___ (być) w kontakcie z osobą towarzyszącą.",
-          "answer": "Bądź"
+          "answer": "Bądź",
+          "grammar_point": "rozkaznik-pelny"
         }
       ]
     },
@@ -331,27 +371,32 @@
         {
           "id": "g7-1",
           "text": "___ dowód osobisty i kartę ciąży.",
-          "answer": "weź"
+          "answer": "weź",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g7-2",
           "text": "___ o ładowarce, leży przy łóżku.",
-          "answer": "nie zapomnij"
+          "answer": "nie zapomnij",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g7-3",
           "text": "___ okno w kuchni, zapowiadali deszcz.",
-          "answer": "zamknij"
+          "answer": "zamknij",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g7-4",
           "text": "___ żelazko z gniazdka przed wyjściem.",
-          "answer": "wyłącz"
+          "answer": "wyłącz",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g7-5",
           "text": "___ mi wiadomość, kiedy dojedziesz.",
-          "answer": "napisz"
+          "answer": "napisz",
+          "grammar_point": "rozkaznik-pelny"
         }
       ]
     },
@@ -369,7 +414,8 @@
             "Masz"
           ],
           "answer": "Spróbuj",
-          "explanation": "Spróbuj zamienia polecenie w propozycję."
+          "explanation": "Spróbuj zamienia polecenie w propozycję.",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g8-2",
@@ -379,7 +425,8 @@
             "Rozluźnij"
           ],
           "answer": "Rozluźnij",
-          "explanation": "Do jednej osoby bez proszę używamy formy rozkazującej."
+          "explanation": "Do jednej osoby bez proszę używamy formy rozkazującej.",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g8-3",
@@ -389,7 +436,8 @@
             "zmartw"
           ],
           "answer": "martw",
-          "explanation": "Przeczenie plus forma niedokonana. Się stoi po czasowniku."
+          "explanation": "Przeczenie plus forma niedokonana. Się stoi po czasowniku.",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g8-4",
@@ -399,7 +447,8 @@
             "Postarać"
           ],
           "answer": "Postaraj",
-          "explanation": "Postaraj się to łagodna zachęta, częsta na sali porodowej."
+          "explanation": "Postaraj się to łagodna zachęta, częsta na sali porodowej.",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g8-5",
@@ -409,7 +458,8 @@
             "poczeka"
           ],
           "answer": "poczeka",
-          "explanation": "Po niech zawsze forma on / ona."
+          "explanation": "Po niech zawsze forma on / ona.",
+          "grammar_point": "rozkaznik-pelny"
         },
         {
           "id": "g8-6",
@@ -419,7 +469,8 @@
             "powiedz"
           ],
           "answer": "powiedzieć",
-          "explanation": "Grzeczna prośba do personelu: proszę plus bezokolicznik."
+          "explanation": "Grzeczna prośba do personelu: proszę plus bezokolicznik.",
+          "grammar_point": "rozkaznik-pelny"
         }
       ]
     }

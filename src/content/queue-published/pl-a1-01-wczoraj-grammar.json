@@ -18,7 +18,8 @@
           "options": [
             "jedzie",
             "jechała"
-          ]
+          ],
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "g1-2",
@@ -27,7 +28,8 @@
           "options": [
             "jem",
             "jadłem"
-          ]
+          ],
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "g1-3",
@@ -36,7 +38,8 @@
           "options": [
             "jesteśmy",
             "byliśmy"
-          ]
+          ],
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "g1-4",
@@ -45,7 +48,8 @@
           "options": [
             "kupił",
             "kupuje"
-          ]
+          ],
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "g1-5",
@@ -54,7 +58,8 @@
           "options": [
             "wstaję",
             "wstałem"
-          ]
+          ],
+          "grammar_point": "czas-przeszly"
         }
       ]
     },
@@ -67,32 +72,38 @@
         {
           "id": "g2-1",
           "left": "czekać",
-          "right": "czekałam"
+          "right": "czekałam",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "g2-2",
           "left": "dzwonić",
-          "right": "dzwoniłam"
+          "right": "dzwoniłam",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "g2-3",
           "left": "wracać",
-          "right": "wracałam"
+          "right": "wracałam",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "g2-4",
           "left": "pytać",
-          "right": "pytałam"
+          "right": "pytałam",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "g2-5",
           "left": "sprzątać",
-          "right": "sprzątałam"
+          "right": "sprzątałam",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "g2-6",
           "left": "myć",
-          "right": "myłam"
+          "right": "myłam",
+          "grammar_point": "czas-przeszly"
         }
       ]
     },
@@ -105,27 +116,32 @@
         {
           "id": "g3-1",
           "prompt": "Dziś pracuję w domu. (mężczyzna)",
-          "answer": "Wczoraj pracowałem w domu."
+          "answer": "Wczoraj pracowałem w domu.",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "g3-2",
           "prompt": "Dziś gotuję zupę. (kobieta)",
-          "answer": "Wczoraj gotowałam zupę."
+          "answer": "Wczoraj gotowałam zupę.",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "g3-3",
           "prompt": "Dziś Ewa czeka na autobus.",
-          "answer": "Wczoraj Ewa czekała na autobus."
+          "answer": "Wczoraj Ewa czekała na autobus.",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "g3-4",
           "prompt": "Dziś oni oglądają mecz.",
-          "answer": "Wczoraj oni oglądali mecz."
+          "answer": "Wczoraj oni oglądali mecz.",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "g3-5",
           "prompt": "Dziś jesteśmy w parku. (ja i mój brat)",
-          "answer": "Wczoraj byliśmy w parku."
+          "answer": "Wczoraj byliśmy w parku.",
+          "grammar_point": "czas-przeszly"
         }
       ]
     },
@@ -138,27 +154,32 @@
         {
           "id": "g4-1",
           "prompt": "Adam był w pracy. → Adam i Ola…",
-          "answer": "Adam i Ola byli w pracy."
+          "answer": "Adam i Ola byli w pracy.",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "g4-2",
           "prompt": "Kasia jadła lody. → Kasia i Magda…",
-          "answer": "Kasia i Magda jadły lody."
+          "answer": "Kasia i Magda jadły lody.",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "g4-3",
           "prompt": "Miałem czas. → (my, mężczyźni)",
-          "answer": "Mieliśmy czas."
+          "answer": "Mieliśmy czas.",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "g4-4",
           "prompt": "Chciała iść do domu. → (one)",
-          "answer": "Chciały iść do domu."
+          "answer": "Chciały iść do domu.",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "g4-5",
           "prompt": "Mogłeś przyjść. → (wy, kobiety i mężczyźni)",
-          "answer": "Mogliście przyjść."
+          "answer": "Mogliście przyjść.",
+          "grammar_point": "czas-przeszly"
         }
       ]
     },
@@ -171,37 +192,44 @@
         {
           "id": "g5-1",
           "text": "W sobotę Paweł ___ (wstać) późno.",
-          "answer": "wstał"
+          "answer": "wstał",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "g5-2",
           "text": "Śniadanie jadł dopiero o ___ (10:00).",
-          "answer": "dziesiątej"
+          "answer": "dziesiątej",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "g5-3",
           "text": "Potem ___ (pójść) na basen.",
-          "answer": "poszedł"
+          "answer": "poszedł",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "g5-4",
           "text": "Basen był otwarty do ___ (14:00).",
-          "answer": "czternastej"
+          "answer": "czternastej",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "g5-5",
           "text": "Po południu Paweł i jego dziewczyna ___ (oglądać) film.",
-          "answer": "oglądali"
+          "answer": "oglądali",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "g5-6",
           "text": "Film zaczął się o ___ (19:30, potocznie).",
-          "answer": "wpół do ósmej"
+          "answer": "wpół do ósmej",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "g5-7",
           "text": "Paweł ___ (być) bardzo zadowolony.",
-          "answer": "był"
+          "answer": "był",
+          "grammar_point": "czas-przeszly"
         }
       ]
     },
@@ -219,7 +247,8 @@
             "o trzynastej czterdzieści pięć",
             "za kwadrans druga"
           ],
-          "explanation": "Lotnisko, dworzec, radio — forma oficjalna."
+          "explanation": "Lotnisko, dworzec, radio — forma oficjalna.",
+          "grammar_point": "godzina"
         },
         {
           "id": "g6-2",
@@ -229,7 +258,8 @@
             "o szesnastej trzydzieści",
             "wpół do piątej"
           ],
-          "explanation": "Rodzina i znajomi — mówimy potocznie."
+          "explanation": "Rodzina i znajomi — mówimy potocznie.",
+          "grammar_point": "godzina"
         },
         {
           "id": "g6-3",
@@ -239,7 +269,8 @@
             "osiemnastej",
             "szóstej"
           ],
-          "explanation": "Przychodnia to instytucja — forma oficjalna."
+          "explanation": "Przychodnia to instytucja — forma oficjalna.",
+          "grammar_point": "godzina"
         },
         {
           "id": "g6-4",
@@ -249,7 +280,8 @@
             "dwudziestej drugiej",
             "dziesiątej"
           ],
-          "explanation": "„Kwadrans po” łączymy tylko z zegarem do dwunastu."
+          "explanation": "„Kwadrans po” łączymy tylko z zegarem do dwunastu.",
+          "grammar_point": "godzina"
         }
       ]
     },
@@ -270,22 +302,26 @@
         {
           "id": "g7-1",
           "text": "2:30 to ___.",
-          "answer": "wpół do trzeciej"
+          "answer": "wpół do trzeciej",
+          "grammar_point": "godzina"
         },
         {
           "id": "g7-2",
           "text": "4:45 to ___.",
-          "answer": "za kwadrans piąta"
+          "answer": "za kwadrans piąta",
+          "grammar_point": "godzina"
         },
         {
           "id": "g7-3",
           "text": "11:15 to ___.",
-          "answer": "kwadrans po jedenastej"
+          "answer": "kwadrans po jedenastej",
+          "grammar_point": "godzina"
         },
         {
           "id": "g7-4",
           "text": "8:40 to ___.",
-          "answer": "za dwadzieścia dziewiąta"
+          "answer": "za dwadzieścia dziewiąta",
+          "grammar_point": "godzina"
         }
       ]
     },
@@ -303,7 +339,8 @@
             "idłem",
             "szedłem"
           ],
-          "explanation": "Iść jest nieregularne: szedłem, szłam, szli."
+          "explanation": "Iść jest nieregularne: szedłem, szłam, szli.",
+          "grammar_point": "czas-przeszly-nieregularny"
         },
         {
           "id": "g8-2",
@@ -313,7 +350,8 @@
             "jedłeś",
             "jadłeś"
           ],
-          "explanation": "Jadł- w liczbie pojedynczej. Jedl- tylko w formie -li: jedli."
+          "explanation": "Jadł- w liczbie pojedynczej. Jedl- tylko w formie -li: jedli.",
+          "grammar_point": "czas-przeszly-nieregularny"
         },
         {
           "id": "g8-3",
@@ -323,7 +361,8 @@
             "poszliśmy",
             "poszłyśmy"
           ],
-          "explanation": "W grupie jest mężczyzna, więc -li-."
+          "explanation": "W grupie jest mężczyzna, więc -li-.",
+          "grammar_point": "czas-przeszly-nieregularny"
         },
         {
           "id": "g8-4",
@@ -333,7 +372,8 @@
             "wróciłeś",
             "wróciłaś"
           ],
-          "explanation": "Kobieta: -łaś. Mężczyzna: -łeś."
+          "explanation": "Kobieta: -łaś. Mężczyzna: -łeś.",
+          "grammar_point": "czas-przeszly-nieregularny"
         },
         {
           "id": "g8-5",
@@ -343,7 +383,8 @@
             "mogłam",
             "mogłem"
           ],
-          "explanation": "Kobieta mówi o sobie: mogłam."
+          "explanation": "Kobieta mówi o sobie: mogłam.",
+          "grammar_point": "czas-przeszly-nieregularny"
         },
         {
           "id": "g8-6",
@@ -353,7 +394,8 @@
             "czekały",
             "czekali"
           ],
-          "explanation": "Same kobiety, więc -ły."
+          "explanation": "Same kobiety, więc -ły.",
+          "grammar_point": "czas-przeszly-nieregularny"
         }
       ]
     }

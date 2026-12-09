@@ -19,7 +19,8 @@
             "wpisuję"
           ],
           "answer": "wpisuję",
-          "explanation": "Co miesiąc to powtarzalność, więc forma niedokonana."
+          "explanation": "Co miesiąc to powtarzalność, więc forma niedokonana.",
+          "grammar_point": "aspekt-podstawy"
         },
         {
           "id": "g1-2",
@@ -29,7 +30,8 @@
             "wpisałam"
           ],
           "answer": "wpisałam",
-          "explanation": "Jest efekt i koniec czynności, więc forma dokonana."
+          "explanation": "Jest efekt i koniec czynności, więc forma dokonana.",
+          "grammar_point": "aspekt-podstawy"
         },
         {
           "id": "g1-3",
@@ -39,7 +41,8 @@
             "poczekam"
           ],
           "answer": "czekam",
-          "explanation": "Zwykle opisuje normalną, powtarzalną sytuację."
+          "explanation": "Zwykle opisuje normalną, powtarzalną sytuację.",
+          "grammar_point": "aspekt-podstawy"
         },
         {
           "id": "g1-4",
@@ -49,7 +52,8 @@
             "czekałam"
           ],
           "answer": "poczekałam",
-          "explanation": "Zamknięty odcinek czasu z wynikiem: poczekałam i wyszłam."
+          "explanation": "Zamknięty odcinek czasu z wynikiem: poczekałam i wyszłam.",
+          "grammar_point": "aspekt-podstawy"
         },
         {
           "id": "g1-5",
@@ -59,7 +63,8 @@
             "zrobiło"
           ],
           "answer": "zrobiło",
-          "explanation": "Nagle to sygnał jednego momentu, a więc formy dokonanej."
+          "explanation": "Nagle to sygnał jednego momentu, a więc formy dokonanej.",
+          "grammar_point": "aspekt-podstawy"
         },
         {
           "id": "g1-6",
@@ -69,7 +74,8 @@
             "mierzę"
           ],
           "answer": "mierzę",
-          "explanation": "Zawsze plus teraźniejszość: tylko forma niedokonana."
+          "explanation": "Zawsze plus teraźniejszość: tylko forma niedokonana.",
+          "grammar_point": "aspekt-podstawy"
         }
       ]
     },
@@ -82,42 +88,50 @@
         {
           "id": "g2-1",
           "left": "robić",
-          "right": "zrobić"
+          "right": "zrobić",
+          "grammar_point": "aspekt-podstawy"
         },
         {
           "id": "g2-2",
           "left": "mierzyć",
-          "right": "zmierzyć"
+          "right": "zmierzyć",
+          "grammar_point": "aspekt-podstawy"
         },
         {
           "id": "g2-3",
           "left": "pytać",
-          "right": "zapytać"
+          "right": "zapytać",
+          "grammar_point": "aspekt-podstawy"
         },
         {
           "id": "g2-4",
           "left": "oglądać",
-          "right": "obejrzeć"
+          "right": "obejrzeć",
+          "grammar_point": "aspekt-podstawy"
         },
         {
           "id": "g2-5",
           "left": "brać",
-          "right": "wziąć"
+          "right": "wziąć",
+          "grammar_point": "aspekt-podstawy"
         },
         {
           "id": "g2-6",
           "left": "mówić",
-          "right": "powiedzieć"
+          "right": "powiedzieć",
+          "grammar_point": "aspekt-podstawy"
         },
         {
           "id": "g2-7",
           "left": "dawać",
-          "right": "dać"
+          "right": "dać",
+          "grammar_point": "aspekt-podstawy"
         },
         {
           "id": "g2-8",
           "left": "zapisywać",
-          "right": "zapisać"
+          "right": "zapisać",
+          "grammar_point": "aspekt-podstawy"
         }
       ]
     },
@@ -135,7 +149,8 @@
             "wypełnię"
           ],
           "answer": "wypełniam",
-          "explanation": "Teraźniejszość zawsze wymaga formy niedokonanej."
+          "explanation": "Teraźniejszość zawsze wymaga formy niedokonanej.",
+          "grammar_point": "czas-przyszly-dk"
         },
         {
           "id": "g3-2",
@@ -145,7 +160,8 @@
             "wypełniam"
           ],
           "answer": "wypełnię",
-          "explanation": "Forma dokonana w tej postaci znaczy przyszłość, bez słowa będę."
+          "explanation": "Forma dokonana w tej postaci znaczy przyszłość, bez słowa będę.",
+          "grammar_point": "czas-przyszly-dk"
         },
         {
           "id": "g3-3",
@@ -155,7 +171,8 @@
             "będę czekała"
           ],
           "answer": "będę czekała",
-          "explanation": "Cały dzień to proces, więc będę plus forma niedokonana."
+          "explanation": "Cały dzień to proces, więc będę plus forma niedokonana.",
+          "grammar_point": "czas-przyszly-dk"
         },
         {
           "id": "g3-4",
@@ -165,7 +182,8 @@
             "Poczekam"
           ],
           "answer": "Poczekam",
-          "explanation": "Krótka, zamknięta czynność z wyraźnym końcem."
+          "explanation": "Krótka, zamknięta czynność z wyraźnym końcem.",
+          "grammar_point": "czas-przyszly-dk"
         },
         {
           "id": "g3-5",
@@ -175,7 +193,8 @@
             "będę dostawała"
           ],
           "answer": "dostanę",
-          "explanation": "Jedno zdarzenie w konkretnym momencie przyszłości."
+          "explanation": "Jedno zdarzenie w konkretnym momencie przyszłości.",
+          "grammar_point": "czas-przyszly-dk"
         },
         {
           "id": "g3-6",
@@ -185,7 +204,8 @@
             "będę prowadziła"
           ],
           "answer": "będę prowadziła",
-          "explanation": "Przez miesiąc to czas trwania, a nie jeden moment."
+          "explanation": "Przez miesiąc to czas trwania, a nie jeden moment.",
+          "grammar_point": "czas-przyszly-dk"
         }
       ]
     },
@@ -198,32 +218,38 @@
         {
           "id": "g4-1",
           "prompt": "Co tydzień mierzę sobie ciśnienie. (wczoraj)",
-          "answer": "Wczoraj zmierzyłam sobie ciśnienie."
+          "answer": "Wczoraj zmierzyłam sobie ciśnienie.",
+          "grammar_point": "aspekt-przeszly"
         },
         {
           "id": "g4-2",
           "prompt": "Zwykle pytam położną o wyniki. (w środę)",
-          "answer": "W środę zapytałam położną o wyniki."
+          "answer": "W środę zapytałam położną o wyniki.",
+          "grammar_point": "aspekt-przeszly"
         },
         {
           "id": "g4-3",
           "prompt": "Co miesiąc robię badanie moczu. (w poniedziałek)",
-          "answer": "W poniedziałek zrobiłam badanie moczu."
+          "answer": "W poniedziałek zrobiłam badanie moczu.",
+          "grammar_point": "aspekt-przeszly"
         },
         {
           "id": "g4-4",
           "prompt": "Często oglądam zdjęcia z USG. (wczoraj wieczorem)",
-          "answer": "Wczoraj wieczorem obejrzałam zdjęcia z USG."
+          "answer": "Wczoraj wieczorem obejrzałam zdjęcia z USG.",
+          "grammar_point": "aspekt-przeszly"
         },
         {
           "id": "g4-5",
           "prompt": "Rano zawsze biorę witaminy. (dziś rano)",
-          "answer": "Dziś rano wzięłam witaminy."
+          "answer": "Dziś rano wzięłam witaminy.",
+          "grammar_point": "aspekt-przeszly"
         },
         {
           "id": "g4-6",
           "prompt": "Po każdej wizycie zapisuję jedno zdanie. (po ostatniej wizycie)",
-          "answer": "Po ostatniej wizycie zapisałam jedno zdanie."
+          "answer": "Po ostatniej wizycie zapisałam jedno zdanie.",
+          "grammar_point": "aspekt-przeszly"
         }
       ]
     },
@@ -236,27 +262,32 @@
         {
           "id": "g5-1",
           "prompt": "jutro · czekać dwie godziny w laboratorium",
-          "answer": "Jutro będę czekała dwie godziny w laboratorium."
+          "answer": "Jutro będę czekała dwie godziny w laboratorium.",
+          "grammar_point": "czas-przyszly-dk"
         },
         {
           "id": "g5-2",
           "prompt": "w piątek · zrobić badanie krwi",
-          "answer": "W piątek zrobię badanie krwi."
+          "answer": "W piątek zrobię badanie krwi.",
+          "grammar_point": "czas-przyszly-dk"
         },
         {
           "id": "g5-3",
           "prompt": "przez cały tydzień · mierzyć ciśnienie rano i wieczorem",
-          "answer": "Przez cały tydzień będę mierzyła ciśnienie rano i wieczorem."
+          "answer": "Przez cały tydzień będę mierzyła ciśnienie rano i wieczorem.",
+          "grammar_point": "czas-przyszly-dk"
         },
         {
           "id": "g5-4",
           "prompt": "po weekendzie · odebrać wyniki z rejestracji",
-          "answer": "Po weekendzie odbiorę wyniki z rejestracji."
+          "answer": "Po weekendzie odbiorę wyniki z rejestracji.",
+          "grammar_point": "czas-przyszly-dk"
         },
         {
           "id": "g5-5",
           "prompt": "w środę · zapytać położną o krzywą cukrową",
-          "answer": "W środę zapytam położną o krzywą cukrową."
+          "answer": "W środę zapytam położną o krzywą cukrową.",
+          "grammar_point": "czas-przyszly-dk"
         }
       ]
     },
@@ -269,37 +300,44 @@
         {
           "id": "g6-1",
           "text": "Wczoraj Ola ___ (wstawać / wstać) o szóstej, bo była umówiona na czczo.",
-          "answer": "wstała"
+          "answer": "wstała",
+          "grammar_point": "aspekt-przeszly"
         },
         {
           "id": "g6-2",
           "text": "Zwykle ___ (jeść / zjeść) śniadanie od razu, ale tego dnia wypiła tylko wodę.",
-          "answer": "je"
+          "answer": "je",
+          "grammar_point": "aspekt-przeszly"
         },
         {
           "id": "g6-3",
           "text": "W poczekalni ___ (czekać / poczekać) czterdzieści minut.",
-          "answer": "czekała"
+          "answer": "czekała",
+          "grammar_point": "aspekt-przeszly"
         },
         {
           "id": "g6-4",
           "text": "Pielęgniarka ___ (pobierać / pobrać) jej krew trzy razy.",
-          "answer": "pobrała"
+          "answer": "pobrała",
+          "grammar_point": "aspekt-przeszly"
         },
         {
           "id": "g6-5",
           "text": "Między pobraniami Ola ___ (czytać / przeczytać) książkę.",
-          "answer": "czytała"
+          "answer": "czytała",
+          "grammar_point": "aspekt-przeszly"
         },
         {
           "id": "g6-6",
           "text": "O dwunastej ___ (wychodzić / wyjść) z laboratorium.",
-          "answer": "wyszła"
+          "answer": "wyszła",
+          "grammar_point": "aspekt-przeszly"
         },
         {
           "id": "g6-7",
           "text": "Wreszcie ___ (jeść / zjeść) kanapkę na ławce w parku.",
-          "answer": "zjadła"
+          "answer": "zjadła",
+          "grammar_point": "aspekt-przeszly"
         }
       ]
     },
@@ -321,27 +359,32 @@
         {
           "id": "g7-1",
           "text": "Trzy miesiące temu zaczęłam ___ dziennik ciąży.",
-          "answer": "prowadzić"
+          "answer": "prowadzić",
+          "grammar_point": "aspekt-podstawy"
         },
         {
           "id": "g7-2",
           "text": "Skończyłam ___ formularz i oddałam go w rejestracji.",
-          "answer": "wypełniać"
+          "answer": "wypełniać",
+          "grammar_point": "aspekt-podstawy"
         },
         {
           "id": "g7-3",
           "text": "Od stycznia zaczęłam ___ na basen dwa razy w tygodniu.",
-          "answer": "chodzić"
+          "answer": "chodzić",
+          "grammar_point": "aspekt-podstawy"
         },
         {
           "id": "g7-4",
           "text": "Po pierwszej wizycie przestałam ___ kawę.",
-          "answer": "pić"
+          "answer": "pić",
+          "grammar_point": "aspekt-podstawy"
         },
         {
           "id": "g7-5",
           "text": "Wreszcie przestałam ___ o tym całymi wieczorami.",
-          "answer": "myśleć"
+          "answer": "myśleć",
+          "grammar_point": "aspekt-podstawy"
         }
       ]
     },
@@ -359,7 +402,8 @@
             "chodzę"
           ],
           "answer": "chodzę",
-          "explanation": "Czynność powtarzalna, tam i z powrotem: chodzę."
+          "explanation": "Czynność powtarzalna, tam i z powrotem: chodzę.",
+          "grammar_point": "isc-chodzic"
         },
         {
           "id": "g8-2",
@@ -369,7 +413,8 @@
             "idę"
           ],
           "answer": "idę",
-          "explanation": "Teraz i w jedną stronę: idę."
+          "explanation": "Teraz i w jedną stronę: idę.",
+          "grammar_point": "isc-chodzic"
         },
         {
           "id": "g8-3",
@@ -379,7 +424,8 @@
             "będę chodziła"
           ],
           "answer": "pójdę",
-          "explanation": "Jeden raz, konkretny cel, jedno wyjście: pójdę."
+          "explanation": "Jeden raz, konkretny cel, jedno wyjście: pójdę.",
+          "grammar_point": "isc-chodzic"
         },
         {
           "id": "g8-4",
@@ -389,7 +435,8 @@
             "odbierałam"
           ],
           "answer": "odebrałam",
-          "explanation": "Jeszcze nie łączy się z formą dokonaną: czynność miała się zdarzyć, ale się nie zdarzyła."
+          "explanation": "Jeszcze nie łączy się z formą dokonaną: czynność miała się zdarzyć, ale się nie zdarzyła.",
+          "grammar_point": "isc-chodzic"
         },
         {
           "id": "g8-5",
@@ -399,7 +446,8 @@
             "robić"
           ],
           "answer": "robić",
-          "explanation": "Po nie musisz zawsze stoi forma niedokonana."
+          "explanation": "Po nie musisz zawsze stoi forma niedokonana.",
+          "grammar_point": "isc-chodzic"
         },
         {
           "id": "g8-6",
@@ -409,7 +457,8 @@
             "poczekać"
           ],
           "answer": "czekać",
-          "explanation": "Przeczenie z nie chcę wybiera proces, nie wynik."
+          "explanation": "Przeczenie z nie chcę wybiera proces, nie wynik.",
+          "grammar_point": "isc-chodzic"
         }
       ]
     }

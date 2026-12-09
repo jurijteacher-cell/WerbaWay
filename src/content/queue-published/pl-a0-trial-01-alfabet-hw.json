@@ -14,42 +14,50 @@
         {
           "id": "h1-1",
           "left": "telefon",
-          "right": "telephone"
+          "right": "telephone",
+          "grammar_point": "slownictwo"
         },
         {
           "id": "h1-2",
           "left": "komputer",
-          "right": "computer"
+          "right": "computer",
+          "grammar_point": "slownictwo"
         },
         {
           "id": "h1-3",
           "left": "adres",
-          "right": "address"
+          "right": "address",
+          "grammar_point": "slownictwo"
         },
         {
           "id": "h1-4",
           "left": "numer",
-          "right": "number"
+          "right": "number",
+          "grammar_point": "slownictwo"
         },
         {
           "id": "h1-5",
           "left": "problem",
-          "right": "problem"
+          "right": "problem",
+          "grammar_point": "slownictwo"
         },
         {
           "id": "h1-6",
           "left": "teatr",
-          "right": "theatre"
+          "right": "theatre",
+          "grammar_point": "slownictwo"
         },
         {
           "id": "h1-7",
           "left": "bank",
-          "right": "bank"
+          "right": "bank",
+          "grammar_point": "slownictwo"
         },
         {
           "id": "h1-8",
           "left": "lekcja",
-          "right": "lesson"
+          "right": "lesson",
+          "grammar_point": "slownictwo"
         }
       ]
     },
@@ -67,7 +75,8 @@
             "ZOL-ty",
             "ZHOOW-ty"
           ],
-          "explanation": "ż = zh, ó = u, ł = w. Trzy reguły w jednym krótkim słowie."
+          "explanation": "ż = zh, ó = u, ł = w. Trzy reguły w jednym krótkim słowie.",
+          "grammar_point": "wymowa-glosek"
         },
         {
           "id": "h2-2",
@@ -77,7 +86,8 @@
             "sni-a-DA-ni-e",
             "shnya-DA-nyeh"
           ],
-          "explanation": "ś to miękkie sh, a i po n zmiękcza n do ń."
+          "explanation": "ś to miękkie sh, a i po n zmiękcza n do ń.",
+          "grammar_point": "wymowa-glosek"
         },
         {
           "id": "h2-3",
@@ -87,7 +97,8 @@
             "jef-CHI-na",
             "dzi-ev-CHI-na"
           ],
-          "explanation": "dzi = dź czyli miękkie j, w przed cz traci dźwięczność i brzmi jak f."
+          "explanation": "dzi = dź czyli miękkie j, w przed cz traci dźwięczność i brzmi jak f.",
+          "grammar_point": "wymowa-glosek"
         },
         {
           "id": "h2-4",
@@ -97,7 +108,8 @@
             "CHLO-pik",
             "HWO-pyets"
           ],
-          "explanation": "ch = h, ł = w, c na końcu = ts."
+          "explanation": "ch = h, ł = w, c na końcu = ts.",
+          "grammar_point": "wymowa-glosek"
         },
         {
           "id": "h2-5",
@@ -107,7 +119,8 @@
             "KOSH-choow",
             "kos-ki-OL"
           ],
-          "explanation": "ś = miękkie sh, ci = ć, ó = u, ł = w. Cztery reguły naraz."
+          "explanation": "ś = miękkie sh, ci = ć, ó = u, ł = w. Cztery reguły naraz.",
+          "grammar_point": "wymowa-glosek"
         },
         {
           "id": "h2-6",
@@ -117,7 +130,8 @@
             "vr-ZE-si-en",
             "VZHE-shen"
           ],
-          "explanation": "w = v, rz = zh, si = ś, ń = ny."
+          "explanation": "w = v, rz = zh, si = ś, ń = ny.",
+          "grammar_point": "wymowa-glosek"
         }
       ]
     },
@@ -130,32 +144,38 @@
         {
           "id": "h3-1",
           "prompt": "Toruń",
-          "answer": "TOH-roony"
+          "answer": "TOH-roony",
+          "grammar_point": "wymowa-glosek"
         },
         {
           "id": "h3-2",
           "prompt": "Lublin",
-          "answer": "LOOB-leen"
+          "answer": "LOOB-leen",
+          "grammar_point": "wymowa-glosek"
         },
         {
           "id": "h3-3",
           "prompt": "Gdynia",
-          "answer": "GDI-nya"
+          "answer": "GDI-nya",
+          "grammar_point": "wymowa-glosek"
         },
         {
           "id": "h3-4",
           "prompt": "Rzeszów",
-          "answer": "ZHE-shoof"
+          "answer": "ZHE-shoof",
+          "grammar_point": "wymowa-glosek"
         },
         {
           "id": "h3-5",
           "prompt": "Bydgoszcz",
-          "answer": "BID-goshch"
+          "answer": "BID-goshch",
+          "grammar_point": "wymowa-glosek"
         },
         {
           "id": "h3-6",
           "prompt": "Częstochowa",
-          "answer": "chen-sto-HO-va"
+          "answer": "chen-sto-HO-va",
+          "grammar_point": "wymowa-glosek"
         }
       ]
     }

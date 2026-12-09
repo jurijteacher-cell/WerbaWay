@@ -18,37 +18,44 @@
         {
           "id": "h1-1",
           "text": "Mój ___ dzwoni codziennie o szóstej.",
-          "answer": "budzik"
+          "answer": "budzik",
+          "grammar_point": "slownictwo"
         },
         {
           "id": "h1-2",
           "text": "Poczta jest ___ w niedzielę.",
-          "answer": "zamknięta"
+          "answer": "zamknięta",
+          "grammar_point": "slownictwo"
         },
         {
           "id": "h1-3",
           "text": "Autobus przyjechał ___, co do minuty.",
-          "answer": "punktualnie"
+          "answer": "punktualnie",
+          "grammar_point": "slownictwo"
         },
         {
           "id": "h1-4",
           "text": "Spóźniłam się na ___ z szefem.",
-          "answer": "spotkanie"
+          "answer": "spotkanie",
+          "grammar_point": "slownictwo"
         },
         {
           "id": "h1-5",
           "text": "Byłem w Gdańsku dwa tygodnie ___.",
-          "answer": "temu"
+          "answer": "temu",
+          "grammar_point": "slownictwo"
         },
         {
           "id": "h1-6",
           "text": "Kiedy jest wolny ___ u dentysty?",
-          "answer": "termin"
+          "answer": "termin",
+          "grammar_point": "slownictwo"
         },
         {
           "id": "h1-7",
           "text": "___ wieczorem byłem u dziadka.",
-          "answer": "Przedwczoraj"
+          "answer": "Przedwczoraj",
+          "grammar_point": "slownictwo"
         }
       ]
     },
@@ -61,62 +68,74 @@
         {
           "id": "h2-1",
           "text": "Na weselu Ania ___ (tańczyć) do rana.",
-          "answer": "tańczyła"
+          "answer": "tańczyła",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "h2-2",
           "text": "(ja, mężczyzna) Wczoraj ___ (słuchać) muzyki w samochodzie.",
-          "answer": "słuchałem"
+          "answer": "słuchałem",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "h2-3",
           "text": "Chłopcy ___ (grać) w piłkę po szkole.",
-          "answer": "grali"
+          "answer": "grali",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "h2-4",
           "text": "(my, same kobiety) ___ (pływać) w jeziorze.",
-          "answer": "pływałyśmy"
+          "answer": "pływałyśmy",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "h2-5",
           "text": "Czy ___ (biegać) rano? (ty, mężczyzna)",
-          "answer": "biegałeś"
+          "answer": "biegałeś",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "h2-6",
           "text": "(ja, kobieta) Cały dzień ___ (leżeć) w łóżku.",
-          "answer": "leżałam"
+          "answer": "leżałam",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "h2-7",
           "text": "Studenci nie ___ (rozumieć) pytania.",
-          "answer": "rozumieli"
+          "answer": "rozumieli",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "h2-8",
           "text": "Babcia ___ (siedzieć) na ławce w parku.",
-          "answer": "siedziała"
+          "answer": "siedziała",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "h2-9",
           "text": "Czy ___ o tym? (wy, mężczyźni; wiedzieć)",
-          "answer": "wiedzieliście"
+          "answer": "wiedzieliście",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "h2-10",
           "text": "Dziewczyny ___ (przyjść) na imprezę o dziewiątej.",
-          "answer": "przyszły"
+          "answer": "przyszły",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "h2-11",
           "text": "Koncert zaczął się o ___ (20:00).",
-          "answer": "dwudziestej"
+          "answer": "dwudziestej",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "h2-12",
           "text": "Pociąg przyjechał o ___ (13:10).",
-          "answer": "trzynastej dziesięć"
+          "answer": "trzynastej dziesięć",
+          "grammar_point": "czas-przeszly"
         }
       ]
     },
@@ -129,32 +148,38 @@
         {
           "id": "h3-1",
           "prompt": "Dziś śpiewam w chórze od szóstej do ósmej. (kobieta)",
-          "answer": "Wczoraj śpiewałam w chórze od szóstej do ósmej."
+          "answer": "Wczoraj śpiewałam w chórze od szóstej do ósmej.",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "h3-2",
           "prompt": "Teraz spacerujemy nad morzem. (my: kobiety i mężczyźni)",
-          "answer": "Wczoraj spacerowaliśmy nad morzem."
+          "answer": "Wczoraj spacerowaliśmy nad morzem.",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "h3-3",
           "prompt": "Tomek siedzi w kawiarni.",
-          "answer": "Wczoraj Tomek siedział w kawiarni."
+          "answer": "Wczoraj Tomek siedział w kawiarni.",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "h3-4",
           "prompt": "21:30 → potocznie",
-          "answer": "wpół do dziesiątej"
+          "answer": "wpół do dziesiątej",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "h3-5",
           "prompt": "18:15 → potocznie",
-          "answer": "kwadrans po szóstej"
+          "answer": "kwadrans po szóstej",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "h3-6",
           "prompt": "za kwadrans dziewiąta wieczorem → oficjalnie",
-          "answer": "dwudziesta czterdzieści pięć"
+          "answer": "dwudziesta czterdzieści pięć",
+          "grammar_point": "czas-przeszly"
         }
       ]
     }

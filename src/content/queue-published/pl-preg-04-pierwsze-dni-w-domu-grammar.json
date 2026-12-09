@@ -19,7 +19,8 @@
             "mnie"
           ],
           "answer": "mi",
-          "explanation": "W środku zdania używamy krótkiej formy: mi."
+          "explanation": "W środku zdania używamy krótkiej formy: mi.",
+          "grammar_point": "zaimki-osobowe-przypadki"
         },
         {
           "id": "g1-2",
@@ -29,7 +30,8 @@
             "cię"
           ],
           "answer": "ci",
-          "explanation": "Dziękować łączy się z celownikiem, nigdy z biernikiem."
+          "explanation": "Dziękować łączy się z celownikiem, nigdy z biernikiem.",
+          "grammar_point": "zaimki-osobowe-przypadki"
         },
         {
           "id": "g1-3",
@@ -39,7 +41,8 @@
             "jej"
           ],
           "answer": "jej",
-          "explanation": "Mówimy komuś, więc forma celownika."
+          "explanation": "Mówimy komuś, więc forma celownika.",
+          "grammar_point": "zaimki-osobowe-przypadki"
         },
         {
           "id": "g1-4",
@@ -49,7 +52,8 @@
             "nas"
           ],
           "answer": "nam",
-          "explanation": "Przynieść komu: nam."
+          "explanation": "Przynieść komu: nam.",
+          "grammar_point": "zaimki-osobowe-przypadki"
         },
         {
           "id": "g1-5",
@@ -59,7 +63,8 @@
             "Mi"
           ],
           "answer": "Mnie",
-          "explanation": "Na początku zdania i przy podkreśleniu stoi długa forma."
+          "explanation": "Na początku zdania i przy podkreśleniu stoi długa forma.",
+          "grammar_point": "zaimki-osobowe-przypadki"
         },
         {
           "id": "g1-6",
@@ -69,7 +74,8 @@
             "dziecku"
           ],
           "answer": "dziecku",
-          "explanation": "Przeszkadzać komu: dziecku."
+          "explanation": "Przeszkadzać komu: dziecku.",
+          "grammar_point": "zaimki-osobowe-przypadki"
         }
       ]
     },
@@ -82,42 +88,50 @@
         {
           "id": "g2-1",
           "left": "mama",
-          "right": "mamie"
+          "right": "mamie",
+          "grammar_point": "celownik-osoby"
         },
         {
           "id": "g2-2",
           "left": "siostra",
-          "right": "siostrze"
+          "right": "siostrze",
+          "grammar_point": "celownik-osoby"
         },
         {
           "id": "g2-3",
           "left": "położna",
-          "right": "położnej"
+          "right": "położnej",
+          "grammar_point": "celownik-osoby"
         },
         {
           "id": "g2-4",
           "left": "lekarz",
-          "right": "lekarzowi"
+          "right": "lekarzowi",
+          "grammar_point": "celownik-osoby"
         },
         {
           "id": "g2-5",
           "left": "dziecko",
-          "right": "dziecku"
+          "right": "dziecku",
+          "grammar_point": "celownik-osoby"
         },
         {
           "id": "g2-6",
           "left": "brat",
-          "right": "bratu"
+          "right": "bratu",
+          "grammar_point": "celownik-osoby"
         },
         {
           "id": "g2-7",
           "left": "pan",
-          "right": "panu"
+          "right": "panu",
+          "grammar_point": "celownik-osoby"
         },
         {
           "id": "g2-8",
           "left": "rodzice",
-          "right": "rodzicom"
+          "right": "rodzicom",
+          "grammar_point": "celownik-osoby"
         }
       ]
     },
@@ -130,37 +144,44 @@
         {
           "id": "g3-1",
           "text": "Powiedz o tym ___ (położna) na następnej wizycie.",
-          "answer": "położnej"
+          "answer": "położnej",
+          "grammar_point": "celownik-osoby"
         },
         {
           "id": "g3-2",
           "text": "Podaj ___ (córka) smoczek, leży na komodzie.",
-          "answer": "córce"
+          "answer": "córce",
+          "grammar_point": "celownik-osoby"
         },
         {
           "id": "g3-3",
           "text": "Pokazałam zdjęcia ___ (siostra) i mamie.",
-          "answer": "siostrze"
+          "answer": "siostrze",
+          "grammar_point": "celownik-osoby"
         },
         {
           "id": "g3-4",
           "text": "Musimy podziękować ___ (lekarz) za cierpliwość.",
-          "answer": "lekarzowi"
+          "answer": "lekarzowi",
+          "grammar_point": "celownik-osoby"
         },
         {
           "id": "g3-5",
           "text": "Kupiliśmy ___ (dziecko) nowy kocyk.",
-          "answer": "dziecku"
+          "answer": "dziecku",
+          "grammar_point": "celownik-osoby"
         },
         {
           "id": "g3-6",
           "text": "Daj znać ___ (rodzice), że wróciliśmy do domu.",
-          "answer": "rodzicom"
+          "answer": "rodzicom",
+          "grammar_point": "celownik-osoby"
         },
         {
           "id": "g3-7",
           "text": "Proszę powiedzieć ___ (pan) doktorowi, że czekamy.",
-          "answer": "panu"
+          "answer": "panu",
+          "grammar_point": "celownik-osoby"
         }
       ]
     },
@@ -173,32 +194,38 @@
         {
           "id": "g4-1",
           "text": "Napisz ___ (do mamy), że wszystko jest dobrze.",
-          "answer": "jej"
+          "answer": "jej",
+          "grammar_point": "zaimki-osobowe-przypadki"
         },
         {
           "id": "g4-2",
           "text": "Przynieś ___ (partnerowi) kawę, nie spał całą noc.",
-          "answer": "mu"
+          "answer": "mu",
+          "grammar_point": "zaimki-osobowe-przypadki"
         },
         {
           "id": "g4-3",
           "text": "Kup ___ (nam obojgu) coś do jedzenia po drodze.",
-          "answer": "nam"
+          "answer": "nam",
+          "grammar_point": "zaimki-osobowe-przypadki"
         },
         {
           "id": "g4-4",
           "text": "Sąsiedzi pomogli ___ (mnie) z zakupami.",
-          "answer": "mi"
+          "answer": "mi",
+          "grammar_point": "zaimki-osobowe-przypadki"
         },
         {
           "id": "g4-5",
           "text": "Powiedz ___ (dzieciom), żeby były ciszej.",
-          "answer": "im"
+          "answer": "im",
+          "grammar_point": "zaimki-osobowe-przypadki"
         },
         {
           "id": "g4-6",
           "text": "Dziękujemy ___ (wam) za wszystko.",
-          "answer": "wam"
+          "answer": "wam",
+          "grammar_point": "zaimki-osobowe-przypadki"
         }
       ]
     },
@@ -211,32 +238,38 @@
         {
           "id": "g5-1",
           "prompt": "sąsiadka · pomagać · ja · z zakupami",
-          "answer": "Sąsiadka pomaga mi z zakupami."
+          "answer": "Sąsiadka pomaga mi z zakupami.",
+          "grammar_point": "celownik-osoby"
         },
         {
           "id": "g5-2",
           "prompt": "ja · dziękować · położna · za spokój",
-          "answer": "Dziękuję położnej za spokój."
+          "answer": "Dziękuję położnej za spokój.",
+          "grammar_point": "celownik-osoby"
         },
         {
           "id": "g5-3",
           "prompt": "hałas · przeszkadzać · dziecko · zasnąć",
-          "answer": "Hałas przeszkadza dziecku zasnąć."
+          "answer": "Hałas przeszkadza dziecku zasnąć.",
+          "grammar_point": "celownik-osoby"
         },
         {
           "id": "g5-4",
           "prompt": "ta przychodnia · podobać się · my",
-          "answer": "Ta przychodnia nam się podoba."
+          "answer": "Ta przychodnia nam się podoba.",
+          "grammar_point": "celownik-osoby"
         },
         {
           "id": "g5-5",
           "prompt": "ja · ufać · ta lekarka · najbardziej",
-          "answer": "Ufam tej lekarce najbardziej."
+          "answer": "Ufam tej lekarce najbardziej.",
+          "grammar_point": "celownik-osoby"
         },
         {
           "id": "g5-6",
           "prompt": "partner · podać · ja · telefon",
-          "answer": "Partner podał mi telefon."
+          "answer": "Partner podał mi telefon.",
+          "grammar_point": "celownik-osoby"
         }
       ]
     },
@@ -249,37 +282,44 @@
         {
           "id": "g6-1",
           "text": "W poniedziałek położna pokazała ___ (Ola), jak kąpać dziecko.",
-          "answer": "Oli"
+          "answer": "Oli",
+          "grammar_point": "celownik-osoby"
         },
         {
           "id": "g6-2",
           "text": "We wtorek Ola napisała ___ (siostra), żeby przywiozła pieluchy.",
-          "answer": "siostrze"
+          "answer": "siostrze",
+          "grammar_point": "celownik-osoby"
         },
         {
           "id": "g6-3",
           "text": "W środę partner zaniósł papiery ___ (urzędniczka) w okienku.",
-          "answer": "urzędniczce"
+          "answer": "urzędniczce",
+          "grammar_point": "celownik-osoby"
         },
         {
           "id": "g6-4",
           "text": "W czwartek ___ (dziecko) nadano numer PESEL.",
-          "answer": "dziecku"
+          "answer": "dziecku",
+          "grammar_point": "celownik-osoby"
         },
         {
           "id": "g6-5",
           "text": "W piątek Ola podziękowała ___ (sąsiedzi) za obiad.",
-          "answer": "sąsiadom"
+          "answer": "sąsiadom",
+          "grammar_point": "celownik-osoby"
         },
         {
           "id": "g6-6",
           "text": "W sobotę nikt ___ (ona) nie przeszkadzał i przespała trzy godziny.",
-          "answer": "jej"
+          "answer": "jej",
+          "grammar_point": "celownik-osoby"
         },
         {
           "id": "g6-7",
           "text": "W niedzielę powiedziała ___ (partner), że pierwszy tydzień minął.",
-          "answer": "partnerowi"
+          "answer": "partnerowi",
+          "grammar_point": "celownik-osoby"
         }
       ]
     },
@@ -301,27 +341,32 @@
         {
           "id": "g7-1",
           "text": "Chce ___ się spać, a mała znowu płacze.",
-          "answer": "mi"
+          "answer": "mi",
+          "grammar_point": "celownik-bezosobowe"
         },
         {
           "id": "g7-2",
           "text": "Jest ___ zimno, przynieś proszę koc.",
-          "answer": "jej"
+          "answer": "jej",
+          "grammar_point": "celownik-bezosobowe"
         },
         {
           "id": "g7-3",
           "text": "Udało ___ się wyjść na krótki spacer.",
-          "answer": "nam"
+          "answer": "nam",
+          "grammar_point": "celownik-bezosobowe"
         },
         {
           "id": "g7-4",
           "text": "Nie chciało ___ się wstawać o trzeciej w nocy.",
-          "answer": "mu"
+          "answer": "mu",
+          "grammar_point": "celownik-bezosobowe"
         },
         {
           "id": "g7-5",
           "text": "Wszystko ___ się tu podoba, zwłaszcza pokój dziecka.",
-          "answer": "im"
+          "answer": "im",
+          "grammar_point": "celownik-bezosobowe"
         }
       ]
     },
@@ -339,7 +384,8 @@
             "mi"
           ],
           "answer": "do mnie",
-          "explanation": "Dzwonimy do kogoś, nie komuś. To najczęstsza kalka."
+          "explanation": "Dzwonimy do kogoś, nie komuś. To najczęstsza kalka.",
+          "grammar_point": "zaimki-osobowe-przypadki"
         },
         {
           "id": "g8-2",
@@ -349,7 +395,8 @@
             "mi"
           ],
           "answer": "mi",
-          "explanation": "Mówimy komuś, bez przyimka."
+          "explanation": "Mówimy komuś, bez przyimka.",
+          "grammar_point": "zaimki-osobowe-przypadki"
         },
         {
           "id": "g8-3",
@@ -359,7 +406,8 @@
             "Mnie"
           ],
           "answer": "Mnie",
-          "explanation": "Na początku zdania zawsze długa forma."
+          "explanation": "Na początku zdania zawsze długa forma.",
+          "grammar_point": "zaimki-osobowe-przypadki"
         },
         {
           "id": "g8-4",
@@ -369,7 +417,8 @@
             "Z powodu"
           ],
           "answer": "Dzięki",
-          "explanation": "Dzięki plus celownik mówi o czymś dobrym."
+          "explanation": "Dzięki plus celownik mówi o czymś dobrym.",
+          "grammar_point": "zaimki-osobowe-przypadki"
         },
         {
           "id": "g8-5",
@@ -379,7 +428,8 @@
             "mnie"
           ],
           "answer": "mi",
-          "explanation": "Pomagać plus krótka forma celownika w środku zdania."
+          "explanation": "Pomagać plus krótka forma celownika w środku zdania.",
+          "grammar_point": "zaimki-osobowe-przypadki"
         },
         {
           "id": "g8-6",
@@ -389,7 +439,8 @@
             "nam"
           ],
           "answer": "nam",
-          "explanation": "Podobać się komu: nam."
+          "explanation": "Podobać się komu: nam.",
+          "grammar_point": "zaimki-osobowe-przypadki"
         }
       ]
     }
