@@ -1,8 +1,8 @@
 ---
-title: 88 · Egzamin A2
+title: Egzamin A2
 icon: 🎓
 level: A2
-number: 88
+number: 50
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=1600&h=900&fit=crop&q=80&fm=jpg

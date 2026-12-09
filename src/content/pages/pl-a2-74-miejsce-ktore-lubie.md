@@ -1,8 +1,8 @@
 ---
-title: 74 · Miejsce, które lubię
+title: Miejsce, które lubię
 icon: 🏔️
 level: A2
-number: 74
+number: 34
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41f96e03c7c8817aad02dfd02ac65f9f
@@ -182,7 +182,7 @@ Zamiast dwóch zdań — jedno: <i>To jest kawiarnia. Lubię tę kawiarnię.</i>
 | męski, nijaki | <b>w którym</b> | hotel, w którym mieszkaliśmy · miasto, w którym się urodziłam |
 | żeński | <b>w której / na której</b> | karczma, w której jedliśmy · ulica, na której mieszka babcia |
 
-📌 To jest miejscownik z lekcji 60 — <i>w którym</i> jak <i>w nowym</i>, <i>w której</i> jak <i>w nowej</i>. Na razie uczymy się tylko tych dwóch form.
+📌 To jest miejscownik z lekcji 17 — <i>w którym</i> jak <i>w nowym</i>, <i>w której</i> jak <i>w nowej</i>. Na razie uczymy się tylko tych dwóch form.
 
 ### ❓ Który? jako pytanie
 

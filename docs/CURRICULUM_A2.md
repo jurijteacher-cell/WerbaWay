@@ -1,10 +1,13 @@
 # Werba Way — курс A2 (v2.0, 2026-12-06)
 
-> **Номери на сайті** (09.12.2026): сайт показує уроки кожного курсу як 1, 2, 3… заново, а номери цієї карти — лише порядок (`number` у шапці). Див. `docs/SITE_PUBLISHING.md` §4.
+> **Номери на сайті** (09.12.2026): сайт показує уроки кожного курсу як 1, 2, 3… заново. № у таблицях цієї карти вже збігається з номером на сайті (див. нижче). Правило — `docs/SITE_PUBLISHING.md` §4.
 
 
 Модуль: `pl-a2` · формат: **індивідуально, 60 хв** на урок (`light-60 A2`, §2) · id нового уроку: `pl-a2-{n}-{slug}`, `n` наскрізний від 47 (продовження A1: уроки 1–46); вставні уроки — `{n}a`, `number: {n}.5`.
-Запит у новому чаті: «Урок 2.3» (або «Урок 58»).
+Запит у новому чаті: «Урок 2.3» (або «Урок 14»).
+> **Перенумерація 09.12.2026 (Юра).** Уроки нумеруються підряд від 1, без «a», «.5» і «R». `number:` у шапці сторінки = № у карті нижче; номер у назві уроку не пишемо (сайт показує «урок N» сам). `lesson_id` і назви файлів не змінювались, тож у slug лишились старі номери. У сторінках, вправах і TEACHER посилання «lekcja N / урок N» перераховано. Таблиці цього файлу вже в новій нумерації; у прозі й нотатках змін, датованих до 09.12, номери старі (47–88).
+> Старий → новий: 47→1 · 47a (pl-exam-01-pasje)→2 · 48→3 · 49→4 · 50→5 · 51→6 · 52→7 · 53→8 · 53a→9 · 54→10 · 55→11 · 56→12 · 57→13 · 58→14 · 58a→15 · 59→16 · 60→17 · 61→18 · 62→19 · 63→20 · 64→21 · 64a→22 · 65→23 · 66→24 · 67→25 · 68→26 · 69→27 · 70→28 · 71→29 · 71a→30 · 72→31 · 72a→32 · 73→33 · 74→34 · 75→35 · 76→36 · 77→37 · 78→38 · 79→39 · 80→40 · 80a→41 · 80b→42 · 81→43 · 82→44 · 83→45 · 84→46 · 85→47 · 86→48 · 87→49 · 88→50
+
 Теги `grammar_point` — лише з `docs/GRAMMAR_REGISTRY.md`.
 
 **Стан на 2026-12-07:** готові 47–88 + 64a + 53a + 58a + 71a + 72a + 80a (сторінки 55–59 зібрано 06.12 з JSON + t1, t2, gz, el1–el2). Усі вставні уроки на граматику, якої бракувало, готові. Курс A2 зібрано повністю; попереду — уніфікація (фаза 3).
@@ -58,21 +61,21 @@
 | **Olena Kowalenko** | головна героїня, ~30 років, зі Львова; філологія англійська, пів року на рецепції готелю; у Кракові з літа 2025; до 11.2026 — офіціантка в кав'ярні „Pod Zegarem” біля Rynku; живе на Kazimierzu, ul. Miodowa 14/6 | — |
 | **pani Halina** | мама Олени, 58 років, колишня вчителька, Львів; чоловік (тато Олени) і кіт — у Львові; син **Andrij** (брат Олени) у Києві з сином **Marek** (3 роки); молодший брат пані Галини — у Гданську | на «ty» |
 | **Babcia Wira** | бабуся Олени (спогади, 60) | — |
-| **Tomek Bielak** | колега, 31 рік, przewodnik górski; знайомий Олени з wspinaczki, привів її до фірми, її opiekun; день народження — у M2 (61–62) | на «ty» |
+| **Tomek Bielak** | колега, 31 рік, przewodnik górski; знайомий Олени з wspinaczki, привів її до фірми, її opiekun; день народження — у M2 (18–19) | на «ty» |
 | **Kasia** | подруга Олени в Кракові (з A1); до 02.2027 працює деінде (відрядження до Гданська, 61–62); **з лютого 2027 — у фірмі Олени, dział sprzedaży**; бабуся в Закопаному; живе в Bronowicach; брат старший | на «ty» |
-| **Magda** | колега, тури до Італії (52–54) | на «ty» |
-| **Kuba** | IT у фірмі (52) | на «ty» |
-| **Bartek** | друг Томека зі студій, водій трамвая (64a) | на «ty» |
+| **Magda** | колега, тури до Італії (7–10) | на «ty» |
+| **Kuba** | IT у фірмі (7) | на «ty» |
+| **Bartek** | друг Томека зі студій, водій трамвая (22) | на «ty» |
 | **pani Agnieszka Sowa** | HR фірми | лише **Pani** |
 | **pan Piotr Mazur** | керівник відділу, 42 роки, мала дитина-син, пес | лише **Pan** |
 | **pani Danuta** | główna księgowa | лише **Pani** |
 | **doktor Nowicka** | лікарка в przychodni | лише **Pani doktor** |
 | **pani Anna Mróz** | рецепція пансіонату „Pod Jodłami” у Закопаному | **Pani** |
-| **pani Ewa** | колега з Гданська в проєкті (81–83, 86); діти Marcin (14) і Zosia (10) | **Pani** |
+| **pani Ewa** | колега з Гданська в проєкті (43–45, 48); діти Marcin (14) і Zosia (10) | **Pani** |
 | **Taras** | друг Олени (не брат), з травня 2027 — нова фірма, у червні — targi в Кракові | на «ty» |
 | **pan Krzysztof Wójcik** | administracja budynku na Miodowej | **Pan** |
 | **pan Zbyszek, pani Basia** | сусіди з Miodowej 14 | **Pan / Pani** |
-| **Iryna Bondar** | нова колега з Києва (87) | на «ty» |
+| **Iryna Bondar** | нова колега з Києва (49) | на «ty» |
 
 Розбіжність з A1: карта `CURRICULUM_A0-A1.md` описує іншу Олену (графічна дизайнерка з Івано-Франківська, брат Taras, хазяйка pani Ewa Zielińska, шеф pan Adam). Уроків A1 з цим сюжетом на сайті майже немає, тож канон — цей; карту A1 треба привести до нього перед новими уроками A1.
 
@@ -80,109 +83,110 @@
 
 | Коли | Що | Уроки |
 |---|---|---|
-| 11.2026 | Olena шукає роботу (CV у неділю), співбесіда, друга розмова в пт | 49, 50 |
-| пт 27.11.2026 | umowa na okres próbny; робота з вт 1.12.2026 до нд 28.02.2027, пн–пт 9:00–17:00, бюро подорожей на Kazimierzu | 51 |
-| 1.12.2026 | перший день; перша нарада в пн | 52, 53 |
-| 23.12.2026 | wigilia firmowa; кінець першого місяця | 54 |
-| 12.2026–01.2027 | події, плани, спогади; urodziny Томека | 56–62 |
-| ~01–02.2027 | мама в Кракові **три тижні**: приїзд у сб о 7:00 автобусом; пн — офіс; ср — загублена торба (трамвай № 8); пт — вечеря з Томеком і Касею; сб — ринок, кав'ярня; другий пт — план гір (Kasia в сб переїжджає); сб — гори; нд — застуда; пн — doktor Nowicka, 3 дні в ліжку; від'їзд у сб | 63–69 |
-| лютий 2027 | Kasia переходить у фірму; Olena бере день urlopu: пошта, сервіс, квиток до Гданська (вуйко) | 70, 71 |
-| пт 12 – нд 14.03.2027 | wyjazd integracyjny до Закопаного, 9 осіб; сб — місто з Касею, нд — Nosal | 72–76 |
-| квітень 2027 | e-mail пана Пйотра: переїзд на Zabłocie **з пн 10.05.2027**, 2 дні з дому, у пт робота до 15:00; пропозиція проєкту з Гданськом | 77, 79 |
-| 7–10.05.2027 | пакування в пт, перевізники в сб; пн — новий кабінет з Касею, Olena веде проєкт | 78, 80 |
-| травень 2027 | pani Ewa з Гданська в Кракові; поїздка Олени до Гданська; лист Тарасу; відповідь Тараса | 81–83 |
-| травень 2027 | немає гарячої води (Miodowa 14/6), сантехнік у сб | 84, 85 |
-| кінець травня 2027 | текст «Mój rok»: попереду червень (Taras), 5–16.07 (urlop, весілля у Львові), вересень (іспит B1) | 86 |
-| кінець травня 2027 | нова колега Iryna Bondar | 87 |
+| 11.2026 | Olena шукає роботу (CV у неділю), співбесіда, друга розмова в пт | 4, 5 |
+| пт 27.11.2026 | umowa na okres próbny; робота з вт 1.12.2026 до нд 28.02.2027, пн–пт 9:00–17:00, бюро подорожей на Kazimierzu | 6 |
+| 1.12.2026 | перший день; перша нарада в пн | 7, 8 |
+| 23.12.2026 | wigilia firmowa; кінець першого місяця | 10 |
+| 12.2026–01.2027 | події, плани, спогади; urodziny Томека | 12–19 |
+| ~01–02.2027 | мама в Кракові **три тижні**: приїзд у сб о 7:00 автобусом; пн — офіс; ср — загублена торба (трамвай № 8); пт — вечеря з Томеком і Касею; сб — ринок, кав'ярня; другий пт — план гір (Kasia в сб переїжджає); сб — гори; нд — застуда; пн — doktor Nowicka, 3 дні в ліжку; від'їзд у сб | 20–27 |
+| лютий 2027 | Kasia переходить у фірму; Olena бере день urlopu: пошта, сервіс, квиток до Гданська (вуйко) | 28, 29 |
+| пт 12 – нд 14.03.2027 | wyjazd integracyjny до Закопаного, 9 осіб; сб — місто з Касею, нд — Nosal | 31–36 |
+| квітень 2027 | e-mail пана Пйотра: переїзд на Zabłocie **з пн 10.05.2027**, 2 дні з дому, у пт робота до 15:00; пропозиція проєкту з Гданськом | 37, 39 |
+| 7–10.05.2027 | пакування в пт, перевізники в сб; пн — новий кабінет з Касею, Olena веде проєкт | 38, 40 |
+| травень 2027 | pani Ewa з Гданська в Кракові; поїздка Олени до Гданська; лист Тарасу; відповідь Тараса | 43–45 |
+| травень 2027 | немає гарячої води (Miodowa 14/6), сантехнік у сб | 46, 47 |
+| кінець травня 2027 | текст «Mój rok»: попереду червень (Taras), 5–16.07 (urlop, весілля у Львові), вересень (іспит B1) | 48 |
+| кінець травня 2027 | нова колега Iryna Bondar | 49 |
 
 ## 4. Карта курсу
 
 Статус: ✅ готовий урок (уніфікація за §2 — `docs/STATE.md`) · ♻️ граматика з готового уроку, тема нова · 🆕 пишемо з нуля.
 `new` — нові теги A2 (реєстр, розділ 6); `rec` — мінімум тегів для повтору.
 
-### M0 · Most — повернення в мову (47–48)
+### M0 · Most — повернення в мову (1–3)
 
 | n | cid | Статус | Урок | Джерело | new | rec | Тема |
 |---|---|---|---|---|---|---|---|
-| 47 | 0.1 | ✅ | 03 · Uwielbiam tańczyć! Czas wolny i pasje | `pl-a2-mow-03-wolny-czas` (уніфіковано 2026-12-07) | `porownania` (вступ: *woleć … niż / od*), `grac-w-na` | `lubic-podobac`, теперішній час | вільний час, хобі |
-| 48 | 0.2 | ✅ | 04 · Poproszę pierogi! Jedzenie i restauracja | `pl-a2-mow-04-jedzenie` (уніфіковано 2026-12-07) | (вступ) знахідний при замовленні, родовий кількості й заперечення, *smakuje mi* | `biernik-rzeczownik`, `dopelniacz-nie-ma` | їжа, ресторан |
+| 1 | 0.1 | ✅ | Uwielbiam tańczyć! Czas wolny i pasje | `pl-a2-mow-03-wolny-czas` (уніфіковано 2026-12-07) | `porownania` (вступ: *woleć … niż / od*), `grac-w-na` | `lubic-podobac`, теперішній час | вільний час, хобі |
+| 2 | 0.1a | ✅ | Czas wolny i pasje (тест до уроку 1) | `pl-exam-01-pasje` (у модулі `pl-a2`; у карті з 09.12.2026) | — | теги уроку 1 | вільний час |
+| 3 | 0.2 | ✅ | Poproszę pierogi! Jedzenie i restauracja | `pl-a2-mow-04-jedzenie` (уніфіковано 2026-12-07) | (вступ) знахідний при замовленні, родовий кількості й заперечення, *smakuje mi* | `biernik-rzeczownik`, `dopelniacz-nie-ma` | їжа, ресторан |
 
-### M1 · Praca (49–55)
-
-| n | cid | Статус | Урок | Джерело | new | rec | Тема |
-|---|---|---|---|---|---|---|---|
-| 49 | 1.1 | ✅ | 49 · Szukam pracy | `pl-a2-49-szukam-pracy` (2026-11-04, уніфіковано 2026-12-07); граматика з `pl-preg-07-zakupy-i-budzet` | `dopelniacz-przyimki` (+ *szukać, potrzebować, uczyć się* + D.) | родовий з 48 | оголошення, CV, дзвінок у справі оголошення |
-| 50 | 1.2 | ✅ | 07 · Moja praca to moja pasja! Zawody, warunki i rozmowa o pracę | `pl-a2-mow-07-praca` (уніфіковано 2026-12-07) | `przyimki-czasu` (od kiedy, jak długo), *pracuję jako*, *powinienem* (вступ) | `narzednik-zawod-z`, `dopelniacz-przyimki` | професії, співбесіда |
-| 51 | 1.3 | ✅ | 51 · Umowa i urlop | `pl-a2-51-umowa-i-urlop` (2026-11-05, уніфіковано 2026-12-07); граматика `pl-b1-group-02-wydarzenia`, спрощена до A2 (порядкові, повна дата, *od … do*) | `liczebniki-porzadkowe`, `data-pelna` | `przyimki-czasu`, `godzina` | договір, графік, відпустка |
-| 52 | 1.4 | ✅ | 52 · Poznaję zespół | `pl-a2-52-poznaje-zespol` (2026-11-09, уніфіковано 2026-12-07) | `zaimki-osobowe-przypadki` | `biernik-rzeczownik`, `pan-pani` | перший день, офіс, колеги |
-| 53 | 1.5 | ✅ | Z kim pracuję | `pl-a2-53-z-kim-pracuje` (2026-11-10, уніфіковано 2026-12-07); граматика `pl-preg-06-wizyta-po-pologu` (орудний: прикметник, *być kimś*, прийменники) | `narzednik-pelny` | `zaimki-osobowe-przypadki`, `narzednik-zawod-z` | відділи, посади, наради |
-| 53a | 1.5a | ✅ | 53a · Chodzę czy idę? | `pl-a2-53a-chodze-czy-ide` (2026-12-06, `number: 53.5`); *iść / chodzić, jechać / jeździć*: один раз / зараз чи регулярно; *chodzę na siłownię, jeżdżę tramwajem, idę teraz do biura*; минулий *szedł / chodził*; ♻️ теорія — `docs/ref/czasowniki-ruchu.md` | `isc-chodzic` | `isc-jechac`, `narzednik-pelny` (*jeżdżę tramwajem*), `przyimki-czasu` | дорога на роботу, тиждень Олени |
-| 54 | 1.6 | ✅ | 54 · Powtórka: praca | — | — | теги M1 | перший місяць у фірмі |
-| 55 | 1.7 | ✅ | 55 · Kontrolna: praca | — | — | теги M1 | Taras питає про роботу |
-
-### M2 · Opowiadam (56–62)
+### M1 · Praca (4–11)
 
 | n | cid | Статус | Урок | Джерело | new | rec | Тема |
 |---|---|---|---|---|---|---|---|
-| 56 | 2.1 | ✅ | 56 · Co się stało? | граматика `pl-preg-02-kolejne-badania`, блоки 1–3 (процес чи результат, пари) | `aspekt-podstawy` | `czas-przeszly`, `czas-przeszly-nieregularny` | події, пригоди |
-| 57 | 2.2 | ✅ | 57 · Robiłam czy zrobiłam? | граматика `pl-preg-02`, блоки 4, 7–8 (регулярно → вчора, *zacząć / skończyć*) | `aspekt-przeszly` | `aspekt-podstawy`, `data-pelna` | справи за тиждень |
-| 58 | 2.3 | ✅ | 58 · Jutro to zrobię | граматика `pl-preg-02`, блок 5 (плани) + нові блоки | `czas-przyszly-dk` | `aspekt-przeszly`, `czas-przyszly-bede` | плани, відрядження |
-| 58a | 2.3a | ✅ | 58a · Jeśli zdążę… | `pl-a2-58a-jesli-zdaze` (2026-12-06, `number: 58.5`); *jeśli / jeżeli* + майбутній (dk / ndk): *Jeśli zdążę, zadzwonię*; *kiedy* vs *jeśli*; заборона *jeśli + będę zrobić* | `jesli-przyszly` | `czas-przyszly-dk`, `czas-przyszly-bede`, `aspekt-podstawy` | плани на вихідні, погода, запасний план |
-| 59 | 2.4 | ✅ | 59 · Kiedy, zanim, po tym jak | — | `zdania-czasowe` | `przyimki-czasu`, `czas-przyszly-dk` | порядок подій, розклад |
-| 60 | 2.5 | ✅ | 60 · Wspomnienia | `pl-a2-60-wspomnienia` (2026-11-18, уніфіковано 2026-12-07); граматика `pl-preg-05-pierwsze-wyjscia` (місцевий: *o kim / o czym*, *po, przy*, прикметник, займенники; *pytać o* + знахідний як контраст; множина — лише рядок *-ach*) | `miejscownik-pelny` | `miejscownik-miejsce`, `aspekt-przeszly` | спогади, люди, місця |
-| 61 | 2.6 | ✅ | 61 · Powtórka: opowiadam | `pl-a2-61-powtorka-opowiadam` (2026-11-18) | — | теги M2 | щоденник Олени |
-| 62 | 2.7 | ✅ | 62 · Kontrolna: opowiadam | `pl-a2-62-kontrolna-opowiadam` (2026-11-18) | — | теги M2 | Kasia просить переказати подію |
+| 4 | 1.1 | ✅ | Szukam pracy | `pl-a2-49-szukam-pracy` (2026-11-04, уніфіковано 2026-12-07); граматика з `pl-preg-07-zakupy-i-budzet` | `dopelniacz-przyimki` (+ *szukać, potrzebować, uczyć się* + D.) | родовий з 3 | оголошення, CV, дзвінок у справі оголошення |
+| 5 | 1.2 | ✅ | Moja praca to moja pasja! Zawody, warunki i rozmowa o pracę | `pl-a2-mow-07-praca` (уніфіковано 2026-12-07) | `przyimki-czasu` (od kiedy, jak długo), *pracuję jako*, *powinienem* (вступ) | `narzednik-zawod-z`, `dopelniacz-przyimki` | професії, співбесіда |
+| 6 | 1.3 | ✅ | Umowa i urlop | `pl-a2-51-umowa-i-urlop` (2026-11-05, уніфіковано 2026-12-07); граматика `pl-b1-group-02-wydarzenia`, спрощена до A2 (порядкові, повна дата, *od … do*) | `liczebniki-porzadkowe`, `data-pelna` | `przyimki-czasu`, `godzina` | договір, графік, відпустка |
+| 7 | 1.4 | ✅ | Poznaję zespół | `pl-a2-52-poznaje-zespol` (2026-11-09, уніфіковано 2026-12-07) | `zaimki-osobowe-przypadki` | `biernik-rzeczownik`, `pan-pani` | перший день, офіс, колеги |
+| 8 | 1.5 | ✅ | Z kim pracuję | `pl-a2-53-z-kim-pracuje` (2026-11-10, уніфіковано 2026-12-07); граматика `pl-preg-06-wizyta-po-pologu` (орудний: прикметник, *być kimś*, прийменники) | `narzednik-pelny` | `zaimki-osobowe-przypadki`, `narzednik-zawod-z` | відділи, посади, наради |
+| 9 | 1.5a | ✅ | Chodzę czy idę? | `pl-a2-53a-chodze-czy-ide` (2026-12-06); *iść / chodzić, jechać / jeździć*: один раз / зараз чи регулярно; *chodzę na siłownię, jeżdżę tramwajem, idę teraz do biura*; минулий *szedł / chodził*; ♻️ теорія — `docs/ref/czasowniki-ruchu.md` | `isc-chodzic` | `isc-jechac`, `narzednik-pelny` (*jeżdżę tramwajem*), `przyimki-czasu` | дорога на роботу, тиждень Олени |
+| 10 | 1.6 | ✅ | Powtórka: praca | — | — | теги M1 | перший місяць у фірмі |
+| 11 | 1.7 | ✅ | Kontrolna: praca | — | — | теги M1 | Taras питає про роботу |
 
-### M3 · Mama w Krakowie: ludzie i zdrowie (63–69)
-
-| n | cid | Статус | Урок | Джерело | new | rec | Тема |
-|---|---|---|---|---|---|---|---|
-| 63 | 3.1 | ✅ | Znam go, widzę ją | `pl-a2-63-znam-go-widze-ja` (2026-11-18, уніфіковано 2026-12-07); без джерела, лексика родини — як у `pl-kp-03` | `biernik-osobowy` | `zaimki-osobowe-przypadki` | мама знайомиться з колегами |
-| 64 | 3.2 | ✅ | Jak wygląda? | `pl-a2-64-jak-wyglada` (2026-11-18, уніфіковано 2026-12-07); без джерела, давальний прикметника — у 67 | `przymiotnik-przypadki` | `narzednik-pelny`, `miejscownik-pelny` | зовнішність, одяг, загублена сумка |
-| 64a | 3.2a | ✅ | 64a · Kogo? Z kim? Biernik i narzędnik | `pl-a2-64a-kogo-z-kim` (2026-11-28); позапланово на прохання Юри, `number: 64.5`, 120 хв: знахідний → орудний → разом (*znam Bartka / z Bartkiem, nad morze / nad morzem*) | — (закріплення: `biernik-rzeczownik`, `biernik-przymiotnik`, `narzednik-zawod-z`, `narzednik-pelny`) | `biernik-osobowy`, `przymiotnik-przypadki` | субота мами в Кракові: ринок, кав'ярня, Tomek і Bartek |
-| 65 | 3.3 | ✅ | Zdrowy styl życia | `pl-a2-65-zdrowy-styl-zycia` (2026-11-12, уніфіковано 2026-12-07); граматика `pl-preg-03-przygotowania-do-porodu` (наказовий: ty / wy / my, *nie* + ndk, порада чи наказ) | `rozkaznik-pelny` | `rozkaznik-podstawowy`, `modalne-bezokolicznik` | спорт, сон, харчування |
-| 66 | 3.4 | ✅ | Co powinnam zrobić? | `pl-a2-66-co-powinnam-zrobic` (2026-11-12, уніфіковано 2026-12-07); граматика `pl-preg-01-pierwsza-wizyta` (модальні: піраміда) | `modalne-obowiazek` | `rozkaznik-pelny`, *powinienem* з 50 | поради мамі й колезі |
-| 67 | 3.5 | ✅ | Jest mi zimno | `pl-a2-67-jest-mi-zimno` (2026-11-18, уніфіковано 2026-12-07); граматика `pl-preg-04-pierwsze-dni-w-domu`, блоки ①–⑪, ⑬ (давальний: *komu?*, займенники, *jest mi, chce mi się*) | `celownik-osoby`, `celownik-bezosobowe` | *smakuje mi* з 48 | мама хворіє, візит до doktor Nowickiej |
-| 68 | 3.6 | ✅ | Powtórka: ludzie i zdrowie | `pl-a2-68-powtorka-ludzie-i-zdrowie` (2026-11-19) | — | теги M3 | прощання з мамою |
-| 69 | 3.7 | ✅ | Kontrolna: ludzie i zdrowie | `pl-a2-69-kontrolna-ludzie-i-zdrowie` (2026-11-19) | — | теги M3 | мама вже у Львові |
-
-### M4 · Miasto i podróże (70–76)
+### M2 · Opowiadam (12–19)
 
 | n | cid | Статус | Урок | Джерело | new | rec | Тема |
 |---|---|---|---|---|---|---|---|
-| 70 | 4.1 | ✅ | 05 · Szukam mieszkania! Dom, pokoje i okolica | `pl-a2-mow-05-mieszkanie` (+ версія RU, уніфіковано 2026-12-07) | `przyimki-kierunku` (*gdzie / dokąd*, *obok, nad, w*) | `miejscownik-pelny`, `przymiotnik-przypadki` | житло, район |
-| 71 | 4.2 | ✅ | 06 · Muszę wysłać paczkę! Poczta, bank i naprawy | `pl-a2-mow-06-uslugi` (уніфіковано 2026-12-07) | `warunkowy-prosby` (ввічливе прохання) | `czas-przeszly`, `przyimki-kierunku` | пошта, банк, сервіс |
-| 71a | 4.2a | ✅ | 71a · Chcielibyśmy, mógłbyś | `pl-a2-71a-chcielibysmy-moglbys` (2026-12-06, `number: 71.5`); умовний спосіб у всіх особах: *chciałbym … chcieliby*, *mógłbyś / mogłabyś*, *moglibyście*, *mogliby Państwo*; *na twoim miejscu + -łbym*; *by* після особового закінчення | `warunkowy-prosby` (повні форми) | `czas-przeszly`, `pan-pani` | прохання до колег і до готелю перед поїздкою |
-| 72 | 4.3 | ✅ | Rezerwacja: ile osób, ile nocy | `pl-a2-72-rezerwacja-ile-osob-ile-nocy` (2026-11-19, уніфіковано 2026-12-07); граматика множини з `pl-preg-05`, `-06`, `-07` (місцевий, орудний, родовий множини) | `mnoga-przypadki` | `liczba-mnoga-mianownik`, `liczebnik-rzeczownik`, `przyimki-kierunku` | готель, квитки, бронювання |
-| 72a | 4.3a | ✅ | 72a · Dwóch kolegów, dwoje dzieci | `pl-a2-72a-dwoch-kolegow-dwoje-dzieci` (2026-12-06, `number: 72.5`); числівник з людьми: *dwaj / dwóch, trzech, pięciu kolegów*; *dla dziewięciu osób*; збірні *dwoje, troje dzieci*; *oboje rodzice* — розпізнати | `liczebniki-meskoosobowe` | `mnoga-przypadki`, `liczebnik-rzeczownik` | хто їде, скільки дорослих і дітей, кімнати |
-| 73 | 4.4 | ✅ | Przyjechał, wyszedł | `pl-a2-73-przyjechal-wyszedl` (2026-11-21, уніфіковано 2026-12-07) | `isc-jechac-przedrostki` | `przyimki-kierunku`, `aspekt-przeszly` | поїзд до Zakopanego |
-| 74 | 4.5 | ✅ | Miejsce, które lubię | `pl-a2-74-miejsce-ktore-lubie` (2026-11-21, уніфіковано 2026-12-07) | `ktory-podstawy` | `miejscownik-pelny`, `mnoga-przypadki` | місто, пам'ятки |
-| 75 | 4.6 | ✅ | Powtórka: podróże | `pl-a2-75-powtorka-podroze` (2026-11-21) | — | теги M4 | — |
-| 76 | 4.7 | ✅ | Kontrolna: podróże | `pl-a2-76-kontrolna-podroze` (2026-11-21) | — | теги M4 | — |
+| 12 | 2.1 | ✅ | Co się stało? | граматика `pl-preg-02-kolejne-badania`, блоки 1–3 (процес чи результат, пари) | `aspekt-podstawy` | `czas-przeszly`, `czas-przeszly-nieregularny` | події, пригоди |
+| 13 | 2.2 | ✅ | Robiłam czy zrobiłam? | граматика `pl-preg-02`, блоки 4, 7–8 (регулярно → вчора, *zacząć / skończyć*) | `aspekt-przeszly` | `aspekt-podstawy`, `data-pelna` | справи за тиждень |
+| 14 | 2.3 | ✅ | Jutro to zrobię | граматика `pl-preg-02`, блок 5 (плани) + нові блоки | `czas-przyszly-dk` | `aspekt-przeszly`, `czas-przyszly-bede` | плани, відрядження |
+| 15 | 2.3a | ✅ | Jeśli zdążę… | `pl-a2-58a-jesli-zdaze` (2026-12-06); *jeśli / jeżeli* + майбутній (dk / ndk): *Jeśli zdążę, zadzwonię*; *kiedy* vs *jeśli*; заборона *jeśli + będę zrobić* | `jesli-przyszly` | `czas-przyszly-dk`, `czas-przyszly-bede`, `aspekt-podstawy` | плани на вихідні, погода, запасний план |
+| 16 | 2.4 | ✅ | Kiedy, zanim, po tym jak | — | `zdania-czasowe` | `przyimki-czasu`, `czas-przyszly-dk` | порядок подій, розклад |
+| 17 | 2.5 | ✅ | Wspomnienia | `pl-a2-60-wspomnienia` (2026-11-18, уніфіковано 2026-12-07); граматика `pl-preg-05-pierwsze-wyjscia` (місцевий: *o kim / o czym*, *po, przy*, прикметник, займенники; *pytać o* + знахідний як контраст; множина — лише рядок *-ach*) | `miejscownik-pelny` | `miejscownik-miejsce`, `aspekt-przeszly` | спогади, люди, місця |
+| 18 | 2.6 | ✅ | Powtórka: opowiadam | `pl-a2-61-powtorka-opowiadam` (2026-11-18) | — | теги M2 | щоденник Олени |
+| 19 | 2.7 | ✅ | Kontrolna: opowiadam | `pl-a2-62-kontrolna-opowiadam` (2026-11-18) | — | теги M2 | Kasia просить переказати подію |
 
-### M5 · Ludzie i opinie (77–83)
-
-| n | cid | Статус | Урок | Джерело | new | rec | Тема |
-|---|---|---|---|---|---|---|---|
-| 77 | 5.1 | ✅ | Dlaczego? | — | `zdania-zlozone-ze` | `zdania-czasowe` | причини змін на роботі |
-| 78 | 5.2 | ✅ | Żeby… | — | `zdania-celu-zeby` | `zdania-zlozone-ze`, `modalne-obowiazek` | прохання про послугу |
-| 79 | 5.3 | ✅ | Powiedział, że… | — | `mowa-zalezna-podstawy` | `zdania-zlozone-ze`, `aspekt-przeszly` | переказ розмови з pan Piotrem |
-| 80 | 5.4 | ✅ | Ten, tamten, ktoś | — | `zaimki-wskazujace` | `zaimki-osobowe-przypadki`, `ktory-podstawy` | речі й люди в офісі |
-| 80a | 5.4a | ✅ | 80a · Nikt, nic, nigdy | — (`number: 80.5`); подвійне заперечення *nikt / nic / nigdy / nigdzie / żaden + nie*; відмінки *nikogo, niczego (nic), nikomu, z nikim, o niczym*; *czyj → niczyj* | `przeczenie-nikt-nic` | `zaimki-wskazujace` (*ktoś, coś*), `przeczenie-dopelniacz` | загадка в новому офісі: ніхто нічого не бачив |
-| 80b | 5.4b | ✅ | 80b · Jak? Szybko, dobrze, ciekawie | — (`number: 80.7`, 09.12.2026); утворення прислівників від прикметників: *-o* (*szybki → szybko, tani → tanio*), *-ie* з чергуванням (*ciekawy → ciekawie, dokładny → dokładnie, miły → mile*), *dobry → dobrze, zły → źle*; прикметник чи прислівник (*Kasia jest szybka* / *Kasia pracuje szybko*; *jest mi zimno*); пастка з укр. (*добре* ≠ *dobre*) | `przyslowki` (міграція `0028_grammar_point_przyslowki.sql` застосована 09.12) | `przymiotnik-przypadki`, `zaimki-wskazujace` | новий офіс на Zabłociu: хто як працює (Kasia, Tomek, pani Ewa) — підводить до 81 |
-| 81 | 5.5 | ✅ | **Kto starszy, kto lepszy** | — | `stopniowanie`, `porownania` | `przymiotnik-przypadki`, `mnoga-przypadki` | люди, діти, порівняння думок |
-| 82 | 5.6 | ✅ | Powtórka: ludzie i opinie | `pl-a2-82-powtorka-ludzie-i-opinie` (2026-12-05) | — | теги M5 | e-mail Олени Тарасові з потяга Гданськ → Краків |
-| 83 | 5.7 | ✅ | Kontrolna: ludzie i opinie | `pl-a2-83-kontrolna-ludzie-i-opinie` (2026-12-05) | — | теги M5 | Тарас відповідає Олені: нова робота, у червні — targi в Кракові |
-
-### M6 · Sprawy i egzamin (84–88)
+### M3 · Mama w Krakowie: ludzie i zdrowie (20–27)
 
 | n | cid | Статус | Урок | Джерело | new | rec | Тема |
 |---|---|---|---|---|---|---|---|
-| 84 | 6.1 | ✅ | Formalny e-mail | `pl-a2-84-formalny-e-mail` (2026-12-05); Pan / Pani / Państwo у відмінках, nagłówek, *proszę o* + B. | `rejestr-formalny` | `pan-pani`, `warunkowy-prosby` | лист до адміністрації, скарга |
-| 85 | 6.2 | ✅ | Najpierw, potem, w końcu | `pl-a2-85-najpierw-potem-w-koncu` (2026-12-05); w końcu / na końcu, też, okazało się | `spojniki-narracyjne` | `zdania-czasowe`, `aspekt-przeszly` | ціла історія |
-| 86 | 6.3 | ✅ | Mój rok w Krakowie | `pl-a2-86-moj-rok-w-krakowie` (2026-12-05); інтеграційний, монолог 4 хв | — (integration) | три часи + вид | підсумок року |
-| 87 | 6.4 | ✅ | Powtórka generalna | `pl-a2-87-powtorka-generalna` (2026-12-05) | — | усі A2 | Olena допомагає новачку |
-| 88 | 6.5 | ✅ | Egzamin A2 (2 × 60 хв) | `pl-a2-88-egzamin-a2` (2026-12-07); тест 30 (A 12 · B 6 · C 6 · D 6) + усне 3 картки + лист; без аудіювання | — | усі A2 | — |
+| 20 | 3.1 | ✅ | Znam go, widzę ją | `pl-a2-63-znam-go-widze-ja` (2026-11-18, уніфіковано 2026-12-07); без джерела, лексика родини — як у `pl-kp-03` | `biernik-osobowy` | `zaimki-osobowe-przypadki` | мама знайомиться з колегами |
+| 21 | 3.2 | ✅ | Jak wygląda? | `pl-a2-64-jak-wyglada` (2026-11-18, уніфіковано 2026-12-07); без джерела, давальний прикметника — у 25 | `przymiotnik-przypadki` | `narzednik-pelny`, `miejscownik-pelny` | зовнішність, одяг, загублена сумка |
+| 22 | 3.2a | ✅ | Kogo? Z kim? Biernik i narzędnik | `pl-a2-64a-kogo-z-kim` (2026-11-28); позапланово на прохання Юри, 120 хв: знахідний → орудний → разом (*znam Bartka / z Bartkiem, nad morze / nad morzem*) | — (закріплення: `biernik-rzeczownik`, `biernik-przymiotnik`, `narzednik-zawod-z`, `narzednik-pelny`) | `biernik-osobowy`, `przymiotnik-przypadki` | субота мами в Кракові: ринок, кав'ярня, Tomek і Bartek |
+| 23 | 3.3 | ✅ | Zdrowy styl życia | `pl-a2-65-zdrowy-styl-zycia` (2026-11-12, уніфіковано 2026-12-07); граматика `pl-preg-03-przygotowania-do-porodu` (наказовий: ty / wy / my, *nie* + ndk, порада чи наказ) | `rozkaznik-pelny` | `rozkaznik-podstawowy`, `modalne-bezokolicznik` | спорт, сон, харчування |
+| 24 | 3.4 | ✅ | Co powinnam zrobić? | `pl-a2-66-co-powinnam-zrobic` (2026-11-12, уніфіковано 2026-12-07); граматика `pl-preg-01-pierwsza-wizyta` (модальні: піраміда) | `modalne-obowiazek` | `rozkaznik-pelny`, *powinienem* з 5 | поради мамі й колезі |
+| 25 | 3.5 | ✅ | Jest mi zimno | `pl-a2-67-jest-mi-zimno` (2026-11-18, уніфіковано 2026-12-07); граматика `pl-preg-04-pierwsze-dni-w-domu`, блоки ①–⑪, ⑬ (давальний: *komu?*, займенники, *jest mi, chce mi się*) | `celownik-osoby`, `celownik-bezosobowe` | *smakuje mi* з 3 | мама хворіє, візит до doktor Nowickiej |
+| 26 | 3.6 | ✅ | Powtórka: ludzie i zdrowie | `pl-a2-68-powtorka-ludzie-i-zdrowie` (2026-11-19) | — | теги M3 | прощання з мамою |
+| 27 | 3.7 | ✅ | Kontrolna: ludzie i zdrowie | `pl-a2-69-kontrolna-ludzie-i-zdrowie` (2026-11-19) | — | теги M3 | мама вже у Львові |
+
+### M4 · Miasto i podróże (28–36)
+
+| n | cid | Статус | Урок | Джерело | new | rec | Тема |
+|---|---|---|---|---|---|---|---|
+| 28 | 4.1 | ✅ | Szukam mieszkania! Dom, pokoje i okolica | `pl-a2-mow-05-mieszkanie` (+ версія RU, уніфіковано 2026-12-07) | `przyimki-kierunku` (*gdzie / dokąd*, *obok, nad, w*) | `miejscownik-pelny`, `przymiotnik-przypadki` | житло, район |
+| 29 | 4.2 | ✅ | Muszę wysłać paczkę! Poczta, bank i naprawy | `pl-a2-mow-06-uslugi` (уніфіковано 2026-12-07) | `warunkowy-prosby` (ввічливе прохання) | `czas-przeszly`, `przyimki-kierunku` | пошта, банк, сервіс |
+| 30 | 4.2a | ✅ | Chcielibyśmy, mógłbyś | `pl-a2-71a-chcielibysmy-moglbys` (2026-12-06); умовний спосіб у всіх особах: *chciałbym … chcieliby*, *mógłbyś / mogłabyś*, *moglibyście*, *mogliby Państwo*; *na twoim miejscu + -łbym*; *by* після особового закінчення | `warunkowy-prosby` (повні форми) | `czas-przeszly`, `pan-pani` | прохання до колег і до готелю перед поїздкою |
+| 31 | 4.3 | ✅ | Rezerwacja: ile osób, ile nocy | `pl-a2-72-rezerwacja-ile-osob-ile-nocy` (2026-11-19, уніфіковано 2026-12-07); граматика множини з `pl-preg-05`, `-06`, `-07` (місцевий, орудний, родовий множини) | `mnoga-przypadki` | `liczba-mnoga-mianownik`, `liczebnik-rzeczownik`, `przyimki-kierunku` | готель, квитки, бронювання |
+| 32 | 4.3a | ✅ | Dwóch kolegów, dwoje dzieci | `pl-a2-72a-dwoch-kolegow-dwoje-dzieci` (2026-12-06); числівник з людьми: *dwaj / dwóch, trzech, pięciu kolegów*; *dla dziewięciu osób*; збірні *dwoje, troje dzieci*; *oboje rodzice* — розпізнати | `liczebniki-meskoosobowe` | `mnoga-przypadki`, `liczebnik-rzeczownik` | хто їде, скільки дорослих і дітей, кімнати |
+| 33 | 4.4 | ✅ | Przyjechał, wyszedł | `pl-a2-73-przyjechal-wyszedl` (2026-11-21, уніфіковано 2026-12-07) | `isc-jechac-przedrostki` | `przyimki-kierunku`, `aspekt-przeszly` | поїзд до Zakopanego |
+| 34 | 4.5 | ✅ | Miejsce, które lubię | `pl-a2-74-miejsce-ktore-lubie` (2026-11-21, уніфіковано 2026-12-07) | `ktory-podstawy` | `miejscownik-pelny`, `mnoga-przypadki` | місто, пам'ятки |
+| 35 | 4.6 | ✅ | Powtórka: podróże | `pl-a2-75-powtorka-podroze` (2026-11-21) | — | теги M4 | — |
+| 36 | 4.7 | ✅ | Kontrolna: podróże | `pl-a2-76-kontrolna-podroze` (2026-11-21) | — | теги M4 | — |
+
+### M5 · Ludzie i opinie (37–45)
+
+| n | cid | Статус | Урок | Джерело | new | rec | Тема |
+|---|---|---|---|---|---|---|---|
+| 37 | 5.1 | ✅ | Dlaczego? | — | `zdania-zlozone-ze` | `zdania-czasowe` | причини змін на роботі |
+| 38 | 5.2 | ✅ | Żeby… | — | `zdania-celu-zeby` | `zdania-zlozone-ze`, `modalne-obowiazek` | прохання про послугу |
+| 39 | 5.3 | ✅ | Powiedział, że… | — | `mowa-zalezna-podstawy` | `zdania-zlozone-ze`, `aspekt-przeszly` | переказ розмови з pan Piotrem |
+| 40 | 5.4 | ✅ | Ten, tamten, ktoś | — | `zaimki-wskazujace` | `zaimki-osobowe-przypadki`, `ktory-podstawy` | речі й люди в офісі |
+| 41 | 5.4a | ✅ | Nikt, nic, nigdy | —; подвійне заперечення *nikt / nic / nigdy / nigdzie / żaden + nie*; відмінки *nikogo, niczego (nic), nikomu, z nikim, o niczym*; *czyj → niczyj* | `przeczenie-nikt-nic` | `zaimki-wskazujace` (*ktoś, coś*), `przeczenie-dopelniacz` | загадка в новому офісі: ніхто нічого не бачив |
+| 42 | 5.4b | ✅ | Jak? Szybko, dobrze, ciekawie | — (09.12.2026); утворення прислівників від прикметників: *-o* (*szybki → szybko, tani → tanio*), *-ie* з чергуванням (*ciekawy → ciekawie, dokładny → dokładnie, miły → mile*), *dobry → dobrze, zły → źle*; прикметник чи прислівник (*Kasia jest szybka* / *Kasia pracuje szybko*; *jest mi zimno*); пастка з укр. (*добре* ≠ *dobre*) | `przyslowki` (міграція `0028_grammar_point_przyslowki.sql` застосована 09.12) | `przymiotnik-przypadki`, `zaimki-wskazujace` | новий офіс на Zabłociu: хто як працює (Kasia, Tomek, pani Ewa) — підводить до 43 |
+| 43 | 5.5 | ✅ | **Kto starszy, kto lepszy** | — | `stopniowanie`, `porownania` | `przymiotnik-przypadki`, `mnoga-przypadki` | люди, діти, порівняння думок |
+| 44 | 5.6 | ✅ | Powtórka: ludzie i opinie | `pl-a2-82-powtorka-ludzie-i-opinie` (2026-12-05) | — | теги M5 | e-mail Олени Тарасові з потяга Гданськ → Краків |
+| 45 | 5.7 | ✅ | Kontrolna: ludzie i opinie | `pl-a2-83-kontrolna-ludzie-i-opinie` (2026-12-05) | — | теги M5 | Тарас відповідає Олені: нова робота, у червні — targi в Кракові |
+
+### M6 · Sprawy i egzamin (46–50)
+
+| n | cid | Статус | Урок | Джерело | new | rec | Тема |
+|---|---|---|---|---|---|---|---|
+| 46 | 6.1 | ✅ | Formalny e-mail | `pl-a2-84-formalny-e-mail` (2026-12-05); Pan / Pani / Państwo у відмінках, nagłówek, *proszę o* + B. | `rejestr-formalny` | `pan-pani`, `warunkowy-prosby` | лист до адміністрації, скарга |
+| 47 | 6.2 | ✅ | Najpierw, potem, w końcu | `pl-a2-85-najpierw-potem-w-koncu` (2026-12-05); w końcu / na końcu, też, okazało się | `spojniki-narracyjne` | `zdania-czasowe`, `aspekt-przeszly` | ціла історія |
+| 48 | 6.3 | ✅ | Mój rok w Krakowie | `pl-a2-86-moj-rok-w-krakowie` (2026-12-05); інтеграційний, монолог 4 хв | — (integration) | три часи + вид | підсумок року |
+| 49 | 6.4 | ✅ | Powtórka generalna | `pl-a2-87-powtorka-generalna` (2026-12-05) | — | усі A2 | Olena допомагає новачку |
+| 50 | 6.5 | ✅ | Egzamin A2 (2 × 60 хв) | `pl-a2-88-egzamin-a2` (2026-12-07); тест 30 (A 12 · B 6 · C 6 · D 6) + усне 3 картки + лист; без аудіювання | — | усі A2 | — |
 
 **Разом:** 48 одиниць: 42 за планом + 64a + шість вставних (53a, 58a, 71a, 72a, 80a, 80b). Контакт ≈ 49 год (48 × 60 хв + друге заняття іспиту) + домашка ~0,5 год на урок. Темп 2 уроки на тиждень — ~24 тижні.
 

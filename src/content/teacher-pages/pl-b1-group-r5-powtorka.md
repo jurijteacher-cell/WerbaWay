@@ -1,8 +1,8 @@
 ---
-title: R5 · Powtórka: od internetu do egzaminu
+title: Powtórka: od internetu do egzaminu
 icon: 🧑‍🏫
 level: B1
-number: 30.5
+number: 38
 module: pl-b1-group
 moduleTitle: Польська B1
 teacherOf: pl-b1-group-r5-powtorka
@@ -10,7 +10,7 @@ teacherOf: pl-b1-group-r5-powtorka
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська B1», повторення R5</b> (тип `review`, `number: 30.5`): лекції 23–30 без нової граматики. Нових слів 5 (<i>próbny, Noc Muzeów, ściąga, kolejka, trzymać kciuki</i>), решта словника — з лекцій 23–30. Міні-тест e3 — 15 пунктів з лекцій 1–30 (переважно 23–30). Письмо у форматі державного іспиту: 35 + 160 слів. Формат: 180 хв (2 × 90). Учень: <a href="/learn/pl-b1-group-r5-powtorka">сторінка</a>.
+<b>Курс «Польська B1», повторення №38</b> (тип `review`, `number: 30.5`): лекції 28–37 без нової граматики. Нових слів 5 (<i>próbny, Noc Muzeów, ściąga, kolejka, trzymać kciuki</i>), решта словника — з лекцій 28–37. Міні-тест e3 — 15 пунктів з лекцій 1–37 (переважно 23–30). Письмо у форматі державного іспиту: 35 + 160 слів. Формат: 180 хв (2 × 90). Учень: <a href="/learn/pl-b1-group-r5-powtorka">сторінка</a>.
 
 </div></aside>
 
@@ -48,7 +48,7 @@ teacherOf: pl-b1-group-r5-powtorka
 
 ## ⚠️ Пастки, які повторюємо (g6)
 
-Усі вісім — з лекцій 26–30: <i>popatrzeć film</i> (27), <i>Mi się podobało</i> (27), <i>idzie deszcz</i> (28), <i>dzieci poszli</i> (26), <i>do tego jak</i> (30), <i>chyba</i> = «хіба» (29), <i>pięć roków</i> (26), <i>przeczytając</i> (30). Пояснення механізмів — на сторінках TEACHER відповідних лекцій.
+Усі вісім — з лекцій 31–37: <i>popatrzeć film</i> (27), <i>Mi się podobało</i> (27), <i>idzie deszcz</i> (28), <i>dzieci poszli</i> (26), <i>do tego jak</i> (30), <i>chyba</i> = «хіба» (29), <i>pięć roków</i> (26), <i>przeczytając</i> (30). Пояснення механізмів — на сторінках TEACHER відповідних лекцій.
 
 ## 🔑 Ключі до відкритих питань (Czytanie)
 

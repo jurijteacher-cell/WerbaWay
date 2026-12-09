@@ -1,8 +1,8 @@
 ---
-title: 84 · Formalny e-mail
+title: Formalny e-mail
 icon: 📧
 level: A2
-number: 84
+number: 46
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1542330952-bffc55e812b2?w=1600&h=900&fit=crop&q=80&fm=jpg

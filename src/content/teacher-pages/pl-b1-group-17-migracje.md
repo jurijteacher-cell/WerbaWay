@@ -1,8 +1,8 @@
 ---
-title: 17 · Dlaczego młodzi wyjeżdżają ze wsi?
+title: Dlaczego młodzi wyjeżdżają ze wsi?
 icon: 🧑‍🏫
 level: B1
-number: 17
+number: 20
 module: pl-b1-group
 moduleTitle: Польська B1
 notion: https://app.notion.com/p/41796e03c7c88182bd81f311b5daf8e8
@@ -11,7 +11,7 @@ teacherOf: pl-b1-group-17-migracje
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська B1», лекція №17 у курсі (блок 4 «Argumentować i przekazywać»).</b> Граматика: причина й наслідок — <i>bo, ponieważ, dlatego że, gdyż / więc, dlatego, z tego powodu, w związku z tym</i>; кома; <i>dlaczego? / po co?</i>; прийменники <i>z powodu</i> + D, <i>dzięki</i> + C, <i>przez</i> + B; <i>dzięki temu, że / przez to, że</i>. Тема: міграція зі сіл, віддалена робота, транспорт. Формат: індивідуально, 2 × 90 хв (або 3 × 60); другу роль у задачах граєш ти. Сторінка учня: <a href="/learn/pl-b1-group-17-migracje">Dlaczego młodzi wyjeżdżają ze wsi? Ostatni autobus z Zalesia</a><br>Обкладинка: Mateusz Bajdak / Unsplash (Radawa, Podkarpacie) — [https://unsplash.com/photos/an-old-run-down-house-in-the-middle-of-a-field-RHD7VitoVNI](https://unsplash.com/photos/an-old-run-down-house-in-the-middle-of-a-field-RHD7VitoVNI)<br>Слухання e2 — формат telc, частина 1 (голосові повідомлення, MC). Аудіо ще не згенероване: читаєш ти, кожне повідомлення двічі.
+<b>Курс «Польська B1», лекція №20 у курсі (блок 4 «Argumentować i przekazywać»).</b> Граматика: причина й наслідок — <i>bo, ponieważ, dlatego że, gdyż / więc, dlatego, z tego powodu, w związku z tym</i>; кома; <i>dlaczego? / po co?</i>; прийменники <i>z powodu</i> + D, <i>dzięki</i> + C, <i>przez</i> + B; <i>dzięki temu, że / przez to, że</i>. Тема: міграція зі сіл, віддалена робота, транспорт. Формат: індивідуально, 2 × 90 хв (або 3 × 60); другу роль у задачах граєш ти. Сторінка учня: <a href="/learn/pl-b1-group-17-migracje">Dlaczego młodzi wyjeżdżają ze wsi? Ostatni autobus z Zalesia</a><br>Обкладинка: Mateusz Bajdak / Unsplash (Radawa, Podkarpacie) — [https://unsplash.com/photos/an-old-run-down-house-in-the-middle-of-a-field-RHD7VitoVNI](https://unsplash.com/photos/an-old-run-down-house-in-the-middle-of-a-field-RHD7VitoVNI)<br>Слухання e2 — формат telc, частина 1 (голосові повідомлення, MC). Аудіо ще не згенероване: читаєш ти, кожне повідомлення двічі.
 
 </div></aside>
 

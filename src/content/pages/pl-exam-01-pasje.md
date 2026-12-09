@@ -1,8 +1,8 @@
 ---
-title: 01 · Czas wolny i pasje
+title: Czas wolny i pasje
 icon: 🎸
 level: A2
-number: 47.5
+number: 2
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1750630443143-3b973f24717c?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600

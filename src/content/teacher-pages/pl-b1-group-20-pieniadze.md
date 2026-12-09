@@ -1,8 +1,8 @@
 ---
-title: 20 · Pieniądze i bank
+title: Pieniądze i bank
 icon: 🧑‍🏫
 level: B1
-number: 20
+number: 23
 module: pl-b1-group
 moduleTitle: Польська B1
 notion: https://app.notion.com/p/41796e03c7c8815a9e22ea8434c9331a
@@ -11,7 +11,7 @@ teacherOf: pl-b1-group-20-pieniadze
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська B1», лекція №20 у курсі (остання в блоці 4, далі R1–R4 і пробний іспит).</b> Граматика: керування дієслів — з прийменниками (<i>zależeć na</i> + Ms, <i>myśleć o</i> + Ms / <i>martwić się o</i> + B, <i>dziękować za</i>, <i>korzystać z</i>, <i>przyzwyczaić się do</i>) і без них (<i>szukać, używać, słuchać</i> + D; <i>ufać, pomagać</i> + C; <i>interesować się, zajmować się</i> + N); питання з прийменником. Тема: сімейний бюджет, банк, BLIK, шахрайські SMS, рекламація. Формат: індивідуально, 2 × 90 хв (або 3 × 60). Сторінка учня: <a href="/learn/pl-b1-group-20-pieniadze">Pieniądze i bank: ile naprawdę kosztuje nasza skoda?</a><br>Обкладинка: Jakub Żerdzicki / Unsplash — [https://unsplash.com/photos/polish-currency-on-a-notebook-with-pen-and-calculator-pmezPkvaCRY](https://unsplash.com/photos/polish-currency-on-a-notebook-with-pen-and-calculator-pmezPkvaCRY)<br>Слухання e2 — державний іспит B1, короткі діалоги (P2, MC), 2 відтворення. Аудіо ще не згенероване: читаєш ти.
+<b>Курс «Польська B1», лекція №23 у курсі (остання в блоці 4, далі №9–№27 і пробний іспит).</b> Граматика: керування дієслів — з прийменниками (<i>zależeć na</i> + Ms, <i>myśleć o</i> + Ms / <i>martwić się o</i> + B, <i>dziękować za</i>, <i>korzystać z</i>, <i>przyzwyczaić się do</i>) і без них (<i>szukać, używać, słuchać</i> + D; <i>ufać, pomagać</i> + C; <i>interesować się, zajmować się</i> + N); питання з прийменником. Тема: сімейний бюджет, банк, BLIK, шахрайські SMS, рекламація. Формат: індивідуально, 2 × 90 хв (або 3 × 60). Сторінка учня: <a href="/learn/pl-b1-group-20-pieniadze">Pieniądze i bank: ile naprawdę kosztuje nasza skoda?</a><br>Обкладинка: Jakub Żerdzicki / Unsplash — [https://unsplash.com/photos/polish-currency-on-a-notebook-with-pen-and-calculator-pmezPkvaCRY](https://unsplash.com/photos/polish-currency-on-a-notebook-with-pen-and-calculator-pmezPkvaCRY)<br>Слухання e2 — державний іспит B1, короткі діалоги (P2, MC), 2 відтворення. Аудіо ще не згенероване: читаєш ти.
 
 </div></aside>
 
@@ -111,7 +111,7 @@ teacherOf: pl-b1-group-20-pieniadze
 - <b>Слова з №18 Ekologia:</b> <i>bilet miesięczny, z drugiej ręki, oszczędzać</i> (текст). <b>Граматика №18:</b> <i>chociaż</i> без <i>ale</i> (текст: «Chociaż to było tylko kilka złotych…», ДЗ h3-3).
 - <b>Слова з №19 Święta:</b> <i>przypomnieć, obiecać, zapytać kogoś o coś</i> (текст), <i>przekazać</i> (c3). <b>Граматика №19:</b> непряма мова — у тексті (<i>zapytał, czy…; odpowiedział, że…; obiecał, że…; tłumaczył, żebym…</i>), ДЗ h3-2 (<i>poprosiła, żebym</i>).
 - <b>№14 Urząd:</b> <i>nie wolno podawać</i> (текст), <i>przelew</i>. <b>№2:</b> родовий після заперечення (<i>nie mam konta</i>) — у теорії. <b>№12:</b> давальний після <i>ufać, pomagać</i>. <b>№1:</b> орудний після <i>interesować się</i>.
-- <b>Сюжет (фінал курсу):</b> Тарас рахує витрати на шкоду (№14) і пересідає на тролейбус (№18); Максиму 16, перший рахунок; пані Моніка — шахрайський SMS; Іра купила квитки на кінець червня (№8, №19) — «nad Bałtyk razem». Добрий матеріал для R4 і пробного іспиту.
+- <b>Сюжет (фінал курсу):</b> Тарас рахує витрати на шкоду (№14) і пересідає на тролейбус (№18); Максиму 16, перший рахунок; пані Моніка — шахрайський SMS; Іра купила квитки на кінець червня (№8, №19) — «nad Bałtyk razem». Добрий матеріал для №27 і пробного іспиту.
 
 ---
 

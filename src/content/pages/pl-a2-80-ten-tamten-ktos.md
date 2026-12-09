@@ -1,8 +1,8 @@
 ---
-title: 80 · Ten, tamten, ktoś
+title: Ten, tamten, ktoś
 icon: 🌵
 level: A2
-number: 80
+number: 40
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1591382696684-38c427c7547a?w=1600&h=900&fit=crop&q=80&fm=jpg

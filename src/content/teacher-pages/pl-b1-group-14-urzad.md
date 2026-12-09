@@ -2,7 +2,7 @@
 title: W urzędzie (B1)
 icon: 🧑‍🏫
 level: B1
-number: 14
+number: 16
 module: pl-b1-group
 moduleTitle: Польська B1
 notion: https://app.notion.com/p/TEACHER-W-urz-dzie-B1-41496e03c7c881168195c19bd304dd81
@@ -11,7 +11,7 @@ teacherOf: pl-b1-group-14-urzad
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська B1», лекція №14 у курсі (блок 3 «Prośby, rady, warunki»).</b> Граматика: модальні <i>musieć, móc, umieć / potrafić, powinien, mieć + безособовий</i>; безособові <i>trzeba, można, wolno, należy, warto</i> у трьох часах; <i>nie musisz</i> vs <i>nie wolno</i>. Тема: установи, документи, терміни, купівля авто. Формат: індивідуально, 2 × 90 хв (або 3 × 60); другу роль у задачах граєш ти. Сторінка учня: <a href="/learn/pl-b1-group-14-urzad">W urzędzie: trzydzieści dni, dwa urzędy i jeden numerek</a><br>Обкладинка: Vitaly Gariev / Unsplash — <a href="https://unsplash.com/photos/woman-in-suit-shows-document-to-man-2AOIg7Qvu8w">https://unsplash.com/photos/woman-in-suit-shows-document-to-man-2AOIg7Qvu8w</a><br>Перша лекція з аудіо ElevenLabs: блок e2 у форматі державного іспиту B1 (завдання типу P2, 2 відтворення).
+<b>Курс «Польська B1», лекція №16 у курсі (блок 3 «Prośby, rady, warunki»).</b> Граматика: модальні <i>musieć, móc, umieć / potrafić, powinien, mieć + безособовий</i>; безособові <i>trzeba, można, wolno, należy, warto</i> у трьох часах; <i>nie musisz</i> vs <i>nie wolno</i>. Тема: установи, документи, терміни, купівля авто. Формат: індивідуально, 2 × 90 хв (або 3 × 60); другу роль у задачах граєш ти. Сторінка учня: <a href="/learn/pl-b1-group-14-urzad">W urzędzie: trzydzieści dni, dwa urzędy i jeden numerek</a><br>Обкладинка: Vitaly Gariev / Unsplash — <a href="https://unsplash.com/photos/woman-in-suit-shows-document-to-man-2AOIg7Qvu8w">https://unsplash.com/photos/woman-in-suit-shows-document-to-man-2AOIg7Qvu8w</a><br>Перша лекція з аудіо ElevenLabs: блок e2 у форматі державного іспиту B1 (завдання типу P2, 2 відтворення).
 
 </div></aside>
 
@@ -98,7 +98,7 @@ teacherOf: pl-b1-group-14-urzad
 ## 🔁 Повторення
 
 - <b>Слова з №13 Pies:</b> <i>szczepienie, wścieklizna</i> (словник, ćw. 5), <i>zostawiać samego</i> (ćw. 7), <i>smycz, weterynarz</i> (ДЗ).
-- <b>Слова з №11 Slang:</b> <i>fura, zawalić, ogarniać</i> (текст), <i>kasa, stówa, ogarnąć, zawalić</i> (ДЗ). Лекція №12 Jedzenie ще не написана, тому повторення взяте з №11 і №13.
+- <b>Слова з №11 Slang:</b> <i>fura, zawalić, ogarniać</i> (текст), <i>kasa, stówa, ogarnąć, zawalić</i> (ДЗ). Лекція №13 Jedzenie ще не написана, тому повторення взяте з №11 і №13.
 - <b>Граматика:</b> наказовий з №13 — у порадах c3 (<i>pamiętaj, nie jedź</i>) — добре порівняти: <i>Nie jedź bez OC = Nie wolno ci jeździć bez OC</i>. Родовий з №2 — винятки і пастка <i>potrzebuję zaświadczenia</i>. Минулий час <i>-eć</i> з №4 — <i>musieli, musiały</i>.
 - <b>Сюжет:</b> блог Світлани (Люблін), Тарас, Максим, пані Моніка, бабуся Ганна. Новий персонаж: сусід пан Весьов (&#126;70 років, партер). У родини тепер стара шкода — можна підхопити в №17 (поїздки на село до бабусі) і №20 (страхування, рахунки).
 

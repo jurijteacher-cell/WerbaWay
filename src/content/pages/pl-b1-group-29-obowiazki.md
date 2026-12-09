@@ -1,8 +1,8 @@
 ---
-title: 29 · Strajk w kuchni: ktoś, coś, przecież
+title: Strajk w kuchni: ktoś, coś, przecież
 icon: 🧽
 level: B1
-number: 29
+number: 35
 module: pl-b1-group
 moduleTitle: Польська B1
 cover: https://images.unsplash.com/photo-1761839258568-fd466a93f68b?w=1600&h=900&fit=crop&q=80&fm=jpg

@@ -1,8 +1,8 @@
 ---
-title: 57 · Robiłam czy zrobiłam?
+title: Robiłam czy zrobiłam?
 icon: 🧑‍🏫
 level: A2
-number: 57
+number: 13
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-57-robilam-czy-zrobilam
@@ -10,7 +10,7 @@ teacherOf: pl-a2-57-robilam-czy-zrobilam
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 57 (M2 · Opowiadam, cid 2.2).</b> Нове: `aspekt-przeszly` — регулярно чи раз; пари з різними основами (<i>brać / wziąć, mówić / powiedzieć</i>); <i>zacząć / skończyć / przestać</i> + інфінітив; <i>już / jeszcze nie / nie zdążyć</i>. Повторення: `aspekt-podstawy` (56), `data-pelna`. Формат light-60 A2 (або 2 × 45). Сторінка учня: <a href="/learn/pl-a2-57-robilam-czy-zrobilam">57 · Robiłam czy zrobiłam?</a><br>Сторінки зібрано 06.12.2026 з наявних JSON (t1, t2, gz, el1–el2 додано). Обкладинка: Estée Janssens / Unsplash.
+<b>Курс «Польська A2», урок 13 (M2 · Opowiadam, cid 2.2).</b> Нове: `aspekt-przeszly` — регулярно чи раз; пари з різними основами (<i>brać / wziąć, mówić / powiedzieć</i>); <i>zacząć / skończyć / przestać</i> + інфінітив; <i>już / jeszcze nie / nie zdążyć</i>. Повторення: `aspekt-podstawy` (12), `data-pelna`. Формат light-60 A2 (або 2 × 45). Сторінка учня: <a href="/learn/pl-a2-57-robilam-czy-zrobilam">57 · Robiłam czy zrobiłam?</a><br>Сторінки зібрано 06.12.2026 з наявних JSON (t1, t2, gz, el1–el2 додано). Обкладинка: Estée Janssens / Unsplash.
 
 </div></aside>
 
@@ -66,7 +66,7 @@ teacherOf: pl-a2-57-robilam-czy-zrobilam
 ## ♻️ Що повторено
 
 - <b>З 54–56:</b> бюро подорожей, Tomek і нова сторінка (середи), Magda, система бронювань, пан Пйотр (лише «Pan»).
-- <b>Сюжет:</b> пт 18.12.2026, звіт за тиждень 14–18.12 (у пн 14.12 — історія з паспортом з 56). Оферта школі № 12 — екскурсія до Закопаного в травні; провідник — Tomek. Квитки до Відня на Сильвестра не продаються. 58+ цьому не суперечать.
+- <b>Сюжет:</b> пт 18.12.2026, звіт за тиждень 14–18.12 (у пн 14.12 — історія з паспортом з 12). Оферта школі № 12 — екскурсія до Закопаного в травні; провідник — Tomek. Квитки до Відня на Сильвестра не продаються. 58+ цьому не суперечать.
 
 ## ✍️ Письмо (ДЗ): критерії 0–10
 

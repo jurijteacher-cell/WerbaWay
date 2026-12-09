@@ -1,8 +1,8 @@
 ---
-title: 72 · Rezerwacja: ile osób, ile nocy
+title: Rezerwacja: ile osób, ile nocy
 icon: 🧑‍🏫
 level: A2
-number: 72
+number: 31
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41c96e03c7c881228d50ddc4919f8cc2
@@ -11,7 +11,7 @@ teacherOf: pl-a2-72-rezerwacja-ile-osob-ile-nocy
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 72 (M4 · Miasto i podróże, cid 4.3).</b> Нове: множина у відмінках — давальний <i>-om</i>, орудний <i>-ami</i>, місцевий <i>-ach</i>, родовий множини (<i>biletów, osób, pokoi, miejsc</i>), прикметник у множині, знахідний чоловічо-особовий = родовий (<i>zapraszam kolegów</i>) (тег <code>mnoga-przypadki</code>). Повторення: <code>liczebnik-rzeczownik</code> (1 · 2–4 · 5+), <code>liczba-mnoga-mianownik</code>, <code>przyimki-kierunku</code> (<i>w góry / w górach</i>). ♻️ Граматика з <code>pl-preg-05</code> (місцевий множини), <code>pl-preg-06</code> (орудний множини), <code>pl-preg-07</code> (родовий множини) — стиснуто в один урок під ситуацію бронювання. Формат: індивідуально, 60 хв (<code>light-60 A2</code>). Сторінка учня: <a href="/learn/pl-a2-72-rezerwacja-ile-osob-ile-nocy">72 · Rezerwacja: ile osób, ile nocy</a><br>Обкладинка: Segun Famisa / Unsplash (photo-1744381326084). Фото в тексті: Anthony Da Cruz / Unsplash.
+<b>Курс «Польська A2», урок 31 (M4 · Miasto i podróże, cid 4.3).</b> Нове: множина у відмінках — давальний <i>-om</i>, орудний <i>-ami</i>, місцевий <i>-ach</i>, родовий множини (<i>biletów, osób, pokoi, miejsc</i>), прикметник у множині, знахідний чоловічо-особовий = родовий (<i>zapraszam kolegów</i>) (тег <code>mnoga-przypadki</code>). Повторення: <code>liczebnik-rzeczownik</code> (1 · 2–4 · 5+), <code>liczba-mnoga-mianownik</code>, <code>przyimki-kierunku</code> (<i>w góry / w górach</i>). ♻️ Граматика з <code>pl-preg-05</code> (місцевий множини), <code>pl-preg-06</code> (орудний множини), <code>pl-preg-07</code> (родовий множини) — стиснуто в один урок під ситуацію бронювання. Формат: індивідуально, 60 хв (<code>light-60 A2</code>). Сторінка учня: <a href="/learn/pl-a2-72-rezerwacja-ile-osob-ile-nocy">72 · Rezerwacja: ile osób, ile nocy</a><br>Обкладинка: Segun Famisa / Unsplash (photo-1744381326084). Фото в тексті: Anthony Da Cruz / Unsplash.
 
 </div></aside>
 
@@ -51,7 +51,7 @@ teacherOf: pl-a2-72-rezerwacja-ile-osob-ile-nocy
 - <b>Три легкі відмінки.</b> «<i>-om, -ami, -ach</i> — для всіх родів. Українською так само: <i>гостям, з квитками, у горах</i> — майже ті самі закінчення». Це мотивує: половина множини вже «є».
 - <b>Ile?</b> Логіка та сама, що в українській: «два номери» / «п'ять номерів». Після <i>2–4</i> — називний множини (<i>dwa pokoje</i>), після <i>5+</i> — родовий (<i>pięć pokoi</i>). Основні помилки — <i>dwa noce</i> (рід) і <i>dwadzieścia złoty</i>.
 - <b>Родовий множини.</b> Не правила, а групи з уроку: <i>-ów</i> (<i>biletów, kolegów</i>), <i>-i</i> (<i>pokoi, hoteli, nocy, restauracji</i>), нуль (<i>osób, gór, miejsc, łóżek, śniadań</i>). <i>pokoi</i> і <i>pokojów</i> — обидві форми правильні; <i>pokoi</i> частіше.
-- <b>Kolegów.</b> Обіцянка з 63: «знахідний чоловіків у множині = родовий». Для жінок і речей — як називний (<i>zapraszam koleżanki, rezerwuję pokoje</i>). Не більше 3 хв — повернемося на 75.
+- <b>Kolegów.</b> Обіцянка з 20: «знахідний чоловіків у множині = родовий». Для жінок і речей — як називний (<i>zapraszam koleżanki, rezerwuję pokoje</i>). Не більше 3 хв — повернемося на 75.
 - <b>Винятки.</b> Головні для ситуації: <i>z dziećmi, z przyjaciółmi, z ludźmi</i>. Українське «з дітьми» допомагає (<i>-ьми → -mi</i>).
 - <b>Szukać + родовий.</b> Пастка з української: «шукаю готелі» → <i>szukam hoteli</i>. Вже було в однині (<i>szukam pracy</i>).
 
@@ -82,9 +82,9 @@ teacherOf: pl-a2-72-rezerwacja-ile-osob-ile-nocy
 
 ## ♻️ Що повторено
 
-- <b>Граматика:</b> ввічливе прохання з 71 — <i>chcielibyśmy, chciałby</i>; <i>przyimki-kierunku</i> з 70 — <i>w góry / w górach, za domem</i>; займенники <i>ich / je</i> з 63 → тепер іменники.
-- <b>Слова 51–71:</b> <i>zespół, wyjazd, przewodnik, zniżka</i>, ціни й числа з 71.
-- <b>Сюжет:</b> після від'їзду мами (68) — новий модуль. Pan Piotr вирішив повезти команду на <i>wyjazd integracyjny</i> до Закопаного 14–16 березня; Олена бронює <i>Pensjonat „Pod Jodłami”</i> (вигаданий): 9 осіб, 3 двомісні + 1 тримісний, ліжечко для синка колеги, 2142 zł зі знижкою. Пес пана Пйотра лишається вдома. Гачок на 73: поїздка потягом.
+- <b>Граматика:</b> ввічливе прохання з 29 — <i>chcielibyśmy, chciałby</i>; <i>przyimki-kierunku</i> з 28 — <i>w góry / w górach, za domem</i>; займенники <i>ich / je</i> з 20 → тепер іменники.
+- <b>Слова 51–71:</b> <i>zespół, wyjazd, przewodnik, zniżka</i>, ціни й числа з 29.
+- <b>Сюжет:</b> після від'їзду мами (26) — новий модуль. Pan Piotr вирішив повезти команду на <i>wyjazd integracyjny</i> до Закопаного 14–16 березня; Олена бронює <i>Pensjonat „Pod Jodłami”</i> (вигаданий): 9 осіб, 3 двомісні + 1 тримісний, ліжечко для синка колеги, 2142 zł зі знижкою. Пес пана Пйотра лишається вдома. Гачок на 73: поїздка потягом.
 
 ---
 

@@ -1,8 +1,8 @@
 ---
-title: 53 · Z kim pracuję
+title: Z kim pracuję
 icon: 🧑‍🏫
 level: A2
-number: 53
+number: 8
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/TEACHER-53-Z-kim-pracuj-41496e03c7c8810c9483c0571b679146
@@ -11,7 +11,7 @@ teacherOf: pl-a2-53-z-kim-pracuje
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 53 (M1 · Praca, cid 1.5).</b> Граматика: <i>narzędnik</i> з прикметником (<i>dobrym kierownikiem, główną księgową</i>), прийменники місця <i>przed, za, nad, pod, między … a …</i>, дієслова з орудним (<i>zajmować się, interesować się, jechać czym, pracować nad</i>). Нове: <code>narzednik-pelny</code>. Повторення: <code>zaimki-osobowe-przypadki</code>, <code>narzednik-zawod-z</code>, <code>pan-pani</code>. Тема: відділи, посади, нарада. Формат: індивідуально, 60 хв (<code>light-60 A2</code>); другу роль у задачах граєш ти. Сторінка учня: <a href="/learn/pl-a2-53-z-kim-pracuje">53 · Z kim pracuję</a><br>Граматика взята з уроку-джерела «06 · Sześć tygodni później» (<code>pl-preg-06</code>), тема й усі речення — нові. Множину орудного (<i>dziećmi, ludźmi</i>) свідомо прибрано — вона в уроці 81.<br>Обкладинка: Paymo / Unsplash — <a href="https://unsplash.com/photos/a-group-of-people-sitting-around-a-table-with-laptops-nMDjEyge8KA">https://unsplash.com/photos/a-group-of-people-sitting-around-a-table-with-laptops-nMDjEyge8KA</a>
+<b>Курс «Польська A2», урок 8 (M1 · Praca, cid 1.5).</b> Граматика: <i>narzędnik</i> з прикметником (<i>dobrym kierownikiem, główną księgową</i>), прийменники місця <i>przed, za, nad, pod, między … a …</i>, дієслова з орудним (<i>zajmować się, interesować się, jechać czym, pracować nad</i>). Нове: <code>narzednik-pelny</code>. Повторення: <code>zaimki-osobowe-przypadki</code>, <code>narzednik-zawod-z</code>, <code>pan-pani</code>. Тема: відділи, посади, нарада. Формат: індивідуально, 60 хв (<code>light-60 A2</code>); другу роль у задачах граєш ти. Сторінка учня: <a href="/learn/pl-a2-53-z-kim-pracuje">53 · Z kim pracuję</a><br>Граматика взята з уроку-джерела «06 · Sześć tygodni później» (<code>pl-preg-06</code>), тема й усі речення — нові. Множину орудного (<i>dziećmi, ludźmi</i>) свідомо прибрано — вона в уроці 81.<br>Обкладинка: Paymo / Unsplash — <a href="https://unsplash.com/photos/a-group-of-people-sitting-around-a-table-with-laptops-nMDjEyge8KA">https://unsplash.com/photos/a-group-of-people-sitting-around-a-table-with-laptops-nMDjEyge8KA</a>
 
 </div></aside>
 
@@ -33,7 +33,7 @@ teacherOf: pl-a2-53-z-kim-pracuje
 ### Учень швидший / повільніший
 
 - <b>Швидший:</b> gz на уроці; у c1 говори швидше й додай зміну плану («ale nie z Magdą, tylko z panią Danutą»); c2 з описом трьох людей на справжньому фото з телефону учня.
-- <b>Повільніший:</b> таблицю займенників (<i>z nim, z nią</i>) не пояснюй заново — це повторення з 52, просто прочитай; винятки — лише <i>z kolegą</i>; g4–g5 і gz — у домашку; c2 — пропусти.
+- <b>Повільніший:</b> таблицю займенників (<i>z nim, z nią</i>) не пояснюй заново — це повторення з 7, просто прочитай; винятки — лише <i>z kolegą</i>; g4–g5 і gz — у домашку; c2 — пропусти.
 
 ---
 
@@ -83,16 +83,16 @@ teacherOf: pl-a2-53-z-kim-pracuje
 - <i>Jestem zmęczoną</i> (перекорекція) → <b>Jestem zmęczona</b>.
 - <i>z kolegiem</i> → <b>z kolegą</b>.
 - <i>zadowolona pracą</i> → <b>zadowolona z pracy</b>; <i>rozmawiam telefonem / po telefonie</i> → <b>przez telefon</b>.
-- <i>z go, z on</i> → <b>z nim</b> (повторення з 52).
+- <i>z go, z on</i> → <b>z nim</b> (повторення з 7).
 
 ---
 
 ## 🔁 Повторення
 
-- <b>Слова з 52:</b> <i>zespół, sala konferencyjna, biurko, drukarka, szafka, recepcja, identyfikator, opiekun, kolega z pracy, być na ty</i> — текст, g1, g2, g3, c1.
-- <b>Слова з 51:</b> <i>okres próbny</i> (текст, g3), <i>umowa</i> (g4), <i>grafik urlopów</i> (теорія, g3, c1), години й дні тижня (діалог e2–e3).
-- <b>Граматика:</b> займенники після прийменника з 52 — блок «Z kim?», g4-5, g4-6, h2-4; <i>pan / pani</i> в орудному — g3-7, g4-6, g7-6, c1 (в усному мовленні — з малої, 07.12).
-- <b>Сюжет:</b> перший тиждень Олени (грудень 2026), ті самі люди, що в 52: пан Пйотр, Томек, Магда, Бартек з IT, пані Данута. Нове: Томек — гірський гід, Олена — молодша консультантка на okres próbny; від січня вона веде сайт фірми (можна підхопити в 54–55). Майбутній доконаний не вживається (лише <i>będzie się zajmować, będę pracować</i>) — за картою він з'являється в 58.
+- <b>Слова з 7:</b> <i>zespół, sala konferencyjna, biurko, drukarka, szafka, recepcja, identyfikator, opiekun, kolega z pracy, być na ty</i> — текст, g1, g2, g3, c1.
+- <b>Слова з 6:</b> <i>okres próbny</i> (текст, g3), <i>umowa</i> (g4), <i>grafik urlopów</i> (теорія, g3, c1), години й дні тижня (діалог e2–e3).
+- <b>Граматика:</b> займенники після прийменника з 7 — блок «Z kim?», g4-5, g4-6, h2-4; <i>pan / pani</i> в орудному — g3-7, g4-6, g7-6, c1 (в усному мовленні — з малої, 07.12).
+- <b>Сюжет:</b> перший тиждень Олени (грудень 2026), ті самі люди, що в 7: пан Пйотр, Томек, Магда, Бартек з IT, пані Данута. Нове: Томек — гірський гід, Олена — молодша консультантка на okres próbny; від січня вона веде сайт фірми (можна підхопити в 10–11). Майбутній доконаний не вживається (лише <i>będzie się zajmować, będę pracować</i>) — за картою він з'являється в 14.
 
 ---
 

@@ -1,8 +1,8 @@
 ---
-title: 86 · Mój rok w Krakowie
+title: Mój rok w Krakowie
 icon: 📅
 level: A2
-number: 86
+number: 48
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1568749402196-dc116bcfca04?w=1600&h=900&fit=crop&q=80&fm=jpg
@@ -100,11 +100,11 @@ Słownictwo — karty
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-Nowej gramatyki nie ma. Wszystko znasz z lekcji 56–59 i 85 — tutaj zbieramy to w jedną mapę. Dwa pytania: <b>kiedy?</b> (przeszłość, teraz, przyszłość) i <b>proces czy wynik?</b> (ndk czy dk).
+Nowej gramatyki nie ma. Wszystko znasz z lekcji 12–16 i 47 — tutaj zbieramy to w jedną mapę. Dwa pytania: <b>kiedy?</b> (przeszłość, teraz, przyszłość) i <b>proces czy wynik?</b> (ndk czy dk).
 
 </div></aside>
 
-### ⏪ Przeszłość (lekcje 56–57)
+### ⏪ Przeszłość (lekcje 12–13)
 
 | Co opisuję | Aspekt | Przykład |
 | --- | --- | --- |
@@ -124,7 +124,7 @@ Nowej gramatyki nie ma. Wszystko znasz z lekcji 56–59 i 85 — tutaj zbieramy 
 
 📌 Czasownik <b>dk</b> nie ma czasu teraźniejszego: <i>zrobię</i> to już przyszłość.
 
-### ⏩ Przyszłość (lekcja 58)
+### ⏩ Przyszłość (lekcja 14)
 
 | Co opisuję | Forma | Przykład |
 | --- | --- | --- |
@@ -237,7 +237,7 @@ Napisz tekst „Mój rok” do gazetki Twojej firmy, szkoły albo do bloga (<b>1
 - co robisz teraz regularnie i z czego jesteś dumny / dumna;
 - dwa plany na przyszły rok: jeden proces (<i>będę…</i>) i jeden wynik (<i>zdam, pojadę…</i>).
 
-Użyj czasowników <b>ndk i dk</b> w przeszłości i w przyszłości oraz <b>czterech</b> słów z lekcji 85 (<i>najpierw, potem, w końcu, na szczęście…</i>).
+Użyj czasowników <b>ndk i dk</b> w przeszłości i w przyszłości oraz <b>czterech</b> słów z lekcji 47 (<i>najpierw, potem, w końcu, na szczęście…</i>).
 
 </div></aside>
 

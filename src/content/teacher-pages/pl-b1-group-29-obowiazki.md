@@ -1,8 +1,8 @@
 ---
-title: 29 · Strajk w kuchni: ktoś, coś, przecież
+title: Strajk w kuchni: ktoś, coś, przecież
 icon: 🧑‍🏫
 level: B1
-number: 29
+number: 35
 module: pl-b1-group
 moduleTitle: Польська B1
 teacherOf: pl-b1-group-29-obowiazki
@@ -10,7 +10,7 @@ teacherOf: pl-b1-group-29-obowiazki
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська B1», лекція №29.</b> Тема: хатні обов'язки, співжиття з родиною й співмешканцем (тема іспиту «dom i obowiązki»). Граматика: неозначені займенники на <i>-ś</i> і їх відмінювання; <i>-ś / -kolwiek / byle</i>; узагальнювальні <i>każdy, wszyscy / wszystkie, wszystko</i> і заперечні (повторення №8); частки <i>przecież, chyba, nawet, dopiero, aż, właśnie, tylko</i>. Теги: <code>zaimki-nieokreslone</code>, <code>negacja-podwojna</code>, <code>partykuly</code>, <code>mn-mianownik-mos</code> (теги B2-реєстру — тут на рівні B1-мінімуму). Нове: 38 слів у 5 групах. Повторення: №28 (<i>z powodu</i>), №27 (вид, енклітики), №26 (<i>niech</i>), №12 (<i>chce mi się</i>). Формат: 180 хв, індивідуально. Учень: <a href="/learn/pl-b1-group-29-obowiazki">сторінка лекції</a>.
+<b>Курс «Польська B1», лекція №35.</b> Тема: хатні обов'язки, співжиття з родиною й співмешканцем (тема іспиту «dom i obowiązki»). Граматика: неозначені займенники на <i>-ś</i> і їх відмінювання; <i>-ś / -kolwiek / byle</i>; узагальнювальні <i>każdy, wszyscy / wszystkie, wszystko</i> і заперечні (повторення №8); частки <i>przecież, chyba, nawet, dopiero, aż, właśnie, tylko</i>. Теги: <code>zaimki-nieokreslone</code>, <code>negacja-podwojna</code>, <code>partykuly</code>, <code>mn-mianownik-mos</code> (теги B2-реєстру — тут на рівні B1-мінімуму). Нове: 38 слів у 5 групах. Повторення: №28 (<i>z powodu</i>), №27 (вид, енклітики), №26 (<i>niech</i>), №12 (<i>chce mi się</i>). Формат: 180 хв, індивідуально. Учень: <a href="/learn/pl-b1-group-29-obowiazki">сторінка лекції</a>.
 
 </div></aside>
 

@@ -1,8 +1,8 @@
 ---
-title: 26 · Sport: niech biegnie, kto chce
+title: Sport: niech biegnie, kto chce
 icon: 🏃
 level: B1
-number: 26
+number: 31
 module: pl-b1-group
 moduleTitle: Польська B1
 cover: https://images.unsplash.com/photo-1758520705254-1e9d913d78ea?w=1600&h=900&fit=crop&q=80&fm=jpg

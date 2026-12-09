@@ -1,8 +1,8 @@
 ---
-title: 77 · Dlaczego?
+title: Dlaczego?
 icon: ❓
 level: A2
-number: 77
+number: 37
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1637855193741-56c0c01b1537?w=1600&h=900&fit=crop&q=80&fm=jpg
@@ -150,7 +150,7 @@ Dwa zdania łączymy spójnikiem. <b>Bo / ponieważ</b> — przyczyna (dlaczego?
 | --- | --- |
 | <b>Dlaczego</b> zostajesz w biurze? | <b>Bo</b> w domu nie mam biurka. |
 | <b>Z jakiego powodu</b> zmieniamy godziny? | <b>Ponieważ</b> wiele osób dojeżdża z daleka. |
-| <b>Po co</b> ci biurko? | Żeby pracować w domu. → lekcja 78 |
+| <b>Po co</b> ci biurko? | Żeby pracować w domu. → lekcja 38 |
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-77-dlaczego/grammar?blocks=g4">
 4. Ta sama myśl — dwa razy

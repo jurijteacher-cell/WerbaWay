@@ -1,8 +1,8 @@
 ---
-title: 66 · Co powinnam zrobić?
+title: Co powinnam zrobić?
 icon: 🧑‍🏫
 level: A2
-number: 66
+number: 24
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41696e03c7c88122b0cfe29607373335
@@ -11,7 +11,7 @@ teacherOf: pl-a2-66-co-powinnam-zrobic
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 66 (M3 · Mama w Krakowie, cid 3.4).</b> Нова граматика: <code>modalne-obowiazek</code> — <i>powinien</i> в усіх особах і родах, <i>trzeba</i> і <i>nie trzeba</i>, <i>nie wolno</i>, <i>warto</i>. Повторення: <code>rozkaznik-pelny</code> (урок 65), <i>powinienem</i> з уроку 50, <code>modalne-bezokolicznik</code> (A1). Тема: поради перед поїздкою, правила. Формат: індивідуально, 60 хв (<code>light-60 A2</code>); другу роль у задачах граєш ти. Сторінка учня: <a href="/learn/pl-a2-66-co-powinnam-zrobic">66 · Co powinnam zrobić?</a><br>Граматика взята з уроку-джерела <code>pl-preg-01</code> (піраміда модальних), тема й усі речення нові.<br>Обкладинка: Francesco Ungaro / Unsplash
+<b>Курс «Польська A2», урок 24 (M3 · Mama w Krakowie, cid 3.4).</b> Нова граматика: <code>modalne-obowiazek</code> — <i>powinien</i> в усіх особах і родах, <i>trzeba</i> і <i>nie trzeba</i>, <i>nie wolno</i>, <i>warto</i>. Повторення: <code>rozkaznik-pelny</code> (урок 23), <i>powinienem</i> з уроку 5, <code>modalne-bezokolicznik</code> (A1). Тема: поради перед поїздкою, правила. Формат: індивідуально, 60 хв (<code>light-60 A2</code>); другу роль у задачах граєш ти. Сторінка учня: <a href="/learn/pl-a2-66-co-powinnam-zrobic">66 · Co powinnam zrobić?</a><br>Граматика взята з уроку-джерела <code>pl-preg-01</code> (піраміда модальних), тема й усі речення нові.<br>Обкладинка: Francesco Ungaro / Unsplash
 
 </div></aside>
 
@@ -47,7 +47,7 @@ t2: powinnam · trzeba · musisz · Warto · wolno · Trzeba.
 - <b>Muszę / trzeba.</b> Одна думка: <i>trzeba</i> — без особи. Українське «мені треба» тягне на «mi trzeba» — це найчастіша калька уроку.
 - <b>Nie wolno ≠ nie musisz.</b> Перевір двома швидкими питаннями: «Як сказати, що тут заборонено?» і «Як сказати, що можна, але не обов'язково?»
 - <b>Warto.</b> Шкала сили поради: warto → powinien → musieć. Корисно на комунікаційній задачі.
-- <b>Блок g5</b> — місток до 65: той самий зміст двічі, розказом і порадою. Якщо учень не робив 65, дай готовий розказ усно, а він перероблює на пораду.
+- <b>Блок g5</b> — місток до 23: той самий зміст двічі, розказом і порадою. Якщо учень не робив 65, дай готовий розказ усно, а він перероблює на пораду.
 
 ## 🗣️ Для швидшого учня: розмова (колишня «Praktyka mówienia»)
 
@@ -94,10 +94,10 @@ t2: powinnam · trzeba · musisz · Warto · wolno · Trzeba.
 
 ## 🔁 Повторення
 
-- <code>rozkaznik-pelny</code> (65): блок g5 цілком на переході розказ → порада; у тексті <i>spakuj, naładuj, weź, sprawdź</i>;
-- <i>powinienem</i> з уроку 50 — тепер уся парадигма;
-- прийменники часу (50–51): <i>o siódmej, w sobotę, w weekend</i>;
-- слова з 65: <i>zmęczony, odpocząć, warto, przerwa</i>.
+- <code>rozkaznik-pelny</code> (23): блок g5 цілком на переході розказ → порада; у тексті <i>spakuj, naładuj, weź, sprawdź</i>;
+- <i>powinienem</i> з уроку 5 — тепер уся парадигма;
+- прийменники часу (5–6): <i>o siódmej, w sobotę, w weekend</i>;
+- слова з 23: <i>zmęczony, odpocząć, warto, przerwa</i>.
 
 ## 🎬 Відео в ДЗ
 

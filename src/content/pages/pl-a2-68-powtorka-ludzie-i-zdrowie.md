@@ -1,8 +1,8 @@
 ---
-title: 68 · Powtórka: ludzie i zdrowie
+title: Powtórka: ludzie i zdrowie
 icon: 🧳
 level: A2
-number: 68
+number: 26
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41c96e03c7c88168836be6e56197c2fe
@@ -69,7 +69,7 @@ Czytanie — prawda czy fałsz
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🗂️</span><div class="lp-callout-body">
 
-<b>22 słowa</b> z lekcji 63–67 w trzech grupach: <b>ludzie</b> · <b>zdrowie</b> · <b>rady i grzeczności</b>
+<b>22 słowa</b> z lekcji 20–25 w trzech grupach: <b>ludzie</b> · <b>zdrowie</b> · <b>rady i grzeczności</b>
 
 Odwróć kartę, przeczytaj przykład i powiedz swoje zdanie. Pełna lista jest na końcu lekcji, w części <b>Słowniczek</b>.
 
@@ -91,7 +91,7 @@ Pięć tematów z ostatnich lekcji na jednej mapie. Każdy blok: zasada, przykł
 
 </div></aside>
 
-### 👥 Kogo? Osoby i zwierzęta (lekcja 63)
+### 👥 Kogo? Osoby i zwierzęta (lekcja 20)
 
 | Kto? | Kogo? | Przykład |
 | --- | --- | --- |
@@ -102,7 +102,7 @@ Pięć tematów z ostatnich lekcji na jednej mapie. Każdy blok: zasada, przykł
 
 📌 Najczęstszy błąd: <i>znam jego</i> → <b>znam go</b>. <i>Jego</i> — tylko w kontraście: <i>nie jego, tylko ją</i>.
 
-### 🎨 Przymiotnik w przypadkach (lekcja 64)
+### 🎨 Przymiotnik w przypadkach (lekcja 21)
 
 | Końcówka | Gdzie? | Przykład |
 | --- | --- | --- |
@@ -113,7 +113,7 @@ Pięć tematów z ostatnich lekcji na jednej mapie. Każdy blok: zasada, przykł
 
 📌 Najczęstszy błąd: <i>w szary płaszcz</i> → <b>w szarym płaszczu</b>. Jest w czym? — miejscownik.
 
-### 📢 Tryb rozkazujący (lekcja 65)
+### 📢 Tryb rozkazujący (lekcja 23)
 
 | Do kogo | Forma | Przykład |
 | --- | --- | --- |
@@ -124,7 +124,7 @@ Pięć tematów z ostatnich lekcji na jednej mapie. Każdy blok: zasada, przykł
 
 📌 Najczęstszy błąd: <i>nie zadzwoń</i> → <b>nie dzwoń</b>. Po <i>nie</i> — forma niedokonana.
 
-### 🧭 Rada, obowiązek, zakaz (lekcja 66)
+### 🧭 Rada, obowiązek, zakaz (lekcja 24)
 
 | Co mówię? | Forma | Przykład |
 | --- | --- | --- |
@@ -135,7 +135,7 @@ Pięć tematów z ostatnich lekcji na jednej mapie. Każdy blok: zasada, przykł
 
 📌 Najczęstszy błąd: <i>nie musisz palić</i> (o zakazie) → <b>nie wolno palić</b>. I nie mówimy <i>mi trzeba kupić</i>: albo <b>muszę kupić</b>, albo <b>trzeba kupić</b>.
 
-### 🎁 Komu? Jest mi zimno (lekcja 67)
+### 🎁 Komu? Jest mi zimno (lekcja 25)
 
 | Rodzaj | Komu? | Przykład |
 | --- | --- | --- |

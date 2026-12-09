@@ -1,8 +1,8 @@
 ---
-title: 72a · Dwóch kolegów, dwoje dzieci
+title: Dwóch kolegów, dwoje dzieci
 icon: 🧑‍🏫
 level: A2
-number: 72.5
+number: 32
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-72a-dwoch-kolegow-dwoje-dzieci
@@ -10,7 +10,7 @@ teacherOf: pl-a2-72a-dwoch-kolegow-dwoje-dzieci
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 72a (M4 · Miasto i podróże, cid 4.3a, вставний).</b> Нове: `liczebniki-meskoosobowe` — <i>dwaj / dwóch, trzech, pięciu</i> + узгодження дієслова; числівник після прийменника (<i>dla dwóch, z dwoma / dwiema, dla pięciu</i>); збірні <i>dwoje, troje</i> з дітьми й pluralia tantum. Повторення: `mnoga-przypadki` (72), `liczebnik-rzeczownik` (A1), `warunkowy-prosby` (71a, у el2). Довідник форм — `docs/ref/numerals-prices.md` §9, `docs/ref/rzeczowniki-nieregularne.md`. Формат light-60 A2 (або 2 × 45). Сторінка учня: <a href="/learn/pl-a2-72a-dwoch-kolegow-dwoje-dzieci">72a · Dwóch kolegów, dwoje dzieci</a><br>Обкладинка: Mariola Grobelska / Unsplash (photo-1637614042056). Фото в тексті: Kacper Janczy / Unsplash (photo-1606296063584) — обрані за описом.
+<b>Курс «Польська A2», урок 32 (M4 · Miasto i podróże, cid 4.3a, вставний).</b> Нове: `liczebniki-meskoosobowe` — <i>dwaj / dwóch, trzech, pięciu</i> + узгодження дієслова; числівник після прийменника (<i>dla dwóch, z dwoma / dwiema, dla pięciu</i>); збірні <i>dwoje, troje</i> з дітьми й pluralia tantum. Повторення: `mnoga-przypadki` (31), `liczebnik-rzeczownik` (A1), `warunkowy-prosby` (71a, у el2). Довідник форм — `docs/ref/numerals-prices.md` §9, `docs/ref/rzeczowniki-nieregularne.md`. Формат light-60 A2 (або 2 × 45). Сторінка учня: <a href="/learn/pl-a2-72a-dwoch-kolegow-dwoje-dzieci">72a · Dwóch kolegów, dwoje dzieci</a><br>Обкладинка: Mariola Grobelska / Unsplash (photo-1637614042056). Фото в тексті: Kacper Janczy / Unsplash (photo-1606296063584) — обрані за описом.
 
 </div></aside>
 

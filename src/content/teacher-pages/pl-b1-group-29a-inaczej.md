@@ -1,8 +1,8 @@
 ---
-title: 29a · Powiedz to inaczej: stres przed egzaminem
+title: Powiedz to inaczej: stres przed egzaminem
 icon: 🧑‍🏫
 level: B1
-number: 29.5
+number: 36
 module: pl-b1-group
 moduleTitle: Польська B1
 teacherOf: pl-b1-group-29a-inaczej
@@ -10,7 +10,7 @@ teacherOf: pl-b1-group-29a-inaczej
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська B1», вставна лекція 29a</b> (після №29 «Strajk w kuchni», перед №30). Тема: стрес, психічне здоров'я, підготовка до іспиту (тема іспиту «zdrowie», «edukacja»). Граматика: трансформація речення зі словом у дужках — державний B1, Poprawność gramatyczna, <b>завдання 6</b> (тег <code>transformacje</code>). Сюжет: січень 2028, Максим перед матурою перестав спати; шкільна психологиня пані Евеліна вчить «казати інакше»; Тарас бачить, що це завдання з іспиту B1, але ще не записався (запишеться в №30). Формат: 2 × 90 хв (варіант 3 × 60 — нижче).
+<b>Курс «Польська B1», вставна лекція 36</b> (після №29 «Strajk w kuchni», перед №30). Тема: стрес, психічне здоров'я, підготовка до іспиту (тема іспиту «zdrowie», «edukacja»). Граматика: трансформація речення зі словом у дужках — державний B1, Poprawność gramatyczna, <b>завдання 6</b> (тег <code>transformacje</code>). Сюжет: січень 2028, Максим перед матурою перестав спати; шкільна психологиня пані Евеліна вчить «казати інакше»; Тарас бачить, що це завдання з іспиту B1, але ще не записався (запишеться в №30). Формат: 2 × 90 хв (варіант 3 × 60 — нижче).
 
 </div></aside>
 

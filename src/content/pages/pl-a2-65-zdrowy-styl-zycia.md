@@ -1,8 +1,8 @@
 ---
-title: 65 · Zdrowy styl życia
+title: Zdrowy styl życia
 icon: 🏃
 level: A2
-number: 65
+number: 23
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1750089440313-5c6d8b5248e0?w=1600&q=80&fm=jpg&fit=max

@@ -2,7 +2,7 @@
 title: TEACHER · R2 · Powtórka: opisać, porównać, policzyć
 icon: 🧑‍🏫
 level: B1
-number: 12.5
+number: 14
 module: pl-b1-group
 moduleTitle: Польська B1
 teacherOf: pl-b1-group-r2-powtorka
@@ -10,7 +10,7 @@ teacherOf: pl-b1-group-r2-powtorka
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська B1», повторення R2 — блок 2 (лекції 9–12).</b> Нової граматики немає: ступені порівняння й <i>niż / od / im…tym / coraz</i> → <i>który</i> в усіх відмінках і <i>gdzie / dokąd / co / kto</i> → чоловічо-особові та збірні числівники, <i>ilu / ile</i> → давальний (<i>smakuje mi, podoba mi się, chce mi się, brakuje mi</i>, порядок <i>mi / się</i>). Нових слів 4 (група «Piątkowy wieczór»). Формат: індивідуально, 2 × 90 хв (або 3 × 60). Сторінка учня: <a href="/learn/pl-b1-group-r2-powtorka">R2 · Powtórka: opisać, porównać, policzyć</a><br>Обкладинка: Vitaly Gariev / Unsplash — https://images.unsplash.com/photo-1758525862263-af89b090fb56<br>Фото в тексті: Jakub Żerdzicki / Unsplash, Lital Levy / Unsplash. Слухання e2 (4 діалоги у форматі державного іспиту, P2) озвучено (ElevenLabs, ≈50 с, з оголошеннями «Dialog pierwszy…»): аудіо — на сторінці Notion «TEACHER · R2» https://app.notion.com/p/41c96e03c7c881b09e9dd8e177d61da4, вмикай двічі.
+<b>Курс «Польська B1», повторення №14 — блок 2 (лекції 10–13).</b> Нової граматики немає: ступені порівняння й <i>niż / od / im…tym / coraz</i> → <i>który</i> в усіх відмінках і <i>gdzie / dokąd / co / kto</i> → чоловічо-особові та збірні числівники, <i>ilu / ile</i> → давальний (<i>smakuje mi, podoba mi się, chce mi się, brakuje mi</i>, порядок <i>mi / się</i>). Нових слів 4 (група «Piątkowy wieczór»). Формат: індивідуально, 2 × 90 хв (або 3 × 60). Сторінка учня: <a href="/learn/pl-b1-group-r2-powtorka">№14 · Powtórka: opisać, porównać, policzyć</a><br>Обкладинка: Vitaly Gariev / Unsplash — https://images.unsplash.com/photo-1758525862263-af89b090fb56<br>Фото в тексті: Jakub Żerdzicki / Unsplash, Lital Levy / Unsplash. Слухання e2 (4 діалоги у форматі державного іспиту, P2) озвучено (ElevenLabs, ≈50 с, з оголошеннями «Dialog pierwszy…»): аудіо — на сторінці Notion «TEACHER · №14» https://app.notion.com/p/41c96e03c7c881b09e9dd8e177d61da4, вмикай двічі.
 
 </div></aside>
 
@@ -76,7 +76,7 @@ teacherOf: pl-b1-group-r2-powtorka
 
 ## 🔁 Що повторено
 
-Уся граматика лекцій 9–12; 20 слів зі словників лекцій 9–12 (по 5 з кожної), 4 нові. Сюжет: друзі Максима (нові імена — Szymon, Kacper, Zuza; Ola — у вправі), бабуся Ганна з пирогами (з лекції 12), Тарас, пані Моніка. Факт у тексті — лише загальновідомий (у Вєлічці є каплиці, вирізані в солі); цифр і дат немає, тому розділу Źródła немає.
+Уся граматика лекцій 10–13; 20 слів зі словників лекцій 10–13 (по 5 з кожної), 4 нові. Сюжет: друзі Максима (нові імена — Szymon, Kacper, Zuza; Ola — у вправі), бабуся Ганна з пирогами (з лекції 13), Тарас, пані Моніка. Факт у тексті — лише загальновідомий (у Вєлічці є каплиці, вирізані в солі); цифр і дат немає, тому розділу Źródła немає.
 
 ---
 

@@ -1,8 +1,8 @@
 ---
-title: 72 · Rezerwacja: ile osób, ile nocy
+title: Rezerwacja: ile osób, ile nocy
 icon: 🏨
 level: A2
-number: 72
+number: 31
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41c96e03c7c881b5bd65e0ac48c551c7
@@ -224,7 +224,7 @@ Mianownik liczby mnogiej już znasz: <i>pokoje, osoby, bilety</i>. Dziś — poz
 | rzeczy, kobiety, dzieci, zwierzęta | = mianownik | Rezerwuję <b>pokoje</b>. Zapraszam <b>koleżanki</b>. |
 | mężczyźni albo grupa z mężczyzną | = dopełniacz | Zapraszam <b>moich kolegów</b>. Znasz <b>tych panów</b>? |
 
-📌 To obiecaliśmy w lekcji 63: <i>znam go → znam ich → znam twoich kolegów</i>.
+📌 To obiecaliśmy w lekcji 20: <i>znam go → znam ich → znam twoich kolegów</i>.
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 

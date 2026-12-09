@@ -1,8 +1,8 @@
 ---
-title: 61 · Powtórka: opowiadam
+title: Powtórka: opowiadam
 icon: 🧑‍🏫
 level: A2
-number: 61
+number: 18
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41b96e03c7c8817c97f1df5fb382ef47
@@ -11,7 +11,7 @@ teacherOf: pl-a2-61-powtorka-opowiadam
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 61 (M2 · Opowiadam, cid 2.6, тип <i>powtórka</i>).</b> Нової граматики немає. Повторюємо п'ять тегів модуля: вид — пари (56, <code>aspekt-podstawy</code>), вид у минулому й сигнали (57, <code>aspekt-przeszly</code>), майбутній доконаний (58, <code>czas-przyszly-dk</code>), <i>kiedy / zanim / po tym, jak / podczas</i> (59, <code>zdania-czasowe</code>), місцевий повністю (60, <code>miejscownik-pelny</code>). Нових слів — 5 (група «Z pamiętnika»). Формат: індивідуально, 60 хв (<code>light-60 A2</code>). Наступний урок — контрольна 62. Сторінка учня: <a href="/learn/pl-a2-61-powtorka-opowiadam">61 · Powtórka: opowiadam</a><br>Обкладинка: Marcos Paulo Prado / Unsplash (photo-1579017308347). Фото в тексті: Priscilla Du Preez / Unsplash.
+<b>Курс «Польська A2», урок 18 (M2 · Opowiadam, cid 2.6, тип <i>powtórka</i>).</b> Нової граматики немає. Повторюємо п'ять тегів модуля: вид — пари (56, <code>aspekt-podstawy</code>), вид у минулому й сигнали (57, <code>aspekt-przeszly</code>), майбутній доконаний (58, <code>czas-przyszly-dk</code>), <i>kiedy / zanim / po tym, jak / podczas</i> (59, <code>zdania-czasowe</code>), місцевий повністю (60, <code>miejscownik-pelny</code>). Нових слів — 5 (група «Z pamiętnika»). Формат: індивідуально, 60 хв (<code>light-60 A2</code>). Наступний урок — контрольна 62. Сторінка учня: <a href="/learn/pl-a2-61-powtorka-opowiadam">61 · Powtórka: opowiadam</a><br>Обкладинка: Marcos Paulo Prado / Unsplash (photo-1579017308347). Фото в тексті: Priscilla Du Preez / Unsplash.
 
 </div></aside>
 
@@ -37,9 +37,9 @@ teacherOf: pl-a2-61-powtorka-opowiadam
 
 ## 🧩 Що казати на мапі
 
-- <b>Para.</b> «Один і той самий зміст — два дієслова. Недоконаний — бачимо процес (<i>pisałam</i>), доконаний — бачимо результат (<i>napisałam</i>)». Нагадай суплетивні пари з 57: <i>brać / wziąć, mówić / powiedzieć, oglądać / obejrzeć</i>.
-- <b>Sygnały.</b> «Шукай слово-сигнал: <i>codziennie, zawsze, cały dzień</i> → процес; <i>wreszcie, nagle, raz</i> → результат. <i>Jeszcze nie</i> — чекаємо на результат, тому доконаний: <i>jeszcze nie napisałam</i>» (як у 57).
-- <b>Przyszłość.</b> Дві дороги: <i>będę + недоконаний</i> або один доконаний. «<i>Będę zrobić</i> не існує». Нерегулярні форми з 58 — вголос: <i>wezmę, przyjadę, pójdę, zjem, wrócę</i>.
+- <b>Para.</b> «Один і той самий зміст — два дієслова. Недоконаний — бачимо процес (<i>pisałam</i>), доконаний — бачимо результат (<i>napisałam</i>)». Нагадай суплетивні пари з 13: <i>brać / wziąć, mówić / powiedzieć, oglądać / obejrzeć</i>.
+- <b>Sygnały.</b> «Шукай слово-сигнал: <i>codziennie, zawsze, cały dzień</i> → процес; <i>wreszcie, nagle, raz</i> → результат. <i>Jeszcze nie</i> — чекаємо на результат, тому доконаний: <i>jeszcze nie napisałam</i>» (як у 13).
+- <b>Przyszłość.</b> Дві дороги: <i>będę + недоконаний</i> або один доконаний. «<i>Będę zrobić</i> не існує». Нерегулярні форми з 14 — вголос: <i>wezmę, przyjadę, pójdę, zjem, wrócę</i>.
 - <b>Kiedy / zanim.</b> «Говоримо про майбутнє — майбутнє в обох частинах (<i>kiedy przyjadę, zadzwonię</i>). <i>Podczas</i> — лише з іменником (<i>podczas przerwy</i>)».
 - <b>Miejscownik.</b> Одне правило вголос: «<i>o</i> + місцевий, але <i>pytać o / prosić o</i> + знахідний». І <i>we Lwowie / we Wrocławiu</i>.
 
@@ -63,7 +63,7 @@ teacherOf: pl-a2-61-powtorka-opowiadam
 
 ## ♻️ Що повторено
 
-Усі теги M2: <i>aspekt-podstawy, aspekt-przeszly, czas-przyszly-dk, zdania-czasowe, miejscownik-pelny</i>. Слова блоку (≥20) у тексті, вправах і картках: <i>nagle, zepsuć się, spóźnić się, na szczęście, niestety, zgubić</i> (56); <i>odpisywać / odpisać, wreszcie, nie zdążyć, udało mi się, jeszcze nie, przygotować</i> (57); <i>wrócić, spotkać się, kupić, przyjechać, zadzwonić</i> (58); <i>zanim, po tym, jak, podczas, kiedy, program, nocleg</i> (59); <i>myśleć o, wspomnienie, we Lwowie</i> (60). Персонажі: Olena, Tomek, Magda, pan Piotr, Kasia, мама.
+Усі теги M2: <i>aspekt-podstawy, aspekt-przeszly, czas-przyszly-dk, zdania-czasowe, miejscownik-pelny</i>. Слова блоку (≥20) у тексті, вправах і картках: <i>nagle, zepsuć się, spóźnić się, na szczęście, niestety, zgubić</i> (12); <i>odpisywać / odpisać, wreszcie, nie zdążyć, udało mi się, jeszcze nie, przygotować</i> (13); <i>wrócić, spotkać się, kupić, przyjechać, zadzwonić</i> (14); <i>zanim, po tym, jak, podczas, kiedy, program, nocleg</i> (16); <i>myśleć o, wspomnienie, we Lwowie</i> (17). Персонажі: Olena, Tomek, Magda, pan Piotr, Kasia, мама.
 
 ## ✍️ Письмо (ДЗ): критерії 0–10
 

@@ -42,7 +42,7 @@ notion: https://app.notion.com/p/TEACHER-Rodzina-dawniej-i-dzi-B1-40d96e03c7c881
 ### Група швидша / повільніша
 
 - <b>Швидша:</b> у c2 кожна відповідь — мінімум одна форма «oni» і одна «one»; ćw. 5 і 9 — без підказок, на час; у Praktyce кожна відповідь з «bo» і прикладом з власної родини.
-- <b>Повільніша:</b> з Praktyki лиши 3 питання; блок «Z kim? Komu? O kim? Z przymiotnikiem» покажи побіжно; c3 і c4 — одна задача на вибір. Числівники типу <i>trzech braci, dwoje dzieci</i> не розбираємо — це лекція №11 Slang.
+- <b>Повільніша:</b> з Praktyki лиши 3 питання; блок «Z kim? Komu? O kim? Z przymiotnikiem» покажи побіжно; c3 і c4 — одна задача на вибір. Числівники типу <i>trzech braci, dwoje dzieci</i> не розбираємо — це лекція №12 Slang.
 
 ---
 

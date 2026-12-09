@@ -2,7 +2,7 @@
 title: TEACHER · R3 · Powtórka: prośby, rady, warunki
 icon: 🧑‍🏫
 level: B1
-number: 16.5
+number: 19
 module: pl-b1-group
 moduleTitle: Польська B1
 teacherOf: pl-b1-group-r3-powtorka
@@ -10,7 +10,7 @@ teacherOf: pl-b1-group-r3-powtorka
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська B1», повторення R3 — блок 3 (лекції 13–16).</b> Нової граматики немає: наказовий спосіб (форми, <i>proszę +</i> інф., <i>niech</i>, вид у наказі й забороні) → модальні (<i>musieć, móc, umieć / potrafić, powinien (był)</i>; <i>trzeba, można, wolno, należy, warto</i> у 3 часах; <i>nie musisz / nie wolno</i>) → умовний спосіб (форми, <i>-by</i>, <i>jeśli / gdyby</i>, ввічливі прохання) → <i>żeby</i> (мета, прохання, <i>że / żeby</i>). Нових слів 5 (група «Zbiórka w bloku»). Формат: індивідуально, 2 × 90 хв (або 3 × 60). Сторінка учня: <a href="/learn/pl-b1-group-r3-powtorka">R3 · Powtórka: prośby, rady, warunki</a><br>Обкладинка: Madeline Bowen / Unsplash — https://images.unsplash.com/photo-1594004844563-536a03a6e532<br>Фото в тексті: Cabri Caldwell / Unsplash, m c / Unsplash. Слухання e2 озвучено (ElevenLabs, ≈55 с): аудіо — на сторінці Notion «TEACHER · R3» https://app.notion.com/p/41c96e03c7c881a59461e2ff3c8a62a8, вмикай двічі.
+<b>Курс «Польська B1», повторення №19 — блок 3 (лекції 15–18).</b> Нової граматики немає: наказовий спосіб (форми, <i>proszę +</i> інф., <i>niech</i>, вид у наказі й забороні) → модальні (<i>musieć, móc, umieć / potrafić, powinien (był)</i>; <i>trzeba, można, wolno, należy, warto</i> у 3 часах; <i>nie musisz / nie wolno</i>) → умовний спосіб (форми, <i>-by</i>, <i>jeśli / gdyby</i>, ввічливі прохання) → <i>żeby</i> (мета, прохання, <i>że / żeby</i>). Нових слів 5 (група «Zbiórka w bloku»). Формат: індивідуально, 2 × 90 хв (або 3 × 60). Сторінка учня: <a href="/learn/pl-b1-group-r3-powtorka">№19 · Powtórka: prośby, rady, warunki</a><br>Обкладинка: Madeline Bowen / Unsplash — https://images.unsplash.com/photo-1594004844563-536a03a6e532<br>Фото в тексті: Cabri Caldwell / Unsplash, m c / Unsplash. Слухання e2 озвучено (ElevenLabs, ≈55 с): аудіо — на сторінці Notion «TEACHER · №19» https://app.notion.com/p/41c96e03c7c881a59461e2ff3c8a62a8, вмикай двічі.
 
 </div></aside>
 
@@ -76,7 +76,7 @@ teacherOf: pl-b1-group-r3-powtorka
 
 ## 🔁 Що повторено
 
-Уся граматика лекцій 13–16; 20 слів зі словників лекцій 13–16 (по 5 з кожної), 5 нових. Сюжет: збір для притулку в блоці Світлани — пані Моніка, пан Генрик (зі «wspólnoty» з лекції 1), бабуся Ганна, Максим; нова — волонтерка пані Аня. Пес Lord у притулку — нитка, яку можна підхопити в R4 або в пробному іспиті. Фактів із цифрами й законами в тексті немає (правило «до 18 — з дорослим» — це слова волонтерки конкретного притулку, а не норма права), тому розділу Źródła немає. Факт у домашці (wniosek o kartę pobytu składa się w urzędzie wojewódzkim) — загальновідомий.
+Уся граматика лекцій 15–18; 20 слів зі словників лекцій 15–18 (по 5 з кожної), 5 нових. Сюжет: збір для притулку в блоці Світлани — пані Моніка, пан Генрик (зі «wspólnoty» з лекції 1), бабуся Ганна, Максим; нова — волонтерка пані Аня. Пес Lord у притулку — нитка, яку можна підхопити в №27 або в пробному іспиті. Фактів із цифрами й законами в тексті немає (правило «до 18 — з дорослим» — це слова волонтерки конкретного притулку, а не норма права), тому розділу Źródła немає. Факт у домашці (wniosek o kartę pobytu składa się w urzędzie wojewódzkim) — загальновідомий.
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: Filmy i seriale a rozwój człowieka (B1)
 icon: 🧑‍🏫
-number: 9
+number: 10
 module: pl-b1-group
 moduleTitle: Польська B1
 teacherOf: pl-b1-group-04-filmy
@@ -9,7 +9,7 @@ teacherOf: pl-b1-group-04-filmy
 
 Файл не публікується учням. План за хвилинами, ключі, типові помилки й критерії письмової роботи.
 
-<b>Місце в курсі:</b> лекція 9 з 22, перша після Powtórki 1. Тихо повторює родовий з лекції 2 (<i>od brata, jeden z najlepszych seriali</i>), чоловічо-особову множину з лекції 3 (<i>lepsi aktorzy, młodsi, wyżsi</i>), дати й роки з лекції 5 (<i>w 2015 roku, w 2000 roku</i>) і займенники з лекції 8 (<i>ode mnie, niż ja</i>). Ступені порівняння знадобляться в лекції 10 (<i>najpiękniejsze miejsce, jakie znam</i>).
+<b>Місце в курсі:</b> лекція 10 з 39, перша після Powtórki 1. Тихо повторює родовий з лекції 2 (<i>od brata, jeden z najlepszych seriali</i>), чоловічо-особову множину з лекції 3 (<i>lepsi aktorzy, młodsi, wyżsi</i>), дати й роки з лекції 5 (<i>w 2015 roku, w 2000 roku</i>) і займенники з лекції 8 (<i>ode mnie, niż ja</i>). Ступені порівняння знадобляться в лекції 11 (<i>najpiękniejsze miejsce, jakie znam</i>).
 
 ## План на 2 заняття × 90 хв
 

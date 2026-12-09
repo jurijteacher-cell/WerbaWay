@@ -1,8 +1,8 @@
 ---
-title: 79 · Powiedział, że…
+title: Powiedział, że…
 icon: 🗨️
 level: A2
-number: 79
+number: 39
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1783408354934-8b40f43077ce?w=1600&h=900&fit=crop&q=80&fm=jpg

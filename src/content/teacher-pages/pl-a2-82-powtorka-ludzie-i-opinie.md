@@ -1,8 +1,8 @@
 ---
-title: 82 · Powtórka: ludzie i opinie
+title: Powtórka: ludzie i opinie
 icon: 🧑‍🏫
 level: A2
-number: 82
+number: 44
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-82-powtorka-ludzie-i-opinie
@@ -10,7 +10,7 @@ teacherOf: pl-a2-82-powtorka-ludzie-i-opinie
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 82 (M5 · Ludzie i opinie, cid 5.6) — повторення модуля.</b> Нового немає. П'ять тем M5 на одній мапі: `zdania-zlozone-ze` (77), `zdania-celu-zeby` (78), `mowa-zalezna-podstawy` (79), `zaimki-wskazujace` (80), `stopniowanie` + `porownania` (81). Формат <i>Powtórka</i>: новий епізод → мапа модуля → 3 мішані блоки + «popraw» → speaking marathon 4 × 1 хв → письмо (can-do M5: wiadomość z prośbą i uzasadnieniem, 100–120 слів). Сторінка учня: <a href="/learn/pl-a2-82-powtorka-ludzie-i-opinie">82 · Powtórka: ludzie i opinie</a><br>Обкладинка: Pix Tresa / Unsplash (photo-1778746479889, Długie Pobrzeże в Гданську). Фото в тексті: Konara Bandara / Unsplash (photo-1787468090686).
+<b>Курс «Польська A2», урок 44 (M5 · Ludzie i opinie, cid 5.6) — повторення модуля.</b> Нового немає. П'ять тем M5 на одній мапі: `zdania-zlozone-ze` (37), `zdania-celu-zeby` (38), `mowa-zalezna-podstawy` (39), `zaimki-wskazujace` (40), `stopniowanie` + `porownania` (43). Формат <i>Powtórka</i>: новий епізод → мапа модуля → 3 мішані блоки + «popraw» → speaking marathon 4 × 1 хв → письмо (can-do M5: wiadomość z prośbą i uzasadnieniem, 100–120 слів). Сторінка учня: <a href="/learn/pl-a2-82-powtorka-ludzie-i-opinie">82 · Powtórka: ludzie i opinie</a><br>Обкладинка: Pix Tresa / Unsplash (photo-1778746479889, Długie Pobrzeże в Гданську). Фото в тексті: Konara Bandara / Unsplash (photo-1787468090686).
 
 </div></aside>
 
@@ -20,7 +20,7 @@ teacherOf: pl-a2-82-powtorka-ludzie-i-opinie
 | --- | --- | --- |
 | 0–3 | Cele + розминка | Цілі вголос. Учень записує одне слово — про що була остання суперечка. |
 | 3–14 | 1. Czytanie + t1, t2, e1 | Учень читає e-mail Олени вголос. Після кожного абзацу питай, з якого уроку виділена форма: <i>bo, że</i> — 77, <i>żeby</i> — 78, <i>powiedziała, że / zapytał, czy</i> — 79, <i>tym, ktoś, czyje, tamten</i> — 80, <i>mniejszy, spokojniejszy niż, ładniejszy od, najlepsza</i> — 81. 4 питання усно, далі t1 (порядок), t2 (6 пунктів), e1. |
-| 14–18 | 2. Słownictwo | Картки — швидко, лише ті, яких учень не пам'ятає. Нове в цьому наборі: <i>obiecać, zastanowić się</i> (були у 79 як вирази, тут — окремі картки). |
+| 14–18 | 2. Słownictwo | Картки — швидко, лише ті, яких учень не пам'ятає. Нове в цьому наборі: <i>obiecać, zastanowić się</i> (були у 39 як вирази, тут — окремі картки). |
 | 18–38 | 3. Mapa + g1–g3 | По блоку на тему: 1 хв правило → 1 хв «найчастіша помилка» → вправи (g1 — 77 і 78, g2 — 79, g3 — 80 і 81). g4 — якщо лишився час. |
 | 38–52 | 4. Speaking marathon | 4 картки по 1 хв. Ти засікаєш час і записуєш помилки, розбір — після кожної хвилини (30 с). У c2 ти — колега, якого просять. |
 | 52–56 | Elementy języka | el1 (розмова Олени з пані Евою) — на уроці; el2 (лист клієнтові) — можна в ДЗ. |
@@ -68,8 +68,8 @@ teacherOf: pl-a2-82-powtorka-ludzie-i-opinie
 
 ## ♻️ Що повторено
 
-- <b>Граматика:</b> усе M5 (77–81) + минулий час доконаного виду (57), <i>dać radę</i>, місцевий з <i>w / na</i>.
-- <b>Сюжет:</b> п'ятниця, потяг Гданськ → Краків. Олена пише Тарасові: погодилась на проєкт з Гданськом (79 — відповідь до п'ятниці); у четвер була в Гданську в пані Еви, клієнт хоче перший етап до кінця червня; ввечері гуляли біля моря (суперечка Гданськ vs Краків з 81 продовжується). У вагоні хтось залишив кубок і книжку про Гданськ — Олена віддає книжку кондуктору. Далі — контрольна 83.
+- <b>Граматика:</b> усе M5 (37–43) + минулий час доконаного виду (13), <i>dać radę</i>, місцевий з <i>w / na</i>.
+- <b>Сюжет:</b> п'ятниця, потяг Гданськ → Краків. Олена пише Тарасові: погодилась на проєкт з Гданськом (79 — відповідь до п'ятниці); у четвер була в Гданську в пані Еви, клієнт хоче перший етап до кінця червня; ввечері гуляли біля моря (суперечка Гданськ vs Краків з 43 продовжується). У вагоні хтось залишив кубок і книжку про Гданськ — Олена віддає книжку кондуктору. Далі — контрольна 83.
 
 ---
 

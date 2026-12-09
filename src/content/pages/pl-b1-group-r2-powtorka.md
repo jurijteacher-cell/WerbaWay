@@ -1,8 +1,8 @@
 ---
-title: R2 · Powtórka: opisać, porównać, policzyć
+title: Powtórka: opisać, porównać, policzyć
 icon: 🔁
 level: B1
-number: 12.5
+number: 14
 module: pl-b1-group
 moduleTitle: Польська B1
 cover: https://images.unsplash.com/photo-1758525862263-af89b090fb56?w=1600&h=900&fit=crop&q=80&fm=jpg
@@ -73,7 +73,7 @@ Czytanie — prawda czy fałsz
 
 <b>24 słowa</b> w pięciu grupach: <b>film i serial</b> · <b>miejsca</b> · <b>ekipa i kasa</b> · <b>przy stole</b> · <b>piątkowy wieczór</b>
 
-Dwadzieścia słów znasz z lekcji 9–12 — nowe są tylko w ostatniej grupie. Odwróć kartę, przeczytaj przykład na głos i powiedz jedno zdanie o sobie.
+Dwadzieścia słów znasz z lekcji 10–13 — nowe są tylko w ostatniej grupie. Odwróć kartę, przeczytaj przykład na głos i powiedz jedno zdanie o sobie.
 
 </div></aside>
 
@@ -87,13 +87,13 @@ Słownictwo — karty
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-Cztery tematy z lekcji 9–12 na jednej mapie. Każdy blok: zasada, przykłady i najczęstszy błąd.
+Cztery tematy z lekcji 10–13 na jednej mapie. Każdy blok: zasada, przykłady i najczęstszy błąd.
 
 <b>tańszy niż · lepszy od · najciekawszy</b>   ·   <b>im…, tym…</b>   ·   <b>w której · z którym</b>   ·   <b>pięciu kolegów · sześcioro dzieci</b>   ·   <b>smakuje mi · brakuje mu</b>
 
 </div></aside>
 
-### 📈 Stopień wyższy i najwyższy (lekcja 9)
+### 📈 Stopień wyższy i najwyższy (lekcja 10)
 
 | Jak tworzymy? | Wyższy | Najwyższy |
 | --- | --- | --- |
@@ -104,7 +104,7 @@ Cztery tematy z lekcji 9–12 na jednej mapie. Każdy blok: zasada, przykłady i
 
 📌 Najczęstszy błąd: „bardziej tańszy”. Jedno albo drugie: <b>tańszy</b> albo <b>bardziej znany</b> — nigdy razem.
 
-### 🎭 Formy nieregularne (lekcja 9)
+### 🎭 Formy nieregularne (lekcja 10)
 
 | Podstawowy | Wyższy | Najwyższy |
 | --- | --- | --- |
@@ -115,7 +115,7 @@ Cztery tematy z lekcji 9–12 na jednej mapie. Każdy blok: zasada, przykłady i
 
 📌 Najczęstszy błąd: „Chcę więcej zobaczyć morze”. Intensywność — <b>bardziej</b>; ilość — <b>więcej</b>.
 
-### ⚖️ Niż, od, im… tym…, coraz (lekcja 9)
+### ⚖️ Niż, od, im… tym…, coraz (lekcja 10)
 
 | Konstrukcja | Przykład |
 | --- | --- |
@@ -132,7 +132,7 @@ Cztery tematy z lekcji 9–12 na jednej mapie. Każdy blok: zasada, przykłady i
 Ćwiczenia mieszane — g1
 </embed>
 
-### 🏛️ Który w przypadkach (lekcja 10)
+### 🏛️ Który w przypadkach (lekcja 11)
 
 | Przypadek | m. / n. | ż. | lm. |
 | --- | --- | --- | --- |
@@ -145,7 +145,7 @@ Cztery tematy z lekcji 9–12 na jednej mapie. Każdy blok: zasada, przykłady i
 
 📌 Rodzaj bierzemy z rzeczownika przed przecinkiem, przypadek — z czasownika po nim: <i>kopalnia</i> (ż.) → <i>w</i> + miejscownik → <b>w której</b>.
 
-### 📍 Który z przyimkiem i inne słowa (lekcja 10)
+### 📍 Który z przyimkiem i inne słowa (lekcja 11)
 
 | Zamiast | Można | Przykład |
 | --- | --- | --- |
@@ -156,7 +156,7 @@ Cztery tematy z lekcji 9–12 na jednej mapie. Każdy blok: zasada, przykłady i
 
 📌 Najczęstszy błąd: „Restauracja, w który jadłam”. Rodzaj żeński i miejscownik: <b>w której</b>.
 
-### 🔢 Ilu? Pięciu kolegów (lekcja 11)
+### 🔢 Ilu? Pięciu kolegów (lekcja 12)
 
 | Kogo liczymy? | 2–4 | 5+ i „ilu?” |
 | --- | --- | --- |
@@ -167,7 +167,7 @@ Cztery tematy z lekcji 9–12 na jednej mapie. Każdy blok: zasada, przykłady i
 
 📌 Najczęstszy błąd: „Pięć chłopaków przyszli”. Męskoosobowa: <b>pięciu chłopaków przyszło</b> (czasownik — 3 os. lp. n.).
 
-### 👥 Dwoje, troje, sześcioro (lekcja 11)
+### 👥 Dwoje, troje, sześcioro (lekcja 12)
 
 | Kiedy? | Przykład |
 | --- | --- |
@@ -184,7 +184,7 @@ Cztery tematy z lekcji 9–12 na jednej mapie. Każdy blok: zasada, przykłady i
 Ćwiczenia mieszane — g2
 </embed>
 
-### 🍽️ Celownik: komu? (lekcja 12)
+### 🍽️ Celownik: komu? (lekcja 13)
 
 | Komu? | Lp. | Lm. |
 | --- | --- | --- |
@@ -195,7 +195,7 @@ Cztery tematy z lekcji 9–12 na jednej mapie. Każdy blok: zasada, przykłady i
 
 📌 Najczęstszy błąd: „Pomagam mamę”. <i>Pomagać, dziękować, wierzyć, dawać</i> — komu? <b>Pomagam mamie</b>.
 
-### 😋 Smakuje mi, chce mi się, brakuje mi (lekcja 12)
+### 😋 Smakuje mi, chce mi się, brakuje mi (lekcja 13)
 
 | Konstrukcja | Kto? → komu? | Przykład |
 | --- | --- | --- |
@@ -299,7 +299,7 @@ Odpowiedz pisemnie (po 1–2 zdania):
 
 <aside class="lp-callout" data-tone="blue"><span class="lp-callout-icon" aria-hidden="true">💬</span><div class="lp-callout-body">
 
-Wybierz jeden swój tekst z lekcji 9–12 (recenzja, e-mail o podróży, e-mail do znajomej albo zaproszenie na kolację) i napisz nową, dłuższą wersję — tym razem jako <b>post na forum „Polecam!”</b> (<b>120–150 słów</b>): ranking trzech filmów, miejsc albo dań, które polecasz.
+Wybierz jeden swój tekst z lekcji 10–13 (recenzja, e-mail o podróży, e-mail do znajomej albo zaproszenie na kolację) i napisz nową, dłuższą wersję — tym razem jako <b>post na forum „Polecam!”</b> (<b>120–150 słów</b>): ranking trzech filmów, miejsc albo dań, które polecasz.
 
 <b>W poście:</b>
 

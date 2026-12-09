@@ -1,8 +1,8 @@
 ---
-title: 61 · Powtórka: opowiadam
+title: Powtórka: opowiadam
 icon: 📔
 level: A2
-number: 61
+number: 18
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41b96e03c7c881a49755c5af05b959e5
@@ -239,7 +239,7 @@ Odpowiedz pisemnie (po 1–2 zdania):
 
 <aside class="lp-callout" data-tone="blue"><span class="lp-callout-icon" aria-hidden="true">💬</span><div class="lp-callout-body">
 
-Wybierz jeden swój tekst z lekcji 56–60 (o przygodzie, o tygodniu, o planach, o jednym dniu albo o pierwszym domu) i napisz nową, dłuższą wersję — tym razem <b>wpis do pamiętnika</b> (<b>70–80 słów</b>). Zacznij od dnia tygodnia, jak Olena.
+Wybierz jeden swój tekst z lekcji 12–17 (o przygodzie, o tygodniu, o planach, o jednym dniu albo o pierwszym domu) i napisz nową, dłuższą wersję — tym razem <b>wpis do pamiętnika</b> (<b>70–80 słów</b>). Zacznij od dnia tygodnia, jak Olena.
 
 <b>We wpisie:</b>
 

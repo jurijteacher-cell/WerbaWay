@@ -2,7 +2,7 @@
 teacherOf: pl-b1-group-03-wolontariat
 title: 🧑‍🏫 Нотатки · Wolontariat i pomoc innym
 icon: 📝
-number: 16
+number: 18
 module: pl-b1-group
 moduleTitle: Польська B1
 notion: https://app.notion.com/p/Wolontariat-i-pomoc-innym-3ec96e03c7c8811696e3cea17a28a287

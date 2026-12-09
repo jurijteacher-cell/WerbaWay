@@ -1,8 +1,8 @@
 ---
-title: 87 · Powtórka generalna
+title: Powtórka generalna
 icon: 🧑‍🏫
 level: A2
-number: 87
+number: 49
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-87-powtorka-generalna
@@ -10,7 +10,7 @@ teacherOf: pl-a2-87-powtorka-generalna
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 87 (M6, cid 6.4) — генеральне повторення перед іспитом 88.</b> Нового немає. Мапа всього курсу (відмінки, дієслово, речення й текст), 3 мішані блоки + popraw, speaking marathon 6 × 1 хв (по модулю), письмо. Сторінка учня: <a href="/learn/pl-a2-87-powtorka-generalna">87 · Powtórka generalna</a><br>Обкладинка: Sebastian Kurpiel / Unsplash (photo-1573424659379, Вавель). Фото в тексті: Brooke Cagle / Unsplash (photo-1653762378429).
+<b>Курс «Польська A2», урок 49 (M6, cid 6.4) — генеральне повторення перед іспитом 88.</b> Нового немає. Мапа всього курсу (відмінки, дієслово, речення й текст), 3 мішані блоки + popraw, speaking marathon 6 × 1 хв (по модулю), письмо. Сторінка учня: <a href="/learn/pl-a2-87-powtorka-generalna">87 · Powtórka generalna</a><br>Обкладинка: Sebastian Kurpiel / Unsplash (photo-1573424659379, Вавель). Фото в тексті: Brooke Cagle / Unsplash (photo-1653762378429).
 
 </div></aside>
 
@@ -68,4 +68,4 @@ Storylang Polish · «Słuchaj i ucz się… Moja codzienna rutyna (A1–A2)» �
 
 ## ➕ Блок повторення вставних уроків (додано 09.12.2026)
 
-g5 (9 пунктів) — після g4: <i>jeśli</i> + майбутній (58a), <i>pięciu / dwóch kolegów, dwoje dzieci</i> (72a), <i>nikogo / nic / nigdy + nie</i> (80a). ≈ 5 хв; якщо часу немає — у ДЗ. g6 (6 пунктів) — прислівники 80b, одразу після g5.
+g5 (9 пунктів) — після g4: <i>jeśli</i> + майбутній (15), <i>pięciu / dwóch kolegów, dwoje dzieci</i> (32), <i>nikogo / nic / nigdy + nie</i> (41). ≈ 5 хв; якщо часу немає — у ДЗ. g6 (6 пунктів) — прислівники 80b, одразу після g5.

@@ -1,8 +1,8 @@
 ---
-title: R4 · Powtórka: argumenty, praca i egzamin
+title: Powtórka: argumenty, praca i egzamin
 icon: 🔁
 level: B1
-number: 22.5
+number: 27
 module: pl-b1-group
 moduleTitle: Польська B1
 cover: https://images.unsplash.com/photo-1794217901627-79dd9763ac30?w=1600&h=900&fit=crop&q=80&fm=jpg
@@ -74,7 +74,7 @@ Czytanie — prawda czy fałsz
 
 <b>25 słów</b> w pięciu grupach: <b>wieś i miasto</b> · <b>argumenty</b> · <b>ludzie i pieniądze</b> · <b>praca i technika</b> · <b>nowy dom Lorda</b>
 
-Dwadzieścia słów znasz z lekcji 17–22 — nowe są tylko w ostatniej grupie. Odwróć kartę, przeczytaj przykład na głos i powiedz jedno zdanie o sobie.
+Dwadzieścia słów znasz z lekcji 20–26 — nowe są tylko w ostatniej grupie. Odwróć kartę, przeczytaj przykład na głos i powiedz jedno zdanie o sobie.
 
 </div></aside>
 
@@ -88,13 +88,13 @@ Słownictwo — karty
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-Sześć tematów z lekcji 17–22 na jednej mapie. Każdy blok: zasada, przykłady i najczęstszy błąd.
+Sześć tematów z lekcji 20–26 na jednej mapie. Każdy blok: zasada, przykłady i najczęstszy błąd.
 
 <b>bo · dlatego · dzięki · przez</b>   ·   <b>chociaż · mimo · natomiast</b>   ·   <b>że · czy · żeby</b>   ·   <b>zależy mi na…</b>   ·   <b>został zrobiony · zrobiono</b>   ·   <b>robienie</b>
 
 </div></aside>
 
-### 🔗 Przyczyna i skutek (lekcja 17)
+### 🔗 Przyczyna i skutek (lekcja 20)
 
 | Co mówię? | Słowo | Przykład |
 | --- | --- | --- |
@@ -105,7 +105,7 @@ Sześć tematów z lekcji 17–22 na jednej mapie. Każdy blok: zasada, przykła
 
 📌 W liście i na egzaminie zdanie z przyczyną zaczynaj od <b>Ponieważ…</b>; <i>bo</i> stoi zwykle w środku zdania.
 
-### 🎁 Dzięki, przez, z powodu (lekcja 17)
+### 🎁 Dzięki, przez, z powodu (lekcja 20)
 
 | Słowo | Przypadek | Kiedy? | Przykład |
 | --- | --- | --- | --- |
@@ -121,7 +121,7 @@ Sześć tematów z lekcji 17–22 na jednej mapie. Każdy blok: zasada, przykła
 Ćwiczenia mieszane — g1
 </embed>
 
-### ⚖️ Chociaż, mimo że, mimo (lekcja 18)
+### ⚖️ Chociaż, mimo że, mimo (lekcja 21)
 
 | Forma | Co dalej? | Przykład |
 | --- | --- | --- |
@@ -132,7 +132,7 @@ Sześć tematów z lekcji 17–22 na jednej mapie. Każdy blok: zasada, przykła
 
 📌 Najczęstszy błąd: „Chociaż…, ale…”. Po polsku wystarczy jedno: <b>Chociaż padało, poszliśmy</b> albo <b>Padało, ale poszliśmy</b>.
 
-### ↔️ A, natomiast, jednak (lekcja 18)
+### ↔️ A, natomiast, jednak (lekcja 21)
 
 | Słowo | Znaczenie | Przykład |
 | --- | --- | --- |
@@ -142,7 +142,7 @@ Sześć tematów z lekcji 17–22 na jednej mapie. Każdy blok: zasada, przykła
 
 📌 <i>Natomiast</i> i <i>jednak</i> mogą stać w środku zdania: <b>Ja natomiast…</b>, <b>Sklepu jednak…</b>
 
-### 🗣️ Mowa zależna: że, czy, żeby (lekcja 19)
+### 🗣️ Mowa zależna: że, czy, żeby (lekcja 22)
 
 | Co mówił? | Spójnik | Przykład |
 | --- | --- | --- |
@@ -159,7 +159,7 @@ Sześć tematów z lekcji 17–22 na jednej mapie. Każdy blok: zasada, przykła
 Ćwiczenia mieszane — g2
 </embed>
 
-### 🧲 Czasownik + przyimek (lekcja 20)
+### 🧲 Czasownik + przyimek (lekcja 23)
 
 | Czasownik | Przyimek + przypadek | Przykład |
 | --- | --- | --- |
@@ -171,7 +171,7 @@ Sześć tematów z lekcji 17–22 na jednej mapie. Każdy blok: zasada, przykła
 
 📌 Najczęstszy błąd: „Dziękuję o pomoc”. Za coś dziękujemy: <b>dziękuję za pomoc</b>.
 
-### 🎯 Czasownik bez przyimka (lekcja 20)
+### 🎯 Czasownik bez przyimka (lekcja 23)
 
 | Czasownik | Przypadek | Przykład |
 | --- | --- | --- |
@@ -187,7 +187,7 @@ Sześć tematów z lekcji 17–22 na jednej mapie. Każdy blok: zasada, przykła
 Ćwiczenia mieszane — g3
 </embed>
 
-### 🏗️ Strona bierna: być i zostać (lekcja 21)
+### 🏗️ Strona bierna: być i zostać (lekcja 25)
 
 | Forma | Znaczenie | Przykład |
 | --- | --- | --- |
@@ -198,7 +198,7 @@ Sześć tematów z lekcji 17–22 na jednej mapie. Każdy blok: zasada, przykła
 
 📌 Najczęstszy błąd: „został zbudowało”. Imiesłów zgadza się z podmiotem: <b>dom został zbudowany</b>, <b>szkoła została zamknięta</b>.
 
-### 🧾 Formy na -no / -to (lekcja 21)
+### 🧾 Formy na -no / -to (lekcja 25)
 
 | Bezokolicznik | Forma | Przykład |
 | --- | --- | --- |
@@ -209,7 +209,7 @@ Sześć tematów z lekcji 17–22 na jednej mapie. Każdy blok: zasada, przykła
 
 📌 Forma na -no / -to: zawsze przeszłość, bez osoby i bez <i>przez</i>. Dopełnienie zostaje w bierniku: <b>zamknięto szkołę</b>.
 
-### 📝 Rzeczowniki odczasownikowe (lekcja 22)
+### 📝 Rzeczowniki odczasownikowe (lekcja 26)
 
 | Czasownik | Rzeczownik | Przykład |
 | --- | --- | --- |
@@ -233,7 +233,7 @@ Sześć tematów z lekcji 17–22 na jednej mapie. Każdy blok: zasada, przykła
 Ćwiczenia mieszane — g5
 </embed>
 
-### ❓ Pytanie do części zdania (lekcja 20a)
+### ❓ Pytanie do części zdania (lekcja 24)
 
 | Część zdania | Pytanie |
 | --- | --- |
@@ -277,12 +277,12 @@ Speaking marathon
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">📝</span><div class="lp-callout-body">
 
-<b>Piętnaście zdań z lekcji 1–22.</b> Pracuj sam / sama, bez notatek i bez słownika — <b>12 minut</b>. Wynik pokaże, co powtórzyć przed egzaminem.
+<b>Piętnaście zdań z lekcji 1–26.</b> Pracuj sam / sama, bez notatek i bez słownika — <b>12 minut</b>. Wynik pokaże, co powtórzyć przed egzaminem.
 
 </div></aside>
 
 <embed source="https://werba-way.vercel.app/embed/pl-b1-group-r4-powtorka/exam?blocks=e3">
-Mini-test — lekcje 1–22
+Mini-test — lekcje 1–26
 </embed>
 
 ### 🧩 Elementy języka — jak na egzaminie telc
@@ -346,7 +346,7 @@ Na egzaminie piszesz <b>dwa teksty</b>: krótki i długi. Masz na nie razem <b>7
 - zapytaj, o której masz przyjść i gdzie jest klucz do furtki;
 - napisz, czego potrzebujesz (smycz, karma…).
 
-<b>Tekst 2 (160 słów).</b> Wybierz jeden swój tekst z lekcji 17–22 (opinia na forum, list do urzędu miasta, relacja z rozmowy z rodziną, reklamacja do banku, reklamacja lub post o wynalazku, list do szefa) i napisz nową, dłuższą wersję — tym razem jako <b>wpis na forum „Praca zdalna — szansa czy pułapka?”</b>.
+<b>Tekst 2 (160 słów).</b> Wybierz jeden swój tekst z lekcji 20–26 (opinia na forum, list do urzędu miasta, relacja z rozmowy z rodziną, reklamacja do banku, reklamacja lub post o wynalazku, list do szefa) i napisz nową, dłuższą wersję — tym razem jako <b>wpis na forum „Praca zdalna — szansa czy pułapka?”</b>.
 
 - popraw błędy, które zaznaczył nauczyciel;
 - napisz, jak pracujesz teraz albo jak pracowałeś / pracowałaś kiedyś (<i>etat, zlecenie, własna firma</i>);

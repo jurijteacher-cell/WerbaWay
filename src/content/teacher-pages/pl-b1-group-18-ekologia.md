@@ -1,8 +1,8 @@
 ---
-title: 18 · Ekologia w mieście
+title: Ekologia w mieście
 icon: 🧑‍🏫
 level: B1
-number: 18
+number: 21
 module: pl-b1-group
 moduleTitle: Польська B1
 notion: https://app.notion.com/p/41796e03c7c88180b7ebd1666b97007e
@@ -11,7 +11,7 @@ teacherOf: pl-b1-group-18-ekologia
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська B1», лекція №18 у курсі (блок 4 «Argumentować i przekazywać»).</b> Граматика: протиставлення — <i>i / a / ale, natomiast, za to, podczas gdy, jednak, mimo to, i tak</i>; допуст — <i>chociaż, choć, mimo że, pomimo że, wprawdzie… ale</i>; <i>mimo / pomimo</i> + D; кома. Тема: екологія в місті — кауція, сортування, транспорт, зелень, ремонт замість покупки. Формат: індивідуально, 2 × 90 хв (або 3 × 60). Сторінка учня: <a href="/learn/pl-b1-group-18-ekologia">Ekologia w mieście: pięćdziesiąt groszy za butelkę</a><br>Обкладинка: Marco Cassé / Unsplash — [https://unsplash.com/photos/five-colorful-recycling-bins-in-front-of-a-green-hedge-gbc-rHkx4Ws](https://unsplash.com/photos/five-colorful-recycling-bins-in-front-of-a-green-hedge-gbc-rHkx4Ws)<br>Слухання e2 — державний іспит B1, завдання типу «tak / nie» (у LMS кнопки «prawda / fałsz»), 2 відтворення. Аудіо ще не згенероване: читаєш ти.
+<b>Курс «Польська B1», лекція №21 у курсі (блок 4 «Argumentować i przekazywać»).</b> Граматика: протиставлення — <i>i / a / ale, natomiast, za to, podczas gdy, jednak, mimo to, i tak</i>; допуст — <i>chociaż, choć, mimo że, pomimo że, wprawdzie… ale</i>; <i>mimo / pomimo</i> + D; кома. Тема: екологія в місті — кауція, сортування, транспорт, зелень, ремонт замість покупки. Формат: індивідуально, 2 × 90 хв (або 3 × 60). Сторінка учня: <a href="/learn/pl-b1-group-18-ekologia">Ekologia w mieście: pięćdziesiąt groszy za butelkę</a><br>Обкладинка: Marco Cassé / Unsplash — [https://unsplash.com/photos/five-colorful-recycling-bins-in-front-of-a-green-hedge-gbc-rHkx4Ws](https://unsplash.com/photos/five-colorful-recycling-bins-in-front-of-a-green-hedge-gbc-rHkx4Ws)<br>Слухання e2 — державний іспит B1, завдання типу «tak / nie» (у LMS кнопки «prawda / fałsz»), 2 відтворення. Аудіо ще не згенероване: читаєш ти.
 
 </div></aside>
 

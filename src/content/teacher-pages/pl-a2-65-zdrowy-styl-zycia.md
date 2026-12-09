@@ -1,8 +1,8 @@
 ---
-title: 65 · Zdrowy styl życia
+title: Zdrowy styl życia
 icon: 🧑‍🏫
 level: A2
-number: 65
+number: 23
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41696e03c7c88171ae7bdebd7be0228d
@@ -11,7 +11,7 @@ teacherOf: pl-a2-65-zdrowy-styl-zycia
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 65 (M3 · Mama w Krakowie, cid 3.3).</b> Нова граматика: <code>rozkaznik-pelny</code> — форма на ty з <i>on / ona</i>, <i>wy</i> і <i>my</i>, <i>nie</i> + недоконаний, <i>proszę</i> + інфінітив, <i>niech</i> + on/ona. Повторення: <code>rozkaznik-podstawowy</code>, <code>modalne-bezokolicznik</code>. Тема: спорт, сон, щоденні звички. Формат: індивідуально, 60 хв (<code>light-60 A2</code>); другу роль у задачах граєш ти. Сторінка учня: <a href="/learn/pl-a2-65-zdrowy-styl-zycia">65 · Zdrowy styl życia</a><br>Граматика взята з уроку-джерела <code>pl-preg-03</code>, тема й усі речення нові. Урок зроблено поза чергою (замість 54–55 про роботу).<br>Обкладинка: Zoshua Colah / Unsplash
+<b>Курс «Польська A2», урок 23 (M3 · Mama w Krakowie, cid 3.3).</b> Нова граматика: <code>rozkaznik-pelny</code> — форма на ty з <i>on / ona</i>, <i>wy</i> і <i>my</i>, <i>nie</i> + недоконаний, <i>proszę</i> + інфінітив, <i>niech</i> + on/ona. Повторення: <code>rozkaznik-podstawowy</code>, <code>modalne-bezokolicznik</code>. Тема: спорт, сон, щоденні звички. Формат: індивідуально, 60 хв (<code>light-60 A2</code>); другу роль у задачах граєш ти. Сторінка учня: <a href="/learn/pl-a2-65-zdrowy-styl-zycia">65 · Zdrowy styl życia</a><br>Граматика взята з уроку-джерела <code>pl-preg-03</code>, тема й усі речення нові. Урок зроблено поза чергою (замість 54–55 про роботу).<br>Обкладинка: Zoshua Colah / Unsplash
 
 </div></aside>
 
@@ -95,10 +95,10 @@ t2: Chodź · siedź · zrób · Pij · jedz · zacznijmy.
 
 ## 🔁 Повторення
 
-- <i>zaimki osobowe</i> (52): <i>jej, mu, go</i> у тексті й вправах;
-- <i>przyimki czasu</i> (50–51): <i>o tej samej godzinie, po osiemnastej, co godzinę</i>;
+- <i>zaimki osobowe</i> (7): <i>jej, mu, go</i> у тексті й вправах;
+- <i>przyimki czasu</i> (5–6): <i>o tej samej godzinie, po osiemnastej, co godzinę</i>;
 - модальні + інфінітив (A1): <i>muszą odpocząć, mam przychodzić</i>;
-- слова з 52: <i>kolega z pracy, biurko, szef</i>.
+- слова з 7: <i>kolega z pracy, biurko, szef</i>.
 
 ## 🎬 Відео в ДЗ
 

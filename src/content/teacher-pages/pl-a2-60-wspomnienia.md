@@ -1,8 +1,8 @@
 ---
-title: 60 · Wspomnienia
+title: Wspomnienia
 icon: 🧑‍🏫
 level: A2
-number: 60
+number: 17
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41b96e03c7c8812a81f1db5f7bc7b909
@@ -11,7 +11,7 @@ teacherOf: pl-a2-60-wspomnienia
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 60 (M2 · Opowiadam, cid 2.5).</b> Нове: <i>miejscownik</i> повністю — <i>o kim? o czym?</i>, <i>po</i> і <i>przy</i>, прикметник (<i>-ym / -im, -ej</i>), займенники (<i>o tobie, o nim</i>), <i>pytać o</i> + знахідний як контраст (тег <code>miejscownik-pelny</code>). Повторення: <i>miejscownik</i> місця з A1 (<code>miejscownik-miejsce</code>) і вид у минулому з 57 (<code>aspekt-przeszly</code>). Граматика за блоками ①–⑫ уроку <code>pl-preg-05-pierwsze-wyjscia</code>; множину (⑦) дано лише одним рядком <i>-ach</i>, бо множина у відмінках — урок 72. Формат: індивідуально, 60 хв (<code>light-60 A2</code>). Сторінка учня: <a href="/learn/pl-a2-60-wspomnienia">60 · Wspomnienia</a><br>Обкладинка: Laura Fuhrman / Unsplash (photo-1528569937393). Фото в тексті: Roman Kraft / Unsplash.
+<b>Курс «Польська A2», урок 17 (M2 · Opowiadam, cid 2.5).</b> Нове: <i>miejscownik</i> повністю — <i>o kim? o czym?</i>, <i>po</i> і <i>przy</i>, прикметник (<i>-ym / -im, -ej</i>), займенники (<i>o tobie, o nim</i>), <i>pytać o</i> + знахідний як контраст (тег <code>miejscownik-pelny</code>). Повторення: <i>miejscownik</i> місця з A1 (<code>miejscownik-miejsce</code>) і вид у минулому з 13 (<code>aspekt-przeszly</code>). Граматика за блоками ①–⑫ уроку <code>pl-preg-05-pierwsze-wyjscia</code>; множину (⑦) дано лише одним рядком <i>-ach</i>, бо множина у відмінках — урок 31. Формат: індивідуально, 60 хв (<code>light-60 A2</code>). Сторінка учня: <a href="/learn/pl-a2-60-wspomnienia">60 · Wspomnienia</a><br>Обкладинка: Laura Fuhrman / Unsplash (photo-1528569937393). Фото в тексті: Roman Kraft / Unsplash.
 
 </div></aside>
 
@@ -51,7 +51,7 @@ teacherOf: pl-a2-60-wspomnienia
 - <b>Trzy pytania.</b> «Місцевий ти вже знаєш з <i>gdzie?</i> Сьогодні той самий відмінок відповідає ще на <i>o kim? o czym?</i>, а після <i>po</i> і <i>przy</i>». Покажи на тексті: <i>w kuchni</i> (де), <i>o babci</i> (про кого), <i>po szkole</i> (після), <i>przy stole</i> (біля / за).
 - <b>Końcówki.</b> Робоче правило: «Найчастіше <i>-e</i> зі зміною приголосної. <i>-u</i> — після <i>k, g, ch</i>, а також у чоловічому на <i>-l, -j</i> і в середньому на <i>-e</i> (<i>w hotelu, na zdjęciu</i>). <i>-i / -y</i> — у жіночому після м'якої і <i>c, cz, rz</i>». Не вчи винятки окремо від прикладів.
 - <b>Зміни приголосних.</b> Не таблиця напам'ять: «Скажи <i>e</i> після приголосної — і вона пом'якшиться». Попроси учня самого утворити: <i>Kraków → w Krakowie</i>, <i>las → w lesie</i>.
-- <b>Przymiotnik.</b> Чоловічий і середній — ті самі <i>-ym / -im</i>, що в орудному (53); жіночий інший: в орудному <i>-ą</i>, тут <i>-ej</i>. Порівняй на одному слові: <i>z małą siostrą / o małej siostrze</i>.
+- <b>Przymiotnik.</b> Чоловічий і середній — ті самі <i>-ym / -im</i>, що в орудному (8); жіночий інший: в орудному <i>-ą</i>, тут <i>-ej</i>. Порівняй на одному слові: <i>z małą siostrą / o małej siostrze</i>.
 - <b>Zaimki.</b> Головна пастка — <i>o ciebie</i>. Скажи: «<i>ciebie</i> — це „тебе“ після <i>dla, do, bez</i>; після <i>o</i> + місцевий — <i>tobie</i>».
 - <b>Po i przy.</b> <i>Po</i> + місцевий — «після»; <i>po</i> + знахідний — мета (<i>idę po chleb</i> — у ДЗ, h2). <i>Przy</i> — «біля» і «під час» (<i>przy kawie, przy obiedzie</i>) — дуже живе, розмовне.
 - <b>Pytać o.</b> Контраст на одній парі: <i>Zapytała o mamę</i> (знахідний) / <i>Rozmawiała o mamie</i> (місцевий). Це не помилка підручника — так і є.
@@ -88,11 +88,11 @@ teacherOf: pl-a2-60-wspomnienia
 
 ---
 
-## ♻️ Що повторено з 58–59
+## ♻️ Що повторено з 14–16
 
 - <b>Граматика:</b> вид у минулому — текст (<i>sprzątała → znalazła, chodziła → nauczyła</i>), g5-4, h3-1; майбутній доконаний — текст (<i>przyjedzie, pokażę, upieczemy</i>), e3-3; <i>kiedy / zanim</i> — текст (<i>Kiedy Olena skończyła rozmowę…</i>), h3-3.
-- <b>Слова (≥6):</b> <i>nagle, zadzwonić</i> (56), <i>zwykle</i> (57), <i>przyjechać, wrócić</i> (58), <i>kiedy, zanim</i> (59), <i>spotkać się</i> (c2, g3-3), <i>zgubić się</i> (e2, 56).
-- <b>Сюжет:</b> Olena, Tomek; бабуся Віра й дідусь — нові, лише у спогадах. Мама «niedługo przyjedzie» — місток до M3 (63). Точних дат немає, хронологію карти не порушено.
+- <b>Слова (≥6):</b> <i>nagle, zadzwonić</i> (12), <i>zwykle</i> (13), <i>przyjechać, wrócić</i> (14), <i>kiedy, zanim</i> (16), <i>spotkać się</i> (c2, g3-3), <i>zgubić się</i> (e2, 56).
+- <b>Сюжет:</b> Olena, Tomek; бабуся Віра й дідусь — нові, лише у спогадах. Мама «niedługo przyjedzie» — місток до M3 (20). Точних дат немає, хронологію карти не порушено.
 
 ---
 

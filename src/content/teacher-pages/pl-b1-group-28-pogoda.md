@@ -1,8 +1,8 @@
 ---
-title: 28 · Zima jak dawniej: pada, zrobiło się zimno
+title: Zima jak dawniej: pada, zrobiło się zimno
 icon: 🧑‍🏫
 level: B1
-number: 28
+number: 34
 module: pl-b1-group
 moduleTitle: Польська B1
 teacherOf: pl-b1-group-28-pogoda
@@ -10,7 +10,7 @@ teacherOf: pl-b1-group-28-pogoda
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська B1», лекція №28.</b> Тема: погода й клімат (тема іспиту, якої в курсі не було). Граматика: безпідметові речення про погоду (<i>pada, grzmiało, jest ślisko</i>; тег <code>pogoda-pory-roku</code> як повторення A1 на рівні B1), стан і його зміна (<i>jest mi zimno, zrobiło się ciemno, ociepla się</i>; <code>celownik-bezosobowe</code>, <code>bezosobowe-sie</code>), безособове <i>mówi się, przewiduje się</i> (<code>bezosobowe-sie</code>), прийменники причини й часу (<i>z powodu, dzięki, przez, podczas, w ciągu, w wyniku, zgodnie z, wbrew</i>; <code>przyimki-przyczyny</code>, <code>przyimki-zlozone</code>). Нове: 38 слів у 5 групах. Повторення: №27 (енклітики, видові пари), №26 (числівник + дієслово, <i>niech</i>), №21 (форми на <i>-no</i>). Формат: 180 хв, індивідуально. Учень: <a href="/learn/pl-b1-group-28-pogoda">сторінка лекції</a>.
+<b>Курс «Польська B1», лекція №34.</b> Тема: погода й клімат (тема іспиту, якої в курсі не було). Граматика: безпідметові речення про погоду (<i>pada, grzmiało, jest ślisko</i>; тег <code>pogoda-pory-roku</code> як повторення A1 на рівні B1), стан і його зміна (<i>jest mi zimno, zrobiło się ciemno, ociepla się</i>; <code>celownik-bezosobowe</code>, <code>bezosobowe-sie</code>), безособове <i>mówi się, przewiduje się</i> (<code>bezosobowe-sie</code>), прийменники причини й часу (<i>z powodu, dzięki, przez, podczas, w ciągu, w wyniku, zgodnie z, wbrew</i>; <code>przyimki-przyczyny</code>, <code>przyimki-zlozone</code>). Нове: 38 слів у 5 групах. Повторення: №27 (енклітики, видові пари), №26 (числівник + дієслово, <i>niech</i>), №21 (форми на <i>-no</i>). Формат: 180 хв, індивідуально. Учень: <a href="/learn/pl-b1-group-28-pogoda">сторінка лекції</a>.
 
 </div></aside>
 

@@ -1,8 +1,8 @@
 ---
-title: 80a · Nikt, nic, nigdy
+title: Nikt, nic, nigdy
 icon: 🕵️
 level: A2
-number: 80.5
+number: 41
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1779282833204-076de40e621f?w=1600&h=900&fit=crop&q=80&fm=jpg
@@ -104,11 +104,11 @@ Słownictwo — karty
 
 ## 🧩 3. Gramatyka: nikt nic nie wie
 
-W lekcji 80 były <i>ktoś, coś</i>. Ich przeczenia to <i>nikt, nic</i> — i po nich w zdaniu <b>zawsze jest też „nie”</b> przed czasownikiem.
+W lekcji 40 były <i>ktoś, coś</i>. Ich przeczenia to <i>nikt, nic</i> — i po nich w zdaniu <b>zawsze jest też „nie”</b> przed czasownikiem.
 
 #### 1️⃣ Ktoś → nikt
 
-| Tak (lekcja 80) | Nie | Przykład |
+| Tak (lekcja 40) | Nie | Przykład |
 | --- | --- | --- |
 | ktoś | <b>nikt</b> | <b>Nikt nie</b> dzwonił. |
 | coś | <b>nic</b> | <b>Nic nie</b> widzę. |

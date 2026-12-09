@@ -1,7 +1,7 @@
 ---
 title: "Zanim weźmiesz psa: schronisko czy hodowla? (B1)"
 icon: 🧑‍🏫
-number: 13
+number: 15
 module: pl-b1-group
 moduleTitle: Польська B1
 teacherOf: pl-b1-group-03-pies
@@ -9,7 +9,7 @@ teacherOf: pl-b1-group-03-pies
 
 Файл не публікується учням. План за хвилинами, ключі, типові помилки й критерії письмової роботи.
 
-<b>Місце в курсі:</b> лекція 13 з 20, перша в блоці 3 «Prośby, rady, warunki». Тихо повторює лекцію 6 (вид: порада — доконаний <i>kup</i>, заборона — <i>nie kupuj</i>), лекцію 7 (дієслова руху: <i>idź / chodź, wyprowadź, wyjdź</i>) і лекцію 12 (давальний: <i>daj mu, nie dawaj mu kości, proszę mi pokazać</i>). <i>Proszę +</i> інфінітив стане опорою для ввічливих прохань з <i>mógłby pan</i> у лекції 15.
+<b>Місце в курсі:</b> лекція 15 з 39, перша в блоці 3 «Prośby, rady, warunki». Тихо повторює лекцію 6 (вид: порада — доконаний <i>kup</i>, заборона — <i>nie kupuj</i>), лекцію 7 (дієслова руху: <i>idź / chodź, wyprowadź, wyjdź</i>) і лекцію 13 (давальний: <i>daj mu, nie dawaj mu kości, proszę mi pokazać</i>). <i>Proszę +</i> інфінітив стане опорою для ввічливих прохань з <i>mógłby pan</i> у лекції 17.
 
 ## План на 2 заняття × 90 хв
 

@@ -1,8 +1,8 @@
 ---
-title: 51 · Umowa i urlop
+title: Umowa i urlop
 icon: 🔒
 level: A2
-number: 51
+number: 6
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/TEACHER-51-Umowa-i-urlop-40f96e03c7c881049c49ffe12c5d7ad5
@@ -11,9 +11,9 @@ teacherOf: pl-a2-51-umowa-i-urlop
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧭</span><div class="lp-callout-body">
 
-<b>Урок 51 (M1 · Praca, 1.3) курсу «Польська A2».</b> Індивідуально, 60 хв, шаблон light-60 A2. Сторінка учня: <a href="/learn/pl-a2-51-umowa-i-urlop">51 · Umowa i urlop</a>
+<b>Урок 6 (M1 · Praca, 1.3) курсу «Польська A2».</b> Індивідуально, 60 хв, шаблон light-60 A2. Сторінка учня: <a href="/learn/pl-a2-51-umowa-i-urlop">51 · Umowa i urlop</a>
 
-<b>Нове:</b> порядкові числівники (<code>liczebniki-porzadkowe</code>), повна дата з роком і <i>od … do …</i> (<code>data-pelna</code>). <b>Повтор:</b> прийменники часу з уроку 50 (<i>od, przez, za, temu</i>), години (<i>o dziewiątej, od dziewiątej do siedemnastej</i>). Граматика за мотивами <i>Wydarzenia</i> (B1), спрощена до A2: без віків, десятиліть, <i>podczas / przed / po</i>. Тема й усі речення нові.
+<b>Нове:</b> порядкові числівники (<code>liczebniki-porzadkowe</code>), повна дата з роком і <i>od … do …</i> (<code>data-pelna</code>). <b>Повтор:</b> прийменники часу з уроку 5 (<i>od, przez, za, temu</i>), години (<i>o dziewiątej, od dziewiątej do siedemnastej</i>). Граматика за мотивами <i>Wydarzenia</i> (B1), спрощена до A2: без віків, десятиліть, <i>podczas / przed / po</i>. Тема й усі речення нові.
 
 </div></aside>
 
@@ -31,7 +31,7 @@ teacherOf: pl-a2-51-umowa-i-urlop
 
 <b>Швидший учень:</b> g4–g5 на уроці; c2 повністю; диктант дат: ти кажеш «1.12.2026, 28.02.2027, 5–16.07» — учень записує цифрами, потім читає вголос. «Minuta bez przerwy»: <i>Mój najlepszy urlop</i> — коли, від коли до коли, з ким.
 
-<b>Повільніший учень:</b> блоки 1–3, 5 і 7 — обов'язково; блоки 4 і 6 — по одному прикладу (рік лише «w 2026 roku»); пастки 1 і 2. e1 і c2 — у домашку (c2 можна усно на початку уроку 52); g4–g5 не чіпати.
+<b>Повільніший учень:</b> блоки 1–3, 5 і 7 — обов'язково; блоки 4 і 6 — по одному прикладу (рік лише «w 2026 roku»); пастки 1 і 2. e1 і c2 — у домашку (c2 можна усно на початку уроку 7); g4–g5 не чіпати.
 
 ## 🧩 Порції граматики (уніфіковано 07.12.2026)
 
@@ -72,11 +72,11 @@ t2: siódmy · grudnia · lutego · dziewiątej · w · szesnastego.
 - <i>w dwa tysiące dwadzieścia sześć roku</i> → dwudziestym szóstym;
 - <i>w lipca</i>, <i>piątego w lipcu</i> → w lipcu / piątego lipca;
 - <i>o dziewięć</i>, <i>od dziewięciu do siedemnastu</i> → o dziewiątej, od dziewiątej do siedemnastej;
-- <i>wrócić z urlopy</i> → z urlopu (родовий з уроку 49).
+- <i>wrócić z urlopy</i> → z urlopu (родовий з уроку 4).
 
 Виправляй коротко: повтори правильну форму й попроси сказати речення ще раз.
 
-## 🔁 Що повторено з уроків 49–50
+## 🔁 Що повторено з уроків 4–5
 
 - <b>Слова 49:</b> dział HR, pełny etat, termin, w sprawie (текст, c1, Warto użyć), staż — для контрасту з <i>staż pracy</i> у словнику.
 - <b>Слова 50:</b> umowa o pracę, urlop, pensja (текст), zwolnienie lekarskie (словник, g4-2).

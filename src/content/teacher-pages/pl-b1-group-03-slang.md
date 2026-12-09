@@ -2,7 +2,7 @@
 teacherOf: pl-b1-group-03-slang
 title: 03 — TEACHER — Slang na co dzień
 icon: 📝
-number: 11
+number: 12
 module: pl-b1-group
 moduleTitle: Польська B1
 notion: https://app.notion.com/p/03-TEACHER-Slang-na-co-dzie-3f396e03c7c881d8a7dee07ee69f6192

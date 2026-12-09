@@ -1,8 +1,8 @@
 ---
-title: 18 · Ekologia w mieście
+title: Ekologia w mieście
 icon: ♻️
 level: B1
-number: 18
+number: 21
 module: pl-b1-group
 moduleTitle: Польська B1
 cover: https://images.unsplash.com/photo-1777537915230-be1d2ab6a63f?w=1600&q=80&fm=jpg&fit=max

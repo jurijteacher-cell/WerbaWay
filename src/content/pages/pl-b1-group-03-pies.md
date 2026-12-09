@@ -2,7 +2,7 @@
 title: Zanim weźmiesz psa: schronisko czy hodowla?
 icon: 🐕
 level: B1
-number: 13
+number: 15
 module: pl-b1-group
 moduleTitle: Польська B1
 cover: /content/pl-b1-group-03-pies/header.jpg

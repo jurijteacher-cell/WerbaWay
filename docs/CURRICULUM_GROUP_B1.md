@@ -1,9 +1,12 @@
 # Werba Way — карта курсу B1 (індивідуальні розмовно-граматичні лекції)
 
-> **Номери на сайті** (09.12.2026): сайт показує уроки кожного курсу як 1, 2, 3… заново, а номери цієї карти — лише порядок (`number` у шапці). Див. `docs/SITE_PUBLISHING.md` §4.
+> **Номери на сайті** (09.12.2026): сайт показує уроки кожного курсу як 1, 2, 3… заново. № у таблицях цієї карти вже збігається з номером на сайті (див. нижче). Правило — `docs/SITE_PUBLISHING.md` §4.
 
 
 Модуль: «Польська B1» (`Код` = `pl-b1-group` — код історичний, не змінювати: на ньому тримаються пошук модуля й маніфест) · формат: **індивідуально**, одна лекція = 180 хв, на заняттях 2 × 90 або 3 × 60 · шаблон: LESSON_PROTOCOL
+> **Перенумерація 09.12.2026 (Юра).** Уроки нумеруються підряд від 1, без «a», «.5» і «R». `number:` у шапці сторінки = № у карті нижче; номер у назві уроку не пишемо (сайт показує «урок N» сам). `lesson_id` і назви файлів не змінювались, тож у slug лишились старі номери. У сторінках, вправах і TEACHER посилання «lekcja N / урок N» перераховано. Таблиці цього файлу вже в новій нумерації; у прозі й нотатках змін (v1–v4.1), датованих до 09.12, номери старі (1–31, R1–R5, 20a…). Пробний іспит курсу тепер останній, №39.
+> Старий → новий: 1→1 · 2→2 · 3→3 · 4→4 · 5→5 · 6→6 · 7→7 · 8→8 · R1→9 · 9→10 · 10→11 · 11→12 · 12→13 · R2→14 · 13→15 · 14→16 · 15→17 · 16→18 · R3→19 · 17→20 · 18→21 · 19→22 · 20→23 · 20a→24 · 21→25 · 22→26 · R4→27 · 23→28 · 24→29 · 25→30 · 26→31 · 26a→32 · 27→33 · 28→34 · 29→35 · 29a→36 · 30→37 · R5→38 · 31→39
+
 Теги `grammar_point` — лише з `docs/GRAMMAR_REGISTRY.md`.
 Героїня — **Світлана (Switłana)** (з 08.12.2026; до того — Олена). Статус на 2026-12-05: **22 лекції курсу + лекції 23 (Internet), 24 (Wygląd i charakter), 25 (Podróże), 26 (Sport), 27 (Kultura), 28 (Pogoda), 29 (Obowiązki) і 30 (Języki) готові**, **R1–R5 готові** (лише на сайті), **пробний іспит курсу готовий** (`pl-b1-group-egzamin`, 05.12). Курс закрито.
 
@@ -81,97 +84,97 @@
 | 6 | ✅ | Niezwykłe pasje dorosłych · `05-pasje` | вид дієслова | e-mail про нове хобі |
 | 7 | ✅ | Dojazd do pracy: miasto w ruchu · `07-dojazd` | дієслова руху з префіксами | опис дороги для гостя |
 | 8 | ✅ | Przyjaźń na odległość: kawa o ósmej, kawa o czternastej · `08-przyjazn` | особові займенники (*go / jego / niego*, короткі й довгі форми, n- після прийменника), *ktoś / nikt nie / nic nie* | відповідь другові після довгої мовчанки |
-| R1 | ✅ | **Powtórka 1** + міні-тест · `r1-powtorka` (лише сайт) | лекції 1–8 | новий варіант свого тексту: e-mail другові за кордон |
+| 9 | ✅ | **Powtórka 1** + міні-тест · `r1-powtorka` (лише сайт) | лекції 1–8 | новий варіант свого тексту: e-mail другові за кордон |
 
 ### Блок 2 — Opisać, porównać, policzyć
 
 | № | Статус | Лекція | Граматика | Письмо (ДЗ) |
 |---|---|---|---|---|
-| 9 | ✅ | Filmy i seriale a rozwój człowieka · `04-filmy` | ступені порівняння, *niż / od*, *im… tym*, *coraz* | рецензія |
-| 10 | ✅ | Ciekawe miejsca w Polsce · `06-miejsca` | *który* в усіх відмінках | e-mail про поїздку |
-| 11 | ✅ | Slang na co dzień · `03-slang` | чоловічо-особові та збірні числівники, *ilu / ile* | e-mail знайомій |
-| 12 | ✅ | Jedzenie i styl życia: rosół dla babci, hummus dla Kuby · `12-jedzenie` | давальний: займенники, іменники, дієслова з давальним; *smakuje mi, podoba mi się, chce mi się, jest mi zimno, brakuje mi*; порядок *mi / się* | запрошення на вечерю |
-| R2 | ✅ | **Powtórka 2** · `r2-powtorka` (лише сайт) | лекції 9–12 | новий варіант свого тексту: пост-ранкінг на форумі |
+| 10 | ✅ | Filmy i seriale a rozwój człowieka · `04-filmy` | ступені порівняння, *niż / od*, *im… tym*, *coraz* | рецензія |
+| 11 | ✅ | Ciekawe miejsca w Polsce · `06-miejsca` | *który* в усіх відмінках | e-mail про поїздку |
+| 12 | ✅ | Slang na co dzień · `03-slang` | чоловічо-особові та збірні числівники, *ilu / ile* | e-mail знайомій |
+| 13 | ✅ | Jedzenie i styl życia: rosół dla babci, hummus dla Kuby · `12-jedzenie` | давальний: займенники, іменники, дієслова з давальним; *smakuje mi, podoba mi się, chce mi się, jest mi zimno, brakuje mi*; порядок *mi / się* | запрошення на вечерю |
+| 14 | ✅ | **Powtórka 2** · `r2-powtorka` (лише сайт) | лекції 10–13 | новий варіант свого тексту: пост-ранкінг на форумі |
 
 ### Блок 3 — Prośby, rady, warunki
 
 | № | Статус | Лекція | Граматика | Письмо (ДЗ) |
 |---|---|---|---|---|
-| 13 | ✅ | Zanim weźmiesz psa · `03-pies` | наказовий спосіб, *proszę +* інфінітив | записка для опікуна собаки |
-| 14 | ✅ | W urzędzie: trzydzieści dni, dwa urzędy i jeden numerek · `14-urzad` | модальні: *musieć, móc, umieć / potrafić, powinien (był), mieć +* інф.; *trzeba, można, wolno, należy, warto* у 3 часах; *nie musisz / nie wolno* | e-mail до уряду міста про дозвіл на сусідський пікнік |
-| 15 | ✅ | Koszyk pełen pułapek · `02-zakupy` | умовний спосіб, *jeśli / gdyby* | повідомлення до інтернет-магазину |
-| 16 | ✅ | Wolontariat i pomoc innym · `03-wolontariat` | *żeby*: мета й прохання, *że / żeby* | e-mail до сусідів |
-| R3 | ✅ | **Powtórka 3** · `r3-powtorka` (лише сайт) | лекції 13–16 | новий варіант свого тексту: оголошення для сусідів |
+| 15 | ✅ | Zanim weźmiesz psa · `03-pies` | наказовий спосіб, *proszę +* інфінітив | записка для опікуна собаки |
+| 16 | ✅ | W urzędzie: trzydzieści dni, dwa urzędy i jeden numerek · `14-urzad` | модальні: *musieć, móc, umieć / potrafić, powinien (był), mieć +* інф.; *trzeba, można, wolno, należy, warto* у 3 часах; *nie musisz / nie wolno* | e-mail до уряду міста про дозвіл на сусідський пікнік |
+| 17 | ✅ | Koszyk pełen pułapek · `02-zakupy` | умовний спосіб, *jeśli / gdyby* | повідомлення до інтернет-магазину |
+| 18 | ✅ | Wolontariat i pomoc innym · `03-wolontariat` | *żeby*: мета й прохання, *że / żeby* | e-mail до сусідів |
+| 19 | ✅ | **Powtórka 3** · `r3-powtorka` (лише сайт) | лекції 15–18 | новий варіант свого тексту: оголошення для сусідів |
 
 ### Блок 4 — Argumentować i przekazywać
 
 | № | Статус | Лекція | Граматика | Письмо (ДЗ) |
 |---|---|---|---|---|
-| 17 | ✅ | Dlaczego młodzi wyjeżdżają ze wsi? Ostatni autobus z Zalesia · `17-migracje` | причина й наслідок: *bo, ponieważ, dlatego, więc*; *z powodu, dzięki, przez* | думка на форум |
-| 18 | ✅ | Ekologia w mieście: pięćdziesiąt groszy za butelkę · `18-ekologia` | допуст і протиставлення: *chociaż, mimo że, a / natomiast / jednak* | лист до мерії |
-| 19 | ✅ | Święta w polskim domu: opłatek, karp i telefon z Toronto · `19-swieta` | непряма мова: *że, czy, żeby*, непрямі питання | переказ розмови з родиною |
-| 20 | ✅ | Pieniądze i bank: ile naprawdę kosztuje nasza skoda? · `20-pieniadze` | керування дієслів (*zależy mi na, myśleć o, dziękować za*) | скарга на рахунок |
-| 20a | ✅ | Wywiad do gazetki: z kim, od kiedy, czyje? · `20a-pytania` (`number: 20.5`) | питання до частини речення (`pytania-szczegolowe`): *kto / kogo / komu / z kim / o czym / czyj / jaki / który / ile / od kiedy / na jak długo / od której* — вибір питального слова за відмінком і прийменником, порядок слів у питанні; спирається на керування (20). Сюжет: Максим для шкільної газети бере інтерв'ю в пана Генрика (40 років у блоці) і в пана Веслава | лист-запит на інтерв'ю |
+| 20 | ✅ | Dlaczego młodzi wyjeżdżają ze wsi? Ostatni autobus z Zalesia · `17-migracje` | причина й наслідок: *bo, ponieważ, dlatego, więc*; *z powodu, dzięki, przez* | думка на форум |
+| 21 | ✅ | Ekologia w mieście: pięćdziesiąt groszy za butelkę · `18-ekologia` | допуст і протиставлення: *chociaż, mimo że, a / natomiast / jednak* | лист до мерії |
+| 22 | ✅ | Święta w polskim domu: opłatek, karp i telefon z Toronto · `19-swieta` | непряма мова: *że, czy, żeby*, непрямі питання | переказ розмови з родиною |
+| 23 | ✅ | Pieniądze i bank: ile naprawdę kosztuje nasza skoda? · `20-pieniadze` | керування дієслів (*zależy mi na, myśleć o, dziękować za*) | скарга на рахунок |
+| 24 | ✅ | Wywiad do gazetki: z kim, od kiedy, czyje? · `20a-pytania` | питання до частини речення (`pytania-szczegolowe`): *kto / kogo / komu / z kim / o czym / czyj / jaki / który / ile / od kiedy / na jak długo / od której* — вибір питального слова за відмінком і прийменником, порядок слів у питанні; спирається на керування (20). Сюжет: Максим для шкільної газети бере інтерв'ю в пана Генрика (40 років у блоці) і в пана Веслава | лист-запит на інтерв'ю |
 
 ### Блок 5 — Styl bezosobowy i praca (екзаменаційний мінімум)
 
 | № | Статус | Лекція | Граматика | Письмо (ДЗ) |
 |---|---|---|---|---|
-| 21 | ✅ | Wynalazki, które zmieniły historię ludzkości · `01-wynalazki` | пасив *być / zostać*, *-no / -to* | рекламація / допис |
-| 22 | ✅ | Etat, zlecenie czy własna firma? · `02-praca` | віддієслівні іменники | лист шефові |
-| R4 | ✅ | **Powtórka 4** + міні-тест з курсу · `r4-powtorka` (лише сайт) | лекції 17–22 (+ e3: 1–22) | повний письмовий блок: SMS 35 слів + допис на форум 160 слів |
-| 31 | ✅ | **Пробний іспит B1 курсу** · `pl-b1-group-egzamin` (`mock-exam`, `number: 31`) | весь курс 1–30 | як на державному іспиті |
+| 25 | ✅ | Wynalazki, które zmieniły historię ludzkości · `01-wynalazki` | пасив *być / zostać*, *-no / -to* | рекламація / допис |
+| 26 | ✅ | Etat, zlecenie czy własna firma? · `02-praca` | віддієслівні іменники | лист шефові |
+| 27 | ✅ | **Powtórka 4** + міні-тест з курсу · `r4-powtorka` (лише сайт) | лекції 20–26 (+ e3: 1–22) | повний письмовий блок: SMS 35 слів + допис на форум 160 слів |
 
 ### Блок 6 — Cyfrowy świat
 
 | № | Статус | Лекція | Граматика | Письмо (ДЗ) |
 |---|---|---|---|---|
-| 23 | ✅ | Internet i media społecznościowe: babcia Hanna ma smartfon · `23-internet` | займенник *siebie / sobie / sobą*, *się*, взаємність (*nawzajem*) | e-mail до подруги |
+| 28 | ✅ | Internet i media społecznościowe: babcia Hanna ma smartfon · `23-internet` | займенник *siebie / sobie / sobą*, *się*, взаємність (*nawzajem*) | e-mail до подруги |
 
 ### Блок 7 — Człowiek i relacje
 
 | № | Статус | Лекція | Граматика | Письмо (ДЗ) |
 |---|---|---|---|---|
-| 24 | ✅ | Jaki jest człowiek: wygląd i charakter · `24-charakter` | прикметник при особі в однині; *ten, kto / to, co*; *jaki* vs *który*; *czyj, gdzie, dokąd, kiedy*; *swój* vs *jego* | e-mail do znajomego o nowej osobie w zespole |
+| 29 | ✅ | Jaki jest człowiek: wygląd i charakter · `24-charakter` | прикметник при особі в однині; *ten, kto / to, co*; *jaki* vs *który*; *czyj, gdzie, dokąd, kiedy*; *swój* vs *jego* | e-mail do znajomego o nowej osobie w zespole |
 
 ### Блок 8 — W drodze
 
 | № | Статус | Лекція | Граматика | Письмо (ДЗ) |
 |---|---|---|---|---|
-| 25 | ✅ | Podróże: jadę w piątek, jeżdżę co roku · `25-podroze` | пари дієслів руху (jednokrotne / wielokrotne), форми з префіксами, прийменники напрямку *nad / w / na / do / po*, складений майбутній | e-mail do kolegi z pracy o urlopie |
+| 30 | ✅ | Podróże: jadę w piątek, jeżdżę co roku · `25-podroze` | пари дієслів руху (jednokrotne / wielokrotne), форми з префіксами, прийменники напрямку *nad / w / na / do / po*, складений майбутній | e-mail do kolegi z pracy o urlopie |
 
 ### Блок 9 — Zdrowie i ruch
 
 | № | Статус | Лекція | Граматика | Письмо (ДЗ) |
 |---|---|---|---|---|
-| 26 | ✅ | Sport: niech biegnie, kto chce · `26-sport` | нерегулярна множина (*ludzie, dzieci, przyjaciele, ręce, oczy, lata, pieniądze*) у відмінках, орудний на *-mi*, з числівниками; *niech* + 3 особа | e-mail do organizatora biegu |
-| 26a | ✅ | W muzeum: imię, zwierzę i lublinianie · `26a-rzeczowniki` (`number: 26.5`, 09.12.2026) | іменники з особливою відміною: *-anin* (*Amerykanin → Amerykanie, lublinianin → lublinianie, Rosjanin*; *-anie / -an*), *-um* (*muzeum, centrum, liceum*: в однині не відмінюються, мн. *muzea, w muzeach, muzeów*), *-ę* (*imię → imienia, imiona; zwierzę → zwierzęcia, zwierzęta; ramię*); тег `rzecz-nieregularne` | e-mail do muzeum (rezerwacja oprowadzania dla grupy) |
+| 31 | ✅ | Sport: niech biegnie, kto chce · `26-sport` | нерегулярна множина (*ludzie, dzieci, przyjaciele, ręce, oczy, lata, pieniądze*) у відмінках, орудний на *-mi*, з числівниками; *niech* + 3 особа | e-mail do organizatora biegu |
+| 32 | ✅ | W muzeum: imię, zwierzę i lublinianie · `26a-rzeczowniki` (09.12.2026) | іменники з особливою відміною: *-anin* (*Amerykanin → Amerykanie, lublinianin → lublinianie, Rosjanin*; *-anie / -an*), *-um* (*muzeum, centrum, liceum*: в однині не відмінюються, мн. *muzea, w muzeach, muzeów*), *-ę* (*imię → imienia, imiona; zwierzę → zwierzęcia, zwierzęta; ramię*); тег `rzecz-nieregularne` | e-mail do muzeum (rezerwacja oprowadzania dla grupy) |
 
 ### Блок 10 — Kultura
 
 | № | Статус | Лекція | Граматика | Письмо (ДЗ) |
 |---|---|---|---|---|
-| 27 | ✅ | Kultura po godzinach: kupować czy kupić? · `27-kultura` | творення видових пар (префікс, суфікс, суплетивні), місце енклітик *mi, ci, go, się* | e-mail do przyjaciela o koncercie |
+| 33 | ✅ | Kultura po godzinach: kupować czy kupić? · `27-kultura` | творення видових пар (префікс, суфікс, суплетивні), місце енклітик *mi, ci, go, się* | e-mail do przyjaciela o koncercie |
 
 ### Блок 11 — Przyroda
 
 | № | Статус | Лекція | Граматика | Письмо (ДЗ) |
 |---|---|---|---|---|
-| 28 | ✅ | Zima jak dawniej: pada, zrobiło się zimno · `28-pogoda` | безпідметові речення про погоду, *jest mi / zrobiło się*, *mówi się*, прийменники причини й часу | e-mail do znajomego, który przyjeżdża |
+| 34 | ✅ | Zima jak dawniej: pada, zrobiło się zimno · `28-pogoda` | безпідметові речення про погоду, *jest mi / zrobiło się*, *mówi się*, прийменники причини й часу | e-mail do znajomego, który przyjeżdża |
 
 ### Блок 12 — Dom od środka
 
 | № | Статус | Лекція | Граматика | Письмо (ДЗ) |
 |---|---|---|---|---|
-| 29 | ✅ | Strajk w kuchni: ktoś, coś, przecież · `29-obowiazki` | неозначені займенники *-ś / -kolwiek / byle*, *każdy, wszyscy / wszystkie*, частки *przecież, chyba, dopiero, aż* | e-mail do współlokatora |
-| 29a | ✅ | Powiedz to inaczej: stres przed egzaminem · `29a-inaczej` (`number: 29.5`) | трансформації (`transformacje`): *nie podoba mi się → nie jestem zadowolony z*, *nie ma pieniędzy → nie stać go na*, *trzeba → należy / musi*, *chce mi się → mam ochotę na*, *zanim → przed + rzeczownik*, активне → пасив, *że → żeby*; тема іспиту «zdrowie psychiczne / stres». Сюжет: січень 2028, Тарас нервує перед іспитом, пані Моніка й Світлана переказують його скарги іншими словами | лист-порада другові перед іспитом |
+| 35 | ✅ | Strajk w kuchni: ktoś, coś, przecież · `29-obowiazki` | неозначені займенники *-ś / -kolwiek / byle*, *każdy, wszyscy / wszystkie*, частки *przecież, chyba, dopiero, aż* | e-mail do współlokatora |
+| 36 | ✅ | Powiedz to inaczej: stres przed egzaminem · `29a-inaczej` | трансформації (`transformacje`): *nie podoba mi się → nie jestem zadowolony z*, *nie ma pieniędzy → nie stać go na*, *trzeba → należy / musi*, *chce mi się → mam ochotę na*, *zanim → przed + rzeczownik*, активне → пасив, *że → żeby*; тема іспиту «zdrowie psychiczne / stres». Сюжет: січень 2028, Тарас нервує перед іспитом, пані Моніка й Світлана переказують його скарги іншими словами | лист-порада другові перед іспитом |
 
 ### Блок 13 — Nauka
 
 | № | Статус | Лекція | Граматика | Письмо (ДЗ) |
 |---|---|---|---|---|
-| 30 | ✅ | Egzamin w czerwcu: zanim, odkąd, czytając · `30-jezyki` | речення часу *kiedy, jak tylko, zanim, odkąd, dopóki (nie), aż*; дієприслівник на *-ąc* | e-mail do szkoły językowej |
-| R5 | ✅ | **Powtórka 5** + міні-тест з курсу · `r5-powtorka` (лише сайт) | лекції 23–30 (+ e3: 1–30) | SMS 35 слів + допис на форум 160 слів |
+| 37 | ✅ | Egzamin w czerwcu: zanim, odkąd, czytając · `30-jezyki` | речення часу *kiedy, jak tylko, zanim, odkąd, dopóki (nie), aż*; дієприслівник на *-ąc* | e-mail do szkoły językowej |
+| 38 | ✅ | **Powtórka 5** + міні-тест з курсу · `r5-powtorka` (лише сайт) | лекції 28–37 (+ e3: 1–30) | SMS 35 слів + допис на форум 160 слів |
+| 39 | ✅ | **Пробний іспит B1 курсу** · `pl-b1-group-egzamin` (`mock-exam`) | весь курс 1–30 | як на державному іспиті |
 
 
 **Разом:** 30 лекцій + 2 вставні (20a, 29a) + 5 повторень = 37 одиниць × 3 год ≈ 105 год контакту. Темп 1 лекція на тиждень (2 заняття по 90 хв) — 35 тижнів. Лекції 23–30 стоять після R4 і повторюються в R5.
@@ -188,36 +191,36 @@
 |---|---|
 | Орудний, місцевий, *gdzie / dokąd* | 1 |
 | Родовий | 2 |
-| Множина, чоловічо-особові форми | 3, 4, 11 |
+| Множина, чоловічо-особові форми | 3, 4, 12 |
 | Минулий час | 4, 5, 6 |
 | Майбутній час, вид | 6 |
 | Дієслова руху | 7 |
 | Займенники, *ktoś / nikt* | 8 |
-| Ступені порівняння | 9 |
-| *który* | 10 |
-| Числівники, дати | 5, 11 |
-| *się*, давальний | 12 |
-| Наказовий | 13 |
-| Модальні | 14 |
-| Умовний, *jeśli / gdyby* | 15 |
-| *żeby* | 16 |
-| Причина й наслідок | 17 |
-| Допуст і протиставлення | 18 |
-| Непряма мова | 19 |
-| Керування дієслів | 20 |
-| **Пасив, безособові `-no/-to`** | **21** |
-| **Віддієслівні іменники** | **22** |
-| Займенник *siebie / sobie*, взаємність | 23 |
-| **Іменники на *-anin, -um, -ę*** | **26a** |
-| **Прикметник при особі, *ten kto / to co*, *jaki* vs *który*, *czyj*, *swój*** | **24** |
-| **Пари дієслів руху, префікси, прийменники напрямку** | **25** (префікси також 7) |
-| **Нерегулярна множина у відмінках, *niech*** | **26** |
-| **Творення видових пар, місце енклітик** | **27** (вживання виду — 6) |
-| **Безособові *mówi się / zrobiło się*, прийменники *z powodu, dzięki, podczas, w ciągu*** | **28** (причина — також 17) |
-| **Неозначені займенники, *wszyscy / wszystkie*, частки** | **29** (*nikt / nic* — також 8) |
-| **Речення часу, дієприслівник на *-ąc*** | **30** |
-| **Питання до частини речення** (державний B1, граматика, завд. 5) | **20a** |
-| **Трансформації речень** (державний B1, граматика, завд. 6) | **29a** |
+| Ступені порівняння | 10 |
+| *który* | 11 |
+| Числівники, дати | 5, 12 |
+| *się*, давальний | 13 |
+| Наказовий | 15 |
+| Модальні | 16 |
+| Умовний, *jeśli / gdyby* | 17 |
+| *żeby* | 18 |
+| Причина й наслідок | 20 |
+| Допуст і протиставлення | 21 |
+| Непряма мова | 22 |
+| Керування дієслів | 23 |
+| **Пасив, безособові `-no/-to`** | **25** |
+| **Віддієслівні іменники** | **26** |
+| Займенник *siebie / sobie*, взаємність | 28 |
+| **Іменники на *-anin, -um, -ę*** | **32** |
+| **Прикметник при особі, *ten kto / to co*, *jaki* vs *który*, *czyj*, *swój*** | **29** |
+| **Пари дієслів руху, префікси, прийменники напрямку** | **30** (префікси також 7) |
+| **Нерегулярна множина у відмінках, *niech*** | **31** |
+| **Творення видових пар, місце енклітик** | **33** (вживання виду — 6) |
+| **Безособові *mówi się / zrobiło się*, прийменники *z powodu, dzięki, podczas, w ciągu*** | **34** (причина — також 20) |
+| **Неозначені займенники, *wszyscy / wszystkie*, частки** | **35** (*nikt / nic* — також 8) |
+| **Речення часу, дієприслівник на *-ąc*** | **37** |
+| **Питання до частини речення** (державний B1, граматика, завд. 5) | **24** |
+| **Трансформації речень** (державний B1, граматика, завд. 6) | **36** |
 
 Кличний відмінок (`wolacz`) у B1 не вводиться — він стоїть на A1 (урок 09) і тут лише вживається у зверненнях листів.
 
@@ -252,18 +255,18 @@
 |---|---|---|
 | 03.2026 | переїзд до Любліна | 1 |
 | 07.2026 | тиждень біля моря; затоплення від пані Моніки | 1 |
-| 10.2026 | спина Тараса; скода від пана Веслава; збір для схрониська | 2, 14, R3 |
-| 11.2026 | бабуся Ганна в гостях, проєкт Максима; Світлана в Торонто 18–27.11 | 3, 8, R1 |
-| осінь–зима 2026 | обід із Кубою; кіновечір; екологія, перший тролейбус | 12, R2, 18 |
-| 24–26.12.2026 | Wigilia, дзвінок Іри, Куба на другий день свят | 19 |
-| 12.2026–01.2027 | бюджет, рахунок Максима; рішення: тролейбус з січня | 20 |
-| 03.2027 | Lord у Бартека в Zalesie | R4 |
-| 04.2027 | квитки на липень до Гдині | 25 |
-| 06–07.2027 | Іра в Любліні, море | (20, 25) |
-| 10–11.2027 | біг по суботах; бабуся купила смартфон; Бартек повертається до Варшави | 26, 23, 24 |
-| 12.2027 | театр, концерт Максима й Куби, хор пана Веслава | 27 |
-| 01.2028 | сніг; страйк Світлани; Тарас записався на іспит | 28, 29, 30 |
-| 05.2028 | «тиждень пробний» за місяць до іспиту | R5 |
+| 10.2026 | спина Тараса; скода від пана Веслава; збір для схрониська | 2, 16, 19 |
+| 11.2026 | бабуся Ганна в гостях, проєкт Максима; Світлана в Торонто 18–27.11 | 3, 8, 9 |
+| осінь–зима 2026 | обід із Кубою; кіновечір; екологія, перший тролейбус | 13, 14, 21 |
+| 24–26.12.2026 | Wigilia, дзвінок Іри, Куба на другий день свят | 22 |
+| 12.2026–01.2027 | бюджет, рахунок Максима; рішення: тролейбус з січня | 23 |
+| 03.2027 | Lord у Бартека в Zalesie | 27 |
+| 04.2027 | квитки на липень до Гдині | 30 |
+| 06–07.2027 | Іра в Любліні, море | (23, 30) |
+| 10–11.2027 | біг по суботах; бабуся купила смартфон; Бартек повертається до Варшави | 31, 28, 29 |
+| 12.2027 | театр, концерт Максима й Куби, хор пана Веслава | 33 |
+| 01.2028 | сніг; страйк Світлани; Тарас записався на іспит | 34, 35, 37 |
+| 05.2028 | «тиждень пробний» за місяць до іспиту | 38 |
 
 Лекції 4, 5, 6, 7, 9, 10, 11, 13, 15, 16, 21, 22 — окремі тексти поза сюжетом (інші герої), їх не прив'язуємо.
 
@@ -281,11 +284,11 @@
 
 | Черга | Одиниця | Чому зараз |
 |---|---|---|
-| ✅ | R1 | опубліковано 2026-11-19 (сайт) |
-| ✅ | R2 | опубліковано 2026-11-19 (сайт) |
-| ✅ | R3 | опубліковано 2026-11-19 (сайт) |
-| ✅ | R4 | опубліковано 2026-11-20 (сайт) |
-| ✅ | R5 | опубліковано 2026-12-05 (сайт) |
+| ✅ | №9 | опубліковано 2026-11-19 (сайт) |
+| ✅ | №14 | опубліковано 2026-11-19 (сайт) |
+| ✅ | №19 | опубліковано 2026-11-19 (сайт) |
+| ✅ | №27 | опубліковано 2026-11-20 (сайт) |
+| ✅ | №38 | опубліковано 2026-12-05 (сайт) |
 | ✅ | 25 Podróże | опубліковано 2026-11-27 (сайт) |
 | ✅ | 26 Sport | опубліковано 2026-12-05 (сайт) |
 | ✅ | 27 Kultura | опубліковано 2026-12-05 (сайт) |

@@ -1,8 +1,8 @@
 ---
-title: 74 · Miejsce, które lubię
+title: Miejsce, które lubię
 icon: 🧑‍🏫
 level: A2
-number: 74
+number: 34
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41f96e03c7c881ef8483d368c544b8bf
@@ -11,7 +11,7 @@ teacherOf: pl-a2-74-miejsce-ktore-lubie
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 74 (M4 · Miasto i podróże, cid 4.5).</b> Нове: відносний займенник <i>który</i> — називний (<i>który, która, które, którzy</i>) і знахідний (<i>którego, który, którą, które, których</i>), з'єднання двох речень, <i>który?</i> як питання (тег `ktory-podstawy`). Лише як фрази: <i>w którym / w której</i> (`miejscownik-pelny`, 60). Повторення: `mnoga-przypadki` (72) — <i>którzy / których</i>. Без джерела. Формат: індивідуально, 60 хв (`light-60 A2`). Сторінка учня: <a href="/learn/pl-a2-74-miejsce-ktore-lubie">74 · Miejsce, które lubię</a><br>Обкладинка: Daria K / Unsplash (photo-1771869395842). Фото в тексті: Julio Lopez / Unsplash (photo-1760623681430).
+<b>Курс «Польська A2», урок 34 (M4 · Miasto i podróże, cid 4.5).</b> Нове: відносний займенник <i>który</i> — називний (<i>który, która, które, którzy</i>) і знахідний (<i>którego, który, którą, które, których</i>), з'єднання двох речень, <i>który?</i> як питання (тег `ktory-podstawy`). Лише як фрази: <i>w którym / w której</i> (`miejscownik-pelny`, 60). Повторення: `mnoga-przypadki` (31) — <i>którzy / których</i>. Без джерела. Формат: індивідуально, 60 хв (`light-60 A2`). Сторінка учня: <a href="/learn/pl-a2-74-miejsce-ktore-lubie">74 · Miejsce, które lubię</a><br>Обкладинка: Daria K / Unsplash (photo-1771869395842). Фото в тексті: Julio Lopez / Unsplash (photo-1760623681430).
 
 </div></aside>
 
@@ -80,7 +80,7 @@ teacherOf: pl-a2-74-miejsce-ktore-lubie
 
 ## ♻️ Що повторено
 
-- <b>Граматика:</b> прикметник у відмінках (64: <i>nowego, nową</i>) як модель для <i>który</i>; множина з 72 (<i>których, którzy</i>); місцевий з 60 (<i>w którym</i>); <i>niech napisze</i> (65); префікси з 73 (<i>wjechać kolejką</i> — у c2).
+- <b>Граматика:</b> прикметник у відмінках (64: <i>nowego, nową</i>) як модель для <i>który</i>; множина з 31 (<i>których, którzy</i>); місцевий з 17 (<i>w którym</i>); <i>niech napisze</i> (23); префікси з 33 (<i>wjechać kolejką</i> — у c2).
 - <b>Слова 70–73:</b> <i>pensjonat, widok, szlak, szczyt, przewodnik</i>.
 - <b>Сюжет:</b> субота в Закопаному. Kasia знає місто з дитинства (там живе її бабуся), веде команду: костел на початку Крупувок → кав'ярня «Pod Smrekiem» (її тримає подруга бабусі) → кільцева дорога на Губалувку → ятки з оскипками → вечеря в корчмі з капелою і провідником паном Юзеком. Неділя: Олена й Kasia вибирають фото для фірмової газетки — фото Томка (його самого на ньому немає); оскипки для мами Олена забула в холодильнику пансіонату (гачок для 75–76).
 

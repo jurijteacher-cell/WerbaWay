@@ -1,8 +1,8 @@
 ---
-title: 20a · Wywiad do gazetki: z kim, od kiedy, czyje?
+title: Wywiad do gazetki: z kim, od kiedy, czyje?
 icon: 🎤
 level: B1
-number: 20.5
+number: 24
 module: pl-b1-group
 moduleTitle: Польська B1
 cover: https://images.unsplash.com/photo-1782905294133-3a9c24dd3363?w=1600&h=900&fit=crop&q=80&fm=jpg
@@ -117,7 +117,7 @@ Na egzaminie B1 (Poprawność gramatyczna, zadanie 5) dostajesz zdanie z podkre�
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">📌</span><div class="lp-callout-body">
 
-Przyimek przechodzi do pytania i stoi <b>przed</b> słowem pytającym: <i>z kim, o czym, do kogo, na co, dla kogo, za co</i>. Czasownik zachowuje swoje „wymagania”: <i>dzwonić <b>do</b> kogo, zależeć <b>na</b> czym, dziękować <b>za</b> co</i> (lekcja 20).
+Przyimek przechodzi do pytania i stoi <b>przed</b> słowem pytającym: <i>z kim, o czym, do kogo, na co, dla kogo, za co</i>. Czasownik zachowuje swoje „wymagania”: <i>dzwonić <b>do</b> kogo, zależeć <b>na</b> czym, dziękować <b>za</b> co</i> (lekcja 23).
 
 </div></aside>
 

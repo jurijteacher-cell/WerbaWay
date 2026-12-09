@@ -1,8 +1,8 @@
 ---
-title: 64 · Jak wygląda?
+title: Jak wygląda?
 icon: 🧑‍🏫
 level: A2
-number: 64
+number: 21
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41c96e03c7c88110a866e823c4e4fc45
@@ -11,7 +11,7 @@ teacherOf: pl-a2-64-jak-wyglada
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 64 (M3 · Mama w Krakowie, cid 3.2).</b> Нове: прикметник в однині у п'яти відмінках — називний, родовий, знахідний, орудний, місцевий (тег <code>przymiotnik-przypadki</code>); питання <i>jaki / jakiego / jakim / jakiej / jaką</i>; опис зовнішності (<i>jest jaki, ma co, jest w czym, pan z czym</i>) і речі (<i>z czym, bez czego, z czego</i>). Повторення: орудний з 53 (<code>narzednik-pelny</code>), місцевий з 60 (<code>miejscownik-pelny</code>), знахідний істот з 63. Давальний прикметника (<i>mojemu, mojej</i>) свідомо не даємо — урок 67. 🆕 Урок без джерела. Формат: індивідуально, 60 хв (<code>light-60 A2</code>). Сторінка учня: <a href="/learn/pl-a2-64-jak-wyglada">64 · Jak wygląda?</a><br>Обкладинка: Peter Hong / Unsplash (photo-1569288746471). Фото в тексті: Vitaly Gariev / Unsplash.
+<b>Курс «Польська A2», урок 21 (M3 · Mama w Krakowie, cid 3.2).</b> Нове: прикметник в однині у п'яти відмінках — називний, родовий, знахідний, орудний, місцевий (тег <code>przymiotnik-przypadki</code>); питання <i>jaki / jakiego / jakim / jakiej / jaką</i>; опис зовнішності (<i>jest jaki, ma co, jest w czym, pan z czym</i>) і речі (<i>z czym, bez czego, z czego</i>). Повторення: орудний з 8 (<code>narzednik-pelny</code>), місцевий з 17 (<code>miejscownik-pelny</code>), знахідний істот з 20. Давальний прикметника (<i>mojemu, mojej</i>) свідомо не даємо — урок 25. 🆕 Урок без джерела. Формат: індивідуально, 60 хв (<code>light-60 A2</code>). Сторінка учня: <a href="/learn/pl-a2-64-jak-wyglada">64 · Jak wygląda?</a><br>Обкладинка: Peter Hong / Unsplash (photo-1569288746471). Фото в тексті: Vitaly Gariev / Unsplash.
 
 </div></aside>
 
@@ -48,13 +48,13 @@ t2: czarnej · siwą · szarym · długim · czerwony · ulubionego.
 
 ## 🧩 Що казати на граматиці
 
-- <b>Логіка.</b> «Прикметник — тінь іменника: той самий відмінок, рід, число». Учень уже знає орудний (53) і місцевий (60) — нове тут лише родовий і зведення в одну таблицю.
+- <b>Логіка.</b> «Прикметник — тінь іменника: той самий відмінок, рід, число». Учень уже знає орудний (8) і місцевий (17) — нове тут лише родовий і зведення в одну таблицю.
 - <b>Чотири закінчення.</b> Не вчи таблицю 5 × 3 — вчи чотири закінчення і де вони живуть: <i>-ego</i> (родовий ч./с. і знахідний істот), <i>-ym / -im</i> (орудний і місцевий ч./с.), <i>-ej</i> (родовий і місцевий ж.), <i>-ą</i> (знахідний і орудний ж.).
 - <b>Родовий: де він.</b> Після <i>bez, do, dla, obok, z (= звідки / з чого)</i>, після заперечення (<i>nie mam żadnego…</i>), після <i>szukać, słuchać, uczyć się</i>. Повтор з A1 — не розгортай, лише показ.
 - <b>Опис особи.</b> Чотири конструкції: <i>jest jaki</i> / <i>ma co</i> / <i>jest w czym</i> / <i>pan z czym</i>. Українською «в сірому пальті» — так само місцевий, тому <i>w szarym płaszczu</i> зазвичай іде легко; помилка — коли учень ставить знахідний («w szary płaszcz») за аналогією з «одягнути що».
 - <b>Ta → tę / tą.</b> Знахідний <i>tę torbę</i>, орудний <i>z tą torbą</i>. У розмові поляки часто кажуть <i>tą</i> і в знахідному — на A2 не карай, але на письмі вимагай <i>tę</i>.
 - <b>Niebieski / siny.</b> Фальшивий друг: <i>siny</i> — синюшний (губи від холоду, синець). Українське «синій» → <i>niebieski</i>; «темно-синій» → <i>granatowy</i> (можна дати усно).
-- <b>Wiele «-e-» зникає.</b> <i>sweter → w swetrze, pasek → z paskiem, zamek → bez zamka</i> — продовження теми з 63 (<i>Tomek → Tomka</i>).
+- <b>Wiele «-e-» зникає.</b> <i>sweter → w swetrze, pasek → z paskiem, zamek → bez zamka</i> — продовження теми з 20 (<i>Tomek → Tomka</i>).
 
 ---
 
@@ -83,8 +83,8 @@ t2: czarnej · siwą · szarym · długim · czerwony · ulubionego.
 
 ## ♻️ Що повторено
 
-- <b>Граматика:</b> знахідний істот з 63 — <i>znam nowego szefa</i> (таблиця), h2-6 <i>dobry przewodnik</i> (книжка — річ!); орудний з 53 — <i>interesuję się nowoczesną sztuką</i>, <i>jechać nowym samochodem</i>; місцевий з 60 — <i>w swetrze, w etui, na fotelu</i>; вид у минулому з 57.
-- <b>Слова 52–63:</b> <i>Rynek, tramwaj, dworzec, na pewno</i> (58), <i>podobno</i> (63), <i>kamienica</i> (60).
+- <b>Граматика:</b> знахідний істот з 20 — <i>znam nowego szefa</i> (таблиця), h2-6 <i>dobry przewodnik</i> (книжка — річ!); орудний з 8 — <i>interesuję się nowoczesną sztuką</i>, <i>jechać nowym samochodem</i>; місцевий з 17 — <i>w swetrze, w etui, na fotelu</i>; вид у минулому з 13.
+- <b>Слова 52–63:</b> <i>Rynek, tramwaj, dworzec, na pewno</i> (14), <i>podobno</i> (20), <i>kamienica</i> (17).
 - <b>Сюжет:</b> мама другий тиждень у Кракові. У середу сама їздила на Rynek, загубила чорну шкіряну торбу в трамваї № 8 (≈15:00); підозрювала високого пана з сивою бородою, але торбу знайшов водій. У четвер уранці — Biuro Rzeczy Znalezionych; паспорт мама тримала вдома. Адреса й порядок роботи бюро — вигадані (в Кракові бюро знахідок є, але деталі не перевіряли).
 
 ---

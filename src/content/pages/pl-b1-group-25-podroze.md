@@ -1,8 +1,8 @@
 ---
-title: 25 · Podróże: jadę w piątek, jeżdżę co roku
+title: Podróże: jadę w piątek, jeżdżę co roku
 icon: 🧭
 level: B1
-number: 25
+number: 30
 module: pl-b1-group
 moduleTitle: Польська B1
 cover: https://images.unsplash.com/photo-1674142954137-3555e46e4790?w=1600&h=900&fit=crop&q=80&fm=jpg

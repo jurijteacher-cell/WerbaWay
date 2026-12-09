@@ -1,8 +1,8 @@
 ---
-title: 63 · Znam go, widzę ją
+title: Znam go, widzę ją
 icon: 🧑‍🏫
 level: A2
-number: 63
+number: 20
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41c96e03c7c881e3a57dfa6c2d906e35
@@ -11,7 +11,7 @@ teacherOf: pl-a2-63-znam-go-widze-ja
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 63 (M3 · Mama w Krakowie, cid 3.1).</b> Нове: знахідний істот чоловічого роду — <i>brata, Tomka, psa, pana Piotra</i>; чоловічі на <i>-a</i> (<i>kolegę, tatę</i>); прикметник і займенник <i>-ego</i>; займенники <i>go / jego / niego</i>, <i>ich / je</i> (тег <code>biernik-osobowy</code>). Повторення: займенники з 52 (<code>zaimki-osobowe-przypadki</code>), знахідний речей з A1 (<code>biernik-rzeczownik</code>). 🆕 Урок без джерела; лексика родини перегукується з <code>pl-kp-03</code>. Множину іменників (<i>znam twoich kolegów</i>) свідомо не даємо — це урок 72; тут лише займенники <i>ich / je</i>. Формат: індивідуально, 60 хв (<code>light-60 A2</code>). Сторінка учня: <a href="/learn/pl-a2-63-znam-go-widze-ja">63 · Znam go, widzę ją</a><br>Обкладинка: Dylan Gillis / Unsplash (photo-1517048676732). Фото в тексті: krakenimages / Unsplash.
+<b>Курс «Польська A2», урок 20 (M3 · Mama w Krakowie, cid 3.1).</b> Нове: знахідний істот чоловічого роду — <i>brata, Tomka, psa, pana Piotra</i>; чоловічі на <i>-a</i> (<i>kolegę, tatę</i>); прикметник і займенник <i>-ego</i>; займенники <i>go / jego / niego</i>, <i>ich / je</i> (тег <code>biernik-osobowy</code>). Повторення: займенники з 7 (<code>zaimki-osobowe-przypadki</code>), знахідний речей з A1 (<code>biernik-rzeczownik</code>). 🆕 Урок без джерела; лексика родини перегукується з <code>pl-kp-03</code>. Множину іменників (<i>znam twoich kolegów</i>) свідомо не даємо — це урок 31; тут лише займенники <i>ich / je</i>. Формат: індивідуально, 60 хв (<code>light-60 A2</code>). Сторінка учня: <a href="/learn/pl-a2-63-znam-go-widze-ja">63 · Znam go, widzę ją</a><br>Обкладинка: Dylan Gillis / Unsplash (photo-1517048676732). Фото в тексті: krakenimages / Unsplash.
 
 </div></aside>
 
@@ -48,13 +48,13 @@ teacherOf: pl-a2-63-znam-go-widze-ja
 
 ## 🧩 Що казати на граматиці
 
-- <b>Osoba czy rzecz.</b> Головна думка: «Українською так само: <i>бачу брата</i>, але <i>бачу стіл</i>. Польська робить те саме в однині — легко». Різниця з'явиться в множині (урок 72): польська розрізняє лише групу з чоловіком.
+- <b>Osoba czy rzecz.</b> Головна думка: «Українською так само: <i>бачу брата</i>, але <i>бачу стіл</i>. Польська робить те саме в однині — легко». Різниця з'явиться в множині (урок 31): польська розрізняє лише групу з чоловіком.
 - <b>Końcówki.</b> <i>-a</i> для чоловічих істот — те саме закінчення, що в родовому (<i>nie mam brata</i>). Учень це помітить сам — підтверди: «так, форма та сама».
 - <b>Знікаюче -e-.</b> Не правило напам'ять — список із тексту й вправ: <i>Tomek, Marek, dziadek, pies, Paweł, ojciec</i>.
 - <b>Kolega, tata, mężczyzna.</b> Пастка для сильних учнів: іменник як <i>mama</i> (<i>kolegę</i>), а прикметник — чоловічий (<i>nowego kolegę</i>). Покажи g3-4: <i>wysokiego mężczyznę</i>.
 - <b>Go / jego / niego.</b> «<i>Go</i> — норма. <i>Jego</i> — коли протиставляєш (<i>nie jego, tylko ją</i>) або починаєш речення. <i>Niego</i> — після прийменника». Українське «його» тягне до <i>jego</i> — це найчастіша помилка уроку.
 - <b>Ich / je.</b> Лише як займенник: «група з чоловіком — <i>ich</i>; жінки, діти, тварини, речі — <i>je</i>». Українською «їх» для всіх — тому <i>widzę ich</i> про дітей звучить для поляка дивно.
-- <b>Czekać na, iść po.</b> Повтор з 60: <i>po</i> + знахідний = мета (<i>idę po chleb</i>); тепер те саме з людьми: <i>idę po syna</i>.
+- <b>Czekać na, iść po.</b> Повтор з 17: <i>po</i> + знахідний = мета (<i>idę po chleb</i>); тепер те саме з людьми: <i>idę po syna</i>.
 
 ---
 
@@ -77,15 +77,15 @@ teacherOf: pl-a2-63-znam-go-widze-ja
 - «nowy kolegę», «mój tatę» → <i>nowego kolegę, mojego tatę</i>;
 - «Widzę ich» про дітей або подруг → <i>widzę je</i>;
 - «Czekam na go» → <i>czekam na niego</i>;
-- «Lubię jej» → <i>lubię ją</i> (повторення з 52).
+- «Lubię jej» → <i>lubię ją</i> (повторення з 7).
 
 ---
 
 ## ♻️ Що повторено
 
-- <b>Граматика:</b> займенники з 52 — <i>znam go, opowiedziała jej, idę po nią</i>; місцевий з 60 — <i>o panu, w Gdańsku, na Kazimierzu, w tramwaju</i>; вид у минулому з 57 — <i>odebrała, przyszła, poznała, polubiłam</i>.
-- <b>Слова 52–62:</b> <i>zespół, przewodnik</i> (59), <i>wycieczka, dworzec autobusowy, podobno</i>.
-- <b>Сюжет:</b> мама приїхала в суботу автобусом о 7:00 (гачок із 61). У понеділок — офіс на Kazimierzu: Tomek, pan Piotr, pani Agnieszka. У пана Пйотра малий син і новий пес. У мами — молодший брат у Гданську, син Andrij у Києві з дружиною й онуком Marek (3 роки), чоловік лишився у Львові з котом. Мама в Кракові два тижні. У п'ятницю — вечеря з Kasią й Tomkiem.
+- <b>Граматика:</b> займенники з 7 — <i>znam go, opowiedziała jej, idę po nią</i>; місцевий з 17 — <i>o panu, w Gdańsku, na Kazimierzu, w tramwaju</i>; вид у минулому з 13 — <i>odebrała, przyszła, poznała, polubiłam</i>.
+- <b>Слова 52–62:</b> <i>zespół, przewodnik</i> (16), <i>wycieczka, dworzec autobusowy, podobno</i>.
+- <b>Сюжет:</b> мама приїхала в суботу автобусом о 7:00 (гачок із 18). У понеділок — офіс на Kazimierzu: Tomek, pan Piotr, pani Agnieszka. У пана Пйотра малий син і новий пес. У мами — молодший брат у Гданську, син Andrij у Києві з дружиною й онуком Marek (3 роки), чоловік лишився у Львові з котом. Мама в Кракові два тижні. У п'ятницю — вечеря з Kasią й Tomkiem.
 
 ---
 

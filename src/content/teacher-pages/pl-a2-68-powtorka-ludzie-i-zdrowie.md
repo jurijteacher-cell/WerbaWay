@@ -1,8 +1,8 @@
 ---
-title: 68 · Powtórka: ludzie i zdrowie
+title: Powtórka: ludzie i zdrowie
 icon: 🧑‍🏫
 level: A2
-number: 68
+number: 26
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41c96e03c7c881679351f73f76b1fc93
@@ -11,7 +11,7 @@ teacherOf: pl-a2-68-powtorka-ludzie-i-zdrowie
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 68 (M3 · Mama w Krakowie, cid 3.6) — повторення модуля.</b> Нового немає. П'ять тем M3 на одній мапі: <code>biernik-osobowy</code> (63), <code>przymiotnik-przypadki</code> (64), <code>rozkaznik-pelny</code> (65), <code>modalne-obowiazek</code> (66), <code>celownik-osoby</code> + <code>celownik-bezosobowe</code> (67). Формат <i>Powtórka</i>: новий епізод → мапа модуля → 4 змішані блоки → speaking marathon 4 × 1 хв → письмо. Сторінка учня: <a href="/learn/pl-a2-68-powtorka-ludzie-i-zdrowie">68 · Powtórka: ludzie i zdrowie</a><br>Обкладинка: Ekaterina Shakharova / Unsplash (photo-1593100126453). Фото в тексті: Kouji Tsuru / Unsplash.
+<b>Курс «Польська A2», урок 26 (M3 · Mama w Krakowie, cid 3.6) — повторення модуля.</b> Нового немає. П'ять тем M3 на одній мапі: <code>biernik-osobowy</code> (20), <code>przymiotnik-przypadki</code> (21), <code>rozkaznik-pelny</code> (23), <code>modalne-obowiazek</code> (24), <code>celownik-osoby</code> + <code>celownik-bezosobowe</code> (25). Формат <i>Powtórka</i>: новий епізод → мапа модуля → 4 змішані блоки → speaking marathon 4 × 1 хв → письмо. Сторінка учня: <a href="/learn/pl-a2-68-powtorka-ludzie-i-zdrowie">68 · Powtórka: ludzie i zdrowie</a><br>Обкладинка: Ekaterina Shakharova / Unsplash (photo-1593100126453). Фото в тексті: Kouji Tsuru / Unsplash.
 
 </div></aside>
 
@@ -38,7 +38,7 @@ teacherOf: pl-a2-68-powtorka-ludzie-i-zdrowie
 ## 🧩 Що казати на мапі
 
 - <b>63.</b> «Хто? → кого? для чоловіків-людей і тварин — <i>-a</i>, як у родовому». Головна помилка — <i>jego</i> замість <i>go</i>.
-- <b>64.</b> «Чотири закінчення на всі відмінки». Покажи, що <i>-ej</i> тепер живе в трьох відмінках жіночого: родовому, місцевому й давальному (67).
+- <b>64.</b> «Чотири закінчення на всі відмінки». Покажи, що <i>-ej</i> тепер живе в трьох відмінках жіночого: родовому, місцевому й давальному (25).
 - <b>65.</b> Наказ на <i>ty</i> — коротка форма; <i>proszę + інфінітив</i> і <i>niech</i> — до Pan / Pani; після <i>nie</i> — недоконаний.
 - <b>66.</b> Піраміда сили: <i>warto</i> → <i>powinnaś</i> → <i>musisz</i>; окремо <i>nie musisz</i> ≠ <i>nie wolno</i>.
 - <b>67.</b> Давальний: <i>-owi</i> + список винятків; жіночий = місцевий. Пара <i>jest mi zimno — boli mnie</i>.
@@ -67,8 +67,8 @@ teacherOf: pl-a2-68-powtorka-ludzie-i-zdrowie
 
 ## ♻️ Що повторено
 
-- <b>Граматика:</b> усе M3 (63–67) + вид у минулому (57: <i>zgubiłam, przeziębiłam się, pomogła</i>), майбутній доконаний (58: <i>pokażę, zgubię, dam</i>), місцевий (60: <i>w małym mieszkaniu, na ramieniu</i>).
-- <b>Сюжет:</b> останній вечір мами в Кракові — e-mail пані Агнешці; у суботу вранці — прощання на автовокзалі. Подяка пані доктор, сирник для тата, кіт у Львові, запрошення до Львова в липні. Мама знову з чорною торбою (64). M3 закрито, далі — контрольна 69.
+- <b>Граматика:</b> усе M3 (20–25) + вид у минулому (57: <i>zgubiłam, przeziębiłam się, pomogła</i>), майбутній доконаний (58: <i>pokażę, zgubię, dam</i>), місцевий (60: <i>w małym mieszkaniu, na ramieniu</i>).
+- <b>Сюжет:</b> останній вечір мами в Кракові — e-mail пані Агнешці; у суботу вранці — прощання на автовокзалі. Подяка пані доктор, сирник для тата, кіт у Львові, запрошення до Львова в липні. Мама знову з чорною торбою (21). M3 закрито, далі — контрольна 69.
 
 ---
 

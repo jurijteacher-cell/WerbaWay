@@ -1,8 +1,8 @@
 ---
-title: 31 · Egzamin próbny kursu B1
+title: Egzamin próbny kursu B1
 icon: 📝
 level: B1
-number: 31
+number: 39
 module: pl-b1-group
 moduleTitle: Польська B1
 cover: https://images.unsplash.com/photo-1758270704763-22072a90d3b6?ixlib=rb-4.1.0&q=85&fm=jpg&fit=crop&w=1600&h=900

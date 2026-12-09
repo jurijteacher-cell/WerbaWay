@@ -1,7 +1,7 @@
 ---
 title: Wynalazki, które zmieniły historię ludzkości (B1)
 icon: 🧑‍🏫
-number: 21
+number: 25
 module: pl-b1-group
 moduleTitle: Польська B1
 teacherOf: pl-b1-group-01-wynalazki
@@ -9,7 +9,7 @@ teacherOf: pl-b1-group-01-wynalazki
 
 Файл не публікується учням. План за хвилинами, ключі, типові помилки й критерії письмової роботи.
 
-<b>Місце в курсі:</b> лекція 21 курсу B1, перша в блоці 5 «Styl bezosobowy i praca». Тихо повторює лекції 19 (непряма мова: <i>Konsultant powiedział, że awaria zostanie usunięta…</i> — зручно для переказу c1) і 20 (керування: <i>zależy mi na…, prosić o…, dziękować za…</i> — у дзвінках c1–c4 і в листі-рекламації). Вид з лекції 6 — опора для <i>był budowany / został zbudowany</i>. <i>Imiesłów bierny</i> з цього уроку — база для віддієслівних іменників у лекції 22.
+<b>Місце в курсі:</b> лекція 25 курсу B1, перша в блоці 5 «Styl bezosobowy i praca». Тихо повторює лекції 22 (непряма мова: <i>Konsultant powiedział, że awaria zostanie usunięta…</i> — зручно для переказу c1) і 20 (керування: <i>zależy mi na…, prosić o…, dziękować za…</i> — у дзвінках c1–c4 і в листі-рекламації). Вид з лекції 6 — опора для <i>był budowany / został zbudowany</i>. <i>Imiesłów bierny</i> з цього уроку — база для віддієслівних іменників у лекції 26.
 
 ## План на 2 заняття × 90 хв
 

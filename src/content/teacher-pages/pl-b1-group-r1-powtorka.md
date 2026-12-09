@@ -2,7 +2,7 @@
 title: TEACHER · R1 · Powtórka: dom, ludzie, wspomnienia
 icon: 🧑‍🏫
 level: B1
-number: 8.5
+number: 9
 module: pl-b1-group
 moduleTitle: Польська B1
 teacherOf: pl-b1-group-r1-powtorka
@@ -10,7 +10,7 @@ teacherOf: pl-b1-group-r1-powtorka
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська B1», повторення R1 — блок 1 (лекції 1–8) + міні-тест.</b> Нової граматики немає: місце (<i>gdzie / dokąd / skąd</i>, орудний, місцевий) → родовий → множина й чоловічо-особові форми → минулий на <i>-eć</i> → дати й <i>temu / za</i> → вид → дієслова руху з префіксами → займенники й <i>nikt nie / nic nie</i>. Нових слів 5 (група «Podróż i niespodzianka»). Формат: індивідуально, 2 × 90 хв (або 3 × 60). Сторінка учня: <a href="/learn/pl-b1-group-r1-powtorka">R1 · Powtórka: dom, ludzie, wspomnienia</a><br>Обкладинка: Brooke Cagle / Unsplash — https://images.unsplash.com/photo-1653762381632-2945469edb7b<br>Фото в тексті: Anton Shakirov / Unsplash, Timur Repin / Unsplash. Слухання e2 озвучено (ElevenLabs, ≈52 с): аудіо — на сторінці Notion «TEACHER · R1» https://app.notion.com/p/41c96e03c7c881499cbed5e90d7e9341, вмикай двічі. Немає доступу до Notion — читай сам за транскриптом нижче.
+<b>Курс «Польська B1», повторення №9 — блок 1 (лекції 1–8) + міні-тест.</b> Нової граматики немає: місце (<i>gdzie / dokąd / skąd</i>, орудний, місцевий) → родовий → множина й чоловічо-особові форми → минулий на <i>-eć</i> → дати й <i>temu / za</i> → вид → дієслова руху з префіксами → займенники й <i>nikt nie / nic nie</i>. Нових слів 5 (група «Podróż i niespodzianka»). Формат: індивідуально, 2 × 90 хв (або 3 × 60). Сторінка учня: <a href="/learn/pl-b1-group-r1-powtorka">№9 · Powtórka: dom, ludzie, wspomnienia</a><br>Обкладинка: Brooke Cagle / Unsplash — https://images.unsplash.com/photo-1653762381632-2945469edb7b<br>Фото в тексті: Anton Shakirov / Unsplash, Timur Repin / Unsplash. Слухання e2 озвучено (ElevenLabs, ≈52 с): аудіо — на сторінці Notion «TEACHER · №9» https://app.notion.com/p/41c96e03c7c881499cbed5e90d7e9341, вмикай двічі. Немає доступу до Notion — читай сам за транскриптом нижче.
 
 </div></aside>
 
@@ -64,7 +64,7 @@ teacherOf: pl-b1-group-r1-powtorka
 <b>Pytania do tekstu:</b> 1. Taras odprowadził ją na dworzec, potem autobus na lotnisko w Warszawie, samolot, w Toronto taksówka. 2. Przez pół minuty nic nie mówiła, potem krzyknęła. 3. O bloku, o sąsiadach, o plecach Tarasa; dziadkowie mieli mniej, ale wiedzieli, czego chcą. 4. Warsztaty ceramiki od dwóch lat; pociąg podmiejski i metro, wychodzi przed siódmą.
 
 <b>Mini-test e3:</b> 1 bez (kawy bez cukru) · 2 lekarza · 3 mili · 4 miały · 5 tysiąc dziewięćset pięćdziesiątym · 6 pisałam · 7 wysiedli · 8 nam · 9 nikogo · 10 niego.
-Пороги: 9–10 — блок засвоєно; 7–8 — повтори 1–2 теми, де помилка; ≤ 6 — перед лекцією 9 ще одне заняття на мапу блоку. Кожне питання = окрема лекція: 1–2 → л. 1–2, 3–4 → л. 3–4, 5 → л. 5, 6 → л. 6, 7 → л. 7, 8–10 → л. 8.
+Пороги: 9–10 — блок засвоєно; 7–8 — повтори 1–2 теми, де помилка; ≤ 6 — перед лекцією 10 ще одне заняття на мапу блоку. Кожне питання = окрема лекція: 1–2 → л. 1–2, 3–4 → л. 3–4, 5 → л. 5, 6 → л. 6, 7 → л. 7, 8–10 → л. 8.
 
 ---
 

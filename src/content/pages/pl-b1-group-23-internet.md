@@ -1,8 +1,8 @@
 ---
-title: 23 · Internet i media społecznościowe
+title: Internet i media społecznościowe
 icon: 📱
 level: B1
-number: 23
+number: 28
 module: pl-b1-group
 moduleTitle: Польська B1
 cover: https://images.unsplash.com/photo-1758686254417-593fc1af9a04?w=1600&q=80&fm=jpg&fit=max

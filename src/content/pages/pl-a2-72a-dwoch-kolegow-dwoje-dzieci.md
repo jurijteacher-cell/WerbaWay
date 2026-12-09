@@ -1,8 +1,8 @@
 ---
-title: 72a · Dwóch kolegów, dwoje dzieci
+title: Dwóch kolegów, dwoje dzieci
 icon: 👥
 level: A2
-number: 72.5
+number: 32
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1637614042056-bf414069c311?w=1600&h=900&fit=crop&q=80&fm=jpg
@@ -100,7 +100,7 @@ Słownictwo — karty
 
 ## 🧩 3. Gramatyka: dwaj koledzy, dwóch kolegów, pięciu panów
 
-W lekcji 72 liczyliśmy pokoje i osoby: <i>dwa pokoje, pięć nocy, dziewięć osób</i>. Kiedy liczymy <b>mężczyzn</b> (albo grupę z mężczyzną), liczebnik ma swoje formy.
+W lekcji 31 liczyliśmy pokoje i osoby: <i>dwa pokoje, pięć nocy, dziewięć osób</i>. Kiedy liczymy <b>mężczyzn</b> (albo grupę z mężczyzną), liczebnik ma swoje formy.
 
 #### 1️⃣ Kogo liczysz?
 

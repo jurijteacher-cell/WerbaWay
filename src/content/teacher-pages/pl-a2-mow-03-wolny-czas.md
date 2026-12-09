@@ -1,8 +1,8 @@
 ---
-title: 03 · Uwielbiam tańczyć! Czas wolny i pasje
+title: Uwielbiam tańczyć! Czas wolny i pasje
 icon: 🧑‍🏫
 level: A2
-number: 47
+number: 1
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-mow-03-wolny-czas
@@ -10,7 +10,7 @@ teacherOf: pl-a2-mow-03-wolny-czas
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 47 (вступ, cid 0.1, серія mówienie).</b> Нове: `wolec-odmiana`, `wolec-niz-od` (<i>wolę… niż / od</i>), `interesowac-sie-grac`, `chodzic-do-na`; повторення: `lubic-uwielbiac`, `kalki-uk`. Формат light-60 A2. Уніфіковано 07.12.2026: теорія зі слайдів перенесена на сторінку (2 порції), додано t1, t2, e1, g4, g5, gz, h4, h5. Сторінка учня: <a href="/learn/pl-a2-mow-03-wolny-czas">03 · Uwielbiam tańczyć!</a>
+<b>Курс «Польська A2», урок 1 (вступ, cid 0.1, серія mówienie).</b> Нове: `wolec-odmiana`, `wolec-niz-od` (<i>wolę… niż / od</i>), `interesowac-sie-grac`, `chodzic-do-na`; повторення: `lubic-uwielbiac`, `kalki-uk`. Формат light-60 A2. Уніфіковано 07.12.2026: теорія зі слайдів перенесена на сторінку (2 порції), додано t1, t2, e1, g4, g5, gz, h4, h5. Сторінка учня: <a href="/learn/pl-a2-mow-03-wolny-czas">03 · Uwielbiam tańczyć!</a>
 
 </div></aside>
 

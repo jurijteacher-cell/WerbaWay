@@ -1,8 +1,8 @@
 ---
-title: 26 · Sport: niech biegnie, kto chce
+title: Sport: niech biegnie, kto chce
 icon: 🧑‍🏫
 level: B1
-number: 26
+number: 31
 module: pl-b1-group
 moduleTitle: Польська B1
 teacherOf: pl-b1-group-26-sport
@@ -10,7 +10,7 @@ teacherOf: pl-b1-group-26-sport
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська B1», лекція №26.</b> Тема: спорт і здоровий спосіб життя (тема іспиту, якої в курсі ще не було). Граматика: нерегулярна множина іменників (<i>ludzie, dzieci, przyjaciele, bracia, goście, ręce, oczy, uszy, lata, tygodnie, pieniądze</i>) у всіх відмінках (теги <code>rzecz-nieregularne</code>, <code>mn-przypadki</code>, <code>mn-mianownik-mos</code>), ці слова з числівниками, частка <i>niech</i> (тег <code>niech</code>). Нове: 38 слів у 5 групах. Повторення: №25 (дієслова руху, <i>szlak, warto</i>), №24 (<i>który</i>), №23 (<i>siebie</i>), №16 (<i>żeby</i>), №11 (збірні числівники). Формат: 180 хв (2 × 90 або 3 × 60), індивідуально. Довідник форм: <code>docs/ref/rzeczowniki-nieregularne.md</code>. Учень: <a href="/learn/pl-b1-group-26-sport">сторінка лекції</a>.
+<b>Курс «Польська B1», лекція №31.</b> Тема: спорт і здоровий спосіб життя (тема іспиту, якої в курсі ще не було). Граматика: нерегулярна множина іменників (<i>ludzie, dzieci, przyjaciele, bracia, goście, ręce, oczy, uszy, lata, tygodnie, pieniądze</i>) у всіх відмінках (теги <code>rzecz-nieregularne</code>, <code>mn-przypadki</code>, <code>mn-mianownik-mos</code>), ці слова з числівниками, частка <i>niech</i> (тег <code>niech</code>). Нове: 38 слів у 5 групах. Повторення: №25 (дієслова руху, <i>szlak, warto</i>), №24 (<i>który</i>), №23 (<i>siebie</i>), №16 (<i>żeby</i>), №11 (збірні числівники). Формат: 180 хв (2 × 90 або 3 × 60), індивідуально. Довідник форм: <code>docs/ref/rzeczowniki-nieregularne.md</code>. Учень: <a href="/learn/pl-b1-group-26-sport">сторінка лекції</a>.
 
 </div></aside>
 

@@ -1,8 +1,8 @@
 ---
-title: 63 · Znam go, widzę ją
+title: Znam go, widzę ją
 icon: 👋
 level: A2
-number: 63
+number: 20
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41c96e03c7c88188a334cf1eecac7c97
@@ -233,7 +233,7 @@ Biernik znasz z rzeczy: <i>mam nowy telefon, piję kawę</i>. Dziś — <b>osoby
 | mężczyźni albo grupa z mężczyzną | <b>ich</b> | Rodzice? Odwiedzam <b>ich</b> w lipcu. |
 | kobiety, dzieci, zwierzęta, rzeczy | <b>je</b> | Koleżanki? Lubię <b>je</b>. · Dzieci? Widzę <b>je</b>. |
 
-📌 Rzeczowniki w liczbie mnogiej poznasz w lekcji 72. Teraz wystarczy zaimek: <b>ich</b> albo <b>je</b>.
+📌 Rzeczowniki w liczbie mnogiej poznasz w lekcji 31. Teraz wystarczy zaimek: <b>ich</b> albo <b>je</b>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-63-znam-go-widze-ja/grammar?blocks=g7">
 7. Ich czy je? Na niego, po nią

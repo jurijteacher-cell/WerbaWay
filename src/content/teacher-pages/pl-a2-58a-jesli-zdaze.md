@@ -1,8 +1,8 @@
 ---
-title: 58a · Jeśli zdążę…
+title: Jeśli zdążę…
 icon: 🧑‍🏫
 level: A2
-number: 58.5
+number: 15
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-58a-jesli-zdaze
@@ -10,7 +10,7 @@ teacherOf: pl-a2-58a-jesli-zdaze
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 58a (M2 · Opowiadam, cid 2.3a, вставний).</b> Нове: `jesli-przyszly` — <i>jeśli / jeżeli</i> + майбутній в обох частинах; загальне правило в теперішньому; <i>kiedy</i> (точно) vs <i>jeśli</i> (може) vs <i>czy</i> (так / ні). Повторення: `czas-przyszly-dk` (58), `czas-przyszly-bede` (A1), `aspekt-podstawy` (56), `isc-chodzic` (53a: <i>jeżdżę na łyżwach, będziemy chodzić po lesie</i>). Формат light-60 A2 (або 2 × 45). Сторінка учня: <a href="/learn/pl-a2-58a-jesli-zdaze">58a · Jeśli zdążę…</a><br>Обкладинка: Jim Luo / Unsplash (photo-1765760046539). Фото в тексті: Irena Carpaccio / Unsplash (photo-1575808433605) — обрані за описом.
+<b>Курс «Польська A2», урок 15 (M2 · Opowiadam, cid 2.3a, вставний).</b> Нове: `jesli-przyszly` — <i>jeśli / jeżeli</i> + майбутній в обох частинах; загальне правило в теперішньому; <i>kiedy</i> (точно) vs <i>jeśli</i> (може) vs <i>czy</i> (так / ні). Повторення: `czas-przyszly-dk` (14), `czas-przyszly-bede` (A1), `aspekt-podstawy` (12), `isc-chodzic` (53a: <i>jeżdżę na łyżwach, będziemy chodzić po lesie</i>). Формат light-60 A2 (або 2 × 45). Сторінка учня: <a href="/learn/pl-a2-58a-jesli-zdaze">58a · Jeśli zdążę…</a><br>Обкладинка: Jim Luo / Unsplash (photo-1765760046539). Фото в тексті: Irena Carpaccio / Unsplash (photo-1575808433605) — обрані за описом.
 
 </div></aside>
 
@@ -21,7 +21,7 @@ teacherOf: pl-a2-58a-jesli-zdaze
 | 0–3 | Cele + розминка | Учень записує слово: що любить робити у вільний день, коли гарна погода. |
 | 3–13 | 1. Czytanie + t1, t2, e1 | Читаєте чат у ролях (ти — Kasia). Учень підкреслює всі <i>jeśli</i> (8) і каже, яка частина — умова, яка — наслідок. 4 питання, t1, t2, e1. |
 | 13–16 | 2. Słownictwo | Картки; акцент на «Jeśli, kiedy, czy». |
-| 16–33 | 3. Porcja 1 | Таблиця «умова → наслідок», який майбутній (58), загальне правило; Ściąga. g1 → g2 → g3 → пастка → g4. |
+| 16–33 | 3. Porcja 1 | Таблиця «умова → наслідок», який майбутній (14), загальне правило; Ściąga. g1 → g2 → g3 → пастка → g4. |
 | 33–43 | 4. Porcja 2 + gz | <i>kiedy / jeśli / czy</i>, рамка «як вибрати». g5 → g6; gz — якщо є час. |
 | 43–56 | 5. Zadania | c1: діалог Магди й Куби в ролях (ти — Kuba), потім план A і B учня. c2 — три ситуації «Co zrobisz, jeśli…?». el1 — на уроці, el2 — у ДЗ. |
 | 56–60 | 6. Podsumowanie + ДЗ | План A і B для слова з розминки. Поясни відео й письмо. |
@@ -66,7 +66,7 @@ teacherOf: pl-a2-58a-jesli-zdaze
 ## ♻️ Що повторено
 
 - <b>З 56–58 і 53a:</b> <i>zdążyć, skończyć, będę pracować</i>, <i>jeżdżę na łyżwach</i>, <i>będziemy chodzić po lesie</i>.
-- <b>Сюжет:</b> четвер, грудень 2026 (між 58 і 59), чат Касі й Олени: у суботу — Ojców (якщо гарна погода), Олена має здати raport для пана Пйотра в п'ятницю; якщо дощ — łyżwy в Кракові; Tomek — «якщо поїде, візьме авто». У el2 — клієнт z Lublina (як у 61: група з Любліна). 59+ цьому не суперечать.
+- <b>Сюжет:</b> четвер, грудень 2026 (між 58 і 59), чат Касі й Олени: у суботу — Ojców (якщо гарна погода), Олена має здати raport для пана Пйотра в п'ятницю; якщо дощ — łyżwy в Кракові; Tomek — «якщо поїде, візьме авто». У el2 — клієнт z Lublina (як у 18: група з Любліна). 59+ цьому не суперечать.
 
 ## ✍️ Письмо (ДЗ): критерії 0–10
 

@@ -1,8 +1,8 @@
 ---
-title: 67 · Jest mi zimno
+title: Jest mi zimno
 icon: 🤒
 level: A2
-number: 67
+number: 25
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41c96e03c7c8815cab1cdb76ca44b0a9
@@ -111,7 +111,7 @@ Słownictwo — karty
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-Celownik odpowiada na pytanie <b>komu?</b> To osoba, która coś dostaje albo coś czuje. Zaimki znasz już z lekcji 52 (<i>pomóż mi</i>). Dziś — rzeczowniki, przymiotniki i zdania bez <i>ja</i>.
+Celownik odpowiada na pytanie <b>komu?</b> To osoba, która coś dostaje albo coś czuje. Zaimki znasz już z lekcji 7 (<i>pomóż mi</i>). Dziś — rzeczowniki, przymiotniki i zdania bez <i>ja</i>.
 
 <b>dałam mamie herbatę</b>   ·   <b>powiem mu</b>   ·   <b>jest mi zimno</b>
 
@@ -138,7 +138,7 @@ Celownik odpowiada na pytanie <b>komu?</b> To osoba, która coś dostaje albo co
 | nijaki | dziecko | dzieck<b>u</b> |
 | liczba mnoga | rodzice, dzieci | rodzic<b>om</b>, dzieci<b>om</b> |
 
-📌 Dobra wiadomość: żeński celownik ma <b>tę samą formę co miejscownik</b> z lekcji 60: <i>o mamie → mamie, o babci → babci, o córce → córce</i>.
+📌 Dobra wiadomość: żeński celownik ma <b>tę samą formę co miejscownik</b> z lekcji 17: <i>o mamie → mamie, o babci → babci, o córce → córce</i>.
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -170,7 +170,7 @@ Celownik odpowiada na pytanie <b>komu?</b> To osoba, która coś dostaje albo co
 | męski, nijaki | mój młodszy brat · to małe dziecko | <b>mojemu młodszemu</b> bratu · <b>temu małemu</b> dziecku |
 | żeński | moja chora mama | <b>mojej chorej</b> mamie |
 
-📌 Żeński przymiotnik znowu ma <b>-ej</b> — jak w dopełniaczu i miejscowniku (lekcja 64).
+📌 Żeński przymiotnik znowu ma <b>-ej</b> — jak w dopełniaczu i miejscowniku (lekcja 21).
 
 ### 💬 Zaimki: mi, ci, mu, jej
 
@@ -224,7 +224,7 @@ Celownik odpowiada na pytanie <b>komu?</b> To osoba, która coś dostaje albo co
 | Jest <b>mi</b> zimno / gorąco / słabo / niedobrze. | czuję zimno, ciepło… |
 | <b>Mamie</b> jest już lepiej. | mama czuje się lepiej |
 | Chce <b>mi</b> się pić. · Nie chce <b>mi</b> się jeść. | mam / nie mam ochoty |
-| Smakuje <b>mi</b>. · Podoba <b>mi</b> się. | lubię to (lekcja 48) |
+| Smakuje <b>mi</b>. · Podoba <b>mi</b> się. | lubię to (lekcja 3) |
 | Boli <b>mnie</b> gardło. · <b>Mamę</b> boli głowa. | ⚠️ boli + biernik! |
 
 📌 Po polsku nie mówimy <i>ja jestem zimno</i>: zimno jest <b>komuś</b>. Ale <b>boli kogo</b> — biernik: <i>boli mnie, boli go, boli ją</i>.

@@ -1,8 +1,8 @@
 ---
-title: 78 · Żeby…
+title: Żeby…
 icon: 🧑‍🏫
 level: A2
-number: 78
+number: 38
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-78-zeby
@@ -10,7 +10,7 @@ teacherOf: pl-a2-78-zeby
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 78 (M5 · Ludzie i opinie, cid 5.2).</b> Нове: мета — <i>Po co? — Żeby</i> + інфінітив (той самий суб'єкт), <i>żeby nie…</i>, <i>po to, żeby</i>, різниця <i>dlaczego? bo…</i> / <i>po co? żeby…</i>, формули прохання про послугу (тег `zdania-celu-zeby`). <i>Żeby</i> + минулий (<i>żebyś przyszedł</i>) — не вводимо, це B1. Повторення: `zdania-zlozone-ze` (77), `warunkowy-prosby` (71). Без джерела. Формат: індивідуально, 60 хв (`light-60 A2`). Сторінка учня: <a href="/learn/pl-a2-78-zeby">78 · Żeby…</a><br>Обкладинка: Beth Macdonald / Unsplash (photo-1609126119033). Фото в тексті: Vitaly Gariev / Unsplash (photo-1714647211902).
+<b>Курс «Польська A2», урок 38 (M5 · Ludzie i opinie, cid 5.2).</b> Нове: мета — <i>Po co? — Żeby</i> + інфінітив (той самий суб'єкт), <i>żeby nie…</i>, <i>po to, żeby</i>, різниця <i>dlaczego? bo…</i> / <i>po co? żeby…</i>, формули прохання про послугу (тег `zdania-celu-zeby`). <i>Żeby</i> + минулий (<i>żebyś przyszedł</i>) — не вводимо, це B1. Повторення: `zdania-zlozone-ze` (37), `warunkowy-prosby` (29). Без джерела. Формат: індивідуально, 60 хв (`light-60 A2`). Сторінка учня: <a href="/learn/pl-a2-78-zeby">78 · Żeby…</a><br>Обкладинка: Beth Macdonald / Unsplash (photo-1609126119033). Фото в тексті: Vitaly Gariev / Unsplash (photo-1714647211902).
 
 </div></aside>
 
@@ -78,7 +78,7 @@ teacherOf: pl-a2-78-zeby
 
 ## ♻️ Що повторено
 
-- <b>Граматика:</b> <i>bo / dlatego / że</i> з 77 — поруч із <i>żeby</i>; ввічливі <i>mógłbyś / mogłaby Pani</i> з 71; знахідний (<i>mam prośbę</i>); майбутнє dk (58: <i>przyniesie, kupi, upiekę</i>).
+- <b>Граматика:</b> <i>bo / dlatego / że</i> з 37 — поруч із <i>żeby</i>; ввічливі <i>mógłbyś / mogłaby Pani</i> з 29; знахідний (<i>mam prośbę</i>); майбутнє dk (58: <i>przyniesie, kupi, upiekę</i>).
 - <b>Слова:</b> M4 <i>przewieźć, firma, paczka</i>; 77 <i>przenieść się, dział, zebranie</i>.
 - <b>Сюжет:</b> підготовка до переїзду фірми на Заблоцє. Середа: план Олени в чаті — у п'ятницю пакуємо до 19:00, Томек приносить коробки з супермаркету, Kasia — кольорові наліпки (кожен відділ має свій колір), комп'ютери — окремо в чорних сумках, фірма з перевезень — у суботу вранці, у понеділок розпаковуємо з 10:00. Четвер: Олена просить пані Агнешку забрати 4 квіти з кухні на вихідні (у п'ятницю о 18:00), обіцяє сирник; пані Агнешка просить Олену прийти в понеділок о 8:30 допомогти з документами. Гачок на 79: Олена переказує мамі розмову з паном Пйотром (<i>powiedział, że…</i>).
 

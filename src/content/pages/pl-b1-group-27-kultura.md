@@ -1,8 +1,8 @@
 ---
-title: 27 · Kultura po godzinach: kupować czy kupić?
+title: Kultura po godzinach: kupować czy kupić?
 icon: 🎭
 level: B1
-number: 27
+number: 33
 module: pl-b1-group
 moduleTitle: Польська B1
 cover: https://images.unsplash.com/photo-1610890690846-5149750c8634?w=1600&h=900&fit=crop&q=80&fm=jpg

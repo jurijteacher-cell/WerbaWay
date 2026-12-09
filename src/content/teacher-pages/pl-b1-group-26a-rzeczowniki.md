@@ -1,8 +1,8 @@
 ---
-title: 26a · W muzeum: imię, zwierzę i lublinianie
+title: W muzeum: imię, zwierzę i lublinianie
 icon: 🧑‍🏫
 level: B1
-number: 26.5
+number: 32
 module: pl-b1-group
 moduleTitle: Польська B1
 teacherOf: pl-b1-group-26a-rzeczowniki
@@ -10,7 +10,7 @@ teacherOf: pl-b1-group-26a-rzeczowniki
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська B1», вставна лекція 26a</b> (після №26 «Sport», перед №27 «Kultura»). Тема: музей, гості з-за кордону, імена й тварини (теми іспиту «kultura», «turystyka», «człowiek»). Граматика: іменники з особливою відміною — на <i>-anin</i>, на <i>-um</i>, на <i>-ę</i>. Державний перелік граматики B1 називає їх прямо («-anin, -um, -ę»), а раніше на сайті їх не пояснювали ніде. Тег: `rzecz-nieregularne`. Нове: усі три типи; повторення: множина з 3 і 26 (<i>ludzie, dzieci</i>), чоловічо-особові форми, слова з 25–26 (<i>zwiedzać, zabytek, wycieczka, warto, polecać, malowniczy, regularnie, basen, kibicować, przekonać się</i>). Формат: 2 × 90 хв. Сюжет: листопад 2027, у ліцеї Максима обмін з американською школою; Jake живе у Світлани; бабуся Ганна з Zalesia.
+<b>Курс «Польська B1», вставна лекція 32</b> (після №26 «Sport», перед №27 «Kultura»). Тема: музей, гості з-за кордону, імена й тварини (теми іспиту «kultura», «turystyka», «człowiek»). Граматика: іменники з особливою відміною — на <i>-anin</i>, на <i>-um</i>, на <i>-ę</i>. Державний перелік граматики B1 називає їх прямо («-anin, -um, -ę»), а раніше на сайті їх не пояснювали ніде. Тег: `rzecz-nieregularne`. Нове: усі три типи; повторення: множина з 3 і 26 (<i>ludzie, dzieci</i>), чоловічо-особові форми, слова з 25–26 (<i>zwiedzać, zabytek, wycieczka, warto, polecać, malowniczy, regularnie, basen, kibicować, przekonać się</i>). Формат: 2 × 90 хв. Сюжет: листопад 2027, у ліцеї Максима обмін з американською школою; Jake живе у Світлани; бабуся Ганна з Zalesia.
 
 </div></aside>
 

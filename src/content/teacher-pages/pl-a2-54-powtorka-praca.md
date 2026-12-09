@@ -1,8 +1,8 @@
 ---
-title: 54 · Powtórka: praca
+title: Powtórka: praca
 icon: 🧑‍🏫
 level: A2
-number: 54
+number: 10
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/TEACHER-54-Powt-rka-praca-41696e03c7c881b09d03f76aaec74ff0
@@ -11,7 +11,7 @@ teacherOf: pl-a2-54-powtorka-praca
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 54 (M1 · Praca, cid 1.6, тип <i>powtórka</i>).</b> Нової граматики немає. Повторюємо п'ять тегів модуля: <i>dopełniacz</i> після прийменників і <i>szukać / potrzebować</i> (49), прийменники часу <i>od / przez / temu / za</i> (50), дата словами й <i>od … do</i> (51), особові займенники <i>go, mu, z nim</i> (52), <i>narzędnik</i> з прикметником і прийменниками місця (53). Нових слів — 5 (група «Jak minął miesiąc?»). Формат: індивідуально, 60 хв (<code>light-60 A2</code>). Наступний урок — контрольна 55. Сторінка учня: <a href="/learn/pl-a2-54-powtorka-praca">54 · Powtórka: praca</a><br>Обкладинка: Mario Gogh / Unsplash (photo-1541746972996). Фото в тексті: Fiona Murray-deGraaff / Unsplash.
+<b>Курс «Польська A2», урок 10 (M1 · Praca, cid 1.6, тип <i>powtórka</i>).</b> Нової граматики немає. Повторюємо п'ять тегів модуля: <i>dopełniacz</i> після прийменників і <i>szukać / potrzebować</i> (4), прийменники часу <i>od / przez / temu / za</i> (5), дата словами й <i>od … do</i> (6), особові займенники <i>go, mu, z nim</i> (7), <i>narzędnik</i> з прикметником і прийменниками місця (8). Нових слів — 5 (група «Jak minął miesiąc?»). Формат: індивідуально, 60 хв (<code>light-60 A2</code>). Наступний урок — контрольна 55. Сторінка учня: <a href="/learn/pl-a2-54-powtorka-praca">54 · Powtórka: praca</a><br>Обкладинка: Mario Gogh / Unsplash (photo-1541746972996). Фото в тексті: Fiona Murray-deGraaff / Unsplash.
 
 </div></aside>
 
@@ -40,7 +40,7 @@ teacherOf: pl-a2-54-powtorka-praca
 - <b>Dopełniacz.</b> «Усе, що після <i>do, od, z, u, bez, dla, obok</i>, і після <i>szukać, potrzebować</i> — родовий. Українською «шукаю роботу» — знахідний, тому й помилка».
 - <b>Czas.</b> Чотири питання = чотири прийменники: <i>od kiedy → od</i>, <i>jak długo → przez</i>, <i>kiedy (було) → temu</i>, <i>kiedy (буде) → za</i>. Пастка №1 — «через тиждень» = <i>za tydzień</i>.
 - <b>Data.</b> «Який сьогодні?» — називний (<i>trzeci stycznia</i>); «коли?» — родовий (<i>trzeciego stycznia</i>). Рік — завжди родовий з <i>roku</i>.
-- <b>Zaimki.</b> Таблиця вже знайома з 52. Лише одне правило вголос: після прийменника — <i>n-</i>.
+- <b>Zaimki.</b> Таблиця вже знайома з 7. Лише одне правило вголос: після прийменника — <i>n-</i>.
 - <b>Narzędnik.</b> «<i>Jestem</i> + іменник → орудний; <i>to jest</i> → називний». Приклад на контраст: <i>To jest Tomek. Tomek jest moim opiekunem.</i>
 
 ## 🔑 Pytania do tekstu
@@ -61,7 +61,7 @@ teacherOf: pl-a2-54-powtorka-praca
 
 ## ♻️ Що повторено
 
-Увесь урок — повторення M1. Слова з 49–53 у тексті й вправах: <i>okres próbny, umowa na czas nieokreślony, stanowisko, opiekun, dział, kierownik, zajmować się, pracować nad, narada, szkolenie, pomóc, zadowolony z, grafik, wniosek o urlop, zastępstwo</i>. Граматика: усі 5 тегів M1 (+ <i>pan / pani</i> з 52).
+Увесь урок — повторення M1. Слова з 4–8 у тексті й вправах: <i>okres próbny, umowa na czas nieokreślony, stanowisko, opiekun, dział, kierownik, zajmować się, pracować nad, narada, szkolenie, pomóc, zadowolony z, grafik, wniosek o urlop, zastępstwo</i>. Граматика: усі 5 тегів M1 (+ <i>pan / pani</i> з 7).
 
 ## ✍️ Письмо (ДЗ): критерії 0–10
 

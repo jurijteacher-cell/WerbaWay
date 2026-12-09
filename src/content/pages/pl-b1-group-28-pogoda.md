@@ -1,8 +1,8 @@
 ---
-title: 28 · Zima jak dawniej: pada, zrobiło się zimno
+title: Zima jak dawniej: pada, zrobiło się zimno
 icon: ❄️
 level: B1
-number: 28
+number: 34
 module: pl-b1-group
 moduleTitle: Польська B1
 cover: https://images.unsplash.com/photo-1519552928909-67ca7aef9265?w=1600&h=900&fit=crop&q=80&fm=jpg
@@ -137,7 +137,7 @@ Pada, grzmi, jest ślisko
 
 ## 🧩 5. Gramatyka: jest mi zimno, zrobiło się ciemno
 
-Kiedy mówimy, <b>komu</b> jest zimno albo gorąco, osoba stoi w <b>celowniku</b> (lekcja 12). Zmianę stanu wyrażamy przez <i>robi się / zrobiło się</i> + przysłówek. Część czasowników pogody ma <i>się</i> i też nie ma podmiotu.
+Kiedy mówimy, <b>komu</b> jest zimno albo gorąco, osoba stoi w <b>celowniku</b> (lekcja 13). Zmianę stanu wyrażamy przez <i>robi się / zrobiło się</i> + przysłówek. Część czasowników pogody ma <i>się</i> i też nie ma podmiotu.
 
 | Konstrukcja | Przykład | Znaczenie |
 | --- | --- | --- |
@@ -148,7 +148,7 @@ Kiedy mówimy, <b>komu</b> jest zimno albo gorąco, osoba stoi w <b>celowniku</b
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">📌</span><div class="lp-callout-body">
 
-<i>Jest mi zimno</i> — jest ci zimno teraz. <i>Jestem zimny</i> znaczyłoby, że masz zimny charakter albo zimne ciało. Pamiętaj też o lekcji 27: <i>mi</i> nie stoi na początku — <i>Jest mi zimno</i> albo <i>Zimno mi</i>.
+<i>Jest mi zimno</i> — jest ci zimno teraz. <i>Jestem zimny</i> znaczyłoby, że masz zimny charakter albo zimne ciało. Pamiętaj też o lekcji 33: <i>mi</i> nie stoi na początku — <i>Jest mi zimno</i> albo <i>Zimno mi</i>.
 
 </div></aside>
 
@@ -171,7 +171,7 @@ W prognozach, w wiadomościach i w opiniach często nie mówimy, <b>kto</b> coś
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">📌</span><div class="lp-callout-body">
 
-Tak samo można powiedzieć <i>mówią, że…</i> (3. osoba liczby mnogiej). <i>Mówi się</i> brzmi bardziej ogólnie i oficjalnie. Czasowniki, które już mają <i>się</i> (<i>spodziewać się, bać się</i>), nie dostają drugiego <i>się</i> — bezosobowo mówimy <i>spodziewano się</i> (forma na <i>-no</i>, lekcja 21).
+Tak samo można powiedzieć <i>mówią, że…</i> (3. osoba liczby mnogiej). <i>Mówi się</i> brzmi bardziej ogólnie i oficjalnie. Czasowniki, które już mają <i>się</i> (<i>spodziewać się, bać się</i>), nie dostają drugiego <i>się</i> — bezosobowo mówimy <i>spodziewano się</i> (forma na <i>-no</i>, lekcja 25).
 
 </div></aside>
 

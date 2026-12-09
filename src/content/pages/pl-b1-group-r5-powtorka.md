@@ -1,8 +1,8 @@
 ---
-title: R5 · Powtórka: od internetu do egzaminu
+title: Powtórka: od internetu do egzaminu
 icon: 🔁
 level: B1
-number: 30.5
+number: 38
 module: pl-b1-group
 moduleTitle: Польська B1
 cover: https://images.unsplash.com/photo-1792118965491-abea7e8451f1?w=1600&h=900&fit=crop&q=80&fm=jpg
@@ -61,7 +61,7 @@ Czytanie jak na egzaminie
 
 ## 📚 2. Słownictwo
 
-Słowa z lekcji 23–30 w czterech grupach i pięć nowych: <i>próbny, Noc Muzeów, ściąga, kolejka, trzymać kciuki</i>.
+Słowa z lekcji 28–37 w czterech grupach i pięć nowych: <i>próbny, Noc Muzeów, ściąga, kolejka, trzymać kciuki</i>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-b1-group-r5-powtorka/vocab">
 Karty ze słówkami
@@ -71,7 +71,7 @@ Karty ze słówkami
 
 ## 🗺️ 3. Mapa bloków 6–8
 
-### 🪞 Siebie, który, ten, kto (lekcje 23–24)
+### 🪞 Siebie, który, ten, kto (lekcje 28–29)
 
 | Co | Przykład |
 | --- | --- |
@@ -84,7 +84,7 @@ Karty ze słówkami
 Siebie, który, ten, kto
 </embed>
 
-### 🏃 Jadę czy jeżdżę, ludzie, niech (lekcje 25–26)
+### 🏃 Jadę czy jeżdżę, ludzie, niech (lekcje 30–31)
 
 | Co | Przykład |
 | --- | --- |
@@ -97,7 +97,7 @@ Siebie, który, ten, kto
 Jadę czy jeżdżę, ludzie, niech
 </embed>
 
-### 🎭 Obejrzeć, mi się, pada, z powodu (lekcje 27–28)
+### 🎭 Obejrzeć, mi się, pada, z powodu (lekcje 33–34)
 
 | Co | Przykład |
 | --- | --- |
@@ -110,7 +110,7 @@ Jadę czy jeżdżę, ludzie, niech
 Obejrzeć, mi się, pada, z powodu
 </embed>
 
-### 📚 Ktoś, przecież, zanim, czytając (lekcje 29–30)
+### 📚 Ktoś, przecież, zanim, czytając (lekcje 35–37)
 
 | Co | Przykład |
 | --- | --- |
@@ -124,7 +124,7 @@ Obejrzeć, mi się, pada, z powodu
 Ktoś, przecież, zanim, czytając
 </embed>
 
-### 🏛️ Amerykanie, muzea, imiona (lekcja 26a)
+### 🏛️ Amerykanie, muzea, imiona (lekcja 32)
 
 | Typ | Przykład |
 | --- | --- |
@@ -136,7 +136,7 @@ Ktoś, przecież, zanim, czytając
 Amerykanie, muzea, imiona
 </embed>
 
-### 🔄 Powiedz to inaczej (lekcja 29a)
+### 🔄 Powiedz to inaczej (lekcja 36)
 
 <i>Nie mam pieniędzy → nie stać mnie na · nie podoba mi się → nie jestem zadowolony z · trzeba → należy · chce mi się → mam ochotę na</i>
 
@@ -185,7 +185,7 @@ Speaking marathon
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">📝</span><div class="lp-callout-body">
 
-<b>Piętnaście zdań z lekcji 1–30.</b> Pracuj sam / sama, bez notatek i bez słownika — <b>12 minut</b>. Wynik pokaże, co powtórzyć przed egzaminem.
+<b>Piętnaście zdań z lekcji 1–37.</b> Pracuj sam / sama, bez notatek i bez słownika — <b>12 minut</b>. Wynik pokaże, co powtórzyć przed egzaminem.
 
 </div></aside>
 

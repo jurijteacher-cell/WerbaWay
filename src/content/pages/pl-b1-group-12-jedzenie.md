@@ -2,7 +2,7 @@
 title: Jedzenie i styl życia: rosół dla babci, hummus dla Kuby
 icon: 🍲
 level: B1
-number: 12
+number: 13
 module: pl-b1-group
 moduleTitle: Польська B1
 cover: https://images.unsplash.com/photo-1763570645098-371723617ee9?w=1600&q=80&fm=jpg&fit=max

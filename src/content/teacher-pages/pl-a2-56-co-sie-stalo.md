@@ -1,8 +1,8 @@
 ---
-title: 56 · Co się stało?
+title: Co się stało?
 icon: 🧑‍🏫
 level: A2
-number: 56
+number: 12
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-56-co-sie-stalo
@@ -10,7 +10,7 @@ teacherOf: pl-a2-56-co-sie-stalo
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 56 (M2 · Opowiadam, cid 2.1).</b> Нове: `aspekt-podstawy` — пари доконаний / недоконаний, процес чи результат; `czas-przeszly-nieregularny` — <i>poszedł, przyszła, mógł, zjadł, wziął</i>. Повторення: `czas-przeszly`. Формат light-60 A2 (або 2 × 45). Сторінка учня: <a href="/learn/pl-a2-56-co-sie-stalo">56 · Co się stało?</a><br>Сторінки зібрано 06.12.2026 з наявних JSON (t1, t2, gz, el1–el2 додано). Обкладинка: Briana Tozour / Unsplash.
+<b>Курс «Польська A2», урок 12 (M2 · Opowiadam, cid 2.1).</b> Нове: `aspekt-podstawy` — пари доконаний / недоконаний, процес чи результат; `czas-przeszly-nieregularny` — <i>poszedł, przyszła, mógł, zjadł, wziął</i>. Повторення: `czas-przeszly`. Формат light-60 A2 (або 2 × 45). Сторінка учня: <a href="/learn/pl-a2-56-co-sie-stalo">56 · Co się stało?</a><br>Сторінки зібрано 06.12.2026 з наявних JSON (t1, t2, gz, el1–el2 додано). Обкладинка: Briana Tozour / Unsplash.
 
 </div></aside>
 
@@ -30,7 +30,7 @@ teacherOf: pl-a2-56-co-sie-stalo
 
 ### Учень швидший / повільніший
 
-- <b>Швидший:</b> пари з різною основою — <i>brać / wziąć, mówić / powiedzieć, widzieć / zobaczyć</i> (усно; вони в 57).
+- <b>Швидший:</b> пари з різною основою — <i>brać / wziąć, mówić / powiedzieć, widzieć / zobaczyć</i> (усно; вони в 13).
 - <b>Повільніший:</b> Porcja 2 — лише <i>poszedł / poszła, mógł / mogła</i>; g5 і gz — у ДЗ.
 
 ## 🧩 Порції граматики
