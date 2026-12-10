@@ -234,14 +234,14 @@
         "s8"
       ],
       "bank": [
-        "zrobię",
-        "będę ćwiczyć",
-        "powiedział",
-        "Obejrzałam",
-        "wezmę",
+        "mówił",
         "położyłaś",
         "zrobić",
-        "mówił"
+        "Obejrzałam",
+        "powiedział",
+        "zrobię",
+        "będę ćwiczyć",
+        "wezmę"
       ],
       "items": [
         {
@@ -486,7 +486,10 @@
           "id": "g7-5",
           "prompt": "Jutro / skończyć / kubek (ja)",
           "answer": "Jutro skończę kubek.",
-          "accept": ["Skończę kubek jutro.", "Jutro skończę ten kubek."],
+          "accept": [
+            "Skończę kubek jutro.",
+            "Jutro skończę ten kubek."
+          ],
           "grammar_point": "aspekt-przyszly"
         },
         {

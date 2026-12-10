@@ -1158,13 +1158,13 @@
           "points_per_item": 0.5,
           "instruction": "Proszę uzupełnić tekst wyrazami z ramki. Jeden wyraz jest niepotrzebny.",
           "bank_words": [
-            "czy",
-            "chociaż",
+            "ale",
             "więc",
-            "żebym",
+            "chociaż",
+            "czy",
             "bo",
-            "kiedy",
-            "ale"
+            "żebym",
+            "kiedy"
           ],
           "example": {
             "answer": "czy"
@@ -1708,13 +1708,13 @@
           "points_per_item": 0.5,
           "instruction": "Proszę uzupełnić tekst wyrazami z ramki. Jeden wyraz jest niepotrzebny.",
           "bank_words": [
-            "do",
-            "na",
+            "za",
             "o",
-            "przez",
-            "z",
             "obok",
-            "za"
+            "na",
+            "przez",
+            "do",
+            "z"
           ],
           "example": {
             "answer": "do"

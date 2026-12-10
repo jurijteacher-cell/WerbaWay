@@ -10,7 +10,16 @@
       "exercise_type": "drag-and-drop",
       "title": "1. Słownictwo w nowych sytuacjach",
       "instruction": "Wstaw słowo w lukę. Dwa słowa w banku nie pasują nigdzie.",
-      "bank": ["winda", "podjazd", "chodniku", "zdążyłem", "rachunek", "na wynos", "przewijak", "gondola"],
+      "bank": [
+        "winda",
+        "podjazd",
+        "zdążyłem",
+        "chodniku",
+        "na wynos",
+        "gondola",
+        "rachunek",
+        "przewijak"
+      ],
       "items": [
         {
           "id": "h1-1",
@@ -135,7 +144,9 @@
           "id": "h3-4",
           "prompt": "To są zdjęcia moich braci. → Często opowiadam…",
           "answer": "Często opowiadam o moich braciach.",
-          "accept": ["Często opowiadam o braciach."],
+          "accept": [
+            "Często opowiadam o braciach."
+          ],
           "grammar_point": "miejscownik-mnoga"
         },
         {

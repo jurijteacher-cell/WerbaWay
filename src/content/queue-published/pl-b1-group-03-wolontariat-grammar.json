@@ -311,14 +311,18 @@
           "id": "g5-5",
           "prompt": "Biorę parasol. Pada deszcz. (bo)",
           "answer": "Biorę parasol, bo pada deszcz.",
-          "accept": ["Biorę parasol bo pada deszcz."],
+          "accept": [
+            "Biorę parasol bo pada deszcz."
+          ],
           "grammar_point": "bo-vs-zeby"
         },
         {
           "id": "g5-6",
           "prompt": "Biorę parasol. Nie chcę zmoknąć. (żeby nie)",
           "answer": "Biorę parasol, żeby nie zmoknąć.",
-          "accept": ["Biorę parasol żeby nie zmoknąć."],
+          "accept": [
+            "Biorę parasol żeby nie zmoknąć."
+          ],
           "grammar_point": "zeby-nie"
         }
       ],
@@ -420,14 +424,14 @@
       "title": "7. Historia Marka",
       "instruction": "Wstaw słowa na miejsca. Trzy słowa są zbędne.",
       "bank": [
-        "żeby",
         "przychodził",
-        "zostały",
-        "żebym",
+        "żeby",
         "został",
-        "dla",
-        "przychodzi",
+        "żebym",
         "że",
+        "dla",
+        "zostały",
+        "przychodzi",
         "na"
       ],
       "items": [

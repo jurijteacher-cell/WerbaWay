@@ -6,6 +6,7 @@
   python3 scripts/shuffle_options.py --all            # усі уроки
   python3 scripts/shuffle_options.py pl-b1-group-01-mieszkanie
   python3 scripts/shuffle_options.py --all --check    # лише показати, нічого не писати
+  python3 scripts/shuffle_options.py --all --banks-only  # лише банки слів, що йдуть у порядку відповідей
 
 Що робить:
   • варіанти в items[].options перемішує детерміновано (сід = block_id + id),
@@ -16,6 +17,8 @@
   • банк із літерами «a) …, b) …» переставляє зміст між літерами, літери лишаються
     за алфавітом, answer/accept/bank переписуються під нові літери;
   • texts, explanation, grammar_point, accept не чіпає; значення відповідей ті самі.
+  • банк слів на весь блок (bank у drag-and-drop і рівнях піраміди, bank_words у пробних іспитах),
+    записаний у порядку відповідей, перемішує, поки порядок не перестане підказувати (Юра, 10.12.2026).
 Переклади (src/content/i18n/exercises) прив'язані до хешу тексту, не до позиції,
 тому перестановка їх не ламає.
 """
@@ -29,7 +32,7 @@ import string
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from check_answers import position_problem  # noqa: E402
+from check_answers import bank_positions, mock_positions, position_problem  # noqa: E402
 
 ROOT = os.path.join(os.path.dirname(__file__), "..", "src", "content", "queue-published")
 LET = re.compile(r"^([a-zA-Z])\)\s+(.*)$", re.S)
@@ -146,6 +149,32 @@ def shuffle_shared(block, items, rng):
     return idxs
 
 
+def reorder_words(words, answers_in_order, seed):
+    """Банк слів (рядки), що йде в порядку відповідей: детерміновано перемішати, поки порядок не перестане підказувати."""
+    rng = random.Random(seed)
+    for _ in range(2000):
+        new = list(words)
+        rng.shuffle(new)
+        idxs = [new.index(a) for a in answers_in_order]
+        if position_problem(idxs, [len(new)] * len(idxs), True) is None:
+            return new, idxs
+    return None, None
+
+
+def process_bank(b, seed):
+    """Поле bank на весь блок (drag-and-drop, рівні піраміди): переставляє лише банк, якщо він підказує."""
+    idxs, sizes, _ = bank_positions(b)
+    if not idxs or position_problem(idxs, sizes, True) is None:
+        return None
+    bank = b["bank"]
+    order = [bank[i] for i in idxs]
+    new, after = reorder_words(bank, order, seed)
+    if new is None:
+        return idxs, idxs, sizes, True
+    b["bank"] = new
+    return idxs, after, sizes, True
+
+
 def process_block(b, rng_seed):
     items = [
         it
@@ -228,6 +257,9 @@ def process_mock_task(t, rng_seed):
     return None
 
 
+BANKS_ONLY = "--banks-only" in sys.argv
+
+
 def process_file(path, write=True):
     with open(path, encoding="utf-8") as fh:
         raw = fh.read()
@@ -244,6 +276,17 @@ def process_file(path, write=True):
             if not isinstance(t, dict):
                 continue
             tid = f"{sec.get('id')}/{t.get('id')}"
+            words = t.get("bank_words")
+            if t.get("layout") == "cloze" and isinstance(words, list) and words and not t.get("bank"):
+                idxs, sizes, _ = mock_positions(t)
+                if idxs and position_problem(idxs, sizes, True):
+                    new, after = reorder_words(words, [words[i] for i in idxs], f"{name}:{tid}:words")
+                    if new:
+                        t["bank_words"] = new
+                        report.append((tid, idxs, after, True))
+                continue
+            if BANKS_ONLY:
+                continue
             res = process_mock_task(t, f"{name}:{tid}")
             if res:
                 before, after, sizes, shared = res
@@ -256,10 +299,14 @@ def process_file(path, write=True):
             if not isinstance(b, dict):
                 continue
             bid = b.get("block_id") or f"g{b.get('level', '?')}"
-            res = process_block(b, f"{name}:{bid}")
+            res = None if BANKS_ONLY else process_block(b, f"{name}:{bid}")
             if res:
                 before, after, sizes, shared = res
                 report.append((bid, before, after, spread_ok(after, sizes, shared)))
+            res = process_bank(b, f"{name}:{bid}:bank")
+            if res:
+                before, after, sizes, shared = res
+                report.append((f"{bid}/bank", before, after, spread_ok(after, sizes, shared)))
     if d == original:
         return report
     lines = raw.splitlines(True)

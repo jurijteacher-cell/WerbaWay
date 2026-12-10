@@ -199,7 +199,9 @@
           "id": "g3-2",
           "prompt": "To jest kolega, którego dałam książkę.",
           "answer": "To jest kolega, któremu dałam książkę.",
-          "accept": ["To jest kolega któremu dałam książkę."],
+          "accept": [
+            "To jest kolega któremu dałam książkę."
+          ],
           "grammar_point": "ktory-przypadki",
           "explanation": "Dać komu? — celownik: któremu."
         },
@@ -239,7 +241,9 @@
           "id": "g3-6",
           "prompt": "Im dłużej mieszkam w Polsce, to lepiej mówię po polsku.",
           "answer": "Im dłużej mieszkam w Polsce, tym lepiej mówię po polsku.",
-          "accept": ["Im dłużej mieszkam w Polsce tym lepiej mówię po polsku."],
+          "accept": [
+            "Im dłużej mieszkam w Polsce tym lepiej mówię po polsku."
+          ],
           "grammar_point": "porownania",
           "explanation": "Im…, tym… — nie „to”."
         }
@@ -338,16 +342,16 @@
       "title": "5. Czat klasy: wycieczka",
       "instruction": "Klasa Maksyma wybiera miejsce na wycieczkę. Wstaw słowa w luki. Cztery słowa w banku nie pasują nigdzie.",
       "bank": [
-        "która",
-        "której",
-        "najtańsza",
-        "najtańszy",
-        "nam",
         "nas",
         "trzech",
-        "troje",
+        "której",
+        "najtańsza",
         "bardziej",
-        "więcej"
+        "troje",
+        "najtańszy",
+        "więcej",
+        "nam",
+        "która"
       ],
       "items": [
         {

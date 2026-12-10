@@ -285,7 +285,11 @@
             "pracowałabym"
           ],
           "answer": "Gdybym znała niemiecki, pracowałabym w Berlinie.",
-          "accept": ["Pracowałabym w Berlinie, gdybym znała niemiecki.", "Pracowałabym w Berlinie gdybym znała niemiecki.", "Gdybym znała niemiecki pracowałabym w Berlinie."],
+          "accept": [
+            "Pracowałabym w Berlinie, gdybym znała niemiecki.",
+            "Pracowałabym w Berlinie gdybym znała niemiecki.",
+            "Gdybym znała niemiecki pracowałabym w Berlinie."
+          ],
           "grammar_point": "warunek-nierealny",
           "explanation": "Gdybym + -ła, pracowałabym (końcówka -łabym)."
         },
@@ -346,16 +350,16 @@
       "title": "5. Ogłoszenie pani Moniki",
       "instruction": "Pani Monika napisała ogłoszenie do sąsiadów. Wstaw słowa w luki. Cztery słowa w banku nie pasują nigdzie.",
       "bank": [
-        "Przynoście",
-        "Przynieście",
-        "wolno",
-        "trzeba",
-        "musicie",
-        "możecie",
-        "żeby",
         "że",
+        "możecie",
         "Gdyby",
-        "Jeśli"
+        "trzeba",
+        "Przynoście",
+        "Jeśli",
+        "musicie",
+        "wolno",
+        "żeby",
+        "Przynieście"
       ],
       "items": [
         {

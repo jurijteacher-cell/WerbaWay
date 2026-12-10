@@ -240,14 +240,14 @@
         "s8"
       ],
       "bank": [
+        "którą",
         "którzy",
-        "które",
+        "który",
+        "którym",
         "którymi",
         "których",
-        "którym",
-        "który",
         "którego",
-        "którą"
+        "które"
       ],
       "items": [
         {
@@ -462,42 +462,56 @@
           "id": "g7-1",
           "prompt": "To jest malarka. Jej dom jest muzeum. (której)",
           "answer": "To jest malarka, której dom jest muzeum.",
-          "accept": ["To jest malarka której dom jest muzeum."],
+          "accept": [
+            "To jest malarka której dom jest muzeum."
+          ],
           "grammar_point": "ktory-czyj"
         },
         {
           "id": "g7-2",
           "prompt": "Hańcza to jezioro. Jego głębokość wynosi 108,5 metra. (którego)",
           "answer": "Hańcza to jezioro, którego głębokość wynosi 108,5 metra.",
-          "accept": ["Hańcza to jezioro którego głębokość wynosi 1085 metra."],
+          "accept": [
+            "Hańcza to jezioro którego głębokość wynosi 1085 metra."
+          ],
           "grammar_point": "ktory-czyj"
         },
         {
           "id": "g7-3",
           "prompt": "To najpiękniejsze miejsce. Znam je. (jakie)",
           "answer": "To najpiękniejsze miejsce, jakie znam.",
-          "accept": ["To najpiękniejsze miejsce, które znam.", "To najpiękniejsze miejsce które znam.", "To najpiękniejsze miejsce jakie znam."],
+          "accept": [
+            "To najpiękniejsze miejsce, które znam.",
+            "To najpiękniejsze miejsce które znam.",
+            "To najpiękniejsze miejsce jakie znam."
+          ],
           "grammar_point": "wzgledne-jaki"
         },
         {
           "id": "g7-4",
           "prompt": "Kanał ma pochylnie. Kanał jest unikalny. (który — w środku zdania)",
           "answer": "Kanał, który ma pochylnie, jest unikalny.",
-          "accept": ["Kanał który ma pochylnie jest unikalny."],
+          "accept": [
+            "Kanał który ma pochylnie jest unikalny."
+          ],
           "grammar_point": "przecinek"
         },
         {
           "id": "g7-5",
           "prompt": "Odwiedziłem muzeum. Muzeum jest w Zalipiu. (które)",
           "answer": "Odwiedziłem muzeum, które jest w Zalipiu.",
-          "accept": ["Odwiedziłem muzeum które jest w Zalipiu."],
+          "accept": [
+            "Odwiedziłem muzeum które jest w Zalipiu."
+          ],
           "grammar_point": "ktory-zgoda"
         },
         {
           "id": "g7-6",
           "prompt": "Spotkaliśmy mężczyznę. Mężczyzna maluje obrazy. (który)",
           "answer": "Spotkaliśmy mężczyznę, który maluje obrazy.",
-          "accept": ["Spotkaliśmy mężczyznę który maluje obrazy."],
+          "accept": [
+            "Spotkaliśmy mężczyznę który maluje obrazy."
+          ],
           "grammar_point": "ktory-zgoda"
         }
       ]
@@ -694,50 +708,50 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Halina: Informacja turystyczna w Elblągu, dzień dobry.\n\nPiotr: Dzień dobry. Chciałbym popłynąć Kanałem Elbląskim. {el1-1}\n\nHalina: Do końca września. Który dzień pana interesuje?\n\nPiotr: {el1-2}\n\nHalina: W sobotę są dwa rejsy: o dziewiątej i o jedenastej.\n\nPiotr: {el1-3} Ile trwa taki rejs?\n\nHalina: Około czterech godzin. Rejs kończy się w Ostródzie, więc trzeba wrócić pociągiem do Elbląga.\n\nPiotr: {el1-4}\n\nHalina: {el1-5}\n\nPiotr: {el1-6}\n\nHalina: Dobrze. Czy zna pan drogę do przystani?\n\nPiotr: {el1-7}\n\nHalina: Z dworca proszę iść prosto ulicą Grunwaldzką, a potem skręcić w prawo przy moście.\n\nPiotr: {el1-8}",
       "bank": [
-        "a) Niestety rejsy są już zakończone.",
-        "b) W takim razie kupię go na dworcu.",
-        "c) Nie, proszę mi wytłumaczyć, jak tam dojść.",
-        "d) Do kiedy odbywają się rejsy?",
-        "e) Najlepiej w sobotę.",
+        "a) Nie, proszę mi wytłumaczyć, jak tam dojść.",
+        "b) Do kiedy odbywają się rejsy?",
+        "c) Czy mogę kupić bilet na pociąg razem z biletem na rejs?",
+        "d) W takim razie kupię go na dworcu.",
+        "e) Przepraszam, to chyba pomyłka.",
         "f) Wolałbym ten o jedenastej.",
-        "g) Czy mogę kupić bilet na pociąg razem z biletem na rejs?",
-        "h) Przepraszam, to chyba pomyłka.",
-        "i) Niestety nie, bilet na pociąg kupuje się osobno.",
-        "j) Dziękuję bardzo, już wszystko wiem."
+        "g) Dziękuję bardzo, już wszystko wiem.",
+        "h) Najlepiej w sobotę.",
+        "i) Niestety rejsy są już zakończone.",
+        "j) Niestety nie, bilet na pociąg kupuje się osobno."
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "d) Do kiedy odbywają się rejsy?",
+          "answer": "b) Do kiedy odbywają się rejsy?",
           "options": [
-            "a) Niestety rejsy są już zakończone.",
-            "b) W takim razie kupię go na dworcu.",
-            "c) Nie, proszę mi wytłumaczyć, jak tam dojść.",
-            "d) Do kiedy odbywają się rejsy?",
-            "e) Najlepiej w sobotę.",
+            "a) Nie, proszę mi wytłumaczyć, jak tam dojść.",
+            "b) Do kiedy odbywają się rejsy?",
+            "c) Czy mogę kupić bilet na pociąg razem z biletem na rejs?",
+            "d) W takim razie kupię go na dworcu.",
+            "e) Przepraszam, to chyba pomyłka.",
             "f) Wolałbym ten o jedenastej.",
-            "g) Czy mogę kupić bilet na pociąg razem z biletem na rejs?",
-            "h) Przepraszam, to chyba pomyłka.",
-            "i) Niestety nie, bilet na pociąg kupuje się osobno.",
-            "j) Dziękuję bardzo, już wszystko wiem."
+            "g) Dziękuję bardzo, już wszystko wiem.",
+            "h) Najlepiej w sobotę.",
+            "i) Niestety rejsy są już zakończone.",
+            "j) Niestety nie, bilet na pociąg kupuje się osobno."
           ],
           "explanation": "Pracownica odpowiada „Do końca września”, więc turysta pytał o termin sezonu. „Niestety rejsy są już zakończone” przeczy jej odpowiedzi.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "e) Najlepiej w sobotę.",
+          "answer": "h) Najlepiej w sobotę.",
           "options": [
-            "a) Niestety rejsy są już zakończone.",
-            "b) W takim razie kupię go na dworcu.",
-            "c) Nie, proszę mi wytłumaczyć, jak tam dojść.",
-            "d) Do kiedy odbywają się rejsy?",
-            "e) Najlepiej w sobotę.",
+            "a) Nie, proszę mi wytłumaczyć, jak tam dojść.",
+            "b) Do kiedy odbywają się rejsy?",
+            "c) Czy mogę kupić bilet na pociąg razem z biletem na rejs?",
+            "d) W takim razie kupię go na dworcu.",
+            "e) Przepraszam, to chyba pomyłka.",
             "f) Wolałbym ten o jedenastej.",
-            "g) Czy mogę kupić bilet na pociąg razem z biletem na rejs?",
-            "h) Przepraszam, to chyba pomyłka.",
-            "i) Niestety nie, bilet na pociąg kupuje się osobno.",
-            "j) Dziękuję bardzo, już wszystko wiem."
+            "g) Dziękuję bardzo, już wszystko wiem.",
+            "h) Najlepiej w sobotę.",
+            "i) Niestety rejsy są już zakończone.",
+            "j) Niestety nie, bilet na pociąg kupuje się osobno."
           ],
           "explanation": "Pracownica pyta, który dzień interesuje turystę. „Najlepiej w sobotę” jest bezpośrednią odpowiedzią.",
           "grammar_point": "slownictwo"
@@ -746,106 +760,106 @@
           "id": "el1-3",
           "answer": "f) Wolałbym ten o jedenastej.",
           "options": [
-            "a) Niestety rejsy są już zakończone.",
-            "b) W takim razie kupię go na dworcu.",
-            "c) Nie, proszę mi wytłumaczyć, jak tam dojść.",
-            "d) Do kiedy odbywają się rejsy?",
-            "e) Najlepiej w sobotę.",
+            "a) Nie, proszę mi wytłumaczyć, jak tam dojść.",
+            "b) Do kiedy odbywają się rejsy?",
+            "c) Czy mogę kupić bilet na pociąg razem z biletem na rejs?",
+            "d) W takim razie kupię go na dworcu.",
+            "e) Przepraszam, to chyba pomyłka.",
             "f) Wolałbym ten o jedenastej.",
-            "g) Czy mogę kupić bilet na pociąg razem z biletem na rejs?",
-            "h) Przepraszam, to chyba pomyłka.",
-            "i) Niestety nie, bilet na pociąg kupuje się osobno.",
-            "j) Dziękuję bardzo, już wszystko wiem."
+            "g) Dziękuję bardzo, już wszystko wiem.",
+            "h) Najlepiej w sobotę.",
+            "i) Niestety rejsy są już zakończone.",
+            "j) Niestety nie, bilet na pociąg kupuje się osobno."
           ],
           "explanation": "W sobotę są dwa rejsy, więc turysta wybiera jeden z nich. Zaraz potem zadaje kolejne pytanie.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "g) Czy mogę kupić bilet na pociąg razem z biletem na rejs?",
+          "answer": "c) Czy mogę kupić bilet na pociąg razem z biletem na rejs?",
           "options": [
-            "a) Niestety rejsy są już zakończone.",
-            "b) W takim razie kupię go na dworcu.",
-            "c) Nie, proszę mi wytłumaczyć, jak tam dojść.",
-            "d) Do kiedy odbywają się rejsy?",
-            "e) Najlepiej w sobotę.",
+            "a) Nie, proszę mi wytłumaczyć, jak tam dojść.",
+            "b) Do kiedy odbywają się rejsy?",
+            "c) Czy mogę kupić bilet na pociąg razem z biletem na rejs?",
+            "d) W takim razie kupię go na dworcu.",
+            "e) Przepraszam, to chyba pomyłka.",
             "f) Wolałbym ten o jedenastej.",
-            "g) Czy mogę kupić bilet na pociąg razem z biletem na rejs?",
-            "h) Przepraszam, to chyba pomyłka.",
-            "i) Niestety nie, bilet na pociąg kupuje się osobno.",
-            "j) Dziękuję bardzo, już wszystko wiem."
+            "g) Dziękuję bardzo, już wszystko wiem.",
+            "h) Najlepiej w sobotę.",
+            "i) Niestety rejsy są już zakończone.",
+            "j) Niestety nie, bilet na pociąg kupuje się osobno."
           ],
           "explanation": "Turysta dowiaduje się, że trzeba wrócić pociągiem, i pyta o wspólny bilet. Pracownica odpowiada na to pytanie.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "i) Niestety nie, bilet na pociąg kupuje się osobno.",
+          "answer": "j) Niestety nie, bilet na pociąg kupuje się osobno.",
           "options": [
-            "a) Niestety rejsy są już zakończone.",
-            "b) W takim razie kupię go na dworcu.",
-            "c) Nie, proszę mi wytłumaczyć, jak tam dojść.",
-            "d) Do kiedy odbywają się rejsy?",
-            "e) Najlepiej w sobotę.",
+            "a) Nie, proszę mi wytłumaczyć, jak tam dojść.",
+            "b) Do kiedy odbywają się rejsy?",
+            "c) Czy mogę kupić bilet na pociąg razem z biletem na rejs?",
+            "d) W takim razie kupię go na dworcu.",
+            "e) Przepraszam, to chyba pomyłka.",
             "f) Wolałbym ten o jedenastej.",
-            "g) Czy mogę kupić bilet na pociąg razem z biletem na rejs?",
-            "h) Przepraszam, to chyba pomyłka.",
-            "i) Niestety nie, bilet na pociąg kupuje się osobno.",
-            "j) Dziękuję bardzo, już wszystko wiem."
+            "g) Dziękuję bardzo, już wszystko wiem.",
+            "h) Najlepiej w sobotę.",
+            "i) Niestety rejsy są już zakończone.",
+            "j) Niestety nie, bilet na pociąg kupuje się osobno."
           ],
           "explanation": "Odpowiedź przeczy pytaniu o wspólny bilet: pociąg i rejs kupuje się osobno. Pasuje do pytania z poprzedniej repliki.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "b) W takim razie kupię go na dworcu.",
+          "answer": "d) W takim razie kupię go na dworcu.",
           "options": [
-            "a) Niestety rejsy są już zakończone.",
-            "b) W takim razie kupię go na dworcu.",
-            "c) Nie, proszę mi wytłumaczyć, jak tam dojść.",
-            "d) Do kiedy odbywają się rejsy?",
-            "e) Najlepiej w sobotę.",
+            "a) Nie, proszę mi wytłumaczyć, jak tam dojść.",
+            "b) Do kiedy odbywają się rejsy?",
+            "c) Czy mogę kupić bilet na pociąg razem z biletem na rejs?",
+            "d) W takim razie kupię go na dworcu.",
+            "e) Przepraszam, to chyba pomyłka.",
             "f) Wolałbym ten o jedenastej.",
-            "g) Czy mogę kupić bilet na pociąg razem z biletem na rejs?",
-            "h) Przepraszam, to chyba pomyłka.",
-            "i) Niestety nie, bilet na pociąg kupuje się osobno.",
-            "j) Dziękuję bardzo, już wszystko wiem."
+            "g) Dziękuję bardzo, już wszystko wiem.",
+            "h) Najlepiej w sobotę.",
+            "i) Niestety rejsy są już zakończone.",
+            "j) Niestety nie, bilet na pociąg kupuje się osobno."
           ],
           "explanation": "Turysta reaguje na informację, że bilet kupuje się osobno, i decyduje, gdzie go kupi. „W takim razie” wskazuje wniosek.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "c) Nie, proszę mi wytłumaczyć, jak tam dojść.",
+          "answer": "a) Nie, proszę mi wytłumaczyć, jak tam dojść.",
           "options": [
-            "a) Niestety rejsy są już zakończone.",
-            "b) W takim razie kupię go na dworcu.",
-            "c) Nie, proszę mi wytłumaczyć, jak tam dojść.",
-            "d) Do kiedy odbywają się rejsy?",
-            "e) Najlepiej w sobotę.",
+            "a) Nie, proszę mi wytłumaczyć, jak tam dojść.",
+            "b) Do kiedy odbywają się rejsy?",
+            "c) Czy mogę kupić bilet na pociąg razem z biletem na rejs?",
+            "d) W takim razie kupię go na dworcu.",
+            "e) Przepraszam, to chyba pomyłka.",
             "f) Wolałbym ten o jedenastej.",
-            "g) Czy mogę kupić bilet na pociąg razem z biletem na rejs?",
-            "h) Przepraszam, to chyba pomyłka.",
-            "i) Niestety nie, bilet na pociąg kupuje się osobno.",
-            "j) Dziękuję bardzo, już wszystko wiem."
+            "g) Dziękuję bardzo, już wszystko wiem.",
+            "h) Najlepiej w sobotę.",
+            "i) Niestety rejsy są już zakończone.",
+            "j) Niestety nie, bilet na pociąg kupuje się osobno."
           ],
           "explanation": "Pracownica pyta, czy turysta zna drogę. Odpowiedź „Nie” i prośba o wyjaśnienie logicznie prowadzą do opisu trasy.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "j) Dziękuję bardzo, już wszystko wiem.",
+          "answer": "g) Dziękuję bardzo, już wszystko wiem.",
           "options": [
-            "a) Niestety rejsy są już zakończone.",
-            "b) W takim razie kupię go na dworcu.",
-            "c) Nie, proszę mi wytłumaczyć, jak tam dojść.",
-            "d) Do kiedy odbywają się rejsy?",
-            "e) Najlepiej w sobotę.",
+            "a) Nie, proszę mi wytłumaczyć, jak tam dojść.",
+            "b) Do kiedy odbywają się rejsy?",
+            "c) Czy mogę kupić bilet na pociąg razem z biletem na rejs?",
+            "d) W takim razie kupię go na dworcu.",
+            "e) Przepraszam, to chyba pomyłka.",
             "f) Wolałbym ten o jedenastej.",
-            "g) Czy mogę kupić bilet na pociąg razem z biletem na rejs?",
-            "h) Przepraszam, to chyba pomyłka.",
-            "i) Niestety nie, bilet na pociąg kupuje się osobno.",
-            "j) Dziękuję bardzo, już wszystko wiem."
+            "g) Dziękuję bardzo, już wszystko wiem.",
+            "h) Najlepiej w sobotę.",
+            "i) Niestety rejsy są już zakończone.",
+            "j) Niestety nie, bilet na pociąg kupuje się osobno."
           ],
           "explanation": "Po opisie drogi turysta dziękuje i mówi, że już wie, co robić. To naturalne zakończenie rozmowy.",
           "grammar_point": "slownictwo"

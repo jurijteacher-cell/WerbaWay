@@ -144,14 +144,18 @@
           "id": "g3-1",
           "prompt": "On chciał zostać w domu. → oni",
           "answer": "Oni chcieli zostać w domu.",
-          "accept": ["Chcieli zostać w domu."],
+          "accept": [
+            "Chcieli zostać w domu."
+          ],
           "grammar_point": "ec-liczba-mnoga"
         },
         {
           "id": "g3-2",
           "prompt": "Ona chciała zostać w domu. → one",
           "answer": "One chciały zostać w domu.",
-          "accept": ["Chciały zostać w domu."],
+          "accept": [
+            "Chciały zostać w domu."
+          ],
           "grammar_point": "ec-liczba-mnoga"
         },
         {
@@ -190,15 +194,15 @@
       "title": "4. Chłopcy czy dziewczyny",
       "instruction": "Wstaw właściwą formę. Trzy słowa w banku nie pasują nigdzie.",
       "bank": [
-        "chcieli",
-        "chciały",
         "wiedzieli",
-        "wiedziały",
-        "mieli",
+        "chcieli",
+        "widziały",
+        "chciały",
         "miały",
         "widzieli",
-        "widziały",
-        "mieliśmy"
+        "wiedziały",
+        "mieliśmy",
+        "mieli"
       ],
       "items": [
         {

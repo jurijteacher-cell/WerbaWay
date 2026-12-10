@@ -10,7 +10,16 @@
       "exercise_type": "drag-and-drop",
       "title": "1. Słownictwo w nowych sytuacjach",
       "instruction": "Wstaw słowo w lukę. Dwa słowa w banku nie pasują nigdzie.",
-      "bank": ["brakuje", "rat", "promocja", "używany", "odłożyliśmy", "nie ma sensu", "paragon", "gwarancja"],
+      "bank": [
+        "nie ma sensu",
+        "promocja",
+        "rat",
+        "paragon",
+        "używany",
+        "brakuje",
+        "gwarancja",
+        "odłożyliśmy"
+      ],
       "items": [
         {
           "id": "h1-1",
@@ -146,7 +155,9 @@
           "id": "h3-6",
           "prompt": "W pudełku są dwa jajka. → Do ciasta trzeba…",
           "answer": "Do ciasta trzeba pięciu jajek.",
-          "accept": ["Do ciasta trzeba pięciu jaj."],
+          "accept": [
+            "Do ciasta trzeba pięciu jaj."
+          ],
           "grammar_point": "ilosc-dopelniacz"
         }
       ]

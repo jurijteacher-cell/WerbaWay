@@ -51,6 +51,22 @@ def option_positions(b):
     return idxs, sizes, len(opt_sets) == 1 and len(idxs) > 1
 
 
+def bank_positions(b):
+    """Банк слів на весь блок (поле bank, пункти без власних options): позиції відповідей у банку.
+    Банк, записаний у порядку відповідей (Юра, 10.12.2026: «правильні відповіді попорядку»), — та сама підказка."""
+    bank = b.get("bank")
+    if not isinstance(bank, list) or len(bank) < 3 or not all(isinstance(x, str) for x in bank):
+        return [], [], True
+    idxs = []
+    for it in b.get("items") or []:
+        if not isinstance(it, dict) or it.get("options"):
+            continue
+        a, _ = answers(it)
+        if a is not None and a in bank:
+            idxs.append(bank.index(a))
+    return idxs, [len(bank)] * len(idxs), True
+
+
 def position_problem(idxs, sizes, shared=False):
     """Текст проблеми, якщо позицію правильної відповіді можна вгадати без знання теми."""
     if len(idxs) < 3:
@@ -70,6 +86,15 @@ def position_problem(idxs, sizes, shared=False):
             top = max(idxs.count(p) for p in set(idxs))
             if top / len(idxs) > 0.7:
                 return "jedna pozycja ciągnie %d z %d poprawnych: %s" % (top, len(idxs), idxs)
+    if shared and len(set(idxs)) >= 4:
+        pairs = len(idxs) - 1
+        up = sum(idxs[i] < idxs[i + 1] for i in range(pairs))
+        down = sum(idxs[i] > idxs[i + 1] for i in range(pairs))
+        step = sum(abs(idxs[i + 1] - idxs[i]) == 1 for i in range(pairs))
+        if up / pairs >= 0.75 or down / pairs >= 0.75:
+            return "bank ułożony prawie w kolejności odpowiedzi: %s" % idxs
+        if step / pairs >= 0.6 and sizes[0] >= 6:
+            return "odpowiedzi stoją w banku obok siebie po kolei: %s" % idxs
     if len(set(idxs)) > 1:
         if all(idxs[i] <= idxs[i + 1] for i in range(len(idxs) - 1)):
             return "poprawne idą po kolei w dół listy: %s" % idxs
@@ -84,7 +109,7 @@ def check_layout(name, b, errs, warns):
     t = b.get("exercise_type") or b.get("task_type")
     bid = b.get("block_id", "?")
     items = b.get("items", [])
-    problem = position_problem(*option_positions(b))
+    problem = position_problem(*option_positions(b)) or position_problem(*bank_positions(b))
     if problem:
         errs.append(f"{name}:{bid}: {problem} — `python3 scripts/shuffle_options.py {name.rsplit('-', 1)[0]}`")
     if t == "cloze-text":
@@ -138,6 +163,10 @@ def mock_positions(t):
         return idxs, sizes, False
     if lay == "cloze":
         bank = t.get("bank")
+        words = t.get("bank_words")
+        if isinstance(words, list) and words and not bank:
+            idxs = [words.index(g["answer"]) for g in (t.get("gaps") or []) if isinstance(g, dict) and g.get("answer") in words]
+            return idxs, [len(words)] * len(idxs), True
         if not isinstance(bank, list) or not bank or not isinstance(bank[0], dict):
             return [], [], True
         keys = [b.get("key") for b in bank]
