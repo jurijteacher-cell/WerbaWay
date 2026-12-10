@@ -648,6 +648,9 @@
     transition: border-color .2s var(--ww-ease), transform .15s var(--ww-ease);
   }
   .ww-dock-toggle:hover { border-color: var(--ww-violet); }
+  /* учень: «Дошка» поруч із чатом — зелена крапка, коли дошка відкрита для нього */
+  .ww-dock-toggle, .ww-dock-board-btn { position: relative; }
+  .ww-dock-board-dot { position: absolute; top: 5px; right: 5px; width: 9px; height: 9px; border-radius: 99px; background: var(--ww-ok); border: 2px solid var(--ww-paper); }
   @media (min-width: 1024px) {
     .ww-dock-launch { right: 0; top: 50%; flex-direction: column; gap: 6px; transform: translateY(-50%); }
     .ww-dock-toggle { padding: 12px 10px; border-right: 0; border-radius: var(--ww-r) 0 0 var(--ww-r); writing-mode: vertical-rl; }

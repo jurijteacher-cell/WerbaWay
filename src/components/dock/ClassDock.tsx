@@ -18,6 +18,7 @@ import {
 } from '@/lib/dock/protocol';
 import { useDock } from './DockChannel';
 import { WordsPanel } from './WordsPanel';
+import { openStudentBoard, useStudentBoardState } from '@/lib/board/student-bridge';
 
 const LS_KEY = 'ww.dock';
 const LS_SOUND = 'ww.dock.sound';
@@ -126,6 +127,10 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, i
 
   const [open, setOpen] = useState(!!defaultOpen);
   const [tab, setTab] = useState<'chat' | 'words'>('chat');
+  // учень: кнопка «Дошка» поруч із чатом (стан — від StudentBoard)
+  const board = useStudentBoardState();
+  const boardLabel =
+    board === 'accepted' ? t('Відкрити дошку викладача') : board === 'invited' ? t('Викладач запрошує вас на дошку') : t('Дошка');
   const [width, setWidth] = useState(W_DEF);
   const [desktop, setDesktop] = useState(true);
   const [msgs, setMsgs] = useState<LocalChat[]>([]);
@@ -568,6 +573,14 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, i
               <span className="ww-dock-toggle-text">{t('Дошка')}</span>
             </a>
           )}
+          {role === 'student' && (
+            <button type="button" className="ww-dock-toggle" onClick={openStudentBoard} aria-label={boardLabel} title={boardLabel} data-testid="dock-student-board" data-board={board}>
+              <LayoutDashboard size={20} aria-hidden="true" />
+              <span className="ww-dock-toggle-text">{t('Дошка')}</span>
+              {board === 'accepted' && <i className="ww-dock-board-dot" aria-hidden="true" />}
+              {board === 'invited' && <span className="ww-dock-badge">1</span>}
+            </button>
+          )}
         </div>
       )}
       {open && (
@@ -596,6 +609,12 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, i
               <a href={`/teacher/board?add=${studentId}`} target="_blank" rel="noopener" className="ww-dock-close" aria-label={t('Дошка')} title={t('Дошка: запросити цього учня')} data-testid="dock-head-board">
                 <LayoutDashboard size={18} aria-hidden="true" />
               </a>
+            )}
+            {role === 'student' && (
+              <button type="button" className="ww-dock-close ww-dock-board-btn" onClick={() => { if (!desktop) toggle(false); openStudentBoard(); }} aria-label={boardLabel} title={boardLabel} data-testid="dock-head-student-board" data-board={board}>
+                <LayoutDashboard size={18} aria-hidden="true" />
+                {board !== 'none' && board !== 'declined' && <i className="ww-dock-board-dot" aria-hidden="true" />}
+              </button>
             )}
             <button type="button" className="ww-dock-close" onClick={() => toggle(false)} aria-label={desktop ? t('Закрити чат') : t('Згорнути')}>
               {desktop ? <X size={18} aria-hidden="true" /> : <span>{t('Згорнути')}</span>}

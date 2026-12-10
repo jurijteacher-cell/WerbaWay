@@ -49,7 +49,7 @@ test('стікер викладача з’являється й рухаєть�
 
   // F5 учня — дошка та сама
   await stu.reload();
-  await stu.getByTestId('board-chip').click();
+  await stu.getByTestId('dock-student-board').click();
   await expect(stu.locator('[data-el]', { hasText: 'Dzień dobry' })).toBeVisible();
   expect(errors, errors.join('\n')).toEqual([]);
 });

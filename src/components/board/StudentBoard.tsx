@@ -8,6 +8,7 @@ import { toHtml } from '@/lib/board/rich';
 import { useDock } from '@/components/dock/DockChannel';
 import { Board, FileCard } from './Board';
 import { useBoardChannel } from './BoardChannel';
+import { registerBoardOpener, setStudentBoardState } from '@/lib/board/student-bridge';
 
 type Status = 'none' | 'invited' | 'accepted' | 'declined';
 
@@ -141,6 +142,25 @@ export function StudentBoard({ studentId, name }: { studentId: string; name?: st
     return () => document.removeEventListener('keydown', onKey);
   }, [open]);
 
+  // кнопка «Дошка» в чаті: прийнятий — відкрити; запрошений — прийняти й відкрити; інакше — коротка підказка
+  const [hint, setHint] = useState<string | null>(null);
+  useEffect(() => {
+    setStudentBoardState(status);
+  }, [status]);
+  useEffect(() => () => setStudentBoardState('none'), []);
+  const opener = useRef<() => void>(() => undefined);
+  opener.current = () => {
+    if (status === 'accepted') setOpen(true);
+    else if (status === 'invited') void respond(true);
+    else setHint(status === 'declined' ? t('Ви відмовилися від дошки. Попросіть викладача запросити вас знову.') : t('Дошку відкриває викладач. Щойно він вас запросить, вона з’явиться тут.'));
+  };
+  useEffect(() => registerBoardOpener(() => opener.current()), []);
+  useEffect(() => {
+    if (!hint) return;
+    const tm = setTimeout(() => setHint(null), 6000);
+    return () => clearTimeout(tm);
+  }, [hint]);
+
   const onSize = useCallback(
     (w: number, h: number) => {
       size.current = { w, h };
@@ -153,6 +173,18 @@ export function StudentBoard({ studentId, name }: { studentId: string; name?: st
     []
   );
 
+  if (hint && status !== 'invited') {
+    return (
+      <div className="ww-board-invite" role="status" data-testid="board-hint">
+        <p className="ww-board-invite-sub" style={{ marginTop: 0 }}>{hint}</p>
+        <div className="ww-board-invite-actions">
+          <button type="button" className="ww-btn ww-btn-secondary ww-btn-sm" onClick={() => setHint(null)}>
+            {t('Зрозуміло')}
+          </button>
+        </div>
+      </div>
+    );
+  }
   if (status === 'invited') {
     return (
       <div className="ww-board-invite" role="alertdialog" aria-labelledby="ww-board-invite-t" data-testid="board-invite">
@@ -181,11 +213,6 @@ export function StudentBoard({ studentId, name }: { studentId: string; name?: st
   };
   return (
     <>
-      {!open && (
-        <button type="button" className="ww-board-chip" onClick={() => setOpen(true)} data-testid="board-chip">
-          {t('Дошка')} <i aria-hidden="true" />
-        </button>
-      )}
       {open && (
         <div className="ww-boardscreen" role="dialog" aria-modal="true" aria-label={t('Дошка викладача')} data-testid="student-board">
           <div className="ww-boardscreen-bar">
