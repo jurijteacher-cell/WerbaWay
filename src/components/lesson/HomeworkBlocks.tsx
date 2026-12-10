@@ -1,6 +1,6 @@
 import type { PageBlock } from '@/lib/pages/pages';
 import { Blocks } from './LessonBlocks';
-import { WRITE_RE, plainText } from '@/lib/write-task';
+import { isWriteTask, plainText } from '@/lib/write-task';
 import { WrittenAnswer } from './WrittenAnswer';
 
 /**
@@ -26,7 +26,7 @@ export function HomeworkBlocks({ slug, secId, blocks }: { slug: string; secId: s
         const text = b.k === 'html' ? plainText(b.html) : '';
         const h3 = b.k === 'html' ? b.html.match(/<h3\b[^>]*>([\s\S]*?)<\/h3>/i) : null;
         if (h3) heading = plainText(h3[1]) || heading;
-        const write = b.k === 'html' && WRITE_RE.test(text);
+        const write = b.k === 'html' && isWriteTask(text);
         const key = write ? `${secId}~hw-w${n++}` : '';
         return (
           <div key={i}>

@@ -30,9 +30,9 @@ export function SendToTeacher({ text, attempt }: Props) {
   const input = useRef<HTMLInputElement>(null);
 
   const trimmed = text.trim();
-  // письмове завдання (а не коротка відповідь на питання) — можна перевірити з AI «як на іспиті»
-  const isWriting =
-    attempt.itemType === 'writing' || /\b(napisz|opisz|list|e-?mail|wiadomoś|ogłoszeni|zaproszeni|notatk|opowiadani|recenzj)/i.test(attempt.prompt ?? '');
+  // будь-яка вільна відповідь викладачеві — письмове завдання: AI-перевірка скрізь (Юра, 10.12.2026);
+  // для коротких «кілька речень» AiWritingCheck сам вмикає м'який режим
+  const isWriting = true;
   const [lessonId, setLessonId] = useState<string | null>(null);
   useEffect(() => {
     setLessonId(/\/embed\/([^/]+)\//.exec(window.location.pathname)?.[1] ?? null);

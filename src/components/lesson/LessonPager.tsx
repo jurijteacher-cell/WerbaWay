@@ -30,6 +30,7 @@ export function LessonPager({
   onPage,
   goto,
   progress,
+  writing = false,
   student,
 }: {
   /** «Дивитися»: сторінка учня — око в навігації */
@@ -41,6 +42,8 @@ export function LessonPager({
    * Без нього (гість за посиланням, викладач, «Дивитися») лишається проста відмітка відвіданих.
    */
   progress?: { done: string[] };
+  /** поле «Письмова відповідь» з AI-перевіркою під письмовими завданнями — для всіх з акаунтом, і для викладача теж */
+  writing?: boolean;
   /** режим «Дивитися учня»: вправи лише показують відповіді учня; відвідані/URL/маячок не чіпаємо */
   watch?: boolean;
   /** викликається, коли сторінку перегорнули в самому блокноті */
@@ -355,7 +358,7 @@ export function LessonPager({
           )}
         </div>
 
-        {tracked && needsWriting(page) && <WrittenAnswer
+        {(tracked || (writing && !watch)) && needsWriting(page) && <WrittenAnswer
             key={page.key}
             slug={slug}
             pageKey={page.key}

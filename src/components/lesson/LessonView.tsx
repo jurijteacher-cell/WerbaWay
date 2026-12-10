@@ -115,6 +115,7 @@ export function LessonView({ page, mode, hw, pageIndex = 0, teacherNotes, public
 
       {mode === 'lecture' && (
         <LessonPager
+          writing={!publicBase}
           slug={meta.slug}
           pages={book}
           initial={pageIndex}
@@ -131,7 +132,7 @@ export function LessonView({ page, mode, hw, pageIndex = 0, teacherNotes, public
             <article className="lp-prose">
               {homework.map((s, i) => (
                 <section key={s.id} data-hw-idx={i}>
-                  {writing ? <HomeworkBlocks slug={meta.slug} secId={s.id} blocks={s.blocks} /> : <Blocks blocks={s.blocks} />}
+                  {writing ?? !publicBase ? <HomeworkBlocks slug={meta.slug} secId={s.id} blocks={s.blocks} /> : <Blocks blocks={s.blocks} />}
                 </section>
               ))}
               <HwPageBeacon />

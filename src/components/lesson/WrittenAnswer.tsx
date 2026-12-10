@@ -8,11 +8,11 @@ import { MAX_PHOTOS, composeAnswer } from '@/lib/answer-photos';
 import { uploadPhoto, type UploadedPhoto } from '@/lib/image-shrink';
 import { AiWritingCheck } from '@/components/exercises/AiWritingCheck';
 
-import { WRITE_RE } from '@/lib/write-task';
+import { isWriteTask, plainText } from '@/lib/write-task';
 
 export function needsWriting(page: BookPage): boolean {
   if (page.kind !== 'text') return false;
-  return page.blocks.some((b) => b.k === 'html' && WRITE_RE.test(b.html.replace(/<[^>]+>/g, ' ')));
+  return page.blocks.some((b) => b.k === 'html' && isWriteTask(plainText(b.html)));
 }
 
 type Draft = { text: string; photos: UploadedPhoto[]; sent: string | null };
