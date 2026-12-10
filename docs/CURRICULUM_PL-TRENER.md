@@ -19,7 +19,7 @@
 | **Блок B. М'язи й вправи по групах** | | |
 | 04 | Nogi i pośladki | опубліковано 13.11.2026 (`pl-trener-04-nogi-i-posladki`) |
 | 05 | Plecy | опубліковано 13.11.2026 (`pl-trener-05-plecy`) |
-| 06 | Klatka piersiowa i barki | план |
+| 06 | Klatka piersiowa i barki | опубліковано 10.12.2026 (`pl-trener-06-klatka-i-barki`) |
 | 07 | Ramiona i przedramiona | план |
 | 08 | Brzuch i core | план |
 | **Блок C. Тренування** | | |
@@ -45,6 +45,13 @@
 - 05 · Plecy — 34 слова; граматика: stopień wyższy przysłówków i przymiotników (szerzej, wolniej, lżejszy, niż / od / coraz), zanim / aż (dopóki nie) / jeśli, kiedy + dk./ndk.
 - Сюжет: Danylo, klub „Forma”, pani Ewa (kolano), Marek (kierowca, ból krzyża), kierowniczka pani Karolina.
 - Без e1/e2 і аудіо, як у 01–02; діалог-зразок c1 читає викладач.
+
+## Лекція 06: що зроблено (10.12.2026)
+- Перша лекція курсу за `GRAMMAR_METHOD` (порції, `gz`, t1/t2, el1/el2); 01–05 у старому форматі «część 1/2» — переробляти лише за замовленням Юри.
+- 36 слів / 5 груп (Mięśnie klatki i barków · Staw i kości · Ćwiczenia · Sprzęt i asekuracja · Polecenia i technika).
+- Граматика (довідник `docs/ref/zeby.md`): ① żeby + bezokolicznik (та сама особа), żeby nie, aby, po to, żeby → виняток: дієслова руху без żeby; ② żeby(-m/-ś/-śmy/-ście) + форма на -ł (інша особа); ③ chcieć / prosić / zależeć / radzić / ważne, żeby. Пастки: *żeby ty*, *dla tego, żeby*, *plecy* ≠ плечі.
+- Сюжет: Danylo, новий клієнт Oskar (22, студент; біль у правому плечі → фізіотерапевт), Ola асекурує; pani Karolina — керівниця («Forma»). Відео ДЗ: Szymon Moszny `rqQGf7Omg-Q`.
+- Для уроку 07 (Ramiona i przedramiona): Оскар після фізіотерапевта; граматика-кандидат — tryb przypuszczający / gdyby (поради клієнту) або aspekt w rozkazie.
 
 ## Відкриті питання
 - Аудіювання в лекціях немає (25.11.2026); діалог-зразок c1 — текстом (`read-then-play`).

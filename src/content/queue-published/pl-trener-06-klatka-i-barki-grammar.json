@@ -1,0 +1,970 @@
+{
+ "lesson_id": "pl-trener-06-klatka-i-barki",
+ "exercise_type": "fill-in-blank",
+ "title": "Żeby: po co ćwiczymy i czego chce trener",
+ "instruction": "Zadania do tekstu, słowa, trzy porcje gramatyki z żeby, pułapki, ćwiczenie zbiorcze i elementy języka.",
+ "estimated_minutes": 40,
+ "blocks": [
+  {
+   "block_id": "t1",
+   "part": 1,
+   "exercise_type": "ordering",
+   "title": "Tekst 1. Ułóż w kolejności",
+   "instruction": "Co było najpierw, a co potem? Klikaj zdania po kolei.",
+   "items": [
+    {
+     "id": "t1-1",
+     "prompt": "Oskar rozgrzewa barki gumą.",
+     "grammar_point": "czytanie"
+    },
+    {
+     "id": "t1-2",
+     "prompt": "Oskar robi serię z samym gryfem.",
+     "grammar_point": "czytanie"
+    },
+    {
+     "id": "t1-3",
+     "prompt": "Ola staje za ławką i asekuruje Oskara.",
+     "grammar_point": "czytanie"
+    },
+    {
+     "id": "t1-4",
+     "prompt": "Oskar wyciska sztangę nad głowę na stojąco.",
+     "grammar_point": "czytanie"
+    },
+    {
+     "id": "t1-5",
+     "prompt": "Oskar unosi bokiem hantle po pięć kilogramów.",
+     "grammar_point": "czytanie"
+    },
+    {
+     "id": "t1-6",
+     "prompt": "Oskar mówi, że od tygodnia boli go prawy bark.",
+     "grammar_point": "czytanie"
+    }
+   ]
+  },
+  {
+   "block_id": "t2",
+   "part": 1,
+   "exercise_type": "cloze-text",
+   "title": "Tekst 2. Streszczenie treningu",
+   "instruction": "Wpisz brakujące słowa. W nawiasie podpowiedź.",
+   "text": "Oskar chce mieć na wakacje dużą {t2-1} (część ciała). Na początku rozgrzewa gumą stożek {t2-2} (cztery małe mięśnie). Na ławce ściąga {t2-3} i lekko wypina klatkę. Danylo chce, {t2-4} Oskar najpierw zrobił serię z samym gryfem. Przy cięższej serii Ola stoi za ławką i {t2-5} Oskara (pomaga, jeśli trzeba). W wyciskaniu żołnierskim Oskar napina brzuch, żeby nie {t2-6} pleców do tyłu. Hantle unosi bokiem do wysokości {t2-7}. Ból w nocy to sygnał, żeby {t2-8} do lekarza.",
+   "items": [
+    {
+     "id": "t2-1",
+     "answer": "klatę",
+     "grammar_point": "czytanie",
+     "hint": "potocznie",
+     "accept": [
+      "klatkę"
+     ]
+    },
+    {
+     "id": "t2-2",
+     "answer": "rotatorów",
+     "grammar_point": "czytanie",
+     "hint": "stożek czego?"
+    },
+    {
+     "id": "t2-3",
+     "answer": "łopatki",
+     "grammar_point": "czytanie",
+     "hint": "kości z tyłu"
+    },
+    {
+     "id": "t2-4",
+     "answer": "żeby",
+     "grammar_point": "zeby-zyczenie",
+     "hint": "spójnik",
+     "explanation": "Chcieć, żeby + inna osoba (Oskar) + forma na -ł: żeby zrobił."
+    },
+    {
+     "id": "t2-5",
+     "answer": "asekuruje",
+     "grammar_point": "czytanie",
+     "hint": "czasownik, 3. os."
+    },
+    {
+     "id": "t2-6",
+     "answer": "wyginać",
+     "grammar_point": "zeby-cel",
+     "hint": "bezokolicznik",
+     "explanation": "Ten sam podmiot (Oskar napina, Oskar się nie wygina) → żeby nie + bezokolicznik."
+    },
+    {
+     "id": "t2-7",
+     "answer": "barków",
+     "grammar_point": "czytanie",
+     "hint": "do wysokości czego?"
+    },
+    {
+     "id": "t2-8",
+     "answer": "pójść",
+     "grammar_point": "zeby-cel",
+     "hint": "bezokolicznik",
+     "accept": [
+      "iść"
+     ],
+     "explanation": "Sygnał, żeby + bezokolicznik: żeby pójść."
+    }
+   ]
+  },
+  {
+   "block_id": "g1",
+   "exercise_type": "matching",
+   "title": "1. Połącz słowo z opisem",
+   "instruction": "Kliknij słowo po lewej, a potem jego opis po prawej.",
+   "items": [
+    {
+     "id": "g1-1",
+     "left": "mięsień piersiowy większy",
+     "right": "duży mięsień z przodu klatki",
+     "grammar_point": "slownictwo"
+    },
+    {
+     "id": "g1-2",
+     "left": "boczny akton",
+     "right": "unosi rękę w bok",
+     "grammar_point": "slownictwo"
+    },
+    {
+     "id": "g1-3",
+     "left": "stożek rotatorów",
+     "right": "cztery małe mięśnie wokół stawu ramiennego",
+     "grammar_point": "slownictwo"
+    },
+    {
+     "id": "g1-4",
+     "left": "mostek",
+     "right": "płaska kość na środku klatki",
+     "grammar_point": "slownictwo"
+    },
+    {
+     "id": "g1-5",
+     "left": "wyciskanie żołnierskie",
+     "right": "sztanga nad głowę na stojąco",
+     "grammar_point": "slownictwo"
+    },
+    {
+     "id": "g1-6",
+     "left": "rozpiętki",
+     "right": "ręce na boki i z powrotem nad klatkę",
+     "grammar_point": "slownictwo"
+    },
+    {
+     "id": "g1-7",
+     "left": "asekuracja",
+     "right": "druga osoba pilnuje ciężkiej serii",
+     "grammar_point": "slownictwo"
+    },
+    {
+     "id": "g1-8",
+     "left": "zacisk",
+     "right": "trzyma talerze na gryfie",
+     "grammar_point": "slownictwo"
+    }
+   ]
+  },
+  {
+   "block_id": "g2",
+   "exercise_type": "fill-in-blank",
+   "title": "Po co? Żeby + bezokolicznik",
+   "instruction": "Ten sam człowiek robi obie rzeczy. Wybierz dobrą formę.",
+   "items": [
+    {
+     "id": "g2-1",
+     "text": "Weź gumę, ___ barki przed wyciskaniem.",
+     "answer": "żeby rozgrzać",
+     "grammar_point": "zeby-cel",
+     "options": [
+      "że rozgrzać",
+      "żeby rozgrzewasz",
+      "żeby rozgrzać"
+     ],
+     "explanation": "Cel, ta sama osoba (ty) → żeby + bezokolicznik."
+    },
+    {
+     "id": "g2-2",
+     "text": "Ściągnij łopatki, ___ stabilne barki.",
+     "answer": "żeby mieć",
+     "grammar_point": "zeby-cel",
+     "options": [
+      "żeby masz",
+      "żeby mieć",
+      "bo mieć"
+     ]
+    },
+    {
+     "id": "g2-3",
+     "text": "Prowadź łokcie bliżej ciała, ___ przedniego aktonu.",
+     "answer": "żeby nie przeciążać",
+     "grammar_point": "zeby-cel",
+     "options": [
+      "żeby nie przeciążać",
+      "nie żeby przeciążać",
+      "żeby przeciążać nie"
+     ],
+     "explanation": "Przeczenie stoi zaraz przed czasownikiem: żeby nie przeciążać."
+    },
+    {
+     "id": "g2-4",
+     "text": "Przyjdę wcześniej, ___ ławkę.",
+     "answer": "żeby ustawić",
+     "grammar_point": "zeby-cel",
+     "options": [
+      "żeby ustawić",
+      "żeby ustawię",
+      "że ustawię"
+     ],
+     "explanation": "Ja przyjdę i ja ustawię → żeby + bezokolicznik, bez końcówki osobowej."
+    },
+    {
+     "id": "g2-5",
+     "text": "Opuszczaj sztangę wolno, ___ nad nią kontroli.",
+     "answer": "żeby nie stracić",
+     "grammar_point": "zeby-cel",
+     "options": [
+      "żeby nie stracisz",
+      "żeby nie stracić",
+      "że nie stracić"
+     ]
+    },
+    {
+     "id": "g2-6",
+     "text": "Robimy pompki na podwyższeniu, ___ technikę.",
+     "answer": "żeby poprawić",
+     "grammar_point": "zeby-cel",
+     "options": [
+      "żeby poprawimy",
+      "żeby poprawić",
+      "że poprawić"
+     ]
+    },
+    {
+     "id": "g2-7",
+     "text": "Napnij brzuch, ___ pleców do tyłu.",
+     "answer": "żeby nie wyginać",
+     "grammar_point": "zeby-cel",
+     "options": [
+      "nie żeby wyginać",
+      "żeby wyginać nie",
+      "żeby nie wyginać"
+     ],
+     "explanation": "Nie stoi zaraz przed czasownikiem: żeby nie wyginać."
+    },
+    {
+     "id": "g2-8",
+     "text": "Klub kupił nowe zaciski, aby ___ talerze na gryfach.",
+     "answer": "zabezpieczyć",
+     "grammar_point": "zeby-cel",
+     "options": [
+      "zabezpieczyć",
+      "zabezpiecza",
+      "zabezpieczył"
+     ],
+     "explanation": "Aby = żeby, tylko bardziej oficjalnie. Klub kupił i klub zabezpiecza → bezokolicznik."
+    }
+   ]
+  },
+  {
+   "block_id": "g3",
+   "exercise_type": "fill-in-blank",
+   "title": "Wyjątki: przyszedłem poćwiczyć",
+   "instruction": "Po czasownikach ruchu (iść, przyjść, pójść, jechać, wpaść, zejść) cel może stać bez żeby. Wybierz dobrą formę.",
+   "items": [
+    {
+     "id": "g3-1",
+     "text": "Ola przyszła ___ Danylowi przy asekuracji.",
+     "answer": "pomóc",
+     "grammar_point": "zeby-cel",
+     "options": [
+      "pomaga",
+      "pomóc",
+      "pomogła"
+     ],
+     "explanation": "Przyjść + bezokolicznik: przyszła pomóc (= żeby pomóc)."
+    },
+    {
+     "id": "g3-2",
+     "text": "Po treningu Oskar poszedł ___ się do szatni.",
+     "answer": "przebrać",
+     "grammar_point": "zeby-cel",
+     "options": [
+      "przebiera",
+      "przebrał",
+      "przebrać"
+     ]
+    },
+    {
+     "id": "g3-3",
+     "text": "Wpadnij jutro ___ nowe gumy oporowe!",
+     "answer": "zobaczyć",
+     "grammar_point": "zeby-cel",
+     "options": [
+      "zobaczyć",
+      "zobacz",
+      "zobaczysz"
+     ]
+    },
+    {
+     "id": "g3-4",
+     "text": "Idę ___ talerze na stojak.",
+     "answer": "odłożyć",
+     "grammar_point": "zeby-cel",
+     "options": [
+      "odkładam",
+      "odłożyć",
+      "odłożę"
+     ]
+    },
+    {
+     "id": "g3-5",
+     "text": "W sobotę jedziemy na zawody ___ za Marka.",
+     "answer": "pokibicować",
+     "grammar_point": "zeby-cel",
+     "options": [
+      "pokibicujemy",
+      "kibicujemy",
+      "pokibicować"
+     ]
+    },
+    {
+     "id": "g3-6",
+     "text": "Pani Karolina zeszła na salę ___ nowego trenera.",
+     "answer": "przywitać",
+     "grammar_point": "zeby-cel",
+     "options": [
+      "przywitała",
+      "witać się",
+      "przywitać"
+     ],
+     "explanation": "Zejść + bezokolicznik: zeszła przywitać."
+    }
+   ]
+  },
+  {
+   "block_id": "g4",
+   "exercise_type": "fill-in-blank",
+   "title": "Kto to zrobi? Żebyś zrobił, żeby pan zrobił",
+   "instruction": "Druga część zdania mówi o innej osobie. Wybierz formę z żeby.",
+   "items": [
+    {
+     "id": "g4-1",
+     "text": "Stanę za ławką, ___ bezpiecznie wycisnąć ostatnie powtórzenie.",
+     "answer": "żebyś mógł",
+     "grammar_point": "zeby-cel",
+     "options": [
+      "żebyś mógł",
+      "żeby ty mógł",
+      "żeby móc"
+     ],
+     "explanation": "Ja stanę, ty wyciśniesz → inna osoba → żebyś + forma na -ł."
+    },
+    {
+     "id": "g4-2",
+     "text": "Ustawię ławkę wyżej, ___ wygodniej.",
+     "answer": "żeby pani było",
+     "grammar_point": "zeby-cel",
+     "options": [
+      "żeby pani być",
+      "żeby pani jest",
+      "żeby pani było"
+     ]
+    },
+    {
+     "id": "g4-3",
+     "text": "Pokażę wam ten ruch jeszcze raz, ___ dobrze.",
+     "answer": "żebyście zrozumieli",
+     "grammar_point": "zeby-cel",
+     "options": [
+      "żebyście zrozumieli",
+      "żeby zrozumieć",
+      "żebyście zrozumiecie"
+     ],
+     "explanation": "Wy → żebyście + zrozumieli (forma na -li)."
+    },
+    {
+     "id": "g4-4",
+     "text": "Ola pisze plan na kartce, ___ go nie zapomniała.",
+     "answer": "żeby klientka",
+     "grammar_point": "zeby-cel",
+     "options": [
+      "żebym klientka",
+      "żeby klientka",
+      "że klientka"
+     ]
+    },
+    {
+     "id": "g4-5",
+     "text": "Załóż zaciski, żeby talerze ___.",
+     "answer": "się nie zsunęły",
+     "grammar_point": "zeby-cel",
+     "options": [
+      "się nie zsuną",
+      "się nie zsunęły",
+      "nie zsunąć się"
+     ],
+     "explanation": "Talerze = inny podmiot → forma na -ły: żeby się nie zsunęły."
+    },
+    {
+     "id": "g4-6",
+     "text": "Zostań po treningu, ___ razem zrobili rozciąganie.",
+     "answer": "żebyśmy",
+     "grammar_point": "zeby-cel",
+     "options": [
+      "żeby",
+      "żebyście",
+      "żebyśmy"
+     ],
+     "explanation": "Ty zostaniesz, a zrobimy to my (ja + ty) → żebyśmy zrobili."
+    },
+    {
+     "id": "g4-7",
+     "text": "Danylo mówi wolno, ___ Oskar wszystko zrozumiał.",
+     "answer": "żeby",
+     "grammar_point": "zeby-cel",
+     "options": [
+      "żebyś",
+      "żeby",
+      "że"
+     ],
+     "explanation": "Oskar = on, 3. osoba → żeby bez końcówki."
+    },
+    {
+     "id": "g4-8",
+     "text": "Trener daje mi lżejsze hantle, ___ dobrze technikę.",
+     "answer": "żebym poczuła",
+     "grammar_point": "zeby-cel",
+     "options": [
+      "żeby ja poczułam",
+      "żeby poczuję",
+      "żebym poczuła"
+     ],
+     "explanation": "Osoba jest w końcówce żeby-m, czasownik bez -m: żebym poczuła."
+    }
+   ]
+  },
+  {
+   "block_id": "g5",
+   "exercise_type": "sentence-building",
+   "title": "Chcę, żebyś… · Proszę, żeby…",
+   "instruction": "Ułóż zdanie. Klikaj fragmenty w dobrej kolejności.",
+   "items": [
+    {
+     "id": "g5-1",
+     "prompt": "Danylo → Oskar: „Zrób serię z samym gryfem.”",
+     "answer": "Chcę, żebyś zrobił serię z samym gryfem.",
+     "grammar_point": "zeby-zyczenie",
+     "words": [
+      "Chcę,",
+      "żebyś",
+      "zrobił",
+      "serię",
+      "z samym gryfem."
+     ],
+     "accept": [
+      "Chcę, żebyś serię z samym gryfem zrobił."
+     ],
+     "explanation": "Chcieć + inna osoba → żebyś zrobił."
+    },
+    {
+     "id": "g5-2",
+     "prompt": "Danylo prosi Olę o asekurację.",
+     "answer": "Danylo prosi Olę, żeby asekurowała Oskara.",
+     "grammar_point": "zeby-zyczenie",
+     "words": [
+      "Danylo",
+      "prosi",
+      "Olę,",
+      "żeby",
+      "asekurowała",
+      "Oskara."
+     ],
+     "accept": [
+      "Danylo prosi Olę, żeby Oskara asekurowała."
+     ],
+     "explanation": "Prosić kogo? (biernik) + żeby + forma na -ła."
+    },
+    {
+     "id": "g5-3",
+     "prompt": "Trenerowi zależy na długim treningu klienta.",
+     "answer": "Zależy mi na tym, żeby pan trenował długo.",
+     "grammar_point": "zeby-zyczenie",
+     "words": [
+      "Zależy",
+      "mi",
+      "na tym,",
+      "żeby",
+      "pan",
+      "trenował",
+      "długo."
+     ],
+     "accept": [
+      "Zależy mi na tym, żeby pan długo trenował."
+     ]
+    },
+    {
+     "id": "g5-4",
+     "prompt": "Ważna rzecz dla klientki: wolno opuszczać hantle.",
+     "answer": "Ważne, żeby pani opuszczała hantle wolno.",
+     "grammar_point": "zeby-zyczenie",
+     "words": [
+      "Ważne,",
+      "żeby",
+      "pani",
+      "opuszczała",
+      "hantle",
+      "wolno."
+     ],
+     "accept": [
+      "Ważne, żeby pani wolno opuszczała hantle."
+     ]
+    },
+    {
+     "id": "g5-5",
+     "prompt": "Rada lekarza dla Oskara: zrobić USG barku.",
+     "answer": "Lekarz radzi, żeby Oskar zrobił USG barku.",
+     "grammar_point": "zeby-zyczenie",
+     "words": [
+      "Lekarz",
+      "radzi,",
+      "żeby",
+      "Oskar",
+      "zrobił",
+      "USG",
+      "barku."
+     ]
+    },
+    {
+     "id": "g5-6",
+     "prompt": "Pani Karolina do trenerów: „Sprawdzajcie zaciski!”",
+     "answer": "Pani Karolina prosi, żebyście sprawdzali zaciski.",
+     "grammar_point": "zeby-zyczenie",
+     "words": [
+      "Pani Karolina",
+      "prosi,",
+      "żebyście",
+      "sprawdzali",
+      "zaciski."
+     ],
+     "explanation": "Wy → żebyście + forma na -li."
+    }
+   ]
+  },
+  {
+   "block_id": "g6",
+   "exercise_type": "sentence-building",
+   "title": "Popraw błąd",
+   "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+   "items": [
+    {
+     "id": "g6-1",
+     "prompt": "Chcę, żeby ty opuszczał sztangę wolniej.",
+     "answer": "Chcę, żebyś opuszczał sztangę wolniej.",
+     "grammar_point": "kalki-uk",
+     "accept": [
+      "Chcę, żebyś wolniej opuszczał sztangę."
+     ],
+     "explanation": "Osoba siedzi w końcówce: żebyś. Zaimka ty nie dodajemy."
+    },
+    {
+     "id": "g6-2",
+     "prompt": "Robimy rotacje z gumą dla tego, żeby rozgrzać barki.",
+     "answer": "Robimy rotacje z gumą po to, żeby rozgrzać barki.",
+     "grammar_point": "kalki-uk",
+     "accept": [
+      "Robimy rotacje z gumą, żeby rozgrzać barki."
+     ],
+     "explanation": "Укр. «для того, щоб» → po to, żeby (albo samo żeby)."
+    },
+    {
+     "id": "g6-3",
+     "prompt": "Po pompkach bolą mnie plecy z przodu, przy szyi.",
+     "answer": "Po pompkach bolą mnie barki z przodu, przy szyi.",
+     "grammar_point": "kalki-uk",
+     "accept": [
+      "Po pompkach bolą mnie barki."
+     ],
+     "explanation": "Plecy = спина. Плечі = barki."
+    },
+    {
+     "id": "g6-4",
+     "prompt": "Ola prosi, żeby Oskar robi pompki wolniej.",
+     "answer": "Ola prosi, żeby Oskar robił pompki wolniej.",
+     "grammar_point": "zeby-zyczenie",
+     "accept": [
+      "Ola prosi, żeby Oskar wolniej robił pompki."
+     ],
+     "explanation": "Po żeby z inną osobą — forma na -ł: żeby robił."
+    },
+    {
+     "id": "g6-5",
+     "prompt": "Proszę, żebyśmy pan nie blokował łokci.",
+     "answer": "Proszę, żeby pan nie blokował łokci.",
+     "grammar_point": "zeby-zyczenie",
+     "explanation": "Pan = 3. osoba → żeby, bez końcówki."
+    },
+    {
+     "id": "g6-6",
+     "prompt": "Ola chce, żeby asekurować Oskara przy rekordzie.",
+     "answer": "Ola chce asekurować Oskara przy rekordzie.",
+     "grammar_point": "zeby-zyczenie",
+     "accept": [
+      "Ola chce asekurować Oskara."
+     ],
+     "explanation": "Ola chce i Ola asekuruje — ta sama osoba → chcieć + bezokolicznik, bez żeby."
+    }
+   ]
+  },
+  {
+   "block_id": "gz",
+   "exercise_type": "cloze-text",
+   "title": "Ćwiczenie zbiorcze: wiadomość Danyla do Oskara",
+   "instruction": "Wszystko razem: żeby + bezokolicznik, żeby + forma na -ł, chcieć / prosić, żeby. W nawiasie podpowiedź.",
+   "text": "Cześć, Oskar!\n\nDzięki za dzisiejszy trening. Pamiętaj, {gz-1} przed następnym treningiem pójść do fizjoterapeuty — umówiłem Cię na czwartek. Proszę, {gz-2} (ty) wziął ze sobą wyniki, jeśli robiłeś kiedyś USG. Do tego czasu nie rób wyciskania nad głową, {gz-3} przeciążać barku. Jutro przyjdź {gz-4} (rozciągać się, dk.) na macie — przygotowałem dla Ciebie kilka ćwiczeń. Pompki możesz robić, ale chcę, {gz-5} (ty) robił je wolno, {gz-6} (cel) czuć pracę klatki. Na treningu poproszę Olę, {gz-7} (ona) Cię asekurowała przy wyciskaniu. Zależy mi, żebyśmy {gz-8} (trenować) bez bólu.\n\nDanylo",
+   "items": [
+    {
+     "id": "gz-1",
+     "answer": "żeby",
+     "grammar_point": "zeby-cel",
+     "hint": "spójnik",
+     "explanation": "Pamiętaj, żeby + bezokolicznik (ty pamiętasz, ty pójdziesz)."
+    },
+    {
+     "id": "gz-2",
+     "answer": "żebyś",
+     "grammar_point": "zeby-zyczenie",
+     "hint": "żeby + osoba",
+     "explanation": "Proszę + inna osoba (ty) → żebyś wziął."
+    },
+    {
+     "id": "gz-3",
+     "answer": "żeby nie",
+     "grammar_point": "zeby-cel",
+     "hint": "cel + przeczenie",
+     "explanation": "Cel z przeczeniem: żeby nie przeciążać."
+    },
+    {
+     "id": "gz-4",
+     "answer": "porozciągać się",
+     "grammar_point": "zeby-cel",
+     "hint": "czasownik ruchu + …",
+     "accept": [
+      "się porozciągać",
+      "żeby się porozciągać",
+      "żeby porozciągać się"
+     ],
+     "explanation": "Przyjdź + bezokolicznik: czasownik ruchu, żeby niepotrzebne."
+    },
+    {
+     "id": "gz-5",
+     "answer": "żebyś",
+     "grammar_point": "zeby-zyczenie",
+     "hint": "żeby + osoba",
+     "explanation": "Chcę + ty → żebyś robił."
+    },
+    {
+     "id": "gz-6",
+     "answer": "żeby",
+     "grammar_point": "zeby-cel",
+     "hint": "spójnik celu",
+     "accept": [
+      "aby",
+      "po to, żeby"
+     ],
+     "explanation": "Ty robisz i ty czujesz → żeby czuć."
+    },
+    {
+     "id": "gz-7",
+     "answer": "żeby",
+     "grammar_point": "zeby-zyczenie",
+     "hint": "żeby + ona",
+     "explanation": "Ola = ona, 3. osoba → żeby asekurowała."
+    },
+    {
+     "id": "gz-8",
+     "answer": "trenowali",
+     "grammar_point": "zeby-zyczenie",
+     "hint": "forma na -li",
+     "explanation": "Żebyśmy + forma na -li (męskoosobowa): trenowali."
+    }
+   ]
+  },
+  {
+   "block_id": "el1",
+   "part": 1,
+   "exercise_type": "cloze-text",
+   "title": "Elementy języka: rozmowa w recepcji",
+   "instruction": "Uzupełnij rozmowę. Dwie frazy z listy nie pasują nigdzie.",
+   "text": "— Dzień dobry, pani Karolino. {el1-1}.\n— Dzień dobry, panie Oskarze. Oczywiście. {el1-2}?\n— Boli mnie prawy bark, kiedy unoszę rękę nad głowę.\n— Rozumiem. A {el1-3}?\n— Mniej więcej od tygodnia.\n— {el1-4}?\n— Czasem tak, kiedy śpię na prawym boku.\n— Fizjoterapeutka ma wolny termin w czwartek o siedemnastej. Prosi, {el1-5}, bo trzeba wypełnić ankietę.\n— Dobrze. Wyjdę wcześniej z uczelni, {el1-6}.\n— Świetnie. Konsultacja kosztuje sto dwadzieścia złotych.\n— {el1-7}?\n— Tak, oczywiście, kartą albo BLIK-iem.\n— To wszystko. Dziękuję!\n— {el1-8}!",
+   "items": [
+    {
+     "id": "el1-1",
+     "answer": "Chciałbym umówić się do fizjoterapeuty",
+     "grammar_point": "slownictwo",
+     "options": [
+      "Czy boli pana w nocy",
+      "Chciałbym umówić się do fizjoterapeuty",
+      "żeby się nie spóźnić",
+      "od kiedy pan to czuje",
+      "ile kosztuje karnet na miesiąc",
+      "Do zobaczenia w czwartek",
+      "Czy trener może mnie asekurować",
+      "Co panu dolega",
+      "żeby pan przyszedł piętnaście minut wcześniej",
+      "Czy mogę zapłacić kartą"
+     ],
+     "explanation": "Oskar mówi, po co przyszedł: chciałbym + bezokolicznik."
+    },
+    {
+     "id": "el1-2",
+     "answer": "Co panu dolega",
+     "grammar_point": "slownictwo",
+     "options": [
+      "Czy boli pana w nocy",
+      "Chciałbym umówić się do fizjoterapeuty",
+      "żeby się nie spóźnić",
+      "od kiedy pan to czuje",
+      "ile kosztuje karnet na miesiąc",
+      "Do zobaczenia w czwartek",
+      "Czy trener może mnie asekurować",
+      "Co panu dolega",
+      "żeby pan przyszedł piętnaście minut wcześniej",
+      "Czy mogę zapłacić kartą"
+     ],
+     "explanation": "Pytanie o problem zdrowotny: Co panu dolega?"
+    },
+    {
+     "id": "el1-3",
+     "answer": "od kiedy pan to czuje",
+     "grammar_point": "slownictwo",
+     "options": [
+      "Czy boli pana w nocy",
+      "Chciałbym umówić się do fizjoterapeuty",
+      "żeby się nie spóźnić",
+      "od kiedy pan to czuje",
+      "ile kosztuje karnet na miesiąc",
+      "Do zobaczenia w czwartek",
+      "Czy trener może mnie asekurować",
+      "Co panu dolega",
+      "żeby pan przyszedł piętnaście minut wcześniej",
+      "Czy mogę zapłacić kartą"
+     ],
+     "explanation": "Odpowiedź „od tygodnia” → pytanie od kiedy."
+    },
+    {
+     "id": "el1-4",
+     "answer": "Czy boli pana w nocy",
+     "grammar_point": "slownictwo",
+     "options": [
+      "Czy boli pana w nocy",
+      "Chciałbym umówić się do fizjoterapeuty",
+      "żeby się nie spóźnić",
+      "od kiedy pan to czuje",
+      "ile kosztuje karnet na miesiąc",
+      "Do zobaczenia w czwartek",
+      "Czy trener może mnie asekurować",
+      "Co panu dolega",
+      "żeby pan przyszedł piętnaście minut wcześniej",
+      "Czy mogę zapłacić kartą"
+     ],
+     "explanation": "Odpowiedź „czasem tak, kiedy śpię” → pytanie o noc."
+    },
+    {
+     "id": "el1-5",
+     "answer": "żeby pan przyszedł piętnaście minut wcześniej",
+     "grammar_point": "slownictwo",
+     "options": [
+      "Czy boli pana w nocy",
+      "Chciałbym umówić się do fizjoterapeuty",
+      "żeby się nie spóźnić",
+      "od kiedy pan to czuje",
+      "ile kosztuje karnet na miesiąc",
+      "Do zobaczenia w czwartek",
+      "Czy trener może mnie asekurować",
+      "Co panu dolega",
+      "żeby pan przyszedł piętnaście minut wcześniej",
+      "Czy mogę zapłacić kartą"
+     ],
+     "explanation": "Prosi, żeby pan przyszedł — inna osoba → żeby + forma na -ł."
+    },
+    {
+     "id": "el1-6",
+     "answer": "żeby się nie spóźnić",
+     "grammar_point": "slownictwo",
+     "options": [
+      "Czy boli pana w nocy",
+      "Chciałbym umówić się do fizjoterapeuty",
+      "żeby się nie spóźnić",
+      "od kiedy pan to czuje",
+      "ile kosztuje karnet na miesiąc",
+      "Do zobaczenia w czwartek",
+      "Czy trener może mnie asekurować",
+      "Co panu dolega",
+      "żeby pan przyszedł piętnaście minut wcześniej",
+      "Czy mogę zapłacić kartą"
+     ],
+     "explanation": "Cel tej samej osoby (ja wyjdę, ja się nie spóźnię) → żeby + bezokolicznik."
+    },
+    {
+     "id": "el1-7",
+     "answer": "Czy mogę zapłacić kartą",
+     "grammar_point": "slownictwo",
+     "options": [
+      "Czy boli pana w nocy",
+      "Chciałbym umówić się do fizjoterapeuty",
+      "żeby się nie spóźnić",
+      "od kiedy pan to czuje",
+      "ile kosztuje karnet na miesiąc",
+      "Do zobaczenia w czwartek",
+      "Czy trener może mnie asekurować",
+      "Co panu dolega",
+      "żeby pan przyszedł piętnaście minut wcześniej",
+      "Czy mogę zapłacić kartą"
+     ],
+     "explanation": "Odpowiedź „kartą albo BLIK-iem” → pytanie o płatność."
+    },
+    {
+     "id": "el1-8",
+     "answer": "Do zobaczenia w czwartek",
+     "grammar_point": "slownictwo",
+     "options": [
+      "Czy boli pana w nocy",
+      "Chciałbym umówić się do fizjoterapeuty",
+      "żeby się nie spóźnić",
+      "od kiedy pan to czuje",
+      "ile kosztuje karnet na miesiąc",
+      "Do zobaczenia w czwartek",
+      "Czy trener może mnie asekurować",
+      "Co panu dolega",
+      "żeby pan przyszedł piętnaście minut wcześniej",
+      "Czy mogę zapłacić kartą"
+     ],
+     "explanation": "Pożegnanie z terminem: Do zobaczenia w czwartek."
+    }
+   ]
+  },
+  {
+   "block_id": "el2",
+   "part": 1,
+   "exercise_type": "cloze-text",
+   "title": "Elementy języka: e-mail z klubu",
+   "instruction": "Wybierz formę, która pasuje do zdania.",
+   "text": "Szanowni Państwo,\n\nod 1 lutego w strefie wolnych ciężarów klubu „Forma” {el2-1} nowe zasady bezpieczeństwa. Prosimy, {el2-2} Państwo zawsze zakładali zaciski na gryf. Przy wyciskaniu sztangi leżąc z dużym ciężarem prosimy o {el2-3} trenera albo innej osoby. Nasi trenerzy chętnie pomogą — wystarczy poprosić ich w {el2-4}.\nZależy nam na tym, {el2-5} każdy mógł trenować bez kontuzji. Dlatego po treningu prosimy odkładać talerze i hantle na {el2-6} miejsce. Hantle zostawione na podłodze to częsta {el2-7} upadków.\nOsoby, które odczuwają ból w barku lub w plecach, zachęcamy do {el2-8} z fizjoterapeutą. Konsultację można umówić w recepcji {el2-9} przez aplikację klubu.\nDziękujemy za {el2-10}.\n\nZ wyrazami szacunku\nKarolina Nowak\nkierowniczka klubu „Forma”",
+   "items": [
+    {
+     "id": "el2-1",
+     "answer": "obowiązują",
+     "grammar_point": "rejestr-formalny",
+     "options": [
+      "obowiązują",
+      "obowiązywać",
+      "obowiązuje"
+     ],
+     "explanation": "Zasady (lm.) obowiązują."
+    },
+    {
+     "id": "el2-2",
+     "answer": "aby",
+     "grammar_point": "zeby-zyczenie",
+     "options": [
+      "że",
+      "czy",
+      "aby"
+     ],
+     "explanation": "Prosimy, aby / żeby + forma na -li. W oficjalnym tekście częściej aby."
+    },
+    {
+     "id": "el2-3",
+     "answer": "asekurację",
+     "grammar_point": "rejestr-formalny",
+     "options": [
+      "asekuracji",
+      "asekurację",
+      "asekuracją"
+     ],
+     "explanation": "Prosić o + biernik: o asekurację."
+    },
+    {
+     "id": "el2-4",
+     "answer": "każdej chwili",
+     "grammar_point": "rejestr-formalny",
+     "options": [
+      "każda chwila",
+      "każdej chwili",
+      "każdą chwilę"
+     ],
+     "explanation": "W każdej chwili — stałe wyrażenie (miejscownik)."
+    },
+    {
+     "id": "el2-5",
+     "answer": "aby",
+     "grammar_point": "zeby-zyczenie",
+     "options": [
+      "jeśli",
+      "bo",
+      "aby"
+     ],
+     "explanation": "Zależy nam na tym, aby / żeby…"
+    },
+    {
+     "id": "el2-6",
+     "answer": "swoje",
+     "grammar_point": "rejestr-formalny",
+     "options": [
+      "swoje",
+      "swoich",
+      "swoim"
+     ],
+     "explanation": "Odkładać na swoje miejsce (biernik)."
+    },
+    {
+     "id": "el2-7",
+     "answer": "przyczyna",
+     "grammar_point": "rejestr-formalny",
+     "options": [
+      "powód",
+      "przyczyną",
+      "przyczyna"
+     ],
+     "explanation": "Częsta (ż.) przyczyna; powód jest rodzaju męskiego."
+    },
+    {
+     "id": "el2-8",
+     "answer": "konsultacji",
+     "grammar_point": "rejestr-formalny",
+     "options": [
+      "konsultacja",
+      "konsultację",
+      "konsultacji"
+     ],
+     "explanation": "Zachęcać do + dopełniacz."
+    },
+    {
+     "id": "el2-9",
+     "answer": "lub",
+     "grammar_point": "rejestr-formalny",
+     "options": [
+      "lub",
+      "ale",
+      "ani"
+     ],
+     "explanation": "Lub = albo, styl oficjalny."
+    },
+    {
+     "id": "el2-10",
+     "answer": "zrozumienie",
+     "grammar_point": "rejestr-formalny",
+     "options": [
+      "zrozumienie",
+      "zrozumieniem",
+      "zrozumienia"
+     ],
+     "explanation": "Dziękować za + biernik: za zrozumienie."
+    }
+   ]
+  }
+ ]
+}
