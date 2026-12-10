@@ -1,0 +1,397 @@
+{
+  "lesson_id": "pl-telc-mow-01-co-widzisz",
+  "exercise_type": "fill-in-blank",
+  "title": "Praca domowa: co i gdzie na zdjęciu",
+  "instruction": "Sześć zadań. Potem napisz e-mail (zadanie pod ćwiczeniami).",
+  "estimated_minutes": 30,
+  "blocks": [
+    {
+      "block_id": "h1",
+      "exercise_type": "ordering",
+      "title": "E-mail z zdjęciem: ułóż w kolejności",
+      "instruction": "To e-mail Kasi do koleżanki. Ułóż części w dobrej kolejności.",
+      "items": [
+        {
+          "id": "h1-1",
+          "prompt": "Cześć Ola!",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "h1-2",
+          "prompt": "Dziękuję za wiadomość i za zdjęcia z Gdańska. Są super!",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "h1-3",
+          "prompt": "Wysyłam ci zdjęcie z naszej wycieczki w góry. Zrobiłam je w sobotę rano.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "h1-4",
+          "prompt": "Na pierwszym planie stoi nasz namiot, a przed namiotem siedzi Marek i pije kawę. W tle widać wysokie góry i małe jezioro.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "h1-5",
+          "prompt": "Może pojedziesz z nami w sierpniu? Napisz, co myślisz!",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "h1-6",
+          "prompt": "Pozdrawiam serdecznie, Kasia",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "h2",
+      "exercise_type": "cloze-text",
+      "title": "Zwroty w e-mailu do kolegi",
+      "instruction": "Wybierz zwrot, który pasuje do e-maila do kolegi.",
+      "text": "{h2-1} Tomku!\n\n{h2-2} za długi e-mail. {h2-3} u ciebie słychać? {h2-4} ci zdjęcie z mojego nowego mieszkania. Jest małe, ale jasne.\n\n{h2-5}, kiedy masz czas, to zrobię kolację.\n\n{h2-6}\nAnia",
+      "items": [
+        {
+          "id": "h2-1",
+          "answer": "Cześć",
+          "grammar_point": "rejestr-formalny",
+          "options": [
+            "Do widzenia",
+            "Cześć",
+            "Szanowny"
+          ],
+          "explanation": "Do kolegi: Cześć + imię."
+        },
+        {
+          "id": "h2-2",
+          "answer": "Dziękuję",
+          "grammar_point": "rejestr-formalny",
+          "options": [
+            "Dziękuję",
+            "Przepraszam",
+            "Proszę"
+          ],
+          "explanation": "dziękuję za coś"
+        },
+        {
+          "id": "h2-3",
+          "answer": "Co",
+          "grammar_point": "rejestr-formalny",
+          "options": [
+            "Co",
+            "Kto",
+            "Jak"
+          ],
+          "explanation": "Stały zwrot: Co u ciebie słychać?"
+        },
+        {
+          "id": "h2-4",
+          "answer": "Wysyłam",
+          "grammar_point": "rejestr-formalny",
+          "options": [
+            "Piszę",
+            "Wysyłam",
+            "Dostaję"
+          ],
+          "explanation": "wysyłam komuś zdjęcie"
+        },
+        {
+          "id": "h2-5",
+          "answer": "Napisz",
+          "grammar_point": "rejestr-formalny",
+          "options": [
+            "Napiszę",
+            "Napisać",
+            "Napisz"
+          ],
+          "explanation": "Prośba do kolegi: napisz (ty)."
+        },
+        {
+          "id": "h2-6",
+          "answer": "Pozdrawiam",
+          "grammar_point": "rejestr-formalny",
+          "options": [
+            "Szanowni Państwo",
+            "Pozdrawiam",
+            "Z poważaniem"
+          ],
+          "explanation": "Do kolegi: Pozdrawiam. „Z poważaniem” — do urzędu."
+        }
+      ]
+    },
+    {
+      "block_id": "h3",
+      "exercise_type": "cloze-text",
+      "title": "Mój balkon: wpisz narzędnik",
+      "instruction": "Wpisz formę słów z nawiasu.",
+      "text": "Na moim balkonie jest mało miejsca, ale jest przytulnie. Pod {h3-1} stoi mały stolik. Nad {h3-2} wisi lampka. Między {h3-3} a {h3-4} stoi wysoka roślina. Za {h3-5} stoi rower. Przed {h3-6} rośnie stare drzewo, a nad {h3-7} latają ptaki. Pod {h3-8} mieszkają jaskółki.",
+      "items": [
+        {
+          "id": "h3-1",
+          "answer": "oknem",
+          "grammar_point": "narzednik-pelny",
+          "hint": "okno",
+          "accept": [],
+          "explanation": "n. -o → -em"
+        },
+        {
+          "id": "h3-2",
+          "answer": "stolikiem",
+          "grammar_point": "narzednik-pelny",
+          "hint": "stolik",
+          "accept": [],
+          "explanation": "k → -iem"
+        },
+        {
+          "id": "h3-3",
+          "answer": "fotelem",
+          "grammar_point": "narzednik-pelny",
+          "hint": "fotel",
+          "accept": [],
+          "explanation": "l → -em"
+        },
+        {
+          "id": "h3-4",
+          "answer": "ścianą",
+          "grammar_point": "narzednik-pelny",
+          "hint": "ściana",
+          "accept": [],
+          "explanation": "ż. → -ą"
+        },
+        {
+          "id": "h3-5",
+          "answer": "rośliną",
+          "grammar_point": "narzednik-pelny",
+          "hint": "roślina",
+          "accept": [],
+          "explanation": "ż. → -ą"
+        },
+        {
+          "id": "h3-6",
+          "answer": "balkonem",
+          "grammar_point": "narzednik-pelny",
+          "hint": "balkon",
+          "accept": [],
+          "explanation": "n → -em"
+        },
+        {
+          "id": "h3-7",
+          "answer": "drzewem",
+          "grammar_point": "narzednik-pelny",
+          "hint": "drzewo",
+          "accept": [],
+          "explanation": "n. → -em"
+        },
+        {
+          "id": "h3-8",
+          "answer": "wysokim dachem",
+          "grammar_point": "narzednik-pelny",
+          "hint": "wysoki dach",
+          "accept": [],
+          "explanation": "k → -im; ch → -em"
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "fill-in-blank",
+      "title": "Stoi, leży, wisi czy siedzi?",
+      "instruction": "Wybierz czasownik.",
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "Na wieszaku ___ płaszcz.",
+          "answer": "wisi",
+          "options": [
+            "siedzi",
+            "stoi",
+            "wisi"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "Na wieszaku → wisi."
+        },
+        {
+          "id": "h4-2",
+          "text": "Przy biurku ___ student i pisze.",
+          "answer": "siedzi",
+          "options": [
+            "wisi",
+            "leży",
+            "siedzi"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "Człowiek przy biurku → siedzi."
+        },
+        {
+          "id": "h4-3",
+          "text": "Na balkonie ___ dwa krzesła.",
+          "answer": "stoją",
+          "options": [
+            "wiszą",
+            "stoją",
+            "siedzą"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "Krzesła stoją (oni: stoją)."
+        },
+        {
+          "id": "h4-4",
+          "text": "Na łóżku ___ kot i śpi.",
+          "answer": "leży",
+          "options": [
+            "wisi",
+            "stoi",
+            "leży"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "Kot śpi → leży."
+        },
+        {
+          "id": "h4-5",
+          "text": "Na szafie ___ walizka.",
+          "answer": "leży",
+          "options": [
+            "leży",
+            "siedzi",
+            "wisi"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "Walizka na szafie → leży."
+        },
+        {
+          "id": "h4-6",
+          "text": "Nad biurkiem ___ półka z książkami.",
+          "answer": "wisi",
+          "options": [
+            "wisi",
+            "leży",
+            "siedzi"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "Półka na ścianie → wisi."
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "sentence-building",
+      "title": "Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz zdanie poprawnie.",
+      "items": [
+        {
+          "id": "h5-1",
+          "prompt": "Na przednim planie siedzi dziewczyna.",
+          "answer": "Na pierwszym planie siedzi dziewczyna.",
+          "accept": [
+            "Dziewczyna siedzi na pierwszym planie."
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "na pierwszym planie"
+        },
+        {
+          "id": "h5-2",
+          "prompt": "Na lewej stronie stoi szafa.",
+          "answer": "Po lewej stronie stoi szafa.",
+          "accept": [
+            "Z lewej strony stoi szafa."
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "po lewej stronie"
+        },
+        {
+          "id": "h5-3",
+          "prompt": "Na tylnym planie widać morze.",
+          "answer": "W tle widać morze.",
+          "accept": [
+            "Na drugim planie widać morze.",
+            "Na dalszym planie widać morze."
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "w tle / na drugim planie"
+        },
+        {
+          "id": "h5-4",
+          "prompt": "Nad stół wisi lampa.",
+          "answer": "Nad stołem wisi lampa.",
+          "accept": [
+            "Lampa wisi nad stołem."
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "nad + narzędnik: stół → stołem"
+        },
+        {
+          "id": "h5-5",
+          "prompt": "Na zdjęciu widać rzeka.",
+          "answer": "Na zdjęciu widać rzekę.",
+          "accept": [
+            "Na zdjęciu widać rzekę"
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "widać + biernik: rzeka → rzekę"
+        }
+      ]
+    },
+    {
+      "block_id": "h6",
+      "exercise_type": "fill-in-blank",
+      "title": "Gdzie na zdjęciu? Strzałki",
+      "instruction": "Spójrz na strzałkę i wybierz miejsce.",
+      "items": [
+        {
+          "id": "h6-1",
+          "text": "↗ Księżyc jest ___.",
+          "answer": "w prawym górnym rogu",
+          "options": [
+            "w prawym górnym rogu",
+            "w prawym dolnym rogu",
+            "w lewym górnym rogu"
+          ],
+          "grammar_point": "miejscownik-pelny"
+        },
+        {
+          "id": "h6-2",
+          "text": "➡ Mężczyzna stoi ___.",
+          "answer": "po prawej stronie",
+          "options": [
+            "na prawej stronie",
+            "po lewej stronie",
+            "po prawej stronie"
+          ],
+          "grammar_point": "miejscownik-pelny"
+        },
+        {
+          "id": "h6-3",
+          "text": "⬇ Podpis jest ___.",
+          "answer": "na dole",
+          "options": [
+            "na górze",
+            "na dole",
+            "w tle"
+          ],
+          "grammar_point": "miejscownik-pelny"
+        },
+        {
+          "id": "h6-4",
+          "text": "↖ Ptak siedzi ___.",
+          "answer": "w lewym górnym rogu",
+          "options": [
+            "w lewym górnym rogu",
+            "w prawym górnym rogu",
+            "w lewym dolnym rogu"
+          ],
+          "grammar_point": "miejscownik-pelny"
+        },
+        {
+          "id": "h6-5",
+          "text": "⏺ Stół stoi ___.",
+          "answer": "na środku",
+          "options": [
+            "na środek",
+            "na środku",
+            "w rogu"
+          ],
+          "grammar_point": "miejscownik-pelny"
+        }
+      ]
+    }
+  ]
+}

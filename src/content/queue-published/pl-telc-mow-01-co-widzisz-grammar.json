@@ -1,0 +1,1695 @@
+{
+  "lesson_id": "pl-telc-mow-01-co-widzisz",
+  "exercise_type": "fill-in-blank",
+  "title": "Co widzisz na zdjęciu? — tekst, słowa i gramatyka",
+  "instruction": "Zadania do tekstu, słownictwo, trzy porcje gramatyki i elementy języka.",
+  "estimated_minutes": 45,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "Plan opisu. Ułóż w kolejności",
+      "instruction": "W jakiej kolejności autor opisuje zdjęcie? Klikaj części opisu po kolei.",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Wstęp: co przedstawia zdjęcie, pora roku, nastrój ludzi.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Pierwszy plan: stół, rodzina przy stole, kobieta z dzbankiem.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Drugi plan: dom, lampa, pies, rower.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "Tło: drzewa, niebo, chmura, kapelusz w rogu.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "Moje zdanie: przypuszczenia i atmosfera.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Detektyw: gdzie to jest?",
+      "instruction": "Szukaj w tekście. Wybierz miejsce.",
+      "items": [
+        {
+          "id": "t2-1",
+          "text": "Wazon z kwiatami stoi ___.",
+          "answer": "na środku stołu",
+          "options": [
+            "pod stołem",
+            "w tle",
+            "na środku stołu"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "„Na środku stoi duży wazon z kwiatami”."
+        },
+        {
+          "id": "t2-2",
+          "text": "Lampa wisi ___.",
+          "answer": "nad drzwiami",
+          "options": [
+            "nad drzwiami",
+            "przed domem",
+            "pod drzewem"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "„Nad drzwiami wisi stara lampa”."
+        },
+        {
+          "id": "t2-3",
+          "text": "Pies leży ___.",
+          "answer": "pod drzewem",
+          "options": [
+            "pod drzewem",
+            "między domem a garażem",
+            "na tarasie"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "„Pod drzewem, w cieniu, leży duży brązowy pies”."
+        },
+        {
+          "id": "t2-4",
+          "text": "Grill stoi ___.",
+          "answer": "za stołem",
+          "options": [
+            "nad stołem",
+            "za stołem",
+            "w prawym górnym rogu"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "„Za stołem, pod dużym parasolem, stoi grill”."
+        },
+        {
+          "id": "t2-5",
+          "text": "Kapelusz leży ___.",
+          "answer": "w lewym dolnym rogu",
+          "options": [
+            "w lewym dolnym rogu",
+            "w prawym górnym rogu",
+            "na środku stołu"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "„W lewym dolnym rogu, na trawie, leży kapelusz”."
+        },
+        {
+          "id": "t2-6",
+          "text": "Czerwone kwiaty rosną ___.",
+          "answer": "przed domem",
+          "options": [
+            "nad garażem",
+            "przed domem",
+            "za domem"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "„Przed domem rosną czerwone kwiaty”."
+        }
+      ]
+    },
+    {
+      "block_id": "t3",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Opis w skrócie: uzupełnij",
+      "instruction": "Wybierz słowo, które pasuje. Sprawdź w tekście.",
+      "text": "Zdjęcie {t3-1} rodzinny obiad w ogrodzie. Na {t3-2} planie stoi stół. Na {t3-3} stołu stoi wazon. Po {t3-4} stronie siedzi dziadek. Na {t3-5} planie widać dom. {t3-6} drzwiami wisi lampa. W {t3-7} są drzewa. W prawym górnym {t3-8} widać chmurę.",
+      "items": [
+        {
+          "id": "t3-1",
+          "answer": "przedstawia",
+          "grammar_point": "miejscownik-pelny",
+          "options": [
+            "jest",
+            "przedstawia",
+            "widać"
+          ],
+          "explanation": "Zdjęcie przedstawia coś — to stały początek opisu."
+        },
+        {
+          "id": "t3-2",
+          "answer": "pierwszym",
+          "grammar_point": "miejscownik-pelny",
+          "options": [
+            "pierwszy",
+            "pierwszym",
+            "przednim"
+          ],
+          "explanation": "na pierwszym planie: na + miejscownik, -ym"
+        },
+        {
+          "id": "t3-3",
+          "answer": "środku",
+          "grammar_point": "miejscownik-pelny",
+          "options": [
+            "środkiem",
+            "środek",
+            "środku"
+          ],
+          "explanation": "na środku: środek → środku"
+        },
+        {
+          "id": "t3-4",
+          "answer": "lewej",
+          "grammar_point": "miejscownik-pelny",
+          "options": [
+            "lewa",
+            "lewej",
+            "lewą"
+          ],
+          "explanation": "po lewej stronie: przymiotnik żeński -ej"
+        },
+        {
+          "id": "t3-5",
+          "answer": "drugim",
+          "grammar_point": "miejscownik-pelny",
+          "options": [
+            "drugim",
+            "drugi",
+            "tylnym"
+          ],
+          "explanation": "na drugim planie"
+        },
+        {
+          "id": "t3-6",
+          "answer": "Nad",
+          "grammar_point": "miejscownik-pelny",
+          "options": [
+            "Między",
+            "Pod",
+            "Nad"
+          ],
+          "explanation": "Lampa wisi wyżej niż drzwi → nad."
+        },
+        {
+          "id": "t3-7",
+          "answer": "tle",
+          "grammar_point": "miejscownik-pelny",
+          "options": [
+            "tle",
+            "tło",
+            "tłem"
+          ],
+          "explanation": "w tle: tło → tle"
+        },
+        {
+          "id": "t3-8",
+          "answer": "rogu",
+          "grammar_point": "miejscownik-pelny",
+          "options": [
+            "rogiem",
+            "róg",
+            "rogu"
+          ],
+          "explanation": "w rogu: róg → rogu"
+        }
+      ]
+    },
+    {
+      "block_id": "s1",
+      "part": 1,
+      "exercise_type": "matching",
+      "title": "Gdzie na zdjęciu? Połącz ze strzałką",
+      "instruction": "Połącz wyrażenie ze strzałką, która pokazuje to miejsce na zdjęciu.",
+      "items": [
+        {
+          "id": "s1-1",
+          "left": "w lewym górnym rogu",
+          "right": "↖",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s1-2",
+          "left": "w prawym górnym rogu",
+          "right": "↗",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s1-3",
+          "left": "w lewym dolnym rogu",
+          "right": "↙",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s1-4",
+          "left": "w prawym dolnym rogu",
+          "right": "↘",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s1-5",
+          "left": "po lewej stronie",
+          "right": "⬅",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s1-6",
+          "left": "po prawej stronie",
+          "right": "➡",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s1-7",
+          "left": "na górze",
+          "right": "⬆",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s1-8",
+          "left": "na dole",
+          "right": "⬇",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s1-9",
+          "left": "na środku",
+          "right": "⏺",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "s2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Co to jest? Wybierz słowo",
+      "instruction": "Przeczytaj opis i wybierz słowo.",
+      "items": [
+        {
+          "id": "s2-1",
+          "text": "To, co jest daleko, z tyłu zdjęcia: ___",
+          "answer": "tło",
+          "options": [
+            "środek",
+            "róg",
+            "tło"
+          ],
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s2-2",
+          "text": "Mebel do siedzenia dla jednej osoby: ___",
+          "answer": "krzesło",
+          "options": [
+            "stół",
+            "krzesło",
+            "kanapa"
+          ],
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s2-3",
+          "text": "Jest na niebie, biała albo szara: ___",
+          "answer": "chmura",
+          "options": [
+            "ściana",
+            "trawa",
+            "chmura"
+          ],
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s2-4",
+          "text": "Dom, szkoła albo biuro — jednym słowem: ___",
+          "answer": "budynek",
+          "options": [
+            "budynek",
+            "ulica",
+            "okno"
+          ],
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s2-5",
+          "text": "Obraz wisi na niej w pokoju: ___",
+          "answer": "ściana",
+          "options": [
+            "podłoga",
+            "ściana",
+            "lampa"
+          ],
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s2-6",
+          "text": "Część zdjęcia najbliżej nas: ___",
+          "answer": "pierwszy plan",
+          "options": [
+            "tło",
+            "drugi plan",
+            "pierwszy plan"
+          ],
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Części zdjęcia: wybierz formę",
+      "instruction": "Gdzie na zdjęciu? Wybierz dobrą formę.",
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "Na ___ planie siedzi para.",
+          "answer": "pierwszym",
+          "options": [
+            "pierwszy",
+            "pierwszym",
+            "pierwszej"
+          ],
+          "grammar_point": "miejscownik-pelny",
+          "explanation": "na + miejscownik: przymiotnik męski -ym"
+        },
+        {
+          "id": "g1-2",
+          "text": "W ___ widać morze.",
+          "answer": "tle",
+          "options": [
+            "tło",
+            "tłem",
+            "tle"
+          ],
+          "grammar_point": "miejscownik-pelny",
+          "explanation": "w tle: tło → tle"
+        },
+        {
+          "id": "g1-3",
+          "text": "Po ___ stronie stoi rower.",
+          "answer": "prawej",
+          "options": [
+            "prawej",
+            "prawa",
+            "prawym"
+          ],
+          "grammar_point": "miejscownik-pelny",
+          "explanation": "strona — ż. → przymiotnik -ej"
+        },
+        {
+          "id": "g1-4",
+          "text": "Na ___ placu jest fontanna.",
+          "answer": "środku",
+          "options": [
+            "środkiem",
+            "środek",
+            "środku"
+          ],
+          "grammar_point": "miejscownik-pelny",
+          "explanation": "na środku: środek → środku (k → -u)"
+        },
+        {
+          "id": "g1-5",
+          "text": "W prawym górnym ___ widać słońce.",
+          "answer": "rogu",
+          "options": [
+            "rogiem",
+            "rogu",
+            "róg"
+          ],
+          "grammar_point": "miejscownik-pelny",
+          "explanation": "w rogu: róg → rogu, ó → o"
+        },
+        {
+          "id": "g1-6",
+          "text": "Na ___ planie widać las.",
+          "answer": "drugim",
+          "options": [
+            "drugim",
+            "drugi",
+            "drugiej"
+          ],
+          "grammar_point": "miejscownik-pelny",
+          "explanation": "plan — m. → drugim"
+        },
+        {
+          "id": "g1-7",
+          "text": "Na ___ zdjęcia widać lampy.",
+          "answer": "górze",
+          "options": [
+            "górze",
+            "góra",
+            "górą"
+          ],
+          "grammar_point": "miejscownik-pelny",
+          "explanation": "na górze: góra → górze"
+        },
+        {
+          "id": "g1-8",
+          "text": "Na ___ zdjęcia jest data.",
+          "answer": "dole",
+          "options": [
+            "dołem",
+            "dół",
+            "dole"
+          ],
+          "grammar_point": "miejscownik-pelny",
+          "explanation": "na dole: dół → dole, ó → o"
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Strzałka mówi, gdzie",
+      "instruction": "Spójrz na strzałkę i wybierz miejsce.",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "↙ Piłka leży ___.",
+          "answer": "w lewym dolnym rogu",
+          "options": [
+            "w lewym górnym rogu",
+            "w lewym dolnym rogu",
+            "w prawym dolnym rogu"
+          ],
+          "grammar_point": "miejscownik-pelny"
+        },
+        {
+          "id": "g2-2",
+          "text": "↗ Słońce jest ___.",
+          "answer": "w prawym górnym rogu",
+          "options": [
+            "w lewym górnym rogu",
+            "w prawym dolnym rogu",
+            "w prawym górnym rogu"
+          ],
+          "grammar_point": "miejscownik-pelny"
+        },
+        {
+          "id": "g2-3",
+          "text": "⬅ Kobieta stoi ___.",
+          "answer": "po lewej stronie",
+          "options": [
+            "po prawej stronie",
+            "na górze",
+            "po lewej stronie"
+          ],
+          "grammar_point": "miejscownik-pelny"
+        },
+        {
+          "id": "g2-4",
+          "text": "⏺ Fontanna jest ___.",
+          "answer": "na środku",
+          "options": [
+            "na dole",
+            "na środku",
+            "w rogu"
+          ],
+          "grammar_point": "miejscownik-pelny"
+        },
+        {
+          "id": "g2-5",
+          "text": "↘ Data jest ___.",
+          "answer": "w prawym dolnym rogu",
+          "options": [
+            "w prawym górnym rogu",
+            "w lewym dolnym rogu",
+            "w prawym dolnym rogu"
+          ],
+          "grammar_point": "miejscownik-pelny"
+        },
+        {
+          "id": "g2-6",
+          "text": "⬆ Lampy wiszą ___.",
+          "answer": "na górze",
+          "options": [
+            "na górze",
+            "na dole",
+            "po prawej stronie"
+          ],
+          "grammar_point": "miejscownik-pelny"
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "part": 1,
+      "exercise_type": "sentence-building",
+      "title": "Pułapka: popraw zdanie",
+      "instruction": "W każdym zdaniu jest błąd. Napisz zdanie poprawnie.",
+      "items": [
+        {
+          "id": "g3-1",
+          "prompt": "Na przednim planie stoi samochód.",
+          "answer": "Na pierwszym planie stoi samochód.",
+          "accept": [
+            "Samochód stoi na pierwszym planie."
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "Po polsku: na pierwszym planie, nie „na przednim”."
+        },
+        {
+          "id": "g3-2",
+          "prompt": "Na tylnym planie widać las.",
+          "answer": "W tle widać las.",
+          "accept": [
+            "Na drugim planie widać las.",
+            "Na dalszym planie widać las."
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "Z tyłu zdjęcia: w tle albo na drugim / dalszym planie."
+        },
+        {
+          "id": "g3-3",
+          "prompt": "Na lewej stronie siedzi pies.",
+          "answer": "Po lewej stronie siedzi pies.",
+          "accept": [
+            "Z lewej strony siedzi pies."
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "Bok zdjęcia: po lewej stronie / z lewej strony."
+        },
+        {
+          "id": "g3-4",
+          "prompt": "Na prawej stronie stoi kobieta.",
+          "answer": "Po prawej stronie stoi kobieta.",
+          "accept": [
+            "Z prawej strony stoi kobieta."
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "po prawej stronie, nie „na prawej”."
+        },
+        {
+          "id": "g3-5",
+          "prompt": "W tło są drzewa.",
+          "answer": "W tle są drzewa.",
+          "accept": [
+            "Drzewa są w tle."
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "w + miejscownik: tło → tle"
+        },
+        {
+          "id": "g3-6",
+          "prompt": "Na środek stołu stoi wazon.",
+          "answer": "Na środku stołu stoi wazon.",
+          "accept": [
+            "Wazon stoi na środku stołu."
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "Gdzie? → na środku (miejscownik)."
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Jaka końcówka? -em, -iem, -ą",
+      "instruction": "Wybierz narzędnik.",
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "przed ___ (dom)",
+          "answer": "domem",
+          "options": [
+            "domem",
+            "domą",
+            "domiem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "dom — m., m → -em"
+        },
+        {
+          "id": "g4-2",
+          "text": "nad ___ (sklep)",
+          "answer": "sklepem",
+          "options": [
+            "sklepiem",
+            "sklepą",
+            "sklepem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "p → -em"
+        },
+        {
+          "id": "g4-3",
+          "text": "za ___ (park)",
+          "answer": "parkiem",
+          "options": [
+            "parkiem",
+            "parką",
+            "parkem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "k → -iem"
+        },
+        {
+          "id": "g4-4",
+          "text": "nad ___ (kanapa)",
+          "answer": "kanapą",
+          "options": [
+            "kanapiem",
+            "kanapem",
+            "kanapą"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "ż. -a → -ą"
+        },
+        {
+          "id": "g4-5",
+          "text": "przed ___ (kino)",
+          "answer": "kinem",
+          "options": [
+            "kiniem",
+            "kinem",
+            "kiną"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "n. -o → -em"
+        },
+        {
+          "id": "g4-6",
+          "text": "za ___ (szafa)",
+          "answer": "szafą",
+          "options": [
+            "szafą",
+            "szafem",
+            "szafiem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "ż. -a → -ą"
+        },
+        {
+          "id": "g4-7",
+          "text": "nad ___ (rzeka)",
+          "answer": "rzeką",
+          "options": [
+            "rzekem",
+            "rzekiem",
+            "rzeką"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "ż. -a → -ą (także po k)"
+        },
+        {
+          "id": "g4-8",
+          "text": "przed ___ (bank)",
+          "answer": "bankiem",
+          "options": [
+            "bankiem",
+            "banką",
+            "bankem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "k → -iem"
+        },
+        {
+          "id": "g4-9",
+          "text": "pod ___ (most)",
+          "answer": "mostem",
+          "options": [
+            "mostiem",
+            "mostem",
+            "mostą"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "t → -em"
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Nowe słowa: patrz na koniec",
+      "instruction": "Nie znasz słowa? Nie szkodzi — patrz na ostatnią literę i rodzaj.",
+      "items": [
+        {
+          "id": "g5-1",
+          "text": "przed ___ (pomnik)",
+          "answer": "pomnikiem",
+          "options": [
+            "pomniką",
+            "pomnikiem",
+            "pomnikem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "k → -iem"
+        },
+        {
+          "id": "g5-2",
+          "text": "nad ___ (jezioro)",
+          "answer": "jeziorem",
+          "options": [
+            "jeziorem",
+            "jeziorą",
+            "jezioriem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "n. -o → -em"
+        },
+        {
+          "id": "g5-3",
+          "text": "za ___ (hotel)",
+          "answer": "hotelem",
+          "options": [
+            "hotelą",
+            "hoteliem",
+            "hotelem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "l → -em"
+        },
+        {
+          "id": "g5-4",
+          "text": "między ___ a pocztą (apteka)",
+          "answer": "apteką",
+          "options": [
+            "aptekem",
+            "apteką",
+            "aptekiem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "ż. -a → -ą"
+        },
+        {
+          "id": "g5-5",
+          "text": "pod ___ (balkon)",
+          "answer": "balkonem",
+          "options": [
+            "balkoną",
+            "balkonem",
+            "balkoniem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "n → -em"
+        },
+        {
+          "id": "g5-6",
+          "text": "nad ___ (fontanna)",
+          "answer": "fontanną",
+          "options": [
+            "fontanną",
+            "fontannem",
+            "fontanniem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "ż. -a → -ą"
+        },
+        {
+          "id": "g5-7",
+          "text": "za ___ (teatr)",
+          "answer": "teatrem",
+          "options": [
+            "teatriem",
+            "teatrem",
+            "teatrą"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "r → -em"
+        },
+        {
+          "id": "g5-8",
+          "text": "przed ___ (dworzec)",
+          "answer": "dworcem",
+          "options": [
+            "dworcą",
+            "dworzecem",
+            "dworcem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "-ec → -cem: e znika"
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Uwaga na środek słowa",
+      "instruction": "Wybierz dobrą formę. Patrz na ó i e w środku słowa.",
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "pod ___ (stół)",
+          "answer": "stołem",
+          "options": [
+            "stółem",
+            "stołą",
+            "stołem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "ó → o: stół → stołem"
+        },
+        {
+          "id": "g6-2",
+          "text": "za ___ (ogród)",
+          "answer": "ogrodem",
+          "options": [
+            "ogrodiem",
+            "ogródem",
+            "ogrodem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "ó → o: ogród → ogrodem"
+        },
+        {
+          "id": "g6-3",
+          "text": "przed ___ (budynek)",
+          "answer": "budynkiem",
+          "options": [
+            "budynkiem",
+            "budynkem",
+            "budynekiem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "-ek: e znika + k → -iem"
+        },
+        {
+          "id": "g6-4",
+          "text": "przed ___ (pies) leży piłka",
+          "answer": "psem",
+          "options": [
+            "psem",
+            "piesiem",
+            "piesem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "pies → psem: e znika"
+        },
+        {
+          "id": "g6-5",
+          "text": "za ___ (róg) jest apteka",
+          "answer": "rogiem",
+          "options": [
+            "rogem",
+            "rogiem",
+            "rógiem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "ó → o, g → -iem"
+        },
+        {
+          "id": "g6-6",
+          "text": "przed ___ (samochód)",
+          "answer": "samochodem",
+          "options": [
+            "samochodą",
+            "samochódem",
+            "samochodem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "ó → o"
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "W salonie i w ogrodzie: wpisz narzędnik",
+      "instruction": "Wpisz formę słów z nawiasu (narzędnik).",
+      "text": "W salonie nad {g7-1} wisi obraz. Pod {g7-2} leży kot. Między {g7-3} a {g7-4} stoi biurko. Nad {g7-5} wisi zegar. Za oknem widać ogród: pod {g7-6} stoi ławka, a przed {g7-7} rosną kwiaty. Nad {g7-8} wiszą lampki.",
+      "items": [
+        {
+          "id": "g7-1",
+          "answer": "dużą kanapą",
+          "grammar_point": "narzednik-pelny",
+          "hint": "duża kanapa",
+          "accept": [],
+          "explanation": "ż.: przymiotnik -ą, rzeczownik -ą"
+        },
+        {
+          "id": "g7-2",
+          "answer": "okrągłym stołem",
+          "grammar_point": "narzednik-pelny",
+          "hint": "okrągły stół",
+          "accept": [],
+          "explanation": "m.: -ym + -em; ó → o"
+        },
+        {
+          "id": "g7-3",
+          "answer": "szafą",
+          "grammar_point": "narzednik-pelny",
+          "hint": "szafa",
+          "accept": [],
+          "explanation": "ż. -a → -ą"
+        },
+        {
+          "id": "g7-4",
+          "answer": "oknem",
+          "grammar_point": "narzednik-pelny",
+          "hint": "okno",
+          "accept": [],
+          "explanation": "n. -o → -em"
+        },
+        {
+          "id": "g7-5",
+          "answer": "drzwiami",
+          "grammar_point": "narzednik-pelny",
+          "hint": "drzwi",
+          "accept": [],
+          "explanation": "drzwi — tylko liczba mnoga → -ami"
+        },
+        {
+          "id": "g7-6",
+          "answer": "zielonym drzewem",
+          "grammar_point": "narzednik-pelny",
+          "hint": "zielone drzewo",
+          "accept": [],
+          "explanation": "n.: -ym + -em"
+        },
+        {
+          "id": "g7-7",
+          "answer": "starym domem",
+          "grammar_point": "narzednik-pelny",
+          "hint": "stary dom",
+          "accept": [],
+          "explanation": "m.: -ym + -em"
+        },
+        {
+          "id": "g7-8",
+          "answer": "tarasem",
+          "grammar_point": "narzednik-pelny",
+          "hint": "taras",
+          "accept": [],
+          "explanation": "s → -em"
+        }
+      ]
+    },
+    {
+      "block_id": "g8",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Stoi, leży, wisi czy siedzi?",
+      "instruction": "Wybierz czasownik, który pasuje.",
+      "items": [
+        {
+          "id": "g8-1",
+          "text": "Obraz ___ nad łóżkiem.",
+          "answer": "wisi",
+          "options": [
+            "leży",
+            "siedzi",
+            "wisi"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "Obraz jest wysoko na ścianie → wisi."
+        },
+        {
+          "id": "g8-2",
+          "text": "Telefon ___ na biurku.",
+          "answer": "leży",
+          "options": [
+            "wisi",
+            "leży",
+            "siedzi"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "Telefon jest poziomo → leży."
+        },
+        {
+          "id": "g8-3",
+          "text": "Przed sklepem ___ samochód.",
+          "answer": "stoi",
+          "options": [
+            "stoi",
+            "wisi",
+            "siedzi"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "Samochód, rower, szafa → stoi."
+        },
+        {
+          "id": "g8-4",
+          "text": "Na ławce ___ starsza pani i czyta gazetę.",
+          "answer": "siedzi",
+          "options": [
+            "wisi",
+            "siedzi",
+            "stoją"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "Człowiek na ławce → siedzi."
+        },
+        {
+          "id": "g8-5",
+          "text": "Na podłodze ___ książki.",
+          "answer": "leżą",
+          "options": [
+            "leżą",
+            "siedzą",
+            "wiszą"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "Książki na podłodze → leżą."
+        },
+        {
+          "id": "g8-6",
+          "text": "Nad wejściem ___ zegar.",
+          "answer": "wisi",
+          "options": [
+            "wisi",
+            "stoi",
+            "siedzi"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "Nad wejściem, wysoko → wisi."
+        },
+        {
+          "id": "g8-7",
+          "text": "W kącie ___ duża szafa.",
+          "answer": "stoi",
+          "options": [
+            "leży",
+            "siedzi",
+            "stoi"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "Szafa stoi."
+        },
+        {
+          "id": "g8-8",
+          "text": "Na trawie ___ pies i śpi.",
+          "answer": "leży",
+          "options": [
+            "wisi",
+            "stoi",
+            "leży"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "Pies śpi → leży."
+        }
+      ]
+    },
+    {
+      "block_id": "g9",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Widać + biernik",
+      "instruction": "Wybierz formę po „widać” / „widzimy”.",
+      "items": [
+        {
+          "id": "g9-1",
+          "text": "Z okna widać ___.",
+          "answer": "rzekę",
+          "options": [
+            "rzeką",
+            "rzeka",
+            "rzekę"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "ż. -a → -ę"
+        },
+        {
+          "id": "g9-2",
+          "text": "Na zdjęciu widać ___.",
+          "answer": "wysoką górę",
+          "options": [
+            "wysoką górą",
+            "wysoką górę",
+            "wysoka góra"
+          ],
+          "grammar_point": "biernik-przymiotnik",
+          "explanation": "ż.: -ą + -ę"
+        },
+        {
+          "id": "g9-3",
+          "text": "W tle widzimy ___.",
+          "answer": "psa",
+          "options": [
+            "psa",
+            "pies",
+            "psem"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "m. żywotny → -a"
+        },
+        {
+          "id": "g9-4",
+          "text": "Na pierwszym planie widać ___.",
+          "answer": "stary samochód",
+          "options": [
+            "starym samochodem",
+            "starego samochoda",
+            "stary samochód"
+          ],
+          "grammar_point": "biernik-przymiotnik",
+          "explanation": "m. nieżywotny: biernik = mianownik"
+        },
+        {
+          "id": "g9-5",
+          "text": "Po prawej stronie widać ___.",
+          "answer": "kobietę",
+          "options": [
+            "kobietą",
+            "kobieta",
+            "kobietę"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "ż. -a → -ę"
+        },
+        {
+          "id": "g9-6",
+          "text": "W rogu widać ___.",
+          "answer": "małe dziecko",
+          "options": [
+            "małym dzieckiem",
+            "małe dziecko",
+            "małego dziecka"
+          ],
+          "grammar_point": "biernik-przymiotnik",
+          "explanation": "n.: biernik = mianownik"
+        },
+        {
+          "id": "g9-7",
+          "text": "Na środku placu widać ___.",
+          "answer": "fontannę",
+          "options": [
+            "fontannę",
+            "fontanna",
+            "fontanną"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "ż. -a → -ę"
+        }
+      ]
+    },
+    {
+      "block_id": "g10",
+      "part": 1,
+      "exercise_type": "sentence-building",
+      "title": "Zamiast „jest” — dokładny czasownik",
+      "instruction": "Napisz zdanie jeszcze raz. Zamiast „jest / są” użyj: stoi, leży, wisi, siedzi.",
+      "items": [
+        {
+          "id": "g10-1",
+          "prompt": "Na ścianie jest zegar.",
+          "answer": "Na ścianie wisi zegar.",
+          "accept": [
+            "Zegar wisi na ścianie."
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "Zegar na ścianie → wisi."
+        },
+        {
+          "id": "g10-2",
+          "prompt": "Na stole jest gazeta.",
+          "answer": "Na stole leży gazeta.",
+          "accept": [
+            "Gazeta leży na stole."
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "Gazeta → leży."
+        },
+        {
+          "id": "g10-3",
+          "prompt": "Przed domem jest samochód.",
+          "answer": "Przed domem stoi samochód.",
+          "accept": [
+            "Samochód stoi przed domem."
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "Samochód → stoi."
+        },
+        {
+          "id": "g10-4",
+          "prompt": "Na krześle jest chłopiec.",
+          "answer": "Na krześle siedzi chłopiec.",
+          "accept": [
+            "Chłopiec siedzi na krześle."
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "Człowiek na krześle → siedzi."
+        },
+        {
+          "id": "g10-5",
+          "prompt": "Nad stołem są lampy.",
+          "answer": "Nad stołem wiszą lampy.",
+          "accept": [
+            "Lampy wiszą nad stołem."
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "Lampy nad stołem → wiszą (oni: wiszą)."
+        },
+        {
+          "id": "g10-6",
+          "prompt": "Na podłodze są buty.",
+          "answer": "Na podłodze stoją buty.",
+          "accept": [
+            "Na podłodze leżą buty.",
+            "Buty stoją na podłodze.",
+            "Buty leżą na podłodze."
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "Buty zwykle stoją; jeśli są rozrzucone — leżą."
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze: co i gdzie na zdjęciu",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, z której porcji jest reguła (1, 2 czy 3).",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "W ___ widać jezioro.",
+          "answer": "tle",
+          "options": [
+            "tle",
+            "tłem",
+            "tło"
+          ],
+          "grammar_point": "miejscownik-pelny",
+          "explanation": "Porcja 1: w tle"
+        },
+        {
+          "id": "gz-2",
+          "text": "___ stronie stoi ławka.",
+          "answer": "Po prawej",
+          "options": [
+            "Po prawej",
+            "Na prawej",
+            "W prawej"
+          ],
+          "grammar_point": "miejscownik-pelny",
+          "explanation": "Porcja 1: po prawej stronie"
+        },
+        {
+          "id": "gz-3",
+          "text": "W lewym górnym ___ jest chmura.",
+          "answer": "rogu",
+          "options": [
+            "rogiem",
+            "rogu",
+            "róg"
+          ],
+          "grammar_point": "miejscownik-pelny",
+          "explanation": "Porcja 1: w rogu"
+        },
+        {
+          "id": "gz-4",
+          "text": "Na ___ planie siedzi dziewczynka.",
+          "answer": "pierwszym",
+          "options": [
+            "pierwszym",
+            "przednim",
+            "pierwszy"
+          ],
+          "grammar_point": "miejscownik-pelny",
+          "explanation": "Porcja 1: na pierwszym planie"
+        },
+        {
+          "id": "gz-5",
+          "text": "Nad ___ wisi lampa.",
+          "answer": "biurkiem",
+          "options": [
+            "biurku",
+            "biurko",
+            "biurkiem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Porcja 2: nad + narzędnik, k → -iem"
+        },
+        {
+          "id": "gz-6",
+          "text": "Przed ___ czekają ludzie.",
+          "answer": "apteką",
+          "options": [
+            "aptekę",
+            "apteką",
+            "apteka"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Porcja 2: przed + narzędnik, ż. → -ą"
+        },
+        {
+          "id": "gz-7",
+          "text": "Pod ___ śpi kot.",
+          "answer": "samochodem",
+          "options": [
+            "samochódem",
+            "samochodu",
+            "samochodem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Porcja 2: ó → o"
+        },
+        {
+          "id": "gz-8",
+          "text": "Za ___ jest ogród.",
+          "answer": "domem",
+          "options": [
+            "domą",
+            "domem",
+            "domu"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Porcja 2: za + narzędnik"
+        },
+        {
+          "id": "gz-9",
+          "text": "Na półce ___ książki.",
+          "answer": "stoją",
+          "options": [
+            "stoją",
+            "wiszą",
+            "siedzą"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "Porcja 3: książki na półce stoją"
+        },
+        {
+          "id": "gz-10",
+          "text": "Nad kominkiem ___ obraz.",
+          "answer": "wisi",
+          "options": [
+            "siedzi",
+            "leży",
+            "wisi"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "Porcja 3: wisi"
+        },
+        {
+          "id": "gz-11",
+          "text": "Z balkonu widać ___.",
+          "answer": "rzekę",
+          "options": [
+            "rzeką",
+            "rzeka",
+            "rzekę"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "Porcja 3: widać + biernik"
+        },
+        {
+          "id": "gz-12",
+          "text": "Między ___ a szkołą jest park.",
+          "answer": "kościołem",
+          "options": [
+            "kościoła",
+            "kościołem",
+            "kościółem"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "Porcja 2: ó → o"
+        }
+      ]
+    },
+    {
+      "block_id": "el1",
+      "part": 2,
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 1 — rozmowa w punkcie foto",
+      "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
+      "text": "Pracownica: Dzień dobry, w czym mogę pomóc?\n\nKlient: Dzień dobry. {el1-1}\n\nPracownica: Oczywiście. {el1-2}\n\nKlient: Tak, mam. {el1-3}\n\nPracownica: Złoty pięćdziesiąt za format dziesięć na piętnaście. Duży format kosztuje cztery złote.\n\nKlient: {el1-4} Mam trzydzieści zdjęć.\n\nPracownica: Dobrze. A papier? {el1-5}\n\nKlient: {el1-6} A kiedy zdjęcia będą gotowe?\n\nPracownica: {el1-7} Teraz mamy mało klientów.\n\nKlient: Świetnie. {el1-8}\n\nPracownica: Tak, oczywiście. Terminal jest tutaj.",
+      "bank": [
+        "a) Czy mogę zapłacić kartą?",
+        "b) To poproszę mały format.",
+        "c) Ile kosztuje jedno zdjęcie?",
+        "d) Proszę przyjść za godzinę.",
+        "e) Chciałbym wydrukować kilka zdjęć z wakacji.",
+        "f) Ma pan zdjęcia w telefonie?",
+        "g) Błyszczące czy matowe?",
+        "h) Przepraszam, nie mam czasu.",
+        "i) Wszystko mi jedno.",
+        "j) Niestety, dzisiaj jest zamknięte."
+      ],
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "e) Chciałbym wydrukować kilka zdjęć z wakacji.",
+          "options": [
+            "a) Czy mogę zapłacić kartą?",
+            "b) To poproszę mały format.",
+            "c) Ile kosztuje jedno zdjęcie?",
+            "d) Proszę przyjść za godzinę.",
+            "e) Chciałbym wydrukować kilka zdjęć z wakacji.",
+            "f) Ma pan zdjęcia w telefonie?",
+            "g) Błyszczące czy matowe?",
+            "h) Przepraszam, nie mam czasu.",
+            "i) Wszystko mi jedno.",
+            "j) Niestety, dzisiaj jest zamknięte."
+          ],
+          "explanation": "Klient mówi, po co przyszedł. Dalej pracownica pyta o zdjęcia.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-2",
+          "answer": "f) Ma pan zdjęcia w telefonie?",
+          "options": [
+            "a) Czy mogę zapłacić kartą?",
+            "b) To poproszę mały format.",
+            "c) Ile kosztuje jedno zdjęcie?",
+            "d) Proszę przyjść za godzinę.",
+            "e) Chciałbym wydrukować kilka zdjęć z wakacji.",
+            "f) Ma pan zdjęcia w telefonie?",
+            "g) Błyszczące czy matowe?",
+            "h) Przepraszam, nie mam czasu.",
+            "i) Wszystko mi jedno.",
+            "j) Niestety, dzisiaj jest zamknięte."
+          ],
+          "explanation": "Pracownica pyta, gdzie są zdjęcia. Klient odpowiada: „Tak, mam”.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-3",
+          "answer": "c) Ile kosztuje jedno zdjęcie?",
+          "options": [
+            "a) Czy mogę zapłacić kartą?",
+            "b) To poproszę mały format.",
+            "c) Ile kosztuje jedno zdjęcie?",
+            "d) Proszę przyjść za godzinę.",
+            "e) Chciałbym wydrukować kilka zdjęć z wakacji.",
+            "f) Ma pan zdjęcia w telefonie?",
+            "g) Błyszczące czy matowe?",
+            "h) Przepraszam, nie mam czasu.",
+            "i) Wszystko mi jedno.",
+            "j) Niestety, dzisiaj jest zamknięte."
+          ],
+          "explanation": "Pracownica odpowiada ceną, więc klient pytał o cenę.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-4",
+          "answer": "b) To poproszę mały format.",
+          "options": [
+            "a) Czy mogę zapłacić kartą?",
+            "b) To poproszę mały format.",
+            "c) Ile kosztuje jedno zdjęcie?",
+            "d) Proszę przyjść za godzinę.",
+            "e) Chciałbym wydrukować kilka zdjęć z wakacji.",
+            "f) Ma pan zdjęcia w telefonie?",
+            "g) Błyszczące czy matowe?",
+            "h) Przepraszam, nie mam czasu.",
+            "i) Wszystko mi jedno.",
+            "j) Niestety, dzisiaj jest zamknięte."
+          ],
+          "explanation": "Klient wybiera tańszy, mały format.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-5",
+          "answer": "g) Błyszczące czy matowe?",
+          "options": [
+            "a) Czy mogę zapłacić kartą?",
+            "b) To poproszę mały format.",
+            "c) Ile kosztuje jedno zdjęcie?",
+            "d) Proszę przyjść za godzinę.",
+            "e) Chciałbym wydrukować kilka zdjęć z wakacji.",
+            "f) Ma pan zdjęcia w telefonie?",
+            "g) Błyszczące czy matowe?",
+            "h) Przepraszam, nie mam czasu.",
+            "i) Wszystko mi jedno.",
+            "j) Niestety, dzisiaj jest zamknięte."
+          ],
+          "explanation": "„A papier?” — pracownica pyta o rodzaj papieru.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-6",
+          "answer": "i) Wszystko mi jedno.",
+          "options": [
+            "a) Czy mogę zapłacić kartą?",
+            "b) To poproszę mały format.",
+            "c) Ile kosztuje jedno zdjęcie?",
+            "d) Proszę przyjść za godzinę.",
+            "e) Chciałbym wydrukować kilka zdjęć z wakacji.",
+            "f) Ma pan zdjęcia w telefonie?",
+            "g) Błyszczące czy matowe?",
+            "h) Przepraszam, nie mam czasu.",
+            "i) Wszystko mi jedno.",
+            "j) Niestety, dzisiaj jest zamknięte."
+          ],
+          "explanation": "Klientowi nie zależy na papierze.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-7",
+          "answer": "d) Proszę przyjść za godzinę.",
+          "options": [
+            "a) Czy mogę zapłacić kartą?",
+            "b) To poproszę mały format.",
+            "c) Ile kosztuje jedno zdjęcie?",
+            "d) Proszę przyjść za godzinę.",
+            "e) Chciałbym wydrukować kilka zdjęć z wakacji.",
+            "f) Ma pan zdjęcia w telefonie?",
+            "g) Błyszczące czy matowe?",
+            "h) Przepraszam, nie mam czasu.",
+            "i) Wszystko mi jedno.",
+            "j) Niestety, dzisiaj jest zamknięte."
+          ],
+          "explanation": "Klient pyta „kiedy?”, a „Teraz mamy mało klientów” pasuje do krótkiego czasu.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "el1-8",
+          "answer": "a) Czy mogę zapłacić kartą?",
+          "options": [
+            "a) Czy mogę zapłacić kartą?",
+            "b) To poproszę mały format.",
+            "c) Ile kosztuje jedno zdjęcie?",
+            "d) Proszę przyjść za godzinę.",
+            "e) Chciałbym wydrukować kilka zdjęć z wakacji.",
+            "f) Ma pan zdjęcia w telefonie?",
+            "g) Błyszczące czy matowe?",
+            "h) Przepraszam, nie mam czasu.",
+            "i) Wszystko mi jedno.",
+            "j) Niestety, dzisiaj jest zamknięte."
+          ],
+          "explanation": "„Terminal jest tutaj” — klient pytał o płatność kartą.",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "part": 2,
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 2 — e-mail",
+      "instruction": "Przeczytaj e-mail. W każdą lukę (1–10) wstaw właściwe słowo lub wyrażenie: a, b albo c.",
+      "text": "Szanowni Państwo,\n\npiszę {el2-1} sprawie konkursu fotograficznego „Moje miasto”. Przeczytałam ogłoszenie {el2-2} stronie internetowej domu kultury i bardzo {el2-3} wziąć w nim udział. Mam kilka pytań. Czy zdjęcia {el2-4} wysłać e-mailem, czy przynieść osobiście? Ile zdjęć może wysłać {el2-5} osoba? Czy na zdjęciach mogą być ludzie, czy tylko budynki {el2-6} ulice? Chciałabym też zapytać, {el2-7} ogłoszą wyniki konkursu.\n\nZ góry dziękuję {el2-8} odpowiedź i czekam {el2-9} wiadomość.\n\n{el2-10}\nAnna Kowalczuk",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "a) w",
+          "options": [
+            "c) o",
+            "a) w",
+            "b) na"
+          ],
+          "explanation": "Stała formuła: piszę w sprawie…",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-2",
+          "answer": "b) na",
+          "options": [
+            "c) przy",
+            "b) na",
+            "a) w"
+          ],
+          "explanation": "Ogłoszenie jest na stronie internetowej.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-3",
+          "answer": "a) chciałabym",
+          "options": [
+            "a) chciałabym",
+            "b) chciałabyś",
+            "c) chcę by"
+          ],
+          "explanation": "Ja (kobieta) → chciałabym.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-4",
+          "answer": "a) trzeba",
+          "options": [
+            "b) musi",
+            "c) mogą się",
+            "a) trzeba"
+          ],
+          "explanation": "Czy zdjęcia trzeba wysłać… — forma bezosobowa.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-5",
+          "answer": "c) jedna",
+          "options": [
+            "b) jednego",
+            "a) jeden",
+            "c) jedna"
+          ],
+          "explanation": "osoba — ż. → jedna osoba.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-6",
+          "answer": "a) i",
+          "options": [
+            "a) i",
+            "b) a",
+            "c) ani"
+          ],
+          "explanation": "budynki i ulice — wyliczamy.",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-7",
+          "answer": "b) kiedy",
+          "options": [
+            "c) ile",
+            "a) kto",
+            "b) kiedy"
+          ],
+          "explanation": "Pytamy o czas: kiedy?",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-8",
+          "answer": "c) za",
+          "options": [
+            "a) na",
+            "c) za",
+            "b) o"
+          ],
+          "explanation": "dziękuję za coś",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-9",
+          "answer": "a) na",
+          "options": [
+            "b) za",
+            "a) na",
+            "c) o"
+          ],
+          "explanation": "czekam na coś",
+          "grammar_point": "rejestr-formalny"
+        },
+        {
+          "id": "el2-10",
+          "answer": "b) Z poważaniem",
+          "options": [
+            "a) Cześć",
+            "c) Całuski",
+            "b) Z poważaniem"
+          ],
+          "explanation": "Do instytucji: Z poważaniem.",
+          "grammar_point": "rejestr-formalny"
+        }
+      ]
+    }
+  ]
+}

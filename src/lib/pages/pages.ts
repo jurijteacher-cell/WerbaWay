@@ -575,7 +575,7 @@ const COURSE_RANK: Record<string, number> = {
   'pl-a2': 20,
   'pl-b1-group': 30, 'pl-gram-ru': 31, 'pl-gram-b2': 32, 'pl-bledy': 33,
   'pl-ksieg': 40, 'pl-nier': 41, 'pl-trener': 42, 'pl-preg': 43, 'pl-remont': 44, 'pl-arch': 45, 'pl-b1-auto': 46, 'pl-prawko': 47,
-  'pl-telc-b1': 50, 'pl-telc-probny': 51, 'pl-b1-cert': 52,
+  'pl-telc-mow': 49, 'pl-telc-b1': 50, 'pl-telc-probny': 51, 'pl-b1-cert': 52,
 };
 
 export function groupByCourse<T extends PageMeta>(pages: T[]): { code: string; title: string; pages: T[] }[] {
