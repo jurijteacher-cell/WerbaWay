@@ -42,6 +42,42 @@ export async function GET(req: NextRequest, { params }: { params: { path: string
     );
   }
 
+  // /api/audio/_warm?lesson=<id> — згенерувати всі ще не готові файли уроку (по 3 паралельно, ≤ 240 с;
+  // не встигло — remaining > 0, викликати ще раз). Для тренажерів A0–A1 після деплою (docs/AUDIO_SITE.md).
+  if (name === '_warm') {
+    const lesson = req.nextUrl.searchParams.get('lesson');
+    if (!lesson) return NextResponse.json({ error: 'lesson required' }, { status: 400 });
+    const todo: ReturnType<typeof resolveFile>[] = [];
+    let ready = 0;
+    for (const s of loadScripts()) {
+      if (s.lesson_id !== lesson) continue;
+      for (const n of Object.keys(s.files)) {
+        const f = resolveFile(s, n);
+        if (await exists(storageKey(f))) ready++;
+        else if (f.chars <= MAX_CHARS_PER_FILE) todo.push(f);
+      }
+    }
+    const t0 = Date.now();
+    const made: string[] = [];
+    const failed: { file: string; error: string }[] = [];
+    const worker = async () => {
+      while (todo.length && Date.now() - t0 < 240_000) {
+        const f = todo.shift()!;
+        try {
+          await ensureAudio(f);
+          made.push(f.name);
+        } catch (e) {
+          failed.push({ file: f.name, error: String((e as Error).message).slice(0, 200) });
+        }
+      }
+    };
+    await Promise.all([worker(), worker(), worker()]);
+    return NextResponse.json(
+      { lesson, ready_before: ready, generated: made.length, failed, remaining: todo.length },
+      { headers: { 'Cache-Control': 'no-store' } }
+    );
+  }
+
   if (!/^[a-z0-9][a-z0-9/_-]*\.mp3$/.test(name)) return new NextResponse('Not found', { status: 404 });
   let f;
   try {
