@@ -6,7 +6,7 @@ writing_level: A2
 number: 1
 module: pl-telc-mow
 moduleTitle: telc B1 — говоріння і письмо
-cover: https://images.unsplash.com/photo-1455723576895-6ab1d5abbcb9?w=1600&h=900&fit=crop&q=80&fm=jpg
+cover: https://images.unsplash.com/photo-1569783721854-33a99b4c0bae?w=1600&h=900&fit=crop&q=80&fm=jpg
 ---
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🎯</span><div class="lp-callout-body">
@@ -29,7 +29,7 @@ cover: https://images.unsplash.com/photo-1455723576895-6ab1d5abbcb9?w=1600&h=900
 <b>Rozgrzewka.</b> Spójrz na zdjęcie i powiedz jedno zdanie: <i>Na zdjęciu jest…</i> Zapamiętaj swoje zdanie — wrócimy do niego na końcu lekcji.
 
 </div></aside>
-![Kobieta z psem w parku. Fot. Honest Paws / Unsplash](https://images.unsplash.com/photo-1596645537562-f35cf71ee459?w=1400&q=80&fm=jpg&fit=max)
+![Rodzina na plaży nad morzem. Fot. Mehdi Benkaci / Unsplash](https://images.unsplash.com/photo-1551954590-71c4b7e6b2c7?w=1400&q=80&fm=jpg&fit=max)
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🎓</span><div class="lp-callout-body">
 
 <b>Egzamin telc, część 1A.</b> Dostajesz zdjęcie i mówisz o nim bez przygotowania, około 1–1,5 minuty. Egzaminator słucha i może zadać pytanie. Najważniejsze jest to, żeby mówić <b>według planu</b>, a nie przypadkowo.
@@ -373,6 +373,17 @@ Elementy języka: rozmowa i e-mail
 <embed source="https://werba-way.vercel.app/embed/pl-telc-mow-01-co-widzisz/hw">
 Praca domowa: co i gdzie na zdjęciu
 </embed>
+### 🎬 Wideo
+
+Obejrzyj film o typowych błędach w opisie zdjęcia na egzaminie B1.
+
+<video source="https://www.youtube.com/watch?v=wE3G3CGg8Hk">
+Opis fotografii (B1) — 10 typowych błędów · Drewniak i Monika
+</video>
+
+1. Napisz trzy błędy z filmu, które robisz też ty.
+1. Napisz jedną radę z filmu, którą chcesz zapamiętać na egzamin, i wyjaśnij dlaczego (2–3 zdania).
+
 ### ✍️ Pisanie — e-mail ze zdjęciem
 
 <aside class="lp-callout" data-tone="blue"><span class="lp-callout-icon" aria-hidden="true">📸</span><div class="lp-callout-body">
