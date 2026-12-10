@@ -74,4 +74,4 @@ teacherOf: pl-a0-03-pan-czy-ty
 
 ## 🔊 Озвучка
 
-Слова з уроку 01 (<i>wąż, gęś, sól, żaba, orzeł, chleb, herbata, dziękuję</i>) грають готові ElevenLabs-файли. Репліки діалогів (<code>d1m1…d2m4</code>), мікротексти (<code>r1–r4</code>) і сім фраз Wyzwania (<code>s1–s7</code>) поки без файлів: кнопка 🔊 мовчить. Озвучувати лише ElevenLabs; інший синтез заборонено (рішення Юри, 03.12.2026). Файли класти в <code>public/content/pl-a0-03-pan-czy-ty/audio/</code>.
+Усе озвучує сайт через ElevenLabs (сценарій <code>src/content/audio/pl-a0-03-pan-czy-ty.json</code>, з 10.12.2026): слова тренажера, репліки діалогів, мікротексти й фрази «Wyzwania». Файл генерується при першому натисканні 🔊 і далі лежить у сховищі.
