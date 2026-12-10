@@ -1,8 +1,8 @@
 ---
-title: 58a · Jeśli zdążę…
+title: Jeśli zdążę…
 icon: 🔀
 level: A2
-number: 58.5
+number: 15
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1765760046539-6326f7ec6eb2?w=1600&h=900&fit=crop&q=80&fm=jpg
@@ -118,7 +118,7 @@ Warunek mówi: <b>to się stanie, jeśli…</b> Kiedy mówimy o konkretnej przys
 
 📌 <b>Jeśli = jeżeli</b> (jeżeli — trochę bardziej oficjalnie). Między częściami stawiamy przecinek. Kolejność jest wolna: <i>Pojedziemy do Ojcowa, jeśli będzie ładnie.</i> Można dodać <i>to</i>: <i>Jeśli będzie ładnie, to pojedziemy.</i>
 
-#### 2️⃣ Który czas przyszły? (lekcja 58)
+#### 2️⃣ Który czas przyszły? (lekcja 14)
 
 | Co mówisz? | Forma | Przykład |
 | --- | --- | --- |

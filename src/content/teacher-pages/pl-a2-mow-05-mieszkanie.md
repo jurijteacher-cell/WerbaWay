@@ -1,5 +1,5 @@
 ---
-title: 05 · Szukam mieszkania! Dom, pokoje i okolica
+title: Szukam mieszkania! Dom, pokoje i okolica
 icon: 🧑‍🏫
 module: pl-a2
 moduleTitle: Польська A2

@@ -1,8 +1,8 @@
 ---
-title: 04 · Poproszę pierogi! Jedzenie i restauracja
+title: Poproszę pierogi! Jedzenie i restauracja
 icon: 🧑‍🏫
 level: A2
-number: 48
+number: 3
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-mow-04-jedzenie
@@ -10,7 +10,7 @@ teacherOf: pl-a2-mow-04-jedzenie
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 48 (вступ, cid 0.2, серія mówienie).</b> Нове / повторення: `biernik-zamawianie` (<i>poproszę zupę, pączka</i>), `ilosc-dopelniacz`, `przeczenie-dopelniacz`, `celownik-bezosobowe` (<i>smakuje mi</i>), `dla-do-na`, `kalki-uk`. Формат light-60 A2. Уніфіковано 07.12.2026: теорія зі слайдів перенесена на сторінку (2 порції), додано t1, t2, e1, g4, g5, gz, h4, h5; прибрано порожній розділ «Praktyka mówienia». Сторінка учня: <a href="/learn/pl-a2-mow-04-jedzenie">04 · Poproszę pierogi!</a>
+<b>Курс «Польська A2», урок 3 (вступ, cid 0.2, серія mówienie).</b> Нове / повторення: `biernik-zamawianie` (<i>poproszę zupę, pączka</i>), `ilosc-dopelniacz`, `przeczenie-dopelniacz`, `celownik-bezosobowe` (<i>smakuje mi</i>), `dla-do-na`, `kalki-uk`. Формат light-60 A2. Уніфіковано 07.12.2026: теорія зі слайдів перенесена на сторінку (2 порції), додано t1, t2, e1, g4, g5, gz, h4, h5; прибрано порожній розділ «Praktyka mówienia». Сторінка учня: <a href="/learn/pl-a2-mow-04-jedzenie">04 · Poproszę pierogi!</a>
 
 </div></aside>
 

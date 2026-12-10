@@ -1,8 +1,8 @@
 ---
-title: 07 · Moja praca to moja pasja! Zawody, warunki i rozmowa o pracę
+title: Moja praca to moja pasja! Zawody, warunki i rozmowa o pracę
 icon: 💼
 level: A2
-number: 50
+number: 5
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1556742393-d75f468bfcb0?fm=jpg&q=80&w=1600&fit=max
@@ -148,7 +148,7 @@ Kiedy mówisz o pracy, mówisz, kim jesteś i od kiedy pracujesz, narzekasz, daj
 | <b>na</b> | miejscownik | na budowie, na poczcie, na uczelni |
 | <b>u</b> → osoba | dopełniacz | Pracuję u wujka w warsztacie. |
 
-📌 Miejscownik po <i>w / na</i> znasz z A1. Pełną tabelę końcówek poznasz w lekcji 60.
+📌 Miejscownik po <i>w / na</i> znasz z A1. Pełną tabelę końcówek poznasz w lekcji 17.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-mow-07-praca/grammar?blocks=g2">
 2. Jestem kim? Pracuję jako kto?

@@ -1,8 +1,8 @@
 ---
-title: 30 · Egzamin w czerwcu: zanim, odkąd, czytając
+title: Egzamin w czerwcu: zanim, odkąd, czytając
 icon: 🧑‍🏫
 level: B1
-number: 30
+number: 37
 module: pl-b1-group
 moduleTitle: Польська B1
 teacherOf: pl-b1-group-30-jezyki
@@ -10,7 +10,7 @@ teacherOf: pl-b1-group-30-jezyki
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська B1», лекція №30.</b> Тема: вивчення мов, іспит, помилки й мотивація (тема іспиту «nauka i edukacja»). Граматика: речення часу (<i>kiedy, jak tylko, po tym jak, podczas gdy; zanim, odkąd, dopóki, aż</i>; тег <code>zdania-czasowe</code>) + вид у них (<code>aspekt-uzycie</code>); виняток <i>dopóki nie = aż</i>; дієприслівник на <i>-ąc</i> (тег <code>imieslow-ac</code>, B2-реєстр, тут лише утворення й правило спільного підмета). Нове: 38 слів. Повторення: №29 (<i>ktoś, przecież</i>), №28 (<i>zrobiło mi się, mówi się</i>), №27 (вид), №26 (<i>niech pan</i>, <i>dwa lata</i>). Формат: 180 хв, індивідуально. Учень: <a href="/learn/pl-b1-group-30-jezyki">сторінка лекції</a>.
+<b>Курс «Польська B1», лекція №37.</b> Тема: вивчення мов, іспит, помилки й мотивація (тема іспиту «nauka i edukacja»). Граматика: речення часу (<i>kiedy, jak tylko, po tym jak, podczas gdy; zanim, odkąd, dopóki, aż</i>; тег <code>zdania-czasowe</code>) + вид у них (<code>aspekt-uzycie</code>); виняток <i>dopóki nie = aż</i>; дієприслівник на <i>-ąc</i> (тег <code>imieslow-ac</code>, B2-реєстр, тут лише утворення й правило спільного підмета). Нове: 38 слів. Повторення: №29 (<i>ktoś, przecież</i>), №28 (<i>zrobiło mi się, mówi się</i>), №27 (вид), №26 (<i>niech pan</i>, <i>dwa lata</i>). Формат: 180 хв, індивідуально. Учень: <a href="/learn/pl-b1-group-30-jezyki">сторінка лекції</a>.
 
 </div></aside>
 

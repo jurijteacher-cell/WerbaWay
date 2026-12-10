@@ -1,8 +1,8 @@
 ---
-title: 06 · Muszę wysłać paczkę! Poczta, bank i naprawy
+title: Muszę wysłać paczkę! Poczta, bank i naprawy
 icon: 📦
 level: A2
-number: 71
+number: 29
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1607166452427-7e4477079cb9?fm=jpg&q=80&w=1600&fit=max
@@ -176,7 +176,7 @@ Kiedy załatwiasz sprawy, mówisz, gdzie jesteś i dokąd idziesz, grzecznie pro
 | <b>można</b> | wszyscy, ogólnie | Tu można płacić kartą. |
 | <b>nie można</b> | wszyscy, ogólnie | Nie można tu parkować. |
 
-📌 Po wszystkich czterech — bezokolicznik: wysłać, wypełnić, płacić. Zakaz to także <b>nie wolno</b> (lekcja 66): <i>Tu nie wolno parkować</i> = <i>Tu nie można parkować</i>. Ale <i>nie musisz</i> to nie zakaz — tylko brak obowiązku.
+📌 Po wszystkich czterech — bezokolicznik: wysłać, wypełnić, płacić. Zakaz to także <b>nie wolno</b> (lekcja 24): <i>Tu nie wolno parkować</i> = <i>Tu nie można parkować</i>. Ale <i>nie musisz</i> to nie zakaz — tylko brak obowiązku.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-mow-06-uslugi/grammar?blocks=g7">
 7. Do serwisu, z pralni; muszę, trzeba, można

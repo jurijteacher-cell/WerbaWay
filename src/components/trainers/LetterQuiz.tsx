@@ -26,6 +26,7 @@ function build(pool: QuizLetter[], all: QuizLetter[], n: number): Q[] {
  */
 export function LetterQuiz({
   base,
+  audioBase,
   pool,
   all,
   n,
@@ -33,13 +34,15 @@ export function LetterQuiz({
   onDone,
 }: {
   base: string;
+  /** Озвучка з іншого місця (див. TrainerBase.audio_base); анімації — з base. */
+  audioBase?: string;
   pool: QuizLetter[];
   all: QuizLetter[];
   n: number;
   blockId: string;
   onDone?: (score: number, total: number) => void;
 }) {
-  const say = useSay(base);
+  const say = useSay(audioBase ?? base);
   const [seed, setSeed] = useState(0);
   // питання генеруються лише в браузері: на сервері Math.random дав би інший порядок (гідратація)
   const [qs, setQs] = useState<Q[] | null>(null);

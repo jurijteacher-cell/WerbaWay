@@ -1,7 +1,7 @@
 ---
 title: "Koszyk pełen pułapek: zakupy po polsku (B1)"
 icon: 🧑‍🏫
-number: 15
+number: 17
 module: pl-b1-group
 moduleTitle: Польська B1
 teacherOf: pl-b1-group-02-zakupy
@@ -9,7 +9,7 @@ teacherOf: pl-b1-group-02-zakupy
 
 Файл не публікується учням. План за хвилинами, ключі, типові помилки й критерії письмової роботи.
 
-<b>Місце в курсі:</b> лекція 15 з 20. Тихо повторює лекцію 4 (минулий час на <i>-eć</i> і чоловічо-особові форми — основа для <i>chciałbym → chcielibyśmy</i>), лекцію 13 (<i>proszę +</i> інфінітив проти <i>czy mógłby pan…</i>) і лекцію 14 (модальні: <i>móc, musieć, powinien</i> — тепер в умовному: <i>mógłbym, musiałbym</i>). Блок <i>żeby / żebyś</i> у частині 2 — місток до лекції 16, де <i>żeby</i> — головна тема.
+<b>Місце в курсі:</b> лекція 17 з 39. Тихо повторює лекцію 4 (минулий час на <i>-eć</i> і чоловічо-особові форми — основа для <i>chciałbym → chcielibyśmy</i>), лекцію 15 (<i>proszę +</i> інфінітив проти <i>czy mógłby pan…</i>) і лекцію 16 (модальні: <i>móc, musieć, powinien</i> — тепер в умовному: <i>mógłbym, musiałbym</i>). Блок <i>żeby / żebyś</i> у частині 2 — місток до лекції 18, де <i>żeby</i> — головна тема.
 
 ## План на 2 заняття × 90 хв
 
@@ -34,7 +34,7 @@ teacherOf: pl-b1-group-02-zakupy
 | 10 | 6. «Rodzaj i liczba», «Wyjątki: Zmiana samogłoski…» + g3 | <i>chciałbym → chcielibyśmy, mógłbym → moglibyśmy</i>: повторити з лекцією 4. |
 | 7 | 6. «Grzecznie w sklepie» + g4 | Одну фразу двічі: <i>Chcę…</i> → <i>Chciałbym…</i>; група оцінює тон. |
 | 12 | 7. «Gdyby — warunek nierealny», «Jeśli czy gdyby?», «Jedna forma, dwa czasy» + g6 | Пари речень на дошці: реальне / нереальне. |
-| 7 | 7. «Żeby czy żebym?» + g7 | Лише різниця «той самий / інший підмет»; детально — у лекції 16. |
+| 7 | 7. «Żeby czy żebym?» + g7 | Лише різниця «той самий / інший підмет»; детально — у лекції 18. |
 | 8 | 7. «Razem czy osobno?», «Ruchome „by”», «Przeczenie» + g8 | Правопис: <i>kupiłbym, gdyby</i> разом; <i>może byś</i> окремо. |
 | 7 | 7. «Wyjątki: Rzadkie i książkowe», «Pułapki z ukraińskiego» + g5 | Пастки — уголос з українськими відповідниками. |
 | 5 | 7. «Wszystko razem» (gz) | Індивідуально; el1–el2 — у домашку або для швидшої групи. |

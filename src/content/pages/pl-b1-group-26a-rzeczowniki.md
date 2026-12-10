@@ -1,8 +1,8 @@
 ---
-title: 26a · W muzeum: imię, zwierzę i lublinianie
+title: W muzeum: imię, zwierzę i lublinianie
 icon: 🏛️
 level: B1
-number: 26.5
+number: 32
 module: pl-b1-group
 moduleTitle: Польська B1
 cover: https://images.unsplash.com/photo-1777226343473-284f58cbcacf?w=1600&h=900&fit=crop&q=80&fm=jpg

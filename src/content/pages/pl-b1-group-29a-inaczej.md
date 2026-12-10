@@ -1,8 +1,8 @@
 ---
-title: 29a · Powiedz to inaczej: stres przed egzaminem
+title: Powiedz to inaczej: stres przed egzaminem
 icon: 🧠
 level: B1
-number: 29.5
+number: 36
 module: pl-b1-group
 moduleTitle: Польська B1
 cover: https://images.unsplash.com/photo-1758611971935-331135af686d?w=1600&h=900&fit=crop&q=80&fm=jpg
@@ -122,7 +122,7 @@ Na egzaminie B1 (Poprawność gramatyczna, zadanie 6) dostajesz zdanie i słowo 
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">📌</span><div class="lp-callout-body">
 
-<b>Podoba się, smakuje, chce się</b> — ten, kto czuje, stoi w <b>celowniku</b> (<i>mi, ci, mamie</i>; lekcja 12). <b>Stać, interesuje</b> — w <b>bierniku</b> (<i>mnie, cię, mamę</i>). Krótkie <i>mi, mnie</i> nie zaczynają zdania (lekcja 27).
+<b>Podoba się, smakuje, chce się</b> — ten, kto czuje, stoi w <b>celowniku</b> (<i>mi, ci, mamie</i>; lekcja 13). <b>Stać, interesuje</b> — w <b>bierniku</b> (<i>mnie, cię, mamę</i>). Krótkie <i>mi, mnie</i> nie zaczynają zdania (lekcja 33).
 
 </div></aside>
 
@@ -157,7 +157,7 @@ Popraw błąd
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">📌</span><div class="lp-callout-body">
 
-<i>Trzeba, należy, można, wolno, warto</i> + bezokolicznik — bez osoby, w czasie przeszłym <i>trzeba było</i>, w przyszłym <i>trzeba będzie</i> (lekcja 14). <b>Nie musisz</b> = możesz nie robić; <b>nie wolno</b> = zakaz.
+<i>Trzeba, należy, można, wolno, warto</i> + bezokolicznik — bez osoby, w czasie przeszłym <i>trzeba było</i>, w przyszłym <i>trzeba będzie</i> (lekcja 16). <b>Nie musisz</b> = możesz nie robić; <b>nie wolno</b> = zakaz.
 
 </div></aside>
 
@@ -169,7 +169,7 @@ Musisz → trzeba, należy, warto
 
 ## 🧩 6. Gramatyka: zanim → przed, bo → z powodu
 
-Zdanie z czasownikiem zamieniamy na przyimek + rzeczownik odczasownikowy (lekcja 22) albo zwykły rzeczownik.
+Zdanie z czasownikiem zamieniamy na przyimek + rzeczownik odczasownikowy (lekcja 26) albo zwykły rzeczownik.
 
 | Zdanie A | Słowo | Zdanie B | Przypadek |
 | --- | --- | --- | --- |
@@ -202,9 +202,9 @@ Dzięki + celownik
 
 | Zdanie A | Słowo | Zdanie B | Co się zmienia |
 | --- | --- | --- | --- |
-| <i>Zbudowano nowy plac zabaw.</i> | zostać | <i>Nowy plac zabaw został zbudowany.</i> | -no / -to → zostać + imiesłów (lekcja 21) |
+| <i>Zbudowano nowy plac zabaw.</i> | zostać | <i>Nowy plac zabaw został zbudowany.</i> | -no / -to → zostać + imiesłów (lekcja 25) |
 | <i>Lekarz bada pacjentkę.</i> | być | <i>Pacjentka jest badana przez lekarza.</i> | sprawca: przez + biernik |
-| <i>„Przyjdę jutro” — mówi Kuba.</i> | że | <i>Kuba mówi, że przyjdzie jutro.</i> | osoba: ja → on (lekcja 19) |
+| <i>„Przyjdę jutro” — mówi Kuba.</i> | że | <i>Kuba mówi, że przyjdzie jutro.</i> | osoba: ja → on (lekcja 22) |
 | <i>„Zamknij okno!” — mówi mama.</i> | żeby | <i>Mama prosi, żebym zamknął okno.</i> | rozkaz → żeby + forma przeszła |
 | <i>„Czy masz czas?” — pyta Ira.</i> | czy | <i>Ira pyta, czy mam czas.</i> | pytanie tak/nie → czy |
 | <i>„Gdzie mieszkasz?” — pyta sąsiad.</i> | gdzie | <i>Sąsiad pyta, gdzie mieszkam.</i> | zaimek pytający zostaje |

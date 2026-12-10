@@ -1,0 +1,380 @@
+{
+  "lesson_id": "pl-a0-04-liczby-kontakt",
+  "exercise_type": "fill-in-blank",
+  "title": "Praca domowa: liczby i kontakt",
+  "instruction": "Pięć krótkich bloków. W dwóch wpisujesz liczby słowami.",
+  "instruction_uk": "П'ять коротких блоків на 5–7 хвилин. У двох потрібно написати числа словами — можна без польських знаків, система підкаже правильний запис.",
+  "estimated_minutes": 7,
+  "blocks": [
+    {
+      "block_id": "h1",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "1. Która liczba?",
+      "instruction": "Przeczytaj słowo na głos i wybierz liczbę.",
+      "items": [
+        {
+          "id": "h1-1",
+          "text": "szesnaście",
+          "options": [
+            "60",
+            "16",
+            "6"
+          ],
+          "answer": "16",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "h1-2",
+          "text": "siedemdziesiąt",
+          "options": [
+            "70",
+            "7",
+            "17"
+          ],
+          "answer": "70",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "h1-3",
+          "text": "dwadzieścia osiem",
+          "options": [
+            "82",
+            "28",
+            "18"
+          ],
+          "answer": "28",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "h1-4",
+          "text": "trzynaście",
+          "options": [
+            "13",
+            "30",
+            "3"
+          ],
+          "answer": "13",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "h1-5",
+          "text": "pięćdziesiąt jeden",
+          "options": [
+            "51",
+            "15",
+            "50"
+          ],
+          "answer": "51",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "h1-6",
+          "text": "osiemdziesiąt dziewięć",
+          "options": [
+            "98",
+            "89",
+            "19"
+          ],
+          "answer": "89",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "h1-7",
+          "text": "czterdzieści cztery",
+          "options": [
+            "14",
+            "40",
+            "44"
+          ],
+          "answer": "44",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "h1-8",
+          "text": "sto",
+          "options": [
+            "10",
+            "1000",
+            "100"
+          ],
+          "answer": "100",
+          "grammar_point": "liczebniki-glowne"
+        }
+      ]
+    },
+    {
+      "block_id": "h2",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "2. Lista w klubie sportowym: wpisz wiek słowami",
+      "instruction": "Wpisz liczbę słowami.",
+      "text": "Lista: Anna — {h2-1} lat. Tomasz — {h2-2} lata. Pani Maria — {h2-3} lat. Pan Jan — {h2-4} lata. Ola — {h2-5} lat. Piotr — {h2-6} lat.",
+      "items": [
+        {
+          "id": "h2-1",
+          "answer": "osiemnaście",
+          "accept": [],
+          "hint": "18",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "h2-2",
+          "answer": "trzydzieści trzy",
+          "accept": [],
+          "hint": "33",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "h2-3",
+          "answer": "siedemdziesiąt",
+          "accept": [],
+          "hint": "70",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "h2-4",
+          "answer": "osiemdziesiąt cztery",
+          "accept": [],
+          "hint": "84",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "h2-5",
+          "answer": "dwanaście",
+          "accept": [],
+          "hint": "12",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "h2-6",
+          "answer": "czterdzieści sześć",
+          "accept": [],
+          "hint": "46",
+          "grammar_point": "liczebniki-glowne"
+        }
+      ]
+    },
+    {
+      "block_id": "h3",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "3. Pułapka: rok, lata czy lat?",
+      "instruction": "Patrz na ostatnią cyfrę.",
+      "items": [
+        {
+          "id": "h3-1",
+          "text": "Dziadek ma 92 ___.",
+          "options": [
+            "lat",
+            "lata",
+            "rok"
+          ],
+          "answer": "lata",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "h3-2",
+          "text": "Mój kot ma 1 ___.",
+          "options": [
+            "lat",
+            "lata",
+            "rok"
+          ],
+          "answer": "rok",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "h3-3",
+          "text": "Pani Zofia ma 21 ___.",
+          "options": [
+            "rok",
+            "lat",
+            "lata"
+          ],
+          "answer": "lat",
+          "grammar_point": "miec",
+          "explanation": "21 → lat, nie rok."
+        },
+        {
+          "id": "h3-4",
+          "text": "Ania ma 14 ___.",
+          "options": [
+            "lat",
+            "lata",
+            "rok"
+          ],
+          "answer": "lat",
+          "grammar_point": "miec",
+          "explanation": "14 → lat."
+        },
+        {
+          "id": "h3-5",
+          "text": "Pan Robert ma 52 ___.",
+          "options": [
+            "rok",
+            "lat",
+            "lata"
+          ],
+          "answer": "lata",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "h3-6",
+          "text": "Mama ma 65 ___.",
+          "options": [
+            "rok",
+            "lata",
+            "lat"
+          ],
+          "answer": "lat",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "h3-7",
+          "text": "Brat ma 24 ___.",
+          "options": [
+            "lata",
+            "rok",
+            "lat"
+          ],
+          "answer": "lata",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "h3-8",
+          "text": "Sąsiad ma 31 ___.",
+          "options": [
+            "lata",
+            "lat",
+            "rok"
+          ],
+          "answer": "lat",
+          "grammar_point": "miec",
+          "explanation": "31 → lat."
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "4. Popraw błąd",
+      "instruction": "Zdanie ma błąd. Wybierz poprawną wersję.",
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "✗ Mnie 40 lat.",
+          "options": [
+            "Mam 40 lat.",
+            "Mnie 40 lata."
+          ],
+          "answer": "Mam 40 lat.",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "h4-2",
+          "text": "✗ Mam 21 rok.",
+          "options": [
+            "Mam 21 lata.",
+            "Mam 21 lat."
+          ],
+          "answer": "Mam 21 lat.",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "h4-3",
+          "text": "✗ Ona ma 23 lat.",
+          "options": [
+            "Ona jest 23 lata.",
+            "Ona ma 23 lata."
+          ],
+          "answer": "Ona ma 23 lata.",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "h4-4",
+          "text": "✗ ola piesek poczta kropka pe el",
+          "options": [
+            "ola małpa poczta kropka pe el",
+            "ola kropka poczta małpa pe el"
+          ],
+          "answer": "ola małpa poczta kropka pe el",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "h4-5",
+          "text": "✗ Ile Pani masz lat?",
+          "options": [
+            "Ile Pani mam lat?",
+            "Ile Pani ma lat?"
+          ],
+          "answer": "Ile Pani ma lat?",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "h4-6",
+          "text": "✗ Mam na nazwisko Ola.",
+          "options": [
+            "Mam imię Ola.",
+            "Mam na imię Ola."
+          ],
+          "answer": "Mam na imię Ola.",
+          "grammar_point": "miec"
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "5. SMS od Tarasa: wpisz słowo",
+      "instruction": "Wpisz brakujące słowo.",
+      "text": "Cześć! Mam na {h5-1} Taras, a {h5-2} się Kowalenko. Mam {h5-3} lat. Mój {h5-4} telefonu to 733 210 845. Mój e-mail: taras, {h5-5}, poczta, {h5-6}, pe el.",
+      "items": [
+        {
+          "id": "h5-1",
+          "answer": "imię",
+          "accept": [],
+          "hint": "ім'я",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "h5-2",
+          "answer": "nazywam",
+          "accept": [],
+          "hint": "nazywać się: ja",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "h5-3",
+          "answer": "dziewiętnaście",
+          "accept": [],
+          "hint": "19",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "h5-4",
+          "answer": "numer",
+          "accept": [],
+          "hint": "номер",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "h5-5",
+          "answer": "małpa",
+          "accept": [],
+          "hint": "@",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "h5-6",
+          "answer": "kropka",
+          "accept": [],
+          "hint": ".",
+          "grammar_point": "czytanie"
+        }
+      ]
+    }
+  ]
+}

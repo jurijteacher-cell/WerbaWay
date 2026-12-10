@@ -1,8 +1,8 @@
 ---
-title: 71a · Chcielibyśmy, mógłbyś
+title: Chcielibyśmy, mógłbyś
 icon: 🙏
 level: A2
-number: 71.5
+number: 30
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1642544257397-772a0f7d2822?w=1600&h=900&fit=crop&q=80&fm=jpg
@@ -104,7 +104,7 @@ Słownictwo — karty
 
 ## 🧩 3. Gramatyka: tryb przypuszczający — formy
 
-W lekcji 71 były <i>chciałbym</i> i <i>czy mógłby pan</i>. Dziś — wszystkie osoby. Przepis jest jeden:
+W lekcji 29 były <i>chciałbym</i> i <i>czy mógłby pan</i>. Dziś — wszystkie osoby. Przepis jest jeden:
 
 <b>czas przeszły (on / ona / oni / one) + by + końcówka osoby</b>
 

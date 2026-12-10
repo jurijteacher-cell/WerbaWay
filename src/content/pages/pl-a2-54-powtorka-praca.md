@@ -1,8 +1,8 @@
 ---
-title: 54 · Powtórka: praca
+title: Powtórka: praca
 icon: 🗂️
 level: A2
-number: 54
+number: 10
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1541746972996-4e0b0f43e02a?w=1600&q=80&fm=jpg&fit=max
@@ -241,7 +241,7 @@ Odpowiedz pisemnie (po 1–2 zdania):
 
 <aside class="lp-callout" data-tone="blue"><span class="lp-callout-icon" aria-hidden="true">💬</span><div class="lp-callout-body">
 
-Wróć do swojej wiadomości z lekcji 53 (o grupie na kursie) i napisz nową, dłuższą wersję — tym razem e-mail do przyjaciela albo przyjaciółki o swojej pracy, studiach albo kursie (<b>70–80 słów</b>). Zacznij od <i>Cześć…!</i> i zakończ <i>Ściskam</i> albo <i>Pozdrawiam</i>.
+Wróć do swojej wiadomości z lekcji 8 (o grupie na kursie) i napisz nową, dłuższą wersję — tym razem e-mail do przyjaciela albo przyjaciółki o swojej pracy, studiach albo kursie (<b>70–80 słów</b>). Zacznij od <i>Cześć…!</i> i zakończ <i>Ściskam</i> albo <i>Pozdrawiam</i>.
 
 <b>W e-mailu:</b>
 

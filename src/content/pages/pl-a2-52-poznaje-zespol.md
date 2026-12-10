@@ -1,8 +1,8 @@
 ---
-title: 52 · Poznaję zespół
+title: Poznaję zespół
 icon: 🤝
 level: A2
-number: 52
+number: 7
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1758518731706-be5d5230e5a5?w=1600&q=80&fm=jpg&fit=max

@@ -1,8 +1,8 @@
 ---
-title: 56 · Co się stało?
+title: Co się stało?
 icon: 😱
 level: A2
-number: 56
+number: 12
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1532968899863-5b52ef155913?w=1600&h=900&fit=crop&q=80&fm=jpg

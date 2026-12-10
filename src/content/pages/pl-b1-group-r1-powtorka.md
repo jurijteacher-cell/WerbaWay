@@ -1,8 +1,8 @@
 ---
-title: R1 · Powtórka: dom, ludzie, wspomnienia
+title: Powtórka: dom, ludzie, wspomnienia
 icon: 🔁
 level: B1
-number: 8.5
+number: 9
 module: pl-b1-group
 moduleTitle: Польська B1
 cover: https://images.unsplash.com/photo-1653762381632-2945469edb7b?w=1600&h=900&fit=crop&q=80&fm=jpg

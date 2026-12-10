@@ -1,8 +1,8 @@
 ---
-title: 83 · Kontrolna: ludzie i opinie
+title: Kontrolna: ludzie i opinie
 icon: 📝
 level: A2
-number: 83
+number: 45
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1562050380-55da3bae840c?w=1600&h=900&fit=crop&q=80&fm=jpg

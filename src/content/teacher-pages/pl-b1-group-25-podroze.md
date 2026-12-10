@@ -1,8 +1,8 @@
 ---
-title: 25 · Podróże: jadę w piątek, jeżdżę co roku
+title: Podróże: jadę w piątek, jeżdżę co roku
 icon: 🧑‍🏫
 level: B1
-number: 25
+number: 30
 module: pl-b1-group
 moduleTitle: Польська B1
 teacherOf: pl-b1-group-25-podroze
@@ -10,7 +10,7 @@ teacherOf: pl-b1-group-25-podroze
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська B1», лекція №25.</b> Тема: подорожі й відпустка — планування, транспорт, квитки, нічліг. Граматика: пари дієслів руху <i>jednokrotne / wielokrotne</i> (тег <code>ruch-iterat</code>), форми з префіксами (<code>ruch-przedrostki</code>), прийменники напрямку (<code>przypadki-przyimki</code>), складений майбутній (<code>koniugacje</code>), нерегулярний минулий <i>szedłem / niosłem / wiozłem</i> (<code>czasowniki-nieregularne</code>). Повторення: <i>siebie</i> з №23, <i>który</i> у відмінках з №24 і №10, орудний транспорту з №1. Екзамен: e1 — читання (6 тверджень) + Elementy języka el1/el2. Слухання в лекції немає (правило 25.11). Довідник форм — <code>docs/ref/czasowniki-ruchu.md</code>.
+<b>Курс «Польська B1», лекція №30.</b> Тема: подорожі й відпустка — планування, транспорт, квитки, нічліг. Граматика: пари дієслів руху <i>jednokrotne / wielokrotne</i> (тег <code>ruch-iterat</code>), форми з префіксами (<code>ruch-przedrostki</code>), прийменники напрямку (<code>przypadki-przyimki</code>), складений майбутній (<code>koniugacje</code>), нерегулярний минулий <i>szedłem / niosłem / wiozłem</i> (<code>czasowniki-nieregularne</code>). Повторення: <i>siebie</i> з №23, <i>który</i> у відмінках з №24 і №10, орудний транспорту з №1. Екзамен: e1 — читання (6 тверджень) + Elementy języka el1/el2. Слухання в лекції немає (правило 25.11). Довідник форм — <code>docs/ref/czasowniki-ruchu.md</code>.
 
 </div></aside>
 

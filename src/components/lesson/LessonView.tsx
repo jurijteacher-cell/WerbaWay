@@ -3,6 +3,7 @@ import { buildPages, type ParsedPage } from '@/lib/pages/pages';
 import { HomeworkDone } from './HomeworkDone';
 import { HwPageBeacon } from './HwPageBeacon';
 import { Blocks } from './LessonBlocks';
+import { HomeworkBlocks } from './HomeworkBlocks';
 import { LessonPager } from './LessonPager';
 import { PageList } from './PageList';
 import { ShareButton } from './ShareButton';
@@ -27,9 +28,11 @@ type Props = {
   inTrash?: boolean;
   /** учень з акаунтом: сторінки, які він уже позначив «Пройдено» (null — прогрес не ведеться) */
   progressDone?: string[] | null;
+  /** homework mode: під кожним письмовим завданням — поле відповіді з AI-перевіркою (лише з акаунтом) */
+  writing?: boolean;
 };
 
-export function LessonView({ page, mode, hw, pageIndex = 0, teacherNotes, publicBase, canShare, inTrash, progressDone }: Props) {
+export function LessonView({ page, mode, hw, pageIndex = 0, teacherNotes, publicBase, canShare, inTrash, progressDone, writing }: Props) {
   const base = publicBase ?? `/learn/${page.meta.slug}`;
   const { meta, sections } = page;
   const book = buildPages(page);
@@ -128,7 +131,7 @@ export function LessonView({ page, mode, hw, pageIndex = 0, teacherNotes, public
             <article className="lp-prose">
               {homework.map((s, i) => (
                 <section key={s.id} data-hw-idx={i}>
-                  <Blocks blocks={s.blocks} />
+                  {writing ? <HomeworkBlocks slug={meta.slug} secId={s.id} blocks={s.blocks} /> : <Blocks blocks={s.blocks} />}
                 </section>
               ))}
               <HwPageBeacon />

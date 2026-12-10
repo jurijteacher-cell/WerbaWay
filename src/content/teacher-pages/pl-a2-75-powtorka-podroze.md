@@ -1,8 +1,8 @@
 ---
-title: 75 · Powtórka: podróże
+title: Powtórka: podróże
 icon: 🧑‍🏫
 level: A2
-number: 75
+number: 35
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41f96e03c7c88146b14ed8a7bb833972
@@ -11,7 +11,7 @@ teacherOf: pl-a2-75-powtorka-podroze
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 75 (M4 · Miasto i podróże, cid 4.6) — повторення модуля.</b> Нового немає. П'ять тем M4 на одній мапі: `przyimki-kierunku` (70), `warunkowy-prosby` (71), `mnoga-przypadki` (72), `isc-jechac-przedrostki` (73), `ktory-podstawy` (74). Формат <i>Powtórka</i>: новий епізод → мапа модуля → 4 мішані блоки → speaking marathon 4 × 1 хв → письмо (can-do M4: e-mail do hotelu). Сторінка учня: <a href="/learn/pl-a2-75-powtorka-podroze">75 · Powtórka: podróże</a><br>Обкладинка: konrad dobosz / Unsplash (photo-1753126203222). Фото в тексті: Alexander Lunyov / Unsplash (photo-1781807763892).
+<b>Курс «Польська A2», урок 35 (M4 · Miasto i podróże, cid 4.6) — повторення модуля.</b> Нового немає. П'ять тем M4 на одній мапі: `przyimki-kierunku` (28), `warunkowy-prosby` (29), `mnoga-przypadki` (31), `isc-jechac-przedrostki` (33), `ktory-podstawy` (34). Формат <i>Powtórka</i>: новий епізод → мапа модуля → 4 мішані блоки → speaking marathon 4 × 1 хв → письмо (can-do M4: e-mail do hotelu). Сторінка учня: <a href="/learn/pl-a2-75-powtorka-podroze">75 · Powtórka: podróże</a><br>Обкладинка: konrad dobosz / Unsplash (photo-1753126203222). Фото в тексті: Alexander Lunyov / Unsplash (photo-1781807763892).
 
 </div></aside>
 
@@ -66,7 +66,7 @@ teacherOf: pl-a2-75-powtorka-podroze
 
 ## ♻️ Що повторено
 
-- <b>Граматика:</b> усе M4 (70–74) + вид у минулому (57), майбутнє dk (58), ввічливе <i>Pan / Pani</i>.
+- <b>Граматика:</b> усе M4 (28–34) + вид у минулому (13), майбутнє dk (14), ввічливе <i>Pan / Pani</i>.
 - <b>Сюжет:</b> понеділок — Олена пише статтю для фірмової газетки про виїзд до Закопаного (9 осіб, 2 ночі; пан Пйотр заблукав біля мосту; субота з Касею — Krupówki, кав'ярня «Pod Smrekiem», Gubałówka, корчма з паном Юзеком; неділя — Nosal і притулок). Слухання — неділя на вокзалі: Олена міняє квитки з 16:00 на 13:40, 8 осіб у двох вагонах, доплата 32 zł, перон 1. Олена просить пана Пйотра забронювати пансіонат на лютий. M4 закрито, далі — контрольна 76.
 
 ---

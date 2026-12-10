@@ -10,7 +10,7 @@ teacherOf: pl-b1-group-07-dojazd
 
 Файл не публікується учням. План за хвилинами, ключі, типові помилки й критерії письмової роботи.
 
-<b>Місце в курсі:</b> лекція 7 з 22. Тихо повторює лекції 5 (<i>nieczynny, przełożyć, godziny otwarcia</i>, <i>temu</i>) і 6 (<i>wypożyczyć, odwołać, potwierdzenie</i>, вид дієслова). Вид з уроку 6 — опора для частини 2: префікс робить дієслово руху доконаним.
+<b>Місце в курсі:</b> лекція 7 з 39. Тихо повторює лекції 5 (<i>nieczynny, przełożyć, godziny otwarcia</i>, <i>temu</i>) і 6 (<i>wypożyczyć, odwołać, potwierdzenie</i>, вид дієслова). Вид з уроку 6 — опора для частини 2: префікс робить дієслово руху доконаним.
 
 ## План на 2 заняття × 90 хв
 
@@ -82,4 +82,4 @@ teacherOf: pl-b1-group-07-dojazd
 
 > Cześć Ira!<br><br>Bardzo się cieszyę, że przyjeżdżasz! Wytłumaczę Ci, jak do mnie dojechać. Kiedy wysiądziesz z pociągu, wyjdź z dworca głównym wyjściem. Przystanek tramwajowy jest po drugiej stronie ulicy. Wsiądź do tramwaju numer cztery i jedź sześć przystanków. Wysiądziesz na przystanku „Rondo Grunwaldzkie”. Uwaga, to przystanek na żądanie, więc naciśnij przycisk!<br><br>Potem przejdziesz przez przejście dla pieszych i pójdziesz prosto około pięciu minut. Na drugim skrzyżowaniu skręcisz w lewo. Mój blok jest naprzeciwko apteki, numer dwanaście. Cała droga z dworca zajmie Ci najwyżej dwadzieścia pięć minut.<br><br>Bilet jednorazowy kupisz w automacie w tramwaju albo w kasie na dworcu. Kasa jest czynna od szóstej do dwudziestej drugiej. Nie zapomnij od razu skasować biletu!<br><br>Jeśli się zgubisz, zadzwoń. Mogę po Ciebie wyjść na przystanek.<br><br>Do zobaczenia w piątek!<br>Oksana
 
-<i>(Зразок використовує наказовий спосіб — він буде в лекції 13; від учнів на цьому етапі достатньо форм на кшталт «wysiądziesz, przejdziesz, skręcisz».)</i>
+<i>(Зразок використовує наказовий спосіб — він буде в лекції 15; від учнів на цьому етапі достатньо форм на кшталт «wysiądziesz, przejdziesz, skręcisz».)</i>

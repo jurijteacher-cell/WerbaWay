@@ -1,8 +1,8 @@
 ---
-title: 53a · Chodzę czy idę?
+title: Chodzę czy idę?
 icon: 🚶
 level: A2
-number: 53.5
+number: 9
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1716969310573-5523d7b60e89?w=1600&h=900&fit=crop&q=80&fm=jpg

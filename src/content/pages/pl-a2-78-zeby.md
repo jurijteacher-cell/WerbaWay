@@ -1,8 +1,8 @@
 ---
-title: 78 · Żeby…
+title: Żeby…
 icon: 📦
 level: A2
-number: 78
+number: 38
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1609126119033-fcb56c693407?w=1600&h=900&fit=crop&q=80&fm=jpg
@@ -107,7 +107,7 @@ Słownictwo — karty
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-<b>Dlaczego?</b> pyta o przyczynę — odpowiadamy <i>bo…</i> (lekcja 77). <b>Po co?</b> pyta o cel — odpowiadamy <i>żeby</i> + bezokolicznik.
+<b>Dlaczego?</b> pyta o przyczynę — odpowiadamy <i>bo…</i> (lekcja 37). <b>Po co?</b> pyta o cel — odpowiadamy <i>żeby</i> + bezokolicznik.
 
 <b>idę do sklepu, żeby kupić taśmę</b>   ·   <b>żeby nie zapomnieć</b>   ·   <b>po to, żeby pomóc</b>
 

@@ -1,5 +1,5 @@
 ---
-title: 07 · Moja praca to moja pasja! Zawody, warunki i rozmowa o pracę
+title: Moja praca to moja pasja! Zawody, warunki i rozmowa o pracę
 icon: 🧑‍🏫
 module: pl-a2
 moduleTitle: Польська A2

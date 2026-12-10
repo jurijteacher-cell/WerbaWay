@@ -1,8 +1,8 @@
 ---
-title: 58 · Jutro to zrobię
+title: Jutro to zrobię
 icon: 🧳
 level: A2
-number: 58
+number: 14
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1761395021105-57876136ed49?w=1600&h=900&fit=crop&q=80&fm=jpg

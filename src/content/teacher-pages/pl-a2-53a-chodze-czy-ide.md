@@ -1,8 +1,8 @@
 ---
-title: 53a · Chodzę czy idę?
+title: Chodzę czy idę?
 icon: 🧑‍🏫
 level: A2
-number: 53.5
+number: 9
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-53a-chodze-czy-ide
@@ -10,7 +10,7 @@ teacherOf: pl-a2-53a-chodze-czy-ide
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 53a (M1 · Praca, cid 1.5a, вставний).</b> Нове: `isc-chodzic` — <i>iść / chodzić, jechać / jeździć</i> (один раз чи регулярно, уміння, «по місту», «туди й назад», план). Повторення: `isc-jechac` (A1), `narzednik-pelny` (53: <i>jeżdżę tramwajem</i>), `czas-przeszly-nieregularny` (A1: <i>szedł, poszłam</i>), `czas-przyszly-bede` (<i>będę chodzić</i>). Формат light-60 A2 (або 2 × 45). Сторінка учня: <a href="/learn/pl-a2-53a-chodze-czy-ide">53a · Chodzę czy idę?</a><br>Обкладинка: Carl Malmer / Unsplash (photo-1716969310573). Фото в тексті: Matthias Kinsella / Unsplash (photo-1512991812186) — обрано за описом, очима не переглянуто.
+<b>Курс «Польська A2», урок 9 (M1 · Praca, cid 1.5a, вставний).</b> Нове: `isc-chodzic` — <i>iść / chodzić, jechać / jeździć</i> (один раз чи регулярно, уміння, «по місту», «туди й назад», план). Повторення: `isc-jechac` (A1), `narzednik-pelny` (53: <i>jeżdżę tramwajem</i>), `czas-przeszly-nieregularny` (A1: <i>szedł, poszłam</i>), `czas-przyszly-bede` (<i>będę chodzić</i>). Формат light-60 A2 (або 2 × 45). Сторінка учня: <a href="/learn/pl-a2-53a-chodze-czy-ide">53a · Chodzę czy idę?</a><br>Обкладинка: Carl Malmer / Unsplash (photo-1716969310573). Фото в тексті: Matthias Kinsella / Unsplash (photo-1512991812186) — обрано за описом, очима не переглянуто.
 
 </div></aside>
 

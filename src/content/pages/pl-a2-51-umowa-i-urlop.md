@@ -1,8 +1,8 @@
 ---
-title: 51 · Umowa i urlop
+title: Umowa i urlop
 icon: 📝
 level: A2
-number: 51
+number: 6
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1435527173128-983b87201f4d?w=1600&q=80&fm=jpg&fit=max

@@ -2,7 +2,7 @@
 title: Wolontariat i pomoc innym
 icon: 🤝
 level: B1
-number: 16
+number: 18
 module: pl-b1-group
 moduleTitle: Польська B1
 cover: https://images.unsplash.com/photo-1517607648415-b431854daa86?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb

@@ -1,5 +1,5 @@
 ---
-title: 06 · Muszę wysłać paczkę! Poczta, bank i naprawy
+title: Muszę wysłać paczkę! Poczta, bank i naprawy
 icon: 🧑‍🏫
 module: pl-a2
 moduleTitle: Польська A2

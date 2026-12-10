@@ -1,8 +1,8 @@
 ---
-title: 75 · Powtórka: podróże
+title: Powtórka: podróże
 icon: 🧳
 level: A2
-number: 75
+number: 35
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41f96e03c7c88162bcc7d586a91e250b
@@ -76,7 +76,7 @@ Czytanie — prawda czy fałsz
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🗂️</span><div class="lp-callout-body">
 
-<b>22 słowa</b> z lekcji 70–74 w trzech grupach: <b>mieszkanie i sprawy</b> · <b>podróż i nocleg</b> · <b>miejsca i wrażenia</b>
+<b>22 słowa</b> z lekcji 28–34 w trzech grupach: <b>mieszkanie i sprawy</b> · <b>podróż i nocleg</b> · <b>miejsca i wrażenia</b>
 
 Odwróć kartę, przeczytaj przykład i powiedz swoje zdanie. Pełna lista jest na końcu lekcji, w części <b>Słowniczek</b>.
 
@@ -98,7 +98,7 @@ Pięć tematów z ostatnich lekcji na jednej mapie. Każdy blok: zasada, przykł
 
 </div></aside>
 
-### 🧭 Gdzie? Dokąd? Skąd? (lekcja 70)
+### 🧭 Gdzie? Dokąd? Skąd? (lekcja 28)
 
 | Pytanie | Przyimek | Przykład |
 | --- | --- | --- |
@@ -108,7 +108,7 @@ Pięć tematów z ostatnich lekcji na jednej mapie. Każdy blok: zasada, przykł
 
 📌 Najczęstszy błąd: <i>jadę na Zakopane, idę w sklep</i> → <b>jadę do Zakopanego, idę do sklepu</b>.
 
-### 🙏 Grzeczna prośba (lekcja 71)
+### 🙏 Grzeczna prośba (lekcja 29)
 
 | Kto mówi / do kogo | Forma | Przykład |
 | --- | --- | --- |
@@ -119,7 +119,7 @@ Pięć tematów z ostatnich lekcji na jednej mapie. Każdy blok: zasada, przykł
 
 📌 Najczęstszy błąd: <i>mógłby Pani</i> → <b>mogłaby Pani</b>. Forma idzie za osobą, nie za słowem „Pani”.
 
-### 🏨 Liczba mnoga w przypadkach (lekcja 72)
+### 🏨 Liczba mnoga w przypadkach (lekcja 31)
 
 | Pytanie | Końcówka | Przykład |
 | --- | --- | --- |
@@ -130,7 +130,7 @@ Pięć tematów z ostatnich lekcji na jednej mapie. Każdy blok: zasada, przykł
 
 📌 Najczęstszy błąd: <i>pięć pokoje, dwa noce</i> → <b>pięć pokoi, dwie noce</b>.
 
-### 🚆 Przedrostki: przyjść, wyjść, dojechać (lekcja 73)
+### 🚆 Przedrostki: przyjść, wyjść, dojechać (lekcja 33)
 
 | Przedrostek + przyimek | Przykład |
 | --- | --- |
@@ -143,7 +143,7 @@ Pięć tematów z ostatnich lekcji na jednej mapie. Każdy blok: zasada, przykł
 
 📌 Najczęstszy błąd: <i>przyszedłam, wyszedłam</i> (kobieta) → <b>przyszłam, wyszłam</b>.
 
-### 🔗 Który, która, które (lekcja 74)
+### 🔗 Który, która, które (lekcja 34)
 
 | Rola | Formy | Przykład |
 | --- | --- | --- |

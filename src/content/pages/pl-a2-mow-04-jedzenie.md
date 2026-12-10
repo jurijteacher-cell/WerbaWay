@@ -1,8 +1,8 @@
 ---
-title: 04 · Poproszę pierogi! Jedzenie i restauracja
+title: Poproszę pierogi! Jedzenie i restauracja
 icon: 🥟
 level: A2
-number: 48
+number: 3
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1777679715668-8d20edec5446?fm=jpg&q=80&w=1600&fit=max

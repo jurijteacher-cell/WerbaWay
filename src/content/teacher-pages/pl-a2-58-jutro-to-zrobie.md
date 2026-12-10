@@ -1,8 +1,8 @@
 ---
-title: 58 · Jutro to zrobię
+title: Jutro to zrobię
 icon: 🧑‍🏫
 level: A2
-number: 58
+number: 14
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-58-jutro-to-zrobie
@@ -10,7 +10,7 @@ teacherOf: pl-a2-58-jutro-to-zrobie
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 58 (M2 · Opowiadam, cid 2.3).</b> Нове: `czas-przyszly-dk` — майбутній доконаний (<i>wezmę, przyjadę, powiem…</i>); вибір <i>zrobię / będę robić</i>. Повторення: `aspekt-przeszly` (57), `czas-przyszly-bede` (A1). Формат light-60 A2 (або 2 × 45). Сторінка учня: <a href="/learn/pl-a2-58-jutro-to-zrobie">58 · Jutro to zrobię</a><br>Сторінки зібрано 06.12.2026 з наявних JSON (t1, t2, gz, el1–el2 додано). Обкладинка: Brooklen Ashleigh / Unsplash.
+<b>Курс «Польська A2», урок 14 (M2 · Opowiadam, cid 2.3).</b> Нове: `czas-przyszly-dk` — майбутній доконаний (<i>wezmę, przyjadę, powiem…</i>); вибір <i>zrobię / będę robić</i>. Повторення: `aspekt-przeszly` (13), `czas-przyszly-bede` (A1). Формат light-60 A2 (або 2 × 45). Сторінка учня: <a href="/learn/pl-a2-58-jutro-to-zrobie">58 · Jutro to zrobię</a><br>Сторінки зібрано 06.12.2026 з наявних JSON (t1, t2, gz, el1–el2 додано). Обкладинка: Brooklen Ashleigh / Unsplash.
 
 </div></aside>
 
@@ -65,7 +65,7 @@ teacherOf: pl-a2-58-jutro-to-zrobie
 ## ♻️ Що повторено
 
 - <b>З 56–57:</b> вид дієслова, <i>powiedział</i>, звіт для пана Пйотра; мама Олени (pani Halina, на «ty»).
-- <b>Сюжет:</b> вт 12.01.2027. Пан Пйотр уранці відправляє Олену замість себе у відрядження до Вроцлава (ср–пт). Pani Zofia — біро-партнер у Вроцлаві. Мета — готели й ресторан для групи сеньйорів, яка поїде до Вроцлава наприкінці січня (урок 59). Звіт — у понеділок.
+- <b>Сюжет:</b> вт 12.01.2027. Пан Пйотр уранці відправляє Олену замість себе у відрядження до Вроцлава (ср–пт). Pani Zofia — біро-партнер у Вроцлаві. Мета — готели й ресторан для групи сеньйорів, яка поїде до Вроцлава наприкінці січня (урок 16). Звіт — у понеділок.
 
 ## ✍️ Письмо (ДЗ): критерії 0–10
 

@@ -1,7 +1,7 @@
 ---
 title: Ciekawe miejsca w Polsce (B1)
 icon: 🧑‍🏫
-number: 10
+number: 11
 module: pl-b1-group
 moduleTitle: Польська B1
 teacherOf: pl-b1-group-06-miejsca
@@ -9,7 +9,7 @@ teacherOf: pl-b1-group-06-miejsca
 
 Файл не публікується учням. План за хвилинами, ключі, типові помилки й критерії письмової роботи.
 
-<b>Місце в курсі:</b> лекція 10 з 22. Тихо повторює лекцію 1 (<i>gdzie / dokąd / skąd</i>, місцевий з прийменниками), лекцію 2 (родовий після заперечення: <i>jezioro, którego nie znam</i>), лекцію 3 (<i>którzy / które</i> = чоловічо-особова множина), лекцію 7 (<i>dojazd, przesiadka, rozkład jazdy</i>) і лекцію 9 (<i>najgłębsze jezioro, najpiękniejsze miejsce, jakie znam</i>). Головна опора: <i>który</i> відмінюється як прикметник <i>nowy</i>.
+<b>Місце в курсі:</b> лекція 11 з 39. Тихо повторює лекцію 1 (<i>gdzie / dokąd / skąd</i>, місцевий з прийменниками), лекцію 2 (родовий після заперечення: <i>jezioro, którego nie znam</i>), лекцію 3 (<i>którzy / które</i> = чоловічо-особова множина), лекцію 7 (<i>dojazd, przesiadka, rozkład jazdy</i>) і лекцію 10 (<i>najgłębsze jezioro, najpiękniejsze miejsce, jakie znam</i>). Головна опора: <i>który</i> відмінюється як прикметник <i>nowy</i>.
 
 ## План на 2 заняття × 90 хв
 

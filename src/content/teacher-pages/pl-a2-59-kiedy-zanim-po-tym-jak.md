@@ -1,8 +1,8 @@
 ---
-title: 59 · Kiedy, zanim, po tym jak
+title: Kiedy, zanim, po tym jak
 icon: 🧑‍🏫
 level: A2
-number: 59
+number: 16
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-59-kiedy-zanim-po-tym-jak
@@ -10,7 +10,7 @@ teacherOf: pl-a2-59-kiedy-zanim-po-tym-jak
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 59 (M2 · Opowiadam, cid 2.4).</b> Нове: `zdania-czasowe` — <i>kiedy / gdy, zanim, po tym, jak</i> + вибір часу; <i>podczas / przed / po</i> + відмінок. Повторення: `przyimki-czasu`, `czas-przyszly-dk` (58). Формат light-60 A2 (або 2 × 45). Сторінка учня: <a href="/learn/pl-a2-59-kiedy-zanim-po-tym-jak">59 · Kiedy, zanim, po tym jak</a><br>Сторінки зібрано 06.12.2026 з наявних JSON (t1, t2, gz, el1–el2 додано). Обкладинка: William Dmytrow / Unsplash.
+<b>Курс «Польська A2», урок 16 (M2 · Opowiadam, cid 2.4).</b> Нове: `zdania-czasowe` — <i>kiedy / gdy, zanim, po tym, jak</i> + вибір часу; <i>podczas / przed / po</i> + відмінок. Повторення: `przyimki-czasu`, `czas-przyszly-dk` (14). Формат light-60 A2 (або 2 × 45). Сторінка учня: <a href="/learn/pl-a2-59-kiedy-zanim-po-tym-jak">59 · Kiedy, zanim, po tym jak</a><br>Сторінки зібрано 06.12.2026 з наявних JSON (t1, t2, gz, el1–el2 додано). Обкладинка: William Dmytrow / Unsplash.
 
 </div></aside>
 

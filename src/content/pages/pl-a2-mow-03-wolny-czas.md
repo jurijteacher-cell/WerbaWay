@@ -1,8 +1,8 @@
 ---
-title: 03 · Uwielbiam tańczyć! Czas wolny i pasje
+title: Uwielbiam tańczyć! Czas wolny i pasje
 icon: 🕺
 level: A2
-number: 47
+number: 1
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1555489401-79c274997434?w=1600&q=80

@@ -1,8 +1,8 @@
 ---
-title: 19 · Święta w polskim domu
+title: Święta w polskim domu
 icon: 🎄
 level: B1
-number: 19
+number: 22
 module: pl-b1-group
 moduleTitle: Польська B1
 cover: https://images.unsplash.com/photo-1766668416590-d02fe5ff9cbd?w=1600&q=80&fm=jpg&fit=max

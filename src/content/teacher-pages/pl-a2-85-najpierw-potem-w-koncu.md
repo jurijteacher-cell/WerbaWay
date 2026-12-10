@@ -1,8 +1,8 @@
 ---
-title: 85 · Najpierw, potem, w końcu
+title: Najpierw, potem, w końcu
 icon: 🧑‍🏫
 level: A2
-number: 85
+number: 47
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-85-najpierw-potem-w-koncu
@@ -10,7 +10,7 @@ teacherOf: pl-a2-85-najpierw-potem-w-koncu
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 85 (M6 · Sprawy i egzamin, cid 6.2).</b> Нове: `spojniki-narracyjne` (послідовність, додавання й приклад, коментар). Повторення: `aspekt-przeszly` (57) — тло ndk / подія dk у розповіді, `zdania-czasowe` (59), `rejestr-formalny` (84, у el2). Формат light-60 A2 (або 2 × 45). Сторінка учня: <a href="/learn/pl-a2-85-najpierw-potem-w-koncu">85 · Najpierw, potem, w końcu</a><br>Обкладинка: Franco Debartolo / Unsplash (photo-1757787697646). Фото в тексті: Toa Heftiba / Unsplash (photo-1582298538104).
+<b>Курс «Польська A2», урок 47 (M6 · Sprawy i egzamin, cid 6.2).</b> Нове: `spojniki-narracyjne` (послідовність, додавання й приклад, коментар). Повторення: `aspekt-przeszly` (13) — тло ndk / подія dk у розповіді, `zdania-czasowe` (16), `rejestr-formalny` (84, у el2). Формат light-60 A2 (або 2 × 45). Сторінка учня: <a href="/learn/pl-a2-85-najpierw-potem-w-koncu">85 · Najpierw, potem, w końcu</a><br>Обкладинка: Franco Debartolo / Unsplash (photo-1757787697646). Фото в тексті: Toa Heftiba / Unsplash (photo-1582298538104).
 
 </div></aside>
 
@@ -31,7 +31,7 @@ teacherOf: pl-a2-85-najpierw-potem-w-koncu
 
 ### Учень швидший / повільніший
 
-- <b>Швидший:</b> у c2 вимагай 8 різних сполучників і дві події з <i>kiedy / zanim</i> (59); додай <i>wreszcie, nareszcie</i> як синоніми <i>w końcu</i>.
+- <b>Швидший:</b> у c2 вимагай 8 різних сполучників і дві події з <i>kiedy / zanim</i> (16); додай <i>wreszcie, nareszcie</i> як синоніми <i>w końcu</i>.
 - <b>Повільніший:</b> Porcja 2 — лише <i>poza tym</i> і <i>też</i>; g8 і gz — у ДЗ; c2 — 1 хв.
 
 ## 🧩 Порції граматики
@@ -69,7 +69,7 @@ teacherOf: pl-a2-85-najpierw-potem-w-koncu
 ## ♻️ Що повторено
 
 - <b>З 83–84:</b> <i>niestety, poinformować, czynsz, zgłosić, Szanowny Panie, Z poważaniem, proszę o + B.</i> (el2), <i>bo, żeby</i> в тексті (<i>bo stał w korku, żeby wszystko sprawdzić</i>).
-- <b>Сюжет:</b> субота після листа з уроку 84: сантехнік спізнився (корок), проблема в підвалі — старий podgrzewacz wody + витік, згасло світло, ліхтарик пана Zbyszka z parteru, кава пані Basi з 2 поверху, пан Wójcik перевірив; вода з 14:00; чинш −50 zł.
+- <b>Сюжет:</b> субота після листа з уроку 46: сантехнік спізнився (корок), проблема в підвалі — старий podgrzewacz wody + витік, згасло світло, ліхтарик пана Zbyszka z parteru, кава пані Basi з 2 поверху, пан Wójcik перевірив; вода з 14:00; чинш −50 zł.
 
 ## ✍️ Письмо (ДЗ): критерії 0–10
 

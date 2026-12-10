@@ -1,8 +1,8 @@
 ---
-title: 64a · Kogo? Z kim? Biernik i narzędnik
+title: Kogo? Z kim? Biernik i narzędnik
 icon: 🔄
 level: A2
-number: 64.5
+number: 22
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1708094101465-36bc7231b3de?w=1600&h=900&fit=crop&q=80&fm=jpg

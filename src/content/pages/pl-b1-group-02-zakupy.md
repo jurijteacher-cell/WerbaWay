@@ -2,7 +2,7 @@
 title: Koszyk pełen pułapek: zakupy po polsku
 icon: 🛒
 level: B1
-number: 15
+number: 17
 module: pl-b1-group
 moduleTitle: Польська B1
 cover: /content/pl-b1-group-02-zakupy/header.jpg

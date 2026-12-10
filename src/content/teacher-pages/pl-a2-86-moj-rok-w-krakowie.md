@@ -1,8 +1,8 @@
 ---
-title: 86 · Mój rok w Krakowie
+title: Mój rok w Krakowie
 icon: 🧑‍🏫
 level: A2
-number: 86
+number: 48
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-86-moj-rok-w-krakowie
@@ -10,7 +10,7 @@ teacherOf: pl-a2-86-moj-rok-w-krakowie
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 86 (M6 · Sprawy i egzamin, cid 6.3) — інтеграційний.</b> Нової граматики немає: три часи + вид (`aspekt-przeszly` 57, `czas-przyszly-dk` 58, `czas-przyszly-bede`, теперішній), сполучники розповіді (85), реєстр (84, el2). Формат: як powtórka — текст → мапа → 3 блоки + popraw → 4-хвилинний монолог (can-do M6: «Potrafię mówić 4 minuty o minionym roku»). Сторінка учня: <a href="/learn/pl-a2-86-moj-rok-w-krakowie">86 · Mój rok w Krakowie</a><br>Обкладинка: Dawid Łabno / Unsplash (photo-1568749402196, дахи Кракова). Фото в тексті: Luke Southern / Unsplash (photo-1602016736566).
+<b>Курс «Польська A2», урок 48 (M6 · Sprawy i egzamin, cid 6.3) — інтеграційний.</b> Нової граматики немає: три часи + вид (`aspekt-przeszly` 57, `czas-przyszly-dk` 58, `czas-przyszly-bede`, теперішній), сполучники розповіді (47), реєстр (84, el2). Формат: як powtórka — текст → мапа → 3 блоки + popraw → 4-хвилинний монолог (can-do M6: «Potrafię mówić 4 minuty o minionym roku»). Сторінка учня: <a href="/learn/pl-a2-86-moj-rok-w-krakowie">86 · Mój rok w Krakowie</a><br>Обкладинка: Dawid Łabno / Unsplash (photo-1568749402196, дахи Кракова). Фото в тексті: Luke Southern / Unsplash (photo-1602016736566).
 
 </div></aside>
 
@@ -30,7 +30,7 @@ teacherOf: pl-a2-86-moj-rok-w-krakowie
 
 ### Учень швидший / повільніший
 
-- <b>Швидший:</b> у c2 — 5 хв і обов'язково 2 речення з <i>kiedy / zanim</i> (59) та 1 з <i>żeby</i> (78).
+- <b>Швидший:</b> у c2 — 5 хв і обов'язково 2 речення з <i>kiedy / zanim</i> (16) та 1 з <i>żeby</i> (38).
 - <b>Повільніший:</b> c2 — 3 хв за опорою «було / є / буде»; g4 — у ДЗ.
 
 ## 🧩 Що казати на мапі
@@ -54,7 +54,7 @@ teacherOf: pl-a2-86-moj-rok-w-krakowie
 | 4 хвилини, усі пункти картки | < 2 хв | 2–3 хв | 4 хв |
 | Вид у минулому (ndk / dk) | помилки заважають | кілька помилок | поодинокі |
 | Майбутнє (będę + ndk / dk) | помилки заважають | кілька помилок | поодинокі |
-| Сполучники розповіді (85) | немає | 2–3 | ≥ 4 різні |
+| Сполучники розповіді (47) | немає | 2–3 | ≥ 4 різні |
 | Плавність і лексика | довгі паузи | кілька пауз | вільно |
 
 ## 👂 Типові помилки на слух
@@ -75,12 +75,12 @@ teacherOf: pl-a2-86-moj-rok-w-krakowie
 | --- | --- |
 | Усі 4 пункти (рік тому; 3 події по черзі; тепер + гордість; 2 плани: процес і результат) | 0–3 |
 | Вид у минулому і майбутньому без помилок | 0–4 |
-| ≥4 сполучники з уроку 85 | 0–2 |
+| ≥4 сполучники з уроку 47 | 0–2 |
 | Обсяг 110–130 слів | 0–1 |
 
 ## 🎬 Відео
 
-Відео в ДЗ немає: урок інтеграційний, як powtórka (75, 82). ДЗ — 3 блоки + письмо.
+Відео в ДЗ немає: урок інтеграційний, як powtórka (35, 44). ДЗ — 3 блоки + письмо.
 
 ## 🎬 Відео в ДЗ (додано 07.12.2026)
 

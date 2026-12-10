@@ -1,8 +1,8 @@
 ---
-title: 49 · Szukam pracy
+title: Szukam pracy
 icon: 🔒
 level: A2
-number: 49
+number: 4
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/TEACHER-49-Szukam-pracy-40e96e03c7c881768b3ff93dba6f7c3a
@@ -11,9 +11,9 @@ teacherOf: pl-a2-49-szukam-pracy
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧭</span><div class="lp-callout-body">
 
-<b>Урок 49 (M1 · Praca, 1.1) курсу «Польська A2».</b> Індивідуально, 60 хв, шаблон light-60 A2. Сторінка учня: <a href="/learn/pl-a2-49-szukam-pracy">49 · Szukam pracy</a>
+<b>Урок 4 (M1 · Praca, 1.1) курсу «Польська A2».</b> Індивідуально, 60 хв, шаблон light-60 A2. Сторінка учня: <a href="/learn/pl-a2-49-szukam-pracy">49 · Szukam pracy</a>
 
-<b>Нове:</b> родовий після прийменників <i>do, od, z, u, bez, dla, obok</i> і після <i>szukać, potrzebować, uczyć się</i>. <b>Повтор:</b> родовий кількості й заперечення з уроку 48. Граматика за мотивами <i>pl-preg-07</i>, тема й усі речення нові.
+<b>Нове:</b> родовий після прийменників <i>do, od, z, u, bez, dla, obok</i> і після <i>szukać, potrzebować, uczyć się</i>. <b>Повтор:</b> родовий кількості й заперечення з уроку 3. Граматика за мотивами <i>pl-preg-07</i>, тема й усі речення нові.
 
 </div></aside>
 
@@ -31,7 +31,7 @@ teacherOf: pl-a2-49-szukam-pracy
 
 <b>Швидший учень:</b> gz на уроці; c2 повністю; наприкінці «Minuta bez przerwy»: <i>Moja pierwsza praca</i> — де, від коли до коли, для кого, без чого було важко.
 
-<b>Повільніший учень:</b> блоки 1, 2, 4, 6 — обов'язково, 3 і 5 — по одному прикладу; e1 і c2 — у домашку (c2 можна усно на початку уроку 50); g6, g5 і gz — у ДЗ.
+<b>Повільніший учень:</b> блоки 1, 2, 4, 6 — обов'язково, 3 і 5 — по одному прикладу; e1 і c2 — у домашку (c2 можна усно на початку уроку 5); g6, g5 і gz — у ДЗ.
 
 ## 🧩 Порції граматики (уніфіковано 07.12.2026)
 
@@ -45,7 +45,7 @@ teacherOf: pl-a2-49-szukam-pracy
 
 ## 🧩 Що казати на граматиці
 
-- <b>Kiedy dopełniacz?</b> Спершу спитай: «Nie mam… czego? Dużo… czego?» — хай учень сам згадає два знайомі вживання з уроку 48. Нові — тільки два останні рядки.
+- <b>Kiedy dopełniacz?</b> Спершу спитай: «Nie mam… czego? Dużo… czego?» — хай учень сам згадає два знайомі вживання з уроку 3. Нові — тільки два останні рядки.
 - <b>Końcówki.</b> Закрий третій стовпчик і питай форму. На «męski: rzecz» скажи прямо: надійного правила немає, -u / -a вчимо разом зі словом (у Słowniczku подано D. для staż, termin).
 - <b>Przymiotnik.</b> Попроси додати прикметник до трьох слів з попереднього блоку: <i>nowej oferty, dużego biura…</i>
 - <b>Do / z / od.</b> Головне — «z» для місця, «od» для людини й часу. Хай учень дасть по одному своєму прикладу.
@@ -73,7 +73,7 @@ teacherOf: pl-a2-49-szukam-pracy
 
 Виправляй коротко: повтори правильну форму й попроси сказати речення ще раз.
 
-## 🔁 Що повторено з уроків 47–48
+## 🔁 Що повторено з уроків 1–3
 
 - <b>Слова 47:</b> zajęcia, wspinaczka, zainteresowania (у тексті), zajęcia — у прикладі Słowniczka.
 - <b>Слова 48:</b> kelnerka, kelner (текст, c2), polecić (текст).

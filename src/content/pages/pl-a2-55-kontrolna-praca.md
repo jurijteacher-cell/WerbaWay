@@ -1,8 +1,8 @@
 ---
-title: 55 · Kontrolna: praca
+title: Kontrolna: praca
 icon: 📝
 level: A2
-number: 55
+number: 11
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=1600&h=900&fit=crop&q=80&fm=jpg

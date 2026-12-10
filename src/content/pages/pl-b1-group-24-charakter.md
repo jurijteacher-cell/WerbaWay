@@ -1,8 +1,8 @@
 ---
-title: 24 · Jaki jest człowiek: wygląd i charakter
+title: Jaki jest człowiek: wygląd i charakter
 icon: 🙂
 level: B1
-number: 24
+number: 29
 module: pl-b1-group
 moduleTitle: Польська B1
 cover: https://images.unsplash.com/photo-1543269865-cbf427effbad?w=1600&h=900&fit=crop&q=80&fm=jpg

@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
 import { createClient } from '@/lib/supabase/server';
-import { groupByCourse, listPages } from '@/lib/pages/pages';
+import { groupByCourse, listPages, numberCourses } from '@/lib/pages/pages';
 import { applyCourseOverrides } from '@/lib/pages/course';
 import { getLocale, t } from '@/i18n/server';
 import { canSee, getAccess } from '@/lib/pages/access';
@@ -19,7 +19,10 @@ export default async function LearnIndex({ searchParams }: { searchParams?: { ca
   if (!user) redirect('/login?next=/learn');
 
   const access = await getAccess(supabase, user.id);
-  const pages = applyCourseOverrides(listPages(getLocale()), access.courses).filter((p) => canSee(p, access));
+  // номери уроків — після перенесень і кошика, до фільтра доступу: в учня ті самі номери, що й у викладача
+  const pages = numberCourses(
+    applyCourseOverrides(listPages(getLocale()), access.courses).filter((p) => !access.trashed.has(p.slug))
+  ).filter((p) => canSee(p, access));
   // старі інтерактивні лекції («Кіно») — тільки призначені учневі
   const { data: assigned } = await supabase.from('assignments').select('lecture_slug').eq('student_id', user.id);
   const assignedSet = new Set((assigned ?? []).map((a) => a.lecture_slug as string));

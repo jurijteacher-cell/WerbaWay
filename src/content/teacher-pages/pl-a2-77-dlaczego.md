@@ -1,8 +1,8 @@
 ---
-title: 77 · Dlaczego?
+title: Dlaczego?
 icon: 🧑‍🏫
 level: A2
-number: 77
+number: 37
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-77-dlaczego
@@ -10,7 +10,7 @@ teacherOf: pl-a2-77-dlaczego
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 77 (M5 · Ludzie i opinie, cid 5.1).</b> Нове: складні речення з <i>że</i> (зміст), <i>bo / ponieważ</i> (причина), <i>dlatego / więc</i> (наслідок), <i>Dlaczego? — Bo…</i>, кома перед сполучником (тег `zdania-zlozone-ze`). Повторення: `zdania-czasowe` (59) — <i>kiedy, zanim</i>. Без джерела. Формат: індивідуально, 60 хв (`light-60 A2`). Сторінка учня: <a href="/learn/pl-a2-77-dlaczego">77 · Dlaczego?</a><br>Обкладинка: Flipsnack / Unsplash (photo-1637855193741). Фото в тексті: Kelly Sikkema / Unsplash (photo-1507925921958).
+<b>Курс «Польська A2», урок 37 (M5 · Ludzie i opinie, cid 5.1).</b> Нове: складні речення з <i>że</i> (зміст), <i>bo / ponieważ</i> (причина), <i>dlatego / więc</i> (наслідок), <i>Dlaczego? — Bo…</i>, кома перед сполучником (тег `zdania-zlozone-ze`). Повторення: `zdania-czasowe` (16) — <i>kiedy, zanim</i>. Без джерела. Формат: індивідуально, 60 хв (`light-60 A2`). Сторінка учня: <a href="/learn/pl-a2-77-dlaczego">77 · Dlaczego?</a><br>Обкладинка: Flipsnack / Unsplash (photo-1637855193741). Фото в тексті: Kelly Sikkema / Unsplash (photo-1507925921958).
 
 </div></aside>
 
@@ -79,7 +79,7 @@ teacherOf: pl-a2-77-dlaczego
 
 ## ♻️ Що повторено
 
-- <b>Граматика:</b> <i>zdania-czasowe</i> з 59 (<i>kiedy, zanim</i>) — поруч із новими сполучниками; майбутнє dk (58: <i>wybiorę, zostanę</i>); ввічливе <i>Pan / Pani</i>.
+- <b>Граматика:</b> <i>zdania-czasowe</i> з 16 (<i>kiedy, zanim</i>) — поруч із новими сполучниками; майбутнє dk (58: <i>wybiorę, zostanę</i>); ввічливе <i>Pan / Pani</i>.
 - <b>Слова M1:</b> <i>dział, godziny pracy, zebranie, umowa</i>; M4: <i>dojeżdżać, przesiadka, korek</i>.
 - <b>Сюжет:</b> початок M5 «Ludzie i opinie» — квітень. Пан Пйотр пише команді: з 10 травня (понеділок) фірма переїжджає на Заблоцє (стара — замала, було 6 осіб, тепер 12), 2 дні на тиждень можна працювати з дому (дні вибрати до 15 квітня, написати пані Агнешці), у п'ятницю робота до 15:00 (а не до 17:00), збори в п'ятницю о 15:00. Kasia засмучена (живе в Броновицях — дорога майже година), але радіє двом дням з дому, Томек хвилюється (пересадка), бере понеділок і п'ятницю (у п'ятницю їздить до батьків у Тарнів). Фірма дає 100 zł на крісло й лампу. Гачок на 78: Олена просить колег про послуги перед переїздом (<i>żeby</i>).
 

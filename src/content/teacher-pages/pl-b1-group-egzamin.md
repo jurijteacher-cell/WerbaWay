@@ -3,7 +3,7 @@ teacherOf: pl-b1-group-egzamin
 title: Egzamin próbny kursu B1
 icon: 🔑
 level: B1
-number: 31
+number: 39
 module: pl-b1-group
 moduleTitle: Польська B1
 cover: https://images.unsplash.com/photo-1758270704763-22072a90d3b6?ixlib=rb-4.1.0&q=85&fm=jpg&fit=crop&w=1600&h=900
@@ -55,7 +55,7 @@ cover: https://images.unsplash.com/photo-1758270704763-22072a90d3b6?ixlib=rb-4.1
 
 ## ✍️ Письмо
 
-Zestaw I: SMS do sąsiada (35 слів: kwiaty, poczta, klucz) + e-mail o sporcie (160) — лекція 26. Zestaw II: ogłoszenie o wymianie językowej (30) + opowiadanie «Dzień, w którym wszystko poszło nie tak» (170) — минулий час, aspekt, kiedy/zanim/jak tylko (лекції 29–30). Zestaw III: reklamacja butów (40) + rozprawka «Czy obowiązki domowe powinny być dzielone po równo?» (170) — теза, 2–3 аргументи, висновок (лекція 29).
+Zestaw I: SMS do sąsiada (35 слів: kwiaty, poczta, klucz) + e-mail o sporcie (160) — лекція 31. Zestaw II: ogłoszenie o wymianie językowej (30) + opowiadanie «Dzień, w którym wszystko poszło nie tak» (170) — минулий час, aspekt, kiedy/zanim/jak tylko (лекції 35–37). Zestaw III: reklamacja butów (40) + rozprawka «Czy obowiązki domowe powinny być dzielone po równo?» (170) — теза, 2–3 аргументи, висновок (лекція 35).
 
 Оцінює AI (орієнтовно, `docs/MOCK_EXAM_SPEC.md`): короткий текст 10 p., довгий 20 p.; довжина ±10% рахується кодом. Не на тему → 0.
 

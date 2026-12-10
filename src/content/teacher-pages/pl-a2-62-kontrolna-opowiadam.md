@@ -1,8 +1,8 @@
 ---
-title: 62 · Kontrolna: opowiadam
+title: Kontrolna: opowiadam
 icon: 🧑‍🏫
 level: A2
-number: 62
+number: 19
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41b96e03c7c881c5931dc3e9837edfc2
@@ -11,7 +11,7 @@ teacherOf: pl-a2-62-kontrolna-opowiadam
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 62 (M2 · Opowiadam, cid 2.7, тип <i>kontrolna</i>).</b> Тест 13 завдань (граматика 7, слова 3, читання 3) + усне 10 хв + письмо вдома. Теорії й підказок на сторінці учня немає; у вправах тесту немає <i>explanation</i>, щоб тест не підказував. Сюжет: Kasia не була на дні народження Томка (з 61) і просить Олену все розповісти. Сторінка учня: <a href="/learn/pl-a2-62-kontrolna-opowiadam">62 · Kontrolna: opowiadam</a><br>Обкладинка: Brooke Cagle / Unsplash (photo-1653762378248). Фото в тексті: Priscilla Du Preez / Unsplash.
+<b>Курс «Польська A2», урок 19 (M2 · Opowiadam, cid 2.7, тип <i>kontrolna</i>).</b> Тест 13 завдань (граматика 7, слова 3, читання 3) + усне 10 хв + письмо вдома. Теорії й підказок на сторінці учня немає; у вправах тесту немає <i>explanation</i>, щоб тест не підказував. Сюжет: Kasia не була на дні народження Томка (з 18) і просить Олену все розповісти. Сторінка учня: <a href="/learn/pl-a2-62-kontrolna-opowiadam">62 · Kontrolna: opowiadam</a><br>Обкладинка: Brooke Cagle / Unsplash (photo-1653762378248). Фото в тексті: Priscilla Du Preez / Unsplash.
 
 </div></aside>
 
@@ -23,7 +23,7 @@ teacherOf: pl-a2-62-kontrolna-opowiadam
 | 3–15 | Części A, B | Учень сам. Ти мовчиш і не підказуєш. Записуєш лише час. |
 | 15–22 | Część C | Читання про себе, 3 пункти. |
 | 28–40 | Mówienie | c1 (2 хв монолог) → c2 (3 хв, ти — koleżanka) → c3 (3 хв, ти — pan Piotr). Оцінюєш за рубрикою нижче, помилки записуєш, але не виправляєш. |
-| 40–55 | Розбір | Рахуємо бали. Розбираємо кожну помилку тесту: учень сам шукає правило на мапі уроку 61. Потім 3–4 помилки з усного. |
+| 40–55 | Розбір | Рахуємо бали. Розбираємо кожну помилку тесту: учень сам шукає правило на мапі уроку 18. Потім 3–4 помилки з усного. |
 | 55–60 | ДЗ | Пояснити e-mail «relacja z tygodnia»; вправи ДЗ — на типові помилки; слова модуля — повторити. |
 
 <b>Формат 2 × 45 хв:</b> ① тест (25 хв) + розбір тесту · ② Mówienie + розбір + розминка до M3 (питання «Kto przyjedzie do Ciebie w gości?»).
@@ -31,7 +31,7 @@ teacherOf: pl-a2-62-kontrolna-opowiadam
 ### Учень швидший / повільніший
 
 - <b>Швидший:</b> після тесту — ще 2 хв монологу «Mój najlepszy dzień w tym roku» без карток; у c2 і c3 ускладнюй: перепитуй деталі, змінюй порядок подій («A nie najpierw…?»).
-- <b>Повільніший:</b> тест не скорочуй — дай більше часу на A і B (до 15 хв); Mówienie — лише c1 і c3, c2 перенеси на початок уроку 63.
+- <b>Повільніший:</b> тест не скорочуй — дай більше часу на A і B (до 15 хв); Mówienie — лише c1 і c3, c2 перенеси на початок уроку 20.
 
 ---
 
@@ -46,8 +46,8 @@ teacherOf: pl-a2-62-kontrolna-opowiadam
 ## 📊 Пороги
 
 - <b>13–15 балів</b> — модуль закрито, ідемо в M3.
-- <b>10–12</b> — ідемо далі, але слабкий тег (2+ помилки) повторюємо 10 хв на початку уроків 63–64.
-- <b>≤ 9</b> — перед M3 одне додаткове заняття: мапа з 61 + вправи ДЗ 61 і 62.
+- <b>10–12</b> — ідемо далі, але слабкий тег (2+ помилки) повторюємо 10 хв на початку уроків 20–21.
+- <b>≤ 9</b> — перед M3 одне додаткове заняття: мапа з 18 + вправи ДЗ 61 і 62.
 
 Тег = 2 помилки в одному тезі → тег «не закріплено», навіть якщо загалом балів багато.
 
@@ -88,7 +88,7 @@ Cześć, Kasiu!<br>Pytasz o mój tydzień. Codziennie rano chodziłam na kurs, a
 
 ## ♻️ Що повторено
 
-Усі теги M2: <i>aspekt-podstawy, aspekt-przeszly, czas-przyszly-dk, zdania-czasowe, miejscownik-pelny</i>; слова з 56 (<i>nagle, na szczęście, zgubić, zdenerwowany</i>), 57 (<i>wreszcie, nie zdążyć, odebrać, zacząć / skończyć</i>), 58–59 (<i>na pewno, Dam ci znać, zanim, po tym, jak</i>), 60 (<i>wspomnienie, dzieciństwo, tęsknić, pewnego dnia</i>). Картки слів модуля — у ДЗ.
+Усі теги M2: <i>aspekt-podstawy, aspekt-przeszly, czas-przyszly-dk, zdania-czasowe, miejscownik-pelny</i>; слова з 12 (<i>nagle, na szczęście, zgubić, zdenerwowany</i>), 57 (<i>wreszcie, nie zdążyć, odebrać, zacząć / skończyć</i>), 58–59 (<i>na pewno, Dam ci znać, zanim, po tym, jak</i>), 60 (<i>wspomnienie, dzieciństwo, tęsknić, pewnego dnia</i>). Картки слів модуля — у ДЗ.
 
 ## 📷 Фото
 

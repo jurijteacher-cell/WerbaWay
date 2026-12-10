@@ -1,8 +1,8 @@
 ---
-title: 49 · Szukam pracy
+title: Szukam pracy
 icon: 🔎
 level: A2
-number: 49
+number: 4
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1590769398823-a62d7ecc25e6?fm=jpg&q=80&w=1600&fit=max

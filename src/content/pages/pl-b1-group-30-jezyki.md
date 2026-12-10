@@ -1,8 +1,8 @@
 ---
-title: 30 · Egzamin w czerwcu: zanim, odkąd, czytając
+title: Egzamin w czerwcu: zanim, odkąd, czytając
 icon: 🗣️
 level: B1
-number: 30
+number: 37
 module: pl-b1-group
 moduleTitle: Польська B1
 cover: https://images.unsplash.com/photo-1758874573188-5d7380fa647a?w=1600&h=900&fit=crop&q=80&fm=jpg
@@ -117,7 +117,7 @@ Odpowiadaj pełnymi zdaniami, po dwa–trzy zdania na pytanie.
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">📌</span><div class="lp-callout-body">
 
-O przyszłości w zdaniu czasowym stoi <b>czas przyszły</b>, nie teraźniejszy: <i>Jak tylko skończę, zadzwonię.</i> (Lekcja 27: dokonany nie ma czasu teraźniejszego.)
+O przyszłości w zdaniu czasowym stoi <b>czas przyszły</b>, nie teraźniejszy: <i>Jak tylko skończę, zadzwonię.</i> (Lekcja 33: dokonany nie ma czasu teraźniejszego.)
 
 </div></aside>
 

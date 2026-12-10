@@ -29,5 +29,5 @@ export default async function HomeworkPage({ params }: { params: { slug: string 
   if (!canSee(page.meta, access) && !row && !access.isTeacher) notFound();
   // Викладач бачить сторінку без кнопки «виконано»
   const hw = access.isTeacher ? null : { assigned: !!row?.homework_assigned_at, done: !!row?.homework_done_at };
-  return <LessonView page={page} mode="homework" hw={hw} />;
+  return <LessonView page={page} mode="homework" hw={hw} writing />;
 }

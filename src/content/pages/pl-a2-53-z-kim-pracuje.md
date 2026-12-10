@@ -1,8 +1,8 @@
 ---
-title: 53 · Z kim pracuję
+title: Z kim pracuję
 icon: 🗂️
 level: A2
-number: 53
+number: 8
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1677078610072-7f11ebc4d4d7?w=1600&q=80&fm=jpg&fit=max

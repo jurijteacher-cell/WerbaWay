@@ -1,5 +1,5 @@
 ---
-title: 06 · Muszę wysłać paczkę! Poczta, bank i naprawy · RU
+title: Muszę wysłać paczkę! Poczta, bank i naprawy · RU
 icon: 🧑‍🏫
 level: A2
 notion: https://app.notion.com/p/TEACHER-06-Musz-wys-a-paczk-Poczta-bank-i-naprawy-RU-41396e03c7c881f1bee7eccd79126df0

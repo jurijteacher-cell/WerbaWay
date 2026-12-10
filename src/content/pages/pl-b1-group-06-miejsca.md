@@ -2,7 +2,7 @@
 title: Ciekawe miejsca w Polsce
 icon: 🧭
 level: B1
-number: 10
+number: 11
 module: pl-b1-group
 moduleTitle: Польська B1
 cover: https://images.unsplash.com/photo-1743749601691-2e1bd776ace3?fm=jpg&q=80&w=1600&auto=format&fit=crop

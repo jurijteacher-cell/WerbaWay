@@ -1,8 +1,8 @@
 ---
-title: R3 · Powtórka: prośby, rady, warunki
+title: Powtórka: prośby, rady, warunki
 icon: 🔁
 level: B1
-number: 16.5
+number: 19
 module: pl-b1-group
 moduleTitle: Польська B1
 cover: https://images.unsplash.com/photo-1594004844563-536a03a6e532?w=1600&h=900&fit=crop&q=80&fm=jpg
@@ -77,7 +77,7 @@ Czytanie — prawda czy fałsz
 
 <b>25 słów</b> w pięciu grupach: <b>pies</b> · <b>urząd i przepisy</b> · <b>zakupy</b> · <b>pomoc</b> · <b>zbiórka w bloku</b>
 
-Dwadzieścia słów znasz z lekcji 13–16 — nowe są tylko w ostatniej grupie. Odwróć kartę, przeczytaj przykład na głos i powiedz jedno zdanie o sobie.
+Dwadzieścia słów znasz z lekcji 15–18 — nowe są tylko w ostatniej grupie. Odwróć kartę, przeczytaj przykład na głos i powiedz jedno zdanie o sobie.
 
 </div></aside>
 
@@ -91,13 +91,13 @@ Słownictwo — karty
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-Cztery tematy z lekcji 13–16 na jednej mapie. Każdy blok: zasada, przykłady i najczęstszy błąd.
+Cztery tematy z lekcji 15–18 na jednej mapie. Każdy blok: zasada, przykłady i najczęstszy błąd.
 
 <b>przynieście · nie zostawiajcie</b>   ·   <b>muszę · mogę · powinienem</b>   ·   <b>trzeba · wolno · należy</b>   ·   <b>jeśli zrobię · gdybym zrobił</b>   ·   <b>żeby · że</b>
 
 </div></aside>
 
-### 👉 Tryb rozkazujący: formy (lekcja 13)
+### 👉 Tryb rozkazujący: formy (lekcja 15)
 
 | Bezokolicznik | ty | wy | my |
 | --- | --- | --- | --- |
@@ -109,7 +109,7 @@ Cztery tematy z lekcji 13–16 na jednej mapie. Każdy blok: zasada, przykłady 
 
 📌 Do pana / pani: <b>proszę + bezokolicznik</b> (<i>proszę usiąść</i>) albo <b>niech pan / pani + 3 os.</b> (<i>niech pan usiądzie</i>).
 
-### 🚫 Rozkaz i zakaz: aspekt (lekcja 13)
+### 🚫 Rozkaz i zakaz: aspekt (lekcja 15)
 
 | Co mówię? | Aspekt | Przykład |
 | --- | --- | --- |
@@ -120,7 +120,7 @@ Cztery tematy z lekcji 13–16 na jednej mapie. Każdy blok: zasada, przykłady 
 
 📌 Najczęstszy błąd: „Nie zrób tego!”. Zakaz — niedokonany: <b>nie rób tego</b>.
 
-### 💪 Musieć, móc, umieć, powinien (lekcja 14)
+### 💪 Musieć, móc, umieć, powinien (lekcja 16)
 
 | Czasownik | Znaczenie | Przykład |
 | --- | --- | --- |
@@ -138,7 +138,7 @@ Cztery tematy z lekcji 13–16 na jednej mapie. Każdy blok: zasada, przykłady 
 Ćwiczenia mieszane — g1
 </embed>
 
-### 📋 Trzeba, można, wolno, należy, warto (lekcja 14)
+### 📋 Trzeba, można, wolno, należy, warto (lekcja 16)
 
 | Słowo | Przeszłość | Teraz | Przyszłość |
 | --- | --- | --- | --- |
@@ -150,7 +150,7 @@ Cztery tematy z lekcji 13–16 na jednej mapie. Każdy blok: zasada, przykłady 
 
 📌 Najczęstszy błąd: „Trzeba jest…”. Te słowa stoją same: <b>trzeba wypełnić</b>, <b>można zapłacić</b>.
 
-### ⚠️ Nie musisz czy nie wolno? (lekcja 14)
+### ⚠️ Nie musisz czy nie wolno? (lekcja 16)
 
 | Forma | Znaczenie | Przykład |
 | --- | --- | --- |
@@ -160,7 +160,7 @@ Cztery tematy z lekcji 13–16 na jednej mapie. Każdy blok: zasada, przykłady 
 
 📌 Najczęstszy błąd: „Nie wolno się martwić” jako pocieszenie. Pocieszamy: <b>nie musisz się martwić</b>.
 
-### 🤔 Tryb przypuszczający: formy (lekcja 15)
+### 🤔 Tryb przypuszczający: formy (lekcja 17)
 
 | Osoba | m. | ż. |
 | --- | --- | --- |
@@ -179,7 +179,7 @@ Cztery tematy z lekcji 13–16 na jednej mapie. Każdy blok: zasada, przykłady 
 Ćwiczenia mieszane — g2
 </embed>
 
-### 🔀 Jeśli czy gdyby? (lekcja 15)
+### 🔀 Jeśli czy gdyby? (lekcja 17)
 
 | Warunek | Forma | Przykład |
 | --- | --- | --- |
@@ -189,7 +189,7 @@ Cztery tematy z lekcji 13–16 na jednej mapie. Każdy blok: zasada, przykłady 
 
 📌 Najczęstszy błąd: „Gdybym mam czas…”. Po <i>gdyby</i> — tylko forma na -ł: <b>gdybym miał / miała</b>.
 
-### 🎯 Żeby: cel i prośba (lekcja 16)
+### 🎯 Żeby: cel i prośba (lekcja 18)
 
 | Kiedy? | Forma | Przykład |
 | --- | --- | --- |
@@ -292,7 +292,7 @@ Odpowiedz pisemnie (po 1–2 zdania):
 
 <aside class="lp-callout" data-tone="blue"><span class="lp-callout-icon" aria-hidden="true">💬</span><div class="lp-callout-body">
 
-Wybierz jeden swój tekst z lekcji 13–16 (kartka dla opiekuna psa, e-mail do urzędu miasta, wiadomość do sklepu internetowego albo e-mail do sąsiadów) i napisz nową, dłuższą wersję — tym razem jako <b>ogłoszenie dla sąsiadów</b> o akcji, którą organizujesz (zbiórka, sprzątanie podwórka, dzień sąsiada) — <b>120–150 słów</b>.
+Wybierz jeden swój tekst z lekcji 15–18 (kartka dla opiekuna psa, e-mail do urzędu miasta, wiadomość do sklepu internetowego albo e-mail do sąsiadów) i napisz nową, dłuższą wersję — tym razem jako <b>ogłoszenie dla sąsiadów</b> o akcji, którą organizujesz (zbiórka, sprzątanie podwórka, dzień sąsiada) — <b>120–150 słów</b>.
 
 <b>W ogłoszeniu:</b>
 

@@ -1,0 +1,1437 @@
+{
+  "lesson_id": "pl-a0-04-liczby-kontakt",
+  "exercise_type": "fill-in-blank",
+  "title": "Liczby i kontakt — tekst, gramatyka, kontrola",
+  "instruction": "Zadania do rozmowy, trzy porcje gramatyki, powtórka i kontrola modułu 0.",
+  "estimated_minutes": 30,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "Tekst 1. Ułóż rozmowę",
+      "instruction": "Klikaj zdania we właściwej kolejności.",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Dzień dobry! To jest umowa.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Jak się Pani nazywa?",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Mam na imię Olena. Nazywam się Kowalenko.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "Jaki jest Pani numer telefonu?",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "Mój numer to 512 384 907.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Tekst 2. Prawda czy fałsz?",
+      "instruction": "Przeczytaj rozmowy z lekcji i wybierz: prawda czy fałsz.",
+      "items": [
+        {
+          "id": "t2-1",
+          "text": "Olena ma 29 lat.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "prawda",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-2",
+          "text": "Marek ma 53 lata.",
+          "options": [
+            "fałsz",
+            "prawda"
+          ],
+          "answer": "fałsz",
+          "grammar_point": "czytanie",
+          "explanation": "Marek ma 35 lat: trzydzieści pięć, nie pięćdziesiąt trzy."
+        },
+        {
+          "id": "t2-3",
+          "text": "Taras ma 19 lat.",
+          "options": [
+            "fałsz",
+            "prawda"
+          ],
+          "answer": "prawda",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-4",
+          "text": "Olena nazywa się Nowak.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "fałsz",
+          "grammar_point": "czytanie",
+          "explanation": "Olena nazywa się Kowalenko. Nowak to Marek."
+        },
+        {
+          "id": "t2-5",
+          "text": "Numer Marka to 601 223 458.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "prawda",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-6",
+          "text": "Olena i Marek mówią sobie „Pan” i „Pani”.",
+          "options": [
+            "fałsz",
+            "prawda"
+          ],
+          "answer": "fałsz",
+          "grammar_point": "czytanie",
+          "explanation": "Mówią sobie „ty”: Ile masz lat?"
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "1. -naście, -dzieści czy -dziesiąt?",
+      "instruction": "Jaka końcówka? Patrz na liczbę.",
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "15 = pięt___",
+          "options": [
+            "naście",
+            "dziesiąt",
+            "dzieści"
+          ],
+          "answer": "naście",
+          "grammar_point": "liczebniki-glowne",
+          "explanation": "11–19: + naście."
+        },
+        {
+          "id": "g1-2",
+          "text": "30 = trzy___",
+          "options": [
+            "naście",
+            "dzieści",
+            "dziesiąt"
+          ],
+          "answer": "dzieści",
+          "grammar_point": "liczebniki-glowne",
+          "explanation": "20, 30, 40: + dzieści."
+        },
+        {
+          "id": "g1-3",
+          "text": "70 = siedem___",
+          "options": [
+            "naście",
+            "dzieści",
+            "dziesiąt"
+          ],
+          "answer": "dziesiąt",
+          "grammar_point": "liczebniki-glowne",
+          "explanation": "50–90: + dziesiąt."
+        },
+        {
+          "id": "g1-4",
+          "text": "13 = trzy___",
+          "options": [
+            "dziesiąt",
+            "naście",
+            "dzieści"
+          ],
+          "answer": "naście",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g1-5",
+          "text": "40 = czter___",
+          "options": [
+            "dziesiąt",
+            "naście",
+            "dzieści"
+          ],
+          "answer": "dzieści",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g1-6",
+          "text": "18 = osiem___",
+          "options": [
+            "naście",
+            "dzieści",
+            "dziesiąt"
+          ],
+          "answer": "naście",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g1-7",
+          "text": "50 = pięć___",
+          "options": [
+            "dzieści",
+            "dziesiąt",
+            "naście"
+          ],
+          "answer": "dziesiąt",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g1-8",
+          "text": "20 = dwa___",
+          "options": [
+            "dziesiąt",
+            "dzieści",
+            "naście"
+          ],
+          "answer": "dzieści",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g1-9",
+          "text": "90 = dziewięć___",
+          "options": [
+            "dziesiąt",
+            "dzieści",
+            "naście"
+          ],
+          "answer": "dziesiąt",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g1-10",
+          "text": "16 = szes___",
+          "options": [
+            "naście",
+            "dzieści",
+            "dziesiąt"
+          ],
+          "answer": "naście",
+          "grammar_point": "liczebniki-glowne"
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "2. Wybierz słowo",
+      "instruction": "Która forma to ta liczba?",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "14",
+          "options": [
+            "czterdzieści",
+            "czternaście",
+            "cztery"
+          ],
+          "answer": "czternaście",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g2-2",
+          "text": "60",
+          "options": [
+            "sześćdziesiąt",
+            "sześć",
+            "szesnaście"
+          ],
+          "answer": "sześćdziesiąt",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g2-3",
+          "text": "19",
+          "options": [
+            "dziewięć",
+            "dziewięćdziesiąt",
+            "dziewiętnaście"
+          ],
+          "answer": "dziewiętnaście",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g2-4",
+          "text": "30",
+          "options": [
+            "trzy",
+            "trzydzieści",
+            "trzynaście"
+          ],
+          "answer": "trzydzieści",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g2-5",
+          "text": "80",
+          "options": [
+            "osiemdziesiąt",
+            "osiemnaście",
+            "osiem"
+          ],
+          "answer": "osiemdziesiąt",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g2-6",
+          "text": "12",
+          "options": [
+            "dwa",
+            "dwadzieścia",
+            "dwanaście"
+          ],
+          "answer": "dwanaście",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g2-7",
+          "text": "50",
+          "options": [
+            "pięć",
+            "pięćdziesiąt",
+            "piętnaście"
+          ],
+          "answer": "pięćdziesiąt",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g2-8",
+          "text": "17",
+          "options": [
+            "siedemdziesiąt",
+            "siedem",
+            "siedemnaście"
+          ],
+          "answer": "siedemnaście",
+          "grammar_point": "liczebniki-glowne"
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "3. Nowe liczby: dziesiątki + jedności",
+      "instruction": "Reguła działa sama: najpierw dziesiątki, potem jedności — bez „i”.",
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "23",
+          "options": [
+            "dwadzieścia trzy",
+            "trzydzieści dwa",
+            "trzynaście"
+          ],
+          "answer": "dwadzieścia trzy",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g3-2",
+          "text": "47",
+          "options": [
+            "czternaście siedem",
+            "czterdzieści siedem",
+            "siedemdziesiąt cztery"
+          ],
+          "answer": "czterdzieści siedem",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g3-3",
+          "text": "58",
+          "options": [
+            "piętnaście osiem",
+            "pięćdziesiąt osiem",
+            "osiemdziesiąt pięć"
+          ],
+          "answer": "pięćdziesiąt osiem",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g3-4",
+          "text": "61",
+          "options": [
+            "sześćdziesiąt jeden",
+            "szesnaście jeden",
+            "jedenaście sześć"
+          ],
+          "answer": "sześćdziesiąt jeden",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g3-5",
+          "text": "76",
+          "options": [
+            "siedemnaście sześć",
+            "sześćdziesiąt siedem",
+            "siedemdziesiąt sześć"
+          ],
+          "answer": "siedemdziesiąt sześć",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g3-6",
+          "text": "84",
+          "options": [
+            "czterdzieści osiem",
+            "osiemnaście cztery",
+            "osiemdziesiąt cztery"
+          ],
+          "answer": "osiemdziesiąt cztery",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g3-7",
+          "text": "92",
+          "options": [
+            "dziewiętnaście dwa",
+            "dziewięćdziesiąt dwa",
+            "dwadzieścia dziewięć"
+          ],
+          "answer": "dziewięćdziesiąt dwa",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g3-8",
+          "text": "35",
+          "options": [
+            "trzynaście pięć",
+            "pięćdziesiąt trzy",
+            "trzydzieści pięć"
+          ],
+          "answer": "trzydzieści pięć",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g3-9",
+          "text": "czterdzieści dwa",
+          "options": [
+            "24",
+            "42",
+            "14"
+          ],
+          "answer": "42",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g3-10",
+          "text": "sześćdziesiąt osiem",
+          "options": [
+            "68",
+            "16",
+            "86"
+          ],
+          "answer": "68",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g3-11",
+          "text": "dziewięćdziesiąt dziewięć",
+          "options": [
+            "90",
+            "99",
+            "19"
+          ],
+          "answer": "99",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g3-12",
+          "text": "100",
+          "options": [
+            "sto",
+            "dziesięć",
+            "dziesięćdziesiąt"
+          ],
+          "answer": "sto",
+          "grammar_point": "liczebniki-glowne"
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "4. Kraków w liczbach: wpisz liczbę słowem",
+      "instruction": "Wpisz liczbę słowami. Polskie litery możesz pisać bez ogonków — system je zaliczy, ale pokaże poprawny zapis.",
+      "text": "Olena ma nowy adres: ulica Krakowska {g4-1}, mieszkanie {g4-2}. Pani Ewa ma {g4-3} lat, a Marek ma {g4-4} lat. Tramwaj numer {g4-5} jedzie na Kazimierz. Taras ma {g4-6} lat i mieszka we Wrocławiu.",
+      "items": [
+        {
+          "id": "g4-1",
+          "answer": "piętnaście",
+          "accept": [],
+          "hint": "15",
+          "grammar_point": "liczebniki-glowne",
+          "explanation": "pięt + naście"
+        },
+        {
+          "id": "g4-2",
+          "answer": "sześć",
+          "accept": [],
+          "hint": "6",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g4-3",
+          "answer": "sześćdziesiąt",
+          "accept": [],
+          "hint": "60",
+          "grammar_point": "liczebniki-glowne",
+          "explanation": "sześć + dziesiąt"
+        },
+        {
+          "id": "g4-4",
+          "answer": "trzydzieści pięć",
+          "accept": [],
+          "hint": "35",
+          "grammar_point": "liczebniki-glowne",
+          "explanation": "trzy + dzieści, potem pięć"
+        },
+        {
+          "id": "g4-5",
+          "answer": "trzynaście",
+          "accept": [],
+          "hint": "13",
+          "grammar_point": "liczebniki-glowne",
+          "explanation": "trzy + naście"
+        },
+        {
+          "id": "g4-6",
+          "answer": "dziewiętnaście",
+          "accept": [],
+          "hint": "19",
+          "grammar_point": "liczebniki-glowne",
+          "explanation": "dziewięt + naście"
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "5. Rok, lata czy lat?",
+      "instruction": "Patrz na ostatnią cyfrę. Uwaga na 12, 13, 14.",
+      "items": [
+        {
+          "id": "g5-1",
+          "text": "Dziecko ma 1 ___.",
+          "options": [
+            "rok",
+            "lat",
+            "lata"
+          ],
+          "answer": "rok",
+          "grammar_point": "miec",
+          "explanation": "1 → rok."
+        },
+        {
+          "id": "g5-2",
+          "text": "Kot ma 2 ___.",
+          "options": [
+            "lat",
+            "rok",
+            "lata"
+          ],
+          "answer": "lata",
+          "grammar_point": "miec",
+          "explanation": "2, 3, 4 → lata."
+        },
+        {
+          "id": "g5-3",
+          "text": "Ola ma 5 ___.",
+          "options": [
+            "lata",
+            "lat",
+            "rok"
+          ],
+          "answer": "lat",
+          "grammar_point": "miec",
+          "explanation": "5 i więcej → lat."
+        },
+        {
+          "id": "g5-4",
+          "text": "Tomek ma 12 ___.",
+          "options": [
+            "lata",
+            "lat",
+            "rok"
+          ],
+          "answer": "lat",
+          "grammar_point": "miec",
+          "explanation": "12, 13, 14 → lat, nie lata!"
+        },
+        {
+          "id": "g5-5",
+          "text": "Kasia ma 22 ___.",
+          "options": [
+            "rok",
+            "lat",
+            "lata"
+          ],
+          "answer": "lata",
+          "grammar_point": "miec",
+          "explanation": "Ostatnia cyfra 2 → lata."
+        },
+        {
+          "id": "g5-6",
+          "text": "Anna ma 21 ___.",
+          "options": [
+            "lat",
+            "lata",
+            "rok"
+          ],
+          "answer": "lat",
+          "grammar_point": "miec",
+          "explanation": "21, 31, 41… → lat (po ukraińsku: 21 рік)."
+        },
+        {
+          "id": "g5-7",
+          "text": "Pan Jan ma 34 ___.",
+          "options": [
+            "rok",
+            "lata",
+            "lat"
+          ],
+          "answer": "lata",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "g5-8",
+          "text": "Pani Maria ma 40 ___.",
+          "options": [
+            "lat",
+            "rok",
+            "lata"
+          ],
+          "answer": "lat",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "g5-9",
+          "text": "Piotr ma 13 ___.",
+          "options": [
+            "lata",
+            "lat",
+            "rok"
+          ],
+          "answer": "lat",
+          "grammar_point": "miec",
+          "explanation": "13 → lat."
+        },
+        {
+          "id": "g5-10",
+          "text": "Pan Adam ma 43 ___.",
+          "options": [
+            "lat",
+            "lata",
+            "rok"
+          ],
+          "answer": "lata",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "g5-11",
+          "text": "Babcia ma 100 ___.",
+          "options": [
+            "lata",
+            "rok",
+            "lat"
+          ],
+          "answer": "lat",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "g5-12",
+          "text": "Pies ma 3 ___.",
+          "options": [
+            "lata",
+            "lat",
+            "rok"
+          ],
+          "answer": "lata",
+          "grammar_point": "miec"
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "6. Ile masz lat? — mieć",
+      "instruction": "Wybierz formę czasownika mieć.",
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "Ja ___ 29 lat.",
+          "options": [
+            "masz",
+            "mam",
+            "ma"
+          ],
+          "answer": "mam",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "g6-2",
+          "text": "Ile ___ lat, Marek?",
+          "options": [
+            "masz",
+            "ma",
+            "mam"
+          ],
+          "answer": "masz",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "g6-3",
+          "text": "Ile Pani ___ lat?",
+          "options": [
+            "ma",
+            "mam",
+            "masz"
+          ],
+          "answer": "ma",
+          "grammar_point": "miec",
+          "explanation": "Pani + forma jak „ona”: ma."
+        },
+        {
+          "id": "g6-4",
+          "text": "Taras ___ 19 lat.",
+          "options": [
+            "mam",
+            "masz",
+            "ma"
+          ],
+          "answer": "ma",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "g6-5",
+          "text": "Pan Adam ___ 45 lat.",
+          "options": [
+            "masz",
+            "ma",
+            "mam"
+          ],
+          "answer": "ma",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "g6-6",
+          "text": "Ile Pan ___ lat?",
+          "options": [
+            "mam",
+            "ma",
+            "masz"
+          ],
+          "answer": "ma",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "g6-7",
+          "text": "Ty ___ 20 lat?",
+          "options": [
+            "ma",
+            "mam",
+            "masz"
+          ],
+          "answer": "masz",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "g6-8",
+          "text": "Ja ___ 40 lat, a ty?",
+          "options": [
+            "mam",
+            "masz",
+            "ma"
+          ],
+          "answer": "mam",
+          "grammar_point": "miec"
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "7. Pułapki: wiek po polsku",
+      "instruction": "Wybierz poprawne zdanie po polsku.",
+      "items": [
+        {
+          "id": "g7-1",
+          "text": "Мені 25 років.",
+          "options": [
+            "Jestem 25 lat.",
+            "Mnie 25 lat.",
+            "Mam 25 lat."
+          ],
+          "answer": "Mam 25 lat.",
+          "grammar_point": "miec",
+          "explanation": "Wiek po polsku: mieć + liczba + lat."
+        },
+        {
+          "id": "g7-2",
+          "text": "Тобі 21 рік?",
+          "options": [
+            "Tobie 21 lat?",
+            "Masz 21 rok?",
+            "Masz 21 lat?"
+          ],
+          "answer": "Masz 21 lat?",
+          "grammar_point": "miec",
+          "explanation": "21 → lat."
+        },
+        {
+          "id": "g7-3",
+          "text": "Йому 31 рік.",
+          "options": [
+            "On ma 31 lat.",
+            "On ma 31 rok.",
+            "On jest 31 lat."
+          ],
+          "answer": "On ma 31 lat.",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "g7-4",
+          "text": "Їй 22 роки.",
+          "options": [
+            "Ona ma 22 lata.",
+            "Ona jest 22 lata.",
+            "Ona ma 22 lat."
+          ],
+          "answer": "Ona ma 22 lata.",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "g7-5",
+          "text": "Скільки вам років? (до пана)",
+          "options": [
+            "Ile Pan jest lat?",
+            "Ile Pan ma lat?",
+            "Ile wy macie lat?"
+          ],
+          "answer": "Ile Pan ma lat?",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "g7-6",
+          "text": "Дитині 1 рік.",
+          "options": [
+            "Dziecko ma 1 lat.",
+            "Dziecko ma 1 lata.",
+            "Dziecko ma 1 rok."
+          ],
+          "answer": "Dziecko ma 1 rok.",
+          "grammar_point": "miec"
+        }
+      ]
+    },
+    {
+      "block_id": "g8",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "8. Sąsiedzi: wpisz mam, ma, masz albo rok, lata, lat",
+      "instruction": "Wpisz jedno słowo.",
+      "text": "Olena {g8-1} 29 lat. Taras ma 19 {g8-2}. Pani Ewa ma 60 {g8-3}, a kot pani Ewy ma 3 {g8-4}. Pies Marka ma 1 {g8-5}. Kasia {g8-6} 27 lat. A ty? Ile {g8-7} lat?",
+      "items": [
+        {
+          "id": "g8-1",
+          "answer": "ma",
+          "accept": [],
+          "hint": "mieć: ona",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "g8-2",
+          "answer": "lat",
+          "accept": [],
+          "hint": "19",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "g8-3",
+          "answer": "lat",
+          "accept": [],
+          "hint": "60",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "g8-4",
+          "answer": "lata",
+          "accept": [],
+          "hint": "3",
+          "grammar_point": "miec",
+          "explanation": "2, 3, 4 → lata"
+        },
+        {
+          "id": "g8-5",
+          "answer": "rok",
+          "accept": [],
+          "hint": "1",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "g8-6",
+          "answer": "ma",
+          "accept": [],
+          "hint": "mieć: ona",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "g8-7",
+          "answer": "masz",
+          "accept": [],
+          "hint": "mieć: ty",
+          "grammar_point": "miec"
+        }
+      ]
+    },
+    {
+      "block_id": "g9",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "9. Numer i e-mail: jak to przeczytać?",
+      "instruction": "Wybierz, jak to mówimy.",
+      "items": [
+        {
+          "id": "g9-1",
+          "text": "@",
+          "options": [
+            "kropka",
+            "małpa",
+            "myślnik"
+          ],
+          "answer": "małpa",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g9-2",
+          "text": ".",
+          "options": [
+            "kropka",
+            "podkreślnik",
+            "małpa"
+          ],
+          "answer": "kropka",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g9-3",
+          "text": "-",
+          "options": [
+            "kropka",
+            "myślnik",
+            "małpa"
+          ],
+          "answer": "myślnik",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g9-4",
+          "text": "_",
+          "options": [
+            "myślnik",
+            "podkreślnik",
+            "kropka"
+          ],
+          "answer": "podkreślnik",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g9-5",
+          "text": "pl na końcu adresu",
+          "options": [
+            "pe el",
+            "pi el",
+            "pol"
+          ],
+          "answer": "pe el",
+          "grammar_point": "liczebniki-glowne",
+          "explanation": "Litery czytamy po polsku: p = pe, l = el."
+        },
+        {
+          "id": "g9-6",
+          "text": "jan.nowak@poczta.pl",
+          "options": [
+            "jan kropka nowak kropka poczta małpa pe el",
+            "jan małpa nowak kropka poczta kropka pe el",
+            "jan kropka nowak małpa poczta kropka pe el"
+          ],
+          "answer": "jan kropka nowak małpa poczta kropka pe el",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g9-7",
+          "text": "Jak zapytać kolegę o numer?",
+          "options": [
+            "Gdzie jest twój numer?",
+            "Ile masz numer?",
+            "Jaki jest twój numer?"
+          ],
+          "answer": "Jaki jest twój numer?",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "g9-8",
+          "text": "Jak zapytać panią o e-mail?",
+          "options": [
+            "Jaki jest Pani e-mail?",
+            "Ile Pani ma e-mail?",
+            "Jaki jest twój e-mail?"
+          ],
+          "answer": "Jaki jest Pani e-mail?",
+          "grammar_point": "liczebniki-glowne"
+        }
+      ]
+    },
+    {
+      "block_id": "g10",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "10. Formularz: co to jest?",
+      "instruction": "Co to jest w formularzu?",
+      "items": [
+        {
+          "id": "g10-1",
+          "text": "Kowalenko",
+          "options": [
+            "adres",
+            "imię",
+            "nazwisko"
+          ],
+          "answer": "nazwisko",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "g10-2",
+          "text": "Olena",
+          "options": [
+            "adres",
+            "nazwisko",
+            "imię"
+          ],
+          "answer": "imię",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "g10-3",
+          "text": "ulica Krakowska 15, Kraków",
+          "options": [
+            "imię",
+            "adres",
+            "e-mail"
+          ],
+          "answer": "adres",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "g10-4",
+          "text": "512 384 907",
+          "options": [
+            "numer telefonu",
+            "adres",
+            "e-mail"
+          ],
+          "answer": "numer telefonu",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "g10-5",
+          "text": "olena.kowalenko@poczta.pl",
+          "options": [
+            "e-mail",
+            "numer telefonu",
+            "adres"
+          ],
+          "answer": "e-mail",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "g10-6",
+          "text": "29 lat",
+          "options": [
+            "imię",
+            "wiek",
+            "numer telefonu"
+          ],
+          "answer": "wiek",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "g10-7",
+          "text": "Nowak",
+          "options": [
+            "e-mail",
+            "nazwisko",
+            "imię"
+          ],
+          "answer": "nazwisko",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "g10-8",
+          "text": "Marek",
+          "options": [
+            "nazwisko",
+            "adres",
+            "imię"
+          ],
+          "answer": "imię",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Powtórka: liczby, wiek, kontakt",
+      "instruction": "Wybierz poprawną odpowiedź — wszystko z lekcji.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "17 = ?",
+          "options": [
+            "siedemnaście",
+            "siedem",
+            "siedemdziesiąt"
+          ],
+          "answer": "siedemnaście",
+          "grammar_point": "liczebniki-glowne",
+          "explanation": "Porcja 1: 11–19 → -naście."
+        },
+        {
+          "id": "gz-2",
+          "text": "trzydzieści osiem = ?",
+          "options": [
+            "83",
+            "38",
+            "18"
+          ],
+          "answer": "38",
+          "grammar_point": "liczebniki-glowne",
+          "explanation": "Porcja 1: najpierw dziesiątki."
+        },
+        {
+          "id": "gz-3",
+          "text": "90 = ?",
+          "options": [
+            "dziewięć",
+            "dziewiętnaście",
+            "dziewięćdziesiąt"
+          ],
+          "answer": "dziewięćdziesiąt",
+          "grammar_point": "liczebniki-glowne",
+          "explanation": "Porcja 1: 50–90 → -dziesiąt."
+        },
+        {
+          "id": "gz-4",
+          "text": "Mam 24 ___.",
+          "options": [
+            "lata",
+            "rok",
+            "lat"
+          ],
+          "answer": "lata",
+          "grammar_point": "miec",
+          "explanation": "Porcja 2: ostatnia cyfra 4 → lata."
+        },
+        {
+          "id": "gz-5",
+          "text": "Mam 25 ___.",
+          "options": [
+            "rok",
+            "lat",
+            "lata"
+          ],
+          "answer": "lat",
+          "grammar_point": "miec",
+          "explanation": "Porcja 2: 5 → lat."
+        },
+        {
+          "id": "gz-6",
+          "text": "On ma 41 ___.",
+          "options": [
+            "rok",
+            "lat",
+            "lata"
+          ],
+          "answer": "lat",
+          "grammar_point": "miec",
+          "explanation": "Porcja 2: 41 → lat."
+        },
+        {
+          "id": "gz-7",
+          "text": "Ile ___ lat, Kasia?",
+          "options": [
+            "ma",
+            "mam",
+            "masz"
+          ],
+          "answer": "masz",
+          "grammar_point": "miec",
+          "explanation": "Porcja 2: ty → masz."
+        },
+        {
+          "id": "gz-8",
+          "text": "Ile Pan ___ lat?",
+          "options": [
+            "masz",
+            "mam",
+            "ma"
+          ],
+          "answer": "ma",
+          "grammar_point": "miec",
+          "explanation": "Porcja 2: Pan → ma."
+        },
+        {
+          "id": "gz-9",
+          "text": "Мені 30 років.",
+          "options": [
+            "Mam 30 lat.",
+            "Mam 30 lata.",
+            "Mnie 30 lat."
+          ],
+          "answer": "Mam 30 lat.",
+          "grammar_point": "miec",
+          "explanation": "Porcja 2: pułapka „мені”."
+        },
+        {
+          "id": "gz-10",
+          "text": "@ to po polsku…",
+          "options": [
+            "kropka",
+            "małpa",
+            "myślnik"
+          ],
+          "answer": "małpa",
+          "grammar_point": "liczebniki-glowne",
+          "explanation": "Porcja 3."
+        },
+        {
+          "id": "gz-11",
+          "text": "Mam na ___ Olena.",
+          "options": [
+            "nazwisko",
+            "numer",
+            "imię"
+          ],
+          "answer": "imię",
+          "grammar_point": "liczebniki-glowne",
+          "explanation": "Porcja 3: Mam na imię…"
+        },
+        {
+          "id": "gz-12",
+          "text": "Nazwisko: ___",
+          "options": [
+            "Kowalenko",
+            "Olena",
+            "Kraków"
+          ],
+          "answer": "Kowalenko",
+          "grammar_point": "czytanie",
+          "explanation": "Porcja 3: formularz."
+        }
+      ]
+    },
+    {
+      "block_id": "k1",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Kontrola M0: 15 pytań",
+      "instruction": "Test z modułu 0: czytanie, być, Pan / Pani, liczby, wiek. Bez podpowiedzi!",
+      "items": [
+        {
+          "id": "k1-1",
+          "text": "Który zapis jest poprawny? (żaba)",
+          "options": [
+            "źaba",
+            "rzaba",
+            "żaba"
+          ],
+          "answer": "żaba",
+          "grammar_point": "pisownia"
+        },
+        {
+          "id": "k1-2",
+          "text": "„ch” w słowie „chleb” i „h” w słowie „herbata” czytamy…",
+          "options": [
+            "tak samo",
+            "inaczej"
+          ],
+          "answer": "tak samo",
+          "grammar_point": "wymowa-glosek"
+        },
+        {
+          "id": "k1-3",
+          "text": "Akcent w słowie „dziękuję” jest na…",
+          "options": [
+            "ostatniej sylabie",
+            "przedostatniej sylabie",
+            "pierwszej sylabie"
+          ],
+          "answer": "przedostatniej sylabie",
+          "grammar_point": "akcent",
+          "explanation": "dzię-KU-ję."
+        },
+        {
+          "id": "k1-4",
+          "text": "Ja ___ z Ukrainy.",
+          "options": [
+            "jesteś",
+            "jest",
+            "jestem"
+          ],
+          "answer": "jestem",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "k1-5",
+          "text": "Oni ___ w Krakowie.",
+          "options": [
+            "mieszkają",
+            "mieszkamy",
+            "mieszka"
+          ],
+          "answer": "mieszkają",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "k1-6",
+          "text": "Taras mieszka ___ Wrocławiu.",
+          "options": [
+            "we",
+            "z",
+            "w"
+          ],
+          "answer": "we",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "k1-7",
+          "text": "Do pani Ewy mówię:",
+          "options": [
+            "Na razie!",
+            "Dzień dobry!",
+            "Cześć!"
+          ],
+          "answer": "Dzień dobry!",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "k1-8",
+          "text": "Skąd Pani ___?",
+          "options": [
+            "jesteś",
+            "jestem",
+            "jest"
+          ],
+          "answer": "jest",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "k1-9",
+          "text": "Jak się ___? (do kolegi)",
+          "options": [
+            "mam",
+            "masz",
+            "ma"
+          ],
+          "answer": "masz",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "k1-10",
+          "text": "15 = ?",
+          "options": [
+            "piętnaście",
+            "pięć",
+            "pięćdziesiąt"
+          ],
+          "answer": "piętnaście",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "k1-11",
+          "text": "czterdzieści = ?",
+          "options": [
+            "40",
+            "4",
+            "14"
+          ],
+          "answer": "40",
+          "grammar_point": "liczebniki-glowne"
+        },
+        {
+          "id": "k1-12",
+          "text": "Taras ___ 19 lat.",
+          "options": [
+            "jest",
+            "ma",
+            "mam"
+          ],
+          "answer": "ma",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "k1-13",
+          "text": "Mam 33 ___.",
+          "options": [
+            "rok",
+            "lata",
+            "lat"
+          ],
+          "answer": "lata",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "k1-14",
+          "text": "Mam na ___ Olena.",
+          "options": [
+            "imię",
+            "numer",
+            "nazwisko"
+          ],
+          "answer": "imię",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "k1-15",
+          "text": "Jak mówimy „@” w adresie e-mail?",
+          "options": [
+            "kropka",
+            "piesek",
+            "małpa"
+          ],
+          "answer": "małpa",
+          "grammar_point": "liczebniki-glowne"
+        }
+      ]
+    }
+  ]
+}

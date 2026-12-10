@@ -1,8 +1,8 @@
 ---
-title: 73 · Przyjechał, wyszedł
+title: Przyjechał, wyszedł
 icon: 🚆
 level: A2
-number: 73
+number: 33
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41f96e03c7c881e08854fdef9dc0657b

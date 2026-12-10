@@ -1,8 +1,8 @@
 ---
-title: 20a · Wywiad do gazetki: z kim, od kiedy, czyje?
+title: Wywiad do gazetki: z kim, od kiedy, czyje?
 icon: 🧑‍🏫
 level: B1
-number: 20.5
+number: 24
 module: pl-b1-group
 moduleTitle: Польська B1
 teacherOf: pl-b1-group-20a-pytania
@@ -10,7 +10,7 @@ teacherOf: pl-b1-group-20a-pytania
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська B1», вставна лекція 20a</b> (після №20 «Pieniądze i bank», перед R4). Тема: інтерв'ю, газета, медіа, «люди з нашого блоку» (тема іспиту «technika i media», «stosunki społeczne»). Граматика: питання до частини речення — державний B1, Poprawność gramatyczna, <b>завдання 5</b> (тег <code>pytania-szczegolowe</code>). Сюжет: січень 2027, Максим бере інтерв'ю в пана Генрика (у блоці з 1986 р.) і пана Веслава (хор, санаторій) для шкільної газетки. Формат: 2 × 90 хв (варіант 3 × 60 — нижче). Довідник — <code>docs/ref/pytania.md</code>.
+<b>Курс «Польська B1», вставна лекція 24</b> (після №20 «Pieniądze i bank», перед №27). Тема: інтерв'ю, газета, медіа, «люди з нашого блоку» (тема іспиту «technika i media», «stosunki społeczne»). Граматика: питання до частини речення — державний B1, Poprawność gramatyczna, <b>завдання 5</b> (тег <code>pytania-szczegolowe</code>). Сюжет: січень 2027, Максим бере інтерв'ю в пана Генрика (у блоці з 1986 р.) і пана Веслава (хор, санаторій) для шкільної газетки. Формат: 2 × 90 хв (варіант 3 × 60 — нижче). Довідник — <code>docs/ref/pytania.md</code>.
 
 </div></aside>
 

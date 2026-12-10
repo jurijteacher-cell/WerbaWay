@@ -1,8 +1,8 @@
 ---
-title: 73 · Przyjechał, wyszedł
+title: Przyjechał, wyszedł
 icon: 🧑‍🏫
 level: A2
-number: 73
+number: 33
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41f96e03c7c88171b76ad1ca24aa18b6
@@ -11,7 +11,7 @@ teacherOf: pl-a2-73-przyjechal-wyszedl
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 73 (M4 · Miasto i podróże, cid 4.4).</b> Нове: дієслова руху з префіксами — <i>przy-, wy-, w-, do-, od-, prze-, z-, po-</i> + <i>iść / jechać</i>, пара префікс + прийменник (<i>wejść do, wyjść z, przejść przez</i>), минулий <i>-szedł / -szła</i>, майбутній <i>przyjdę / przyjadę</i>, пари dk / ndk (<i>wyjść – wychodzić</i>), <i>wsiąść do / wysiąść z</i> (тег `isc-jechac-przedrostki`). Повторення: `przyimki-kierunku` (70), `aspekt-przeszly` (57), `czas-przyszly-dk` (58). Без джерела. Формат: індивідуально, 60 хв (`light-60 A2`). Сторінка учня: <a href="/learn/pl-a2-73-przyjechal-wyszedl">73 · Przyjechał, wyszedł</a><br>Обкладинка: Toomas Tartes / Unsplash (photo-1551632811). Фото в тексті: Arron Choi / Unsplash (photo-1651393313196).
+<b>Курс «Польська A2», урок 33 (M4 · Miasto i podróże, cid 4.4).</b> Нове: дієслова руху з префіксами — <i>przy-, wy-, w-, do-, od-, prze-, z-, po-</i> + <i>iść / jechać</i>, пара префікс + прийменник (<i>wejść do, wyjść z, przejść przez</i>), минулий <i>-szedł / -szła</i>, майбутній <i>przyjdę / przyjadę</i>, пари dk / ndk (<i>wyjść – wychodzić</i>), <i>wsiąść do / wysiąść z</i> (тег `isc-jechac-przedrostki`). Повторення: `przyimki-kierunku` (28), `aspekt-przeszly` (13), `czas-przyszly-dk` (14). Без джерела. Формат: індивідуально, 60 хв (`light-60 A2`). Сторінка учня: <a href="/learn/pl-a2-73-przyjechal-wyszedl">73 · Przyjechał, wyszedł</a><br>Обкладинка: Toomas Tartes / Unsplash (photo-1551632811). Фото в тексті: Arron Choi / Unsplash (photo-1651393313196).
 
 </div></aside>
 
@@ -52,7 +52,7 @@ teacherOf: pl-a2-73-przyjechal-wyszedl
 - <b>-szedł / -szła.</b> Найчастіша помилка жінок: «przyszedłam». Дай правило: «жіночий рід — без <i>-e-</i>: <i>przyszłam, weszłam, wyszłam</i>». Чоловічий: <i>wszedł</i> (не «wejszedł»), <i>zeszedł</i>.
 - <b>Wsiąść / wysiąść.</b> Тільки транспорт. Минулий: <i>wsiadłem / wsiadłam / wsiedliśmy</i> — <i>-e-</i> з'являється лише в множині чоловічо-особовій; не вимагай від учня, просто покажи.
 - <b>Dk / ndk.</b> Префікс робить дієслово доконаним; недоконана пара — з <i>-chodzić / -jeżdżać</i>. Сигнали: <i>zwykle, codziennie, często</i> → ndk; <i>wczoraj o szóstej, jak tylko</i> → dk.
-- <b>Pójść / pojechać.</b> Нагадай з 58: <i>pójdę, pojadę</i> — майбутнє «піду, поїду». Не плутати з <i>przyjść</i>: <i>pojadę do Gdańska</i> (вирушу) vs <i>przyjadę do Gdańska</i> (буду на місці).
+- <b>Pójść / pojechać.</b> Нагадай з 14: <i>pójdę, pojadę</i> — майбутнє «піду, поїду». Не плутати з <i>przyjść</i>: <i>pojadę do Gdańska</i> (вирушу) vs <i>przyjadę do Gdańska</i> (буду на місці).
 
 ---
 
@@ -80,7 +80,7 @@ teacherOf: pl-a2-73-przyjechal-wyszedl
 
 ## ♻️ Що повторено
 
-- <b>Граматика:</b> <i>przyimki-kierunku</i> з 70 (<i>do, z, przez, za domem</i>); вид у минулому з 57 і майбутнє dk з 58; <i>niech Pan</i> з 65; множина з 72 (<i>busem, z przyjaciółmi</i> — у c2).
+- <b>Граматика:</b> <i>przyimki-kierunku</i> з 28 (<i>do, z, przez, za domem</i>); вид у минулому з 13 і майбутнє dk з 14; <i>niech Pan</i> з 23; множина з 31 (<i>busem, z przyjaciółmi</i> — у c2).
 - <b>Слова 70–72:</b> <i>pensjonat, recepcja, parking, peron</i>, ціни й години.
 - <b>Сюжет:</b> п'ятниця 12 березня — потяг Краків → Закопане о 14:05, Томек забув квиток і повернувся додому, у Новому Таргу 30 хв стоянки, прибуття 17:40, бусом до пансіонату, пані Анна з рецепції чекала перед будинком, чай з малиновим соком. Пан Пйотр приїхав машиною о 19:30 — з'їхав з дороги не там. Субота — у гори о 8:00. Гачок на 74: улюблені місця в Закопаному (Krupówki, Gubałówka).
 

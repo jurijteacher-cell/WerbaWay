@@ -1,7 +1,7 @@
 ---
 title: Etat, zlecenie czy własna firma? Praca w Polsce (B1)
 icon: 🧑‍🏫
-number: 22
+number: 26
 module: pl-b1-group
 moduleTitle: Польська B1
 teacherOf: pl-b1-group-02-praca
@@ -9,7 +9,7 @@ teacherOf: pl-b1-group-02-praca
 
 Файл не публікується учням. План за хвилинами, ключі, типові помилки й критерії письмової роботи.
 
-<b>Місце в курсі:</b> лекція 22 курсу B1, остання перед Powtórką 4. Прямо спирається на лекцію 21: віддієслівний іменник твориться від <i>imiesłowu biernego</i> (<i>zatrudniony → zatrudnienie</i>), а виконавець так само <i>przez</i> + знахідний. Тихо повторює лекцію 20 (керування: <i>zarządzać czym, korzystać z czego, zależy mi na…</i> — порція «💬 Rekcja zostaje») і вид з лекції 6 (порція «⚖️ Proces czy wynik?»).
+<b>Місце в курсі:</b> лекція 26 курсу B1, остання перед Powtórką 4. Прямо спирається на лекцію 25: віддієслівний іменник твориться від <i>imiesłowu biernego</i> (<i>zatrudniony → zatrudnienie</i>), а виконавець так само <i>przez</i> + знахідний. Тихо повторює лекцію 23 (керування: <i>zarządzać czym, korzystać z czego, zależy mi na…</i> — порція «💬 Rekcja zostaje») і вид з лекції 6 (порція «⚖️ Proces czy wynik?»).
 
 ## План на 2 заняття × 90 хв
 
@@ -30,7 +30,7 @@ teacherOf: pl-b1-group-02-praca
 | Хв | Розділ | Що робимо |
 | --- | --- | --- |
 | 6 | 3. Słownictwo, групи 4–5 | Одразу в питаннях до рекрутера: <i>Jakie są widełki? Czy jest okres próbny?</i> |
-| 28 | 6. Gramatyka + g1–g4 | «⚖️ Czynność czy rzecz?» → g1; «🔧 Wzór: przez imiesłów», «📋 Trzy końcówki», «⚠️ Wyjątki: Nieregularne» → g2; «⚖️ Dopełnienie: biernik → dopełniacz» → g3; «💬 Rekcja zostaje», «💬 Z „się”» → g4. Теорія — до 10 хв. На «Wzór» — швидко згадати <i>imiesłów</i> з лекції 21. |
+| 28 | 6. Gramatyka + g1–g4 | «⚖️ Czynność czy rzecz?» → g1; «🔧 Wzór: przez imiesłów», «📋 Trzy końcówki», «⚠️ Wyjątki: Nieregularne» → g2; «⚖️ Dopełnienie: biernik → dopełniacz» → g3; «💬 Rekcja zostaje», «💬 Z „się”» → g4. Теорія — до 10 хв. На «Wzór» — швидко згадати <i>imiesłów</i> з лекції 25. |
 | 28 | 7. Gramatyka cz. 2 + g5–g8 | «📋 Odmiana jak „zdanie”», «📋 Po, przed, w trakcie, do» → g5 (історія Switłany); «⚖️ Proces czy wynik?» → g6; «💬 Słowa, które stały się rzeczami» → g7; «💬 Przeczenie: razem», «⚠️ Kiedy po + niedokonany», «🇺🇦 Pułapki z ukraińskiego» → g8. |
 | 10 | 7. gz + el1–el2 | gz індивідуально; el1–el2 — як на іспиті telc, з таймером. Не встигаєте — el1–el2 у домашку. |
 | 12 | 5. Zadania komunikacyjne c2–c4 | Викладач — рекрутер. c2: учень спершу питає про <i>widełki</i>, потім називає суму з «brutto / na rękę». c4 — репетиція домашнього листа (два дні віддаленої роботи). |

@@ -1,8 +1,8 @@
 ---
-title: 64a · Kogo? Z kim? Biernik i narzędnik
+title: Kogo? Z kim? Biernik i narzędnik
 icon: 🧑‍🏫
 level: A2
-number: 64.5
+number: 22
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-64a-kogo-z-kim
@@ -10,7 +10,7 @@ teacherOf: pl-a2-64a-kogo-z-kim
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 64a (позапланово, M3 · Mama w Krakowie, між 64 і 65).</b> Зроблено на прохання Юри 28.11.2026: знахідний і орудний однини — спершу кожен окремо, потім разом. Нового тегу немає, урок збирає й закріплює: `biernik-rzeczownik`, `biernik-przymiotnik`, `biernik-osobowy` (63), `narzednik-zawod-z`, `narzednik-pelny` (53), `przyimki-kierunku` (*nad morze / nad morzem*), `przyimki-czasu` (*w sobotę, za / przez godzinę*), `przeczenie-dopelniacz`. Повторення: 63 (`biernik-osobowy`, слова *znać, odwiedzać, zaprosić, pamiętać*), 64 (`przymiotnik-przypadki`, слова *kurtka, szalik, torebka, niebieski, czapka, torba*). Формат: 120 хв (2 × 60). Глоси — українською. Сторінка учня: <a href="/learn/pl-a2-64a-kogo-z-kim">64a · Kogo? Z kim?</a><br>Довідники: `docs/ref/accusative.md`, `docs/ref/instrumental.md`.
+<b>Курс «Польська A2», урок 22 (позапланово, M3 · Mama w Krakowie, між 64 і 65).</b> Зроблено на прохання Юри 28.11.2026: знахідний і орудний однини — спершу кожен окремо, потім разом. Нового тегу немає, урок збирає й закріплює: `biernik-rzeczownik`, `biernik-przymiotnik`, `biernik-osobowy` (20), `narzednik-zawod-z`, `narzednik-pelny` (8), `przyimki-kierunku` (*nad morze / nad morzem*), `przyimki-czasu` (*w sobotę, za / przez godzinę*), `przeczenie-dopelniacz`. Повторення: 63 (`biernik-osobowy`, слова *znać, odwiedzać, zaprosić, pamiętać*), 64 (`przymiotnik-przypadki`, слова *kurtka, szalik, torebka, niebieski, czapka, torba*). Формат: 120 хв (2 × 60). Глоси — українською. Сторінка учня: <a href="/learn/pl-a2-64a-kogo-z-kim">64a · Kogo? Z kim?</a><br>Довідники: `docs/ref/accusative.md`, `docs/ref/instrumental.md`.
 
 </div></aside>
 
@@ -57,9 +57,9 @@ teacherOf: pl-a2-64a-kogo-z-kim
 <b>Порція 6 — орудний, форми.</b> «Чоловічий і середній — -em; після k, g — -iem; жіночий — завжди -ą». Прикметник: -ym / -im, жіночий -ą. Найважливіша пара уроку: <b>tę</b> (кого? що?) ↔ <b>tą</b> (з ким?). Множину не відпрацьовувати — тільки рядок-довідка.
 <b>Винятки:</b> ті самі *tata, kolega* — тепер *-ą*, прикметник *-ym*: *z miłym kolegą*.
 
-<b>Порція 7 — орудний, вживання.</b> П'ять ситуацій: *z kim?*, *kim jest?*, *czym?*, дієслова на *się*, *gdzie? — przed / za / nad / pod / między*. Окремо: *jest miły* (самий прикметник — називний) vs *jest miłym kolegą*. *Pracuję jako kierowca* — після *jako* називний (урок 50). *Rower* — обидва варіанти правильні, не виправляй *na rowerze*.
+<b>Порція 7 — орудний, вживання.</b> П'ять ситуацій: *z kim?*, *kim jest?*, *czym?*, дієслова на *się*, *gdzie? — przed / za / nad / pod / między*. Окремо: *jest miły* (самий прикметник — називний) vs *jest miłym kolegą*. *Pracuję jako kierowca* — після *jako* називний (урок 5). *Rower* — обидва варіанти правильні, не виправляй *na rowerze*.
 
-<b>Порція 8 — разом.</b> Одне правило: питання. *Kogo? co? dokąd?* → знахідний; *z kim? czym? kim? gdzie?* → орудний. Пари з *nad / pod / przed* збігаються з українською (*під ліжко / під ліжком*), тож це не пастка, а «місток»: скажи це вголос. Нагадай, що *na + gdzie?* — місцевий (60), не орудний.
+<b>Порція 8 — разом.</b> Одне правило: питання. *Kogo? co? dokąd?* → знахідний; *z kim? czym? kim? gdzie?* → орудний. Пари з *nad / pod / przed* збігаються з українською (*під ліжко / під ліжком*), тож це не пастка, а «місток»: скажи це вголос. Нагадай, що *na + gdzie?* — місцевий (17), не орудний.
 
 ## 🇺🇦 Пастки: чому помилиться учень
 
@@ -89,8 +89,8 @@ teacherOf: pl-a2-64a-kogo-z-kim
 
 ## ♻️ Що повторено
 
-- Граматика: `biernik-osobowy` (63) — *znam Tomka, pytam Bartka*; `przymiotnik-przypadki` (64) — прикметник у знахідному й орудному (*nową kurtkę, z dużym psem, pod starym drzewem*); `przeczenie-dopelniacz` (A1) — *nie kupuje lampy*.
-- Слова з 63–64 (≥ 6): *znać, odwiedzać, zaprosić, pamiętać, kurtka, szalik, torebka, torba, niebieski, czapka*.
+- Граматика: `biernik-osobowy` (20) — *znam Tomka, pytam Bartka*; `przymiotnik-przypadki` (21) — прикметник у знахідному й орудному (*nową kurtkę, z dużym psem, pod starym drzewem*); `przeczenie-dopelniacz` (A1) — *nie kupuje lampy*.
+- Слова з 20–21 (≥ 6): *znać, odwiedzać, zaprosić, pamiętać, kurtka, szalik, torebka, torba, niebieski, czapka*.
 
 ## 🎬 Відео в ДЗ
 

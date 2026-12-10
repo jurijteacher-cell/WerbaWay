@@ -1,8 +1,8 @@
 ---
-title: 64 · Jak wygląda?
+title: Jak wygląda?
 icon: 👜
 level: A2
-number: 64
+number: 21
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41c96e03c7c881e39688e14457da72c1
@@ -101,7 +101,7 @@ Słownictwo — karty
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-Przymiotnik idzie za rzeczownikiem: <b>ten sam przypadek, ten sam rodzaj</b>. Znasz już narzędnik (<i>z nowym kolegą</i>) i miejscownik (<i>w małym domu</i>). Dopełniacz przymiotnika był w lekcji 49 (<i>bez nowego stażu</i>). Dziś zbieramy wszystkie przypadki w jedną tabelę.
+Przymiotnik idzie za rzeczownikiem: <b>ten sam przypadek, ten sam rodzaj</b>. Znasz już narzędnik (<i>z nowym kolegą</i>) i miejscownik (<i>w małym domu</i>). Dopełniacz przymiotnika był w lekcji 4 (<i>bez nowego stażu</i>). Dziś zbieramy wszystkie przypadki w jedną tabelę.
 
 <b>bez ciepłego szalika</b>   ·   <b>z długim paskiem</b>   ·   <b>w szarym płaszczu</b>
 
@@ -117,7 +117,7 @@ Przymiotnik idzie za rzeczownikiem: <b>ten sam przypadek, ten sam rodzaj</b>. Zn
 | Z kim? Z czym? (narzędnik) | z duż<b>ym</b> plecakiem | z duż<b>ą</b> torbą | z duż<b>ym</b> etui |
 | O kim? O czym? (miejscownik) | w duż<b>ym</b> plecaku | w duż<b>ej</b> torbie | w duż<b>ym</b> etui |
 
-📌 Celownik (<i>komu?</i>) poznasz w lekcji 67.
+📌 Celownik (<i>komu?</i>) poznasz w lekcji 25.
 
 ### 🔑 Cztery końcówki na wszystko
 

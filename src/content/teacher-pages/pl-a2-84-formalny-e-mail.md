@@ -1,8 +1,8 @@
 ---
-title: 84 · Formalny e-mail
+title: Formalny e-mail
 icon: 🧑‍🏫
 level: A2
-number: 84
+number: 46
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-84-formalny-e-mail
@@ -10,7 +10,7 @@ teacherOf: pl-a2-84-formalny-e-mail
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 84 (M6 · Sprawy i egzamin, cid 6.1).</b> Нове: `rejestr-formalny` (звертання, початок і кінець листа, прохання й скарга). Повторення: `pan-pani` (A1) — тепер у всіх відмінках, `warunkowy-prosby` (71). Формат light-60 A2 (можна 2 × 45). Сторінка учня: <a href="/learn/pl-a2-84-formalny-e-mail">84 · Formalny e-mail</a><br>Обкладинка: Paige Cody / Unsplash (photo-1542330952). Фото в тексті: Vladyslav Vedernikov / Unsplash (photo-1784907532882).
+<b>Курс «Польська A2», урок 46 (M6 · Sprawy i egzamin, cid 6.1).</b> Нове: `rejestr-formalny` (звертання, початок і кінець листа, прохання й скарга). Повторення: `pan-pani` (A1) — тепер у всіх відмінках, `warunkowy-prosby` (29). Формат light-60 A2 (можна 2 × 45). Сторінка учня: <a href="/learn/pl-a2-84-formalny-e-mail">84 · Formalny e-mail</a><br>Обкладинка: Paige Cody / Unsplash (photo-1542330952). Фото в тексті: Vladyslav Vedernikov / Unsplash (photo-1784907532882).
 
 </div></aside>
 

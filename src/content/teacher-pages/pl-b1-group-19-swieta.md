@@ -1,8 +1,8 @@
 ---
-title: 19 · Święta w polskim domu
+title: Święta w polskim domu
 icon: 🧑‍🏫
 level: B1
-number: 19
+number: 22
 module: pl-b1-group
 moduleTitle: Польська B1
 notion: https://app.notion.com/p/41796e03c7c881fdbadbd008bb1b5238
@@ -11,7 +11,7 @@ teacherOf: pl-b1-group-19-swieta
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська B1», лекція №19 у курсі (блок 4 «Argumentować i przekazywać»).</b> Граматика: непряма мова — <i>że</i> (інформація), <i>czy</i> і питальні слова (непрямі питання), <i>żeby</i> + форма минулого (прохання, порада), <i>kazać</i> + інфінітив; зміна особи без зміни часу; керування <i>zapytać / poprosić kogoś, życzyć komu czego</i>. Тема: Вігілія й свята, побажання. Формат: індивідуально, 2 × 90 хв (або 3 × 60). Сторінка учня: <a href="/learn/pl-b1-group-19-swieta">Święta w polskim domu: opłatek, karp i telefon z Toronto</a><br>Обкладинка: Dawid Tkocz / Unsplash — [https://unsplash.com/photos/a-festive-table-setting-with-a-bowl-of-food-zrs2fQ6yf9Y](https://unsplash.com/photos/a-festive-table-setting-with-a-bowl-of-food-zrs2fQ6yf9Y)<br>Слухання e2 + e3 — формат telc, частина 2 (діалоги: на кожен P/F + MC), 4 діалоги замість 5. Аудіо ще не згенероване: читаєш ти, двома голосами.
+<b>Курс «Польська B1», лекція №22 у курсі (блок 4 «Argumentować i przekazywać»).</b> Граматика: непряма мова — <i>że</i> (інформація), <i>czy</i> і питальні слова (непрямі питання), <i>żeby</i> + форма минулого (прохання, порада), <i>kazać</i> + інфінітив; зміна особи без зміни часу; керування <i>zapytać / poprosić kogoś, życzyć komu czego</i>. Тема: Вігілія й свята, побажання. Формат: індивідуально, 2 × 90 хв (або 3 × 60). Сторінка учня: <a href="/learn/pl-b1-group-19-swieta">Święta w polskim domu: opłatek, karp i telefon z Toronto</a><br>Обкладинка: Dawid Tkocz / Unsplash — [https://unsplash.com/photos/a-festive-table-setting-with-a-bowl-of-food-zrs2fQ6yf9Y](https://unsplash.com/photos/a-festive-table-setting-with-a-bowl-of-food-zrs2fQ6yf9Y)<br>Слухання e2 + e3 — формат telc, частина 2 (діалоги: на кожен P/F + MC), 4 діалоги замість 5. Аудіо ще не згенероване: читаєш ти, двома голосами.
 
 </div></aside>
 

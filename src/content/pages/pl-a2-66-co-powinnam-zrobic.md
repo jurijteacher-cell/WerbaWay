@@ -1,8 +1,8 @@
 ---
-title: 66 · Co powinnam zrobić?
+title: Co powinnam zrobić?
 icon: 🧭
 level: A2
-number: 66
+number: 24
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1761668032540-8f3c2d15b931?w=1600&q=80&fm=jpg&fit=max

@@ -1,8 +1,8 @@
 ---
-title: 80a · Nikt, nic, nigdy
+title: Nikt, nic, nigdy
 icon: 🧑‍🏫
 level: A2
-number: 80.5
+number: 41
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-80a-nikt-nic-nigdy
@@ -10,7 +10,7 @@ teacherOf: pl-a2-80a-nikt-nic-nigdy
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 80a (M5 · Ludzie i opinie, cid 5.4a, вставний).</b> Нове: `przeczenie-nikt-nic` — подвійне заперечення <i>nikt / nic / nigdy / nigdzie / żaden + nie</i>, <i>niczyj</i>; відмінки <i>nikogo, nikomu, z nikim, o niczym, żadnego</i>. Повторення: `zaimki-wskazujace` (80: <i>ktoś, coś, czyj</i>), `przeczenie-dopelniacz` (A1: <i>nie mam + D.</i>), `warunkowy-prosby` (71a, у el2). Формат light-60 A2 (або 2 × 45). Сторінка учня: <a href="/learn/pl-a2-80a-nikt-nic-nigdy">80a · Nikt, nic, nigdy</a><br>Обкладинка: Vasanth Kumar / Unsplash (photo-1779282833204). Фото в тексті: Orkun Orcan / Unsplash (photo-1676300185983) — обрані за описом.
+<b>Курс «Польська A2», урок 41 (M5 · Ludzie i opinie, cid 5.4a, вставний).</b> Нове: `przeczenie-nikt-nic` — подвійне заперечення <i>nikt / nic / nigdy / nigdzie / żaden + nie</i>, <i>niczyj</i>; відмінки <i>nikogo, nikomu, z nikim, o niczym, żadnego</i>. Повторення: `zaimki-wskazujace` (80: <i>ktoś, coś, czyj</i>), `przeczenie-dopelniacz` (A1: <i>nie mam + D.</i>), `warunkowy-prosby` (71a, у el2). Формат light-60 A2 (або 2 × 45). Сторінка учня: <a href="/learn/pl-a2-80a-nikt-nic-nigdy">80a · Nikt, nic, nigdy</a><br>Обкладинка: Vasanth Kumar / Unsplash (photo-1779282833204). Фото в тексті: Orkun Orcan / Unsplash (photo-1676300185983) — обрані за описом.
 
 </div></aside>
 
@@ -66,7 +66,7 @@ teacherOf: pl-a2-80a-nikt-nic-nigdy
 ## ♻️ Що повторено
 
 - <b>З 78–80:</b> <i>ktoś, coś, czyj, ten / tamten</i>, переїзд, <i>kartony, montować meble, nowe biuro na Zabłociu</i>.
-- <b>Сюжет:</b> вівторок, той самий тиждень у новому офісі, що й в уроці 80. Kasia поклала в холодильник сернік на день народження Магди; Tomek сьогодні працює з дому (у 80 — «w poniedziałki»; тут разове «dziś»), Kuba в серверній, Olena не їсть солодкого до обіду; pani Danuta: «не було жодної записки»; сернік узяла pani Ela (прибирає офіс) для майстрів, які збирають меблі. Magda не ображається — у п'ятницю спечуть новий. 81+ цьому не суперечать.
+- <b>Сюжет:</b> вівторок, той самий тиждень у новому офісі, що й в уроці 80. Kasia поклала в холодильник сернік на день народження Магди; Tomek сьогодні працює з дому (у 40 — «w poniedziałki»; тут разове «dziś»), Kuba в серверній, Olena не їсть солодкого до обіду; pani Danuta: «не було жодної записки»; сернік узяла pani Ela (прибирає офіс) для майстрів, які збирають меблі. Magda не ображається — у п'ятницю спечуть новий. 81+ цьому не суперечать.
 
 ## ✍️ Письмо (ДЗ): критерії 0–10
 

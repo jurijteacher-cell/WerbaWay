@@ -1,8 +1,8 @@
 ---
-title: 23 · Internet i media społecznościowe
+title: Internet i media społecznościowe
 icon: 🧑‍🏫
 level: B1
-number: 23
+number: 28
 module: pl-b1-group
 moduleTitle: Польська B1
 teacherOf: pl-b1-group-23-internet
@@ -10,7 +10,7 @@ teacherOf: pl-b1-group-23-internet
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська B1», лекція №23 (після R4).</b> Тема: інтернет, соцмережі, час перед екраном. Граматика: займенник <i>siebie, sobie, sobą</i> (B1, тег <code>zaimek-siebie</code>), <i>się</i> при зворотних дієсловах, взаємність (<i>znamy się, piszemy do siebie, pomagamy sobie nawzajem</i>). Закріплення: <i>ufać / pomagać / dziękować</i> + давальний, <i>dbać o</i> + знахідний, <i>zależy mi na</i> з лекції №20. Екзамен: e1 — читання (6 тверджень). Слухання e2 (4 діалоги) <b>поки не опубліковано</b>: правило v3.20 — вправа на слух додається лише з готовим аудіо. Транскрипт і ключ нижче — для тебе; на сайті e2 з’явиться після озвучення.
+<b>Курс «Польська B1», лекція №28 (після №27).</b> Тема: інтернет, соцмережі, час перед екраном. Граматика: займенник <i>siebie, sobie, sobą</i> (B1, тег <code>zaimek-siebie</code>), <i>się</i> при зворотних дієсловах, взаємність (<i>znamy się, piszemy do siebie, pomagamy sobie nawzajem</i>). Закріплення: <i>ufać / pomagać / dziękować</i> + давальний, <i>dbać o</i> + знахідний, <i>zależy mi na</i> з лекції №23. Екзамен: e1 — читання (6 тверджень). Слухання e2 (4 діалоги) <b>поки не опубліковано</b>: правило v3.20 — вправа на слух додається лише з готовим аудіо. Транскрипт і ключ нижче — для тебе; на сайті e2 з’явиться після озвучення.
 
 </div></aside>
 

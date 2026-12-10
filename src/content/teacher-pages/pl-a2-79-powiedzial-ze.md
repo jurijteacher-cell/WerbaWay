@@ -1,8 +1,8 @@
 ---
-title: 79 · Powiedział, że…
+title: Powiedział, że…
 icon: 🧑‍🏫
 level: A2
-number: 79
+number: 39
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-79-powiedzial-ze
@@ -10,7 +10,7 @@ teacherOf: pl-a2-79-powiedzial-ze
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 79 (M5 · Ludzie i opinie, cid 5.3).</b> Нове: непряма мова — <i>powiedział, że…</i>, <i>zapytał, czy…</i>, <i>zapytał, kiedy / gdzie / ile…</i>, зміна особи й займенників, <i>kazać</i> + інфінітив, <i>poprosić o</i> (тег `mowa-zalezna-podstawy`). Без узгодження часів (як в українській). <i>Poprosił, żebym…</i> — не вводимо (B1). Повторення: `zdania-zlozone-ze` (77), `aspekt-przeszly` (57). Без джерела. Формат: індивідуально, 60 хв (`light-60 A2`). Сторінка учня: <a href="/learn/pl-a2-79-powiedzial-ze">79 · Powiedział, że…</a><br>Обкладинка: Emmanuel M / Unsplash (photo-1783408354934). Фото в тексті: Cindy Fernandez / Unsplash (photo-1561651940).
+<b>Курс «Польська A2», урок 39 (M5 · Ludzie i opinie, cid 5.3).</b> Нове: непряма мова — <i>powiedział, że…</i>, <i>zapytał, czy…</i>, <i>zapytał, kiedy / gdzie / ile…</i>, зміна особи й займенників, <i>kazać</i> + інфінітив, <i>poprosić o</i> (тег `mowa-zalezna-podstawy`). Без узгодження часів (як в українській). <i>Poprosił, żebym…</i> — не вводимо (B1). Повторення: `zdania-zlozone-ze` (37), `aspekt-przeszly` (13). Без джерела. Формат: індивідуально, 60 хв (`light-60 A2`). Сторінка учня: <a href="/learn/pl-a2-79-powiedzial-ze">79 · Powiedział, że…</a><br>Обкладинка: Emmanuel M / Unsplash (photo-1783408354934). Фото в тексті: Cindy Fernandez / Unsplash (photo-1561651940).
 
 </div></aside>
 
@@ -81,7 +81,7 @@ teacherOf: pl-a2-79-powiedzial-ze
 
 ## ♻️ Що повторено
 
-- <b>Граматика:</b> <i>że, bo</i> з 77; <i>chciałabym</i> з 71; <i>powinna</i> з 66; майбутнє dk (58: <i>dostanę, poradzisz</i>); вид у минулому (57).
+- <b>Граматика:</b> <i>że, bo</i> з 37; <i>chciałabym</i> з 29; <i>powinna</i> з 24; майбутнє dk (58: <i>dostanę, poradzisz</i>); вид у минулому (13).
 - <b>Слова 77–78:</b> <i>zmiana, decyzja, dział, prośba</i>; M1: <i>umowa, pensja, szef</i>.
 - <b>Сюжет:</b> травень, нове бюро. Пан Пйотр пропонує Олені вести проєкт з фірмою з Гданська: багато роботи, відповідальність, підвищення на 20 %, Гданськ раз на місяць на 2 дні; відповідь — до п'ятниці. Олена каже, що подумає; Kasia — що треба погоджуватися. Мама й тато підтримують; бабусине прислів'я «Kto nie ryzykuje, ten nie pije szampana». Олена скаже пану Пйотру «так» завтра вранці. Гачок на 80: речі й люди в новому офісі (<i>ten, tamten, ktoś</i>).
 

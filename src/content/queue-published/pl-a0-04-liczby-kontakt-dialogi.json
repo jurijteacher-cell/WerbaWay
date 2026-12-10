@@ -1,0 +1,175 @@
+{
+  "lesson_id": "pl-a0-04-liczby-kontakt",
+  "exercise_type": "dialogi",
+  "asset_base": "/content/pl-a0-04-liczby-kontakt",
+  "audio_base": "/audio/pl-a0-04-liczby-kontakt",
+  "title": "Umowa i numer telefonu",
+  "instruction": "Naciśnij zdanie. Przeczytaj je na głos.",
+  "instruction_uk": "Натисни репліку, щоб почути її, і повтори вголос. Спершу Олена підписує договір із пані Евою (на «Pani»), потім обмінюється номерами з Мареком (на «ти»). Розіграй обидві розмови з викладачем, а потім — про себе.",
+  "speakers": {
+    "k": "Olena",
+    "m": "Pani Ewa / Marek"
+  },
+  "dialogs": [
+    {
+      "id": "d1",
+      "t": "Umowa z panią Ewą",
+      "lines": [
+        {
+          "id": "d1m1",
+          "s": "m",
+          "pl": "Dzień dobry! To jest umowa.",
+          "tr": "Доброго дня! Це договір.",
+          "a": "d1m1"
+        },
+        {
+          "id": "d1k1",
+          "s": "k",
+          "pl": "Dzień dobry. Dziękuję.",
+          "tr": "Доброго дня. Дякую.",
+          "a": "d1k1"
+        },
+        {
+          "id": "d1m2",
+          "s": "m",
+          "pl": "Jak się Pani nazywa?",
+          "tr": "Як вас звати? (прізвище)",
+          "a": "d1m2"
+        },
+        {
+          "id": "d1k2",
+          "s": "k",
+          "pl": "Mam na imię Olena. Nazywam się Kowalenko.",
+          "tr": "Мене звати Олена. Моє прізвище — Коваленко.",
+          "a": "d1k2"
+        },
+        {
+          "id": "d1m3",
+          "s": "m",
+          "pl": "Jaki jest Pani numer telefonu?",
+          "tr": "Який у вас номер телефону?",
+          "a": "d1m3"
+        },
+        {
+          "id": "d1k3",
+          "s": "k",
+          "pl": "Mój numer to 512 384 907.",
+          "tr": "Мій номер — 512 384 907.",
+          "a": "d1k3"
+        },
+        {
+          "id": "d1m4",
+          "s": "m",
+          "pl": "A e-mail?",
+          "tr": "А e-mail?",
+          "a": "d1m4"
+        },
+        {
+          "id": "d1k4",
+          "s": "k",
+          "pl": "olena.kowalenko@poczta.pl",
+          "tr": "olena.kowalenko@poczta.pl",
+          "a": "d1k4"
+        },
+        {
+          "id": "d1m5",
+          "s": "m",
+          "pl": "Dziękuję. I jeszcze: ile Pani ma lat?",
+          "tr": "Дякую. І ще: скільки вам років?",
+          "a": "d1m5"
+        },
+        {
+          "id": "d1k5",
+          "s": "k",
+          "pl": "Mam 29 lat.",
+          "tr": "Мені 29 років.",
+          "a": "d1k5"
+        },
+        {
+          "id": "d1m6",
+          "s": "m",
+          "pl": "Dobrze. Proszę tu podpisać.",
+          "tr": "Добре. Підпишіть, будь ласка, тут.",
+          "a": "d1m6"
+        },
+        {
+          "id": "d1k6",
+          "s": "k",
+          "pl": "Proszę bardzo. Do widzenia!",
+          "tr": "Будь ласка. До побачення!",
+          "a": "d1k6"
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "t": "Marek: ile masz lat?",
+      "lines": [
+        {
+          "id": "d2m1",
+          "s": "m",
+          "pl": "Cześć, Olena! Jak się masz?",
+          "tr": "Привіт, Олено! Як ти?",
+          "a": "d2m1"
+        },
+        {
+          "id": "d2k1",
+          "s": "k",
+          "pl": "Super! Mieszkam tu oficjalnie!",
+          "tr": "Чудово! Я тут живу офіційно!",
+          "a": "d2k1"
+        },
+        {
+          "id": "d2m2",
+          "s": "m",
+          "pl": "Brawo! Masz mój numer telefonu?",
+          "tr": "Браво! У тебе є мій номер телефону?",
+          "a": "d2m2"
+        },
+        {
+          "id": "d2k2",
+          "s": "k",
+          "pl": "Nie. Jaki jest twój numer?",
+          "tr": "Ні. Який у тебе номер?",
+          "a": "d2k2"
+        },
+        {
+          "id": "d2m3",
+          "s": "m",
+          "pl": "Mój numer to 601 223 458.",
+          "tr": "Мій номер — 601 223 458.",
+          "a": "d2m3"
+        },
+        {
+          "id": "d2k3",
+          "s": "k",
+          "pl": "Dziękuję! Ile masz lat, Marek?",
+          "tr": "Дякую! Скільки тобі років, Мареку?",
+          "a": "d2k3"
+        },
+        {
+          "id": "d2m4",
+          "s": "m",
+          "pl": "Mam 35 lat. A ty?",
+          "tr": "Мені 35. А тобі?",
+          "a": "d2m4"
+        },
+        {
+          "id": "d2k4",
+          "s": "k",
+          "pl": "Mam 29 lat. A mój brat Taras ma 19 lat.",
+          "tr": "Мені 29. А моєму братові Тарасу 19.",
+          "a": "d2k4"
+        },
+        {
+          "id": "d2m5",
+          "s": "m",
+          "pl": "Na razie!",
+          "tr": "Бувай!",
+          "a": "d2m5"
+        }
+      ]
+    }
+  ],
+  "credits": "Озвучка — ElevenLabs. Анімації — Noto Animated Emoji (Google), CC BY 4.0."
+}

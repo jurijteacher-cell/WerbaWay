@@ -1,8 +1,8 @@
 ---
-title: 81 · Kto starszy, kto lepszy
+title: Kto starszy, kto lepszy
 icon: ⚖️
 level: A2
-number: 81
+number: 43
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1604881988758-f76ad2f7aac1?w=1600&h=900&fit=crop&q=80&fm=jpg

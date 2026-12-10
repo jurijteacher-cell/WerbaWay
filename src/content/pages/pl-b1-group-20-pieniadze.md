@@ -1,8 +1,8 @@
 ---
-title: 20 · Pieniądze i bank
+title: Pieniądze i bank
 icon: 💳
 level: B1
-number: 20
+number: 23
 module: pl-b1-group
 moduleTitle: Польська B1
 cover: https://images.unsplash.com/photo-1766503634881-6a01d341b1dd?w=1600&q=80&fm=jpg&fit=max

@@ -1,8 +1,8 @@
 ---
-title: 67 · Jest mi zimno
+title: Jest mi zimno
 icon: 🧑‍🏫
 level: A2
-number: 67
+number: 25
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41c96e03c7c881a6a993e3c2b44ae922
@@ -11,7 +11,7 @@ teacherOf: pl-a2-67-jest-mi-zimno
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 67 (M3 · Mama w Krakowie, cid 3.5).</b> Нове: давальний — <i>komu?</i>, закінчення іменників (<i>-owi, -u, -e/-i, -om</i>), прикметник <i>-emu / -ej</i>, дієслова з давальним (тег <code>celownik-osoby</code>); безособові <i>jest mi zimno, chce mi się, podoba mi się</i> і контраст <i>boli mnie</i> + знахідний (тег <code>celownik-bezosobowe</code>). Повторення: <i>smakuje mi</i> з 48, займенники з 52, місцевий з 60 (жіночий давальний = місцевий), прикметник із 64. ♻️ Граматика за блоками ①–⑪ і ⑬ уроку <code>pl-preg-04-pierwsze-dni-w-domu</code>; ⑫ (<i>wbrew, ku</i>) не беремо — це B1, лишили тільки <i>dzięki</i>. Формат: індивідуально, 60 хв (<code>light-60 A2</code>). Сторінка учня: <a href="/learn/pl-a2-67-jest-mi-zimno">67 · Jest mi zimno</a><br>Обкладинка: Drew Taylor / Unsplash (photo-1491720731493). Фото в тексті: Vitaly Gariev / Unsplash.
+<b>Курс «Польська A2», урок 25 (M3 · Mama w Krakowie, cid 3.5).</b> Нове: давальний — <i>komu?</i>, закінчення іменників (<i>-owi, -u, -e/-i, -om</i>), прикметник <i>-emu / -ej</i>, дієслова з давальним (тег <code>celownik-osoby</code>); безособові <i>jest mi zimno, chce mi się, podoba mi się</i> і контраст <i>boli mnie</i> + знахідний (тег <code>celownik-bezosobowe</code>). Повторення: <i>smakuje mi</i> з 3, займенники з 7, місцевий з 17 (жіночий давальний = місцевий), прикметник із 21. ♻️ Граматика за блоками ①–⑪ і ⑬ уроку <code>pl-preg-04-pierwsze-dni-w-domu</code>; ⑫ (<i>wbrew, ku</i>) не беремо — це B1, лишили тільки <i>dzięki</i>. Формат: індивідуально, 60 хв (<code>light-60 A2</code>). Сторінка учня: <a href="/learn/pl-a2-67-jest-mi-zimno">67 · Jest mi zimno</a><br>Обкладинка: Drew Taylor / Unsplash (photo-1491720731493). Фото в тексті: Vitaly Gariev / Unsplash.
 
 </div></aside>
 
@@ -49,12 +49,12 @@ teacherOf: pl-a2-67-jest-mi-zimno
 ## 🧩 Що казати на граматиці
 
 - <b>Komu.</b> «Той, хто отримує або відчуває. Українською так само: <i>дала мамі, мені холодно</i>». Перенесення з української тут здебільшого допомагає — зосередься на трьох місцях, де польська інша (пастки).
-- <b>Końcówki.</b> Чоловічий: «майже завжди <i>-owi</i>» + п'ять винятків на <i>-u</i> (<i>panu, bratu, ojcu, psu, chłopcu</i>) — це список, а не правило. Жіночий: «форма та сама, що в місцевому» — учень знає її з 60. Середній: <i>-u</i>. Множина: <i>-om</i> завжди.
-- <b>Tata, kolega.</b> Як і в 63: іменник іде як жіночий (<i>tacie, koledze</i>), прикметник — чоловічий (<i>mojemu tacie</i>).
-- <b>Zaimki.</b> Короткі форми учень знає з 52 — тут нове лише довгі для контрасту (<i>Tobie powiem, a jemu nie</i>) і <i>dzięki tobie</i>.
+- <b>Końcówki.</b> Чоловічий: «майже завжди <i>-owi</i>» + п'ять винятків на <i>-u</i> (<i>panu, bratu, ojcu, psu, chłopcu</i>) — це список, а не правило. Жіночий: «форма та сама, що в місцевому» — учень знає її з 17. Середній: <i>-u</i>. Множина: <i>-om</i> завжди.
+- <b>Tata, kolega.</b> Як і в 20: іменник іде як жіночий (<i>tacie, koledze</i>), прикметник — чоловічий (<i>mojemu tacie</i>).
+- <b>Zaimki.</b> Короткі форми учень знає з 7 — тут нове лише довгі для контрасту (<i>Tobie powiem, a jemu nie</i>) і <i>dzięki tobie</i>.
 - <b>Jest mi zimno.</b> «Нічого не перекладай слово в слово з «я»: холодно — <b>комусь</b>». Після <i>jest</i> — прислівник (<i>zimno, lepiej</i>), не прикметник (h3-1 <i>zimna</i> ✗).
 - <b>Boli mnie.</b> Головна пастка уроку: українське «мені болить» тягне до <i>boli mi</i>. Поляки іноді так кажуть, але норма — <i>boli mnie</i> (знахідний). Тренуй парами: <i>jest mi zimno — boli mnie gardło</i>.
-- <b>Zadzwonić do.</b> Повтор з 56: «дзвоню мамі» → <i>dzwonię do mamy</i>. <i>Zapytać / poprosić</i> — знахідний (<i>zapytaj mamę</i>).
+- <b>Zadzwonić do.</b> Повтор з 12: «дзвоню мамі» → <i>dzwonię do mamy</i>. <i>Zapytać / poprosić</i> — знахідний (<i>zapytaj mamę</i>).
 
 ---
 
@@ -83,9 +83,9 @@ teacherOf: pl-a2-67-jest-mi-zimno
 
 ## ♻️ Що повторено
 
-- <b>Граматика:</b> займенники з 52 — <i>pomóż mi, dała jej</i>; місцевий з 60 — <i>w górach, w łóżku, po jedzeniu</i>; прикметник із 64 — <i>ciepły koc, ciepła herbata</i>; майбутній доконаний з 58 — <i>przyjdę, powiem, przepiszę</i>; наказовий з 65 — <i>proszę pić, leżeć</i>.
-- <b>Слова 65–66:</b> <i>wycieczka w góry, odpocząć, nie wolno, trzeba</i>; з 48 — <i>smakuje mi</i>.
-- <b>Сюжет:</b> після 66 мама в суботу сама ходила в гори, у неділю застудилася. Olena просить Томка попередити пана Пйотра, що прийде пізніше. У понеділок — doktor Nowicka (приватна клініка, на «Pani doktor»): застуда, сироп і таблетки на горло, три дні в ліжку. Мама розуміє лікарку без перекладу. Аптека: таблетки будуть наступного дня після 12:00.
+- <b>Граматика:</b> займенники з 7 — <i>pomóż mi, dała jej</i>; місцевий з 17 — <i>w górach, w łóżku, po jedzeniu</i>; прикметник із 21 — <i>ciepły koc, ciepła herbata</i>; майбутній доконаний з 14 — <i>przyjdę, powiem, przepiszę</i>; наказовий з 23 — <i>proszę pić, leżeć</i>.
+- <b>Слова 65–66:</b> <i>wycieczka w góry, odpocząć, nie wolno, trzeba</i>; з 3 — <i>smakuje mi</i>.
+- <b>Сюжет:</b> після 24 мама в суботу сама ходила в гори, у неділю застудилася. Olena просить Томка попередити пана Пйотра, що прийде пізніше. У понеділок — doktor Nowicka (приватна клініка, на «Pani doktor»): застуда, сироп і таблетки на горло, три дні в ліжку. Мама розуміє лікарку без перекладу. Аптека: таблетки будуть наступного дня після 12:00.
 
 ---
 

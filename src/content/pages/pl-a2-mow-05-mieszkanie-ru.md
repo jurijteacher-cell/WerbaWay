@@ -1,8 +1,8 @@
 ---
-title: 05 · Szukam mieszkania! Dom, pokoje i okolica · RU
+title: Szukam mieszkania! Dom, pokoje i okolica · RU
 icon: 🏠
 level: A2
-number: 70.5
+number: 28
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1741156386380-0236c72eb6f9?fm=jpg&q=80&w=1600&fit=max
@@ -138,7 +138,7 @@ Słownictwo — karty
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-Kiedy opisujesz mieszkanie, ciągle odpowiadasz na pytanie <i>gdzie?</i> Polski ma na to trzy grupy przyimków — i każda lubi inny przypadek. Miejscownik znasz z lekcji 60, narzędnik z lekcji 53, dopełniacz z lekcji 49 — tu zbieramy je w jednym mieszkaniu.
+Kiedy opisujesz mieszkanie, ciągle odpowiadasz na pytanie <i>gdzie?</i> Polski ma na to trzy grupy przyimków — i każda lubi inny przypadek. Miejscownik znasz z lekcji 17, narzędnik z lekcji 8, dopełniacz z lekcji 4 — tu zbieramy je w jednym mieszkaniu.
 
 <b>w / na / przy + miejscownik</b>   ·   <b>obok / naprzeciwko / blisko + dopełniacz</b>   ·   <b>nad / pod / przed / za / między + narzędnik</b>
 

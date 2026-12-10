@@ -1,0 +1,70 @@
+{
+  "lesson_id": "pl-a1-05-kim-jestes",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: pierwszy dzień w pracy",
+  "instruction": "Odwróć kartę, przeczytaj sytuację i odegraj rozmowę. Gotowe zwroty są na karcie.",
+  "instruction_uk": "Переверни картку, прочитай ситуацію і розіграй розмову. Готові фрази є на картці.",
+  "estimated_minutes": 12,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Przedstaw się zespołowi",
+      "comm_group": "Praca",
+      "back_scenario": "Pierwszy dzień w nowej pracy. Szef (nauczyciel) pyta o Ciebie. Najpierw przeczytaj rozmowę Oleny, potem odegraj swoją: imię, kraj, miasto, od kiedy mieszkasz w Polsce. Gotowe zwroty: „Jestem …” „Jestem z …” „Mieszkam w … od miesiąca / od roku.” „Bardzo mi miło.”",
+      "back_checklist": [
+        "Przywitaj się formalnie: „Dzień dobry.”",
+        "Powiedz, kim jesteś: „Jestem …”.",
+        "Powiedz, skąd jesteś: „Jestem z Ukrainy.”",
+        "Powiedz, gdzie i od kiedy mieszkasz.",
+        "Zapytaj szefa: „Skąd Pan jest?”"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Pan Adam",
+          "voice": "pl-PL-male",
+          "line": "Jestem Adam Lis, szef zespołu. Miło mi."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Bardzo mi miło."
+        },
+        {
+          "speaker": "Pan Adam",
+          "voice": "pl-PL-male",
+          "line": "Skąd Pani jest?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Jestem z Ukrainy, z Iwano-Frankiwska."
+        },
+        {
+          "speaker": "Pan Adam",
+          "voice": "pl-PL-male",
+          "line": "Od kiedy Pani mieszka w Krakowie?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Mieszkam w Krakowie od miesiąca."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Nowy kolega: wywiad",
+      "comm_group": "Praca",
+      "back_scenario": "W pracy jest nowy kolega (nauczyciel). Mówicie sobie „ty”. Zadaj mu pięć pytań: kto, skąd, gdzie, ile, czy. Zapisz odpowiedzi i powiedz je na głos: „To jest … On jest z …”. Gotowe zwroty: „Jak masz na imię?” „Skąd jesteś?” „Gdzie mieszkasz?” „Ile masz lat?” „Czy jesteś z Polski?”",
+      "back_checklist": [
+        "Zapytaj o imię: „Jak masz na imię?”",
+        "Zapytaj: „Skąd jesteś?”",
+        "Zapytaj: „Gdzie mieszkasz?”",
+        "Zapytaj: „Ile masz lat?”",
+        "Zapytaj: „Czy jesteś z Polski?” i opowiedz o koledze: „To jest … On jest z …”."
+      ]
+    }
+  ]
+}

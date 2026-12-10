@@ -1,8 +1,8 @@
 ---
-title: 24 · Jaki jest człowiek: wygląd i charakter
+title: Jaki jest człowiek: wygląd i charakter
 icon: 🧑‍🏫
 level: B1
-number: 24
+number: 29
 module: pl-b1-group
 moduleTitle: Польська B1
 teacherOf: pl-b1-group-24-charakter
@@ -10,7 +10,7 @@ teacherOf: pl-b1-group-24-charakter
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська B1», лекція №24.</b> Тема: вигляд і характер людини, опис і оцінка людей. Граматика: прикметник при іменнику-особі в однині (тег <code>przym-lp</code>), відносні слова <i>kto, co, jaki, czyj, gdzie, dokąd, kiedy</i> (<code>wzgledne-inne</code>), <i>jaki</i> vs <i>który</i>, <i>swój</i> vs <i>jego/jej</i> (<code>zaimki-przym</code>). Повторення: <i>sobie / siebie</i> з №23, <i>który</i> у відмінках з №10, залежні питання. Екзамен: e1 — читання (6 тверджень) + Elementy języka el1/el2. Слухання в лекції немає (правило 25.11: аудіювання лише в пробних іспитах).
+<b>Курс «Польська B1», лекція №29.</b> Тема: вигляд і характер людини, опис і оцінка людей. Граматика: прикметник при іменнику-особі в однині (тег <code>przym-lp</code>), відносні слова <i>kto, co, jaki, czyj, gdzie, dokąd, kiedy</i> (<code>wzgledne-inne</code>), <i>jaki</i> vs <i>który</i>, <i>swój</i> vs <i>jego/jej</i> (<code>zaimki-przym</code>). Повторення: <i>sobie / siebie</i> з №23, <i>który</i> у відмінках з №10, залежні питання. Екзамен: e1 — читання (6 тверджень) + Elementy języka el1/el2. Слухання в лекції немає (правило 25.11: аудіювання лише в пробних іспитах).
 
 </div></aside>
 
@@ -314,7 +314,7 @@ teacherOf: pl-b1-group-24-charakter
 
 - <b>«ta osoba jest miły»</b> — рід прикметника за змістом, а не за іменником. Виправляй одразу, це база.
 - <b>«jest wysoki mężczyzna»</b> — забуває орудний після <i>być</i> з іменником. Підказка одним словом: «kim?».
-- <b>«wszystko, które»</b> — тягне <i>który</i> з лекції №10. Нагадуй: після <i>wszystko, nic, to</i> — тільки <i>co</i>.
+- <b>«wszystko, które»</b> — тягне <i>który</i> з лекції №11. Нагадуй: після <i>wszystko, nic, to</i> — тільки <i>co</i>.
 - <b>«najlepszy film, który widziałem»</b> — поширено навіть у поляків у мовленні, але на іспиті норма — <i>jaki</i>. Не вписуй «który» як правильне.
 - <b>«pan, czyj pies»</b> — калька англійсько-української логіки. Тільки <i>którego</i>.
 - <b>«Ewa wzięła jej parasol»</b> про власну парасолю — зміна змісту, не «стилістика». Перепитуй: «Czyj parasol? Ewy? To <i>swój</i>».

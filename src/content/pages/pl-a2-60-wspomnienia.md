@@ -1,8 +1,8 @@
 ---
-title: 60 · Wspomnienia
+title: Wspomnienia
 icon: 📷
 level: A2
-number: 60
+number: 17
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41b96e03c7c88123b0f3e5e117dc88b1

@@ -191,11 +191,54 @@ marked.use({
   },
 });
 
+/**
+ * Старі номери в назвах («49 · Szukam pracy», «29a · Na targu», «R1 · Powtórka…») — з карт курсів,
+ * де нумерація наскрізна A0→B2 і з вставками 53a/80b. На сайті номер уроку рахується окремо
+ * (`numberCourses`), тож префікс із назви прибираємо; так само «PL-A0 · Lesson 03 — ».
+ * «Lekcja 03 · …» (номер уроку підручника) лишається.
+ */
+export function stripTitleNumber(title: string): string {
+  const t = title.match(/^TEACHER\s*·\s*/);
+  if (t) return t[0] + stripTitleNumber(title.slice(t[0].length));
+  return title
+    .replace(/^(?:\d{1,3}[a-z]?|R\d{1,2})\s*·\s*/, '')
+    .replace(/^[A-Z]{2}-A\d\s*·\s*(?:Trial|Lesson)(?:\s+\d+)?\s*—\s*/, '');
+}
+
+/**
+ * Номер уроку на сайті = місце лекції в її курсі: 1, 2, 3… окремо в кожному курсі (Юра, 09.12.2026).
+ * `number` у шапці файлу лишається лише ключем сортування (там бувають 47–88, 53.5, 80.7).
+ * Копія лекції з глосами російською (`…-ru`, той самий курс) отримує номер оригіналу.
+ * Лекції без `number` номера не мають. Порядок масиву не змінюється.
+ */
+export function numberCourses<T extends PageMeta>(pages: T[]): T[] {
+  const byModule = new Map<string, T[]>();
+  for (const p of pages) {
+    if (p.number == null) continue;
+    const k = p.module ?? '';
+    byModule.set(k, [...(byModule.get(k) ?? []), p]);
+  }
+  const ord = new Map<string, number>();
+  for (const list of byModule.values()) {
+    const slugs = new Set(list.map((p) => p.slug));
+    const sorted = [...list].sort((a, b) => (a.number ?? 0) - (b.number ?? 0) || a.slug.localeCompare(b.slug));
+    let n = 0;
+    for (const p of sorted) {
+      if (p.slug.endsWith('-ru') && slugs.has(p.slug.slice(0, -3))) continue;
+      ord.set(p.slug, ++n);
+    }
+    for (const p of sorted) {
+      if (!ord.has(p.slug)) ord.set(p.slug, ord.get(p.slug.slice(0, -3)) ?? ++n);
+    }
+  }
+  return pages.map((p) => (ord.has(p.slug) ? { ...p, number: ord.get(p.slug) } : p));
+}
+
 /** `goal` — чи є зачин карткою цілей; для перекладу береться з оригіналу, щоб сторінки не розходилися */
 function metaFromData(slug: string, data: Record<string, string>): PageMeta {
   return {
     slug,
-    title: data.title || slug,
+    title: stripTitleNumber(data.title || slug),
     icon: data.icon,
     level: data.level,
     number: data.number ? Number(data.number) : undefined,
@@ -459,8 +502,17 @@ export function listPages(locale: Locale = DEFAULT_LOCALE): PageMeta[] {
       return metaFromData(slug, parseFrontmatter(raw).data);
     })
     .sort((a, b) => (a.number ?? 1e9) - (b.number ?? 1e9) || a.title.localeCompare(b.title, 'pl'));
-  listCache.set(key, list);
-  return [...list];
+  // після перенумерації — ще раз за новим номером: копія «-ru» стає одразу за оригіналом
+  const numbered = numberCourses(list).sort(
+    (a, b) => (a.number ?? 1e9) - (b.number ?? 1e9) || a.title.localeCompare(b.title, 'pl')
+  );
+  listCache.set(key, numbered);
+  return [...numbered];
+}
+
+/** Номер уроку на сайті (місце в курсі) для однієї лекції */
+export function courseNumber(slug: string, locale: Locale = DEFAULT_LOCALE): number | undefined {
+  return listPages(locale).find((p) => p.slug === slug)?.number;
 }
 
 export function loadPage(slug: string, locale: Locale = DEFAULT_LOCALE): ParsedPage | null {
@@ -469,10 +521,15 @@ export function loadPage(slug: string, locale: Locale = DEFAULT_LOCALE): ParsedP
   if (!existsSync(file)) return null;
   const src = readFileSync(file, 'utf8');
   const loc = localized(slug, src, locale);
-  if (loc === src) return parsePage(slug, src);
-  const source = parsePage(slug, src);
-  const page = parsePage(slug, loc, { goal: !!source.goal });
-  keepSourceIds(page, source);
+  let page: ParsedPage;
+  if (loc === src) page = parsePage(slug, src);
+  else {
+    const source = parsePage(slug, src);
+    page = parsePage(slug, loc, { goal: !!source.goal });
+    keepSourceIds(page, source);
+  }
+  // номер уроку — місце в курсі, як у списку лекцій
+  page.meta.number = courseNumber(slug, locale) ?? page.meta.number;
   return page;
 }
 

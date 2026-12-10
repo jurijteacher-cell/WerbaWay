@@ -1,0 +1,70 @@
+{
+  "lesson_id": "pl-a0-04-liczby-kontakt",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: umowa i numer telefonu",
+  "instruction": "Odwróć kartę, przeczytaj sytuację i odegraj rozmowę. Gotowe zwroty są na karcie.",
+  "instruction_uk": "Переверни картку, прочитай ситуацію і розіграй розмову. Готові фрази є на картці.",
+  "estimated_minutes": 12,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Umowa: Twoje dane",
+      "comm_group": "Kontakt",
+      "back_scenario": "Podpisujesz umowę. Pani Ewa pyta o Twoje dane i zapisuje. Najpierw przeczytaj rozmowę Oleny, potem odegraj swoją: Twoje imię, nazwisko, numer telefonu, e-mail i wiek. Gotowe zwroty: „Mam na imię …” „Nazywam się …” „Mój numer to …” „Mój e-mail to …” „Mam … lat.”",
+      "back_checklist": [
+        "Powiedz imię: „Mam na imię …”.",
+        "Powiedz nazwisko i przeliteruj je.",
+        "Podaj numer telefonu cyfra po cyfrze.",
+        "Podaj e-mail: małpa, kropka.",
+        "Powiedz, ile masz lat: „Mam … lat.”"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Pani Ewa",
+          "voice": "pl-PL-female",
+          "line": "Jak się Pani nazywa?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Mam na imię Olena. Nazywam się Kowalenko."
+        },
+        {
+          "speaker": "Pani Ewa",
+          "voice": "pl-PL-female",
+          "line": "Jaki jest Pani numer telefonu?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Mój numer to 512 384 907."
+        },
+        {
+          "speaker": "Pani Ewa",
+          "voice": "pl-PL-female",
+          "line": "Ile Pani ma lat?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Mam 29 lat."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Nowy sąsiad: numer i wiek",
+      "comm_group": "Kontakt",
+      "back_scenario": "Na klatce schodowej spotykasz nowego sąsiada. Mówicie sobie „ty”. Przywitaj się, zapytaj o numer telefonu i e-mail, zapisz je i zapytaj, ile ma lat. Gotowe zwroty: „Cześć!” „Jaki jest twój numer?” „Jaki jest twój e-mail?” „Ile masz lat?” „Na razie!”",
+      "back_checklist": [
+        "Przywitaj się: „Cześć!”",
+        "Zapytaj: „Jaki jest twój numer?” i zapisz go.",
+        "Przeczytaj numer na głos — sprawdź, czy dobrze.",
+        "Zapytaj o e-mail.",
+        "Zapytaj: „Ile masz lat?” i pożegnaj się."
+      ]
+    }
+  ]
+}
