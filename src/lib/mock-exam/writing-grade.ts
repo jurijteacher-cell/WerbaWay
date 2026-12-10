@@ -100,7 +100,9 @@ export async function gradePart(opts: {
   const lang = LANG[opts.locale] ?? 'Ukrainian';
   const exam =
     opts.examKind === 'telc'
-      ? 'telc Polski B1·B2 (written expression: semi-formal e-mail)'
+      ? opts.level === 'A2'
+        ? 'telc Polski B1·B2 (written expression), applied to an early homework of a preparation course: the student is at A2 moving towards B1. Use the same criteria, but judge the language against A2+: do not demand B1 structures, mark real errors'
+        : 'telc Polski B1·B2 (written expression: semi-formal e-mail)'
       : opts.examKind === 'lesson'
         ? `Polish state certificate exam, level ${opts.level || 'B1'} (pisanie), applied to a homework writing task. Judge the language against what is expected at ${opts.level || 'B1'}: do not demand structures above that level, but mark real errors`
         : 'Polish state certificate exam B1 (egzamin państwowy z języka polskiego jako obcego, pisanie)';

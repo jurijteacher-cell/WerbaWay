@@ -64,7 +64,12 @@ export async function checkWriting(opts: {
 }): Promise<WritingCheck | null> {
   if (!getOpenAIClient()) return null;
   const telc = /^pl-telc-/.test(opts.lessonId);
-  const level = telc ? "B1" : levelOf(opts.lessonId);
+  // telc: B1, крім уроків із `writing_level: A2` у шапці (початок курсу pl-telc-mow, Юра 10.12.2026)
+  const level = telc
+    ? loadPage(opts.lessonId)?.meta.writingLevel?.toUpperCase().startsWith("A2")
+      ? "A2"
+      : "B1"
+    : levelOf(opts.lessonId);
   const target = targetWords(opts.prompt);
   const words = wordCount(opts.text);
   if (isSentencesTask(opts.prompt, words, !!target))

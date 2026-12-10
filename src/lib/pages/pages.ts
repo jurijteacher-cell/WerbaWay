@@ -17,6 +17,8 @@ export type PageMeta = {
   title: string;
   icon?: string;
   level?: string;
+  /** рівень, за яким AI оцінює письмо в ДЗ (лише telc-уроки; напр. A2 на початку курсу `pl-telc-mow`) */
+  writingLevel?: string;
   number?: number;
   module?: string;
   /** людська назва курсу (як у Notion) */
@@ -241,6 +243,7 @@ function metaFromData(slug: string, data: Record<string, string>): PageMeta {
     title: stripTitleNumber(data.title || slug),
     icon: data.icon,
     level: data.level,
+    writingLevel: data.writing_level,
     number: data.number ? Number(data.number) : undefined,
     module: data.module,
     moduleTitle: data.moduleTitle,
