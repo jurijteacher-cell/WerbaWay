@@ -1,0 +1,406 @@
+{
+  "lesson_id": "pl-a1-05-kim-jestes",
+  "model": "eleven_v3",
+  "language": "pl",
+  "voices": {
+    "W1": "mQq2zdGT1zEfDbh8W95l",
+    "EWA": "cnYygtdARUZ1LhB2crKx",
+    "M1": "p0KQaxqGrT7xcRWSJiHp",
+    "M2": "bwhymd1UcFEihyvPSEoR",
+    "KASIA": "F4S1QHSHuBfGEaPzx8aN"
+  },
+  "files": {
+    "pl-a1-05-kim-jestes/audio/q_kto.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Kto to jest?"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/q_co.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Co to jest?"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/q_gdzie.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Gdzie mieszkasz?"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/q_skad.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Skąd jesteś?"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/q_ile.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Ile masz lat?"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/q_jak.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Jak masz na imię?"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/q_czy.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Czy jesteś z Polski?"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/q_kim.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Kim jesteś?"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/d1m1.mp3": {
+      "lines": [
+        {
+          "who": "M2",
+          "text": "Dzień dobry! Pani Olena Kowalenko?"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/d1k1.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Tak, dzień dobry. To ja."
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/d1m2.mp3": {
+      "lines": [
+        {
+          "who": "M2",
+          "text": "Jestem Adam Lis, szef zespołu. Miło mi."
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/d1k2.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Bardzo mi miło."
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/d1m3.mp3": {
+      "lines": [
+        {
+          "who": "M2",
+          "text": "Skąd Pani jest?"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/d1k3.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Jestem z Ukrainy, z Iwano-Frankiwska."
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/d1m4.mp3": {
+      "lines": [
+        {
+          "who": "M2",
+          "text": "Od kiedy Pani mieszka w Krakowie?"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/d1k4.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Mieszkam w Krakowie od miesiąca."
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/d1m5.mp3": {
+      "lines": [
+        {
+          "who": "M2",
+          "text": "Świetnie. To jest nasz zespół. Zapraszam!"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/d1k5.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Dziękuję!"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/d2m1.mp3": {
+      "lines": [
+        {
+          "who": "KASIA",
+          "text": "Cześć! Jestem Kasia. Ty jesteś Olena, tak?"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/d2k1.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Tak! Cześć, Kasia. Miło mi."
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/d2m2.mp3": {
+      "lines": [
+        {
+          "who": "KASIA",
+          "text": "Mnie też. Skąd jesteś?"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/d2k2.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Jestem z Ukrainy. A ty? Jesteś z Krakowa?"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/d2m3.mp3": {
+      "lines": [
+        {
+          "who": "KASIA",
+          "text": "Nie, jestem z Gdańska. Ale mieszkam tu od roku."
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/d2k3.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "A gdzie mieszkasz?"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/d2m4.mp3": {
+      "lines": [
+        {
+          "who": "KASIA",
+          "text": "Na Kazimierzu. A ty?"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/d2k4.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Ja też! Na ulicy Krakowskiej."
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/d2m5.mp3": {
+      "lines": [
+        {
+          "who": "KASIA",
+          "text": "Super! Kawa?"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/d2k5.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Tak, poproszę!"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/r1.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Adam Lis. Szef zespołu."
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/r2.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Kasia Wójcik. Zespół graficzny."
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/r3.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Witaj w zespole, Olena! Kawa jest w kuchni."
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/r4.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Cześć! Jak pierwszy dzień? Kto jest w zespole?"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/r5.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Super! Szef to pan Adam, a Kasia to Polka z Gdańska."
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/c01.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Kto to jest?"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/c02.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Co to jest?"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/c03.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Kim jesteś?"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/c04.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Skąd jesteś?"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/c05.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Jestem z Ukrainy."
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/c06.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Gdzie mieszkasz?"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/c07.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Mieszkam w Krakowie od miesiąca."
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/c08.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Ile masz lat?"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/c09.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Jak masz na imię?"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/c10.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Czy jesteś z Polski?"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/c11.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Ukrainka"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/c12.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Ukrainiec"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/c13.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Polka"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/c14.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Polak"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/c15.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "zespół"
+        }
+      ]
+    },
+    "pl-a1-05-kim-jestes/audio/c16.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Szef to pan Adam."
+        }
+      ]
+    }
+  }
+}

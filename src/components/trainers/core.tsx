@@ -13,6 +13,8 @@ export type TrainerBase = {
   lesson_id: string;
   exercise_type: string;
   asset_base: string;
+  /** Звідки брати озвучку, якщо не з asset_base: `/audio/{lesson_id}` — сайт генерує mp3 в ElevenLabs за сценарієм src/content/audio/{lesson_id}.json (docs/AUDIO_SITE.md). */
+  audio_base?: string;
   title: string;
   instruction?: string;
   instruction_uk?: string;

@@ -204,6 +204,7 @@ lessons:
     slug: liczby-kontakt
     kind: lesson
     title: "Liczby i kontakt"
+    status: done
     story: "Olena podpisuje umowę najmu: podaje telefon, e-mail i wiek."
     new: [liczebniki-glowne, miec]
     rec: [byc, pan-pani]
@@ -212,7 +213,7 @@ lessons:
     comm: ["Podaj numer telefonu i e-mail — pani Ewa zapisuje.", "Zapytaj, ile lat ma sąsiad."]
     write: "Formularz: imię, nazwisko, telefon, e-mail, adres."
     traps: ["«мені 25» → ✗ mnie 25 → ✓ mam 25 lat", "«собачка» у пошті → ✓ małpa", "2, 3, 4 lata, ale 5 lat"]
-    note: "Останні 20 хв — контроль M0: читання 20 слів уголос (запис), диктант 10 слів, автотест 15 завдань."
+    note: "Останні 20 хв — контроль M0: читання 20 слів уголос (запис), диктант 10 слів, автотест 15 завдань. 10.12.2026 зроблено (`pl-a0-04-liczby-kontakt`): liczby 0–100 + sluchaj-wybierz 13/30, dialogi (umowa з пані Евою, номер Марека), czytanie, grammar (t1–t2, g1–g10, gz, k1 = автотест M0), vocab, czytaj-glosno (20 = читання контролю), hw. Канон телефонів: Олена 512 384 907, Марек 601 223 458; адреса Олени — ul. Krakowska 15/6. Озвучка — сайт (ElevenLabs, src/content/audio)."
 
   # ---------- M1 · Ja i ludzie wokół mnie ----------
   - n: 5
@@ -220,6 +221,7 @@ lessons:
     slug: kim-jestes
     kind: lesson
     title: "Kim jesteś?"
+    status: done
     story: "Pierwszy dzień Oleny w pracy — przedstawia się zespołowi i szefowi."
     new: [byc, pytajniki]
     rec: [pan-pani, liczebniki-glowne]
@@ -228,7 +230,7 @@ lessons:
     comm: ["Przedstaw się nowemu zespołowi.", "Zapytaj kolegę, skąd jest i gdzie mieszka."]
     write: "3 zdania o sobie."
     traps: ["✗ z Ukraina → ✓ z Ukrainy", "Ukrainka (ona), Ukrainiec (on)", "✗ ja jestem Olena z Ukraina"]
-    note: "Запис «Głos przed»: 1 хв про себе."
+    note: "Запис «Głos przed»: 1 хв про себе. 10.12.2026 зроблено (`pl-a1-05-kim-jestes`): pytajniki (kto, co, kim, gdzie, skąd, ile, jak, czy) + z Ukrainy / z Polski / z Krakowa як закритий зразок + Polak/Polka, Ukrainiec/Ukrainka (лише «X to Polka»; «Jestem Ukrainką» — урок 06). Сюжет: Кася — полька з Гданська, у Кракові рік, живе на Казімєжі; пан Адам — з Кракова. Перший суцільний текст. Озвучка — сайт (ElevenLabs)."
   - n: 6
     cid: "1.2"
     slug: co-robisz

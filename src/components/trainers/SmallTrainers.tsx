@@ -21,7 +21,7 @@ export function SluchajWybierz({ data }: { data: SluchajData }) {
   );
   return (
     <TrainerShell data={data}>
-      <LetterQuiz base={data.asset_base} pool={pool} all={data.letters} n={data.questions ?? 12} blockId="sluchaj-wybierz" />
+      <LetterQuiz base={data.asset_base} audioBase={data.audio_base} pool={pool} all={data.letters} n={data.questions ?? 12} blockId="sluchaj-wybierz" />
     </TrainerShell>
   );
 }
@@ -39,7 +39,7 @@ function fmt(sec: number) {
 
 export function CzytajGlosno({ data }: { data: CzytajData }) {
   const base = data.asset_base;
-  const say = useSay(base);
+  const say = useSay(data.audio_base ?? base);
   const { value, setValue } = usePersistentState<{ best: Record<string, number> }>('czytaj-glosno', { best: {} });
   const best = value.best?.sec;
   const [i, setI] = useState(0);
@@ -133,7 +133,7 @@ export function CzytajGlosno({ data }: { data: CzytajData }) {
 export type LiczbyData = TrainerBase & { items: { d: string; w: string; u: string; a: string }[] };
 
 export function Liczby({ data }: { data: LiczbyData }) {
-  const say = useSay(data.asset_base);
+  const say = useSay(data.audio_base ?? data.asset_base);
   const [hot, setHot] = useState<string | null>(null);
   const run = useRef(0);
   useEffect(() => () => void (run.current++), []);
@@ -184,7 +184,7 @@ export type DialogiData = TrainerBase & {
 };
 
 export function Dialogi({ data }: { data: DialogiData }) {
-  const say = useSay(data.asset_base);
+  const say = useSay(data.audio_base ?? data.asset_base);
   const [showTr, setShowTr] = useState(false);
   const [hot, setHot] = useState<string | null>(null);
   const run = useRef(0);
@@ -240,7 +240,7 @@ export function Dialogi({ data }: { data: DialogiData }) {
 export type CzytanieData = TrainerBase & { items: { id: string; k: string; style?: string; t: string; tr: string; a: string }[] };
 
 export function Czytanie({ data }: { data: CzytanieData }) {
-  const say = useSay(data.asset_base);
+  const say = useSay(data.audio_base ?? data.asset_base);
   const [open, setOpen] = useState<Record<string, boolean>>({});
   return (
     <TrainerShell data={data}>

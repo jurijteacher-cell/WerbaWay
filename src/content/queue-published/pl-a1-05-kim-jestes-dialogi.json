@@ -1,0 +1,168 @@
+{
+  "lesson_id": "pl-a1-05-kim-jestes",
+  "exercise_type": "dialogi",
+  "asset_base": "/content/pl-a1-05-kim-jestes",
+  "audio_base": "/audio/pl-a1-05-kim-jestes",
+  "title": "Pierwszy dzień w pracy",
+  "instruction": "Naciśnij zdanie. Przeczytaj je na głos.",
+  "instruction_uk": "Натисни репліку, щоб почути її, і повтори вголос. Перший день Олени на роботі: спершу шеф, пан Адам (на «Pan / Pani»), потім колега Кася (на «ти»). Розіграй обидві розмови з викладачем, а потім — про себе.",
+  "speakers": {
+    "k": "Olena",
+    "m": "Pan Adam / Kasia"
+  },
+  "dialogs": [
+    {
+      "id": "d1",
+      "t": "Pan Adam, szef zespołu",
+      "lines": [
+        {
+          "id": "d1m1",
+          "s": "m",
+          "pl": "Dzień dobry! Pani Olena Kowalenko?",
+          "tr": "Доброго дня! Пані Олена Коваленко?",
+          "a": "d1m1"
+        },
+        {
+          "id": "d1k1",
+          "s": "k",
+          "pl": "Tak, dzień dobry. To ja.",
+          "tr": "Так, доброго дня. Це я.",
+          "a": "d1k1"
+        },
+        {
+          "id": "d1m2",
+          "s": "m",
+          "pl": "Jestem Adam Lis, szef zespołu. Miło mi.",
+          "tr": "Я Адам Ліс, керівник команди. Приємно.",
+          "a": "d1m2"
+        },
+        {
+          "id": "d1k2",
+          "s": "k",
+          "pl": "Bardzo mi miło.",
+          "tr": "Дуже приємно.",
+          "a": "d1k2"
+        },
+        {
+          "id": "d1m3",
+          "s": "m",
+          "pl": "Skąd Pani jest?",
+          "tr": "Звідки ви?",
+          "a": "d1m3"
+        },
+        {
+          "id": "d1k3",
+          "s": "k",
+          "pl": "Jestem z Ukrainy, z Iwano-Frankiwska.",
+          "tr": "Я з України, з Івано-Франківська.",
+          "a": "d1k3"
+        },
+        {
+          "id": "d1m4",
+          "s": "m",
+          "pl": "Od kiedy Pani mieszka w Krakowie?",
+          "tr": "Відколи ви живете в Кракові?",
+          "a": "d1m4"
+        },
+        {
+          "id": "d1k4",
+          "s": "k",
+          "pl": "Mieszkam w Krakowie od miesiąca.",
+          "tr": "Я живу в Кракові місяць.",
+          "a": "d1k4"
+        },
+        {
+          "id": "d1m5",
+          "s": "m",
+          "pl": "Świetnie. To jest nasz zespół. Zapraszam!",
+          "tr": "Чудово. Це наша команда. Прошу!",
+          "a": "d1m5"
+        },
+        {
+          "id": "d1k5",
+          "s": "k",
+          "pl": "Dziękuję!",
+          "tr": "Дякую!",
+          "a": "d1k5"
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "t": "Kasia, koleżanka z zespołu",
+      "lines": [
+        {
+          "id": "d2m1",
+          "s": "m",
+          "pl": "Cześć! Jestem Kasia. Ty jesteś Olena, tak?",
+          "tr": "Привіт! Я Кася. Ти Олена, так?",
+          "a": "d2m1"
+        },
+        {
+          "id": "d2k1",
+          "s": "k",
+          "pl": "Tak! Cześć, Kasia. Miło mi.",
+          "tr": "Так! Привіт, Касю. Приємно.",
+          "a": "d2k1"
+        },
+        {
+          "id": "d2m2",
+          "s": "m",
+          "pl": "Mnie też. Skąd jesteś?",
+          "tr": "Мені теж. Звідки ти?",
+          "a": "d2m2"
+        },
+        {
+          "id": "d2k2",
+          "s": "k",
+          "pl": "Jestem z Ukrainy. A ty? Jesteś z Krakowa?",
+          "tr": "Я з України. А ти? Ти з Кракова?",
+          "a": "d2k2"
+        },
+        {
+          "id": "d2m3",
+          "s": "m",
+          "pl": "Nie, jestem z Gdańska. Ale mieszkam tu od roku.",
+          "tr": "Ні, я з Гданська. Але живу тут рік.",
+          "a": "d2m3"
+        },
+        {
+          "id": "d2k3",
+          "s": "k",
+          "pl": "A gdzie mieszkasz?",
+          "tr": "А де ти живеш?",
+          "a": "d2k3"
+        },
+        {
+          "id": "d2m4",
+          "s": "m",
+          "pl": "Na Kazimierzu. A ty?",
+          "tr": "На Казімєжі. А ти?",
+          "a": "d2m4"
+        },
+        {
+          "id": "d2k4",
+          "s": "k",
+          "pl": "Ja też! Na ulicy Krakowskiej.",
+          "tr": "Я теж! На вулиці Краківській.",
+          "a": "d2k4"
+        },
+        {
+          "id": "d2m5",
+          "s": "m",
+          "pl": "Super! Kawa?",
+          "tr": "Супер! Кава?",
+          "a": "d2m5"
+        },
+        {
+          "id": "d2k5",
+          "s": "k",
+          "pl": "Tak, poproszę!",
+          "tr": "Так, будь ласка!",
+          "a": "d2k5"
+        }
+      ]
+    }
+  ],
+  "credits": "Озвучка — ElevenLabs. Анімації — Noto Animated Emoji (Google), CC BY 4.0."
+}

@@ -68,7 +68,7 @@ teacherOf: pl-a0-03-pan-czy-ty
 - <b>g3:</b> mieszka, jest, mieszkasz, mieszka, jest, ma, masz, jesteśmy, jesteś, mieszka.
 - <b>g4:</b> Dzień dobry!, Cześć!, Do widzenia!, Na razie!, Dzień dobry!, Cześć!, Do widzenia!, Na razie!
 - <b>g5:</b> Jak się Pani ma?, Jak się masz?, Jak się Pan ma?, Jak się masz?, Jak się Pani ma?, Jak się Pan ma?
-- <b>g6:</b> Skąd Pani jest?, Jak się masz?, Dziękuję, dobrze., Gdzie Pan mieszka?, Jak się Pan ma?, Bardzo miło mi.
+- <b>g6:</b> Skąd Pani jest?, Jak się masz?, Dziękuję, dobrze., Gdzie Pan mieszka?, Jak się Pan ma?, Bardzo mi miło.
 - <b>gz, hw:</b> ключі у вікні; у ДЗ щодня ті самі п'ять блоків, поки учень не проходить без помилок.
 - Вікно <code>comm-tasks</code> у репо немає: розмови з розділу 3 ведеш сам.
 

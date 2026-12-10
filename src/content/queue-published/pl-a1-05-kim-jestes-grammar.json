@@ -1,0 +1,1112 @@
+{
+  "lesson_id": "pl-a1-05-kim-jestes",
+  "exercise_type": "fill-in-blank",
+  "title": "Kim jesteś? — tekst i gramatyka",
+  "instruction": "Zadania do tekstu, dwie porcje gramatyki i powtórka.",
+  "estimated_minutes": 30,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "Tekst 1. Ułóż w kolejności",
+      "instruction": "Co jest w tekście najpierw, a co potem? Klikaj zdania po kolei.",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Olena Kowalenko jest z Ukrainy, z Iwano-Frankiwska.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Mieszka w Krakowie od miesiąca.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Szef zespołu to pan Adam Lis.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "W zespole jest też Kasia Wójcik.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "Olena pyta: „Gdzie jest kawa?”",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Tekst 2. Prawda czy fałsz?",
+      "instruction": "Przeczytaj tekst i rozmowy. Wybierz: prawda czy fałsz.",
+      "items": [
+        {
+          "id": "t2-1",
+          "text": "Olena mieszka w Krakowie od roku.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "fałsz",
+          "grammar_point": "czytanie",
+          "explanation": "Od miesiąca. Od roku mieszka tu Kasia."
+        },
+        {
+          "id": "t2-2",
+          "text": "Pan Adam to szef zespołu.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "prawda",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-3",
+          "text": "Kasia jest z Krakowa.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "fałsz",
+          "grammar_point": "czytanie",
+          "explanation": "Kasia jest z Gdańska."
+        },
+        {
+          "id": "t2-4",
+          "text": "Kasia i Olena mieszkają na Kazimierzu.",
+          "options": [
+            "fałsz",
+            "prawda"
+          ],
+          "answer": "prawda",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-5",
+          "text": "Pan Adam ma 45 lat.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "prawda",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-6",
+          "text": "Kasia to Ukrainka.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "fałsz",
+          "grammar_point": "czytanie",
+          "explanation": "Kasia to Polka."
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "1. Który pytajnik?",
+      "instruction": "Przeczytaj odpowiedź i wybierz słowo pytające.",
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "— ___ mieszkasz? — W Krakowie.",
+          "options": [
+            "Gdzie",
+            "Skąd",
+            "Kto"
+          ],
+          "answer": "Gdzie",
+          "grammar_point": "pytajniki",
+          "explanation": "Gdzie? — miejsce, gdzie jesteś."
+        },
+        {
+          "id": "g1-2",
+          "text": "— ___ jesteś? — Z Ukrainy.",
+          "options": [
+            "Jak",
+            "Skąd",
+            "Gdzie"
+          ],
+          "answer": "Skąd",
+          "grammar_point": "pytajniki",
+          "explanation": "Skąd? — z jakiego miejsca."
+        },
+        {
+          "id": "g1-3",
+          "text": "— ___ to jest? — To jest Kasia.",
+          "options": [
+            "Ile",
+            "Co",
+            "Kto"
+          ],
+          "answer": "Kto",
+          "grammar_point": "pytajniki",
+          "explanation": "Kto? — osoba."
+        },
+        {
+          "id": "g1-4",
+          "text": "— ___ to jest? — To jest kawa.",
+          "options": [
+            "Co",
+            "Czy",
+            "Kto"
+          ],
+          "answer": "Co",
+          "grammar_point": "pytajniki",
+          "explanation": "Co? — rzecz."
+        },
+        {
+          "id": "g1-5",
+          "text": "— ___ masz lat? — 29.",
+          "options": [
+            "Jak",
+            "Ile",
+            "Co"
+          ],
+          "answer": "Ile",
+          "grammar_point": "pytajniki",
+          "explanation": "Ile? — liczba."
+        },
+        {
+          "id": "g1-6",
+          "text": "— ___ masz na imię? — Olena.",
+          "options": [
+            "Kto",
+            "Co",
+            "Jak"
+          ],
+          "answer": "Jak",
+          "grammar_point": "pytajniki"
+        },
+        {
+          "id": "g1-7",
+          "text": "— ___ jesteś z Polski? — Nie.",
+          "options": [
+            "Czy",
+            "Co",
+            "Skąd"
+          ],
+          "answer": "Czy",
+          "grammar_point": "pytajniki",
+          "explanation": "Czy? — odpowiedź: tak albo nie."
+        },
+        {
+          "id": "g1-8",
+          "text": "— ___ się masz? — Dobrze.",
+          "options": [
+            "Jak",
+            "Ile",
+            "Gdzie"
+          ],
+          "answer": "Jak",
+          "grammar_point": "pytajniki"
+        },
+        {
+          "id": "g1-9",
+          "text": "— ___ jest pan Adam? — Z Krakowa.",
+          "options": [
+            "Kto",
+            "Skąd",
+            "Gdzie"
+          ],
+          "answer": "Skąd",
+          "grammar_point": "pytajniki"
+        },
+        {
+          "id": "g1-10",
+          "text": "— ___ jest kawa? — Tu, w kuchni.",
+          "options": [
+            "Skąd",
+            "Czy",
+            "Gdzie"
+          ],
+          "answer": "Gdzie",
+          "grammar_point": "pytajniki"
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "2. Jakie było pytanie?",
+      "instruction": "Masz odpowiedź. Wybierz pytanie.",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "Jestem z Gdańska.",
+          "options": [
+            "Kim jesteś?",
+            "Skąd jesteś?",
+            "Gdzie jesteś?"
+          ],
+          "answer": "Skąd jesteś?",
+          "grammar_point": "pytajniki"
+        },
+        {
+          "id": "g2-2",
+          "text": "Mieszkam na Kazimierzu.",
+          "options": [
+            "Gdzie mieszkasz?",
+            "Jak mieszkasz?",
+            "Skąd mieszkasz?"
+          ],
+          "answer": "Gdzie mieszkasz?",
+          "grammar_point": "pytajniki"
+        },
+        {
+          "id": "g2-3",
+          "text": "Mam 27 lat.",
+          "options": [
+            "Ile masz lat?",
+            "Jak masz lat?",
+            "Co masz?"
+          ],
+          "answer": "Ile masz lat?",
+          "grammar_point": "pytajniki"
+        },
+        {
+          "id": "g2-4",
+          "text": "Tak, jestem z Polski.",
+          "options": [
+            "Skąd jesteś?",
+            "Kto jest z Polski?",
+            "Czy jesteś z Polski?"
+          ],
+          "answer": "Czy jesteś z Polski?",
+          "grammar_point": "pytajniki"
+        },
+        {
+          "id": "g2-5",
+          "text": "To jest pan Adam.",
+          "options": [
+            "Jak to jest?",
+            "Co to jest?",
+            "Kto to jest?"
+          ],
+          "answer": "Kto to jest?",
+          "grammar_point": "pytajniki"
+        },
+        {
+          "id": "g2-6",
+          "text": "To jest umowa.",
+          "options": [
+            "Ile to jest?",
+            "Co to jest?",
+            "Kto to jest?"
+          ],
+          "answer": "Co to jest?",
+          "grammar_point": "pytajniki"
+        },
+        {
+          "id": "g2-7",
+          "text": "Jestem Olena, nowa w zespole.",
+          "options": [
+            "Skąd jesteś?",
+            "Kim jesteś?",
+            "Ile jesteś?"
+          ],
+          "answer": "Kim jesteś?",
+          "grammar_point": "pytajniki"
+        },
+        {
+          "id": "g2-8",
+          "text": "Dziękuję, dobrze.",
+          "options": [
+            "Co się masz?",
+            "Czy się masz?",
+            "Jak się masz?"
+          ],
+          "answer": "Jak się masz?",
+          "grammar_point": "pytajniki"
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "3. Nowe pytania",
+      "instruction": "Reguła działa sama — także w nowych zdaniach.",
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "___ kosztuje kawa? — 12 złotych.",
+          "options": [
+            "Co",
+            "Jak",
+            "Ile"
+          ],
+          "answer": "Ile",
+          "grammar_point": "pytajniki"
+        },
+        {
+          "id": "g3-2",
+          "text": "___ jest twój szef? — Pan Adam.",
+          "options": [
+            "Kto",
+            "Gdzie",
+            "Co"
+          ],
+          "answer": "Kto",
+          "grammar_point": "pytajniki"
+        },
+        {
+          "id": "g3-3",
+          "text": "___ jest bank? — Tam, obok sklepu.",
+          "options": [
+            "Gdzie",
+            "Kto",
+            "Skąd"
+          ],
+          "answer": "Gdzie",
+          "grammar_point": "pytajniki"
+        },
+        {
+          "id": "g3-4",
+          "text": "___ masz kota? — Tak, mam.",
+          "options": [
+            "Co",
+            "Czy",
+            "Kim"
+          ],
+          "answer": "Czy",
+          "grammar_point": "pytajniki"
+        },
+        {
+          "id": "g3-5",
+          "text": "___ jest ten pociąg? — Z Warszawy.",
+          "options": [
+            "Ile",
+            "Skąd",
+            "Gdzie"
+          ],
+          "answer": "Skąd",
+          "grammar_point": "pytajniki"
+        },
+        {
+          "id": "g3-6",
+          "text": "___ robisz? — Czytam.",
+          "options": [
+            "Co",
+            "Kto",
+            "Jak"
+          ],
+          "answer": "Co",
+          "grammar_point": "pytajniki"
+        },
+        {
+          "id": "g3-7",
+          "text": "___ jest pięć plus pięć? — Dziesięć.",
+          "options": [
+            "Ile",
+            "Jak",
+            "Co"
+          ],
+          "answer": "Ile",
+          "grammar_point": "pytajniki"
+        },
+        {
+          "id": "g3-8",
+          "text": "___ się nazywa Pani? — Zielińska.",
+          "options": [
+            "Co",
+            "Jak",
+            "Kto"
+          ],
+          "answer": "Jak",
+          "grammar_point": "pytajniki"
+        },
+        {
+          "id": "g3-9",
+          "text": "___ jesteś? — Jestem Olena, nowa w zespole.",
+          "options": [
+            "Kto",
+            "Co",
+            "Kim"
+          ],
+          "answer": "Kim",
+          "grammar_point": "pytajniki",
+          "explanation": "Kim jesteś? — o osobę: imię, praca, rola."
+        },
+        {
+          "id": "g3-10",
+          "text": "___ pracuje Kasia? — W biurze.",
+          "options": [
+            "Skąd",
+            "Gdzie",
+            "Czy"
+          ],
+          "answer": "Gdzie",
+          "grammar_point": "pytajniki"
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "4. Kasia pyta Tarasa: wpisz pytajnik",
+      "instruction": "Wpisz słowo pytające: kto, co, gdzie, skąd, ile, jak, czy.",
+      "text": "— Cześć! {g4-1} masz na imię? — Taras. — {g4-2} jesteś? — Z Ukrainy, z Iwano-Frankiwska. — {g4-3} mieszkasz? — We Wrocławiu. — {g4-4} masz lat? — 19. — {g4-5} studiujesz we Wrocławiu? — Tak. — {g4-6} to jest? — To moja siostra, Olena!",
+      "items": [
+        {
+          "id": "g4-1",
+          "answer": "Jak",
+          "accept": [],
+          "hint": "як",
+          "grammar_point": "pytajniki"
+        },
+        {
+          "id": "g4-2",
+          "answer": "Skąd",
+          "accept": [],
+          "hint": "звідки",
+          "grammar_point": "pytajniki"
+        },
+        {
+          "id": "g4-3",
+          "answer": "Gdzie",
+          "accept": [],
+          "hint": "де",
+          "grammar_point": "pytajniki"
+        },
+        {
+          "id": "g4-4",
+          "answer": "Ile",
+          "accept": [],
+          "hint": "скільки",
+          "grammar_point": "pytajniki"
+        },
+        {
+          "id": "g4-5",
+          "answer": "Czy",
+          "accept": [],
+          "hint": "чи",
+          "grammar_point": "pytajniki"
+        },
+        {
+          "id": "g4-6",
+          "answer": "Kto",
+          "accept": [],
+          "hint": "хто",
+          "grammar_point": "pytajniki"
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "5. Z Ukrainy, z Polski: jaka końcówka?",
+      "instruction": "Po „z” kraj i miasto zmieniają końcówkę. Wybierz formę.",
+      "items": [
+        {
+          "id": "g5-1",
+          "text": "Ukraina → z ___",
+          "options": [
+            "Ukrainy",
+            "Ukraini",
+            "Ukraina"
+          ],
+          "answer": "Ukrainy",
+          "grammar_point": "byc",
+          "explanation": "-a → -y."
+        },
+        {
+          "id": "g5-2",
+          "text": "Polska → z ___",
+          "options": [
+            "Polski",
+            "Polsky",
+            "Polska"
+          ],
+          "answer": "Polski",
+          "grammar_point": "byc",
+          "explanation": "k + y? Nie! Po k piszemy -i."
+        },
+        {
+          "id": "g5-3",
+          "text": "Litwa → z ___",
+          "options": [
+            "Litwi",
+            "Litwa",
+            "Litwy"
+          ],
+          "answer": "Litwy",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g5-4",
+          "text": "Kanada → z ___",
+          "options": [
+            "Kanadi",
+            "Kanady",
+            "Kanada"
+          ],
+          "answer": "Kanady",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g5-5",
+          "text": "Ameryka → z ___",
+          "options": [
+            "Ameryka",
+            "Ameryki",
+            "Ameryky"
+          ],
+          "answer": "Ameryki",
+          "grammar_point": "byc",
+          "explanation": "k → -i."
+        },
+        {
+          "id": "g5-6",
+          "text": "Hiszpania → z ___",
+          "options": [
+            "Hiszpanii",
+            "Hiszpany",
+            "Hiszpania"
+          ],
+          "answer": "Hiszpanii",
+          "grammar_point": "byc",
+          "explanation": "-ia → -ii."
+        },
+        {
+          "id": "g5-7",
+          "text": "Kraków → z ___",
+          "options": [
+            "Kraków",
+            "Krakówa",
+            "Krakowa"
+          ],
+          "answer": "Krakowa",
+          "grammar_point": "byc",
+          "explanation": "ó → o: Kraków → Krakowa."
+        },
+        {
+          "id": "g5-8",
+          "text": "Gdańsk → z ___",
+          "options": [
+            "Gdańsky",
+            "Gdańska",
+            "Gdańsk"
+          ],
+          "answer": "Gdańska",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g5-9",
+          "text": "Wrocław → z ___",
+          "options": [
+            "Wrocławy",
+            "Wrocława",
+            "Wrocławia"
+          ],
+          "answer": "Wrocławia",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g5-10",
+          "text": "Kijów → z ___",
+          "options": [
+            "Kijowy",
+            "Kijówa",
+            "Kijowa"
+          ],
+          "answer": "Kijowa",
+          "grammar_point": "byc",
+          "explanation": "ó → o."
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "6. On czy ona? Polak czy Polka?",
+      "instruction": "Wybierz słowo.",
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "Kasia to ___.",
+          "options": [
+            "Polka",
+            "Polak"
+          ],
+          "answer": "Polka",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g6-2",
+          "text": "Pan Adam to ___.",
+          "options": [
+            "Polka",
+            "Polak"
+          ],
+          "answer": "Polak",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g6-3",
+          "text": "Olena to ___.",
+          "options": [
+            "Ukrainiec",
+            "Ukrainka"
+          ],
+          "answer": "Ukrainka",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g6-4",
+          "text": "Taras to ___.",
+          "options": [
+            "Ukrainiec",
+            "Ukrainka"
+          ],
+          "answer": "Ukrainiec",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g6-5",
+          "text": "Pani Ewa to ___.",
+          "options": [
+            "Polka",
+            "Polak"
+          ],
+          "answer": "Polka",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g6-6",
+          "text": "Marek to ___.",
+          "options": [
+            "Polka",
+            "Polak"
+          ],
+          "answer": "Polak",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g6-7",
+          "text": "Anna z Kijowa to ___.",
+          "options": [
+            "Ukrainiec",
+            "Ukrainka"
+          ],
+          "answer": "Ukrainka",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g6-8",
+          "text": "Piotr z Gdańska to ___.",
+          "options": [
+            "Polak",
+            "Polka"
+          ],
+          "answer": "Polak",
+          "grammar_point": "byc"
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "7. Nowe kraje i miasta",
+      "instruction": "Reguła działa sama. Wybierz poprawną formę.",
+      "items": [
+        {
+          "id": "g7-1",
+          "text": "Jestem z ___. (Rumunia)",
+          "options": [
+            "Rumuny",
+            "Rumunia",
+            "Rumunii"
+          ],
+          "answer": "Rumunii",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g7-2",
+          "text": "Jestem z ___. (Afryka)",
+          "options": [
+            "Afryka",
+            "Afryki",
+            "Afryky"
+          ],
+          "answer": "Afryki",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g7-3",
+          "text": "Pani Anna jest z ___. (Lublin)",
+          "options": [
+            "Lublina",
+            "Lubliny",
+            "Lublin"
+          ],
+          "answer": "Lublina",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g7-4",
+          "text": "Pan Piotr jest z ___. (Poznań)",
+          "options": [
+            "Poznań",
+            "Poznania",
+            "Poznany"
+          ],
+          "answer": "Poznania",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g7-5",
+          "text": "Marta jest z ___. (Kuba)",
+          "options": [
+            "Kubi",
+            "Kuby",
+            "Kuba"
+          ],
+          "answer": "Kuby",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g7-6",
+          "text": "Jan jest z ___. (Belgia)",
+          "options": [
+            "Belgii",
+            "Belgia",
+            "Belgy"
+          ],
+          "answer": "Belgii",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g7-7",
+          "text": "Oleh jest z ___. (Charków)",
+          "options": [
+            "Charkowa",
+            "Charkówa",
+            "Charków"
+          ],
+          "answer": "Charkowa",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g7-8",
+          "text": "Ola jest z ___. (Toruń)",
+          "options": [
+            "Toruny",
+            "Toruń",
+            "Torunia"
+          ],
+          "answer": "Torunia",
+          "grammar_point": "byc"
+        }
+      ]
+    },
+    {
+      "block_id": "g8",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "8. Pułapki z ukraińskiego",
+      "instruction": "Wybierz poprawne zdanie po polsku.",
+      "items": [
+        {
+          "id": "g8-1",
+          "text": "Я з України.",
+          "options": [
+            "Ja z Ukrainy.",
+            "Jestem z Ukrainy.",
+            "Jestem z Ukraina."
+          ],
+          "answer": "Jestem z Ukrainy.",
+          "grammar_point": "byc",
+          "explanation": "Po „z”: Ukraina → z Ukrainy. I czasownik „jestem” jest potrzebny."
+        },
+        {
+          "id": "g8-2",
+          "text": "Звідки ти?",
+          "options": [
+            "Skąd ty?",
+            "Skąd jesteś?",
+            "Skąd ty jest?"
+          ],
+          "answer": "Skąd jesteś?",
+          "grammar_point": "byc",
+          "explanation": "Po polsku pytanie ma czasownik: jesteś."
+        },
+        {
+          "id": "g8-3",
+          "text": "Кася — полька.",
+          "options": [
+            "Kasia to Polka.",
+            "Kasia to polka.",
+            "Kasia — polka."
+          ],
+          "answer": "Kasia to Polka.",
+          "grammar_point": "byc",
+          "explanation": "Narodowość piszemy wielką literą: Polka."
+        },
+        {
+          "id": "g8-4",
+          "text": "Тарас — українець.",
+          "options": [
+            "Taras to Ukrainka.",
+            "Taras to ukrainiec.",
+            "Taras to Ukrainiec."
+          ],
+          "answer": "Taras to Ukrainiec.",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g8-5",
+          "text": "Звідки пан Адам?",
+          "options": [
+            "Skąd jest pan Adam?",
+            "Skąd jesteś, pan Adam?",
+            "Skąd pan Adam?"
+          ],
+          "answer": "Skąd jest pan Adam?",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g8-6",
+          "text": "Ми з Польщі.",
+          "options": [
+            "Jesteśmy z Polski.",
+            "Jesteśmy z Polska.",
+            "My z Polski."
+          ],
+          "answer": "Jesteśmy z Polski.",
+          "grammar_point": "byc"
+        }
+      ]
+    },
+    {
+      "block_id": "g9",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "9. Kto jest w zespole? Wpisz słowo",
+      "instruction": "Wpisz formę z nawiasu: kraj albo miasto po „z”, Polak / Polka, Ukrainiec / Ukrainka.",
+      "text": "Pan Adam jest z {g9-1}. To {g9-2}. Kasia nie jest z Krakowa, jest z {g9-3}. Kasia to {g9-4}. Olena jest z {g9-5}, z Iwano-Frankiwska. Olena to {g9-6}. Jej brat Taras to {g9-7}.",
+      "items": [
+        {
+          "id": "g9-1",
+          "answer": "Krakowa",
+          "accept": [],
+          "hint": "Kraków",
+          "grammar_point": "byc",
+          "explanation": "ó → o, + a"
+        },
+        {
+          "id": "g9-2",
+          "answer": "Polak",
+          "accept": [],
+          "hint": "on, Polska",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g9-3",
+          "answer": "Gdańska",
+          "accept": [],
+          "hint": "Gdańsk",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g9-4",
+          "answer": "Polka",
+          "accept": [],
+          "hint": "ona, Polska",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g9-5",
+          "answer": "Ukrainy",
+          "accept": [],
+          "hint": "Ukraina",
+          "grammar_point": "byc",
+          "explanation": "-a → -y"
+        },
+        {
+          "id": "g9-6",
+          "answer": "Ukrainka",
+          "accept": [],
+          "hint": "ona, Ukraina",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "g9-7",
+          "answer": "Ukrainiec",
+          "accept": [],
+          "hint": "on, Ukraina",
+          "grammar_point": "byc"
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Powtórka: pytania i kraje",
+      "instruction": "Wybierz poprawną odpowiedź — wszystko z lekcji.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "— ___ mieszkasz? — W Krakowie.",
+          "options": [
+            "Kto",
+            "Skąd",
+            "Gdzie"
+          ],
+          "answer": "Gdzie",
+          "grammar_point": "pytajniki",
+          "explanation": "Porcja 1: miejsce → gdzie?"
+        },
+        {
+          "id": "gz-2",
+          "text": "— ___ jesteś? — Z Litwy.",
+          "options": [
+            "Skąd",
+            "Gdzie",
+            "Ile"
+          ],
+          "answer": "Skąd",
+          "grammar_point": "pytajniki",
+          "explanation": "Porcja 1: skąd?"
+        },
+        {
+          "id": "gz-3",
+          "text": "— ___ to jest? — Pan Adam.",
+          "options": [
+            "Czy",
+            "Co",
+            "Kto"
+          ],
+          "answer": "Kto",
+          "grammar_point": "pytajniki",
+          "explanation": "Porcja 1: osoba → kto?"
+        },
+        {
+          "id": "gz-4",
+          "text": "— ___ jesteś z Ukrainy? — Tak.",
+          "options": [
+            "Co",
+            "Skąd",
+            "Czy"
+          ],
+          "answer": "Czy",
+          "grammar_point": "pytajniki",
+          "explanation": "Porcja 1: tak / nie → czy?"
+        },
+        {
+          "id": "gz-5",
+          "text": "— ___ masz lat?",
+          "options": [
+            "Ile",
+            "Co",
+            "Jak"
+          ],
+          "answer": "Ile",
+          "grammar_point": "pytajniki",
+          "explanation": "Porcja 1 + liczby z lekcji 04."
+        },
+        {
+          "id": "gz-6",
+          "text": "Звідки ти?",
+          "options": [
+            "Skąd ty?",
+            "Skąd jesteś?",
+            "Skąd ty jest?"
+          ],
+          "answer": "Skąd jesteś?",
+          "grammar_point": "pytajniki",
+          "explanation": "Porcja 1: pułapka — potrzebny czasownik."
+        },
+        {
+          "id": "gz-7",
+          "text": "Polska → z ___",
+          "options": [
+            "Polsky",
+            "Polski",
+            "Polska"
+          ],
+          "answer": "Polski",
+          "grammar_point": "byc",
+          "explanation": "Porcja 2: k → -i."
+        },
+        {
+          "id": "gz-8",
+          "text": "Ukraina → z ___",
+          "options": [
+            "Ukrainy",
+            "Ukraina",
+            "Ukraini"
+          ],
+          "answer": "Ukrainy",
+          "grammar_point": "byc",
+          "explanation": "Porcja 2: -a → -y."
+        },
+        {
+          "id": "gz-9",
+          "text": "Gdańsk → z ___",
+          "options": [
+            "Gdańsk",
+            "Gdańsky",
+            "Gdańska"
+          ],
+          "answer": "Gdańska",
+          "grammar_point": "byc",
+          "explanation": "Porcja 2: miasto + a."
+        },
+        {
+          "id": "gz-10",
+          "text": "Kasia to ___.",
+          "options": [
+            "Polak",
+            "Polka",
+            "polka"
+          ],
+          "answer": "Polka",
+          "grammar_point": "pisownia",
+          "explanation": "Porcja 2: ona + wielka litera."
+        },
+        {
+          "id": "gz-11",
+          "text": "Taras to ___.",
+          "options": [
+            "Ukrainka",
+            "ukrainiec",
+            "Ukrainiec"
+          ],
+          "answer": "Ukrainiec",
+          "grammar_point": "byc",
+          "explanation": "Porcja 2: on."
+        },
+        {
+          "id": "gz-12",
+          "text": "Pan Adam ___ z Krakowa.",
+          "options": [
+            "jestem",
+            "jest",
+            "jesteś"
+          ],
+          "answer": "jest",
+          "grammar_point": "pan-pani",
+          "explanation": "Powtórka: Pan + jest."
+        }
+      ]
+    }
+  ]
+}
