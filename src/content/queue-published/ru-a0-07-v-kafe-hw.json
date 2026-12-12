@@ -1,0 +1,380 @@
+{
+  "lesson_id": "ru-a0-07-v-kafe",
+  "exercise_type": "fill-in-blank",
+  "title": "Homework: хочу́ …, ско́лько сто́ит?",
+  "instruction": "Пять упражне́ний. 20 мину́т.",
+  "instruction_uk": "Five exercises, 20 minutes. New places, new food.",
+  "estimated_minutes": 20,
+  "blocks": [
+    {
+      "block_id": "h1",
+      "exercise_type": "cloze-text",
+      "title": "Хоте́ть — a picnic",
+      "instruction": "Впиши форму глагола хоте́ть.",
+      "instruction_uk": "Friends plan a picnic in the park. Write the right form of хоте́ть.",
+      "text": "Сего́дня суббо́та. Мы {h1-1} в парк. Ли́за {h1-2} взять (to take) бутербро́ды. Её брат {h1-3} пиро́г. «А ты что {h1-4}?» — спра́шивает Ли́за. «Я {h1-5} фру́кты». Роди́тели не {h1-6} в парк, они́ до́ма.",
+      "items": [
+        {
+          "id": "h1-1",
+          "answer": "хоти́м",
+          "accept": [
+            "хотим"
+          ],
+          "hint": "мы",
+          "grammar_point": "modalne-bezokolicznik",
+          "explanation": "мы → хоти́м."
+        },
+        {
+          "id": "h1-2",
+          "answer": "хо́чет",
+          "accept": [
+            "хочет"
+          ],
+          "hint": "она́",
+          "grammar_point": "modalne-bezokolicznik",
+          "explanation": "она́ → хо́чет."
+        },
+        {
+          "id": "h1-3",
+          "answer": "хо́чет",
+          "accept": [
+            "хочет"
+          ],
+          "hint": "он",
+          "grammar_point": "modalne-bezokolicznik",
+          "explanation": "он → хо́чет."
+        },
+        {
+          "id": "h1-4",
+          "answer": "хо́чешь",
+          "accept": [
+            "хочешь"
+          ],
+          "hint": "ты",
+          "grammar_point": "modalne-bezokolicznik",
+          "explanation": "ты → хо́чешь."
+        },
+        {
+          "id": "h1-5",
+          "answer": "хочу́",
+          "accept": [
+            "хочу"
+          ],
+          "hint": "я",
+          "grammar_point": "modalne-bezokolicznik",
+          "explanation": "я → хочу́."
+        },
+        {
+          "id": "h1-6",
+          "answer": "хотя́т",
+          "accept": [
+            "хотят"
+          ],
+          "hint": "они́",
+          "grammar_point": "modalne-bezokolicznik",
+          "explanation": "они́ → хотя́т."
+        }
+      ]
+    },
+    {
+      "block_id": "h2",
+      "exercise_type": "cloze-text",
+      "title": "At the market — the «what?» form",
+      "instruction": "Впиши слово в нужной форме.",
+      "instruction_uk": "Mila buys food at the market. Write each word in the right form.",
+      "text": "Ми́ла на ры́нке. Она́ покупа́ет (buys) {h2-1}, {h2-2} и {h2-3}. Пото́м она́ хо́чет {h2-4} и {h2-5}. Для сы́на она́ берёт (takes) {h2-6}.",
+      "items": [
+        {
+          "id": "h2-1",
+          "answer": "сыр",
+          "hint": "сыр",
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "Consonant → no change."
+        },
+        {
+          "id": "h2-2",
+          "answer": "колбасу́",
+          "accept": [
+            "колбасу"
+          ],
+          "hint": "колбаса́",
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "-а → -у."
+        },
+        {
+          "id": "h2-3",
+          "answer": "смета́ну",
+          "accept": [
+            "сметану"
+          ],
+          "hint": "смета́на",
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "-а → -у."
+        },
+        {
+          "id": "h2-4",
+          "answer": "ды́ню",
+          "accept": [
+            "дыню"
+          ],
+          "hint": "ды́ня",
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "-я → -ю."
+        },
+        {
+          "id": "h2-5",
+          "answer": "мёд",
+          "accept": [
+            "мед"
+          ],
+          "hint": "мёд",
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "Consonant → no change."
+        },
+        {
+          "id": "h2-6",
+          "answer": "шокола́дку",
+          "accept": [
+            "шоколадку"
+          ],
+          "hint": "шокола́дка",
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "-а → -у."
+        }
+      ]
+    },
+    {
+      "block_id": "h3",
+      "exercise_type": "fill-in-blank",
+      "title": "Prices — рубль, рубля́ or рубле́й?",
+      "instruction": "Выбери правильный вариант.",
+      "instruction_uk": "1 → рубль · 2–4 → рубля́ · 5–20 → рубле́й. The last digit decides.",
+      "items": [
+        {
+          "id": "h3-1",
+          "text": "Буты́лка воды́ сто́ит ___. (4)",
+          "answer": "четы́ре рубля́",
+          "options": [
+            "четы́ре рубля́",
+            "четы́ре рубль",
+            "четы́ре рубле́й"
+          ],
+          "grammar_point": "liczebnik-rzeczownik",
+          "explanation": "2–4 → рубля́."
+        },
+        {
+          "id": "h3-2",
+          "text": "Пиро́г сто́ит ___. (18)",
+          "answer": "восемна́дцать рубле́й",
+          "options": [
+            "восемна́дцать рубль",
+            "восемна́дцать рубле́й",
+            "восемна́дцать рубля́"
+          ],
+          "grammar_point": "liczebnik-rzeczownik",
+          "explanation": "5–20 → рубле́й."
+        },
+        {
+          "id": "h3-3",
+          "text": "Биле́т сто́ит ___. (21)",
+          "answer": "два́дцать оди́н рубль",
+          "options": [
+            "два́дцать оди́н рубля́",
+            "два́дцать оди́н рубле́й",
+            "два́дцать оди́н рубль"
+          ],
+          "grammar_point": "liczebnik-rzeczownik",
+          "explanation": "Last digit 1 → рубль."
+        },
+        {
+          "id": "h3-4",
+          "text": "Мёд сто́ит ___. (53)",
+          "answer": "пятьдеся́т три рубля́",
+          "options": [
+            "пятьдеся́т три рубля́",
+            "пятьдеся́т три рубль",
+            "пятьдеся́т три рубле́й"
+          ],
+          "grammar_point": "liczebnik-rzeczownik",
+          "explanation": "Last digit 3 → рубля́."
+        },
+        {
+          "id": "h3-5",
+          "text": "Сыр сто́ит ___. (11)",
+          "answer": "оди́ннадцать рубле́й",
+          "options": [
+            "оди́ннадцать рубль",
+            "оди́ннадцать рубля́",
+            "оди́ннадцать рубле́й"
+          ],
+          "grammar_point": "liczebnik-rzeczownik",
+          "explanation": "11–14 → always рубле́й."
+        },
+        {
+          "id": "h3-6",
+          "text": "Газе́та сто́ит ___. (9)",
+          "answer": "де́вять рубле́й",
+          "options": [
+            "де́вять рубле́й",
+            "де́вять рубль",
+            "де́вять рубля́"
+          ],
+          "grammar_point": "liczebnik-rzeczownik",
+          "explanation": "5–9 → рубле́й."
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "sentence-building",
+      "title": "Correct the sentence",
+      "instruction": "В каждом предложении одна ошибка. Напиши предложение правильно.",
+      "instruction_uk": "One mistake per sentence. New sentences, the same traps.",
+      "items": [
+        {
+          "id": "h4-1",
+          "prompt": "Мы хо́чем сыр.",
+          "answer": "Мы хоти́м сыр.",
+          "accept": [
+            "Мы хотим сыр."
+          ],
+          "grammar_point": "modalne-bezokolicznik",
+          "explanation": "мы → хоти́м (т, not ч)."
+        },
+        {
+          "id": "h4-2",
+          "prompt": "Ты хо́чешь колбаса́?",
+          "answer": "Ты хо́чешь колбасу́?",
+          "accept": [
+            "Ты хочешь колбасу?"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "-а → -у after хо́чешь."
+        },
+        {
+          "id": "h4-3",
+          "prompt": "Как мно́го сто́ит пиро́г?",
+          "answer": "Ско́лько сто́ит пиро́г?",
+          "accept": [
+            "Сколько стоит пирог?",
+            "Пиро́г ско́лько сто́ит?",
+            "Пирог сколько стоит?",
+            "Ско́лько пиро́г сто́ит?",
+            "Сколько пирог стоит?"
+          ],
+          "grammar_point": "kalki-en",
+          "explanation": "«How much» = ско́лько."
+        },
+        {
+          "id": "h4-4",
+          "prompt": "Могу́ я име́ть сок?",
+          "answer": "Мо́жно сок?",
+          "accept": [
+            "Можно сок?",
+            "Сок, пожа́луйста.",
+            "Сок, пожалуйста.",
+            "Мо́жно сок, пожа́луйста?",
+            "Можно сок, пожалуйста?",
+            "Мне сок, пожа́луйста.",
+            "Мне сок, пожалуйста.",
+            "Я хочу́ сок.",
+            "Я хочу сок."
+          ],
+          "grammar_point": "kalki-en",
+          "explanation": "«Can I have…?» = Мо́жно …?"
+        },
+        {
+          "id": "h4-5",
+          "prompt": "Сыр сто́ит пять рубля́.",
+          "answer": "Сыр сто́ит пять рубле́й.",
+          "accept": [
+            "Сыр стоит пять рублей."
+          ],
+          "grammar_point": "liczebnik-rzeczownik",
+          "explanation": "5 → рубле́й."
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "fill-in-blank",
+      "title": "Words that never change",
+      "instruction": "Выбери правильный вариант.",
+      "instruction_uk": "Foreign words in -е, -о, -и, -у, -ю never change. Russian words in -а do.",
+      "items": [
+        {
+          "id": "h5-1",
+          "text": "Я хочу́ ___. (cocoa — кака́о)",
+          "answer": "кака́о",
+          "options": [
+            "кака́у",
+            "кака́ю",
+            "кака́о"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "Foreign word in -о → never changes."
+        },
+        {
+          "id": "h5-2",
+          "text": "Мы бу́дем ___. (mashed potatoes — пюре́)",
+          "answer": "пюре́",
+          "options": [
+            "пюрю́",
+            "пюре́",
+            "пюра́"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "Foreign word in -е → never changes."
+        },
+        {
+          "id": "h5-3",
+          "text": "Мне ___, пожа́луйста. (lasagne — лаза́нья)",
+          "answer": "лаза́нью",
+          "options": [
+            "лаза́нье",
+            "лаза́нью",
+            "лаза́нья"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "-я → -ю: it is a Russian-type ending, so it changes."
+        },
+        {
+          "id": "h5-4",
+          "text": "Он хо́чет ___. (coffee)",
+          "answer": "ко́фе",
+          "options": [
+            "ко́фу",
+            "ко́фи",
+            "ко́фе"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "ко́фе never changes."
+        },
+        {
+          "id": "h5-5",
+          "text": "Мы хоти́м ___. (wine)",
+          "answer": "вино́",
+          "options": [
+            "вина́",
+            "вино́",
+            "вину́"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "-о → no change."
+        },
+        {
+          "id": "h5-6",
+          "text": "Мне ___, пожа́луйста. (a banana — бана́н)",
+          "answer": "бана́н",
+          "options": [
+            "бана́н",
+            "бана́на",
+            "бана́ну"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "Consonant → no change."
+        }
+      ]
+    }
+  ]
+}
