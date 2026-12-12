@@ -278,10 +278,23 @@ export function AlsoCorrect({ items }: { items: string[] }) {
 
 /* ── Polish letters for students without a Polish keyboard ───────────────── */
 const PL = ['ą', 'ć', 'ę', 'ł', 'ń', 'ó', 'ś', 'ź', 'ż'];
+/** Russian-course lessons (lesson id `ru-…`, e.g. ru-a0): the student types Russian, so the bar
+ *  offers the Russian letters missing on Ukrainian / Polish / English keyboards instead (Юра, 12.12.2026). */
+const RU = ['ё', 'ъ', 'ы', 'э'];
+const RU_LESSON = /\/(?:embed|learn|lesson|teacher)\/ru-/;
+
+function useLetters() {
+  const [ru, setRu] = useState(false);
+  useEffect(() => {
+    setRu(RU_LESSON.test(window.location.pathname));
+  }, []);
+  return ru ? { letters: RU, label: 'Русские буквы', upperTitle: 'Заглавные буквы' } : { letters: PL, label: 'Polskie litery', upperTitle: 'Wielkie litery' };
+}
 
 /** Inserts into the focused input/textarea; buttons don't steal focus (mousedown preventDefault). */
 export function PolishKeys({ hint }: { hint?: ReactNode }) {
   const [upper, setUpper] = useState(false);
+  const { letters, label, upperTitle } = useLetters();
   const insert = (ch: string) => {
     const el = document.activeElement;
     if (!(el instanceof HTMLInputElement || el instanceof HTMLTextAreaElement)) return;
@@ -294,9 +307,9 @@ export function PolishKeys({ hint }: { hint?: ReactNode }) {
     requestAnimationFrame(() => el.setSelectionRange(start + ch.length, start + ch.length));
   };
   return (
-    <div className="nb-keys" aria-label="Polskie litery">
+    <div className="nb-keys" aria-label={label}>
       {hint ? <span className="nb-keys-hint nb-only-kb">{hint}</span> : null}
-      {PL.map((c) => {
+      {letters.map((c) => {
         const ch = upper ? c.toUpperCase() : c;
         return (
           <button key={c} type="button" tabIndex={-1} onMouseDown={(e) => e.preventDefault()} onClick={() => insert(ch)}>
@@ -309,7 +322,7 @@ export function PolishKeys({ hint }: { hint?: ReactNode }) {
         className="shift"
         tabIndex={-1}
         aria-pressed={upper}
-        title="Wielkie litery"
+        title={upperTitle}
         onMouseDown={(e) => e.preventDefault()}
         onClick={() => setUpper((u) => !u)}
       >
