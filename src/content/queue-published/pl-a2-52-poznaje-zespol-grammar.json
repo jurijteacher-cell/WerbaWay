@@ -2,7 +2,7 @@
   "lesson_id": "pl-a2-52-poznaje-zespol",
   "exercise_type": "fill-in-blank",
   "title": "Poznaję zespół: zaimki osobowe w przypadkach",
-  "instruction": "Pięć krótkich bloków. Na lekcji robimy bloki 1–3, bloki 4 i 5 — jeśli zostanie czas albo w domu.",
+  "instruction": "Pięć krótkich bloków, od łatwych do trudniejszych. Na lekcji robimy bloki 1–3, bloki 4 i 5 — jeśli zostanie czas albo w domu.",
   "estimated_minutes": 40,
   "blocks": [
     {
@@ -56,8 +56,8 @@
           "id": "t2-1",
           "answer": "nią",
           "options": [
-            "niej",
             "ją",
+            "niej",
             "nią"
           ],
           "grammar_point": "zaimki-osobowe-przypadki",
@@ -67,9 +67,9 @@
           "id": "t2-2",
           "answer": "niej",
           "options": [
-            "nią",
+            "jej",
             "niej",
-            "jej"
+            "nią"
           ],
           "grammar_point": "zaimki-osobowe-przypadki",
           "explanation": "Dla + D., po przyimku: dla niej."
@@ -89,9 +89,9 @@
           "id": "t2-4",
           "answer": "jej",
           "options": [
-            "niej",
+            "ją",
             "jej",
-            "ją"
+            "niej"
           ],
           "grammar_point": "zaimki-osobowe-przypadki",
           "explanation": "Pokazać komu? — jej."
@@ -111,8 +111,8 @@
           "id": "t2-6",
           "answer": "ich",
           "options": [
-            "im",
             "je",
+            "im",
             "ich"
           ],
           "grammar_point": "zaimki-osobowe-przypadki",
@@ -124,41 +124,29 @@
       "block_id": "g1",
       "part": 1,
       "exercise_type": "fill-in-blank",
-      "title": "1. Kogo? Komu? Kogo nie ma?",
-      "instruction": "Wybierz poprawną formę.",
+      "title": "1. Kogo? Komu?",
+      "instruction": "Wybierz poprawną formę. Najpierw kogo?, potem komu?.",
       "items": [
         {
           "id": "g1-1",
           "text": "Znasz Kubę z IT? — Tak, znam ___ od roku.",
           "answer": "go",
           "options": [
-            "mu",
+            "go",
             "jej",
-            "go"
+            "mu"
           ],
           "grammar_point": "zaimki-osobowe-przypadki",
           "explanation": "Znać kogo? — biernik: go. Mu odpowiada na pytanie komu?"
-        },
-        {
-          "id": "g1-2",
-          "text": "Magda ma problem z drukarką. Możesz ___ pomóc?",
-          "answer": "jej",
-          "options": [
-            "jej",
-            "ją",
-            "nią"
-          ],
-          "grammar_point": "zaimki-osobowe-przypadki",
-          "explanation": "Pomóc komu? — celownik: jej. Ją to biernik (kogo?)."
         },
         {
           "id": "g1-3",
           "text": "Pan Piotr jest w sali konferencyjnej. Widzę ___ przez okno.",
           "answer": "go",
           "options": [
+            "nim",
             "go",
-            "mu",
-            "nim"
+            "mu"
           ],
           "grammar_point": "zaimki-osobowe-przypadki",
           "explanation": "Widzieć kogo? — biernik: go."
@@ -168,12 +156,72 @@
           "text": "Nowa koleżanka jest bardzo miła. Lubię ___.",
           "answer": "ją",
           "options": [
-            "jej",
+            "nią",
             "ją",
-            "nią"
+            "jej"
           ],
           "grammar_point": "zaimki-osobowe-przypadki",
           "explanation": "Lubić kogo? — biernik: ją. Po ukraińsku „її”, ale po polsku w bierniku jest ją."
+        },
+        {
+          "id": "g1-8",
+          "text": "Nasze nowe biuro jest jasne i duże. Bardzo lubię ___.",
+          "answer": "je",
+          "options": [
+            "je",
+            "go",
+            "ją"
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Lubić kogo? co? — biernik. Biuro to ono (rodzaj nijaki): ono → je. Go to forma dla on."
+        },
+        {
+          "id": "g1-7",
+          "text": "Halo, Olena? Słabo ___ słyszę, jestem w windzie.",
+          "answer": "cię",
+          "options": [
+            "tobie",
+            "ci",
+            "cię"
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Słyszeć kogo? — biernik: cię. Ci i tobie to celownik (komu?)."
+        },
+        {
+          "id": "g1-2",
+          "text": "Magda ma problem z drukarką. Możesz ___ pomóc?",
+          "answer": "jej",
+          "options": [
+            "jej",
+            "nią",
+            "ją"
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Pomóc komu? — celownik: jej. Ją to biernik (kogo?)."
+        },
+        {
+          "id": "g1-9",
+          "text": "Kuba ma dziś dużo pracy. Pomagam ___ przy nowym programie.",
+          "answer": "mu",
+          "options": [
+            "go",
+            "jemu",
+            "mu"
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Pomagać komu? — celownik: on → mu. Jemu to długa forma — tylko z akcentem."
+        },
+        {
+          "id": "g1-10",
+          "text": "Dziecko Magdy jest dziś w biurze. Tomek daje ___ cukierka.",
+          "answer": "mu",
+          "options": [
+            "je",
+            "jej",
+            "mu"
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Dać komu? — celownik. Dziecko to ono, a ono w celowniku ma formę jak on: mu."
         },
         {
           "id": "g1-5",
@@ -186,30 +234,6 @@
           ],
           "grammar_point": "zaimki-osobowe-przypadki",
           "explanation": "Pokazać komu? — celownik liczby mnogiej: im."
-        },
-        {
-          "id": "g1-6",
-          "text": "Magda jest dziś na szkoleniu. Nie ma ___ w biurze.",
-          "answer": "jej",
-          "options": [
-            "ją",
-            "niej",
-            "jej"
-          ],
-          "grammar_point": "zaimki-osobowe-przypadki",
-          "explanation": "Nie ma kogo? — dopełniacz: jej. Po zaprzeczeniu ją zmienia się na jej."
-        },
-        {
-          "id": "g1-7",
-          "text": "Halo, Olena? Słabo ___ słyszę, jestem w windzie.",
-          "answer": "cię",
-          "options": [
-            "ci",
-            "cię",
-            "tobie"
-          ],
-          "grammar_point": "zaimki-osobowe-przypadki",
-          "explanation": "Słyszeć kogo? — biernik: cię. Ci i tobie to celownik (komu?)."
         }
       ]
     },
@@ -217,8 +241,8 @@
       "block_id": "g2",
       "part": 1,
       "exercise_type": "fill-in-blank",
-      "title": "2. Rzeczownik czy zaimek?",
-      "instruction": "Wpisz słowo z nawiasu w poprawnej formie.",
+      "title": "2. Rzeczownik, zaimek, nie",
+      "instruction": "Wpisz słowo z nawiasu w poprawnej formie. Uwaga na nie i na początek zdania.",
       "items": [
         {
           "id": "g2-1",
@@ -235,11 +259,32 @@
           "explanation": "Znać kogo? — biernik: ona → ją."
         },
         {
+          "id": "g2-7",
+          "text": "Zawsze pytam ___ (Tomek) o drukarkę.",
+          "answer": "Tomka",
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "Pytać kogo? — biernik: Tomek → Tomka."
+        },
+        {
           "id": "g2-3",
           "text": "Przepraszam, gdzie mogę znaleźć ___ (pan Piotr)?",
           "answer": "pana Piotra",
           "grammar_point": "biernik-rzeczownik",
           "explanation": "Znaleźć kogo? — biernik: pan Piotr → pana Piotra."
+        },
+        {
+          "id": "g2-5",
+          "text": "Tomek zaprasza ___ (my) na lunch.",
+          "answer": "nas",
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Zapraszać kogo? — biernik: my → nas."
+        },
+        {
+          "id": "g2-8",
+          "text": "Pan Piotr prosi ___ (wy) o krótki raport.",
+          "answer": "was",
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Prosić kogo? — biernik: wy → was."
         },
         {
           "id": "g2-4",
@@ -252,31 +297,41 @@
           "explanation": "Szukać kogo? — krótka forma cię. Ciebie też jest poprawne, ale mocniej podkreśla: właśnie ciebie."
         },
         {
-          "id": "g2-5",
-          "text": "Tomek zaprasza ___ (my) na lunch.",
-          "answer": "nas",
+          "id": "g2-9",
+          "text": "Gdzie jest pan Piotr? Nie widzę ___ (on).",
+          "answer": "go",
           "grammar_point": "zaimki-osobowe-przypadki",
-          "explanation": "Zapraszać kogo? — biernik: my → nas."
+          "explanation": "Po nie — dopełniacz. Dla on forma się nie zmienia: widzę go → nie widzę go."
         },
         {
-          "id": "g2-6",
-          "text": "Mam pytanie do ___ (wy): gdzie jest kuchnia?",
-          "answer": "was",
+          "id": "g2-10",
+          "text": "Magda jest dziś na szkoleniu. Nie ma ___ (ona) w biurze.",
+          "answer": "jej",
           "grammar_point": "zaimki-osobowe-przypadki",
-          "explanation": "Po przyimku do — dopełniacz: wy → was."
+          "explanation": "Nie ma kogo? — dopełniacz: ona → jej. Po zaprzeczeniu ją zmienia się na jej."
         },
         {
-          "id": "g2-7",
-          "text": "Zawsze pytam ___ (Tomek) o drukarkę.",
-          "answer": "Tomka",
-          "grammar_point": "biernik-rzeczownik",
-          "explanation": "Pytać kogo? — biernik: Tomek → Tomka."
+          "id": "g2-11",
+          "text": "Nasze nowe biuro? Jeszcze nie znam ___ (ono) dobrze.",
+          "answer": "go",
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Po nie — dopełniacz. Ono: znam je → nie znam go (jak on)."
+        },
+        {
+          "id": "g2-12",
+          "text": "___ (on) znam dobrze, a ją jeszcze nie.",
+          "answer": "Jego",
+          "accept": [
+            "jego"
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Na początku zdania i z akcentem — długa forma: jego. Krótkie go nie stoi na początku."
         }
       ]
     },
     {
       "block_id": "g3",
-      "part": 1,
+      "part": 2,
       "exercise_type": "fill-in-blank",
       "title": "3. Z nim, dla niej, do nich",
       "instruction": "Po przyimku. Wybierz poprawną formę.",
@@ -298,12 +353,24 @@
           "text": "Magda ma dziś urodziny. Mamy dla ___ tort.",
           "answer": "niej",
           "options": [
-            "jej",
             "nią",
-            "niej"
+            "niej",
+            "jej"
           ],
           "grammar_point": "zaimki-osobowe-przypadki",
           "explanation": "Po przyimku dla — niej. Jej bez n- stoi tylko bez przyimka."
+        },
+        {
+          "id": "g3-5",
+          "text": "Pan Piotr pracuje od ósmej. Ta kawa jest dla ___.",
+          "answer": "niego",
+          "options": [
+            "nim",
+            "go",
+            "niego"
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Po przyimku dla — niego, nigdy dla go."
         },
         {
           "id": "g3-3",
@@ -311,35 +378,35 @@
           "answer": "nich",
           "options": [
             "ich",
-            "nich",
-            "nimi"
+            "nimi",
+            "nich"
           ],
           "grammar_point": "zaimki-osobowe-przypadki",
           "explanation": "Po przyimku do — nich. Ich bez n- stoi tylko bez przyimka."
         },
         {
-          "id": "g3-4",
-          "text": "Masz chwilę? Chodź ze ___ do recepcji.",
-          "answer": "mną",
-          "options": [
-            "mnie",
-            "mi",
-            "mną"
-          ],
-          "grammar_point": "zaimki-osobowe-przypadki",
-          "explanation": "Z kim? — ze mną (z → ze przed mną)."
-        },
-        {
-          "id": "g3-5",
-          "text": "Pan Piotr pracuje od ósmej. Ta kawa jest dla ___.",
+          "id": "g3-7",
+          "text": "Magda ma małe dziecko. Po pracy szybko jedzie do ___.",
           "answer": "niego",
           "options": [
+            "niej",
             "niego",
-            "go",
-            "nim"
+            "go"
           ],
           "grammar_point": "zaimki-osobowe-przypadki",
-          "explanation": "Po przyimku dla — niego, nigdy dla go."
+          "explanation": "Ono po przyimku ma formę jak on: do niego, z nim."
+        },
+        {
+          "id": "g3-8",
+          "text": "Dziecko Magdy jest w przedszkolu. Magda czeka na ___ od trzeciej.",
+          "answer": "nie",
+          "options": [
+            "je",
+            "niego",
+            "nie"
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Czekać na kogo? — biernik po przyimku: ono → je → na nie (z n-). Na niego mówimy o nim (on)."
         },
         {
           "id": "g3-6",
@@ -352,6 +419,18 @@
           ],
           "grammar_point": "zaimki-osobowe-przypadki",
           "explanation": "Po przyimku u — długa forma: u ciebie. Cię po przyimku nie stoi."
+        },
+        {
+          "id": "g3-4",
+          "text": "Masz chwilę? Chodź ze ___ do recepcji.",
+          "answer": "mną",
+          "options": [
+            "mną",
+            "mnie",
+            "mi"
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Z kim? — ze mną (z → ze przed mną)."
         }
       ]
     },
@@ -377,20 +456,6 @@
           "explanation": "Pomóc komu? — panu."
         },
         {
-          "id": "g4-3",
-          "text": "Dzwonię do ___ w sprawie szkolenia. (pani)",
-          "answer": "pani",
-          "grammar_point": "pan-pani",
-          "explanation": "Do kogo? — dopełniacz: do pani (forma się nie zmienia)."
-        },
-        {
-          "id": "g4-4",
-          "text": "Przepraszam, jeszcze ___ nie znam. Jestem Olena. (Pan)",
-          "answer": "pana",
-          "grammar_point": "pan-pani",
-          "explanation": "Nie znam kogo? — dopełniacz: pana."
-        },
-        {
           "id": "g4-5",
           "text": "Mogę iść z ___ na spotkanie? (Pan)",
           "answer": "panem",
@@ -398,11 +463,25 @@
           "explanation": "Z kim? — narzędnik: z panem."
         },
         {
+          "id": "g4-3",
+          "text": "Dzwonię do ___ w sprawie szkolenia. (pani)",
+          "answer": "pani",
+          "grammar_point": "pan-pani",
+          "explanation": "Do kogo? — dopełniacz: do pani (forma się nie zmienia)."
+        },
+        {
           "id": "g4-6",
           "text": "Dziękuję ___ za pomoc! (pani)",
           "answer": "pani",
           "grammar_point": "pan-pani",
           "explanation": "Dziękować komu? — celownik: pani (forma się nie zmienia)."
+        },
+        {
+          "id": "g4-4",
+          "text": "Przepraszam, jeszcze ___ nie znam. Jestem Olena. (Pan)",
+          "answer": "pana",
+          "grammar_point": "pan-pani",
+          "explanation": "Nie znam kogo? — dopełniacz: pana."
         }
       ]
     },
@@ -414,6 +493,16 @@
       "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
       "items": [
         {
+          "id": "g5-4",
+          "prompt": "To jest prezent dla go.",
+          "answer": "To jest prezent dla niego.",
+          "accept": [
+            "To prezent dla niego."
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Po przyimku — forma z n-: dla niego."
+        },
+        {
           "id": "g5-1",
           "prompt": "Widzę jej przy drukarce.",
           "answer": "Widzę ją przy drukarce.",
@@ -424,35 +513,14 @@
           "explanation": "Widzieć kogo? — biernik: ją. Jej to dopełniacz albo celownik."
         },
         {
-          "id": "g5-2",
-          "prompt": "Wieczorem dzwonię mu.",
-          "answer": "Wieczorem dzwonię do niego.",
+          "id": "g5-7",
+          "prompt": "Nasze nowe biuro jest piękne. Lubię go.",
+          "answer": "Nasze nowe biuro jest piękne. Lubię je.",
           "accept": [
-            "Dzwonię do niego wieczorem."
+            "Nasze nowe biuro jest piękne, lubię je."
           ],
           "grammar_point": "zaimki-osobowe-przypadki",
-          "explanation": "Po polsku dzwonimy do kogo: do niego, do niej, do mnie."
-        },
-        {
-          "id": "g5-3",
-          "prompt": "Miło mi z panią poznać się.",
-          "answer": "Miło mi panią poznać.",
-          "accept": [
-            "Miło mi poznać panią.",
-            "Miło panią poznać."
-          ],
-          "grammar_point": "pan-pani",
-          "explanation": "Poznać kogo? — bez z i bez się: Miło mi panią poznać."
-        },
-        {
-          "id": "g5-4",
-          "prompt": "To jest prezent dla go.",
-          "answer": "To jest prezent dla niego.",
-          "accept": [
-            "To prezent dla niego."
-          ],
-          "grammar_point": "zaimki-osobowe-przypadki",
-          "explanation": "Po przyimku — forma z n-: dla niego."
+          "explanation": "Biuro to ono. Kogo? co? — ono → je. Go to forma dla on (i dla ono po nie)."
         },
         {
           "id": "g5-5",
@@ -474,6 +542,27 @@
           ],
           "grammar_point": "zaimki-osobowe-przypadki",
           "explanation": "Krótka forma go nie stoi na początku zdania. Na początku — jego."
+        },
+        {
+          "id": "g5-2",
+          "prompt": "Wieczorem dzwonię mu.",
+          "answer": "Wieczorem dzwonię do niego.",
+          "accept": [
+            "Dzwonię do niego wieczorem."
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Po polsku dzwonimy do kogo: do niego, do niej, do mnie."
+        },
+        {
+          "id": "g5-3",
+          "prompt": "Miło mi z panią poznać się.",
+          "answer": "Miło mi panią poznać.",
+          "accept": [
+            "Miło mi poznać panią.",
+            "Miło panią poznać."
+          ],
+          "grammar_point": "pan-pani",
+          "explanation": "Poznać kogo? — bez z i bez się: Miło mi panią poznać."
         }
       ]
     },
@@ -489,8 +578,8 @@
           "text": "Kuba? Znam ___ od roku.",
           "answer": "go",
           "options": [
-            "niego",
             "mu",
+            "niego",
             "go"
           ],
           "grammar_point": "zaimki-osobowe-przypadki",
@@ -501,12 +590,24 @@
           "text": "Magda prosi o pomoc. Pomagam ___.",
           "answer": "jej",
           "options": [
-            "jej",
             "ją",
+            "jej",
             "nią"
           ],
           "grammar_point": "zaimki-osobowe-przypadki",
           "explanation": "Porcja 1: komu? — jej."
+        },
+        {
+          "id": "gz-11",
+          "text": "Masz nowe zdjęcie dziecka? Pokaż ___!",
+          "answer": "je",
+          "options": [
+            "je",
+            "ją",
+            "go"
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Porcja 1: ono → je (kogo? co?)."
         },
         {
           "id": "gz-3",
@@ -525,9 +626,9 @@
           "text": "Nie widzę ___ — gdzie jest Magda?",
           "answer": "jej",
           "options": [
+            "jej",
             "niej",
-            "ją",
-            "jej"
+            "ją"
           ],
           "grammar_point": "zaimki-osobowe-przypadki",
           "explanation": "Porcja 1: nie + D.: jej."
@@ -537,8 +638,8 @@
           "text": "Szef szuka ___, nie mnie!",
           "answer": "ciebie",
           "options": [
-            "ciebie",
             "tobą",
+            "ciebie",
             "cię"
           ],
           "grammar_point": "zaimki-osobowe-przypadki",
@@ -549,9 +650,9 @@
           "text": "Idę na lunch z ___ (Tomek).",
           "answer": "nim",
           "options": [
-            "niego",
+            "nim",
             "go",
-            "nim"
+            "niego"
           ],
           "grammar_point": "zaimki-osobowe-przypadki",
           "explanation": "Porcja 2: z + N., n-."
@@ -562,11 +663,35 @@
           "answer": "niej",
           "options": [
             "jej",
-            "niej",
-            "nią"
+            "nią",
+            "niej"
           ],
           "grammar_point": "zaimki-osobowe-przypadki",
           "explanation": "Porcja 2: dla + D., n-."
+        },
+        {
+          "id": "gz-12",
+          "text": "Kawa dla dziecka? Nie, to sok dla ___.",
+          "answer": "niego",
+          "options": [
+            "niego",
+            "nie",
+            "go"
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Porcja 2: ono po przyimku jak on — dla niego."
+        },
+        {
+          "id": "gz-10",
+          "text": "Wieczorem dzwonię ___.",
+          "answer": "do niego",
+          "options": [
+            "mu",
+            "do niego",
+            "jemu"
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "Porcja 2: dzwonić do kogo."
         },
         {
           "id": "gz-8",
@@ -585,24 +710,12 @@
           "text": "Dzień dobry, miło mi ___ poznać (do pani).",
           "answer": "panią",
           "options": [
+            "z panią",
             "pani",
-            "panią",
-            "z panią"
+            "panią"
           ],
-          "grammar_point": "zaimki-osobowe-przypadki",
+          "grammar_point": "pan-pani",
           "explanation": "Porcja 2: poznać kogo? — panią."
-        },
-        {
-          "id": "gz-10",
-          "text": "Wieczorem dzwonię ___.",
-          "answer": "do niego",
-          "options": [
-            "jemu",
-            "do niego",
-            "mu"
-          ],
-          "grammar_point": "zaimki-osobowe-przypadki",
-          "explanation": "Porcja 2: dzwonić do kogo."
         }
       ]
     },
@@ -614,50 +727,50 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Kuba: Cześć, tu Kuba z IT.\n\nOlena: Cześć, Kuba! Tu Olena, nowa koleżanka. {el1-1} Drukarka nie działa.\n\nKuba: {el1-2} Czy na ekranie jest jakiś komunikat?\n\nOlena: Nie, tylko czerwone światło. {el1-3}\n\nKuba: {el1-4} Zaraz do ciebie przyjdę. W którym pokoju jesteś?\n\nOlena: W pokoju obok kuchni. {el1-5} Muszę wydrukować umowę.\n\nKuba: Dobrze. {el1-6} Będę za pięć minut.\n\nOlena: Super! {el1-7}\n\nKuba: Nie ma sprawy. {el1-8}\n\nOlena: Dobrze, dzięki. Do zobaczenia!",
       "bank": [
-        "a) Dzwoń, jeśli będzie jeszcze jakiś problem.",
-        "b) Bardzo ci dziękuję za pomoc.",
-        "c) Nic nie wyłączaj.",
-        "d) Niestety dzisiaj mnie nie ma w pracy.",
+        "a) To dość pilne.",
+        "b) Przepraszam, że przeszkadzam.",
+        "c) Niestety dzisiaj mnie nie ma w pracy.",
+        "d) Spokojnie, to się często zdarza.",
         "e) Nie wiem, co robić.",
-        "f) Przepraszam, że przeszkadzam.",
-        "g) To dość pilne.",
-        "h) Spokojnie, to się często zdarza.",
+        "f) Czy pan Piotr jest w biurze?",
+        "g) Dzwoń, jeśli będzie jeszcze jakiś problem.",
+        "h) Nic nie wyłączaj.",
         "i) To znaczy, że jest jakiś błąd.",
-        "j) Czy pan Piotr jest w biurze?"
+        "j) Bardzo ci dziękuję za pomoc."
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "f) Przepraszam, że przeszkadzam.",
+          "answer": "b) Przepraszam, że przeszkadzam.",
           "options": [
-            "a) Dzwoń, jeśli będzie jeszcze jakiś problem.",
-            "b) Bardzo ci dziękuję za pomoc.",
-            "c) Nic nie wyłączaj.",
-            "d) Niestety dzisiaj mnie nie ma w pracy.",
+            "a) To dość pilne.",
+            "b) Przepraszam, że przeszkadzam.",
+            "c) Niestety dzisiaj mnie nie ma w pracy.",
+            "d) Spokojnie, to się często zdarza.",
             "e) Nie wiem, co robić.",
-            "f) Przepraszam, że przeszkadzam.",
-            "g) To dość pilne.",
-            "h) Spokojnie, to się często zdarza.",
+            "f) Czy pan Piotr jest w biurze?",
+            "g) Dzwoń, jeśli będzie jeszcze jakiś problem.",
+            "h) Nic nie wyłączaj.",
             "i) To znaczy, że jest jakiś błąd.",
-            "j) Czy pan Piotr jest w biurze?"
+            "j) Bardzo ci dziękuję za pomoc."
           ],
           "explanation": "Olena dzwoni do kolegi z innego działu, więc grzecznie przeprasza za kłopot. „Niestety dzisiaj mnie nie ma w pracy” nie pasuje, bo to Kuba odbiera telefon.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "h) Spokojnie, to się często zdarza.",
+          "answer": "d) Spokojnie, to się często zdarza.",
           "options": [
-            "a) Dzwoń, jeśli będzie jeszcze jakiś problem.",
-            "b) Bardzo ci dziękuję za pomoc.",
-            "c) Nic nie wyłączaj.",
-            "d) Niestety dzisiaj mnie nie ma w pracy.",
+            "a) To dość pilne.",
+            "b) Przepraszam, że przeszkadzam.",
+            "c) Niestety dzisiaj mnie nie ma w pracy.",
+            "d) Spokojnie, to się często zdarza.",
             "e) Nie wiem, co robić.",
-            "f) Przepraszam, że przeszkadzam.",
-            "g) To dość pilne.",
-            "h) Spokojnie, to się często zdarza.",
+            "f) Czy pan Piotr jest w biurze?",
+            "g) Dzwoń, jeśli będzie jeszcze jakiś problem.",
+            "h) Nic nie wyłączaj.",
             "i) To znaczy, że jest jakiś błąd.",
-            "j) Czy pan Piotr jest w biurze?"
+            "j) Bardzo ci dziękuję za pomoc."
           ],
           "explanation": "Kuba uspokaja Olenę i od razu pyta o szczegóły. „Czy pan Piotr jest w biurze?” nie pasuje do problemu z drukarką.",
           "grammar_point": "slownictwo"
@@ -666,16 +779,16 @@
           "id": "el1-3",
           "answer": "e) Nie wiem, co robić.",
           "options": [
-            "a) Dzwoń, jeśli będzie jeszcze jakiś problem.",
-            "b) Bardzo ci dziękuję za pomoc.",
-            "c) Nic nie wyłączaj.",
-            "d) Niestety dzisiaj mnie nie ma w pracy.",
+            "a) To dość pilne.",
+            "b) Przepraszam, że przeszkadzam.",
+            "c) Niestety dzisiaj mnie nie ma w pracy.",
+            "d) Spokojnie, to się często zdarza.",
             "e) Nie wiem, co robić.",
-            "f) Przepraszam, że przeszkadzam.",
-            "g) To dość pilne.",
-            "h) Spokojnie, to się często zdarza.",
+            "f) Czy pan Piotr jest w biurze?",
+            "g) Dzwoń, jeśli będzie jeszcze jakiś problem.",
+            "h) Nic nie wyłączaj.",
             "i) To znaczy, że jest jakiś błąd.",
-            "j) Czy pan Piotr jest w biurze?"
+            "j) Bardzo ci dziękuję za pomoc."
           ],
           "explanation": "Olena nie widzi żadnego komunikatu, więc nie wie, jak naprawić urządzenie. Fraza „Nie wiem, co robić” pasuje do tej sytuacji.",
           "grammar_point": "slownictwo"
@@ -684,88 +797,88 @@
           "id": "el1-4",
           "answer": "i) To znaczy, że jest jakiś błąd.",
           "options": [
-            "a) Dzwoń, jeśli będzie jeszcze jakiś problem.",
-            "b) Bardzo ci dziękuję za pomoc.",
-            "c) Nic nie wyłączaj.",
-            "d) Niestety dzisiaj mnie nie ma w pracy.",
+            "a) To dość pilne.",
+            "b) Przepraszam, że przeszkadzam.",
+            "c) Niestety dzisiaj mnie nie ma w pracy.",
+            "d) Spokojnie, to się często zdarza.",
             "e) Nie wiem, co robić.",
-            "f) Przepraszam, że przeszkadzam.",
-            "g) To dość pilne.",
-            "h) Spokojnie, to się często zdarza.",
+            "f) Czy pan Piotr jest w biurze?",
+            "g) Dzwoń, jeśli będzie jeszcze jakiś problem.",
+            "h) Nic nie wyłączaj.",
             "i) To znaczy, że jest jakiś błąd.",
-            "j) Czy pan Piotr jest w biurze?"
+            "j) Bardzo ci dziękuję za pomoc."
           ],
           "explanation": "Czerwone światło bez komunikatu zwykle oznacza błąd, i tak odpowiada Kuba. Potem mówi, że zaraz przyjdzie.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "g) To dość pilne.",
+          "answer": "a) To dość pilne.",
           "options": [
-            "a) Dzwoń, jeśli będzie jeszcze jakiś problem.",
-            "b) Bardzo ci dziękuję za pomoc.",
-            "c) Nic nie wyłączaj.",
-            "d) Niestety dzisiaj mnie nie ma w pracy.",
+            "a) To dość pilne.",
+            "b) Przepraszam, że przeszkadzam.",
+            "c) Niestety dzisiaj mnie nie ma w pracy.",
+            "d) Spokojnie, to się często zdarza.",
             "e) Nie wiem, co robić.",
-            "f) Przepraszam, że przeszkadzam.",
-            "g) To dość pilne.",
-            "h) Spokojnie, to się często zdarza.",
+            "f) Czy pan Piotr jest w biurze?",
+            "g) Dzwoń, jeśli będzie jeszcze jakiś problem.",
+            "h) Nic nie wyłączaj.",
             "i) To znaczy, że jest jakiś błąd.",
-            "j) Czy pan Piotr jest w biurze?"
+            "j) Bardzo ci dziękuję za pomoc."
           ],
           "explanation": "Olena tłumaczy, dlaczego prosi o szybką pomoc: musi wydrukować umowę. „To dość pilne” znaczy „to trzeba zrobić szybko”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "c) Nic nie wyłączaj.",
+          "answer": "h) Nic nie wyłączaj.",
           "options": [
-            "a) Dzwoń, jeśli będzie jeszcze jakiś problem.",
-            "b) Bardzo ci dziękuję za pomoc.",
-            "c) Nic nie wyłączaj.",
-            "d) Niestety dzisiaj mnie nie ma w pracy.",
+            "a) To dość pilne.",
+            "b) Przepraszam, że przeszkadzam.",
+            "c) Niestety dzisiaj mnie nie ma w pracy.",
+            "d) Spokojnie, to się często zdarza.",
             "e) Nie wiem, co robić.",
-            "f) Przepraszam, że przeszkadzam.",
-            "g) To dość pilne.",
-            "h) Spokojnie, to się często zdarza.",
+            "f) Czy pan Piotr jest w biurze?",
+            "g) Dzwoń, jeśli będzie jeszcze jakiś problem.",
+            "h) Nic nie wyłączaj.",
             "i) To znaczy, że jest jakiś błąd.",
-            "j) Czy pan Piotr jest w biurze?"
+            "j) Bardzo ci dziękuję za pomoc."
           ],
           "explanation": "Kuba prosi, żeby Olena nic nie zmieniała w drukarce do jego przyjścia. Dopiero potem mówi, kiedy będzie.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "b) Bardzo ci dziękuję za pomoc.",
+          "answer": "j) Bardzo ci dziękuję za pomoc.",
           "options": [
-            "a) Dzwoń, jeśli będzie jeszcze jakiś problem.",
-            "b) Bardzo ci dziękuję za pomoc.",
-            "c) Nic nie wyłączaj.",
-            "d) Niestety dzisiaj mnie nie ma w pracy.",
+            "a) To dość pilne.",
+            "b) Przepraszam, że przeszkadzam.",
+            "c) Niestety dzisiaj mnie nie ma w pracy.",
+            "d) Spokojnie, to się często zdarza.",
             "e) Nie wiem, co robić.",
-            "f) Przepraszam, że przeszkadzam.",
-            "g) To dość pilne.",
-            "h) Spokojnie, to się często zdarza.",
+            "f) Czy pan Piotr jest w biurze?",
+            "g) Dzwoń, jeśli będzie jeszcze jakiś problem.",
+            "h) Nic nie wyłączaj.",
             "i) To znaczy, że jest jakiś błąd.",
-            "j) Czy pan Piotr jest w biurze?"
+            "j) Bardzo ci dziękuję za pomoc."
           ],
           "explanation": "Po obietnicy szybkiej pomocy Olena dziękuje. Fraza „Bardzo ci dziękuję za pomoc” to naturalna reakcja koleżanki.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "a) Dzwoń, jeśli będzie jeszcze jakiś problem.",
+          "answer": "g) Dzwoń, jeśli będzie jeszcze jakiś problem.",
           "options": [
-            "a) Dzwoń, jeśli będzie jeszcze jakiś problem.",
-            "b) Bardzo ci dziękuję za pomoc.",
-            "c) Nic nie wyłączaj.",
-            "d) Niestety dzisiaj mnie nie ma w pracy.",
+            "a) To dość pilne.",
+            "b) Przepraszam, że przeszkadzam.",
+            "c) Niestety dzisiaj mnie nie ma w pracy.",
+            "d) Spokojnie, to się często zdarza.",
             "e) Nie wiem, co robić.",
-            "f) Przepraszam, że przeszkadzam.",
-            "g) To dość pilne.",
-            "h) Spokojnie, to się często zdarza.",
+            "f) Czy pan Piotr jest w biurze?",
+            "g) Dzwoń, jeśli będzie jeszcze jakiś problem.",
+            "h) Nic nie wyłączaj.",
             "i) To znaczy, że jest jakiś błąd.",
-            "j) Czy pan Piotr jest w biurze?"
+            "j) Bardzo ci dziękuję za pomoc."
           ],
           "explanation": "Na koniec Kuba zachęca do kolejnego telefonu, gdyby były nowe problemy. „Niestety dzisiaj mnie nie ma w pracy” zaprzeczałoby całej rozmowie.",
           "grammar_point": "slownictwo"
@@ -795,8 +908,8 @@
           "id": "el2-2",
           "answer": "b) w sprawie",
           "options": [
-            "a) o sprawie",
             "c) w sprawę",
+            "a) o sprawie",
             "b) w sprawie"
           ],
           "explanation": "Formuła „Piszę w sprawie + dopełniacz” otwiera półoficjalny list. Pozostałe wyrażenia nie są używane.",
@@ -850,9 +963,9 @@
           "id": "el2-7",
           "answer": "c) wdzięczna",
           "options": [
-            "a) zadowolona",
+            "b) miła",
             "c) wdzięczna",
-            "b) miła"
+            "a) zadowolona"
           ],
           "explanation": "„Być wdzięcznym za coś” to stała formuła w liście z prośbą. „Zadowolona” łączy się z „z”, a „miła” nie pasuje do tego zdania.",
           "grammar_point": "rejestr-formalny"
@@ -883,8 +996,8 @@
           "id": "el2-10",
           "answer": "c) Z poważaniem",
           "options": [
-            "a) Cześć",
             "b) Buziaki",
+            "a) Cześć",
             "c) Z poważaniem"
           ],
           "explanation": "Półoficjalny list kończymy „Z poważaniem”. „Cześć” i „Buziaki” są potoczne.",

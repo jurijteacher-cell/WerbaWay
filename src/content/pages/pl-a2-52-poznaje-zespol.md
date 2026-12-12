@@ -103,13 +103,13 @@ Słownictwo — karty
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-Zaimki <i>ja, ty, on, ona…</i> zmieniają formę jak rzeczowniki. Dziś trzy pytania: <b>kogo?</b>, <b>komu?</b> i forma <b>po przyimku</b>.
+Zaimki <i>ja, ty, on, ona, ono…</i> zmieniają formę jak rzeczowniki. Dziś trzy pytania: <b>kogo?</b>, <b>komu?</b> i forma <b>po przyimku</b>.
 
-<b>Znam go.</b>   ·   <b>Pomagam mu.</b>   ·   <b>Idę z nim.</b>
+<b>Znam go.</b>   ·   <b>Lubię je</b> (biuro).   ·   <b>Pomagam mu.</b>   ·   <b>Idę z nim.</b>
 
 </div></aside>
 
-### 🙋 Kogo? — ja, ty, on, ona
+### 🙋 Kogo? — ja, ty, on, ona, ono
 
 | Kto? | Kogo? | Przykład |
 | --- | --- | --- |
@@ -117,8 +117,11 @@ Zaimki <i>ja, ty, on, ona…</i> zmieniają formę jak rzeczowniki. Dziś trzy p
 | ty | <b>cię</b> | Szef <b>cię</b> szuka. |
 | on | <b>go</b> | Znam <b>go</b> od roku. |
 | ona | <b>ją</b> | Lubię <b>ją</b>. |
+| ono | <b>je</b> | Nowe biuro? Lubię <b>je</b>. |
 
 📌 Kogo? — po czasownikach <i>znać, lubić, widzieć, słyszeć, pytać, zapraszać</i>.
+
+📌 <i>Ono</i> = rzeczownik rodzaju nijakiego, zwykle na <b>-o, -e, -ę</b>: <i>biuro, okno, dziecko, zdjęcie, imię</i>. <i>Biuro? Lubię <b>je</b>. Dziecko? Widzę <b>je</b>.</i>
 
 ### 👥 Kogo? — my, wy, oni, one
 
@@ -145,11 +148,14 @@ Zaimki <i>ja, ty, on, ona…</i> zmieniają formę jak rzeczowniki. Dziś trzy p
 | ty | <b>ci</b> | wy | <b>wam</b> |
 | on | <b>mu</b> | oni | <b>im</b> |
 | ona | <b>jej</b> | one | <b>im</b> |
+| ono | <b>mu</b> |  |  |
 
 📌 Komu? — po <i>pomóc, pokazać, dać, powiedzieć</i>: <i>Możesz mi pomóc? Tomek pokazuje jej biuro.</i>
 
+📌 <i>On</i> i <i>ono</i> mają w celowniku tę samą formę: <i>Pomagam Kubie → pomagam <b>mu</b>. Daję dziecku cukierka → daję <b>mu</b> cukierka.</i>
+
 <embed source="https://werba-way.vercel.app/embed/pl-a2-52-poznaje-zespol/grammar?blocks=g1">
-1. Kogo? Komu? Kogo nie ma?
+1. Kogo? Komu?
 </embed>
 
 ### 🔍 Krótka czy długa forma?
@@ -167,14 +173,15 @@ Zaimki <i>ja, ty, on, ona…</i> zmieniają formę jak rzeczowniki. Dziś trzy p
 | Tak | Nie |
 | --- | --- |
 | Widzę <b>ją</b>. | Nie widzę <b>jej</b>. |
+| Biuro? Widzę <b>je</b>. | Nie widzę <b>go</b>. |
 | Koleżanki? Widzę <b>je</b>. | Nie widzę <b>ich</b>. |
 | Znam <b>go</b>. | Nie znam <b>go</b>. |
 | Jest w biurze. | Nie ma <b>go</b> w biurze. |
 
-📌 Po <i>nie</i> jest dopełniacz. W zaimkach zmienia się tylko <i>ona</i>: ją → <b>jej</b> i <i>one</i>: je → <b>ich</b>.
+📌 Po <i>nie</i> jest dopełniacz. W zaimkach zmieniają się tylko <i>ona</i>: ją → <b>jej</b>, <i>ono</i>: je → <b>go</b> i <i>one</i>: je → <b>ich</b>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-52-poznaje-zespol/grammar?blocks=g2">
-2. Rzeczownik czy zaimek?
+2. Rzeczownik, zaimek, nie
 </embed>
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
@@ -183,11 +190,17 @@ Zaimki <i>ja, ty, on, ona…</i> zmieniają formę jak rzeczowniki. Dziś trzy p
 
 </div></aside>
 
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
+
+<b>Пастка:</b> «вікно? Я його бачу» → ✓ <i>widzę <b>je</b></i> (не ✗ <i>widzę go</i>). Для <i>ono</i> (<i>biuro, okno, dziecko</i>) українське «його» = <i>je</i>; <i>go</i> — лише після <i>nie</i>: <i>nie widzę <b>go</b></i>.
+
+</div></aside>
+
 ### 📌 Ściąga: porcja 1
 
-- Kogo? — <i>mnie, cię, go, ją, nas, was, ich / je</i>.
-- Komu? — <i>mi, ci, mu, jej, nam, wam, im</i>.
-- Po <i>nie</i>: <i>ją → jej</i>, <i>je → ich</i>. Akcent — długa forma: <i>jego, ciebie, mnie</i>.
+- Kogo? — <i>mnie, cię, go, ją, je (ono), nas, was, ich / je</i>.
+- Komu? — <i>mi, ci, mu (on i ono), jej, nam, wam, im</i>.
+- Po <i>nie</i>: <i>ją → jej</i>, <i>je → go</i> (ono), <i>je → ich</i> (one). Akcent — długa forma: <i>jego, ciebie, mnie</i>.
 
 ---
 
@@ -199,11 +212,14 @@ Zaimki <i>ja, ty, on, ona…</i> zmieniają formę jak rzeczowniki. Dziś trzy p
 | --- | --- | --- |
 | on | go, mu | do <b>niego</b>, z <b>nim</b> |
 | ona | ją, jej | do <b>niej</b>, z <b>nią</b> |
+| ono | je, mu | do <b>niego</b>, z <b>nim</b>, na <b>nie</b> |
 | oni, one | ich, je, im | do <b>nich</b>, z <b>nimi</b> |
 | ja | mnie, mi | do <b>mnie</b>, u <b>mnie</b> |
 | ty | cię, ci | do <b>ciebie</b>, z <b>tobą</b> |
 
-📌 Po przyimku <i>on, ona, oni, one</i> dostają <b>n-</b>: nie „dla go”, tylko <b>dla niego</b>.
+📌 Po przyimku <i>on, ona, ono, oni, one</i> dostają <b>n-</b>: nie „dla go”, tylko <b>dla niego</b>.
+
+📌 <i>Ono</i> po przyimku wygląda jak <i>on</i> (<i>do niego, z nim</i>). Inaczej tylko na pytanie kogo? co?: <i>czekam na dziecko → czekam <b>na nie</b></i>.
 
 ### ⚠️ Wyjątki: ze mną, ode mnie
 
@@ -248,7 +264,7 @@ Zaimki <i>ja, ty, on, ona…</i> zmieniają formę jak rzeczowniki. Dziś trzy p
 
 ### 📌 Ściąga: porcja 2
 
-- Po przyimku <i>on, ona, oni</i> dostają <b>n-</b>: <i>do niego, z nią, dla nich</i>.
+- Po przyimku <i>on, ona, ono, oni</i> dostają <b>n-</b>: <i>do niego, z nią, dla nich</i>; <i>ono</i>: <i>do niego, z nim, na nie</i>.
 - <i>ze mną, ode mnie, beze mnie</i>.
 - <i>pan</i>: pana, panu, panem; <i>pani</i>: pani, panią.
 
