@@ -19,6 +19,36 @@ function localeHeaders(request: NextRequest) {
   return headers;
 }
 
+const AUTH_COOKIE_RE = /^sb-.+-auth-token/;
+
+/** Куки сесії Supabase (з усіма чанками .0, .1…), значення яких не розкодовується в UTF-8. */
+function findBrokenAuthCookies(request: NextRequest): string[] {
+  const groups = new Map<string, { name: string; idx: number; value: string }[]>();
+  for (const c of request.cookies.getAll()) {
+    if (!AUTH_COOKIE_RE.test(c.name)) continue;
+    const m = c.name.match(/^(.*)\.(\d+)$/);
+    const base = m ? m[1] : c.name;
+    const list = groups.get(base) ?? [];
+    list.push({ name: c.name, idx: m ? Number(m[2]) : -1, value: c.value });
+    groups.set(base, list);
+  }
+  const broken: string[] = [];
+  for (const list of groups.values()) {
+    list.sort((a, b) => a.idx - b.idx);
+    const whole = list.map((x) => x.value).join('');
+    if (!whole.startsWith('base64-')) continue;
+    try {
+      const b64 = whole.slice(7).replace(/-/g, '+').replace(/_/g, '/');
+      const bin = atob(b64 + '='.repeat((4 - (b64.length % 4)) % 4));
+      const bytes = Uint8Array.from(bin, (ch) => ch.charCodeAt(0));
+      JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(bytes));
+    } catch {
+      broken.push(...list.map((x) => x.name));
+    }
+  }
+  return broken;
+}
+
 const PROTECTED_PREFIXES = ['/lessons', '/lectures', '/teacher', '/dashboard', '/learn', '/words', '/grammar'];
 
 /** Public surfaces opened from Notion iframes — no auth, no Supabase round-trip. */
@@ -38,7 +68,7 @@ export async function middleware(request: NextRequest) {
   // Для залогіненого (є кука сесії) префетч не перевіряємо: справжній перехід піде повним запитом
   // через цей же middleware, а сторінки з приватними даними перевіряють користувача самі.
   const isPrefetch = request.headers.get('next-router-prefetch') === '1' || request.headers.get('purpose') === 'prefetch';
-  if (isPrefetch && path !== '/' && request.cookies.getAll().some((c) => /^sb-.+-auth-token/.test(c.name))) {
+  if (isPrefetch && path !== '/' && request.cookies.getAll().some((c) => AUTH_COOKIE_RE.test(c.name))) {
     return response;
   }
 
@@ -54,6 +84,22 @@ export async function middleware(request: NextRequest) {
     }
     return response;
   }
+
+  // Битa кука сесії (обірвався інтернет посеред запису chunked-куки) валить @supabase/ssr
+  // «Invalid UTF-8 sequence» не лише в getUser(), а й у фоновій ініціалізації клієнта — try/catch
+  // це не ловить, і весь сайт віддає 500 MIDDLEWARE_INVOCATION_FAILED. Тому перевіряємо куки
+  // ДО створення клієнта: биті стираємо і в браузері, і в запиті далі до сторінки → учень гість.
+  const badAuthCookies = findBrokenAuthCookies(request);
+  if (badAuthCookies.length) {
+    console.error('[middleware] broken auth cookie, clearing:', badAuthCookies.join(', '));
+    badAuthCookies.forEach((name) => request.cookies.delete(name));
+    headers.set('cookie', request.cookies.toString());
+    response = NextResponse.next({ request: { headers } });
+  }
+  const clearBadCookies = (res: NextResponse) => {
+    badAuthCookies.forEach((name) => res.cookies.set({ name, value: '', path: '/', maxAge: 0 }));
+    return res;
+  };
 
   const supabase = createServerClient(
     supabaseUrl,
@@ -77,9 +123,14 @@ export async function middleware(request: NextRequest) {
     }
   );
 
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
+  let user: Awaited<ReturnType<typeof supabase.auth.getUser>>['data']['user'] = null;
+  try {
+    const { data } = await supabase.auth.getUser();
+    user = data.user;
+  } catch (err) {
+    // Supabase недоступний чи інший збій — сторінка відкривається як для гостя, а не 500
+    console.error('[middleware] getUser failed:', err);
+  }
 
   // Content-queue notebook lessons are public (LMS + Playwright)
   const isPublicQueueLesson = /^\/lessons\/pl-/.test(path);
@@ -93,7 +144,7 @@ export async function middleware(request: NextRequest) {
     const next = user ? NextResponse.redirect(url) : NextResponse.rewrite(url, { request: { headers } });
     // оновлені куки сесії (refresh) мають дійти до браузера й тут
     response.cookies.getAll().forEach((c) => next.cookies.set(c));
-    return next;
+    return clearBadCookies(next);
   }
 
   // Гість за публічним посиланням: стала «особистість» браузера на рік. Потрібна, щоб викладач
@@ -119,10 +170,10 @@ export async function middleware(request: NextRequest) {
     const url = request.nextUrl.clone();
     url.pathname = '/login';
     url.searchParams.set('next', path);
-    return NextResponse.redirect(url);
+    return clearBadCookies(NextResponse.redirect(url));
   }
 
-  return response;
+  return clearBadCookies(response);
 }
 
 export const config = {
