@@ -1,0 +1,1029 @@
+{
+  "lesson_id": "pl-ksieg-08-e-mail-do-klienta-i-urzedu",
+  "exercise_type": "fill-in-blank",
+  "title": "Tryb przypuszczający — tekst i gramatyka",
+  "instruction": "Zadania do tekstu, słowa, trzy porcje gramatyki, ćwiczenie zbiorcze i elementy języka.",
+  "estimated_minutes": 30,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "Tekst 1. Ułóż w kolejności",
+      "instruction": "Co było najpierw, a co potem? Klikaj zdania po kolei.",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Halina zauważyła, że od dwóch tygodni nie ma dokumentów od pana Adama.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Halina napisała pierwsze, za ostre zdanie i je skasowała.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Halina poprosiła o faktury kosztowe za grudzień.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "Halina napisała, że czeka na ewidencję czasu pracy od pani Ewy.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "Halina zapytała o nowych pracowników w przyszłym roku.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "prompt": "Halina przypomniała, że 24 grudnia biuro będzie nieczynne.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-7",
+          "prompt": "Pan Adam odpowiedział po godzinie.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Tekst 2. Streszczenie",
+      "instruction": "Wpisz brakujące słowa. W nawiasie podpowiedź.",
+      "text": "Halina pisze do pana Adama, bo od dwóch tygodni nie {t2-1} (przyjść) żadne dokumenty. Zaczyna od zwrotu „Szanowny Panie {t2-2}”. Pyta, czy pan Adam {t2-3} (móc) przesłać faktury do 5 stycznia. Pisze, że {t2-4} (być) wdzięczna, gdyby pani Ewa przygotowała ewidencję czasu pracy. Bez ewidencji nie przygotuje {t2-5} płac. Przypomina, że 24 grudnia biuro będzie {t2-6}. Listę brakujących dokumentów wysyła w {t2-7}. Pan Adam odpowiada mniej oficjalnie i kończy e-mail słowem „{t2-8}”.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "przyszły",
+          "hint": "przyjść, przeszły, oni",
+          "grammar_point": "czytanie",
+          "explanation": "Dokumenty (one) — przyszły."
+        },
+        {
+          "id": "t2-2",
+          "answer": "Prezesie",
+          "hint": "tytuł w wołaczu",
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Pan Adam jest prezesem: Szanowny Panie Prezesie (wołacz)."
+        },
+        {
+          "id": "t2-3",
+          "answer": "mógłby",
+          "hint": "móc, tryb przypuszczający",
+          "grammar_point": "przypuszczajacy-formy",
+          "explanation": "Czy mógłby Pan…? — pan Adam = 3. osoba, mężczyzna."
+        },
+        {
+          "id": "t2-4",
+          "answer": "byłaby",
+          "hint": "być, ona",
+          "grammar_point": "przypuszczajacy-formy",
+          "explanation": "Halina (ona) — byłaby wdzięczna; w e-mailu: byłabym."
+        },
+        {
+          "id": "t2-5",
+          "answer": "listy",
+          "hint": "lista, dopełniacz",
+          "grammar_point": "czytanie",
+          "explanation": "Nie przygotuje (czego?) listy płac — po negacji dopełniacz."
+        },
+        {
+          "id": "t2-6",
+          "answer": "nieczynne",
+          "hint": "biuro nie pracuje",
+          "accept": [
+            "zamknięte"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Biuro będzie nieczynne (zamknięte), bo Wigilia jest dniem wolnym."
+        },
+        {
+          "id": "t2-7",
+          "answer": "załączniku",
+          "hint": "plik przy e-mailu",
+          "grammar_point": "rejestr-formalny",
+          "explanation": "W załączniku przesyłam…"
+        },
+        {
+          "id": "t2-8",
+          "answer": "Pozdrawiam",
+          "hint": "półoficjalne zakończenie",
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Pan Adam pisze krótko: „Pozdrawiam, Adam”."
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "exercise_type": "matching",
+      "title": "1. Słowa z e-maili",
+      "instruction": "Kliknij słowo po lewej, a potem jego opis po prawej.",
+      "items": [
+        {
+          "id": "g1-1",
+          "left": "w załączniku",
+          "right": "w pliku dołączonym do wiadomości",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-2",
+          "left": "z góry dziękuję",
+          "right": "dziękuję, zanim ktoś coś dla mnie zrobi",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-3",
+          "left": "temat wiadomości",
+          "right": "krótki opis sprawy nad treścią e-maila",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-4",
+          "left": "faktura kosztowa",
+          "right": "dokument zakupu, który firma wlicza w koszty",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-5",
+          "left": "ewidencja czasu pracy",
+          "right": "zapis godzin i dni pracy każdego pracownika",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-6",
+          "left": "zaświadczenie o niezaleganiu",
+          "right": "dokument, że firma nie ma długów w podatkach",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-7",
+          "left": "potwierdzić odbiór",
+          "right": "napisać, że wiadomość albo dokument doszły",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "exercise_type": "fill-in-blank",
+      "title": "2. Chciałabym czy chciałbym? Wybierz formę",
+      "instruction": "Kto mówi? Kobieta czy mężczyzna, jedna osoba czy kilka? Wybierz formę.",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "Halina: „___ poprosić Pana o pomoc.”",
+          "answer": "Chciałabym",
+          "options": [
+            "Chciałabym",
+            "Chciałbym",
+            "Chciałaby"
+          ],
+          "grammar_point": "przypuszczajacy-formy",
+          "explanation": "Halina = ja, kobieta: chciała + by + m."
+        },
+        {
+          "id": "g2-2",
+          "text": "Pan Adam: „___ wiedzieć, ile to potrwa.”",
+          "answer": "Chciałbym",
+          "options": [
+            "Chciałbym",
+            "Chciałbyś",
+            "Chciałabym"
+          ],
+          "grammar_point": "przypuszczajacy-formy",
+          "explanation": "Pan Adam = ja, mężczyzna: chciał + by + m."
+        },
+        {
+          "id": "g2-3",
+          "text": "Halina do koleżanki z biura: „Asiu, ___ mi pomóc z fakturami?”",
+          "answer": "mogłabyś",
+          "options": [
+            "mogłabym",
+            "mogłabyś",
+            "mogłaby"
+          ],
+          "grammar_point": "przypuszczajacy-formy",
+          "explanation": "Ty (koleżanka): mogła + by + ś."
+        },
+        {
+          "id": "g2-4",
+          "text": "Halina o sobie i pani Ewie: „___ skończyć listę płac w piątek.”",
+          "answer": "Mogłybyśmy",
+          "options": [
+            "Moglibyśmy",
+            "Mogłybyśmy",
+            "Mogłyby"
+          ],
+          "grammar_point": "przypuszczajacy-formy",
+          "explanation": "My = same kobiety → forma na -ły: mogły + by + śmy."
+        },
+        {
+          "id": "g2-5",
+          "text": "„Pan Adam i pani Ewa ___ przyjść do biura we wtorek.”",
+          "answer": "mogliby",
+          "options": [
+            "moglibyście",
+            "mogłyby",
+            "mogliby"
+          ],
+          "grammar_point": "przypuszczajacy-formy",
+          "explanation": "W grupie jest mężczyzna → forma męskoosobowa na -li: mogli + by."
+        },
+        {
+          "id": "g2-6",
+          "text": "Pan Oleh: „Chętnie ___ jutro wcześniej.”",
+          "answer": "przyszedłbym",
+          "options": [
+            "przyszedłbyś",
+            "przyszłbym",
+            "przyszedłbym"
+          ],
+          "grammar_point": "przypuszczajacy-formy",
+          "explanation": "Forma z czasu przeszłego: przyszedł → przyszedłbym."
+        },
+        {
+          "id": "g2-7",
+          "text": "Pani Iwona: „___ urlop w styczniu, ale nie mam zastępstwa.”",
+          "answer": "Wzięłabym",
+          "options": [
+            "Wzięłbym",
+            "Wzięłabym",
+            "Wziąłabym"
+          ],
+          "grammar_point": "przypuszczajacy-formy",
+          "explanation": "Czas przeszły: wzięła (ona) → wzięłabym; wziął (on) → wziąłbym."
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "exercise_type": "fill-in-blank",
+      "title": "3. Utwórz formę trybu przypuszczającego",
+      "instruction": "Wpisz czasownik z nawiasu w trybie przypuszczającym. Uważaj na osobę i rodzaj.",
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "Halina: „Bez tej faktury nie ___ w stanie zamknąć miesiąca.” (być)",
+          "answer": "byłabym",
+          "grammar_point": "przypuszczajacy-formy",
+          "explanation": "Ja, kobieta: była + by + m."
+        },
+        {
+          "id": "g3-2",
+          "text": "Czy ___ pan zadzwonić po południu? (móc)",
+          "answer": "mógłby",
+          "grammar_point": "przypuszczajacy-formy",
+          "explanation": "Pan = 3. osoba, mężczyzna: mógł + by."
+        },
+        {
+          "id": "g3-3",
+          "text": "Z nowym pracownikiem pan Adam i pani Marta ___ więcej czasu. (mieć)",
+          "answer": "mieliby",
+          "grammar_point": "przypuszczajacy-formy",
+          "explanation": "Oni (jest mężczyzna) → mieli + by."
+        },
+        {
+          "id": "g3-4",
+          "text": "Halina i pani Iwona: „Bez faktur ___ przesunąć termin.” (musieć)",
+          "answer": "musiałybyśmy",
+          "grammar_point": "przypuszczajacy-formy",
+          "explanation": "My = dwie kobiety → musiały + by + śmy."
+        },
+        {
+          "id": "g3-5",
+          "text": "Pan Tomasz: „___ dostać fakturę e-mailem.” (woleć)",
+          "answer": "Wolałbym",
+          "grammar_point": "przypuszczajacy-formy",
+          "explanation": "Ja, mężczyzna: wolał + by + m."
+        },
+        {
+          "id": "g3-6",
+          "text": "Pani Iwona do Haliny: „Na moim miejscu ___ do klienta czy zadzwoniła?” (napisać)",
+          "answer": "napisałabyś",
+          "grammar_point": "przypuszczajacy-formy",
+          "explanation": "Ty, kobieta: napisała + by + ś."
+        },
+        {
+          "id": "g3-7",
+          "text": "Halina do pani Ewy i pani Marty: „Czy ___ to do piątku?” (zrobić)",
+          "answer": "zrobiłybyście",
+          "grammar_point": "przypuszczajacy-formy",
+          "explanation": "Wy = dwie kobiety → zrobiły + by + ście."
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Czy mógłby Pan…? Grzeczna prośba",
+      "instruction": "Wybierz formę, która pasuje do adresata i do konstrukcji.",
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "Do pana Adama: „Czy ___ Pan przesłać faktury do 5 stycznia?”",
+          "answer": "mógłby",
+          "options": [
+            "mógłby",
+            "moglibyście",
+            "mógłbyś"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Pan + 3. osoba: Czy mógłby Pan…?"
+        },
+        {
+          "id": "g4-2",
+          "text": "Do pani Iwony: „Czy ___ Pani podpisać aneks do umowy?”",
+          "answer": "mogłaby",
+          "options": [
+            "mogłabyś",
+            "mogłaby",
+            "mógłby"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Pani + 3. osoba, kobieta: mogłaby."
+        },
+        {
+          "id": "g4-3",
+          "text": "Do firmy, nie wiesz, kto przeczyta: „Czy ___ Państwo potwierdzić odbiór?”",
+          "answer": "mogliby",
+          "options": [
+            "mógłby",
+            "moglibyście",
+            "mogliby"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Państwo + 3. osoba liczby mnogiej, forma męskoosobowa: mogliby."
+        },
+        {
+          "id": "g4-4",
+          "text": "„Byłabym wdzięczna, gdyby Pan ___ dokumenty do piątku.”",
+          "answer": "przesłał",
+          "options": [
+            "przesłał",
+            "prześle",
+            "przesłałby"
+          ],
+          "grammar_point": "by-ruchome",
+          "explanation": "Gdyby + forma na -ł; „by” już jest w gdyby, więc nie: przesłałby."
+        },
+        {
+          "id": "g4-5",
+          "text": "„Byłabym wdzięczna ___ szybką odpowiedź.”",
+          "answer": "za",
+          "options": [
+            "o",
+            "za",
+            "na"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Wdzięczna za + biernik: za odpowiedź."
+        },
+        {
+          "id": "g4-6",
+          "text": "„Uprzejmie proszę ___ wydanie zaświadczenia.”",
+          "answer": "o",
+          "options": [
+            "za",
+            "na",
+            "o"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Prosić o + biernik: proszę o wydanie."
+        },
+        {
+          "id": "g4-7",
+          "text": "„Czy Pan ___ zadzwonić jutro?” = „Czy mógłby Pan zadzwonić jutro?”",
+          "answer": "mógłby",
+          "options": [
+            "może by",
+            "mógł",
+            "mógłby"
+          ],
+          "grammar_point": "by-ruchome",
+          "explanation": "„By” może stać po Pan: Czy Pan mógłby…? Bez by (mógł) to czas przeszły."
+        },
+        {
+          "id": "g4-8",
+          "text": "„Gdyby ___ Pan pytania, proszę o telefon.”",
+          "answer": "miał",
+          "options": [
+            "miałby",
+            "miał",
+            "ma"
+          ],
+          "grammar_point": "by-ruchome",
+          "explanation": "Gdyby + forma na -ł: gdyby Pan miał."
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "exercise_type": "sentence-building",
+      "title": "5. Napisz to grzeczniej",
+      "instruction": "Ułóż grzeczniejszą wersję zdania. Klikaj słowa w kolejności.",
+      "items": [
+        {
+          "id": "g5-1",
+          "prompt": "Do pana: „Proszę przesłać fakturę.” → uprzejmie, pytaniem",
+          "answer": "Czy mógłby Pan przesłać fakturę?",
+          "words": [
+            "Czy",
+            "mógłby",
+            "Pan",
+            "przesłać",
+            "fakturę?"
+          ],
+          "accept": [
+            "Czy Pan mógłby przesłać fakturę?"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Czy mógłby Pan + bezokolicznik."
+        },
+        {
+          "id": "g5-2",
+          "prompt": "Halina: „Chcę zapytać o termin płatności.” → uprzejmiej",
+          "answer": "Chciałabym zapytać o termin płatności.",
+          "words": [
+            "Chciałabym",
+            "zapytać",
+            "o",
+            "termin",
+            "płatności."
+          ],
+          "accept": [
+            "O termin płatności chciałabym zapytać."
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Chcę → chciałabym (ja, kobieta)."
+        },
+        {
+          "id": "g5-3",
+          "prompt": "Halina: „Proszę o odpowiedź do piątku.” → bardzo uprzejmie",
+          "answer": "Byłabym wdzięczna za odpowiedź do piątku.",
+          "words": [
+            "Byłabym",
+            "wdzięczna",
+            "za",
+            "odpowiedź",
+            "do",
+            "piątku."
+          ],
+          "accept": [
+            "Do piątku byłabym wdzięczna za odpowiedź."
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Byłabym wdzięczna za + biernik."
+        },
+        {
+          "id": "g5-4",
+          "prompt": "Do firmy: „Proszę potwierdzić odbiór.” → uprzejmie, pytaniem",
+          "answer": "Czy mogliby Państwo potwierdzić odbiór?",
+          "words": [
+            "Czy",
+            "mogliby",
+            "Państwo",
+            "potwierdzić",
+            "odbiór?"
+          ],
+          "accept": [
+            "Czy Państwo mogliby potwierdzić odbiór?"
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Państwo + mogliby."
+        },
+        {
+          "id": "g5-5",
+          "prompt": "Halina do pana Adama: „Niech pani Ewa przygotuje ewidencję.” → bardzo uprzejmie",
+          "answer": "Byłabym wdzięczna, gdyby pani Ewa przygotowała ewidencję.",
+          "words": [
+            "Byłabym",
+            "wdzięczna,",
+            "gdyby",
+            "pani",
+            "Ewa",
+            "przygotowała",
+            "ewidencję."
+          ],
+          "accept": [
+            "Byłabym wdzięczna, gdyby ewidencję przygotowała pani Ewa."
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Byłabym wdzięczna, gdyby + forma na -ł: przygotowała."
+        },
+        {
+          "id": "g5-6",
+          "prompt": "Do urzędu: „Proszę wydać zaświadczenie.” → oficjalnie",
+          "answer": "Uprzejmie proszę o wydanie zaświadczenia.",
+          "words": [
+            "Uprzejmie",
+            "proszę",
+            "o",
+            "wydanie",
+            "zaświadczenia."
+          ],
+          "accept": [
+            "Proszę uprzejmie o wydanie zaświadczenia."
+          ],
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Uprzejmie proszę o + biernik (wydanie)."
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "exercise_type": "fill-in-blank",
+      "title": "6. E-mail formalny: wybierz zwrot",
+      "instruction": "Wybierz zwrot, który pasuje do adresata.",
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "E-mail do urzędu, nie wiesz, kto przeczyta: „___,”",
+          "answer": "Szanowni Państwo",
+          "options": [
+            "Witam",
+            "Szanowni Państwo",
+            "Szanowny Panie Kowalski"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Do instytucji: Szanowni Państwo. Nazwiska w zwrocie nie używamy; „Witam” wielu uważa za nieuprzejme."
+        },
+        {
+          "id": "g6-2",
+          "text": "E-mail do prezesa firmy-klienta: „Szanowny Panie ___,”",
+          "answer": "Prezesie",
+          "options": [
+            "Nowak",
+            "Prezes",
+            "Prezesie"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Tytuł w wołaczu: Panie Prezesie. Nazwisko — nie."
+        },
+        {
+          "id": "g6-3",
+          "text": "E-mail do dyrektorki szkoły: „Szanowna Pani ___,”",
+          "answer": "Dyrektor",
+          "options": [
+            "Dyrektor",
+            "Dyrektorko",
+            "Dyrektorze"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Szanowna Pani Dyrektor — żeński tytuł się nie odmienia."
+        },
+        {
+          "id": "g6-4",
+          "text": "Koniec e-maila do urzędu: „___”",
+          "answer": "Z poważaniem",
+          "options": [
+            "Pozdrawiam",
+            "Do zobaczenia",
+            "Z poważaniem"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Do urzędu: Z poważaniem albo Z wyrazami szacunku."
+        },
+        {
+          "id": "g6-5",
+          "text": "Do pani Iwony, którą dobrze znasz: „___, przesyłam listę dokumentów.”",
+          "answer": "Pani Iwono",
+          "options": [
+            "Pani Iwono",
+            "Szanowna Pani Iwona",
+            "Iwona"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Półoficjalnie: Pani + imię w wołaczu."
+        },
+        {
+          "id": "g6-6",
+          "text": "„W ___ przesyłam fakturę za grudzień.”",
+          "answer": "załączniku",
+          "options": [
+            "dołączeniu",
+            "załączniku",
+            "dodatku"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "W załączniku = w pliku przy e-mailu. „W dodatku” znaczy „do tego”."
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "exercise_type": "sentence-building",
+      "title": "7. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "items": [
+        {
+          "id": "g7-1",
+          "prompt": "Ja by chciała zapytać o termin płatności.",
+          "answer": "Chciałabym zapytać o termin płatności.",
+          "accept": [
+            "Ja chciałabym zapytać o termin płatności."
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "Osoba jest w końcówce: chciała + by + m."
+        },
+        {
+          "id": "g7-2",
+          "prompt": "Pani Iwono, czy moglibyście przesłać mi fakturę?",
+          "answer": "Pani Iwono, czy mogłaby Pani przesłać mi fakturę?",
+          "accept": [
+            "Pani Iwono, czy mogłaby mi Pani przesłać fakturę?",
+            "Pani Iwono, czy Pani mogłaby przesłać mi fakturę?",
+            "Pani Iwono, czy może Pani przesłać mi fakturę?",
+            "Pani Iwono, czy mogłaby Pani mi przesłać fakturę?"
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "Do jednej osoby: Pani + 3. osoba (mogłaby Pani), nie „wy”."
+        },
+        {
+          "id": "g7-3",
+          "prompt": "Szanowny Panie Kowalski, dziękuję za odpowiedź.",
+          "answer": "Szanowny Panie, dziękuję za odpowiedź.",
+          "accept": [
+            "Szanowny Panie Prezesie, dziękuję za odpowiedź."
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "W zwrocie nie używamy nazwiska."
+        },
+        {
+          "id": "g7-4",
+          "prompt": "W dodatku przesyłam skan umowy.",
+          "answer": "W załączniku przesyłam skan umowy.",
+          "accept": [
+            "W załączeniu przesyłam skan umowy."
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "„W dodatku” = do tego; plik przy e-mailu to załącznik."
+        },
+        {
+          "id": "g7-5",
+          "prompt": "Byłabym wdzięczna, gdyby Pan przyśle dokumenty do piątku.",
+          "answer": "Byłabym wdzięczna, gdyby Pan przysłał dokumenty do piątku.",
+          "accept": [
+            "Byłabym wdzięczna, gdyby Pan przysłał do piątku dokumenty."
+          ],
+          "grammar_point": "by-ruchome",
+          "explanation": "Po gdyby — forma na -ł: przysłał."
+        },
+        {
+          "id": "g7-6",
+          "prompt": "Gdyby brakowałoby danych, proszę o telefon.",
+          "answer": "Gdyby brakowało danych, proszę o telefon.",
+          "accept": [
+            "Proszę o telefon, gdyby brakowało danych.",
+            "Gdyby brakowało jakichś danych, proszę o telefon."
+          ],
+          "grammar_point": "by-ruchome",
+          "explanation": "„By” jest już w gdyby — czasownik bez drugiego by."
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "exercise_type": "cloze-text",
+      "title": "Ćwiczenie zbiorcze: e-mail Haliny do pana Tomasza",
+      "instruction": "Wszystko razem: tryb przypuszczający, grzeczna prośba, zwroty z e-maili — i formy z poprzednich lekcji. Wpisz brakujące słowa.",
+      "text": "Panie Tomaszu,\n\npan Oleh {gz-1} (zapytać) mnie wczoraj, czy jego zaświadczenie o zarobkach zostało już {gz-2} (wysłać) do banku. Odpowiedziałam, że jeszcze nie, bo brakuje Pana podpisu. {gz-3} (chcieć — ja) więc prosić, żeby podpisał Pan dokument do piątku. Czy {gz-4} (móc) Pan też przesłać mi wyciąg bankowy za listopad? {gz-5} (być — ja) wdzięczna, gdyby Pan {gz-6} (znaleźć) na to chwilę jeszcze w tym tygodniu. W {gz-7} przesyłam zaświadczenie do podpisu.\n\n{gz-8} pozdrowienia\nHalina",
+      "items": [
+        {
+          "id": "gz-1",
+          "answer": "zapytał",
+          "hint": "zapytać, przeszły",
+          "grammar_point": "mowa-zalezna",
+          "explanation": "Pan Oleh (on) zapytał, czy… — mowa zależna z lekcji 7."
+        },
+        {
+          "id": "gz-2",
+          "answer": "wysłane",
+          "hint": "wysłać, strona bierna",
+          "grammar_point": "bierna-byc-zostac",
+          "explanation": "Zaświadczenie (n.) zostało wysłane — strona bierna z lekcji 6."
+        },
+        {
+          "id": "gz-3",
+          "answer": "Chciałabym",
+          "hint": "ja, kobieta",
+          "grammar_point": "przypuszczajacy-formy",
+          "explanation": "Halina: chciała + by + m."
+        },
+        {
+          "id": "gz-4",
+          "answer": "mógłby",
+          "hint": "Pan",
+          "grammar_point": "warunkowy-prosby",
+          "explanation": "Czy mógłby Pan…? — Pan + 3. osoba."
+        },
+        {
+          "id": "gz-5",
+          "answer": "Byłabym",
+          "hint": "ja, kobieta",
+          "grammar_point": "przypuszczajacy-formy",
+          "explanation": "Byłabym wdzięczna…"
+        },
+        {
+          "id": "gz-6",
+          "answer": "znalazł",
+          "hint": "gdyby + forma na -ł",
+          "grammar_point": "by-ruchome",
+          "explanation": "Gdyby Pan znalazł — bez drugiego by."
+        },
+        {
+          "id": "gz-7",
+          "answer": "załączniku",
+          "hint": "plik przy e-mailu",
+          "grammar_point": "rejestr-formalny",
+          "explanation": "W załączniku przesyłam…"
+        },
+        {
+          "id": "gz-8",
+          "answer": "Łączę",
+          "hint": "półoficjalne zakończenie",
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Łączę pozdrowienia — do klienta, którego znamy."
+        }
+      ]
+    },
+    {
+      "block_id": "el1",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka: rozmowa telefoniczna",
+      "instruction": "Uzupełnij rozmowę. Dwie frazy z listy nie pasują nigdzie.",
+      "text": "— Pani Halino, tu Iwona. Przepraszam, {el1-1}?\n— Oczywiście. O co chodzi?\n— Bank prosi o zaświadczenie z urzędu skarbowego, że nie mam zaległości w podatkach. Pytanie: {el1-2}?\n— Może pani. Najprościej przez e-Urząd Skarbowy, bo wtedy nie ma opłaty.\n— A gdybym złożyła wniosek na papierze?\n— Wtedy {el1-3}.\n— To wolę online. A {el1-4}?\n— Siedem dni od złożenia wniosku.\n— Świetnie. A gdybym pisała zwykłe pismo, jak zacząć? „Dzień dobry, potrzebuję zaświadczenia”?\n— Może być, ale wie pani, {el1-5}. Potem jedno zdanie: {el1-6}.\n— A na końcu „Pozdrawiam”?\n— Raczej nie: {el1-7}.\n— Dziękuję! I jeszcze jedno: {el1-8}?\n— Oczywiście, chętnie przeczytam.",
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "czy mogłaby mi pani pomóc w jednej sprawie",
+          "options": [
+            "do urzędu lepiej napisać Z poważaniem",
+            "czy mogłabym napisać do urzędu sama",
+            "czy mógłbyś mi pomóc w jednej sprawie",
+            "na pani miejscu zaczęłabym od zwrotu Szanowni Państwo",
+            "czy przeczytałaby pani mój tekst, zanim go wyślę",
+            "ile czasu urząd ma na odpowiedź",
+            "czy mogłaby mi pani pomóc w jednej sprawie",
+            "uprzejmie proszę o wydanie zaświadczenia o niezaleganiu",
+            "zapłaciłaby pani 21 złotych opłaty skarbowej",
+            "byłabym wdzięczna za fakturę korygującą"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Pani Iwona i Halina mówią sobie „pani” — prośba w 3. osobie: mogłaby pani."
+        },
+        {
+          "id": "el1-2",
+          "answer": "czy mogłabym napisać do urzędu sama",
+          "options": [
+            "do urzędu lepiej napisać Z poważaniem",
+            "czy mogłabym napisać do urzędu sama",
+            "czy mógłbyś mi pomóc w jednej sprawie",
+            "na pani miejscu zaczęłabym od zwrotu Szanowni Państwo",
+            "czy przeczytałaby pani mój tekst, zanim go wyślę",
+            "ile czasu urząd ma na odpowiedź",
+            "czy mogłaby mi pani pomóc w jednej sprawie",
+            "uprzejmie proszę o wydanie zaświadczenia o niezaleganiu",
+            "zapłaciłaby pani 21 złotych opłaty skarbowej",
+            "byłabym wdzięczna za fakturę korygującą"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Odpowiedź „Może pani” — Iwona pytała, czy może to zrobić sama."
+        },
+        {
+          "id": "el1-3",
+          "answer": "zapłaciłaby pani 21 złotych opłaty skarbowej",
+          "options": [
+            "do urzędu lepiej napisać Z poważaniem",
+            "czy mogłabym napisać do urzędu sama",
+            "czy mógłbyś mi pomóc w jednej sprawie",
+            "na pani miejscu zaczęłabym od zwrotu Szanowni Państwo",
+            "czy przeczytałaby pani mój tekst, zanim go wyślę",
+            "ile czasu urząd ma na odpowiedź",
+            "czy mogłaby mi pani pomóc w jednej sprawie",
+            "uprzejmie proszę o wydanie zaświadczenia o niezaleganiu",
+            "zapłaciłaby pani 21 złotych opłaty skarbowej",
+            "byłabym wdzięczna za fakturę korygującą"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Wniosek na papierze kosztuje 21 zł opłaty skarbowej; online opłaty nie ma."
+        },
+        {
+          "id": "el1-4",
+          "answer": "ile czasu urząd ma na odpowiedź",
+          "options": [
+            "do urzędu lepiej napisać Z poważaniem",
+            "czy mogłabym napisać do urzędu sama",
+            "czy mógłbyś mi pomóc w jednej sprawie",
+            "na pani miejscu zaczęłabym od zwrotu Szanowni Państwo",
+            "czy przeczytałaby pani mój tekst, zanim go wyślę",
+            "ile czasu urząd ma na odpowiedź",
+            "czy mogłaby mi pani pomóc w jednej sprawie",
+            "uprzejmie proszę o wydanie zaświadczenia o niezaleganiu",
+            "zapłaciłaby pani 21 złotych opłaty skarbowej",
+            "byłabym wdzięczna za fakturę korygującą"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Odpowiedź podaje czas: siedem dni."
+        },
+        {
+          "id": "el1-5",
+          "answer": "na pani miejscu zaczęłabym od zwrotu Szanowni Państwo",
+          "options": [
+            "do urzędu lepiej napisać Z poważaniem",
+            "czy mogłabym napisać do urzędu sama",
+            "czy mógłbyś mi pomóc w jednej sprawie",
+            "na pani miejscu zaczęłabym od zwrotu Szanowni Państwo",
+            "czy przeczytałaby pani mój tekst, zanim go wyślę",
+            "ile czasu urząd ma na odpowiedź",
+            "czy mogłaby mi pani pomóc w jednej sprawie",
+            "uprzejmie proszę o wydanie zaświadczenia o niezaleganiu",
+            "zapłaciłaby pani 21 złotych opłaty skarbowej",
+            "byłabym wdzięczna za fakturę korygującą"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Halina radzi oficjalny początek: Szanowni Państwo."
+        },
+        {
+          "id": "el1-6",
+          "answer": "uprzejmie proszę o wydanie zaświadczenia o niezaleganiu",
+          "options": [
+            "do urzędu lepiej napisać Z poważaniem",
+            "czy mogłabym napisać do urzędu sama",
+            "czy mógłbyś mi pomóc w jednej sprawie",
+            "na pani miejscu zaczęłabym od zwrotu Szanowni Państwo",
+            "czy przeczytałaby pani mój tekst, zanim go wyślę",
+            "ile czasu urząd ma na odpowiedź",
+            "czy mogłaby mi pani pomóc w jednej sprawie",
+            "uprzejmie proszę o wydanie zaświadczenia o niezaleganiu",
+            "zapłaciłaby pani 21 złotych opłaty skarbowej",
+            "byłabym wdzięczna za fakturę korygującą"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Jedno zdanie z prośbą — oficjalnie: uprzejmie proszę o…"
+        },
+        {
+          "id": "el1-7",
+          "answer": "do urzędu lepiej napisać Z poważaniem",
+          "options": [
+            "do urzędu lepiej napisać Z poważaniem",
+            "czy mogłabym napisać do urzędu sama",
+            "czy mógłbyś mi pomóc w jednej sprawie",
+            "na pani miejscu zaczęłabym od zwrotu Szanowni Państwo",
+            "czy przeczytałaby pani mój tekst, zanim go wyślę",
+            "ile czasu urząd ma na odpowiedź",
+            "czy mogłaby mi pani pomóc w jednej sprawie",
+            "uprzejmie proszę o wydanie zaświadczenia o niezaleganiu",
+            "zapłaciłaby pani 21 złotych opłaty skarbowej",
+            "byłabym wdzięczna za fakturę korygującą"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "„Pozdrawiam” jest za mało oficjalne do urzędu."
+        },
+        {
+          "id": "el1-8",
+          "answer": "czy przeczytałaby pani mój tekst, zanim go wyślę",
+          "options": [
+            "do urzędu lepiej napisać Z poważaniem",
+            "czy mogłabym napisać do urzędu sama",
+            "czy mógłbyś mi pomóc w jednej sprawie",
+            "na pani miejscu zaczęłabym od zwrotu Szanowni Państwo",
+            "czy przeczytałaby pani mój tekst, zanim go wyślę",
+            "ile czasu urząd ma na odpowiedź",
+            "czy mogłaby mi pani pomóc w jednej sprawie",
+            "uprzejmie proszę o wydanie zaświadczenia o niezaleganiu",
+            "zapłaciłaby pani 21 złotych opłaty skarbowej",
+            "byłabym wdzięczna za fakturę korygującą"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Odpowiedź „chętnie przeczytam” — Iwona prosiła o przeczytanie tekstu."
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka: pismo do urzędu skarbowego",
+      "instruction": "Wybierz formę, która pasuje do zdania.",
+      "text": "Szanowni Państwo,\n\n{el2-1} się z prośbą o wydanie zaświadczenia o niezaleganiu w podatkach. Zaświadczenie jest mi potrzebne do {el2-2} o kredyt na samochód dostawczy. Prowadzę jednoosobową działalność gospodarczą — kwiaciarnię we Wrocławiu.\n\n{el2-3} proszę o przesłanie zaświadczenia na moje konto w e-Urzędzie Skarbowym. Gdyby {el2-4} jakichś danych, {el2-5} wdzięczna za informację e-mailem albo telefonicznie. Bank czeka na dokumenty do końca miesiąca, dlatego {el2-6} zapytać, czy zaświadczenie mogłoby zostać {el2-7} przed świętami. Dane firmy (NIP i adres) {el2-8} w stopce wiadomości.\n\n{el2-9} dziękuję za pomoc.\n\n{el2-10}\nIwona, właścicielka kwiaciarni",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "zwracam",
+          "options": [
+            "zwracam",
+            "zwracałabym",
+            "zwracamy"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Pisze jedna osoba, oficjalnie: zwracam się z prośbą o…"
+        },
+        {
+          "id": "el2-2",
+          "answer": "wniosku",
+          "options": [
+            "wnioskiem",
+            "wniosek",
+            "wniosku"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Do + dopełniacz: do wniosku."
+        },
+        {
+          "id": "el2-3",
+          "answer": "Uprzejmie",
+          "options": [
+            "Uprzejma",
+            "Uprzejmy",
+            "Uprzejmie"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Przysłówek przy czasowniku: uprzejmie proszę."
+        },
+        {
+          "id": "el2-4",
+          "answer": "brakowało",
+          "options": [
+            "brakowało",
+            "brakowałoby",
+            "brakuje"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Gdyby + forma na -ł, bez drugiego by: gdyby brakowało."
+        },
+        {
+          "id": "el2-5",
+          "answer": "byłabym",
+          "options": [
+            "byłaby",
+            "byłabym",
+            "byłbym"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Pisze pani Iwona (ja, kobieta): byłabym."
+        },
+        {
+          "id": "el2-6",
+          "answer": "chciałabym",
+          "options": [
+            "chciałaby",
+            "chciałabym",
+            "chciałbym"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Ja, kobieta: chciałabym zapytać."
+        },
+        {
+          "id": "el2-7",
+          "answer": "wydane",
+          "options": [
+            "wydane",
+            "wydany",
+            "wydana"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Zaświadczenie (n.) mogłoby zostać wydane."
+        },
+        {
+          "id": "el2-8",
+          "answer": "podaję",
+          "options": [
+            "podaję",
+            "podaje",
+            "podawać"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Ja podaję (1. osoba)."
+        },
+        {
+          "id": "el2-9",
+          "answer": "Z góry",
+          "options": [
+            "Od góry",
+            "Na górze",
+            "Z góry"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Stały zwrot: z góry dziękuję."
+        },
+        {
+          "id": "el2-10",
+          "answer": "Z poważaniem",
+          "options": [
+            "Pozdrawiam cieplutko",
+            "Do zobaczenia",
+            "Z poważaniem"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Do urzędu: Z poważaniem."
+        }
+      ]
+    }
+  ]
+}

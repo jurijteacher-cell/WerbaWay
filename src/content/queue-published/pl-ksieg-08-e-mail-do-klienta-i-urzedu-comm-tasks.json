@@ -1,0 +1,87 @@
+{
+  "lesson_id": "pl-ksieg-08-e-mail-do-klienta-i-urzedu",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: uprzejmie, ale konkretnie",
+  "instruction": "Odwróć kartę, przeczytaj sytuację i odegraj rozmowę. Potem zamieńcie się rolami.",
+  "estimated_minutes": 12,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Po co Pani tyle dokumentów?",
+      "back_scenario": "Najpierw przeczytaj przykładową rozmowę pod kartą. Potem Twoja kolej: jesteś Haliną. Pan Adam (nauczyciel) przeczytał Twój e-mail i dzwoni. Jest trochę zdenerwowany: nie rozumie, po co Ci tyle dokumentów i dlaczego już do 5 stycznia. Wyjaśnij spokojnie i jeszcze raz uprzejmie poproś o faktury i ewidencję czasu pracy.",
+      "back_checklist": [
+        "Podziękuj za telefon i powtórz, żeby się upewnić: Rozumiem, że pyta Pan, dlaczego…",
+        "Wyjaśnij: faktury kosztowe są potrzebne do kosztów i VAT-u, ewidencja — do listy płac za grudzień.",
+        "Poproś uprzejmie: Czy mógłby Pan… · Byłabym wdzięczna, gdyby pani Ewa…",
+        "Zaproponuj pomoc: Gdyby było Panu łatwiej, mogłabym…",
+        "Zakończ: Dziękuję, zaraz potwierdzę e-mailem."
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Tomasz",
+          "voice": "M1",
+          "line": "Pani Halino, dostawca przysłał mi fakturę z błędną ceną. Chcę mu napisać: „Pan się pomylił, proszę to poprawić”. Może być?"
+        },
+        {
+          "speaker": "Halina",
+          "voice": "W2",
+          "line": "Treść jest dobra, ale brzmi trochę ostro. Na pana miejscu napisałabym: „Wydaje mi się, że w fakturze jest błąd w cenie”."
+        },
+        {
+          "speaker": "Tomasz",
+          "voice": "M1",
+          "line": "A potem?"
+        },
+        {
+          "speaker": "Halina",
+          "voice": "W2",
+          "line": "Potem prośba: „Czy mógłby Pan wystawić fakturę korygującą?”"
+        },
+        {
+          "speaker": "Tomasz",
+          "voice": "M1",
+          "line": "„Mógłby Pan”… a nie „może Pan”?"
+        },
+        {
+          "speaker": "Halina",
+          "voice": "W2",
+          "line": "„Może Pan” też jest poprawne. „Mógłby Pan” jest po prostu grzeczniejsze."
+        },
+        {
+          "speaker": "Tomasz",
+          "voice": "M1",
+          "line": "A jeśli on nie odpowie?"
+        },
+        {
+          "speaker": "Halina",
+          "voice": "W2",
+          "line": "Wtedy po tygodniu przypomni mu pan o sprawie. Napisałabym: „Byłbym wdzięczny za odpowiedź do piątku”."
+        },
+        {
+          "speaker": "Tomasz",
+          "voice": "M1",
+          "line": "„Byłbym”, bo jestem mężczyzną, tak?"
+        },
+        {
+          "speaker": "Halina",
+          "voice": "W2",
+          "line": "Tak. Ja piszę „byłabym”. A na końcu: „Łączę pozdrowienia”."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Jak to napisać grzeczniej?",
+      "back_scenario": "Jesteś Haliną. Pani Marta (nauczyciel) pracuje w firmie pana Adama. Chce pracować z domu w piątki i napisała szkic e-maila: „Panie Adamie, chcę pracować z domu w piątki. Odpowiedz szybko. Marta.” Pyta Cię, czy tak może wysłać. Powiedz, co zmienić, i ułóżcie razem uprzejmą wersję na głos.",
+      "back_checklist": [
+        "Zacznij miło: Pomysł jest dobry, ale… · Na pani miejscu zmieniłabym…",
+        "Powitanie i Pan: Szanowny Panie Prezesie / Panie Adamie; nie „odpowiedz”, tylko forma z Pan.",
+        "Prośba w trybie przypuszczającym: Chciałabym zapytać, czy mogłabym…",
+        "Uzasadnienie i termin: Byłabym wdzięczna za odpowiedź do…",
+        "Zakończenie i rada: Łączę pozdrowienia · Radzę, żeby pani…"
+      ]
+    }
+  ]
+}
