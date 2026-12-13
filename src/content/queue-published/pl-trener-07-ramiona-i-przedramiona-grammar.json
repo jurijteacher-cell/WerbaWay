@@ -1,0 +1,966 @@
+{
+ "lesson_id": "pl-trener-07-ramiona-i-przedramiona",
+ "exercise_type": "fill-in-blank",
+ "title": "Tryb przypuszczający: rady trenera i gdyby",
+ "instruction": "Zadania do tekstu, słowa, trzy porcje gramatyki, pułapki, ćwiczenie zbiorcze i elementy języka.",
+ "estimated_minutes": 40,
+ "blocks": [
+  {
+   "block_id": "t1",
+   "part": 1,
+   "exercise_type": "ordering",
+   "title": "Tekst 1. Ułóż w kolejności",
+   "instruction": "Co było najpierw, a co potem? Klikaj zdania po kolei.",
+   "items": [
+    {
+     "id": "t1-1",
+     "prompt": "Oskar opowiada o wizycie u fizjoterapeutki.",
+     "grammar_point": "czytanie"
+    },
+    {
+     "id": "t1-2",
+     "prompt": "Danylo wybiera gryf łamany do uginania.",
+     "grammar_point": "czytanie"
+    },
+    {
+     "id": "t1-3",
+     "prompt": "Oskar buja się całym ciałem i Danylo go zatrzymuje.",
+     "grammar_point": "czytanie"
+    },
+    {
+     "id": "t1-4",
+     "prompt": "Oskar robi uginanie młotkowe z hantlami.",
+     "grammar_point": "czytanie"
+    },
+    {
+     "id": "t1-5",
+     "prompt": "Oskar prostuje ramiona na wyciągu górnym.",
+     "grammar_point": "czytanie"
+    },
+    {
+     "id": "t1-6",
+     "prompt": "Oskar ogląda ręce w lustrze i mówi, że nic nie urosło.",
+     "grammar_point": "czytanie"
+    }
+   ]
+  },
+  {
+   "block_id": "t2",
+   "part": 1,
+   "exercise_type": "cloze-text",
+   "title": "Tekst 2. Streszczenie treningu",
+   "instruction": "Wpisz brakujące słowa. W nawiasie podpowiedź.",
+   "text": "Fizjoterapeutka powiedziała, że ból barku to tylko {t2-1} (za dużo pracy). Oskar chce mieć ładne ramiona na {t2-2} brata. Do uginania Danylo wybiera gryf {t2-3}, bo jest wygodniejszy dla nadgarstków. Oskar pomaga sobie {t2-4} (część ciała), więc biceps pracuje słabiej. Przy uginaniu młotkowym kciuki są skierowane do {t2-5}. Mięsień trójgłowy ma trzy {t2-6}. Pani Renata czuje ból po {t2-7} stronie łokcia. Mięśnie potrzebują {t2-8}, żeby rosnąć.",
+   "items": [
+    {
+     "id": "t2-1",
+     "answer": "przeciążenie",
+     "grammar_point": "czytanie",
+     "hint": "rzeczownik"
+    },
+    {
+     "id": "t2-2",
+     "answer": "ślub",
+     "grammar_point": "czytanie",
+     "hint": "uroczystość",
+     "accept": [
+      "wesele"
+     ]
+    },
+    {
+     "id": "t2-3",
+     "answer": "łamany",
+     "grammar_point": "czytanie",
+     "hint": "jaki gryf?"
+    },
+    {
+     "id": "t2-4",
+     "answer": "biodrami",
+     "grammar_point": "czytanie",
+     "hint": "czym?"
+    },
+    {
+     "id": "t2-5",
+     "answer": "góry",
+     "grammar_point": "czytanie",
+     "hint": "do czego?"
+    },
+    {
+     "id": "t2-6",
+     "answer": "głowy",
+     "grammar_point": "czytanie",
+     "hint": "części mięśnia"
+    },
+    {
+     "id": "t2-7",
+     "answer": "zewnętrznej",
+     "grammar_point": "czytanie",
+     "hint": "po której stronie?"
+    },
+    {
+     "id": "t2-8",
+     "answer": "odpoczynku",
+     "grammar_point": "czytanie",
+     "hint": "czego?",
+     "accept": [
+      "regeneracji",
+      "snu"
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "g1",
+   "exercise_type": "matching",
+   "title": "1. Połącz słowo z opisem",
+   "instruction": "Kliknij słowo po lewej, a potem jego opis po prawej.",
+   "items": [
+    {
+     "id": "g1-1",
+     "left": "mięsień dwugłowy ramienia",
+     "right": "zgina łokieć i obraca dłoń do góry",
+     "grammar_point": "slownictwo"
+    },
+    {
+     "id": "g1-2",
+     "left": "mięsień trójgłowy ramienia",
+     "right": "prostuje rękę w łokciu",
+     "grammar_point": "slownictwo"
+    },
+    {
+     "id": "g1-3",
+     "left": "przedramię",
+     "right": "od łokcia do nadgarstka",
+     "grammar_point": "slownictwo"
+    },
+    {
+     "id": "g1-4",
+     "left": "ścięgno",
+     "right": "łączy mięsień z kością",
+     "grammar_point": "slownictwo"
+    },
+    {
+     "id": "g1-5",
+     "left": "uginanie młotkowe",
+     "right": "hantle kciukami do góry",
+     "grammar_point": "slownictwo"
+    },
+    {
+     "id": "g1-6",
+     "left": "gryf łamany",
+     "right": "krótki, z wygięciami, wygodny dla nadgarstków",
+     "grammar_point": "slownictwo"
+    },
+    {
+     "id": "g1-7",
+     "left": "supinacja",
+     "right": "obrót dłonią do góry",
+     "grammar_point": "slownictwo"
+    },
+    {
+     "id": "g1-8",
+     "left": "łokieć tenisisty",
+     "right": "ból z zewnętrznej strony łokcia",
+     "grammar_point": "slownictwo"
+    }
+   ]
+  },
+  {
+   "block_id": "g2",
+   "exercise_type": "fill-in-blank",
+   "title": "Zrobiłbym, zrobiłabyś: formy",
+   "instruction": "Wybierz formę trybu przypuszczającego. Patrz, kto mówi i do kogo.",
+   "items": [
+    {
+     "id": "g2-1",
+     "text": "(Danylo o sobie) Na twoim miejscu ___ gryf łamany.",
+     "answer": "wziąłbym",
+     "grammar_point": "przypuszczajacy-formy",
+     "options": [
+      "wziąłby",
+      "wziąłbym",
+      "wziąłabym"
+     ],
+     "explanation": "Danylo = ja, mężczyzna → -łbym."
+    },
+    {
+     "id": "g2-2",
+     "text": "(Ola o sobie) Ja ___ najpierw rozgrzewkę.",
+     "answer": "zrobiłabym",
+     "grammar_point": "przypuszczajacy-formy",
+     "options": [
+      "zrobiłabym",
+      "zrobiłbym",
+      "zrobiłaby"
+     ],
+     "explanation": "Ola = ja, kobieta → -łabym."
+    },
+    {
+     "id": "g2-3",
+     "text": "(do Oskara) Czy ___ trzymać łokcie przy tułowiu?",
+     "answer": "mógłbyś",
+     "grammar_point": "przypuszczajacy-formy",
+     "options": [
+      "mógłby",
+      "mógłbym",
+      "mógłbyś"
+     ],
+     "explanation": "Ty, mężczyzna → mógłbyś."
+    },
+    {
+     "id": "g2-4",
+     "text": "(do klientki na „pani”) Czy ___ pani opuszczać hantle wolniej?",
+     "answer": "mogłaby",
+     "grammar_point": "przypuszczajacy-formy",
+     "options": [
+      "mogłabyś",
+      "mogłaby",
+      "mógłby"
+     ],
+     "explanation": "Pani = 3. osoba → mogłaby (bez -ś)."
+    },
+    {
+     "id": "g2-5",
+     "text": "(o nas, trenerach) Chętnie ___ więcej ławek na sali.",
+     "answer": "mielibyśmy",
+     "grammar_point": "przypuszczajacy-formy",
+     "options": [
+      "mieliby",
+      "miałbym",
+      "mielibyśmy"
+     ],
+     "explanation": "My, grupa z mężczyzną → -libyśmy."
+    },
+    {
+     "id": "g2-6",
+     "text": "(do grupy studentów) Czy ___ odłożyć hantle na stojak?",
+     "answer": "moglibyście",
+     "grammar_point": "przypuszczajacy-formy",
+     "options": [
+      "moglibyście",
+      "moglibyśmy",
+      "mogliby"
+     ]
+    },
+    {
+     "id": "g2-7",
+     "text": "(o klientkach) One ___ trenować trzy razy w tygodniu.",
+     "answer": "chciałyby",
+     "grammar_point": "przypuszczajacy-formy",
+     "options": [
+      "chcieliby",
+      "chciałaby",
+      "chciałyby"
+     ],
+     "explanation": "One (same kobiety) → -łyby."
+    },
+    {
+     "id": "g2-8",
+     "text": "(Oskar) Ja ___ mieć ramiona jak brat.",
+     "answer": "chciałbym",
+     "grammar_point": "przypuszczajacy-formy",
+     "options": [
+      "chciałabym",
+      "chciałbym",
+      "chciałby"
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "g3",
+   "exercise_type": "fill-in-blank",
+   "title": "Wyjątki: mógłbym, ale mogłabym",
+   "instruction": "Te czasowniki zmieniają samogłoskę w formie żeńskiej (jak w czasie przeszłym). Wybierz dobrą formę.",
+   "items": [
+    {
+     "id": "g3-1",
+     "text": "(Ola) Na pani miejscu ___ do lekarza.",
+     "answer": "poszłabym",
+     "grammar_point": "przypuszczajacy-formy",
+     "options": [
+      "poszłabym",
+      "poszedłabym",
+      "poszedłbym"
+     ],
+     "explanation": "pójść: poszedł → poszła; ona: poszłabym."
+    },
+    {
+     "id": "g3-2",
+     "text": "(pani Renata) Czy ___ mi pani pomóc?",
+     "answer": "mogłaby",
+     "grammar_point": "przypuszczajacy-formy",
+     "options": [
+      "mogłaby",
+      "mógłby",
+      "mógłaby"
+     ],
+     "explanation": "móc: mógł → mogła; pani: mogłaby."
+    },
+    {
+     "id": "g3-3",
+     "text": "(Kasia) Chętnie ___ ci przy asekuracji.",
+     "answer": "pomogłabym",
+     "grammar_point": "przypuszczajacy-formy",
+     "options": [
+      "pomógłabym",
+      "pomogłabym",
+      "pomógłbym"
+     ]
+    },
+    {
+     "id": "g3-4",
+     "text": "(Danylo) Po takim treningu ___ konia z kopytami!",
+     "answer": "zjadłbym",
+     "grammar_point": "przypuszczajacy-formy",
+     "options": [
+      "zjadłbym",
+      "zjadłabym",
+      "zjadłby"
+     ],
+     "explanation": "zjeść: zjadł → zjadła; on: zjadłbym (bez zmiany)."
+    },
+    {
+     "id": "g3-5",
+     "text": "(pani Karolina) ___ na chwilę, ale mam spotkanie.",
+     "answer": "Usiadłabym",
+     "grammar_point": "przypuszczajacy-formy",
+     "options": [
+      "Usiadła by",
+      "Usiadłbym",
+      "Usiadłabym"
+     ]
+    },
+    {
+     "id": "g3-6",
+     "text": "(Ola) Ja bym tego nie ___ sama, to za ciężkie.",
+     "answer": "niosła",
+     "grammar_point": "by-ruchome",
+     "options": [
+      "niósła",
+      "niósł",
+      "niosła"
+     ],
+     "explanation": "nieść: niósł → niosła. By stoi wcześniej (ja bym), więc czasownik ma samą formę na -ła."
+    }
+   ]
+  },
+  {
+   "block_id": "g4",
+   "exercise_type": "sentence-building",
+   "title": "Rady trenera",
+   "instruction": "Ułóż radę. Klikaj fragmenty w dobrej kolejności.",
+   "items": [
+    {
+     "id": "g4-1",
+     "prompt": "Danylo radzi Oskarowi wziąć gryf łamany.",
+     "answer": "Na twoim miejscu wziąłbym gryf łamany.",
+     "grammar_point": "warunkowy-prosby",
+     "words": [
+      "Na twoim miejscu",
+      "wziąłbym",
+      "gryf łamany."
+     ],
+     "accept": [
+      "Wziąłbym gryf łamany na twoim miejscu.",
+      "Gryf łamany wziąłbym na twoim miejscu."
+     ]
+    },
+    {
+     "id": "g4-2",
+     "prompt": "Ola radzi klientce iść do lekarza.",
+     "answer": "Na pani miejscu poszłabym do lekarza.",
+     "grammar_point": "warunkowy-prosby",
+     "words": [
+      "Na pani miejscu",
+      "poszłabym",
+      "do lekarza."
+     ],
+     "accept": [
+      "Poszłabym do lekarza na pani miejscu."
+     ]
+    },
+    {
+     "id": "g4-3",
+     "prompt": "Danylo radzi panu Romanowi spać dłużej.",
+     "answer": "Radziłbym panu spać dłużej.",
+     "grammar_point": "warunkowy-prosby",
+     "words": [
+      "Radziłbym",
+      "panu",
+      "spać",
+      "dłużej."
+     ],
+     "accept": [
+      "Radziłbym panu dłużej spać."
+     ],
+     "explanation": "Radzić komu? (celownik) + bezokolicznik."
+    },
+    {
+     "id": "g4-4",
+     "prompt": "Lepsza opcja: mniejszy ciężar.",
+     "answer": "Lepiej byłoby wziąć mniejszy ciężar.",
+     "grammar_point": "warunkowy-prosby",
+     "words": [
+      "Lepiej",
+      "byłoby",
+      "wziąć",
+      "mniejszy ciężar."
+     ],
+     "accept": [
+      "Byłoby lepiej wziąć mniejszy ciężar."
+     ]
+    },
+    {
+     "id": "g4-5",
+     "prompt": "Ola grzecznie prosi klienta o łokcie przy tułowiu.",
+     "answer": "Czy mógłby pan trzymać łokcie przy tułowiu?",
+     "grammar_point": "warunkowy-prosby",
+     "words": [
+      "Czy",
+      "mógłby",
+      "pan",
+      "trzymać",
+      "łokcie przy tułowiu?"
+     ],
+     "accept": [
+      "Mógłby pan trzymać łokcie przy tułowiu?"
+     ]
+    },
+    {
+     "id": "g4-6",
+     "prompt": "Danylo mówi, co on by zrobił z bolącym łokciem.",
+     "answer": "Ja bym dał odpocząć łokciowi.",
+     "grammar_point": "by-ruchome",
+     "words": [
+      "Ja",
+      "bym",
+      "dał",
+      "odpocząć",
+      "łokciowi."
+     ],
+     "accept": [
+      "Dałbym odpocząć łokciowi.",
+      "Ja bym dał łokciowi odpocząć."
+     ],
+     "explanation": "By może stać po ja: ja bym dał = dałbym."
+    }
+   ]
+  },
+  {
+   "block_id": "g5",
+   "exercise_type": "fill-in-blank",
+   "title": "Gdyby czy jeśli?",
+   "instruction": "Realny warunek → jeśli + czas zwykły. Nierealny albo mało prawdopodobny → gdyby + tryb przypuszczający. Wybierz.",
+   "items": [
+    {
+     "id": "g5-1",
+     "text": "___ nie bujał się biodrami, biceps pracowałby mocniej.",
+     "answer": "Gdybyś",
+     "grammar_point": "warunek-nierealny",
+     "options": [
+      "Gdyby ty",
+      "Gdybyś",
+      "Jeśli"
+     ],
+     "explanation": "Druga część: pracowałby → nierealny warunek → gdybyś."
+    },
+    {
+     "id": "g5-2",
+     "text": "___ poczujesz ból w łokciu, przerwij ćwiczenie.",
+     "answer": "Jeśli",
+     "grammar_point": "warunek-realny",
+     "options": [
+      "Jakby",
+      "Jeśli",
+      "Gdybyś"
+     ],
+     "explanation": "Realna sytuacja, czas przyszły → jeśli."
+    },
+    {
+     "id": "g5-3",
+     "text": "Gdybym miał więcej czasu, ___ codziennie.",
+     "answer": "trenowałbym",
+     "grammar_point": "warunek-nierealny",
+     "options": [
+      "będę trenował",
+      "trenuję",
+      "trenowałbym"
+     ],
+     "explanation": "Po gdyby — w drugiej części też tryb przypuszczający."
+    },
+    {
+     "id": "g5-4",
+     "text": "Gdyby pani Renata ___ ból wcześniej, poszłaby do lekarza.",
+     "answer": "zauważyła",
+     "grammar_point": "warunek-nierealny",
+     "options": [
+      "zauważyła",
+      "zauważy",
+      "zauważyłaby"
+     ],
+     "explanation": "By jest już w gdyby — czasownik ma samą formę na -ła."
+    },
+    {
+     "id": "g5-5",
+     "text": "Jeśli jutro ___ czas, zrobimy trening ramion.",
+     "answer": "będziesz miał",
+     "grammar_point": "warunek-realny",
+     "options": [
+      "będziesz miał",
+      "byś miał",
+      "miałbyś"
+     ],
+     "explanation": "Jeśli + czas przyszły."
+    },
+    {
+     "id": "g5-6",
+     "text": "___ wszyscy pamiętali o tricepsie, mniej osób robiłoby sto serii na biceps.",
+     "answer": "Gdyby",
+     "grammar_point": "warunek-nierealny",
+     "options": [
+      "Jeśli",
+      "Gdybyśmy",
+      "Gdyby"
+     ]
+    },
+    {
+     "id": "g5-7",
+     "text": "Gdybyście spali osiem godzin, mięśnie ___ szybciej.",
+     "answer": "rosłyby",
+     "grammar_point": "warunek-nierealny",
+     "options": [
+      "rosną",
+      "rosłyby",
+      "rosłoby"
+     ],
+     "explanation": "Mięśnie = one → -łyby."
+    },
+    {
+     "id": "g5-8",
+     "text": "Brat by cię nie poznał, ___ trenował pół roku.",
+     "answer": "gdybyś",
+     "grammar_point": "warunek-nierealny",
+     "options": [
+      "gdybyś",
+      "jeśli",
+      "gdyby"
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "g6",
+   "exercise_type": "sentence-building",
+   "title": "Popraw błąd",
+   "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+   "items": [
+    {
+     "id": "g6-1",
+     "prompt": "Jakby ty trenował regularnie, miałbyś silniejsze ręce.",
+     "answer": "Gdybyś trenował regularnie, miałbyś silniejsze ręce.",
+     "grammar_point": "kalki-uk",
+     "accept": [
+      "Gdybyś regularnie trenował, miałbyś silniejsze ręce."
+     ],
+     "explanation": "Укр. «якби» → gdyby; osoba w końcówce: gdyby-ś, bez ty."
+    },
+    {
+     "id": "g6-2",
+     "prompt": "Ja by poradził panu lżejsze hantle.",
+     "answer": "Ja bym poradził panu lżejsze hantle.",
+     "grammar_point": "kalki-uk",
+     "accept": [
+      "Poradziłbym panu lżejsze hantle."
+     ],
+     "explanation": "Укр. «я б порадив» → ja bym poradził: końcówka -m przy by."
+    },
+    {
+     "id": "g6-3",
+     "prompt": "Biceps to mięsień dwugłowy barku.",
+     "answer": "Biceps to mięsień dwugłowy ramienia.",
+     "grammar_point": "kalki-uk",
+     "explanation": "Укр. «плече» (від плечового суглоба до ліктя) = ramię, a bark = плечовий суглоб."
+    },
+    {
+     "id": "g6-4",
+     "prompt": "Gdybym miałbym czas, poszedłbym na siłownię.",
+     "answer": "Gdybym miał czas, poszedłbym na siłownię.",
+     "grammar_point": "by-ruchome",
+     "explanation": "Jedno by w jednej części zdania: gdybym miał."
+    },
+    {
+     "id": "g6-5",
+     "prompt": "Gdybyś poczujesz ból, przerwij.",
+     "answer": "Jeśli poczujesz ból, przerwij.",
+     "grammar_point": "warunek-realny",
+     "accept": [
+      "Gdybyś poczuł ból, przerwij.",
+      "Jeżeli poczujesz ból, przerwij."
+     ],
+     "explanation": "Realny warunek z czasem przyszłym → jeśli poczujesz."
+    },
+    {
+     "id": "g6-6",
+     "prompt": "Na pani miejscu poszedłabym do lekarza.",
+     "answer": "Na pani miejscu poszłabym do lekarza.",
+     "grammar_point": "przypuszczajacy-formy",
+     "explanation": "pójść: ona poszła → poszłabym."
+    }
+   ]
+  },
+  {
+   "block_id": "gz",
+   "exercise_type": "cloze-text",
+   "title": "Ćwiczenie zbiorcze: wiadomość Oli do pani Renaty",
+   "instruction": "Wszystko razem: formy trybu przypuszczającego, rady, gdyby / jeśli. W nawiasie podpowiedź.",
+   "text": "Dzień dobry, Pani Renato!\n\nDziękuję za dzisiejszy trening. Tak jak mówiłam, na Pani miejscu {gz-1} (pójść, ja — kobieta) do lekarza jeszcze w tym tygodniu. {gz-2} (radzić, ja — kobieta) też, żeby Pani na kilka dni dała odpocząć ręce: konewkę {gz-3} (lepiej / być) nosić w lewej ręce. {gz-4} (warunek) ból będzie mocniejszy, proszę od razu napisać. {gz-5} (warunek nierealny, Pani) miała więcej czasu, mogłybyśmy spotykać się dwa razy w tygodniu. Czy {gz-6} (móc, Pani) przynieść na następny trening wyniki badań? {gz-7} (chcieć, ja — kobieta) zobaczyć, co napisał lekarz. Gdyby lekarz pozwolił, {gz-8} (zacząć, my — kobiety) delikatne ćwiczenia na przedramię.\n\nPozdrawiam serdecznie\nOla",
+   "items": [
+    {
+     "id": "gz-1",
+     "answer": "poszłabym",
+     "grammar_point": "przypuszczajacy-formy",
+     "hint": "pójść",
+     "accept": [
+      "bym poszła"
+     ],
+     "explanation": "pójść → poszła → poszłabym."
+    },
+    {
+     "id": "gz-2",
+     "answer": "Radziłabym",
+     "grammar_point": "warunkowy-prosby",
+     "hint": "radzić",
+     "explanation": "Grzeczna rada: radziłabym."
+    },
+    {
+     "id": "gz-3",
+     "answer": "lepiej byłoby",
+     "grammar_point": "warunkowy-prosby",
+     "hint": "lepiej + być",
+     "accept": [
+      "byłoby lepiej"
+     ]
+    },
+    {
+     "id": "gz-4",
+     "answer": "Jeśli",
+     "grammar_point": "warunek-realny",
+     "hint": "realny",
+     "accept": [
+      "Jeżeli"
+     ],
+     "explanation": "Realna możliwość + czas przyszły → jeśli."
+    },
+    {
+     "id": "gz-5",
+     "answer": "Gdyby Pani",
+     "grammar_point": "warunek-nierealny",
+     "hint": "gdyby + Pani",
+     "accept": [
+      "Gdyby pani"
+     ]
+    },
+    {
+     "id": "gz-6",
+     "answer": "mogłaby Pani",
+     "grammar_point": "warunkowy-prosby",
+     "hint": "móc + Pani",
+     "accept": [
+      "mogłaby pani"
+     ]
+    },
+    {
+     "id": "gz-7",
+     "answer": "Chciałabym",
+     "grammar_point": "przypuszczajacy-formy",
+     "hint": "chcieć"
+    },
+    {
+     "id": "gz-8",
+     "answer": "zaczęłybyśmy",
+     "grammar_point": "warunek-nierealny",
+     "hint": "zacząć",
+     "accept": [
+      "mogłybyśmy zacząć"
+     ],
+     "explanation": "My, same kobiety → -łybyśmy: zaczęłybyśmy."
+    }
+   ]
+  },
+  {
+   "block_id": "el1",
+   "part": 1,
+   "exercise_type": "cloze-text",
+   "title": "Elementy języka: rozmowa na sali",
+   "instruction": "Uzupełnij rozmowę. Dwie frazy z listy nie pasują nigdzie.",
+   "text": "— Przepraszam, {el1-1}? Pierwszy raz robię biceps na tej maszynie.\n— Oczywiście. Jaki ciężar pan wybrał?\n— Dwadzieścia kilogramów.\n— Hm. {el1-2}, na przykład dwanaście. Technika jest ważniejsza.\n— Dobrze. A czy ćwiczyć ręce codziennie? {el1-3}, szybciej bym urósł?\n— Niestety nie. {el1-4}, żeby rosnąć. Dwa, trzy razy w tygodniu wystarczy.\n— Rozumiem. {el1-5}?\n— Proszę bardzo. Proszę trzymać {el1-6} i nie bujać się.\n— Tak lepiej?\n— Dużo lepiej. I proszę przerwać, {el1-7} w łokciu.\n— Jasne. A ćwiczenia na przedramiona? {el1-8}.\n— To pokażę panu w czwartek.",
+   "items": [
+    {
+     "id": "el1-1",
+     "answer": "Czy mógłby pan mi pomóc",
+     "grammar_point": "slownictwo",
+     "options": [
+      "Chętnie bym spróbował",
+      "Na pana miejscu wziąłbym mniejsze",
+      "Mięśnie potrzebują odpoczynku",
+      "Czy mógłby pan sprawdzić moją technikę",
+      "Czy mógłby pan mi pomóc",
+      "Gdybym ćwiczył codziennie",
+      "Gdybym był tobą",
+      "ile kosztuje trening personalny",
+      "jeśli poczuje pan ból",
+      "łokcie przy tułowiu"
+     ],
+     "explanation": "Grzeczna prośba do nieznajomego trenera: Czy mógłby pan…?"
+    },
+    {
+     "id": "el1-2",
+     "answer": "Na pana miejscu wziąłbym mniejsze",
+     "grammar_point": "slownictwo",
+     "options": [
+      "Chętnie bym spróbował",
+      "Na pana miejscu wziąłbym mniejsze",
+      "Mięśnie potrzebują odpoczynku",
+      "Czy mógłby pan sprawdzić moją technikę",
+      "Czy mógłby pan mi pomóc",
+      "Gdybym ćwiczył codziennie",
+      "Gdybym był tobą",
+      "ile kosztuje trening personalny",
+      "jeśli poczuje pan ból",
+      "łokcie przy tułowiu"
+     ],
+     "explanation": "Rada z „na pana miejscu” + mniejszy ciężar: „na przykład dwanaście”."
+    },
+    {
+     "id": "el1-3",
+     "answer": "Gdybym ćwiczył codziennie",
+     "grammar_point": "slownictwo",
+     "options": [
+      "Chętnie bym spróbował",
+      "Na pana miejscu wziąłbym mniejsze",
+      "Mięśnie potrzebują odpoczynku",
+      "Czy mógłby pan sprawdzić moją technikę",
+      "Czy mógłby pan mi pomóc",
+      "Gdybym ćwiczył codziennie",
+      "Gdybym był tobą",
+      "ile kosztuje trening personalny",
+      "jeśli poczuje pan ból",
+      "łokcie przy tułowiu"
+     ],
+     "explanation": "Warunek nierealny: gdybym… — w drugiej części bym urósł."
+    },
+    {
+     "id": "el1-4",
+     "answer": "Mięśnie potrzebują odpoczynku",
+     "grammar_point": "slownictwo",
+     "options": [
+      "Chętnie bym spróbował",
+      "Na pana miejscu wziąłbym mniejsze",
+      "Mięśnie potrzebują odpoczynku",
+      "Czy mógłby pan sprawdzić moją technikę",
+      "Czy mógłby pan mi pomóc",
+      "Gdybym ćwiczył codziennie",
+      "Gdybym był tobą",
+      "ile kosztuje trening personalny",
+      "jeśli poczuje pan ból",
+      "łokcie przy tułowiu"
+     ],
+     "explanation": "Odpowiedź: mięśnie potrzebują odpoczynku, żeby rosnąć."
+    },
+    {
+     "id": "el1-5",
+     "answer": "Czy mógłby pan sprawdzić moją technikę",
+     "grammar_point": "slownictwo",
+     "options": [
+      "Chętnie bym spróbował",
+      "Na pana miejscu wziąłbym mniejsze",
+      "Mięśnie potrzebują odpoczynku",
+      "Czy mógłby pan sprawdzić moją technikę",
+      "Czy mógłby pan mi pomóc",
+      "Gdybym ćwiczył codziennie",
+      "Gdybym był tobą",
+      "ile kosztuje trening personalny",
+      "jeśli poczuje pan ból",
+      "łokcie przy tułowiu"
+     ],
+     "explanation": "Prośba o sprawdzenie, odpowiedź „Proszę bardzo”."
+    },
+    {
+     "id": "el1-6",
+     "answer": "łokcie przy tułowiu",
+     "grammar_point": "slownictwo",
+     "options": [
+      "Chętnie bym spróbował",
+      "Na pana miejscu wziąłbym mniejsze",
+      "Mięśnie potrzebują odpoczynku",
+      "Czy mógłby pan sprawdzić moją technikę",
+      "Czy mógłby pan mi pomóc",
+      "Gdybym ćwiczył codziennie",
+      "Gdybym był tobą",
+      "ile kosztuje trening personalny",
+      "jeśli poczuje pan ból",
+      "łokcie przy tułowiu"
+     ],
+     "explanation": "Co trzymać: łokcie przy tułowiu."
+    },
+    {
+     "id": "el1-7",
+     "answer": "jeśli poczuje pan ból",
+     "grammar_point": "slownictwo",
+     "options": [
+      "Chętnie bym spróbował",
+      "Na pana miejscu wziąłbym mniejsze",
+      "Mięśnie potrzebują odpoczynku",
+      "Czy mógłby pan sprawdzić moją technikę",
+      "Czy mógłby pan mi pomóc",
+      "Gdybym ćwiczył codziennie",
+      "Gdybym był tobą",
+      "ile kosztuje trening personalny",
+      "jeśli poczuje pan ból",
+      "łokcie przy tułowiu"
+     ],
+     "explanation": "Realny warunek: jeśli poczuje pan ból."
+    },
+    {
+     "id": "el1-8",
+     "answer": "Chętnie bym spróbował",
+     "grammar_point": "slownictwo",
+     "options": [
+      "Chętnie bym spróbował",
+      "Na pana miejscu wziąłbym mniejsze",
+      "Mięśnie potrzebują odpoczynku",
+      "Czy mógłby pan sprawdzić moją technikę",
+      "Czy mógłby pan mi pomóc",
+      "Gdybym ćwiczył codziennie",
+      "Gdybym był tobą",
+      "ile kosztuje trening personalny",
+      "jeśli poczuje pan ból",
+      "łokcie przy tułowiu"
+     ],
+     "explanation": "Chętnie bym spróbował — chęć w trybie przypuszczającym."
+    }
+   ]
+  },
+  {
+   "block_id": "el2",
+   "part": 1,
+   "exercise_type": "cloze-text",
+   "title": "Elementy języka: e-mail do trenera",
+   "instruction": "Wybierz formę, która pasuje do zdania.",
+   "text": "Szanowny Panie,\n\nnazywam się Renata Wiśniewska i od dwóch miesięcy ćwiczę w klubie „Forma”. Piszę, {el2-1} zapytać o treningi personalne. Od miesiąca boli mnie łokieć, dlatego {el2-2} ćwiczyć pod opieką trenera. Lekarz powiedział, że to przeciążenie, i {el2-3} mi ćwiczenia wzmacniające przedramię.\n{el2-4} Pan prowadzić ze mną trening we wtorki o dziewiątej rano? Gdyby ten termin {el2-5} Panu nie pasował, mogę przychodzić w czwartki. Chciałabym {el2-6}, ile kosztuje pakiet dziesięciu treningów.\n{el2-7} byłabym za informację, czy w klubie są hantle od jednego kilograma. Na razie nie {el2-8} podnosić nic cięższego.\nZ góry dziękuję za {el2-9}.\n\nZ {el2-10}\nRenata Wiśniewska",
+   "items": [
+    {
+     "id": "el2-1",
+     "answer": "żeby",
+     "grammar_point": "zeby-cel",
+     "options": [
+      "że",
+      "żeby",
+      "czy"
+     ],
+     "explanation": "Cel: piszę, żeby zapytać."
+    },
+    {
+     "id": "el2-2",
+     "answer": "wolałabym",
+     "grammar_point": "przypuszczajacy-formy",
+     "options": [
+      "wolałaby",
+      "wolałabym",
+      "wolałbym"
+     ],
+     "explanation": "Ja, kobieta → wolałabym."
+    },
+    {
+     "id": "el2-3",
+     "answer": "zalecił",
+     "grammar_point": "rejestr-formalny",
+     "options": [
+      "zaleci",
+      "zalecałby",
+      "zalecił"
+     ],
+     "explanation": "Fakt z przeszłości: lekarz zalecił."
+    },
+    {
+     "id": "el2-4",
+     "answer": "Czy mógłby",
+     "grammar_point": "warunkowy-prosby",
+     "options": [
+      "Czy mógłby",
+      "Czy może by",
+      "Czy mógłbyś"
+     ],
+     "explanation": "Grzecznie do pana: Czy mógłby Pan…?"
+    },
+    {
+     "id": "el2-5",
+     "answer": "jednak",
+     "grammar_point": "rejestr-formalny",
+     "options": [
+      "jednak",
+      "żeby",
+      "więc"
+     ],
+     "explanation": "Gdyby ten termin jednak nie pasował — ustępstwo."
+    },
+    {
+     "id": "el2-6",
+     "answer": "się dowiedzieć",
+     "grammar_point": "rejestr-formalny",
+     "options": [
+      "się dowiaduję",
+      "się dowiedzieć",
+      "dowiedziałabym"
+     ],
+     "explanation": "Chciałabym + bezokolicznik."
+    },
+    {
+     "id": "el2-7",
+     "answer": "Wdzięczna",
+     "grammar_point": "rejestr-formalny",
+     "options": [
+      "Wdzięczne",
+      "Wdzięczny",
+      "Wdzięczna"
+     ],
+     "explanation": "Byłabym (kobieta) wdzięczna."
+    },
+    {
+     "id": "el2-8",
+     "answer": "powinnam",
+     "grammar_point": "rejestr-formalny",
+     "options": [
+      "powinien",
+      "powinnam",
+      "powinna"
+     ],
+     "explanation": "Ja, kobieta → powinnam."
+    },
+    {
+     "id": "el2-9",
+     "answer": "odpowiedź",
+     "grammar_point": "rejestr-formalny",
+     "options": [
+      "odpowiedź",
+      "odpowiedzi",
+      "odpowiedzią"
+     ],
+     "explanation": "Dziękować za + biernik."
+    },
+    {
+     "id": "el2-10",
+     "answer": "poważaniem",
+     "grammar_point": "rejestr-formalny",
+     "options": [
+      "poważaniem",
+      "poważania",
+      "poważanie"
+     ],
+     "explanation": "Z poważaniem — stała formuła."
+    }
+   ]
+  }
+ ]
+}

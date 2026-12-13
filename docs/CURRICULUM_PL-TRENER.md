@@ -20,7 +20,7 @@
 | 04 | Nogi i pośladki | опубліковано 13.11.2026 (`pl-trener-04-nogi-i-posladki`) |
 | 05 | Plecy | опубліковано 13.11.2026 (`pl-trener-05-plecy`) |
 | 06 | Klatka piersiowa i barki | опубліковано 10.12.2026 (`pl-trener-06-klatka-i-barki`) |
-| 07 | Ramiona i przedramiona | план |
+| 07 | Ramiona i przedramiona | опубліковано 13.12.2026 (`pl-trener-07-ramiona-i-przedramiona`) |
 | 08 | Brzuch i core | план |
 | **Блок C. Тренування** | | |
 | 09 | Instruktaż i korekta techniki | план |
@@ -51,7 +51,12 @@
 - 36 слів / 5 груп (Mięśnie klatki i barków · Staw i kości · Ćwiczenia · Sprzęt i asekuracja · Polecenia i technika).
 - Граматика (довідник `docs/ref/zeby.md`): ① żeby + bezokolicznik (та сама особа), żeby nie, aby, po to, żeby → виняток: дієслова руху без żeby; ② żeby(-m/-ś/-śmy/-ście) + форма на -ł (інша особа); ③ chcieć / prosić / zależeć / radzić / ważne, żeby. Пастки: *żeby ty*, *dla tego, żeby*, *plecy* ≠ плечі.
 - Сюжет: Danylo, новий клієнт Oskar (22, студент; біль у правому плечі → фізіотерапевт), Ola асекурує; pani Karolina — керівниця («Forma»). Відео ДЗ: Szymon Moszny `rqQGf7Omg-Q`.
-- Для уроку 07 (Ramiona i przedramiona): Оскар після фізіотерапевта; граматика-кандидат — tryb przypuszczający / gdyby (поради клієнту) або aspekt w rozkazie.
+
+## Лекція 07: що зроблено (13.12.2026)
+- 36 слів / 5 груп (Mięśnie ramienia · Przedramię i łokieć · Ćwiczenia · Ruch i ustawienie · Rady i rozmowa).
+- Граматика (довідник `docs/ref/tryb-przypuszczajacy.md`): ① форми умовного способу + рухоме by → виняток: чергування (mógłbym / mogłabym, poszedłbym / poszłabym); ② поради (na pana miejscu, radziłbym + komu, lepiej byłoby, Czy mógłby pan…?); ③ gdyby vs jeśli. Пастки: *jakby ty*, *ja by*, *barku* ≠ плече (анат.).
+- Сюжет: Оскар після фізіотерапевтки (перевантаження), готується до весілля брата; Ola і пані Рената (садівниця, біль ззовні ліктя → лікар). Відео ДЗ: «Człowieku, RUSZ SIĘ!» `yDO4fHlTQpg` (хват).
+- Для уроку 08 (Brzuch i core): кандидат граматики — aspekt w rozkazie (dk / ndk, nie + ndk) або imiesłów przysłówkowy -ąc (*oddychając, trzymając*) для інструкцій.
 
 ## Відкриті питання
 - Аудіювання в лекціях немає (25.11.2026); діалог-зразок c1 — текстом (`read-then-play`).

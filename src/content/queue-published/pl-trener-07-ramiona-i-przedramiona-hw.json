@@ -1,0 +1,226 @@
+{
+ "lesson_id": "pl-trener-07-ramiona-i-przedramiona",
+ "exercise_type": "fill-in-blank",
+ "title": "Praca domowa: rady i gdyby",
+ "instruction": "Cztery ćwiczenia. Zrób je przed obejrzeniem wideo i napisaniem wiadomości.",
+ "estimated_minutes": 25,
+ "blocks": [
+  {
+   "block_id": "h1",
+   "exercise_type": "cloze-text",
+   "title": "1. Rozmowa w kawiarni klubu",
+   "instruction": "Wybierz właściwą formę.",
+   "text": "— Kasiu, co {h1-1} (ty) zrobiła na moim miejscu? Szef proponuje mi prowadzenie zajęć z jogi w sobotę rano.\n— Ja {h1-2} od razu się zgodziła! Gdybym miała wolne soboty, prowadziłabym nawet dwie grupy.\n— Ale w soboty śpię do dziesiątej… Gdybym {h1-3} zajęcia o ósmej, nie miałabym weekendu.\n— Mogłabyś {h1-4} szefa o późniejszą godzinę. {h1-5} on się zgodzi, wszyscy będą zadowoleni.\n— Masz rację. A ty {h1-6} przyjść na pierwsze zajęcia? Przydałoby mi się wsparcie.",
+   "items": [
+    {
+     "id": "h1-1",
+     "answer": "byś",
+     "grammar_point": "by-ruchome",
+     "options": [
+      "by",
+      "byś",
+      "bym"
+     ],
+     "explanation": "Co byś zrobiła — by przy słowie pytającym, ty → byś."
+    },
+    {
+     "id": "h1-2",
+     "answer": "bym",
+     "grammar_point": "by-ruchome",
+     "options": [
+      "bym",
+      "byś",
+      "by"
+     ],
+     "explanation": "Ja bym się zgodziła."
+    },
+    {
+     "id": "h1-3",
+     "answer": "prowadziła",
+     "grammar_point": "warunek-nierealny",
+     "options": [
+      "prowadzę",
+      "prowadziłabym",
+      "prowadziła"
+     ],
+     "explanation": "Gdybym + forma na -ła (by już jest w gdybym)."
+    },
+    {
+     "id": "h1-4",
+     "answer": "poprosić",
+     "grammar_point": "warunkowy-prosby",
+     "options": [
+      "poprosiłabyś",
+      "poprosić",
+      "poproś"
+     ],
+     "explanation": "Mogłabyś + bezokolicznik."
+    },
+    {
+     "id": "h1-5",
+     "answer": "Jeśli",
+     "grammar_point": "warunek-realny",
+     "options": [
+      "Jeśli",
+      "Gdyby",
+      "Jakby"
+     ],
+     "explanation": "Realna możliwość + czas przyszły (się zgodzi) → jeśli."
+    },
+    {
+     "id": "h1-6",
+     "answer": "mogłabyś",
+     "grammar_point": "przypuszczajacy-formy",
+     "options": [
+      "mógłbyś",
+      "mogłabyś",
+      "mogłaby"
+     ],
+     "explanation": "Ty, Kasia (kobieta) → mogłabyś."
+    }
+   ]
+  },
+  {
+   "block_id": "h2",
+   "exercise_type": "fill-in-blank",
+   "title": "2. Wpisz formę trybu przypuszczającego",
+   "instruction": "Wpisz czasownik z nawiasu w trybie przypuszczającym.",
+   "items": [
+    {
+     "id": "h2-1",
+     "text": "(ja, mężczyzna) Gdybym wygrał w totka, ___ (kupić) dom nad morzem.",
+     "answer": "kupiłbym",
+     "grammar_point": "przypuszczajacy-formy"
+    },
+    {
+     "id": "h2-2",
+     "text": "(ty, kobieta) Czy ___ (zamknąć) okno? Trochę zimno.",
+     "answer": "zamknęłabyś",
+     "grammar_point": "przypuszczajacy-formy",
+     "accept": [
+      "mogłabyś zamknąć"
+     ]
+    },
+    {
+     "id": "h2-3",
+     "text": "(my, rodzina) W lecie ___ (pojechać) w góry, gdyby nie remont.",
+     "answer": "pojechalibyśmy",
+     "grammar_point": "przypuszczajacy-formy"
+    },
+    {
+     "id": "h2-4",
+     "text": "(pan) Czy ___ (podać) mi sól?",
+     "answer": "podałby",
+     "grammar_point": "warunkowy-prosby",
+     "accept": [
+      "podałby pan",
+      "mógłby pan podać"
+     ]
+    },
+    {
+     "id": "h2-5",
+     "text": "(one, córki) ___ (chcieć) psa, ale mama się nie zgadza.",
+     "answer": "Chciałyby",
+     "grammar_point": "przypuszczajacy-formy"
+    },
+    {
+     "id": "h2-6",
+     "text": "(ja, kobieta) Gdyby był autobus, nie ___ (iść) pieszo.",
+     "answer": "szłabym",
+     "grammar_point": "przypuszczajacy-formy",
+     "explanation": "iść: szła → szłabym."
+    }
+   ]
+  },
+  {
+   "block_id": "h3",
+   "exercise_type": "sentence-building",
+   "title": "3. Popraw błąd",
+   "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+   "items": [
+    {
+     "id": "h3-1",
+     "prompt": "Jakby ty mieszkał bliżej, widywalibyśmy się częściej.",
+     "answer": "Gdybyś mieszkał bliżej, widywalibyśmy się częściej.",
+     "grammar_point": "kalki-uk",
+     "accept": [
+      "Gdybyś bliżej mieszkał, widywalibyśmy się częściej."
+     ]
+    },
+    {
+     "id": "h3-2",
+     "prompt": "Ja by kupił ten rower, ale jest za drogi.",
+     "answer": "Ja bym kupił ten rower, ale jest za drogi.",
+     "grammar_point": "kalki-uk",
+     "accept": [
+      "Kupiłbym ten rower, ale jest za drogi."
+     ]
+    },
+    {
+     "id": "h3-3",
+     "prompt": "Gdybyśmy mielibyśmy samochód, pojechalibyśmy nad jezioro.",
+     "answer": "Gdybyśmy mieli samochód, pojechalibyśmy nad jezioro.",
+     "grammar_point": "by-ruchome"
+    },
+    {
+     "id": "h3-4",
+     "prompt": "Mama mogła by mi pomóc z przeprowadzką.",
+     "answer": "Mama mogłaby mi pomóc z przeprowadzką.",
+     "grammar_point": "przypuszczajacy-formy",
+     "explanation": "By piszemy razem z czasownikiem: mogłaby."
+    },
+    {
+     "id": "h3-5",
+     "prompt": "Po złamaniu ręki lekarz zbadał mi bark: kość między łokciem a barkiem.",
+     "answer": "Po złamaniu ręki lekarz zbadał mi ramię: kość między łokciem a barkiem.",
+     "grammar_point": "kalki-uk",
+     "explanation": "Część ręki od barku do łokcia = ramię."
+    }
+   ]
+  },
+  {
+   "block_id": "h4",
+   "exercise_type": "matching",
+   "title": "4. Słowa z lekcji",
+   "instruction": "Połącz słowo z opisem.",
+   "items": [
+    {
+     "id": "h4-1",
+     "left": "zginacze nadgarstka",
+     "right": "wewnętrzna strona przedramienia",
+     "grammar_point": "slownictwo"
+    },
+    {
+     "id": "h4-2",
+     "left": "pronacja",
+     "right": "obrót dłonią w dół",
+     "grammar_point": "slownictwo"
+    },
+    {
+     "id": "h4-3",
+     "left": "spacer farmera",
+     "right": "chodzenie z ciężkimi hantlami",
+     "grammar_point": "slownictwo"
+    },
+    {
+     "id": "h4-4",
+     "left": "wyciskanie francuskie",
+     "right": "ciężar za głowę, triceps",
+     "grammar_point": "slownictwo"
+    },
+    {
+     "id": "h4-5",
+     "left": "przyczep",
+     "right": "miejsce, gdzie mięsień łączy się z kością",
+     "grammar_point": "slownictwo"
+    },
+    {
+     "id": "h4-6",
+     "left": "regeneracja",
+     "right": "odpoczynek i odbudowa po wysiłku",
+     "grammar_point": "slownictwo"
+    }
+   ]
+  }
+ ]
+}

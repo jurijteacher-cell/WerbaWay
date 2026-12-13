@@ -1,0 +1,110 @@
+{
+ "lesson_id": "pl-trener-07-ramiona-i-przedramiona",
+ "exercise_type": "flip-task",
+ "title": "Zadania komunikacyjne: ramiona i rady dla klienta",
+ "instruction": "Odwróć kartę, przeczytaj sytuację i odegraj rozmowę. Pokazuj ruch na sobie.",
+ "estimated_minutes": 20,
+ "items": [
+  {
+   "id": "c1",
+   "mode": "read-then-play",
+   "front_title": "Pierwszy trening tricepsa",
+   "back_scenario": "Najpierw przeczytaj przykładową rozmowę pod kartą. Potem Twoja kolej: jesteś trenerem. Pani Iza (nauczyciel) pierwszy raz robi prostowanie ramion na wyciągu z liną. Łokcie odjeżdżają jej do przodu, a nadgarstki się zginają. Poprowadź ćwiczenie i daj jej dwie rady.",
+   "back_checklist": [
+    "Ustaw pozycję: Proszę stanąć…, łokcie przy tułowiu, prosty nadgarstek.",
+    "Popraw błędy grzecznie: Czy mogłaby pani…? / Lepiej byłoby…",
+    "Daj radę z „na pani miejscu”: Na pani miejscu zaczęłabym od…",
+    "Powiedz o warunku: Jeśli poczuje pani ból w łokciu, …",
+    "Zakończ jednym zdaniem z gdyby: Gdyby pani ćwiczyła dwa razy w tygodniu, …"
+   ],
+   "model_dialogue": [
+    {
+     "speaker": "Danylo",
+     "voice": "M1",
+     "line": "Panie Romanie, dziś biceps. Czy mógłby pan wziąć te hantle po osiem kilogramów?"
+    },
+    {
+     "speaker": "Roman",
+     "voice": "M2",
+     "line": "Osiem? W domu podnoszę dwanaście."
+    },
+    {
+     "speaker": "Danylo",
+     "voice": "M1",
+     "line": "Wierzę. Ale na pana miejscu zacząłbym od mniejszych. Chcę zobaczyć technikę."
+    },
+    {
+     "speaker": "Roman",
+     "voice": "M2",
+     "line": "No dobrze. Tak?"
+    },
+    {
+     "speaker": "Danylo",
+     "voice": "M1",
+     "line": "Prawie. Łokcie przy tułowiu, proszę się nie bujać. Gdyby pan stał przy ścianie, od razu by pan poczuł różnicę."
+    },
+    {
+     "speaker": "Roman",
+     "voice": "M2",
+     "line": "Rzeczywiście, przy ścianie jest dużo trudniej!"
+    },
+    {
+     "speaker": "Danylo",
+     "voice": "M1",
+     "line": "Właśnie. Teraz uginanie młotkowe: kciuki do góry, jak przy młotku."
+    },
+    {
+     "speaker": "Roman",
+     "voice": "M2",
+     "line": "A to na co?"
+    },
+    {
+     "speaker": "Danylo",
+     "voice": "M1",
+     "line": "Na mięsień ramienny i przedramię. Radziłbym panu robić to ćwiczenie co tydzień, bo pracuje pan dużo przy komputerze."
+    },
+    {
+     "speaker": "Roman",
+     "voice": "M2",
+     "line": "A ile serii?"
+    },
+    {
+     "speaker": "Danylo",
+     "voice": "M1",
+     "line": "Trzy po dziesięć. Jeśli poczuje pan ból w łokciu, proszę od razu przerwać."
+    },
+    {
+     "speaker": "Roman",
+     "voice": "M2",
+     "line": "Gdybym wiedział, że to takie trudne, przyszedłbym wcześniej!"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "mode": "play",
+   "front_title": "Co byś zrobił na moim miejscu?",
+   "back_scenario": "Klient, pan Kamil (gra nauczyciel), ma czas tylko na dwa treningi w tygodniu po 45 minut. Chce mieć mocniejsze ręce i pyta: „Co pan by zrobił na moim miejscu?”. Doradź mu plan.",
+   "back_checklist": [
+    "Odpowiedz z „na pana miejscu”: Na pana miejscu robiłbym…",
+    "Zaproponuj dwa ćwiczenia na biceps i dwa na triceps.",
+    "Użyj co najmniej dwa razy gdyby: Gdyby pan miał więcej czasu, … / Gdyby pan spał dłużej, …",
+    "Powiedz, dlaczego odpoczynek jest ważny (żeby…).",
+    "Zapytaj grzecznie: Czy mógłby pan zapisywać ciężary w aplikacji?"
+   ]
+  },
+  {
+   "id": "c3",
+   "mode": "play",
+   "front_title": "Łokieć boli przy pracy",
+   "back_scenario": "Klientka, pani Monika (gra nauczyciel), jest fryzjerką. Od trzech tygodni boli ją zewnętrzna strona łokcia, kiedy trzyma suszarkę. Chce dziś robić uginanie ze sztangą. Porozmawiaj z nią i zmień plan treningu.",
+   "back_checklist": [
+    "Zapytaj o ból: gdzie, od kiedy, przy jakich ruchach?",
+    "Nie stawiaj diagnozy. Poradź: Na pani miejscu poszedłbym / poszłabym do lekarza albo fizjoterapeuty.",
+    "Powiedz, czego dziś nie robicie i co zrobicie zamiast (np. nogi, brzuch).",
+    "Użyj jeśli (realny warunek) i gdyby (nierealny).",
+    "Zakończ życzliwie: Dałbym / Dałabym na razie odpocząć tej ręce."
+   ]
+  }
+ ]
+}
