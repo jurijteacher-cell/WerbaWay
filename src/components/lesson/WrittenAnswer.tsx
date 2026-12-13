@@ -94,8 +94,13 @@ export function WrittenAnswer({ slug, pageKey, title, prompt = '' }: { slug: str
       });
       if (!r.ok) throw new Error(String(r.status));
       setD((x) => ({ ...x, sent: composed }));
-    } catch {
-      setErr(t('Не вдалося надіслати. Перевір інтернет і спробуй ще раз.'));
+    } catch (e) {
+      const m = (e as Error).message;
+      setErr(
+        m === 'auth' || m === '401'
+          ? t('Увійди в акаунт, щоб надіслати відповідь. Текст збережено на цьому пристрої.')
+          : t('Не вдалося надіслати. Перевір інтернет і спробуй ще раз.'),
+      );
     } finally {
       setBusy(null);
     }

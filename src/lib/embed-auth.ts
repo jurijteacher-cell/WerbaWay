@@ -127,10 +127,13 @@ async function claimLegacyCode() {
   else if (data === 'taken') emit({ info: 'Ten kod należy już do innego konta. / Цей код уже належить іншому акаунту.' });
 }
 
+/** закінчується, коли зрозуміло, чия сесія діє (сайту чи вправи) */
+let startP: Promise<void> | null = null;
+
 function start() {
   if (started || typeof window === 'undefined') return;
   started = true;
-  void (async () => {
+  startP = (async () => {
     if (onSite()) {
       try {
         const site = createSiteClient();
@@ -199,8 +202,27 @@ export function getServerState() {
 
 /** Fresh access token for API calls (refreshes when expired), or null. */
 export async function getAccessToken(): Promise<string | null> {
+  // Блок «Письмова відповідь» у лекції/домашці не підписаний на стан входу, тож start() міг
+  // ще не запуститися: тоді бралась сесія вправи (localStorage), а не сайту, і залогінений
+  // учень бачив «Увійди в акаунт» / «Не вдалося надіслати». Спершу визначаємо, чия сесія.
+  start();
+  if (startP) await startP.catch(() => undefined);
   const { data } = await sb().auth.getSession();
-  return data.session?.access_token ?? null;
+  if (data.session?.access_token) return data.session.access_token;
+  // на сайті сесія могла з'явитися пізніше (увійшов в іншій вкладці) — пробуємо куки сайту
+  if (typeof window !== 'undefined' && onSite()) {
+    try {
+      const site = createSiteClient();
+      const { data: s } = await site.auth.getSession();
+      if (s.session?.access_token) {
+        active = site;
+        return s.session.access_token;
+      }
+    } catch {
+      /* немає сесії сайту */
+    }
+  }
+  return null;
 }
 
 export async function signIn(email: string, password: string): Promise<boolean> {
