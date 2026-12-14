@@ -217,5 +217,6 @@ export function usePersistentState<T extends Record<string, unknown>>(scope: str
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [scope]);
 
-  return { value, setValue, restored, dismissRestored: () => setRestored(false), reset };
+  /** `ready` — збережене вже підставлено (до того `value` = initial; не генерувати нове поверх збереженого) */
+  return { value, setValue, ready, restored, dismissRestored: () => setRestored(false), reset };
 }

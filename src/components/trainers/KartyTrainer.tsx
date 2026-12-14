@@ -1,9 +1,9 @@
 'use client';
 
-import { useMemo, useRef, useState, type CSSProperties } from 'react';
-import { usePersistentState } from '@/lib/embed-progress';
+import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
+import { isSpectator, usePersistentState } from '@/lib/embed-progress';
 import { trackAttempt } from '@/lib/embed-tracker';
-import { TrainerShell, burst, useSay, wait, type TrainerBase } from './core';
+import { TrainerShell, burst, useSay, type TrainerBase } from './core';
 
 /**
  * Karty: картки слів «jeden → dużo» (A0–A2). Як alfabet, але одиниця — слово з картинкою:
@@ -68,48 +68,95 @@ function shuffle<T>(a: T[]): T[] {
   return x;
 }
 
+type KQuizState = {
+  /** питання: id картки й варіанти в тому порядку, як їх бачить учень */
+  q: { id: string; o: string[] }[];
+  i: number;
+  ok: number;
+  pick: string | null;
+  /** усі відповіді: id картки й обраний варіант */
+  log: { id: string; a: string }[];
+  [k: string]: unknown;
+};
+const KEMPTY: KQuizState = { q: [], i: 0, ok: 0, pick: null, log: [] };
+
+function makeQs(pool: KartaItem[]): KQuizState['q'] {
+  return shuffle(pool.filter((x) => x.p))
+    .slice(0, Math.min(6, pool.length))
+    .map((x) => ({ id: x.id, o: shuffle([x.p!, ...(x.wrong ?? []).slice(0, 2)]) }));
+}
+
+/** Вікторина групи; стан — у localStorage учня (embed-progress): повертається туди ж, викладач у «Дивитися» бачить хід. */
 function Quiz({ data, pool, say, blockId }: { data: KartyData; pool: KartaItem[]; say: (s?: string | null, t?: string) => void; blockId: string }) {
-  const qs = useMemo(() => shuffle(pool.filter((x) => x.p)).slice(0, Math.min(6, pool.length)), [pool]);
-  const [i, setI] = useState(0);
-  const [pick, setPick] = useState<string | null>(null);
-  const [ok, setOk] = useState(0);
-  const q = qs[i];
-  const opts = useMemo(() => (q ? shuffle([q.p!, ...(q.wrong ?? []).slice(0, 2)]) : []), [q]);
+  const { value: st, setValue: setSt, ready } = usePersistentState<KQuizState>(`quiz:${blockId}`, KEMPTY);
+  const spectator = typeof window !== 'undefined' && isSpectator();
+  const byId = useMemo(() => new Map(data.items.map((x) => [x.id, x])), [data.items]);
+  const stale = st.q.some((x) => !byId.has(x.id));
+  useEffect(() => {
+    if (!spectator && ready && (st.q.length === 0 || stale)) setSt({ ...KEMPTY, q: makeQs(pool) });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [st.q.length, stale, spectator, ready]);
+
+  const { i, ok, pick } = st;
+  const qd = stale ? undefined : st.q[i];
+  const q = qd ? byId.get(qd.id) : undefined;
+
+  // після відповіді — пауза й наступне питання (і після повернення до вправи посеред паузи)
+  useEffect(() => {
+    if (spectator || !pick || !q) return;
+    const tm = window.setTimeout(() => setSt((s) => ({ ...s, pick: null, i: s.i + 1 })), pick === q.p ? 1100 : 1700);
+    return () => window.clearTimeout(tm);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [pick, i, spectator]);
+
+  const log = spectator && st.log?.length ? (
+    <div className="qlog" aria-label="Odpowiedzi ucznia">
+      {st.log.map((r, k) => {
+        const it = byId.get(r.id);
+        const right = r.a === it?.p;
+        return (
+          <span key={k} className={`qlog-i${right ? ' ok' : ' no'}`}>
+            {k + 1}. {it?.w} → {right ? `✓ ${r.a}` : `✗ ${r.a} (✓ ${it?.p ?? ''})`}
+          </span>
+        );
+      })}
+    </div>
+  ) : null;
+
+  if (!st.q.length || stale) return <div className="quiz" />;
   if (!q)
     return (
       <div className="done">
         <div className="big">
-          {ok} / {qs.length}
+          {ok} / {st.q.length}
         </div>
-        <p>{ok === qs.length ? 'Brawo! Wszystko dobrze.' : 'Dobrze! Spróbuj jeszcze raz.'}</p>
+        <p>{ok === st.q.length ? 'Brawo! Wszystko dobrze.' : 'Dobrze! Spróbuj jeszcze raz.'}</p>
+        {log}
       </div>
     );
-  const choose = async (o: string, el: HTMLElement) => {
-    if (pick) return;
-    setPick(o);
+  const choose = (o: string, el: HTMLElement) => {
+    if (spectator || pick) return;
     const right = o === q.p;
     trackAttempt({ blockId, itemId: `karty:${q.id}`, itemType: 'choice', grammarPoint: 'liczba-mnoga-mianownik', prompt: q.w, answer: o, correct: right });
+    setSt((s) => ({ ...s, pick: o, ok: s.ok + (right ? 1 : 0), log: [...(s.log ?? []), { id: q.id, a: o }] }));
     if (right) {
-      setOk((n) => n + 1);
       burst(el);
       say(q.ap, q.p);
     }
-    await wait(right ? 1100 : 1700);
-    setPick(null);
-    setI((n) => n + 1);
   };
   return (
     <div className="quiz" data-block-id={blockId}>
       <div className="qprompt">
-        {i + 1} / {qs.length} · <b>jeden {q.w}</b> — a dużo?
+        {i + 1} / {st.q.length} · <b>jeden {q.w}</b> — a dużo?
       </div>
       <Pic base={data.image_base} img={q.img} many big />
       <div className="kopts">
-        {opts.map((o) => (
+        {qd!.o.map((o) => (
           <button
             type="button"
             key={o}
             className={`qopt kopt${pick ? (o === q.p ? ' ok' : o === pick ? ' no' : '') : ''}`}
+            disabled={spectator}
             onClick={(e) => choose(o, e.currentTarget)}
           >
             {o}
@@ -117,18 +164,26 @@ function Quiz({ data, pool, say, blockId }: { data: KartyData; pool: KartaItem[]
         ))}
       </div>
       {pick && pick !== q.p && <div className="krule">✓ {q.p}{q.rule ? ` · ${q.rule}` : ''}</div>}
+      {log}
     </div>
   );
 }
 
 export function KartyTrainer({ data }: { data: KartyData }) {
   const say = useSay(data.audio_base ?? data.asset_base);
-  const { value, setValue, reset } = usePersistentState<{ known: Record<string, boolean> }>('karty', { known: {} });
+  // група, відкрита картка й «Sprawdź się» — у збереженому стані: учень повертається туди ж, викладач у «Дивитися» бачить те саме
+  const { value, setValue, reset } = usePersistentState<{ known: Record<string, boolean>; f?: string; cur?: string | null; chk?: string | null }>(
+    'karty',
+    { known: {} }
+  );
   const known = value.known ?? {};
-  const [filter, setFilter] = useState<string>(data.card_groups[0]?.id ?? 'all');
-  const [cur, setCur] = useState<KartaItem | null>(null);
+  const filter = value.f ?? data.card_groups[0]?.id ?? 'all';
+  const cur = (value.cur && data.items.find((l) => l.id === value.cur)) || null;
+  const checking = value.chk ?? null;
+  const setFilter = (f: string) => setValue((v) => ({ ...v, f }));
+  const setCur = (l: KartaItem | null) => setValue((v) => ({ ...v, cur: l?.id ?? null }));
+  const setChecking = (g: string | null) => setValue((v) => ({ ...v, chk: g }));
   const [many, setMany] = useState(false);
-  const [checking, setChecking] = useState<string | null>(null);
   const stageRef = useRef<HTMLDivElement>(null);
 
   const list = useMemo(() => data.items.filter((l) => filter === 'all' || l.g === filter), [data.items, filter]);

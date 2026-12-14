@@ -1,6 +1,6 @@
 'use client';
 
-import { useMemo, useRef, useState } from 'react';
+import { useMemo, useRef } from 'react';
 import { usePersistentState } from '@/lib/embed-progress';
 import { trackAttempt } from '@/lib/embed-tracker';
 import { Anim, TrainerShell, burst, useSay, type TrainerBase } from './core';
@@ -25,11 +25,18 @@ const RODZ: Record<string, string> = {
 export function AlfabetTrainer({ data }: { data: AlfabetData }) {
   const base = data.asset_base;
   const say = useSay(base);
-  const { value, setValue, reset } = usePersistentState<{ known: Record<string, boolean> }>('alfabet', { known: {} });
+  // група, відкрита картка й «Sprawdź się» теж у збереженому стані: учень повертається туди ж, викладач у «Дивитися» бачить те саме
+  const { value, setValue, reset } = usePersistentState<{ known: Record<string, boolean>; f?: string; cur?: string | null; chk?: string | null }>(
+    'alfabet',
+    { known: {} }
+  );
   const known = value.known ?? {};
-  const [filter, setFilter] = useState<string>('all');
-  const [cur, setCur] = useState<Letter | null>(null);
-  const [checking, setChecking] = useState<string | null>(null);
+  const filter = value.f ?? 'all';
+  const cur = (value.cur && data.letters.find((l) => l.c === value.cur)) || null;
+  const checking = value.chk ?? null;
+  const setFilter = (f: string) => setValue((v) => ({ ...v, f }));
+  const setCur = (l: Letter | null) => setValue((v) => ({ ...v, cur: l?.c ?? null }));
+  const setChecking = (g: string | null) => setValue((v) => ({ ...v, chk: g }));
   const stageRef = useRef<HTMLDivElement>(null);
 
   const list = useMemo(() => data.letters.filter((l) => filter === 'all' || l.g === filter), [data.letters, filter]);

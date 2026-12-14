@@ -287,3 +287,12 @@
 .ww-tr .ktile:hover .kpic img{animation:k-hop .5s var(--ww-spring)}
 @keyframes k-rise{from{opacity:0;transform:translateY(28px) scale(.86) rotate(-3deg)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.ww-tr .ktile{animation:none}}
+/* «Дивитися учня»: варіанти не натискаються, але виглядають як в учня; під вправою — усі відповіді */
+.ww-tr .qopt:disabled{cursor:default;color:inherit;opacity:1}
+.ww-tr .qopt.ok:disabled{color:var(--ww-ok)}
+.ww-tr .qopt.no:disabled{color:var(--ww-no)}
+.ww-tr .qopt:disabled:hover{transform:none;box-shadow:0 2px 0 var(--ww-line)}
+.ww-tr .qlog{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:14px}
+.ww-tr .qlog-i{font-size:13px;padding:3px 9px;border-radius:999px;border:1px solid var(--ww-edge);background:var(--ww-paper)}
+.ww-tr .qlog-i.ok{background:var(--ww-ok-fill);border-color:var(--ww-ok);color:var(--ww-ok)}
+.ww-tr .qlog-i.no{background:#fde3e8;border-color:var(--ww-no);color:var(--ww-no)}
