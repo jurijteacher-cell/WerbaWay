@@ -547,6 +547,7 @@ lessons:
     cid: "4.4"
     slug: mieszkanie
     kind: lesson
+    status: done
     title: "Moje mieszkanie"
     story: "Olena pokazuje mamie mieszkanie przez wideorozmowę."
     new: [liczba-mnoga-mianownik]
@@ -556,6 +557,7 @@ lessons:
     comm: ["Oprowadź kogoś po swoim mieszkaniu.", "Opisz swój wymarzony pokój."]
     write: "Opis mieszkania do ogłoszenia."
     traps: ["dywan = килим, nie диван", "✗ pokoji → ✓ pokoje", "✗ na kuchni → ✓ w kuchni"]
+    note: "14.12.2026 зроблено (`pl-a1-29-moje-mieszkanie`, 60 хв, після вставного 29a `pl-a1-29a-na-targu` — 28.5, множина на продуктах): сюжет у каноні A2 (Olena зі Львова, mama Halina, Kazimierz). Новий аспект множини — ó → o (pokoje, stoły) + te / moje / -e, -ie; повторено w / na (Gdzie?), nie ma + dopełniacz. Пастки: na kuchni, pokoji; dywan ≠ диван — у словнику."
   - n: 30
     cid: "4.5"
     slug: wynajem

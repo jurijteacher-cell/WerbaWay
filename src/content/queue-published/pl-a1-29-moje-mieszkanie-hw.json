@@ -1,0 +1,342 @@
+{
+  "lesson_id": "pl-a1-29-moje-mieszkanie",
+  "exercise_type": "fill-in-blank",
+  "title": "Praca domowa: moje mieszkanie",
+  "instruction": "Pięć bloków: meble, wybór formy, poprawianie błędów, dom w górach, w czy na. Potem film i pisanie — zadania są na stronie lekcji.",
+  "estimated_minutes": 20,
+  "blocks": [
+    {
+      "block_id": "h1",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "1. Ogłoszenie: tanie meble",
+      "instruction": "Wpisz liczbę mnogą słowa z nawiasu.",
+      "text": "Tanie meble!\nMam dwa {h1-1}, dwie {h1-2} i trzy {h1-3}. Są też cztery {h1-4} i dwa {h1-5}. Wszystkie meble są {h1-6} i nie są drogie.",
+      "items": [
+        {
+          "id": "h1-1",
+          "answer": "fotele",
+          "accept": [],
+          "hint": "fotel",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "l → -e"
+        },
+        {
+          "id": "h1-2",
+          "answer": "komody",
+          "accept": [],
+          "hint": "komoda",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "d → -y"
+        },
+        {
+          "id": "h1-3",
+          "answer": "lampy",
+          "accept": [],
+          "hint": "lampa",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "p → -y"
+        },
+        {
+          "id": "h1-4",
+          "answer": "krzesła",
+          "accept": [],
+          "hint": "krzesło",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "nijaki → -a"
+        },
+        {
+          "id": "h1-5",
+          "answer": "regały",
+          "accept": [],
+          "hint": "regał",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "ł → -y"
+        },
+        {
+          "id": "h1-6",
+          "answer": "ładne",
+          "accept": [],
+          "hint": "ładny",
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "rzeczy → -e"
+        }
+      ]
+    },
+    {
+      "block_id": "h2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "2. Wybierz dobrą formę",
+      "instruction": "Kliknij poprawną odpowiedź.",
+      "items": [
+        {
+          "id": "h2-1",
+          "text": "Klucze są ___. (przedpokój)",
+          "answer": "w przedpokoju",
+          "options": [
+            "na przedpokoju",
+            "w przedpokoju",
+            "w przedpokój"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Pokój → w; przedpokój → w przedpokoju."
+        },
+        {
+          "id": "h2-2",
+          "text": "Telefon leży ___. (kanapa)",
+          "answer": "na kanapie",
+          "options": [
+            "na kanapa",
+            "w kanapie",
+            "na kanapie"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Na kanapie: p → pie."
+        },
+        {
+          "id": "h2-3",
+          "text": "W bloku ___ windy, więc chodzę po schodach.",
+          "answer": "nie ma",
+          "options": [
+            "nie ma",
+            "są",
+            "jest"
+          ],
+          "grammar_point": "dopelniacz-nie-ma",
+          "explanation": "Chodzę po schodach → windy nie ma. Nie ma + dopełniacz."
+        },
+        {
+          "id": "h2-4",
+          "text": "U babci w domu ___ ogród.",
+          "answer": "jest",
+          "options": [
+            "jest",
+            "są",
+            "nie ma"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Jeden ogród → jest."
+        },
+        {
+          "id": "h2-5",
+          "text": "___ zasłony są nowe.",
+          "answer": "Te",
+          "options": [
+            "Ten",
+            "Te",
+            "Ta"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Liczba mnoga → te."
+        }
+      ]
+    },
+    {
+      "block_id": "h3",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "3. Popraw błąd",
+      "instruction": "Wybierz poprawne zdanie.",
+      "items": [
+        {
+          "id": "h3-1",
+          "text": "W kuchnie są dwa krzesła.",
+          "answer": "W kuchni są dwa krzesła.",
+          "options": [
+            "Na kuchni są dwa krzesła.",
+            "W kuchni są dwa krzesła.",
+            "W kuchni są dwie krzesła."
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Gdzie? → w kuchni."
+        },
+        {
+          "id": "h3-2",
+          "text": "Moi okna są duże.",
+          "answer": "Moje okna są duże.",
+          "options": [
+            "Moja okna są duże.",
+            "Moje okna są duży.",
+            "Moje okna są duże."
+          ],
+          "grammar_point": "zaimek-dzierzawczy",
+          "explanation": "Rzeczy → moje."
+        },
+        {
+          "id": "h3-3",
+          "text": "Na stole jest kubki.",
+          "answer": "Na stole są kubki.",
+          "options": [
+            "Na stole są kubeki.",
+            "Na stół są kubki.",
+            "Na stole są kubki."
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Liczba mnoga → są."
+        },
+        {
+          "id": "h3-4",
+          "text": "W sypialni są dwie łóżka.",
+          "answer": "W sypialni są dwa łóżka.",
+          "options": [
+            "W sypialni są dwa łóżka.",
+            "W sypialni są dwa łóżki.",
+            "W sypialnie są dwa łóżka."
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Łóżko — nijaki → dwa łóżka."
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "4. Dom w górach",
+      "instruction": "Wpisz formę słowa z nawiasu.",
+      "text": "Dom w górach — wakacje dla rodziny.\nSą tu cztery {h4-1} i dwie {h4-2}. Wszystkie {h4-3} są {h4-4}, a {h4-5} są {h4-6}. Na tarasie są {h4-7} i duże {h4-8}.",
+      "items": [
+        {
+          "id": "h4-1",
+          "answer": "pokoje",
+          "accept": [],
+          "hint": "pokój",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "ó → o, j → -e"
+        },
+        {
+          "id": "h4-2",
+          "answer": "łazienki",
+          "accept": [],
+          "hint": "łazienka",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "k → -i"
+        },
+        {
+          "id": "h4-3",
+          "answer": "sypialnie",
+          "accept": [],
+          "hint": "sypialnia",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "ni → -e"
+        },
+        {
+          "id": "h4-4",
+          "answer": "jasne",
+          "accept": [],
+          "hint": "jasny",
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "rzeczy → -e"
+        },
+        {
+          "id": "h4-5",
+          "answer": "łóżka",
+          "accept": [],
+          "hint": "łóżko",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "nijaki → -a"
+        },
+        {
+          "id": "h4-6",
+          "answer": "wygodne",
+          "accept": [],
+          "hint": "wygodny",
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "rzeczy → -e"
+        },
+        {
+          "id": "h4-7",
+          "answer": "leżaki",
+          "accept": [],
+          "hint": "leżak",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "k → -i"
+        },
+        {
+          "id": "h4-8",
+          "answer": "parasole",
+          "accept": [],
+          "hint": "parasol",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "l → -e"
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "5. W czy na?",
+      "instruction": "Pokój — w. Stół, półka, ściana, balkon — na.",
+      "items": [
+        {
+          "id": "h5-1",
+          "text": "___ kuchni jest lodówka.",
+          "answer": "w",
+          "options": [
+            "w",
+            "na"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Kuchnia — pokój → w kuchni."
+        },
+        {
+          "id": "h5-2",
+          "text": "Kubki stoją ___ półce.",
+          "answer": "na",
+          "options": [
+            "na",
+            "w"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Półka — powierzchnia → na półce."
+        },
+        {
+          "id": "h5-3",
+          "text": "Kot śpi ___ balkonie.",
+          "answer": "na",
+          "options": [
+            "w",
+            "na"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Balkon → na balkonie."
+        },
+        {
+          "id": "h5-4",
+          "text": "___ łazience nie ma okna.",
+          "answer": "w",
+          "options": [
+            "w",
+            "na"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Łazienka — pokój → w łazience."
+        },
+        {
+          "id": "h5-5",
+          "text": "Obraz wisi ___ ścianie.",
+          "answer": "na",
+          "options": [
+            "w",
+            "na"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Ściana → na ścianie."
+        },
+        {
+          "id": "h5-6",
+          "text": "___ sypialni jest ciemno.",
+          "answer": "w",
+          "options": [
+            "w",
+            "na"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Sypialnia → w sypialni."
+        }
+      ]
+    }
+  ]
+}

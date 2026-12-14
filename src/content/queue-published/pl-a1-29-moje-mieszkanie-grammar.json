@@ -1,0 +1,1396 @@
+{
+  "lesson_id": "pl-a1-29-moje-mieszkanie",
+  "exercise_type": "fill-in-blank",
+  "title": "Moje mieszkanie — tekst, gdzie? i liczba mnoga",
+  "instruction": "Zadania do tekstu i trzy porcje gramatyki.",
+  "estimated_minutes": 25,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "Tekst 1. Ułóż w kolejności",
+      "instruction": "Co Olena pokazuje najpierw, a co potem? Klikaj zdania po kolei.",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Olena dzwoni do mamy do Lwowa.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Olena pokazuje jasny pokój.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Mama pyta, gdzie Olena śpi.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "Olena idzie do kuchni.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "Olena pokazuje łazienkę.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "prompt": "Olena otwiera drzwi na balkon.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Tekst 2. Prawda czy fałsz?",
+      "instruction": "Przeczytaj zdanie i wybierz: prawda czy fałsz.",
+      "items": [
+        {
+          "id": "t2-1",
+          "text": "Mama Oleny jest we Lwowie.",
+          "answer": "prawda",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Olena dzwoni do mamy do Lwowa."
+        },
+        {
+          "id": "t2-2",
+          "text": "Pokój Oleny jest ciemny.",
+          "answer": "fałsz",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Okna są duże, więc pokój jest bardzo jasny."
+        },
+        {
+          "id": "t2-3",
+          "text": "Sypialnia jest duża.",
+          "answer": "fałsz",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Sypialnia jest mała, ale wygodna."
+        },
+        {
+          "id": "t2-4",
+          "text": "Lodówka nie jest pusta.",
+          "answer": "prawda",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Jest mleko, ser i jajka."
+        },
+        {
+          "id": "t2-5",
+          "text": "Krzesła w kuchni są nowe.",
+          "answer": "fałsz",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Stół jest nowy, a krzesła są stare."
+        },
+        {
+          "id": "t2-6",
+          "text": "Na balkonie są kwiaty.",
+          "answer": "prawda",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Tu są kwiaty i dwa krzesła."
+        },
+        {
+          "id": "t2-7",
+          "text": "W łazience jest wanna.",
+          "answer": "fałsz",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "W łazience nie ma wanny, jest tylko prysznic."
+        }
+      ]
+    },
+    {
+      "block_id": "t3",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Tekst 3. Co pamiętasz?",
+      "instruction": "Wybierz słowo, które pasuje do tekstu.",
+      "text": "Olena mieszka w Krakowie. Jej pokój jest {t3-1}, bo okna są {t3-2}. Sypialnia jest mała, ale {t3-3}. W kuchni stół jest {t3-4}, a krzesła są {t3-5}. W łazience nie ma {t3-6}, jest tylko prysznic. Na balkonie są {t3-7}. A mama pyta, gdzie są {t3-8}.",
+      "items": [
+        {
+          "id": "t3-1",
+          "answer": "jasny",
+          "accept": [],
+          "grammar_point": "czytanie",
+          "explanation": "Okna są duże, więc pokój jest jasny.",
+          "options": [
+            "jasny",
+            "ciemny",
+            "mały"
+          ]
+        },
+        {
+          "id": "t3-2",
+          "answer": "duże",
+          "accept": [],
+          "grammar_point": "czytanie",
+          "explanation": "Tu są duże okna.",
+          "options": [
+            "małe",
+            "duże",
+            "stare"
+          ]
+        },
+        {
+          "id": "t3-3",
+          "answer": "wygodna",
+          "accept": [],
+          "grammar_point": "czytanie",
+          "explanation": "Mała, ale wygodna.",
+          "options": [
+            "ciemna",
+            "wygodna",
+            "duża"
+          ]
+        },
+        {
+          "id": "t3-4",
+          "answer": "nowy",
+          "accept": [],
+          "grammar_point": "czytanie",
+          "explanation": "Stół jest nowy.",
+          "options": [
+            "duży",
+            "stary",
+            "nowy"
+          ]
+        },
+        {
+          "id": "t3-5",
+          "answer": "stare",
+          "accept": [],
+          "grammar_point": "czytanie",
+          "explanation": "Krzesła są stare, ale ładne.",
+          "options": [
+            "nowe",
+            "brzydkie",
+            "stare"
+          ]
+        },
+        {
+          "id": "t3-6",
+          "answer": "wanny",
+          "accept": [],
+          "grammar_point": "czytanie",
+          "explanation": "W łazience nie ma wanny.",
+          "options": [
+            "pralki",
+            "wanny",
+            "lodówki"
+          ]
+        },
+        {
+          "id": "t3-7",
+          "answer": "kwiaty",
+          "accept": [],
+          "grammar_point": "czytanie",
+          "explanation": "Tu są kwiaty i dwa krzesła.",
+          "options": [
+            "kwiaty",
+            "zdjęcia",
+            "książki"
+          ]
+        },
+        {
+          "id": "t3-8",
+          "answer": "zasłony",
+          "accept": [],
+          "grammar_point": "czytanie",
+          "explanation": "„Ale gdzie są zasłony?”",
+          "options": [
+            "zasłony",
+            "dywany",
+            "lampy"
+          ]
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "1. Jest, są czy nie ma?",
+      "instruction": "Jedna rzecz — jest. Dużo — są. Zero — nie ma (+ dopełniacz: wanny, zmywarki).",
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "W kuchni ___ stół.",
+          "answer": "jest",
+          "options": [
+            "nie ma",
+            "są",
+            "jest"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Jeden stół → jest."
+        },
+        {
+          "id": "g1-2",
+          "text": "Na stole ___ jabłka.",
+          "answer": "są",
+          "options": [
+            "jest",
+            "nie ma",
+            "są"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Jabłka — dużo → są."
+        },
+        {
+          "id": "g1-3",
+          "text": "W sypialni ___ szafa.",
+          "answer": "jest",
+          "options": [
+            "nie ma",
+            "jest",
+            "są"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Jedna szafa → jest."
+        },
+        {
+          "id": "g1-4",
+          "text": "Na balkonie ___ kwiaty.",
+          "answer": "są",
+          "options": [
+            "są",
+            "nie ma",
+            "jest"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Kwiaty — liczba mnoga → są."
+        },
+        {
+          "id": "g1-5",
+          "text": "W łazience ___ wanny.",
+          "answer": "nie ma",
+          "options": [
+            "nie ma",
+            "jest",
+            "są"
+          ],
+          "grammar_point": "dopelniacz-nie-ma",
+          "explanation": "Wanny — tu to dopełniacz (wanna → wanny). Nie ma + dopełniacz."
+        },
+        {
+          "id": "g1-6",
+          "text": "W przedpokoju ___ lustro.",
+          "answer": "jest",
+          "options": [
+            "nie ma",
+            "jest",
+            "są"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Jedno lustro → jest."
+        },
+        {
+          "id": "g1-7",
+          "text": "Na ścianie ___ zdjęcia.",
+          "answer": "są",
+          "options": [
+            "jest",
+            "są",
+            "nie ma"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Zdjęcia — dużo → są."
+        },
+        {
+          "id": "g1-8",
+          "text": "W kuchni ___ zmywarki, więc myję talerze sama.",
+          "answer": "nie ma",
+          "options": [
+            "są",
+            "jest",
+            "nie ma"
+          ],
+          "grammar_point": "dopelniacz-nie-ma",
+          "explanation": "Zmywarki — dopełniacz. Zero → nie ma."
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "2. Gdzie? W czy na?",
+      "instruction": "Pokój — w. Stół, półka, ściana, balkon — na. Wybierz dobrą formę.",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "Łóżko jest ___. (sypialnia)",
+          "answer": "w sypialni",
+          "options": [
+            "w sypialnie",
+            "w sypialni",
+            "na sypialni"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Pokój → w. Sypialnia → w sypialni."
+        },
+        {
+          "id": "g2-2",
+          "text": "Mama gotuje obiad ___. (kuchnia)",
+          "answer": "w kuchni",
+          "options": [
+            "w kuchni",
+            "w kuchnie",
+            "na kuchni"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Po polsku: w kuchni. „Na kuchni” = na płycie, na kuchence."
+        },
+        {
+          "id": "g2-3",
+          "text": "Kwiaty są ___. (balkon)",
+          "answer": "na balkonie",
+          "options": [
+            "w balkonie",
+            "na balkon",
+            "na balkonie"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Balkon jest otwarty → na balkonie."
+        },
+        {
+          "id": "g2-4",
+          "text": "Jabłka leżą ___. (stół)",
+          "answer": "na stole",
+          "options": [
+            "na stole",
+            "na stóle",
+            "na stół"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Na stole: ó → o, ł → le."
+        },
+        {
+          "id": "g2-5",
+          "text": "Prysznic jest ___. (łazienka)",
+          "answer": "w łazience",
+          "options": [
+            "w łazience",
+            "w łazienki",
+            "w łazienke"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "k → ce: łazienka → w łazience."
+        },
+        {
+          "id": "g2-6",
+          "text": "Kanapa stoi ___. (pokój)",
+          "answer": "w pokoju",
+          "options": [
+            "w pokoje",
+            "w pokoju",
+            "w pokóju"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Pokój → w pokoju: ó → o, + -u."
+        },
+        {
+          "id": "g2-7",
+          "text": "Zdjęcia są ___. (ściana)",
+          "answer": "na ścianie",
+          "options": [
+            "na ściane",
+            "na ścianie",
+            "w ścianie"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Na ścianie: n → nie."
+        },
+        {
+          "id": "g2-8",
+          "text": "Mleko jest ___. (lodówka)",
+          "answer": "w lodówce",
+          "options": [
+            "w lodówki",
+            "w lodówke",
+            "w lodówce"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "k → ce: w lodówce."
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "3. Jaka to spółgłoska?",
+      "instruction": "Spójrz na ostatnią spółgłoskę tematu. Do której grupy należy?",
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "szafa (…f|a)",
+          "answer": "twarda",
+          "options": [
+            "rodzaj nijaki",
+            "k / g",
+            "twarda",
+            "stwardniała",
+            "miękka"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "f — twarda → szafy."
+        },
+        {
+          "id": "g3-2",
+          "text": "półka (…k|a)",
+          "answer": "k / g",
+          "options": [
+            "rodzaj nijaki",
+            "k / g",
+            "twarda",
+            "stwardniała",
+            "miękka"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "k → -i: półki."
+        },
+        {
+          "id": "g3-3",
+          "text": "sypialnia (…ni|a)",
+          "answer": "miękka",
+          "options": [
+            "rodzaj nijaki",
+            "k / g",
+            "twarda",
+            "stwardniała",
+            "miękka"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "ni — miękka → sypialnie."
+        },
+        {
+          "id": "g3-4",
+          "text": "krzesło (…ł|o)",
+          "answer": "rodzaj nijaki",
+          "options": [
+            "rodzaj nijaki",
+            "k / g",
+            "twarda",
+            "stwardniała",
+            "miękka"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "-o → -a: krzesła."
+        },
+        {
+          "id": "g3-5",
+          "text": "prysznic (…c)",
+          "answer": "stwardniała",
+          "options": [
+            "rodzaj nijaki",
+            "k / g",
+            "twarda",
+            "stwardniała",
+            "miękka"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "c — stwardniała → prysznice."
+        },
+        {
+          "id": "g3-6",
+          "text": "dywan (…n)",
+          "answer": "twarda",
+          "options": [
+            "rodzaj nijaki",
+            "k / g",
+            "twarda",
+            "stwardniała",
+            "miękka"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "n — twarda → dywany."
+        },
+        {
+          "id": "g3-7",
+          "text": "pokój (…j)",
+          "answer": "miękka",
+          "options": [
+            "rodzaj nijaki",
+            "k / g",
+            "twarda",
+            "stwardniała",
+            "miękka"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "j — miękka → pokoje."
+        },
+        {
+          "id": "g3-8",
+          "text": "podłoga (…g|a)",
+          "answer": "k / g",
+          "options": [
+            "rodzaj nijaki",
+            "k / g",
+            "twarda",
+            "stwardniała",
+            "miękka"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "g → -i: podłogi."
+        },
+        {
+          "id": "g3-9",
+          "text": "klucz (…cz)",
+          "answer": "stwardniała",
+          "options": [
+            "rodzaj nijaki",
+            "k / g",
+            "twarda",
+            "stwardniała",
+            "miękka"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "cz — stwardniała → klucze."
+        },
+        {
+          "id": "g3-10",
+          "text": "lustro (…r|o)",
+          "answer": "rodzaj nijaki",
+          "options": [
+            "rodzaj nijaki",
+            "k / g",
+            "twarda",
+            "stwardniała",
+            "miękka"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "-o → -a: lustra."
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "4. Jedno → dużo w mieszkaniu",
+      "instruction": "Wybierz liczbę mnogą.",
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "szafa → dwie ___",
+          "answer": "szafy",
+          "options": [
+            "szafe",
+            "szafi",
+            "szafy"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "f — twarda → -y."
+        },
+        {
+          "id": "g4-2",
+          "text": "kanapa → dwie ___",
+          "answer": "kanapy",
+          "options": [
+            "kanapy",
+            "kanape",
+            "kanapi"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "p — twarda → -y."
+        },
+        {
+          "id": "g4-3",
+          "text": "półka → dwie ___",
+          "answer": "półki",
+          "options": [
+            "półke",
+            "półki",
+            "półky"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "k → -i (nie ma ky)."
+        },
+        {
+          "id": "g4-4",
+          "text": "łazienka → dwie ___",
+          "answer": "łazienki",
+          "options": [
+            "łazienke",
+            "łazienky",
+            "łazienki"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "k → -i."
+        },
+        {
+          "id": "g4-5",
+          "text": "sypialnia → dwie ___",
+          "answer": "sypialnie",
+          "options": [
+            "sypialnie",
+            "sypialnia",
+            "sypialni"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "ni — miękka → -e."
+        },
+        {
+          "id": "g4-6",
+          "text": "prysznic → dwa ___",
+          "answer": "prysznice",
+          "options": [
+            "prysznice",
+            "prysznicy",
+            "prysznici"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "c — stwardniała → -e."
+        },
+        {
+          "id": "g4-7",
+          "text": "krzesło → dwa ___",
+          "answer": "krzesła",
+          "options": [
+            "krzesły",
+            "krzesłe",
+            "krzesła"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Rodzaj nijaki → -a."
+        },
+        {
+          "id": "g4-8",
+          "text": "okno → dwa ___",
+          "answer": "okna",
+          "options": [
+            "okne",
+            "okna",
+            "okny"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Rodzaj nijaki → -a."
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "5. Uwaga: ó → o",
+      "instruction": "W tych słowach ó zmienia się w o, kiedy dodajemy końcówkę.",
+      "items": [
+        {
+          "id": "g5-1",
+          "text": "pokój → dwa ___",
+          "answer": "pokoje",
+          "options": [
+            "pokóje",
+            "pokoje",
+            "pokoji"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "ó → o, j — miękka → -e: pokoje."
+        },
+        {
+          "id": "g5-2",
+          "text": "stół → dwa ___",
+          "answer": "stoły",
+          "options": [
+            "stoły",
+            "stoli",
+            "stóły"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "ó → o, ł — twarda → -y: stoły."
+        },
+        {
+          "id": "g5-3",
+          "text": "ogród → dwa ___",
+          "answer": "ogrody",
+          "options": [
+            "ogrodzie",
+            "ogrody",
+            "ogródy"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "ó → o, d — twarda → -y."
+        },
+        {
+          "id": "g5-4",
+          "text": "nóż → dwa ___",
+          "answer": "noże",
+          "options": [
+            "noże",
+            "nóże",
+            "nożi"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "ó → o, ż — stwardniała → -e."
+        },
+        {
+          "id": "g5-5",
+          "text": "przedpokój → dwa ___",
+          "answer": "przedpokoje",
+          "options": [
+            "przedpokoje",
+            "przedpokoi",
+            "przedpokóje"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Jak pokój → pokoje."
+        },
+        {
+          "id": "g5-6",
+          "text": "samochód → dwa ___",
+          "answer": "samochody",
+          "options": [
+            "samochodi",
+            "samochódy",
+            "samochody"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "ó → o, d — twarda → -y."
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "6. Nowe słowa: zrób liczbę mnogą",
+      "instruction": "Nie znasz tych słów? Nie szkodzi — patrz na koniec słowa.",
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "fotel → dwa ___",
+          "answer": "fotele",
+          "options": [
+            "foteli",
+            "fotely",
+            "fotele"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "l — miękka → -e."
+        },
+        {
+          "id": "g6-2",
+          "text": "regał → dwa ___",
+          "answer": "regały",
+          "options": [
+            "regałe",
+            "regałi",
+            "regały"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "ł — twarda → -y."
+        },
+        {
+          "id": "g6-3",
+          "text": "komoda → dwie ___",
+          "answer": "komody",
+          "options": [
+            "komody",
+            "komode",
+            "komodi"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "d — twarda → -y."
+        },
+        {
+          "id": "g6-4",
+          "text": "wazon → dwa ___",
+          "answer": "wazony",
+          "options": [
+            "wazony",
+            "wazoni",
+            "wazone"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "n — twarda → -y."
+        },
+        {
+          "id": "g6-5",
+          "text": "poduszka → dwie ___",
+          "answer": "poduszki",
+          "options": [
+            "poduszky",
+            "poduszke",
+            "poduszki"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "k → -i."
+        },
+        {
+          "id": "g6-6",
+          "text": "kubek → dwa ___",
+          "answer": "kubki",
+          "options": [
+            "kubky",
+            "kubeki",
+            "kubki"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Ruchome e znika + k → -i."
+        },
+        {
+          "id": "g6-7",
+          "text": "obraz → dwa ___",
+          "answer": "obrazy",
+          "options": [
+            "obraze",
+            "obrazy",
+            "obrazi"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "z — twarda → -y."
+        },
+        {
+          "id": "g6-8",
+          "text": "koc → dwa ___",
+          "answer": "koce",
+          "options": [
+            "kocy",
+            "koce",
+            "koci"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "c — stwardniała → -e."
+        },
+        {
+          "id": "g6-9",
+          "text": "garnek → dwa ___",
+          "answer": "garnki",
+          "options": [
+            "garnki",
+            "garneki",
+            "garnky"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Ruchome e znika + k → -i."
+        },
+        {
+          "id": "g6-10",
+          "text": "kran → dwa ___",
+          "answer": "krany",
+          "options": [
+            "krane",
+            "krany",
+            "krani"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "n — twarda → -y."
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "part": 2,
+      "exercise_type": "cloze-text",
+      "title": "7. SMS do Kasi: wpisz liczbę mnogą",
+      "instruction": "Wpisz liczbę mnogą słowa z nawiasu.",
+      "text": "Kasiu, wysyłam zdjęcia mieszkania! Są tu dwa {g7-1}, kuchnia i łazienka. W pokoju są duże {g7-2}. W kuchni są nowe {g7-3}, a na ścianie są dwie {g7-4}. W sypialni są dwie {g7-5} i dwie {g7-6}. Na podłodze leżą kolorowe {g7-7}, a na kanapie — {g7-8}. Zapraszam w sobotę!",
+      "items": [
+        {
+          "id": "g7-1",
+          "answer": "pokoje",
+          "accept": [],
+          "hint": "pokój",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "ó → o, j → -e"
+        },
+        {
+          "id": "g7-2",
+          "answer": "okna",
+          "accept": [],
+          "hint": "okno",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "nijaki → -a"
+        },
+        {
+          "id": "g7-3",
+          "answer": "krzesła",
+          "accept": [],
+          "hint": "krzesło",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "nijaki → -a"
+        },
+        {
+          "id": "g7-4",
+          "answer": "półki",
+          "accept": [],
+          "hint": "półka",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "k → -i"
+        },
+        {
+          "id": "g7-5",
+          "answer": "szafy",
+          "accept": [],
+          "hint": "szafa",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "f → -y"
+        },
+        {
+          "id": "g7-6",
+          "answer": "lampy",
+          "accept": [],
+          "hint": "lampa",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "p → -y"
+        },
+        {
+          "id": "g7-7",
+          "answer": "dywany",
+          "accept": [],
+          "hint": "dywan",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "n → -y"
+        },
+        {
+          "id": "g7-8",
+          "answer": "poduszki",
+          "accept": [],
+          "hint": "poduszka",
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "k → -i"
+        }
+      ]
+    },
+    {
+      "block_id": "g8",
+      "part": 3,
+      "exercise_type": "fill-in-blank",
+      "title": "8. Jakie są? Przymiotnik w liczbie mnogiej",
+      "instruction": "Rzeczy w liczbie mnogiej → -e (po k, g i miękkich: -ie).",
+      "items": [
+        {
+          "id": "g8-1",
+          "text": "Okna są ___. (duży)",
+          "answer": "duże",
+          "options": [
+            "duże",
+            "duży",
+            "duża"
+          ],
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "Liczba mnoga → duże."
+        },
+        {
+          "id": "g8-2",
+          "text": "Szafy są ___. (stary)",
+          "answer": "stare",
+          "options": [
+            "stare",
+            "stary",
+            "stara"
+          ],
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "Liczba mnoga → stare."
+        },
+        {
+          "id": "g8-3",
+          "text": "Łóżka są ___. (wygodny)",
+          "answer": "wygodne",
+          "options": [
+            "wygodna",
+            "wygodne",
+            "wygodny"
+          ],
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "Liczba mnoga → wygodne."
+        },
+        {
+          "id": "g8-4",
+          "text": "Mam ___ krzesła. (nowy)",
+          "answer": "nowe",
+          "options": [
+            "nowe",
+            "nowy",
+            "nowa"
+          ],
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "Krzesła — liczba mnoga → nowe."
+        },
+        {
+          "id": "g8-5",
+          "text": "Te lampy są ___. (drogi)",
+          "answer": "drogie",
+          "options": [
+            "drogi",
+            "drogie",
+            "droge"
+          ],
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "Po g → -ie: drogie."
+        },
+        {
+          "id": "g8-6",
+          "text": "Półki są ___. (wysoki)",
+          "answer": "wysokie",
+          "options": [
+            "wysoke",
+            "wysoki",
+            "wysokie"
+          ],
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "Po k → -ie: wysokie."
+        },
+        {
+          "id": "g8-7",
+          "text": "___ pokoje są jasne. (mój)",
+          "answer": "Moje",
+          "options": [
+            "Moi",
+            "Mój",
+            "Moje"
+          ],
+          "grammar_point": "zaimek-dzierzawczy",
+          "explanation": "Pokoje to rzeczy → moje. Moi — tylko dla mężczyzn: moi bracia."
+        },
+        {
+          "id": "g8-8",
+          "text": "___ dywany są ładne. (ten)",
+          "answer": "Te",
+          "options": [
+            "Ci",
+            "Te",
+            "Ten"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Rzeczy → te. Ci — tylko dla mężczyzn: ci panowie."
+        }
+      ]
+    },
+    {
+      "block_id": "g9",
+      "part": 3,
+      "exercise_type": "fill-in-blank",
+      "title": "9. Jedno → dużo: całe zdanie",
+      "instruction": "Wybierz zdanie w liczbie mnogiej.",
+      "items": [
+        {
+          "id": "g9-1",
+          "text": "Ta szafa jest stara.",
+          "answer": "Te szafy są stare.",
+          "options": [
+            "Ta szafy są stare.",
+            "Te szafy są stara.",
+            "Te szafy są stare."
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "ta → te, jest → są, stara → stare."
+        },
+        {
+          "id": "g9-2",
+          "text": "To okno jest duże.",
+          "answer": "Te okna są duże.",
+          "options": [
+            "Te okna są duże.",
+            "Te okna jest duże.",
+            "To okna są duże."
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "to → te, jest → są, okno → okna."
+        },
+        {
+          "id": "g9-3",
+          "text": "Mój pokój jest jasny.",
+          "answer": "Moje pokoje są jasne.",
+          "options": [
+            "Moje pokoje są jasne.",
+            "Moi pokoje są jasne.",
+            "Moje pokóje są jasne."
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "mój → moje, pokój → pokoje (ó → o), jasny → jasne."
+        },
+        {
+          "id": "g9-4",
+          "text": "Ten stół jest nowy.",
+          "answer": "Te stoły są nowe.",
+          "options": [
+            "Te stoły są nowy.",
+            "Te stóły są nowe.",
+            "Te stoły są nowe."
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "stół → stoły (ó → o), nowy → nowe."
+        },
+        {
+          "id": "g9-5",
+          "text": "Ta półka jest wysoka.",
+          "answer": "Te półki są wysokie.",
+          "options": [
+            "Te półki są wysoke.",
+            "Te półki są wysokie.",
+            "Te półky są wysokie."
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "k → -i: półki; wysoka → wysokie."
+        },
+        {
+          "id": "g9-6",
+          "text": "To krzesło jest wygodne.",
+          "answer": "Te krzesła są wygodne.",
+          "options": [
+            "Te krzesła są wygodne.",
+            "Te krzesła jest wygodne.",
+            "Te krzesły są wygodne."
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "nijaki → -a: krzesła; jest → są."
+        }
+      ]
+    },
+    {
+      "block_id": "g10",
+      "part": 3,
+      "exercise_type": "fill-in-blank",
+      "title": "10. Dwa czy dwie?",
+      "instruction": "Rodzaj męski i nijaki → dwa. Rodzaj żeński → dwie.",
+      "items": [
+        {
+          "id": "g10-1",
+          "text": "W kuchni są ___ krzesła.",
+          "answer": "dwa",
+          "options": [
+            "dwie",
+            "dwa",
+            "dwóch"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Krzesło — nijaki → dwa."
+        },
+        {
+          "id": "g10-2",
+          "text": "W mieszkaniu są ___ pokoje.",
+          "answer": "dwa",
+          "options": [
+            "dwóch",
+            "dwa",
+            "dwie"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Pokój — męski → dwa."
+        },
+        {
+          "id": "g10-3",
+          "text": "W sypialni są ___ szafy.",
+          "answer": "dwie",
+          "options": [
+            "dwie",
+            "dwóch",
+            "dwa"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Szafa — żeński → dwie."
+        },
+        {
+          "id": "g10-4",
+          "text": "W pokoju są ___ okna.",
+          "answer": "dwa",
+          "options": [
+            "dwóch",
+            "dwie",
+            "dwa"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Okno — nijaki → dwa."
+        },
+        {
+          "id": "g10-5",
+          "text": "Na biurku są ___ lampy.",
+          "answer": "dwie",
+          "options": [
+            "dwie",
+            "dwóch",
+            "dwa"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Lampa — żeński → dwie."
+        },
+        {
+          "id": "g10-6",
+          "text": "W hotelu są ___ łóżka.",
+          "answer": "dwa",
+          "options": [
+            "dwa",
+            "dwóch",
+            "dwie"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Łóżko — nijaki → dwa."
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "part": 3,
+      "exercise_type": "fill-in-blank",
+      "title": "11. Ćwiczenia zbiorcze: mój dom",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, z której porcji jest reguła.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Prysznic jest w ___. (łazienka)",
+          "answer": "łazience",
+          "options": [
+            "łazienki",
+            "łazienka",
+            "łazience"
+          ],
+          "grammar_point": "miejscownik-miejsce",
+          "explanation": "Porcja 1: Gdzie? k → ce: w łazience."
+        },
+        {
+          "id": "gz-2",
+          "text": "Na balkonie ___ kwiaty.",
+          "answer": "są",
+          "options": [
+            "są",
+            "jest",
+            "nie ma"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Porcja 1: dużo → są."
+        },
+        {
+          "id": "gz-3",
+          "text": "W kuchni nie ma ___. (zmywarka)",
+          "answer": "zmywarki",
+          "options": [
+            "zmywarkę",
+            "zmywarka",
+            "zmywarki"
+          ],
+          "grammar_point": "dopelniacz-nie-ma",
+          "explanation": "Porcja 1: nie ma + dopełniacz."
+        },
+        {
+          "id": "gz-4",
+          "text": "Na podłodze leżą dwa ___. (dywan)",
+          "answer": "dywany",
+          "options": [
+            "dywani",
+            "dywany",
+            "dywane"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Porcja 2: n — twarda → -y."
+        },
+        {
+          "id": "gz-5",
+          "text": "W mieszkaniu są dwa ___. (pokój)",
+          "answer": "pokoje",
+          "options": [
+            "pokoje",
+            "pokóje",
+            "pokoji"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Porcja 2: ó → o, j → -e."
+        },
+        {
+          "id": "gz-6",
+          "text": "Na stole są ___. (kubek)",
+          "answer": "kubki",
+          "options": [
+            "kubeki",
+            "kubki",
+            "kubky"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Porcja 2: ruchome e, k → -i."
+        },
+        {
+          "id": "gz-7",
+          "text": "W sypialni są dwie ___. (lampa)",
+          "answer": "lampy",
+          "options": [
+            "lampe",
+            "lampy",
+            "lampi"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Porcja 2: p — twarda → -y."
+        },
+        {
+          "id": "gz-8",
+          "text": "Moje ___ są nowe. (fotel)",
+          "answer": "fotele",
+          "options": [
+            "fotele",
+            "foteli",
+            "fotely"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Porcja 2: l — miękka → -e."
+        },
+        {
+          "id": "gz-9",
+          "text": "Krzesła są ___. (wygodny)",
+          "answer": "wygodne",
+          "options": [
+            "wygodne",
+            "wygodny",
+            "wygodna"
+          ],
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "Porcja 3: rzeczy → -e."
+        },
+        {
+          "id": "gz-10",
+          "text": "___ zasłony są ładne. (ten)",
+          "answer": "Te",
+          "options": [
+            "Ci",
+            "Ta",
+            "Te"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Porcja 3: rzeczy → te."
+        },
+        {
+          "id": "gz-11",
+          "text": "Te szafy ___ stare.",
+          "answer": "są",
+          "options": [
+            "nie ma",
+            "jest",
+            "są"
+          ],
+          "grammar_point": "liczba-mnoga-mianownik",
+          "explanation": "Porcja 3: liczba mnoga → są."
+        }
+      ]
+    }
+  ]
+}
