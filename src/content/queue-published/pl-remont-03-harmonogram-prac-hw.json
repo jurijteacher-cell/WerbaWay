@@ -1,0 +1,329 @@
+{
+  "lesson_id": "pl-remont-03-harmonogram-prac",
+  "exercise_type": "fill-in-blank",
+  "title": "Praca domowa: plany i terminy",
+  "instruction": "Pięć zadań. Zrób je po zajęciach, potem obejrzyj film i napisz wiadomość.",
+  "estimated_minutes": 25,
+  "blocks": [
+    {
+      "block_id": "h1",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "1. Wiadomość od fachowca: czas przyszły",
+      "instruction": "Wpisz czasownik z podpowiedzi w czasie przyszłym.",
+      "text": "Dzień dobry, panie Tomaszu!\n\nJutro {h1-1} o dziewiątej i najpierw {h1-2} stare drzwi. Przez dwa dni {h1-3} parkiet w salonie. W czwartek {h1-4} elektryk i {h1-5} gniazdka. Myślę, że {h1-6} w przyszły wtorek.\n\nPozdrawiam, Paweł",
+      "items": [
+        {
+          "id": "h1-1",
+          "answer": "przyjadę",
+          "hint": "przyjechać — ja",
+          "grammar_point": "czas-przyszly-dk"
+        },
+        {
+          "id": "h1-2",
+          "answer": "zdejmę",
+          "hint": "zdjąć — ja",
+          "grammar_point": "czas-przyszly-dk"
+        },
+        {
+          "id": "h1-3",
+          "answer": "będziemy cyklinować",
+          "accept": [
+            "będziemy cyklinowali"
+          ],
+          "hint": "cyklinować — my",
+          "grammar_point": "czas-przyszly-bede"
+        },
+        {
+          "id": "h1-4",
+          "answer": "przyjdzie",
+          "hint": "przyjść — on",
+          "grammar_point": "czas-przyszly-dk"
+        },
+        {
+          "id": "h1-5",
+          "answer": "wymieni",
+          "hint": "wymienić — on",
+          "grammar_point": "czas-przyszly-dk"
+        },
+        {
+          "id": "h1-6",
+          "answer": "skończymy",
+          "hint": "skończyć — my",
+          "grammar_point": "czas-przyszly-dk"
+        }
+      ]
+    },
+    {
+      "block_id": "h2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "2. Przyimki czasu",
+      "instruction": "Wybierz przyimek.",
+      "items": [
+        {
+          "id": "h2-1",
+          "text": "Elektryk przyjedzie ___ dwie godziny.",
+          "answer": "za",
+          "options": [
+            "od",
+            "przez",
+            "za"
+          ],
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "h2-2",
+          "text": "Sklep jest otwarty ___ siódmej do dwudziestej.",
+          "answer": "od",
+          "options": [
+            "od",
+            "z",
+            "o"
+          ],
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "h2-3",
+          "text": "Malarz był tu tydzień ___.",
+          "answer": "temu",
+          "options": [
+            "za",
+            "temu",
+            "przed"
+          ],
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "h2-4",
+          "text": "Wszystko musi być gotowe ___ świętami.",
+          "answer": "przed",
+          "options": [
+            "do",
+            "po",
+            "przed"
+          ],
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "h2-5",
+          "text": "___ wtorek przyjedzie dostawa paneli.",
+          "answer": "We",
+          "options": [
+            "W",
+            "We",
+            "Na"
+          ],
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "h2-6",
+          "text": "Parkiet będziemy cyklinować ___ trzy dni, od rana do wieczora.",
+          "answer": "przez",
+          "options": [
+            "przez",
+            "przed",
+            "temu"
+          ],
+          "grammar_point": "przyimki-czasu"
+        }
+      ]
+    },
+    {
+      "block_id": "h3",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "3. Zrobię czy będę robić?",
+      "instruction": "Wybierz formę.",
+      "items": [
+        {
+          "id": "h3-1",
+          "text": "Co rano ___ pana o postępach.",
+          "answer": "będę informował",
+          "options": [
+            "będę informował",
+            "poinformuję"
+          ],
+          "grammar_point": "aspekt-uzycie"
+        },
+        {
+          "id": "h3-2",
+          "text": "Jutro ___ nowe drzwi i od razu je wyreguluję.",
+          "answer": "zamontuję",
+          "options": [
+            "będę montował",
+            "zamontuję"
+          ],
+          "grammar_point": "aspekt-uzycie"
+        },
+        {
+          "id": "h3-3",
+          "text": "Przez cały weekend ___ ściany w salonie.",
+          "answer": "będziemy szpachlować",
+          "options": [
+            "zaszpachlujemy",
+            "będziemy szpachlować"
+          ],
+          "grammar_point": "aspekt-uzycie"
+        },
+        {
+          "id": "h3-4",
+          "text": "Do środy ___ wszystkie gniazdka.",
+          "answer": "wymienię",
+          "options": [
+            "wymienię",
+            "będę wymieniał"
+          ],
+          "grammar_point": "aspekt-uzycie"
+        },
+        {
+          "id": "h3-5",
+          "text": "Od dziesiątej do czternastej ___ rury w piwnicy.",
+          "answer": "będziemy wymieniać",
+          "options": [
+            "wymienimy",
+            "będziemy wymieniać"
+          ],
+          "grammar_point": "aspekt-uzycie"
+        },
+        {
+          "id": "h3-6",
+          "text": "Spokojnie, ___ to w trzy dni.",
+          "answer": "zrobimy",
+          "options": [
+            "będziemy robić",
+            "zrobimy"
+          ],
+          "grammar_point": "aspekt-uzycie"
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "part": 1,
+      "exercise_type": "sentence-building",
+      "title": "4. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "items": [
+        {
+          "id": "h4-1",
+          "prompt": "Jutro będę zrobić wycenę.",
+          "answer": "Jutro zrobię wycenę.",
+          "accept": [
+            "Zrobię jutro wycenę.",
+            "Jutro będę robić wycenę.",
+            "Jutro będę robił wycenę.",
+            "Jutro będę robiła wycenę."
+          ],
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "Po będę stoi tylko czasownik niedokonany; zrobić → zrobię."
+        },
+        {
+          "id": "h4-2",
+          "prompt": "Elektryk przyjdą w środę.",
+          "answer": "Elektryk przyjdzie w środę.",
+          "accept": [
+            "W środę przyjdzie elektryk."
+          ],
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "Elektryk = on → przyjdzie."
+        },
+        {
+          "id": "h4-3",
+          "prompt": "Ona będzie malował kuchnię.",
+          "answer": "Ona będzie malowała kuchnię.",
+          "accept": [
+            "Ona będzie malować kuchnię."
+          ],
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "Ona → forma na -ła: będzie malowała."
+        },
+        {
+          "id": "h4-4",
+          "prompt": "Hydraulik przyjdzie w wtorek.",
+          "answer": "Hydraulik przyjdzie we wtorek.",
+          "accept": [
+            "We wtorek przyjdzie hydraulik."
+          ],
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "Przed wtorek: we wtorek."
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "5. Za czy przez?",
+      "instruction": "Wybierz: za (= через) czy przez (= протягом)?",
+      "items": [
+        {
+          "id": "h5-1",
+          "text": "Malarz wróci ___ tydzień, bo teraz ma inną budowę.",
+          "answer": "za",
+          "options": [
+            "za",
+            "przez"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "через тиждень = za tydzień."
+        },
+        {
+          "id": "h5-2",
+          "text": "Klej schnie ___ całą noc.",
+          "answer": "przez",
+          "options": [
+            "przez",
+            "za"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Jak długo? → przez."
+        },
+        {
+          "id": "h5-3",
+          "text": "___ godzinę przyjedzie dostawa.",
+          "answer": "Za",
+          "options": [
+            "Przez",
+            "Za"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "через годину = za godzinę."
+        },
+        {
+          "id": "h5-4",
+          "text": "___ dwa tygodnie mieszkaliśmy u rodziców, bo w domu był remont.",
+          "answer": "Przez",
+          "options": [
+            "Przez",
+            "Za"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Jak długo? → przez dwa tygodnie."
+        },
+        {
+          "id": "h5-5",
+          "text": "Zadzwonię do pana ___ pięć minut.",
+          "answer": "za",
+          "options": [
+            "przez",
+            "za"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "через п'ять хвилин = za pięć minut."
+        },
+        {
+          "id": "h5-6",
+          "text": "Wentylator musi pracować ___ dwie godziny bez przerwy.",
+          "answer": "przez",
+          "options": [
+            "za",
+            "przez"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Jak długo? → przez dwie godziny."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "lesson_id": "pl-remont-03-harmonogram-prac",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: terminy i harmonogram",
+  "instruction": "Odwróć kartę, przeczytaj sytuację i odegraj rozmowę z nauczycielem. Zamieńcie się rolami.",
+  "estimated_minutes": 18,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Kiedy pan skończy?",
+      "back_scenario": "Najpierw przeczytaj przykładową rozmowę pani Ewy z panem Markiem. Potem Ty jesteś fachowcem, a nauczyciel — klientem. Klient chce odnowić salon: wyrównać i pomalować ściany i położyć nową podłogę. Ustal z nim terminy i powiedz, ile potrwa każdy etap.",
+      "back_checklist": [
+        "Powiedz, kiedy zaczniesz: dzień tygodnia, data i godzina.",
+        "Podaj etapy: od kiedy do kiedy i przez ile dni.",
+        "Powiedz, kiedy skończysz: za ile albo do kiedy.",
+        "Powiedz, jak będziesz informować klienta (co piątek, od razu)."
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Ewa",
+          "voice": "W1",
+          "line": "Dzień dobry, panie Marku. Chciałabym zapytać o kuchnię. Kiedy pan zacznie?"
+        },
+        {
+          "speaker": "Marek",
+          "voice": "M1",
+          "line": "Dzień dobry. Mogę zacząć w poniedziałek, dwudziestego drugiego lutego. Pasuje pani?"
+        },
+        {
+          "speaker": "Ewa",
+          "voice": "W1",
+          "line": "Pasuje. A ile czasu to potrwa?"
+        },
+        {
+          "speaker": "Marek",
+          "voice": "M1",
+          "line": "Około dwóch tygodni. Od poniedziałku do środy będę demontował stare szafki i skuwał płytki."
+        },
+        {
+          "speaker": "Ewa",
+          "voice": "W1",
+          "line": "A kiedy przyjadą nowe meble?"
+        },
+        {
+          "speaker": "Marek",
+          "voice": "M1",
+          "line": "W czwartek, dwudziestego piątego. Wcześniej wyrównam ściany i wymienię gniazdka."
+        },
+        {
+          "speaker": "Ewa",
+          "voice": "W1",
+          "line": "Czy przez cały remont nie będę mogła gotować?"
+        },
+        {
+          "speaker": "Marek",
+          "voice": "M1",
+          "line": "Przez pierwszy tydzień niestety nie. W drugim tygodniu podłączę kuchenkę."
+        },
+        {
+          "speaker": "Ewa",
+          "voice": "W1",
+          "line": "A kiedy skończy pan wszystko?"
+        },
+        {
+          "speaker": "Marek",
+          "voice": "M1",
+          "line": "W piątek, piątego marca. Jeśli będzie opóźnienie, od razu dam pani znać."
+        },
+        {
+          "speaker": "Ewa",
+          "voice": "W1",
+          "line": "Dobrze, umawiamy się. Proszę wysłać mi harmonogram mailem."
+        },
+        {
+          "speaker": "Marek",
+          "voice": "M1",
+          "line": "Oczywiście, wyślę go dziś wieczorem."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Klientka chce szybciej",
+      "back_scenario": "Remontujesz łazienkę. Klientka pyta, czy możesz skończyć tydzień wcześniej, bo przyjeżdżają goście. Jesteś fachowcem. Nauczyciel gra klientkę.",
+      "back_checklist": [
+        "Wyjaśnij, które etapy muszą schnąć i ile czasu.",
+        "Zaproponuj, co zrobisz szybciej (np. w sobotę popracujesz dłużej).",
+        "Powiedz uczciwie, czego nie zdążysz zrobić.",
+        "Ustal nowy termin odbioru."
+      ]
+    },
+    {
+      "id": "c3",
+      "mode": "play",
+      "front_title": "Opóźnienie dostawy",
+      "back_scenario": "Sklep dzwoni: płytki do kuchni klienta przyjadą dopiero za pięć dni. Dzwonisz do klienta i przekładasz etapy. Nauczyciel gra klienta.",
+      "back_checklist": [
+        "Powiedz, co się stało i od kiedy jest problem.",
+        "Zaproponuj nowy harmonogram: co zrobisz w tym czasie.",
+        "Zapytaj, czy nowy termin pasuje klientowi.",
+        "Obiecaj, że dasz znać, gdy płytki przyjadą."
+      ]
+    }
+  ]
+}

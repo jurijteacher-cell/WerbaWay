@@ -12,7 +12,7 @@
 | **Блок A — оцінка й домовленості** | | | | |
 | 01 | `pl-remont-01-wycena-lazienki` | Ile to będzie kosztować? Wycena remontu | trzeba, muszę, powinien, nie trzeba vs nie wolno, часи trzeba | на сайті |
 | 02 | `pl-remont-02-sklep-budowlany` | Co trzeba kupić? Materiały i ilości | числівники + іменник, родовий мн./одн. після кількості, potrzebować + G | на сайті |
-| 03 | _(slug при створенні)_ | Kiedy skończymy? Terminy i harmonogram prac | будущий час, прийменники часу, od … do, za + A | план |
+| 03 | `pl-remont-03-harmonogram-prac` | Kiedy skończymy? Terminy i harmonogram prac | майбутній dk (zrobię), będę + ndk і вибір виду, прийменники часу (w, o, za, przez, od … do, przed, po, temu) | на сайті |
 | **Блок B — робота** | | | | |
 | 04 | _(slug при створенні)_ | Ściany i sufity: skuwanie, szpachlowanie, malowanie | наказовий спосіб, послідовність (najpierw, potem) | план |
 | 05 | _(slug при створенні)_ | Podłoga i płytki | порівняння, przymiotniki, dopasowanie | план |
@@ -39,3 +39,7 @@ JSON: vocab (22 слова), grammar (t1–t3 і g1–g7), comm-tasks (c1–c3, 
 ## Урок 02: що вже є
 
 JSON: vocab (24 слова), grammar (t1–t3, w1, g1–g8, gz), comm-tasks (c1–c3, c1 з аудіо), exam (e1), hw (h1–h3). Довідник `docs/ref/quantity-genitive.md`. Сторінка учня, TEACHER, аудіо-сценарій, маніфест, переклади ru/pl/en. Відео для ДЗ не підібрано.
+
+## Урок 03: що вже є
+
+JSON: vocab (22 слова), grammar (t1–t3, w1, g1–g7, gz, el1–el2), comm-tasks (c1 read-then-play, c2–c3), exam (e1), hw (h1–h5). Довідник `docs/ref/czas-przyszly-przyimki-czasu.md`. Сторінка учня, TEACHER, маніфест, переклади ru/pl/en. Аудіо немає (рішення 25.11). Відео ДЗ: Murator Remontuje `IWGv17-2ElQ`. Сюжет: ремонт ванної пані Йоанни 11–29.01.2027, гідравлік пан Марек; c1 — кухня пані Еви 22.02–5.03.2027. Прізвище Артура — Nowicki (уперше в el2).

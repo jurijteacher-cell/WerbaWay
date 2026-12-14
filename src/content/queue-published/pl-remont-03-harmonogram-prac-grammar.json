@@ -1,0 +1,1387 @@
+{
+  "lesson_id": "pl-remont-03-harmonogram-prac",
+  "exercise_type": "fill-in-blank",
+  "title": "Kiedy skończymy? Czas przyszły i przyimki czasu — tekst i gramatyka",
+  "instruction": "Zadania do tekstu, słowa, trzy porcje gramatyki, zadania zbiorcze i elementy języka.",
+  "estimated_minutes": 40,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "Tekst 1. Harmonogram: ułóż w kolejności",
+      "instruction": "Co będzie najpierw, a co potem? Klikaj zdania po kolei.",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Pani Joanna pyta pana Artura, kiedy skończą remont.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Od poniedziałku do środy ekipa będzie skuwać stare płytki.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Pan Marek przez dwa dni będzie wymieniał rury.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "Artur wyrówna ściany i położy folię w płynie.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "Od czwartku, dwudziestego pierwszego, Artur będzie kładł płytki.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "prompt": "W środę, dwudziestego siódmego, Artur będzie fugował.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-7",
+          "prompt": "Artur odda łazienkę w piątek, dwudziestego dziewiątego stycznia.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Tekst 2. Detektyw: policz dni",
+      "instruction": "Znajdź wskazówki w tekście i wybierz odpowiedź.",
+      "items": [
+        {
+          "id": "t2-1",
+          "text": "Jaki dzień tygodnia będzie dwudziestego pierwszego stycznia?",
+          "answer": "Czwartek.",
+          "options": [
+            "Poniedziałek.",
+            "Czwartek.",
+            "Wtorek."
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Artur mówi: płytki zacznę kłaść dopiero w czwartek, dwudziestego pierwszego."
+        },
+        {
+          "id": "t2-2",
+          "text": "Ile dni pan Marek będzie pracował w łazience?",
+          "answer": "Dwa dni.",
+          "options": [
+            "Jeden dzień.",
+            "Dwa dni.",
+            "Pięć dni."
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "W czwartek przyjdzie hydraulik… Przez dwa dni będzie wymieniał rury."
+        },
+        {
+          "id": "t2-3",
+          "text": "Dlaczego Artur nie zacznie kłaść płytek od razu po folii?",
+          "answer": "Bo folia musi dobrze wyschnąć.",
+          "options": [
+            "Bo folia musi dobrze wyschnąć.",
+            "Bo hydraulik jeszcze pracuje.",
+            "Bo w sklepie zabrakło kleju."
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Folia musi dobrze wyschnąć, więc płytki zacznę kłaść dopiero w czwartek."
+        },
+        {
+          "id": "t2-4",
+          "text": "Ile dni zapasu ma Artur przed przyjazdem mamy pani Joanny?",
+          "answer": "Jeden dzień.",
+          "options": [
+            "Trzy dni.",
+            "Tydzień.",
+            "Jeden dzień."
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Odbiór w piątek, dwudziestego dziewiątego, mama przyjeżdża w sobotę, trzydziestego: zdążymy, ale bez zapasu."
+        },
+        {
+          "id": "t2-5",
+          "text": "Co zrobi Artur, jeśli coś się zmieni w planie?",
+          "answer": "Od razu zadzwoni.",
+          "options": [
+            "Od razu zadzwoni.",
+            "Przełoży przyjazd mamy.",
+            "Wyśle raport w piątek."
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Jeśli coś się zmieni, od razu zadzwoni."
+        }
+      ]
+    },
+    {
+      "block_id": "t3",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Tekst 3. Wiadomość pani Joanny do mamy",
+      "instruction": "Wpisz czasownik z podpowiedzi w czasie przyszłym. Uważaj na osobę.",
+      "text": "Cześć, Mamo!\n\nRemont łazienki {t3-1} w poniedziałek, a pan Artur {t3-2} w piątek, dwudziestego dziewiątego. Przez cały remont nie {t3-3} korzystać z łazienki, więc przez trzy tygodnie {t3-4} pod prysznic do sąsiadki. W czwartek {t3-5} hydraulik, a co piątek pan Artur {t3-6} mi zdjęcia.\n\nNie martw się, {t3-7} przed Twoim przyjazdem. W sobotę {t3-8} nową łazienkę!\n\nJoanna",
+      "items": [
+        {
+          "id": "t3-1",
+          "answer": "zaczną",
+          "hint": "zacząć — oni",
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "zacząć: zacznę, zaczniesz… oni zaczną."
+        },
+        {
+          "id": "t3-2",
+          "answer": "skończy",
+          "hint": "skończyć — on",
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "skończyć: skończę, skończysz, on skończy."
+        },
+        {
+          "id": "t3-3",
+          "answer": "będę mogła",
+          "accept": [
+            "bede mogla"
+          ],
+          "hint": "móc — ja, kobieta",
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "móc + drugi czasownik → będę mogła (kobieta) + korzystać."
+        },
+        {
+          "id": "t3-4",
+          "answer": "będę chodzić",
+          "accept": [
+            "będę chodziła"
+          ],
+          "hint": "chodzić — ja, kobieta",
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "Proces przez trzy tygodnie → niedokonany: będę chodzić / będę chodziła."
+        },
+        {
+          "id": "t3-5",
+          "answer": "przyjdzie",
+          "hint": "przyjść — hydraulik",
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "przyjść: przyjdę, przyjdziesz, on przyjdzie."
+        },
+        {
+          "id": "t3-6",
+          "answer": "będzie wysyłał",
+          "accept": [
+            "będzie wysyłać"
+          ],
+          "hint": "wysyłać — on, co piątek",
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "Co piątek = regularnie → niedokonany: będzie wysyłał / będzie wysyłać."
+        },
+        {
+          "id": "t3-7",
+          "answer": "zdążymy",
+          "hint": "zdążyć — my",
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "zdążyć: zdążę, zdążysz… my zdążymy."
+        },
+        {
+          "id": "t3-8",
+          "answer": "zobaczysz",
+          "hint": "zobaczyć — ty",
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "zobaczyć: zobaczę, ty zobaczysz."
+        }
+      ]
+    },
+    {
+      "block_id": "w1",
+      "part": 1,
+      "exercise_type": "matching",
+      "title": "Słowa: co to znaczy?",
+      "instruction": "Połącz słowo z opisem.",
+      "items": [
+        {
+          "id": "w1-1",
+          "left": "gruz",
+          "right": "kawałki starych płytek i tynku po skuwaniu",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "w1-2",
+          "left": "odpływ",
+          "right": "tędy woda wypływa z wanny albo prysznica",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "w1-3",
+          "left": "harmonogram",
+          "right": "plan prac z datami i kolejnością",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "w1-4",
+          "left": "opóźnienie",
+          "right": "praca kończy się później, niż planowano",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "w1-5",
+          "left": "odbiór",
+          "right": "klient sprawdza i przyjmuje skończoną pracę",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "w1-6",
+          "left": "nieczynny",
+          "right": "teraz nie można z niego korzystać",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "1. Teraz czy później?",
+      "instruction": "Przeczytaj zdanie. Czy to się dzieje teraz, czy będzie później?",
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "Artur położy płytki w łazience. → ___",
+          "answer": "później (czas przyszły)",
+          "options": [
+            "teraz (czas teraźniejszy)",
+            "później (czas przyszły)"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "położyć jest dokonane: forma jak teraz (położę, położy), ale znaczenie przyszłe."
+        },
+        {
+          "id": "g1-2",
+          "text": "Artur kładzie płytki w łazience. → ___",
+          "answer": "teraz (czas teraźniejszy)",
+          "options": [
+            "teraz (czas teraźniejszy)",
+            "później (czas przyszły)"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "kłaść jest niedokonane: kładzie = teraz."
+        },
+        {
+          "id": "g1-3",
+          "text": "Hydraulik wymienia rury w kuchni. → ___",
+          "answer": "teraz (czas teraźniejszy)",
+          "options": [
+            "teraz (czas teraźniejszy)",
+            "później (czas przyszły)"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "wymieniać (niedokonane) → wymienia = teraz."
+        },
+        {
+          "id": "g1-4",
+          "text": "Hydraulik wymieni rury w kuchni. → ___",
+          "answer": "później (czas przyszły)",
+          "options": [
+            "teraz (czas teraźniejszy)",
+            "później (czas przyszły)"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "wymienić (dokonane) → wymieni = później."
+        },
+        {
+          "id": "g1-5",
+          "text": "Skończymy w piątek. → ___",
+          "answer": "później (czas przyszły)",
+          "options": [
+            "teraz (czas teraźniejszy)",
+            "później (czas przyszły)"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "skończyć (dokonane) → skończymy = później."
+        },
+        {
+          "id": "g1-6",
+          "text": "Sprawdzam poziom na ścianie. → ___",
+          "answer": "teraz (czas teraźniejszy)",
+          "options": [
+            "teraz (czas teraźniejszy)",
+            "później (czas przyszły)"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "sprawdzać (niedokonane) → sprawdzam = teraz."
+        },
+        {
+          "id": "g1-7",
+          "text": "Zamontuję nowy odpływ. → ___",
+          "answer": "później (czas przyszły)",
+          "options": [
+            "teraz (czas teraźniejszy)",
+            "później (czas przyszły)"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "zamontować (dokonane) → zamontuję = później."
+        },
+        {
+          "id": "g1-8",
+          "text": "Zaczynamy o ósmej. → ___",
+          "answer": "teraz (czas teraźniejszy)",
+          "options": [
+            "teraz (czas teraźniejszy)",
+            "później (czas przyszły)"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "zaczynać (niedokonane) → zaczynamy = teraz albo zwykle."
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "2. Zrobię, zaczniesz, wyrówna: wybierz formę",
+      "instruction": "Wybierz formę czasu przyszłego. Patrz na osobę (ja, ty, on, my, oni).",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "W poniedziałek (ja) ___ stare płytki. (skuć)",
+          "answer": "skuję",
+          "options": [
+            "skuwam",
+            "skuję",
+            "skujesz"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "skuć → 1️⃣ -ę / -esz: ja skuję. Skuwam = teraz (niedokonane)."
+        },
+        {
+          "id": "g2-2",
+          "text": "Najpierw (ja) ___ ściany, potem położę folię. (wyrównać)",
+          "answer": "wyrównam",
+          "options": [
+            "wyrównasz",
+            "wyrównuję",
+            "wyrównam"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "wyrównać → 3️⃣ -m / -sz: ja wyrównam."
+        },
+        {
+          "id": "g2-3",
+          "text": "Pan Marek ___ nowy odpływ. (zamontować)",
+          "answer": "zamontuje",
+          "options": [
+            "zamontują",
+            "zamontuje",
+            "montuje"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "zamontować → 1️⃣ -uję: on zamontuje."
+        },
+        {
+          "id": "g2-4",
+          "text": "(my) ___ w piątek, jeśli nie będzie opóźnień. (skończyć)",
+          "answer": "Skończymy",
+          "options": [
+            "Skończymy",
+            "Skończą",
+            "Kończymy"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "skończyć → 2️⃣ -ę / -ysz: my skończymy."
+        },
+        {
+          "id": "g2-5",
+          "text": "Kiedy pan ___? — Za godzinę. (przyjść)",
+          "answer": "przyjdzie",
+          "options": [
+            "przychodzi",
+            "przyjdzie",
+            "przyjdę"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "przyjść → 1️⃣: on / pan przyjdzie."
+        },
+        {
+          "id": "g2-6",
+          "text": "Czy (ty) ___ jutro do hurtowni po klej? (pojechać)",
+          "answer": "pojedziesz",
+          "options": [
+            "pojedzie",
+            "pojedziesz",
+            "pojechasz"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "pojechać → 1️⃣ jak jechać: pojadę, pojedziesz. Nie ma formy „pojechasz”."
+        },
+        {
+          "id": "g2-7",
+          "text": "Klientka ___ resztę pieniędzy po odbiorze. (zapłacić)",
+          "answer": "zapłaci",
+          "options": [
+            "zapłaci",
+            "zapłacę",
+            "płaci"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "zapłacić → 2️⃣ -ę / -isz: ona zapłaci."
+        },
+        {
+          "id": "g2-8",
+          "text": "Oni ___ łazienkę w piątek. (oddać)",
+          "answer": "oddadzą",
+          "options": [
+            "oddają",
+            "oddam",
+            "oddadzą"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "oddać → 3️⃣, ale oni oddadzą (nieregularnie)."
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "part": 3,
+      "exercise_type": "fill-in-blank",
+      "title": "3. Będę, będziesz, będzie…",
+      "instruction": "Wybierz właściwą formę.",
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "Przez dwa dni pan Marek ___ wymieniał rury.",
+          "answer": "będzie",
+          "options": [
+            "będę",
+            "będą",
+            "będzie"
+          ],
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "pan Marek = on → będzie."
+        },
+        {
+          "id": "g3-2",
+          "text": "Od poniedziałku do środy (my) ___ skuwać płytki.",
+          "answer": "będziemy",
+          "options": [
+            "będą",
+            "będziemy",
+            "będziecie"
+          ],
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "my → będziemy."
+        },
+        {
+          "id": "g3-3",
+          "text": "Czy (ty) ___ jutro pracować na budowie?",
+          "answer": "będziesz",
+          "options": [
+            "będzie",
+            "będę",
+            "będziesz"
+          ],
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "ty → będziesz."
+        },
+        {
+          "id": "g3-4",
+          "text": "Fachowcy ___ pracować od ósmej do szesnastej.",
+          "answer": "będą",
+          "options": [
+            "będą",
+            "będziemy",
+            "będzie"
+          ],
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "fachowcy = oni → będą."
+        },
+        {
+          "id": "g3-5",
+          "text": "Czy (wy) ___ pracować w sobotę?",
+          "answer": "będziecie",
+          "options": [
+            "będzie",
+            "będziemy",
+            "będziecie"
+          ],
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "wy → będziecie."
+        },
+        {
+          "id": "g3-6",
+          "text": "Pani Ewa będzie ___ sufit. (malować)",
+          "answer": "malowała",
+          "options": [
+            "malowała",
+            "malował",
+            "malowali"
+          ],
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "Pani Ewa = kobieta → forma na -ła: będzie malowała."
+        },
+        {
+          "id": "g3-7",
+          "text": "Ja, Artur, będę ___ pani zdjęcia co piątek. (wysyłać)",
+          "answer": "wysyłał",
+          "options": [
+            "wysyłali",
+            "wysyłał",
+            "wysyłała"
+          ],
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "Artur = mężczyzna → będę wysyłał."
+        },
+        {
+          "id": "g3-8",
+          "text": "Marek i Artur będą ___ w sobotę. (pracować)",
+          "answer": "pracowali",
+          "options": [
+            "pracowali",
+            "pracował",
+            "pracowały"
+          ],
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "Dwóch mężczyzn → będą pracowali."
+        },
+        {
+          "id": "g3-9",
+          "text": "Jutro nie ___ przyjść, bo jadę do hurtowni.",
+          "answer": "będę mógł",
+          "options": [
+            "będę mógł",
+            "będę może",
+            "będę mogę"
+          ],
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "móc + drugi czasownik: będę mógł / będę mogła przyjść."
+        },
+        {
+          "id": "g3-10",
+          "text": "Za tydzień ___ zrobić odbiór, bo pani wyjeżdża.",
+          "answer": "będziemy musieli",
+          "options": [
+            "musimy będziemy",
+            "będziemy musimy",
+            "będziemy musieli"
+          ],
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "musieć + drugi czasownik: będziemy musieli zrobić."
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "part": 3,
+      "exercise_type": "fill-in-blank",
+      "title": "4. Zrobię czy będę robić?",
+      "instruction": "Wybierz formę. Szukaj sygnałów: przez, od… do, co piątek (proces) albo do piątku, za…, wynik (koniec).",
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "Przez dwa dni pan Marek ___ rury.",
+          "answer": "będzie wymieniał",
+          "options": [
+            "będzie wymieniał",
+            "wymieni"
+          ],
+          "grammar_point": "aspekt-uzycie",
+          "explanation": "przez dwa dni = proces → niedokonany."
+        },
+        {
+          "id": "g4-2",
+          "text": "Do piątku Artur ___ wszystkie płytki.",
+          "answer": "ułoży",
+          "options": [
+            "ułoży",
+            "będzie układał"
+          ],
+          "grammar_point": "aspekt-uzycie",
+          "explanation": "do piątku + wszystkie = wynik → dokonany."
+        },
+        {
+          "id": "g4-3",
+          "text": "Co piątek ___ pani zdjęcia.",
+          "answer": "będę wysyłał",
+          "options": [
+            "wyślę",
+            "będę wysyłał"
+          ],
+          "grammar_point": "aspekt-uzycie",
+          "explanation": "co piątek = regularnie → niedokonany."
+        },
+        {
+          "id": "g4-4",
+          "text": "Jutro rano ___ nowy odpływ i od razu go sprawdzę.",
+          "answer": "zamontuję",
+          "options": [
+            "będę montował",
+            "zamontuję"
+          ],
+          "grammar_point": "aspekt-uzycie",
+          "explanation": "jeden konkretny krok, potem następny → dokonany."
+        },
+        {
+          "id": "g4-5",
+          "text": "Od ósmej do szesnastej ___ ściany w salonie.",
+          "answer": "będziemy malować",
+          "options": [
+            "będziemy malować",
+            "pomalujemy"
+          ],
+          "grammar_point": "aspekt-uzycie",
+          "explanation": "od… do… = proces → niedokonany."
+        },
+        {
+          "id": "g4-6",
+          "text": "Spokojnie, ___ łazienkę za trzy tygodnie.",
+          "answer": "skończymy",
+          "options": [
+            "będziemy kończyć",
+            "skończymy"
+          ],
+          "grammar_point": "aspekt-uzycie",
+          "explanation": "termin końca → dokonany."
+        },
+        {
+          "id": "g4-7",
+          "text": "Cały czwartek ___ gruz do kontenera.",
+          "answer": "będziemy wynosić",
+          "options": [
+            "będziemy wynosić",
+            "wyniesiemy"
+          ],
+          "grammar_point": "aspekt-uzycie",
+          "explanation": "cały czwartek = proces → niedokonany."
+        },
+        {
+          "id": "g4-8",
+          "text": "Kiedy folia wyschnie, ___ kłaść płytki.",
+          "answer": "zacznę",
+          "options": [
+            "będę zaczynał",
+            "zacznę"
+          ],
+          "grammar_point": "aspekt-uzycie",
+          "explanation": "jeden moment startu → dokonany: zacznę + bezokolicznik."
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "part": 4,
+      "exercise_type": "fill-in-blank",
+      "title": "5. W, we, o, od, za, przez…",
+      "instruction": "Wybierz przyimek.",
+      "items": [
+        {
+          "id": "g5-1",
+          "text": "Hydraulik przyjdzie ___ czwartek.",
+          "answer": "w",
+          "options": [
+            "o",
+            "we",
+            "w"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Kiedy? dzień tygodnia → w + biernik: w czwartek."
+        },
+        {
+          "id": "g5-2",
+          "text": "Zaczynamy ___ wtorek.",
+          "answer": "we",
+          "options": [
+            "we",
+            "w",
+            "od"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Przed wtorek mówimy we: we wtorek (w + w trudno wymówić)."
+        },
+        {
+          "id": "g5-3",
+          "text": "Przyjadę na budowę ___ ósmej rano.",
+          "answer": "o",
+          "options": [
+            "w",
+            "na",
+            "o"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "O której? → o + miejscownik: o ósmej."
+        },
+        {
+          "id": "g5-4",
+          "text": "Pracujemy ___ ósmej do szesnastej.",
+          "answer": "od",
+          "options": [
+            "z",
+            "od",
+            "o"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Od kiedy do kiedy? → od + dopełniacz … do + dopełniacz."
+        },
+        {
+          "id": "g5-5",
+          "text": "Malowanie skończymy ___ tydzień (= через тиждень).",
+          "answer": "za",
+          "options": [
+            "przez",
+            "po",
+            "za"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Po jakim czasie od teraz? → za + biernik."
+        },
+        {
+          "id": "g5-6",
+          "text": "Pan Marek będzie pracował ___ dwa dni.",
+          "answer": "przez",
+          "options": [
+            "za",
+            "przez",
+            "na"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Jak długo? → przez + biernik."
+        },
+        {
+          "id": "g5-7",
+          "text": "Kuchnia będzie gotowa ___ piątku.",
+          "answer": "do",
+          "options": [
+            "za",
+            "do",
+            "w"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Do kiedy? → do + dopełniacz: do piątku."
+        },
+        {
+          "id": "g5-8",
+          "text": "Płytki przyjadą ___ weekendzie.",
+          "answer": "po",
+          "options": [
+            "po",
+            "w",
+            "przed"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "po + miejscownik: po weekendzie (przed weekendem)."
+        },
+        {
+          "id": "g5-9",
+          "text": "Musimy wszystko kupić ___ świętami.",
+          "answer": "przed",
+          "options": [
+            "do",
+            "po",
+            "przed"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "przed + narzędnik: przed świętami."
+        },
+        {
+          "id": "g5-10",
+          "text": "Ostatni remont był tu dwa lata ___.",
+          "answer": "temu",
+          "options": [
+            "temu",
+            "za",
+            "przed"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Jak dawno? → biernik + temu (na końcu)."
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "part": 4,
+      "exercise_type": "cloze-text",
+      "title": "6. SMS od pana Artura: harmonogram",
+      "instruction": "Wybierz przyimek do każdej luki.",
+      "text": "Dzień dobry, pani Joanno! Przesyłam harmonogram.\n\n{g6-1} poniedziałku do środy będziemy skuwać płytki. {g6-2} czwartek przyjdzie pan Marek i będzie pracował {g6-3} dwa dni. Ściany wyrównam {g6-4} drugim tygodniu, a płytki ułożę {g6-5} cztery dni. Zaczynamy codziennie {g6-6} ósmej. Folię w płynie położę {g6-7} weekendem, żeby dobrze wyschła. Łazienkę oddam pani {g6-8} trzy tygodnie.\n\nPozdrawiam, Artur",
+      "items": [
+        {
+          "id": "g6-1",
+          "answer": "Od",
+          "options": [
+            "Do",
+            "Z",
+            "Od"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Początek w czasie → od + dopełniacz (nie z)."
+        },
+        {
+          "id": "g6-2",
+          "answer": "W",
+          "options": [
+            "Na",
+            "W",
+            "We"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Dzień tygodnia → w + biernik: w czwartek."
+        },
+        {
+          "id": "g6-3",
+          "answer": "przez",
+          "options": [
+            "przez",
+            "za",
+            "od"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Jak długo? → przez dwa dni."
+        },
+        {
+          "id": "g6-4",
+          "answer": "w",
+          "options": [
+            "za",
+            "w",
+            "na"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Który tydzień? → w + miejscownik: w drugim tygodniu."
+        },
+        {
+          "id": "g6-5",
+          "answer": "w",
+          "options": [
+            "w",
+            "od",
+            "przez"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "W ile czasu? → w + biernik: w cztery dni (za tyle czasu skończę)."
+        },
+        {
+          "id": "g6-6",
+          "answer": "o",
+          "options": [
+            "na",
+            "w",
+            "o"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "O której? → o ósmej."
+        },
+        {
+          "id": "g6-7",
+          "answer": "przed",
+          "options": [
+            "za",
+            "przed",
+            "po"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "przed + narzędnik: przed weekendem."
+        },
+        {
+          "id": "g6-8",
+          "answer": "za",
+          "options": [
+            "przez",
+            "za",
+            "po"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Po jakim czasie od teraz? → za trzy tygodnie."
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "part": 4,
+      "exercise_type": "sentence-building",
+      "title": "7. Popraw błąd: za, od, w",
+      "instruction": "W każdym zdaniu jest jeden błąd z ukraińskiego. Napisz całe zdanie poprawnie.",
+      "items": [
+        {
+          "id": "g7-1",
+          "prompt": "Wrócę na budowę przez tydzień.",
+          "answer": "Wrócę na budowę za tydzień.",
+          "accept": [
+            "Za tydzień wrócę na budowę.",
+            "Na budowę wrócę za tydzień."
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "через тиждень = za tydzień; przez tydzień = протягом тижня."
+        },
+        {
+          "id": "g7-2",
+          "prompt": "Będziemy pracować z ósmej do szesnastej.",
+          "answer": "Będziemy pracować od ósmej do szesnastej.",
+          "accept": [
+            "Od ósmej do szesnastej będziemy pracować."
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "з восьмої = od ósmej: początek w czasie → od."
+        },
+        {
+          "id": "g7-3",
+          "prompt": "Pracujemy z poniedziałku do piątku.",
+          "answer": "Pracujemy od poniedziałku do piątku.",
+          "accept": [
+            "Od poniedziałku do piątku pracujemy."
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "з понеділка = od poniedziałku."
+        },
+        {
+          "id": "g7-4",
+          "prompt": "Kuchnia jest mała, więc wszystkie płytki ułożymy za dwa dni.",
+          "answer": "Kuchnia jest mała, więc wszystkie płytki ułożymy w dwa dni.",
+          "accept": [
+            "Kuchnia jest mała, więc wszystkie płytki ułożymy w ciągu dwóch dni.",
+            "Kuchnia jest mała, więc w dwa dni ułożymy wszystkie płytki."
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Ile czasu potrzebujemy? → w dwa dni / w ciągu dwóch dni. Za dwa dni = через два дні."
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "part": 5,
+      "exercise_type": "fill-in-blank",
+      "title": "Zadania zbiorcze: wszystkie porcje razem",
+      "instruction": "Wybierz właściwą formę. Przy każdym zdaniu zapytaj: która to porcja?",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Jutro (ja) ___ ściany w przedpokoju. (wyrównać)",
+          "answer": "wyrównam",
+          "options": [
+            "będę wyrównać",
+            "wyrównam",
+            "wyrównuję"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Porcja 1: wyrównać jest dokonane → wyrównam. Po będę nie stawiamy dokonanego."
+        },
+        {
+          "id": "gz-2",
+          "text": "Cały wtorek ___ gruz.",
+          "answer": "będziemy wynosić",
+          "options": [
+            "będziemy wynieść",
+            "będziemy wynosić",
+            "wyniesiemy"
+          ],
+          "grammar_point": "aspekt-uzycie",
+          "explanation": "Porcja 2: cały wtorek = proces → będziemy wynosić."
+        },
+        {
+          "id": "gz-3",
+          "text": "Zadzwonię ___ godzinę.",
+          "answer": "za",
+          "options": [
+            "po",
+            "przez",
+            "za"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Porcja 3: через годину = za godzinę."
+        },
+        {
+          "id": "gz-4",
+          "text": "Pani Ewa ___ malowała sufit.",
+          "answer": "będzie",
+          "options": [
+            "będzie",
+            "będą",
+            "będę"
+          ],
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "Porcja 2: ona → będzie malowała."
+        },
+        {
+          "id": "gz-5",
+          "text": "Do piątku ___ wszystkie płytki.",
+          "answer": "ułożę",
+          "options": [
+            "będę układać",
+            "układam",
+            "ułożę"
+          ],
+          "grammar_point": "aspekt-uzycie",
+          "explanation": "Porcja 2: do piątku + wszystkie = wynik → dokonany."
+        },
+        {
+          "id": "gz-6",
+          "text": "Pracujemy ___ poniedziałku.",
+          "answer": "od",
+          "options": [
+            "z",
+            "od",
+            "w"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Porcja 3: з понеділка = od poniedziałku."
+        },
+        {
+          "id": "gz-7",
+          "text": "Spotkamy się ___ środę.",
+          "answer": "w",
+          "options": [
+            "w",
+            "o",
+            "we"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Porcja 3: w środę (we tylko przed wtorek)."
+        },
+        {
+          "id": "gz-8",
+          "text": "Oni ___ kuchnię w czwartek. (oddać)",
+          "answer": "oddadzą",
+          "options": [
+            "oddają",
+            "oddadzę",
+            "oddadzą"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Porcja 1: oddać → oni oddadzą."
+        },
+        {
+          "id": "gz-9",
+          "text": "Na płytki trzeba będzie kupić pięć ___ kleju.",
+          "answer": "worków",
+          "options": [
+            "worki",
+            "worka",
+            "worków"
+          ],
+          "grammar_point": "liczebnik-rzeczownik",
+          "explanation": "Powtórka (lekcja 2): pięć → dopełniacz liczby mnogiej."
+        },
+        {
+          "id": "gz-10",
+          "text": "W sobotę nie ___ pracować.",
+          "answer": "będzie trzeba",
+          "options": [
+            "będzie trzeba",
+            "trzeba będę",
+            "będę trzeba"
+          ],
+          "grammar_point": "modalne-obowiazek",
+          "explanation": "Powtórka (lekcja 1): trzeba w czasie przyszłym → będzie trzeba."
+        },
+        {
+          "id": "gz-11",
+          "text": "„Przez cztery dni będę kładł płytki” — to jest ___.",
+          "answer": "czas przyszły niedokonany",
+          "options": [
+            "czas teraźniejszy",
+            "czas przyszły niedokonany",
+            "czas przyszły dokonany"
+          ],
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "Porcja 2: będę + kładł → niedokonany."
+        },
+        {
+          "id": "gz-12",
+          "text": "„Zamontuję” — to jest ___.",
+          "answer": "czas przyszły dokonany",
+          "options": [
+            "czas przyszły niedokonany",
+            "czas przyszły dokonany",
+            "czas teraźniejszy"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Porcja 1: zamontować jest dokonane → zamontuję = później."
+        },
+        {
+          "id": "gz-13",
+          "text": "„Za tydzień” odpowiada na pytanie: ___",
+          "answer": "Kiedy? (po jakim czasie od teraz)",
+          "options": [
+            "Kiedy? (po jakim czasie od teraz)",
+            "Jak długo?",
+            "W ile czasu?"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Porcja 3: za + biernik = через: kiedy."
+        }
+      ]
+    },
+    {
+      "block_id": "el1",
+      "part": 6,
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka: telefon od fachowca",
+      "instruction": "Uzupełnij rozmowę. Dwie frazy z listy nie pasują nigdzie.",
+      "text": "— Dzień dobry, pani Joanno, tu Artur. Przepraszam, {el1-1}?\n— Tak, oczywiście. Coś się stało?\n— Mamy mały problem: {el1-2}.\n— O nie! A co to znaczy dla nas?\n— Płytki zacznę kłaść dopiero w piątek, a nie w czwartek. Spokojnie: {el1-3}.\n— Czyli odbiór też będzie później?\n— Nie, {el1-4}.\n— To dobrze. A kiedy przyjdzie pan Marek z wanną?\n— Pan Marek przyjdzie {el1-5}.\n— Czy ja muszę być wtedy w domu?\n— {el1-6}. Wystarczy, że zostawi pani klucz u sąsiadki.\n— Dobrze, tak zrobię. A {el1-7}?\n— Tak, jak zawsze w piątek wyślę zdjęcia i krótki raport.\n— Dziękuję. I {el1-8}.\n— Oczywiście. Do usłyszenia!",
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "czy ma pani chwilę",
+          "options": [
+            "folia w płynie jeszcze nie wyschła",
+            "skończymy w terminie, dwudziestego dziewiątego",
+            "w czwartek, dwudziestego ósmego, o dziewiątej",
+            "Nie, nie musi pani",
+            "przez cały dzień będę w hurtowni",
+            "czy wyśle mi pan zdjęcia",
+            "w razie problemów proszę od razu dzwonić",
+            "stracimy jeden dzień, ale w sobotę popracuję dłużej",
+            "skończymy za tydzień, w poniedziałek",
+            "czy ma pani chwilę"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Artur dzwoni: najpierw grzecznie pyta, czy klientka może rozmawiać."
+        },
+        {
+          "id": "el1-2",
+          "answer": "folia w płynie jeszcze nie wyschła",
+          "options": [
+            "folia w płynie jeszcze nie wyschła",
+            "skończymy w terminie, dwudziestego dziewiątego",
+            "w czwartek, dwudziestego ósmego, o dziewiątej",
+            "Nie, nie musi pani",
+            "przez cały dzień będę w hurtowni",
+            "czy wyśle mi pan zdjęcia",
+            "w razie problemów proszę od razu dzwonić",
+            "stracimy jeden dzień, ale w sobotę popracuję dłużej",
+            "skończymy za tydzień, w poniedziałek",
+            "czy ma pani chwilę"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Problem w harmonogramie: folia musi wyschnąć przed płytkami."
+        },
+        {
+          "id": "el1-3",
+          "answer": "stracimy jeden dzień, ale w sobotę popracuję dłużej",
+          "options": [
+            "folia w płynie jeszcze nie wyschła",
+            "skończymy w terminie, dwudziestego dziewiątego",
+            "w czwartek, dwudziestego ósmego, o dziewiątej",
+            "Nie, nie musi pani",
+            "przez cały dzień będę w hurtowni",
+            "czy wyśle mi pan zdjęcia",
+            "w razie problemów proszę od razu dzwonić",
+            "stracimy jeden dzień, ale w sobotę popracuję dłużej",
+            "skończymy za tydzień, w poniedziałek",
+            "czy ma pani chwilę"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Płytki później o jeden dzień, ale Artur nadrobi w sobotę."
+        },
+        {
+          "id": "el1-4",
+          "answer": "skończymy w terminie, dwudziestego dziewiątego",
+          "options": [
+            "folia w płynie jeszcze nie wyschła",
+            "skończymy w terminie, dwudziestego dziewiątego",
+            "w czwartek, dwudziestego ósmego, o dziewiątej",
+            "Nie, nie musi pani",
+            "przez cały dzień będę w hurtowni",
+            "czy wyśle mi pan zdjęcia",
+            "w razie problemów proszę od razu dzwonić",
+            "stracimy jeden dzień, ale w sobotę popracuję dłużej",
+            "skończymy za tydzień, w poniedziałek",
+            "czy ma pani chwilę"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "„Nie, spokojnie” → odbiór bez zmian, w terminie."
+        },
+        {
+          "id": "el1-5",
+          "answer": "w czwartek, dwudziestego ósmego, o dziewiątej",
+          "options": [
+            "folia w płynie jeszcze nie wyschła",
+            "skończymy w terminie, dwudziestego dziewiątego",
+            "w czwartek, dwudziestego ósmego, o dziewiątej",
+            "Nie, nie musi pani",
+            "przez cały dzień będę w hurtowni",
+            "czy wyśle mi pan zdjęcia",
+            "w razie problemów proszę od razu dzwonić",
+            "stracimy jeden dzień, ale w sobotę popracuję dłużej",
+            "skończymy za tydzień, w poniedziałek",
+            "czy ma pani chwilę"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Pytanie „kiedy?” → dzień, data i godzina."
+        },
+        {
+          "id": "el1-6",
+          "answer": "Nie, nie musi pani",
+          "options": [
+            "folia w płynie jeszcze nie wyschła",
+            "skończymy w terminie, dwudziestego dziewiątego",
+            "w czwartek, dwudziestego ósmego, o dziewiątej",
+            "Nie, nie musi pani",
+            "przez cały dzień będę w hurtowni",
+            "czy wyśle mi pan zdjęcia",
+            "w razie problemów proszę od razu dzwonić",
+            "stracimy jeden dzień, ale w sobotę popracuję dłużej",
+            "skończymy za tydzień, w poniedziałek",
+            "czy ma pani chwilę"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Pytanie „czy muszę…?” → odpowiedź nie, nie musi pani."
+        },
+        {
+          "id": "el1-7",
+          "answer": "czy wyśle mi pan zdjęcia",
+          "options": [
+            "folia w płynie jeszcze nie wyschła",
+            "skończymy w terminie, dwudziestego dziewiątego",
+            "w czwartek, dwudziestego ósmego, o dziewiątej",
+            "Nie, nie musi pani",
+            "przez cały dzień będę w hurtowni",
+            "czy wyśle mi pan zdjęcia",
+            "w razie problemów proszę od razu dzwonić",
+            "stracimy jeden dzień, ale w sobotę popracuję dłużej",
+            "skończymy za tydzień, w poniedziałek",
+            "czy ma pani chwilę"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Odpowiedź „Tak, jak zawsze w piątek wyślę zdjęcia” → pytanie o zdjęcia."
+        },
+        {
+          "id": "el1-8",
+          "answer": "w razie problemów proszę od razu dzwonić",
+          "options": [
+            "folia w płynie jeszcze nie wyschła",
+            "skończymy w terminie, dwudziestego dziewiątego",
+            "w czwartek, dwudziestego ósmego, o dziewiątej",
+            "Nie, nie musi pani",
+            "przez cały dzień będę w hurtowni",
+            "czy wyśle mi pan zdjęcia",
+            "w razie problemów proszę od razu dzwonić",
+            "stracimy jeden dzień, ale w sobotę popracuję dłużej",
+            "skończymy za tydzień, w poniedziałek",
+            "czy ma pani chwilę"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Na koniec rozmowy: prośba o kontakt, gdyby był problem."
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "part": 6,
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka: e-mail z harmonogramem",
+      "instruction": "Wybierz formę, która pasuje do zdania.",
+      "text": "Szanowna Pani Joanno,\n\nw {el2-1} do naszej rozmowy przesyłam harmonogram prac. Remont {el2-2} w poniedziałek, jedenastego stycznia, o ósmej. {el2-3} pierwsze trzy dni będziemy skuwać płytki i wynosić gruz. W czwartek i w piątek {el2-4} pracował hydraulik. Płytki ułożę {el2-5} cztery dni, a fugowanie zaplanowałem na środę, {el2-6} stycznia. Odbiór prac odbędzie się {el2-7} trzy tygodnie, w piątek. Co piątek {el2-8} Pani zdjęcia i krótki raport.\n\n{el2-9} pytań proszę o kontakt telefoniczny.\n\n{el2-10}\nArtur Nowicki",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "nawiązaniu",
+          "options": [
+            "nawiązania",
+            "nawiązanie",
+            "nawiązaniu"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Stały zwrot: w nawiązaniu do naszej rozmowy."
+        },
+        {
+          "id": "el2-2",
+          "answer": "zaczniemy",
+          "options": [
+            "zaczniemy",
+            "zaczynaliśmy",
+            "zaczęliśmy"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Plan na przyszłość, jeden start → czas przyszły dokonany."
+        },
+        {
+          "id": "el2-3",
+          "answer": "Przez",
+          "options": [
+            "Za",
+            "Przez",
+            "Od"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Jak długo? → przez pierwsze trzy dni."
+        },
+        {
+          "id": "el2-4",
+          "answer": "będzie",
+          "options": [
+            "będę",
+            "będzie",
+            "będą"
+          ],
+          "grammar_point": "czas-przyszly-bede",
+          "explanation": "hydraulik = on → będzie pracował."
+        },
+        {
+          "id": "el2-5",
+          "answer": "w",
+          "options": [
+            "w",
+            "przez",
+            "za"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "W ile czasu? → w cztery dni."
+        },
+        {
+          "id": "el2-6",
+          "answer": "dwudziestego siódmego",
+          "options": [
+            "dwudziestym siódmym",
+            "dwudziesty siódmy",
+            "dwudziestego siódmego"
+          ],
+          "grammar_point": "data-pelna",
+          "explanation": "Data: kiedy? → dopełniacz: dwudziestego siódmego stycznia."
+        },
+        {
+          "id": "el2-7",
+          "answer": "za",
+          "options": [
+            "przez",
+            "po",
+            "za"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Po jakim czasie od teraz? → za trzy tygodnie."
+        },
+        {
+          "id": "el2-8",
+          "answer": "będę wysyłał",
+          "options": [
+            "będę wysyłał",
+            "wyślę",
+            "wysłałem"
+          ],
+          "grammar_point": "aspekt-uzycie",
+          "explanation": "co piątek = regularnie → niedokonany: będę wysyłał."
+        },
+        {
+          "id": "el2-9",
+          "answer": "W razie",
+          "options": [
+            "W razu",
+            "W razie",
+            "Na razie"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Stały zwrot: w razie pytań."
+        },
+        {
+          "id": "el2-10",
+          "answer": "Z poważaniem",
+          "options": [
+            "Z poważaniem",
+            "Z poważanie",
+            "Na poważaniu"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Formalne zakończenie listu: Z poważaniem."
+        }
+      ]
+    }
+  ]
+}
