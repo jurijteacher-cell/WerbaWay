@@ -26,6 +26,8 @@ import { InfoSticker } from '@/components/ui/InfoSticker';
 const TAB_HIDDEN_MS = 10_000;
 /** сторінка учня має простояти стільки, перш ніж «Іти за учнем» перенесе викладача */
 const FOLLOW_SETTLE_MS = 1_200;
+/** поточна вкладка учня зникла з присутності — стільки чекаємо, поки вона повернеться, нічого не чіпаючи */
+const LOST_GRACE_MS = 20_000;
 
 export function LiveWatch({ topic, name, studentId }: { topic: string; name: string; studentId?: string }) {
   const t = useT();
@@ -99,6 +101,8 @@ export function LiveWatch({ topic, name, studentId }: { topic: string; name: str
    */
   const lastAll = useRef<Presence[]>([]);
   const hiddenSince = useRef<number | null>(null);
+  const lostSince = useRef<number | null>(null);
+  const studentRef = useRef<Presence | null>(null);
   const recheck = useRef<ReturnType<typeof setTimeout> | null>(null);
   const trackRef = useRef<(p: Presence) => void>(() => undefined);
   const choose = (all: Presence[]) => {
@@ -119,15 +123,37 @@ export function LiveWatch({ topic, name, studentId }: { topic: string; name: str
         s = mine;
         if (other && hiddenSince.current !== null) recheck.current = setTimeout(() => choose(lastAll.current), TAB_HIDDEN_MS - hiddenFor + 50);
       }
-    } else s = pickStudent(all);
+    } else {
+      s = pickStudent(all);
+      // Поточна вкладка на мить зникла з присутності (у учня перепідключився канал: мережа, телефон
+      // заснув, оновився токен; або перепідключився сам викладач). Раніше блокнот одразу розмонтовувався
+      // й монтувався знову — «оновлює всю сторінку» (Юра, 15.12). Тепер чекаємо LOST_GRACE_MS.
+      if (tabRef.current && !(s?.mode === 'lesson' && s.tab)) {
+        lostSince.current ??= Date.now();
+        const lostFor = Date.now() - lostSince.current;
+        if (lostFor < LOST_GRACE_MS) {
+          recheck.current = setTimeout(() => choose(lastAll.current), LOST_GRACE_MS - lostFor + 50);
+          return;
+        }
+      }
+    }
+    lostSince.current = null;
+    const prev = studentRef.current;
+    studentRef.current = s;
     setStudent(s);
     const tab = s?.mode === 'lesson' ? s.tab : undefined;
     if (tab !== tabRef.current) {
+      const hadTab = !!tabRef.current;
       tabRef.current = tab;
       hiddenSince.current = null;
       storeRef.current.clear(); // стан іншої вкладки — чужий
-      setGen((g) => g + 1);
       trackRef.current(presence()); // скажемо учневі, яку вкладку дивимось — шле лише вона
+      const norm = (x?: string) => (x ?? '').replace(/\/+$/, '');
+      if (tab && hadTab && prev?.mode === 'lesson' && norm(prev.path) === norm(s?.path)) {
+        // та сама лекція в новій вкладці (учень оновив сторінку): блокнот не перемонтовуємо,
+        // лише просимо в нової вкладки повний стан — коли вона вже побачить, що її дивляться
+        for (const ms of [1500, 4000]) setTimeout(() => askState(), ms);
+      } else setGen((g) => g + 1);
     }
   };
   useEffect(() => () => {
