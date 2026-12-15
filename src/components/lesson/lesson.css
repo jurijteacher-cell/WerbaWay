@@ -528,6 +528,9 @@
 .lp-write-thumb { position: relative; display: inline-block; }
 .lp-write-thumb img { display: block; height: 2.75rem; width: auto; border-radius: .5rem; border: 1px solid var(--lp-line); }
 .lp-write-thumb button { position: absolute; top: -.4rem; right: -.4rem; width: 1.15rem; height: 1.15rem; border-radius: 999px; border: 1px solid var(--lp-line); background: #fff; color: var(--lp-ink); font-size: .8rem; line-height: 1; cursor: pointer; }
+.lp-write-watch { border-style: dashed; background: #fbfaff; }
+.lp-write-readonly { min-height: 4.5rem; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.5; padding: .6rem .75rem; }
+.lp-write-readonly i { color: var(--lp-muted); }
 .lp-write-note { margin: .5rem 0 0; color: #0f7a55; font-size: .88rem; }
 
 /* «Дивитися»: відкриті раніше сторінки з вправами живуть поза екраном (iframe не перезавантажується) */

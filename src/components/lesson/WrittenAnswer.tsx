@@ -6,17 +6,29 @@ import { useT } from '@/i18n/client';
 import { getAccessToken } from '@/lib/embed-auth';
 import { MAX_PHOTOS, composeAnswer } from '@/lib/answer-photos';
 import { uploadPhoto, type UploadedPhoto } from '@/lib/image-shrink';
-import { AiWritingCheck } from '@/components/exercises/AiWritingCheck';
+import { AiWritingCheck, GradeCard, type AiResult } from '@/components/exercises/AiWritingCheck';
 
-import { isWriteTask, plainText } from '@/lib/write-task';
+import { isWriteTask, leadWriteTask, plainText } from '@/lib/write-task';
+import { WA_EVENT, WA_HELLO_EVENT, WA_PREFIX, WA_STATE_EVENT, waLiveKey } from '@/lib/written-live';
+
+/** сторінка з вправою, над якою розминка-запис («Zanim przeczytasz: zapisz jedno słowo»): де вона й її текст */
+export function leadWriting(page: BookPage): { i: number; prompt: string } | null {
+  if (page.kind === 'text' || page.kind === 'goal') return null;
+  for (let i = 0; i < page.blocks.length; i++) {
+    const b = page.blocks[i];
+    const prompt = b.k === 'html' ? leadWriteTask(b.html) : null;
+    if (prompt) return { i, prompt };
+  }
+  return null;
+}
 
 export function needsWriting(page: BookPage): boolean {
   if (page.kind !== 'text') return false;
   return page.blocks.some((b) => b.k === 'html' && isWriteTask(plainText(b.html)));
 }
 
-type Draft = { text: string; photos: UploadedPhoto[]; sent: string | null };
-const EMPTY: Draft = { text: '', photos: [], sent: null };
+type Draft = { text: string; photos: UploadedPhoto[]; sent: string | null; ai?: AiResult | null };
+const EMPTY: Draft = { text: '', photos: [], sent: null, ai: null };
 
 /**
  * Письмова відповідь прямо в лекції: текст і/або фото зошита → викладачеві.
@@ -25,7 +37,7 @@ const EMPTY: Draft = { text: '', photos: [], sent: null };
  */
 export function WrittenAnswer({ slug, pageKey, title, prompt = '' }: { slug: string; pageKey: string; title: string; prompt?: string }) {
   const t = useT();
-  const store = `ww_wa_v1|${slug}|${pageKey}`;
+  const store = `${WA_PREFIX}${slug}|${pageKey}`;
   const [d, setD] = useState<Draft>(EMPTY);
   const [ready, setReady] = useState(false);
   const [busy, setBusy] = useState<'photo' | 'send' | null>(null);
@@ -49,7 +61,8 @@ export function WrittenAnswer({ slug, pageKey, title, prompt = '' }: { slug: str
     } catch {
       /* ignore */
     }
-  }, [ready, store, d]);
+    window.dispatchEvent(new CustomEvent(WA_EVENT, { detail: { key: waLiveKey(slug, pageKey), d } }));
+  }, [ready, store, d, slug, pageKey]);
 
   const composed = composeAnswer(d.text, d.photos.map((x) => x.p));
   const sent = d.sent !== null && d.sent === composed;
@@ -148,9 +161,73 @@ export function WrittenAnswer({ slug, pageKey, title, prompt = '' }: { slug: str
           {busy === 'send' ? t('Надсилаю…') : sent ? t('✓ Надіслано') : t('Надіслати викладачеві')}
         </button>
       </div>
-      <AiWritingCheck lessonId={slug} itemKey={`lec:${pageKey}`} prompt={prompt || title} text={d.text} />
+      <AiWritingCheck
+        lessonId={slug}
+        itemKey={`lec:${pageKey}`}
+        prompt={prompt || title}
+        text={d.text}
+        initial={d.ai ?? null}
+        onResult={(ai) => setD((x) => ({ ...x, ai }))}
+      />
       {sent && <p className="lp-write-note">{t('Можна виправити й надіслати ще раз.')}</p>}
       {err && <p className="lp-donebar-err">{err}</p>}
+    </section>
+  );
+}
+
+/**
+ * Те саме поле очима викладача в «Дивитися учня»: лише показ — що учень пише просто зараз
+ * (чернетка приходить наживо), фото зошита, чи надіслано, і AI-оцінка, якщо учень перевіряв.
+ */
+export function WrittenAnswerWatch({ slug, pageKey }: { slug: string; pageKey: string }) {
+  const t = useT();
+  const key = waLiveKey(slug, pageKey);
+  const [d, setD] = useState<Draft | null>(null);
+
+  useEffect(() => {
+    const on = (e: Event) => {
+      const x = (e as CustomEvent<{ key: string; d: Partial<Draft> | null }>).detail;
+      if (!x || x.key !== key) return;
+      setD(x.d ? { ...EMPTY, ...x.d } : null);
+    };
+    window.addEventListener(WA_STATE_EVENT, on);
+    window.dispatchEvent(new CustomEvent(WA_HELLO_EVENT, { detail: { key } }));
+    return () => window.removeEventListener(WA_STATE_EVENT, on);
+  }, [key]);
+
+  const composed = d ? composeAnswer(d.text, d.photos.map((x) => x.p)) : '';
+  const sent = !!d && d.sent !== null && d.sent === composed;
+  const words = d?.text.trim() ? d.text.trim().split(/\s+/).length : 0;
+  return (
+    <section className="lp-write lp-write-watch" aria-label={t('Письмова відповідь учня')} data-sent={sent || undefined}>
+      <header className="lp-write-head">
+        <b>{t('Письмова відповідь учня')}</b>
+        <span>
+          {!d || (!d.text.trim() && !d.photos.length)
+            ? t('Учень ще нічого не написав. Текст з’явиться тут, щойно учень почне писати.')
+            : sent
+              ? t('✓ Надіслано викладачеві · {n} слів', { n: words })
+              : t('Чернетка, ще не надіслано · {n} слів', { n: words })}
+        </span>
+      </header>
+      <div className="ww-input lp-write-text lp-write-readonly" data-role="written-answer-watch">
+        {d?.text.trim() ? d.text : <i>{t('Порожньо')}</i>}
+      </div>
+      {!!d?.photos.length && (
+        <div className="lp-write-row">
+          {d.photos.map((x, i) => (
+            <span key={x.p} className="lp-write-thumb">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={x.th} alt={t('Фото {n}', { n: i + 1 })} />
+            </span>
+          ))}
+        </div>
+      )}
+      {d?.ai && (
+        <div className="wc">
+          <GradeCard g={d.ai.grade} stale={d.ai.text !== d.text.trim()} />
+        </div>
+      )}
     </section>
   );
 }

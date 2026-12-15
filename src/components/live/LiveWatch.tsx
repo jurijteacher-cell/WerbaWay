@@ -8,6 +8,7 @@ import type { BookPage } from '@/lib/pages/pages';
 import { LessonPager } from '@/components/lesson/LessonPager';
 import { isLessonPath, lessonSlugOf, pickStudent, type ClassMsg, type Presence } from '@/lib/live/protocol';
 import { useLiveChannel } from './useLiveChannel';
+import { WA_HELLO_EVENT, WA_LIVE, WA_STATE_EVENT } from '@/lib/written-live';
 import { InfoSticker } from '@/components/ui/InfoSticker';
 
 /**
@@ -24,7 +25,7 @@ import { InfoSticker } from '@/components/ui/InfoSticker';
 export function LiveWatch({ topic, name, studentId }: { topic: string; name: string; studentId?: string }) {
   const t = useT();
   const [student, setStudent] = useState<Presence | null>(null);
-  const [lesson, setLesson] = useState<{ path: string; title: string; pages: BookPage[] } | null>(null);
+  const [lesson, setLesson] = useState<{ path: string; slug?: string; title: string; pages: BookPage[] } | null>(null);
   /** сторінка, яку викладач відкрив сам; null — ще не гортав (тоді сторінка учня) */
   const [view, setView] = useState<number | null>(null);
   /** лічильник перемонтування вікон вправ: нова вкладка учня, «Оновити відповіді» */
@@ -63,6 +64,8 @@ export function LiveWatch({ topic, name, studentId }: { topic: string; name: str
   /** key вікна вправи → scope → стан, який прислав учень */
   const storeRef = useRef(new Map<string, Record<string, unknown>>());
   const sendRef = useRef<(m: ClassMsg) => Promise<boolean>>(() => Promise.resolve(false));
+  /** поля письмових відповідей, відкриті зараз у викладача (WrittenAnswerWatch) */
+  const waKeys = useRef(new Set<string>());
 
   /** усі вікна вправ на сцені з цим key (або всі) */
   const frames = (key?: string) =>
@@ -77,7 +80,7 @@ export function LiveWatch({ topic, name, studentId }: { topic: string; name: str
   /** попросити в учня повний стан вікна (або всіх вікон на сцені) */
   const askState = useCallback((key?: string) => {
     if (!tabRef.current) return;
-    const keys = key ? [key] : [...new Set(frames().map((f) => f.dataset.wwLive ?? ''))].filter(Boolean);
+    const keys = key ? [key] : [...new Set([...frames().map((f) => f.dataset.wwLive ?? ''), ...waKeys.current])].filter(Boolean);
     for (const k of keys) void sendRef.current({ k: 'need-st', key: k, to: tabRef.current });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
@@ -95,6 +98,10 @@ export function LiveWatch({ topic, name, studentId }: { topic: string; name: str
         else cur[scope] = d;
       }
       storeRef.current.set(m.key, cur);
+      if (m.key.startsWith(WA_LIVE)) {
+        window.dispatchEvent(new CustomEvent(WA_STATE_EVENT, { detail: { key: m.key, d: cur.d ?? null } }));
+        return;
+      }
       push(m.key, m.s ?? {}, m.full);
     },
     onPresence: (all) => {
@@ -133,6 +140,20 @@ export function LiveWatch({ topic, name, studentId }: { topic: string; name: str
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [askState]);
 
+  // поле письмової відповіді змонтувалось: віддаємо те, що вже прийшло, і просимо в учня свіже
+  useEffect(() => {
+    const onHello = (e: Event) => {
+      const key = (e as CustomEvent<{ key?: string }>).detail?.key;
+      if (typeof key !== 'string' || !key.startsWith(WA_LIVE)) return;
+      waKeys.current.add(key);
+      const d = storeRef.current.get(key)?.d;
+      if (d) window.dispatchEvent(new CustomEvent(WA_STATE_EVENT, { detail: { key, d } }));
+      askState(key);
+    };
+    window.addEventListener(WA_HELLO_EVENT, onHello);
+    return () => window.removeEventListener(WA_HELLO_EVENT, onHello);
+  }, [askState]);
+
   // зв'язок відновився — за час обриву могли загубитись зміни
   const wasOnline = useRef(false);
   useEffect(() => {
@@ -150,9 +171,9 @@ export function LiveWatch({ topic, name, studentId }: { topic: string; name: str
     // сторінки мовою учня: переклад може сховати блок (@hide) — номери сторінок мають збігатися з його
     fetch(`/api/teacher/live-lesson?path=${encodeURIComponent(lecturePath)}${student?.lang ? `&lang=${encodeURIComponent(student.lang)}` : ''}`)
       .then((r) => (r.ok ? r.json() : null))
-      .then((d: { title?: string; pages?: BookPage[] } | null) => {
+      .then((d: { slug?: string; title?: string; pages?: BookPage[] } | null) => {
         if (off || !d?.pages?.length) return;
-        setLesson({ path: lecturePath, title: d.title ?? '', pages: d.pages });
+        setLesson({ path: lecturePath, slug: d.slug, title: d.title ?? '', pages: d.pages });
         setView(null);
       })
       .catch(() => undefined);
@@ -299,7 +320,7 @@ export function LiveWatch({ topic, name, studentId }: { topic: string; name: str
             <div className="lp-root">
               <LessonPager
                 key={`${gen}-${lecturePath}`}
-                slug={slug ?? ''}
+                slug={lesson?.slug ?? slug ?? ''}
                 pages={pages}
                 initial={cur}
                 hasHomework={false}

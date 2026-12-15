@@ -6,6 +6,7 @@ import { useT } from '@/i18n/client';
 import { classTopic, guestTopic, isLessonPath, liveKey, type ClassMsg, type Presence } from '@/lib/live/protocol';
 import { currentProgressCode, parseProgressKey, readAllProgress } from '@/lib/embed-progress';
 import { useLiveChannel } from './useLiveChannel';
+import { WA_EVENT, WA_LIVE, waStoreKey } from '@/lib/written-live';
 import { InfoSticker } from '@/components/ui/InfoSticker';
 
 /** сторінка лекції з ?p= (1-based; pager тримає його в адресі) — поки подія ww:lesson-page ще не прийшла */
@@ -178,14 +179,35 @@ function BeaconInner({ topic, name }: { topic: string; name?: string }) {
       timer ??= setTimeout(flush, BATCH_MS);
     };
 
+    // письмова відповідь (поле під завданням «Napisz…»): чернетку шлемо так само пачкою
+    const onWritten = (e: Event) => {
+      const x = (e as CustomEvent<{ key?: string; d?: unknown }>).detail;
+      if (!x || typeof x.key !== 'string') return;
+      pending.set(x.key, { d: x.d ?? null });
+      timer ??= setTimeout(flush, BATCH_MS);
+    };
+
     needRef.current = (key) => {
+      if (key.startsWith(WA_LIVE)) {
+        let d: unknown = null;
+        try {
+          const raw = localStorage.getItem(waStoreKey(key));
+          d = raw ? JSON.parse(raw) : null;
+        } catch {
+          d = null;
+        }
+        void sendRef.current({ k: 'st', key, s: { d }, full: true });
+        return;
+      }
       const s = readAllProgress((ep) => liveKey(ep) === key);
       void sendRef.current({ k: 'st', key, s, full: true });
     };
 
     window.addEventListener('storage', onStorage);
+    window.addEventListener(WA_EVENT, onWritten);
     return () => {
       window.removeEventListener('storage', onStorage);
+      window.removeEventListener(WA_EVENT, onWritten);
       if (timer) clearTimeout(timer);
       needRef.current = () => undefined;
     };
@@ -200,7 +222,7 @@ function BeaconInner({ topic, name }: { topic: string; name?: string }) {
         label={t('Викладач бачить твої відповіді')}
         title={t('Викладач бачить твої відповіді')}
         items={[
-          t('Викладач бачить, що ти обираєш і вписуєш у вправах.'),
+          t('Викладач бачить, що ти обираєш і вписуєш у вправах, і що пишеш у полях відповіді.'),
           t('Твій екран не передається — лише відповіді у вправах.'),
           t('Лекцією ти гортаєш сам: викладач нічого не змінює на твоїй сторінці.'),
         ]}

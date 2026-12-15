@@ -7,9 +7,43 @@ import { useRouter } from 'next/navigation';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { BookPage } from '@/lib/pages/pages';
 import { createClient } from '@/lib/supabase/client';
-import { SheetBody } from './LessonBlocks';
+import { Blocks, SheetBody } from './LessonBlocks';
 import { PageList } from './PageList';
-import { WrittenAnswer, needsWriting } from './WrittenAnswer';
+import { WrittenAnswer, WrittenAnswerWatch, leadWriting, needsWriting } from './WrittenAnswer';
+import { HomeworkBlocks } from './HomeworkBlocks';
+
+/** сторінка домашки в «Дивитися учня» (buildHomeworkPages): slug і id розділу — ті самі, що в /hw учня */
+function hwOf(page: BookPage): { slug: string; secId: string } | null {
+  const m = /^\/learn\/([a-z0-9][a-z0-9-]*)\/hw$/.exec(page.url);
+  const k = /^(.*)~hw\d+$/.exec(page.key);
+  return m && k ? { slug: m[1], secId: k[1] } : null;
+}
+
+/**
+ * Сторінка з вправою, над якою розминка-запис: поле відповіді стоїть одразу під цим абзацом,
+ * а не під вікном вправи. null — звичайна сторінка (SheetBody малює блоки сам).
+ */
+function leadBody(page: BookPage, slug: string, field: 'write' | 'watch' | null): React.ReactNode {
+  const lead = field ? leadWriting(page) : null;
+  if (!lead) return undefined;
+  return (
+    <>
+      <Blocks blocks={page.blocks.slice(0, lead.i + 1)} watch={field === 'watch'} />
+      {field === 'watch' ? (
+        <WrittenAnswerWatch slug={slug} pageKey={page.key} />
+      ) : (
+        <WrittenAnswer slug={slug} pageKey={page.key} title={page.section} prompt={lead.prompt.slice(0, 2500)} />
+      )}
+      <Blocks blocks={page.blocks.slice(lead.i + 1)} watch={field === 'watch'} />
+    </>
+  );
+}
+
+/** «Дивитися учня»: домашка — з полями відповідей учня під кожним письмовим завданням */
+function WatchHw({ page }: { page: BookPage }) {
+  const hw = hwOf(page);
+  return hw ? <HomeworkBlocks slug={hw.slug} secId={hw.secId} blocks={page.blocks} watch /> : null;
+}
 
 type Dir = 'next' | 'prev';
 
@@ -338,11 +372,16 @@ export function LessonPager({
               {[...new Set([...kept, idx])].sort((a, b) => a - b).map((i) =>
                 i === idx ? (
                   <section key={pages[i].key} className="lp-sheet is-current" data-kind={pages[i].kind}>
-                    <SheetBody page={pages[i]} index={i} total={pages.length} watch />
+                    <SheetBody page={pages[i]} index={i} total={pages.length} watch>
+                      {hwOf(pages[i]) ? <WatchHw page={pages[i]} /> : leadBody(pages[i], slug, 'watch')}
+                    </SheetBody>
+                    {needsWriting(pages[i]) && !hwOf(pages[i]) && <WrittenAnswerWatch slug={slug} pageKey={pages[i].key} />}
                   </section>
                 ) : (
                   <section key={pages[i].key} className="lp-sheet lp-sheet-kept" data-kind={pages[i].kind} aria-hidden="true">
-                    <SheetBody page={pages[i]} index={i} total={pages.length} watch />
+                    <SheetBody page={pages[i]} index={i} total={pages.length} watch>
+                      {hwOf(pages[i]) ? <WatchHw page={pages[i]} /> : leadBody(pages[i], slug, 'watch')}
+                    </SheetBody>
                   </section>
                 )
               )}
@@ -353,7 +392,9 @@ export function LessonPager({
               className={`lp-sheet is-current${dir ? ` enter-${dir}` : ''}`}
               data-kind={page.kind}
             >
-              <SheetBody page={page} index={idx} total={pages.length} watch={watch} />
+              <SheetBody page={page} index={idx} total={pages.length} watch={watch}>
+                {leadBody(page, slug, tracked || (writing && !watch) ? 'write' : null)}
+              </SheetBody>
             </section>
           )}
         </div>

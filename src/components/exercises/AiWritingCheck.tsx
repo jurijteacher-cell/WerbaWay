@@ -1,10 +1,12 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useT, useLocale } from "@/i18n/client";
 import { getAccessToken } from "@/lib/embed-auth";
 import type { WritingCheck } from "@/lib/writing-check";
 import { isSentencesTask, targetWords } from "@/lib/writing-kind";
+
+export type AiResult = { text: string; grade: WritingCheck };
 
 /**
  * «Перевірити як на іспиті»: AI оцінює письмову відповідь за критеріями іспиту (державний / telc),
@@ -16,20 +18,27 @@ export function AiWritingCheck({
   itemKey,
   prompt,
   text,
+  initial = null,
+  onResult,
 }: {
   lessonId: string;
   itemKey: string;
   prompt: string;
   text: string;
+  /** збережена раніше перевірка (чернетка письмової відповіді) — показуємо одразу після перезавантаження */
+  initial?: AiResult | null;
+  /** нова оцінка: WrittenAnswer кладе її в чернетку, і її бачить викладач у «Дивитися учня» */
+  onResult?: (r: AiResult) => void;
 }) {
   const t = useT();
   const locale = useLocale();
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState<string | null>(null);
-  const [res, setRes] = useState<{ text: string; grade: WritingCheck } | null>(
-    null,
-  );
-  const [showImproved, setShowImproved] = useState(false);
+  const [res, setRes] = useState<AiResult | null>(initial);
+  useEffect(() => {
+    if (initial && !res) setRes(initial);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [initial]);
   const trimmed = text.trim();
   const words = trimmed ? trimmed.split(/\s+/).length : 0;
   const stale = res !== null && res.text !== trimmed;
@@ -59,7 +68,7 @@ export function AiWritingCheck({
       };
       if (!r.ok || !j.grade) throw new Error(j.error ?? String(r.status));
       setRes({ text: trimmed, grade: j.grade });
-      setShowImproved(false);
+      onResult?.({ text: trimmed, grade: j.grade });
     } catch (e) {
       const m = (e as Error).message;
       setErr(
@@ -108,7 +117,16 @@ export function AiWritingCheck({
         </span>
       </div>
       {err && <p className="wc-err">{err}</p>}
-      {g && (
+      {g && <GradeCard g={g} stale={stale} />}
+    </div>
+  );
+}
+
+/** Картка AI-оцінки: та сама в учня (під полем) і в викладача («Дивитися учня», лише показ) */
+export function GradeCard({ g, stale = false }: { g: WritingCheck; stale?: boolean }) {
+  const t = useT();
+  const [showImproved, setShowImproved] = useState(false);
+  return (
         <section
           className={`wc-card${stale ? " is-stale" : ""}`}
           aria-live="polite"
@@ -215,8 +233,6 @@ export function AiWritingCheck({
             </>
           )}
         </section>
-      )}
-    </div>
   );
 }
 

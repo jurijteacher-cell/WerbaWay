@@ -2,7 +2,6 @@ import Link from 'next/link';
 import { buildPages, type ParsedPage } from '@/lib/pages/pages';
 import { HomeworkDone } from './HomeworkDone';
 import { HwPageBeacon } from './HwPageBeacon';
-import { Blocks } from './LessonBlocks';
 import { HomeworkBlocks } from './HomeworkBlocks';
 import { LessonPager } from './LessonPager';
 import { PageList } from './PageList';
@@ -28,11 +27,11 @@ type Props = {
   inTrash?: boolean;
   /** учень з акаунтом: сторінки, які він уже позначив «Пройдено» (null — прогрес не ведеться) */
   progressDone?: string[] | null;
-  /** homework mode: під кожним письмовим завданням — поле відповіді з AI-перевіркою (лише з акаунтом) */
+  /** застаріле: поле відповіді з AI-перевіркою тепер під кожним письмовим завданням завжди (Юра, 15.12) */
   writing?: boolean;
 };
 
-export function LessonView({ page, mode, hw, pageIndex = 0, teacherNotes, publicBase, canShare, inTrash, progressDone, writing }: Props) {
+export function LessonView({ page, mode, hw, pageIndex = 0, teacherNotes, publicBase, canShare, inTrash, progressDone }: Props) {
   const base = publicBase ?? `/learn/${page.meta.slug}`;
   const { meta, sections } = page;
   const book = buildPages(page);
@@ -115,7 +114,7 @@ export function LessonView({ page, mode, hw, pageIndex = 0, teacherNotes, public
 
       {mode === 'lecture' && (
         <LessonPager
-          writing={!publicBase}
+          writing
           slug={meta.slug}
           pages={book}
           initial={pageIndex}
@@ -132,7 +131,7 @@ export function LessonView({ page, mode, hw, pageIndex = 0, teacherNotes, public
             <article className="lp-prose">
               {homework.map((s, i) => (
                 <section key={s.id} data-hw-idx={i}>
-                  {writing ?? !publicBase ? <HomeworkBlocks slug={meta.slug} secId={s.id} blocks={s.blocks} /> : <Blocks blocks={s.blocks} />}
+                  <HomeworkBlocks slug={meta.slug} secId={s.id} blocks={s.blocks} />
                 </section>
               ))}
               <HwPageBeacon />

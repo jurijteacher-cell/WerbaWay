@@ -41,12 +41,15 @@ export function SheetBody({
   total,
   embeds = 'all',
   watch,
+  children,
 }: {
   page: BookPage;
   index: number;
   total: number;
   embeds?: 'all' | 'none' | 'external';
   watch?: boolean;
+  /** свій вміст замість блоків сторінки (домашка в «Дивитися учня» — з полями відповідей учня) */
+  children?: React.ReactNode;
 }) {
   const isExercise = page.kind !== 'text' && page.kind !== 'goal';
   return (
@@ -70,7 +73,7 @@ export function SheetBody({
         </span>
       </header>
       <div className={page.kind === 'goal' ? 'lp-prose lp-goal-page' : 'lp-prose'}>
-        <Blocks blocks={page.blocks} embeds={embeds} watch={watch} />
+        {children ?? <Blocks blocks={page.blocks} embeds={embeds} watch={watch} />}
       </div>
     </>
   );
