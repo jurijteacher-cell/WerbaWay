@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type KeyboardEvent } from 'react';
-import { ArrowLeft, ArrowRight, Check, Eye } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Check } from 'lucide-react';
 import type { GrammarPyramidExercise, GrammarPyramidItem } from '@/content/queue-types';
 import { answersMatch, stripDiacritics } from '@/lib/answer-match';
 import { trackAttempt } from '@/lib/embed-tracker';
@@ -13,6 +13,7 @@ import {
   Feedback,
   Key,
   LevelDone,
+  PeekButton,
   PolishKeys,
   Progress,
   TaskTip,
@@ -104,6 +105,8 @@ function ItemPhoto({ item }: { item: { image_url?: string; image_alt?: string; i
 }
 
 const MAX_TRIES = 3;
+/** what the teacher sees as the student's answer when they peeked */
+const PEEKED = '👁 podejrzane';
 
 export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
   const levels = useMemo(() => {
@@ -316,17 +319,26 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
     if (!result.ok) {
       const n = (failCounts[k] ?? 0) + 1;
       setFailCounts((c) => ({ ...c, [k]: n }));
-      if (n >= MAX_TRIES) {
-        // 3rd miss: the wrong answer is already recorded above → show the right one, close the item
-        doneRef.current[k] = true;
-        setFillAnswers((a) => ({ ...a, [k]: expected }));
-        setOpenAnswers((a) => ({ ...a, [k]: expected }));
-        setFeedback((f) => ({ ...f, [k]: true }));
-        setHints((h) => ({ ...h, [k]: null }));
-        setRevealed((r) => ({ ...r, [k]: true }));
-      }
+      // 3rd miss: the wrong answer is already recorded above → show the right one, close the item
+      if (n >= MAX_TRIES) closeRevealed(k, expected);
     }
     return result.ok;
+  };
+
+  /** Close an item with the right answer shown; it counts as not solved (3rd miss or «Podejrzyj»). */
+  const closeRevealed = (k: string, expected: string) => {
+    doneRef.current[k] = true;
+    setFillAnswers((a) => ({ ...a, [k]: expected }));
+    setOpenAnswers((a) => ({ ...a, [k]: expected }));
+    setFeedback((f) => ({ ...f, [k]: true }));
+    setHints((h) => ({ ...h, [k]: null }));
+    setRevealed((r) => ({ ...r, [k]: true }));
+  };
+
+  /** «Podejrzyj»: the student asks for the answer — logged as a miss, then the item closes like after 3 misses. */
+  const peek = (k: string, expected: string, item: GrammarPyramidItem) => {
+    record(item, PEEKED, expected, false);
+    closeRevealed(k, expected);
   };
 
   /** After a correct answer: next unfinished field of this level, or the «next level» button. */
@@ -396,7 +408,9 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
     </span>
   );
 
-  const wrongNote = (k: string, item: GrammarPyramidItem, _expected: string, _onShow: () => void) => {
+  /* No explanation after a wrong try — it gave the answer away (Yura, 15.12.2026).
+     Only spelling notes (case / Polish letters) stay; the student uses «Podejrzyj» when stuck. */
+  const wrongNote = (k: string, _item: GrammarPyramidItem, _expected: string, _onShow: () => void) => {
     const left = Math.max(0, MAX_TRIES - (failCounts[k] ?? 0));
     const tries = (
       <span className="nb-tries">
@@ -411,19 +425,32 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
       </Feedback>
     ) : (
       <Feedback kind="no">
-        {item.explanation ? item.explanation : 'Jeszcze nie — popraw i sprawdź jeszcze raz.'}
+        Jeszcze nie — popraw i sprawdź jeszcze raz.
         {tries}
       </Feedback>
     );
   };
 
   /** Shown under an item that was closed after MAX_TRIES misses. */
-  const revealedNote = (k: string, expected: string) =>
+  const revealedNote = (k: string, expected: string, item?: GrammarPyramidItem) =>
     revealed[k] ? (
       <Feedback kind="info">
-        Poprawna odpowiedź: <span className="pl">{expected}</span>. Nie liczy się do wyniku — idziemy dalej.
+        Poprawna odpowiedź: <span className="pl">{expected}</span>{/[.!?…]$/.test(expected.trim()) ? '' : '.'} Nie liczy się do wyniku — idziemy dalej.
+        {item?.explanation ? <> {item.explanation.replace(/^↳\s*/, '')}</> : null}
       </Feedback>
     ) : null;
+
+  /** The item's «why» — only after it is closed (answered or peeked), never as a hint before. */
+  const whyNote = (k: string, item: GrammarPyramidItem) =>
+    feedback[k] === true && !revealed[k] && item.explanation ? (
+      <Feedback kind="info">{item.explanation.replace(/^↳\s*/, '')}</Feedback>
+    ) : null;
+
+  const peekRow = (onPeek: () => void, label?: string) => (
+    <div className="nb-peek-row">
+      <PeekButton onPeek={onPeek} label={label} />
+    </div>
+  );
 
   return (
     <div>
@@ -583,6 +610,21 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                 })}
               </div>
             </div>
+            {(() => {
+              /* «Podejrzyj» in matching: pairs the selected left card, or the first one still open */
+              const lv = String(level.level);
+              const pairs = matchPairs[lv] ?? {};
+              const open = level.items.filter((it) => !pairs[String(it.id)]);
+              if (!open.length) return null;
+              const target = open.find((it) => String(it.id) === matchLeft[lv]) ?? open[0];
+              return peekRow(() => {
+                const good = String(target.answer ?? '');
+                record(target, PEEKED, good, false);
+                setMatchPairs((p) => ({ ...p, [lv]: { ...(p[lv] ?? {}), [String(target.id)]: good } }));
+                setMatchLeft((m) => ({ ...m, [lv]: null }));
+                setRevealed((r) => ({ ...r, [key(target.id)]: true }));
+              }, matchLeft[lv] && open.some((it) => String(it.id) === matchLeft[lv]) ? 'Podejrzyj parę' : 'Podejrzyj jedną parę');
+            })()}
           </div>
         )}
 
@@ -745,8 +787,10 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                       }
                     />
                   ) : null}
-                  {revealedNote(k, expected)}
+                  {fb !== true ? peekRow(() => peek(k, expected, item)) : null}
+                  {revealedNote(k, expected, item)}
                   {fb === true && hints[k] ? <Feedback kind="hint">{hints[k]!.replace(/^↳\s*/, '')}</Feedback> : null}
+                  {whyNote(k, item)}
                   {fb === true && !isTF && !options?.length ? <AlsoCorrect items={also[k] ?? []} /> : null}
                   {fb === true && options?.length && (also[k]?.length ?? 0) > 0 ? (
                     <Feedback kind="info">Tu pasuje więcej niż jedna odpowiedź — zielone są wszystkie poprawne.</Feedback>
@@ -795,7 +839,15 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                       }
                     }}
                   />
-                  {revealedNote(k, item.answer ?? '')}
+                  {!sbOk[k]
+                    ? peekRow(() => {
+                        record(item, PEEKED, item.answer ?? '', false);
+                        setSbOk((s) => ({ ...s, [k]: true }));
+                        setSbGiven((g) => ({ ...g, [k]: item.answer ?? '' }));
+                        setRevealed((r) => ({ ...r, [k]: true }));
+                      })
+                    : null}
+                  {revealedNote(k, item.answer ?? '', item)}
                 </div>
               </div>
             );
@@ -1000,6 +1052,17 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                     );
                   })}
                 </div>
+                {(() => {
+                  const it = level.items.find((x) => key(x.id) === active);
+                  return it ? peekRow(() => {
+                    const expected = String(it.answer ?? '');
+                    peek(active, expected, it);
+                    const id = String(it.id);
+                    const rest = unsolved.filter((x) => x !== id);
+                    const after = rest.find((x) => order.indexOf(x) > order.indexOf(id)) ?? rest[0];
+                    setClozeActive(after ? key(after) : null);
+                  }, `Podejrzyj lukę ${order.findIndex((x) => key(x) === active) + 1}`) : null;
+                })()}
                 {feedback[active] === false
                   ? (() => {
                       const it = level.items.find((x) => key(x.id) === active)!;
@@ -1054,13 +1117,24 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                   </button>
                 </div>
               ) : null}
+              {!cardMode && unsolved.length
+                ? (() => {
+                    /* the gap the student is in (focus stays: the button doesn't take it), else the first open one */
+                    const id = unsolved.find((x) => key(x) === focusKey) ?? unsolved[0];
+                    const it = byId.get(id)!;
+                    return peekRow(
+                      () => peek(key(id), String(it.answer ?? ''), it),
+                      `Podejrzyj lukę ${order.indexOf(id) + 1}`
+                    );
+                  })()
+                : null}
               {focusKey && level.items.some((it) => key(it.id) === focusKey && !it.options?.length) ? <PolishKeys /> : null}
               {level.items
                 .filter((it) => revealed[key(it.id)])
                 .map((it) => (
                   <div key={`r-${key(it.id)}`} className="nb-cloze-note">
                     <span className="nb-cloze-n">{order.indexOf(String(it.id)) + 1}</span>
-                    {revealedNote(key(it.id), String(it.answer ?? ''))}
+                    {revealedNote(key(it.id), String(it.answer ?? ''), it)}
                   </div>
                 ))}
               {wrong.map((it) => {
@@ -1167,6 +1241,16 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                       {left === 1 ? 'Ostatnia próba.' : `Zostały ${left} próby.`}
                     </Feedback>
                   ) : null}
+                  {peekRow(() => {
+                    const want = ids[solved];
+                    const target = byId.get(want)!;
+                    record(target, PEEKED, target.prompt ?? '', false);
+                    doneRef.current[key(want)] = true;
+                    setFeedback((f) => ({ ...f, [key(want)]: true }));
+                    setRevealed((r) => ({ ...r, [key(want)]: true }));
+                    setFillAnswers((a) => ({ ...a, [ok]: [...placed, want].join('|') }));
+                    setOrderFlash(null);
+                  }, solved ? 'Podejrzyj, co dalej' : 'Podejrzyj początek')}
                 </>
               ) : (
                 <Feedback kind={missed ? 'info' : 'ok'}>
@@ -1245,7 +1329,9 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                   ) : null}
                   {expected ? (
                     <>
-                      {revealedNote(k, String(expected))}
+                      {fb !== true ? peekRow(() => peek(k, String(expected), item)) : null}
+                      {revealedNote(k, String(expected), item)}
+                      {whyNote(k, item)}
                       {fb === true && !revealed[k] ? (
                         <Feedback kind="ok">
                           <b>Dobra robota!</b>
