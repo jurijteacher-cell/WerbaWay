@@ -22,6 +22,11 @@ import { InfoSticker } from '@/components/ui/InfoSticker';
  * `topic` — classTopic(uid) для учня з акаунтом або guestTopic(vid) для гостя за посиланням;
  * `studentId` є лише в учня з акаунтом (кнопка «Пройдено, задати домашку»).
  */
+/** поточна вкладка учня схована довше — тоді переходимо на іншу, видиму */
+const TAB_HIDDEN_MS = 10_000;
+/** сторінка учня має простояти стільки, перш ніж «Іти за учнем» перенесе викладача */
+const FOLLOW_SETTLE_MS = 1_200;
+
 export function LiveWatch({ topic, name, studentId }: { topic: string; name: string; studentId?: string }) {
   const t = useT();
   const [student, setStudent] = useState<Presence | null>(null);
@@ -85,6 +90,50 @@ export function LiveWatch({ topic, name, studentId }: { topic: string; name: str
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  /**
+   * Яку вкладку учня дивимось. Раніше перемикались щоразу, як поточна вкладка ховалась (учень
+   * глянув у телефон, перейшов у Zoom), — з перезавантаженням усіх вправ і стрибком на сторінку
+   * іншої вкладки; дві вкладки по черзі ховались — і викладача кидало туди-сюди (Юра, 15.12).
+   * Тепер тримаємось поточної, поки вона жива й у лекції; на іншу переходимо лише тоді, коли
+   * поточна схована довше за TAB_HIDDEN_MS, а інша вкладка з лекцією перед очима.
+   */
+  const lastAll = useRef<Presence[]>([]);
+  const hiddenSince = useRef<number | null>(null);
+  const recheck = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const trackRef = useRef<(p: Presence) => void>(() => undefined);
+  const choose = (all: Presence[]) => {
+    lastAll.current = all;
+    if (recheck.current) {
+      clearTimeout(recheck.current);
+      recheck.current = null;
+    }
+    const mine = all.find((p) => p.role === 'student' && p.tab && p.tab === tabRef.current && p.mode === 'lesson');
+    let s: Presence | null = null;
+    if (mine) {
+      if (mine.vis !== false) hiddenSince.current = null;
+      else hiddenSince.current ??= Date.now();
+      const other = all.find((p) => p.role === 'student' && p.tab !== mine.tab && p.mode === 'lesson' && p.vis !== false);
+      const hiddenFor = hiddenSince.current === null ? 0 : Date.now() - hiddenSince.current;
+      if (other && hiddenFor >= TAB_HIDDEN_MS) s = pickStudent(all);
+      else {
+        s = mine;
+        if (other && hiddenSince.current !== null) recheck.current = setTimeout(() => choose(lastAll.current), TAB_HIDDEN_MS - hiddenFor + 50);
+      }
+    } else s = pickStudent(all);
+    setStudent(s);
+    const tab = s?.mode === 'lesson' ? s.tab : undefined;
+    if (tab !== tabRef.current) {
+      tabRef.current = tab;
+      hiddenSince.current = null;
+      storeRef.current.clear(); // стан іншої вкладки — чужий
+      setGen((g) => g + 1);
+      trackRef.current(presence()); // скажемо учневі, яку вкладку дивимось — шле лише вона
+    }
+  };
+  useEffect(() => () => {
+    if (recheck.current) clearTimeout(recheck.current);
+  }, []);
+
   // '-' — ще не вибрали вкладку: нові клієнти учня не шлють, доки не знаємо, яку дивитись
   const presence = (): Presence => ({ role: 'teacher', mode: 'watch', watch: tabRef.current ?? '-', at: Date.now() });
   const { link, send, track } = useLiveChannel({
@@ -104,22 +153,9 @@ export function LiveWatch({ topic, name, studentId }: { topic: string; name: str
       }
       push(m.key, m.s ?? {}, m.full);
     },
-    onPresence: (all) => {
-      // «липка» вкладка: якщо в учня дві видимі вкладки з лекцією (телефон + ноутбук, два монітори),
-      // pickStudent обирав найсвіжішу — і викладача перемикало туди-сюди з перезавантаженням усіх вправ.
-      // Тепер лишаємось на поточній, поки вона жива, у лекції й перед очима.
-      const keep = all.find((p) => p.role === 'student' && p.tab && p.tab === tabRef.current && p.mode === 'lesson' && p.vis !== false);
-      const s = keep ?? pickStudent(all);
-      setStudent(s);
-      const tab = s?.mode === 'lesson' ? s.tab : undefined;
-      if (tab !== tabRef.current) {
-        tabRef.current = tab;
-        storeRef.current.clear(); // стан іншої вкладки — чужий
-        setGen((g) => g + 1);
-        track(presence()); // скажемо учневі, яку вкладку дивимось — шле лише вона
-      }
-    },
+    onPresence: (all) => choose(all),
   });
+  trackRef.current = track;
   sendRef.current = send;
 
   // вікно вправи (iframe) відкрилось: віддаємо те, що вже маємо, і просимо в учня свіже
@@ -198,15 +234,20 @@ export function LiveWatch({ topic, name, studentId }: { topic: string; name: str
   };
   // учень перегорнув сторінку: з «Іти за учнем» викладача переносить туди ж (навіть якщо він гортав сам),
   // без нього — лише коли викладач і так дивиться екран учня
+  // Сторінку учня беремо, лише коли вона простояла FOLLOW_SETTLE_MS: учень гортає кілька сторінок
+  // підряд чи прокручує домашку — викладача переносить один раз, туди, де учень зупинився.
   const prevPg = useRef<number | null>(null);
   useEffect(() => {
     if (studentPg === null) return;
-    const moved = prevPg.current !== null && prevPg.current !== studentPg;
-    prevPg.current = studentPg;
-    if (followRef.current && moved && viewRef.current !== null) {
-      setView(null);
-      goPage(studentPg);
-    } else if (viewRef.current === null) goPage(studentPg);
+    const id = setTimeout(() => {
+      const moved = prevPg.current !== null && prevPg.current !== studentPg;
+      prevPg.current = studentPg;
+      if (followRef.current && moved && viewRef.current !== null) {
+        setView(null);
+        goPage(studentPg);
+      } else if (viewRef.current === null) goPage(studentPg);
+    }, prevPg.current === null ? 0 : FOLLOW_SETTLE_MS);
+    return () => clearTimeout(id);
   }, [studentPg]);
   const label = (p: BookPage) => (p.kind === 'text' || p.kind === 'goal' ? p.section : p.label);
 
