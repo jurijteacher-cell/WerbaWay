@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import { RotateCcw } from 'lucide-react';
 import { answersMatch } from '@/lib/answer-match';
-import { Feedback } from './nb-ui';
+import { Feedback, PeekButton } from './nb-ui';
 
 type Props = {
   words: string[];
@@ -15,6 +15,8 @@ type Props = {
   solved?: string;
   /** Called on every «Sprawdź» (results recording) */
   onCheck?: (given: string, ok: boolean) => void;
+  /** Self-managed «Podejrzyj» (when no parent controls `solved`): lays out the answer, then reports it. */
+  onPeek?: () => void;
 };
 
 type Tile = { id: number; word: string };
@@ -32,10 +34,13 @@ function shuffled(words: string[]): Tile[] {
 function orderFromText(words: string[], text: string): Tile[] | null {
   const pool = words.map((word, id) => ({ id, word }));
   const out: Tile[] = [];
+  // the answer key may start with a capital and end with a full stop the tiles don't have
+  const low = (x: string) => x.toLocaleLowerCase('pl');
   let rest = text.trim();
+  if (!pool.some((t) => /[.!?…]$/.test(t.word))) rest = rest.replace(/\s*[.!?…]+$/, '');
   while (rest) {
     const cands = pool
-      .filter((t) => rest === t.word || rest.startsWith(`${t.word} `))
+      .filter((t) => low(rest) === low(t.word) || low(rest).startsWith(`${low(t.word)} `))
       .sort((a, b) => b.word.length - a.word.length);
     const t = cands[0];
     if (!t) return null;
@@ -53,11 +58,12 @@ function orderFromText(words: string[], text: string): Tile[] | null {
  * (`text-paper`, `bg-ink*`, `border-ink-line`, `text-gold`…): on notebook paper
  * they turn into cream text on white tiles (invisible). See docs/STYLE_NOTEBOOK.md.
  */
-export function SentenceBuilding({ words, answer, accept, disabled, solved, onCheck }: Props) {
+export function SentenceBuilding({ words, answer, accept, disabled, solved, onCheck, onPeek }: Props) {
   // shuffle after mount: random order on the server would break hydration
   const [remaining, setRemaining] = useState<Tile[]>(() => words.map((word, id) => ({ id, word })));
   const [picked, setPicked] = useState<Tile[]>([]);
   const [checked, setChecked] = useState<boolean | null>(null);
+  const [peeked, setPeeked] = useState(false);
 
   useEffect(() => {
     if (solved) {
@@ -146,6 +152,27 @@ export function SentenceBuilding({ words, answer, accept, disabled, solved, onCh
       ) : null}
       {checked === false ? (
         <Feedback kind="no">Kolejność nie jest dobra. Kliknij słowo w linijce, żeby je cofnąć.</Feedback>
+      ) : null}
+      {onPeek && checked !== true ? (
+        <div className="nb-peek-row">
+          <PeekButton
+            onPeek={() => {
+              const order = orderFromText(words, answer);
+              if (order) {
+                setPicked(order);
+                setRemaining([]);
+              }
+              setChecked(true);
+              setPeeked(true);
+              onPeek();
+            }}
+          />
+        </div>
+      ) : null}
+      {peeked ? (
+        <Feedback kind="info">
+          Poprawna odpowiedź: <span className="pl">{answer}</span>. Nie liczy się do wyniku — idziemy dalej.
+        </Feedback>
       ) : null}
     </div>
   );

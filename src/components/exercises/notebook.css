@@ -400,6 +400,25 @@
   font-size: 13px;
   border-radius: 10px;
 }
+.nb-btn.nb-peek {
+  color: var(--nb-ink-soft);
+  background: none;
+  border-color: transparent;
+  box-shadow: none;
+  padding-left: 2px;
+  min-height: 28px;
+}
+.nb-btn.nb-peek:hover:not(:disabled) {
+  background: none;
+  color: var(--nb-ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transform: none;
+}
+.nb-peek-row {
+  display: flex;
+  margin-top: 10px;
+}
 .nb-btn.icon {
   min-width: 42px;
   padding: 0 10px;

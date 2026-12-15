@@ -5,7 +5,7 @@ import { stripExNum } from '@/lib/exnum';
 import { Lightbulb, Play } from 'lucide-react';
 import { AudioTransport } from './AudioTransport';
 import { trackAttempt } from '@/lib/embed-tracker';
-import { Feedback, ResetControl, RestoredNote } from './nb-ui';
+import { Feedback, PeekButton, ResetControl, RestoredNote } from './nb-ui';
 import { usePersistentState } from '@/lib/embed-progress';
 
 export type ExamItem = {
@@ -56,6 +56,8 @@ export function ExamTasks({ data, blockIds }: Props) {
     checked: Record<string, boolean>;
     showExplain: Record<string, boolean>;
     plays: Record<string, number>;
+    /** items the student peeked at («Podejrzyj»): answer shown, not counted as solved */
+    peeked?: Record<string, boolean>;
   };
   const prog = usePersistentState<ExamSnap>('exam', { answers: {}, checked: {}, showExplain: {}, plays: {} });
   const field =
@@ -67,6 +69,9 @@ export function ExamTasks({ data, blockIds }: Props) {
   const setChecked = field('checked');
   const setShowExplain = field('showExplain');
   const setPlays = field('plays');
+  const peeked = prog.value.peeked ?? {};
+  const setPeeked = (fn: (cur: Record<string, boolean>) => Record<string, boolean>) =>
+    prog.setValue((v) => ({ ...v, peeked: fn(v.peeked ?? {}) }));
   const audioRefs = useRef<Record<string, HTMLAudioElement | null>>({});
   const [audioState, setAudioState] = useState<Record<string, 'playing' | 'paused'>>({});
   const setAud = (id: string, st: 'playing' | 'paused' | null) =>
@@ -261,7 +266,35 @@ export function ExamTasks({ data, blockIds }: Props) {
                     </div>
                   )}
 
-                  {ok === true ? (
+                  {ok !== true ? (
+                    <div className="nb-peek-row">
+                      <PeekButton
+                        onPeek={() => {
+                          const right = expected(item) ?? '';
+                          setAnswers((a) => ({ ...a, [item.id]: right }));
+                          setChecked((c) => ({ ...c, [item.id]: true }));
+                          setPeeked((p) => ({ ...p, [item.id]: true }));
+                          trackAttempt({
+                            blockId: block.block_id,
+                            itemId: `${block.block_id}:${item.id}`,
+                            itemType: block.exercise_type,
+                            grammarPoint: block.exam_skill ?? null,
+                            prompt: (isTF ? item.statement : item.question) ?? null,
+                            answer: '👁 podejrzane',
+                            expected: label(right) ?? null,
+                            correct: false,
+                          });
+                        }}
+                      />
+                    </div>
+                  ) : null}
+                  {ok === true && peeked[item.id] ? (
+                    <Feedback kind="info">
+                      Poprawna odpowiedź: <span className="pl">{label(expected(item))}</span>. Nie liczy się do wyniku — idziemy dalej.
+                      {item.explanation ? <> {item.explanation}</> : null}
+                    </Feedback>
+                  ) : null}
+                  {ok === true && !peeked[item.id] ? (
                     <Feedback
                       kind="ok"
                       action={
@@ -284,7 +317,7 @@ export function ExamTasks({ data, blockIds }: Props) {
                       <b>Nie tym razem.</b> Przeczytaj jeszcze raz i wybierz inną odpowiedź.
                     </Feedback>
                   ) : null}
-                  {showExplain[item.id] && item.explanation && ok === true ? (
+                  {showExplain[item.id] && item.explanation && ok === true && !peeked[item.id] ? (
                     <Feedback kind="hint">{item.explanation}</Feedback>
                   ) : null}
                 </div>

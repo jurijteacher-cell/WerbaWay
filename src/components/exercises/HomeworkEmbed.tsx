@@ -5,7 +5,7 @@ import { SentenceBuilding } from './SentenceBuilding';
 import { GrammarPyramid } from './GrammarPyramid';
 import { SendToTeacher } from './SendToTeacher';
 import { trackAttempt } from '@/lib/embed-tracker';
-import { Feedback, PolishKeys, ResetControl, RestoredNote } from './nb-ui';
+import { Feedback, PeekButton, PolishKeys, ResetControl, RestoredNote } from './nb-ui';
 import { usePersistentState } from '@/lib/embed-progress';
 
 type Props = { data: HomeworkExercise };
@@ -96,6 +96,17 @@ export function HomeworkEmbed({ data }: Props) {
                         correct: ok,
                       })
                     }
+                    onPeek={() =>
+                      trackAttempt({
+                        blockId: 'gramatyka',
+                        itemId: `hw:${ex.id}`,
+                        itemType: 'sentence-building',
+                        prompt: ex.words?.join(' / ') ?? null,
+                        answer: '👁 podejrzane',
+                        expected: ex.answer ?? null,
+                        correct: false,
+                      })
+                    }
                   />
                 </div>
               );
@@ -136,6 +147,27 @@ export function HomeworkEmbed({ data }: Props) {
                       Sprawdź
                     </button>
                   </div>
+                  {fb !== true && (fails[ex.id] ?? 0) < 3 ? (
+                    <div className="nb-peek-row">
+                      <PeekButton
+                        onPeek={() => {
+                          // peeked = closed like after 3 misses: answer shown, counts as not solved
+                          setFills((f) => ({ ...f, [ex.id]: ex.answer ?? '' }));
+                          setFails((c) => ({ ...c, [ex.id]: 3 }));
+                          setFeedback((f) => ({ ...f, [ex.id]: false }));
+                          trackAttempt({
+                            blockId: 'gramatyka',
+                            itemId: `hw:${ex.id}`,
+                            itemType: 'fill-in-blank',
+                            prompt: ex.sentence ?? null,
+                            answer: '👁 podejrzane',
+                            expected: ex.answer ?? null,
+                            correct: false,
+                          });
+                        }}
+                      />
+                    </div>
+                  ) : null}
                   {fb === true && <Feedback kind="ok"><b>Dobra robota!</b></Feedback>}
                   {fb === false && (fails[ex.id] ?? 0) >= 3 ? (
                     <Feedback kind="info">

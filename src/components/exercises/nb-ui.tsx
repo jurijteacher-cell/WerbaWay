@@ -9,6 +9,7 @@ import {
   ArrowRight,
   Check,
   CornerDownLeft,
+  Eye,
   History,
   Lightbulb,
   MousePointerClick,
@@ -35,6 +36,24 @@ export function Feedback({
       <div style={{ flex: 1, minWidth: 0 }}>{children}</div>
       {action}
     </div>
+  );
+}
+
+/* ── «Podejrzyj»: the student asks for the answer instead of a hint ─────────────
+   Every checkable item has it (Yura, 15.12.2026): no explanations after a wrong try,
+   the student peeks when stuck; a peeked item counts as not solved. */
+export function PeekButton({ onPeek, label }: { onPeek: () => void; label?: string }) {
+  return (
+    <button
+      type="button"
+      className="nb-btn ghost sm nb-peek"
+      data-role="peek"
+      // keep focus on the field: the button must not unmount the Polish keys under the cursor
+      onMouseDown={(e) => e.preventDefault()}
+      onClick={onPeek}
+    >
+      <Eye aria-hidden /> {label ?? 'Podejrzyj'}
+    </button>
   );
 }
 

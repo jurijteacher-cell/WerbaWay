@@ -4,6 +4,7 @@ import { useMemo, useRef, useState } from 'react';
 import { stripExNum } from '@/lib/exnum';
 import { answersMatch, type ItemState } from '@/lib/answer-match';
 import { AudioCassette } from './AudioCassette';
+import { PeekButton } from './nb-ui';
 
 export type BlockItem = {
   id: string;
@@ -99,6 +100,14 @@ export function ExerciseBlocks({
         return { ...f, [id]: n };
       });
     }
+  };
+
+  /** «Podejrzyj»: show the answer and close the item as not solved (same as after MAX_TRIES misses). */
+  const peekItem = (item: BlockItem, value: string, state: ItemState = 'wrong') => {
+    setValues((v) => ({ ...v, [item.id]: value }));
+    setStates((s) => ({ ...s, [item.id]: state }));
+    setFails((f) => ({ ...f, [item.id]: MAX_TRIES }));
+    setShowAns((sa) => ({ ...sa, [item.id]: true }));
   };
 
   const checkText = (item: BlockItem, given: string) => {
@@ -209,6 +218,22 @@ export function ExerciseBlocks({
                     ))}
                   </div>
                 </div>
+                {(() => {
+                  const open = block.items.filter((it) => !(states[it.id] ?? 'idle').startsWith('correct'));
+                  if (!open.length) return null;
+                  const target = open.find((it) => it.id === matchLeft) ?? open[0];
+                  return (
+                    <div className="nb-peek-row">
+                      <PeekButton
+                        label={target.id === matchLeft ? 'Podejrzyj parę' : 'Podejrzyj jedną parę'}
+                        onPeek={() => {
+                          peekItem(target, String(target.right ?? target.answer ?? ''), 'correct');
+                          setMatchLeft(null);
+                        }}
+                      />
+                    </div>
+                  );
+                })()}
               </div>
             )}
 
@@ -267,6 +292,18 @@ export function ExerciseBlocks({
                         </button>
                         {after}
                       </p>
+                      {!st.startsWith('correct') ? (
+                        <div className="nb-peek-row">
+                          <PeekButton
+                            onPeek={() => {
+                              const word = String(item.answer ?? '');
+                              setSlotFilled((s) => ({ ...s, [item.id]: word }));
+                              setUsedWords((u) => ({ ...u, [word]: true }));
+                              peekItem(item, word, 'correct');
+                            }}
+                          />
+                        </div>
+                      ) : null}
                     </div>
                   );
                 })}
@@ -424,6 +461,12 @@ export function ExerciseBlocks({
                       </div>
                     )}
 
+                    {!st.startsWith('correct') && !showAns[item.id] && item.answer != null && typeof item.answer !== 'object' ? (
+                      <div className="nb-peek-row">
+                        <PeekButton onPeek={() => peekItem(item, expectedStr)} />
+                      </div>
+                    ) : null}
+
                     {showAns[item.id] && st === 'wrong' && item.answer != null && typeof item.answer !== 'object' ? (
                       <p className="nb-note" data-role="explanation">
                         ↳ Poprawna odpowiedź: <span className="pl">{String(item.answer)}</span>. Nie liczy się do wyniku — idziemy dalej.
@@ -437,7 +480,7 @@ export function ExerciseBlocks({
                     ) : null}
 
                     {item.explanation &&
-                    (st.startsWith('correct') || (st === 'wrong' && (isTF || isMC || hasOptions))) ? (
+                    (st.startsWith('correct') || (st === 'wrong' && showAns[item.id])) ? (
                       <p className="nb-note" data-role="explanation">
                         ↳ {item.explanation}
                       </p>
