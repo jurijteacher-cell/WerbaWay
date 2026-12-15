@@ -53,6 +53,14 @@ function shuffle<T>(arr: T[], seed: string): T[] {
 }
 
 const bareName = (name: string) => name.replace(/^\d+[\.\)]\s*/, '');
+/** розділ уроку за id блока: t1 — до тексту, s1 — словник, el1 — elementy języka; інакше null */
+const eyebrowOf = (l: Level): string | null => {
+  const id = (l as { block_id?: string }).block_id ?? '';
+  if (/^t\d/.test(id)) return 'czytanie';
+  if (/^s\d/.test(id)) return 'słownictwo';
+  if (/^el\d/.test(id)) return 'elementy języka';
+  return null;
+};
 const hasKey = (l: Level, item: GrammarPyramidItem) =>
   l.task_type === 'open-answer' || l.task_type === 'text-transform'
     ? Boolean(item.answer_hint ?? item.answer)
@@ -347,6 +355,7 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
   };
 
   const single = levels.length <= 1;
+  const oneBlock = blockIds?.length && levels.length === 1 ? levels[0] : null;
   const cur = stats(level);
   const levelDone = cur.total > 0 && cur.done === cur.total;
   const isLast = levelIdx === levels.length - 1;
@@ -420,10 +429,11 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
     <div>
       {bare ? null : (
       <header className="nb-head">
-        <p className="nb-eyebrow">{data.eyebrow ?? 'gramatyka'}</p>
-        <h1>{data.title}</h1>
-        {data.instructions ? <p>{data.instructions}</p> : null}
-        {data.instructions_uk ? <p className="nb-instruction-uk">{data.instructions_uk}</p> : null}
+        <p className="nb-eyebrow">{oneBlock ? eyebrowOf(oneBlock) ?? data.eyebrow ?? 'gramatyka' : data.eyebrow ?? 'gramatyka'}</p>
+        {/* embed з одним блоком (?blocks=t2): заголовок — назва самої вправи, а не всього файла (Юра, 15.12) */}
+        <h1>{oneBlock ? bareName(oneBlock.name) : data.title}</h1>
+        {!oneBlock && data.instructions ? <p>{data.instructions}</p> : null}
+        {!oneBlock && data.instructions_uk ? <p className="nb-instruction-uk">{data.instructions_uk}</p> : null}
       </header>
       )}
 

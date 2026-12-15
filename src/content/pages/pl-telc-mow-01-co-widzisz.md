@@ -63,10 +63,6 @@ Wydaje mi się, że to czyjeś urodziny, bo na stole stoi tort. Może dziadek ma
 Plan opisu: ułóż w kolejności
 </embed>
 
-<embed source="https://werba-way.vercel.app/embed/pl-telc-mow-01-co-widzisz/grammar?blocks=t2">
-Detektyw: gdzie to jest?
-</embed>
-
 <embed source="https://werba-way.vercel.app/embed/pl-telc-mow-01-co-widzisz/grammar?blocks=t3">
 Opis w skrócie: uzupełnij
 </embed>
