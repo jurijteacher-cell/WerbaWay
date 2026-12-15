@@ -34,7 +34,7 @@ const MODULE_CATEGORY: Record<string, CategoryId> = {
   'pl-a2': 'a2',
   'pl-b1-group': 'b1', 'pl-gram-ru': 'b1', 'pl-bledy': 'b1',
   'pl-gram-b2': 'b2',
-  'pl-telc-b1': 'exam', 'pl-telc-probny': 'exam', 'pl-b1-cert': 'exam',
+  'pl-telc-mow': 'exam', 'pl-telc-b1': 'exam', 'pl-telc-probny': 'exam', 'pl-b1-cert': 'exam',
   'pl-ksieg': 'work', 'pl-nier': 'work', 'pl-trener': 'work', 'pl-remont': 'work', 'pl-arch': 'work', 'pl-b1-auto': 'work',
   'pl-preg': 'life', 'pl-prawko': 'life', 'pl-kp': 'life',
 };
