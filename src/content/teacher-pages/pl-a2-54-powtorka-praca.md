@@ -2,7 +2,7 @@
 title: Powtórka: praca
 icon: 🧑‍🏫
 level: A2
-number: 10
+number: 15
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/TEACHER-54-Powt-rka-praca-41696e03c7c881b09d03f76aaec74ff0
@@ -11,7 +11,7 @@ teacherOf: pl-a2-54-powtorka-praca
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 10 (M1 · Praca, cid 1.6, тип <i>powtórka</i>).</b> Нової граматики немає. Повторюємо п'ять тегів модуля: <i>dopełniacz</i> після прийменників і <i>szukać / potrzebować</i> (4), прийменники часу <i>od / przez / temu / za</i> (5), дата словами й <i>od … do</i> (6), особові займенники <i>go, mu, z nim</i> (7), <i>narzędnik</i> з прикметником і прийменниками місця (8). Нових слів — 5 (група «Jak minął miesiąc?»). Формат: індивідуально, 60 хв (<code>light-60 A2</code>). Наступний урок — контрольна 55. Сторінка учня: <a href="/learn/pl-a2-54-powtorka-praca">54 · Powtórka: praca</a><br>Обкладинка: Mario Gogh / Unsplash (photo-1541746972996). Фото в тексті: Fiona Murray-deGraaff / Unsplash.
+<b>Курс «Польська A2», урок 15 (M1 · Praca, cid 1.6, тип <i>powtórka</i>).</b> Нової граматики немає. Повторюємо п'ять тегів модуля: <i>dopełniacz</i> після прийменників і <i>szukać / potrzebować</i> (4), прийменники часу <i>od / przez / temu / za</i> (5), дата словами й <i>od … do</i> (6), особові займенники <i>go, mu, z nim</i> (7), <i>narzędnik</i> з прикметником і прийменниками місця (8). Нових слів — 5 (група «Jak minął miesiąc?»). Формат: індивідуально, 60 хв (<code>light-60 A2</code>). Наступний урок — контрольна 55. Сторінка учня: <a href="/learn/pl-a2-54-powtorka-praca">54 · Powtórka: praca</a><br>Обкладинка: Mario Gogh / Unsplash (photo-1541746972996). Фото в тексті: Fiona Murray-deGraaff / Unsplash.
 
 </div></aside>
 

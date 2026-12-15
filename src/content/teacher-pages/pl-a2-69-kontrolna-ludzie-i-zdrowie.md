@@ -2,7 +2,7 @@
 title: Kontrolna: ludzie i zdrowie
 icon: 🧑‍🏫
 level: A2
-number: 27
+number: 31
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41c96e03c7c8812dae79e8380cf262d4
@@ -11,7 +11,7 @@ teacherOf: pl-a2-69-kontrolna-ludzie-i-zdrowie
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 27 (M3 · Mama w Krakowie, cid 3.7, тип <i>kontrolna</i>).</b> Тест 13 завдань (граматика 7, слова 3, читання 3) + усне 10 хв + письмо вдома. Теорії й підказок на сторінці учня немає — мапа модуля є в уроці 68. Теги: <code>biernik-osobowy</code>, <code>przymiotnik-przypadki</code>, <code>rozkaznik-pelny</code>, <code>modalne-obowiazek</code>, <code>celownik-osoby</code>, <code>celownik-bezosobowe</code>. Сторінка учня: <a href="/learn/pl-a2-69-kontrolna-ludzie-i-zdrowie">69 · Kontrolna: ludzie i zdrowie</a><br>Обкладинка: bram naus / Unsplash (photo-1762184521147). Фото в тексті: Cassidy Phillips / Unsplash.
+<b>Курс «Польська A2», урок 31 (M3 · Mama w Krakowie, cid 3.7, тип <i>kontrolna</i>).</b> Тест 13 завдань (граматика 7, слова 3, читання 3) + усне 10 хв + письмо вдома. Теорії й підказок на сторінці учня немає — мапа модуля є в уроці 68. Теги: <code>biernik-osobowy</code>, <code>przymiotnik-przypadki</code>, <code>rozkaznik-pelny</code>, <code>modalne-obowiazek</code>, <code>celownik-osoby</code>, <code>celownik-bezosobowe</code>. Сторінка учня: <a href="/learn/pl-a2-69-kontrolna-ludzie-i-zdrowie">69 · Kontrolna: ludzie i zdrowie</a><br>Обкладинка: bram naus / Unsplash (photo-1762184521147). Фото в тексті: Cassidy Phillips / Unsplash.
 
 </div></aside>
 
@@ -23,7 +23,7 @@ teacherOf: pl-a2-69-kontrolna-ludzie-i-zdrowie
 | 3–15 | Części A, B | Учень сам. Ти мовчиш і не підказуєш. Записуєш лише час. |
 | 15–22 | Część C | Читання про себе, 3 пункти. |
 | 28–40 | Mówienie | c1 (2 хв монолог) → c2 (3 хв, ти — lekarz / lekarka на Pan / Pani) → c3 (3 хв, ти — kolega на ty). Оцінюєш за рубрикою, помилки записуєш, але не виправляєш. |
-| 40–55 | Розбір | Рахуємо бали. Кожну помилку тесту учень сам шукає на мапі уроку 26. Потім 3–4 помилки з усного. |
+| 40–55 | Розбір | Рахуємо бали. Кожну помилку тесту учень сам шукає на мапі уроку 30. Потім 3–4 помилки з усного. |
 | 55–60 | ДЗ | Пояснити письмо; вправи ДЗ — на типові помилки; слова модуля — повторити. |
 
 <b>Формат 2 × 45 хв:</b> ① тест (25 хв) + розбір тесту · ② Mówienie + розбір + розминка до M4 (питання «Gdzie byłeś ostatnio w hotelu?»).
@@ -31,7 +31,7 @@ teacherOf: pl-a2-69-kontrolna-ludzie-i-zdrowie
 ### Учень швидший / повільніший
 
 - <b>Швидший:</b> після тесту — ще 2 хв монологу «Mój idealny lekarz» без карток; у c2 і c3 ускладнюй: перепитуй, «не розумій» з першого разу, змінюй умови («A jeśli będzie padał śnieg?»).
-- <b>Повільніший:</b> тест не скорочуй — дай більше часу на A і B (до 15 хв); Mówienie — лише c1 і c2, c3 перенеси на початок уроку 28.
+- <b>Повільніший:</b> тест не скорочуй — дай більше часу на A і B (до 15 хв); Mówienie — лише c1 і c2, c3 перенеси на початок уроку 32.
 
 ---
 
@@ -46,7 +46,7 @@ teacherOf: pl-a2-69-kontrolna-ludzie-i-zdrowie
 ## 📊 Пороги
 
 - <b>13–15 балів</b> — модуль закрито, ідемо в M4.
-- <b>10–12</b> — ідемо далі, але слабкий тег (2+ помилки) повторюємо 10 хв на початку уроків 28–31.
+- <b>10–12</b> — ідемо далі, але слабкий тег (2+ помилки) повторюємо 10 хв на початку уроків 32–35.
 - <b>≤ 9</b> — перед M4 одне додаткове заняття: мапа з 26 + вправи ДЗ 68 і 69.
 
 Тег = 2 помилки в одному тезі → тег «не закріплено», навіть якщо загалом балів багато.

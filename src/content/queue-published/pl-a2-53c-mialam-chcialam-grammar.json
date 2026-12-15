@@ -1,0 +1,1003 @@
+{
+  "lesson_id": "pl-a2-53c-mialam-chcialam",
+  "exercise_type": "fill-in-blank",
+  "title": "Czas przeszły: miał, mieli, chciała",
+  "instruction": "Ćwiczenia do tekstu i do porcji gramatyki.",
+  "estimated_minutes": 28,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "exercise_type": "matching",
+      "title": "Tekst. Kto co?",
+      "instruction": "Kliknij osobę po lewej, a potem to, co robiła albo czuła.",
+      "part": 1,
+      "items": [
+        {
+          "id": "t1-1",
+          "left": "Olena — rano",
+          "right": "miała tremę",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "left": "pan Piotr — na naradzie",
+          "right": "chciał, żeby Olena coś powiedziała",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "left": "pani Danuta",
+          "right": "chciała wiedzieć, kto zrobił błąd",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "left": "Kuba",
+          "right": "chyba wiedział, ale milczał",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "left": "turyści Tomka",
+          "right": "widzieli kozice",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "left": "dwie panie z grupy",
+          "right": "nie miały ciepłych butów",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Tekst. Formy z wiadomości",
+      "instruction": "Wybierz formę z wiadomości Oleny.",
+      "part": 1,
+      "text": "Rano Olena {t2-1} tremę. W niedzielę {t2-2} nad katalogiem do późna. Na naradzie {t2-3} połowy słów. Potem koledzy {t2-4} swoje raporty. Kiedy pani Danuta pytała o błąd, wszyscy {t2-5}. Turyści Tomka {t2-6} kozice. Dwie panie nie {t2-7} ciepłych butów.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "miałam",
+          "options": [
+            "miała",
+            "miełam",
+            "miałam"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Ja (Olena): miałam."
+        },
+        {
+          "id": "t2-2",
+          "answer": "siedziałam",
+          "options": [
+            "siedziełam",
+            "siedziałam",
+            "siedziała"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "-eć → -ał-: siedziałam."
+        },
+        {
+          "id": "t2-3",
+          "answer": "zapomniałam",
+          "options": [
+            "zapomniałam",
+            "zapomniała",
+            "zapomniełam"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "t2-4",
+          "answer": "mieli",
+          "options": [
+            "miali",
+            "miały",
+            "mieli"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Koledzy — oni: mieli (e!)."
+        },
+        {
+          "id": "t2-5",
+          "answer": "milczeli",
+          "options": [
+            "milczali",
+            "milczeli",
+            "milczały"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Wszyscy (grupa mieszana): milczeli."
+        },
+        {
+          "id": "t2-6",
+          "answer": "widzieli",
+          "options": [
+            "widziały",
+            "widziali",
+            "widzieli"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Turyści: widzieli."
+        },
+        {
+          "id": "t2-7",
+          "answer": "miały",
+          "options": [
+            "miały",
+            "mieli",
+            "mieły"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Dwie panie — one: miały."
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "exercise_type": "fill-in-blank",
+      "title": "1. Jest -eć czy nie?",
+      "instruction": "Spójrz na bezokolicznik. Czy w czasie przeszłym (on) będzie zmiana e → a?",
+      "part": 1,
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "mieć → ___",
+          "answer": "miał (e → a)",
+          "options": [
+            "bez zmiany",
+            "miał (e → a)"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g1-2",
+          "text": "czytać → ___",
+          "answer": "bez zmiany",
+          "options": [
+            "miał (e → a)",
+            "bez zmiany"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "-ać: czytał, bez zmiany."
+        },
+        {
+          "id": "g1-3",
+          "text": "widzieć → ___",
+          "answer": "widział (e → a)",
+          "options": [
+            "widział (e → a)",
+            "bez zmiany"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g1-4",
+          "text": "robić → ___",
+          "answer": "bez zmiany",
+          "options": [
+            "bez zmiany",
+            "robiał (e → a)"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "-ić: robił."
+        },
+        {
+          "id": "g1-5",
+          "text": "myśleć → ___",
+          "answer": "myślał (e → a)",
+          "options": [
+            "bez zmiany",
+            "myślał (e → a)"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g1-6",
+          "text": "pracować → ___",
+          "answer": "bez zmiany",
+          "options": [
+            "pracował (e → a)",
+            "bez zmiany"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g1-7",
+          "text": "słyszeć → ___",
+          "answer": "słyszał (e → a)",
+          "options": [
+            "słyszał (e → a)",
+            "bez zmiany"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g1-8",
+          "text": "rozumieć → ___",
+          "answer": "rozumiał (e → a)",
+          "options": [
+            "rozumiał (e → a)",
+            "bez zmiany"
+          ],
+          "grammar_point": "czas-przeszly"
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "exercise_type": "fill-in-blank",
+      "title": "2. Wybierz formę",
+      "instruction": "Wybierz formę czasu przeszłego.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "Wczoraj (ja, Olena) ___ dużo pracy.",
+          "answer": "miałam",
+          "options": [
+            "miała",
+            "miałam",
+            "miełam"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g2-2",
+          "text": "Tomek ___ kozice w Tatrach.",
+          "answer": "widział",
+          "options": [
+            "widział",
+            "widziała",
+            "widzieł"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g2-3",
+          "text": "Kasia nie ___ iść do kina.",
+          "answer": "chciała",
+          "options": [
+            "chciał",
+            "chciała",
+            "chcieła"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g2-4",
+          "text": "(Ja, Tomek) ___, że jest dziś narada.",
+          "answer": "wiedziałem",
+          "options": [
+            "wiedziałam",
+            "wiedziełem",
+            "wiedziałem"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g2-5",
+          "text": "Magdo, ___ wczoraj ten film?",
+          "answer": "widziałaś",
+          "options": [
+            "widziałaś",
+            "widziała",
+            "widziełaś"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g2-6",
+          "text": "Pan Piotr długo ___ i nic nie mówił.",
+          "answer": "myślał",
+          "options": [
+            "myśleł",
+            "myślał się",
+            "myślał"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g2-7",
+          "text": "Dziecko ___ w łóżku z gorączką.",
+          "answer": "leżało",
+          "options": [
+            "leżało",
+            "leżał",
+            "leżeło"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g2-8",
+          "text": "Kuba, ___ zadzwonić do klienta?",
+          "answer": "musiałeś",
+          "options": [
+            "musiałeś",
+            "musiał",
+            "musiełeś"
+          ],
+          "grammar_point": "czas-przeszly"
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "exercise_type": "fill-in-blank",
+      "title": "3. Nowe zdania — wpisz formę",
+      "instruction": "Wpisz czasownik z nawiasu w czasie przeszłym.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "Jako dziecko nie ___ pływać. (umieć, ja — kobieta)",
+          "answer": "umiałam",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g3-2",
+          "text": "Sąsiad ___ w nocy dziwny hałas. (słyszeć)",
+          "answer": "słyszał",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g3-3",
+          "text": "Babcia zawsze ___ herbatę od kawy. (woleć)",
+          "answer": "wolała",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g3-4",
+          "text": "___ klucze w biurze! (zapomnieć, ja — mężczyzna)",
+          "answer": "Zapomniałem",
+          "accept": [
+            "zapomniałem"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g3-5",
+          "text": "Szef ___, że spotkanie jest jutro. (powiedzieć)",
+          "answer": "powiedział",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g3-6",
+          "text": "Kot cały dzień ___ na oknie. (siedzieć)",
+          "answer": "siedział",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g3-7",
+          "text": "Pani Danuto, czy pani ___ ten raport? (widzieć)",
+          "answer": "widziała",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g3-8",
+          "text": "Kasiu, nie ___ moich wiadomości? (rozumieć)",
+          "answer": "rozumiałaś",
+          "grammar_point": "czas-przeszly"
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Mieli czy miały?",
+      "instruction": "Wybierz formę. Pomyśl: -li (e) czy -ły (a)?",
+      "part": 1,
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "Turyści ___ autobus o czwartej.",
+          "answer": "mieli",
+          "options": [
+            "mieli",
+            "miały"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g4-2",
+          "text": "Dwie panie nie ___ ciepłych butów.",
+          "answer": "miały",
+          "options": [
+            "miały",
+            "mieli"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g4-3",
+          "text": "Tomek i Kuba ___ iść na piwo.",
+          "answer": "chcieli",
+          "options": [
+            "chciały",
+            "chcieli"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g4-4",
+          "text": "Moje koleżanki ___, że jestem chora.",
+          "answer": "wiedziały",
+          "options": [
+            "wiedziały",
+            "wiedzieli"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g4-5",
+          "text": "Olena i Magda: „___ zostać dłużej”. (my, chcieć)",
+          "answer": "Chciałyśmy",
+          "options": [
+            "Chcieliśmy",
+            "Chciałyśmy"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Same kobiety: -łyśmy, a."
+        },
+        {
+          "id": "g4-6",
+          "text": "Tomek i Olena: „___ kozice”. (my, widzieć)",
+          "answer": "Widzieliśmy",
+          "options": [
+            "Widzieliśmy",
+            "Widziałyśmy"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Jest mężczyzna: -liśmy, e."
+        },
+        {
+          "id": "g4-7",
+          "text": "Dzieci ___ w szkole cały dzień.",
+          "answer": "siedziały",
+          "options": [
+            "siedziały",
+            "siedzieli"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Dzieci: -ły, a."
+        },
+        {
+          "id": "g4-8",
+          "text": "Panowie, czy ___ jakieś pytania? (wy)",
+          "answer": "mieliście",
+          "options": [
+            "miałyście",
+            "mieliście"
+          ],
+          "grammar_point": "czas-przeszly"
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "exercise_type": "sentence-building",
+      "title": "5. Popraw: mieli, nie „miali”",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g5-1",
+          "prompt": "Rodzice miali dużo pracy.",
+          "answer": "Rodzice mieli dużo pracy.",
+          "grammar_point": "czas-przeszly",
+          "explanation": "Oni (-li): e — mieli."
+        },
+        {
+          "id": "g5-2",
+          "prompt": "Chcialiśmy pojechać nad morze.",
+          "answer": "Chcieliśmy pojechać nad morze.",
+          "accept": [
+            "Nad morze chcieliśmy pojechać."
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "-liśmy: e — chcieliśmy."
+        },
+        {
+          "id": "g5-3",
+          "prompt": "Studenci nie wiedziali, gdzie jest sala.",
+          "answer": "Studenci nie wiedzieli, gdzie jest sala.",
+          "grammar_point": "czas-przeszly",
+          "explanation": "Oni: wiedzieli."
+        },
+        {
+          "id": "g5-4",
+          "prompt": "Musialiście długo czekać?",
+          "answer": "Musieliście długo czekać?",
+          "accept": [
+            "Czy musieliście długo czekać?",
+            "Długo musieliście czekać?"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "-liście: e — musieliście."
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "exercise_type": "cloze-text",
+      "title": "6. Wycieczka w Tatry",
+      "instruction": "Wpisz czasownik z nawiasu w czasie przeszłym.",
+      "part": 1,
+      "text": "Tomek opowiada: „W czwartek {g6-1} (mieć — my) wycieczkę w Tatry. Turyści {g6-2} (chcieć) zobaczyć Morskie Oko. Ja {g6-3} (wiedzieć), że po południu będzie śnieg. Po drodze {g6-4} (widzieć — my) kozice! O drugiej wszyscy {g6-5} (musieć) wracać. Dwie panie {g6-6} (chcieć) zostać, ale nie {g6-7} (mieć) ciepłych butów”.",
+      "items": [
+        {
+          "id": "g6-1",
+          "answer": "mieliśmy",
+          "grammar_point": "czas-przeszly",
+          "explanation": "Tomek i grupa — jest mężczyzna: mieliśmy."
+        },
+        {
+          "id": "g6-2",
+          "answer": "chcieli",
+          "grammar_point": "czas-przeszly",
+          "explanation": "Turyści: chcieli."
+        },
+        {
+          "id": "g6-3",
+          "answer": "wiedziałem",
+          "grammar_point": "czas-przeszly",
+          "explanation": "Tomek o sobie: wiedziałem."
+        },
+        {
+          "id": "g6-4",
+          "answer": "widzieliśmy",
+          "grammar_point": "czas-przeszly",
+          "explanation": "My z mężczyzną: widzieliśmy."
+        },
+        {
+          "id": "g6-5",
+          "answer": "musieli",
+          "grammar_point": "czas-przeszly",
+          "explanation": "Wszyscy: musieli."
+        },
+        {
+          "id": "g6-6",
+          "answer": "chciały",
+          "grammar_point": "czas-przeszly",
+          "explanation": "Dwie panie — one: chciały."
+        },
+        {
+          "id": "g6-7",
+          "answer": "miały",
+          "grammar_point": "czas-przeszly",
+          "explanation": "One: miały."
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, która to porcja.",
+      "part": 1,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Wczoraj (ja, Olena) ___ tremę.",
+          "answer": "miałam",
+          "options": [
+            "miałam",
+            "mieliśmy",
+            "miełam"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Porcja 1: e → a."
+        },
+        {
+          "id": "gz-2",
+          "text": "Koledzy ___ swoje raporty.",
+          "answer": "mieli",
+          "options": [
+            "miały",
+            "mieli",
+            "miali"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Porcja 2: oni → e."
+        },
+        {
+          "id": "gz-3",
+          "text": "Tomek nie ___, gdzie są klucze.",
+          "answer": "wiedział",
+          "options": [
+            "wiedzieł",
+            "wiedzieli",
+            "wiedział"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Porcja 1: on → a."
+        },
+        {
+          "id": "gz-4",
+          "text": "Magda i Kasia ___ iść na zakupy.",
+          "answer": "chciały",
+          "options": [
+            "chcieli",
+            "chciały",
+            "chciali"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Porcja 2: one → a."
+        },
+        {
+          "id": "gz-5",
+          "text": "(My: Olena i Tomek) ___ ten film.",
+          "answer": "Widzieliśmy",
+          "options": [
+            "Widziałyśmy",
+            "Widzieliśmy",
+            "Widzialiśmy"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Porcja 2: -liśmy → e."
+        },
+        {
+          "id": "gz-6",
+          "text": "Jako dziecko (ja, Olena) nie ___ jeździć na rowerze.",
+          "answer": "umiałam",
+          "options": [
+            "umiałam",
+            "umiała",
+            "umiełam"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Porcja 1: umieć → umiałam."
+        },
+        {
+          "id": "gz-7",
+          "text": "Pan Piotr ___, że jest zadowolony.",
+          "answer": "powiedział",
+          "options": [
+            "powiedzieł",
+            "powiedzieli",
+            "powiedział"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Porcja 1."
+        },
+        {
+          "id": "gz-8",
+          "text": "Klienci długo ___ i nic nie mówili.",
+          "answer": "milczeli",
+          "options": [
+            "milczeli",
+            "milczali",
+            "milczały"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Porcja 2: oni → e."
+        },
+        {
+          "id": "gz-9",
+          "text": "Kasiu, ___ iść do lekarza?",
+          "answer": "musiałaś",
+          "options": [
+            "musiełaś",
+            "musiała",
+            "musiałaś"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Porcja 1: ty (ona) → a."
+        },
+        {
+          "id": "gz-10",
+          "text": "Dzieci ___ w szkole nowy film.",
+          "answer": "widziały",
+          "options": [
+            "widziali",
+            "widzieli",
+            "widziały"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Porcja 2: dzieci → -ły, a."
+        },
+        {
+          "id": "gz-11",
+          "text": "(Ja, Kuba) ___ o tobie wczoraj.",
+          "answer": "Myślałem",
+          "options": [
+            "Myślałam",
+            "Myślałem",
+            "Myślełem"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Porcja 1."
+        },
+        {
+          "id": "gz-12",
+          "text": "Panowie, czy ___ ten raport? (wy, rozumieć)",
+          "answer": "rozumieliście",
+          "options": [
+            "rozumialiście",
+            "rozumiałyście",
+            "rozumieliście"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Porcja 2: wy z mężczyzną → e."
+        }
+      ]
+    },
+    {
+      "block_id": "el1",
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 1 — rozmowa",
+      "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
+      "part": 1,
+      "text": "Tomek: Proszę, twoja zupa. {el1-1}\n\nOlena: Dziękuję, wzajemnie.\n\nTomek: {el1-2}\n\nOlena: Szczerze? Fatalnie! Rano {el1-3} Siedziałam nad katalogiem do późna, bo {el1-4}\n\nTomek: Widziałem, że się denerwowałaś. Ale mówiłaś bardzo dobrze! Pan Piotr powiedział mi, że jest zadowolony.\n\nOlena: {el1-5} Przecież zapomniałam połowy słów!\n\nTomek: Nikt tego nie widział, uwierz mi.\n\nOlena: A te skróty w raportach? „FV”, „RK”… {el1-6}\n\nTomek: „FV” to faktura VAT. Na początku ja też nie rozumiałem. Pierwszy tydzień był trudny dla każdego.\n\nOlena: A pani Danuta? Kto zrobił ten błąd w fakturze?\n\nTomek: Nie wiem. Wszyscy milczeli. Kuba chyba wiedział.\n\nOlena: Szkoda mi go, zawsze jest taki cichy. No dobrze, a wycieczka w czwartek? {el1-7}\n\nTomek: Tak, trzy! Turyści byli zachwyceni. A ty nie myśl już o naradzie.\n\nOlena: Masz rację. {el1-8} Dziękuję, że mnie słuchasz.\n\nTomek: Nie ma sprawy. Jedz, bo wystygnie!",
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "b) Smacznego!",
+          "options": [
+            "a) Widzieliście kozice?",
+            "b) Smacznego!",
+            "c) Nie wiedziałam, co to znaczy.",
+            "d) Miałam tremę.",
+            "e) Musiałaś mówić przy wszystkich?",
+            "f) Naprawdę tak powiedział?",
+            "g) Jak było na naradzie?",
+            "h) Chyba nie było tak źle.",
+            "i) chciałam dobrze wypaść.",
+            "j) Nie miałem czasu."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Tomek podaje zupę; Olena odpowiada „wzajemnie”."
+        },
+        {
+          "id": "el1-2",
+          "answer": "g) Jak było na naradzie?",
+          "options": [
+            "a) Widzieliście kozice?",
+            "b) Smacznego!",
+            "c) Nie wiedziałam, co to znaczy.",
+            "d) Miałam tremę.",
+            "e) Musiałaś mówić przy wszystkich?",
+            "f) Naprawdę tak powiedział?",
+            "g) Jak było na naradzie?",
+            "h) Chyba nie było tak źle.",
+            "i) chciałam dobrze wypaść.",
+            "j) Nie miałem czasu."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Tomek pyta o naradę — Olena odpowiada: „Fatalnie!”."
+        },
+        {
+          "id": "el1-3",
+          "answer": "d) Miałam tremę.",
+          "options": [
+            "a) Widzieliście kozice?",
+            "b) Smacznego!",
+            "c) Nie wiedziałam, co to znaczy.",
+            "d) Miałam tremę.",
+            "e) Musiałaś mówić przy wszystkich?",
+            "f) Naprawdę tak powiedział?",
+            "g) Jak było na naradzie?",
+            "h) Chyba nie było tak źle.",
+            "i) chciałam dobrze wypaść.",
+            "j) Nie miałem czasu."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena opowiada, jak się czuła rano."
+        },
+        {
+          "id": "el1-4",
+          "answer": "i) chciałam dobrze wypaść.",
+          "options": [
+            "a) Widzieliście kozice?",
+            "b) Smacznego!",
+            "c) Nie wiedziałam, co to znaczy.",
+            "d) Miałam tremę.",
+            "e) Musiałaś mówić przy wszystkich?",
+            "f) Naprawdę tak powiedział?",
+            "g) Jak było na naradzie?",
+            "h) Chyba nie było tak źle.",
+            "i) chciałam dobrze wypaść.",
+            "j) Nie miałem czasu."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Dlatego siedziała do późna: bo chciała dobrze wypaść."
+        },
+        {
+          "id": "el1-5",
+          "answer": "f) Naprawdę tak powiedział?",
+          "options": [
+            "a) Widzieliście kozice?",
+            "b) Smacznego!",
+            "c) Nie wiedziałam, co to znaczy.",
+            "d) Miałam tremę.",
+            "e) Musiałaś mówić przy wszystkich?",
+            "f) Naprawdę tak powiedział?",
+            "g) Jak było na naradzie?",
+            "h) Chyba nie było tak źle.",
+            "i) chciałam dobrze wypaść.",
+            "j) Nie miałem czasu."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena nie wierzy słowom pana Piotra."
+        },
+        {
+          "id": "el1-6",
+          "answer": "c) Nie wiedziałam, co to znaczy.",
+          "options": [
+            "a) Widzieliście kozice?",
+            "b) Smacznego!",
+            "c) Nie wiedziałam, co to znaczy.",
+            "d) Miałam tremę.",
+            "e) Musiałaś mówić przy wszystkich?",
+            "f) Naprawdę tak powiedział?",
+            "g) Jak było na naradzie?",
+            "h) Chyba nie było tak źle.",
+            "i) chciałam dobrze wypaść.",
+            "j) Nie miałem czasu."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Tomek tłumaczy skrót „FV”."
+        },
+        {
+          "id": "el1-7",
+          "answer": "a) Widzieliście kozice?",
+          "options": [
+            "a) Widzieliście kozice?",
+            "b) Smacznego!",
+            "c) Nie wiedziałam, co to znaczy.",
+            "d) Miałam tremę.",
+            "e) Musiałaś mówić przy wszystkich?",
+            "f) Naprawdę tak powiedział?",
+            "g) Jak było na naradzie?",
+            "h) Chyba nie było tak źle.",
+            "i) chciałam dobrze wypaść.",
+            "j) Nie miałem czasu."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Tomek odpowiada: „Tak, trzy!”."
+        },
+        {
+          "id": "el1-8",
+          "answer": "h) Chyba nie było tak źle.",
+          "options": [
+            "a) Widzieliście kozice?",
+            "b) Smacznego!",
+            "c) Nie wiedziałam, co to znaczy.",
+            "d) Miałam tremę.",
+            "e) Musiałaś mówić przy wszystkich?",
+            "f) Naprawdę tak powiedział?",
+            "g) Jak było na naradzie?",
+            "h) Chyba nie było tak źle.",
+            "i) chciałam dobrze wypaść.",
+            "j) Nie miałem czasu."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena zgadza się z Tomkiem i dziękuje."
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 2 — e-mail",
+      "instruction": "Przeczytaj e-mail. W każdą lukę (1–10) wstaw właściwe słowo lub wyrażenie: a, b albo c.",
+      "part": 2,
+      "text": "Szanowny {el2-1} Piotrze,\n\nbardzo dziękuję za dzisiejszą naradę i za miłe słowa. Rano {el2-2} tremę, ale wszyscy byli dla mnie bardzo życzliwi.\n\nMam jedną prośbę. Podczas raportów nie wszystko {el2-3}, bo koledzy używali skrótów. Czy {el2-4} Pan przesłać mi prezentację z narady? Chciałabym jeszcze raz przeczytać informacje {el2-5} zimowym katalogu.\n\nW czwartek pan Tomek i grupa turystów {el2-6} krótką wycieczkę w Tatry. Klienci {el2-7} bardzo zadowoleni i dwie panie już pytały {el2-8} następny termin. Czy mogę wpisać je na listę?\n\n{el2-9} odpowiedź.\n\n{el2-10}\nOlena Kowalenko",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "b) Panie",
+          "options": [
+            "b) Panie",
+            "c) Pana",
+            "a) Pan"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Wołacz w nagłówku: Szanowny Panie Piotrze."
+        },
+        {
+          "id": "el2-2",
+          "answer": "a) miałam",
+          "options": [
+            "c) miała",
+            "a) miałam",
+            "b) miełam"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Olena o sobie: miałam."
+        },
+        {
+          "id": "el2-3",
+          "answer": "c) rozumiałam",
+          "options": [
+            "b) rozumiełam",
+            "c) rozumiałam",
+            "a) rozumiała"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Ja (kobieta): rozumiałam."
+        },
+        {
+          "id": "el2-4",
+          "answer": "a) może",
+          "options": [
+            "b) mogą",
+            "c) możesz",
+            "a) może"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Do pana: forma „on” — czy może Pan…?"
+        },
+        {
+          "id": "el2-5",
+          "answer": "a) o",
+          "options": [
+            "c) w",
+            "a) o",
+            "b) na"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Informacje o czymś."
+        },
+        {
+          "id": "el2-6",
+          "answer": "c) mieli",
+          "options": [
+            "a) miały",
+            "b) miali",
+            "c) mieli"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Grupa mieszana: mieli."
+        },
+        {
+          "id": "el2-7",
+          "answer": "b) byli",
+          "options": [
+            "b) byli",
+            "a) były",
+            "c) był"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Klienci: byli."
+        },
+        {
+          "id": "el2-8",
+          "answer": "a) o",
+          "options": [
+            "c) za",
+            "b) na",
+            "a) o"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Pytać o coś."
+        },
+        {
+          "id": "el2-9",
+          "answer": "c) Z góry dziękuję za",
+          "options": [
+            "a) Dziękuję na",
+            "b) Z góry dziękuję o",
+            "c) Z góry dziękuję za"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Stały zwrot: Z góry dziękuję za…"
+        },
+        {
+          "id": "el2-10",
+          "answer": "a) Z poważaniem",
+          "options": [
+            "b) Całuski",
+            "a) Z poważaniem",
+            "c) Do jutra"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Formalne zakończenie."
+        }
+      ]
+    }
+  ]
+}

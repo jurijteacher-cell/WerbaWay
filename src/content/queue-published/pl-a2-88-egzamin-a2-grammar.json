@@ -17,8 +17,8 @@
           "text": "Wczoraj cały wieczór ___ raport i nie skończyłam.",
           "answer": "pisałam",
           "options": [
-            "piszę",
             "napisałam",
+            "piszę",
             "pisałam"
           ],
           "grammar_point": "aspekt-przeszly"
@@ -29,8 +29,8 @@
           "answer": "dam",
           "options": [
             "dam",
-            "dałem",
-            "daję"
+            "daję",
+            "dałem"
           ],
           "grammar_point": "czas-przyszly-dk"
         },
@@ -39,9 +39,9 @@
           "text": "Zanim ___ do Krakowa, zadzwonię do ciebie.",
           "answer": "przyjadę",
           "options": [
-            "przyjadę",
+            "przyjeżdżam",
             "przyjechałem",
-            "przyjeżdżam"
+            "przyjadę"
           ],
           "grammar_point": "zdania-czasowe"
         },
@@ -50,9 +50,9 @@
           "text": "Jeśli w sobotę ___ ładna pogoda, pojedziemy do Ojcowa.",
           "answer": "będzie",
           "options": [
-            "była",
+            "jest",
             "będzie",
-            "jest"
+            "była"
           ],
           "grammar_point": "jesli-przyszly"
         },
@@ -61,8 +61,8 @@
           "text": "Przepraszam, ___ Pan zamknąć okno?",
           "answer": "mógłby",
           "options": [
-            "może by",
             "mógł",
+            "może by",
             "mógłby"
           ],
           "grammar_point": "warunkowy-prosby"
@@ -72,9 +72,9 @@
           "text": "Zwykle ___ do pracy pieszo, ale dziś jadę tramwajem.",
           "answer": "chodzę",
           "options": [
-            "idę",
+            "pójdę",
             "chodzę",
-            "pójdę"
+            "idę"
           ],
           "grammar_point": "isc-chodzic"
         },
@@ -83,8 +83,8 @@
           "text": "Na naradę przyszło pięciu ___.",
           "answer": "kolegów",
           "options": [
-            "kolegów",
             "koledzy",
+            "kolegów",
             "kolegami"
           ],
           "grammar_point": "liczebniki-meskoosobowe"
@@ -95,8 +95,8 @@
           "answer": "nikogo",
           "options": [
             "nikt",
-            "nikogo",
-            "nic"
+            "nic",
+            "nikogo"
           ],
           "grammar_point": "przeczenie-nikt-nic"
         },
@@ -105,9 +105,9 @@
           "text": "Kraków jest ___ niż Wrocław.",
           "answer": "większy",
           "options": [
-            "największy",
+            "większy",
             "więcej",
-            "większy"
+            "największy"
           ],
           "grammar_point": "stopniowanie"
         },
@@ -116,8 +116,8 @@
           "text": "Opowiedz mi coś o swojej nowej ___.",
           "answer": "pracy",
           "options": [
-            "pracy",
             "pracę",
+            "pracy",
             "praca"
           ],
           "grammar_point": "miejscownik-pelny"
@@ -127,8 +127,8 @@
           "text": "Mój brat od roku jest ___.",
           "answer": "dobrym lekarzem",
           "options": [
-            "dobrego lekarza",
             "dobrym lekarzem",
+            "dobrego lekarza",
             "dobry lekarz"
           ],
           "grammar_point": "narzednik-zawod-z"
@@ -138,11 +138,44 @@
           "text": "Na urodziny kupiłam ___ nowy szalik.",
           "answer": "mamie",
           "options": [
-            "mamę",
+            "mamie",
             "mamy",
-            "mamie"
+            "mamę"
           ],
           "grammar_point": "celownik-osoby"
+        },
+        {
+          "id": "g1-13",
+          "text": "Wczoraj Kasia ___ pracę o ósmej.",
+          "answer": "zaczęła",
+          "options": [
+            "zaczęłam",
+            "zaczeła",
+            "zaczęła"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny"
+        },
+        {
+          "id": "g1-14",
+          "text": "Moi rodzice ___ w weekend dużo czasu.",
+          "answer": "mieli",
+          "options": [
+            "miali",
+            "miały",
+            "mieli"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g1-15",
+          "text": "Egzamin zaczyna się o ___. (7:30, potocznie)",
+          "answer": "wpół do ósmej",
+          "options": [
+            "wpół do ósmej",
+            "pół do siódmej",
+            "wpół do siódmej"
+          ],
+          "grammar_point": "godzina"
         }
       ]
     },
@@ -158,9 +191,9 @@
           "text": "Dokument, który podpisujesz z firmą, kiedy zaczynasz pracę, to ___.",
           "answer": "umowa",
           "options": [
-            "narada",
+            "urlop",
             "umowa",
-            "urlop"
+            "narada"
           ],
           "grammar_point": "slownictwo"
         },
@@ -181,8 +214,8 @@
           "answer": "administracji",
           "options": [
             "administracji",
-            "recepcji",
-            "przewodnika"
+            "przewodnika",
+            "recepcji"
           ],
           "grammar_point": "slownictwo"
         },
@@ -191,9 +224,9 @@
           "text": "Lekarz pyta: „Co Panu dolega?” — ___ mnie głowa.",
           "answer": "Boli",
           "options": [
-            "Czuje",
+            "Jest",
             "Boli",
-            "Jest"
+            "Czuje"
           ],
           "grammar_point": "slownictwo"
         },
@@ -203,8 +236,8 @@
           "answer": "Nie ma za co.",
           "options": [
             "Nie ma za co.",
-            "Smacznego!",
-            "Nic nie szkodzi."
+            "Nic nie szkodzi.",
+            "Smacznego!"
           ],
           "grammar_point": "slownictwo"
         },
@@ -213,8 +246,8 @@
           "text": "Koleżanka jutro ma egzamin. Mówisz: ___",
           "answer": "Trzymam kciuki!",
           "options": [
-            "Ale przygoda!",
             "Szczęśliwej podróży!",
+            "Ale przygoda!",
             "Trzymam kciuki!"
           ],
           "grammar_point": "slownictwo"
@@ -234,8 +267,8 @@
           "answer": "a) Szanowny",
           "options": [
             "a) Szanowny",
-            "c) Drogi",
-            "b) Szanowna"
+            "b) Szanowna",
+            "c) Drogi"
           ],
           "grammar_point": "rejestr-formalny"
         },
@@ -254,8 +287,8 @@
           "answer": "b) Chciałabym",
           "options": [
             "b) Chciałabym",
-            "c) Chciałam by",
-            "a) Chciałbym"
+            "a) Chciałbym",
+            "c) Chciałam by"
           ],
           "grammar_point": "warunkowy-prosby"
         },
@@ -263,9 +296,9 @@
           "id": "g3-4",
           "answer": "a) skończę",
           "options": [
-            "c) skończyłam",
+            "b) kończę",
             "a) skończę",
-            "b) kończę"
+            "c) skończyłam"
           ],
           "grammar_point": "czas-przyszly-dk"
         },
@@ -274,8 +307,8 @@
           "answer": "a) zanim",
           "options": [
             "a) zanim",
-            "c) po",
-            "b) podczas"
+            "b) podczas",
+            "c) po"
           ],
           "grammar_point": "zdania-czasowe"
         },

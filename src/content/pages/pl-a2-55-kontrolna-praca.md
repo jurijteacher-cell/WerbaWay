@@ -2,7 +2,7 @@
 title: Kontrolna: praca
 icon: 📝
 level: A2
-number: 11
+number: 16
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=1600&h=900&fit=crop&q=80&fm=jpg
@@ -23,7 +23,7 @@ cover: https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=1600&h=900&fi
 
 <b>Instrukcja</b>
 
-- Test ma <b>3 części i 13 zadań</b>: gramatyka (7), słowa (3), czytanie (3). Każde zadanie — jeden punkt.
+- Test ma <b>3 części i 16 zadań</b>: gramatyka (10), słowa (3), czytanie (3). Każde zadanie — jeden punkt.
 - Masz około <b>25 minut</b>. Pracujesz sam / sama, bez słownika i bez notatek.
 - Potem <b>Mówienie</b> — około 10 minut z nauczycielem. <b>Pisanie</b> robisz w domu.
 

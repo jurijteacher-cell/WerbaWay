@@ -17,9 +17,9 @@
           "text": "Mój brat od marca szuka ___ w Warszawie.",
           "answer": "pracy",
           "options": [
+            "praca",
             "pracy",
-            "pracę",
-            "praca"
+            "pracę"
           ],
           "grammar_point": "dopelniacz-przyimki",
           "explanation": "Szukać czego? — dopełniacz: pracy."
@@ -29,9 +29,9 @@
           "text": "Pracuję w tej firmie ___ i nadal ją lubię.",
           "answer": "od dwóch lat",
           "options": [
+            "od dwóch lat",
             "przez dwa lata",
-            "dwa lata temu",
-            "od dwóch lat"
+            "dwa lata temu"
           ],
           "grammar_point": "przyimki-czasu",
           "explanation": "Coś trwa do dziś — od: od dwóch lat."
@@ -41,9 +41,9 @@
           "text": "Wrócę z urlopu ___.",
           "answer": "za tydzień",
           "options": [
+            "przez tydzień",
             "za tydzień",
-            "tydzień temu",
-            "przez tydzień"
+            "tydzień temu"
           ],
           "grammar_point": "przyimki-czasu",
           "explanation": "„Через тиждень” = za tydzień. Przez — jak długo."
@@ -53,9 +53,9 @@
           "text": "Kiedy masz egzamin? — ___ czerwca.",
           "answer": "Piątego",
           "options": [
-            "Piątego",
             "Piąty",
-            "Piątym"
+            "Piątym",
+            "Piątego"
           ],
           "grammar_point": "data-pelna",
           "explanation": "Na pytanie „kiedy?” — dopełniacz: piątego czerwca."
@@ -65,9 +65,9 @@
           "text": "Znasz Adama? Często ___ widzę w autobusie.",
           "answer": "go",
           "options": [
-            "mu",
+            "go",
             "jego",
-            "go"
+            "mu"
           ],
           "grammar_point": "zaimki-osobowe-przypadki",
           "explanation": "Widzieć kogo? — go."
@@ -77,9 +77,9 @@
           "text": "Moja szefowa ma dużo pracy, więc w piątki ___ pomagam.",
           "answer": "jej",
           "options": [
-            "ją",
+            "niej",
             "jej",
-            "niej"
+            "ją"
           ],
           "grammar_point": "zaimki-osobowe-przypadki",
           "explanation": "Pomagać komu? — jej."
@@ -89,9 +89,9 @@
           "text": "Moja siostra jest ___ w liceum.",
           "answer": "nauczycielką",
           "options": [
-            "nauczycielką",
             "nauczycielkę",
-            "nauczycielka"
+            "nauczycielka",
+            "nauczycielką"
           ],
           "grammar_point": "narzednik-zawod-z",
           "explanation": "Być kim? — narzędnik: nauczycielką."
@@ -102,11 +102,35 @@
           "answer": "nim",
           "options": [
             "niego",
-            "nim",
-            "nimi"
+            "nimi",
+            "nim"
           ],
           "grammar_point": "zaimki-osobowe-przypadki",
           "explanation": "Po przyimku „z” — forma z n-: z nim."
+        },
+        {
+          "id": "g1-9",
+          "text": "Wczoraj Olena i Kasia ___ dużo pracy.",
+          "answer": "miały",
+          "options": [
+            "mieli",
+            "miały",
+            "mieły"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Mieć: e → a przed ł — miała, miały. Mieli — tylko oni (są mężczyźni)."
+        },
+        {
+          "id": "g1-10",
+          "text": "W poniedziałek Tomek ___ nowy projekt.",
+          "answer": "zaczął",
+          "options": [
+            "zaczął",
+            "zaczęła",
+            "zaczęł"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Zacząć: on — zaczął (ą), ona — zaczęła (ę)."
         }
       ]
     },
@@ -175,6 +199,23 @@
           "answer": "dwudziesty drugi",
           "grammar_point": "data-pelna",
           "explanation": "„Który jest dzisiaj?” — mianownik: dwudziesty drugi. Dopełniacz — tylko na pytanie „kiedy?”."
+        },
+        {
+          "id": "g2-9",
+          "text": "Narada jest o ___. (9:30, potocznie)",
+          "answer": "wpół do dziesiątej",
+          "accept": [
+            "w pół do dziesiątej"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "9:30 potocznie: wpół do dziesiątej — pół godziny do następnej."
+        },
+        {
+          "id": "g2-10",
+          "text": "Pracuję od ___ do piątej. (9:00)",
+          "answer": "dziewiątej",
+          "grammar_point": "godzina",
+          "explanation": "Od której? — liczebnik porządkowy w dopełniaczu: od dziewiątej."
         }
       ]
     },
@@ -336,15 +377,15 @@
       "text": "Kasia: Cześć, Olena! Jak minął pierwszy miesiąc w nowej pracy?\n\nOlena: {el1-1} Ale nie wszystko było łatwe.\n\nKasia: {el1-2} Co było najtrudniejsze?\n\nOlena: Tydzień temu przez godzinę szukałam w systemie rezerwacji dla pani z Gdańska. {el1-3}\n\nKasia: {el1-4} Kto ci pomógł?\n\nOlena: Magda. {el1-5} Bez niej nie mam szans!\n\nKasia: A pan Piotr? Jaki jest szef?\n\nOlena: {el1-6} Dał nam wszystkim prezenty na wigilię. A co u ciebie? Kiedy możesz przyjechać do Krakowa?\n\nKasia: {el1-7} Mam urlop w styczniu.\n\nOlena: {el1-8} Zadzwoń, jak kupisz bilet.\n\nKasia: Na pewno zadzwonię. Ściskam cię!",
       "bank": [
         "a) Bardzo dobrze, jestem zadowolona.",
-        "b) Niestety nie mam czasu na obiad.",
-        "c) Z przyjemnością przyjadę.",
-        "d) To bardzo miła koleżanka.",
-        "e) Opowiadaj, jestem ciekawa!",
+        "b) Wspaniale, bardzo się cieszę!",
+        "c) Nie mam pojęcia.",
+        "d) Opowiadaj, jestem ciekawa!",
+        "e) Niestety nie mam czasu na obiad.",
         "f) Jest bardzo sympatyczny.",
-        "g) Nie mam pojęcia.",
-        "h) Naprawdę?",
-        "i) Wspaniale, bardzo się cieszę!",
-        "j) To było naprawdę trudne."
+        "g) To było naprawdę trudne.",
+        "h) To bardzo miła koleżanka.",
+        "i) Naprawdę?",
+        "j) Z przyjemnością przyjadę."
       ],
       "items": [
         {
@@ -352,87 +393,87 @@
           "answer": "a) Bardzo dobrze, jestem zadowolona.",
           "options": [
             "a) Bardzo dobrze, jestem zadowolona.",
-            "b) Niestety nie mam czasu na obiad.",
-            "c) Z przyjemnością przyjadę.",
-            "d) To bardzo miła koleżanka.",
-            "e) Opowiadaj, jestem ciekawa!",
+            "b) Wspaniale, bardzo się cieszę!",
+            "c) Nie mam pojęcia.",
+            "d) Opowiadaj, jestem ciekawa!",
+            "e) Niestety nie mam czasu na obiad.",
             "f) Jest bardzo sympatyczny.",
-            "g) Nie mam pojęcia.",
-            "h) Naprawdę?",
-            "i) Wspaniale, bardzo się cieszę!",
-            "j) To było naprawdę trudne."
+            "g) To było naprawdę trudne.",
+            "h) To bardzo miła koleżanka.",
+            "i) Naprawdę?",
+            "j) Z przyjemnością przyjadę."
           ],
           "explanation": "Kasia pyta o pierwszy miesiąc, więc Olena zaczyna od ogólnej oceny. Dalej pojawia się „Ale…”, które pasuje do pozytywnego początku.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "e) Opowiadaj, jestem ciekawa!",
+          "answer": "d) Opowiadaj, jestem ciekawa!",
           "options": [
             "a) Bardzo dobrze, jestem zadowolona.",
-            "b) Niestety nie mam czasu na obiad.",
-            "c) Z przyjemnością przyjadę.",
-            "d) To bardzo miła koleżanka.",
-            "e) Opowiadaj, jestem ciekawa!",
+            "b) Wspaniale, bardzo się cieszę!",
+            "c) Nie mam pojęcia.",
+            "d) Opowiadaj, jestem ciekawa!",
+            "e) Niestety nie mam czasu na obiad.",
             "f) Jest bardzo sympatyczny.",
-            "g) Nie mam pojęcia.",
-            "h) Naprawdę?",
-            "i) Wspaniale, bardzo się cieszę!",
-            "j) To było naprawdę trudne."
+            "g) To było naprawdę trudne.",
+            "h) To bardzo miła koleżanka.",
+            "i) Naprawdę?",
+            "j) Z przyjemnością przyjadę."
           ],
           "explanation": "Kasia zachęca przyjaciółkę do opowiadania i zaraz pyta o szczegóły. „Nie mam pojęcia” nie pasuje, bo Olena i tak wie, co było trudne.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "j) To było naprawdę trudne.",
+          "answer": "g) To było naprawdę trudne.",
           "options": [
             "a) Bardzo dobrze, jestem zadowolona.",
-            "b) Niestety nie mam czasu na obiad.",
-            "c) Z przyjemnością przyjadę.",
-            "d) To bardzo miła koleżanka.",
-            "e) Opowiadaj, jestem ciekawa!",
+            "b) Wspaniale, bardzo się cieszę!",
+            "c) Nie mam pojęcia.",
+            "d) Opowiadaj, jestem ciekawa!",
+            "e) Niestety nie mam czasu na obiad.",
             "f) Jest bardzo sympatyczny.",
-            "g) Nie mam pojęcia.",
-            "h) Naprawdę?",
-            "i) Wspaniale, bardzo się cieszę!",
-            "j) To było naprawdę trudne."
+            "g) To było naprawdę trudne.",
+            "h) To bardzo miła koleżanka.",
+            "i) Naprawdę?",
+            "j) Z przyjemnością przyjadę."
           ],
           "explanation": "Olena opisuje długie szukanie w systemie i ocenia sytuację jednym zdaniem. „To było naprawdę trudne” pasuje do słów „przez godzinę szukałam”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "h) Naprawdę?",
+          "answer": "i) Naprawdę?",
           "options": [
             "a) Bardzo dobrze, jestem zadowolona.",
-            "b) Niestety nie mam czasu na obiad.",
-            "c) Z przyjemnością przyjadę.",
-            "d) To bardzo miła koleżanka.",
-            "e) Opowiadaj, jestem ciekawa!",
+            "b) Wspaniale, bardzo się cieszę!",
+            "c) Nie mam pojęcia.",
+            "d) Opowiadaj, jestem ciekawa!",
+            "e) Niestety nie mam czasu na obiad.",
             "f) Jest bardzo sympatyczny.",
-            "g) Nie mam pojęcia.",
-            "h) Naprawdę?",
-            "i) Wspaniale, bardzo się cieszę!",
-            "j) To było naprawdę trudne."
+            "g) To było naprawdę trudne.",
+            "h) To bardzo miła koleżanka.",
+            "i) Naprawdę?",
+            "j) Z przyjemnością przyjadę."
           ],
           "explanation": "Kasia jest zaskoczona i reaguje krótkim pytaniem. Dzięki temu rozmowa płynie dalej: „Kto ci pomógł?”",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "d) To bardzo miła koleżanka.",
+          "answer": "h) To bardzo miła koleżanka.",
           "options": [
             "a) Bardzo dobrze, jestem zadowolona.",
-            "b) Niestety nie mam czasu na obiad.",
-            "c) Z przyjemnością przyjadę.",
-            "d) To bardzo miła koleżanka.",
-            "e) Opowiadaj, jestem ciekawa!",
+            "b) Wspaniale, bardzo się cieszę!",
+            "c) Nie mam pojęcia.",
+            "d) Opowiadaj, jestem ciekawa!",
+            "e) Niestety nie mam czasu na obiad.",
             "f) Jest bardzo sympatyczny.",
-            "g) Nie mam pojęcia.",
-            "h) Naprawdę?",
-            "i) Wspaniale, bardzo się cieszę!",
-            "j) To było naprawdę trudne."
+            "g) To było naprawdę trudne.",
+            "h) To bardzo miła koleżanka.",
+            "i) Naprawdę?",
+            "j) Z przyjemnością przyjadę."
           ],
           "explanation": "Olena mówi o koleżance, która jej pomogła, i chwali ją. Dalej tłumaczy: „Bez niej nie mam szans!”",
           "grammar_point": "slownictwo"
@@ -442,51 +483,51 @@
           "answer": "f) Jest bardzo sympatyczny.",
           "options": [
             "a) Bardzo dobrze, jestem zadowolona.",
-            "b) Niestety nie mam czasu na obiad.",
-            "c) Z przyjemnością przyjadę.",
-            "d) To bardzo miła koleżanka.",
-            "e) Opowiadaj, jestem ciekawa!",
+            "b) Wspaniale, bardzo się cieszę!",
+            "c) Nie mam pojęcia.",
+            "d) Opowiadaj, jestem ciekawa!",
+            "e) Niestety nie mam czasu na obiad.",
             "f) Jest bardzo sympatyczny.",
-            "g) Nie mam pojęcia.",
-            "h) Naprawdę?",
-            "i) Wspaniale, bardzo się cieszę!",
-            "j) To było naprawdę trudne."
+            "g) To było naprawdę trudne.",
+            "h) To bardzo miła koleżanka.",
+            "i) Naprawdę?",
+            "j) Z przyjemnością przyjadę."
           ],
           "explanation": "Na pytanie „Jaki jest szef?” Olena odpowiada krótką opinią. Przykład z prezentem pokazuje, że pan Piotr jest sympatyczny.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "c) Z przyjemnością przyjadę.",
+          "answer": "j) Z przyjemnością przyjadę.",
           "options": [
             "a) Bardzo dobrze, jestem zadowolona.",
-            "b) Niestety nie mam czasu na obiad.",
-            "c) Z przyjemnością przyjadę.",
-            "d) To bardzo miła koleżanka.",
-            "e) Opowiadaj, jestem ciekawa!",
+            "b) Wspaniale, bardzo się cieszę!",
+            "c) Nie mam pojęcia.",
+            "d) Opowiadaj, jestem ciekawa!",
+            "e) Niestety nie mam czasu na obiad.",
             "f) Jest bardzo sympatyczny.",
-            "g) Nie mam pojęcia.",
-            "h) Naprawdę?",
-            "i) Wspaniale, bardzo się cieszę!",
-            "j) To było naprawdę trudne."
+            "g) To było naprawdę trudne.",
+            "h) To bardzo miła koleżanka.",
+            "i) Naprawdę?",
+            "j) Z przyjemnością przyjadę."
           ],
           "explanation": "Kasia odpowiada na zaproszenie do Krakowa. Fraza „Z przyjemnością przyjadę” pasuje do informacji o urlopie w styczniu.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "i) Wspaniale, bardzo się cieszę!",
+          "answer": "b) Wspaniale, bardzo się cieszę!",
           "options": [
             "a) Bardzo dobrze, jestem zadowolona.",
-            "b) Niestety nie mam czasu na obiad.",
-            "c) Z przyjemnością przyjadę.",
-            "d) To bardzo miła koleżanka.",
-            "e) Opowiadaj, jestem ciekawa!",
+            "b) Wspaniale, bardzo się cieszę!",
+            "c) Nie mam pojęcia.",
+            "d) Opowiadaj, jestem ciekawa!",
+            "e) Niestety nie mam czasu na obiad.",
             "f) Jest bardzo sympatyczny.",
-            "g) Nie mam pojęcia.",
-            "h) Naprawdę?",
-            "i) Wspaniale, bardzo się cieszę!",
-            "j) To było naprawdę trudne."
+            "g) To było naprawdę trudne.",
+            "h) To bardzo miła koleżanka.",
+            "i) Naprawdę?",
+            "j) Z przyjemnością przyjadę."
           ],
           "explanation": "Olena cieszy się z wizyty przyjaciółki i prosi o telefon po zakupie biletu. „Niestety nie mam czasu na obiad” nie pasuje do tej sytuacji.",
           "grammar_point": "slownictwo"
@@ -505,9 +546,9 @@
           "id": "el2-1",
           "answer": "a) Dziękuję za",
           "options": [
-            "c) Dziękuję na",
+            "b) Dziękuję o",
             "a) Dziękuję za",
-            "b) Dziękuję o"
+            "c) Dziękuję na"
           ],
           "explanation": "Dziękujemy „za coś”: „dziękuję za życzenia”. „Dziękuję o” i „dziękuję na” są niepoprawne.",
           "grammar_point": "rejestr-formalny"
@@ -538,8 +579,8 @@
           "id": "el2-4",
           "answer": "a) W związku z tym",
           "options": [
-            "c) Z związku z tym",
             "b) W związku na to",
+            "c) Z związku z tym",
             "a) W związku z tym"
           ],
           "explanation": "„W związku z tym” znaczy „dlatego” i łączy dwa zdania w oficjalnym liście. Pozostałe wyrażenia są błędne.",
@@ -572,8 +613,8 @@
           "answer": "a) o",
           "options": [
             "a) o",
-            "c) na",
-            "b) za"
+            "b) za",
+            "c) na"
           ],
           "explanation": "Prosimy „o coś”: „proszę o potwierdzenie”. „Prosić za” i „prosić na” mają inne znaczenie albo są błędne.",
           "grammar_point": "rejestr-formalny"
@@ -593,8 +634,8 @@
           "id": "el2-9",
           "answer": "c) Z góry",
           "options": [
-            "b) Na górze",
             "a) Od góry",
+            "b) Na górze",
             "c) Z góry"
           ],
           "explanation": "„Z góry dziękuję” to stała formuła końcowa listu z prośbą. Inne wyrażenia mówią o położeniu.",
@@ -604,9 +645,9 @@
           "id": "el2-10",
           "answer": "a) Z poważaniem",
           "options": [
-            "c) Pa",
+            "b) Cześć",
             "a) Z poważaniem",
-            "b) Cześć"
+            "c) Pa"
           ],
           "explanation": "Do osoby z działu HR piszemy oficjalnie i kończymy „Z poważaniem”. „Cześć” i „Pa” są potoczne.",
           "grammar_point": "rejestr-formalny"

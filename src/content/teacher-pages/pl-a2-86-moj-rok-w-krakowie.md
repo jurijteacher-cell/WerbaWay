@@ -2,7 +2,7 @@
 title: Mój rok w Krakowie
 icon: 🧑‍🏫
 level: A2
-number: 48
+number: 52
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-86-moj-rok-w-krakowie
@@ -10,7 +10,7 @@ teacherOf: pl-a2-86-moj-rok-w-krakowie
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 48 (M6 · Sprawy i egzamin, cid 6.3) — інтеграційний.</b> Нової граматики немає: три часи + вид (`aspekt-przeszly` 57, `czas-przyszly-dk` 58, `czas-przyszly-bede`, теперішній), сполучники розповіді (47), реєстр (84, el2). Формат: як powtórka — текст → мапа → 3 блоки + popraw → 4-хвилинний монолог (can-do M6: «Potrafię mówić 4 minuty o minionym roku»). Сторінка учня: <a href="/learn/pl-a2-86-moj-rok-w-krakowie">86 · Mój rok w Krakowie</a><br>Обкладинка: Dawid Łabno / Unsplash (photo-1568749402196, дахи Кракова). Фото в тексті: Luke Southern / Unsplash (photo-1602016736566).
+<b>Курс «Польська A2», урок 52 (M6 · Sprawy i egzamin, cid 6.3) — інтеграційний.</b> Нової граматики немає: три часи + вид (`aspekt-przeszly` 57, `czas-przyszly-dk` 58, `czas-przyszly-bede`, теперішній), сполучники розповіді (47), реєстр (84, el2). Формат: як powtórka — текст → мапа → 3 блоки + popraw → 4-хвилинний монолог (can-do M6: «Potrafię mówić 4 minuty o minionym roku»). Сторінка учня: <a href="/learn/pl-a2-86-moj-rok-w-krakowie">86 · Mój rok w Krakowie</a><br>Обкладинка: Dawid Łabno / Unsplash (photo-1568749402196, дахи Кракова). Фото в тексті: Luke Southern / Unsplash (photo-1602016736566).
 
 </div></aside>
 
@@ -75,7 +75,7 @@ teacherOf: pl-a2-86-moj-rok-w-krakowie
 | --- | --- |
 | Усі 4 пункти (рік тому; 3 події по черзі; тепер + гордість; 2 плани: процес і результат) | 0–3 |
 | Вид у минулому і майбутньому без помилок | 0–4 |
-| ≥4 сполучники з уроку 47 | 0–2 |
+| ≥4 сполучники з уроку 51 | 0–2 |
 | Обсяг 110–130 слів | 0–1 |
 
 ## 🎬 Відео

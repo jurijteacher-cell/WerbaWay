@@ -114,6 +114,8 @@ export function walkMarkdown(raw, fn) {
     if (!isUnitText(line, { h2: /^##\s/.test(line) })) return line;
     const out = fn(line.trim(), { kind: 'line', context: '' });
     if (out == null) return line;
+    // «@hide» для рядка прози: пастка не діє в цій мові — рядок знімається (рамка, що лишилась порожньою, теж)
+    if (String(out).trim() === HIDE_TOKEN) return HIDE_LINE;
     // переклад не має права додавати рядки: структура сторінки має лишитися тією самою
     return line.replace(line.trim(), String(out).replace(/[\r\n]+/g, ' '));
   });
@@ -131,6 +133,28 @@ const HIDE_LINE = '\u0000HIDE\u0000';
  */
 function dropHidden(lines) {
   if (!lines.includes(HIDE_LINE)) return lines;
+  return dropEmptyCallouts(dropHiddenRows(lines));
+}
+
+/** Рамка <aside>, тіло якої після «@hide» порожнє, зникає цілком. */
+function dropEmptyCallouts(lines) {
+  const out = [];
+  for (let i = 0; i < lines.length; i++) {
+    if (/^<aside\b.*<div class="lp-callout-body">\s*$/.test(lines[i])) {
+      let j = i + 1;
+      while (j < lines.length && lines[j].trim() === '') j++;
+      if (j < lines.length && /^<\/div><\/aside>\s*$/.test(lines[j])) {
+        while (out.length && out[out.length - 1].trim() === '' && i + 1 < lines.length && lines[j + 1]?.trim() === '') out.pop();
+        i = j;
+        continue;
+      }
+    }
+    out.push(lines[i]);
+  }
+  return out;
+}
+
+function dropHiddenRows(lines) {
   const out = [];
   let i = 0;
   while (i < lines.length) {
@@ -142,6 +166,10 @@ function dropHidden(lines) {
     let j = i;
     while (j < lines.length && isRow(lines[j])) j++;
     const block = lines.slice(i, j);
+    if (block.every((l) => l === HIDE_LINE)) {
+      i = j;
+      continue;
+    }
     const header = block.slice(0, 2);
     const rows = block.slice(2).filter((l) => l !== HIDE_LINE);
     if (block.slice(2).length > 0 && rows.length === 0) {

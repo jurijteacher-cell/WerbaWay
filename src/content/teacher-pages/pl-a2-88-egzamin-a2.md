@@ -2,7 +2,7 @@
 title: Egzamin A2
 icon: 🧑‍🏫
 level: A2
-number: 50
+number: 54
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-88-egzamin-a2
@@ -10,7 +10,7 @@ teacherOf: pl-a2-88-egzamin-a2
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 50 (M6 · Sprawy i egzamin, cid 6.5, тип <i>exam</i>).</b> Підсумковий іспит курсу: 2 × 60 хв. Тест 30 завдань (граматика 12, слова 6, читання 6, елементи мови 6) + усне 12 хв + письмо 25 хв на занятті. Аудіювання немає (правило Юри 25.11: слухання лише в пробних іспитах з ElevenLabs). У вправах тесту немає <i>explanation</i>. Сторінка учня: <a href="/learn/pl-a2-88-egzamin-a2">88 · Egzamin A2</a><br>Обкладинка: Unseen Studio / Unsplash (photo-1434030216411) — обрано за описом.
+<b>Курс «Польська A2», урок 54 (M6 · Sprawy i egzamin, cid 6.5, тип <i>exam</i>).</b> Підсумковий іспит курсу: 2 × 60 хв. Тест 33 завдання (граматика 15, слова 6, читання 6, елементи мови 6) + усне 12 хв + письмо 25 хв на занятті. Аудіювання немає (правило Юри 25.11: слухання лише в пробних іспитах з ElevenLabs). У вправах тесту немає <i>explanation</i>. Сторінка учня: <a href="/learn/pl-a2-88-egzamin-a2">88 · Egzamin A2</a><br>Обкладинка: Unseen Studio / Unsplash (photo-1434030216411) — обрано за описом.
 
 </div></aside>
 
@@ -37,7 +37,7 @@ teacherOf: pl-a2-88-egzamin-a2
 
 | Część | Відповіді | Тег (урок) |
 | --- | --- | --- |
-| A. Gramatyka | 1 pisałam · 2 dam · 3 przyjadę · 4 będzie · 5 mógłby · 6 chodzę · 7 kolegów · 8 nikogo · 9 większy · 10 pracy · 11 dobrym lekarzem · 12 mamie | вид (13) · майб. dk (14) · zanim (16) · jeśli (15) · warunkowy (29, 30) · iść / chodzić (9) · liczebniki (32) · nikt / nic (41) · stopniowanie (43) · місцевий (17) · орудний (5, 8) · давальний (25) |
+| A. Gramatyka | 1 pisałam · 2 dam · 3 przyjadę · 4 będzie · 5 mógłby · 6 chodzę · 7 kolegów · 8 nikogo · 9 większy · 10 pracy · 11 dobrym lekarzem · 12 mamie · 13 zaczęła · 14 mieli · 15 wpół do ósmej | вид (18) · майб. dk (19) · zanim (21) · jeśli (20) · warunkowy (33, 34) · iść / chodzić (14) · liczebniki (36) · nikt / nic (45) · stopniowanie (47) · місцевий (22) · орудний (5, 10) · давальний (30) · минулий <i>-ąć</i> (13) · минулий <i>-eć</i> (12) · година (8) |
 | B. Słowa | 1 umowa · 2 nocleg · 3 administracji · 4 Boli · 5 Nie ma za co. · 6 Trzymam kciuki! | слова 51, 72, 84, 66, 58 |
 | C. Czytanie | 1 P · 2 F · 3 P · 4 P · 5 F · 6 F | 2: «daleko od centrum»; 5: «w niedzielę»; 6: «wyślę w poniedziałek» |
 | D. Elementy języka | 1a · 2b · 3b · 4a · 5a · 6c | rejestr, warunkowy (жін. рід), майб. dk, zanim, вид |
@@ -48,13 +48,13 @@ teacherOf: pl-a2-88-egzamin-a2
 
 | Частина | Макс. | Зараховано (≥ 60 %) |
 | --- | --- | --- |
-| Test | 30 | 18 |
+| Test | 33 | 20 |
 | Mówienie | 15 | 9 |
 | Pisanie | 10 | 6 |
 
 - Усі три частини ≥ 60 % → <b>A2 зараховано</b>, можна на B1.
 - Одна частина < 60 % → 1–2 заняття на цю навичку, потім повтор лише цієї частини (інші c-картки / інша тема листа).
-- Тест < 15 → спершу powtórka generalna (49) і вправи ДЗ 88, потім тест знову.
+- Тест < 17 → спершу powtórka generalna (53) і вправи ДЗ 88, потім тест знову.
 - Тег з 2 помилками (A + D + усне) → «не закріплено» — назви учневі уроки для повторення.
 
 ## 🗣️ Mówienie: рубрика 0–15

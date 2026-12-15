@@ -2,7 +2,7 @@
 title: Jeśli zdążę…
 icon: 🧑‍🏫
 level: A2
-number: 15
+number: 20
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-58a-jesli-zdaze
@@ -10,7 +10,7 @@ teacherOf: pl-a2-58a-jesli-zdaze
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 15 (M2 · Opowiadam, cid 2.3a, вставний).</b> Нове: `jesli-przyszly` — <i>jeśli / jeżeli</i> + майбутній в обох частинах; загальне правило в теперішньому; <i>kiedy</i> (точно) vs <i>jeśli</i> (може) vs <i>czy</i> (так / ні). Повторення: `czas-przyszly-dk` (14), `czas-przyszly-bede` (A1), `aspekt-podstawy` (12), `isc-chodzic` (53a: <i>jeżdżę na łyżwach, będziemy chodzić po lesie</i>). Формат light-60 A2 (або 2 × 45). Сторінка учня: <a href="/learn/pl-a2-58a-jesli-zdaze">58a · Jeśli zdążę…</a><br>Обкладинка: Jim Luo / Unsplash (photo-1765760046539). Фото в тексті: Irena Carpaccio / Unsplash (photo-1575808433605) — обрані за описом.
+<b>Курс «Польська A2», урок 20 (M2 · Opowiadam, cid 2.3a, вставний).</b> Нове: `jesli-przyszly` — <i>jeśli / jeżeli</i> + майбутній в обох частинах; загальне правило в теперішньому; <i>kiedy</i> (точно) vs <i>jeśli</i> (може) vs <i>czy</i> (так / ні). Повторення: `czas-przyszly-dk` (14), `czas-przyszly-bede` (A1), `aspekt-podstawy` (12), `isc-chodzic` (53a: <i>jeżdżę na łyżwach, będziemy chodzić po lesie</i>). Формат light-60 A2 (або 2 × 45). Сторінка учня: <a href="/learn/pl-a2-58a-jesli-zdaze">58a · Jeśli zdążę…</a><br>Обкладинка: Jim Luo / Unsplash (photo-1765760046539). Фото в тексті: Irena Carpaccio / Unsplash (photo-1575808433605) — обрані за описом.
 
 </div></aside>
 

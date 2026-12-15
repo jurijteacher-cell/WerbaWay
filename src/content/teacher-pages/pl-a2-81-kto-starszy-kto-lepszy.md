@@ -2,7 +2,7 @@
 title: Kto starszy, kto lepszy
 icon: 🧑‍🏫
 level: A2
-number: 43
+number: 47
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-81-kto-starszy-kto-lepszy
@@ -10,7 +10,7 @@ teacherOf: pl-a2-81-kto-starszy-kto-lepszy
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 43 (M5 · Ludzie i opinie, cid 5.5).</b> Нове: стопенювання прикметників і прислівників (`stopniowanie`) — регулярне (-szy/-ejszy, bardziej), нерегулярне (dobry/zły/duży/mały/stary/młody), найвищий ступінь (naj-); порівняння (`porownania`) — niż/od (+родовий), tak samo … jak, im … tym …, та мовні засоби для висловлення думки (moim zdaniem, zgadzać się, mieć rację). Повторення: `przymiotnik-przypadki` (21), `mnoga-przypadki` (31). Без джерела. Формат: індивідуально, 60 хв (`light-60 A2`, уніфіковано 07.12.2026; що не вміщається — у ДЗ). Текст = вправи (21.11.2026): t1 — хронологія, t2 — детектив-цитата; окремо g3 — cloze-text (≥6 пропусків). Сторінка учня: <a href="/learn/pl-a2-81-kto-starszy-kto-lepszy">81 · Kto starszy, kto lepszy</a><br>Обкладинка: Priscilla Du Preez / Unsplash (photo-1604881988758). Фото в тексті: Brooke Cagle / Unsplash (photo-1653762378248) — обидва фото вже використовуються в репо (19), повторно перевірити кредит не вдалось: WebFetch на unsplash.com цю сесію блокований (очікує підтвердження, людина не відповіла) — підпис скопійовано з наявного, перевіреного використання тих самих фото в уроці 62.
+<b>Курс «Польська A2», урок 47 (M5 · Ludzie i opinie, cid 5.5).</b> Нове: стопенювання прикметників і прислівників (`stopniowanie`) — регулярне (-szy/-ejszy, bardziej), нерегулярне (dobry/zły/duży/mały/stary/młody), найвищий ступінь (naj-); порівняння (`porownania`) — niż/od (+родовий), tak samo … jak, im … tym …, та мовні засоби для висловлення думки (moim zdaniem, zgadzać się, mieć rację). Повторення: `przymiotnik-przypadki` (21), `mnoga-przypadki` (31). Без джерела. Формат: індивідуально, 60 хв (`light-60 A2`, уніфіковано 07.12.2026; що не вміщається — у ДЗ). Текст = вправи (21.11.2026): t1 — хронологія, t2 — детектив-цитата; окремо g3 — cloze-text (≥6 пропусків). Сторінка учня: <a href="/learn/pl-a2-81-kto-starszy-kto-lepszy">81 · Kto starszy, kto lepszy</a><br>Обкладинка: Priscilla Du Preez / Unsplash (photo-1604881988758). Фото в тексті: Brooke Cagle / Unsplash (photo-1653762378248) — обидва фото вже використовуються в репо (19), повторно перевірити кредит не вдалось: WebFetch на unsplash.com цю сесію блокований (очікує підтвердження, людина не відповіла) — підпис скопійовано з наявного, перевіреного використання тих самих фото в уроці 62.
 
 </div></aside>
 
@@ -112,7 +112,7 @@ Chcę porównać moje dwie siostry, Anię i Olę. Ania ma trzydzieści lat, a Ol
 
 - Обкладинка: Fot. Priscilla Du Preez / Unsplash — „two people holding gray mugs at table” (photo-1604881988758).
 - Фото в тексті: Fot. Brooke Cagle / Unsplash — „two women sitting at a table looking at a cell phone” (photo-1653762378248).
-- <b>Примітка:</b> обидва фото вже опубліковані в репо (урок 19, у ролі обкладинки/в тексті); підпис і автор скопійовані з того наявного, перевіреного використання — нового запиту до unsplash.com цієї сесії зробити не вдалось (WebFetch чекає підтвердження, людина не відповіла).
+- <b>Примітка:</b> обидва фото вже опубліковані в репо (урок 24, у ролі обкладинки/в тексті); підпис і автор скопійовані з того наявного, перевіреного використання — нового запиту до unsplash.com цієї сесії зробити не вдалось (WebFetch чекає підтвердження, людина не відповіла).
 
 ## 🎬 Відео в ДЗ (додано 07.12.2026)
 

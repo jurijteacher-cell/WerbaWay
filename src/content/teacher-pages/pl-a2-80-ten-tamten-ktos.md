@@ -2,7 +2,7 @@
 title: Ten, tamten, ktoś
 icon: 🧑‍🏫
 level: A2
-number: 40
+number: 44
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-80-ten-tamten-ktos
@@ -10,7 +10,7 @@ teacherOf: pl-a2-80-ten-tamten-ktos
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 40 (M5 · Ludzie i opinie, cid 5.4).</b> Нове: вказівні займенники <i>ten / ta / to / ci / te</i>, <i>tamten</i>, відмінювання <i>ten</i> (однина — усі відмінки; множина — основні форми), <i>taki</i>, <i>ktoś / coś</i> (+ <i>kogoś, czegoś, o kimś</i>, <i>coś + -ego</i>), <i>czyj / czyjś</i> (тег `zaimki-wskazujace`). Повторення: `mowa-zalezna-podstawy` (39), `zdania-celu-zeby` (38). Без джерела. Формат: індивідуально, 60 хв (`light-60 A2`). Перший урок за правилом «текст = вправи» (21.11.2026): кожен текст має інтерактивні завдання — хронологія, детектив, текст з пропусками. Сторінка учня: <a href="/learn/pl-a2-80-ten-tamten-ktos">80 · Ten, tamten, ktoś</a><br>Обкладинка: Mikey Harris / Unsplash (photo-1591382696684). Фото в тексті: Jen Theodore / Unsplash (photo-1569161031678).
+<b>Курс «Польська A2», урок 44 (M5 · Ludzie i opinie, cid 5.4).</b> Нове: вказівні займенники <i>ten / ta / to / ci / te</i>, <i>tamten</i>, відмінювання <i>ten</i> (однина — усі відмінки; множина — основні форми), <i>taki</i>, <i>ktoś / coś</i> (+ <i>kogoś, czegoś, o kimś</i>, <i>coś + -ego</i>), <i>czyj / czyjś</i> (тег `zaimki-wskazujace`). Повторення: `mowa-zalezna-podstawy` (39), `zdania-celu-zeby` (38). Без джерела. Формат: індивідуально, 60 хв (`light-60 A2`). Перший урок за правилом «текст = вправи» (21.11.2026): кожен текст має інтерактивні завдання — хронологія, детектив, текст з пропусками. Сторінка учня: <a href="/learn/pl-a2-80-ten-tamten-ktos">80 · Ten, tamten, ktoś</a><br>Обкладинка: Mikey Harris / Unsplash (photo-1591382696684). Фото в тексті: Jen Theodore / Unsplash (photo-1569161031678).
 
 </div></aside>
 
@@ -50,7 +50,7 @@ teacherOf: pl-a2-80-ten-tamten-ktos
 ## 🧩 Що казати на граматиці
 
 - <b>Ten = і «цей», і «той».</b> У польській розмові <i>ten</i> — нейтральне «цей / той». <i>Tamten</i> — лише коли протиставляємо далеке близькому (<i>ten… a tamten…</i>).
-- <b>Ci / te.</b> Як із <i>oni / one</i> (урок 31): <i>ci</i> — лише група з чоловіком. Українське «ці» не допомагає — тренуй на парах: <i>ci panowie / te panie / te dzieci</i>.
+- <b>Ci / te.</b> Як із <i>oni / one</i> (урок 35): <i>ci</i> — лише група з чоловіком. Українське «ці» не допомагає — тренуй на парах: <i>ci panowie / te panie / te dzieci</i>.
 - <b>Відмінки = закінчення прикметника</b>: <i>tego – nowego, temu – nowemu, tym – nowym, tej – nowej</i>. Учень уже знає це з 21 — скажи це вголос.
 - <b>Tę / tą.</b> Норма письма: знахідний <i>tę</i>, орудний <i>tą</i>. У мові поляків часто <i>tą</i> в обох — на слух не виправляй, у письмі вимагай <i>tę</i>. <i>Tamta</i> → <i>tamtą</i> (тут знахідний справді на -ą).
 - <b>Coś + -ego.</b> Калька «щось тепле» → «coś ciepłe». Правило: після <i>coś, nic, nikt</i> прикметник у родовому (<i>coś miłego</i>).

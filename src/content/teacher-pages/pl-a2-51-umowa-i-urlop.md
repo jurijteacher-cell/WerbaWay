@@ -51,7 +51,7 @@ t2: siódmy · grudnia · lutego · dziewiątej · w · szesnastego.
 - <b>Miesiące.</b> Учень читає ліву пару колонок, потім праву. <i>Luty</i> — прикметник, тому <i>lutego</i>; решта місяців — звичайні іменники (-a).
 - <b>Z dniem czy bez dnia?</b> Три швидкі питання: «Kiedy masz urodziny?» (дата) → «A w jakim miesiącu?» → «A w jaki dzień tygodnia w tym roku?»
 - <b>Rok.</b> Не треба вчити тисячі: <i>dwa tysiące</i> не змінюється. Учень читає свій рік народження: «Urodziłem się w … roku». Повна дата з роком — лише розпізнати й прочитати.
-- <b>Od kiedy do kiedy? O której?</b> Зв'язок з годинами з A1: <i>godzina dziewiąta</i> — жіночий рід, тому <i>o dziewiątej</i>. <i>Na</i> — запланований строк: <i>umowa na trzy miesiące, urlop na tydzień</i>.
+- <b>Od kiedy do kiedy? O której?</b> Зв'язок з годинами з A1: <i>godzina dziewiąta</i> — жіночий рід, тому <i>o dziewiątej</i>. Години тут — лише повтор у датах; повністю (офіційно й розмовно, <i>za kwadrans, wpół do</i>, <i>od … do …</i>) їх розбираємо в уроках 8–9 («Która godzina?», «Od dziewiątej do piątej»), тож не розгортай тему тут. <i>Na</i> — запланований строк: <i>umowa na trzy miesiące, urlop na tydzień</i>.
 - <b>Пастки.</b> Учень спершу читає українську колонку й перекладає сам. «Перше грудня» — найчастіша помилка українців: в українській «число» середнього роду, у польській <i>dzień</i> — чоловічого.
 
 ## 🔑 Ключі до питань до тексту

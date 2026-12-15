@@ -2,7 +2,6 @@
 title: Kogo? Z kim? Biernik i narzędnik
 icon: 🧑‍🏫
 level: A2
-number: 22
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-64a-kogo-z-kim
@@ -10,7 +9,7 @@ teacherOf: pl-a2-64a-kogo-z-kim
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 22 (позапланово, M3 · Mama w Krakowie, між 64 і 65).</b> Зроблено на прохання Юри 28.11.2026: знахідний і орудний однини — спершу кожен окремо, потім разом. Нового тегу немає, урок збирає й закріплює: `biernik-rzeczownik`, `biernik-przymiotnik`, `biernik-osobowy` (20), `narzednik-zawod-z`, `narzednik-pelny` (8), `przyimki-kierunku` (*nad morze / nad morzem*), `przyimki-czasu` (*w sobotę, za / przez godzinę*), `przeczenie-dopelniacz`. Повторення: 63 (`biernik-osobowy`, слова *znać, odwiedzać, zaprosić, pamiętać*), 64 (`przymiotnik-przypadki`, слова *kurtka, szalik, torebka, niebieski, czapka, torba*). Формат: 120 хв (2 × 60). Глоси — українською. Сторінка учня: <a href="/learn/pl-a2-64a-kogo-z-kim">64a · Kogo? Z kim?</a><br>Довідники: `docs/ref/accusative.md`, `docs/ref/instrumental.md`.
+<b>Курс «Польська A2», додатковий урок (поза основним шляхом, M3 · Mama w Krakowie, між 64 і 65).</b> Зроблено на прохання Юри 28.11.2026: знахідний і орудний однини — спершу кожен окремо, потім разом. Нового тегу немає, урок збирає й закріплює: `biernik-rzeczownik`, `biernik-przymiotnik`, `biernik-osobowy` (20), `narzednik-zawod-z`, `narzednik-pelny` (8), `przyimki-kierunku` (*nad morze / nad morzem*), `przyimki-czasu` (*w sobotę, za / przez godzinę*), `przeczenie-dopelniacz`. Повторення: 63 (`biernik-osobowy`, слова *znać, odwiedzać, zaprosić, pamiętać*), 64 (`przymiotnik-przypadki`, слова *kurtka, szalik, torebka, niebieski, czapka, torba*). Формат: 120 хв (2 × 60). Глоси — українською. Сторінка учня: <a href="/learn/pl-a2-64a-kogo-z-kim">64a · Kogo? Z kim?</a><br>Довідники: `docs/ref/accusative.md`, `docs/ref/instrumental.md`.
 
 </div></aside>
 

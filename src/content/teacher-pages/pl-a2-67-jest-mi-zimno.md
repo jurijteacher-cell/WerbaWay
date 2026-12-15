@@ -2,7 +2,7 @@
 title: Jest mi zimno
 icon: 🧑‍🏫
 level: A2
-number: 25
+number: 29
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41c96e03c7c881a6a993e3c2b44ae922
@@ -11,7 +11,7 @@ teacherOf: pl-a2-67-jest-mi-zimno
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 25 (M3 · Mama w Krakowie, cid 3.5).</b> Нове: давальний — <i>komu?</i>, закінчення іменників (<i>-owi, -u, -e/-i, -om</i>), прикметник <i>-emu / -ej</i>, дієслова з давальним (тег <code>celownik-osoby</code>); безособові <i>jest mi zimno, chce mi się, podoba mi się</i> і контраст <i>boli mnie</i> + знахідний (тег <code>celownik-bezosobowe</code>). Повторення: <i>smakuje mi</i> з 3, займенники з 7, місцевий з 17 (жіночий давальний = місцевий), прикметник із 21. ♻️ Граматика за блоками ①–⑪ і ⑬ уроку <code>pl-preg-04-pierwsze-dni-w-domu</code>; ⑫ (<i>wbrew, ku</i>) не беремо — це B1, лишили тільки <i>dzięki</i>. Формат: індивідуально, 60 хв (<code>light-60 A2</code>). Сторінка учня: <a href="/learn/pl-a2-67-jest-mi-zimno">67 · Jest mi zimno</a><br>Обкладинка: Drew Taylor / Unsplash (photo-1491720731493). Фото в тексті: Vitaly Gariev / Unsplash.
+<b>Курс «Польська A2», урок 29 (M3 · Mama w Krakowie, cid 3.5).</b> Нове: давальний — <i>komu?</i>, закінчення іменників (<i>-owi, -u, -e/-i, -om</i>), прикметник <i>-emu / -ej</i>, дієслова з давальним (тег <code>celownik-osoby</code>); безособові <i>jest mi zimno, chce mi się, podoba mi się</i> і контраст <i>boli mnie</i> + знахідний (тег <code>celownik-bezosobowe</code>). Повторення: <i>smakuje mi</i> з 3, займенники з 7, місцевий з 17 (жіночий давальний = місцевий), прикметник із 21. ♻️ Граматика за блоками ①–⑪ і ⑬ уроку <code>pl-preg-04-pierwsze-dni-w-domu</code>; ⑫ (<i>wbrew, ku</i>) не беремо — це B1, лишили тільки <i>dzięki</i>. Формат: індивідуально, 60 хв (<code>light-60 A2</code>). Сторінка учня: <a href="/learn/pl-a2-67-jest-mi-zimno">67 · Jest mi zimno</a><br>Обкладинка: Drew Taylor / Unsplash (photo-1491720731493). Фото в тексті: Vitaly Gariev / Unsplash.
 
 </div></aside>
 

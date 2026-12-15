@@ -2,7 +2,7 @@
 title: Jak wygląda?
 icon: 👜
 level: A2
-number: 21
+number: 26
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41c96e03c7c881e39688e14457da72c1
@@ -117,7 +117,7 @@ Przymiotnik idzie za rzeczownikiem: <b>ten sam przypadek, ten sam rodzaj</b>. Zn
 | Z kim? Z czym? (narzędnik) | z duż<b>ym</b> plecakiem | z duż<b>ą</b> torbą | z duż<b>ym</b> etui |
 | O kim? O czym? (miejscownik) | w duż<b>ym</b> plecaku | w duż<b>ej</b> torbie | w duż<b>ym</b> etui |
 
-📌 Celownik (<i>komu?</i>) poznasz w lekcji 25.
+📌 Celownik (<i>komu?</i>) poznasz w lekcji 29.
 
 ### 🔑 Cztery końcówki na wszystko
 

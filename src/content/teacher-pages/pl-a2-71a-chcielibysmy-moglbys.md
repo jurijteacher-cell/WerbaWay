@@ -2,7 +2,7 @@
 title: Chcielibyśmy, mógłbyś
 icon: 🧑‍🏫
 level: A2
-number: 30
+number: 34
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-71a-chcielibysmy-moglbys
@@ -10,7 +10,7 @@ teacherOf: pl-a2-71a-chcielibysmy-moglbys
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 30 (M4 · Miasto i podróże, cid 4.2a, вставний).</b> Нове: `warunkowy-prosby` у повному обсязі — умовний спосіб у всіх особах (час минулий + by + закінчення), правопис разом, наголос; ужиток: прохання, бажання, пропозиція, порада; звертання ty / Pan / Pani / wy / Państwo. Повторення: `czas-przeszly` (A1), `pan-pani`, `isc-chodzic` (9), `jesli-przyszly` (58a, у el1). Формат light-60 A2 (або 2 × 45). Сторінка учня: <a href="/learn/pl-a2-71a-chcielibysmy-moglbys">71a · Chcielibyśmy, mógłbyś</a><br>Обкладинка: Mariola Grobelska / Unsplash (photo-1642544257397). Фото в тексті: Emilia Niedźwiedzka / Unsplash (photo-1570982624693) — обрані за описом.
+<b>Курс «Польська A2», урок 34 (M4 · Miasto i podróże, cid 4.2a, вставний).</b> Нове: `warunkowy-prosby` у повному обсязі — умовний спосіб у всіх особах (час минулий + by + закінчення), правопис разом, наголос; ужиток: прохання, бажання, пропозиція, порада; звертання ty / Pan / Pani / wy / Państwo. Повторення: `czas-przeszly` (A1), `pan-pani`, `isc-chodzic` (9), `jesli-przyszly` (58a, у el1). Формат light-60 A2 (або 2 × 45). Сторінка учня: <a href="/learn/pl-a2-71a-chcielibysmy-moglbys">71a · Chcielibyśmy, mógłbyś</a><br>Обкладинка: Mariola Grobelska / Unsplash (photo-1642544257397). Фото в тексті: Emilia Niedźwiedzka / Unsplash (photo-1570982624693) — обрані за описом.
 
 </div></aside>
 

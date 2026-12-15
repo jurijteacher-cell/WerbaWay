@@ -1,0 +1,1162 @@
+{
+  "lesson_id": "pl-a2-52a-ktora-godzina",
+  "exercise_type": "fill-in-blank",
+  "title": "Która godzina? O której?",
+  "instruction": "Ćwiczenia do tekstu i do porcji gramatyki.",
+  "estimated_minutes": 28,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "exercise_type": "matching",
+      "title": "Tekst. Co o której?",
+      "instruction": "Kliknij czynność po lewej, a potem godzinę po prawej.",
+      "part": 1,
+      "items": [
+        {
+          "id": "t1-1",
+          "left": "budzik dzwoni",
+          "right": "6:30",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "left": "Olena wychodzi z domu",
+          "right": "7:45",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "left": "tramwaj",
+          "right": "7:50",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "left": "Olena jest w biurze",
+          "right": "8:10",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "left": "narada w poniedziałki",
+          "right": "9:30",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "left": "przerwa na obiad",
+          "right": "13:00",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Tekst. Godziny z wiadomości",
+      "instruction": "Wybierz formę z wiadomości Oleny.",
+      "part": 1,
+      "text": "Budzik Oleny dzwoni o {t2-1}. Olena wychodzi z domu {t2-2} ósma. W biurze jest {t2-3} po ósmej. W poniedziałki o {t2-4} do dziesiątej jest narada. Przerwa na obiad jest o {t2-5}. Kiedy w Krakowie jest siódma wieczorem, we Lwowie jest już {t2-6}. Olena kończy wiadomość, bo jest za pięć {t2-7}.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "szóstej trzydzieści",
+          "options": [
+            "sześć trzydzieści",
+            "szósta trzydzieści",
+            "szóstej trzydzieści"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "O której? → o szóstej trzydzieści."
+        },
+        {
+          "id": "t2-2",
+          "answer": "za kwadrans",
+          "options": [
+            "za kwadrans",
+            "kwadrans po",
+            "wpół do"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "7:45 — za kwadrans ósma."
+        },
+        {
+          "id": "t2-3",
+          "answer": "dziesięć",
+          "options": [
+            "dziesięć",
+            "dziesiątej",
+            "dziesiąta"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Minuty to zwykła liczba: dziesięć po ósmej."
+        },
+        {
+          "id": "t2-4",
+          "answer": "wpół",
+          "options": [
+            "pół",
+            "wpół",
+            "połowa"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "9:30 — wpół do dziesiątej."
+        },
+        {
+          "id": "t2-5",
+          "answer": "trzynastej",
+          "options": [
+            "trzynasta",
+            "trzynaście",
+            "trzynastej"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "O której? → o trzynastej."
+        },
+        {
+          "id": "t2-6",
+          "answer": "ósma",
+          "options": [
+            "ósmej",
+            "ósma",
+            "osiem"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Która jest? → jest ósma."
+        },
+        {
+          "id": "t2-7",
+          "answer": "dziewiąta",
+          "options": [
+            "dziewiątej",
+            "dziewięć",
+            "dziewiąta"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Za pięć + forma -a: za pięć dziewiąta."
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "exercise_type": "fill-in-blank",
+      "title": "1. Która jest godzina?",
+      "instruction": "Spójrz na cyfry. Wybierz, jak mówimy po polsku.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "8:00 → Jest ___.",
+          "answer": "ósma",
+          "options": [
+            "ósmy",
+            "ósma",
+            "osiem"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g1-2",
+          "text": "3:00 → Jest ___.",
+          "answer": "trzecia",
+          "options": [
+            "trzeci",
+            "trzecia",
+            "trzy"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g1-3",
+          "text": "12:00 → Jest ___.",
+          "answer": "dwunasta",
+          "options": [
+            "dwanaście",
+            "dwunasty",
+            "dwunasta"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g1-4",
+          "text": "6:00 → Jest ___.",
+          "answer": "szósta",
+          "options": [
+            "sześć",
+            "szósty",
+            "szósta"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g1-5",
+          "text": "1:00 → Jest ___.",
+          "answer": "pierwsza",
+          "options": [
+            "jeden",
+            "pierwsza",
+            "pierwszy"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g1-6",
+          "text": "17:00 → Jest ___.",
+          "answer": "siedemnasta",
+          "options": [
+            "siedemnasta",
+            "siedemnasty",
+            "siedemnaście"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g1-7",
+          "text": "20:00 → Jest ___.",
+          "answer": "dwudziesta",
+          "options": [
+            "dwadzieścia",
+            "dwudziesta",
+            "dwudziesty"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g1-8",
+          "text": "22:00 → Jest ___.",
+          "answer": "dwudziesta druga",
+          "options": [
+            "dwudziesta druga",
+            "dwudziesty drugi",
+            "dwadzieścia dwa"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Dwa liczebniki porządkowe, oba z -a."
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "exercise_type": "fill-in-blank",
+      "title": "2. Oficjalnie: godzina i minuty",
+      "instruction": "Napisz godzinę słowami — oficjalnie, jak na dworcu.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "9:15 → Jest ___.",
+          "answer": "dziewiąta piętnaście",
+          "grammar_point": "godzina",
+          "explanation": "Godzina porządkowa + minuty: dziewiąta piętnaście."
+        },
+        {
+          "id": "g2-2",
+          "text": "7:40 → Jest ___.",
+          "answer": "siódma czterdzieści",
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g2-3",
+          "text": "10:20 → Jest ___.",
+          "answer": "dziesiąta dwadzieścia",
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g2-4",
+          "text": "14:30 → Jest ___.",
+          "answer": "czternasta trzydzieści",
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g2-5",
+          "text": "11:10 → Jest ___.",
+          "answer": "jedenasta dziesięć",
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g2-6",
+          "text": "16:45 → Jest ___.",
+          "answer": "szesnasta czterdzieści pięć",
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g2-7",
+          "text": "8:05 → Jest ___.",
+          "answer": "ósma zero pięć",
+          "accept": [
+            "ósma pięć"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Oficjalnie: ósma zero pięć."
+        },
+        {
+          "id": "g2-8",
+          "text": "21:50 → Jest ___.",
+          "answer": "dwudziesta pierwsza pięćdziesiąt",
+          "grammar_point": "godzina"
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "exercise_type": "sentence-building",
+      "title": "3. Popraw: godzina czy liczba godzin?",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g3-1",
+          "prompt": "Przepraszam, czy jest już dziewięć godzin?",
+          "answer": "Przepraszam, czy jest już dziewiąta?",
+          "grammar_point": "godzina",
+          "explanation": "Moment na zegarze: dziewiąta. Dziewięć godzin to czas trwania."
+        },
+        {
+          "id": "g3-2",
+          "prompt": "Teraz jest siedem.",
+          "answer": "Teraz jest siódma.",
+          "accept": [
+            "Jest teraz siódma."
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Która? → siódma (godzina)."
+        },
+        {
+          "id": "g3-3",
+          "prompt": "Jest dwanaście godzin, idziemy na obiad.",
+          "answer": "Jest dwunasta, idziemy na obiad.",
+          "accept": [
+            "Jest dwunasta. Idziemy na obiad."
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Godzina na zegarze: dwunasta."
+        },
+        {
+          "id": "g3-4",
+          "prompt": "Jest szesnaście trzydzieści.",
+          "answer": "Jest szesnasta trzydzieści.",
+          "grammar_point": "godzina",
+          "explanation": "Godzina — porządkowa (szesnasta), minuty — zwykła liczba."
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Potocznie: po, wpół do, za",
+      "instruction": "Wybierz, jak powiemy tę godzinę potocznie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "8:10 → ___",
+          "answer": "dziesięć po ósmej",
+          "options": [
+            "dziesięć po ósmej",
+            "dziesięć do ósmej",
+            "dziesięć po ósma"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g4-2",
+          "text": "6:15 → ___",
+          "answer": "kwadrans po szóstej",
+          "options": [
+            "za kwadrans szósta",
+            "kwadrans po siódmej",
+            "kwadrans po szóstej"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g4-3",
+          "text": "3:20 → ___",
+          "answer": "dwadzieścia po trzeciej",
+          "options": [
+            "dwadzieścia po trzeciej",
+            "dwadzieścia po trzecia",
+            "za dwadzieścia trzecia"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g4-4",
+          "text": "9:30 → ___",
+          "answer": "wpół do dziesiątej",
+          "options": [
+            "wpół do dziesiąta",
+            "wpół do dziesiątej",
+            "wpół do dziewiątej"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Wpół do + następna godzina: dziesiątej."
+        },
+        {
+          "id": "g4-5",
+          "text": "1:30 → ___",
+          "answer": "wpół do drugiej",
+          "options": [
+            "wpół do drugiej",
+            "wpół do druga",
+            "wpół do pierwszej"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g4-6",
+          "text": "7:45 → ___",
+          "answer": "za kwadrans ósma",
+          "options": [
+            "za kwadrans siódma",
+            "kwadrans po ósmej",
+            "za kwadrans ósma"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Za + następna godzina: ósma."
+        },
+        {
+          "id": "g4-7",
+          "text": "4:50 → ___",
+          "answer": "za dziesięć piąta",
+          "options": [
+            "za dziesięć piąta",
+            "za dziesięć czwarta",
+            "za dziesięć piątej"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g4-8",
+          "text": "11:55 → ___",
+          "answer": "za pięć dwunasta",
+          "options": [
+            "za pięć dwunastej",
+            "za pięć dwunasta",
+            "za pięć jedenasta"
+          ],
+          "grammar_point": "godzina"
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "exercise_type": "matching",
+      "title": "5. Oficjalnie i potocznie",
+      "instruction": "Połącz godzinę oficjalną z potoczną.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g5-1",
+          "left": "ósma piętnaście",
+          "right": "kwadrans po ósmej",
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g5-2",
+          "left": "dziewiętnasta trzydzieści",
+          "right": "wpół do ósmej wieczorem",
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g5-3",
+          "left": "jedenasta czterdzieści pięć",
+          "right": "za kwadrans dwunasta",
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g5-4",
+          "left": "czternasta dziesięć",
+          "right": "dziesięć po drugiej",
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g5-5",
+          "left": "dwudziesta druga pięćdziesiąt",
+          "right": "za dziesięć jedenasta",
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g5-6",
+          "left": "piąta trzydzieści",
+          "right": "wpół do szóstej rano",
+          "grammar_point": "godzina"
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "exercise_type": "fill-in-blank",
+      "title": "6. Zegar w biurze",
+      "instruction": "Napisz godzinę potocznie. Słowo w nawiasie pomaga.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "Kuba przychodzi do biura o 8:20. Jest ___. (po)",
+          "answer": "dwadzieścia po ósmej",
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g6-2",
+          "text": "Magda wychodzi na kawę o 10:30. Jest ___. (wpół do)",
+          "answer": "wpół do jedenastej",
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g6-3",
+          "text": "Klient czeka od 11:45. Była ___. (za kwadrans)",
+          "answer": "za kwadrans dwunasta",
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g6-4",
+          "text": "Pan Piotr dzwoni o 12:15. Jest ___. (kwadrans)",
+          "answer": "kwadrans po dwunastej",
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g6-5",
+          "text": "Tomek wraca z gór o 18:55. Jest ___. (za pięć)",
+          "answer": "za pięć siódma",
+          "accept": [
+            "za pięć siódma wieczorem"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g6-6",
+          "text": "Ostatni klient wychodzi o 16:30. Jest ___. (wpół do)",
+          "answer": "wpół do piątej",
+          "accept": [
+            "wpół do piątej po południu"
+          ],
+          "grammar_point": "godzina"
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "exercise_type": "fill-in-blank",
+      "title": "7. O której?",
+      "instruction": "Wybierz formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g7-1",
+          "text": "Zaczynam pracę o ___.",
+          "answer": "dziewiątej",
+          "options": [
+            "dziewiątej",
+            "dziewiąta",
+            "dziewięć"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g7-2",
+          "text": "Przerwa jest o ___.",
+          "answer": "pierwszej",
+          "options": [
+            "pierwsza",
+            "jedną",
+            "pierwszej"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g7-3",
+          "text": "Tramwaj mam o ___ pięćdziesiąt.",
+          "answer": "siódmej",
+          "options": [
+            "siódma",
+            "siódmej",
+            "siedem"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Zmienia się tylko godzina: o siódmej pięćdziesiąt."
+        },
+        {
+          "id": "g7-4",
+          "text": "Kino jest o ___.",
+          "answer": "dwudziestej pierwszej",
+          "options": [
+            "dwudziestej pierwsza",
+            "dwudziesta pierwsza",
+            "dwudziestej pierwszej"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g7-5",
+          "text": "Narada jest ___ wpół do dziesiątej.",
+          "answer": "o",
+          "options": [
+            "za",
+            "o",
+            "w"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g7-6",
+          "text": "Wychodzę z domu ___ kwadrans ósma.",
+          "answer": "za",
+          "options": [
+            "o",
+            "za",
+            "o za"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g7-7",
+          "text": "Spotkajmy się o ___ po szóstej.",
+          "answer": "dziesięć",
+          "options": [
+            "dziesięć",
+            "dziesiątej",
+            "dziesiąta"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g7-8",
+          "text": "Mama dzwoni o ___ wieczorem.",
+          "answer": "ósmej",
+          "options": [
+            "ósma",
+            "ósmej",
+            "osiem"
+          ],
+          "grammar_point": "godzina"
+        }
+      ]
+    },
+    {
+      "block_id": "g8",
+      "exercise_type": "cloze-text",
+      "title": "8. Poniedziałek Oleny",
+      "instruction": "Wpisz godzinę w dobrej formie. W nawiasie są cyfry.",
+      "part": 1,
+      "text": "W poniedziałek budzik dzwoni o {g8-1} (6:00). Śniadanie jem o {g8-2} (7:30). Do biura przychodzę kwadrans po {g8-3} (8:15). O wpół do {g8-4} (9:30) jest narada. Obiad jem o {g8-5} (13:00). Z biura wychodzę za dziesięć {g8-6} (16:50), bo mam kurs. Wieczorem, o {g8-7} (21:00), dzwonię do mamy.",
+      "items": [
+        {
+          "id": "g8-1",
+          "answer": "szóstej",
+          "grammar_point": "godzina",
+          "explanation": "O której? → o szóstej."
+        },
+        {
+          "id": "g8-2",
+          "answer": "wpół do ósmej",
+          "accept": [
+            "siódmej trzydzieści"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "7:30 — o wpół do ósmej."
+        },
+        {
+          "id": "g8-3",
+          "answer": "ósmej",
+          "grammar_point": "godzina",
+          "explanation": "Po ósmej — forma -ej."
+        },
+        {
+          "id": "g8-4",
+          "answer": "dziesiątej",
+          "grammar_point": "godzina",
+          "explanation": "Wpół do dziesiątej (9:30)."
+        },
+        {
+          "id": "g8-5",
+          "answer": "trzynastej",
+          "accept": [
+            "pierwszej"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "O trzynastej / o pierwszej."
+        },
+        {
+          "id": "g8-6",
+          "answer": "piąta",
+          "grammar_point": "godzina",
+          "explanation": "Za dziesięć + forma -a: piąta."
+        },
+        {
+          "id": "g8-7",
+          "answer": "dziewiątej",
+          "grammar_point": "godzina",
+          "explanation": "O dziewiątej wieczorem."
+        }
+      ]
+    },
+    {
+      "block_id": "g9",
+      "exercise_type": "sentence-building",
+      "title": "9. Popraw: o której?",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g9-1",
+          "prompt": "Spotkanie jest w dziewiątej.",
+          "answer": "Spotkanie jest o dziewiątej.",
+          "grammar_point": "godzina",
+          "explanation": "Godzina: o, nie w."
+        },
+        {
+          "id": "g9-2",
+          "prompt": "Zadzwonię do ciebie w szóstej wieczorem.",
+          "answer": "Zadzwonię do ciebie o szóstej wieczorem.",
+          "accept": [
+            "O szóstej wieczorem zadzwonię do ciebie."
+          ],
+          "grammar_point": "godzina",
+          "explanation": "O której? → o szóstej."
+        },
+        {
+          "id": "g9-3",
+          "prompt": "Pociąg odjeżdża o dziewiąta piętnaście.",
+          "answer": "Pociąg odjeżdża o dziewiątej piętnaście.",
+          "grammar_point": "godzina",
+          "explanation": "Po „o” godzina z -ej: o dziewiątej piętnaście."
+        },
+        {
+          "id": "g9-4",
+          "prompt": "Kończę o za kwadrans piąta.",
+          "answer": "Kończę za kwadrans piąta.",
+          "grammar_point": "godzina",
+          "explanation": "Z „za” nie dodajemy „o”."
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, która to porcja.",
+      "part": 1,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Przepraszam, która ___?",
+          "answer": "jest godzina",
+          "options": [
+            "jest godzin",
+            "godzina jest o",
+            "jest godzina"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Porcja 1: Która jest godzina?"
+        },
+        {
+          "id": "gz-2",
+          "text": "Jest ___ (11:00).",
+          "answer": "jedenasta",
+          "options": [
+            "jedenasta",
+            "jedenastej",
+            "jedenaście"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Porcja 1: pełna godzina, -a."
+        },
+        {
+          "id": "gz-3",
+          "text": "O ___ (14:00) mam lekcję polskiego.",
+          "answer": "czternastej",
+          "options": [
+            "czternasta",
+            "czternastej",
+            "czternaście"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Porcja 3: o + -ej."
+        },
+        {
+          "id": "gz-4",
+          "text": "Jest ___ po trzeciej (3:15).",
+          "answer": "kwadrans",
+          "options": [
+            "za kwadrans",
+            "kwadrans",
+            "wpół"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Porcja 2: kwadrans po."
+        },
+        {
+          "id": "gz-5",
+          "text": "Jest wpół do ___ (5:30).",
+          "answer": "szóstej",
+          "options": [
+            "szósta",
+            "piątej",
+            "szóstej"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Porcja 2: wpół do + następna godzina."
+        },
+        {
+          "id": "gz-6",
+          "text": "Pociąg do Gdańska jest o ___ (17:40).",
+          "answer": "siedemnastej czterdzieści",
+          "options": [
+            "siedemnastej czterdzieści",
+            "siedemnasta czterdzieści",
+            "siedemnastej czterdziestej"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Porcja 3: zmienia się tylko godzina."
+        },
+        {
+          "id": "gz-7",
+          "text": "Jest ___ (9:55).",
+          "answer": "za pięć dziesiąta",
+          "options": [
+            "za pięć dziesiąta",
+            "pięć po dziesiątej",
+            "za pięć dziewiąta"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Porcja 2: za + następna godzina."
+        },
+        {
+          "id": "gz-8",
+          "text": "Film trwa dwie ___.",
+          "answer": "godziny",
+          "options": [
+            "godzina",
+            "godzin",
+            "godziny"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Porcja 1: czas trwania — liczba godzin, nie godzina na zegarze."
+        },
+        {
+          "id": "gz-9",
+          "text": "Wstaję ___ siódmej rano.",
+          "answer": "o",
+          "options": [
+            "na",
+            "o",
+            "w"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Porcja 3: o której → o siódmej."
+        },
+        {
+          "id": "gz-10",
+          "text": "Kolacja jest o ósmej ___ (20:00).",
+          "answer": "wieczorem",
+          "options": [
+            "wieczorem",
+            "w nocy",
+            "rano"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Porcja 2: pory dnia."
+        },
+        {
+          "id": "gz-11",
+          "text": "Teraz jest ___ (21:00).",
+          "answer": "dwudziesta pierwsza",
+          "options": [
+            "dwadzieścia jeden",
+            "dwudziesta pierwsza",
+            "dwudziestej pierwszej"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Porcja 1: dwa liczebniki porządkowe."
+        },
+        {
+          "id": "gz-12",
+          "text": "Wychodzimy ___ dziesięć szósta.",
+          "answer": "za",
+          "options": [
+            "po",
+            "za",
+            "o"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Porcja 3: za … bez „o”."
+        }
+      ]
+    },
+    {
+      "block_id": "el1",
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 1 — rozmowa",
+      "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
+      "part": 1,
+      "text": "Olena: Kuba, {el1-1}\n\nKuba: Tak, ale tylko pięć minut. O dziewiątej mam spotkanie z klientem.\n\nOlena: Mój komputer nie działa. Możesz go zobaczyć?\n\nKuba: Jasne. {el1-2}\n\nOlena: Nie wiem, mój telefon się rozładował. {el1-3}\n\nKuba: {el1-4} Mam spotkanie za dziesięć minut.\n\nOlena: To przyjdź po spotkaniu. {el1-5}\n\nKuba: Dobrze, spotkanie kończy się kwadrans po dziewiątej. {el1-6}\n\nOlena: Super. A o jedenastej mamy szkolenie z systemu rezerwacji. Pójdziesz ze mną?\n\nKuba: O jedenastej? {el1-7}\n\nOlena: {el1-8}\n\nKuba: Nie ma sprawy. Na razie!",
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "a) Masz chwilę?",
+          "options": [
+            "a) Masz chwilę?",
+            "b) Może być o wpół do dziesiątej?",
+            "c) To za wcześnie!",
+            "d) Nie mam zegarka.",
+            "e) Jest za dziesięć dziewiąta.",
+            "f) O której?",
+            "g) Dzięki, jesteś super.",
+            "h) Która jest godzina?",
+            "i) Jasne, zdążę.",
+            "j) Do zobaczenia o wpół do dziesiątej!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena zaczyna rozmowę: pyta, czy Kuba ma czas."
+        },
+        {
+          "id": "el1-2",
+          "answer": "h) Która jest godzina?",
+          "options": [
+            "a) Masz chwilę?",
+            "b) Może być o wpół do dziesiątej?",
+            "c) To za wcześnie!",
+            "d) Nie mam zegarka.",
+            "e) Jest za dziesięć dziewiąta.",
+            "f) O której?",
+            "g) Dzięki, jesteś super.",
+            "h) Która jest godzina?",
+            "i) Jasne, zdążę.",
+            "j) Do zobaczenia o wpół do dziesiątej!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Kuba pyta o godzinę — Olena odpowiada, że nie wie."
+        },
+        {
+          "id": "el1-3",
+          "answer": "d) Nie mam zegarka.",
+          "options": [
+            "a) Masz chwilę?",
+            "b) Może być o wpół do dziesiątej?",
+            "c) To za wcześnie!",
+            "d) Nie mam zegarka.",
+            "e) Jest za dziesięć dziewiąta.",
+            "f) O której?",
+            "g) Dzięki, jesteś super.",
+            "h) Która jest godzina?",
+            "i) Jasne, zdążę.",
+            "j) Do zobaczenia o wpół do dziesiątej!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena wyjaśnia, dlaczego nie zna godziny."
+        },
+        {
+          "id": "el1-4",
+          "answer": "e) Jest za dziesięć dziewiąta.",
+          "options": [
+            "a) Masz chwilę?",
+            "b) Może być o wpół do dziesiątej?",
+            "c) To za wcześnie!",
+            "d) Nie mam zegarka.",
+            "e) Jest za dziesięć dziewiąta.",
+            "f) O której?",
+            "g) Dzięki, jesteś super.",
+            "h) Która jest godzina?",
+            "i) Jasne, zdążę.",
+            "j) Do zobaczenia o wpół do dziesiątej!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Kuba podaje godzinę: 8:50 — spotkanie o dziewiątej, za dziesięć minut."
+        },
+        {
+          "id": "el1-5",
+          "answer": "b) Może być o wpół do dziesiątej?",
+          "options": [
+            "a) Masz chwilę?",
+            "b) Może być o wpół do dziesiątej?",
+            "c) To za wcześnie!",
+            "d) Nie mam zegarka.",
+            "e) Jest za dziesięć dziewiąta.",
+            "f) O której?",
+            "g) Dzięki, jesteś super.",
+            "h) Która jest godzina?",
+            "i) Jasne, zdążę.",
+            "j) Do zobaczenia o wpół do dziesiątej!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena proponuje godzinę po spotkaniu Kuby."
+        },
+        {
+          "id": "el1-6",
+          "answer": "j) Do zobaczenia o wpół do dziesiątej!",
+          "options": [
+            "a) Masz chwilę?",
+            "b) Może być o wpół do dziesiątej?",
+            "c) To za wcześnie!",
+            "d) Nie mam zegarka.",
+            "e) Jest za dziesięć dziewiąta.",
+            "f) O której?",
+            "g) Dzięki, jesteś super.",
+            "h) Która jest godzina?",
+            "i) Jasne, zdążę.",
+            "j) Do zobaczenia o wpół do dziesiątej!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Kuba się zgadza i potwierdza godzinę."
+        },
+        {
+          "id": "el1-7",
+          "answer": "i) Jasne, zdążę.",
+          "options": [
+            "a) Masz chwilę?",
+            "b) Może być o wpół do dziesiątej?",
+            "c) To za wcześnie!",
+            "d) Nie mam zegarka.",
+            "e) Jest za dziesięć dziewiąta.",
+            "f) O której?",
+            "g) Dzięki, jesteś super.",
+            "h) Która jest godzina?",
+            "i) Jasne, zdążę.",
+            "j) Do zobaczenia o wpół do dziesiątej!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Kuba zdąży na szkolenie."
+        },
+        {
+          "id": "el1-8",
+          "answer": "g) Dzięki, jesteś super.",
+          "options": [
+            "a) Masz chwilę?",
+            "b) Może być o wpół do dziesiątej?",
+            "c) To za wcześnie!",
+            "d) Nie mam zegarka.",
+            "e) Jest za dziesięć dziewiąta.",
+            "f) O której?",
+            "g) Dzięki, jesteś super.",
+            "h) Która jest godzina?",
+            "i) Jasne, zdążę.",
+            "j) Do zobaczenia o wpół do dziesiątej!"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena dziękuje; Kuba odpowiada „nie ma sprawy”."
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 2 — e-mail",
+      "instruction": "Przeczytaj e-mail. W każdą lukę (1–10) wstaw właściwe słowo lub wyrażenie: a, b albo c.",
+      "part": 2,
+      "text": "{el2-1} Pani Agnieszko,\n\ndziękuję {el2-2} plan pierwszego tygodnia. Mam jedno pytanie {el2-3} szkolenia z systemu rezerwacji. W planie jest godzina 11:00, a Magda powiedziała mi, że szkolenie zaczyna się {el2-4} wpół do jedenastej. {el2-5} godzina jest aktualna?\n\nW czwartek {el2-6} wyjść z biura o 16:00, bo mam wizytę w urzędzie. Oczywiście mogę przyjść {el2-7} piątek wcześniej, o ósmej, i zostać {el2-8} piątej.\n\nZ góry dziękuję za {el2-9}.\n\n{el2-10}\nOlena Kowalenko",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "b) Szanowna",
+          "options": [
+            "a) Szanowny",
+            "b) Szanowna",
+            "c) Szanowni"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Do kobiety: Szanowna Pani."
+        },
+        {
+          "id": "el2-2",
+          "answer": "a) za",
+          "options": [
+            "b) na",
+            "a) za",
+            "c) o"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Dziękuję za coś (biernik)."
+        },
+        {
+          "id": "el2-3",
+          "answer": "c) w sprawie",
+          "options": [
+            "b) na sprawę",
+            "a) o sprawie",
+            "c) w sprawie"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Stały zwrot: w sprawie (czego?)."
+        },
+        {
+          "id": "el2-4",
+          "answer": "a) o",
+          "options": [
+            "c) na",
+            "a) o",
+            "b) w"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "O której? → o wpół do jedenastej."
+        },
+        {
+          "id": "el2-5",
+          "answer": "b) Która",
+          "options": [
+            "b) Która",
+            "a) Jaki",
+            "c) Kiedy"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Która godzina jest aktualna?"
+        },
+        {
+          "id": "el2-6",
+          "answer": "c) muszę",
+          "options": [
+            "a) musi",
+            "b) muszą",
+            "c) muszę"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Ja → muszę."
+        },
+        {
+          "id": "el2-7",
+          "answer": "a) w",
+          "options": [
+            "a) w",
+            "b) na",
+            "c) o"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Dzień tygodnia: w piątek."
+        },
+        {
+          "id": "el2-8",
+          "answer": "b) do",
+          "options": [
+            "c) po",
+            "b) do",
+            "a) od"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Zostać do której? → do piątej."
+        },
+        {
+          "id": "el2-9",
+          "answer": "c) odpowiedź",
+          "options": [
+            "c) odpowiedź",
+            "b) odpowiedzią",
+            "a) odpowiedzi"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Dziękuję za + biernik: odpowiedź."
+        },
+        {
+          "id": "el2-10",
+          "answer": "a) Z poważaniem",
+          "options": [
+            "b) Całuję",
+            "c) Na razie",
+            "a) Z poważaniem"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Formalne zakończenie listu."
+        }
+      ]
+    }
+  ]
+}

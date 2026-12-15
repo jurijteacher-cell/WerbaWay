@@ -2,7 +2,7 @@
 title: Egzamin A2
 icon: 🎓
 level: A2
-number: 50
+number: 54
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=1600&h=900&fit=crop&q=80&fm=jpg
@@ -24,7 +24,7 @@ cover: https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=1600&h=900
 <b>Instrukcja</b>
 
 - Egzamin ma <b>dwa spotkania po 60 minut</b>.
-- <b>Spotkanie 1 — test:</b> 4 części, <b>30 zadań</b>: gramatyka (12), słowa (6), czytanie (6), elementy języka (6). Każde zadanie — 1 punkt. Masz <b>40 minut</b>. Pracujesz sam / sama, bez słownika i notatek.
+- <b>Spotkanie 1 — test:</b> 4 części, <b>33 zadania</b>: gramatyka (15), słowa (6), czytanie (6), elementy języka (6). Każde zadanie — 1 punkt. Masz <b>40 minut</b>. Pracujesz sam / sama, bez słownika i notatek.
 - <b>Spotkanie 2 — mówienie i pisanie:</b> trzy zadania ustne (około 12 minut), potem e-mail (25 minut).
 - Egzamin jest zdany, jeśli masz <b>co najmniej 60 %</b> w każdej części: test, mówienie, pisanie.
 

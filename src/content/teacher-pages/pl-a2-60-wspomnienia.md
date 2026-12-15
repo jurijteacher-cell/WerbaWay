@@ -2,7 +2,7 @@
 title: Wspomnienia
 icon: 🧑‍🏫
 level: A2
-number: 17
+number: 22
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41b96e03c7c8812a81f1db5f7bc7b909
@@ -11,7 +11,7 @@ teacherOf: pl-a2-60-wspomnienia
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 17 (M2 · Opowiadam, cid 2.5).</b> Нове: <i>miejscownik</i> повністю — <i>o kim? o czym?</i>, <i>po</i> і <i>przy</i>, прикметник (<i>-ym / -im, -ej</i>), займенники (<i>o tobie, o nim</i>), <i>pytać o</i> + знахідний як контраст (тег <code>miejscownik-pelny</code>). Повторення: <i>miejscownik</i> місця з A1 (<code>miejscownik-miejsce</code>) і вид у минулому з 13 (<code>aspekt-przeszly</code>). Граматика за блоками ①–⑫ уроку <code>pl-preg-05-pierwsze-wyjscia</code>; множину (⑦) дано лише одним рядком <i>-ach</i>, бо множина у відмінках — урок 31. Формат: індивідуально, 60 хв (<code>light-60 A2</code>). Сторінка учня: <a href="/learn/pl-a2-60-wspomnienia">60 · Wspomnienia</a><br>Обкладинка: Laura Fuhrman / Unsplash (photo-1528569937393). Фото в тексті: Roman Kraft / Unsplash.
+<b>Курс «Польська A2», урок 22 (M2 · Opowiadam, cid 2.5).</b> Нове: <i>miejscownik</i> повністю — <i>o kim? o czym?</i>, <i>po</i> і <i>przy</i>, прикметник (<i>-ym / -im, -ej</i>), займенники (<i>o tobie, o nim</i>), <i>pytać o</i> + знахідний як контраст (тег <code>miejscownik-pelny</code>). Повторення: <i>miejscownik</i> місця з A1 (<code>miejscownik-miejsce</code>) і вид у минулому з 13 (<code>aspekt-przeszly</code>). Граматика за блоками ①–⑫ уроку <code>pl-preg-05-pierwsze-wyjscia</code>; множину (⑦) дано лише одним рядком <i>-ach</i>, бо множина у відмінках — урок 35. Формат: індивідуально, 60 хв (<code>light-60 A2</code>). Сторінка учня: <a href="/learn/pl-a2-60-wspomnienia">60 · Wspomnienia</a><br>Обкладинка: Laura Fuhrman / Unsplash (photo-1528569937393). Фото в тексті: Roman Kraft / Unsplash.
 
 </div></aside>
 

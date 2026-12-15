@@ -2,7 +2,7 @@
 title: Kontrolna: podróże
 icon: 🧑‍🏫
 level: A2
-number: 36
+number: 40
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41f96e03c7c881abb828c5bbebe24cfe
@@ -11,7 +11,7 @@ teacherOf: pl-a2-76-kontrolna-podroze
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 36 (M4 · Miasto i podróże, cid 4.7, тип <i>kontrolna</i>).</b> Тест 13 завдань (граматика 7, слова 3, читання 3) + усне 10 хв + письмо вдома. Теорії й підказок на сторінці учня немає — мапа модуля є в уроці 75. Теги: `przyimki-kierunku`, `warunkowy-prosby`, `mnoga-przypadki`, `isc-jechac-przedrostki`, `ktory-podstawy`. Сторінка учня: <a href="/learn/pl-a2-76-kontrolna-podroze">76 · Kontrolna: podróże</a><br>Обкладинка: Douglas Schneiders / Unsplash (photo-1779200534309). Фото в тексті: Mohammed Ajwad / Unsplash (photo-1755372726597).
+<b>Курс «Польська A2», урок 40 (M4 · Miasto i podróże, cid 4.7, тип <i>kontrolna</i>).</b> Тест 13 завдань (граматика 7, слова 3, читання 3) + усне 10 хв + письмо вдома. Теорії й підказок на сторінці учня немає — мапа модуля є в уроці 75. Теги: `przyimki-kierunku`, `warunkowy-prosby`, `mnoga-przypadki`, `isc-jechac-przedrostki`, `ktory-podstawy`. Сторінка учня: <a href="/learn/pl-a2-76-kontrolna-podroze">76 · Kontrolna: podróże</a><br>Обкладинка: Douglas Schneiders / Unsplash (photo-1779200534309). Фото в тексті: Mohammed Ajwad / Unsplash (photo-1755372726597).
 
 </div></aside>
 
@@ -23,7 +23,7 @@ teacherOf: pl-a2-76-kontrolna-podroze
 | 3–15 | Części A, B | Учень сам. Ти мовчиш і не підказуєш. Записуєш лише час. |
 | 15–22 | Część C | Читання про себе, 3 пункти. |
 | 28–40 | Mówienie | c1 (2 хв монолог) → c2 (3 хв, ти — рецепція на Pan / Pani) → c3 (3 хв, ти — колега на ty). Оцінюєш за рубрикою, помилки записуєш, але не виправляєш. |
-| 40–55 | Розбір | Рахуємо бали. Кожну помилку тесту учень сам шукає на мапі уроку 35. Потім 3–4 помилки з усного. |
+| 40–55 | Розбір | Рахуємо бали. Кожну помилку тесту учень сам шукає на мапі уроку 39. Потім 3–4 помилки з усного. |
 | 55–60 | ДЗ | Пояснити письмо; вправи ДЗ — на типові помилки; слова модуля — повторити. |
 
 <b>Формат 2 × 45 хв:</b> ① тест (25 хв) + розбір тесту · ② Mówienie + розбір + розминка до M5 (питання «Dlaczego uczysz się polskiego?»).
@@ -31,7 +31,7 @@ teacherOf: pl-a2-76-kontrolna-podroze
 ### Учень швидший / повільніший
 
 - <b>Швидший:</b> після тесту — ще 2 хв монологу «Moje miasto dla turysty» без карток; у c2 і c3 ускладнюй: «немає вільних номерів», «міст закрито — як інакше?».
-- <b>Повільніший:</b> тест не скорочуй — дай більше часу на A і B (до 15 хв); Mówienie — лише c1 і c2, c3 перенеси на початок уроку 37.
+- <b>Повільніший:</b> тест не скорочуй — дай більше часу на A і B (до 15 хв); Mówienie — лише c1 і c2, c3 перенеси на початок уроку 41.
 
 ---
 
@@ -46,7 +46,7 @@ teacherOf: pl-a2-76-kontrolna-podroze
 ## 📊 Пороги
 
 - <b>13–15 балів</b> — модуль закрито, ідемо в M5.
-- <b>10–12</b> — ідемо далі, але слабкий тег (2+ помилки) повторюємо 10 хв на початку уроків 37–39.
+- <b>10–12</b> — ідемо далі, але слабкий тег (2+ помилки) повторюємо 10 хв на початку уроків 41–43.
 - <b>≤ 9</b> — перед M5 одне додаткове заняття: мапа з 35 + вправи ДЗ 75 і 76.
 
 Тег = 2 помилки в одному тезі → тег «не закріплено», навіть якщо загалом балів багато.

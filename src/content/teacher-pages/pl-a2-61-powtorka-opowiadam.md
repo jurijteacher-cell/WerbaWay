@@ -2,7 +2,7 @@
 title: Powtórka: opowiadam
 icon: 🧑‍🏫
 level: A2
-number: 18
+number: 23
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41b96e03c7c8817c97f1df5fb382ef47
@@ -11,7 +11,7 @@ teacherOf: pl-a2-61-powtorka-opowiadam
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 18 (M2 · Opowiadam, cid 2.6, тип <i>powtórka</i>).</b> Нової граматики немає. Повторюємо п'ять тегів модуля: вид — пари (56, <code>aspekt-podstawy</code>), вид у минулому й сигнали (57, <code>aspekt-przeszly</code>), майбутній доконаний (58, <code>czas-przyszly-dk</code>), <i>kiedy / zanim / po tym, jak / podczas</i> (59, <code>zdania-czasowe</code>), місцевий повністю (60, <code>miejscownik-pelny</code>). Нових слів — 5 (група «Z pamiętnika»). Формат: індивідуально, 60 хв (<code>light-60 A2</code>). Наступний урок — контрольна 62. Сторінка учня: <a href="/learn/pl-a2-61-powtorka-opowiadam">61 · Powtórka: opowiadam</a><br>Обкладинка: Marcos Paulo Prado / Unsplash (photo-1579017308347). Фото в тексті: Priscilla Du Preez / Unsplash.
+<b>Курс «Польська A2», урок 23 (M2 · Opowiadam, cid 2.6, тип <i>powtórka</i>).</b> Нової граматики немає. Повторюємо п'ять тегів модуля: вид — пари (56, <code>aspekt-podstawy</code>), вид у минулому й сигнали (57, <code>aspekt-przeszly</code>), майбутній доконаний (58, <code>czas-przyszly-dk</code>), <i>kiedy / zanim / po tym, jak / podczas</i> (59, <code>zdania-czasowe</code>), місцевий повністю (60, <code>miejscownik-pelny</code>). Нових слів — 5 (група «Z pamiętnika»). Формат: індивідуально, 60 хв (<code>light-60 A2</code>). Наступний урок — контрольна 62. Сторінка учня: <a href="/learn/pl-a2-61-powtorka-opowiadam">61 · Powtórka: opowiadam</a><br>Обкладинка: Marcos Paulo Prado / Unsplash (photo-1579017308347). Фото в тексті: Priscilla Du Preez / Unsplash.
 
 </div></aside>
 

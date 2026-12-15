@@ -2,7 +2,7 @@
 title: Rezerwacja: ile osób, ile nocy
 icon: 🧑‍🏫
 level: A2
-number: 31
+number: 35
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41c96e03c7c881228d50ddc4919f8cc2
@@ -11,7 +11,7 @@ teacherOf: pl-a2-72-rezerwacja-ile-osob-ile-nocy
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 31 (M4 · Miasto i podróże, cid 4.3).</b> Нове: множина у відмінках — давальний <i>-om</i>, орудний <i>-ami</i>, місцевий <i>-ach</i>, родовий множини (<i>biletów, osób, pokoi, miejsc</i>), прикметник у множині, знахідний чоловічо-особовий = родовий (<i>zapraszam kolegów</i>) (тег <code>mnoga-przypadki</code>). Повторення: <code>liczebnik-rzeczownik</code> (1 · 2–4 · 5+), <code>liczba-mnoga-mianownik</code>, <code>przyimki-kierunku</code> (<i>w góry / w górach</i>). ♻️ Граматика з <code>pl-preg-05</code> (місцевий множини), <code>pl-preg-06</code> (орудний множини), <code>pl-preg-07</code> (родовий множини) — стиснуто в один урок під ситуацію бронювання. Формат: індивідуально, 60 хв (<code>light-60 A2</code>). Сторінка учня: <a href="/learn/pl-a2-72-rezerwacja-ile-osob-ile-nocy">72 · Rezerwacja: ile osób, ile nocy</a><br>Обкладинка: Segun Famisa / Unsplash (photo-1744381326084). Фото в тексті: Anthony Da Cruz / Unsplash.
+<b>Курс «Польська A2», урок 35 (M4 · Miasto i podróże, cid 4.3).</b> Нове: множина у відмінках — давальний <i>-om</i>, орудний <i>-ami</i>, місцевий <i>-ach</i>, родовий множини (<i>biletów, osób, pokoi, miejsc</i>), прикметник у множині, знахідний чоловічо-особовий = родовий (<i>zapraszam kolegów</i>) (тег <code>mnoga-przypadki</code>). Повторення: <code>liczebnik-rzeczownik</code> (1 · 2–4 · 5+), <code>liczba-mnoga-mianownik</code>, <code>przyimki-kierunku</code> (<i>w góry / w górach</i>). ♻️ Граматика з <code>pl-preg-05</code> (місцевий множини), <code>pl-preg-06</code> (орудний множини), <code>pl-preg-07</code> (родовий множини) — стиснуто в один урок під ситуацію бронювання. Формат: індивідуально, 60 хв (<code>light-60 A2</code>). Сторінка учня: <a href="/learn/pl-a2-72-rezerwacja-ile-osob-ile-nocy">72 · Rezerwacja: ile osób, ile nocy</a><br>Обкладинка: Segun Famisa / Unsplash (photo-1744381326084). Фото в тексті: Anthony Da Cruz / Unsplash.
 
 </div></aside>
 

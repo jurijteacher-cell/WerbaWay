@@ -2,7 +2,7 @@
 title: Jak wygląda?
 icon: 🧑‍🏫
 level: A2
-number: 21
+number: 26
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41c96e03c7c88110a866e823c4e4fc45
@@ -11,7 +11,7 @@ teacherOf: pl-a2-64-jak-wyglada
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 21 (M3 · Mama w Krakowie, cid 3.2).</b> Нове: прикметник в однині у п'яти відмінках — називний, родовий, знахідний, орудний, місцевий (тег <code>przymiotnik-przypadki</code>); питання <i>jaki / jakiego / jakim / jakiej / jaką</i>; опис зовнішності (<i>jest jaki, ma co, jest w czym, pan z czym</i>) і речі (<i>z czym, bez czego, z czego</i>). Повторення: орудний з 8 (<code>narzednik-pelny</code>), місцевий з 17 (<code>miejscownik-pelny</code>), знахідний істот з 20. Давальний прикметника (<i>mojemu, mojej</i>) свідомо не даємо — урок 25. 🆕 Урок без джерела. Формат: індивідуально, 60 хв (<code>light-60 A2</code>). Сторінка учня: <a href="/learn/pl-a2-64-jak-wyglada">64 · Jak wygląda?</a><br>Обкладинка: Peter Hong / Unsplash (photo-1569288746471). Фото в тексті: Vitaly Gariev / Unsplash.
+<b>Курс «Польська A2», урок 26 (M3 · Mama w Krakowie, cid 3.2).</b> Нове: прикметник в однині у п'яти відмінках — називний, родовий, знахідний, орудний, місцевий (тег <code>przymiotnik-przypadki</code>); питання <i>jaki / jakiego / jakim / jakiej / jaką</i>; опис зовнішності (<i>jest jaki, ma co, jest w czym, pan z czym</i>) і речі (<i>z czym, bez czego, z czego</i>). Повторення: орудний з 8 (<code>narzednik-pelny</code>), місцевий з 17 (<code>miejscownik-pelny</code>), знахідний істот з 20. Давальний прикметника (<i>mojemu, mojej</i>) свідомо не даємо — урок 29. 🆕 Урок без джерела. Формат: індивідуально, 60 хв (<code>light-60 A2</code>). Сторінка учня: <a href="/learn/pl-a2-64-jak-wyglada">64 · Jak wygląda?</a><br>Обкладинка: Peter Hong / Unsplash (photo-1569288746471). Фото в тексті: Vitaly Gariev / Unsplash.
 
 </div></aside>
 

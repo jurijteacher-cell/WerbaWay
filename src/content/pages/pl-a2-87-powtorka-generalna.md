@@ -2,7 +2,7 @@
 title: Powtórka generalna
 icon: 🧭
 level: A2
-number: 49
+number: 53
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1573424659379-f5d699f4845a?w=1600&h=900&fit=crop&q=80&fm=jpg
@@ -155,7 +155,7 @@ Popraw błąd
 Jeśli zdążę, dwóch kolegów, nikt nie
 </embed>
 
-✍️ <b>Lekcja 42</b> — <i>szybko, dobrze, ciekawie; jest mi zimno</i>.
+✍️ <b>Lekcja 46</b> — <i>szybko, dobrze, ciekawie; jest mi zimno</i>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-87-powtorka-generalna/grammar?blocks=g6">
 Jak? Szybko, dobrze, ciekawie

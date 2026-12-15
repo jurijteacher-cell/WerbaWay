@@ -2,7 +2,7 @@
 title: Powiedział, że…
 icon: 🧑‍🏫
 level: A2
-number: 39
+number: 43
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-79-powiedzial-ze
@@ -10,7 +10,7 @@ teacherOf: pl-a2-79-powiedzial-ze
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 39 (M5 · Ludzie i opinie, cid 5.3).</b> Нове: непряма мова — <i>powiedział, że…</i>, <i>zapytał, czy…</i>, <i>zapytał, kiedy / gdzie / ile…</i>, зміна особи й займенників, <i>kazać</i> + інфінітив, <i>poprosić o</i> (тег `mowa-zalezna-podstawy`). Без узгодження часів (як в українській). <i>Poprosił, żebym…</i> — не вводимо (B1). Повторення: `zdania-zlozone-ze` (37), `aspekt-przeszly` (13). Без джерела. Формат: індивідуально, 60 хв (`light-60 A2`). Сторінка учня: <a href="/learn/pl-a2-79-powiedzial-ze">79 · Powiedział, że…</a><br>Обкладинка: Emmanuel M / Unsplash (photo-1783408354934). Фото в тексті: Cindy Fernandez / Unsplash (photo-1561651940).
+<b>Курс «Польська A2», урок 43 (M5 · Ludzie i opinie, cid 5.3).</b> Нове: непряма мова — <i>powiedział, że…</i>, <i>zapytał, czy…</i>, <i>zapytał, kiedy / gdzie / ile…</i>, зміна особи й займенників, <i>kazać</i> + інфінітив, <i>poprosić o</i> (тег `mowa-zalezna-podstawy`). Без узгодження часів (як в українській). <i>Poprosił, żebym…</i> — не вводимо (B1). Повторення: `zdania-zlozone-ze` (37), `aspekt-przeszly` (13). Без джерела. Формат: індивідуально, 60 хв (`light-60 A2`). Сторінка учня: <a href="/learn/pl-a2-79-powiedzial-ze">79 · Powiedział, że…</a><br>Обкладинка: Emmanuel M / Unsplash (photo-1783408354934). Фото в тексті: Cindy Fernandez / Unsplash (photo-1561651940).
 
 </div></aside>
 

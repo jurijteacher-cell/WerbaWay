@@ -2,7 +2,7 @@
 title: Powtórka: ludzie i opinie
 icon: 💬
 level: A2
-number: 44
+number: 48
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1778746479889-0f198c8660a9?w=1600&h=900&fit=crop&q=80&fm=jpg
@@ -87,7 +87,7 @@ Czytanie — prawda czy fałsz
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🗂️</span><div class="lp-callout-body">
 
-<b>22 słowa</b> z lekcji 37–43 w trzech grupach: <b>praca i zmiany</b> · <b>prośby i rozmowy</b> · <b>ludzie i opinie</b>
+<b>22 słowa</b> z lekcji 41–47 w trzech grupach: <b>praca i zmiany</b> · <b>prośby i rozmowy</b> · <b>ludzie i opinie</b>
 
 Odwróć kartę, przeczytaj przykład i powiedz swoje zdanie. Pełna lista jest na końcu lekcji, w części <b>Słowniczek</b>.
 
@@ -109,7 +109,7 @@ Pięć tematów z ostatnich lekcji na jednej mapie. Każdy blok: zasada, przykł
 
 </div></aside>
 
-### ❓ Dlaczego? — bo, dlatego, że (lekcja 37)
+### ❓ Dlaczego? — bo, dlatego, że (lekcja 41)
 
 | Co mówimy | Słowo | Przykład |
 | --- | --- | --- |
@@ -119,7 +119,7 @@ Pięć tematów z ostatnich lekcji na jednej mapie. Każdy blok: zasada, przykł
 
 📌 Najczęstszy błąd: <i>Nie przyszłam, dlatego byłam chora</i> → <b>Nie przyszłam, bo byłam chora</b>. <i>Dlatego</i> znaczy „тому”, nie „тому що”.
 
-### 🎯 Po co? — żeby (lekcja 38)
+### 🎯 Po co? — żeby (lekcja 42)
 
 | Pytanie | Forma | Przykład |
 | --- | --- | --- |
@@ -129,7 +129,7 @@ Pięć tematów z ostatnich lekcji na jednej mapie. Każdy blok: zasada, przykł
 
 📌 Najczęstszy błąd: <i>żeby kupię, żeby zrobiłam</i> → <b>żeby kupić, żeby zrobić</b>. Po <i>żeby</i> — bezokolicznik.
 
-### 💬 Powiedział, że… Zapytał, czy… (lekcja 39)
+### 💬 Powiedział, że… Zapytał, czy… (lekcja 43)
 
 | W rozmowie | Mowa zależna | Co się zmienia |
 | --- | --- | --- |
@@ -140,7 +140,7 @@ Pięć tematów z ostatnich lekcji na jednej mapie. Każdy blok: zasada, przykł
 
 📌 Najczęstszy błąd: <i>Powiedział, że on mi pomogę</i> → <b>Powiedział, że mi pomoże</b>. Czas zostaje ten sam, zmienia się osoba.
 
-### 👉 Ten, tamten, ktoś, czyj (lekcja 40)
+### 👉 Ten, tamten, ktoś, czyj (lekcja 44)
 
 | Pytanie | Rodzaj męski | Rodzaj żeński | Rodzaj nijaki | Liczba mnoga |
 | --- | --- | --- | --- | --- |
@@ -153,7 +153,7 @@ Pięć tematów z ostatnich lekcji na jednej mapie. Każdy blok: zasada, przykł
 
 📌 Najczęstszy błąd: <i>Czyj jest ta książka?</i> → <b>Czyja jest ta książka?</b> <i>Czyj</i> zmienia się jak <i>ten / ta / to</i>.
 
-### ⚖️ Lepszy, najlepszy, niż / od (lekcja 43)
+### ⚖️ Lepszy, najlepszy, niż / od (lekcja 47)
 
 | Stopień | Forma | Przykład |
 | --- | --- | --- |

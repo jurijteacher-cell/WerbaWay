@@ -1,0 +1,86 @@
+{
+  "lesson_id": "pl-a2-52b-od-dziewiatej-do-piatej",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: terminy i godziny otwarcia",
+  "instruction": "Odwróć kartę, przeczytaj sytuację i porozmawiaj.",
+  "estimated_minutes": 14,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Umawiam wizytę",
+      "back_scenario": "Dzwonisz do fryzjera, dentysty albo do kursu i umawiasz się na termin. Najpierw przeczytajcie w rolach rozmowę Oleny z recepcją, potem nauczyciel jest recepcją, a Ty — klientem.",
+      "back_checklist": [
+        "Czy ma pan / pani wolny termin w…?",
+        "O której? / Na którą?",
+        "Ile to trwa?",
+        "Od której do której jest otwarte?",
+        "Pasuje mi. / Niestety nie pasuje mi."
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Recepcja",
+          "voice": "pl-PL-female",
+          "line": "Gabinet stomatologiczny, dzień dobry."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Dzień dobry. Czy jest wolny termin w przyszłym tygodniu?"
+        },
+        {
+          "speaker": "Recepcja",
+          "voice": "pl-PL-female",
+          "line": "W środę na ósmą albo w czwartek na szesnastą."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Pracuję od dziewiątej do piątej. Ile trwa wizyta?"
+        },
+        {
+          "speaker": "Recepcja",
+          "voice": "pl-PL-female",
+          "line": "Około pół godziny."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "To środa na ósmą mi pasuje. Zdążę przed dziewiątą do pracy."
+        },
+        {
+          "speaker": "Recepcja",
+          "voice": "pl-PL-female",
+          "line": "Dobrze. Proszę być dziesięć minut przed wizytą."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "A do której gabinet jest otwarty w piątek? Może przyjdzie też moja koleżanka."
+        },
+        {
+          "speaker": "Recepcja",
+          "voice": "pl-PL-female",
+          "line": "W piątek od ósmej do czternastej."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Dziękuję bardzo. Do widzenia!"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Mój tydzień: od… do… — 1 minuta",
+      "back_scenario": "Opowiedz minutę o swoim tygodniu: od której do której pracujesz albo się uczysz, co robisz przed pracą i po pracy, na którą jesteś umówiony / umówiona w tym tygodniu i ile czasu to trwa. Na końcu nauczyciel pyta: „Co robisz za godzinę?”.",
+      "back_checklist": [
+        "Pracuję / uczę się od… do…",
+        "Przed pracą… · Po pracy…",
+        "W czwartek jestem umówiony / umówiona na…",
+        "To trwa godzinę / dwie godziny / pół godziny."
+      ]
+    }
+  ]
+}

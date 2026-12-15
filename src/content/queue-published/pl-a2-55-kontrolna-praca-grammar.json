@@ -10,7 +10,7 @@
       "part": 1,
       "exercise_type": "fill-in-blank",
       "title": "Część A. Gramatyka",
-      "instruction": "Siedem zdań. Wpisz albo wybierz poprawną formę.",
+      "instruction": "Dziesięć zdań. Wpisz albo wybierz poprawną formę.",
       "items": [
         {
           "id": "g1-1",
@@ -23,8 +23,8 @@
           "text": "Olena pracuje w biurze podróży ___ grudnia.",
           "answer": "od",
           "options": [
-            "za",
             "przez",
+            "za",
             "od"
           ],
           "grammar_point": "przyimki-czasu"
@@ -68,11 +68,29 @@
           "text": "Pani Agnieszka jest bardzo miła. Wczoraj rozmawiałem z ___.",
           "answer": "nią",
           "options": [
-            "niej",
+            "jej",
             "nią",
-            "jej"
+            "niej"
           ],
           "grammar_point": "zaimki-osobowe-przypadki"
+        },
+        {
+          "id": "g1-8",
+          "text": "Spotkanie zaczyna się o ___. (8:15, oficjalnie)",
+          "answer": "ósmej piętnaście",
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g1-9",
+          "text": "Wczoraj Olena ___ dużo pracy. (mieć)",
+          "answer": "miała",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g1-10",
+          "text": "Tomek ___ do biura o dziewiątej. (przyjść)",
+          "answer": "przyszedł",
+          "grammar_point": "czas-przeszly-nieregularny"
         }
       ]
     },

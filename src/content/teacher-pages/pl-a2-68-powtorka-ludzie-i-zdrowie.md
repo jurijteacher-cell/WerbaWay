@@ -2,7 +2,7 @@
 title: Powtórka: ludzie i zdrowie
 icon: 🧑‍🏫
 level: A2
-number: 26
+number: 30
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41c96e03c7c881679351f73f76b1fc93
@@ -11,7 +11,7 @@ teacherOf: pl-a2-68-powtorka-ludzie-i-zdrowie
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 26 (M3 · Mama w Krakowie, cid 3.6) — повторення модуля.</b> Нового немає. П'ять тем M3 на одній мапі: <code>biernik-osobowy</code> (20), <code>przymiotnik-przypadki</code> (21), <code>rozkaznik-pelny</code> (23), <code>modalne-obowiazek</code> (24), <code>celownik-osoby</code> + <code>celownik-bezosobowe</code> (25). Формат <i>Powtórka</i>: новий епізод → мапа модуля → 4 змішані блоки → speaking marathon 4 × 1 хв → письмо. Сторінка учня: <a href="/learn/pl-a2-68-powtorka-ludzie-i-zdrowie">68 · Powtórka: ludzie i zdrowie</a><br>Обкладинка: Ekaterina Shakharova / Unsplash (photo-1593100126453). Фото в тексті: Kouji Tsuru / Unsplash.
+<b>Курс «Польська A2», урок 30 (M3 · Mama w Krakowie, cid 3.6) — повторення модуля.</b> Нового немає. П'ять тем M3 на одній мапі: <code>biernik-osobowy</code> (20), <code>przymiotnik-przypadki</code> (21), <code>rozkaznik-pelny</code> (23), <code>modalne-obowiazek</code> (24), <code>celownik-osoby</code> + <code>celownik-bezosobowe</code> (25). Формат <i>Powtórka</i>: новий епізод → мапа модуля → 4 змішані блоки → speaking marathon 4 × 1 хв → письмо. Сторінка учня: <a href="/learn/pl-a2-68-powtorka-ludzie-i-zdrowie">68 · Powtórka: ludzie i zdrowie</a><br>Обкладинка: Ekaterina Shakharova / Unsplash (photo-1593100126453). Фото в тексті: Kouji Tsuru / Unsplash.
 
 </div></aside>
 

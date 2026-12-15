@@ -1,0 +1,1060 @@
+{
+  "lesson_id": "pl-a2-53d-zjadl-poszedl-zaczal",
+  "exercise_type": "fill-in-blank",
+  "title": "Czas przeszły: zjadł, poszedł, mógł, zaczął",
+  "instruction": "Ćwiczenia do tekstu i do porcji gramatyki.",
+  "estimated_minutes": 28,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "exercise_type": "ordering",
+      "title": "Tekst. Po kolei",
+      "instruction": "Co było najpierw, a co potem? Klikaj zdania po kolei.",
+      "part": 1,
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Olena przyszła do biura i weszła do kuchni.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Tomek wszedł do sali w czapce Mikołaja.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Tomek zaczął czytać imiona.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "Kuba pomógł pani Danucie otworzyć paczkę.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "Pan Piotr poszedł do gabinetu.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "prompt": "Tomek znalazł w worku paczkę dla siebie.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-7",
+          "prompt": "Olena i Magda poszły na Rynek.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Tekst. Formy z wiadomości",
+      "instruction": "Wybierz formę z wiadomości Oleny.",
+      "part": 1,
+      "text": "Rano Olena {t2-1} do kuchni. Potem Tomek {t2-2} worek z prezentami i {t2-3} czytać imiona. Olena {t2-4} pudełko z piernikami. Pani Danuta nie {t2-5} otworzyć paczki. Kuba {t2-6} pięć pierników. Po pracy Olena i Magda {t2-7} na Rynek.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "weszła",
+          "options": [
+            "weszła",
+            "wszedł",
+            "wszedła"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Ona: weszła."
+        },
+        {
+          "id": "t2-2",
+          "answer": "przyniósł",
+          "options": [
+            "przyniosł",
+            "przyniosła",
+            "przyniósł"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "On: przyniósł (ó)."
+        },
+        {
+          "id": "t2-3",
+          "answer": "zaczął",
+          "options": [
+            "zaczęł",
+            "zaczął",
+            "zaczęła"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "On: zaczął (ą)."
+        },
+        {
+          "id": "t2-4",
+          "answer": "wzięła",
+          "options": [
+            "wzięła",
+            "wziąła",
+            "wziął"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Ona: wzięła (ę)."
+        },
+        {
+          "id": "t2-5",
+          "answer": "mogła",
+          "options": [
+            "mógł",
+            "mogła",
+            "mógła"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Ona: mogła (o)."
+        },
+        {
+          "id": "t2-6",
+          "answer": "zjadł",
+          "options": [
+            "zjadła",
+            "zjedł",
+            "zjadł"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny"
+        },
+        {
+          "id": "t2-7",
+          "answer": "poszły",
+          "options": [
+            "poszły",
+            "poszli",
+            "poszedły"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Olena i Magda — one: poszły."
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "exercise_type": "fill-in-blank",
+      "title": "1. Wybierz formę",
+      "instruction": "Wybierz formę czasu przeszłego.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "Wczoraj (ja, Olena) ___ pierogi z mamą.",
+          "answer": "jadłam",
+          "options": [
+            "jadłam",
+            "jedłam",
+            "jadła"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny"
+        },
+        {
+          "id": "g1-2",
+          "text": "Tomek ___ dwa pierniki.",
+          "answer": "zjadł",
+          "options": [
+            "zjadł",
+            "zjadła",
+            "zjedł"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny"
+        },
+        {
+          "id": "g1-3",
+          "text": "Goście ___ całą pizzę!",
+          "answer": "zjedli",
+          "options": [
+            "zjadły",
+            "zjedli",
+            "zjadli"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Oni: e — zjedli."
+        },
+        {
+          "id": "g1-4",
+          "text": "Kasia ___ do sklepu.",
+          "answer": "poszła",
+          "options": [
+            "poszedła",
+            "poszedł",
+            "poszła"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny"
+        },
+        {
+          "id": "g1-5",
+          "text": "Pan Piotr ___ z biura o piątej.",
+          "answer": "wyszedł",
+          "options": [
+            "wyszeł",
+            "wyszedł",
+            "wyszła"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny"
+        },
+        {
+          "id": "g1-6",
+          "text": "Magda ___ do pokoju bez pukania.",
+          "answer": "weszła",
+          "options": [
+            "wszedła",
+            "wszła",
+            "weszła"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny"
+        },
+        {
+          "id": "g1-7",
+          "text": "Klienci ___ o dziesiątej.",
+          "answer": "przyszli",
+          "options": [
+            "przyszły",
+            "przyszedli",
+            "przyszli"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny"
+        },
+        {
+          "id": "g1-8",
+          "text": "Kuba ___ klucze pod biurkiem.",
+          "answer": "znalazł",
+          "options": [
+            "znalazł",
+            "znaleźł",
+            "znalazła"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny"
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "exercise_type": "fill-in-blank",
+      "title": "2. Wpisz formę",
+      "instruction": "Wpisz czasownik z nawiasu w czasie przeszłym.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "Wczoraj ___ do kina sama. (pójść, ja — kobieta)",
+          "answer": "poszłam",
+          "grammar_point": "czas-przeszly-nieregularny"
+        },
+        {
+          "id": "g2-2",
+          "text": "Kiedy ___ przez most, zaczął padać śnieg. (iść, ja — mężczyzna)",
+          "answer": "szedłem",
+          "grammar_point": "czas-przeszly-nieregularny"
+        },
+        {
+          "id": "g2-3",
+          "text": "Babcia ___ na ławce i odpoczywała. (usiąść)",
+          "answer": "usiadła",
+          "grammar_point": "czas-przeszly-nieregularny"
+        },
+        {
+          "id": "g2-4",
+          "text": "Dzieci ___ do szkoły o ósmej. (wyjść)",
+          "answer": "wyszły",
+          "grammar_point": "czas-przeszly-nieregularny"
+        },
+        {
+          "id": "g2-5",
+          "text": "Panowie ___ do sali i usiedli. (wejść)",
+          "answer": "weszli",
+          "grammar_point": "czas-przeszly-nieregularny"
+        },
+        {
+          "id": "g2-6",
+          "text": "Tomek, co ___ na śniadanie? (zjeść)",
+          "answer": "zjadłeś",
+          "grammar_point": "czas-przeszly-nieregularny"
+        },
+        {
+          "id": "g2-7",
+          "text": "Nikt nie ___ mojego portfela. (znaleźć)",
+          "answer": "znalazł",
+          "grammar_point": "czas-przeszly-nieregularny"
+        },
+        {
+          "id": "g2-8",
+          "text": "Moi rodzice ___ do mnie w sobotę. (przyjść)",
+          "answer": "przyszli",
+          "grammar_point": "czas-przeszly-nieregularny"
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "exercise_type": "fill-in-blank",
+      "title": "3. Mógł, mogła, mogli",
+      "instruction": "Wybierz formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "Pan Piotr nie ___ zostać.",
+          "answer": "mógł",
+          "options": [
+            "mógł",
+            "mogł",
+            "mógła"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny"
+        },
+        {
+          "id": "g3-2",
+          "text": "Pani Danuta nie ___ otworzyć paczki.",
+          "answer": "mogła",
+          "options": [
+            "mógł",
+            "mógła",
+            "mogła"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny"
+        },
+        {
+          "id": "g3-3",
+          "text": "Kuba jej ___.",
+          "answer": "pomógł",
+          "options": [
+            "pomógł",
+            "pomogł",
+            "pomógła"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny"
+        },
+        {
+          "id": "g3-4",
+          "text": "Studenci nie ___ znaleźć sali.",
+          "answer": "mogli",
+          "options": [
+            "mógli",
+            "mogły",
+            "mogli"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny"
+        },
+        {
+          "id": "g3-5",
+          "text": "Tomek ___ worek z prezentami.",
+          "answer": "przyniósł",
+          "options": [
+            "przyniosł",
+            "przyniósł",
+            "przyniesł"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny"
+        },
+        {
+          "id": "g3-6",
+          "text": "Kasia ___ ciasto dla wszystkich.",
+          "answer": "przyniosła",
+          "options": [
+            "przyniósła",
+            "przyniosła",
+            "przyniesła"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny"
+        },
+        {
+          "id": "g3-7",
+          "text": "Koledzy ___ krzesła do sali.",
+          "answer": "przynieśli",
+          "options": [
+            "przynieśli",
+            "przyniósli",
+            "przyniosli"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Oni: e — przynieśli."
+        },
+        {
+          "id": "g3-8",
+          "text": "Tata ___ nas samochodem na dworzec.",
+          "answer": "zawiózł",
+          "options": [
+            "zawiózł",
+            "zawieźł",
+            "zawiozł"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny"
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "exercise_type": "sentence-building",
+      "title": "4. Popraw: mogłem, nie „mógłem”",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g4-1",
+          "prompt": "Przepraszam, nie mógłem przyjść.",
+          "answer": "Przepraszam, nie mogłem przyjść.",
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Ja: mogłem (o). Ó tylko w „on: mógł”."
+        },
+        {
+          "id": "g4-2",
+          "prompt": "Mógłeś mi pomóc!",
+          "answer": "Mogłeś mi pomóc!",
+          "accept": [
+            "Mogłeś mi pomóc."
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Ty: mogłeś."
+        },
+        {
+          "id": "g4-3",
+          "prompt": "Wczoraj pomógłem mamie w kuchni.",
+          "answer": "Wczoraj pomogłem mamie w kuchni.",
+          "accept": [
+            "Pomogłem wczoraj mamie w kuchni.",
+            "Wczoraj w kuchni pomogłem mamie."
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Ja: pomogłem."
+        },
+        {
+          "id": "g4-4",
+          "prompt": "Tomek nie mogł spać.",
+          "answer": "Tomek nie mógł spać.",
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "On: mógł (ó)."
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "exercise_type": "cloze-text",
+      "title": "5. Przeprowadzka Kasi",
+      "instruction": "Wpisz czasownik z nawiasu w czasie przeszłym.",
+      "part": 1,
+      "text": "W sobotę Kasia sama nie {g5-1} (móc) przenieść szafy. Tomek jej {g5-2} (pomóc). Rano {g5-3} (przynieść, on) kartony, a koledzy z biura {g5-4} (przynieść) kanapki. Tomek powiedział: „Przepraszam, wcześniej nie {g5-5} (móc, ja)”. Wieczorem Bartek {g5-6} (zawieźć) rzeczy samochodem.",
+      "items": [
+        {
+          "id": "g5-1",
+          "answer": "mogła",
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Kasia — ona: mogła."
+        },
+        {
+          "id": "g5-2",
+          "answer": "pomógł",
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Tomek — on: pomógł."
+        },
+        {
+          "id": "g5-3",
+          "answer": "przyniósł",
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "On: przyniósł."
+        },
+        {
+          "id": "g5-4",
+          "answer": "przynieśli",
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Oni: przynieśli (e)."
+        },
+        {
+          "id": "g5-5",
+          "answer": "mogłem",
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Ja (Tomek): mogłem."
+        },
+        {
+          "id": "g5-6",
+          "answer": "zawiózł",
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "On: zawiózł."
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "exercise_type": "fill-in-blank",
+      "title": "6. Zaczął czy zaczęła?",
+      "instruction": "Wybierz formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "Tomek ___ czytać imiona.",
+          "answer": "zaczął",
+          "options": [
+            "zaczął",
+            "zaczęł",
+            "zaczęła"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny"
+        },
+        {
+          "id": "g6-2",
+          "text": "Olena ___ pudełko z piernikami.",
+          "answer": "wzięła",
+          "options": [
+            "wziąła",
+            "wziął",
+            "wzięła"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny"
+        },
+        {
+          "id": "g6-3",
+          "text": "Pan Piotr ___ drzwi.",
+          "answer": "zamknął",
+          "options": [
+            "zamknął",
+            "zamknęł",
+            "zamknęła"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny"
+        },
+        {
+          "id": "g6-4",
+          "text": "(Ja, Olena) ___ pracę pierwszego grudnia.",
+          "answer": "Zaczęłam",
+          "options": [
+            "Zaczęła",
+            "Zacząłam",
+            "Zaczęłam"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny"
+        },
+        {
+          "id": "g6-5",
+          "text": "(Ja, Kuba) ___ parasol, bo padało.",
+          "answer": "Wziąłem",
+          "options": [
+            "Wzięłem",
+            "Wziąłem",
+            "Wziąłam"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny"
+        },
+        {
+          "id": "g6-6",
+          "text": "Dzieci szybko ___.",
+          "answer": "zasnęły",
+          "options": [
+            "zasnąły",
+            "zasnęły",
+            "zasnęli"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny"
+        },
+        {
+          "id": "g6-7",
+          "text": "W weekend wszyscy ___.",
+          "answer": "odpoczęli",
+          "options": [
+            "odpocząli",
+            "odpoczęły",
+            "odpoczęli"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Grupa mieszana: odpoczęli."
+        },
+        {
+          "id": "g6-8",
+          "text": "Tomek, kiedy ___ uczyć się polskiego?",
+          "answer": "zacząłeś",
+          "options": [
+            "zaczęłaś",
+            "zacząłeś",
+            "zaczęłeś"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Ty (on): zacząłeś."
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "exercise_type": "cloze-text",
+      "title": "7. Wieczór Magdy",
+      "instruction": "Wpisz czasownik z nawiasu w czasie przeszłym.",
+      "part": 1,
+      "text": "Wieczorem Magda {g7-1} (zacząć) czytać książkę. {g7-2} (wziąć) koc i {g7-3} (zamknąć) okno. Jej kot {g7-4} (zasnąć) na kanapie. Potem przyszli sąsiedzi i {g7-5} (wziąć) od niej klucze do piwnicy. Magda napisała do Oleny: „Wreszcie {g7-6} (odpocząć — my, same kobiety)!”. A potem {g7-7} (zacząć) padać śnieg.",
+      "items": [
+        {
+          "id": "g7-1",
+          "answer": "zaczęła",
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Ona: zaczęła."
+        },
+        {
+          "id": "g7-2",
+          "answer": "wzięła",
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Ona: wzięła."
+        },
+        {
+          "id": "g7-3",
+          "answer": "zamknęła",
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Ona: zamknęła."
+        },
+        {
+          "id": "g7-4",
+          "answer": "zasnął",
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "On: zasnął."
+        },
+        {
+          "id": "g7-5",
+          "answer": "wzięli",
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Oni: wzięli."
+        },
+        {
+          "id": "g7-6",
+          "answer": "odpoczęłyśmy",
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "My — same kobiety: odpoczęłyśmy."
+        },
+        {
+          "id": "g7-7",
+          "answer": "zaczął",
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "On: zaczął."
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, która to porcja.",
+      "part": 1,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Rano (ja, Olena) ___ do biura o ósmej.",
+          "answer": "przyszłam",
+          "options": [
+            "przyszła",
+            "przyszłam",
+            "przyszedłam"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Porcja 1: przyjść → przyszłam."
+        },
+        {
+          "id": "gz-2",
+          "text": "Nie ___ zadzwonić, bo nie miałem telefonu. (ja, Tomek)",
+          "answer": "mogłem",
+          "options": [
+            "mógł",
+            "mogłem",
+            "mógłem"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Porcja 2: ja → mogłem."
+        },
+        {
+          "id": "gz-3",
+          "text": "Kasia ___ czytać nową książkę.",
+          "answer": "zaczęła",
+          "options": [
+            "zaczęła",
+            "zaczęł",
+            "zaczęłam"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Porcja 3: ona → ę."
+        },
+        {
+          "id": "gz-4",
+          "text": "Goście ___ wszystkie pierogi.",
+          "answer": "zjedli",
+          "options": [
+            "zjadli",
+            "zjedli",
+            "zjedły"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Porcja 1: oni → zjedli."
+        },
+        {
+          "id": "gz-5",
+          "text": "Tomek ___ do sali w czapce.",
+          "answer": "wszedł",
+          "options": [
+            "weszedł",
+            "wszedł",
+            "wszedli"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Porcja 1: wejść → wszedł."
+        },
+        {
+          "id": "gz-6",
+          "text": "Kuba ___ pani Danucie.",
+          "answer": "pomógł",
+          "options": [
+            "pomogł",
+            "pomógła",
+            "pomógł"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Porcja 2: on → ó."
+        },
+        {
+          "id": "gz-7",
+          "text": "Pan Piotr ___ drzwi do gabinetu.",
+          "answer": "zamknął",
+          "options": [
+            "zamknął",
+            "zamknęł",
+            "zamknęła"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Porcja 3: on → ą."
+        },
+        {
+          "id": "gz-8",
+          "text": "Magda ___ do pokoju bez pukania.",
+          "answer": "weszła",
+          "options": [
+            "weszłam",
+            "wszedła",
+            "weszła"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Porcja 1: ona → weszła."
+        },
+        {
+          "id": "gz-9",
+          "text": "Koledzy ___ ciasto na Mikołajki.",
+          "answer": "przynieśli",
+          "options": [
+            "przyniosli",
+            "przynieśły",
+            "przynieśli"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Porcja 2: oni → e."
+        },
+        {
+          "id": "gz-10",
+          "text": "(Ja, Olena) ___ parasol i wyszłam.",
+          "answer": "Wzięłam",
+          "options": [
+            "Wzięłam",
+            "Wziąłam",
+            "Wzięła"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Porcja 3: ja (ona) → ę."
+        },
+        {
+          "id": "gz-11",
+          "text": "Nikt nie ___ mojego szalika.",
+          "answer": "znalazł",
+          "options": [
+            "znaleźli",
+            "znalazł",
+            "znaleźł"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Porcja 1: znaleźć → znalazł."
+        },
+        {
+          "id": "gz-12",
+          "text": "Dzieci szybko ___ po spacerze.",
+          "answer": "zasnęły",
+          "options": [
+            "zasnąły",
+            "zasnęli",
+            "zasnęły"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Porcja 3: dzieci → -ły, ę."
+        }
+      ]
+    },
+    {
+      "block_id": "el1",
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 1 — rozmowa",
+      "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
+      "part": 1,
+      "text": "Kasia: Cześć, Olena! Dostałam twoją wiadomość. {el1-1}\n\nOlena: Mikołajki w biurze! Tomek wszedł w czapce Mikołaja.\n\nKasia: {el1-2} Tomek? Ten poważny przewodnik?\n\nOlena: Tak! Wziął krzesło, usiadł i zaczął czytać imiona.\n\nKasia: {el1-3}\n\nOlena: Nie wiem. Kiedy przyszłam rano, worek już stał w kuchni.\n\nKasia: A ty co dostałaś?\n\nOlena: Pudełko pierników. Kuba zjadł pięć swoich i potem jeszcze jednego mojego!\n\nKasia: Ha, ha! {el1-4}\n\nOlena: Nie, nie dla ciebie, przepraszam. Ale mam jeszcze czekoladę od rodziców.\n\nKasia: Dobra, wybaczam. {el1-5}\n\nOlena: Tak, z Magdą na grzane wino na Rynek.\n\nKasia: Pięknie. A co z paczką dla Tomka?\n\nOlena: To było najlepsze! Nikt nie wie, kto ją dał. Tomek był w szoku. {el1-6}\n\nKasia: Może to pan Piotr?\n\nOlena: Pan Piotr? On nie mógł, cały czas był w gabinecie z klientem.\n\nKasia: Hmm… To może pani Danuta!\n\nOlena: Pani Danuta? {el1-7}\n\nKasia: No co? Ja w mojej firmie {el1-8} A ty masz tajemniczego Mikołaja! Dobra, jutro mi wszystko opowiesz. Pa!",
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "j) Co się stało?",
+          "options": [
+            "a) Nie mogłam przestać się śmiać.",
+            "b) Ona nigdy się nie śmieje!",
+            "c) Zamknęłam drzwi.",
+            "d) Kto przyniósł worek?",
+            "e) Szłam przez Planty.",
+            "f) Poszłyście gdzieś po pracy?",
+            "g) nic nie dostałam.",
+            "h) Nie wierzę!",
+            "i) Wzięłaś mi jeden?",
+            "j) Co się stało?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Kasia pyta, o co chodzi w wiadomości."
+        },
+        {
+          "id": "el1-2",
+          "answer": "h) Nie wierzę!",
+          "options": [
+            "a) Nie mogłam przestać się śmiać.",
+            "b) Ona nigdy się nie śmieje!",
+            "c) Zamknęłam drzwi.",
+            "d) Kto przyniósł worek?",
+            "e) Szłam przez Planty.",
+            "f) Poszłyście gdzieś po pracy?",
+            "g) nic nie dostałam.",
+            "h) Nie wierzę!",
+            "i) Wzięłaś mi jeden?",
+            "j) Co się stało?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Kasia jest zdziwiona: Tomek jako Mikołaj?"
+        },
+        {
+          "id": "el1-3",
+          "answer": "d) Kto przyniósł worek?",
+          "options": [
+            "a) Nie mogłam przestać się śmiać.",
+            "b) Ona nigdy się nie śmieje!",
+            "c) Zamknęłam drzwi.",
+            "d) Kto przyniósł worek?",
+            "e) Szłam przez Planty.",
+            "f) Poszłyście gdzieś po pracy?",
+            "g) nic nie dostałam.",
+            "h) Nie wierzę!",
+            "i) Wzięłaś mi jeden?",
+            "j) Co się stało?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena odpowiada: „Nie wiem”, worek już stał w kuchni."
+        },
+        {
+          "id": "el1-4",
+          "answer": "i) Wzięłaś mi jeden?",
+          "options": [
+            "a) Nie mogłam przestać się śmiać.",
+            "b) Ona nigdy się nie śmieje!",
+            "c) Zamknęłam drzwi.",
+            "d) Kto przyniósł worek?",
+            "e) Szłam przez Planty.",
+            "f) Poszłyście gdzieś po pracy?",
+            "g) nic nie dostałam.",
+            "h) Nie wierzę!",
+            "i) Wzięłaś mi jeden?",
+            "j) Co się stało?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena odpowiada: „Nie, nie dla ciebie”."
+        },
+        {
+          "id": "el1-5",
+          "answer": "f) Poszłyście gdzieś po pracy?",
+          "options": [
+            "a) Nie mogłam przestać się śmiać.",
+            "b) Ona nigdy się nie śmieje!",
+            "c) Zamknęłam drzwi.",
+            "d) Kto przyniósł worek?",
+            "e) Szłam przez Planty.",
+            "f) Poszłyście gdzieś po pracy?",
+            "g) nic nie dostałam.",
+            "h) Nie wierzę!",
+            "i) Wzięłaś mi jeden?",
+            "j) Co się stało?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena odpowiada: „z Magdą na grzane wino”."
+        },
+        {
+          "id": "el1-6",
+          "answer": "a) Nie mogłam przestać się śmiać.",
+          "options": [
+            "a) Nie mogłam przestać się śmiać.",
+            "b) Ona nigdy się nie śmieje!",
+            "c) Zamknęłam drzwi.",
+            "d) Kto przyniósł worek?",
+            "e) Szłam przez Planty.",
+            "f) Poszłyście gdzieś po pracy?",
+            "g) nic nie dostałam.",
+            "h) Nie wierzę!",
+            "i) Wzięłaś mi jeden?",
+            "j) Co się stało?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena opisuje swoją reakcję na paczkę dla Tomka."
+        },
+        {
+          "id": "el1-7",
+          "answer": "b) Ona nigdy się nie śmieje!",
+          "options": [
+            "a) Nie mogłam przestać się śmiać.",
+            "b) Ona nigdy się nie śmieje!",
+            "c) Zamknęłam drzwi.",
+            "d) Kto przyniósł worek?",
+            "e) Szłam przez Planty.",
+            "f) Poszłyście gdzieś po pracy?",
+            "g) nic nie dostałam.",
+            "h) Nie wierzę!",
+            "i) Wzięłaś mi jeden?",
+            "j) Co się stało?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena nie wierzy, że to pani Danuta — ona jest bardzo poważna."
+        },
+        {
+          "id": "el1-8",
+          "answer": "g) nic nie dostałam.",
+          "options": [
+            "a) Nie mogłam przestać się śmiać.",
+            "b) Ona nigdy się nie śmieje!",
+            "c) Zamknęłam drzwi.",
+            "d) Kto przyniósł worek?",
+            "e) Szłam przez Planty.",
+            "f) Poszłyście gdzieś po pracy?",
+            "g) nic nie dostałam.",
+            "h) Nie wierzę!",
+            "i) Wzięłaś mi jeden?",
+            "j) Co się stało?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Kasia mówi o swojej firmie: nie dostała prezentu."
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 2 — e-mail",
+      "instruction": "Przeczytaj e-mail. W każdą lukę (1–10) wstaw właściwe słowo lub wyrażenie: a, b albo c.",
+      "part": 2,
+      "text": "Szanowna {el2-1} Agnieszko,\n\nbardzo dziękuję za Mikołajki w biurze. Wszyscy byli zachwyceni, a Tomek był najlepszym Mikołajem!\n\nPiszę w {el2-2} paczki pana Piotra. Pan Piotr nie {el2-3} zostać, bo miał spotkanie z klientem. Jego paczkę {el2-4} i położyłam na jego biurku. Pan Piotr {el2-5} z gabinetu dopiero o dwunastej, więc może jej nie zauważył.\n\nJeszcze jedna sprawa: po Mikołajkach Kuba {el2-6} w kuchni czarne rękawiczki. Nie wiemy, czyje są. Kuba {el2-7} je do szafy przy recepcji.\n\nTomek {el2-8} w worku paczkę z napisem „Dla Tomka”. Czy to Pani pomysł? Wszyscy chcą wiedzieć!\n\n{el2-9} serdecznie,\n{el2-10}",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "b) Pani",
+          "options": [
+            "b) Pani",
+            "a) Pan",
+            "c) Panią"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Szanowna Pani Agnieszko."
+        },
+        {
+          "id": "el2-2",
+          "answer": "a) sprawie",
+          "options": [
+            "b) sprawy",
+            "c) sprawę",
+            "a) sprawie"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Stały zwrot: w sprawie (czego?)."
+        },
+        {
+          "id": "el2-3",
+          "answer": "c) mógł",
+          "options": [
+            "b) mógła",
+            "a) mogł",
+            "c) mógł"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "On: mógł (ó)."
+        },
+        {
+          "id": "el2-4",
+          "answer": "a) wzięłam",
+          "options": [
+            "b) wziąłam",
+            "a) wzięłam",
+            "c) wzięła"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Ja (ona): wzięłam (ę)."
+        },
+        {
+          "id": "el2-5",
+          "answer": "b) wyszedł",
+          "options": [
+            "a) wyszła",
+            "b) wyszedł",
+            "c) wyszedła"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "On: wyszedł."
+        },
+        {
+          "id": "el2-6",
+          "answer": "c) znalazł",
+          "options": [
+            "c) znalazł",
+            "a) znaleźł",
+            "b) znaleźli"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "On: znalazł."
+        },
+        {
+          "id": "el2-7",
+          "answer": "a) zaniósł",
+          "options": [
+            "b) zaniosł",
+            "a) zaniósł",
+            "c) zanieśli"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "On: zaniósł (ó)."
+        },
+        {
+          "id": "el2-8",
+          "answer": "b) znalazł",
+          "options": [
+            "b) znalazł",
+            "a) znalazła",
+            "c) znaleźli"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "On: znalazł."
+        },
+        {
+          "id": "el2-9",
+          "answer": "c) Pozdrawiam",
+          "options": [
+            "a) Ściskam",
+            "c) Pozdrawiam",
+            "b) Całuję"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Półoficjalnie, do koleżanki z pracy: Pozdrawiam serdecznie."
+        },
+        {
+          "id": "el2-10",
+          "answer": "a) Olena Kowalenko",
+          "options": [
+            "a) Olena Kowalenko",
+            "c) Twoja Olena",
+            "b) Olenka"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Podpis imieniem i nazwiskiem."
+        }
+      ]
+    }
+  ]
+}

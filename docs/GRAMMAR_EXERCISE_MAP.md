@@ -1,7 +1,7 @@
 # Карта граматики: тема → конкретні вправи на сайті
 
 Згенеровано `python3 scripts/grammar_map.py` (не правити вручну, перегенерувати після нових лекцій).
-Сторінок лекцій: 193 · вікон вправ (grammar / grammar-board / hw / exam): 1443 · тем: 136.
+Сторінок лекцій: 202 · вікон вправ (grammar / grammar-board / hw / exam): 1543 · тем: 136.
 Теги канонізовані через `docs/grammar-registry.json`. Розділ 1: лекція → блоки (gN — вікно grammar, hw:/exam:/grammar-board: — інші вікна). Розділ 2: кожне вікно embed з назвами блоків.
 Службові теги (slownictwo, kalki-*, czytanie…) не показано.
 
@@ -77,8 +77,8 @@
 - pl-a2-mow-04-jedzenie: t2, g1, gz, hw:h2, hw:h4, hw:h5
 - pl-a2-52-poznaje-zespol: g2
 - pl-a2-63-znam-go-widze-ja: g2, g3, hw:h1, hw:h2
-- pl-a2-64a-kogo-z-kim: g1, g2, g3, g4, g9, g10, gz, hw:h1, hw:h3, hw:h4
 - pl-a2-66-co-powinnam-zrobic: g6
+- pl-a2-64a-kogo-z-kim: g1, g2, g3, g4, g9, g10, gz, hw:h1, hw:h3, hw:h4
 - pl-b1-group-17-migracje: g6, hw:h1
 - pl-b1-group-20-pieniadze: g3, hw:h1, hw:h2, hw:h3
 - pl-b1-group-01-wynalazki: g5, gz
@@ -93,13 +93,19 @@
 - pl-nier-06-dopelniacz: t2, g6, el2
 - pl-nier-07-liczebniki-i-ceny: t2, g2, g3, gz, el1, el2, hw:h1
 
-### `czas-przeszly` — минулий час · A1 — 44 блоків у 13 лекціях
+### `czas-przeszly` — минулий час · A1 — 77 блоків у 19 лекціях
 - pl-a1-01-wczoraj: g1, g2, g3, g4, g5, hw:h2, hw:h3
 - pl-a2-mow-07-praca: hw:h2
+- pl-a2-53b-co-robilas-w-weekend: t2, g1, g2, g3, g4, g5, g6, g7, g8, g9, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
+- pl-a2-53c-mialam-chcialam: t2, g1, g2, g3, g4, g5, g6, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
+- pl-a2-54-powtorka-praca: g1
+- pl-a2-55-kontrolna-praca: g1
 - pl-a2-57-robilam-czy-zrobilam: el2
 - pl-a2-mow-06-uslugi: t2, g3, hw:h2, hw:h3, hw:h5
 - pl-a2-mow-06-uslugi-ru: t2, g3, hw:h2, hw:h3, hw:h5
 - pl-a2-86-moj-rok-w-krakowie: g3, g4, hw:h1
+- pl-a2-87-powtorka-generalna: g2
+- pl-a2-88-egzamin-a2: g1
 - pl-b1-group-02-szkola: g1, g2, g5, gz, hw:hw2
 - pl-b1-group-r1-powtorka: g1, g2
 - pl-b1-group-r4-powtorka: exam:e3
@@ -108,15 +114,21 @@
 - pl-ksieg-01-moja-droga-zawodowa: g2, hw:h3
 - pl-telc-b1-03-wspomnienia: g2, g4, g7, hw:h2, hw:h3
 
-### `czas-przeszly-nieregularny` — минулий: неправильні · A1 — 13 блоків у 4 лекціях
+### `czas-przeszly-nieregularny` — минулий: неправильні · A1 — 30 блоків у 9 лекціях
 - pl-a1-01-wczoraj: g8
-- pl-a2-56-co-sie-stalo: g4, g5, gz, el2, hw:h2, hw:h3
+- pl-a2-53d-zjadl-poszedl-zaczal: t2, g1, g2, g3, g4, g5, g6, g7, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
+- pl-a2-54-powtorka-praca: g1
+- pl-a2-55-kontrolna-praca: g1
+- pl-a2-56-co-sie-stalo: g5, gz, el2, hw:h2, hw:h3
+- pl-a2-87-powtorka-generalna: g2
+- pl-a2-88-egzamin-a2: g1
 - pl-b1-group-02-szkola: g7, gz
 - pl-telc-b1-03-wspomnienia: g5, g7, hw:h2, hw:h3
 
-### `czas-przyszly-bede` — майбутній час · A1 — 13 блоків у 2 лекціях
+### `czas-przyszly-bede` — майбутній час · A1 — 19 блоків у 3 лекціях
 - pl-a2-58-jutro-to-zrobie: t2, g2, g4, gz, el2, hw:h1
 - pl-a2-86-moj-rok-w-krakowie: t2, g2, g3, g4, el2, hw:h1, hw:h2
+- pl-remont-03-harmonogram-prac: t3, g3, gz, el2, hw:h1, hw:h4
 
 ### `czasownik-sie` — дієслова з się · A1 — 17 блоків у 5 лекціях
 - pl-a0-en-05-co-robisz: g6, g10, gz, hw:h1
@@ -143,18 +155,25 @@
 - pl-remont-01-wycena-lazienki: t3, hw:h1
 - pl-remont-02-sklep-budowlany: t3, g6, g7, gz, hw:h1, hw:h2
 
-### `dopelniacz-nie-ma` — nie ma + родовий · A1 — 23 блоків у 7 лекціях
+### `dopelniacz-nie-ma` — nie ma + родовий · A1 — 26 блоків у 8 лекціях
 - pl-a0-en-04-sklep: g6, g10, gz, hw:h1, hw:h3, hw:h4, hw:h5
 - pl-a0-en-05-co-robisz: g1
+- pl-a1-29-moje-mieszkanie: g1, gz, hw:h2
 - pl-a2-49-szukam-pracy: g5, hw:h2, hw:h5
 - pl-a2-mow-07-praca: t2, g4, hw:h2
 - pl-a2-87-powtorka-generalna: g4, hw:h1
 - pl-ksieg-04-vat-i-jpk: g2
 - pl-nier-06-dopelniacz: t2, g1, gz, el1, el2, hw:h1
 
-### `godzina` — години · A1 — 14 блоків у 4 лекціях
+### `godzina` — години · A1 — 42 блоків у 10 лекціях
 - pl-a1-01-wczoraj: g6, g7
 - pl-a2-51-umowa-i-urlop: t2, g4, g5, hw:h2, hw:h3
+- pl-a2-52a-ktora-godzina: t2, g1, g2, g3, g4, g5, g6, g7, g8, g9, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
+- pl-a2-52b-od-dziewiatej-do-piatej: t2, g2, g7, g8, gz, hw:h1, hw:h2, hw:h4
+- pl-a2-54-powtorka-praca: g2
+- pl-a2-55-kontrolna-praca: g1
+- pl-a2-87-powtorka-generalna: g2
+- pl-a2-88-egzamin-a2: g1
 - pl-nier-07-liczebniki-i-ceny: t2, g10, gz, el1, el2, hw:h4
 - pl-trener-01-zawod-trenera: g6
 
@@ -199,12 +218,13 @@
 - pl-telc-mow-01-co-widzisz: g8, g10, gz, hw:h4
 - ru-a0-04-my-vy-oni: g3, g5, g6, g7, hw:h1, hw:h3
 
-### `liczba-mnoga-mianownik` — множина в називному · A1 — 21 блоків у 3 лекціях
+### `liczba-mnoga-mianownik` — множина в називному · A1 — 35 блоків у 4 лекціях
 - pl-a1-29a-na-targu: g1, g2, g3, g4, g5, g6, g7, g8, g9, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
+- pl-a1-29-moje-mieszkanie: g1, g3, g4, g5, g6, g7, g8, g9, g10, gz, hw:h1, hw:h2, hw:h3, hw:h4
 - pl-a2-87-powtorka-generalna: g1
 - pl-nier-04-rodzaj-i-przymiotnik: g5, g6, g8, gz, hw:h3
 
-### `liczebnik-rzeczownik` — числівник + іменник · A1 — 67 блоків у 17 лекціях
+### `liczebnik-rzeczownik` — числівник + іменник · A1 — 68 блоків у 18 лекціях
 - pl-a0-en-03-kawiarnia: g2, hw:h3
 - pl-a2-72-rezerwacja-ile-osob-ile-nocy: t2, g2, g7, g5, hw:h2, hw:h3, hw:h5
 - pl-a2-72a-dwoch-kolegow-dwoje-dzieci: el2
@@ -220,6 +240,7 @@
 - pl-nier-07-liczebniki-i-ceny: t2, g1, g5, g6, g7, gz, el1, el2, hw:h2
 - pl-remont-01-wycena-lazienki: t3, hw:h1
 - pl-remont-02-sklep-budowlany: t3, g1, g2, g3, g4, g5, gz, hw:h1, hw:h2, hw:h3
+- pl-remont-03-harmonogram-prac: gz
 - ru-a0-06-na-granitse: g3, g5, gz, hw:h3
 - ru-a0-07-v-kafe: g7, g8, gz, hw:h3, hw:h4
 
@@ -230,9 +251,10 @@
 - pl-b1-group-12-jedzenie: g5, gz, hw:h3
 - pl-b1-group-r4-powtorka: exam:e3
 
-### `miejscownik-miejsce` — місцевий: де · A1 — 58 блоків у 15 лекціях
+### `miejscownik-miejsce` — місцевий: де · A1 — 63 блоків у 16 лекціях
 - pl-a0-02-glosk: g5, gz, hw:h3
 - pl-a0-04-liczby-kontakt: k1
+- pl-a1-29-moje-mieszkanie: g2, gz, hw:h2, hw:h3, hw:h5
 - pl-a2-49-szukam-pracy: t2
 - pl-a2-60-wspomnienia: g2, hw:h3
 - pl-a2-mow-05-mieszkanie: t2, g2, g6, g7, g5, gz, hw:h1, hw:h3, hw:h4
@@ -261,8 +283,8 @@
 - pl-a2-53-z-kim-pracuje: t2, g4, g5, hw:h2, hw:h3
 - pl-a2-54-powtorka-praca: g1, g2, g3, g4, hw:h1, hw:h3
 - pl-a2-55-kontrolna-praca: g1, hw:h1, hw:h2
-- pl-a2-64a-kogo-z-kim: g5, g6, g7, g8, g9, g10, gz, hw:h2, hw:h4
 - pl-a2-88-egzamin-a2: g1, hw:h2
+- pl-a2-64a-kogo-z-kim: g5, g6, g7, g8, g9, g10, gz, hw:h2, hw:h4
 - pl-b1-group-01-mieszkanie: g3, g4, gz, hw:h1
 - pl-kp-03-o-sobie-korzenie: g3, g4, g5, g6, hw:h1, hw:h2, hw:h3
 - pl-preg-06-wizyta-po-pologu: g1, g4, hw:h2, hw:h3
@@ -281,9 +303,9 @@
 - pl-a0-en-04-sklep: g3, g4, g5, g6, g10, gz, hw:h1, hw:h3, hw:h4
 - pl-a0-en-05-co-robisz: g1
 - pl-a2-mow-04-jedzenie: t2, g2, g5, hw:h2, hw:h3, hw:h5
-- pl-a2-64a-kogo-z-kim: g4
 - pl-a2-mow-05-mieszkanie: hw:h3
 - pl-a2-mow-05-mieszkanie-ru: hw:h3
+- pl-a2-64a-kogo-z-kim: g4
 - pl-b1-group-02-u-lekarza: g5, hw:h1
 - pl-b1-group-02-szkola: g8, gz
 - pl-b1-group-r1-powtorka: g1, g2, g3, g4, hw:h1
@@ -295,7 +317,8 @@
 - pl-preg-07-zakupy-i-budzet: g4, hw:h2, hw:h3
 - pl-preg-r4-powtorka: g3, g4, hw:h2, hw:h3
 
-### `przymiotnik-mianownik` — прикметник у називному · A1 — 8 блоків у 3 лекціях
+### `przymiotnik-mianownik` — прикметник у називному · A1 — 12 блоків у 4 лекціях
+- pl-a1-29-moje-mieszkanie: g8, gz, hw:h1, hw:h4
 - pl-a1-en-02-rodzaj-przymiotniki: g4, g5, g6, hw:h1, hw:h3
 - pl-kpk1-r02-powtorka: g1
 - pl-nier-04-rodzaj-i-przymiotnik: g7, gz
@@ -319,12 +342,13 @@
 - pl-telc-b1-korekta-02-kalki-i-kolokacje: g8, gz
 - pl-gram-b2-01-przypadki: g7, g9, g10, hw:h5
 
-### `zaimek-dzierzawczy` — присвійні займенники · A1 — 6 блоків у 2 лекціях
+### `zaimek-dzierzawczy` — присвійні займенники · A1 — 8 блоків у 3 лекціях
+- pl-a1-29-moje-mieszkanie: g8, hw:h3
 - pl-a2-80-ten-tamten-ktos: g6, g5, gz, hw:h4, hw:h5
 - ru-a0-04-my-vy-oni: g7
 
-### `aspekt-podstawy` — вид: пари · A2 — 23 блоків у 7 лекціях
-- pl-a2-56-co-sie-stalo: t2, g1, g2, g3, g5, gz, el2, hw:h1, hw:h3
+### `aspekt-podstawy` — вид: пари · A2 — 24 блоків у 7 лекціях
+- pl-a2-56-co-sie-stalo: t2, g1, g2, g3, g4, g5, gz, el2, hw:h1, hw:h3
 - pl-a2-57-robilam-czy-zrobilam: g3
 - pl-b1-group-05-pasje: g1, g7, gz, hw:hw2
 - pl-preg-02-kolejne-badania: g1, g2, g7
@@ -354,10 +378,10 @@
 - pl-a0-en-03-kawiarnia: g6, g7, g8, hw:h1
 - pl-a1-en-03-biernik: g6, g7, g8, g9, gz, hw:h2, hw:h3, hw:h4
 - pl-a2-63-znam-go-widze-ja: t2, g2, g3, g6, g4, g7, g5, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
-- pl-a2-64a-kogo-z-kim: g1, g2, g3, g9, g10, gz, hw:h1
 - pl-a2-68-powtorka-ludzie-i-zdrowie: g1, g4, hw:h1, hw:h2
 - pl-a2-69-kontrolna-ludzie-i-zdrowie: g1, hw:h1, hw:h2
 - pl-a2-87-powtorka-generalna: g1
+- pl-a2-64a-kogo-z-kim: g1, g2, g3, g9, g10, gz, hw:h1
 - pl-nier-05-biernik: g3, g4, g5, gz, hw:h3
 
 ### `celownik-bezosobowe` — безособові з давальним · A2 — 50 блоків у 17 лекціях
@@ -397,7 +421,7 @@
 - pl-preg-r2-powtorka: g4, g6, hw:h2
 - pl-preg-r4-powtorka: g4, hw:h2, hw:h3
 
-### `czas-przyszly-dk` — майбутній доконаний · A2 — 50 блоків у 12 лекціях
+### `czas-przyszly-dk` — майбутній доконаний · A2 — 56 блоків у 13 лекціях
 - pl-a2-58-jutro-to-zrobie: t2, g1, g3, g2, g4, g5, gz, el2, hw:h1, hw:h2, hw:h3
 - pl-a2-59-kiedy-zanim-po-tym-jak: g3, hw:h2
 - pl-a2-61-powtorka-opowiadam: g1, g3, g4, hw:h1, hw:h2
@@ -410,8 +434,9 @@
 - pl-b1-group-r1-powtorka: g1, g5, hw:h1
 - pl-preg-02-kolejne-badania: g3, g5
 - pl-preg-r5-powtorka: g4, hw:h2
+- pl-remont-03-harmonogram-prac: t3, g1, g2, gz, el2, hw:h1
 
-### `data-pelna` — повна дата · A2 — 33 блоків у 9 лекціях
+### `data-pelna` — повна дата · A2 — 34 блоків у 10 лекціях
 - pl-a2-51-umowa-i-urlop: t2, g3, g5, hw:h1, hw:h2, hw:h3, hw:h5
 - pl-a2-54-powtorka-praca: g1, g2, g3, g4, hw:h1, hw:h2, hw:h3
 - pl-a2-55-kontrolna-praca: g1, hw:h1, hw:h2
@@ -421,6 +446,7 @@
 - pl-kp-03-o-sobie-korzenie: g3
 - pl-ksieg-03-faktura-i-korekta: g4
 - pl-nier-07-liczebniki-i-ceny: g8, el1, el2, hw:h3
+- pl-remont-03-harmonogram-prac: el2
 
 ### `dopelniacz-przyimki` — родовий після прийменників · A2 — 82 блоків у 20 лекціях
 - pl-a0-en-04-sklep: g9, gz, hw:h2, hw:h4
@@ -499,7 +525,7 @@
 - pl-a2-76-kontrolna-podroze: g1, hw:h1, hw:h2
 - pl-a2-87-powtorka-generalna: g1
 
-### `modalne-obowiazek` — обов'язок і заборона · A2 — 44 блоків у 9 лекціях
+### `modalne-obowiazek` — обов'язок і заборона · A2 — 45 блоків у 10 лекціях
 - pl-a2-mow-07-praca: t2, g4, g5, hw:h2
 - pl-a2-66-co-powinnam-zrobic: t2, g3, g7, g5, g2, g4, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-a2-68-powtorka-ludzie-i-zdrowie: g2, g4, hw:h1, hw:h2
@@ -509,6 +535,7 @@
 - pl-b1-group-14-urzad: g2, g7, gz, hw:h1, hw:h2, hw:h3
 - pl-preg-r5-powtorka: g3, hw:h1
 - pl-remont-01-wycena-lazienki: t3, g2, g3, g4, g5, g6, g7, hw:h2, hw:h3
+- pl-remont-03-harmonogram-prac: gz
 
 ### `mowa-zalezna-podstawy` — непряма мова: основи · A2 — 24 блоків у 4 лекціях
 - pl-a2-79-powiedzial-ze: t2, g2, g6, g3, g4, g5, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
@@ -522,10 +549,10 @@
 - pl-a2-54-powtorka-praca: g2, g4, hw:h2
 - pl-a2-55-kontrolna-praca: hw:h2
 - pl-a2-64-jak-wyglada: g3, hw:h3
-- pl-a2-64a-kogo-z-kim: g5, g6, g7, g8, g9, g10, gz, hw:h2, hw:h3, hw:h4
 - pl-a2-mow-05-mieszkanie: t2, g3, hw:h2, hw:h3, hw:h5
 - pl-a2-mow-05-mieszkanie-ru: t2, g3, hw:h2, hw:h3, hw:h5
 - pl-a2-87-powtorka-generalna: g1, hw:h1
+- pl-a2-64a-kogo-z-kim: g5, g6, g7, g8, g9, g10, gz, hw:h2, hw:h3, hw:h4
 - pl-b1-group-01-mieszkanie: g2, g3, g4, gz, hw:h1, hw:h2
 - pl-b1-group-r1-powtorka: g2, g3, g5, hw:h3
 - pl-b1-group-20-pieniadze: g5, g6, gz, hw:h1
@@ -559,31 +586,32 @@
 - pl-a2-87-powtorka-generalna: g5
 - pl-a2-88-egzamin-a2: g1, hw:h1, hw:h2
 
-### `przyimki-czasu` — прийменники часу · A2 — 50 блоків у 19 лекціях
+### `przyimki-czasu` — прийменники часу · A2 — 65 блоків у 21 лекціях
 - pl-a2-mow-07-praca: t2, g3, g5, hw:h3
 - pl-a2-51-umowa-i-urlop: g4, g5, hw:h2, hw:h5
+- pl-a2-52b-od-dziewiatej-do-piatej: g1, g3, g4, g5, g6, hw:h3, hw:h4, hw:h5
 - pl-a2-54-powtorka-praca: g1, g2, g3, g4, hw:h1, hw:h3
 - pl-a2-55-kontrolna-praca: g1, hw:h1, hw:h2
 - pl-a2-56-co-sie-stalo: el2
 - pl-a2-57-robilam-czy-zrobilam: el2
 - pl-a2-58-jutro-to-zrobie: el2
 - pl-a2-59-kiedy-zanim-po-tym-jak: t2, g4, g5, gz, el2, hw:h1, hw:h3
-- pl-a2-64a-kogo-z-kim: g4
 - pl-a2-86-moj-rok-w-krakowie: el2
 - pl-a2-87-powtorka-generalna: el2
+- pl-a2-64a-kogo-z-kim: g4
 - pl-arch-02-procenty-jednostki: g3, hw:h2
 - pl-b1-group-02-wydarzenia: g5, g6, g7, gz, hw:h2, hw:h3
 - pl-b1-group-r1-powtorka: g1, g3, g4
 - pl-b1-group-r4-powtorka: exam:e3
 - pl-nier-05-biernik: g12, gz
 - pl-nier-07-liczebniki-i-ceny: g8, el2, hw:h3
+- pl-remont-03-harmonogram-prac: g5, g6, g7, gz, el2, hw:h2, hw:h5
 - pl-telc-b1-03-wspomnienia: g7, hw:h3
 - pl-telc-b1-04-zakupy: g7
 
 ### `przyimki-kierunku` — де, куди, звідки · A2 — 71 блоків у 18 лекціях
 - pl-a2-mow-03-wolny-czas: t2, g2, hw:h2, hw:h3
 - pl-a2-mow-07-praca: hw:h1
-- pl-a2-64a-kogo-z-kim: g9, g10, gz, hw:h3
 - pl-a2-mow-05-mieszkanie: g4, hw:h5
 - pl-a2-mow-05-mieszkanie-ru: g4, hw:h5
 - pl-a2-mow-06-uslugi: t2, g2, g7, g8, gz, hw:h1, hw:h4, hw:h5
@@ -592,6 +620,7 @@
 - pl-a2-75-powtorka-podroze: g1, g4
 - pl-a2-76-kontrolna-podroze: g1, hw:h1, hw:h2
 - pl-a2-87-powtorka-generalna: g1, g4, hw:h3
+- pl-a2-64a-kogo-z-kim: g9, g10, gz, hw:h3
 - pl-b1-group-01-mieszkanie: g6, g7, gz, hw:h2
 - pl-b1-group-07-dojazd: g1, g3, g7, gz, hw:hw2, hw:hw3
 - pl-b1-group-r1-powtorka: g1, g2, hw:h2
@@ -618,7 +647,7 @@
 - pl-a2-80b-przyslowki: g1, g2, g3, g4, g5, g6, g7, g8, gz, el2, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-a2-87-powtorka-generalna: g6
 
-### `rejestr-formalny` — офіційний лист · A2 — 110 блоків у 94 лекціях
+### `rejestr-formalny` — офіційний лист · A2 — 122 блоків у 102 лекціях
 - pl-a2-mow-03-wolny-czas: el2
 - pl-exam-01-pasje: el2
 - pl-a2-mow-04-jedzenie: el2
@@ -626,7 +655,12 @@
 - pl-a2-mow-07-praca: el2
 - pl-a2-51-umowa-i-urlop: el2
 - pl-a2-52-poznaje-zespol: el2
+- pl-a2-52a-ktora-godzina: el2
+- pl-a2-52b-od-dziewiatej-do-piatej: el2
 - pl-a2-53-z-kim-pracuje: el2
+- pl-a2-53b-co-robilas-w-weekend: el2
+- pl-a2-53c-mialam-chcialam: el2
+- pl-a2-53d-zjadl-poszedl-zaczal: el2
 - pl-a2-53a-chodze-czy-ide: el2
 - pl-a2-54-powtorka-praca: el2
 - pl-a2-56-co-sie-stalo: el2
@@ -638,7 +672,6 @@
 - pl-a2-61-powtorka-opowiadam: el2
 - pl-a2-63-znam-go-widze-ja: el2
 - pl-a2-64-jak-wyglada: el2
-- pl-a2-64a-kogo-z-kim: el2
 - pl-a2-65-zdrowy-styl-zycia: el2
 - pl-a2-66-co-powinnam-zrobic: el2
 - pl-a2-67-jest-mi-zimno: el2
@@ -666,6 +699,7 @@
 - pl-a2-86-moj-rok-w-krakowie: el2
 - pl-a2-87-powtorka-generalna: g3, el2, hw:h2
 - pl-a2-88-egzamin-a2: g3
+- pl-a2-64a-kogo-z-kim: el2
 - pl-b1-group-01-mieszkanie: el2
 - pl-b1-group-02-u-lekarza: el2
 - pl-b1-group-03-rodzina: el2
@@ -706,13 +740,16 @@
 - pl-b1-group-30-jezyki: el2
 - pl-b1-group-r5-powtorka: el2
 - pl-ksieg-07-urlop-l4-chorobowe: el2
+- pl-ksieg-08-e-mail-do-klienta-i-urzedu: t2, g6, gz, el2, hw:h1
 - pl-nier-06-dopelniacz: el1, el2
+- pl-remont-03-harmonogram-prac: el2
 - pl-telc-b1-01-praca: el2, el2, el2
 - pl-telc-b1-02-mieszkanie: el2
 - pl-telc-b1-03-wspomnienia: el2
 - pl-telc-b1-04-zakupy: el2
 - pl-telc-mow-01-co-widzisz: el2, hw:h2
 - pl-trener-06-klatka-i-barki: el2
+- pl-trener-07-ramiona-i-przedramiona: el2
 
 ### `rozkaznik-pelny` — наказовий спосіб повністю · A2 — 47 блоків у 11 лекціях
 - pl-a2-65-zdrowy-styl-zycia: t2, g7, g5, g2, g4, g8, g6, gz, hw:h1, hw:h3, hw:h4, hw:h5
@@ -747,7 +784,7 @@
 - pl-nier-02-opis-i-ogloszenie: g6, g7, g12, hw:h3
 - pl-trener-05-plecy: g2, g3, g4, g8, hw:h1, hw:h2, hw:h3
 
-### `warunkowy-prosby` — ввічливі прохання · A2 — 57 блоків у 15 лекціях
+### `warunkowy-prosby` — ввічливі прохання · A2 — 66 блоків у 17 лекціях
 - pl-a2-mow-07-praca: g4, g5, hw:h2, hw:h3
 - pl-a2-mow-06-uslugi: t2, g5, hw:h5
 - pl-a2-mow-06-uslugi-ru: t2, g5, hw:h5
@@ -761,8 +798,10 @@
 - pl-b1-auto-02-stluczka: g2, g4, hw:h2
 - pl-b1-group-02-zakupy: g4, gz
 - pl-b1-group-r3-powtorka: hw:h1
+- pl-ksieg-08-e-mail-do-klienta-i-urzedu: g4, g5, gz, hw:h1
 - pl-nier-01-pierwszy-kontakt: g3, hw:h2
 - pl-trener-01-zawod-trenera: g3, hw:h1
+- pl-trener-07-ramiona-i-przedramiona: g4, gz, el2, hw:h1, hw:h2
 
 ### `zaimki-osobowe-przypadki` — особові займенники у відмінках · A2 — 66 блоків у 16 лекціях
 - pl-a1-en-01-czas-terazniejszy: g3, g5, g6, hw:h3
@@ -824,7 +863,7 @@
 - pl-ksieg-01-moja-droga-zawodowa: g1
 - pl-preg-r5-powtorka: g2
 
-### `aspekt-uzycie` — вживання виду · B1 — 35 блоків у 13 лекціях
+### `aspekt-uzycie` — вживання виду · B1 — 39 блоків у 14 лекціях
 - pl-b1-group-05-pasje: g5, g6, gz, hw:hw2, hw:hw3
 - pl-b1-group-r1-powtorka: g2, g3, hw:h2, hw:h3
 - pl-b1-group-r4-powtorka: exam:e3
@@ -836,12 +875,15 @@
 - pl-ksieg-02-mapa-systemu: g4
 - pl-ksieg-03-faktura-i-korekta: g5
 - pl-preg-r5-powtorka: g1, g4
+- pl-remont-03-harmonogram-prac: g4, gz, el2, hw:h3
 - pl-telc-b1-04-zakupy: g4, g5, g7, hw:h2
 - pl-trener-01-zawod-trenera: g5, hw:h2, hw:h3
 
-### `by-ruchome` — рухоме -by · B1 — 3 блоків у 2 лекціях
+### `by-ruchome` — рухоме -by · B1 — 12 блоків у 4 лекціях
 - pl-b1-group-02-zakupy: g8, gz
 - pl-ksieg-05-pit-cit-formy-opodatkowania: g6
+- pl-ksieg-08-e-mail-do-klienta-i-urzedu: g4, g7, gz, hw:h1
+- pl-trener-07-ramiona-i-przedramiona: g3, g4, g6, hw:h1, hw:h3
 
 ### `czasowniki-nieregularne` — неправильні дієслова · B1 — 11 блоків у 4 лекціях
 - pl-a0-en-05-co-robisz: g8, g9, gz
@@ -911,12 +953,13 @@
 - pl-preg-r1-powtorka: g3, g6, hw:h2
 - pl-preg-r5-powtorka: g1, g3, hw:h2, hw:h3
 
-### `mowa-zalezna` — непряма мова · B1 — 24 блоків у 6 лекціях
+### `mowa-zalezna` — непряма мова · B1 — 25 блоків у 7 лекціях
 - pl-b1-group-19-swieta: g2, g3, g4, g7, gz, hw:h1, hw:h2
 - pl-b1-group-20-pieniadze: hw:h3
 - pl-b1-group-r4-powtorka: g2, g3, g5, hw:h2, hw:h3
 - pl-b1-group-r5-powtorka: g5, exam:e3
 - pl-ksieg-07-urlop-l4-chorobowe: t2, g2, g4, g5, gz, hw:h1, hw:h2
+- pl-ksieg-08-e-mail-do-klienta-i-urzedu: gz
 - pl-nier-01-pierwszy-kontakt: g5, hw:h5
 
 ### `niech` — niech · B1 — 16 блоків у 7 лекціях
@@ -967,14 +1010,16 @@
 - pl-ksieg-05-pit-cit-formy-opodatkowania: hw:h3
 - pl-nier-05-biernik: g12, gz
 
-### `przypuszczajacy-formy` — форми умовного способу · B1 — 20 блоків у 7 лекціях
+### `przypuszczajacy-formy` — форми умовного способу · B1 — 34 блоків у 9 лекціях
 - pl-b1-auto-02-stluczka: g1, g2, g4, hw:h2
 - pl-b1-group-02-zakupy: g1, g2, g3, gz, hw:hw2
 - pl-b1-group-r3-powtorka: g2, hw:h3
 - pl-b1-group-17-migracje: g4, hw:h3
 - pl-b1-group-r5-powtorka: exam:e3
 - pl-ksieg-05-pit-cit-formy-opodatkowania: g5, g7, hw:h1, hw:h2
+- pl-ksieg-08-e-mail-do-klienta-i-urzedu: t2, g2, g3, gz, hw:h1, hw:h2
 - pl-nier-01-pierwszy-kontakt: g3, hw:h2
+- pl-trener-07-ramiona-i-przedramiona: g2, g3, g6, gz, el2, hw:h1, hw:h2, hw:h3
 
 ### `przyzwolenie` — допустові речення · B1 — 16 блоків у 4 лекціях
 - pl-b1-group-18-ekologia: g5, g6, g7, gz, hw:h1, hw:h2, hw:h3
@@ -1050,18 +1095,20 @@
 - pl-b1-group-29a-inaczej: t2, g2, g3, g4, g5, g6, g7, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-b1-group-r5-powtorka: g8
 
-### `warunek-nierealny` — нереальна умова · B1 — 19 блоків у 6 лекціях
+### `warunek-nierealny` — нереальна умова · B1 — 22 блоків у 7 лекціях
 - pl-b1-auto-02-stluczka: g3, g4, hw:h3
 - pl-b1-group-02-zakupy: g6, g5, gz, hw:hw3
 - pl-b1-group-r3-powtorka: g1, g3, g4, g5, hw:h1
 - pl-b1-group-r4-powtorka: exam:e3
 - pl-ksieg-05-pit-cit-formy-opodatkowania: g4, g7, hw:h1, hw:h2, hw:h3
 - pl-ksieg-07-urlop-l4-chorobowe: gz
+- pl-trener-07-ramiona-i-przedramiona: g5, gz, hw:h1
 
-### `warunek-realny` — реальна умова · B1 — 13 блоків у 3 лекціях
+### `warunek-realny` — реальна умова · B1 — 17 блоків у 4 лекціях
 - pl-b1-group-r3-powtorka: g1, g2, hw:h2, hw:h3
 - pl-ksieg-05-pit-cit-formy-opodatkowania: g2, g3, g7, hw:h1, hw:h2, hw:h3
 - pl-trener-05-plecy: g5, g6, g7
+- pl-trener-07-ramiona-i-przedramiona: g5, g6, gz, hw:h1
 
 ### `wzgledne-inne` — інші відносні слова · B1 — 13 блоків у 3 лекціях
 - pl-b1-group-06-miejsca: g6, g7, gz, hw:hw2, hw:hw3
@@ -1084,7 +1131,7 @@
 - pl-b1-group-24-charakter: g7, gz, hw:h4
 - pl-b1-group-r5-powtorka: g1
 
-### `zeby-cel` — żeby: мета · B1 — 29 блоків у 8 лекціях
+### `zeby-cel` — żeby: мета · B1 — 30 блоків у 9 лекціях
 - pl-b1-group-02-zakupy: g7, gz
 - pl-b1-group-03-wolontariat: g1, g2, g3, g4, g5, g6, g7, gz, hw:h2, hw:h3
 - pl-b1-group-r3-powtorka: g1, g2, g4, g5, hw:h2
@@ -1093,6 +1140,7 @@
 - pl-b1-group-19-swieta: g5, gz
 - pl-b1-group-26-sport: gz
 - pl-trener-06-klatka-i-barki: t2, g2, g3, g4, gz, hw:h1, hw:h2
+- pl-trener-07-ramiona-i-przedramiona: el2
 
 ### `zeby-zyczenie` — żeby: бажання і прохання · B1 — 33 блоків у 7 лекціях
 - pl-b1-group-03-wolontariat: g3, hw:h2
@@ -1122,7 +1170,7 @@
 - pl-gram-bezosobowe: g0, g5, g9, hw:h3, hw:h5
 - pl-ksieg-06-umowy-zus-lista-plac: g6, g8, hw:h2
 
-### `bierna-byc-zostac` — пасив: być / zostać · B2 — 40 блоків у 10 лекціях
+### `bierna-byc-zostac` — пасив: być / zostać · B2 — 41 блоків у 11 лекціях
 - pl-b1-group-03-slang: g4
 - pl-b1-group-03-slang-ru: g4
 - pl-b1-group-01-wynalazki: g1, g4, g7, g8, gz, hw:hw2, hw:hw3
@@ -1133,6 +1181,7 @@
 - pl-gram-imieslowy: g7
 - pl-ksieg-06-umowy-zus-lista-plac: g4, g5, g7, g8, hw:h1, hw:h2
 - pl-ksieg-07-urlop-l4-chorobowe: gz
+- pl-ksieg-08-e-mail-do-klienta-i-urzedu: gz
 
 ### `bierna-czasy` — пасив у часах · B2 — 3 блоків у 2 лекціях
 - pl-gram-bierna-czynna: g7, hw:h3
@@ -1298,6 +1347,14 @@
 - `pl-a1-29a-na-targu/grammar?blocks=gz` (§🧩 3. Gramatyka: liczba mnoga): gz «10. Ćwiczenia zbiorcze: liczba mnoga» → `liczba-mnoga-mianownik`
 - `pl-a1-29a-na-targu/hw` (§🏠 6. Praca domowa): h1 «1. Lista zakupów Oleny» → `liczba-mnoga-mianownik` · h2 «2. Wybierz dobrą formę» → `liczba-mnoga-mianownik` · h3 «3. Popraw błąd» → `liczba-mnoga-mianownik` · h4 «4. Mój koszyk» → `liczba-mnoga-mianownik` · h5 «5. Dwa czy dwie?» → `liczba-mnoga-mianownik`
 
+### pl-a1-29-moje-mieszkanie — Moje mieszkanie: pokoje, meble i liczba mnoga (A1, №29)
+- `pl-a1-29-moje-mieszkanie/grammar?blocks=g1,g2` (§🧩 3. Gramatyka: co jest gdzie i liczba mnoga w dom): g1 «1. Jest, są czy nie ma?» → `liczba-mnoga-mianownik`, `dopelniacz-nie-ma` · g2 «2. Gdzie? W czy na?» → `miejscownik-miejsce`
+- `pl-a1-29-moje-mieszkanie/grammar?blocks=g3,g4,g5` (§🧩 3. Gramatyka: co jest gdzie i liczba mnoga w dom): g3 «3. Jaka to spółgłoska?» → `liczba-mnoga-mianownik` · g4 «4. Jedno → dużo w mieszkaniu» → `liczba-mnoga-mianownik` · g5 «5. Uwaga: ó → o» → `liczba-mnoga-mianownik`
+- `pl-a1-29-moje-mieszkanie/grammar?blocks=g6,g7` (§🧩 3. Gramatyka: co jest gdzie i liczba mnoga w dom): g6 «6. Nowe słowa: zrób liczbę mnogą» → `liczba-mnoga-mianownik` · g7 «7. SMS do Kasi: wpisz liczbę mnogą» → `liczba-mnoga-mianownik`
+- `pl-a1-29-moje-mieszkanie/grammar?blocks=g8,g9,g10` (§🧩 3. Gramatyka: co jest gdzie i liczba mnoga w dom): g8 «8. Jakie są? Przymiotnik w liczbie mnogiej» → `przymiotnik-mianownik`, `zaimek-dzierzawczy`, `liczba-mnoga-mianownik` · g9 «9. Jedno → dużo: całe zdanie» → `liczba-mnoga-mianownik` · g10 «10. Dwa czy dwie?» → `liczba-mnoga-mianownik`
+- `pl-a1-29-moje-mieszkanie/grammar?blocks=gz` (§🧩 3. Gramatyka: co jest gdzie i liczba mnoga w dom): gz «11. Ćwiczenia zbiorcze: mój dom» → `liczba-mnoga-mianownik`, `miejscownik-miejsce`, `dopelniacz-nie-ma`, `przymiotnik-mianownik`
+- `pl-a1-29-moje-mieszkanie/hw` (§🏠 6. Praca domowa): h1 «1. Ogłoszenie: tanie meble» → `liczba-mnoga-mianownik`, `przymiotnik-mianownik` · h2 «2. Wybierz dobrą formę» → `miejscownik-miejsce`, `liczba-mnoga-mianownik`, `dopelniacz-nie-ma` · h3 «3. Popraw błąd» → `liczba-mnoga-mianownik`, `miejscownik-miejsce`, `zaimek-dzierzawczy` · h4 «4. Dom w górach» → `liczba-mnoga-mianownik`, `przymiotnik-mianownik` · h5 «5. W czy na?» → `miejscownik-miejsce`
+
 ### pl-a1-01-wczoraj — Wczoraj o siódmej: czas przeszły i godziny (A1, №33)
 - `pl-a1-01-wczoraj/grammar-board` (§7. Gramatyka: czas przeszły i godziny): — «Czas przeszły i godziny — tablica» → —
 - `pl-a1-01-wczoraj/grammar` (§8. Ćwiczenia gramatyczne): g1 «1. Teraz czy wczoraj?» → `czas-przeszly` · g2 «2. Forma „ja” — kobieta» → `czas-przeszly` · g3 «3. Dziś → wczoraj» → `czas-przeszly` · g4 «4. Zmień osobę» → `czas-przeszly` · g5 «5. Sobota Pawła» → `czas-przeszly` · g6 «6. Oficjalnie czy potocznie?» → `godzina` · g7 «7. Godziny potocznie» → `godzina` · g8 «8. Pułapki» → `czas-przeszly-nieregularny`
@@ -1395,7 +1452,30 @@
 - `pl-a2-52-poznaje-zespol/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-a2-52-poznaje-zespol/hw` (§🏠 7. Praca domowa): h1 «1. Wpisz zaimek» → `zaimki-osobowe-przypadki` · h2 «2. Ułóż zdanie» → `zaimki-osobowe-przypadki`, `pan-pani` · h3 «3. Popraw błąd» → `zaimki-osobowe-przypadki`, `pan-pani` · h4 «4. Kogo? Komu? Z kim?» → `zaimki-osobowe-przypadki` · h5 «5. Popraw błąd» → `zaimki-osobowe-przypadki`, `pan-pani`
 
-### pl-a2-53-z-kim-pracuje — Z kim pracuję (A2, №8)
+### pl-a2-52a-ktora-godzina — Która godzina? (A2, №8)
+- `pl-a2-52a-ktora-godzina/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Godziny z wiadomości» → `godzina`
+- `pl-a2-52a-ktora-godzina/grammar?blocks=g1,g2` (§🧩 3. Gramatyka: która jest godzina?): g1 «1. Która jest godzina?» → `godzina` · g2 «2. Oficjalnie: godzina i minuty» → `godzina`
+- `pl-a2-52a-ktora-godzina/grammar?blocks=g3` (§🧩 3. Gramatyka: która jest godzina?): g3 «3. Popraw: godzina czy liczba godzin?» → `godzina`
+- `pl-a2-52a-ktora-godzina/grammar?blocks=g4,g5` (§🧩 4. Gramatyka: potocznie — po, wpół do, za): g4 «4. Potocznie: po, wpół do, za» → `godzina` · g5 «5. Oficjalnie i potocznie» → `godzina`
+- `pl-a2-52a-ktora-godzina/grammar?blocks=g6` (§🧩 4. Gramatyka: potocznie — po, wpół do, za): g6 «6. Zegar w biurze» → `godzina`
+- `pl-a2-52a-ktora-godzina/grammar?blocks=g7,g8` (§🧩 5. Gramatyka: o której?): g7 «7. O której?» → `godzina` · g8 «8. Poniedziałek Oleny» → `godzina`
+- `pl-a2-52a-ktora-godzina/grammar?blocks=g9` (§🧩 5. Gramatyka: o której?): g9 «9. Popraw: o której?» → `godzina`
+- `pl-a2-52a-ktora-godzina/grammar?blocks=gz` (§🧩 5. Gramatyka: o której?): gz «Ćwiczenia zbiorcze» → `godzina`
+- `pl-a2-52a-ktora-godzina/grammar?blocks=el1-el2` (§🎭 6. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
+- `pl-a2-52a-ktora-godzina/hw` (§🏠 8. Praca domowa): h1 «1. Sobota Kasi» → `godzina` · h2 «2. Rozkład jazdy — oficjalnie» → `godzina` · h3 «3. Która godzina? Potocznie» → `godzina` · h4 «4. Popraw błąd» → `godzina` · h5 «5. Godzina czy godziny?» → `godzina`
+
+### pl-a2-52b-od-dziewiatej-do-piatej — Od dziewiątej do piątej (A2, №9)
+- `pl-a2-52b-od-dziewiatej-do-piatej/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Godziny z rozmowy» → `godzina`
+- `pl-a2-52b-od-dziewiatej-do-piatej/grammar?blocks=g1,g2` (§🧩 3. Gramatyka: od której do której?): g1 «1. -ej czy -ą?» → `przyimki-czasu` · g2 «2. Wybierz formę» → `godzina`
+- `pl-a2-52b-od-dziewiatej-do-piatej/grammar?blocks=g3` (§🧩 3. Gramatyka: od której do której?): g3 «3. Popraw: od czy z?» → `przyimki-czasu`
+- `pl-a2-52b-od-dziewiatej-do-piatej/grammar?blocks=g4` (§🧩 4. Gramatyka: na którą? za godzinę, godzinę temu): g4 «4. Na którą? Za, temu, przez» → `przyimki-czasu`
+- `pl-a2-52b-od-dziewiatej-do-piatej/grammar?blocks=g5,g6` (§🧩 4. Gramatyka: na którą? za godzinę, godzinę temu): g5 «5. Popraw: za czy przez?» → `przyimki-czasu` · g6 «6. Piątek pana Piotra» → `przyimki-czasu`
+- `pl-a2-52b-od-dziewiatej-do-piatej/grammar?blocks=g7,g8` (§🧩 5. Gramatyka: ile godzin?): g7 «7. Ile to trwa?» → `godzina` · g8 «8. Napisz: ile godzin?» → `godzina`
+- `pl-a2-52b-od-dziewiatej-do-piatej/grammar?blocks=gz` (§🧩 5. Gramatyka: ile godzin?): gz «Ćwiczenia zbiorcze» → `godzina`
+- `pl-a2-52b-od-dziewiatej-do-piatej/grammar?blocks=el1-el2` (§🎭 6. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
+- `pl-a2-52b-od-dziewiatej-do-piatej/hw` (§🏠 8. Praca domowa): h1 «1. Poniedziałek Magdy» → `godzina` · h2 «2. Godziny otwarcia» → `godzina` · h3 «3. Za, temu czy przez?» → `przyimki-czasu` · h4 «4. Popraw błąd» → `przyimki-czasu`, `godzina` · h5 «5. Uważaj: z czy od? przez czy za?» → `przyimki-czasu`
+
+### pl-a2-53-z-kim-pracuje — Z kim pracuję (A2, №10)
 - `pl-a2-53-z-kim-pracuje/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Wybierz formę» → `narzednik-pelny`, `narzednik-zawod-z`
 - `pl-a2-53-z-kim-pracuje/grammar?blocks=g2` (§🧩 3. Gramatyka: dobrym kierownikiem, główną księgo): g2 «2. Rzeczownik i przymiotnik w narzędniku» → `narzednik-pelny`
 - `pl-a2-53-z-kim-pracuje/grammar?blocks=g3` (§🧩 3. Gramatyka: dobrym kierownikiem, główną księgo): g3 «3. Wpisz dwa słowa» → `narzednik-pelny`, `pan-pani`
@@ -1407,7 +1487,37 @@
 - `pl-a2-53-z-kim-pracuje/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-a2-53-z-kim-pracuje/hw` (§🏠 7. Praca domowa): h1 «1. Wpisz dwa słowa» → `narzednik-pelny` · h2 «2. Ułóż zdanie» → `narzednik-pelny`, `narzednik-zawod-z`, `zaimki-osobowe-przypadki` · h3 «3. Popraw błąd» → `narzednik-zawod-z`, `narzednik-pelny` · h4 «4. Narzędnik w rodzinie i w mieście» → `narzednik-pelny` · h5 «5. Popraw błąd» → `narzednik-pelny`, `zaimki-osobowe-przypadki`
 
-### pl-a2-53a-chodze-czy-ide — Chodzę czy idę? (A2, №9)
+### pl-a2-53b-co-robilas-w-weekend — Co robiłaś w weekend? (A2, №11)
+- `pl-a2-53b-co-robilas-w-weekend/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Kto co robił?» → `czas-przeszly`
+- `pl-a2-53b-co-robilas-w-weekend/grammar?blocks=g1,g2,g3` (§🧩 3. Gramatyka: robiłam, robiłeś, robił): g1 «1. Kto to zrobił?» → `czas-przeszly` · g2 «2. Wybierz formę» → `czas-przeszly` · g3 «3. Nowe czasowniki — wpisz formę» → `czas-przeszly`
+- `pl-a2-53b-co-robilas-w-weekend/grammar?blocks=g4` (§🧩 3. Gramatyka: robiłam, robiłeś, robił): g4 «4. Popraw: ja robił?» → `czas-przeszly`
+- `pl-a2-53b-co-robilas-w-weekend/grammar?blocks=g5,g6` (§🧩 4. Gramatyka: byli czy były?): g5 «5. Byli czy były?» → `czas-przeszly` · g6 «6. Impreza u Magdy» → `czas-przeszly`
+- `pl-a2-53b-co-robilas-w-weekend/grammar?blocks=g7` (§🧩 4. Gramatyka: byli czy były?): g7 «7. Ja → my» → `czas-przeszly`
+- `pl-a2-53b-co-robilas-w-weekend/grammar?blocks=g8,g9` (§🧩 5. Gramatyka: się, nie, pan i pani): g8 «8. Ułóż zdanie» → `czas-przeszly` · g9 «9. Pan, pani, państwo» → `czas-przeszly`
+- `pl-a2-53b-co-robilas-w-weekend/grammar?blocks=gz` (§🧩 5. Gramatyka: się, nie, pan i pani): gz «Ćwiczenia zbiorcze» → `czas-przeszly`
+- `pl-a2-53b-co-robilas-w-weekend/grammar?blocks=el1-el2` (§🎭 6. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
+- `pl-a2-53b-co-robilas-w-weekend/hw` (§🏠 8. Praca domowa): h1 «1. Weekend pana Piotra» → `czas-przeszly` · h2 «2. Wpisz formę» → `czas-przeszly` · h3 «3. Byli czy były?» → `czas-przeszly` · h4 «4. Popraw błąd» → `czas-przeszly` · h5 «5. Ja, ty, on? Końcówka mówi wszystko» → `czas-przeszly`
+
+### pl-a2-53c-mialam-chcialam — Miałam, chciałam, widziałam (A2, №12)
+- `pl-a2-53c-mialam-chcialam/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Formy z wiadomości» → `czas-przeszly`
+- `pl-a2-53c-mialam-chcialam/grammar?blocks=g1,g2,g3` (§🧩 3. Gramatyka: miał, chciała — e zmienia się w a): g1 «1. Jest -eć czy nie?» → `czas-przeszly` · g2 «2. Wybierz formę» → `czas-przeszly` · g3 «3. Nowe zdania — wpisz formę» → `czas-przeszly`
+- `pl-a2-53c-mialam-chcialam/grammar?blocks=g4` (§🧩 4. Gramatyka: mieli, ale miały): g4 «4. Mieli czy miały?» → `czas-przeszly`
+- `pl-a2-53c-mialam-chcialam/grammar?blocks=g5,g6` (§🧩 4. Gramatyka: mieli, ale miały): g5 «5. Popraw: mieli, nie „miali”» → `czas-przeszly` · g6 «6. Wycieczka w Tatry» → `czas-przeszly`
+- `pl-a2-53c-mialam-chcialam/grammar?blocks=gz` (§🧩 4. Gramatyka: mieli, ale miały): gz «Ćwiczenia zbiorcze» → `czas-przeszly`
+- `pl-a2-53c-mialam-chcialam/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
+- `pl-a2-53c-mialam-chcialam/hw` (§🏠 7. Praca domowa): h1 «1. Pierwszy dzień Kuby» → `czas-przeszly` · h2 «2. Wpisz formę» → `czas-przeszly` · h3 «3. -eli czy -ały?» → `czas-przeszly` · h4 «4. Popraw błąd» → `czas-przeszly` · h5 «5. Uważaj: mieli, nie „miali”» → `czas-przeszly`
+
+### pl-a2-53d-zjadl-poszedl-zaczal — Zjadł, poszedł, zaczął (A2, №13)
+- `pl-a2-53d-zjadl-poszedl-zaczal/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Formy z wiadomości» → `czas-przeszly-nieregularny`
+- `pl-a2-53d-zjadl-poszedl-zaczal/grammar?blocks=g1,g2` (§🧩 3. Gramatyka: zjadł, poszedł, weszła): g1 «1. Wybierz formę» → `czas-przeszly-nieregularny` · g2 «2. Wpisz formę» → `czas-przeszly-nieregularny`
+- `pl-a2-53d-zjadl-poszedl-zaczal/grammar?blocks=g3` (§🧩 4. Gramatyka: mógł, ale mogłam): g3 «3. Mógł, mogła, mogli» → `czas-przeszly-nieregularny`
+- `pl-a2-53d-zjadl-poszedl-zaczal/grammar?blocks=g4,g5` (§🧩 4. Gramatyka: mógł, ale mogłam): g4 «4. Popraw: mogłem, nie „mógłem”» → `czas-przeszly-nieregularny` · g5 «5. Przeprowadzka Kasi» → `czas-przeszly-nieregularny`
+- `pl-a2-53d-zjadl-poszedl-zaczal/grammar?blocks=g6,g7` (§🧩 5. Gramatyka: zaczął, ale zaczęła): g6 «6. Zaczął czy zaczęła?» → `czas-przeszly-nieregularny` · g7 «7. Wieczór Magdy» → `czas-przeszly-nieregularny`
+- `pl-a2-53d-zjadl-poszedl-zaczal/grammar?blocks=gz` (§🧩 5. Gramatyka: zaczął, ale zaczęła): gz «Ćwiczenia zbiorcze» → `czas-przeszly-nieregularny`
+- `pl-a2-53d-zjadl-poszedl-zaczal/grammar?blocks=el1-el2` (§🎭 6. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
+- `pl-a2-53d-zjadl-poszedl-zaczal/hw` (§🏠 8. Praca domowa): h1 «1. Wtorek Kasi» → `czas-przeszly-nieregularny` · h2 «2. Wpisz formę» → `czas-przeszly-nieregularny` · h3 «3. Mógł czy mogłem?» → `czas-przeszly-nieregularny` · h4 «4. Popraw błąd» → `czas-przeszly-nieregularny` · h5 «5. Ą czy ę?» → `czas-przeszly-nieregularny`
+
+### pl-a2-53a-chodze-czy-ide — Chodzę czy idę? (A2, №14)
 - `pl-a2-53a-chodze-czy-ide/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Kto dokąd?» → `isc-chodzic`
 - `pl-a2-53a-chodze-czy-ide/grammar?blocks=g1,g2,g3` (§🧩 3. Gramatyka: iść czy chodzić? Jechać czy jeździ): g1 «1. Teraz czy regularnie?» → `isc-chodzic` · g2 «2. Wybierz formę» → `isc-chodzic` · g3 «3. Nowe sytuacje — wpisz formę» → `isc-chodzic`
 - `pl-a2-53a-chodze-czy-ide/grammar?blocks=g4` (§🧩 3. Gramatyka: iść czy chodzić? Jechać czy jeździ): g4 «4. Popraw: pieszo czy pojazdem?» → `isc-chodzic`
@@ -1417,27 +1527,27 @@
 - `pl-a2-53a-chodze-czy-ide/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`, `isc-chodzic`
 - `pl-a2-53a-chodze-czy-ide/hw` (§🏠 7. Praca domowa): h1 «1. Tydzień pana Piotra» → `isc-chodzic` · h2 «2. Pies, który chodził do szkoły» → `isc-chodzic` · h3 «3. Teraz czy zwykle?» → `isc-chodzic` · h4 «4. Popraw błąd» → `isc-chodzic` · h5 «5. Pojazd czy nogi?» → `isc-chodzic`
 
-### pl-a2-54-powtorka-praca — Powtórka: praca (A2, №10)
-- `pl-a2-54-powtorka-praca/grammar?blocks=g1-g3` (§🗺️ 3. Mapa modułu „Praca”): g1 «1. Wybierz poprawną formę» → `zaimki-osobowe-przypadki`, `przyimki-czasu`, `dopelniacz-przyimki`, `data-pelna`, `narzednik-zawod-z` · g2 «2. Wpisz formę» → `data-pelna`, `zaimki-osobowe-przypadki`, `dopelniacz-przyimki`, `przyimki-czasu`, `narzednik-zawod-z`, `narzednik-pelny` · g3 «3. Popraw błąd» → `przyimki-czasu`, `dopelniacz-przyimki`, `zaimki-osobowe-przypadki`, `narzednik-zawod-z`, `data-pelna`
+### pl-a2-54-powtorka-praca — Powtórka: praca (A2, №15)
+- `pl-a2-54-powtorka-praca/grammar?blocks=g1-g3` (§🗺️ 3. Mapa modułu „Praca”): g1 «1. Wybierz poprawną formę» → `zaimki-osobowe-przypadki`, `przyimki-czasu`, `dopelniacz-przyimki`, `data-pelna`, `narzednik-zawod-z`, `czas-przeszly`, `czas-przeszly-nieregularny` · g2 «2. Wpisz formę» → `data-pelna`, `zaimki-osobowe-przypadki`, `godzina`, `dopelniacz-przyimki`, `przyimki-czasu`, `narzednik-zawod-z`, `narzednik-pelny` · g3 «3. Popraw błąd» → `przyimki-czasu`, `dopelniacz-przyimki`, `zaimki-osobowe-przypadki`, `narzednik-zawod-z`, `data-pelna`
 - `pl-a2-54-powtorka-praca/grammar?blocks=g4` (§🗺️ 3. Mapa modułu „Praca”): g4 «4. Ułóż zdanie» → `przyimki-czasu`, `narzednik-zawod-z`, `zaimki-osobowe-przypadki`, `narzednik-pelny`, `data-pelna`
 - `pl-a2-54-powtorka-praca/grammar?blocks=el1-el2` (§⏱️ 4. Speaking marathon): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-a2-54-powtorka-praca/hw` (§🏠 6. Praca domowa): h1 «1. Wybierz poprawną formę» → `przyimki-czasu`, `zaimki-osobowe-przypadki`, `dopelniacz-przyimki`, `data-pelna`, `narzednik-zawod-z` · h2 «2. Wpisz formę» → `data-pelna`, `narzednik-pelny`, `dopelniacz-przyimki`, `zaimki-osobowe-przypadki` · h3 «3. Popraw błąd» → `przyimki-czasu`, `dopelniacz-przyimki`, `narzednik-zawod-z`, `zaimki-osobowe-przypadki`, `data-pelna`
 
-### pl-a2-55-kontrolna-praca — Kontrolna: praca (A2, №11)
-- `pl-a2-55-kontrolna-praca/grammar?blocks=g1-g2` (§📝 1. Test): g1 «Część A. Gramatyka» → `przyimki-czasu`, `zaimki-osobowe-przypadki`, `dopelniacz-przyimki`, `data-pelna`, `narzednik-zawod-z`
+### pl-a2-55-kontrolna-praca — Kontrolna: praca (A2, №16)
+- `pl-a2-55-kontrolna-praca/grammar?blocks=g1-g2` (§📝 1. Test): g1 «Część A. Gramatyka» → `przyimki-czasu`, `zaimki-osobowe-przypadki`, `dopelniacz-przyimki`, `data-pelna`, `narzednik-zawod-z`, `godzina`, `czas-przeszly`, `czas-przeszly-nieregularny`
 - `pl-a2-55-kontrolna-praca/hw` (§🏠 4. Praca domowa): h1 «1. Typowe błędy: wybierz» → `przyimki-czasu`, `zaimki-osobowe-przypadki`, `dopelniacz-przyimki`, `data-pelna`, `narzednik-zawod-z` · h2 «2. Popraw błąd» → `dopelniacz-przyimki`, `przyimki-czasu`, `data-pelna`, `narzednik-zawod-z`, `zaimki-osobowe-przypadki`, `narzednik-pelny`
 
-### pl-a2-56-co-sie-stalo — Co się stało? (A2, №12)
+### pl-a2-56-co-sie-stalo — Co się stało? (A2, №17)
 - `pl-a2-56-co-sie-stalo/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Proces czy wynik?» → `aspekt-podstawy`
 - `pl-a2-56-co-sie-stalo/grammar?blocks=g1,g2` (§🧩 3. Gramatyka: proces czy wynik?): g1 «1. Znajdź parę» → `aspekt-podstawy` · g2 «2. Proces czy wynik?» → `aspekt-podstawy`
 - `pl-a2-56-co-sie-stalo/grammar?blocks=g3` (§🧩 3. Gramatyka: proces czy wynik?): g3 «3. Już zrobione!» → `aspekt-podstawy`
-- `pl-a2-56-co-sie-stalo/grammar?blocks=g4` (§🧩 4. Gramatyka: poszedł, mógł, zjadł): g4 «4. Formy nieregularne» → `czas-przeszly-nieregularny`
-- `pl-a2-56-co-sie-stalo/grammar?blocks=g5` (§🧩 4. Gramatyka: poszedł, mógł, zjadł): g5 «5. Popraw błąd» → `aspekt-podstawy`, `czas-przeszly-nieregularny`
-- `pl-a2-56-co-sie-stalo/grammar?blocks=gz` (§🧩 4. Gramatyka: poszedł, mógł, zjadł): gz «Ćwiczenia zbiorcze» → `aspekt-podstawy`, `czas-przeszly-nieregularny`
+- `pl-a2-56-co-sie-stalo/grammar?blocks=g4` (§🧩 4. Gramatyka: szedł czy poszedł? jadł czy zjadł?): g4 «4. Proces czy wynik?» → `aspekt-podstawy`
+- `pl-a2-56-co-sie-stalo/grammar?blocks=g5` (§🧩 4. Gramatyka: szedł czy poszedł? jadł czy zjadł?): g5 «5. Popraw błąd» → `aspekt-podstawy`, `czas-przeszly-nieregularny`
+- `pl-a2-56-co-sie-stalo/grammar?blocks=gz` (§🧩 4. Gramatyka: szedł czy poszedł? jadł czy zjadł?): gz «Ćwiczenia zbiorcze» → `aspekt-podstawy`, `czas-przeszly-nieregularny`
 - `pl-a2-56-co-sie-stalo/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `aspekt-podstawy`, `rejestr-formalny`, `czas-przeszly-nieregularny`, `przyimki-czasu`
 - `pl-a2-56-co-sie-stalo/hw` (§🏠 7. Praca domowa): h1 «1. Proces czy wynik?» → `aspekt-podstawy` · h2 «2. Wpisz formę» → `czas-przeszly-nieregularny` · h3 «3. Popraw błąd» → `aspekt-podstawy`, `czas-przeszly-nieregularny`
 
-### pl-a2-57-robilam-czy-zrobilam — Robiłam czy zrobiłam? (A2, №13)
+### pl-a2-57-robilam-czy-zrobilam — Robiłam czy zrobiłam? (A2, №18)
 - `pl-a2-57-robilam-czy-zrobilam/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Regularnie czy raz?» → `aspekt-przeszly`
 - `pl-a2-57-robilam-czy-zrobilam/grammar?blocks=g1,g2` (§🧩 3. Gramatyka: regularnie czy raz?): g1 «1. Znajdź parę» → `aspekt-przeszly` · g2 «2. Regularnie czy raz?» → `aspekt-przeszly`
 - `pl-a2-57-robilam-czy-zrobilam/grammar?blocks=g3` (§🧩 3. Gramatyka: regularnie czy raz?): g3 «3. Zwykle tak, ale raz…» → `aspekt-przeszly`, `aspekt-podstawy`, `data-pelna`
@@ -1447,7 +1557,7 @@
 - `pl-a2-57-robilam-czy-zrobilam/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`, `aspekt-przeszly`, `przyimki-czasu`, `czas-przeszly`, `isc-chodzic`
 - `pl-a2-57-robilam-czy-zrobilam/hw` (§🏠 7. Praca domowa): h1 «1. Regularnie czy raz?» → `aspekt-przeszly` · h2 «2. Wpisz formę» → `aspekt-przeszly` · h3 «3. Popraw błąd» → `aspekt-przeszly`
 
-### pl-a2-58-jutro-to-zrobie — Jutro to zrobię (A2, №14)
+### pl-a2-58-jutro-to-zrobie — Jutro to zrobię (A2, №19)
 - `pl-a2-58-jutro-to-zrobie/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Co zrobi Olena?» → `czas-przyszly-dk`, `czas-przyszly-bede`
 - `pl-a2-58-jutro-to-zrobie/grammar?blocks=g1` (§🧩 3. Gramatyka: wezmę, przyjadę, powiem): g1 «1. Bezokolicznik i forma „ja”» → `czas-przyszly-dk`
 - `pl-a2-58-jutro-to-zrobie/grammar?blocks=g3` (§🧩 3. Gramatyka: wezmę, przyjadę, powiem): g3 «3. Formy przyszłe» → `czas-przyszly-dk`
@@ -1458,7 +1568,7 @@
 - `pl-a2-58-jutro-to-zrobie/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `czas-przyszly-dk`, `rejestr-formalny`, `czas-przyszly-bede`, `przyimki-czasu`
 - `pl-a2-58-jutro-to-zrobie/hw` (§🏠 7. Praca domowa): h1 «1. Wynik czy proces?» → `czas-przyszly-dk`, `czas-przyszly-bede` · h2 «2. Wpisz formę» → `czas-przyszly-dk` · h3 «3. Popraw błąd» → `czas-przyszly-dk`
 
-### pl-a2-58a-jesli-zdaze — Jeśli zdążę… (A2, №15)
+### pl-a2-58a-jesli-zdaze — Jeśli zdążę… (A2, №20)
 - `pl-a2-58a-jesli-zdaze/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Wybierz formę» → `jesli-przyszly`
 - `pl-a2-58a-jesli-zdaze/grammar?blocks=g1,g2,g3` (§🧩 3. Gramatyka: jeśli + czas przyszły): g1 «1. Konkretna przyszłość czy ogólna zasada?» → `jesli-przyszly` · g2 «2. Wybierz formę» → `jesli-przyszly` · g3 «3. Nowe zdania — wpisz czas przyszły» → `jesli-przyszly`
 - `pl-a2-58a-jesli-zdaze/grammar?blocks=g4` (§🧩 3. Gramatyka: jeśli + czas przyszły): g4 «4. Popraw: będę zrobić?» → `jesli-przyszly`
@@ -1468,7 +1578,7 @@
 - `pl-a2-58a-jesli-zdaze/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`, `jesli-przyszly`
 - `pl-a2-58a-jesli-zdaze/hw` (§🏠 7. Praca domowa): h1 «1. Weekend pani Danuty» → `jesli-przyszly` · h2 «2. Wpisz formę» → `jesli-przyszly` · h3 «3. Kiedy, jeśli czy czy?» → `jesli-przyszly` · h4 «4. Popraw błąd» → `jesli-przyszly` · h5 «5. Będę zrobić? Nie!» → `jesli-przyszly`
 
-### pl-a2-59-kiedy-zanim-po-tym-jak — Kiedy, zanim, po tym jak (A2, №16)
+### pl-a2-59-kiedy-zanim-po-tym-jak — Kiedy, zanim, po tym jak (A2, №21)
 - `pl-a2-59-kiedy-zanim-po-tym-jak/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Kiedy, zanim, po…» → `zdania-czasowe`, `przyimki-czasu`
 - `pl-a2-59-kiedy-zanim-po-tym-jak/grammar?blocks=g1,g2` (§🧩 3. Gramatyka: kiedy, zanim, po tym, jak): g1 «1. Połącz zdania» → `zdania-czasowe` · g2 «2. Które słowo?» → `zdania-czasowe`
 - `pl-a2-59-kiedy-zanim-po-tym-jak/grammar?blocks=g3` (§🧩 3. Gramatyka: kiedy, zanim, po tym, jak): g3 «3. Jaki czas po kiedy?» → `zdania-czasowe`, `czas-przyszly-dk`
@@ -1478,7 +1588,7 @@
 - `pl-a2-59-kiedy-zanim-po-tym-jak/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `zdania-czasowe`, `przyimki-czasu`, `rejestr-formalny`
 - `pl-a2-59-kiedy-zanim-po-tym-jak/hw` (§🏠 7. Praca domowa): h1 «1. Wpisz słowo» → `zdania-czasowe`, `przyimki-czasu` · h2 «2. Jaki czas?» → `czas-przyszly-dk`, `zdania-czasowe` · h3 «3. Popraw błąd» → `zdania-czasowe`, `przyimki-czasu`
 
-### pl-a2-60-wspomnienia — Wspomnienia (A2, №17)
+### pl-a2-60-wspomnienia — Wspomnienia (A2, №22)
 - `pl-a2-60-wspomnienia/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Wybierz formę» → `miejscownik-pelny`
 - `pl-a2-60-wspomnienia/grammar?blocks=g2` (§🧩 3. Gramatyka: w kuchni, o babci, we Lwowie): g2 «2. Gdzie? O kim? O czym?» → `miejscownik-pelny`, `miejscownik-miejsce`
 - `pl-a2-60-wspomnienia/grammar?blocks=g6` (§🧩 3. Gramatyka: w kuchni, o babci, we Lwowie): g6 «6. Wyjątki: w domu, w lesie, we Lwowie» → `miejscownik-pelny`
@@ -1489,17 +1599,17 @@
 - `pl-a2-60-wspomnienia/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-a2-60-wspomnienia/hw` (§🏠 7. Praca domowa): h1 «1. Gdzie?» → `miejscownik-pelny` · h2 «2. Miejscownik czy biernik?» → `miejscownik-pelny` · h3 «3. Popraw błąd» → `miejscownik-pelny`, `aspekt-przeszly`, `miejscownik-miejsce` · h4 «4. Gdzie? O kim? O czym?» → `miejscownik-pelny` · h5 «5. Popraw błąd» → `miejscownik-pelny`
 
-### pl-a2-61-powtorka-opowiadam — Powtórka: opowiadam (A2, №18)
+### pl-a2-61-powtorka-opowiadam — Powtórka: opowiadam (A2, №23)
 - `pl-a2-61-powtorka-opowiadam/grammar?blocks=g1-g3` (§🗺️ 3. Mapa modułu „Opowiadam”): g1 «1. Wybierz formę» → `aspekt-przeszly`, `zdania-czasowe`, `czas-przyszly-dk`, `miejscownik-pelny` · g2 «2. Wpisz formę» → `aspekt-przeszly`, `zdania-czasowe`, `miejscownik-pelny` · g3 «3. Popraw błąd» → `czas-przyszly-dk`, `zdania-czasowe`, `aspekt-przeszly`, `miejscownik-pelny`
 - `pl-a2-61-powtorka-opowiadam/grammar?blocks=g4` (§🗺️ 3. Mapa modułu „Opowiadam”): g4 «4. Ułóż zdanie» → `miejscownik-pelny`, `czas-przyszly-dk`, `aspekt-przeszly`, `zdania-czasowe`
 - `pl-a2-61-powtorka-opowiadam/grammar?blocks=el1-el2` (§⏱️ 4. Speaking marathon): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-a2-61-powtorka-opowiadam/hw` (§🏠 6. Praca domowa): h1 «1. Wpisz formę» → `czas-przyszly-dk`, `miejscownik-pelny`, `zdania-czasowe`, `aspekt-przeszly` · h2 «2. Popraw błąd» → `miejscownik-pelny`, `aspekt-przeszly`, `czas-przyszly-dk`, `zdania-czasowe`
 
-### pl-a2-62-kontrolna-opowiadam — Kontrolna: opowiadam (A2, №19)
+### pl-a2-62-kontrolna-opowiadam — Kontrolna: opowiadam (A2, №24)
 - `pl-a2-62-kontrolna-opowiadam/grammar?blocks=g1-g2` (§📝 1. Test): g1 «Część A. Gramatyka» → `aspekt-przeszly`, `zdania-czasowe`, `miejscownik-pelny`, `czas-przyszly-dk`
 - `pl-a2-62-kontrolna-opowiadam/hw` (§🏠 4. Praca domowa): h1 «1. Typowe błędy: wybierz» → `aspekt-przeszly`, `zdania-czasowe`, `miejscownik-pelny`, `czas-przyszly-dk` · h2 «2. Popraw błąd» → `miejscownik-pelny`, `aspekt-przeszly`, `czas-przyszly-dk`, `zdania-czasowe`
 
-### pl-a2-63-znam-go-widze-ja — Znam go, widzę ją (A2, №20)
+### pl-a2-63-znam-go-widze-ja — Znam go, widzę ją (A2, №25)
 - `pl-a2-63-znam-go-widze-ja/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Wybierz formę» → `biernik-osobowy`, `zaimki-osobowe-przypadki`
 - `pl-a2-63-znam-go-widze-ja/grammar?blocks=g2` (§🧩 3. Gramatyka: mam brata, znam nowego kolegę): g2 «2. Kogo? Co?» → `biernik-osobowy`, `biernik-rzeczownik`
 - `pl-a2-63-znam-go-widze-ja/grammar?blocks=g3` (§🧩 3. Gramatyka: mam brata, znam nowego kolegę): g3 «3. Przymiotnik i zaimek: -ego» → `biernik-osobowy`, `biernik-rzeczownik`
@@ -1511,7 +1621,7 @@
 - `pl-a2-63-znam-go-widze-ja/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-a2-63-znam-go-widze-ja/hw` (§🏠 7. Praca domowa): h1 «1. Kogo? Co?» → `biernik-osobowy`, `biernik-rzeczownik` · h2 «2. Osoba czy rzecz?» → `biernik-osobowy`, `biernik-rzeczownik` · h3 «3. Popraw błąd» → `biernik-osobowy`, `zaimki-osobowe-przypadki` · h4 «4. Kogo masz? Kogo znasz?» → `biernik-osobowy` · h5 «5. Popraw błąd» → `biernik-osobowy`, `zaimki-osobowe-przypadki`
 
-### pl-a2-64-jak-wyglada — Jak wygląda? (A2, №21)
+### pl-a2-64-jak-wyglada — Jak wygląda? (A2, №26)
 - `pl-a2-64-jak-wyglada/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Wybierz formę» → `przymiotnik-przypadki`
 - `pl-a2-64-jak-wyglada/grammar?blocks=g2` (§🧩 3. Gramatyka: bez ciepłego szalika, w szarym pła): g2 «2. Jaki? Jakiego? Jakim?» → `przymiotnik-przypadki`
 - `pl-a2-64-jak-wyglada/grammar?blocks=g6` (§🧩 3. Gramatyka: bez ciepłego szalika, w szarym pła): g6 «6. Etui, sweter, kieszeń, spodnie» → `przymiotnik-przypadki`
@@ -1522,19 +1632,7 @@
 - `pl-a2-64-jak-wyglada/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-a2-64-jak-wyglada/hw` (§🏠 7. Praca domowa): h1 «1. Przymiotnik i rzeczownik» → `przymiotnik-przypadki` · h2 «2. Wybierz formę» → `przymiotnik-przypadki` · h3 «3. Popraw błąd» → `przymiotnik-przypadki`, `narzednik-pelny` · h4 «4. Wybierz formę przymiotnika» → `przymiotnik-przypadki` · h5 «5. Popraw błąd» → `przymiotnik-przypadki`
 
-### pl-a2-64a-kogo-z-kim — Kogo? Z kim? Biernik i narzędnik (A2, №22)
-- `pl-a2-64a-kogo-z-kim/grammar?blocks=g1-g2` (§🧩 4. Biernik: formy): g1 «1. Biernik: wybierz formę» → `biernik-przymiotnik`, `biernik-rzeczownik`, `biernik-osobowy` · g2 «2. Biernik: wpisz formę» → `biernik-osobowy`, `biernik-rzeczownik`, `biernik-przymiotnik`
-- `pl-a2-64a-kogo-z-kim/grammar?blocks=g3` (§🧩 4. Biernik: formy): g3 «3. Wyjątki: tata, kolega, pani, w tenisa» → `biernik-osobowy`, `biernik-rzeczownik`
-- `pl-a2-64a-kogo-z-kim/grammar?blocks=g4` (§🧭 5. Biernik: kiedy?): g4 «4. Biernik: kiedy?» → `biernik-rzeczownik`, `przyimki-czasu`, `przeczenie-dopelniacz`
-- `pl-a2-64a-kogo-z-kim/grammar?blocks=g5-g6` (§🧩 6. Narzędnik: formy): g5 «5. Narzędnik: wybierz formę» → `narzednik-zawod-z`, `narzednik-pelny` · g6 «6. Narzędnik: wpisz formę» → `narzednik-zawod-z`, `narzednik-pelny`
-- `pl-a2-64a-kogo-z-kim/grammar?blocks=g7` (§🧩 6. Narzędnik: formy): g7 «7. Wyjątki: z tatą, z kolegą» → `narzednik-zawod-z`, `narzednik-pelny`
-- `pl-a2-64a-kogo-z-kim/grammar?blocks=g8` (§🧭 7. Narzędnik: kiedy?): g8 «8. Narzędnik: kiedy?» → `narzednik-zawod-z`, `narzednik-pelny`
-- `pl-a2-64a-kogo-z-kim/grammar?blocks=g9-g10` (§🔄 8. Biernik czy narzędnik?): g9 «9. Biernik czy narzędnik?» → `przyimki-kierunku`, `narzednik-pelny`, `biernik-osobowy`, `narzednik-zawod-z`, `biernik-rzeczownik`, `biernik-przymiotnik` · g10 «10. Popraw błąd» → `biernik-rzeczownik`, `narzednik-zawod-z`, `narzednik-pelny`, `przyimki-kierunku`, `biernik-osobowy`
-- `pl-a2-64a-kogo-z-kim/grammar?blocks=gz` (§🔄 8. Biernik czy narzędnik?): gz «Ćwiczenie zbiorcze: biernik i narzędnik razem» → `narzednik-zawod-z`, `biernik-rzeczownik`, `przyimki-kierunku`, `biernik-przymiotnik`, `narzednik-pelny`, `biernik-osobowy`
-- `pl-a2-64a-kogo-z-kim/grammar?blocks=el1-el2` (§🎭 9. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
-- `pl-a2-64a-kogo-z-kim/hw` (§🏠 11. Praca domowa): h1 «1. Biernik» → `biernik-osobowy`, `biernik-przymiotnik`, `biernik-rzeczownik` · h2 «2. Narzędnik» → `narzednik-pelny`, `narzednik-zawod-z` · h3 «3. Biernik czy narzędnik?» → `przyimki-kierunku`, `biernik-rzeczownik`, `narzednik-pelny` · h4 «4. Popraw błąd» → `narzednik-zawod-z`, `biernik-rzeczownik`, `narzednik-pelny`
-
-### pl-a2-65-zdrowy-styl-zycia — Zdrowy styl życia (A2, №23)
+### pl-a2-65-zdrowy-styl-zycia — Zdrowy styl życia (A2, №27)
 - `pl-a2-65-zdrowy-styl-zycia/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Rady z kartki» → `rozkaznik-pelny`
 - `pl-a2-65-zdrowy-styl-zycia/grammar?blocks=g3` (§🧩 3. Gramatyka: rób, czekajcie, chodźmy): g3 «3. Zbuduj formę» → `rozkaznik-podstawowy`
 - `pl-a2-65-zdrowy-styl-zycia/grammar?blocks=g7` (§🧩 3. Gramatyka: rób, czekajcie, chodźmy): g7 «7. Bądź, miej, jedz, weź, daj, idź» → `rozkaznik-pelny`
@@ -1547,7 +1645,7 @@
 - `pl-a2-65-zdrowy-styl-zycia/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-a2-65-zdrowy-styl-zycia/hw` (§🏠 7. Praca domowa): h1 «1. Wpisz formę rozkazującą» → `rozkaznik-pelny` · h3 «3. Co powiesz w tej sytuacji?» → `rozkaznik-pelny` · h4 «4. Ty, wy, my, proszę, niech» → `rozkaznik-pelny` · h5 «5. Popraw błąd» → `rozkaznik-pelny`
 
-### pl-a2-66-co-powinnam-zrobic — Co powinnam zrobić? (A2, №24)
+### pl-a2-66-co-powinnam-zrobic — Co powinnam zrobić? (A2, №28)
 - `pl-a2-66-co-powinnam-zrobic/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Rada, obowiązek czy zakaz?» → `modalne-obowiazek`
 - `pl-a2-66-co-powinnam-zrobic/grammar?blocks=g3` (§🧩 3. Gramatyka: powinienem, powinnaś, powinni): g3 «3. Powinienem czy powinnam?» → `modalne-obowiazek`
 - `pl-a2-66-co-powinnam-zrobic/grammar?blocks=g7` (§🧩 3. Gramatyka: powinienem, powinnaś, powinni): g7 «7. Kto powinien?» → `modalne-obowiazek`
@@ -1559,7 +1657,7 @@
 - `pl-a2-66-co-powinnam-zrobic/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-a2-66-co-powinnam-zrobic/hw` (§🏠 7. Praca domowa): h1 «1. Forma czasownika powinien» → `modalne-obowiazek` · h2 «2. Trzeba, nie wolno, nie musisz czy warto» → `modalne-obowiazek` · h3 «3. Daj radę» → `modalne-obowiazek` · h4 «4. Powinien, nie wolno, nie musisz, warto» → `modalne-obowiazek` · h5 «5. Popraw błąd» → `modalne-obowiazek`
 
-### pl-a2-67-jest-mi-zimno — Jest mi zimno (A2, №25)
+### pl-a2-67-jest-mi-zimno — Jest mi zimno (A2, №29)
 - `pl-a2-67-jest-mi-zimno/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Wybierz formę» → `celownik-osoby`, `celownik-bezosobowe`
 - `pl-a2-67-jest-mi-zimno/grammar?blocks=g2` (§🧩 3. Gramatyka: komu? — mamie, bratu, mojej mamie): g2 «2. Komu?» → `celownik-osoby`
 - `pl-a2-67-jest-mi-zimno/grammar?blocks=g6` (§🧩 3. Gramatyka: komu? — mamie, bratu, mojej mamie): g6 «6. Bratu, tacie, koledze» → `celownik-osoby`
@@ -1570,17 +1668,17 @@
 - `pl-a2-67-jest-mi-zimno/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-a2-67-jest-mi-zimno/hw` (§🏠 7. Praca domowa): h1 «1. Komu?» → `celownik-osoby` · h2 «2. Wybierz formę» → `celownik-bezosobowe`, `celownik-osoby` · h3 «3. Popraw błąd» → `celownik-bezosobowe`, `celownik-osoby` · h4 «4. Komu? Jak się czujesz?» → `celownik-osoby` · h5 «5. Popraw błąd» → `celownik-bezosobowe`, `celownik-osoby`
 
-### pl-a2-68-powtorka-ludzie-i-zdrowie — Powtórka: ludzie i zdrowie (A2, №26)
+### pl-a2-68-powtorka-ludzie-i-zdrowie — Powtórka: ludzie i zdrowie (A2, №30)
 - `pl-a2-68-powtorka-ludzie-i-zdrowie/grammar?blocks=g1-g3` (§🗺️ 3. Mapa modułu „Mama w Krakowie”): g1 «1. Kogo? Jaki?» → `biernik-osobowy`, `przymiotnik-przypadki` · g2 «2. Rada, zakaz, prośba» → `rozkaznik-pelny`, `modalne-obowiazek` · g3 «3. Komu? Jest mi zimno» → `celownik-osoby`, `celownik-bezosobowe`
 - `pl-a2-68-powtorka-ludzie-i-zdrowie/grammar?blocks=g4` (§🗺️ 3. Mapa modułu „Mama w Krakowie”): g4 «4. Popraw błąd» → `biernik-osobowy`, `przymiotnik-przypadki`, `modalne-obowiazek`, `celownik-osoby`, `rozkaznik-pelny`
 - `pl-a2-68-powtorka-ludzie-i-zdrowie/grammar?blocks=el1-el2` (§⏱️ 4. Speaking marathon): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-a2-68-powtorka-ludzie-i-zdrowie/hw` (§🏠 6. Praca domowa): h1 «1. Wpisz dobrą formę» → `celownik-osoby`, `przymiotnik-przypadki`, `biernik-osobowy`, `rozkaznik-pelny`, `celownik-bezosobowe`, `modalne-obowiazek` · h2 «2. Popraw błąd» → `celownik-osoby`, `przymiotnik-przypadki`, `modalne-obowiazek`, `biernik-osobowy`
 
-### pl-a2-69-kontrolna-ludzie-i-zdrowie — Kontrolna: ludzie i zdrowie (A2, №27)
+### pl-a2-69-kontrolna-ludzie-i-zdrowie — Kontrolna: ludzie i zdrowie (A2, №31)
 - `pl-a2-69-kontrolna-ludzie-i-zdrowie/grammar?blocks=g1-g2` (§📝 1. Test): g1 «Część A. Gramatyka» → `biernik-osobowy`, `przymiotnik-przypadki`, `rozkaznik-pelny`, `modalne-obowiazek`, `celownik-osoby`, `celownik-bezosobowe`
 - `pl-a2-69-kontrolna-ludzie-i-zdrowie/hw` (§🏠 4. Praca domowa): h1 «1. Typowe błędy: wybierz» → `biernik-osobowy`, `przymiotnik-przypadki`, `rozkaznik-pelny`, `modalne-obowiazek`, `celownik-osoby`, `celownik-bezosobowe`, `zaimki-osobowe-przypadki` · h2 «2. Popraw błąd» → `biernik-osobowy`, `przymiotnik-przypadki`, `rozkaznik-pelny`, `modalne-obowiazek`, `celownik-bezosobowe`
 
-### pl-a2-mow-05-mieszkanie — Szukam mieszkania! Dom, pokoje i okolica (A2, №28)
+### pl-a2-mow-05-mieszkanie — Szukam mieszkania! Dom, pokoje i okolica (A2, №32)
 - `pl-a2-mow-05-mieszkanie/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Ogłoszenia. Wybierz formę» → `miejscownik-miejsce`, `narzednik-pelny`, `dopelniacz-przyimki`
 - `pl-a2-mow-05-mieszkanie/grammar?blocks=g2` (§🧩 3. Gramatyka: w kuchni, na balkonie, w dużym pok): g2 «2. Gdzie to jest? Miejscownik» → `miejscownik-miejsce`
 - `pl-a2-mow-05-mieszkanie/grammar?blocks=g6` (§🧩 3. Gramatyka: w kuchni, na balkonie, w dużym pok): g6 «6. W domu, w mieście, w ogrodzie, w centrum» → `miejscownik-miejsce`
@@ -1592,7 +1690,7 @@
 - `pl-a2-mow-05-mieszkanie/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-a2-mow-05-mieszkanie/hw` (§🏠 7. Praca domowa): h1 «1. Gdzie to jest?» → `miejscownik-miejsce`, `przymiotnik-przypadki` · h2 «2. Ułóż zdania» → `narzednik-pelny`, `dopelniacz-przyimki`, `celownik-bezosobowe`, `przymiotnik-przypadki` · h3 «3. Wiadomość od Oli» → `miejscownik-miejsce`, `przymiotnik-przypadki`, `przeczenie-dopelniacz`, `narzednik-pelny` · h4 «4. Gdzie? Obok czego? Pod czym?» → `miejscownik-miejsce` · h5 «5. Popraw błąd» → `narzednik-pelny`, `przymiotnik-przypadki`, `przyimki-kierunku`, `celownik-bezosobowe`
 
-### pl-a2-mow-05-mieszkanie-ru — Szukam mieszkania! Dom, pokoje i okolica · RU (A2, №28)
+### pl-a2-mow-05-mieszkanie-ru — Szukam mieszkania! Dom, pokoje i okolica · RU (A2, №32)
 - `pl-a2-mow-05-mieszkanie-ru/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Ogłoszenia. Wybierz formę» → `miejscownik-miejsce`, `narzednik-pelny`, `dopelniacz-przyimki`
 - `pl-a2-mow-05-mieszkanie-ru/grammar?blocks=g2` (§🧩 3. Gramatyka: w kuchni, na balkonie, w dużym pok): g2 «2. Gdzie to jest? Miejscownik» → `miejscownik-miejsce`
 - `pl-a2-mow-05-mieszkanie-ru/grammar?blocks=g6` (§🧩 3. Gramatyka: w kuchni, na balkonie, w dużym pok): g6 «6. W domu, w mieście, w ogrodzie, w centrum» → `miejscownik-miejsce`
@@ -1604,7 +1702,7 @@
 - `pl-a2-mow-05-mieszkanie-ru/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-a2-mow-05-mieszkanie-ru/hw` (§🏠 7. Praca domowa): h1 «1. Gdzie to jest?» → `miejscownik-miejsce`, `przymiotnik-przypadki` · h2 «2. Ułóż zdania» → `narzednik-pelny`, `dopelniacz-przyimki`, `celownik-bezosobowe`, `przymiotnik-przypadki` · h3 «3. Wiadomość od Oli» → `miejscownik-miejsce`, `przymiotnik-przypadki`, `przeczenie-dopelniacz`, `narzednik-pelny` · h4 «4. Gdzie? Obok czego? Pod czym?» → `miejscownik-miejsce` · h5 «5. Popraw błąd» → `narzednik-pelny`, `przymiotnik-przypadki`, `przyimki-kierunku`, `celownik-bezosobowe`
 
-### pl-a2-mow-06-uslugi — Muszę wysłać paczkę! Poczta, bank i naprawy (A2, №29)
+### pl-a2-mow-06-uslugi — Muszę wysłać paczkę! Poczta, bank i naprawy (A2, №33)
 - `pl-a2-mow-06-uslugi/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Wybierz formę» → `przyimki-kierunku`, `czas-przeszly`, `warunkowy-prosby`
 - `pl-a2-mow-06-uslugi/grammar?blocks=g2` (§🧩 3. Gramatyka: na poczcie, u fryzjera, do banku): g2 «2. Gdzie? Dokąd? U kogo?» → `przyimki-kierunku`
 - `pl-a2-mow-06-uslugi/grammar?blocks=g7` (§🧩 3. Gramatyka: na poczcie, u fryzjera, do banku): g7 «7. Do serwisu, z pralni; muszę, trzeba, można» → `przyimki-kierunku`
@@ -1616,7 +1714,7 @@
 - `pl-a2-mow-06-uslugi/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-a2-mow-06-uslugi/hw` (§🏠 7. Praca domowa): h1 «1. Gdzie? Dokąd? U kogo?» → `przyimki-kierunku` · h2 «2. Wpisz formę» → `czas-przeszly` · h3 «3. E-mail do sklepu» → `celownik-osoby`, `czas-przeszly` · h4 «4. Gdzie? Co się zepsuło?» → `przyimki-kierunku` · h5 «5. Popraw błąd» → `przyimki-kierunku`, `czas-przeszly`, `celownik-osoby`, `warunkowy-prosby`
 
-### pl-a2-mow-06-uslugi-ru — Muszę wysłać paczkę! Poczta, bank i naprawy · RU (A2, №29)
+### pl-a2-mow-06-uslugi-ru — Muszę wysłać paczkę! Poczta, bank i naprawy · RU (A2, №33)
 - `pl-a2-mow-06-uslugi-ru/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Wybierz formę» → `przyimki-kierunku`, `czas-przeszly`, `warunkowy-prosby`
 - `pl-a2-mow-06-uslugi-ru/grammar?blocks=g2` (§🧩 3. Gramatyka: na poczcie, u fryzjera, do banku): g2 «2. Gdzie? Dokąd? U kogo?» → `przyimki-kierunku`
 - `pl-a2-mow-06-uslugi-ru/grammar?blocks=g7` (§🧩 3. Gramatyka: na poczcie, u fryzjera, do banku): g7 «7. Do serwisu, z pralni; muszę, trzeba, można» → `przyimki-kierunku`
@@ -1628,7 +1726,7 @@
 - `pl-a2-mow-06-uslugi-ru/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-a2-mow-06-uslugi-ru/hw` (§🏠 7. Praca domowa): h1 «1. Gdzie? Dokąd? U kogo?» → `przyimki-kierunku` · h2 «2. Wpisz formę» → `czas-przeszly` · h3 «3. E-mail do sklepu» → `celownik-osoby`, `czas-przeszly` · h4 «4. Gdzie? Co się zepsuło?» → `przyimki-kierunku` · h5 «5. Popraw błąd» → `przyimki-kierunku`, `czas-przeszly`, `celownik-osoby`, `warunkowy-prosby`
 
-### pl-a2-71a-chcielibysmy-moglbys — Chcielibyśmy, mógłbyś (A2, №30)
+### pl-a2-71a-chcielibysmy-moglbys — Chcielibyśmy, mógłbyś (A2, №34)
 - `pl-a2-71a-chcielibysmy-moglbys/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Wybierz formę» → `warunkowy-prosby`
 - `pl-a2-71a-chcielibysmy-moglbys/grammar?blocks=g1,g2,g3` (§🧩 3. Gramatyka: tryb przypuszczający — formy): g1 «1. Kto to mówi?» → `warunkowy-prosby` · g2 «2. Wybierz formę» → `warunkowy-prosby` · g3 «3. Zrób formę sam / sama» → `warunkowy-prosby`
 - `pl-a2-71a-chcielibysmy-moglbys/grammar?blocks=g4` (§🧩 3. Gramatyka: tryb przypuszczający — formy): g4 «4. Popraw: razem czy osobno?» → `warunkowy-prosby`
@@ -1638,7 +1736,7 @@
 - `pl-a2-71a-chcielibysmy-moglbys/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `warunkowy-prosby`, `rejestr-formalny`
 - `pl-a2-71a-chcielibysmy-moglbys/hw` (§🏠 7. Praca domowa): h1 «1. Prośby w biurze» → `warunkowy-prosby` · h2 «2. Zrób formę» → `warunkowy-prosby` · h3 «3. Do kogo?» → `warunkowy-prosby` · h4 «4. Popraw błąd» → `warunkowy-prosby` · h5 «5. Razem, nie osobno» → `warunkowy-prosby`
 
-### pl-a2-72-rezerwacja-ile-osob-ile-nocy — Rezerwacja: ile osób, ile nocy (A2, №31)
+### pl-a2-72-rezerwacja-ile-osob-ile-nocy — Rezerwacja: ile osób, ile nocy (A2, №35)
 - `pl-a2-72-rezerwacja-ile-osob-ile-nocy/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Wybierz formę» → `mnoga-przypadki`, `liczebnik-rzeczownik`
 - `pl-a2-72-rezerwacja-ile-osob-ile-nocy/grammar?blocks=g6` (§🧩 3. Gramatyka: w pokojach, z biletami, pięć nocy): g6 «6. Gościom, z biletami, w pokojach» → `mnoga-przypadki`
 - `pl-a2-72-rezerwacja-ile-osob-ile-nocy/grammar?blocks=g2` (§🧩 3. Gramatyka: w pokojach, z biletami, pięć nocy): g2 «2. Ile?» → `mnoga-przypadki`, `liczebnik-rzeczownik`
@@ -1650,7 +1748,7 @@
 - `pl-a2-72-rezerwacja-ile-osob-ile-nocy/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-a2-72-rezerwacja-ile-osob-ile-nocy/hw` (§🏠 7. Praca domowa): h1 «1. Wpisz formę liczby mnogiej» → `mnoga-przypadki` · h2 «2. Wybierz formę» → `mnoga-przypadki`, `liczebnik-rzeczownik` · h3 «3. Popraw błąd» → `mnoga-przypadki`, `liczebnik-rzeczownik` · h4 «4. Ile? Z kim? Gdzie?» → `mnoga-przypadki` · h5 «5. Popraw błąd» → `liczebnik-rzeczownik`, `mnoga-przypadki`
 
-### pl-a2-72a-dwoch-kolegow-dwoje-dzieci — Dwóch kolegów, dwoje dzieci (A2, №32)
+### pl-a2-72a-dwoch-kolegow-dwoje-dzieci — Dwóch kolegów, dwoje dzieci (A2, №36)
 - `pl-a2-72a-dwoch-kolegow-dwoje-dzieci/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Wybierz formę» → `liczebniki-meskoosobowe`
 - `pl-a2-72a-dwoch-kolegow-dwoje-dzieci/grammar?blocks=g1,g2,g3` (§🧩 3. Gramatyka: dwaj koledzy, dwóch kolegów, pięci): g1 «1. Dwaj, dwie, dwa czy dwoje?» → `liczebniki-meskoosobowe` · g2 «2. Wybierz formę» → `liczebniki-meskoosobowe` · g3 «3. Napisz liczebnik słowami» → `liczebniki-meskoosobowe`
 - `pl-a2-72a-dwoch-kolegow-dwoje-dzieci/grammar?blocks=g4` (§🧩 3. Gramatyka: dwaj koledzy, dwóch kolegów, pięci): g4 «4. Popraw: mężczyźni, kobiety, dzieci» → `liczebniki-meskoosobowe`
@@ -1660,7 +1758,7 @@
 - `pl-a2-72a-dwoch-kolegow-dwoje-dzieci/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `liczebniki-meskoosobowe`, `rejestr-formalny`, `liczebnik-rzeczownik`
 - `pl-a2-72a-dwoch-kolegow-dwoje-dzieci/hw` (§🏠 7. Praca domowa): h1 «1. Rodzina Tomka» → `liczebniki-meskoosobowe` · h2 «2. Napisz słowami» → `liczebniki-meskoosobowe` · h3 «3. Wybierz formę» → `liczebniki-meskoosobowe` · h4 «4. Popraw błąd» → `liczebniki-meskoosobowe` · h5 «5. Dwoje, dwaj czy dwie?» → `liczebniki-meskoosobowe`
 
-### pl-a2-73-przyjechal-wyszedl — Przyjechał, wyszedł (A2, №33)
+### pl-a2-73-przyjechal-wyszedl — Przyjechał, wyszedł (A2, №37)
 - `pl-a2-73-przyjechal-wyszedl/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Wybierz czasownik» → `isc-jechac-przedrostki`, `aspekt-przeszly`
 - `pl-a2-73-przyjechal-wyszedl/grammar?blocks=g2` (§🧩 3. Gramatyka: wyjść, przejść, dojechać — przedro): g2 «2. Który przedrostek?» → `isc-jechac-przedrostki`
 - `pl-a2-73-przyjechal-wyszedl/grammar?blocks=g6` (§🧩 3. Gramatyka: wyjść, przejść, dojechać — przedro): g6 «6. Do, z czy przez?» → `isc-jechac-przedrostki`
@@ -1671,7 +1769,7 @@
 - `pl-a2-73-przyjechal-wyszedl/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-a2-73-przyjechal-wyszedl/hw` (§🏠 7. Praca domowa): h1 «1. Wpisz formę» → `aspekt-przeszly`, `isc-jechac-przedrostki`, `czas-przyszly-dk` · h2 «2. Wybierz czasownik» → `isc-jechac-przedrostki` · h3 «3. Popraw błąd» → `isc-jechac-przedrostki`, `przyimki-kierunku`, `aspekt-przeszly` · h4 «4. Wybierz formę» → `isc-jechac-przedrostki` · h5 «5. Popraw błąd» → `przyimki-kierunku`, `isc-jechac-przedrostki`, `aspekt-przeszly`
 
-### pl-a2-74-miejsce-ktore-lubie — Miejsce, które lubię (A2, №34)
+### pl-a2-74-miejsce-ktore-lubie — Miejsce, które lubię (A2, №38)
 - `pl-a2-74-miejsce-ktore-lubie/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Wybierz formę» → `ktory-podstawy`
 - `pl-a2-74-miejsce-ktore-lubie/grammar?blocks=g2` (§🧩 3. Gramatyka: który, która, które — kto? kogo?): g2 «2. Który, która czy które?» → `ktory-podstawy`
 - `pl-a2-74-miejsce-ktore-lubie/grammar?blocks=g3` (§🧩 3. Gramatyka: który, która, które — kto? kogo?): g3 «3. Połącz dwa zdania» → `ktory-podstawy`
@@ -1682,17 +1780,17 @@
 - `pl-a2-74-miejsce-ktore-lubie/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-a2-74-miejsce-ktore-lubie/hw` (§🏠 7. Praca domowa): h1 «1. Wpisz formę» → `ktory-podstawy` · h2 «2. Wybierz formę» → `ktory-podstawy`, `miejscownik-pelny` · h3 «3. Popraw błąd» → `ktory-podstawy` · h4 «4. Który, która, które, w którym» → `ktory-podstawy`, `miejscownik-pelny` · h5 «5. Popraw błąd» → `ktory-podstawy`, `miejscownik-pelny`
 
-### pl-a2-75-powtorka-podroze — Powtórka: podróże (A2, №35)
-- `pl-a2-75-powtorka-podroze/grammar?blocks=g1-g3` (§🗺️ 3. Mapa modułu „Miasto i podróże”): g1 «1. Dokąd i jak? (lekcje 28 i 33)» → `przyimki-kierunku`, `isc-jechac-przedrostki` · g2 «2. Grzecznie i w liczbie mnogiej (lekcje 29 i» → `warunkowy-prosby`, `mnoga-przypadki` · g3 «3. Który? (lekcja 34)» → `ktory-podstawy`
+### pl-a2-75-powtorka-podroze — Powtórka: podróże (A2, №39)
+- `pl-a2-75-powtorka-podroze/grammar?blocks=g1-g3` (§🗺️ 3. Mapa modułu „Miasto i podróże”): g1 «1. Dokąd i jak? (lekcje 32 i 37)» → `przyimki-kierunku`, `isc-jechac-przedrostki` · g2 «2. Grzecznie i w liczbie mnogiej (lekcje 33 i» → `warunkowy-prosby`, `mnoga-przypadki` · g3 «3. Który? (lekcja 38)» → `ktory-podstawy`
 - `pl-a2-75-powtorka-podroze/grammar?blocks=g4` (§🗺️ 3. Mapa modułu „Miasto i podróże”): g4 «4. Popraw błąd» → `przyimki-kierunku`, `isc-jechac-przedrostki`, `liczebnik-rzeczownik`, `warunkowy-prosby`, `ktory-podstawy`
 - `pl-a2-75-powtorka-podroze/grammar?blocks=el1-el2` (§⏱️ 4. Speaking marathon): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-a2-75-powtorka-podroze/hw` (§🏠 6. Praca domowa): h1 «1. Wpisz dobrą formę» → `mnoga-przypadki`, `aspekt-przeszly`, `isc-jechac-przedrostki`, `warunkowy-prosby`, `miejscownik-pelny` · h2 «2. Popraw błąd» → `isc-jechac-przedrostki`, `liczebnik-rzeczownik`, `warunkowy-prosby`, `ktory-podstawy`
 
-### pl-a2-76-kontrolna-podroze — Kontrolna: podróże (A2, №36)
+### pl-a2-76-kontrolna-podroze — Kontrolna: podróże (A2, №40)
 - `pl-a2-76-kontrolna-podroze/grammar?blocks=g1-g2` (§📝 1. Test): g1 «Część A. Gramatyka» → `mnoga-przypadki`, `isc-jechac-przedrostki`, `przyimki-kierunku`, `warunkowy-prosby`, `ktory-podstawy`
 - `pl-a2-76-kontrolna-podroze/hw` (§🏠 4. Praca domowa): h1 «1. Wybierz dobrą formę» → `przyimki-kierunku`, `mnoga-przypadki`, `warunkowy-prosby`, `isc-jechac-przedrostki`, `ktory-podstawy` · h2 «2. Popraw błąd» → `isc-jechac-przedrostki`, `przyimki-kierunku`, `warunkowy-prosby`, `mnoga-przypadki`, `ktory-podstawy`
 
-### pl-a2-77-dlaczego — Dlaczego? (A2, №37)
+### pl-a2-77-dlaczego — Dlaczego? (A2, №41)
 - `pl-a2-77-dlaczego/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Wybierz spójnik» → `zdania-zlozone-ze`
 - `pl-a2-77-dlaczego/grammar?blocks=g2` (§🧩 3. Gramatyka: bo, ponieważ, dlatego, więc): g2 «2. Przyczyna czy skutek?» → `zdania-zlozone-ze`
 - `pl-a2-77-dlaczego/grammar?blocks=g4` (§🧩 3. Gramatyka: bo, ponieważ, dlatego, więc): g4 «4. Ta sama myśl — dwa razy» → `zdania-zlozone-ze`
@@ -1703,7 +1801,7 @@
 - `pl-a2-77-dlaczego/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-a2-77-dlaczego/hw` (§🏠 7. Praca domowa): h1 «1. Wpisz spójnik» → `zdania-zlozone-ze` · h2 «2. Wybierz spójnik» → `zdania-zlozone-ze` · h3 «3. Popraw błąd» → `zdania-zlozone-ze` · h4 «4. Że, bo, dlatego, więc» → `zdania-zlozone-ze` · h5 «5. Popraw błąd» → `zdania-zlozone-ze`
 
-### pl-a2-78-zeby — Żeby… (A2, №38)
+### pl-a2-78-zeby — Żeby… (A2, №42)
 - `pl-a2-78-zeby/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Wybierz formę» → `zdania-celu-zeby`
 - `pl-a2-78-zeby/grammar?blocks=g2` (§🧩 3. Gramatyka: po co? żeby + bezokolicznik): g2 «2. Żeby, bo czy że?» → `zdania-celu-zeby`, `zdania-zlozone-ze`
 - `pl-a2-78-zeby/grammar?blocks=g3` (§🧩 3. Gramatyka: po co? żeby + bezokolicznik): g3 «3. Cel czy przyczyna?» → `zdania-celu-zeby`, `zdania-zlozone-ze`
@@ -1714,7 +1812,7 @@
 - `pl-a2-78-zeby/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-a2-78-zeby/hw` (§🏠 7. Praca domowa): h1 «1. Wpisz spójnik» → `zdania-celu-zeby`, `zdania-zlozone-ze` · h2 «2. Wybierz formę» → `zdania-celu-zeby`, `zdania-zlozone-ze`, `warunkowy-prosby` · h3 «3. Popraw błąd» → `zdania-celu-zeby` · h4 «4. Żeby, po co, prośba» → `zdania-celu-zeby` · h5 «5. Popraw błąd» → `zdania-celu-zeby`
 
-### pl-a2-79-powiedzial-ze — Powiedział, że… (A2, №39)
+### pl-a2-79-powiedzial-ze — Powiedział, że… (A2, №43)
 - `pl-a2-79-powiedzial-ze/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Że, czy, kiedy — i kto mówi?» → `mowa-zalezna-podstawy`
 - `pl-a2-79-powiedzial-ze/grammar?blocks=g2` (§🧩 3. Gramatyka: powiedział, że… · zapytał, czy…): g2 «2. Że, czy czy słowo pytające?» → `mowa-zalezna-podstawy`
 - `pl-a2-79-powiedzial-ze/grammar?blocks=g6` (§🧩 3. Gramatyka: powiedział, że… · zapytał, czy…): g6 «6. Czy, co, kto, dlaczego?» → `mowa-zalezna-podstawy`
@@ -1725,7 +1823,7 @@
 - `pl-a2-79-powiedzial-ze/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-a2-79-powiedzial-ze/hw` (§🏠 7. Praca domowa): h1 «1. Zmień osobę» → `mowa-zalezna-podstawy` · h2 «2. Wybierz formę» → `mowa-zalezna-podstawy` · h3 «3. Popraw błąd» → `mowa-zalezna-podstawy` · h4 «4. Co powiedział? O co zapytał?» → `mowa-zalezna-podstawy` · h5 «5. Popraw błąd» → `mowa-zalezna-podstawy`
 
-### pl-a2-80-ten-tamten-ktos — Ten, tamten, ktoś (A2, №40)
+### pl-a2-80-ten-tamten-ktos — Ten, tamten, ktoś (A2, №44)
 - `pl-a2-80-ten-tamten-ktos/grammar?blocks=g2` (§🧩 3. Gramatyka: ten, ta, to — tamten; w tym, z tą): g2 «2. Ten, ta, to, ci, te — czy tamten?» → `zaimki-wskazujace`
 - `pl-a2-80-ten-tamten-ktos/grammar?blocks=g3` (§🧩 3. Gramatyka: ten, ta, to — tamten; w tym, z tą): g3 «3. Wiadomość Kasi: odmień ten / ta / to» → `zaimki-wskazujace`
 - `pl-a2-80-ten-tamten-ktos/grammar?blocks=g4` (§🧩 4. Gramatyka: ktoś, coś, taki, czyj): g4 «4. Ktoś, coś, taki» → `zaimki-wskazujace`
@@ -1735,7 +1833,7 @@
 - `pl-a2-80-ten-tamten-ktos/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-a2-80-ten-tamten-ktos/hw` (§🏠 7. Praca domowa): h1 «1. List Oleny do mamy» → `zaimki-wskazujace` · h3 «3. Wybierz formę» → `zaimki-wskazujace` · h4 «4. Popraw błąd» → `zaimek-dzierzawczy`, `zaimki-wskazujace` · h5 «5. SMS od Kasi» → `zaimki-wskazujace`, `zaimek-dzierzawczy`
 
-### pl-a2-80a-nikt-nic-nigdy — Nikt, nic, nigdy (A2, №41)
+### pl-a2-80a-nikt-nic-nigdy — Nikt, nic, nigdy (A2, №45)
 - `pl-a2-80a-nikt-nic-nigdy/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Wybierz słowo» → `przeczenie-nikt-nic`
 - `pl-a2-80a-nikt-nic-nigdy/grammar?blocks=g1,g2` (§🧩 3. Gramatyka: nikt nic nie wie): g1 «1. Ktoś → nikt» → `przeczenie-nikt-nic` · g2 «2. Dwa razy „nie”» → `przeczenie-nikt-nic`
 - `pl-a2-80a-nikt-nic-nigdy/grammar?blocks=g3` (§🧩 3. Gramatyka: nikt nic nie wie): g3 «3. Zmień na „nie”» → `przeczenie-nikt-nic`
@@ -1746,7 +1844,7 @@
 - `pl-a2-80a-nikt-nic-nigdy/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `przeczenie-nikt-nic`, `rejestr-formalny`
 - `pl-a2-80a-nikt-nic-nigdy/hw` (§🏠 7. Praca domowa): h1 «1. Zły dzień Kuby» → `przeczenie-nikt-nic` · h2 «2. Wpisz słowo» → `przeczenie-nikt-nic` · h3 «3. Wybierz formę» → `przeczenie-nikt-nic` · h4 «4. Popraw błąd» → `przeczenie-nikt-nic` · h5 «5. Przyimek z przodu» → `przeczenie-nikt-nic`
 
-### pl-a2-80b-przyslowki — Jak? Szybko, dobrze, ciekawie (A2, №42)
+### pl-a2-80b-przyslowki — Jak? Szybko, dobrze, ciekawie (A2, №46)
 - `pl-a2-80b-przyslowki/grammar?blocks=g1,g2` (§🧩 3. Gramatyka: szybki → szybko, ciekawy → ciekawi): g1 «1. -o czy -ie? Rozpoznaj grupę» → `przyslowki` · g2 «2. Jak? Utwórz przysłówek» → `przyslowki`
 - `pl-a2-80b-przyslowki/grammar?blocks=g3` (§🧩 3. Gramatyka: szybki → szybko, ciekawy → ciekawi): g3 «3. Nowe słowa: reguła działa sama» → `przyslowki`
 - `pl-a2-80b-przyslowki/grammar?blocks=g4` (§🧩 3. Gramatyka: szybki → szybko, ciekawy → ciekawi): g4 «4. Wyjątki: zimno, łatwo, źle» → `przyslowki`
@@ -1757,7 +1855,7 @@
 - `pl-a2-80b-przyslowki/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `przyslowki`, `rejestr-formalny`
 - `pl-a2-80b-przyslowki/hw` (§🏠 7. Praca domowa): h1 «1. Mój tydzień» → `przyslowki` · h2 «2. Rada dla nowego kolegi» → `przyslowki` · h3 «3. -o czy -ie?» → `przyslowki` · h4 «4. Popraw błąd» → `przyslowki` · h5 «5. Dobre czy dobrze?» → `przyslowki`
 
-### pl-a2-81-kto-starszy-kto-lepszy — Kto starszy, kto lepszy (A2, №43)
+### pl-a2-81-kto-starszy-kto-lepszy — Kto starszy, kto lepszy (A2, №47)
 - `pl-a2-81-kto-starszy-kto-lepszy/grammar?blocks=g1` (§🧩 3. Gramatyka: ciekawszy, lepszy, najlepszy): g1 «1. Regularne stopniowanie: -szy, -ejszy» → `stopniowanie`
 - `pl-a2-81-kto-starszy-kto-lepszy/grammar?blocks=g2` (§🧩 3. Gramatyka: ciekawszy, lepszy, najlepszy): g2 «2. Nieregularne: dobry, zły, duży, mały, star» → `stopniowanie`
 - `pl-a2-81-kto-starszy-kto-lepszy/grammar?blocks=g7` (§🧩 3. Gramatyka: ciekawszy, lepszy, najlepszy): g7 «7. Naj- i przysłówki» → `stopniowanie`
@@ -1769,18 +1867,18 @@
 - `pl-a2-81-kto-starszy-kto-lepszy/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-a2-81-kto-starszy-kto-lepszy/hw` (§🏠 7. Praca domowa): h1 «1. Stopień wyższy i najwyższy» → `stopniowanie` · h2 «2. Niż czy od?» → `porownania` · h3 «3. Popraw błąd» → `porownania`, `stopniowanie` · h4 «4. Wybierz formę» → `stopniowanie`, `porownania` · h5 «5. Popraw błąd» → `porownania`, `stopniowanie`
 
-### pl-a2-82-powtorka-ludzie-i-opinie — Powtórka: ludzie i opinie (A2, №44)
+### pl-a2-82-powtorka-ludzie-i-opinie — Powtórka: ludzie i opinie (A2, №48)
 - `pl-a2-82-powtorka-ludzie-i-opinie/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Wybierz słowo z e-maila» → `zaimki-wskazujace`, `zdania-zlozone-ze`, `zdania-celu-zeby`, `mowa-zalezna-podstawy`, `stopniowanie`
-- `pl-a2-82-powtorka-ludzie-i-opinie/grammar?blocks=g1-g3` (§🗺️ 3. Mapa modułu „Ludzie i opinie”): g1 «1. Dlaczego? Po co? (lekcje 37 i 38)» → `zdania-zlozone-ze`, `zdania-celu-zeby` · g2 «2. Powiedział, że… Zapytał, czy… (lekcja 39)» → `mowa-zalezna-podstawy` · g3 «3. Ten, ktoś, czyj i stopniowanie (lekcje 40 » → `zaimki-wskazujace`, `stopniowanie`, `porownania`
+- `pl-a2-82-powtorka-ludzie-i-opinie/grammar?blocks=g1-g3` (§🗺️ 3. Mapa modułu „Ludzie i opinie”): g1 «1. Dlaczego? Po co? (lekcje 41 i 42)» → `zdania-zlozone-ze`, `zdania-celu-zeby` · g2 «2. Powiedział, że… Zapytał, czy… (lekcja 43)» → `mowa-zalezna-podstawy` · g3 «3. Ten, ktoś, czyj i stopniowanie (lekcje 44 » → `zaimki-wskazujace`, `stopniowanie`, `porownania`
 - `pl-a2-82-powtorka-ludzie-i-opinie/grammar?blocks=g4` (§🗺️ 3. Mapa modułu „Ludzie i opinie”): g4 «4. Popraw błąd» → `mowa-zalezna-podstawy`, `porownania`, `zdania-celu-zeby`, `stopniowanie`, `zaimki-wskazujace`, `zdania-zlozone-ze`
 - `pl-a2-82-powtorka-ludzie-i-opinie/grammar?blocks=el1-el2` (§⏱️ 4. Speaking marathon): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-a2-82-powtorka-ludzie-i-opinie/hw` (§🏠 6. Praca domowa): h1 «1. Wpisz dobrą formę» → `stopniowanie`, `zaimki-wskazujace`, `mowa-zalezna-podstawy`, `zdania-celu-zeby` · h2 «2. Bo, dlatego, żeby czy że?» → `zdania-zlozone-ze`, `zdania-celu-zeby`, `mowa-zalezna-podstawy`, `porownania` · h3 «3. Popraw błąd» → `stopniowanie`, `mowa-zalezna-podstawy`, `zdania-celu-zeby`, `zaimki-wskazujace`, `porownania`
 
-### pl-a2-83-kontrolna-ludzie-i-opinie — Kontrolna: ludzie i opinie (A2, №45)
+### pl-a2-83-kontrolna-ludzie-i-opinie — Kontrolna: ludzie i opinie (A2, №49)
 - `pl-a2-83-kontrolna-ludzie-i-opinie/grammar?blocks=g1-g2` (§📝 1. Test): g1 «Część A. Gramatyka» → `zdania-zlozone-ze`, `mowa-zalezna-podstawy`, `zdania-celu-zeby`, `zaimki-wskazujace`, `stopniowanie`
 - `pl-a2-83-kontrolna-ludzie-i-opinie/hw` (§🏠 4. Praca domowa): h1 «1. Wybierz dobrą formę» → `mowa-zalezna-podstawy`, `zdania-zlozone-ze`, `zdania-celu-zeby`, `zaimki-wskazujace`, `stopniowanie`, `porownania` · h2 «2. Popraw błąd» → `zdania-zlozone-ze`, `zdania-celu-zeby`, `mowa-zalezna-podstawy`, `zaimki-wskazujace`, `stopniowanie`, `porownania`
 
-### pl-a2-84-formalny-e-mail — Formalny e-mail (A2, №46)
+### pl-a2-84-formalny-e-mail — Formalny e-mail (A2, №50)
 - `pl-a2-84-formalny-e-mail/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Uzupełnij e-mail Oleny» → `rejestr-formalny`, `warunkowy-prosby`, `pan-pani`
 - `pl-a2-84-formalny-e-mail/grammar?blocks=g1,g2` (§🧩 3. Gramatyka: Pan, Pani, Państwo): g1 «1. Pan, Pani czy Państwo? Wybierz formę» → `pan-pani`, `warunkowy-prosby` · g2 «2. Z „ty” na „Pan / Pani”» → `pan-pani`, `warunkowy-prosby`
 - `pl-a2-84-formalny-e-mail/grammar?blocks=g3` (§🧩 3. Gramatyka: Pan, Pani, Państwo): g3 «3. Popraw: Pan / Pani, nie „Wy”» → `pan-pani`
@@ -1794,7 +1892,7 @@
 - `pl-a2-84-formalny-e-mail/grammar?blocks=el1-el2` (§🎭 6. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-a2-84-formalny-e-mail/hw` (§🏠 8. Praca domowa): h1 «1. E-mail do szkoły językowej» → `rejestr-formalny`, `zdania-zlozone-ze`, `warunkowy-prosby` · h2 «2. Wpisz Pan, Pani, Państwo w dobrej formie» → `pan-pani` · h3 «3. Oficjalnie czy nie?» → `rejestr-formalny`, `warunkowy-prosby` · h4 «4. Popraw błąd» → `rejestr-formalny`, `warunkowy-prosby` · h5 «5. Nie „Wy”, tylko Pan / Pani / Państwo» → `pan-pani` · h6 «6. Wołacz w życiu codziennym» → `wolacz`
 
-### pl-a2-85-najpierw-potem-w-koncu — Najpierw, potem, w końcu (A2, №47)
+### pl-a2-85-najpierw-potem-w-koncu — Najpierw, potem, w końcu (A2, №51)
 - `pl-a2-85-najpierw-potem-w-koncu/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Słowa, które łączą historię» → `spojniki-narracyjne`
 - `pl-a2-85-najpierw-potem-w-koncu/grammar?blocks=g1,g2` (§🔢 3. Gramatyka: po kolei): g1 «1. Który moment historii?» → `spojniki-narracyjne` · g2 «2. Opowiedz po kolei» → `spojniki-narracyjne`
 - `pl-a2-85-najpierw-potem-w-koncu/grammar?blocks=g3` (§🔢 3. Gramatyka: po kolei): g3 «3. Popraw: w końcu czy na końcu?» → `spojniki-narracyjne`
@@ -1805,26 +1903,38 @@
 - `pl-a2-85-najpierw-potem-w-koncu/grammar?blocks=el1-el2` (§🎭 6. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-a2-85-najpierw-potem-w-koncu/hw` (§🏠 8. Praca domowa): h1 «1. Historia pani Basi» → `spojniki-narracyjne` · h2 «2. Czasownik w historii» → `aspekt-przeszly` · h3 «3. Wybierz słowo» → `spojniki-narracyjne` · h4 «4. Popraw błąd» → `spojniki-narracyjne`, `aspekt-przeszly` · h5 «5. W końcu czy na końcu? Gdzie stoi „też”?» → `spojniki-narracyjne`
 
-### pl-a2-86-moj-rok-w-krakowie — Mój rok w Krakowie (A2, №48)
+### pl-a2-86-moj-rok-w-krakowie — Mój rok w Krakowie (A2, №52)
 - `pl-a2-86-moj-rok-w-krakowie/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Który czas?» → `aspekt-przeszly`, `koniugacje`, `czas-przyszly-dk`, `czas-przyszly-bede`
 - `pl-a2-86-moj-rok-w-krakowie/grammar?blocks=g1-g3` (§🗺️ 3. Mapa: trzy czasy i aspekt): g1 «1. Przeszłość: robiłam czy zrobiłam?» → `aspekt-przeszly` · g2 «2. Przyszłość: będę robić czy zrobię?» → `czas-przyszly-dk`, `czas-przyszly-bede` · g3 «3. Trzy czasy w jednym tekście» → `aspekt-przeszly`, `koniugacje`, `czas-przyszly-dk`, `czas-przeszly`, `czas-przyszly-bede`
 - `pl-a2-86-moj-rok-w-krakowie/grammar?blocks=g4` (§🗺️ 3. Mapa: trzy czasy i aspekt): g4 «4. Popraw błąd» → `czas-przyszly-dk`, `aspekt-przeszly`, `czas-przyszly-bede`, `czas-przeszly`
 - `pl-a2-86-moj-rok-w-krakowie/grammar?blocks=el1-el2` (§⏱️ 4. Mówienie: mój rok): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`, `przyimki-czasu`, `aspekt-przeszly`, `zdania-zlozone-ze`, `czas-przyszly-bede`, `czas-przyszly-dk`
 - `pl-a2-86-moj-rok-w-krakowie/hw` (§🏠 6. Praca domowa): h1 «1. Przeszłość, teraz czy przyszłość?» → `aspekt-przeszly`, `czas-przeszly`, `koniugacje`, `czas-przyszly-dk`, `czas-przyszly-bede` · h2 «2. Rok pana Piotra» → `aspekt-przeszly`, `koniugacje`, `czas-przyszly-dk`, `czas-przyszly-bede` · h3 «3. Popraw błąd» → `czas-przyszly-dk`, `aspekt-przeszly`, `koniugacje`
 
-### pl-a2-87-powtorka-generalna — Powtórka generalna (A2, №49)
+### pl-a2-87-powtorka-generalna — Powtórka generalna (A2, №53)
 - `pl-a2-87-powtorka-generalna/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst. Uzupełnij zdania z e-maila» → `mowa-zalezna-podstawy`, `stopniowanie`, `ktory-podstawy`, `pan-pani`, `zdania-celu-zeby`, `aspekt-przeszly`
-- `pl-a2-87-powtorka-generalna/grammar?blocks=g1-g3` (§🗺️ 3. Mapa kursu A2): g1 «1. Przypadki (moduły M1–M4)» → `dopelniacz-przyimki`, `narzednik-pelny`, `miejscownik-pelny`, `celownik-osoby`, `biernik-osobowy`, `mnoga-przypadki`, `przyimki-kierunku`, `liczba-mnoga-mianownik` · g2 «2. Czasownik (moduły M2–M4)» → `rozkaznik-pelny`, `aspekt-przeszly`, `czas-przyszly-dk`, `warunkowy-prosby`, `modalne-obowiazek`, `isc-jechac-przedrostki`, `celownik-bezosobowe` · g3 «3. Zdania (moduły M5–M6)» → `zdania-zlozone-ze`, `zdania-celu-zeby`, `mowa-zalezna-podstawy`, `ktory-podstawy`, `porownania`, `zaimki-wskazujace`, `rejestr-formalny`, `spojniki-narracyjne`
+- `pl-a2-87-powtorka-generalna/grammar?blocks=g1-g3` (§🗺️ 3. Mapa kursu A2): g1 «1. Przypadki (moduły M1–M4)» → `dopelniacz-przyimki`, `narzednik-pelny`, `miejscownik-pelny`, `celownik-osoby`, `biernik-osobowy`, `mnoga-przypadki`, `przyimki-kierunku`, `liczba-mnoga-mianownik` · g2 «2. Czasownik (moduły M2–M4)» → `rozkaznik-pelny`, `aspekt-przeszly`, `czas-przyszly-dk`, `warunkowy-prosby`, `modalne-obowiazek`, `isc-jechac-przedrostki`, `celownik-bezosobowe`, `czas-przeszly`, `czas-przeszly-nieregularny`, `godzina` · g3 «3. Zdania (moduły M5–M6)» → `zdania-zlozone-ze`, `zdania-celu-zeby`, `mowa-zalezna-podstawy`, `ktory-podstawy`, `porownania`, `zaimki-wskazujace`, `rejestr-formalny`, `spojniki-narracyjne`
 - `pl-a2-87-powtorka-generalna/grammar?blocks=g4` (§🗺️ 3. Mapa kursu A2): g4 «4. Popraw błąd» → `przyimki-kierunku`, `dopelniacz-nie-ma`, `czas-przyszly-dk`, `stopniowanie`, `warunkowy-prosby`, `zdania-celu-zeby`
 - `pl-a2-87-powtorka-generalna/grammar?blocks=g5` (§🗺️ 3. Mapa kursu A2): g5 «5. Jeśli zdążę, dwóch kolegów, nikt nie» → `jesli-przyszly`, `liczebniki-meskoosobowe`, `przeczenie-nikt-nic`
 - `pl-a2-87-powtorka-generalna/grammar?blocks=g6` (§🗺️ 3. Mapa kursu A2): g6 «6. Jak? Szybko, dobrze, ciekawie» → `przyslowki`
 - `pl-a2-87-powtorka-generalna/grammar?blocks=el1-el2` (§⏱️ 4. Speaking marathon): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`, `pan-pani`, `isc-jechac-przedrostki`, `mowa-zalezna-podstawy`, `przyimki-czasu`
 - `pl-a2-87-powtorka-generalna/hw` (§🏠 6. Praca domowa): h1 «1. Wybierz dobrą formę» → `dopelniacz-nie-ma`, `narzednik-pelny`, `zaimki-osobowe-przypadki`, `aspekt-przeszly`, `rozkaznik-pelny`, `ktory-podstawy`, `zdania-celu-zeby` · h2 «2. E-mail do kolegi» → `czas-przyszly-dk`, `rejestr-formalny`, `zaimki-osobowe-przypadki`, `aspekt-przeszly`, `stopniowanie` · h3 «3. Popraw błąd» → `przyimki-kierunku`, `pan-pani`, `liczebnik-rzeczownik`, `aspekt-przeszly`, `spojniki-narracyjne`
 
-### pl-a2-88-egzamin-a2 — Egzamin A2 (A2, №50)
-- `pl-a2-88-egzamin-a2/grammar?blocks=g1-g2` (§📝 1. Test (spotkanie 1)): g1 «Część A. Gramatyka» → `aspekt-przeszly`, `czas-przyszly-dk`, `zdania-czasowe`, `jesli-przyszly`, `warunkowy-prosby`, `isc-chodzic`, `liczebniki-meskoosobowe`, `przeczenie-nikt-nic`, `stopniowanie`, `miejscownik-pelny`, `narzednik-zawod-z`, `celownik-osoby`
+### pl-a2-88-egzamin-a2 — Egzamin A2 (A2, №54)
+- `pl-a2-88-egzamin-a2/grammar?blocks=g1-g2` (§📝 1. Test (spotkanie 1)): g1 «Część A. Gramatyka» → `aspekt-przeszly`, `czas-przyszly-dk`, `zdania-czasowe`, `jesli-przyszly`, `warunkowy-prosby`, `isc-chodzic`, `liczebniki-meskoosobowe`, `przeczenie-nikt-nic`, `stopniowanie`, `miejscownik-pelny`, `narzednik-zawod-z`, `celownik-osoby`, `czas-przeszly-nieregularny`, `czas-przeszly`, `godzina`
 - `pl-a2-88-egzamin-a2/grammar?blocks=g3` (§📝 1. Test (spotkanie 1)): g3 «Część D. Elementy języka» → `rejestr-formalny`, `warunkowy-prosby`, `czas-przyszly-dk`, `zdania-czasowe`, `aspekt-przeszly`
 - `pl-a2-88-egzamin-a2/hw` (§🏠 5. Praca domowa): h1 «1. Typowe błędy: wybierz» → `aspekt-przeszly`, `zdania-czasowe`, `przeczenie-nikt-nic`, `liczebniki-meskoosobowe`, `warunkowy-prosby` · h2 «2. Popraw błąd» → `czas-przyszly-dk`, `aspekt-przeszly`, `narzednik-zawod-z`, `przeczenie-nikt-nic`, `stopniowanie`
+
+### pl-a2-64a-kogo-z-kim — Kogo? Z kim? Biernik i narzędnik (A2, №?)
+- `pl-a2-64a-kogo-z-kim/grammar?blocks=g1-g2` (§🧩 4. Biernik: formy): g1 «1. Biernik: wybierz formę» → `biernik-przymiotnik`, `biernik-rzeczownik`, `biernik-osobowy` · g2 «2. Biernik: wpisz formę» → `biernik-osobowy`, `biernik-rzeczownik`, `biernik-przymiotnik`
+- `pl-a2-64a-kogo-z-kim/grammar?blocks=g3` (§🧩 4. Biernik: formy): g3 «3. Wyjątki: tata, kolega, pani, w tenisa» → `biernik-osobowy`, `biernik-rzeczownik`
+- `pl-a2-64a-kogo-z-kim/grammar?blocks=g4` (§🧭 5. Biernik: kiedy?): g4 «4. Biernik: kiedy?» → `biernik-rzeczownik`, `przyimki-czasu`, `przeczenie-dopelniacz`
+- `pl-a2-64a-kogo-z-kim/grammar?blocks=g5-g6` (§🧩 6. Narzędnik: formy): g5 «5. Narzędnik: wybierz formę» → `narzednik-zawod-z`, `narzednik-pelny` · g6 «6. Narzędnik: wpisz formę» → `narzednik-zawod-z`, `narzednik-pelny`
+- `pl-a2-64a-kogo-z-kim/grammar?blocks=g7` (§🧩 6. Narzędnik: formy): g7 «7. Wyjątki: z tatą, z kolegą» → `narzednik-zawod-z`, `narzednik-pelny`
+- `pl-a2-64a-kogo-z-kim/grammar?blocks=g8` (§🧭 7. Narzędnik: kiedy?): g8 «8. Narzędnik: kiedy?» → `narzednik-zawod-z`, `narzednik-pelny`
+- `pl-a2-64a-kogo-z-kim/grammar?blocks=g9-g10` (§🔄 8. Biernik czy narzędnik?): g9 «9. Biernik czy narzędnik?» → `przyimki-kierunku`, `narzednik-pelny`, `biernik-osobowy`, `narzednik-zawod-z`, `biernik-rzeczownik`, `biernik-przymiotnik` · g10 «10. Popraw błąd» → `biernik-rzeczownik`, `narzednik-zawod-z`, `narzednik-pelny`, `przyimki-kierunku`, `biernik-osobowy`
+- `pl-a2-64a-kogo-z-kim/grammar?blocks=gz` (§🔄 8. Biernik czy narzędnik?): gz «Ćwiczenie zbiorcze: biernik i narzędnik razem» → `narzednik-zawod-z`, `biernik-rzeczownik`, `przyimki-kierunku`, `biernik-przymiotnik`, `narzednik-pelny`, `biernik-osobowy`
+- `pl-a2-64a-kogo-z-kim/grammar?blocks=el1-el2` (§🎭 9. Zadania komunikacyjne): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
+- `pl-a2-64a-kogo-z-kim/hw` (§🏠 11. Praca domowa): h1 «1. Biernik» → `biernik-osobowy`, `biernik-przymiotnik`, `biernik-rzeczownik` · h2 «2. Narzędnik» → `narzednik-pelny`, `narzednik-zawod-z` · h3 «3. Biernik czy narzędnik?» → `przyimki-kierunku`, `biernik-rzeczownik`, `narzednik-pelny` · h4 «4. Popraw błąd» → `narzednik-zawod-z`, `biernik-rzeczownik`, `narzednik-pelny`
 
 ### pl-arch-01-figury-wymiary — 01 · Figury, wymiary i działania: matematyka po polsku (B1, №1)
 - `pl-arch-01-figury-wymiary/grammar?blocks=g1-g3` (§3. Gramatyka, część 1: liczebnik i jednostka): g1 «1. Metry czy metrów?» → `liczebnik-rzeczownik` · g2 «2. Pół, półtora i przecinek» → `liczebniki-odmiana` · g3 «3. Wymiary i porównania» → `porownania`
@@ -2414,6 +2524,18 @@
 - `pl-ksieg-07-urlop-l4-chorobowe/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka: e-mail do pracownicy» → `rejestr-formalny`
 - `pl-ksieg-07-urlop-l4-chorobowe/hw` (§🏠 7. Praca domowa): h1 «1. Notatka dla pana Adama» → `mowa-zalezna`, `pytania-zalezne`, `zeby-zyczenie` · h2 «2. Mowa zależna: wpisz jedno słowo» → `mowa-zalezna`, `pytania-zalezne`, `zeby-zyczenie`
 
+### pl-ksieg-08-e-mail-do-klienta-i-urzedu — E-mail do klienta i do urzędu: tryb przypuszczający (B1, №8)
+- `pl-ksieg-08-e-mail-do-klienta-i-urzedu/grammar?blocks=t2` (§📖 1. Czytanie): t2 «Tekst 2. Streszczenie» → `rejestr-formalny`, `przypuszczajacy-formy`
+- `pl-ksieg-08-e-mail-do-klienta-i-urzedu/grammar?blocks=g2` (§🧩 4. Gramatyka: tryb przypuszczający w e-mailu): g2 «2. Chciałabym czy chciałbym? Wybierz formę» → `przypuszczajacy-formy`
+- `pl-ksieg-08-e-mail-do-klienta-i-urzedu/grammar?blocks=g3` (§🧩 4. Gramatyka: tryb przypuszczający w e-mailu): g3 «3. Utwórz formę trybu przypuszczającego» → `przypuszczajacy-formy`
+- `pl-ksieg-08-e-mail-do-klienta-i-urzedu/grammar?blocks=g4` (§🧩 4. Gramatyka: tryb przypuszczający w e-mailu): g4 «4. Czy mógłby Pan…? Grzeczna prośba» → `warunkowy-prosby`, `by-ruchome`
+- `pl-ksieg-08-e-mail-do-klienta-i-urzedu/grammar?blocks=g5` (§🧩 4. Gramatyka: tryb przypuszczający w e-mailu): g5 «5. Napisz to grzeczniej» → `warunkowy-prosby`
+- `pl-ksieg-08-e-mail-do-klienta-i-urzedu/grammar?blocks=g6` (§🧩 4. Gramatyka: tryb przypuszczający w e-mailu): g6 «6. E-mail formalny: wybierz zwrot» → `rejestr-formalny`
+- `pl-ksieg-08-e-mail-do-klienta-i-urzedu/grammar?blocks=g7` (§🧩 4. Gramatyka: tryb przypuszczający w e-mailu): g7 «7. Popraw błąd» → `by-ruchome`
+- `pl-ksieg-08-e-mail-do-klienta-i-urzedu/grammar?blocks=gz` (§🧩 4. Gramatyka: tryb przypuszczający w e-mailu): gz «Ćwiczenie zbiorcze: e-mail Haliny do pana Tom» → `przypuszczajacy-formy`, `rejestr-formalny`, `mowa-zalezna`, `bierna-byc-zostac`, `warunkowy-prosby`, `by-ruchome`
+- `pl-ksieg-08-e-mail-do-klienta-i-urzedu/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne): el2 «Elementy języka: pismo do urzędu skarbowego» → `rejestr-formalny`
+- `pl-ksieg-08-e-mail-do-klienta-i-urzedu/hw` (§🏠 7. Praca domowa): h1 «1. E-mail pana Tomasza do dostawcy» → `rejestr-formalny`, `by-ruchome`, `warunkowy-prosby`, `przypuszczajacy-formy` · h2 «2. Tryb przypuszczający: wpisz formę» → `przypuszczajacy-formy`
+
 ### pl-nier-01-pierwszy-kontakt — 01 · Dzwonię w sprawie ogłoszenia (B1, №1)
 - `pl-nier-01-pierwszy-kontakt/grammar?blocks=g2-g3` (§🧩 3. Gramatyka: grzeczność, pytania zależne i para): g2 «2. Pan, Pani, Państwo, Panie — jaka forma cza» → `pan-pani` · g3 «3. Grzeczna prośba: mógłby, chciałabym…» → `warunkowy-prosby`, `przypuszczajacy-formy`, `grzecznosc-chcialbym`
 - `pl-nier-01-pierwszy-kontakt/grammar?blocks=g4-g5` (§🧩 3. Gramatyka: grzeczność, pytania zależne i para): g4 «4. Pytania zależne: ułóż zdanie» → `pytania-zalezne` · g5 «5. Czyli… — powtórz słowa klienta» → `mowa-zalezna`
@@ -2578,6 +2700,19 @@
 - `pl-remont-02-sklep-budowlany/grammar?blocks=gz` (§🧩 6. Gramatyka: zadania zbiorcze): gz «Zadania zbiorcze: wszystkie porcje razem» → `liczebnik-rzeczownik`, `dopelniacz-ilosc`, `potrzebowac-dopelniacz`
 - `pl-remont-02-sklep-budowlany/hw` (§🏠 9. Praca domowa): h1 «1. Ile czego? Wpisz właściwą formę» → `liczebnik-rzeczownik`, `dopelniacz-ilosc` · h2 «2. Ułóż zdanie» → `liczebnik-rzeczownik`, `dopelniacz-ilosc` · h3 «3. Popraw błąd» → `liczebnik-rzeczownik`, `potrzebowac-dopelniacz`
 
+### pl-remont-03-harmonogram-prac — Kiedy skończymy? Terminy i harmonogram prac (A2, №3)
+- `pl-remont-03-harmonogram-prac/grammar?blocks=t3` (§📖 1. Czytanie): t3 «Tekst 3. Wiadomość pani Joanny do mamy» → `czas-przyszly-dk`, `czas-przyszly-bede`
+- `pl-remont-03-harmonogram-prac/grammar?blocks=g1` (§🧩 4. Gramatyka: zrobię, skończę, zamontuję): g1 «1. Teraz czy później?» → `czas-przyszly-dk`
+- `pl-remont-03-harmonogram-prac/grammar?blocks=g2` (§🧩 4. Gramatyka: zrobię, skończę, zamontuję): g2 «2. Zrobię, zaczniesz, wyrówna: wybierz formę» → `czas-przyszly-dk`
+- `pl-remont-03-harmonogram-prac/grammar?blocks=g3` (§🧩 5. Gramatyka: będę robić, będę robił): g3 «3. Będę, będziesz, będzie…» → `czas-przyszly-bede`
+- `pl-remont-03-harmonogram-prac/grammar?blocks=g4` (§🧩 5. Gramatyka: będę robić, będę robił): g4 «4. Zrobię czy będę robić?» → `aspekt-uzycie`
+- `pl-remont-03-harmonogram-prac/grammar?blocks=g5` (§🧩 6. Gramatyka: w czwartek, od… do, za tydzień): g5 «5. W, we, o, od, za, przez…» → `przyimki-czasu`
+- `pl-remont-03-harmonogram-prac/grammar?blocks=g6` (§🧩 6. Gramatyka: w czwartek, od… do, za tydzień): g6 «6. SMS od pana Artura: harmonogram» → `przyimki-czasu`
+- `pl-remont-03-harmonogram-prac/grammar?blocks=g7` (§🧩 6. Gramatyka: w czwartek, od… do, za tydzień): g7 «7. Popraw błąd: za, od, w» → `przyimki-czasu`
+- `pl-remont-03-harmonogram-prac/grammar?blocks=gz` (§🧩 7. Gramatyka: zadania zbiorcze): gz «Zadania zbiorcze: wszystkie porcje razem» → `przyimki-czasu`, `czas-przyszly-dk`, `aspekt-uzycie`, `czas-przyszly-bede`, `liczebnik-rzeczownik`, `modalne-obowiazek`
+- `pl-remont-03-harmonogram-prac/grammar?blocks=el1,el2` (§🎭 8. Zadania komunikacyjne): el2 «Elementy języka: e-mail z harmonogramem» → `rejestr-formalny`, `przyimki-czasu`, `czas-przyszly-dk`, `czas-przyszly-bede`, `data-pelna`, `aspekt-uzycie`
+- `pl-remont-03-harmonogram-prac/hw` (§🏠 10. Praca domowa): h1 «1. Wiadomość od fachowca: czas przyszły» → `czas-przyszly-dk`, `czas-przyszly-bede` · h2 «2. Przyimki czasu» → `przyimki-czasu` · h3 «3. Zrobię czy będę robić?» → `aspekt-uzycie` · h4 «4. Popraw błąd» → `czas-przyszly-bede` · h5 «5. Za czy przez?» → `przyimki-czasu`
+
 ### pl-telc-b1-01-praca — 01 · Kim jesteś z zawodu? (A2, №1)
 - `pl-telc-b1-01-praca/grammar` (§7. Gramatyka: narzędnik — część 1): g1 «1. Rozgrzewka: rzeczownik w narzędniku» → `narzednik-pelny`, `mn-przypadki` · g2 «2. Przymiotnik idzie razem z rzeczownikiem» → `narzednik-pelny` · g3 «3. Jest kim? To jest kto? Jaki jest?» → `narzednik-zawod-z`, `narzednik-pelny` · g4 «4. Zostać, jako i czasowniki z narzędnikiem» → `narzednik-pelny`, `narzednik-zawod-z` · g5 «5. Jeden dzień baristy» → `narzednik-pelny` · el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-telc-b1-01-praca/grammar` (§8. Gramatyka: narzędnik — część 2): g1 «1. Rozgrzewka: rzeczownik w narzędniku» → `narzednik-pelny`, `mn-przypadki` · g2 «2. Przymiotnik idzie razem z rzeczownikiem» → `narzednik-pelny` · g3 «3. Jest kim? To jest kto? Jaki jest?» → `narzednik-zawod-z`, `narzednik-pelny` · g4 «4. Zostać, jako i czasowniki z narzędnikiem» → `narzednik-pelny`, `narzednik-zawod-z` · g5 «5. Jeden dzień baristy» → `narzednik-pelny` · el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
@@ -2644,6 +2779,16 @@
 - `pl-trener-06-klatka-i-barki/grammar?blocks=gz` (§🧩 6. Gramatyka: chcę, żebyś… · proszę, żeby…): gz «Ćwiczenie zbiorcze: wiadomość Danyla do Oskar» → `zeby-cel`, `zeby-zyczenie`
 - `pl-trener-06-klatka-i-barki/grammar?blocks=el1-el2` (§🎭 7. Zadania komunikacyjne): el2 «Elementy języka: e-mail z klubu» → `rejestr-formalny`, `zeby-zyczenie`
 - `pl-trener-06-klatka-i-barki/hw` (§🏠 9. Praca domowa): h1 «1. Notatka dla nowej trenerki» → `zeby-cel`, `zeby-zyczenie` · h2 «2. Wpisz żeby z końcówką» → `zeby-zyczenie`, `zeby-cel` · h3 «3. Popraw błąd» → `zeby-zyczenie`
+
+### pl-trener-07-ramiona-i-przedramiona — Ramiona i przedramiona (B1, №7)
+- `pl-trener-07-ramiona-i-przedramiona/grammar?blocks=g2` (§🧩 4. Gramatyka: tryb przypuszczający — formy): g2 «Zrobiłbym, zrobiłabyś: formy» → `przypuszczajacy-formy`
+- `pl-trener-07-ramiona-i-przedramiona/grammar?blocks=g3` (§🧩 4. Gramatyka: tryb przypuszczający — formy): g3 «Wyjątki: mógłbym, ale mogłabym» → `przypuszczajacy-formy`, `by-ruchome`
+- `pl-trener-07-ramiona-i-przedramiona/grammar?blocks=g4` (§🧩 5. Gramatyka: rady trenera): g4 «Rady trenera» → `warunkowy-prosby`, `by-ruchome`
+- `pl-trener-07-ramiona-i-przedramiona/grammar?blocks=g5` (§🧩 6. Gramatyka: gdyby czy jeśli?): g5 «Gdyby czy jeśli?» → `warunek-nierealny`, `warunek-realny`
+- `pl-trener-07-ramiona-i-przedramiona/grammar?blocks=g6` (§🧩 6. Gramatyka: gdyby czy jeśli?): g6 «Popraw błąd» → `by-ruchome`, `warunek-realny`, `przypuszczajacy-formy`
+- `pl-trener-07-ramiona-i-przedramiona/grammar?blocks=gz` (§🧩 6. Gramatyka: gdyby czy jeśli?): gz «Ćwiczenie zbiorcze: wiadomość Oli do pani Ren» → `warunkowy-prosby`, `przypuszczajacy-formy`, `warunek-nierealny`, `warunek-realny`
+- `pl-trener-07-ramiona-i-przedramiona/grammar?blocks=el1-el2` (§🎭 7. Zadania komunikacyjne): el2 «Elementy języka: e-mail do trenera» → `rejestr-formalny`, `zeby-cel`, `przypuszczajacy-formy`, `warunkowy-prosby`
+- `pl-trener-07-ramiona-i-przedramiona/hw` (§🏠 9. Praca domowa): h1 «1. Rozmowa w kawiarni klubu» → `by-ruchome`, `warunek-nierealny`, `warunkowy-prosby`, `warunek-realny`, `przypuszczajacy-formy` · h2 «2. Wpisz formę trybu przypuszczającego» → `przypuszczajacy-formy`, `warunkowy-prosby` · h3 «3. Popraw błąd» → `by-ruchome`, `przypuszczajacy-formy`
 
 ### ru-a0-04-my-vy-oni — RU-A0 · Lesson 04 — Мы живём в Риге! We, you and they (A0, №4)
 - `ru-a0-04-my-vy-oni/grammar?blocks=g1` (§🧩 5. Grammar: мы, вы, они): g1 «3. мы, вы, они — verbs in -ать» → `koniugacja-am-asz`

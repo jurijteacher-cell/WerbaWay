@@ -1,0 +1,55 @@
+{
+  "lesson_id": "pl-a2-52a-ktora-godzina",
+  "exercise_type": "true-false",
+  "title": "Jak na egzaminie A2",
+  "instruction": "Czytanie w formacie egzaminu.",
+  "estimated_minutes": 5,
+  "blocks": [
+    {
+      "block_id": "e1",
+      "exercise_type": "true-false",
+      "title": "Czytanie: prawda czy fałsz?",
+      "instruction": "Pięć zdań o wiadomości Oleny. Odpowiadaj tylko na podstawie tekstu.",
+      "part": 1,
+      "exam_skill": "czytanie",
+      "source": "section:1",
+      "items": [
+        {
+          "id": "e1-1",
+          "statement": "Praca Oleny zaczyna się o dziewiątej.",
+          "answer": true,
+          "grammar_point": "czytanie",
+          "explanation": "„praca zaczyna się o dziewiątej”."
+        },
+        {
+          "id": "e1-2",
+          "statement": "Olena przychodzi do biura dokładnie o dziewiątej.",
+          "answer": false,
+          "grammar_point": "czytanie",
+          "explanation": "Jest w biurze dziesięć po ósmej, przed pracą."
+        },
+        {
+          "id": "e1-3",
+          "statement": "Narada z panem Piotrem jest w poniedziałki o 9:30.",
+          "answer": true,
+          "grammar_point": "czytanie",
+          "explanation": "„W poniedziałki o wpół do dziesiątej mamy naradę”."
+        },
+        {
+          "id": "e1-4",
+          "statement": "We Lwowie jest godzina wcześniej niż w Krakowie.",
+          "answer": false,
+          "grammar_point": "czytanie",
+          "explanation": "„u was jest godzina później”."
+        },
+        {
+          "id": "e1-5",
+          "statement": "Olena dzwoni do mamy, kiedy we Lwowie jest siódma.",
+          "answer": true,
+          "grammar_point": "czytanie",
+          "explanation": "Dzwoni o szóstej — u mamy jest wtedy siódma."
+        }
+      ]
+    }
+  ]
+}

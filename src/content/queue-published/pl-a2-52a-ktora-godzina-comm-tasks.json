@@ -1,0 +1,80 @@
+{
+  "lesson_id": "pl-a2-52a-ktora-godzina",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: godziny i plan dnia",
+  "instruction": "Odwróć kartę, przeczytaj sytuację i porozmawiaj.",
+  "estimated_minutes": 14,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Umawiamy się na kawę",
+      "back_scenario": "Chcesz spotkać się z kolegą albo koleżanką w weekend. Najpierw przeczytajcie w rolach rozmowę Oleny i Kasi, potem umówcie się sami: dzień, godzina, miejsce.",
+      "back_checklist": [
+        "Masz czas w sobotę?",
+        "O której ci pasuje?",
+        "O wpół do… / kwadrans po… / za kwadrans…",
+        "To do zobaczenia o…!"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Kasia",
+          "voice": "pl-PL-female",
+          "line": "Olena, masz czas w sobotę? Może kawa na Kazimierzu?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Chętnie! O której ci pasuje?"
+        },
+        {
+          "speaker": "Kasia",
+          "voice": "pl-PL-female",
+          "line": "Rano mam basen, wracam koło jedenastej. Może o dwunastej?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "O dwunastej mam rozmowę z mamą. Może o wpół do drugiej?"
+        },
+        {
+          "speaker": "Kasia",
+          "voice": "pl-PL-female",
+          "line": "Dobrze. A o której kończysz? O czwartej idę do babci."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Nie ma problemu. Do czwartej mamy dużo czasu."
+        },
+        {
+          "speaker": "Kasia",
+          "voice": "pl-PL-female",
+          "line": "Super. Wyjdę za kwadrans czwarta, babcia mieszka blisko."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "To do zobaczenia w sobotę o wpół do drugiej!"
+        },
+        {
+          "speaker": "Kasia",
+          "voice": "pl-PL-female",
+          "line": "Do zobaczenia!"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Mój dzień w godzinach — 1 minuta",
+      "back_scenario": "Opowiedz minutę o swoim zwykłym dniu: o której wstajesz, wychodzisz, zaczynasz i kończysz pracę albo kurs, co robisz po południu i wieczorem. Na końcu nauczyciel pyta: „Która jest teraz godzina — oficjalnie i potocznie?”.",
+      "back_checklist": [
+        "Wstaję o… · Wychodzę z domu za…",
+        "Pracuję / mam lekcje od… do…",
+        "Po południu… · Wieczorem o…",
+        "Teraz jest… (oficjalnie i potocznie)"
+      ]
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 title: Żeby…
 icon: 🧑‍🏫
 level: A2
-number: 38
+number: 42
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-78-zeby
@@ -10,7 +10,7 @@ teacherOf: pl-a2-78-zeby
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 38 (M5 · Ludzie i opinie, cid 5.2).</b> Нове: мета — <i>Po co? — Żeby</i> + інфінітив (той самий суб'єкт), <i>żeby nie…</i>, <i>po to, żeby</i>, різниця <i>dlaczego? bo…</i> / <i>po co? żeby…</i>, формули прохання про послугу (тег `zdania-celu-zeby`). <i>Żeby</i> + минулий (<i>żebyś przyszedł</i>) — не вводимо, це B1. Повторення: `zdania-zlozone-ze` (37), `warunkowy-prosby` (29). Без джерела. Формат: індивідуально, 60 хв (`light-60 A2`). Сторінка учня: <a href="/learn/pl-a2-78-zeby">78 · Żeby…</a><br>Обкладинка: Beth Macdonald / Unsplash (photo-1609126119033). Фото в тексті: Vitaly Gariev / Unsplash (photo-1714647211902).
+<b>Курс «Польська A2», урок 42 (M5 · Ludzie i opinie, cid 5.2).</b> Нове: мета — <i>Po co? — Żeby</i> + інфінітив (той самий суб'єкт), <i>żeby nie…</i>, <i>po to, żeby</i>, різниця <i>dlaczego? bo…</i> / <i>po co? żeby…</i>, формули прохання про послугу (тег `zdania-celu-zeby`). <i>Żeby</i> + минулий (<i>żebyś przyszedł</i>) — не вводимо, це B1. Повторення: `zdania-zlozone-ze` (37), `warunkowy-prosby` (29). Без джерела. Формат: індивідуально, 60 хв (`light-60 A2`). Сторінка учня: <a href="/learn/pl-a2-78-zeby">78 · Żeby…</a><br>Обкладинка: Beth Macdonald / Unsplash (photo-1609126119033). Фото в тексті: Vitaly Gariev / Unsplash (photo-1714647211902).
 
 </div></aside>
 

@@ -1,0 +1,1169 @@
+{
+  "lesson_id": "pl-a2-52b-od-dziewiatej-do-piatej",
+  "exercise_type": "fill-in-blank",
+  "title": "Od dziewiątej do piątej. Na którą? Ile godzin?",
+  "instruction": "Ćwiczenia do tekstu i do porcji gramatyki.",
+  "estimated_minutes": 28,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "exercise_type": "matching",
+      "title": "Tekst. Kiedy?",
+      "instruction": "Kliknij sprawę po lewej, a potem czas po prawej.",
+      "part": 1,
+      "items": [
+        {
+          "id": "t1-1",
+          "left": "basen",
+          "right": "od ósmej do dziewiątej",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "left": "fryzjer",
+          "right": "na wpół do jedenastej",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "left": "ścianka jest otwarta",
+          "right": "od dziesiątej do dwudziestej drugiej",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "left": "zajęcia dla dzieci",
+          "right": "między pierwszą a trzecią",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "left": "spotkanie przed wejściem",
+          "right": "koło wpół do czwartej",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "left": "impreza u Magdy",
+          "right": "na ósmą",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Tekst. Godziny z rozmowy",
+      "instruction": "Wybierz formę z rozmowy Oleny i Tomka.",
+      "part": 1,
+      "text": "W sobotę Olena jest na basenie od {t2-1} do dziewiątej. Jest umówiona do fryzjera {t2-2} wpół do jedenastej. Fryzjer trwa około {t2-3} godziny, więc Olena jest wolna dopiero po {t2-4}. Na ściance między {t2-5} a trzecią są zajęcia dla dzieci. Olena proponuje: „To może {t2-6} pierwszą?”. Trening trwa zwykle dwie {t2-7}.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "ósmej",
+          "options": [
+            "ósma",
+            "ósmą",
+            "ósmej"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Od + -ej: od ósmej."
+        },
+        {
+          "id": "t2-2",
+          "answer": "na",
+          "options": [
+            "na",
+            "za",
+            "o"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Umówiona na którą? → na wpół do jedenastej."
+        },
+        {
+          "id": "t2-3",
+          "answer": "półtorej",
+          "options": [
+            "pół",
+            "półtora",
+            "półtorej"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Godzina — rodzaj żeński: półtorej godziny."
+        },
+        {
+          "id": "t2-4",
+          "answer": "dwunastej",
+          "options": [
+            "dwunasta",
+            "dwunastą",
+            "dwunastej"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Po + -ej: po dwunastej."
+        },
+        {
+          "id": "t2-5",
+          "answer": "pierwszą",
+          "options": [
+            "pierwszej",
+            "pierwszą",
+            "pierwsza"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Między + -ą: między pierwszą a trzecią."
+        },
+        {
+          "id": "t2-6",
+          "answer": "przed",
+          "options": [
+            "przed",
+            "po",
+            "od"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Olena proponuje wcześniejszą godzinę: przed pierwszą."
+        },
+        {
+          "id": "t2-7",
+          "answer": "godziny",
+          "options": [
+            "godzin",
+            "godziny",
+            "godzinę"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Dwie godziny."
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "exercise_type": "fill-in-blank",
+      "title": "1. -ej czy -ą?",
+      "instruction": "Spójrz na przyimek. Jaka będzie końcówka godziny?",
+      "part": 1,
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "od dziewiąt___",
+          "answer": "-ej",
+          "options": [
+            "-ą",
+            "-ej"
+          ],
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g1-2",
+          "text": "przed dziesiąt___",
+          "answer": "-ą",
+          "options": [
+            "-ą",
+            "-ej"
+          ],
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g1-3",
+          "text": "po pierwsz___",
+          "answer": "-ej",
+          "options": [
+            "-ą",
+            "-ej"
+          ],
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g1-4",
+          "text": "do szóst___",
+          "answer": "-ej",
+          "options": [
+            "-ą",
+            "-ej"
+          ],
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g1-5",
+          "text": "między drug___ a trzecią",
+          "answer": "-ą",
+          "options": [
+            "-ą",
+            "-ej"
+          ],
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g1-6",
+          "text": "około siódm___",
+          "answer": "-ej",
+          "options": [
+            "-ą",
+            "-ej"
+          ],
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g1-7",
+          "text": "przed ósm___",
+          "answer": "-ą",
+          "options": [
+            "-ą",
+            "-ej"
+          ],
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g1-8",
+          "text": "koło jedenast___",
+          "answer": "-ej",
+          "options": [
+            "-ą",
+            "-ej"
+          ],
+          "grammar_point": "przyimki-czasu"
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "exercise_type": "fill-in-blank",
+      "title": "2. Wybierz formę",
+      "instruction": "Wybierz godzinę w dobrej formie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "Biuro jest czynne od ___ (8:00).",
+          "answer": "ósmej",
+          "options": [
+            "ósmą",
+            "ósmej",
+            "ósma"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g2-2",
+          "text": "Poczta jest otwarta do ___ (18:00).",
+          "answer": "osiemnastej",
+          "options": [
+            "osiemnasta",
+            "osiemnastą",
+            "osiemnastej"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g2-3",
+          "text": "Muszę być w domu przed ___ (22:00).",
+          "answer": "dwudziestą drugą",
+          "options": [
+            "dwudziesta druga",
+            "dwudziestej drugiej",
+            "dwudziestą drugą"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Przed + -ą, oba słowa."
+        },
+        {
+          "id": "g2-4",
+          "text": "Zadzwonię po ___ (14:00).",
+          "answer": "czternastej",
+          "options": [
+            "czternastej",
+            "czternasta",
+            "czternastą"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g2-5",
+          "text": "Kurier przyjdzie między ___ a trzecią.",
+          "answer": "pierwszą",
+          "options": [
+            "pierwszą",
+            "pierwsza",
+            "pierwszej"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g2-6",
+          "text": "Wrócę około ___ (5:00).",
+          "answer": "piątej",
+          "options": [
+            "piątą",
+            "piąta",
+            "piątej"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g2-7",
+          "text": "Jestem w pracy od dziewiątej do ___ (17:00).",
+          "answer": "siedemnastej",
+          "options": [
+            "siedemnasta",
+            "siedemnastej",
+            "siedemnastą"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g2-8",
+          "text": "Przyjdź przed ___ (wpół do dziewiątej).",
+          "answer": "wpół do dziewiątej",
+          "options": [
+            "wpół do dziewiątej",
+            "wpół do dziewiąta",
+            "wpół do dziewiątą"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "„Wpół do dziewiątej” się nie zmienia."
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "exercise_type": "sentence-building",
+      "title": "3. Popraw: od czy z?",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g3-1",
+          "prompt": "Pracuję z dziewiątej do piątej.",
+          "answer": "Pracuję od dziewiątej do piątej.",
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Początek czasu: od, nie z."
+        },
+        {
+          "id": "g3-2",
+          "prompt": "Sklep jest otwarty z ósmej do dwudziestej.",
+          "answer": "Sklep jest otwarty od ósmej do dwudziestej.",
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Godziny otwarcia: od … do …"
+        },
+        {
+          "id": "g3-3",
+          "prompt": "Z której jest otwarty basen?",
+          "answer": "Od której jest otwarty basen?",
+          "accept": [
+            "Od której basen jest otwarty?"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Pytanie: od której?"
+        },
+        {
+          "id": "g3-4",
+          "prompt": "Lekarz przyjmuje z pierwszej do czwartej.",
+          "answer": "Lekarz przyjmuje od pierwszej do czwartej.",
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Od … do …"
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "exercise_type": "fill-in-blank",
+      "title": "4. Na którą? Za, temu, przez",
+      "instruction": "Wybierz słowo.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "Jestem umówiona do dentysty ___ czwartą.",
+          "answer": "na",
+          "options": [
+            "za",
+            "na",
+            "o"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Zaplanowana wizyta: na czwartą."
+        },
+        {
+          "id": "g4-2",
+          "text": "Impreza jest ___ ósmą.",
+          "answer": "na",
+          "options": [
+            "w",
+            "za",
+            "na"
+          ],
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g4-3",
+          "text": "Nastawiłam budzik ___ szóstą.",
+          "answer": "na",
+          "options": [
+            "po",
+            "na",
+            "o"
+          ],
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g4-4",
+          "text": "Pociąg odjeżdża ___ dziesięć minut! Szybko!",
+          "answer": "za",
+          "options": [
+            "za",
+            "przez",
+            "po"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Za dziesięć minut — w przyszłości."
+        },
+        {
+          "id": "g4-5",
+          "text": "Tomek dzwonił pół godziny ___.",
+          "answer": "temu",
+          "options": [
+            "temu",
+            "przed",
+            "za"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "W przeszłości: pół godziny temu."
+        },
+        {
+          "id": "g4-6",
+          "text": "Czekałam na autobus ___ godzinę!",
+          "answer": "przez",
+          "options": [
+            "za",
+            "przez",
+            "na"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Cały czas: przez godzinę."
+        },
+        {
+          "id": "g4-7",
+          "text": "Odpowiemy na e-mail ___ godziny.",
+          "answer": "w ciągu",
+          "options": [
+            "za",
+            "przez",
+            "w ciągu"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Najpóźniej po godzinie: w ciągu godziny."
+        },
+        {
+          "id": "g4-8",
+          "text": "Przyjdę pięć minut ___ spotkaniem.",
+          "answer": "przed",
+          "options": [
+            "przed",
+            "temu",
+            "za"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Wcześniej niż coś: przed spotkaniem."
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "exercise_type": "sentence-building",
+      "title": "5. Popraw: za czy przez?",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g5-1",
+          "prompt": "Zadzwonię do ciebie przez godzinę.",
+          "answer": "Zadzwonię do ciebie za godzinę.",
+          "accept": [
+            "Za godzinę zadzwonię do ciebie."
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "W przyszłości: za godzinę."
+        },
+        {
+          "id": "g5-2",
+          "prompt": "Film zaczyna się przez dziesięć minut.",
+          "answer": "Film zaczyna się za dziesięć minut.",
+          "accept": [
+            "Za dziesięć minut zaczyna się film."
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Za dziesięć minut."
+        },
+        {
+          "id": "g5-3",
+          "prompt": "Wrócę przez pół godziny.",
+          "answer": "Wrócę za pół godziny.",
+          "accept": [
+            "Za pół godziny wrócę."
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Za pół godziny."
+        },
+        {
+          "id": "g5-4",
+          "prompt": "Szef będzie w biurze przez kwadrans, poczekaj.",
+          "answer": "Szef będzie w biurze za kwadrans, poczekaj.",
+          "accept": [
+            "Szef będzie w biurze za kwadrans. Poczekaj."
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Przyjdzie po 15 minutach: za kwadrans."
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "exercise_type": "cloze-text",
+      "title": "6. Piątek pana Piotra",
+      "instruction": "Wybierz słowo do każdej luki.",
+      "part": 1,
+      "text": "W piątek pan Piotr pracuje {g6-1} ósmej. Spotkanie z klientem jest zaplanowane {g6-2} dziewiątą i trwa {g6-3} dwie godziny. Obiad je {g6-4} pierwszej. O czwartej pisze do żony: „Będę w domu {g6-5} godzinę”. Ale żona odpisuje: „Wiem, Magda dzwoniła dziesięć minut {g6-6}”.",
+      "items": [
+        {
+          "id": "g6-1",
+          "answer": "od",
+          "options": [
+            "z",
+            "po",
+            "od"
+          ],
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g6-2",
+          "answer": "na",
+          "options": [
+            "na",
+            "o",
+            "za"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Zaplanowane: na dziewiątą."
+        },
+        {
+          "id": "g6-3",
+          "answer": "przez",
+          "options": [
+            "przez",
+            "temu",
+            "za"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Cały czas: przez dwie godziny."
+        },
+        {
+          "id": "g6-4",
+          "answer": "około",
+          "options": [
+            "między",
+            "przed",
+            "około"
+          ],
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g6-5",
+          "answer": "za",
+          "options": [
+            "przez",
+            "za",
+            "temu"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "W przyszłości: za godzinę."
+        },
+        {
+          "id": "g6-6",
+          "answer": "temu",
+          "options": [
+            "przed",
+            "temu",
+            "za"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "W przeszłości: dziesięć minut temu."
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "exercise_type": "fill-in-blank",
+      "title": "7. Ile to trwa?",
+      "instruction": "Wybierz formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g7-1",
+          "text": "Lekcja trwa ___.",
+          "answer": "godzinę",
+          "options": [
+            "godziny",
+            "godzinę",
+            "godzina"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Trwa ile? → godzinę."
+        },
+        {
+          "id": "g7-2",
+          "text": "Podróż do Gdańska trwa pięć ___.",
+          "answer": "godzin",
+          "options": [
+            "godziny",
+            "godzin",
+            "godzinę"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g7-3",
+          "text": "Spotkanie trwa dwie ___.",
+          "answer": "godziny",
+          "options": [
+            "godzina",
+            "godzin",
+            "godziny"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g7-4",
+          "text": "Czekam już pół ___.",
+          "answer": "godziny",
+          "options": [
+            "godzin",
+            "godziny",
+            "godzinę"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g7-5",
+          "text": "Fryzjer trwa ___ godziny.",
+          "answer": "półtorej",
+          "options": [
+            "pół i jedna",
+            "półtora",
+            "półtorej"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g7-6",
+          "text": "Autobus będzie za trzy ___.",
+          "answer": "minuty",
+          "options": [
+            "minutę",
+            "minuty",
+            "minut"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g7-7",
+          "text": "Spóźniłem się dwadzieścia ___.",
+          "answer": "minut",
+          "options": [
+            "minut",
+            "minuty",
+            "minutę"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g7-8",
+          "text": "Pracuję dziennie cztery ___.",
+          "answer": "godziny",
+          "options": [
+            "godziny",
+            "godzin",
+            "godzinę"
+          ],
+          "grammar_point": "godzina"
+        }
+      ]
+    },
+    {
+      "block_id": "g8",
+      "exercise_type": "fill-in-blank",
+      "title": "8. Napisz: ile godzin?",
+      "instruction": "Napisz liczbę i słowo „godzina” albo „minuta” w dobrej formie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g8-1",
+          "text": "Kurs trwa (2 h) ___.",
+          "answer": "dwie godziny",
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g8-2",
+          "text": "Lot do Kijowa trwa (1,5 h) ___.",
+          "answer": "półtorej godziny",
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g8-3",
+          "text": "Pracuję w sobotę (6 h) ___.",
+          "answer": "sześć godzin",
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g8-4",
+          "text": "Pizza będzie za (30 min) ___.",
+          "answer": "pół godziny",
+          "accept": [
+            "trzydzieści minut"
+          ],
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g8-5",
+          "text": "Pociąg ma (5 min) ___ spóźnienia.",
+          "answer": "pięć minut",
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g8-6",
+          "text": "Bateria wystarcza na (24 h) ___.",
+          "answer": "dwadzieścia cztery godziny",
+          "grammar_point": "godzina",
+          "explanation": "24 → cztery na końcu → godziny."
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, która to porcja.",
+      "part": 1,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Bank jest otwarty od ___ (9:00).",
+          "answer": "dziewiątej",
+          "options": [
+            "dziewiątą",
+            "dziewiątej",
+            "dziewiąta"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Porcja 1: od + -ej."
+        },
+        {
+          "id": "gz-2",
+          "text": "Muszę wyjść przed ___ (15:00).",
+          "answer": "piętnastą",
+          "options": [
+            "piętnasta",
+            "piętnastej",
+            "piętnastą"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Porcja 1: przed + -ą."
+        },
+        {
+          "id": "gz-3",
+          "text": "Mam wizytę u lekarza ___ jedenastą.",
+          "answer": "na",
+          "options": [
+            "na",
+            "przez",
+            "za"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Porcja 2: na którą?"
+        },
+        {
+          "id": "gz-4",
+          "text": "Trening trwa trzy ___.",
+          "answer": "godziny",
+          "options": [
+            "godzinę",
+            "godzin",
+            "godziny"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Porcja 3: 2–4 → godziny."
+        },
+        {
+          "id": "gz-5",
+          "text": "Pracuję ___ ósmej do czwartej.",
+          "answer": "od",
+          "options": [
+            "z",
+            "od",
+            "po"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Porcja 1: od … do …"
+        },
+        {
+          "id": "gz-6",
+          "text": "Kasia napisała dziesięć minut ___.",
+          "answer": "temu",
+          "options": [
+            "temu",
+            "przed",
+            "za"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Porcja 2: w przeszłości — temu."
+        },
+        {
+          "id": "gz-7",
+          "text": "Film trwa ___ godziny.",
+          "answer": "półtorej",
+          "options": [
+            "półtorą",
+            "półtorej",
+            "półtora"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Porcja 3: półtorej godziny."
+        },
+        {
+          "id": "gz-8",
+          "text": "Przyjdę ___ kwadrans.",
+          "answer": "za",
+          "options": [
+            "przez",
+            "na",
+            "za"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Porcja 2: w przyszłości — za."
+        },
+        {
+          "id": "gz-9",
+          "text": "Kurier będzie między ósmą a ___.",
+          "answer": "dziesiątą",
+          "options": [
+            "dziesiątej",
+            "dziesiąta",
+            "dziesiątą"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Porcja 1: między … a … + -ą."
+        },
+        {
+          "id": "gz-10",
+          "text": "Jestem wolny po ___ (17:00).",
+          "answer": "siedemnastej",
+          "options": [
+            "siedemnastej",
+            "siedemnastą",
+            "siedemnasta"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Porcja 1: po + -ej."
+        },
+        {
+          "id": "gz-11",
+          "text": "Pracuję dziennie osiem ___.",
+          "answer": "godzin",
+          "options": [
+            "godzin",
+            "godzinę",
+            "godziny"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Porcja 3: 5+ → godzin."
+        },
+        {
+          "id": "gz-12",
+          "text": "Czekałem ___ godzinę na lekarza.",
+          "answer": "przez",
+          "options": [
+            "w",
+            "przez",
+            "za"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Porcja 2: cały czas — przez."
+        }
+      ]
+    },
+    {
+      "block_id": "el1",
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 1 — rozmowa",
+      "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
+      "part": 1,
+      "text": "Recepcja: Salon „Nożyczki”, dzień dobry.\n\nOlena: Dzień dobry. Chciałabym się umówić na strzyżenie. {el1-1}\n\nRecepcja: W sobotę… Mamy wolne godziny o dziewiątej i o wpół do jedenastej.\n\nOlena: O dziewiątej nie mogę, jestem na basenie do dziewiątej. {el1-2}\n\nRecepcja: Tak, jest wolne.\n\nOlena: {el1-3}\n\nRecepcja: Strzyżenie i modelowanie — około półtorej godziny.\n\nOlena: Dobrze. Czyli skończymy około dwunastej? A w sobotę salon jest otwarty tylko rano? {el1-4}\n\nRecepcja: Od ósmej do czternastej.\n\nOlena: A w tygodniu? Może następnym razem przyjdę po pracy, o szóstej?\n\nRecepcja: {el1-5} W tygodniu jesteśmy otwarci do siedemnastej.\n\nOlena: Rozumiem. To zostaje sobota.\n\nRecepcja: Poproszę imię, nazwisko i numer telefonu.\n\nOlena: Olena Kowalenko. {el1-6}\n\nRecepcja: Dziękuję. Czyli sobota, wpół do jedenastej. Zgadza się?\n\nOlena: Tak, {el1-7}\n\nRecepcja: Proszę przyjść pięć minut wcześniej.\n\nOlena: Dobrze. {el1-8}\n\nRecepcja: Do zobaczenia w sobotę!",
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "d) Czy ma pani wolny termin w sobotę?",
+          "options": [
+            "a) Mój numer to 600 300 100.",
+            "b) pasuje mi.",
+            "c) To za późno, niestety.",
+            "d) Czy ma pani wolny termin w sobotę?",
+            "e) Jestem umówiona na jutro.",
+            "f) Od której do której?",
+            "g) Bardzo dziękuję, do widzenia!",
+            "h) Czy wpół do jedenastej jest wolne?",
+            "i) Mam przerwę na obiad.",
+            "j) Ile to trwa?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena pyta o termin — recepcja sprawdza sobotę."
+        },
+        {
+          "id": "el1-2",
+          "answer": "h) Czy wpół do jedenastej jest wolne?",
+          "options": [
+            "a) Mój numer to 600 300 100.",
+            "b) pasuje mi.",
+            "c) To za późno, niestety.",
+            "d) Czy ma pani wolny termin w sobotę?",
+            "e) Jestem umówiona na jutro.",
+            "f) Od której do której?",
+            "g) Bardzo dziękuję, do widzenia!",
+            "h) Czy wpół do jedenastej jest wolne?",
+            "i) Mam przerwę na obiad.",
+            "j) Ile to trwa?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena wybiera drugą godzinę — recepcja: „Tak, jest wolne”."
+        },
+        {
+          "id": "el1-3",
+          "answer": "j) Ile to trwa?",
+          "options": [
+            "a) Mój numer to 600 300 100.",
+            "b) pasuje mi.",
+            "c) To za późno, niestety.",
+            "d) Czy ma pani wolny termin w sobotę?",
+            "e) Jestem umówiona na jutro.",
+            "f) Od której do której?",
+            "g) Bardzo dziękuję, do widzenia!",
+            "h) Czy wpół do jedenastej jest wolne?",
+            "i) Mam przerwę na obiad.",
+            "j) Ile to trwa?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Recepcja odpowiada: około półtorej godziny."
+        },
+        {
+          "id": "el1-4",
+          "answer": "f) Od której do której?",
+          "options": [
+            "a) Mój numer to 600 300 100.",
+            "b) pasuje mi.",
+            "c) To za późno, niestety.",
+            "d) Czy ma pani wolny termin w sobotę?",
+            "e) Jestem umówiona na jutro.",
+            "f) Od której do której?",
+            "g) Bardzo dziękuję, do widzenia!",
+            "h) Czy wpół do jedenastej jest wolne?",
+            "i) Mam przerwę na obiad.",
+            "j) Ile to trwa?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Recepcja podaje godziny otwarcia: od ósmej do czternastej."
+        },
+        {
+          "id": "el1-5",
+          "answer": "c) To za późno, niestety.",
+          "options": [
+            "a) Mój numer to 600 300 100.",
+            "b) pasuje mi.",
+            "c) To za późno, niestety.",
+            "d) Czy ma pani wolny termin w sobotę?",
+            "e) Jestem umówiona na jutro.",
+            "f) Od której do której?",
+            "g) Bardzo dziękuję, do widzenia!",
+            "h) Czy wpół do jedenastej jest wolne?",
+            "i) Mam przerwę na obiad.",
+            "j) Ile to trwa?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "O szóstej salon jest już zamknięty — otwarty do siedemnastej."
+        },
+        {
+          "id": "el1-6",
+          "answer": "a) Mój numer to 600 300 100.",
+          "options": [
+            "a) Mój numer to 600 300 100.",
+            "b) pasuje mi.",
+            "c) To za późno, niestety.",
+            "d) Czy ma pani wolny termin w sobotę?",
+            "e) Jestem umówiona na jutro.",
+            "f) Od której do której?",
+            "g) Bardzo dziękuję, do widzenia!",
+            "h) Czy wpół do jedenastej jest wolne?",
+            "i) Mam przerwę na obiad.",
+            "j) Ile to trwa?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Recepcja prosi o numer telefonu."
+        },
+        {
+          "id": "el1-7",
+          "answer": "b) pasuje mi.",
+          "options": [
+            "a) Mój numer to 600 300 100.",
+            "b) pasuje mi.",
+            "c) To za późno, niestety.",
+            "d) Czy ma pani wolny termin w sobotę?",
+            "e) Jestem umówiona na jutro.",
+            "f) Od której do której?",
+            "g) Bardzo dziękuję, do widzenia!",
+            "h) Czy wpół do jedenastej jest wolne?",
+            "i) Mam przerwę na obiad.",
+            "j) Ile to trwa?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena potwierdza termin: tak, pasuje mi."
+        },
+        {
+          "id": "el1-8",
+          "answer": "g) Bardzo dziękuję, do widzenia!",
+          "options": [
+            "a) Mój numer to 600 300 100.",
+            "b) pasuje mi.",
+            "c) To za późno, niestety.",
+            "d) Czy ma pani wolny termin w sobotę?",
+            "e) Jestem umówiona na jutro.",
+            "f) Od której do której?",
+            "g) Bardzo dziękuję, do widzenia!",
+            "h) Czy wpół do jedenastej jest wolne?",
+            "i) Mam przerwę na obiad.",
+            "j) Ile to trwa?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena kończy rozmowę i się żegna."
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 2 — e-mail",
+      "instruction": "Przeczytaj e-mail. W każdą lukę (1–10) wstaw właściwe słowo lub wyrażenie: a, b albo c.",
+      "part": 2,
+      "text": "{el2-1} Państwo,\n\npiszę, {el2-2} zapytać o kurs wspinaczki dla początkujących. Na Państwa stronie jest informacja, że ścianka jest czynna {el2-3} dziesiątej do dwudziestej drugiej, ale nie ma godzin kursu.\n\nPracuję od poniedziałku do piątku {el2-4} dziewiątej do siedemnastej. Czy jest grupa wieczorem, na przykład {el2-5} osiemnastą? Ile trwają zajęcia — godzinę czy {el2-6} godziny?\n\nChciałabym też zapytać, czy w sobotę {el2-7} dwunastej są wolne miejsca. Mój kolega, który chodzi na ściankę od roku, mówi, że między pierwszą {el2-8} trzecią są zajęcia dla dzieci.\n\nBardzo proszę o odpowiedź {el2-9} tygodnia.\n\n{el2-10}\nOlena Kowalenko",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "c) Szanowni",
+          "options": [
+            "a) Szanowny",
+            "c) Szanowni",
+            "b) Szanowna"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Do instytucji: Szanowni Państwo."
+        },
+        {
+          "id": "el2-2",
+          "answer": "a) żeby",
+          "options": [
+            "c) bo",
+            "b) że",
+            "a) żeby"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Cel: piszę, żeby zapytać."
+        },
+        {
+          "id": "el2-3",
+          "answer": "b) od",
+          "options": [
+            "c) o",
+            "a) z",
+            "b) od"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Od dziesiątej do dwudziestej drugiej."
+        },
+        {
+          "id": "el2-4",
+          "answer": "a) od",
+          "options": [
+            "a) od",
+            "c) przez",
+            "b) z"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Od dziewiątej do siedemnastej."
+        },
+        {
+          "id": "el2-5",
+          "answer": "c) na",
+          "options": [
+            "a) za",
+            "c) na",
+            "b) o"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Zaplanowana godzina: na osiemnastą."
+        },
+        {
+          "id": "el2-6",
+          "answer": "b) dwie",
+          "options": [
+            "c) dwóch",
+            "a) dwa",
+            "b) dwie"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Godzina — rodzaj żeński: dwie godziny."
+        },
+        {
+          "id": "el2-7",
+          "answer": "a) po",
+          "options": [
+            "a) po",
+            "b) przed",
+            "c) między"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Po dwunastej (-ej)."
+        },
+        {
+          "id": "el2-8",
+          "answer": "c) a",
+          "options": [
+            "a) i",
+            "b) do",
+            "c) a"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Między … a …"
+        },
+        {
+          "id": "el2-9",
+          "answer": "b) w ciągu",
+          "options": [
+            "b) w ciągu",
+            "c) za",
+            "a) przez"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Najpóźniej po tygodniu: w ciągu tygodnia."
+        },
+        {
+          "id": "el2-10",
+          "answer": "a) Z poważaniem",
+          "options": [
+            "c) Cześć",
+            "a) Z poważaniem",
+            "b) Buziaki"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Formalne zakończenie."
+        }
+      ]
+    }
+  ]
+}

@@ -56,8 +56,8 @@
           "answer": "będziesz",
           "options": [
             "będziesz",
-            "jesteś",
-            "byłaś"
+            "byłaś",
+            "jesteś"
           ],
           "grammar_point": "mowa-zalezna-podstawy",
           "explanation": "Przyszłość w mowie zależnej: będziesz."
@@ -67,9 +67,9 @@
           "text": "Kraków jest ___ niż Kijów.",
           "answer": "mniejszy",
           "options": [
-            "najmniejszy",
+            "mały",
             "mniejszy",
-            "mały"
+            "najmniejszy"
           ],
           "grammar_point": "stopniowanie",
           "explanation": "Porównanie dwóch miast: stopień wyższy."
@@ -92,8 +92,8 @@
           "answer": "na",
           "options": [
             "na",
-            "w",
-            "po"
+            "po",
+            "w"
           ],
           "grammar_point": "pan-pani",
           "explanation": "Mówić na „ty” / na „Pan”."
@@ -136,8 +136,8 @@
           "text": "Szukam ___ w centrum.",
           "answer": "mieszkania",
           "options": [
-            "mieszkaniem",
             "mieszkanie",
+            "mieszkaniem",
             "mieszkania"
           ],
           "grammar_point": "dopelniacz-przyimki",
@@ -160,9 +160,9 @@
           "text": "Opowiem ci o ___ podróży.",
           "answer": "mojej",
           "options": [
-            "moją",
+            "moja",
             "mojej",
-            "moja"
+            "moją"
           ],
           "grammar_point": "miejscownik-pelny",
           "explanation": "O czym? — miejscownik ż.: o mojej."
@@ -208,9 +208,9 @@
           "text": "Jedziemy na weekend ___ Zakopanego.",
           "answer": "do",
           "options": [
-            "w",
+            "na",
             "do",
-            "na"
+            "w"
           ],
           "grammar_point": "przyimki-kierunku",
           "explanation": "Dokąd? Do + miasto."
@@ -241,8 +241,8 @@
           "text": "Wczoraj w końcu ___ ten film.",
           "answer": "obejrzałam",
           "options": [
-            "oglądałam",
             "obejrzę",
+            "oglądałam",
             "obejrzałam"
           ],
           "grammar_point": "aspekt-przeszly",
@@ -278,8 +278,8 @@
           "answer": "otwieraj",
           "options": [
             "otwieraj",
-            "otwórz",
-            "otwierasz"
+            "otwierasz",
+            "otwórz"
           ],
           "grammar_point": "rozkaznik-pelny",
           "explanation": "Nie + rozkaźnik ndk: nie otwieraj."
@@ -289,9 +289,9 @@
           "text": "Czy ___ Pani powtórzyć numer?",
           "answer": "mogłaby",
           "options": [
-            "możesz",
+            "mógłby",
             "mogłaby",
-            "mógłby"
+            "możesz"
           ],
           "grammar_point": "warunkowy-prosby",
           "explanation": "Do kobiety: mogłaby Pani."
@@ -302,8 +302,8 @@
           "answer": "pójść",
           "options": [
             "pójść",
-            "poszłaś",
-            "pójdziesz"
+            "pójdziesz",
+            "poszłaś"
           ],
           "grammar_point": "modalne-obowiazek",
           "explanation": "Powinnaś + bezokolicznik."
@@ -314,8 +314,8 @@
           "answer": "wyszedłem",
           "options": [
             "wyszedłem",
-            "wszedłem",
-            "przeszedłem"
+            "przeszedłem",
+            "wszedłem"
           ],
           "grammar_point": "isc-jechac-przedrostki",
           "explanation": "Wy- + z: wyjść z biura."
@@ -325,12 +325,48 @@
           "text": "Jest mi ___ , zamknij okno.",
           "answer": "zimno",
           "options": [
-            "zimny",
+            "zimna",
             "zimno",
-            "zimna"
+            "zimny"
           ],
           "grammar_point": "celownik-bezosobowe",
           "explanation": "Jest mi + przysłówek: zimno."
+        },
+        {
+          "id": "g2-9",
+          "text": "W sobotę wszyscy ___ wolne.",
+          "answer": "mieli",
+          "options": [
+            "miali",
+            "mieli",
+            "mieły"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Mieć: oni — mieli (e zostaje), ale on miał, ona miała."
+        },
+        {
+          "id": "g2-10",
+          "text": "Kasia ___ drzwi i poszła spać.",
+          "answer": "zamknęła",
+          "options": [
+            "zamknęłam",
+            "zamkneła",
+            "zamknęła"
+          ],
+          "grammar_point": "czas-przeszly-nieregularny",
+          "explanation": "Zamknąć: ona — zamknęła (ę + ł)."
+        },
+        {
+          "id": "g2-11",
+          "text": "Pociąg odjeżdża ___ dziesiąta. (9:55)",
+          "answer": "za pięć",
+          "options": [
+            "wpół do",
+            "za pięć",
+            "pięć po"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "9:55 = za pięć dziesiąta — pięć minut do pełnej godziny."
         }
       ],
       "part": 1
@@ -383,8 +419,8 @@
           "answer": "którego",
           "options": [
             "którego",
-            "którym",
-            "który"
+            "który",
+            "którym"
           ],
           "grammar_point": "ktory-podstawy",
           "explanation": "Poznałam kogo? — biernik m. osoby: którego."
@@ -394,9 +430,9 @@
           "text": "Kraków jest starszy ___ Warszawy.",
           "answer": "od",
           "options": [
-            "jak",
+            "niż",
             "od",
-            "niż"
+            "jak"
           ],
           "grammar_point": "porownania",
           "explanation": "Od + dopełniacz."
@@ -406,8 +442,8 @@
           "text": "___ jest ten parasol?",
           "answer": "Czyj",
           "options": [
-            "Czyje",
             "Czyja",
+            "Czyje",
             "Czyj"
           ],
           "grammar_point": "zaimki-wskazujace",
@@ -418,8 +454,8 @@
           "text": "Szanowny ___ ,",
           "answer": "Panie",
           "options": [
-            "Pana",
             "Pan",
+            "Pana",
             "Panie"
           ],
           "grammar_point": "rejestr-formalny",
@@ -430,9 +466,9 @@
           "text": "Czekałam dwie godziny. ___ przyszedł autobus!",
           "answer": "W końcu",
           "options": [
-            "Najpierw",
+            "Na końcu",
             "W końcu",
-            "Na końcu"
+            "Najpierw"
           ],
           "grammar_point": "spojniki-narracyjne",
           "explanation": "Нарешті = w końcu."
@@ -523,10 +559,10 @@
           "answer": "skończę",
           "options": [
             "skończę",
-            "skończyłam",
-            "kończę"
+            "kończę",
+            "skończyłam"
           ],
-          "explanation": "Jeśli + czas przyszły (lekcja 15): skończę.",
+          "explanation": "Jeśli + czas przyszły (lekcja 20): skończę.",
           "grammar_point": "jesli-przyszly"
         },
         {
@@ -562,7 +598,7 @@
             "pięciu",
             "pięcioro"
           ],
-          "explanation": "Mężczyźni (koledzy): pięciu + dopełniacz (lekcja 32).",
+          "explanation": "Mężczyźni (koledzy): pięciu + dopełniacz (lekcja 36).",
           "grammar_point": "liczebniki-meskoosobowe"
         },
         {
@@ -570,9 +606,9 @@
           "text": "Na szkolenie przyszło ___ nowych pracowników.",
           "answer": "dwóch",
           "options": [
-            "dwa",
+            "dwie",
             "dwóch",
-            "dwie"
+            "dwa"
           ],
           "explanation": "Mężczyźni: dwóch + dopełniacz, czasownik w l. poj.: przyszło.",
           "grammar_point": "liczebniki-meskoosobowe"
@@ -582,11 +618,11 @@
           "text": "Pani Ewa ma ___ dzieci: Marcina i Zosię.",
           "answer": "dwoje",
           "options": [
-            "dwa",
             "dwóch",
+            "dwa",
             "dwoje"
           ],
-          "explanation": "Dzieci: liczebnik zbiorowy dwoje (lekcja 32).",
+          "explanation": "Dzieci: liczebnik zbiorowy dwoje (lekcja 36).",
           "grammar_point": "liczebniki-meskoosobowe"
         },
         {
@@ -594,11 +630,11 @@
           "text": "W piątek po szesnastej w biurze nie ma ___.",
           "answer": "nikogo",
           "options": [
-            "nikt",
             "nic",
+            "nikt",
             "nikogo"
           ],
-          "explanation": "Nie ma + dopełniacz: nikogo (lekcja 41).",
+          "explanation": "Nie ma + dopełniacz: nikogo (lekcja 45).",
           "grammar_point": "przeczenie-nikt-nic"
         },
         {
@@ -619,8 +655,8 @@
           "answer": "nigdy",
           "options": [
             "nigdy",
-            "nigdzie",
-            "nic"
+            "nic",
+            "nigdzie"
           ],
           "explanation": "Czas: nigdy + nie.",
           "grammar_point": "przeczenie-nikt-nic"
@@ -632,15 +668,15 @@
       "part": 2,
       "exercise_type": "fill-in-blank",
       "title": "6. Jak? Szybko, dobrze, ciekawie",
-      "instruction": "Wybierz przymiotnik albo przysłówek (lekcja 42).",
+      "instruction": "Wybierz przymiotnik albo przysłówek (lekcja 46).",
       "items": [
         {
           "id": "g6-1",
           "text": "Iryna mówi po polsku bardzo ___.",
           "answer": "dobrze",
           "options": [
-            "dobry",
             "dobre",
+            "dobry",
             "dobrze"
           ],
           "explanation": "Jak mówi? — dobrze.",
@@ -675,9 +711,9 @@
           "text": "Iryna jest ___ i wszystko szybko rozumie.",
           "answer": "mądra",
           "options": [
-            "mądro",
+            "mądrze",
             "mądra",
-            "mądrze"
+            "mądro"
           ],
           "explanation": "Jaka jest? — przymiotnik.",
           "grammar_point": "przyslowki"
@@ -700,8 +736,8 @@
           "answer": "miło",
           "options": [
             "miło",
-            "mile",
-            "miły"
+            "miły",
+            "mile"
           ],
           "explanation": "Było mi + przysłówek: miło.",
           "grammar_point": "przyslowki"
@@ -716,158 +752,158 @@
       "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
       "text": "Olena: Cześć, ty jesteś Iryna, prawda? {el1-1}\n\nIryna: Dziękuję! Bardzo się cieszę.\n\nOlena: {el1-2}\n\nIryna: Z Kijowa. Przyjechałam w niedzielę.\n\nOlena: Tak jak ja dwa lata temu! {el1-3}\n\nIryna: Od tygodnia. Ale polskiego uczę się od roku.\n\nOlena: Super. Coś ci pokazać?\n\nIryna: Tak. {el1-4} Muszę umyć kubek.\n\nOlena: {el1-5} Tam jest też ekspres do kawy.\n\nIryna: Dzięki. I jeszcze jedno… {el1-6} Czy mogłabyś pokazać mi, jak działa drukarka?\n\nOlena: {el1-7} Chodź, to proste. A po pracy idziemy z Kasią na pierogi — o siedemnastej przy wyjściu.\n\nIryna: Chętnie pójdę! {el1-8}",
       "bank": [
-        "a) Na końcu korytarza, po lewej.",
-        "b) Nie ma sprawy!",
-        "c) Gdzie jest kuchnia?",
-        "d) Nie zgadzam się.",
-        "e) Od jak dawna mieszkasz w Polsce?",
-        "f) Skąd jesteś?",
-        "g) Witaj w zespole!",
-        "h) Mam do ciebie prośbę.",
-        "i) Do zobaczenia o siedemnastej!",
-        "j) Szanowna Pani,"
+        "a) Gdzie jest kuchnia?",
+        "b) Na końcu korytarza, po lewej.",
+        "c) Witaj w zespole!",
+        "d) Do zobaczenia o siedemnastej!",
+        "e) Szanowna Pani,",
+        "f) Od jak dawna mieszkasz w Polsce?",
+        "g) Mam do ciebie prośbę.",
+        "h) Nie ma sprawy!",
+        "i) Nie zgadzam się.",
+        "j) Skąd jesteś?"
       ],
       "items": [
         {
           "id": "el1-1",
-          "answer": "g) Witaj w zespole!",
+          "answer": "c) Witaj w zespole!",
           "options": [
-            "a) Na końcu korytarza, po lewej.",
-            "b) Nie ma sprawy!",
-            "c) Gdzie jest kuchnia?",
-            "d) Nie zgadzam się.",
-            "e) Od jak dawna mieszkasz w Polsce?",
-            "f) Skąd jesteś?",
-            "g) Witaj w zespole!",
-            "h) Mam do ciebie prośbę.",
-            "i) Do zobaczenia o siedemnastej!",
-            "j) Szanowna Pani,"
+            "a) Gdzie jest kuchnia?",
+            "b) Na końcu korytarza, po lewej.",
+            "c) Witaj w zespole!",
+            "d) Do zobaczenia o siedemnastej!",
+            "e) Szanowna Pani,",
+            "f) Od jak dawna mieszkasz w Polsce?",
+            "g) Mam do ciebie prośbę.",
+            "h) Nie ma sprawy!",
+            "i) Nie zgadzam się.",
+            "j) Skąd jesteś?"
           ],
           "explanation": "Olena wita nową koleżankę w pracy.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-2",
-          "answer": "f) Skąd jesteś?",
+          "answer": "j) Skąd jesteś?",
           "options": [
-            "a) Na końcu korytarza, po lewej.",
-            "b) Nie ma sprawy!",
-            "c) Gdzie jest kuchnia?",
-            "d) Nie zgadzam się.",
-            "e) Od jak dawna mieszkasz w Polsce?",
-            "f) Skąd jesteś?",
-            "g) Witaj w zespole!",
-            "h) Mam do ciebie prośbę.",
-            "i) Do zobaczenia o siedemnastej!",
-            "j) Szanowna Pani,"
+            "a) Gdzie jest kuchnia?",
+            "b) Na końcu korytarza, po lewej.",
+            "c) Witaj w zespole!",
+            "d) Do zobaczenia o siedemnastej!",
+            "e) Szanowna Pani,",
+            "f) Od jak dawna mieszkasz w Polsce?",
+            "g) Mam do ciebie prośbę.",
+            "h) Nie ma sprawy!",
+            "i) Nie zgadzam się.",
+            "j) Skąd jesteś?"
           ],
           "explanation": "Iryna odpowiada „Z Kijowa” — pytanie było „skąd?”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-3",
-          "answer": "e) Od jak dawna mieszkasz w Polsce?",
+          "answer": "f) Od jak dawna mieszkasz w Polsce?",
           "options": [
-            "a) Na końcu korytarza, po lewej.",
-            "b) Nie ma sprawy!",
-            "c) Gdzie jest kuchnia?",
-            "d) Nie zgadzam się.",
-            "e) Od jak dawna mieszkasz w Polsce?",
-            "f) Skąd jesteś?",
-            "g) Witaj w zespole!",
-            "h) Mam do ciebie prośbę.",
-            "i) Do zobaczenia o siedemnastej!",
-            "j) Szanowna Pani,"
+            "a) Gdzie jest kuchnia?",
+            "b) Na końcu korytarza, po lewej.",
+            "c) Witaj w zespole!",
+            "d) Do zobaczenia o siedemnastej!",
+            "e) Szanowna Pani,",
+            "f) Od jak dawna mieszkasz w Polsce?",
+            "g) Mam do ciebie prośbę.",
+            "h) Nie ma sprawy!",
+            "i) Nie zgadzam się.",
+            "j) Skąd jesteś?"
           ],
           "explanation": "Iryna odpowiada „Od tygodnia” — pytanie o czas mieszkania w Polsce.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-4",
-          "answer": "c) Gdzie jest kuchnia?",
+          "answer": "a) Gdzie jest kuchnia?",
           "options": [
-            "a) Na końcu korytarza, po lewej.",
-            "b) Nie ma sprawy!",
-            "c) Gdzie jest kuchnia?",
-            "d) Nie zgadzam się.",
-            "e) Od jak dawna mieszkasz w Polsce?",
-            "f) Skąd jesteś?",
-            "g) Witaj w zespole!",
-            "h) Mam do ciebie prośbę.",
-            "i) Do zobaczenia o siedemnastej!",
-            "j) Szanowna Pani,"
+            "a) Gdzie jest kuchnia?",
+            "b) Na końcu korytarza, po lewej.",
+            "c) Witaj w zespole!",
+            "d) Do zobaczenia o siedemnastej!",
+            "e) Szanowna Pani,",
+            "f) Od jak dawna mieszkasz w Polsce?",
+            "g) Mam do ciebie prośbę.",
+            "h) Nie ma sprawy!",
+            "i) Nie zgadzam się.",
+            "j) Skąd jesteś?"
           ],
           "explanation": "Iryna musi umyć kubek — pyta o kuchnię.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-5",
-          "answer": "a) Na końcu korytarza, po lewej.",
+          "answer": "b) Na końcu korytarza, po lewej.",
           "options": [
-            "a) Na końcu korytarza, po lewej.",
-            "b) Nie ma sprawy!",
-            "c) Gdzie jest kuchnia?",
-            "d) Nie zgadzam się.",
-            "e) Od jak dawna mieszkasz w Polsce?",
-            "f) Skąd jesteś?",
-            "g) Witaj w zespole!",
-            "h) Mam do ciebie prośbę.",
-            "i) Do zobaczenia o siedemnastej!",
-            "j) Szanowna Pani,"
+            "a) Gdzie jest kuchnia?",
+            "b) Na końcu korytarza, po lewej.",
+            "c) Witaj w zespole!",
+            "d) Do zobaczenia o siedemnastej!",
+            "e) Szanowna Pani,",
+            "f) Od jak dawna mieszkasz w Polsce?",
+            "g) Mam do ciebie prośbę.",
+            "h) Nie ma sprawy!",
+            "i) Nie zgadzam się.",
+            "j) Skąd jesteś?"
           ],
           "explanation": "Olena mówi, gdzie jest kuchnia.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-6",
-          "answer": "h) Mam do ciebie prośbę.",
+          "answer": "g) Mam do ciebie prośbę.",
           "options": [
-            "a) Na końcu korytarza, po lewej.",
-            "b) Nie ma sprawy!",
-            "c) Gdzie jest kuchnia?",
-            "d) Nie zgadzam się.",
-            "e) Od jak dawna mieszkasz w Polsce?",
-            "f) Skąd jesteś?",
-            "g) Witaj w zespole!",
-            "h) Mam do ciebie prośbę.",
-            "i) Do zobaczenia o siedemnastej!",
-            "j) Szanowna Pani,"
+            "a) Gdzie jest kuchnia?",
+            "b) Na końcu korytarza, po lewej.",
+            "c) Witaj w zespole!",
+            "d) Do zobaczenia o siedemnastej!",
+            "e) Szanowna Pani,",
+            "f) Od jak dawna mieszkasz w Polsce?",
+            "g) Mam do ciebie prośbę.",
+            "h) Nie ma sprawy!",
+            "i) Nie zgadzam się.",
+            "j) Skąd jesteś?"
           ],
           "explanation": "Przed prośbą o drukarkę: „Mam do ciebie prośbę”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-7",
-          "answer": "b) Nie ma sprawy!",
+          "answer": "h) Nie ma sprawy!",
           "options": [
-            "a) Na końcu korytarza, po lewej.",
-            "b) Nie ma sprawy!",
-            "c) Gdzie jest kuchnia?",
-            "d) Nie zgadzam się.",
-            "e) Od jak dawna mieszkasz w Polsce?",
-            "f) Skąd jesteś?",
-            "g) Witaj w zespole!",
-            "h) Mam do ciebie prośbę.",
-            "i) Do zobaczenia o siedemnastej!",
-            "j) Szanowna Pani,"
+            "a) Gdzie jest kuchnia?",
+            "b) Na końcu korytarza, po lewej.",
+            "c) Witaj w zespole!",
+            "d) Do zobaczenia o siedemnastej!",
+            "e) Szanowna Pani,",
+            "f) Od jak dawna mieszkasz w Polsce?",
+            "g) Mam do ciebie prośbę.",
+            "h) Nie ma sprawy!",
+            "i) Nie zgadzam się.",
+            "j) Skąd jesteś?"
           ],
           "explanation": "Olena się zgadza: „Nie ma sprawy!”.",
           "grammar_point": "slownictwo"
         },
         {
           "id": "el1-8",
-          "answer": "i) Do zobaczenia o siedemnastej!",
+          "answer": "d) Do zobaczenia o siedemnastej!",
           "options": [
-            "a) Na końcu korytarza, po lewej.",
-            "b) Nie ma sprawy!",
-            "c) Gdzie jest kuchnia?",
-            "d) Nie zgadzam się.",
-            "e) Od jak dawna mieszkasz w Polsce?",
-            "f) Skąd jesteś?",
-            "g) Witaj w zespole!",
-            "h) Mam do ciebie prośbę.",
-            "i) Do zobaczenia o siedemnastej!",
-            "j) Szanowna Pani,"
+            "a) Gdzie jest kuchnia?",
+            "b) Na końcu korytarza, po lewej.",
+            "c) Witaj w zespole!",
+            "d) Do zobaczenia o siedemnastej!",
+            "e) Szanowna Pani,",
+            "f) Od jak dawna mieszkasz w Polsce?",
+            "g) Mam do ciebie prośbę.",
+            "h) Nie ma sprawy!",
+            "i) Nie zgadzam się.",
+            "j) Skąd jesteś?"
           ],
           "explanation": "Spotykają się o siedemnastej przy wyjściu, więc Iryna mówi: Do zobaczenia o siedemnastej!",
           "grammar_point": "slownictwo"
@@ -886,8 +922,8 @@
           "id": "el2-1",
           "answer": "a) Szanowni",
           "options": [
-            "c) Szanowna",
             "b) Szanowny",
+            "c) Szanowna",
             "a) Szanowni"
           ],
           "explanation": "Do firmy: Szanowni Państwo.",
@@ -897,9 +933,9 @@
           "id": "el2-2",
           "answer": "b) Państwa",
           "options": [
-            "c) Państwu",
+            "a) Państwo",
             "b) Państwa",
-            "a) Państwo"
+            "c) Państwu"
           ],
           "explanation": "W czyjej firmie? — dopełniacz: w Państwa firmie.",
           "grammar_point": "pan-pani"
@@ -919,9 +955,9 @@
           "id": "el2-4",
           "answer": "a) dojeżdżam",
           "options": [
-            "c) dojechałam",
+            "b) dojadę",
             "a) dojeżdżam",
-            "b) dojadę"
+            "c) dojechałam"
           ],
           "explanation": "Codziennie: ndk, teraz.",
           "grammar_point": "isc-jechac-przedrostki"
@@ -941,8 +977,8 @@
           "id": "el2-6",
           "answer": "a) wydanie",
           "options": [
-            "c) wydaniem",
             "b) wydania",
+            "c) wydaniem",
             "a) wydanie"
           ],
           "explanation": "Proszę o + biernik (n. = mianownik).",
@@ -952,9 +988,9 @@
           "id": "el2-7",
           "answer": "b) kiedy",
           "options": [
-            "c) że",
+            "a) czy",
             "b) kiedy",
-            "a) czy"
+            "c) że"
           ],
           "explanation": "Pytanie o czas: kiedy.",
           "grammar_point": "mowa-zalezna-podstawy"
@@ -975,8 +1011,8 @@
           "answer": "b) Z góry",
           "options": [
             "b) Z góry",
-            "c) Od góry",
-            "a) Na górze"
+            "a) Na górze",
+            "c) Od góry"
           ],
           "explanation": "Z góry dziękuję.",
           "grammar_point": "rejestr-formalny"

@@ -2,7 +2,7 @@
 title: Najpierw, potem, w końcu
 icon: 🔢
 level: A2
-number: 47
+number: 51
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1757787697646-e84d5490add1?w=1600&h=900&fit=crop&q=80&fm=jpg

@@ -2,7 +2,7 @@
 title: Z kim pracuję
 icon: 🧑‍🏫
 level: A2
-number: 8
+number: 10
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/TEACHER-53-Z-kim-pracuj-41496e03c7c8810c9483c0571b679146
@@ -11,7 +11,7 @@ teacherOf: pl-a2-53-z-kim-pracuje
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 8 (M1 · Praca, cid 1.5).</b> Граматика: <i>narzędnik</i> з прикметником (<i>dobrym kierownikiem, główną księgową</i>), прийменники місця <i>przed, za, nad, pod, między … a …</i>, дієслова з орудним (<i>zajmować się, interesować się, jechać czym, pracować nad</i>). Нове: <code>narzednik-pelny</code>. Повторення: <code>zaimki-osobowe-przypadki</code>, <code>narzednik-zawod-z</code>, <code>pan-pani</code>. Тема: відділи, посади, нарада. Формат: індивідуально, 60 хв (<code>light-60 A2</code>); другу роль у задачах граєш ти. Сторінка учня: <a href="/learn/pl-a2-53-z-kim-pracuje">53 · Z kim pracuję</a><br>Граматика взята з уроку-джерела «06 · Sześć tygodni później» (<code>pl-preg-06</code>), тема й усі речення — нові. Множину орудного (<i>dziećmi, ludźmi</i>) свідомо прибрано — вона в уроці 81.<br>Обкладинка: Paymo / Unsplash — <a href="https://unsplash.com/photos/a-group-of-people-sitting-around-a-table-with-laptops-nMDjEyge8KA">https://unsplash.com/photos/a-group-of-people-sitting-around-a-table-with-laptops-nMDjEyge8KA</a>
+<b>Курс «Польська A2», урок 10 (M1 · Praca, cid 1.5).</b> Граматика: <i>narzędnik</i> з прикметником (<i>dobrym kierownikiem, główną księgową</i>), прийменники місця <i>przed, za, nad, pod, między … a …</i>, дієслова з орудним (<i>zajmować się, interesować się, jechać czym, pracować nad</i>). Нове: <code>narzednik-pelny</code>. Повторення: <code>zaimki-osobowe-przypadki</code>, <code>narzednik-zawod-z</code>, <code>pan-pani</code>. Тема: відділи, посади, нарада. Формат: індивідуально, 60 хв (<code>light-60 A2</code>); другу роль у задачах граєш ти. Сторінка учня: <a href="/learn/pl-a2-53-z-kim-pracuje">53 · Z kim pracuję</a><br>Граматика взята з уроку-джерела «06 · Sześć tygodni później» (<code>pl-preg-06</code>), тема й усі речення — нові. Множину орудного (<i>dziećmi, ludźmi</i>) свідомо прибрано — вона в уроці 81.<br>Обкладинка: Paymo / Unsplash — <a href="https://unsplash.com/photos/a-group-of-people-sitting-around-a-table-with-laptops-nMDjEyge8KA">https://unsplash.com/photos/a-group-of-people-sitting-around-a-table-with-laptops-nMDjEyge8KA</a>
 
 </div></aside>
 

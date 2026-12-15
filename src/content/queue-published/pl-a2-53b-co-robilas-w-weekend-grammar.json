@@ -1,0 +1,1275 @@
+{
+  "lesson_id": "pl-a2-53b-co-robilas-w-weekend",
+  "exercise_type": "fill-in-blank",
+  "title": "Czas przeszły: robiłam, robiłeś, robili",
+  "instruction": "Ćwiczenia do tekstu i do porcji gramatyki.",
+  "estimated_minutes": 28,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "exercise_type": "ordering",
+      "title": "Tekst. Weekend po kolei",
+      "instruction": "Ułóż wydarzenia w kolejności z wiadomości Oleny.",
+      "part": 1,
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Olena pływała na basenie.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Olena była u fryzjera.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Olena i Tomek wspinali się na ściance.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "Kuba grał na gitarze u Magdy.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "Olena otworzyła paczkę od rodziców.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "prompt": "Olena dzwoniła do mamy.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-7",
+          "prompt": "Olena czytała książkę.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "exercise_type": "cloze-text",
+      "title": "Tekst. Kto co robił?",
+      "instruction": "Wybierz formę z wiadomości Oleny.",
+      "part": 1,
+      "text": "W sobotę fryzjerka {t2-1} półtorej godziny. Potem Tomek i Olena: „{t2-2} na ściance”. Wieczorem Magda {t2-3} barszcz, a dziewczyny {t2-4} do północy. Rodzice Oleny {t2-5} jej paczkę na Mikołajki. W niedzielę Olena napisała: „Z mamą {t2-6} godzinę”. Tata {t2-7} i komentował.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "pracowała",
+          "options": [
+            "pracowali",
+            "pracowała",
+            "pracował"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Fryzjerka — ona: pracowała."
+        },
+        {
+          "id": "t2-2",
+          "answer": "wspinaliśmy się",
+          "options": [
+            "wspinaliśmy się",
+            "wspinali się",
+            "wspinałyśmy się"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Tomek i ja — jest mężczyzna: -liśmy."
+        },
+        {
+          "id": "t2-3",
+          "answer": "gotowała",
+          "options": [
+            "gotował",
+            "gotowałam",
+            "gotowała"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Magda — ona."
+        },
+        {
+          "id": "t2-4",
+          "answer": "tańczyły",
+          "options": [
+            "tańczyli",
+            "tańczyłyśmy",
+            "tańczyły"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Dziewczyny — same kobiety: -ły."
+        },
+        {
+          "id": "t2-5",
+          "answer": "wysłali",
+          "options": [
+            "wysłał",
+            "wysłali",
+            "wysłały"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Rodzice — mama i tata: -li."
+        },
+        {
+          "id": "t2-6",
+          "answer": "rozmawiałyśmy",
+          "options": [
+            "rozmawialiśmy",
+            "rozmawiały",
+            "rozmawiałyśmy"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Olena i mama — my, same kobiety: -łyśmy."
+        },
+        {
+          "id": "t2-7",
+          "answer": "słuchał",
+          "options": [
+            "słuchał",
+            "słuchali",
+            "słuchała"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Tata — on."
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "exercise_type": "fill-in-blank",
+      "title": "1. Kto to zrobił?",
+      "instruction": "Przeczytaj formę. Kto to zrobił?",
+      "part": 1,
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "byłam → ___",
+          "answer": "ja (kobieta)",
+          "options": [
+            "ona",
+            "ja (kobieta)",
+            "ja (mężczyzna)"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g1-2",
+          "text": "czytałeś → ___",
+          "answer": "ty (mężczyzna)",
+          "options": [
+            "ty (kobieta)",
+            "on",
+            "ty (mężczyzna)"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g1-3",
+          "text": "pracowała → ___",
+          "answer": "ona",
+          "options": [
+            "ty (kobieta)",
+            "ona",
+            "ja (kobieta)"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g1-4",
+          "text": "robiłem → ___",
+          "answer": "ja (mężczyzna)",
+          "options": [
+            "ja (mężczyzna)",
+            "ty (mężczyzna)",
+            "on"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g1-5",
+          "text": "sprzątałaś → ___",
+          "answer": "ty (kobieta)",
+          "options": [
+            "ty (kobieta)",
+            "ona",
+            "ja (kobieta)"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g1-6",
+          "text": "grał → ___",
+          "answer": "on",
+          "options": [
+            "ja (mężczyzna)",
+            "on",
+            "ona"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g1-7",
+          "text": "uczyłam się → ___",
+          "answer": "ja (kobieta)",
+          "options": [
+            "ty (kobieta)",
+            "ja (kobieta)",
+            "ona"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g1-8",
+          "text": "było → ___",
+          "answer": "ono",
+          "options": [
+            "ona",
+            "on",
+            "ono"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "-ło: ono (dziecko, okno, to)."
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "exercise_type": "fill-in-blank",
+      "title": "2. Wybierz formę",
+      "instruction": "Wybierz formę czasu przeszłego.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "Wczoraj (ja, Olena) ___ w kinie.",
+          "answer": "byłam",
+          "options": [
+            "byłam",
+            "była",
+            "byłem"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g2-2",
+          "text": "Tomek ___ na gitarze.",
+          "answer": "grał",
+          "options": [
+            "grała",
+            "grał",
+            "grałem"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g2-3",
+          "text": "Kasiu, co ___ w sobotę?",
+          "answer": "robiłaś",
+          "options": [
+            "robiłam",
+            "robiła",
+            "robiłaś"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g2-4",
+          "text": "Magda ___ pierogi.",
+          "answer": "gotowała",
+          "options": [
+            "gotowała",
+            "gotowałam",
+            "gotował"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g2-5",
+          "text": "(Ja, Kuba) ___ do domu o północy.",
+          "answer": "wróciłem",
+          "options": [
+            "wrócił",
+            "wróciłem",
+            "wróciłam"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g2-6",
+          "text": "Marku, długo ___ w Niemczech?",
+          "answer": "pracowałeś",
+          "options": [
+            "pracował",
+            "pracowałem",
+            "pracowałeś"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g2-7",
+          "text": "Okno ___ otwarte całą noc.",
+          "answer": "było",
+          "options": [
+            "było",
+            "była",
+            "był"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g2-8",
+          "text": "(Ja, Olena) Wieczorem ___ się polskiego.",
+          "answer": "uczyłam",
+          "options": [
+            "uczyłam",
+            "uczyła",
+            "uczyłem"
+          ],
+          "grammar_point": "czas-przeszly"
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "exercise_type": "fill-in-blank",
+      "title": "3. Nowe czasowniki — wpisz formę",
+      "instruction": "Wpisz czasownik w czasie przeszłym. Kto mówi — jest w nawiasie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "W sobotę ___ mieszkanie. (sprzątać, ja — kobieta)",
+          "answer": "sprzątałam",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g3-2",
+          "text": "Babcia ___ nam bajki. (czytać)",
+          "answer": "czytała",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g3-3",
+          "text": "Gdzie ___ wczoraj, Tomek? (być)",
+          "answer": "byłeś",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g3-4",
+          "text": "Długo ___ na autobus. (czekać, ja — mężczyzna)",
+          "answer": "czekałem",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g3-5",
+          "text": "Pan Piotr ___ do klienta. (dzwonić)",
+          "answer": "dzwonił",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g3-6",
+          "text": "Kasia ___ nowy płaszcz. (kupić)",
+          "answer": "kupiła",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g3-7",
+          "text": "Dziecko ___ całą noc. (spać)",
+          "answer": "spało",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g3-8",
+          "text": "Mamo, co ___ na obiad? (gotować)",
+          "answer": "gotowałaś",
+          "grammar_point": "czas-przeszly"
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "exercise_type": "sentence-building",
+      "title": "4. Popraw: ja robił?",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g4-1",
+          "prompt": "Wczoraj ja pracował do szóstej.",
+          "answer": "Wczoraj pracowałem do szóstej.",
+          "accept": [
+            "Wczoraj ja pracowałem do szóstej.",
+            "Wczoraj pracowałam do szóstej.",
+            "Wczoraj ja pracowałam do szóstej.",
+            "Pracowałem wczoraj do szóstej.",
+            "Pracowałam wczoraj do szóstej."
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Ja: -łem / -łam."
+        },
+        {
+          "id": "g4-2",
+          "prompt": "Ty był w Krakowie?",
+          "answer": "Byłeś w Krakowie?",
+          "accept": [
+            "Ty byłeś w Krakowie?",
+            "Byłaś w Krakowie?",
+            "Ty byłaś w Krakowie?",
+            "Czy byłeś w Krakowie?",
+            "Czy byłaś w Krakowie?"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Ty: -łeś / -łaś."
+        },
+        {
+          "id": "g4-3",
+          "prompt": "Olena mówi: „Ja czytała książkę”.",
+          "answer": "Olena mówi: „Czytałam książkę”.",
+          "accept": [
+            "Olena mówi: „Ja czytałam książkę”.",
+            "Olena mówi: \"Czytałam książkę\".",
+            "Olena mówi: \"Ja czytałam książkę\"."
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Kobieta o sobie: -łam."
+        },
+        {
+          "id": "g4-4",
+          "prompt": "Tomek mówi: „Ja grał w piłkę”.",
+          "answer": "Tomek mówi: „Grałem w piłkę”.",
+          "accept": [
+            "Tomek mówi: „Ja grałem w piłkę”.",
+            "Tomek mówi: \"Grałem w piłkę\".",
+            "Tomek mówi: \"Ja grałem w piłkę\"."
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Mężczyzna o sobie: -łem."
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "exercise_type": "fill-in-blank",
+      "title": "5. Byli czy były?",
+      "instruction": "Czy w grupie jest mężczyzna? Wybierz formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g5-1",
+          "text": "Kasia i Magda ___ w kinie.",
+          "answer": "były",
+          "options": [
+            "były",
+            "byli"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g5-2",
+          "text": "Tomek i Kuba ___ w górach.",
+          "answer": "byli",
+          "options": [
+            "były",
+            "byli"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g5-3",
+          "text": "Moi rodzice ___ mi paczkę.",
+          "answer": "wysłali",
+          "options": [
+            "wysłały",
+            "wysłali"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Mama + tata: -li."
+        },
+        {
+          "id": "g5-4",
+          "text": "Dzieci ___ w parku.",
+          "answer": "bawiły się",
+          "options": [
+            "bawiły się",
+            "bawili się"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Dzieci — forma -ły."
+        },
+        {
+          "id": "g5-5",
+          "text": "Pięć koleżanek i jeden kolega ___ do późna.",
+          "answer": "tańczyli",
+          "options": [
+            "tańczyły",
+            "tańczyli"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Jeden mężczyzna wystarczy: -li."
+        },
+        {
+          "id": "g5-6",
+          "text": "Tramwaje rano nie ___.",
+          "answer": "jeździły",
+          "options": [
+            "jeździli",
+            "jeździły"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Rzeczy: -ły."
+        },
+        {
+          "id": "g5-7",
+          "text": "Babcia i dziadek ___ w ogrodzie.",
+          "answer": "pracowali",
+          "options": [
+            "pracowali",
+            "pracowały"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g5-8",
+          "text": "Psy ___ całą noc.",
+          "answer": "szczekały",
+          "options": [
+            "szczekały",
+            "szczekali"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Zwierzęta: -ły."
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "exercise_type": "cloze-text",
+      "title": "6. Impreza u Magdy",
+      "instruction": "Wpisz czasownik z nawiasu w czasie przeszłym. Uważaj na my / oni / one.",
+      "part": 1,
+      "text": "W sobotę {g6-1} (być — my: Olena, Tomek, Kuba) u Magdy. Magda {g6-2} (gotować) barszcz. Kuba i Tomek {g6-3} (grać) na gitarze, a Magda i ja {g6-4} (tańczyć — my). Sąsiadki Magdy długo {g6-5} (rozmawiać) w kuchni. Tomek i ja {g6-6} (wrócić — my) do domu taksówką. {g6-7} (być) super!",
+      "items": [
+        {
+          "id": "g6-1",
+          "answer": "byliśmy",
+          "grammar_point": "czas-przeszly",
+          "explanation": "Tomek, Kuba i ja — jest mężczyzna: -liśmy."
+        },
+        {
+          "id": "g6-2",
+          "answer": "gotowała",
+          "grammar_point": "czas-przeszly",
+          "explanation": "Magda — ona."
+        },
+        {
+          "id": "g6-3",
+          "answer": "grali",
+          "grammar_point": "czas-przeszly",
+          "explanation": "Kuba i Tomek: -li."
+        },
+        {
+          "id": "g6-4",
+          "answer": "tańczyłyśmy",
+          "grammar_point": "czas-przeszly",
+          "explanation": "Magda i ja — same kobiety: -łyśmy."
+        },
+        {
+          "id": "g6-5",
+          "answer": "rozmawiały",
+          "grammar_point": "czas-przeszly",
+          "explanation": "Sąsiadki — same kobiety: -ły."
+        },
+        {
+          "id": "g6-6",
+          "answer": "wróciliśmy",
+          "grammar_point": "czas-przeszly",
+          "explanation": "Tomek i ja: -liśmy."
+        },
+        {
+          "id": "g6-7",
+          "answer": "było",
+          "grammar_point": "czas-przeszly",
+          "explanation": "Ono: było super."
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "exercise_type": "sentence-building",
+      "title": "7. Ja → my",
+      "instruction": "Zmień zdanie: zamiast „ja” powiedz „my”. W nawiasie — kto to „my”.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g7-1",
+          "prompt": "Oglądałam film. (my: ja i Kasia)",
+          "answer": "Oglądałyśmy film.",
+          "grammar_point": "czas-przeszly",
+          "explanation": "Same kobiety: -łyśmy."
+        },
+        {
+          "id": "g7-2",
+          "prompt": "Grałem w tenisa. (my: ja i Tomek)",
+          "answer": "Graliśmy w tenisa.",
+          "grammar_point": "czas-przeszly",
+          "explanation": "Mężczyźni: -liśmy."
+        },
+        {
+          "id": "g7-3",
+          "prompt": "Byłam na koncercie. (my: ja i mój mąż)",
+          "answer": "Byliśmy na koncercie.",
+          "grammar_point": "czas-przeszly",
+          "explanation": "Jest mężczyzna: -liśmy."
+        },
+        {
+          "id": "g7-4",
+          "prompt": "Czy pracowałeś w sobotę? (wy: Tomek i Kuba)",
+          "answer": "Czy pracowaliście w sobotę?",
+          "accept": [
+            "Pracowaliście w sobotę?"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Wy, mężczyźni: -liście."
+        },
+        {
+          "id": "g7-5",
+          "prompt": "Czy sprzątałaś kuchnię? (wy: Kasia i Magda)",
+          "answer": "Czy sprzątałyście kuchnię?",
+          "accept": [
+            "Sprzątałyście kuchnię?"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Wy, same kobiety: -łyście."
+        }
+      ]
+    },
+    {
+      "block_id": "g8",
+      "exercise_type": "sentence-building",
+      "title": "8. Ułóż zdanie",
+      "instruction": "Ułóż zdanie z kafelków.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g8-1",
+          "words": [
+            "Wczoraj",
+            "uczyłam",
+            "się",
+            "do",
+            "późna."
+          ],
+          "answer": "Wczoraj uczyłam się do późna.",
+          "accept": [
+            "Wczoraj do późna uczyłam się.",
+            "Uczyłam się wczoraj do późna.",
+            "Wczoraj się uczyłam do późna.",
+            "Do późna uczyłam się wczoraj."
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g8-2",
+          "words": [
+            "Nie",
+            "byłam",
+            "na",
+            "imprezie."
+          ],
+          "answer": "Nie byłam na imprezie.",
+          "accept": [
+            "Na imprezie nie byłam."
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g8-3",
+          "words": [
+            "Gdzie",
+            "byłeś",
+            "w",
+            "sobotę?"
+          ],
+          "answer": "Gdzie byłeś w sobotę?",
+          "accept": [
+            "W sobotę gdzie byłeś?",
+            "Gdzie w sobotę byłeś?"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g8-4",
+          "words": [
+            "Czy",
+            "pani",
+            "była",
+            "w",
+            "urzędzie?"
+          ],
+          "answer": "Czy pani była w urzędzie?",
+          "accept": [
+            "Czy była pani w urzędzie?",
+            "Czy pani była w urzędzie"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g8-5",
+          "words": [
+            "Spotkaliśmy",
+            "się",
+            "przed",
+            "kinem."
+          ],
+          "answer": "Spotkaliśmy się przed kinem.",
+          "accept": [
+            "Przed kinem spotkaliśmy się.",
+            "Przed kinem się spotkaliśmy."
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g8-6",
+          "words": [
+            "Co",
+            "państwo",
+            "robili",
+            "w",
+            "weekend?"
+          ],
+          "answer": "Co państwo robili w weekend?",
+          "accept": [
+            "Co robili państwo w weekend?",
+            "Co w weekend państwo robili?"
+          ],
+          "grammar_point": "czas-przeszly"
+        }
+      ]
+    },
+    {
+      "block_id": "g9",
+      "exercise_type": "fill-in-blank",
+      "title": "9. Pan, pani, państwo",
+      "instruction": "Wybierz formę.",
+      "part": 1,
+      "items": [
+        {
+          "id": "g9-1",
+          "text": "Panie Piotrze, czy pan ___ na naradzie?",
+          "answer": "był",
+          "options": [
+            "byłeś",
+            "była",
+            "był"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g9-2",
+          "text": "Pani Agnieszko, jak pani ___ weekend?",
+          "answer": "spędziła",
+          "options": [
+            "spędziłaś",
+            "spędził",
+            "spędziła"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g9-3",
+          "text": "Gdzie państwo ___ w sobotę?",
+          "answer": "byli",
+          "options": [
+            "były",
+            "byli",
+            "byliście"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Państwo (kobieta i mężczyzna): -li."
+        },
+        {
+          "id": "g9-4",
+          "text": "Pani doktor, czy pani już ___ moje wyniki?",
+          "answer": "sprawdziła",
+          "options": [
+            "sprawdził",
+            "sprawdziła",
+            "sprawdziłaś"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g9-5",
+          "text": "Tomek, ___ wczoraj do mamy?",
+          "answer": "dzwoniłeś",
+          "options": [
+            "dzwoniłeś",
+            "dzwonili",
+            "dzwonił"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g9-6",
+          "text": "Wczoraj ___ się z Kasią. (ja, Olena)",
+          "answer": "spotkałam",
+          "options": [
+            "spotkałem",
+            "spotkałam",
+            "spotkała"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g9-7",
+          "text": "Nie ___ w domu, bo pracowałam. (ja, Olena)",
+          "answer": "byłam",
+          "options": [
+            "byłam",
+            "była",
+            "byłem"
+          ],
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g9-8",
+          "text": "Proszę pana, czy pan ___ ten list?",
+          "answer": "czytał",
+          "options": [
+            "czytał",
+            "czytali",
+            "czytałeś"
+          ],
+          "grammar_point": "czas-przeszly"
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, która to porcja.",
+      "part": 1,
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Wczoraj (ja, Tomek) ___ do północy.",
+          "answer": "pracowałem",
+          "options": [
+            "pracowałem",
+            "pracowałam",
+            "pracował"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Porcja 1: ja, mężczyzna: -łem."
+        },
+        {
+          "id": "gz-2",
+          "text": "Kasia i Tomek ___ na koncercie.",
+          "answer": "byli",
+          "options": [
+            "były",
+            "był",
+            "byli"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Porcja 2: jest mężczyzna: -li."
+        },
+        {
+          "id": "gz-3",
+          "text": "Czy pani ___ tę książkę?",
+          "answer": "czytała",
+          "options": [
+            "czytałaś",
+            "czytał",
+            "czytała"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Porcja 3: pani → forma „ona”."
+        },
+        {
+          "id": "gz-4",
+          "text": "Ty też ___ w kinie, Kasiu?",
+          "answer": "byłaś",
+          "options": [
+            "była",
+            "byłaś",
+            "byłam"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Porcja 1: ty, kobieta: -łaś."
+        },
+        {
+          "id": "gz-5",
+          "text": "Koleżanki z biura ___ razem na obiad.",
+          "answer": "chodziły",
+          "options": [
+            "chodzili",
+            "chodziły"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Porcja 2: same kobiety: -ły."
+        },
+        {
+          "id": "gz-6",
+          "text": "Wieczorem ___ się do egzaminu. (ja, Olena)",
+          "answer": "uczyłam",
+          "options": [
+            "uczyłam",
+            "uczyłem",
+            "uczyła"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Porcja 3: się po czasowniku; porcja 1: -łam."
+        },
+        {
+          "id": "gz-7",
+          "text": "Magda i ja ___ zakupy. (my)",
+          "answer": "robiłyśmy",
+          "options": [
+            "robiliśmy",
+            "robiłyśmy",
+            "robiły"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Porcja 2: my, same kobiety."
+        },
+        {
+          "id": "gz-8",
+          "text": "Mój brat ___ w Niemczech.",
+          "answer": "pracował",
+          "options": [
+            "pracowałeś",
+            "pracowała",
+            "pracował"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Porcja 1: on."
+        },
+        {
+          "id": "gz-9",
+          "text": "Dzieci ___ do szkoły autobusem.",
+          "answer": "jeździły",
+          "options": [
+            "jeździły",
+            "jeździli"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Porcja 2: dzieci → -ły."
+        },
+        {
+          "id": "gz-10",
+          "text": "___ wczoraj w biurze. (ja, Olena)",
+          "answer": "Nie byłam",
+          "options": [
+            "Nie była",
+            "Nie byłam",
+            "Byłam nie"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Porcja 3: nie przed czasownikiem."
+        },
+        {
+          "id": "gz-11",
+          "text": "Tomek i ja ___ na ściance. (my)",
+          "answer": "wspinaliśmy się",
+          "options": [
+            "wspinaliśmy się",
+            "wspinali się",
+            "wspinałyśmy się"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Porcja 2: jest mężczyzna: -liśmy."
+        },
+        {
+          "id": "gz-12",
+          "text": "Dziecko ___ dziś spokojne.",
+          "answer": "było",
+          "options": [
+            "była",
+            "był",
+            "było"
+          ],
+          "grammar_point": "czas-przeszly",
+          "explanation": "Porcja 1: ono → -ło."
+        }
+      ]
+    },
+    {
+      "block_id": "el1",
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 1 — rozmowa",
+      "instruction": "Przeczytaj rozmowę. W każdą lukę (1–8) wstaw fragment a–j. Dwa fragmenty nie pasują.",
+      "part": 1,
+      "text": "Magda: Cześć, Olena! {el1-1}\n\nOlena: Dobrze, dziękuję! W sobotę byłam na ściance z Tomkiem, a wieczorem u ciebie na imprezie. {el1-2}\n\nMagda: Cieszę się! Mnie też się podobało. A w niedzielę?\n\nOlena: W niedzielę? {el1-3} Do dziesiątej! Potem sprzątałam i dzwoniłam do rodziców.\n\nMagda: Ja spałam źle, sąsiedzi robili remont od ósmej.\n\nOlena: Ojej! To niedziela była dla ciebie ciężka. {el1-4}\n\nMagda: Najpierw w domu, a potem pojechałam do siostry do Nowej Huty. Gotowałyśmy razem obiad.\n\nOlena: {el1-5}\n\nMagda: Siostra, jej mąż i dzieci. Po obiedzie oglądaliśmy stare zdjęcia i graliśmy w gry planszowe.\n\nOlena: {el1-6} Moja rodzina jest we Lwowie, rozmawiamy tylko przez telefon.\n\nMagda: Rozumiem. A dostałaś coś na Mikołajki?\n\nOlena: Tak! Rodzice wysłali mi paczkę: czekoladę i skarpetki. {el1-7}\n\nMagda: Ja dostałam od siostry kubek z kotem. Zobacz, tu jest!\n\nOlena: Śliczny! Dobra, idę do biurka, o wpół do dziesiątej mamy naradę.\n\nMagda: Ja też! {el1-8}\n\nOlena: Pa!",
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "g) Jak minął weekend?",
+          "options": [
+            "a) Długo spałam.",
+            "b) Nie byłam w pracy.",
+            "c) Było super!",
+            "d) Zazdroszczę!",
+            "e) Do zobaczenia na naradzie!",
+            "f) Gdzie byłaś?",
+            "g) Jak minął weekend?",
+            "h) Kto tam był?",
+            "i) Nic specjalnego.",
+            "j) A ty co dostałaś?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Poniedziałkowe pytanie — Olena odpowiada: „Dobrze, dziękuję”."
+        },
+        {
+          "id": "el1-2",
+          "answer": "c) Było super!",
+          "options": [
+            "a) Długo spałam.",
+            "b) Nie byłam w pracy.",
+            "c) Było super!",
+            "d) Zazdroszczę!",
+            "e) Do zobaczenia na naradzie!",
+            "f) Gdzie byłaś?",
+            "g) Jak minął weekend?",
+            "h) Kto tam był?",
+            "i) Nic specjalnego.",
+            "j) A ty co dostałaś?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena ocenia imprezę; Magda: „Cieszę się!”."
+        },
+        {
+          "id": "el1-3",
+          "answer": "a) Długo spałam.",
+          "options": [
+            "a) Długo spałam.",
+            "b) Nie byłam w pracy.",
+            "c) Było super!",
+            "d) Zazdroszczę!",
+            "e) Do zobaczenia na naradzie!",
+            "f) Gdzie byłaś?",
+            "g) Jak minął weekend?",
+            "h) Kto tam był?",
+            "i) Nic specjalnego.",
+            "j) A ty co dostałaś?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "„Do dziesiątej!” — Olena długo spała."
+        },
+        {
+          "id": "el1-4",
+          "answer": "f) Gdzie byłaś?",
+          "options": [
+            "a) Długo spałam.",
+            "b) Nie byłam w pracy.",
+            "c) Było super!",
+            "d) Zazdroszczę!",
+            "e) Do zobaczenia na naradzie!",
+            "f) Gdzie byłaś?",
+            "g) Jak minął weekend?",
+            "h) Kto tam był?",
+            "i) Nic specjalnego.",
+            "j) A ty co dostałaś?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Magda odpowiada, gdzie była: w domu, potem u siostry."
+        },
+        {
+          "id": "el1-5",
+          "answer": "h) Kto tam był?",
+          "options": [
+            "a) Długo spałam.",
+            "b) Nie byłam w pracy.",
+            "c) Było super!",
+            "d) Zazdroszczę!",
+            "e) Do zobaczenia na naradzie!",
+            "f) Gdzie byłaś?",
+            "g) Jak minął weekend?",
+            "h) Kto tam był?",
+            "i) Nic specjalnego.",
+            "j) A ty co dostałaś?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Magda wymienia osoby: siostra, jej mąż i dzieci."
+        },
+        {
+          "id": "el1-6",
+          "answer": "d) Zazdroszczę!",
+          "options": [
+            "a) Długo spałam.",
+            "b) Nie byłam w pracy.",
+            "c) Było super!",
+            "d) Zazdroszczę!",
+            "e) Do zobaczenia na naradzie!",
+            "f) Gdzie byłaś?",
+            "g) Jak minął weekend?",
+            "h) Kto tam był?",
+            "i) Nic specjalnego.",
+            "j) A ty co dostałaś?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena tęskni za rodziną — zazdrości Magdzie."
+        },
+        {
+          "id": "el1-7",
+          "answer": "j) A ty co dostałaś?",
+          "options": [
+            "a) Długo spałam.",
+            "b) Nie byłam w pracy.",
+            "c) Było super!",
+            "d) Zazdroszczę!",
+            "e) Do zobaczenia na naradzie!",
+            "f) Gdzie byłaś?",
+            "g) Jak minął weekend?",
+            "h) Kto tam był?",
+            "i) Nic specjalnego.",
+            "j) A ty co dostałaś?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Olena pyta Magdę o prezent — Magda odpowiada."
+        },
+        {
+          "id": "el1-8",
+          "answer": "e) Do zobaczenia na naradzie!",
+          "options": [
+            "a) Długo spałam.",
+            "b) Nie byłam w pracy.",
+            "c) Było super!",
+            "d) Zazdroszczę!",
+            "e) Do zobaczenia na naradzie!",
+            "f) Gdzie byłaś?",
+            "g) Jak minął weekend?",
+            "h) Kto tam był?",
+            "i) Nic specjalnego.",
+            "j) A ty co dostałaś?"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Magda też idzie na naradę o wpół do dziesiątej."
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka 2 — e-mail",
+      "instruction": "Przeczytaj e-mail. W każdą lukę (1–10) wstaw właściwe słowo lub wyrażenie: a, b albo c.",
+      "part": 2,
+      "text": "{el2-1} Państwo,\n\nw sobotę, 5 grudnia, {el2-2} na Państwa ściance wspinaczkowej z kolegą. Byliśmy u Państwa {el2-3} wpół do czwartej do wpół do szóstej. Kiedy wróciłam do domu, {el2-4} się, że nie mam szalika. Szalik jest czerwony, długi, z białym wzorem. Prezent od mamy, dlatego jest dla mnie bardzo ważny.\n\nMyślę, że {el2-5} go w szatni albo przy kasie, bo tam płaciłam za wejście. Kolega pytał już w recepcji w niedzielę, ale pracownicy nic nie {el2-6}.\n\nCzy mogą Państwo sprawdzić, {el2-7} ktoś go znalazł? Mogę przyjść {el2-8} szalik w każdy dzień po siedemnastej.\n\nZ góry dziękuję {el2-9} pomoc.\n\n{el2-10}\nOlena Kowalenko",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "a) Szanowni",
+          "options": [
+            "b) Szanowna",
+            "a) Szanowni",
+            "c) Drodzy"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Formalnie do firmy: Szanowni Państwo."
+        },
+        {
+          "id": "el2-2",
+          "answer": "b) byłam",
+          "options": [
+            "a) byłem",
+            "c) była",
+            "b) byłam"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Olena o sobie: byłam."
+        },
+        {
+          "id": "el2-3",
+          "answer": "c) od",
+          "options": [
+            "c) od",
+            "b) przez",
+            "a) z"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Od … do …"
+        },
+        {
+          "id": "el2-4",
+          "answer": "a) okazało",
+          "options": [
+            "c) okazałam",
+            "a) okazało",
+            "b) okazała"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Stały zwrot: okazało się, że…"
+        },
+        {
+          "id": "el2-5",
+          "answer": "b) zostawiłam",
+          "options": [
+            "c) zostawiłem",
+            "a) zostawiła",
+            "b) zostawiłam"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Olena o sobie: zostawiłam."
+        },
+        {
+          "id": "el2-6",
+          "answer": "c) pamiętali",
+          "options": [
+            "b) pamiętały",
+            "c) pamiętali",
+            "a) pamiętał"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Pracownicy (mężczyźni / grupa mieszana): -li."
+        },
+        {
+          "id": "el2-7",
+          "answer": "a) czy",
+          "options": [
+            "b) że",
+            "a) czy",
+            "c) bo"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Pytanie zależne: czy ktoś go znalazł."
+        },
+        {
+          "id": "el2-8",
+          "answer": "b) po",
+          "options": [
+            "b) po",
+            "a) na",
+            "c) za"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Przyjść po coś = żeby to zabrać."
+        },
+        {
+          "id": "el2-9",
+          "answer": "c) za",
+          "options": [
+            "c) za",
+            "a) na",
+            "b) o"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Dziękuję za pomoc."
+        },
+        {
+          "id": "el2-10",
+          "answer": "a) Z poważaniem",
+          "options": [
+            "b) Ściskam",
+            "c) Pa",
+            "a) Z poważaniem"
+          ],
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Formalne zakończenie."
+        }
+      ]
+    }
+  ]
+}

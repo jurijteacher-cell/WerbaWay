@@ -2,7 +2,7 @@
 title: Co powinnam zrobić?
 icon: 🧑‍🏫
 level: A2
-number: 24
+number: 28
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41696e03c7c88122b0cfe29607373335
@@ -11,7 +11,7 @@ teacherOf: pl-a2-66-co-powinnam-zrobic
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 24 (M3 · Mama w Krakowie, cid 3.4).</b> Нова граматика: <code>modalne-obowiazek</code> — <i>powinien</i> в усіх особах і родах, <i>trzeba</i> і <i>nie trzeba</i>, <i>nie wolno</i>, <i>warto</i>. Повторення: <code>rozkaznik-pelny</code> (урок 23), <i>powinienem</i> з уроку 5, <code>modalne-bezokolicznik</code> (A1). Тема: поради перед поїздкою, правила. Формат: індивідуально, 60 хв (<code>light-60 A2</code>); другу роль у задачах граєш ти. Сторінка учня: <a href="/learn/pl-a2-66-co-powinnam-zrobic">66 · Co powinnam zrobić?</a><br>Граматика взята з уроку-джерела <code>pl-preg-01</code> (піраміда модальних), тема й усі речення нові.<br>Обкладинка: Francesco Ungaro / Unsplash
+<b>Курс «Польська A2», урок 28 (M3 · Mama w Krakowie, cid 3.4).</b> Нова граматика: <code>modalne-obowiazek</code> — <i>powinien</i> в усіх особах і родах, <i>trzeba</i> і <i>nie trzeba</i>, <i>nie wolno</i>, <i>warto</i>. Повторення: <code>rozkaznik-pelny</code> (урок 27), <i>powinienem</i> з уроку 5, <code>modalne-bezokolicznik</code> (A1). Тема: поради перед поїздкою, правила. Формат: індивідуально, 60 хв (<code>light-60 A2</code>); другу роль у задачах граєш ти. Сторінка учня: <a href="/learn/pl-a2-66-co-powinnam-zrobic">66 · Co powinnam zrobić?</a><br>Граматика взята з уроку-джерела <code>pl-preg-01</code> (піраміда модальних), тема й усі речення нові.<br>Обкладинка: Francesco Ungaro / Unsplash
 
 </div></aside>
 

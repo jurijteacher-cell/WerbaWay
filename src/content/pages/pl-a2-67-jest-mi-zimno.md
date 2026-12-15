@@ -2,7 +2,7 @@
 title: Jest mi zimno
 icon: 🤒
 level: A2
-number: 25
+number: 29
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41c96e03c7c8815cab1cdb76ca44b0a9
@@ -138,7 +138,7 @@ Celownik odpowiada na pytanie <b>komu?</b> To osoba, która coś dostaje albo co
 | nijaki | dziecko | dzieck<b>u</b> |
 | liczba mnoga | rodzice, dzieci | rodzic<b>om</b>, dzieci<b>om</b> |
 
-📌 Dobra wiadomość: żeński celownik ma <b>tę samą formę co miejscownik</b> z lekcji 17: <i>o mamie → mamie, o babci → babci, o córce → córce</i>.
+📌 Dobra wiadomość: żeński celownik ma <b>tę samą formę co miejscownik</b> z lekcji 22: <i>o mamie → mamie, o babci → babci, o córce → córce</i>.
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -170,7 +170,7 @@ Celownik odpowiada na pytanie <b>komu?</b> To osoba, która coś dostaje albo co
 | męski, nijaki | mój młodszy brat · to małe dziecko | <b>mojemu młodszemu</b> bratu · <b>temu małemu</b> dziecku |
 | żeński | moja chora mama | <b>mojej chorej</b> mamie |
 
-📌 Żeński przymiotnik znowu ma <b>-ej</b> — jak w dopełniaczu i miejscowniku (lekcja 21).
+📌 Żeński przymiotnik znowu ma <b>-ej</b> — jak w dopełniaczu i miejscowniku (lekcja 26).
 
 ### 💬 Zaimki: mi, ci, mu, jej
 

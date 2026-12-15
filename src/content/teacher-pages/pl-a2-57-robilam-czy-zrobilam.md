@@ -2,7 +2,7 @@
 title: Robiłam czy zrobiłam?
 icon: 🧑‍🏫
 level: A2
-number: 13
+number: 18
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-57-robilam-czy-zrobilam
@@ -10,7 +10,7 @@ teacherOf: pl-a2-57-robilam-czy-zrobilam
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 13 (M2 · Opowiadam, cid 2.2).</b> Нове: `aspekt-przeszly` — регулярно чи раз; пари з різними основами (<i>brać / wziąć, mówić / powiedzieć</i>); <i>zacząć / skończyć / przestać</i> + інфінітив; <i>już / jeszcze nie / nie zdążyć</i>. Повторення: `aspekt-podstawy` (12), `data-pelna`. Формат light-60 A2 (або 2 × 45). Сторінка учня: <a href="/learn/pl-a2-57-robilam-czy-zrobilam">57 · Robiłam czy zrobiłam?</a><br>Сторінки зібрано 06.12.2026 з наявних JSON (t1, t2, gz, el1–el2 додано). Обкладинка: Estée Janssens / Unsplash.
+<b>Курс «Польська A2», урок 18 (M2 · Opowiadam, cid 2.2).</b> Нове: `aspekt-przeszly` — регулярно чи раз; пари з різними основами (<i>brać / wziąć, mówić / powiedzieć</i>); <i>zacząć / skończyć / przestać</i> + інфінітив; <i>już / jeszcze nie / nie zdążyć</i>. Повторення: `aspekt-podstawy` (12), `data-pelna`. Формат light-60 A2 (або 2 × 45). Сторінка учня: <a href="/learn/pl-a2-57-robilam-czy-zrobilam">57 · Robiłam czy zrobiłam?</a><br>Сторінки зібрано 06.12.2026 з наявних JSON (t1, t2, gz, el1–el2 додано). Обкладинка: Estée Janssens / Unsplash.
 
 </div></aside>
 

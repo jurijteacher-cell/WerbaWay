@@ -2,7 +2,7 @@
 title: Powtórka generalna
 icon: 🧑‍🏫
 level: A2
-number: 49
+number: 53
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-87-powtorka-generalna
@@ -10,7 +10,7 @@ teacherOf: pl-a2-87-powtorka-generalna
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 49 (M6, cid 6.4) — генеральне повторення перед іспитом 88.</b> Нового немає. Мапа всього курсу (відмінки, дієслово, речення й текст), 3 мішані блоки + popraw, speaking marathon 6 × 1 хв (по модулю), письмо. Сторінка учня: <a href="/learn/pl-a2-87-powtorka-generalna">87 · Powtórka generalna</a><br>Обкладинка: Sebastian Kurpiel / Unsplash (photo-1573424659379, Вавель). Фото в тексті: Brooke Cagle / Unsplash (photo-1653762378429).
+<b>Курс «Польська A2», урок 53 (M6, cid 6.4) — генеральне повторення перед іспитом 88.</b> Нового немає. Мапа всього курсу (відмінки, дієслово, речення й текст), 3 мішані блоки + popraw, speaking marathon 6 × 1 хв (по модулю), письмо. Сторінка учня: <a href="/learn/pl-a2-87-powtorka-generalna">87 · Powtórka generalna</a><br>Обкладинка: Sebastian Kurpiel / Unsplash (photo-1573424659379, Вавель). Фото в тексті: Brooke Cagle / Unsplash (photo-1653762378429).
 
 </div></aside>
 
@@ -37,7 +37,7 @@ teacherOf: pl-a2-87-powtorka-generalna
 
 - <b>Pytania:</b> 1. Сказав пан Пйотр. 2. Шукати житло біля трамваю, бо великі корки. 3. До шефа — «Panie Piotrze», листи — «Szanowny Panie»; до колег — на «ty». 4. Не боятися говорити, вчитися щодня потроху; у п'ятницю — вареники, ринок і Вавель.
 - <b>t2:</b> 1 będziesz · 2 mniejszy · 3 która · 4 na · 5 żeby · 6 robiłam. <b>e1:</b> P · F · F · P · P.
-- <b>el1:</b> 1g · 2e · 3f · 4b · 5a · 6j · 7c · 8d (зайві: h, i). <b>el2:</b> 1a · 2b · 3b · 4a · 5a · 6a · 7b · 8a · 9b · 10a.
+- <b>el1:</b> 1c · 2j · 3f · 4a · 5b · 6g · 7h · 8d (зайві: e, i). <b>el2:</b> 1a · 2b · 3b · 4a · 5a · 6a · 7b · 8a · 9b · 10a.
 - <b>ДЗ h2:</b> pomoc · ciebie · skończyłam · jaśniejszy · zaproszę · ugotuję.
 
 ## 👂 Що записувати під час marathon

@@ -2,7 +2,7 @@
 title: Powtórka: ludzie i opinie
 icon: 🧑‍🏫
 level: A2
-number: 44
+number: 48
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-82-powtorka-ludzie-i-opinie
@@ -10,7 +10,7 @@ teacherOf: pl-a2-82-powtorka-ludzie-i-opinie
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 44 (M5 · Ludzie i opinie, cid 5.6) — повторення модуля.</b> Нового немає. П'ять тем M5 на одній мапі: `zdania-zlozone-ze` (37), `zdania-celu-zeby` (38), `mowa-zalezna-podstawy` (39), `zaimki-wskazujace` (40), `stopniowanie` + `porownania` (43). Формат <i>Powtórka</i>: новий епізод → мапа модуля → 3 мішані блоки + «popraw» → speaking marathon 4 × 1 хв → письмо (can-do M5: wiadomość z prośbą i uzasadnieniem, 100–120 слів). Сторінка учня: <a href="/learn/pl-a2-82-powtorka-ludzie-i-opinie">82 · Powtórka: ludzie i opinie</a><br>Обкладинка: Pix Tresa / Unsplash (photo-1778746479889, Długie Pobrzeże в Гданську). Фото в тексті: Konara Bandara / Unsplash (photo-1787468090686).
+<b>Курс «Польська A2», урок 48 (M5 · Ludzie i opinie, cid 5.6) — повторення модуля.</b> Нового немає. П'ять тем M5 на одній мапі: `zdania-zlozone-ze` (37), `zdania-celu-zeby` (38), `mowa-zalezna-podstawy` (39), `zaimki-wskazujace` (40), `stopniowanie` + `porownania` (43). Формат <i>Powtórka</i>: новий епізод → мапа модуля → 3 мішані блоки + «popraw» → speaking marathon 4 × 1 хв → письмо (can-do M5: wiadomość z prośbą i uzasadnieniem, 100–120 слів). Сторінка учня: <a href="/learn/pl-a2-82-powtorka-ludzie-i-opinie">82 · Powtórka: ludzie i opinie</a><br>Обкладинка: Pix Tresa / Unsplash (photo-1778746479889, Długie Pobrzeże в Гданську). Фото в тексті: Konara Bandara / Unsplash (photo-1787468090686).
 
 </div></aside>
 

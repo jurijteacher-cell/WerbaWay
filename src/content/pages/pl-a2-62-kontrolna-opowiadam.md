@@ -2,7 +2,7 @@
 title: Kontrolna: opowiadam
 icon: 📝
 level: A2
-number: 19
+number: 24
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41b96e03c7c8810ea41dc1ff88e6c7f6

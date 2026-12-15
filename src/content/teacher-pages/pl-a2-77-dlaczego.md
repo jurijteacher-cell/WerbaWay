@@ -2,7 +2,7 @@
 title: Dlaczego?
 icon: 🧑‍🏫
 level: A2
-number: 37
+number: 41
 module: pl-a2
 moduleTitle: Польська A2
 teacherOf: pl-a2-77-dlaczego
@@ -10,7 +10,7 @@ teacherOf: pl-a2-77-dlaczego
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 37 (M5 · Ludzie i opinie, cid 5.1).</b> Нове: складні речення з <i>że</i> (зміст), <i>bo / ponieważ</i> (причина), <i>dlatego / więc</i> (наслідок), <i>Dlaczego? — Bo…</i>, кома перед сполучником (тег `zdania-zlozone-ze`). Повторення: `zdania-czasowe` (16) — <i>kiedy, zanim</i>. Без джерела. Формат: індивідуально, 60 хв (`light-60 A2`). Сторінка учня: <a href="/learn/pl-a2-77-dlaczego">77 · Dlaczego?</a><br>Обкладинка: Flipsnack / Unsplash (photo-1637855193741). Фото в тексті: Kelly Sikkema / Unsplash (photo-1507925921958).
+<b>Курс «Польська A2», урок 41 (M5 · Ludzie i opinie, cid 5.1).</b> Нове: складні речення з <i>że</i> (зміст), <i>bo / ponieważ</i> (причина), <i>dlatego / więc</i> (наслідок), <i>Dlaczego? — Bo…</i>, кома перед сполучником (тег `zdania-zlozone-ze`). Повторення: `zdania-czasowe` (16) — <i>kiedy, zanim</i>. Без джерела. Формат: індивідуально, 60 хв (`light-60 A2`). Сторінка учня: <a href="/learn/pl-a2-77-dlaczego">77 · Dlaczego?</a><br>Обкладинка: Flipsnack / Unsplash (photo-1637855193741). Фото в тексті: Kelly Sikkema / Unsplash (photo-1507925921958).
 
 </div></aside>
 

@@ -2,7 +2,7 @@
 title: Kontrolna: ludzie i zdrowie
 icon: 📝
 level: A2
-number: 27
+number: 31
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41c96e03c7c881a0b0ffe5146132c44a

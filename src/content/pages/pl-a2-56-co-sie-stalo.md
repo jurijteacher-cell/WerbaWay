@@ -2,7 +2,7 @@
 title: Co się stało?
 icon: 😱
 level: A2
-number: 12
+number: 17
 module: pl-a2
 moduleTitle: Польська A2
 cover: https://images.unsplash.com/photo-1532968899863-5b52ef155913?w=1600&h=900&fit=crop&q=80&fm=jpg
@@ -138,27 +138,32 @@ Większość czasowników ma <b>parę</b>: niedokonany (proces) i dokonany (wyni
 
 ---
 
-## 🧩 4. Gramatyka: poszedł, mógł, zjadł
+## 🧩 4. Gramatyka: szedł czy poszedł? jadł czy zjadł?
 
-#### 1️⃣ Formy nieregularne w czasie przeszłym
+Formy <i>poszedł, zjadł, wziął</i> znasz już z lekcji „Zjadł, poszedł, zaczął”. Teraz łączymy je z aspektem: ten sam nieregularny czasownik ma parę — proces i wynik.
 
-| Czasownik | on | ona | oni | one |
-| --- | --- | --- | --- | --- |
-| iść / pójść | szedł / <b>poszedł</b> | szła / <b>poszła</b> | szli / <b>poszli</b> | szły / <b>poszły</b> |
-| przyjść | <b>przyszedł</b> | <b>przyszła</b> | <b>przyszli</b> | <b>przyszły</b> |
-| móc | <b>mógł</b> | <b>mogła</b> | <b>mogli</b> | <b>mogły</b> |
-| zjeść | <b>zjadł</b> | <b>zjadła</b> | <b>zjedli</b> | <b>zjadły</b> |
-| wziąć | <b>wziął</b> | <b>wzięła</b> | <b>wzięli</b> | <b>wzięły</b> |
+#### 1️⃣ Pary nieregularne: proces i wynik
 
-📌 <i>Mógł</i> — z <b>ó</b>, ale <i>mogła, mogli</i> — z <b>o</b>. <i>Zjadł, zjadła</i> — z <b>a</b>, ale <i>zjedli</i> — z <b>e</b>.
+| Proces (niedokonany) | Wynik (dokonany) | Przykład |
+| --- | --- | --- |
+| iść → <b>szedł / szła</b> | pójść → <b>poszedł / poszła</b> | <i>Szłam przez Planty, kiedy zadzwonił Tomek.</i> · <i>Poszłam do domu o piątej.</i> |
+| jeść → <b>jadł / jadła / jedli</b> | zjeść → <b>zjadł / zjadła / zjedli</b> | <i>Jedliśmy obiad, kiedy przyszedł kurier.</i> · <i>Zjedliśmy cały tort.</i> |
+| brać → <b>brał / brała</b> | wziąć → <b>wziął / wzięła</b> | <i>Zawsze brałam parasol.</i> · <i>Dziś nie wzięłam parasola!</i> |
+| przychodzić → <b>przychodził</b> | przyjść → <b>przyszedł / przyszła</b> | <i>Kurier przychodził codziennie.</i> · <i>Wczoraj nie przyszedł.</i> |
+
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Чому так:</b> у парі змінюється не лише префікс, а й основа: <i>brać → wziąć</i> — два різні слова, як укр. «брати → взяти». <i>Szedł</i> = «ішов» (процес, тло), <i>poszedł</i> = «пішов» (подія, результат). Сигнали ті самі, що в порції 1: <i>kiedy, długo, zawsze</i> → процес; <i>nagle, już, cały</i> → результат.
+
+</div></aside>
 
 ### 📌 Ściąga: porcja 2
 
-- <i>poszedł / poszła / poszli</i> · <i>przyszedł / przyszła / przyszli</i>
-- <i>mógł / mogła / mogli</i> · <i>zjadł / zjadła / zjedli</i> · <i>wziął / wzięła / wzięli</i>
+- proces: <i>szedł, jadł, brał, przychodził</i> — tło, powtarzanie, „jak długo?”
+- wynik: <i>poszedł, zjadł, wziął, przyszedł</i> — jedno zdarzenie, „co się stało?”
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-56-co-sie-stalo/grammar?blocks=g4">
-4. Formy nieregularne
+4. Proces czy wynik?
 </embed>
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">

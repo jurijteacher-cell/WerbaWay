@@ -2,7 +2,7 @@
 title: Przyjechał, wyszedł
 icon: 🧑‍🏫
 level: A2
-number: 33
+number: 37
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41f96e03c7c88171b76ad1ca24aa18b6
@@ -11,7 +11,7 @@ teacherOf: pl-a2-73-przyjechal-wyszedl
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 33 (M4 · Miasto i podróże, cid 4.4).</b> Нове: дієслова руху з префіксами — <i>przy-, wy-, w-, do-, od-, prze-, z-, po-</i> + <i>iść / jechać</i>, пара префікс + прийменник (<i>wejść do, wyjść z, przejść przez</i>), минулий <i>-szedł / -szła</i>, майбутній <i>przyjdę / przyjadę</i>, пари dk / ndk (<i>wyjść – wychodzić</i>), <i>wsiąść do / wysiąść z</i> (тег `isc-jechac-przedrostki`). Повторення: `przyimki-kierunku` (28), `aspekt-przeszly` (13), `czas-przyszly-dk` (14). Без джерела. Формат: індивідуально, 60 хв (`light-60 A2`). Сторінка учня: <a href="/learn/pl-a2-73-przyjechal-wyszedl">73 · Przyjechał, wyszedł</a><br>Обкладинка: Toomas Tartes / Unsplash (photo-1551632811). Фото в тексті: Arron Choi / Unsplash (photo-1651393313196).
+<b>Курс «Польська A2», урок 37 (M4 · Miasto i podróże, cid 4.4).</b> Нове: дієслова руху з префіксами — <i>przy-, wy-, w-, do-, od-, prze-, z-, po-</i> + <i>iść / jechać</i>, пара префікс + прийменник (<i>wejść do, wyjść z, przejść przez</i>), минулий <i>-szedł / -szła</i>, майбутній <i>przyjdę / przyjadę</i>, пари dk / ndk (<i>wyjść – wychodzić</i>), <i>wsiąść do / wysiąść z</i> (тег `isc-jechac-przedrostki`). Повторення: `przyimki-kierunku` (28), `aspekt-przeszly` (13), `czas-przyszly-dk` (14). Без джерела. Формат: індивідуально, 60 хв (`light-60 A2`). Сторінка учня: <a href="/learn/pl-a2-73-przyjechal-wyszedl">73 · Przyjechał, wyszedł</a><br>Обкладинка: Toomas Tartes / Unsplash (photo-1551632811). Фото в тексті: Arron Choi / Unsplash (photo-1651393313196).
 
 </div></aside>
 

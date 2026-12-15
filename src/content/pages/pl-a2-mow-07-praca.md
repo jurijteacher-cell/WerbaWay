@@ -148,7 +148,7 @@ Kiedy mówisz o pracy, mówisz, kim jesteś i od kiedy pracujesz, narzekasz, daj
 | <b>na</b> | miejscownik | na budowie, na poczcie, na uczelni |
 | <b>u</b> → osoba | dopełniacz | Pracuję u wujka w warsztacie. |
 
-📌 Miejscownik po <i>w / na</i> znasz z A1. Pełną tabelę końcówek poznasz w lekcji 17.
+📌 Miejscownik po <i>w / na</i> znasz z A1. Pełną tabelę końcówek poznasz w lekcji 22.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-mow-07-praca/grammar?blocks=g2">
 2. Jestem kim? Pracuję jako kto?

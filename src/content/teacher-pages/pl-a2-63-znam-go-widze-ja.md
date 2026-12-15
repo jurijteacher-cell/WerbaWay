@@ -2,7 +2,7 @@
 title: Znam go, widzę ją
 icon: 🧑‍🏫
 level: A2
-number: 20
+number: 25
 module: pl-a2
 moduleTitle: Польська A2
 notion: https://app.notion.com/p/41c96e03c7c881e3a57dfa6c2d906e35
@@ -11,7 +11,7 @@ teacherOf: pl-a2-63-znam-go-widze-ja
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська A2», урок 20 (M3 · Mama w Krakowie, cid 3.1).</b> Нове: знахідний істот чоловічого роду — <i>brata, Tomka, psa, pana Piotra</i>; чоловічі на <i>-a</i> (<i>kolegę, tatę</i>); прикметник і займенник <i>-ego</i>; займенники <i>go / jego / niego</i>, <i>ich / je</i> (тег <code>biernik-osobowy</code>). Повторення: займенники з 7 (<code>zaimki-osobowe-przypadki</code>), знахідний речей з A1 (<code>biernik-rzeczownik</code>). 🆕 Урок без джерела; лексика родини перегукується з <code>pl-kp-03</code>. Множину іменників (<i>znam twoich kolegów</i>) свідомо не даємо — це урок 31; тут лише займенники <i>ich / je</i>. Формат: індивідуально, 60 хв (<code>light-60 A2</code>). Сторінка учня: <a href="/learn/pl-a2-63-znam-go-widze-ja">63 · Znam go, widzę ją</a><br>Обкладинка: Dylan Gillis / Unsplash (photo-1517048676732). Фото в тексті: krakenimages / Unsplash.
+<b>Курс «Польська A2», урок 25 (M3 · Mama w Krakowie, cid 3.1).</b> Нове: знахідний істот чоловічого роду — <i>brata, Tomka, psa, pana Piotra</i>; чоловічі на <i>-a</i> (<i>kolegę, tatę</i>); прикметник і займенник <i>-ego</i>; займенники <i>go / jego / niego</i>, <i>ich / je</i> (тег <code>biernik-osobowy</code>). Повторення: займенники з 7 (<code>zaimki-osobowe-przypadki</code>), знахідний речей з A1 (<code>biernik-rzeczownik</code>). 🆕 Урок без джерела; лексика родини перегукується з <code>pl-kp-03</code>. Множину іменників (<i>znam twoich kolegów</i>) свідомо не даємо — це урок 35; тут лише займенники <i>ich / je</i>. Формат: індивідуально, 60 хв (<code>light-60 A2</code>). Сторінка учня: <a href="/learn/pl-a2-63-znam-go-widze-ja">63 · Znam go, widzę ją</a><br>Обкладинка: Dylan Gillis / Unsplash (photo-1517048676732). Фото в тексті: krakenimages / Unsplash.
 
 </div></aside>
 
@@ -48,7 +48,7 @@ teacherOf: pl-a2-63-znam-go-widze-ja
 
 ## 🧩 Що казати на граматиці
 
-- <b>Osoba czy rzecz.</b> Головна думка: «Українською так само: <i>бачу брата</i>, але <i>бачу стіл</i>. Польська робить те саме в однині — легко». Різниця з'явиться в множині (урок 31): польська розрізняє лише групу з чоловіком.
+- <b>Osoba czy rzecz.</b> Головна думка: «Українською так само: <i>бачу брата</i>, але <i>бачу стіл</i>. Польська робить те саме в однині — легко». Різниця з'явиться в множині (урок 35): польська розрізняє лише групу з чоловіком.
 - <b>Końcówki.</b> <i>-a</i> для чоловічих істот — те саме закінчення, що в родовому (<i>nie mam brata</i>). Учень це помітить сам — підтверди: «так, форма та сама».
 - <b>Знікаюче -e-.</b> Не правило напам'ять — список із тексту й вправ: <i>Tomek, Marek, dziadek, pies, Paweł, ojciec</i>.
 - <b>Kolega, tata, mężczyzna.</b> Пастка для сильних учнів: іменник як <i>mama</i> (<i>kolegę</i>), а прикметник — чоловічий (<i>nowego kolegę</i>). Покажи g3-4: <i>wysokiego mężczyznę</i>.

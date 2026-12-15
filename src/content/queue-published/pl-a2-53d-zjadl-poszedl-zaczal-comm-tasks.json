@@ -1,0 +1,80 @@
+{
+  "lesson_id": "pl-a2-53d-zjadl-poszedl-zaczal",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: zabawna historia",
+  "instruction": "Odwróć kartę, przeczytaj sytuację i porozmawiaj.",
+  "estimated_minutes": 14,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Zabawna historia",
+      "back_scenario": "Opowiadasz koledze zabawną historię z pracy, szkoły albo z domu. Najpierw przeczytajcie w rolach rozmowę Magdy i Oleny, potem opowiedz swoją historię — kolega reaguje i pyta.",
+      "back_checklist": [
+        "Wiesz, co się stało?",
+        "Przyszedłem / przyszłam… · Ktoś wszedł…",
+        "Wziął / wzięła… · Zaczął / zaczęła… · Nie mógł / mogła…",
+        "Nie wierzę! · Serio? · I co potem?"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Magda",
+          "voice": "pl-PL-female",
+          "line": "Olena, wiesz, co się stało wczoraj w autobusie?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Nie, co?"
+        },
+        {
+          "speaker": "Magda",
+          "voice": "pl-PL-female",
+          "line": "Weszłam z wielką torbą prezentów i usiadłam z tyłu. Nagle wszedł pan z psem."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "I co?"
+        },
+        {
+          "speaker": "Magda",
+          "voice": "pl-PL-female",
+          "line": "Pies wziął z mojej torby piernik i zaczął go jeść!"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Nie wierzę! Cały zjadł?"
+        },
+        {
+          "speaker": "Magda",
+          "voice": "pl-PL-female",
+          "line": "Cały! Pan nie mógł nic zrobić. Bardzo przepraszał."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "A ty co?"
+        },
+        {
+          "speaker": "Magda",
+          "voice": "pl-PL-female",
+          "line": "Śmiałam się do końca podróży. Potem pan i pies poszli w swoją stronę."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Wczoraj od rana do wieczora — 1 minuta",
+      "back_scenario": "Opowiedz minutę o wczorajszym dniu, tylko czasownikami z lekcji: o której wyszedłeś / wyszłaś z domu, dokąd poszedłeś / poszłaś, co zjadłeś / zjadłaś, co wziąłeś / wzięłaś ze sobą, czego nie mogłeś / mogłaś zrobić, kiedy zacząłeś / zaczęłaś pracę albo naukę. Na końcu nauczyciel pyta: „Kto Ci wczoraj pomógł?”.",
+      "back_checklist": [
+        "Wyszedłem / wyszłam o… · Poszedłem / poszłam do…",
+        "Zjadłem / zjadłam…",
+        "Wziąłem / wzięłam… · Zacząłem / zaczęłam…",
+        "Nie mogłem / mogłam… · Pomógł mi / pomogła mi…"
+      ]
+    }
+  ]
+}
