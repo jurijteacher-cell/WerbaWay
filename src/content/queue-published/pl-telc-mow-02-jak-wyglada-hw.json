@@ -1,0 +1,378 @@
+{
+  "lesson_id": "pl-telc-mow-02-jak-wyglada",
+  "exercise_type": "fill-in-blank",
+  "title": "Praca domowa: jak wygląda człowiek",
+  "instruction": "6 zadań. Potem napisz tekst (zadanie pod ćwiczeniami).",
+  "estimated_minutes": 30,
+  "blocks": [
+    {
+      "block_id": "h1",
+      "exercise_type": "ordering",
+      "title": "E-mail o nowym koledze: ułóż w kolejności",
+      "instruction": "To e-mail Pawła do przyjaciółki. Ułóż części po kolei.",
+      "items": [
+        {
+          "id": "h1-1",
+          "prompt": "Cześć Basiu!",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "h1-2",
+          "prompt": "Dzięki za wiadomość! U mnie wszystko dobrze, w pracy dużo nowego.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "h1-3",
+          "prompt": "Od poniedziałku mam nowego kolegę w biurze. Ma na imię Kuba i jest z Gdańska.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "h1-4",
+          "prompt": "Jest wysoki i szczupły, ma krótkie rude włosy i nosi okulary. Zawsze chodzi w kolorowych skarpetkach!",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "h1-5",
+          "prompt": "Myślę, że go polubisz. Może przyjdziesz w piątek na kawę? Poznasz go.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "h1-6",
+          "prompt": "Pozdrawiam serdecznie, Paweł",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "h2",
+      "exercise_type": "cloze-text",
+      "title": "Zwroty w liście do koleżanki",
+      "instruction": "Wybierz zwrot, który pasuje.",
+      "text": "{h2-1} Olu!\n\nDzięki za zdjęcia z urodzin! {h2-2} wyglądasz w tej sukience. Kim jest ta pani w zielonym kapeluszu? {h2-3} jest bardzo podobna do ciebie!\n\nU mnie nic nowego. {h2-4}, co u ciebie i kiedy się zobaczymy.\n\n{h2-5}\nIza",
+      "items": [
+        {
+          "id": "h2-1",
+          "answer": "Kochana",
+          "grammar_point": "rejestr-formalny",
+          "options": [
+            "Kochana",
+            "Szanowna",
+            "Do widzenia"
+          ],
+          "explanation": "Do koleżanki: Kochana / Droga / Cześć"
+        },
+        {
+          "id": "h2-2",
+          "answer": "Ślicznie",
+          "grammar_point": "rejestr-formalny",
+          "options": [
+            "Śliczna",
+            "Ślicznie",
+            "Śliczną"
+          ],
+          "explanation": "jak wyglądasz? — przysłówek: ślicznie"
+        },
+        {
+          "id": "h2-3",
+          "answer": "Ona",
+          "grammar_point": "rejestr-formalny",
+          "options": [
+            "Ona",
+            "Ją",
+            "Jej"
+          ],
+          "explanation": "kto jest podobny? — ona"
+        },
+        {
+          "id": "h2-4",
+          "answer": "Napisz",
+          "grammar_point": "rejestr-formalny",
+          "options": [
+            "Napisze",
+            "Pisać",
+            "Napisz"
+          ],
+          "explanation": "prośba: napisz"
+        },
+        {
+          "id": "h2-5",
+          "answer": "Ściskam",
+          "grammar_point": "rejestr-formalny",
+          "options": [
+            "Z poważaniem",
+            "Ściskam",
+            "Szanowni Państwo"
+          ],
+          "explanation": "Do koleżanki: Ściskam / Pozdrawiam"
+        }
+      ]
+    },
+    {
+      "block_id": "h3",
+      "exercise_type": "cloze-text",
+      "title": "Moja siostra: wpisz formę",
+      "instruction": "Wpisz formę słów z nawiasu.",
+      "text": "Moja siostra Kasia jest {h3-1} i {h3-2}. Ma {h3-3} i {h3-4}. Nie nosi {h3-5}, bo ma soczewki. Najczęściej jest ubrana w {h3-6} i {h3-7}. Na zdjęciu z wakacji ma na sobie {h3-8}.",
+      "items": [
+        {
+          "id": "h3-1",
+          "answer": "niska",
+          "grammar_point": "przymiotnik-mianownik",
+          "accept": [],
+          "hint": "niski",
+          "explanation": "ż. → -a"
+        },
+        {
+          "id": "h3-2",
+          "answer": "wesoła",
+          "grammar_point": "przymiotnik-mianownik",
+          "accept": [],
+          "hint": "wesoły",
+          "explanation": "ż. → -a"
+        },
+        {
+          "id": "h3-3",
+          "answer": "długie włosy",
+          "grammar_point": "biernik-przymiotnik",
+          "accept": [],
+          "hint": "długie włosy",
+          "explanation": "lm.: bez zmiany"
+        },
+        {
+          "id": "h3-4",
+          "answer": "brązowe oczy",
+          "grammar_point": "biernik-przymiotnik",
+          "accept": [],
+          "hint": "brązowe oczy",
+          "explanation": "lm."
+        },
+        {
+          "id": "h3-5",
+          "answer": "okularów",
+          "grammar_point": "przeczenie-dopelniacz",
+          "accept": [],
+          "hint": "okulary",
+          "explanation": "nie nosi + dopełniacz: okularów"
+        },
+        {
+          "id": "h3-6",
+          "answer": "dżinsy",
+          "grammar_point": "biernik-rzeczownik",
+          "accept": [],
+          "hint": "dżinsy",
+          "explanation": "lm.: bez zmiany"
+        },
+        {
+          "id": "h3-7",
+          "answer": "białą bluzkę",
+          "grammar_point": "biernik-rzeczownik",
+          "accept": [],
+          "hint": "biała bluzka",
+          "explanation": "ż.: -ą + -ę"
+        },
+        {
+          "id": "h3-8",
+          "answer": "kolorową sukienkę",
+          "grammar_point": "biernik-rzeczownik",
+          "accept": [],
+          "hint": "kolorowa sukienka",
+          "explanation": "ż.: -ą + -ę"
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "fill-in-blank",
+      "title": "Przystojny, szczupły, puszysty?",
+      "instruction": "Wybierz słowo, które Polak powie o człowieku.",
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "Ten piłkarz jest bardzo ___.",
+          "answer": "przystojny",
+          "options": [
+            "przystojny",
+            "ładna",
+            "pełny"
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "mężczyzna — przystojny"
+        },
+        {
+          "id": "h4-2",
+          "text": "Modelka jest wysoka i ___.",
+          "answer": "szczupła",
+          "options": [
+            "chudy",
+            "szczupła",
+            "pełna"
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "neutralnie: szczupła"
+        },
+        {
+          "id": "h4-3",
+          "text": "Mój dziadek jest trochę ___.",
+          "answer": "puszysty",
+          "options": [
+            "puszysty",
+            "pełny",
+            "gruby kubek"
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "grzecznie: puszysty"
+        },
+        {
+          "id": "h4-4",
+          "text": "Jej włosy ___ jasne.",
+          "answer": "są",
+          "options": [
+            "jest",
+            "ma",
+            "są"
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "włosy — lm."
+        },
+        {
+          "id": "h4-5",
+          "text": "Kubek jest ___ kawy.",
+          "answer": "pełny",
+          "options": [
+            "puszysty",
+            "pełny",
+            "przystojny"
+          ],
+          "grammar_point": "kalki-uk",
+          "explanation": "pełny — o naczyniu, nie o człowieku"
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "sentence-building",
+      "title": "Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz zdanie poprawnie.",
+      "items": [
+        {
+          "id": "h5-1",
+          "prompt": "Kobieta jest ubrany w płaszcz.",
+          "answer": "Kobieta jest ubrana w płaszcz.",
+          "accept": [
+            "Kobieta ma na sobie płaszcz."
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "kobieta — ubrana"
+        },
+        {
+          "id": "h5-2",
+          "prompt": "Mężczyzna ma na sobie czarna kurtka.",
+          "answer": "Mężczyzna ma na sobie czarną kurtkę.",
+          "accept": [
+            "Mężczyzna jest ubrany w czarną kurtkę."
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "ma na sobie + biernik"
+        },
+        {
+          "id": "h5-3",
+          "prompt": "Dziewczyna ma długi włosy.",
+          "answer": "Dziewczyna ma długie włosy.",
+          "accept": [
+            "Włosy dziewczyny są długie."
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "włosy — lm. → długie"
+        },
+        {
+          "id": "h5-4",
+          "prompt": "Na przednim planie stoi pan w okularach.",
+          "answer": "Na pierwszym planie stoi pan w okularach.",
+          "accept": [
+            "Pan w okularach stoi na pierwszym planie."
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "powtórka z lekcji 1: na pierwszym planie"
+        },
+        {
+          "id": "h5-5",
+          "prompt": "Pani nosi okularów.",
+          "answer": "Pani nosi okulary.",
+          "accept": [
+            "Pani ma okulary."
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "nosi + biernik: okulary"
+        }
+      ]
+    },
+    {
+      "block_id": "h6",
+      "exercise_type": "fill-in-blank",
+      "title": "Co robi? Gdzie jest?",
+      "instruction": "Wybierz formę.",
+      "items": [
+        {
+          "id": "h6-1",
+          "text": "Po lewej stronie ___ pan z psem.",
+          "answer": "stoi",
+          "options": [
+            "stoi",
+            "stoją",
+            "stoje"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "powtórka: stoi"
+        },
+        {
+          "id": "h6-2",
+          "text": "Dziecko ___ w ręce lody.",
+          "answer": "trzyma",
+          "options": [
+            "trzymie",
+            "trzyma",
+            "trzymają"
+          ],
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "trzymać → trzyma"
+        },
+        {
+          "id": "h6-3",
+          "text": "W tle ___ góry.",
+          "answer": "widać",
+          "options": [
+            "widzi",
+            "widzą",
+            "widać"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "powtórka: widać + biernik"
+        },
+        {
+          "id": "h6-4",
+          "text": "Babcia ___ na wnuczkę.",
+          "answer": "patrzy",
+          "options": [
+            "patrzy",
+            "patrzie",
+            "patrzą"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "patrzeć → patrzy"
+        },
+        {
+          "id": "h6-5",
+          "text": "Pani ___ się do nas.",
+          "answer": "uśmiecha",
+          "options": [
+            "uśmiechą",
+            "uśmiecham",
+            "uśmiecha"
+          ],
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "uśmiecha się"
+        }
+      ]
+    }
+  ]
+}
