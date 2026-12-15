@@ -343,6 +343,10 @@ Wszystko razem: części zdjęcia, narzędnik i czasowniki.
 
 </div></aside>
 
+#### Przykład
+
+![Rodzina na plaży nad morzem. Fot. Mehdi Benkaci / Unsplash](https://images.unsplash.com/photo-1551954590-71c4b7e6b2c7?w=1400&q=80&fm=jpg&fit=max)
+
 #### Zdjęcie 1
 
 ![Grupa ludzi je i rozmawia przy stole. Fot. Priscilla Du Preez / Unsplash](https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=1400&q=80&fm=jpg&fit=max)
@@ -389,6 +393,10 @@ Elementy języka: rozmowa i e-mail
 ---
 
 ## 🏠 7. Praca domowa
+
+📸 Zdjęcie Kasi do zadania 1 (e-mail):
+
+![Pomarańczowy namiot między drzewami nad zielonym jeziorem w górach. Fot. Mick Kirchman / Unsplash](https://images.unsplash.com/photo-1688599132131-fec54366b46e?w=1400&q=80&fm=jpg&fit=max)
 
 <embed source="https://werba-way.vercel.app/embed/pl-telc-mow-01-co-widzisz/hw">
 Praca domowa: co i gdzie na zdjęciu

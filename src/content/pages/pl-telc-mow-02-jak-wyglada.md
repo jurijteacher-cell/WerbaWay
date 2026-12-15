@@ -30,30 +30,34 @@ cover: https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1600&h=900&fi
 
 </div></aside>
 
-✏️ <b>Rozgrzewka.</b> Pomyśl o kimś z twojej rodziny. Powiedz trzy zdania: jak ta osoba wygląda?
+✏️ <b>Rozgrzewka.</b> Spójrz na zdjęcie. Wybierz jedną osobę i powiedz trzy zdania: jak wygląda?
 
-### 🚉 Na peronie
+![Pięć osób z bukietami kwiatów przed białym budynkiem. Fot. Stefan Vibes / Unsplash](https://images.unsplash.com/photo-1790009335976-80d9cf94597f?w=1400&q=80&fm=jpg&fit=max)
 
-Ktoś opisuje zdjęcie z dworca, którego nie widzisz. Przeczytaj i wyobraź sobie tych ludzi.
+### 💐 Zdjęcie z kwiatami
 
-Zdjęcie przedstawia peron na dworcu kolejowym. Jest chyba jesień, bo ludzie mają na sobie kurtki i szaliki. Na pierwszym planie są trzy osoby. Wydaje mi się, że na kogoś czekają.
+Ktoś opisuje to zdjęcie według planu. Przeczytaj opis i znajdź na zdjęciu każdą osobę.
 
-Po lewej stronie stoi starsza pani. Jest niska i trochę puszysta. Ma krótkie siwe włosy i okrągłą twarz. Nosi okulary w złotej oprawce. Jest ubrana w długi beżowy płaszcz i czerwony szalik, a na nogach ma wygodne czarne buty. W ręce trzyma bukiet żółtych kwiatów. Uśmiecha się i patrzy na tory.
+Zdjęcie przedstawia pięć osób przed starym białym budynkiem. Jest chyba lato: wszyscy mają na sobie lekkie ubrania i nikt nie nosi kurtki. Dwie osoby trzymają duże bukiety kwiatów. Wydaje mi się, że to ważny rodzinny dzień.
 
-Obok niej stoi wysoki mężczyzna w średnim wieku. Jest szczupły i ma krótką ciemną brodę. Jego włosy są krótkie, kręcone i trochę siwe. Ma na sobie granatową kurtkę, szare spodnie i białe sportowe buty. Na plecach ma plecak. Rozmawia przez telefon i chyba jest trochę zdenerwowany — może pociąg się spóźnia?
+Po lewej stronie stoi kobieta w średnim wieku. Jest niska i szczupła. Ma długie jasne włosy związane z tyłu i nosi okulary w czerwonej oprawce. Jest ubrana w beżową bluzkę z dużą kokardą i szerokie spodnie w paski. Trzyma ręce przed sobą i patrzy prosto na nas. Nie uśmiecha się.
 
-Po prawej stronie, na ławce, siedzi młoda dziewczyna. Ma długie, proste, jasne włosy związane w kucyk i duże niebieskie oczy. Jest ubrana w dżinsy i zieloną bluzę z kapturem. Czyta książkę i pije kawę z papierowego kubka. Nie patrzy na nikogo.
+Obok niej stoi młody mężczyzna. Jest wysoki i szczupły, ma krótkie czarne włosy i ciemne oczy. Myślę, że jest bardzo przystojny. Ma na sobie białą koszulę i czarne spodnie. W rękach trzyma duży bukiet: białe lilie i czerwone róże.
 
-Na drugim planie widać pociąg, który właśnie wjeżdża na stację. W tle wisi duży zegar, a za nim jest stary budynek dworca z czerwonej cegły.
+Obok niego stoi młoda kobieta. Ma długie, kręcone, ciemne włosy i delikatny uśmiech. Jest ubrana w białą sukienkę z paskiem. Ona też trzyma bukiet — kolorowe róże w różowym papierze. Na palcu ma pierścionek.
 
-Myślę, że starsza pani i mężczyzna to matka i syn. Czekają na kogoś ważnego — może na wnuczkę, która wraca z zagranicy. Dziewczyna na ławce chyba nie należy do tej rodziny: czeka na inny pociąg albo po prostu odpoczywa.
+Na pierwszym planie, na środku, stoi chłopiec. Ma około dziesięciu lat, krótkie ciemne włosy i okrągłą twarz. Ma na sobie granatową koszulę i jest bardzo poważny. Po prawej stronie stoi mężczyzna w średnim wieku. Jest dość wysoki i ma krótkie ciemne włosy. Nosi błękitną koszulę z krótkim rękawem, ciemne spodnie i czarny pasek.
+
+W tle widać duże drewniane drzwi i białe kolumny. Wszyscy stoją na schodach przed wejściem.
+
+Myślę, że to ślub: młoda kobieta jest w białej sukience, młody mężczyzna w białej koszuli i oboje mają kwiaty. Może kobieta w okularach to mama tej dziewczyny, a chłopiec to jej brat? Nikt się nie śmieje, ale atmosfera jest odświętna.
 
 ### ❓ Pytania do tekstu
 
-1. Gdzie są ludzie na zdjęciu i jaka jest pora roku? Skąd to wiemy?
-1. Jak wygląda starsza pani i co ma na sobie?
-1. Czym różni się mężczyzna od dziewczyny na ławce: wygląd, ubranie, co robią?
-1. Na kogo czekają ludzie? Czy autor wie to na pewno?
+1. Gdzie są ludzie i jaka jest pora roku? Skąd to wiemy?
+1. Jak wygląda kobieta po lewej i co ma na sobie?
+1. Czym różni się młody mężczyzna od mężczyzny po prawej: wygląd i ubranie?
+1. Jaki to dzień? Czy autor wie to na pewno?
 
 👉 Zobacz, jak autor opisuje każdą osobę: wygląd → ubranie → co robi.
 
@@ -331,7 +335,7 @@ Elementy języka: rozmowa i e-mail
 
 </div></aside>
 
-🔙 Na początku lekcji były trzy zdania o kimś z rodziny. Teraz opisz tę panią według planu: wygląd → ubranie → co robi. Ile zdań mówisz teraz?
+🔙 Na początku lekcji były trzy zdania o jednej osobie. Teraz nowe zdjęcie: opisz tę panią według planu — wygląd → ubranie → co robi. Ile zdań mówisz teraz?
 
 ![Starsza pani uśmiecha się do smartfona. Fot. Vitaly Gariev / Unsplash](https://images.unsplash.com/photo-1758691031979-6128d4029604?w=1400&q=80&fm=jpg&fit=max)
 

@@ -13,32 +13,37 @@
       "items": [
         {
           "id": "t1-1",
-          "prompt": "Wstęp: miejsce, pora roku, trzy osoby na pierwszym planie.",
+          "prompt": "Wstęp: miejsce, pora roku, pięć osób i kwiaty.",
           "grammar_point": "czytanie"
         },
         {
           "id": "t1-2",
-          "prompt": "Starsza pani po lewej: wygląd, ubranie, co robi.",
+          "prompt": "Kobieta po lewej: wygląd, ubranie, co robi.",
           "grammar_point": "czytanie"
         },
         {
           "id": "t1-3",
-          "prompt": "Mężczyzna obok niej: wygląd, ubranie, co robi.",
+          "prompt": "Młody mężczyzna: wygląd, ubranie, co trzyma.",
           "grammar_point": "czytanie"
         },
         {
           "id": "t1-4",
-          "prompt": "Dziewczyna na ławce po prawej: wygląd, ubranie, co robi.",
+          "prompt": "Młoda kobieta: wygląd, ubranie, co trzyma.",
           "grammar_point": "czytanie"
         },
         {
           "id": "t1-5",
-          "prompt": "Drugi plan i tło: pociąg, zegar, budynek dworca.",
+          "prompt": "Chłopiec na pierwszym planie i mężczyzna po prawej.",
           "grammar_point": "czytanie"
         },
         {
           "id": "t1-6",
-          "prompt": "Moje zdanie: kim są ci ludzie i na kogo czekają.",
+          "prompt": "Tło: drzwi, kolumny, schody.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-7",
+          "prompt": "Moje zdanie: jaki to dzień i kim są ci ludzie.",
           "grammar_point": "czytanie"
         }
       ]
@@ -47,91 +52,91 @@
       "block_id": "t2",
       "exercise_type": "fill-in-blank",
       "title": "Kto to jest?",
-      "instruction": "Szukaj w tekście. O kim mowa?",
+      "instruction": "Spójrz na zdjęcie i do tekstu. O kim mowa?",
       "items": [
         {
           "id": "t2-1",
-          "text": "___ ma krótką ciemną brodę.",
-          "answer": "mężczyzna",
+          "text": "To ___: ma długie jasne włosy i nosi okulary.",
+          "answer": "kobieta po lewej",
           "options": [
-            "starsza pani",
-            "mężczyzna",
-            "dziewczyna"
+            "młoda kobieta",
+            "mężczyzna po prawej",
+            "kobieta po lewej"
           ],
           "grammar_point": "czytanie",
-          "explanation": "„ma krótką ciemną brodę” — mężczyzna"
+          "explanation": "kobieta po lewej nosi okulary w czerwonej oprawce"
         },
         {
           "id": "t2-2",
-          "text": "___ nosi okulary w złotej oprawce.",
-          "answer": "starsza pani",
+          "text": "To ___: ma krótkie czarne włosy i białą koszulę.",
+          "answer": "młody mężczyzna",
           "options": [
-            "starsza pani",
-            "mężczyzna",
-            "dziewczyna"
+            "młody mężczyzna",
+            "chłopiec",
+            "mężczyzna po prawej"
           ],
           "grammar_point": "czytanie",
-          "explanation": "starsza pani nosi okulary"
+          "explanation": "młody mężczyzna ma białą koszulę"
         },
         {
           "id": "t2-3",
-          "text": "___ ma włosy związane w kucyk.",
-          "answer": "dziewczyna",
+          "text": "To ___: ma długie, kręcone, ciemne włosy.",
+          "answer": "młoda kobieta",
           "options": [
-            "starsza pani",
-            "mężczyzna",
-            "dziewczyna"
+            "kobieta po lewej",
+            "młoda kobieta",
+            "chłopiec"
           ],
           "grammar_point": "czytanie",
-          "explanation": "dziewczyna na ławce"
+          "explanation": "młoda kobieta w białej sukience"
         },
         {
           "id": "t2-4",
-          "text": "___ ma na sobie granatową kurtkę.",
-          "answer": "mężczyzna",
+          "text": "To ___: ma na sobie granatową koszulę.",
+          "answer": "chłopiec",
           "options": [
-            "starsza pani",
-            "mężczyzna",
-            "dziewczyna"
+            "chłopiec",
+            "młody mężczyzna",
+            "mężczyzna po prawej"
           ],
           "grammar_point": "czytanie",
-          "explanation": "mężczyzna obok pani"
+          "explanation": "chłopiec na pierwszym planie"
         },
         {
           "id": "t2-5",
-          "text": "___ trzyma bukiet kwiatów.",
-          "answer": "starsza pani",
+          "text": "To ___: nosi błękitną koszulę z krótkim rękawem.",
+          "answer": "mężczyzna po prawej",
           "options": [
-            "starsza pani",
-            "mężczyzna",
-            "dziewczyna"
+            "młody mężczyzna",
+            "chłopiec",
+            "mężczyzna po prawej"
           ],
           "grammar_point": "czytanie",
-          "explanation": "kwiaty ma starsza pani"
+          "explanation": "mężczyzna po prawej stronie"
         },
         {
           "id": "t2-6",
-          "text": "___ pije kawę z papierowego kubka.",
-          "answer": "dziewczyna",
+          "text": "To ___: trzyma bukiet białych lilii i czerwonych róż.",
+          "answer": "młody mężczyzna",
           "options": [
-            "starsza pani",
-            "mężczyzna",
-            "dziewczyna"
+            "młody mężczyzna",
+            "młoda kobieta",
+            "kobieta po lewej"
           ],
           "grammar_point": "czytanie",
-          "explanation": "dziewczyna czyta i pije kawę"
+          "explanation": "bukiet z liliami ma młody mężczyzna"
         },
         {
           "id": "t2-7",
-          "text": "___ rozmawia przez telefon.",
-          "answer": "mężczyzna",
+          "text": "To ___: jest ubrana w szerokie spodnie w paski.",
+          "answer": "kobieta po lewej",
           "options": [
-            "starsza pani",
-            "mężczyzna",
-            "dziewczyna"
+            "młoda kobieta",
+            "kobieta po lewej",
+            "chłopiec"
           ],
           "grammar_point": "czytanie",
-          "explanation": "mężczyzna rozmawia przez telefon"
+          "explanation": "spodnie w paski ma kobieta po lewej"
         }
       ]
     },
@@ -140,7 +145,7 @@
       "exercise_type": "cloze-text",
       "title": "Opis w skrócie: wybierz formę",
       "instruction": "Wybierz dobrą formę. Sprawdź w tekście.",
-      "text": "Starsza pani jest {t3-1} i ma {t3-2} siwe włosy. Nosi {t3-3}. Jest {t3-4} w długi płaszcz. Mężczyzna jest {t3-5} i szczupły. Ma na {t3-6} granatową kurtkę. Dziewczyna ma {t3-7} jasne włosy i jest ubrana w {t3-8} bluzę.",
+      "text": "Kobieta po lewej jest {t3-1} i ma {t3-2} jasne włosy. Nosi {t3-3}. Jest {t3-4} w beżową bluzkę. Młody mężczyzna jest {t3-5} i szczupły. Ma na {t3-6} białą koszulę. Młoda kobieta ma {t3-7} kręcone włosy i jest ubrana w {t3-8} sukienkę.",
       "items": [
         {
           "id": "t3-1",
@@ -151,18 +156,18 @@
             "niska",
             "niskie"
           ],
-          "explanation": "pani — ż. → niska"
+          "explanation": "kobieta — ż. → niska"
         },
         {
           "id": "t3-2",
-          "answer": "krótkie",
+          "answer": "długie",
           "grammar_point": "biernik-przymiotnik",
           "options": [
-            "krótkie",
-            "krótka",
-            "krótkich"
+            "długie",
+            "długa",
+            "długich"
           ],
-          "explanation": "włosy — lm. → krótkie"
+          "explanation": "włosy — lm. → długie"
         },
         {
           "id": "t3-3",
@@ -184,7 +189,7 @@
             "ubrana",
             "ubrane"
           ],
-          "explanation": "pani — ż. → ubrana"
+          "explanation": "kobieta — ż. → ubrana"
         },
         {
           "id": "t3-5",
@@ -221,14 +226,14 @@
         },
         {
           "id": "t3-8",
-          "answer": "zieloną",
+          "answer": "białą",
           "grammar_point": "biernik-przymiotnik",
           "options": [
-            "zieloną",
-            "zielona",
-            "zielonym"
+            "białą",
+            "biała",
+            "białym"
           ],
-          "explanation": "ubrana w + biernik: bluza → zieloną bluzę"
+          "explanation": "ubrana w + biernik: sukienka → białą sukienkę"
         }
       ]
     },
