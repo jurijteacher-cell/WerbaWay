@@ -29,7 +29,9 @@ cover: https://images.unsplash.com/photo-1569783721854-33a99b4c0bae?w=1600&h=900
 <b>Rozgrzewka.</b> Spójrz na zdjęcie i powiedz jedno zdanie: <i>Na zdjęciu jest…</i> Zapamiętaj swoje zdanie — wrócimy do niego na końcu lekcji.
 
 </div></aside>
+
 ![Rodzina na plaży nad morzem. Fot. Mehdi Benkaci / Unsplash](https://images.unsplash.com/photo-1551954590-71c4b7e6b2c7?w=1400&q=80&fm=jpg&fit=max)
+
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🎓</span><div class="lp-callout-body">
 
 <b>Egzamin telc, część 1A.</b> Dostajesz zdjęcie i mówisz o nim bez przygotowania, około 1–1,5 minuty. Egzaminator słucha i może zadać pytanie. Najważniejsze jest to, żeby mówić <b>według planu</b>, a nie przypadkowo.
@@ -37,6 +39,7 @@ cover: https://images.unsplash.com/photo-1569783721854-33a99b4c0bae?w=1600&h=900
 <b>Plan opisu:</b> 1) wstęp — co przedstawia zdjęcie · 2) pierwszy plan · 3) drugi plan i tło · 4) moje zdanie: <i>Myślę, że… Wydaje mi się, że…</i>
 
 </div></aside>
+
 ### 🌳 Niedziela w ogrodzie
 
 Ktoś opisuje zdjęcie, którego nie widzisz. Przeczytaj opis i spróbuj zobaczyć to zdjęcie w głowie.
@@ -63,12 +66,15 @@ Wydaje mi się, że to ważny dzień dla tej rodziny. Może babcia ma urodziny, 
 <embed source="https://werba-way.vercel.app/embed/pl-telc-mow-01-co-widzisz/grammar?blocks=t1">
 Plan opisu: ułóż w kolejności
 </embed>
+
 <embed source="https://werba-way.vercel.app/embed/pl-telc-mow-01-co-widzisz/grammar?blocks=t2">
 Detektyw: gdzie to jest?
 </embed>
+
 <embed source="https://werba-way.vercel.app/embed/pl-telc-mow-01-co-widzisz/grammar?blocks=t3">
 Opis w skrócie: uzupełnij
 </embed>
+
 <embed source="https://werba-way.vercel.app/embed/pl-telc-mow-01-co-widzisz/exam?blocks=e1">
 Czytanie: prawda czy fałsz?
 </embed>
@@ -87,12 +93,15 @@ Cztery grupy słów — to „narzędzia” do każdego zdjęcia:
 - 🟥 <b>Co robi? Czasowniki</b> — <i>stoi, leży, wisi, siedzi, widać</i>.
 
 </div></aside>
+
 <embed source="https://werba-way.vercel.app/embed/pl-telc-mow-01-co-widzisz/vocab">
 Słownictwo: co i gdzie na zdjęciu
 </embed>
+
 <embed source="https://werba-way.vercel.app/embed/pl-telc-mow-01-co-widzisz/grammar?blocks=s1">
 Gdzie na zdjęciu? Połącz ze strzałką
 </embed>
+
 <embed source="https://werba-way.vercel.app/embed/pl-telc-mow-01-co-widzisz/grammar?blocks=s2">
 Co to jest? Wybierz słowo
 </embed>
@@ -121,6 +130,7 @@ Odpowiedz pełnymi zdaniami i powiedz, dlaczego tak myślisz.
 <b>З чого почати.</b> Частини фото — це готові вирази. Питання одне: <b>Gdzie?</b> Після <b>na, w, po</b> іде miejscownik (місцевий відмінок). Прикметник у ньому: чоловічий / середній рід → <b>-ym</b> (<i>pierwszym</i>), жіночий → <b>-ej</b> (<i>lewej</i>). Вивчи вирази цілими блоками — так їх і кажуть на іспиті.
 
 </div></aside>
+
 #### 1️⃣ Plan (план) — na + -ym + planie
 
 | Mianownik | Gdzie? | Na zdjęciu |
@@ -159,6 +169,7 @@ Odpowiedz pełnymi zdaniami i powiedz, dlaczego tak myślisz.
 <b>Чому <i>rogu</i>, а не <i>rógu</i>?</b> У польській <b>ó</b> часто стає <b>o</b>, коли слово отримує закінчення: <i>róg → rogu, dół → dole, stół → stole</i>. Це та сама історія, що в українській <i>кінь → коня</i>.
 
 </div></aside>
+
 ### 📌 Ściąga: części zdjęcia
 
 | Grupa | Wyrażenia |
@@ -171,6 +182,7 @@ Odpowiedz pełnymi zdaniami i powiedz, dlaczego tak myślisz.
 <embed source="https://werba-way.vercel.app/embed/pl-telc-mow-01-co-widzisz/grammar?blocks=g1,g2">
 Części zdjęcia: wybierz formę · Strzałka mówi, gdzie
 </embed>
+
 ### ⚠️ Pułapki z ukraińskiego
 
 | Po ukraińsku | ✗ | ✓ | Dlaczego |
@@ -182,6 +194,7 @@ Części zdjęcia: wybierz formę · Strzałka mówi, gdzie
 <embed source="https://werba-way.vercel.app/embed/pl-telc-mow-01-co-widzisz/grammar?blocks=g3">
 Pułapka: popraw zdanie
 </embed>
+
 ### Porcja 2. Przed, za, nad, pod, między + narzędnik
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
@@ -189,6 +202,7 @@ Pułapka: popraw zdanie
 <b>З чого почати.</b> Після <b>przed, za, nad, pod, między</b> на питання <b>Gdzie?</b> іде narzędnik (орудний), як і в українській: <i>над столом — nad stołem</i>. Щоб вибрати закінчення, подивись на рід і на <b>останню літеру</b> слова: <i>dom → m</i>, <i>park → k</i>, <i>szaf|a → ż. rodzaj</i>.
 
 </div></aside>
+
 #### 1️⃣ Rodzaj męski i nijaki (чоловічий і середній) → -em
 
 Остання літера: <b>p, b, f, w, m, t, d, s, z, n, ł, r, ch, l, j, c, cz, sz, rz, ż</b> і середній рід на <b>-o, -e</b>.
@@ -215,6 +229,7 @@ Pułapka: popraw zdanie
 <b>Чому після k, g пишемо -iem?</b> У польських словах немає <i>ke, ge</i> у таких закінченнях — тільки <i>kie, gie</i>. Тому <i>park → parkiem</i>, а не <i>parkem</i>. <b>ch</b> до цієї групи не належить: <i>dach → dachem</i>.
 
 </div></aside>
+
 #### 3️⃣ Rodzaj żeński (жіночий) → -ą
 
 | Koniec | Mianownik | Narzędnik |
@@ -252,6 +267,7 @@ Pułapka: popraw zdanie
 <embed source="https://werba-way.vercel.app/embed/pl-telc-mow-01-co-widzisz/grammar?blocks=g4,g5">
 Jaka końcówka? · Nowe słowa: patrz na koniec
 </embed>
+
 ### ⚠️ Uwaga na środek słowa
 
 Правило закінчень не змінюється, але змінюється середина слова — ці слова треба запам'ятати:
@@ -269,11 +285,13 @@ Jaka końcówka? · Nowe słowa: patrz na koniec
 <embed source="https://werba-way.vercel.app/embed/pl-telc-mow-01-co-widzisz/grammar?blocks=g6">
 Uwaga na środek słowa
 </embed>
+
 👉 Teraz cały opis pokoju i ogrodu: przymiotnik + rzeczownik.
 
 <embed source="https://werba-way.vercel.app/embed/pl-telc-mow-01-co-widzisz/grammar?blocks=g7">
 W salonie i w ogrodzie: wpisz narzędnik
 </embed>
+
 ### Porcja 3. Stoi, leży, wisi, siedzi i „widać”
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
@@ -281,6 +299,7 @@ W salonie i w ogrodzie: wpisz narzędnik
 <b>З чого почати.</b> На іспиті <i>jest / są</i> звучить бідно. Скажи точніше: що <b>стоїть</b>, що <b>лежить</b>, що <b>висить</b>, хто <b>сидить</b>. Усі ці дієслова — як українські: <i>стоїть, лежить, висить, сидить</i>.
 
 </div></aside>
+
 | Bezokolicznik | on / ona / ono | oni / one | Kiedy? | Przykład |
 | --- | --- | --- | --- | --- |
 | stać | st<b>oi</b> | st<b>oją</b> | pionowo, na nogach | samochód, szafa, wazon, człowiek |
@@ -303,9 +322,11 @@ W salonie i w ogrodzie: wpisz narzędnik
 <embed source="https://werba-way.vercel.app/embed/pl-telc-mow-01-co-widzisz/grammar?blocks=g8">
 Stoi, leży, wisi czy siedzi?
 </embed>
+
 <embed source="https://werba-way.vercel.app/embed/pl-telc-mow-01-co-widzisz/grammar?blocks=g9,g10">
 Widać + biernik · Zamiast „jest” — dokładny czasownik
 </embed>
+
 ### 🔁 Ćwiczenia zbiorcze
 
 Wszystko razem: części zdjęcia, narzędnik i czasowniki.
@@ -328,20 +349,25 @@ Wszystko razem: części zdjęcia, narzędnik i czasowniki.
 - <b>Moje zdanie:</b> Myślę, że… · Wydaje mi się, że… · Chyba… · Może… · Atmosfera jest spokojna / wesoła.
 
 </div></aside>
+
 #### Zdjęcie 1
 
 ![Grupa ludzi je i rozmawia przy stole. Fot. Priscilla Du Preez / Unsplash](https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=1400&q=80&fm=jpg&fit=max)
+
 #### Zdjęcie 2
 
 ![Jasny pokój z dużym oknem, fotelami i roślinami. Fot. Vladyslav Vedernikov / Unsplash](https://images.unsplash.com/photo-1784907532882-2ca003e2fefa?w=1400&q=80&fm=jpg&fit=max)
+
 #### Zdjęcie 3
 
 ![Ludzie czekają na tramwaj na przystanku w słoneczny dzień. Fot. Peter Hong / Unsplash](https://images.unsplash.com/photo-1569288746471-c63ff953d0a4?w=1400&q=80&fm=jpg&fit=max)
+
 👉 <b>Teraz Twoja kolej.</b> Najpierw przeczytaj przykład, potem mów krok po kroku: z kartką, a na końcu bez kartki.
 
 <embed source="https://werba-way.vercel.app/embed/pl-telc-mow-01-co-widzisz/comm-tasks">
 Zadania komunikacyjne: opisz zdjęcie
 </embed>
+
 ### 🧩 Elementy języka — jak na egzaminie telc
 
 Na egzaminie jest też część „Elementy języka”: rozmowa z lukami i e-mail z lukami. Tu ćwiczysz to samo na temat zdjęć.
@@ -364,6 +390,7 @@ Elementy języka: rozmowa i e-mail
 - ☐ Wybieram czasownik: <i>stoi, leży, wisi, siedzi</i>; mówię <i>widać</i> + biernik.
 
 </div></aside>
+
 🔙 Wróć do zdjęcia z rozgrzewki. Na początku lekcji powiedziałeś / powiedziałaś jedno zdanie. Teraz opisz to zdjęcie według planu — ile zdań mówisz teraz?
 
 ---
@@ -373,6 +400,7 @@ Elementy języka: rozmowa i e-mail
 <embed source="https://werba-way.vercel.app/embed/pl-telc-mow-01-co-widzisz/hw">
 Praca domowa: co i gdzie na zdjęciu
 </embed>
+
 ### 🎬 Wideo
 
 Obejrzyj film o typowych błędach w opisie zdjęcia na egzaminie B1.
@@ -397,6 +425,7 @@ Wysyłasz koleżance albo koledze z Polski zdjęcie, które ostatnio zrobiłeś 
 Pamiętaj o powitaniu i pożegnaniu. Napisz o każdym punkcie 2–3 zdania.
 
 </div></aside>
+
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🪜</span><div class="lp-callout-body">
 
 <b>Początki zdań — możesz z nich korzystać:</b>
