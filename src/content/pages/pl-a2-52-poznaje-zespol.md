@@ -109,7 +109,7 @@ Zaimki <i>ja, ty, on, ona, ono…</i> zmieniają formę jak rzeczowniki. Dziś t
 
 </div></aside>
 
-### 🙋 Kogo? — ja, ty, on, ona, ono
+### 🙋 Kogo? — mnie, cię, go, ją…
 
 | Kto? | Kogo? | Przykład |
 | --- | --- | --- |
@@ -123,8 +123,6 @@ Zaimki <i>ja, ty, on, ona, ono…</i> zmieniają formę jak rzeczowniki. Dziś t
 
 📌 <i>Ono</i> = rzeczownik rodzaju nijakiego, zwykle na <b>-o, -e, -ę</b>: <i>biuro, okno, dziecko, zdjęcie, imię</i>. <i>Biuro? Lubię <b>je</b>. Dziecko? Widzę <b>je</b>.</i>
 
-### 👥 Kogo? — my, wy, oni, one
-
 | Kto? | Kogo? | Przykład |
 | --- | --- | --- |
 | my | <b>nas</b> | Tomek zaprasza <b>nas</b> na lunch. |
@@ -134,25 +132,34 @@ Zaimki <i>ja, ty, on, ona, ono…</i> zmieniają formę jak rzeczowniki. Dziś t
 
 📌 <i>oni → ich, one → je</i> — ten sam podział jak w czasie przeszłym: <i>byli / były</i>.
 
+### 🎁 Komu? — mi, ci, mu, jej…
+
+| Kto? | Komu? | Przykład |
+| --- | --- | --- |
+| ja | <b>mi</b> | Możesz <b>mi</b> pomóc? |
+| ty | <b>ci</b> | Zaraz <b>ci</b> pokażę biuro. |
+| on | <b>mu</b> | Kuba? Dziękuję <b>mu</b> za pomoc. |
+| ona | <b>jej</b> | Szefowa? Wysyłam <b>jej</b> raport. |
+| ono | <b>mu</b> | Dziecko płacze. Daj <b>mu</b> wody. |
+
+📌 Komu? — po czasownikach <i>pomagać, pokazać, dać, powiedzieć, dziękować, wysłać</i>.
+
+📌 <i>Ono</i> w celowniku ma tę samą formę co <i>on</i>: <b>mu</b>. <i>Kuba? Dziękuję <b>mu</b>. Dziecko? Daj <b>mu</b> wody.</i>
+
+| Kto? | Komu? | Przykład |
+| --- | --- | --- |
+| my | <b>nam</b> | Tomek pokazuje <b>nam</b> kuchnię. |
+| wy | <b>wam</b> | Dziękuję <b>wam</b> za miły dzień. |
+| oni (są mężczyźni) | <b>im</b> | Koledzy? Mówię <b>im</b> „cześć”. |
+| one (bez mężczyzn) | <b>im</b> | Koleżanki? Robię <b>im</b> kawę. |
+
+📌 <i>oni → im, one → im</i> — w celowniku podziału nie ma: jedna forma <b>im</b>.
+
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
 <b>Чому так?</b> Як і українською: «знаю його» — <i>znam go</i>, «допомагаю їй» — <i>pomagam jej</i>. Різниця в одному місці: «бачу <b>її</b>» польською — <i>widzę <b>ją</b></i> (знахідний), а <i>jej</i> — лише «їй» і «немає її».
 
 </div></aside>
-
-### 🎁 Komu?
-
-| Kto? | Komu? | Kto? | Komu? |
-| --- | --- | --- | --- |
-| ja | <b>mi</b> | my | <b>nam</b> |
-| ty | <b>ci</b> | wy | <b>wam</b> |
-| on | <b>mu</b> | oni | <b>im</b> |
-| ona | <b>jej</b> | one | <b>im</b> |
-| ono | <b>mu</b> |  |  |
-
-📌 Komu? — po <i>pomóc, pokazać, dać, powiedzieć</i>: <i>Możesz mi pomóc? Tomek pokazuje jej biuro.</i>
-
-📌 <i>On</i> i <i>ono</i> mają w celowniku tę samą formę: <i>Pomagam Kubie → pomagam <b>mu</b>. Daję dziecku cukierka → daję <b>mu</b> cukierka.</i>
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-52-poznaje-zespol/grammar?blocks=g1">
 1. Kogo? Komu?
@@ -198,9 +205,19 @@ Zaimki <i>ja, ty, on, ona, ono…</i> zmieniają formę jak rzeczowniki. Dziś t
 
 ### 📌 Ściąga: porcja 1
 
-- Kogo? — <i>mnie, cię, go, ją, je (ono), nas, was, ich / je</i>.
-- Komu? — <i>mi, ci, mu (on i ono), jej, nam, wam, im</i>.
-- Po <i>nie</i>: <i>ją → jej</i>, <i>je → go</i> (ono), <i>je → ich</i> (one). Akcent — długa forma: <i>jego, ciebie, mnie</i>.
+| Kto? | Kogo? | Kogo? po <i>nie</i> | Komu? |
+| --- | --- | --- | --- |
+| ja | <b>mnie</b> | <b>mnie</b> | <b>mi</b> |
+| ty | <b>cię</b> | <b>cię</b> | <b>ci</b> |
+| on | <b>go</b> | <b>go</b> | <b>mu</b> |
+| ona | <b>ją</b> | <b>jej</b> | <b>jej</b> |
+| ono | <b>je</b> | <b>go</b> | <b>mu</b> |
+| my | <b>nas</b> | <b>nas</b> | <b>nam</b> |
+| wy | <b>was</b> | <b>was</b> | <b>wam</b> |
+| oni | <b>ich</b> | <b>ich</b> | <b>im</b> |
+| one | <b>je</b> | <b>ich</b> | <b>im</b> |
+
+- Akcent albo początek zdania — długa forma: <i>mnie, ciebie, jego, jemu</i>.
 
 ---
 
