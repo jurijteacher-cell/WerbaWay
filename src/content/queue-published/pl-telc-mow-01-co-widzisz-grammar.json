@@ -19,17 +19,17 @@
         },
         {
           "id": "t1-2",
-          "prompt": "Pierwszy plan: stół, rodzina przy stole, kobieta z dzbankiem.",
+          "prompt": "Pierwszy plan: koc, kobiety i dzieci na trawie, stół z tortem.",
           "grammar_point": "czytanie"
         },
         {
           "id": "t1-3",
-          "prompt": "Drugi plan: dom, lampa, pies, rower.",
+          "prompt": "Drugi plan: wysoki mężczyzna pod drzewem, kobieta na krześle.",
           "grammar_point": "czytanie"
         },
         {
           "id": "t1-4",
-          "prompt": "Tło: drzewa, niebo, chmura, kapelusz w rogu.",
+          "prompt": "Tło: wysokie drzewa, sosna w rogu.",
           "grammar_point": "czytanie"
         },
         {
@@ -44,79 +44,79 @@
       "part": 1,
       "exercise_type": "fill-in-blank",
       "title": "Detektyw: gdzie to jest?",
-      "instruction": "Szukaj w tekście. Wybierz miejsce.",
+      "instruction": "Szukaj w tekście i na zdjęciu. Wybierz miejsce.",
       "items": [
         {
           "id": "t2-1",
-          "text": "Wazon z kwiatami stoi ___.",
-          "answer": "na środku stołu",
+          "text": "Tort stoi ___.",
+          "answer": "na stole",
           "options": [
             "pod stołem",
-            "w tle",
-            "na środku stołu"
+            "na kocu",
+            "na stole"
           ],
           "grammar_point": "czytanie",
-          "explanation": "„Na środku stoi duży wazon z kwiatami”."
+          "explanation": "„Na stole stoi tort”."
         },
         {
           "id": "t2-2",
-          "text": "Lampa wisi ___.",
-          "answer": "nad drzwiami",
+          "text": "Kartonowe pudło stoi ___.",
+          "answer": "pod stołem",
           "options": [
-            "nad drzwiami",
-            "przed domem",
-            "pod drzewem"
+            "pod stołem",
+            "na stole",
+            "za drzewem"
           ],
           "grammar_point": "czytanie",
-          "explanation": "„Nad drzwiami wisi stara lampa”."
+          "explanation": "„Pod stołem stoi kartonowe pudło”."
         },
         {
           "id": "t2-3",
-          "text": "Pies leży ___.",
-          "answer": "pod drzewem",
+          "text": "Żółty balon wisi ___.",
+          "answer": "przy stole",
           "options": [
-            "pod drzewem",
-            "między domem a garażem",
-            "na tarasie"
+            "przy stole",
+            "na krześle",
+            "nad drzewem"
           ],
           "grammar_point": "czytanie",
-          "explanation": "„Pod drzewem, w cieniu, leży duży brązowy pies”."
+          "explanation": "„Przy stole wisi żółty balon”."
         },
         {
           "id": "t2-4",
-          "text": "Grill stoi ___.",
-          "answer": "za stołem",
+          "text": "Dziadek stoi ___.",
+          "answer": "między stołem a drzewem",
           "options": [
-            "nad stołem",
-            "za stołem",
-            "w prawym górnym rogu"
+            "na kocu",
+            "między stołem a drzewem",
+            "w tle"
           ],
           "grammar_point": "czytanie",
-          "explanation": "„Za stołem, pod dużym parasolem, stoi grill”."
+          "explanation": "„Między stołem a drzewem stoi starszy mężczyzna”."
         },
         {
           "id": "t2-5",
-          "text": "Kapelusz leży ___.",
-          "answer": "w lewym dolnym rogu",
+          "text": "Wysoki mężczyzna stoi ___.",
+          "answer": "pod dużym drzewem",
           "options": [
-            "w lewym dolnym rogu",
-            "w prawym górnym rogu",
-            "na środku stołu"
+            "pod dużym drzewem",
+            "przed stołem",
+            "w prawym dolnym rogu"
           ],
           "grammar_point": "czytanie",
-          "explanation": "„W lewym dolnym rogu, na trawie, leży kapelusz”."
+          "explanation": "„Pod dużym starym drzewem stoi wysoki mężczyzna”."
         },
         {
           "id": "t2-6",
-          "text": "Czerwone kwiaty rosną ___.",
-          "answer": "przed domem",
+          "text": "Plecak i czerwona torba leżą ___.",
+          "answer": "na kocu po prawej stronie",
           "options": [
-            "nad garażem",
-            "przed domem",
-            "za domem"
+            "po lewej stronie",
+            "na kocu po prawej stronie",
+            "pod stołem"
           ],
           "grammar_point": "czytanie",
-          "explanation": "„Przed domem rosną czerwone kwiaty”."
+          "explanation": "„Na kocu po prawej stronie leżą plecak i czerwona torba”."
         }
       ]
     },
@@ -126,7 +126,7 @@
       "exercise_type": "cloze-text",
       "title": "Opis w skrócie: uzupełnij",
       "instruction": "Wybierz słowo, które pasuje. Sprawdź w tekście.",
-      "text": "Zdjęcie {t3-1} rodzinny obiad w ogrodzie. Na {t3-2} planie stoi stół. Na {t3-3} stołu stoi wazon. Po {t3-4} stronie siedzi dziadek. Na {t3-5} planie widać dom. {t3-6} drzwiami wisi lampa. W {t3-7} są drzewa. W prawym górnym {t3-8} widać chmurę.",
+      "text": "Zdjęcie {t3-1} rodzinne spotkanie w ogrodzie. Na {t3-2} planie leży duży koc. Na {t3-3} zdjęcia siedzi kobieta w koszuli w kratę. Po {t3-4} stronie stoi stół. Na {t3-5} planie stoi wysoki mężczyzna. {t3-6} stołem stoi kartonowe pudło. W {t3-7} są wysokie drzewa. W lewym górnym {t3-8} widać sosnę.",
       "items": [
         {
           "id": "t3-1",
@@ -185,14 +185,14 @@
         },
         {
           "id": "t3-6",
-          "answer": "Nad",
+          "answer": "Pod",
           "grammar_point": "miejscownik-pelny",
           "options": [
             "Między",
-            "Pod",
-            "Nad"
+            "Nad",
+            "Pod"
           ],
-          "explanation": "Lampa wisi wyżej niż drzwi → nad."
+          "explanation": "Pudło stoi niżej niż stół → pod."
         },
         {
           "id": "t3-7",

@@ -24,41 +24,37 @@ cover: https://images.unsplash.com/photo-1569783721854-33a99b4c0bae?w=1600&h=900
 
 ## 📖 1. Czytanie
 
-<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">✏️</span><div class="lp-callout-body">
-
-<b>Rozgrzewka.</b> Spójrz na zdjęcie i powiedz jedno zdanie: <i>Na zdjęciu jest…</i> Zapamiętaj swoje zdanie — wrócimy do niego na końcu lekcji.
-
-</div></aside>
-
-![Rodzina na plaży nad morzem. Fot. Mehdi Benkaci / Unsplash](https://images.unsplash.com/photo-1551954590-71c4b7e6b2c7?w=1400&q=80&fm=jpg&fit=max)
-
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🎓</span><div class="lp-callout-body">
 
-<b>Egzamin telc, część 1A.</b> Dostajesz zdjęcie i mówisz o nim bez przygotowania, około 1–1,5 minuty. Egzaminator słucha i może zadać pytanie. Najważniejsze jest to, żeby mówić <b>według planu</b>, a nie przypadkowo.
-
-<b>Plan opisu:</b> 1) wstęp — co przedstawia zdjęcie · 2) pierwszy plan · 3) drugi plan i tło · 4) moje zdanie: <i>Myślę, że… Wydaje mi się, że…</i>
+<b>Egzamin telc, część 1A.</b> Dostajesz zdjęcie i mówisz o nim około 1–1,5 minuty. Mów <b>według planu</b>: 1) wstęp — co przedstawia zdjęcie · 2) pierwszy plan · 3) drugi plan i tło · 4) moje zdanie: <i>Myślę, że… Wydaje mi się, że…</i>
 
 </div></aside>
 
-### 🌳 Niedziela w ogrodzie
+✏️ <b>Rozgrzewka.</b> Spójrz na zdjęcie i powiedz jedno zdanie: <i>Na zdjęciu jest…</i>
 
-Ktoś opisuje zdjęcie, którego nie widzisz. Przeczytaj opis i spróbuj zobaczyć to zdjęcie w głowie.
+![Rodzina spotyka się w ogrodzie: stół z tortem, koc na trawie, duże drzewo. Fot. Emmanuel Black / Unsplash](https://images.unsplash.com/photo-1794947887846-17ea490eb8ac?w=1400&q=80&fm=jpg&fit=max)
 
-Zdjęcie przedstawia rodzinny obiad w ogrodzie. Jest chyba lipiec albo sierpień: świeci słońce, drzewa są zielone, a ludzie mają na sobie letnie ubrania. Wszyscy wyglądają na zadowolonych.
+### 🌳 Spotkanie w ogrodzie
 
-Na pierwszym planie stoi długi drewniany stół. Na stole leżą talerze, sztućce i chleb, a na środku stoi duży wazon z kwiatami. Przy stole siedzą dziadek, babcia, tata i dwoje dzieci. Po lewej stronie widać starszego mężczyznę w kapeluszu. Myślę, że to dziadek, bo opowiada coś dzieciom, a one słuchają go z uśmiechem. Dzieci siedzą obok dziadka i jedzą truskawki. Po prawej stronie stoi kobieta z dzbankiem w ręce. Chyba nalewa wszystkim lemoniadę. Za stołem, pod dużym parasolem, stoi grill, a obok grilla stoi skrzynka z napojami.
+Ktoś opisuje to zdjęcie według planu. Przeczytaj opis i znajdź na zdjęciu każdą osobę i każdą rzecz.
 
-Na drugim planie widać mały drewniany dom z tarasem. Na tarasie stoją dwa krzesła, ale nikt na nich nie siedzi. Przed domem rosną czerwone kwiaty, a nad drzwiami wisi stara lampa. Pod drzewem, w cieniu, leży duży brązowy pies. Między domem a garażem stoi rower, a obok roweru leży piłka.
+Zdjęcie przedstawia rodzinne spotkanie w dużym ogrodzie. Jest chyba koniec lata: świeci słońce, ale cienie są już długie, a ludzie mają na sobie bluzy i koszule z długim rękawem. Wszyscy wyglądają na zadowolonych.
 
-W tle są wysokie drzewa, a za nimi niebieskie niebo. W prawym górnym rogu widać małą białą chmurę. W lewym dolnym rogu, na trawie, leży kapelusz — może należy do dziecka?
+Na pierwszym planie, na trawie, leży duży jasny koc. Na kocu siedzi kobieta w zielonej bluzie i trzyma na kolanach małe dziecko. Obok niej siedzi rudy chłopiec. Na środku zdjęcia, na trawie, siedzi kobieta w koszuli w kratę, a przed nią bawi się małe dziecko w białym kapeluszu.
 
-Wydaje mi się, że to ważny dzień dla tej rodziny. Może babcia ma urodziny, a może rodzina spotyka się po długiej przerwie. Atmosfera jest ciepła, spokojna i trochę wakacyjna. Takie zdjęcie robi się raz w roku, a potem długo się je ogląda. To zdjęcie przypomina mi wakacje u moich dziadków na wsi.
+Po lewej stronie, też na pierwszym planie, stoi stół z białym obrusem. Na stole stoi tort, a obok tortu leżą ciastka. Przy stole stoją dwie kobiety i rozmawiają. Pod stołem stoi kartonowe pudło, a przy stole wisi żółty balon. Między stołem a drzewem stoi starszy mężczyzna z siwą brodą. Myślę, że to dziadek, bo uśmiecha się do małego chłopca w białej koszuli. Chłopiec trzyma w ręce żółtą zabawkę.
+
+Na drugim planie, pod dużym starym drzewem, stoi wysoki mężczyzna w pomarańczowej koszuli. Trzyma za rękę małe dziecko w bluzce w paski. Za nim stoi mężczyzna w białej koszuli. Po prawej stronie widać kobietę w ciemnej sukience. Siedzi na krześle i rozmawia przez telefon. Na kocu po prawej stronie leżą plecak i czerwona torba.
+
+W tle są wysokie zielone drzewa. W lewym górnym rogu widać gałęzie sosny.
+
+Wydaje mi się, że to czyjeś urodziny, bo na stole stoi tort. Może dziadek ma urodziny, a może jedno z dzieci? Atmosfera jest ciepła, spokojna i trochę wakacyjna. To zdjęcie przypomina mi niedziele u moich dziadków na wsi.
 
 ### ❓ Pytania do tekstu
 
 1. Co przedstawia zdjęcie? Jaka jest pora roku i skąd to wiemy?
-1. Co jest na pierwszym planie, a co w tle?
-1. Gdzie leży pies i gdzie stoi rower?
+1. Kto siedzi na kocu na pierwszym planie?
+1. Gdzie stoi dziadek i gdzie wisi balon?
 1. Co autor tylko przypuszcza, a czego jest pewny? Znajdź słowa: <i>chyba, może, myślę, wydaje mi się</i>.
 
 👉 W jakiej kolejności autor mówi o zdjęciu? To jest plan, którego będziesz używać na egzaminie.
@@ -131,13 +127,13 @@ Odpowiedz pełnymi zdaniami i powiedz, dlaczego tak myślisz.
 
 </div></aside>
 
-#### 1️⃣ Plan (план) — na + -ym + planie
+#### 1️⃣ Plan (план) — na + -ym / -im + planie
 
 | Mianownik | Gdzie? | Na zdjęciu |
 | --- | --- | --- |
-| pierwszy pla<b>n</b> | na pierwsz<b>ym</b> plan<b>ie</b> | blisko nas, z przodu |
-| drugi pla<b>n</b> | na drugi<b>m</b> plan<b>ie</b> | dalej, w środku zdjęcia |
-| dalszy pla<b>n</b> | na dalsz<b>ym</b> plan<b>ie</b> | jeszcze dalej |
+| pierwsz<b>y</b> plan | na pierwsz<b>ym</b> plan<b>ie</b> | blisko nas, z przodu |
+| drug<b>i</b> plan | na drugi<b>m</b> plan<b>ie</b> | dalej, w środku zdjęcia |
+| dalsz<b>y</b> plan | na dalsz<b>ym</b> plan<b>ie</b> | jeszcze dalej |
 
 #### 2️⃣ Tło, środek, góra, dół (тло, середина, верх, низ)
 
@@ -199,7 +195,7 @@ Pułapka: popraw zdanie
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-<b>З чого почати.</b> Після <b>przed, za, nad, pod, między</b> на питання <b>Gdzie?</b> іде narzędnik (орудний), як і в українській: <i>над столом — nad stołem</i>. Щоб вибрати закінчення, подивись на рід і на <b>останню літеру</b> слова: <i>dom → m</i>, <i>park → k</i>, <i>szaf|a → ż. rodzaj</i>.
+<b>З чого почати.</b> Після <b>przed, za, nad, pod, między</b> на питання <b>Gdzie?</b> іде narzędnik (орудний), як і в українській: <i>над столом — nad stołem</i>. Щоб вибрати закінчення, подивись на рід і на <b>останню літеру</b> слова: <i>dom → m</i>, <i>park → k</i>, <i>szafa → -a, rodzaj żeński</i>.
 
 </div></aside>
 
@@ -213,20 +209,21 @@ Pułapka: popraw zdanie
 | <b>p</b> | skle<b>p</b> | nad sklep<b>em</b> |
 | <b>s</b> | tara<b>s</b> | pod taras<b>em</b> |
 | <b>ch</b> | da<b>ch</b> | nad dach<b>em</b> |
-| <b>l</b> | parasol | pod parasol<b>em</b> |
+| <b>l</b> | paraso<b>l</b> | pod parasol<b>em</b> |
 | <b>-o</b> (n.) | okn<b>o</b>, drzew<b>o</b> | pod okn<b>em</b>, pod drzew<b>em</b> |
 
-#### 2️⃣ Rodzaj męski i nijaki na k, g → -iem
+#### 2️⃣ Rodzaj męski i nijaki na k, g, ń, ś, ć, ź, dź → -iem
 
 | Spółgłoska | Mianownik | Narzędnik |
 | --- | --- | --- |
 | <b>k</b> | par<b>k</b>, ban<b>k</b> | za park<b>iem</b>, przed bank<b>iem</b> |
 | <b>g</b> | brze<b>g</b> | nad brzeg<b>iem</b> |
 | <b>k</b> (n.) | jabł<b>k</b>o | pod jabłk<b>iem</b> |
+| <b>ń, ś, ć</b> | ko<b>ń</b>, li<b>ść</b> | przed ko<b>niem</b>, pod li<b>ściem</b> |
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-<b>Чому після k, g пишемо -iem?</b> У польських словах немає <i>ke, ge</i> у таких закінченнях — тільки <i>kie, gie</i>. Тому <i>park → parkiem</i>, а не <i>parkem</i>. <b>ch</b> до цієї групи не належить: <i>dach → dachem</i>.
+<b>Чому після k, g пишемо -iem?</b> У польських словах немає <i>ke, ge</i> у таких закінченнях — тільки <i>kie, gie</i>. Тому <i>park → parkiem</i>, а не <i>parkem</i>. <b>ch</b> до цієї групи не належить: <i>dach → dachem</i>. А <b>ń, ś, ć, ź, dź</b> перед закінченням пишуться як <i>ni, si, ci, zi, dzi</i>: <i>koń → koniem</i>.
 
 </div></aside>
 
@@ -257,7 +254,7 @@ Pułapka: popraw zdanie
 | Grupa | Litery / rodzaj | Końcówka | Przykład |
 | --- | --- | --- | --- |
 | 1️⃣ | m. i n.: p, b, f, w, m, t, d, s, z, n, ł, r, ch, l, j, c, cz, sz, rz, ż; n. -o, -e | -em | przed domem, pod oknem |
-| 2️⃣ | m. i n.: k, g | -iem | za parkiem |
+| 2️⃣ | m. i n.: k, g, ń, ś, ć, ź, dź | -iem | za parkiem, przed koniem |
 | 3️⃣ | ż. -a | -ą | za szafą |
 | 4️⃣ | przymiotnik | -ym / -im / -ą | pod dużym stołem, pod białą ścianą |
 | 5️⃣ | liczba mnoga | -ami | między drzewami |
@@ -278,7 +275,7 @@ Jaka końcówka? · Nowe słowa: patrz na koniec
 | ogr<b>ó</b>d | za ogr<b>o</b>dem | ó → o |
 | samoch<b>ó</b>d | przed samoch<b>o</b>dem | ó → o |
 | r<b>ó</b>g | za r<b>o</b>giem | ó → o; g → -iem |
-| budyn<b>e</b>k | przed budynkiem | e znika; k → -iem |
+| budyn<b>e</b>k | przed budynk<b>iem</b> | e znika; k → -iem |
 | pi<b>e</b>s | przed psem | e znika |
 | dworz<b>e</b>c | przed dworcem | e znika; rz → r |
 
@@ -391,7 +388,7 @@ Elementy języka: rozmowa i e-mail
 
 </div></aside>
 
-🔙 Wróć do zdjęcia z rozgrzewki. Na początku lekcji powiedziałeś / powiedziałaś jedno zdanie. Teraz opisz to zdjęcie według planu — ile zdań mówisz teraz?
+🔙 Wróć do zdjęcia z rozgrzewki. Zasłoń tekst i opisz zdjęcie sam / sama według planu. Na początku było jedno zdanie — ile zdań mówisz teraz?
 
 ---
 
