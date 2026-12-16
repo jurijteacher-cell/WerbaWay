@@ -83,3 +83,28 @@ test('на вузькому екрані — аркуш, нічого не ви�
   await expect(sheet).toHaveCount(0);
   expect(errors, errors.join('\n')).toEqual([]);
 });
+
+test('файл у чаті: картинка вставкою з буфера й PDF скріпкою доходять до викладача', async ({ browser }) => {
+  const errors: string[] = [];
+  const stu = await session(browser, STUDENT_EMAIL!, STUDENT_PASSWORD!, errors);
+  const tch = await session(browser, TEACHER_EMAIL!, TEACHER_PASSWORD!, errors);
+  await stu.goto(`${BASE}/words`);
+  await tch.goto(`${BASE}/teacher/students/${STUDENT_ID}/watch?dock=1`);
+  await openDock(stu);
+  await openDock(tch);
+
+  // 1×1 PNG вставкою з буфера
+  await stu.locator('.ww-dock-input').evaluate((el) => {
+    const b64 = 'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==';
+    const bytes = Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
+    const dt = new DataTransfer();
+    dt.items.add(new File([bytes], 'image.png', { type: 'image/png' }));
+    el.dispatchEvent(new ClipboardEvent('paste', { clipboardData: dt, bubbles: true, cancelable: true }));
+  });
+  await expect(tch.locator('.ww-dock-img').last()).toBeVisible({ timeout: 20_000 });
+
+  const name = `test-${Date.now()}.pdf`;
+  await stu.getByTestId('dock-file-input').setInputFiles({ name, mimeType: 'application/pdf', buffer: Buffer.from('%PDF-1.4\n%%EOF\n') });
+  await expect(tch.locator('.ww-dock-file-name', { hasText: name })).toBeVisible({ timeout: 20_000 });
+  expect(errors).toEqual([]);
+});
