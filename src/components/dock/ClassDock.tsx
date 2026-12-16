@@ -2,7 +2,7 @@
 
 import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
-import { ArrowLeft, LayoutDashboard, MessageSquare, Plus, X } from 'lucide-react';
+import { ArrowLeft, FileText, LayoutDashboard, MessageSquare, Paperclip, Plus, X } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
 import { useLocale, useT } from '@/i18n/client';
 import { HTML_LANG } from '@/i18n/config';
@@ -18,6 +18,8 @@ import {
 } from '@/lib/dock/protocol';
 import { useDock } from './DockChannel';
 import { WordsPanel } from './WordsPanel';
+import { ChatFileError, uploadChatFile } from '@/lib/dock/chat-file';
+import { CHAT_ACCEPT, CHAT_FILE_MAX, chatFileKind, chatFileName, chatOpenUrl, fileOf, fmtSize, type ChatFile } from '@/lib/dock/chat-file-types';
 import { openStudentBoard, useStudentBoardState } from '@/lib/board/student-bridge';
 
 const LS_KEY = 'ww.dock';
@@ -353,7 +355,7 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, i
 
   /* ── відправка ── */
   const post = useCallback(
-    async (body: string, tmpId?: string, ctx?: { slug: string | null; pg: number | null }) => {
+    async (body: string, tmpId?: string, ctx?: { slug: string | null; pg: number | null }, meta?: Record<string, unknown> | null) => {
       const self = await getSelf();
       const les = ctx ?? { slug: lessonRef.current?.slug ?? null, pg: lessonRef.current?.pg ?? null };
       const tmp = tmpId ?? `tmp-${Math.random().toString(36).slice(2, 10)}`;
@@ -364,7 +366,7 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, i
         sender_role: role,
         kind: 'text',
         body,
-        meta: null,
+        meta: meta ?? null,
         lesson_slug: les.slug,
         page_idx: les.pg,
         created_at: new Date().toISOString(),
@@ -380,7 +382,7 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, i
       }
       const { data, error } = await supabase
         .from('class_messages')
-        .insert({ student_id: studentId, sender_id: self, sender_role: role, kind: 'text', body, lesson_slug: les.slug, page_idx: les.pg })
+        .insert({ student_id: studentId, sender_id: self, sender_role: role, kind: 'text', body, meta: meta ?? null, lesson_slug: les.slug, page_idx: les.pg })
         .select()
         .single();
       if (error || !data) {
@@ -402,6 +404,69 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, i
     [send]
   );
 
+  /* ── файли: скріпка, вставка з буфера, перетягування ── */
+  // файл, який ще не вдалося завантажити (щоб «Повторити» мав що слати)
+  const pending = useRef(new Map<string, File>());
+  const fileRef = useRef<HTMLInputElement>(null);
+  const [fileErr, setFileErr] = useState<string | null>(null);
+  const [drag, setDrag] = useState(false);
+
+  const sendFile = useCallback(
+    async (file: File, tmpId?: string, ctx?: { slug: string | null; pg: number | null }) => {
+      const name = chatFileName(file);
+      const kind = chatFileKind(name, file.type);
+      if (!kind) {
+        setFileErr(t('Такий файл не надіслати: лише картинки, PDF і документи.'));
+        return;
+      }
+      if (file.size > CHAT_FILE_MAX) {
+        setFileErr(t('Файл завеликий: до {n} МБ.', { n: CHAT_FILE_MAX / 1024 / 1024 }));
+        return;
+      }
+      setFileErr(null);
+      const les = ctx ?? { slug: lessonRef.current?.slug ?? null, pg: lessonRef.current?.pg ?? null };
+      const tmp = tmpId ?? `tmp-${Math.random().toString(36).slice(2, 10)}`;
+      const preview = kind === 'img' ? URL.createObjectURL(file) : '';
+      const body = `📎 ${name}`;
+      const draft: LocalChat = {
+        id: tmp,
+        student_id: studentId,
+        sender_id: studentId,
+        sender_role: role,
+        kind: 'text',
+        body,
+        meta: { file: { url: preview || 'https://local/', name, size: file.size, kind } },
+        lesson_slug: les.slug,
+        page_idx: les.pg,
+        created_at: new Date().toISOString(),
+        read_at: null,
+        deleted_at: null,
+        local: 'sending',
+      };
+      pending.current.set(tmp, file);
+      stick.current = true;
+      setMsgs((p) => mergeRows(p.filter((x) => x.id !== tmp), [draft]));
+      let f: ChatFile;
+      try {
+        f = await uploadChatFile(supabase, file, studentId);
+      } catch (e) {
+        setMsgs((p) => p.map((x) => (x.id === tmp ? { ...x, local: 'failed' } : x)));
+        if (e instanceof ChatFileError && e.message === 'size') setFileErr(t('Файл завеликий: до {n} МБ.', { n: CHAT_FILE_MAX / 1024 / 1024 }));
+        return;
+      }
+      pending.current.delete(tmp);
+      await post(body, tmp, les, { file: f });
+      if (preview) setTimeout(() => URL.revokeObjectURL(preview), 5000);
+    },
+    [post, role, studentId, supabase, t]
+  );
+  const sendFiles = useCallback(
+    (files: Iterable<File>) => {
+      for (const f of [...files].slice(0, 10)) void sendFile(f);
+    },
+    [sendFile]
+  );
+
   function submit() {
     const body = text.trim();
     if (!body || body.length > CHAT_MAX) return;
@@ -410,7 +475,9 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, i
     void post(body);
   }
   function retry(m: LocalChat) {
-    void post(m.body, m.id, { slug: m.lesson_slug, pg: m.page_idx });
+    const file = pending.current.get(m.id);
+    if (file) return void sendFile(file, m.id, { slug: m.lesson_slug, pg: m.page_idx });
+    void post(m.body, m.id, { slug: m.lesson_slug, pg: m.page_idx }, m.meta);
   }
   async function remove(m: LocalChat) {
     setMenu(null);
@@ -516,7 +583,11 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, i
           onPointerLeave={cancelPress}
           onPointerCancel={cancelPress}
         >
-          <p className="ww-dock-body">{del ? t('повідомлення видалено') : m.kind === 'word' ? <><b>{t('Нове слово')}:</b> {wordBody(m, locale)}</> : <Linkified text={m.body} />}</p>
+          {!del && fileOf(m.meta) ? (
+            <FileBody f={fileOf(m.meta)!} local={!!m.local} t={t} />
+          ) : (
+            <p className="ww-dock-body">{del ? t('повідомлення видалено') : m.kind === 'word' ? <><b>{t('Нове слово')}:</b> {wordBody(m, locale)}</> : <Linkified text={m.body} />}</p>
+          )}
           {!del && m.kind === 'word' && typeof m.meta?.example === 'string' && <span className="ww-dock-wordex">{m.meta.example}</span>}
           <p className="ww-dock-meta">
             <time dateTime={m.created_at}>{fmtTime.format(new Date(m.created_at))}</time>
@@ -539,8 +610,8 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, i
           {menu === m.id && (
             <div className={`ww-menu ww-dock-menu${own ? '' : ' is-left'}`} role="menu">
               <p className="ww-dock-menu-date">{full}</p>
-              <button type="button" role="menuitem" className="ww-menu-row" onClick={() => { void navigator.clipboard?.writeText(m.body).catch(() => undefined); setMenu(null); }}>
-                {t('Копіювати')}
+              <button type="button" role="menuitem" className="ww-menu-row" onClick={() => { void navigator.clipboard?.writeText(fileOf(m.meta)?.url ?? m.body).catch(() => undefined); setMenu(null); }}>
+                {fileOf(m.meta) ? t('Копіювати посилання') : t('Копіювати')}
               </button>
               {role === 'teacher' && own && (
                 <button type="button" role="menuitem" className="ww-menu-row ww-dock-menu-danger" onClick={() => void remove(m)}>
@@ -653,7 +724,22 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, i
           {tab === 'chat' && (
           <div
             ref={listRef}
-            className="ww-dock-list"
+            className={`ww-dock-list${drag ? ' is-drop' : ''}`}
+            onDragOver={(e) => {
+              if (![...e.dataTransfer.types].includes('Files')) return;
+              e.preventDefault();
+              e.dataTransfer.dropEffect = 'copy';
+              setDrag(true);
+            }}
+            onDragLeave={(e) => {
+              if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setDrag(false);
+            }}
+            onDrop={(e) => {
+              if (!e.dataTransfer.files.length) return;
+              e.preventDefault();
+              setDrag(false);
+              sendFiles(e.dataTransfer.files);
+            }}
             onScroll={(e) => {
               const el = e.currentTarget;
               stick.current = el.scrollHeight - el.scrollTop - el.clientHeight < 80;
@@ -680,8 +766,37 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, i
               submit();
             }}
           >
+            {fileErr && (
+              <p className="ww-dock-fileerr" role="alert">
+                {fileErr}{' '}
+                <button type="button" onClick={() => setFileErr(null)} aria-label={t('Закрити')}>
+                  ×
+                </button>
+              </p>
+            )}
+            <input
+              ref={fileRef}
+              type="file"
+              multiple
+              accept={CHAT_ACCEPT}
+              hidden
+              data-testid="dock-file-input"
+              onChange={(e) => {
+                if (e.currentTarget.files?.length) sendFiles(e.currentTarget.files);
+                e.currentTarget.value = '';
+              }}
+            />
+            <button type="button" className="ww-dock-attach" onClick={() => fileRef.current?.click()} aria-label={t('Надіслати файл')} title={t('Надіслати файл: картинка, PDF, документ (можна й вставити з буфера)')} data-testid="dock-attach">
+              <Paperclip size={18} aria-hidden="true" />
+            </button>
             <textarea
               ref={taRef}
+              onPaste={(e) => {
+                const files = [...e.clipboardData.files];
+                if (!files.length) return;
+                e.preventDefault();
+                sendFiles(files);
+              }}
               className="ww-input ww-dock-input"
               rows={1}
               value={text}
@@ -719,4 +834,37 @@ function wordBody(m: { body: string; meta?: Record<string, unknown> | null }, lo
   const term = m.meta?.term;
   const tr = (m.meta?.i18n as Record<string, { t?: string }> | null | undefined)?.[locale]?.t;
   return typeof term === 'string' && tr ? `${term} — ${tr}` : m.body;
+}
+
+/** Картинка (мініатюра, клік — відкрити повністю) або картка документа з назвою й розміром */
+function FileBody({ f, local, t }: { f: ChatFile; local: boolean; t: (k: string, v?: Record<string, string | number>) => string }) {
+  if (f.kind === 'img') {
+    const ratio = f.w && f.h ? `${f.w} / ${f.h}` : undefined;
+    const img = (
+      <img src={f.url} alt={f.name} className="ww-dock-img" style={ratio ? { aspectRatio: ratio } : undefined} loading="lazy" draggable={false} />
+    );
+    return local ? (
+      <span className="ww-dock-imgwrap">{img}</span>
+    ) : (
+      <a href={f.url} target="_blank" rel="noopener noreferrer" className="ww-dock-imgwrap" title={t('Відкрити')}>
+        {img}
+      </a>
+    );
+  }
+  const inner = (
+    <>
+      <FileText size={22} aria-hidden="true" className="ww-dock-file-ic" />
+      <span className="ww-dock-file-txt">
+        <span className="ww-dock-file-name">{f.name}</span>
+        <span className="ww-dock-file-size">{f.kind === 'pdf' ? 'PDF · ' : ''}{f.size ? fmtSize(f.size) : ''}</span>
+      </span>
+    </>
+  );
+  return local ? (
+    <span className="ww-dock-file">{inner}</span>
+  ) : (
+    <a href={chatOpenUrl(f)} target="_blank" rel="noopener noreferrer" className="ww-dock-file" title={t('Відкрити')}>
+      {inner}
+    </a>
+  );
 }
