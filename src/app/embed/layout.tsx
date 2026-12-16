@@ -7,6 +7,7 @@ import { FocusKeeper } from '@/components/exercises/FocusKeeper';
 import { StyleFlag } from '@/components/exercises/StyleFlag';
 import { FrameSync } from '@/components/exercises/FrameSync';
 import { LiveSpectator } from '@/components/exercises/LiveSpectator';
+import { ServerStateGate } from '@/components/exercises/ServerStateGate';
 import '@/components/exercises/notebook.css';
 import '@/components/exercises/notebook-paper.css';
 
@@ -41,7 +42,9 @@ export default function EmbedLayout({ children }: { children: ReactNode }) {
       <style dangerouslySetInnerHTML={{ __html: EMBED_CSS }} />
       <I18nProvider locale={locale} dict={getDictionary(locale)}>
         <NotebookShell levelHint="lekcja · ćwiczenia" aside={<AccountBar />}>
-          <LiveSpectator>{children}</LiveSpectator>
+          <LiveSpectator>
+            <ServerStateGate>{children}</ServerStateGate>
+          </LiveSpectator>
           <FocusKeeper />
           <StyleFlag />
           <FrameSync />

@@ -77,10 +77,13 @@ export function LessonTimeline({
   entries,
   fmt,
   chat,
+  answersBase,
 }: {
   entries: TimelineEntry[];
   fmt: (iso: string) => string;
   chat: (slug: string) => { count: number; href: string } | null;
+  /** /teacher/students/<id>/answers — збережені відповіді учня у вправах (лекція / домашка) */
+  answersBase?: string;
 }) {
   if (!entries.length) return <p className="text-paper-muted">{t('Ще жодної теми: учень не відкривав лекцій і не робив вправ.')}</p>;
   const last = entries[entries.length - 1];
@@ -164,6 +167,16 @@ export function LessonTimeline({
                     <Link href={`/learn/${e.slug}`} prefetch={false} className="text-gold hover:underline">
                       {t('Відкрити лекцію')}
                     </Link>
+                    {answersBase && (
+                      <Link href={`${answersBase}/${e.slug}`} prefetch={false} className="text-gold hover:underline">
+                        {t('👁 Відповіді в лекції')}
+                      </Link>
+                    )}
+                    {answersBase && (e.homework?.assigned || e.hwSteps.length > 0) && (
+                      <Link href={`${answersBase}/${e.slug}?hw=1`} prefetch={false} className="font-semibold text-gold hover:underline">
+                        {t('👁 Відповіді в домашці')}
+                      </Link>
+                    )}
                     {c && (
                       <Link href={c.href} className="text-gold hover:underline">
                         {t('Чат цієї лекції ({n})', { n: c.count })}

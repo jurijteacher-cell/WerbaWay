@@ -14,7 +14,7 @@ import { useCallback, useEffect, useState, useSyncExternalStore } from 'react';
 const PREFIX = 'ww_progress_v1';
 const MAX_AGE_MS = 1000 * 60 * 60 * 24 * 180; // half a year
 
-type Envelope<T> = { t: number; d: T };
+export type Envelope<T> = { t: number; d: T };
 
 function studentCode(): string {
   try {
@@ -152,8 +152,54 @@ export function loadProgress<T>(scope: string): T | null {
   return null;
 }
 
+/* ── дзеркало на сервері (lib/embed-server-state.ts): кожна зміна йде й туди ── */
+
+type ChangeListener = (scope: string, env: Envelope<unknown> | null) => void;
+let changeListener: ChangeListener | null = null;
+/** Підписка сервера на зміни стану (одна на вікно вправи). */
+export function setProgressListener(l: ChangeListener | null) {
+  changeListener = l;
+}
+
+/** Усе збережене в цьому браузері для поточного вікна вправи: scope → { t, d } (свій код важливіший за anon). */
+export function readOwnEnvelopes(): Record<string, Envelope<unknown>> {
+  const out: Record<string, Envelope<unknown>> = {};
+  if (typeof window === 'undefined') return out;
+  const mine = studentCode();
+  const codes = mine === 'anon' ? ['anon'] : [mine, 'anon'];
+  const path = embedPath();
+  const rank = new Map<string, number>();
+  try {
+    for (let i = 0; i < window.localStorage.length; i++) {
+      const k = window.localStorage.key(i);
+      const pk = parseProgressKey(k);
+      if (!pk || pk.embedPath !== path || !codes.includes(pk.code)) continue;
+      const r = codes.indexOf(pk.code);
+      if (rank.has(pk.scope) && rank.get(pk.scope)! <= r) continue;
+      const env = JSON.parse(window.localStorage.getItem(k!) ?? 'null') as Envelope<unknown> | null;
+      if (!env || typeof env.t !== 'number' || Date.now() - env.t > MAX_AGE_MS) continue;
+      out[pk.scope] = env;
+      rank.set(pk.scope, r);
+    }
+  } catch {
+    /* storage заблоковано */
+  }
+  return out;
+}
+
+/** Підставити стан із сервера (зберігає його час, щоб локальна копія не здавалась новішою). */
+export function writeEnvelope(scope: string, env: Envelope<unknown>) {
+  if (typeof window === 'undefined' || isSpectator()) return;
+  try {
+    window.localStorage.setItem(keyFor(scope, studentCode()), JSON.stringify(env));
+  } catch {
+    /* quota / blocked */
+  }
+}
+
 export function saveProgress<T>(scope: string, data: T) {
   if (typeof window === 'undefined' || isSpectator()) return;
+  changeListener?.(scope, { t: Date.now(), d: data });
   try {
     const env: Envelope<T> = { t: Date.now(), d: data };
     const code = studentCode();
@@ -168,6 +214,7 @@ export function saveProgress<T>(scope: string, data: T) {
 
 export function clearProgress(scope: string) {
   if (typeof window === 'undefined' || isSpectator()) return;
+  changeListener?.(scope, null);
   for (const c of new Set([studentCode(), 'anon'])) {
     try {
       window.localStorage.removeItem(keyFor(scope, c));

@@ -21,6 +21,8 @@ export function LiveSpectator({ children }: { children: ReactNode }) {
   const [spec, setSpec] = useState(false);
   const [blocked, setBlocked] = useState(false);
   const [has, setHas] = useState(false);
+  /** стан зі сервера (збережені відповіді), а не наживо від учня */
+  const [saved, setSaved] = useState(false);
   const au = useSyncExternalStore(subscribeLiveAudio, liveAudioState, liveAudioState);
 
   useEffect(() => {
@@ -30,8 +32,9 @@ export function LiveSpectator({ children }: { children: ReactNode }) {
     const key = liveKey(window.location.href);
     const onMessage = (e: MessageEvent) => {
       if (e.origin !== window.location.origin || e.source !== window.parent) return;
-      const d = e.data as { type?: string; s?: Record<string, unknown>; full?: boolean } | null;
+      const d = e.data as { type?: string; s?: Record<string, unknown>; full?: boolean; saved?: boolean } | null;
       if (!d || d.type !== 'ww-live-state') return;
+      if (d.saved) setSaved(true);
       const st = d.s ?? {};
       if ('mx-audio' in st) applyLiveAudio(st['mx-audio'] as LiveAudioRec | null, !!d.full);
       // вправи самі підхоплюють нове значення (useLiveTick) — без перемонтування, тож нічого не блимає
@@ -64,7 +67,7 @@ export function LiveSpectator({ children }: { children: ReactNode }) {
   return (
     <>
       <p style={note}>
-        👁 {has ? t('Відповіді учня · наживо') : t('Учень ще нічого не вписав')}
+        👁 {has ? (saved ? t('Збережені відповіді учня') : t('Відповіді учня · наживо')) : t('Учень ще нічого не вписав')}
         {au.active ? (
           <>
             {' · '}

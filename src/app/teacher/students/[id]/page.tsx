@@ -208,7 +208,7 @@ export default async function StudentProfilePage({ params, searchParams }: { par
           <p className="mb-4 text-sm text-paper-muted">
             {t('У тому порядку, в якому учень їх починав. Клік по темі — що в ній зроблено, а що ні: кожна сторінка лекції й кожне вікно вправ домашки.')}
           </p>
-          <LessonTimeline entries={timeline} fmt={fmtDate} chat={chatLink} />
+          <LessonTimeline entries={timeline} fmt={fmtDate} chat={chatLink} answersBase={userId ? `/teacher/students/${userId}/answers` : undefined} />
         </Section>
       </div>
 
