@@ -41,8 +41,9 @@ async function tts(key: string, voiceId: string, text: string, model: string, la
       r = await call(model);
     }
   }
-  // модель недоступна на тарифі / в API → запасна багатомовна
-  if (!r.ok && (r.status === 400 || r.status === 422) && model !== 'eleven_multilingual_v2') {
+  // модель недоступна на тарифі / в API → запасна багатомовна (крім мов, яких multilingual_v2 не знає: там краще помилка, ніж акцент)
+  const NO_V2 = /^(ka|hy|az|kk|uz|be)$/;
+  if (!r.ok && (r.status === 400 || r.status === 422) && model !== 'eleven_multilingual_v2' && !(language && NO_V2.test(language))) {
     const body = await r.text();
     if (/model/i.test(body)) r = await call('eleven_multilingual_v2');
     else throw new Error(`ElevenLabs ${r.status}: ${body.slice(0, 300)}`);
@@ -117,7 +118,8 @@ export function ensureAudio(f: ResolvedFile): Promise<string> {
     const clips = f.clips.map((c) => byKey.get(`${c.voiceId}|${c.text}`)!);
     const { mp3 } = joinWithGaps(
       clips,
-      f.clips.slice(1).map((c) => c.gapBefore)
+      f.clips.slice(1).map((c) => c.gapBefore),
+      f.pad
     );
     await ensureBucket();
     const { error } = await storage()!

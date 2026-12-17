@@ -67,9 +67,18 @@ export function frames(b: Buffer): { list: Buffer[]; info: Mp3Info } {
 }
 
 /** Склеює репліки (mp3 одного формату) з паузами між ними. */
-export function joinWithGaps(clips: Buffer[], gaps: number[]): { mp3: Buffer; seconds: number } {
+export function joinWithGaps(clips: Buffer[], gaps: number[], pad?: [number, number]): { mp3: Buffer; seconds: number } {
   const parts: Buffer[] = [];
   let seconds = 0;
+  const silence = (sec: number, info: Mp3Info) => {
+    const n = Math.round(sec / FRAME_SEC);
+    if (n <= 0 || info.sampleRate !== 44100) return;
+    const f = info.mono ? SILENT_FRAME.mono : SILENT_FRAME.stereo;
+    for (let j = 0; j < n; j++) parts.push(f);
+    seconds += n * FRAME_SEC;
+  };
+  const first = clips.length ? frames(clips[0]).info : null;
+  if (pad && first) silence(pad[0], first);
   clips.forEach((clip, k) => {
     const { list, info } = frames(clip);
     if (k > 0) {
@@ -84,6 +93,7 @@ export function joinWithGaps(clips: Buffer[], gaps: number[]): { mp3: Buffer; se
     }
     parts.push(...list);
     seconds += info.seconds;
+    if (pad && k === clips.length - 1) silence(pad[1], info);
   });
   return { mp3: Buffer.concat(parts), seconds };
 }

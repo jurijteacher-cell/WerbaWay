@@ -32,6 +32,8 @@ export type AudioFileSpec = {
 export type AudioScript = {
   lesson_id: string;
   model?: string;
+  /** Тиша до й після файлу, с: [на початку, у кінці]. Браузер «з'їдає» перші мілісекунди, а ElevenLabs обриває кінець без хвоста. */
+  pad?: [number, number];
   /** Мова для всіх файлів сценарію (див. AudioFileSpec.language). */
   language?: string;
   voices: Record<string, string>;
@@ -47,6 +49,7 @@ export type ResolvedFile = {
   clips: ResolvedClip[];
   chars: number;
   hash: string;
+  pad?: [number, number];
 };
 
 export const DEFAULT_MODEL = 'eleven_v3';
@@ -72,11 +75,12 @@ export function resolveFile(script: AudioScript, name: string): ResolvedFile {
     return { voiceId, text: (l.say ?? l.text).trim(), gapBefore: i === 0 ? 0 : (l.gap ?? spec.gap ?? DEFAULT_GAP) };
   });
   const chars = clips.reduce((s, c) => s + c.text.length, 0);
+  const pad = script.pad;
   const hash = createHash('sha1')
-    .update(JSON.stringify(language ? { model, language, clips } : { model, clips }))
+    .update(JSON.stringify({ ...(language ? { model, language, clips } : { model, clips }), ...(pad ? { pad } : {}) }))
     .digest('hex')
     .slice(0, 10);
-  return { name, lessonId: script.lesson_id, model, language, clips, chars, hash };
+  return { name, lessonId: script.lesson_id, model, language, clips, chars, hash, pad };
 }
 
 export function findFile(name: string): ResolvedFile | null {

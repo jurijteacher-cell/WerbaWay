@@ -7,7 +7,7 @@ import { Anim, TrainerShell, burst, useSay, type TrainerBase } from './core';
 import { LetterQuiz } from './LetterQuiz';
 
 /** m — мнемоніка «форма літери → образ → слово на цей звук», ma — анімація образу (грузинський курс) */
-export type Letter = { c: string; n: string; s: string; w: string; t: string; g: string; a: string; r?: string; m?: string; ma?: string };
+export type Letter = { c: string; n: string; s: string; w: string; t: string; g: string; a: string; r?: string; m?: string; ma?: string; mk?: string };
 export type AlfabetData = TrainerBase & {
   check_instruction_uk?: string;
   /** підпис над літерою на картці («litera», для грузинської — «ასო»); типово польський */
@@ -153,10 +153,10 @@ export function AlfabetTrainer({ data }: { data: AlfabetData }) {
             onClick={() => open(l)}
           >
             <div className="box">
-              <Anim base={base} slug={l.a} />
+              <Anim base={base} slug={l.ma ?? l.a} />
             </div>
             <span className="ch">{l.c}</span>
-            <span className="wd">{l.w}</span>
+            <span className="wd">{l.mk ?? l.w}</span>
           </button>
         ))}
       </div>
