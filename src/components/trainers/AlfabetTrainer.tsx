@@ -117,17 +117,20 @@ export function AlfabetTrainer({ data }: { data: AlfabetData }) {
               {cur.s}
             </div>
             {cur.r && RODZ[cur.r] && <div className="rodz">{RODZ[cur.r]}</div>}
-            {cur.m && (
-              <div className="mnemo">
-                {cur.ma && <Anim base={base} slug={cur.ma} className="mnemoanim" eager key={`m-${cur.ma}`} />}
-                <div className="mnemotxt">
-                  <span className="mnemoch">{cur.c}</span> {cur.m}
-                </div>
-              </div>
+            {cur.m ? (
+              <>
+                {/* асоціація замість слова-прикладу: образ за формою літери + підказка */}
+                <Anim base={base} slug={cur.ma ?? cur.a} className="animbig" eager key={`m-${cur.ma ?? cur.a}`} />
+                <div className="word">{cur.mk ?? cur.w}</div>
+                <div className="mnemotxt mnemoline">{cur.m}</div>
+              </>
+            ) : (
+              <>
+                <Anim base={base} slug={cur.a} className="animbig" eager key={`a-${cur.a}`} />
+                <div className="word">{cur.w}</div>
+                <div className="tr">{cur.t}</div>
+              </>
             )}
-            <Anim base={base} slug={cur.a} className="animbig" eager key={`a-${cur.a}`} />
-            <div className="word">{cur.w}</div>
-            <div className="tr">{cur.t}</div>
             <div className="cardbtns">
               <button type="button" className="ww-btn" data-role="play" onClick={() => say(cur.a, cur.w)}>
                 🔊 Posłuchaj
