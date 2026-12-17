@@ -296,3 +296,10 @@
 .ww-tr .qlog-i{font-size:13px;padding:3px 9px;border-radius:999px;border:1px solid var(--ww-edge);background:var(--ww-paper)}
 .ww-tr .qlog-i.ok{background:var(--ww-ok-fill);border-color:var(--ww-ok);color:var(--ww-ok)}
 .ww-tr .qlog-i.no{background:#fde3e8;border-color:var(--ww-no);color:var(--ww-no)}
+
+/* мнемоніка літери (ka-a0): образ + підказка «форма → слово» */
+.ww-tr .mnemo{display:flex;align-items:center;gap:12px;margin:12px auto 4px;padding:10px 14px;max-width:380px;border-radius:var(--ww-r-lg,14px);background:var(--ww-sky-fill,#eaf5fd);text-align:left}
+.ww-tr .mnemoanim{flex:0 0 64px;width:64px;height:64px}
+.ww-tr .mnemoanim svg{width:100% !important;height:100% !important;display:block}
+.ww-tr .mnemotxt{font-size:15px;line-height:1.35;color:var(--ww-ink,#1c2348)}
+.ww-tr .mnemoch{font-size:26px;font-weight:700;vertical-align:-3px;margin-right:4px}

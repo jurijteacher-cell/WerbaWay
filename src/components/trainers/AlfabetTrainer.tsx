@@ -6,7 +6,8 @@ import { trackAttempt } from '@/lib/embed-tracker';
 import { Anim, TrainerShell, burst, useSay, type TrainerBase } from './core';
 import { LetterQuiz } from './LetterQuiz';
 
-export type Letter = { c: string; n: string; s: string; w: string; t: string; g: string; a: string; r?: string };
+/** m — мнемоніка «форма літери → образ → слово на цей звук», ma — анімація образу (грузинський курс) */
+export type Letter = { c: string; n: string; s: string; w: string; t: string; g: string; a: string; r?: string; m?: string; ma?: string };
 export type AlfabetData = TrainerBase & {
   check_instruction_uk?: string;
   /** підпис над літерою на картці («litera», для грузинської — «ასო»); типово польський */
@@ -116,6 +117,14 @@ export function AlfabetTrainer({ data }: { data: AlfabetData }) {
               {cur.s}
             </div>
             {cur.r && RODZ[cur.r] && <div className="rodz">{RODZ[cur.r]}</div>}
+            {cur.m && (
+              <div className="mnemo">
+                {cur.ma && <Anim base={base} slug={cur.ma} className="mnemoanim" eager key={`m-${cur.ma}`} />}
+                <div className="mnemotxt">
+                  <span className="mnemoch">{cur.c}</span> {cur.m}
+                </div>
+              </div>
+            )}
             <Anim base={base} slug={cur.a} className="animbig" eager key={`a-${cur.a}`} />
             <div className="word">{cur.w}</div>
             <div className="tr">{cur.t}</div>

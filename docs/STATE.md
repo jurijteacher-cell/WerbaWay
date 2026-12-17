@@ -61,7 +61,7 @@
 - **`pl-nier`** (ріелторка, 15 уроків після зміни плану 24.11): 01–07 готові (06 Dopełniacz і 07 Liczebniki i ceny — 27.11). Далі **08** (Miejscownik i przyimki) — §3a карти `CURRICULUM_PL-NIER.md`; поверхи (`na trzecim piętrze`, `na parterze`) і години (`o` + місцевий) уже стоять у 07, у 08 їх закріплюємо. Колишні B2-уроки стали 13–15.
 - **`pl-gram-ru`:** наступна тема з кандидатів: aspekt w praktyce · stopniowanie + im…tym · czasowniki ruchu з przedrostkami · mowa zależna (imiesłowy przysłówkowe і gdyby Юра відхилив).
 - **`pl-remont`** (майстер-ремонтник, A2, 8 уроків, `CURRICULUM_PL-REMONT.md`): 01–03 готові. Далі **04** — «Ściany i sufity: skuwanie, szpachlowanie, malowanie» (наказовий спосіб, najpierw / potem). Персонажі: Joanna Lis, Artur (Nowicki), Marek, Ewa, sprzedawczyni Ilona.
-- **`ka-a0` — грузинська з нуля для самого Юри (17.12.2026):** карта `CURRICULUM_KA-A0.md`; 01 «ანბანი» готовий. Далі **02** «ქარი чи კარი?» (тріади абруптивів, числа 11–20). Аудіо — сайт, `eleven_v3`, `language: ka`; голоси Alice / George (не носії) — після першого прослуховування Юрою, можливо, замінити.
+- **`ka-a0` — грузинська з нуля для самого Юри (17.12.2026):** карта `CURRICULUM_KA-A0.md`; 01 «ანბანი» готовий. Далі **02** «ქარი чи კარი?» (тріади абруптивів, числа 11–20). Аудіо — сайт, `eleven_v3`, `language: ka`; голос Giorgi `Nv45676mL9ReG4hX7uGA` (грузинський); літери — мнемоніка `m` / `ma`, транскрипція в M0 — скрізь.
 - **`ru-a0`:** 01–07 готові (06 «На грани́це» — спецурок 90 хв під поїздку учня через пункт пропуску Кишинів → Тирасполь; 07 «В кафе́» — 60 хв, 12.12). Далі 08 — див. §1 п. 8.
 
 ## 3. Сюжет A2
