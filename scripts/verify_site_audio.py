@@ -33,7 +33,8 @@ for name, spec in sc['files'].items():
     tail = (len(db) - 1 - speech[-1]) * 0.025
     # обрив: гучність падає з >55 дБ до тиші за ≤ 50 мс
     last = speech[-1]
-    abrupt = db[last] > 55  # мовлення обривається на гучному звуці, без затухання
+    nxt = db[last + 1] if last + 1 < len(db) else -180
+    abrupt = db[last] > 55 and db[last] - nxt > 35  # обрив: за 25 мс із гучного звуку в тишу, без затухання
     dur = len(a) / 16000
     rows.append((os.path.basename(name), round(dur, 2), round(lead, 2), round(tail, 2), abrupt, clips[0]['text']))
     if lead < 0.2 or tail < 0.3 or abrupt:
