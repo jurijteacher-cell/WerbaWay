@@ -89,9 +89,11 @@ export function Anim({ base, slug, className, eager }: { base: string; slug?: st
   const ref = useRef<HTMLDivElement>(null);
   // «img:назва.svg» — намальована картинка з {base}/img/ замість анімації Lottie (мнемоніка літер ka-a0)
   const img = slug?.startsWith('img:') ? slug.slice(4) : null;
+  // «vid:/media/…mp4» — коротке зациклене відео (ElevenLabs) замість анімації Lottie
+  const vid = slug?.startsWith('vid:') ? slug.slice(4) : null;
   useEffect(() => {
     const el = ref.current;
-    if (!el || !slug || img) return;
+    if (!el || !slug || img || vid) return;
     let anim: LottieAnim | null = null;
     let dead = false;
     let visible = !!eager;
@@ -142,8 +144,14 @@ export function Anim({ base, slug, className, eager }: { base: string; slug?: st
       anim?.destroy();
       el.innerHTML = '';
     };
-  }, [base, slug, eager, img]);
+  }, [base, slug, eager, img, vid]);
   if (!slug) return null;
+  if (vid)
+    return (
+      <div className={className} aria-hidden="true">
+        <video src={vid} autoPlay loop muted playsInline preload={eager ? 'auto' : 'metadata'} style={{ width: '100%', height: '100%', objectFit: 'contain', display: 'block', borderRadius: '50%' }} />
+      </div>
+    );
   if (img)
     return (
       <div className={className} aria-hidden="true">
