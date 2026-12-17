@@ -5,7 +5,7 @@ import { isSpectator, usePersistentState } from '@/lib/embed-progress';
 import { trackAttempt } from '@/lib/embed-tracker';
 import { Anim, burst, shuffle, useSay } from './core';
 
-export type QuizLetter = { c: string; w: string; a: string; t?: string; g?: string };
+export type QuizLetter = { c: string; w: string; a: string; t?: string; g?: string; ma?: string };
 
 type Q = { target: QuizLetter; opts: QuizLetter[] };
 
@@ -181,7 +181,7 @@ export function LetterQuiz({
           <b>{q!.target.w}</b> · ✓ {q!.target.c}
         </div>
       )}
-      <div className={`qanim${word ? ' on' : ''}`}>{word && <Anim base={base} slug={word.a} eager />}</div>
+      <div className={`qanim${word ? ' on' : ''}`}>{word && <Anim base={base} slug={word.ma ?? word.a} eager />}</div>
       {word && !spectator && (
         <div className="readhint" style={{ fontStyle: 'normal' }}>
           <b>{word.w}</b>

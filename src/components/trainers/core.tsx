@@ -87,9 +87,11 @@ function loadLottie(): Promise<LottiePlayer> {
  */
 export function Anim({ base, slug, className, eager }: { base: string; slug?: string | null; className?: string; eager?: boolean }) {
   const ref = useRef<HTMLDivElement>(null);
+  // «img:назва.svg» — намальована картинка з {base}/img/ замість анімації Lottie (мнемоніка літер ka-a0)
+  const img = slug?.startsWith('img:') ? slug.slice(4) : null;
   useEffect(() => {
     const el = ref.current;
-    if (!el || !slug) return;
+    if (!el || !slug || img) return;
     let anim: LottieAnim | null = null;
     let dead = false;
     let visible = !!eager;
@@ -140,8 +142,15 @@ export function Anim({ base, slug, className, eager }: { base: string; slug?: st
       anim?.destroy();
       el.innerHTML = '';
     };
-  }, [base, slug, eager]);
+  }, [base, slug, eager, img]);
   if (!slug) return null;
+  if (img)
+    return (
+      <div className={className} aria-hidden="true">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={`${base}/img/${img}`} alt="" style={{ width: '100%', height: '100%', objectFit: 'contain', display: 'block' }} />
+      </div>
+    );
   return <div ref={ref} className={className} aria-hidden="true" />;
 }
 
