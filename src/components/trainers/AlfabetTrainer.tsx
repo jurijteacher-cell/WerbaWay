@@ -9,6 +9,8 @@ import { LetterQuiz } from './LetterQuiz';
 export type Letter = { c: string; n: string; s: string; w: string; t: string; g: string; a: string; r?: string };
 export type AlfabetData = TrainerBase & {
   check_instruction_uk?: string;
+  /** підпис над літерою на картці («litera», для грузинської — «ასო»); типово польський */
+  letter_label?: string;
   letter_groups: { id: string; icon: string; label: string }[];
   letters: Letter[];
 };
@@ -24,7 +26,7 @@ const RODZ: Record<string, string> = {
 /** Сітка 32 літер + 7 двознаків: картка з літерою, словом, анімацією й озвучкою; кольорові групи; «Umiem». */
 export function AlfabetTrainer({ data }: { data: AlfabetData }) {
   const base = data.asset_base;
-  const say = useSay(base);
+  const say = useSay(data.audio_base ?? base);
   // група, відкрита картка й «Sprawdź się» теж у збереженому стані: учень повертається туди ж, викладач у «Дивитися» бачить те саме
   const { value, setValue, reset } = usePersistentState<{ known: Record<string, boolean>; f?: string; cur?: string | null; chk?: string | null }>(
     'alfabet',
@@ -106,7 +108,7 @@ export function AlfabetTrainer({ data }: { data: AlfabetData }) {
             <button type="button" className="ww-btn ww-btn-ghost ww-btn-sm x" aria-label="Zamknij" onClick={() => setCur(null)}>
               ✕
             </button>
-            <div className="lname">litera „{cur.n}”</div>
+            <div className="lname">{data.letter_label ?? 'litera'} „{cur.n}”</div>
             <div className="bigch draw" key={cur.c}>
               {cur.c}
             </div>
@@ -158,6 +160,7 @@ export function AlfabetTrainer({ data }: { data: AlfabetData }) {
               <LetterQuiz
                 key={filter}
                 base={base}
+                audioBase={data.audio_base}
                 pool={list}
                 all={list.length >= 4 ? list : data.letters}
                 n={Math.min(5, Math.max(3, list.length))}

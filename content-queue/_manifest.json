@@ -4979,6 +4979,31 @@
       "status": "published",
       "published_by": "claude",
       "notes": "Курс pl-telc-mow, урок 2: telc 1A — люди на фото (wygląd, ubranie, czynności)."
+    },
+    {
+      "lesson_id": "ka-a0-01-anbani",
+      "module": "ka-a0",
+      "course_order": 1,
+      "level": "A0",
+      "title": "ანბანი · Алфавіт і перші слова",
+      "published_at": "2026-12-17T10:00:00Z",
+      "template": "A0 · 60 min",
+      "embeds": {
+        "alfabet": "https://werba-way.vercel.app/embed/ka-a0-01-anbani/alfabet",
+        "sluchaj_wybierz": "https://werba-way.vercel.app/embed/ka-a0-01-anbani/sluchaj-wybierz",
+        "liczby": "https://werba-way.vercel.app/embed/ka-a0-01-anbani/liczby",
+        "dialogi": "https://werba-way.vercel.app/embed/ka-a0-01-anbani/dialogi",
+        "comm_tasks": "https://werba-way.vercel.app/embed/ka-a0-01-anbani/comm-tasks",
+        "vocab": "https://werba-way.vercel.app/embed/ka-a0-01-anbani/vocab",
+        "czytanie": "https://werba-way.vercel.app/embed/ka-a0-01-anbani/czytanie",
+        "czytaj_glosno": "https://werba-way.vercel.app/embed/ka-a0-01-anbani/czytaj-glosno",
+        "hw": "https://werba-way.vercel.app/embed/ka-a0-01-anbani/hw"
+      },
+      "audio": [
+        "/audio/ka-a0-01-anbani/*.mp3 (70 файлів, сценарій src/content/audio/ka-a0-01-anbani.json)"
+      ],
+      "status": "published",
+      "notes": "Новий курс ka-a0 (грузинська з нуля для Юри, пояснення укр.); тренажери A0; анімації Noto; озвучка eleven_v3 ka, голоси Alice/George — не носії"
     }
   ]
 }

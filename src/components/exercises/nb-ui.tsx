@@ -301,19 +301,26 @@ const PL = ['ą', 'ć', 'ę', 'ł', 'ń', 'ó', 'ś', 'ź', 'ż'];
  *  offers the Russian letters missing on Ukrainian / Polish / English keyboards instead (Юра, 12.12.2026). */
 const RU = ['ё', 'ъ', 'ы', 'э'];
 const RU_LESSON = /\/(?:embed|learn|lesson|teacher)\/ru-/;
+/** Georgian-course lessons (`ka-…`): the whole Mkhedruli alphabet (33 letters, no capitals → no ⇧). */
+const KA = [...'აბგდევზთიკლმნოპჟრსტუფქღყშჩცძწჭხჯჰ'];
+const KA_LESSON = /\/(?:embed|learn|lesson|teacher)\/ka-/;
 
 function useLetters() {
-  const [ru, setRu] = useState(false);
+  const [lang, setLang] = useState<'pl' | 'ru' | 'ka'>('pl');
   useEffect(() => {
-    setRu(RU_LESSON.test(window.location.pathname));
+    const p = window.location.pathname;
+    setLang(KA_LESSON.test(p) ? 'ka' : RU_LESSON.test(p) ? 'ru' : 'pl');
   }, []);
-  return ru ? { letters: RU, label: 'Русские буквы', upperTitle: 'Заглавные буквы' } : { letters: PL, label: 'Polskie litery', upperTitle: 'Wielkie litery' };
+  if (lang === 'ka') return { letters: KA, label: 'ქართული ასოები', upperTitle: '', noCase: true };
+  return lang === 'ru'
+    ? { letters: RU, label: 'Русские буквы', upperTitle: 'Заглавные буквы', noCase: false }
+    : { letters: PL, label: 'Polskie litery', upperTitle: 'Wielkie litery', noCase: false };
 }
 
 /** Inserts into the focused input/textarea; buttons don't steal focus (mousedown preventDefault). */
 export function PolishKeys({ hint }: { hint?: ReactNode }) {
   const [upper, setUpper] = useState(false);
-  const { letters, label, upperTitle } = useLetters();
+  const { letters, label, upperTitle, noCase } = useLetters();
   const insert = (ch: string) => {
     const el = document.activeElement;
     if (!(el instanceof HTMLInputElement || el instanceof HTMLTextAreaElement)) return;
@@ -329,24 +336,26 @@ export function PolishKeys({ hint }: { hint?: ReactNode }) {
     <div className="nb-keys" aria-label={label}>
       {hint ? <span className="nb-keys-hint nb-only-kb">{hint}</span> : null}
       {letters.map((c) => {
-        const ch = upper ? c.toUpperCase() : c;
+        const ch = upper && !noCase ? c.toUpperCase() : c;
         return (
           <button key={c} type="button" tabIndex={-1} onMouseDown={(e) => e.preventDefault()} onClick={() => insert(ch)}>
             {ch}
           </button>
         );
       })}
-      <button
-        type="button"
-        className="shift"
-        tabIndex={-1}
-        aria-pressed={upper}
-        title={upperTitle}
-        onMouseDown={(e) => e.preventDefault()}
-        onClick={() => setUpper((u) => !u)}
-      >
-        ⇧
-      </button>
+      {noCase ? null : (
+        <button
+          type="button"
+          className="shift"
+          tabIndex={-1}
+          aria-pressed={upper}
+          title={upperTitle}
+          onMouseDown={(e) => e.preventDefault()}
+          onClick={() => setUpper((u) => !u)}
+        >
+          ⇧
+        </button>
+      )}
     </div>
   );
 }

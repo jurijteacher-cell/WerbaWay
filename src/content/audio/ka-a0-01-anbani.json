@@ -1,0 +1,571 @@
+{
+ "lesson_id": "ka-a0-01-anbani",
+ "model": "eleven_v3",
+ "language": "ka",
+ "voices": {
+  "W1": "Xb7hH8MSUJpSbSDYk0k2",
+  "M1": "JBFqnCBsd6RMkjVDRZzb"
+ },
+ "files": {
+  "ka-a0-01-anbani/audio/ananasi.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ანანასი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/baqaqi.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ბაყაყი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/gveli.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "გველი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/datvi.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "დათვი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/elva.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ელვა."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/vashli.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ვაშლი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/zgva.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ზღვა."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/tevzi.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "თევზი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/kivi.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "კივი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/ku.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "კუ."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/lomi.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ლომი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/mze.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "მზე."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/niori.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ნიორი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/oboba.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ობობა."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/puri.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "პური."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/jurnali.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ჟურნალი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/raketa.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "რაკეტა."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/saxli.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "სახლი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/torti.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ტორტი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/bu.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ბუ."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/fexburti.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ფეხბურთი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/kolga.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ქოლგა."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/gvino.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ღვინო."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/qava.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ყავა."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/mushti.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "მუშტი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/chiti.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ჩიტი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/cxeni.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ცხენი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/dzagli.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ძაღლი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/tsqali.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "წყალი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/chianchvela.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ჭიანჭველა."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/xaxvi.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ხახვი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/jachvi.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ჯაჭვი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/hamburgeri.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ჰამბურგერი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/n1.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ერთი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/n2.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ორი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/n3.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "სამი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/n4.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ოთხი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/n5.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ხუთი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/n6.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ექვსი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/n7.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "შვიდი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/n8.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "რვა."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/n9.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ცხრა."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/n10.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ათი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/d1k1.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "გამარჯობა!"
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/d1m1.mp3": {
+   "lines": [
+    {
+     "who": "M1",
+     "text": "გაგიმარჯოს!"
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/d1k2.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "რა გნებავთ?"
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/d1m2.mp3": {
+   "lines": [
+    {
+     "who": "M1",
+     "text": "ერთი ყავა, თუ შეიძლება."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/d1k3.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ხუთი ლარი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/d1m3.mp3": {
+   "lines": [
+    {
+     "who": "M1",
+     "text": "მადლობა!"
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/d1k4.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "არაფრის. ნახვამდის!"
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/d1m4.mp3": {
+   "lines": [
+    {
+     "who": "M1",
+     "text": "ნახვამდის!"
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/d2m1.mp3": {
+   "lines": [
+    {
+     "who": "M1",
+     "text": "გამარჯობა! მე ანდრია ვარ."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/d2k1.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "სასიამოვნოა! მე მარიამი ვარ."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/d2m2.mp3": {
+   "lines": [
+    {
+     "who": "M1",
+     "text": "როგორ ხარ?"
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/d2k2.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "კარგად, შენ?"
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/d2m3.mp3": {
+   "lines": [
+    {
+     "who": "M1",
+     "text": "მეც კარგად."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/r1.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ყავა — ხუთი ლარი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/r2.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "გამარჯობა! სახლში ვარ."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/r3.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ბათუმი — თბილისი"
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/r4.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "პური, ყველი, წყალი"
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/qveli.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ყველი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/gamarjoba.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "გამარჯობა."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/madloba.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "მადლობა."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/cr08.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ბათუმი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/cr09.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "თბილისი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/cr10.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ქუთაისი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/cr11.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "მცხეთა."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/cr12.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "ხაჭაპური."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/cr13.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "მწვრთნელი."
+    }
+   ]
+  },
+  "ka-a0-01-anbani/audio/cr14.mp3": {
+   "lines": [
+    {
+     "who": "W1",
+     "text": "გვფრცქვნი."
+    }
+   ]
+  }
+ }
+}

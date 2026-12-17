@@ -29,7 +29,7 @@ export const CATEGORIES: CategoryDef[] = [
 
 /** Курс → категорія. Новий модуль — додай сюди (інакше піде за рівнем лекцій). */
 const MODULE_CATEGORY: Record<string, CategoryId> = {
-  'pl-a1': 'a0', 'pl-a0-en': 'a0', 'ru-a0': 'a0',
+  'pl-a1': 'a0', 'pl-a0-en': 'a0', 'ru-a0': 'a0', 'ka-a0': 'a0',
   'pl-a1-en': 'a1', 'pl-kpk1': 'a1',
   'pl-a2': 'a2',
   'pl-b1-group': 'b1', 'pl-gram-ru': 'b1', 'pl-bledy': 'b1',
