@@ -29,7 +29,7 @@ def build(static=None):
     boom_scale = 1 if static == 'boom' else 0
     spark_pos = {'full': (232, 765), 'half': (305, 650), 'boom': None}.get(static, (232, 765))
     burn = (0, 0.55)
-    s = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="-260 -1000 1100 1100" width="400" height="400">
+    s = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="-280 -930 1130 1230" width="400" height="400">
 <defs>
  <clipPath id="body"><rect x="-200" y="-100" width="1000" height="638"/></clipPath>
  <radialGradient id="fl"><stop offset="0" stop-color="#fff7c2"/><stop offset=".45" stop-color="{YEL}"/><stop offset="1" stop-color="{ORA}" stop-opacity="0"/></radialGradient>
@@ -70,8 +70,8 @@ def build(static=None):
   </g>
  </g>'''
     # вибух
-    rays = ''.join(f'<line x1="{285 + 230*math.cos(a):.0f}" y1="{250 + 230*math.sin(a):.0f}" x2="{285 + 470*math.cos(a):.0f}" '
-                   f'y2="{250 + 470*math.sin(a):.0f}" stroke="{YEL if i % 2 else ORA}" stroke-width="34" stroke-linecap="round"/>'
+    rays = ''.join(f'<line x1="{285 + 230*math.cos(a):.0f}" y1="{250 + 230*math.sin(a):.0f}" x2="{285 + 400*math.cos(a):.0f}" '
+                   f'y2="{250 + 400*math.sin(a):.0f}" stroke="{YEL if i % 2 else ORA}" stroke-width="34" stroke-linecap="round"/>'
                    for i, a in enumerate([k * math.pi / 6 + 0.2 for k in range(12)]))
     debris = ''.join(f'<circle cx="{285 + r*math.cos(a):.0f}" cy="{250 + r*math.sin(a):.0f}" r="{rr}" fill="#3a3f4a"/>'
                      for a, r, rr in [(0.5, 420, 22), (1.6, 380, 18), (2.7, 440, 20), (3.9, 400, 16), (5.0, 430, 24), (5.8, 360, 14)])
@@ -79,7 +79,7 @@ def build(static=None):
                     for a in [k * math.pi / 3 for k in range(6)]) + '<circle cx="285" cy="250" r="180" fill="#e6e8ee"/>'
     boom_anim = '' if static else (
         f'<animateTransform attributeName="transform" type="scale" dur="{DUR}" repeatCount="indefinite" '
-        f'keyTimes="0;0.55;0.6;0.66;0.86;1" values="0;0;1.15;1;1.1;1.1"/>')
+        f'keyTimes="0;0.55;0.6;0.66;0.86;1" values="0;0;0.95;0.85;0.9;0.9"/>')
     s += f'''
  <g transform="translate(285 250)">
   <g transform="scale({boom_scale})">
