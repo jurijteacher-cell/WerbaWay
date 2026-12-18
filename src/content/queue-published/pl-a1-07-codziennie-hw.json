@@ -1,0 +1,366 @@
+{
+  "lesson_id": "pl-a1-07-codziennie",
+  "exercise_type": "fill-in-blank",
+  "title": "Praca domowa: mój tydzień",
+  "instruction": "Pięć krótkich bloków: formy czasownika i dni tygodnia.",
+  "instruction_uk": "П'ять коротких блоків на 5–7 хвилин: форми дієслів і дні тижня.",
+  "estimated_minutes": 7,
+  "blocks": [
+    {
+      "block_id": "h1",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "1. Jaka forma?",
+      "instruction": "Wybierz formę czasownika.",
+      "items": [
+        {
+          "id": "h1-1",
+          "text": "Ja ___ w Gdańsku. (mieszkać)",
+          "options": [
+            "mieszka",
+            "mieszkam"
+          ],
+          "answer": "mieszkam",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h1-2",
+          "text": "Ty ___ codziennie? (czytać)",
+          "options": [
+            "czytasz",
+            "czyta"
+          ],
+          "answer": "czytasz",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h1-3",
+          "text": "Kasia ___ seriale. (oglądać)",
+          "options": [
+            "oglądam",
+            "ogląda"
+          ],
+          "answer": "ogląda",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h1-4",
+          "text": "Pan ___ czas? (mieć)",
+          "options": [
+            "masz",
+            "ma"
+          ],
+          "answer": "ma",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "h1-5",
+          "text": "My ___ w niedzielę. (odpoczywać)",
+          "options": [
+            "odpoczywamy",
+            "odpoczywają"
+          ],
+          "answer": "odpoczywamy",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h1-6",
+          "text": "Wy ___ w tenisa? (grać)",
+          "options": [
+            "gracie",
+            "grają"
+          ],
+          "answer": "gracie",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h1-7",
+          "text": "Oni ___ w Warszawie. (mieszkać)",
+          "options": [
+            "mieszkacie",
+            "mieszkają"
+          ],
+          "answer": "mieszkają",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h1-8",
+          "text": "Państwo ___ obiad? (mieć)",
+          "options": [
+            "macie",
+            "mają"
+          ],
+          "answer": "mają",
+          "grammar_point": "pan-pani"
+        }
+      ]
+    },
+    {
+      "block_id": "h2",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "2. Tydzień Tarasa: wpisz formę",
+      "instruction": "Wpisz czasownik z nawiasu w poprawnej formie.",
+      "text": "Taras {h2-1} (mieszkać) we Wrocławiu. Codziennie rano {h2-2} (mieć) zajęcia. Wieczorem Taras i kolega {h2-3} (czytać) książki. Taras mówi: „Rzadko {h2-4} (odpoczywać). A wy? Co {h2-5} (oglądać) w weekend?” W niedzielę studenci {h2-6} (grać) w piłkę.",
+      "items": [
+        {
+          "id": "h2-1",
+          "answer": "mieszka",
+          "accept": [],
+          "hint": "mieszkać",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h2-2",
+          "answer": "ma",
+          "accept": [],
+          "hint": "mieć",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h2-3",
+          "answer": "czytają",
+          "accept": [],
+          "hint": "czytać",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h2-4",
+          "answer": "odpoczywam",
+          "accept": [],
+          "hint": "odpoczywać",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h2-5",
+          "answer": "oglądacie",
+          "accept": [],
+          "hint": "oglądać",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h2-6",
+          "answer": "grają",
+          "accept": [],
+          "hint": "grać",
+          "grammar_point": "koniugacja-am-asz"
+        }
+      ]
+    },
+    {
+      "block_id": "h3",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "3. Pułapka: w środę, we wtorek",
+      "instruction": "Wybierz poprawną formę.",
+      "items": [
+        {
+          "id": "h3-1",
+          "text": "Mam trening ___.",
+          "options": [
+            "w środę",
+            "w środa"
+          ],
+          "answer": "w środę",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h3-2",
+          "text": "Gramy ___.",
+          "options": [
+            "we wtorek",
+            "w wtorek"
+          ],
+          "answer": "we wtorek",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h3-3",
+          "text": "Sprzątam ___.",
+          "options": [
+            "w sobota",
+            "w sobotę"
+          ],
+          "answer": "w sobotę",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h3-4",
+          "text": "Odpoczywam ___.",
+          "options": [
+            "w niedziela",
+            "w niedzielę"
+          ],
+          "answer": "w niedzielę",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h3-5",
+          "text": "Rozmawiamy ___.",
+          "options": [
+            "w piątek",
+            "w Piątek"
+          ],
+          "answer": "w piątek",
+          "grammar_point": "pisownia"
+        },
+        {
+          "id": "h3-6",
+          "text": "Dziś jest ___.",
+          "options": [
+            "Poniedziałek",
+            "poniedziałek"
+          ],
+          "answer": "poniedziałek",
+          "grammar_point": "pisownia"
+        },
+        {
+          "id": "h3-7",
+          "text": "Pracuję ___.",
+          "options": [
+            "w czwartek",
+            "we czwartek"
+          ],
+          "answer": "w czwartek",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h3-8",
+          "text": "Mam czas ___ wieczorem.",
+          "options": [
+            "we wtorek",
+            "w wtorek"
+          ],
+          "answer": "we wtorek",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "part": 1,
+      "exercise_type": "sentence-building",
+      "title": "4. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "items": [
+        {
+          "id": "h4-1",
+          "prompt": "Ja czytasz codziennie.",
+          "answer": "Czytam codziennie.",
+          "accept": [
+            "Ja czytam codziennie."
+          ],
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "ja → czytam."
+        },
+        {
+          "id": "h4-2",
+          "prompt": "Pani często czytasz?",
+          "answer": "Pani często czyta?",
+          "accept": [
+            "Czy Pani często czyta?",
+            "Pani czyta często?"
+          ],
+          "grammar_point": "pan-pani",
+          "explanation": "Pani + forma jak „ona”."
+        },
+        {
+          "id": "h4-3",
+          "prompt": "Oni mieszkamy w Krakowie.",
+          "answer": "Oni mieszkają w Krakowie.",
+          "accept": [
+            "Mieszkają w Krakowie."
+          ],
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h4-4",
+          "prompt": "Mam trening w środa.",
+          "answer": "Mam trening w środę.",
+          "accept": [
+            "W środę mam trening."
+          ],
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h4-5",
+          "prompt": "Nigdy sprzątam w niedzielę.",
+          "answer": "Nigdy nie sprzątam w niedzielę.",
+          "accept": [
+            "W niedzielę nigdy nie sprzątam."
+          ],
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "nigdy + nie."
+        },
+        {
+          "id": "h4-6",
+          "prompt": "Wy macie czas w Sobotę?",
+          "answer": "Wy macie czas w sobotę?",
+          "accept": [
+            "Macie czas w sobotę?"
+          ],
+          "grammar_point": "pisownia",
+          "explanation": "Mała litera: sobota."
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "5. Mój plan tygodnia: wpisz słowo",
+      "instruction": "Wpisz słowo z nawiasu w poprawnej formie.",
+      "text": "{h5-1} (poniedziałek, w) pracuję w biurze. We wtorek wieczorem {h5-2} (ja, mieć) trening. {h5-3} (środa, w) czytam. W czwartek koleżanki {h5-4} (grać) w tenisa. W piątek {h5-5} (my, oglądać) film. {h5-6} (sobota, w) odpoczywam.",
+      "items": [
+        {
+          "id": "h5-1",
+          "answer": "W poniedziałek",
+          "accept": [
+            "w poniedziałek"
+          ],
+          "hint": "poniedziałek",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h5-2",
+          "answer": "mam",
+          "accept": [],
+          "hint": "mieć",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h5-3",
+          "answer": "W środę",
+          "accept": [
+            "w środę"
+          ],
+          "hint": "środa",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h5-4",
+          "answer": "grają",
+          "accept": [],
+          "hint": "grać",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h5-5",
+          "answer": "oglądamy",
+          "accept": [],
+          "hint": "oglądać",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h5-6",
+          "answer": "W sobotę",
+          "accept": [
+            "w sobotę"
+          ],
+          "hint": "sobota",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    }
+  ]
+}

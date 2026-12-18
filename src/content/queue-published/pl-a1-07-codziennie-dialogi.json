@@ -1,0 +1,126 @@
+{
+  "lesson_id": "pl-a1-07-codziennie",
+  "exercise_type": "dialogi",
+  "asset_base": "/content/pl-a1-07-codziennie",
+  "audio_base": "/audio/pl-a1-07-codziennie",
+  "title": "Mój tydzień: rozmowy",
+  "instruction": "Naciśnij zdanie. Przeczytaj je na głos.",
+  "instruction_uk": "Натисни репліку, щоб почути її, і повтори вголос. Спершу Олена й Кася домовляються про теніс, потім Олена й Тарас говорять по телефону. Розіграй обидві розмови з викладачем, а потім — про свій тиждень.",
+  "speakers": {
+    "k": "Olena",
+    "m": "Kasia / Taras"
+  },
+  "dialogs": [
+    {
+      "id": "d1",
+      "t": "Kasia: co robisz w środę?",
+      "lines": [
+        {
+          "id": "d1m1",
+          "s": "m",
+          "pl": "Olena, co robisz w środę wieczorem?",
+          "tr": "Олено, що робиш у середу ввечері?",
+          "a": "d1m1"
+        },
+        {
+          "id": "d1k1",
+          "s": "k",
+          "pl": "W środę? Mam trening na siłowni.",
+          "tr": "У середу? У мене тренування в спортзалі.",
+          "a": "d1k1"
+        },
+        {
+          "id": "d1m2",
+          "s": "m",
+          "pl": "Często masz trening?",
+          "tr": "Часто в тебе тренування?",
+          "a": "d1m2"
+        },
+        {
+          "id": "d1k2",
+          "s": "k",
+          "pl": "Tak, w poniedziałek i w środę. A ty?",
+          "tr": "Так, у понеділок і в середу. А в тебе?",
+          "a": "d1k2"
+        },
+        {
+          "id": "d1m3",
+          "s": "m",
+          "pl": "Ja rzadko mam czas. Wieczorem czytam albo oglądam seriale.",
+          "tr": "Я рідко маю час. Увечері читаю або дивлюся серіали.",
+          "a": "d1m3"
+        },
+        {
+          "id": "d1k3",
+          "s": "k",
+          "pl": "A we wtorek? Gramy w tenisa?",
+          "tr": "А у вівторок? Граємо в теніс?",
+          "a": "d1k3"
+        },
+        {
+          "id": "d1m4",
+          "s": "m",
+          "pl": "Super! We wtorek zawsze mam czas.",
+          "tr": "Супер! У вівторок я завжди маю час.",
+          "a": "d1m4"
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "t": "Taras: telefon w piątek",
+      "lines": [
+        {
+          "id": "d2m1",
+          "s": "m",
+          "pl": "Cześć, Olena! Co słychać?",
+          "tr": "Привіт, Олено! Що чути?",
+          "a": "d2m1"
+        },
+        {
+          "id": "d2k1",
+          "s": "k",
+          "pl": "Cześć, Taras! Wszystko dobrze. Pracuję, czytam, odpoczywam.",
+          "tr": "Привіт, Тарасе! Усе добре. Працюю, читаю, відпочиваю.",
+          "a": "d2k1"
+        },
+        {
+          "id": "d2m2",
+          "s": "m",
+          "pl": "Codziennie jesteś w biurze?",
+          "tr": "Ти щодня в офісі?",
+          "a": "d2m2"
+        },
+        {
+          "id": "d2k2",
+          "s": "k",
+          "pl": "Tak, od poniedziałku do piątku. A ty? Masz zajęcia codziennie?",
+          "tr": "Так, з понеділка до п'ятниці. А ти? У тебе щодня заняття?",
+          "a": "d2k2"
+        },
+        {
+          "id": "d2m3",
+          "s": "m",
+          "pl": "Tak. Rano mam zajęcia, a wieczorem czytam i czytam.",
+          "tr": "Так. Зранку заняття, а ввечері читаю й читаю.",
+          "a": "d2m3"
+        },
+        {
+          "id": "d2k3",
+          "s": "k",
+          "pl": "A kiedy odpoczywasz?",
+          "tr": "А коли ти відпочиваєш?",
+          "a": "d2k3"
+        },
+        {
+          "id": "d2m4",
+          "s": "m",
+          "pl": "Rzadko. Ale w niedzielę zawsze gram w piłkę.",
+          "tr": "Рідко. Але в неділю завжди граю у футбол.",
+          "a": "d2m4"
+        }
+      ]
+    }
+  ],
+  "credits": "Озвучка — ElevenLabs. Анімації — Noto Animated Emoji (Google), CC BY 4.0."
+}

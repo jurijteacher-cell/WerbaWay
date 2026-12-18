@@ -1,0 +1,74 @@
+{
+  "lesson_id": "pl-a1-07-codziennie",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: mój tydzień",
+  "instruction": "Odwróć kartę, przeczytaj sytuację i odegraj rozmowę. Gotowe zwroty są na karcie.",
+  "instruction_uk": "Переверни картку, прочитай ситуацію і розіграй розмову. Готові фрази є на картці.",
+  "estimated_minutes": 12,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Co robisz w środę?",
+      "comm_group": "Kiedy?",
+      "back_scenario": "Koleżanka (nauczyciel) chce się spotkać. Najpierw przeczytaj rozmowę Oleny i Kasi, potem odegraj swoją: co robisz w różne dni i kiedy masz czas. Gotowe zwroty: „W poniedziałek mam…” „Często / rzadko / nigdy…” „We wtorek zawsze mam czas.” „A ty? Co robisz w …?”",
+      "back_checklist": [
+        "Powiedz, co robisz w dwa różne dni: „W środę…”, „We wtorek…”.",
+        "Użyj słowa: często, rzadko albo nigdy.",
+        "Zapytaj: „Co robisz w …?”",
+        "Umówcie się na jeden dzień."
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Kasia",
+          "voice": "pl-PL-female",
+          "line": "Olena, co robisz w środę wieczorem?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "W środę? Mam trening na siłowni."
+        },
+        {
+          "speaker": "Kasia",
+          "voice": "pl-PL-female",
+          "line": "Często masz trening?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Tak, w poniedziałek i w środę. A ty?"
+        },
+        {
+          "speaker": "Kasia",
+          "voice": "pl-PL-female",
+          "line": "Ja rzadko mam czas. Wieczorem czytam albo oglądam seriale."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Twój tydzień",
+      "comm_group": "Jak często?",
+      "back_scenario": "Opowiedz nauczycielowi o swoim tygodniu: od poniedziałku do niedzieli, jeden dzień — jedno zdanie. Nauczyciel pyta: „Co robisz w …?” „Często?” Gotowe zwroty: „W poniedziałek pracuję.” „We wtorek mam…” „W sobotę odpoczywam.” „W niedzielę nigdy nie…”",
+      "back_checklist": [
+        "Siedem dni — siedem zdań.",
+        "Każdy dzień z „w / we”: we wtorek, w środę, w sobotę.",
+        "Bez „ja”: „Czytam”, nie „Ja czytam”."
+      ]
+    },
+    {
+      "id": "c3",
+      "mode": "play",
+      "front_title": "Wywiad: co robisz wieczorem?",
+      "comm_group": "Kiedy?",
+      "back_scenario": "Zadaj nauczycielowi (na „Pan / Pani”) pięć pytań o jego tydzień: „Co Pan / Pani robi wieczorem?” „Czy Pan / Pani często czyta?” „Kiedy Pan / Pani odpoczywa?” Zapisz odpowiedzi i powtórz je: „Pan … czyta codziennie…”.",
+      "back_checklist": [
+        "Pytaj na „Pan / Pani” + forma „on / ona”: Pani czyta?",
+        "Pięć pytań: co, kiedy, czy, jak często.",
+        "Powtórz jedną odpowiedź: „Pani często ogląda filmy.”"
+      ]
+    }
+  ]
+}

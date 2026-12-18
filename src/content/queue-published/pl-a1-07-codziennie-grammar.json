@@ -1,0 +1,1295 @@
+{
+  "lesson_id": "pl-a1-07-codziennie",
+  "exercise_type": "fill-in-blank",
+  "title": "Co robisz codziennie? — tekst i gramatyka",
+  "instruction": "Zadania do tekstu, dni tygodnia, dwie porcje gramatyki i powtórka.",
+  "estimated_minutes": 30,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "Tekst 1. Ułóż w kolejności",
+      "instruction": "Co jest w tekście najpierw, a co potem? Klikaj zdania po kolei.",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Rano Olena czyta wiadomości i ma śniadanie.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "W poniedziałek i w środę Olena ma trening.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "We wtorek Olena i Kasia grają w tenisa.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "W czwartek Olena sprząta mieszkanie.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "W piątek Olena i Taras rozmawiają przez telefon.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Tekst 2. Prawda czy fałsz?",
+      "instruction": "Przeczytaj tekst i rozmowy. Wybierz: prawda czy fałsz.",
+      "items": [
+        {
+          "id": "t2-1",
+          "text": "Olena codziennie rano czyta wiadomości.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "prawda",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-2",
+          "text": "Olena ma trening we wtorek.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "fałsz",
+          "grammar_point": "czytanie",
+          "explanation": "Trening jest w poniedziałek i w środę. We wtorek jest tenis."
+        },
+        {
+          "id": "t2-3",
+          "text": "W czwartek Olena sprząta.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "prawda",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-4",
+          "text": "W niedzielę Olena zawsze sprząta.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "fałsz",
+          "grammar_point": "czytanie",
+          "explanation": "„W niedzielę nigdy nie sprzątam!”"
+        },
+        {
+          "id": "t2-5",
+          "text": "Taras często odpoczywa.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "fałsz",
+          "grammar_point": "czytanie",
+          "explanation": "„Rzadko odpoczywam. Mam egzaminy.”"
+        },
+        {
+          "id": "t2-6",
+          "text": "W sobotę Olena czyta i ogląda filmy.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "prawda",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "dn",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Dni tygodnia: w czy we? -a czy -ę?",
+      "instruction": "Wybierz poprawną formę.",
+      "items": [
+        {
+          "id": "dn-1",
+          "text": "Mam trening ___.",
+          "options": [
+            "w poniedziałku",
+            "we poniedziałek",
+            "w poniedziałek"
+          ],
+          "answer": "w poniedziałek",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "dn-2",
+          "text": "Gramy w tenisa ___.",
+          "options": [
+            "we wtorek",
+            "we wtorku",
+            "w wtorek"
+          ],
+          "answer": "we wtorek",
+          "grammar_point": "slownictwo",
+          "explanation": "Przed w- mówimy „we”: we wtorek."
+        },
+        {
+          "id": "dn-3",
+          "text": "Mam czas ___.",
+          "options": [
+            "w środę",
+            "w środa",
+            "we środę"
+          ],
+          "answer": "w środę",
+          "grammar_point": "slownictwo",
+          "explanation": "środa → w środę: -a → -ę."
+        },
+        {
+          "id": "dn-4",
+          "text": "Sprzątam ___.",
+          "options": [
+            "we czwartek",
+            "w czwartku",
+            "w czwartek"
+          ],
+          "answer": "w czwartek",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "dn-5",
+          "text": "Odpoczywam ___.",
+          "options": [
+            "w sobota",
+            "w sobotę",
+            "we sobotę"
+          ],
+          "answer": "w sobotę",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "dn-6",
+          "text": "Nigdy nie pracuję ___.",
+          "options": [
+            "we niedzielę",
+            "w niedzielę",
+            "w niedziela"
+          ],
+          "answer": "w niedzielę",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "dn-7",
+          "text": "Rozmawiamy ___ wieczorem.",
+          "options": [
+            "w Piątek",
+            "we piątek",
+            "w piątek"
+          ],
+          "answer": "w piątek",
+          "grammar_point": "pisownia",
+          "explanation": "Dni tygodnia piszemy małą literą."
+        },
+        {
+          "id": "dn-8",
+          "text": "Jaki dzień jest dziś? Dziś jest ___.",
+          "options": [
+            "Środa",
+            "środa",
+            "środę"
+          ],
+          "answer": "środa",
+          "grammar_point": "pisownia",
+          "explanation": "Bez „w”: środa (mała litera)."
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "1. Kto to robi?",
+      "instruction": "Popatrz na końcówkę i wybierz osobę.",
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "czytam",
+          "options": [
+            "ja",
+            "ty",
+            "on / ona / Pan / Pani"
+          ],
+          "answer": "ja",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "-m → ja."
+        },
+        {
+          "id": "g1-2",
+          "text": "czytasz",
+          "options": [
+            "ja",
+            "ty",
+            "on / ona / Pan / Pani"
+          ],
+          "answer": "ty",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "-sz → ty."
+        },
+        {
+          "id": "g1-3",
+          "text": "czyta",
+          "options": [
+            "ja",
+            "ty",
+            "on / ona / Pan / Pani"
+          ],
+          "answer": "on / ona / Pan / Pani",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "Bez końcówki → on, ona, Pan, Pani."
+        },
+        {
+          "id": "g1-4",
+          "text": "mieszkasz",
+          "options": [
+            "ja",
+            "ty",
+            "on / ona / Pan / Pani"
+          ],
+          "answer": "ty",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g1-5",
+          "text": "mieszkam",
+          "options": [
+            "ja",
+            "ty",
+            "on / ona / Pan / Pani"
+          ],
+          "answer": "ja",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g1-6",
+          "text": "ma",
+          "options": [
+            "ja",
+            "ty",
+            "on / ona / Pan / Pani"
+          ],
+          "answer": "on / ona / Pan / Pani",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g1-7",
+          "text": "oglądasz",
+          "options": [
+            "ja",
+            "ty",
+            "on / ona / Pan / Pani"
+          ],
+          "answer": "ty",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g1-8",
+          "text": "odpoczywam",
+          "options": [
+            "ja",
+            "ty",
+            "on / ona / Pan / Pani"
+          ],
+          "answer": "ja",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g1-9",
+          "text": "sprząta",
+          "options": [
+            "ja",
+            "ty",
+            "on / ona / Pan / Pani"
+          ],
+          "answer": "on / ona / Pan / Pani",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g1-10",
+          "text": "masz",
+          "options": [
+            "ja",
+            "ty",
+            "on / ona / Pan / Pani"
+          ],
+          "answer": "ty",
+          "grammar_point": "koniugacja-am-asz"
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "2. Jaka forma?",
+      "instruction": "Wybierz formę czasownika.",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "Ja ___ w Krakowie. (mieszkać)",
+          "options": [
+            "mieszkam",
+            "mieszkasz",
+            "mieszka"
+          ],
+          "answer": "mieszkam",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g2-2",
+          "text": "Rano ___ wiadomości. (ja, czytać)",
+          "options": [
+            "czytam",
+            "czytasz",
+            "czyta"
+          ],
+          "answer": "czytam",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g2-3",
+          "text": "Co ___ wieczorem? (ty, oglądać)",
+          "options": [
+            "ogląda",
+            "oglądam",
+            "oglądasz"
+          ],
+          "answer": "oglądasz",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g2-4",
+          "text": "Olena ___ trening w środę. (mieć)",
+          "options": [
+            "mam",
+            "ma",
+            "masz"
+          ],
+          "answer": "ma",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g2-5",
+          "text": "Taras rzadko ___. (odpoczywać)",
+          "options": [
+            "odpoczywasz",
+            "odpoczywa",
+            "odpoczywam"
+          ],
+          "answer": "odpoczywa",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g2-6",
+          "text": "Gdzie ___? (ty, mieszkać)",
+          "options": [
+            "mieszkasz",
+            "mieszka",
+            "mieszkam"
+          ],
+          "answer": "mieszkasz",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g2-7",
+          "text": "Pani często ___? (czytać)",
+          "options": [
+            "czytam",
+            "czytasz",
+            "czyta"
+          ],
+          "answer": "czyta",
+          "grammar_point": "pan-pani",
+          "explanation": "Pani + forma jak „ona”: czyta."
+        },
+        {
+          "id": "g2-8",
+          "text": "Pan ___ czas w sobotę? (mieć)",
+          "options": [
+            "mam",
+            "masz",
+            "ma"
+          ],
+          "answer": "ma",
+          "grammar_point": "pan-pani",
+          "explanation": "Pan + forma jak „on”: ma."
+        },
+        {
+          "id": "g2-9",
+          "text": "W czwartek ___. (ja, sprzątać)",
+          "options": [
+            "sprzątasz",
+            "sprzątam",
+            "sprząta"
+          ],
+          "answer": "sprzątam",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g2-10",
+          "text": "Kasia ___ seriale. (oglądać)",
+          "options": [
+            "oglądam",
+            "ogląda",
+            "oglądasz"
+          ],
+          "answer": "ogląda",
+          "grammar_point": "koniugacja-am-asz"
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "3. Nowe czasowniki",
+      "instruction": "Reguła działa sama — także w nowych słowach. Wybierz formę.",
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "słuchać (слухати): ja ___",
+          "options": [
+            "słucha",
+            "słuchasz",
+            "słucham"
+          ],
+          "answer": "słucham",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g3-2",
+          "text": "pytać (питати): ty często ___",
+          "options": [
+            "pytam",
+            "pyta",
+            "pytasz"
+          ],
+          "answer": "pytasz",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g3-3",
+          "text": "śpiewać (співати): Kasia ___",
+          "options": [
+            "śpiewasz",
+            "śpiewa",
+            "śpiewam"
+          ],
+          "answer": "śpiewa",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g3-4",
+          "text": "pamiętać (пам'ятати): ja ___",
+          "options": [
+            "pamiętam",
+            "pamięta",
+            "pamiętasz"
+          ],
+          "answer": "pamiętam",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g3-5",
+          "text": "wracać (повертатися): ty ___ wieczorem?",
+          "options": [
+            "wracasz",
+            "wraca",
+            "wracam"
+          ],
+          "answer": "wracasz",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g3-6",
+          "text": "zaczynać (починати): Pan ___ jutro?",
+          "options": [
+            "zaczynasz",
+            "zaczyna",
+            "zaczynam"
+          ],
+          "answer": "zaczyna",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g3-7",
+          "text": "znać (знати): ja ___ Kraków",
+          "options": [
+            "zna",
+            "znam",
+            "znasz"
+          ],
+          "answer": "znam",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g3-8",
+          "text": "grać (грати): ty ___ w tenisa?",
+          "options": [
+            "grasz",
+            "gra",
+            "gram"
+          ],
+          "answer": "grasz",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g3-9",
+          "text": "odpowiadać (відповідати): Olena ___",
+          "options": [
+            "odpowiadam",
+            "odpowiada",
+            "odpowiadasz"
+          ],
+          "answer": "odpowiada",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g3-10",
+          "text": "czekać (чекати): ja ___",
+          "options": [
+            "czekasz",
+            "czeka",
+            "czekam"
+          ],
+          "answer": "czekam",
+          "grammar_point": "koniugacja-am-asz"
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "4. Olena o sobie: wpisz formę",
+      "instruction": "Wpisz czasownik z nawiasu w poprawnej formie.",
+      "text": "Cześć! {g4-1} (mieszkać) w Krakowie. Codziennie rano {g4-2} (czytać) wiadomości. A ty? Co {g4-3} (czytać) rano? Moja koleżanka Kasia rzadko {g4-4} (mieć) czas. Wieczorem {g4-5} (oglądać) seriale. A pani Ewa? Pani Ewa często {g4-6} (sprzątać).",
+      "items": [
+        {
+          "id": "g4-1",
+          "answer": "Mieszkam",
+          "accept": [
+            "mieszkam"
+          ],
+          "hint": "mieszkać",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g4-2",
+          "answer": "czytam",
+          "accept": [],
+          "hint": "czytać",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g4-3",
+          "answer": "czytasz",
+          "accept": [],
+          "hint": "czytać",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g4-4",
+          "answer": "ma",
+          "accept": [],
+          "hint": "mieć",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g4-5",
+          "answer": "ogląda",
+          "accept": [],
+          "hint": "oglądać",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g4-6",
+          "answer": "sprząta",
+          "accept": [],
+          "hint": "sprzątać",
+          "grammar_point": "pan-pani"
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "5. Kto to robi: my, wy czy oni?",
+      "instruction": "Popatrz na końcówkę i wybierz osobę.",
+      "items": [
+        {
+          "id": "g5-1",
+          "text": "czytamy",
+          "options": [
+            "my",
+            "wy",
+            "oni / one / Państwo"
+          ],
+          "answer": "my",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "-my → my."
+        },
+        {
+          "id": "g5-2",
+          "text": "czytacie",
+          "options": [
+            "my",
+            "wy",
+            "oni / one / Państwo"
+          ],
+          "answer": "wy",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "-cie → wy."
+        },
+        {
+          "id": "g5-3",
+          "text": "czytają",
+          "options": [
+            "my",
+            "wy",
+            "oni / one / Państwo"
+          ],
+          "answer": "oni / one / Państwo",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "-ją → oni, one, Państwo."
+        },
+        {
+          "id": "g5-4",
+          "text": "mamy",
+          "options": [
+            "my",
+            "wy",
+            "oni / one / Państwo"
+          ],
+          "answer": "my",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g5-5",
+          "text": "macie",
+          "options": [
+            "my",
+            "wy",
+            "oni / one / Państwo"
+          ],
+          "answer": "wy",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g5-6",
+          "text": "mają",
+          "options": [
+            "my",
+            "wy",
+            "oni / one / Państwo"
+          ],
+          "answer": "oni / one / Państwo",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g5-7",
+          "text": "mieszkacie",
+          "options": [
+            "my",
+            "wy",
+            "oni / one / Państwo"
+          ],
+          "answer": "wy",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g5-8",
+          "text": "oglądają",
+          "options": [
+            "my",
+            "wy",
+            "oni / one / Państwo"
+          ],
+          "answer": "oni / one / Państwo",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g5-9",
+          "text": "odpoczywamy",
+          "options": [
+            "my",
+            "wy",
+            "oni / one / Państwo"
+          ],
+          "answer": "my",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g5-10",
+          "text": "gracie",
+          "options": [
+            "my",
+            "wy",
+            "oni / one / Państwo"
+          ],
+          "answer": "wy",
+          "grammar_point": "koniugacja-am-asz"
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "6. My, wy, oni: jaka forma?",
+      "instruction": "Wybierz formę czasownika.",
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "Olena i Kasia ___ w tenisa. (grać)",
+          "options": [
+            "gramy",
+            "gracie",
+            "grają"
+          ],
+          "answer": "grają",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g6-2",
+          "text": "My ___ w Krakowie. (mieszkać)",
+          "options": [
+            "mieszkają",
+            "mieszkacie",
+            "mieszkamy"
+          ],
+          "answer": "mieszkamy",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g6-3",
+          "text": "Wy ___ czas w sobotę? (mieć)",
+          "options": [
+            "mamy",
+            "macie",
+            "mają"
+          ],
+          "answer": "macie",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g6-4",
+          "text": "Olena i Taras ___ w piątek. (rozmawiać)",
+          "options": [
+            "rozmawiają",
+            "rozmawiacie",
+            "rozmawiamy"
+          ],
+          "answer": "rozmawiają",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g6-5",
+          "text": "Co ___ wieczorem? (wy, oglądać)",
+          "options": [
+            "oglądacie",
+            "oglądają",
+            "oglądamy"
+          ],
+          "answer": "oglądacie",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g6-6",
+          "text": "W niedzielę ___. (my, odpoczywać)",
+          "options": [
+            "odpoczywają",
+            "odpoczywamy",
+            "odpoczywacie"
+          ],
+          "answer": "odpoczywamy",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g6-7",
+          "text": "Państwo często ___? (czytać)",
+          "options": [
+            "czytacie",
+            "czytają",
+            "czytamy"
+          ],
+          "answer": "czytają",
+          "grammar_point": "pan-pani",
+          "explanation": "Państwo + forma jak „oni”."
+        },
+        {
+          "id": "g6-8",
+          "text": "Studenci ___ egzaminy. (mieć)",
+          "options": [
+            "mają",
+            "macie",
+            "mamy"
+          ],
+          "answer": "mają",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g6-9",
+          "text": "Gdzie ___? (wy, mieszkać)",
+          "options": [
+            "mieszkają",
+            "mieszkamy",
+            "mieszkacie"
+          ],
+          "answer": "mieszkacie",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g6-10",
+          "text": "We wtorek ___. (my, sprzątać)",
+          "options": [
+            "sprzątacie",
+            "sprzątają",
+            "sprzątamy"
+          ],
+          "answer": "sprzątamy",
+          "grammar_point": "koniugacja-am-asz"
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "7. Nowe czasowniki: liczba mnoga",
+      "instruction": "Reguła działa sama. Wybierz formę.",
+      "items": [
+        {
+          "id": "g7-1",
+          "text": "słuchać: my ___",
+          "options": [
+            "słuchają",
+            "słuchacie",
+            "słuchamy"
+          ],
+          "answer": "słuchamy",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g7-2",
+          "text": "pytać: wy często ___",
+          "options": [
+            "pytamy",
+            "pytacie",
+            "pytają"
+          ],
+          "answer": "pytacie",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g7-3",
+          "text": "śpiewać: oni ___",
+          "options": [
+            "śpiewają",
+            "śpiewamy",
+            "śpiewacie"
+          ],
+          "answer": "śpiewają",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g7-4",
+          "text": "czekać: my ___ na autobus",
+          "options": [
+            "czekacie",
+            "czekają",
+            "czekamy"
+          ],
+          "answer": "czekamy",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g7-5",
+          "text": "wracać: one ___ wieczorem",
+          "options": [
+            "wracają",
+            "wracacie",
+            "wracamy"
+          ],
+          "answer": "wracają",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g7-6",
+          "text": "znać: wy ___ Kraków?",
+          "options": [
+            "znają",
+            "znacie",
+            "znamy"
+          ],
+          "answer": "znacie",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g7-7",
+          "text": "zaczynać: Państwo ___ jutro?",
+          "options": [
+            "zaczynamy",
+            "zaczynają",
+            "zaczynacie"
+          ],
+          "answer": "zaczynają",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g7-8",
+          "text": "pamiętać: my ___",
+          "options": [
+            "pamiętacie",
+            "pamiętają",
+            "pamiętamy"
+          ],
+          "answer": "pamiętamy",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g7-9",
+          "text": "grać: oni ___ w piłkę",
+          "options": [
+            "gracie",
+            "gramy",
+            "grają"
+          ],
+          "answer": "grają",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g7-10",
+          "text": "odpowiadać: wy ___",
+          "options": [
+            "odpowiadają",
+            "odpowiadacie",
+            "odpowiadamy"
+          ],
+          "answer": "odpowiadacie",
+          "grammar_point": "koniugacja-am-asz"
+        }
+      ]
+    },
+    {
+      "block_id": "g8",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "8. Pułapki",
+      "instruction": "Wybierz najlepsze zdanie.",
+      "items": [
+        {
+          "id": "g8-1",
+          "text": "Я щодня читаю.",
+          "options": [
+            "Ja czytać codziennie.",
+            "Ja czytam codziennie.",
+            "Czytam codziennie."
+          ],
+          "answer": "Czytam codziennie.",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "Końcówka -m już mówi „ja”. „Ja” mówimy tylko, gdy porównujemy: Ja czytam, a ty?"
+        },
+        {
+          "id": "g8-2",
+          "text": "Ви (пане) часто читаєте?",
+          "options": [
+            "Wy często czytacie?",
+            "Pan często czyta?",
+            "Pan często czytasz?"
+          ],
+          "answer": "Pan często czyta?",
+          "grammar_point": "pan-pani",
+          "explanation": "Pan + forma jak „on”."
+        },
+        {
+          "id": "g8-3",
+          "text": "У середу маю тренування.",
+          "options": [
+            "W środę mam trening.",
+            "We środę mam trening.",
+            "W środa mam trening."
+          ],
+          "answer": "W środę mam trening.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g8-4",
+          "text": "Ніколи не прибираю в неділю.",
+          "options": [
+            "Nigdy nie sprzątam w niedzielę.",
+            "Nigdy sprzątam w niedzielę.",
+            "Nie nigdy sprzątam w niedzielę."
+          ],
+          "answer": "Nigdy nie sprzątam w niedzielę.",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "Nigdy + nie: dwa przeczenia, jak po ukraińsku „ніколи не”."
+        },
+        {
+          "id": "g8-5",
+          "text": "Вони живуть у Кракові.",
+          "options": [
+            "Oni mieszkacie w Krakowie.",
+            "Oni mieszkamy w Krakowie.",
+            "Oni mieszkają w Krakowie."
+          ],
+          "answer": "Oni mieszkają w Krakowie.",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g8-6",
+          "text": "У вівторок граємо в теніс.",
+          "options": [
+            "We wtorek gramy w tenisa.",
+            "W Wtorek gramy w tenisa.",
+            "We Wtorek gramy w tenisa."
+          ],
+          "answer": "We wtorek gramy w tenisa.",
+          "grammar_point": "pisownia",
+          "explanation": "Mała litera: wtorek."
+        }
+      ]
+    },
+    {
+      "block_id": "g9",
+      "part": 1,
+      "exercise_type": "sentence-building",
+      "title": "9. Przebuduj zdanie",
+      "instruction": "Zmień osobę. Napisz całe zdanie.",
+      "items": [
+        {
+          "id": "g9-1",
+          "prompt": "Czytam codziennie. (my)",
+          "answer": "Czytamy codziennie.",
+          "accept": [],
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g9-2",
+          "prompt": "Mam czas w sobotę. (oni)",
+          "answer": "Mają czas w sobotę.",
+          "accept": [
+            "Oni mają czas w sobotę."
+          ],
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g9-3",
+          "prompt": "Mieszkasz w Krakowie? (wy)",
+          "answer": "Mieszkacie w Krakowie?",
+          "accept": [
+            "Czy mieszkacie w Krakowie?",
+            "Wy mieszkacie w Krakowie?"
+          ],
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g9-4",
+          "prompt": "Olena ogląda filmy. (ja)",
+          "answer": "Oglądam filmy.",
+          "accept": [
+            "Ja oglądam filmy."
+          ],
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g9-5",
+          "prompt": "Odpoczywamy w niedzielę. (ty)",
+          "answer": "Odpoczywasz w niedzielę.",
+          "accept": [
+            "Ty odpoczywasz w niedzielę."
+          ],
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g9-6",
+          "prompt": "Czytasz wieczorem? (Pani)",
+          "answer": "Pani czyta wieczorem?",
+          "accept": [
+            "Czy Pani czyta wieczorem?"
+          ],
+          "grammar_point": "pan-pani",
+          "explanation": "Pani + forma jak „ona”."
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Powtórka: mój tydzień",
+      "instruction": "Wybierz poprawną odpowiedź — wszystko z lekcji.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Rano ___ wiadomości. (ja)",
+          "options": [
+            "czyta",
+            "czytam",
+            "czytasz"
+          ],
+          "answer": "czytam",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "Porcja 1: ja → -m."
+        },
+        {
+          "id": "gz-2",
+          "text": "Co ___ w sobotę? (ty, czytać)",
+          "options": [
+            "czytam",
+            "czyta",
+            "czytasz"
+          ],
+          "answer": "czytasz",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "Porcja 1: ty → -sz."
+        },
+        {
+          "id": "gz-3",
+          "text": "Taras ___ egzaminy.",
+          "options": [
+            "ma",
+            "masz",
+            "mam"
+          ],
+          "answer": "ma",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "Porcja 1: on → bez końcówki."
+        },
+        {
+          "id": "gz-4",
+          "text": "My ___ w tenisa.",
+          "options": [
+            "gramy",
+            "gracie",
+            "grają"
+          ],
+          "answer": "gramy",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "Porcja 2: my → -my."
+        },
+        {
+          "id": "gz-5",
+          "text": "Wy ___ czas?",
+          "options": [
+            "mają",
+            "macie",
+            "mamy"
+          ],
+          "answer": "macie",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "Porcja 2: wy → -cie."
+        },
+        {
+          "id": "gz-6",
+          "text": "Olena i Kasia ___ seriale.",
+          "options": [
+            "oglądamy",
+            "oglądacie",
+            "oglądają"
+          ],
+          "answer": "oglądają",
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "Porcja 2: oni → -ją."
+        },
+        {
+          "id": "gz-7",
+          "text": "Pani często ___?",
+          "options": [
+            "czytasz",
+            "czyta",
+            "czytacie"
+          ],
+          "answer": "czyta",
+          "grammar_point": "pan-pani",
+          "explanation": "Pani + forma jak „ona”."
+        },
+        {
+          "id": "gz-8",
+          "text": "Mam trening ___.",
+          "options": [
+            "w środę",
+            "w środa",
+            "we środę"
+          ],
+          "answer": "w środę",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "gz-9",
+          "text": "Olena jest ___.",
+          "options": [
+            "graficzkiem",
+            "graficzką",
+            "graficzka"
+          ],
+          "answer": "graficzką",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Lekcja 6: jestem + -ą."
+        },
+        {
+          "id": "gz-10",
+          "text": "Taras jest ___.",
+          "options": [
+            "student",
+            "studentą",
+            "studentem"
+          ],
+          "answer": "studentem",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "gz-11",
+          "text": "Marek jest ___.",
+          "options": [
+            "kucharz",
+            "kucharzą",
+            "kucharzem"
+          ],
+          "answer": "kucharzem",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "gz-12",
+          "text": "Ty ___ z Ukrainy?",
+          "options": [
+            "jest",
+            "jesteś",
+            "jestem"
+          ],
+          "answer": "jesteś",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "gz-13",
+          "text": "Olena i Taras ___ z Ukrainy.",
+          "options": [
+            "jesteście",
+            "jest",
+            "są"
+          ],
+          "answer": "są",
+          "grammar_point": "byc"
+        }
+      ]
+    }
+  ]
+}
