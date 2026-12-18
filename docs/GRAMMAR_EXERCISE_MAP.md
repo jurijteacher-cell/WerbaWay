@@ -1,7 +1,7 @@
 # Карта граматики: тема → конкретні вправи на сайті
 
 Згенеровано `python3 scripts/grammar_map.py` (не правити вручну, перегенерувати після нових лекцій).
-Сторінок лекцій: 205 · вікон вправ (grammar / grammar-board / hw / exam): 1567 · тем: 136.
+Сторінок лекцій: 206 · вікон вправ (grammar / grammar-board / hw / exam): 1576 · тем: 136.
 Теги канонізовані через `docs/grammar-registry.json`. Розділ 1: лекція → блоки (gN — вікно grammar, hw:/exam:/grammar-board: — інші вікна). Розділ 2: кожне вікно embed з назвами блоків.
 Службові теги (slownictwo, kalki-*, czytanie…) не показано.
 
@@ -10,11 +10,12 @@
 ### `akcent` — наголос · A0 — 1 блоків у 1 лекціях
 - pl-a0-04-liczby-kontakt: k1
 
-### `byc` — być · A0 — 28 блоків у 8 лекціях
+### `byc` — być · A0 — 29 блоків у 9 лекціях
 - pl-a0-02-glosk: g1, g2, g3, g6, g7, gz, hw:h1, hw:h4
 - pl-a0-04-liczby-kontakt: k1
 - pl-a1-05-kim-jestes: g5, g6, g7, g8, g9, gz, hw:h3, hw:h4, hw:h5
 - pl-a1-06-co-robisz: gz, hw:h5
+- pl-a1-07-codziennie: gz
 - pl-a1-en-02-rodzaj-przymiotniki: g4, g5, g6, hw:h3
 - pl-kp-03-o-sobie-korzenie: g3
 - pl-nier-03-czas-terazniejszy: g7, hw:h3
@@ -38,10 +39,11 @@
 - pl-nier-04-rodzaj-i-przymiotnik: gz
 - ru-a0-04-my-vy-oni: g7
 
-### `pan-pani` — ввічливі форми · A0 — 45 блоків у 12 лекціях
+### `pan-pani` — ввічливі форми · A0 — 55 блоків у 13 лекціях
 - pl-a0-03-pan-czy-ty: g1, g2, g3, g4, g5, g6, gz, hw:h1, hw:h2, hw:h3, hw:h4
 - pl-a0-04-liczby-kontakt: k1
 - pl-a1-05-kim-jestes: gz, hw:h4
+- pl-a1-07-codziennie: g2, g3, g4, g6, g7, g8, g9, gz, hw:h1, hw:h4
 - pl-a1-en-01-czas-terazniejszy: g3, g5, hw:h2, hw:h3
 - pl-a1-en-02-rodzaj-przymiotniki: g6
 - pl-a2-52-poznaje-zespol: g4, g5, gz, hw:h2, hw:h3, hw:h5
@@ -52,13 +54,14 @@
 - pl-nier-03-czas-terazniejszy: g5, hw:h5
 - ru-a0-04-my-vy-oni: g4, g7, hw:h2
 
-### `pisownia` — правопис · A0 — 16 блоків у 10 лекціях
+### `pisownia` — правопис · A0 — 20 блоків у 11 лекціях
 - ka-a0-01-anbani: hw:hw1
 - pl-a0-01-alfabet: hw:hw1
 - pl-a0-02-glosk: hw:h5
 - pl-a0-03-pan-czy-ty: hw:h5
 - pl-a0-04-liczby-kontakt: k1
 - pl-a1-05-kim-jestes: gz, hw:h3, hw:h4
+- pl-a1-07-codziennie: dn, g8, hw:h3, hw:h4
 - pl-a1-en-01-czas-terazniejszy: g5
 - pl-b1-group-06-miejsca: g7
 - pl-telc-b1-korekta-02-kalki-i-kolokacje: g8, g9, gz
@@ -198,10 +201,11 @@
 ### `jesc-pic` — jeść / pić · A1 — 7 блоків у 1 лекціях
 - pl-a0-en-05-co-robisz: g6, g8, g9, g10, gz, hw:h2, hw:h3
 
-### `koniugacja-am-asz` — дієвідміна -am/-asz · A1 — 40 блоків у 9 лекціях
+### `koniugacja-am-asz` — дієвідміна -am/-asz · A1 — 54 блоків у 10 лекціях
 - pl-a0-en-05-co-robisz: g3, g4, g5, g6, g7, g9, g10, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-a0-02-glosk: g4, g9, gz, hw:h2, hw:h6
 - pl-a0-04-liczby-kontakt: k1
+- pl-a1-07-codziennie: g1, g2, g3, g4, g5, g6, g7, g8, g9, gz, hw:h1, hw:h2, hw:h4, hw:h5
 - pl-a1-en-01-czas-terazniejszy: g4, hw:h1
 - pl-exam-01-pasje: g1, g3, g5, g6, hw:h2, hw:h3
 - pl-kpk1-r02-powtorka: g3, hw:h3
@@ -286,8 +290,9 @@
 - pl-trener-01-zawod-trenera: g6, hw:h2
 - ru-a0-07-v-kafe: g1, g2, gz, hw:h1, hw:h4
 
-### `narzednik-zawod-z` — орудний: професія, з ким, чим · A1 — 63 блоків у 11 лекціях
+### `narzednik-zawod-z` — орудний: професія, з ким, чим · A1 — 64 блоків у 12 лекціях
 - pl-a1-06-co-robisz: g4, g5, g6, g7, g8, g9, gz, hw:h2, hw:h3, hw:h4, hw:h5
+- pl-a1-07-codziennie: gz
 - pl-a2-mow-07-praca: t2, g2, g7, gz, hw:h1, hw:h2, hw:h4
 - pl-a2-53-z-kim-pracuje: t2, g4, g5, hw:h2, hw:h3
 - pl-a2-54-powtorka-praca: g1, g2, g3, g4, hw:h1, hw:h3
@@ -1365,6 +1370,15 @@
 - `pl-a1-06-co-robisz/grammar?blocks=g7,g8,g9` (§🧩 4. Gramatyka: zawody): g7 «7. Pułapki: jestem lekarzem, pracuję jako lek» → `narzednik-zawod-z` · g8 «8. Rodzina Kasi: wpisz słowo» → `narzednik-zawod-z` · g9 «9. Przebuduj zdanie» → `narzednik-zawod-z`
 - `pl-a1-06-co-robisz/grammar?blocks=gz` (§🧩 4. Gramatyka: zawody): gz «Powtórka: on, ona i kim jesteś» → `narzednik-zawod-z`, `rodzaj-rzeczownika`, `pytajniki`, `byc`
 - `pl-a1-06-co-robisz/hw` (§🏠 7. Praca domowa): h1 «1. On czy ona?» → `rodzaj-rzeczownika` · h2 «2. Moja rodzina: wpisz zawód» → `narzednik-zawod-z` · h3 «3. Pułapka: jestem … czy pracuję jako …?» → `narzednik-zawod-z` · h4 «4. Popraw błąd» → `narzednik-zawod-z` · h5 «5. Profil na portalu: wpisz słowo» → `narzednik-zawod-z`, `byc`
+
+### pl-a1-07-codziennie — Co robisz codziennie? (A1, №7)
+- `pl-a1-07-codziennie/grammar?blocks=dn` (§🗓️ 2. Dni tygodnia): dn «Dni tygodnia: w czy we? -a czy -ę?» → `pisownia`
+- `pl-a1-07-codziennie/grammar?blocks=g1,g2` (§🧩 4. Gramatyka: czytam, czytasz, czyta): g1 «1. Kto to robi?» → `koniugacja-am-asz` · g2 «2. Jaka forma?» → `koniugacja-am-asz`, `pan-pani`
+- `pl-a1-07-codziennie/grammar?blocks=g3,g4` (§🧩 4. Gramatyka: czytam, czytasz, czyta): g3 «3. Nowe czasowniki» → `koniugacja-am-asz`, `pan-pani` · g4 «4. Olena o sobie: wpisz formę» → `koniugacja-am-asz`, `pan-pani`
+- `pl-a1-07-codziennie/grammar?blocks=g5,g6,g7` (§🧩 4. Gramatyka: czytam, czytasz, czyta): g5 «5. Kto to robi: my, wy czy oni?» → `koniugacja-am-asz` · g6 «6. My, wy, oni: jaka forma?» → `koniugacja-am-asz`, `pan-pani` · g7 «7. Nowe czasowniki: liczba mnoga» → `koniugacja-am-asz`, `pan-pani`
+- `pl-a1-07-codziennie/grammar?blocks=g8,g9` (§🧩 4. Gramatyka: czytam, czytasz, czyta): g8 «8. Pułapki» → `koniugacja-am-asz`, `pan-pani`, `pisownia` · g9 «9. Przebuduj zdanie» → `koniugacja-am-asz`, `pan-pani`
+- `pl-a1-07-codziennie/grammar?blocks=gz` (§🧩 4. Gramatyka: czytam, czytasz, czyta): gz «Powtórka: mój tydzień» → `koniugacja-am-asz`, `narzednik-zawod-z`, `byc`, `pan-pani`
+- `pl-a1-07-codziennie/hw` (§🏠 7. Praca domowa): h1 «1. Jaka forma?» → `koniugacja-am-asz`, `pan-pani` · h2 «2. Tydzień Tarasa: wpisz formę» → `koniugacja-am-asz` · h3 «3. Pułapka: w środę, we wtorek» → `pisownia` · h4 «4. Popraw błąd» → `koniugacja-am-asz`, `pan-pani`, `pisownia` · h5 «5. Mój plan tygodnia: wpisz słowo» → `koniugacja-am-asz`
 
 ### pl-a1-29a-na-targu — 29a · Na targu: warzywa, owoce, ryby (A1, №28.5)
 - `pl-a1-29a-na-targu/grammar?blocks=g1,g2,g3` (§🧩 3. Gramatyka: liczba mnoga): g1 «1. Jaka to spółgłoska?» → `liczba-mnoga-mianownik` · g2 «2. Jeden czy dużo? -y, -i, -e, -a» → `liczba-mnoga-mianownik` · g3 «3. Nowe słowa: zrób liczbę mnogą» → `liczba-mnoga-mianownik`

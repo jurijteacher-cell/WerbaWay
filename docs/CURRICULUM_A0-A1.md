@@ -259,7 +259,8 @@ lessons:
     comm: ["Opowiedz o swoim tygodniu.", "Zapytaj partnera, co robi wieczorem."]
     write: "Plan tygodnia: 7 krótkich zdań."
     traps: ["dni tygodnia małą literą", "✗ w środa → ✓ w środę", "✗ ja czytam codziennie → ✓ czytam codziennie (bez ja)"]
-    note: "Перший урок із дієвідміною: до нього дієслова йшли лише як chunks (jestem, mam, mieszkam, pracuję jako)."
+    status: done
+    note: "Перший урок із дієвідміною: до нього дієслова йшли лише як chunks (jestem, mam, mieszkam, pracuję jako). 18.12.2026 зроблено (`pl-a1-07-codziennie`): -ać → -m, -sz, —, -my, -cie, -ją (czytać, mieszkać, sprzątać, oglądać, odpoczywać, grać) + mieć (тема ma-); Pan/Pani + 3-тя особа, Państwo + -ją; дні тижня (w / we wtorek, -a → -ę, мала літера); zawsze / często / rzadko / nigdy nie. Без годин (o ósmej) і без zakupy. Канон: Олена пн і ср — siłownia, вт — теніс із Касею, чт — sprząta, пт — телефон із Тарасом, сб — odpoczywa, нд — nigdy nie sprząta; Тарас має екзамени, у нд грає в piłkę. robić / pracować — лише як chunks (їхня дієвідміна — пізніше). Озвучка — сайт (ElevenLabs)."
   - n: 8
     cid: "1.4"
     slug: jaki-jaka
