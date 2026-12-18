@@ -1,0 +1,75 @@
+{
+  "lesson_id": "pl-a1-06-co-robisz",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: co robisz?",
+  "instruction": "Odwróć kartę, przeczytaj sytuację i odegraj rozmowę. Gotowe zwroty są na karcie.",
+  "instruction_uk": "Переверни картку, прочитай ситуацію і розіграй розмову. Готові фрази є на картці.",
+  "estimated_minutes": 12,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Przerwa na kawę",
+      "comm_group": "Praca",
+      "back_scenario": "Przerwa na kawę w pracy. Koleżanka (nauczyciel) pyta o Twój zawód i o Twoją rodzinę. Najpierw przeczytaj rozmowę Oleny i Kasi, potem odegraj swoją. Gotowe zwroty: „Jestem …-em / …-ą.” „Pracuję jako …” „Mama jest …, a tata …” „A ty? Kim jesteś z zawodu?”",
+      "back_checklist": [
+        "Powiedz, kim jesteś z zawodu: „Jestem …”.",
+        "Powiedz, gdzie pracujesz: „Pracuję w firmie / w biurze / w szkole.”",
+        "Powiedz o mamie albo tacie: „Mama jest …”.",
+        "Zapytaj koleżankę: „Kim jesteś z zawodu?”"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Kasia, kim jesteś z zawodu?"
+        },
+        {
+          "speaker": "Kasia",
+          "voice": "pl-PL-female",
+          "line": "Jestem graficzką, tak jak ty."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "A twoja mama? Co robi?"
+        },
+        {
+          "speaker": "Kasia",
+          "voice": "pl-PL-female",
+          "line": "Mama jest lekarką, a tata jest nauczycielem."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "A mój brat Taras jest studentem."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Profil na portalu: wywiad",
+      "comm_group": "Zawód",
+      "back_scenario": "Nauczyciel robi profil na portalu zawodowym. Zadaj mu cztery pytania i zapisz odpowiedzi: „Jak masz na imię?” „Skąd jesteś?” „Kim jesteś z zawodu?” „Gdzie pracujesz?” Potem przedstaw go: „To jest … Jest …-em / …-ą. Pracuje w …”.",
+      "back_checklist": [
+        "Zapytaj o imię i o kraj.",
+        "Zapytaj: „Kim jesteś z zawodu?”",
+        "Zapytaj: „Gdzie pracujesz?”",
+        "Przedstaw nauczyciela jednym zdaniem: „To jest … Jest …-em.”"
+      ]
+    },
+    {
+      "id": "c3",
+      "mode": "play",
+      "front_title": "Moja rodzina i praca",
+      "comm_group": "Zawód",
+      "back_scenario": "Pokaż zdjęcie rodziny albo przyjaciół (w telefonie). Nauczyciel pyta: „Kto to jest? Kim jest z zawodu?” Odpowiedz o trzech osobach. Gotowe zwroty: „To jest mój tata. Jest …-em.” „To jest moja siostra. Jest studentką.” „Nie pracuje.”",
+      "back_checklist": [
+        "Powiedz o trzech osobach: „To jest …”.",
+        "Powiedz zawód z końcówką: -em / -iem / -ą.",
+        "Jeśli nie wiesz słowa, zapytaj: „Jak jest po polsku …?”"
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 # Карта граматики: тема → конкретні вправи на сайті
 
 Згенеровано `python3 scripts/grammar_map.py` (не правити вручну, перегенерувати після нових лекцій).
-Сторінок лекцій: 202 · вікон вправ (grammar / grammar-board / hw / exam): 1543 · тем: 136.
+Сторінок лекцій: 205 · вікон вправ (grammar / grammar-board / hw / exam): 1567 · тем: 136.
 Теги канонізовані через `docs/grammar-registry.json`. Розділ 1: лекція → блоки (gN — вікно grammar, hw:/exam:/grammar-board: — інші вікна). Розділ 2: кожне вікно embed з назвами блоків.
 Службові теги (slownictwo, kalki-*, czytanie…) не показано.
 
@@ -10,16 +10,18 @@
 ### `akcent` — наголос · A0 — 1 блоків у 1 лекціях
 - pl-a0-04-liczby-kontakt: k1
 
-### `byc` — być · A0 — 26 блоків у 7 лекціях
+### `byc` — być · A0 — 28 блоків у 8 лекціях
 - pl-a0-02-glosk: g1, g2, g3, g6, g7, gz, hw:h1, hw:h4
 - pl-a0-04-liczby-kontakt: k1
 - pl-a1-05-kim-jestes: g5, g6, g7, g8, g9, gz, hw:h3, hw:h4, hw:h5
+- pl-a1-06-co-robisz: gz, hw:h5
 - pl-a1-en-02-rodzaj-przymiotniki: g4, g5, g6, hw:h3
 - pl-kp-03-o-sobie-korzenie: g3
 - pl-nier-03-czas-terazniejszy: g7, hw:h3
 - pl-nier-04-rodzaj-i-przymiotnik: gz
 
-### `liczebniki-glowne` — кількісні числівники · A0 — 19 блоків у 7 лекціях
+### `liczebniki-glowne` — кількісні числівники · A0 — 20 блоків у 8 лекціях
+- ka-a0-01-anbani: hw:hw2
 - pl-a0-en-03-kawiarnia: g1
 - pl-a0-01-alfabet: hw:hw2
 - pl-a0-04-liczby-kontakt: g1, g2, g3, g4, g9, gz, k1, hw:h1, hw:h2
@@ -50,7 +52,8 @@
 - pl-nier-03-czas-terazniejszy: g5, hw:h5
 - ru-a0-04-my-vy-oni: g4, g7, hw:h2
 
-### `pisownia` — правопис · A0 — 15 блоків у 9 лекціях
+### `pisownia` — правопис · A0 — 16 блоків у 10 лекціях
+- ka-a0-01-anbani: hw:hw1
 - pl-a0-01-alfabet: hw:hw1
 - pl-a0-02-glosk: hw:h5
 - pl-a0-03-pan-czy-ty: hw:h5
@@ -64,13 +67,14 @@
 ### `wymowa-glosek` — звуки й диграфи · A0 — 1 блоків у 1 лекціях
 - pl-a0-04-liczby-kontakt: k1
 
-### `biernik-przymiotnik` — знахідний прикметників · A1 — 20 блоків у 4 лекціях
+### `biernik-przymiotnik` — знахідний прикметників · A1 — 25 блоків у 5 лекціях
 - pl-a1-en-03-biernik: g5, g6, g8, g9, gz, hw:h1, hw:h2, hw:h3, hw:h4
 - pl-a2-64a-kogo-z-kim: g1, g2, g9, gz, hw:h1
 - pl-nier-05-biernik: g7, g10, gz, hw:h4, hw:h5
 - pl-telc-mow-01-co-widzisz: g9
+- pl-telc-mow-02-jak-wyglada: t3, g4, g5, gz, hw:h3
 
-### `biernik-rzeczownik` — знахідний іменників · A1 — 65 блоків у 16 лекціях
+### `biernik-rzeczownik` — знахідний іменників · A1 — 71 блоків у 17 лекціях
 - pl-a0-en-03-kawiarnia: g6, g7, g8, hw:h1, hw:h2
 - pl-a0-en-04-sklep: g1, g6, gz, hw:h1, hw:h3
 - pl-a1-en-03-biernik: g2, g3, g4, g8, hw:h4
@@ -86,6 +90,7 @@
 - pl-nier-05-biernik: g2, g3, g4, g5, gz, hw:h2, hw:h3
 - pl-nier-06-dopelniacz: el2
 - pl-telc-mow-01-co-widzisz: g9, gz
+- pl-telc-mow-02-jak-wyglada: g7, g8, gz, hw:h3, hw:h5, hw:h6
 - ru-a0-07-v-kafe: g3, g4, g5, g6, gz, hw:h2, hw:h4, hw:h5
 
 ### `ceny-zloty` — ціни · A1 — 12 блоків у 3 лекціях
@@ -193,7 +198,7 @@
 ### `jesc-pic` — jeść / pić · A1 — 7 блоків у 1 лекціях
 - pl-a0-en-05-co-robisz: g6, g8, g9, g10, gz, hw:h2, hw:h3
 
-### `koniugacja-am-asz` — дієвідміна -am/-asz · A1 — 37 блоків у 8 лекціях
+### `koniugacja-am-asz` — дієвідміна -am/-asz · A1 — 40 блоків у 9 лекціях
 - pl-a0-en-05-co-robisz: g3, g4, g5, g6, g7, g9, g10, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-a0-02-glosk: g4, g9, gz, hw:h2, hw:h6
 - pl-a0-04-liczby-kontakt: k1
@@ -201,21 +206,24 @@
 - pl-exam-01-pasje: g1, g3, g5, g6, hw:h2, hw:h3
 - pl-kpk1-r02-powtorka: g3, hw:h3
 - pl-nier-03-czas-terazniejszy: g2, hw:h2
+- pl-telc-mow-02-jak-wyglada: g9, gz, hw:h6
 - ru-a0-04-my-vy-oni: g1, g2, g5, g6, hw:h1, hw:h3
 
-### `koniugacja-e-esz` — дієвідміна -ę/-esz · A1 — 24 блоків у 4 лекціях
+### `koniugacja-e-esz` — дієвідміна -ę/-esz · A1 — 25 блоків у 5 лекціях
 - pl-a0-en-05-co-robisz: g3, g4, g5, g6, g7, g9, g10, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-a1-en-01-czas-terazniejszy: g4, hw:h1
 - pl-exam-01-pasje: g2, g3, g5, g6, g7, hw:h2
 - pl-nier-03-czas-terazniejszy: g2, g3, hw:h2
+- pl-telc-mow-02-jak-wyglada: g9
 
-### `koniugacja-e-isz` — дієвідміна -ę/-isz · A1 — 34 блоків у 7 лекціях
+### `koniugacja-e-isz` — дієвідміна -ę/-isz · A1 — 37 блоків у 8 лекціях
 - pl-a0-en-05-co-robisz: g3, g4, g5, g6, g7, g9, g10, gz, hw:h1, hw:h3, hw:h4, hw:h5
 - pl-a1-en-01-czas-terazniejszy: g4, hw:h1
 - pl-exam-01-pasje: g3, g5, g6, g7, hw:h2
 - pl-kpk1-r02-powtorka: g3, g9, hw:h2, hw:h3
 - pl-nier-03-czas-terazniejszy: g3
 - pl-telc-mow-01-co-widzisz: g8, g10, gz, hw:h4
+- pl-telc-mow-02-jak-wyglada: g9, gz, hw:h6
 - ru-a0-04-my-vy-oni: g3, g5, g6, g7, hw:h1, hw:h3
 
 ### `liczba-mnoga-mianownik` — множина в називному · A1 — 35 блоків у 4 лекціях
@@ -278,7 +286,8 @@
 - pl-trener-01-zawod-trenera: g6, hw:h2
 - ru-a0-07-v-kafe: g1, g2, gz, hw:h1, hw:h4
 
-### `narzednik-zawod-z` — орудний: професія, з ким, чим · A1 — 52 блоків у 10 лекціях
+### `narzednik-zawod-z` — орудний: професія, з ким, чим · A1 — 63 блоків у 11 лекціях
+- pl-a1-06-co-robisz: g4, g5, g6, g7, g8, g9, gz, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-a2-mow-07-praca: t2, g2, g7, gz, hw:h1, hw:h2, hw:h4
 - pl-a2-53-z-kim-pracuje: t2, g4, g5, hw:h2, hw:h3
 - pl-a2-54-powtorka-praca: g1, g2, g3, g4, hw:h1, hw:h3
@@ -299,7 +308,7 @@
 - pl-nier-06-dopelniacz: g9, gz, hw:h4
 - pl-remont-02-sklep-budowlany: g8, gz, hw:h3
 
-### `przeczenie-dopelniacz` — заперечення → родовий · A1 — 47 блоків у 16 лекціях
+### `przeczenie-dopelniacz` — заперечення → родовий · A1 — 48 блоків у 17 лекціях
 - pl-a0-en-04-sklep: g3, g4, g5, g6, g10, gz, hw:h1, hw:h3, hw:h4
 - pl-a0-en-05-co-robisz: g1
 - pl-a2-mow-04-jedzenie: t2, g2, g5, hw:h2, hw:h3, hw:h5
@@ -316,20 +325,24 @@
 - pl-prawko-02-znaki-i-pierwszenstwo: g2, hw:h2, hw:h3
 - pl-preg-07-zakupy-i-budzet: g4, hw:h2, hw:h3
 - pl-preg-r4-powtorka: g3, g4, hw:h2, hw:h3
+- pl-telc-mow-02-jak-wyglada: hw:h3
 
-### `przymiotnik-mianownik` — прикметник у називному · A1 — 12 блоків у 4 лекціях
+### `przymiotnik-mianownik` — прикметник у називному · A1 — 16 блоків у 5 лекціях
 - pl-a1-29-moje-mieszkanie: g8, gz, hw:h1, hw:h4
 - pl-a1-en-02-rodzaj-przymiotniki: g4, g5, g6, hw:h1, hw:h3
 - pl-kpk1-r02-powtorka: g1
 - pl-nier-04-rodzaj-i-przymiotnik: g7, gz
+- pl-telc-mow-02-jak-wyglada: g1, g2, gz, hw:h3
 
-### `pytajniki` — питальні слова · A1 — 13 блоків у 4 лекціях
+### `pytajniki` — питальні слова · A1 — 14 блоків у 5 лекціях
 - pl-a1-05-kim-jestes: g1, g2, g3, g4, gz, hw:h1, hw:h2, hw:h4
+- pl-a1-06-co-robisz: gz
 - pl-b1-group-20-pieniadze: g4, gz, hw:h2
 - pl-kpk1-r02-powtorka: g7
 - pl-trener-01-zawod-trenera: g7
 
-### `rodzaj-rzeczownika` — рід іменника · A1 — 13 блоків у 3 лекціях
+### `rodzaj-rzeczownika` — рід іменника · A1 — 18 блоків у 4 лекціях
+- pl-a1-06-co-robisz: g1, g2, g3, gz, hw:h1
 - pl-a1-en-02-rodzaj-przymiotniki: g2, g3, g5, g6, hw:h1, hw:h2
 - pl-kpk1-r02-powtorka: g2
 - pl-nier-04-rodzaj-i-przymiotnik: g2, g3, g6, gz, hw:h2, hw:h5
@@ -504,7 +517,7 @@
 - pl-nier-02-opis-i-ogloszenie: g9, g12
 - pl-nier-07-liczebniki-i-ceny: t2, g7, gz, el1, el2, hw:h2
 
-### `miejscownik-pelny` — місцевий: про кого/що · A2 — 46 блоків у 13 лекціях
+### `miejscownik-pelny` — місцевий: про кого/що · A2 — 47 блоків у 14 лекціях
 - pl-a2-60-wspomnienia: t2, g2, g6, g3, g4, g5, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-a2-61-powtorka-opowiadam: g1, g2, g3, g4, hw:h1, hw:h2
 - pl-a2-62-kontrolna-opowiadam: g1, hw:h1, hw:h2
@@ -518,6 +531,7 @@
 - pl-preg-05-pierwsze-wyjscia: g1, g4, g5, hw:h2, hw:h3
 - pl-telc-b1-02-mieszkanie: g5
 - pl-telc-mow-01-co-widzisz: t3, g1, g2, gz, hw:h6
+- pl-telc-mow-02-jak-wyglada: gz
 
 ### `mnoga-przypadki` — множина: ключові відмінки · A2 — 18 блоків у 4 лекціях
 - pl-a2-72-rezerwacja-ile-osob-ile-nocy: t2, g6, g2, g4, g3, g5, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
@@ -647,7 +661,7 @@
 - pl-a2-80b-przyslowki: g1, g2, g3, g4, g5, g6, g7, g8, gz, el2, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-a2-87-powtorka-generalna: g6
 
-### `rejestr-formalny` — офіційний лист · A2 — 122 блоків у 102 лекціях
+### `rejestr-formalny` — офіційний лист · A2 — 124 блоків у 103 лекціях
 - pl-a2-mow-03-wolny-czas: el2
 - pl-exam-01-pasje: el2
 - pl-a2-mow-04-jedzenie: el2
@@ -748,6 +762,7 @@
 - pl-telc-b1-03-wspomnienia: el2
 - pl-telc-b1-04-zakupy: el2
 - pl-telc-mow-01-co-widzisz: el2, hw:h2
+- pl-telc-mow-02-jak-wyglada: el2, hw:h2
 - pl-trener-06-klatka-i-barki: el2
 - pl-trener-07-ramiona-i-przedramiona: el2
 
@@ -1280,6 +1295,9 @@
 
 ## 2. За лекціями: вікно embed (§розділ сторінки) → блок «назва» → теги
 
+### ka-a0-01-anbani — ანბანი · Алфавіт і перші слова (A0, №1)
+- `ka-a0-01-anbani/hw` (§🏠 8. საშინაო დავალება): hw1 «1. რომელი ასო?» → `pisownia` · hw2 «2. რამდენია?» → `liczebniki-glowne`
+
 ### pl-a0-en-03-kawiarnia — PL-A0 · Lesson 03 — Poproszę kawę! Café & Biernik (A0, №3)
 - `pl-a0-en-03-kawiarnia/grammar?blocks=g1-g2` (§🔁 2. Powtórka — Lessons 1 and 2): g1 «1. Powtórka: ceny» → `liczebniki-glowne` · g2 «2. Powtórka: złote czy złotych? lata czy lat?» → `liczebnik-rzeczownik`
 - `pl-a0-en-03-kawiarnia/grammar?blocks=g3` (§🔁 2. Powtórka — Lessons 1 and 2): g3 «3. Powtórka: z czy bez z?» → `narzednik-pelny`
@@ -1339,6 +1357,14 @@
 - `pl-a1-05-kim-jestes/grammar?blocks=g8,g9` (§🧩 4. Gramatyka: pytania i kraje): g8 «8. Pułapki z ukraińskiego» → `byc` · g9 «9. Kto jest w zespole? Wpisz słowo» → `byc`
 - `pl-a1-05-kim-jestes/grammar?blocks=gz` (§🧩 4. Gramatyka: pytania i kraje): gz «Powtórka: pytania i kraje» → `pytajniki`, `byc`, `pisownia`, `pan-pani`
 - `pl-a1-05-kim-jestes/hw` (§🏠 8. Praca domowa): h1 «1. Pytanie i odpowiedź» → `pytajniki` · h2 «2. Nowa sąsiadka: wpisz pytajnik» → `pytajniki` · h3 «3. Pułapka: z Ukrainy, z Polski» → `byc`, `pisownia` · h4 «4. Popraw błąd» → `pytajniki`, `byc`, `pisownia`, `pan-pani` · h5 «5. Koleżanka z pracy: wpisz słowo» → `byc`
+
+### pl-a1-06-co-robisz — Co robisz? (A1, №6)
+- `pl-a1-06-co-robisz/grammar?blocks=g1,g2` (§🧩 4. Gramatyka: zawody): g1 «1. Jaka grupa?» → `rodzaj-rzeczownika` · g2 «2. Ona: jaka forma?» → `rodzaj-rzeczownika`
+- `pl-a1-06-co-robisz/grammar?blocks=g3` (§🧩 4. Gramatyka: zawody): g3 «3. Nowe zawody» → `rodzaj-rzeczownika`
+- `pl-a1-06-co-robisz/grammar?blocks=g4,g5,g6` (§🧩 4. Gramatyka: zawody): g4 «4. Jaka końcówka?» → `narzednik-zawod-z` · g5 «5. Kim jest?» → `narzednik-zawod-z` · g6 «6. Nowe zawody: kim jest?» → `narzednik-zawod-z`
+- `pl-a1-06-co-robisz/grammar?blocks=g7,g8,g9` (§🧩 4. Gramatyka: zawody): g7 «7. Pułapki: jestem lekarzem, pracuję jako lek» → `narzednik-zawod-z` · g8 «8. Rodzina Kasi: wpisz słowo» → `narzednik-zawod-z` · g9 «9. Przebuduj zdanie» → `narzednik-zawod-z`
+- `pl-a1-06-co-robisz/grammar?blocks=gz` (§🧩 4. Gramatyka: zawody): gz «Powtórka: on, ona i kim jesteś» → `narzednik-zawod-z`, `rodzaj-rzeczownika`, `pytajniki`, `byc`
+- `pl-a1-06-co-robisz/hw` (§🏠 7. Praca domowa): h1 «1. On czy ona?» → `rodzaj-rzeczownika` · h2 «2. Moja rodzina: wpisz zawód» → `narzednik-zawod-z` · h3 «3. Pułapka: jestem … czy pracuję jako …?» → `narzednik-zawod-z` · h4 «4. Popraw błąd» → `narzednik-zawod-z` · h5 «5. Profil na portalu: wpisz słowo» → `narzednik-zawod-z`, `byc`
 
 ### pl-a1-29a-na-targu — 29a · Na targu: warzywa, owoce, ryby (A1, №28.5)
 - `pl-a1-29a-na-targu/grammar?blocks=g1,g2,g3` (§🧩 3. Gramatyka: liczba mnoga): g1 «1. Jaka to spółgłoska?» → `liczba-mnoga-mianownik` · g2 «2. Jeden czy dużo? -y, -i, -e, -a» → `liczba-mnoga-mianownik` · g3 «3. Nowe słowa: zrób liczbę mnogą» → `liczba-mnoga-mianownik`
@@ -2748,6 +2774,17 @@
 - `pl-telc-mow-01-co-widzisz/grammar?blocks=gz` (§🧩 4. Gramatyka: gdzie co jest na zdjęciu): gz «Ćwiczenia zbiorcze: co i gdzie na zdjęciu» → `narzednik-pelny`, `miejscownik-pelny`, `koniugacja-e-isz`, `biernik-rzeczownik`
 - `pl-telc-mow-01-co-widzisz/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne: opisz zdjęcie): el2 «Elementy języka 2 — e-mail» → `rejestr-formalny`
 - `pl-telc-mow-01-co-widzisz/hw` (§🏠 7. Praca domowa): h2 «Zwroty w e-mailu do kolegi» → `rejestr-formalny` · h3 «Mój balkon: wpisz narzędnik» → `narzednik-pelny` · h4 «Stoi, leży, wisi czy siedzi?» → `koniugacja-e-isz` · h6 «Gdzie na zdjęciu? Strzałki» → `miejscownik-pelny`
+
+### pl-telc-mow-02-jak-wyglada — Jak wygląda? Ludzie na zdjęciu (A2, №2)
+- `pl-telc-mow-02-jak-wyglada/grammar?blocks=t3` (§📖 1. Czytanie): t3 «Opis w skrócie: wybierz formę» → `biernik-przymiotnik`
+- `pl-telc-mow-02-jak-wyglada/grammar?blocks=g1,g2` (§🧩 4. Gramatyka: jak opisać człowieka): g1 «Jaki? Jaka? Jakie? Wybierz formę» → `przymiotnik-mianownik` · g2 «Nowe słowa: patrz na rodzaj» → `przymiotnik-mianownik`
+- `pl-telc-mow-02-jak-wyglada/grammar?blocks=g4` (§🧩 4. Gramatyka: jak opisać człowieka): g4 «Ma… / Nosi… + biernik» → `biernik-przymiotnik`
+- `pl-telc-mow-02-jak-wyglada/grammar?blocks=g5` (§🧩 4. Gramatyka: jak opisać człowieka): g5 «Portret sąsiadki: wpisz biernik» → `biernik-przymiotnik`
+- `pl-telc-mow-02-jak-wyglada/grammar?blocks=g7,g8` (§🧩 4. Gramatyka: jak opisać człowieka): g7 «Ubrany czy ubrana? W co?» → `biernik-rzeczownik` · g8 «Ułóż zdanie o ubraniu» → `biernik-rzeczownik`
+- `pl-telc-mow-02-jak-wyglada/grammar?blocks=g9` (§🧩 4. Gramatyka: jak opisać człowieka): g9 «Co robi? Wybierz czasownik» → `koniugacja-am-asz`, `koniugacja-e-isz`, `koniugacja-e-esz`
+- `pl-telc-mow-02-jak-wyglada/grammar?blocks=gz` (§🧩 4. Gramatyka: jak opisać człowieka): gz «Ćwiczenia zbiorcze: jak wygląda?» → `biernik-rzeczownik`, `przymiotnik-mianownik`, `biernik-przymiotnik`, `koniugacja-e-isz`, `miejscownik-pelny`, `koniugacja-am-asz`
+- `pl-telc-mow-02-jak-wyglada/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne: opisz ludzi): el2 «Elementy języka 2 — e-mail do sklepu» → `rejestr-formalny`
+- `pl-telc-mow-02-jak-wyglada/hw` (§🏠 7. Praca domowa): h2 «Zwroty w liście do koleżanki» → `rejestr-formalny` · h3 «Moja siostra: wpisz formę» → `biernik-rzeczownik`, `przymiotnik-mianownik`, `biernik-przymiotnik`, `przeczenie-dopelniacz` · h5 «Popraw błąd» → `biernik-rzeczownik` · h6 «Co robi? Gdzie jest?» → `koniugacja-e-isz`, `koniugacja-am-asz`, `biernik-rzeczownik`
 
 ### pl-trener-01-zawod-trenera — 01 · Zawód trenera i siłownia (B1, №1)
 - `pl-trener-01-zawod-trenera/grammar?blocks=g2-g4` (§🧩 4. Gramatyka: grzeczne prośby — część 1): g2 «2. Chciałbym, chciałabym, chcielibyśmy» → `grzecznosc-chcialbym` · g3 «3. Czy mógłby pan…? Czy mogłaby pani…?» → `warunkowy-prosby` · g4 «4. Proszę + bezokolicznik» → `rozkaznik-pelny`

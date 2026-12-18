@@ -1,0 +1,133 @@
+{
+  "lesson_id": "pl-a1-06-co-robisz",
+  "exercise_type": "dialogi",
+  "asset_base": "/content/pl-a1-06-co-robisz",
+  "audio_base": "/audio/pl-a1-06-co-robisz",
+  "title": "Co robisz? Rozmowy o pracy",
+  "instruction": "Naciśnij zdanie. Przeczytaj je na głos.",
+  "instruction_uk": "Натисни репліку, щоб почути її, і повтори вголос. Спершу Олена й Кася на перерві на каву, потім Олена й сусід Марек увечері. Розіграй обидві розмови з викладачем, а потім — про себе й свою родину.",
+  "speakers": {
+    "k": "Olena",
+    "m": "Kasia / Marek"
+  },
+  "dialogs": [
+    {
+      "id": "d1",
+      "t": "Kasia: przerwa na kawę",
+      "lines": [
+        {
+          "id": "d1m1",
+          "s": "m",
+          "pl": "Olena, kawa czy herbata?",
+          "tr": "Олено, кава чи чай?",
+          "a": "d1m1"
+        },
+        {
+          "id": "d1k1",
+          "s": "k",
+          "pl": "Kawa, dziękuję. Kasia, kim jesteś z zawodu?",
+          "tr": "Кава, дякую. Касю, хто ти за фахом?",
+          "a": "d1k1"
+        },
+        {
+          "id": "d1m2",
+          "s": "m",
+          "pl": "Jestem graficzką, tak jak ty.",
+          "tr": "Я графічна дизайнерка, так само як ти.",
+          "a": "d1m2"
+        },
+        {
+          "id": "d1k2",
+          "s": "k",
+          "pl": "A twoja mama? Co robi?",
+          "tr": "А твоя мама? Чим займається?",
+          "a": "d1k2"
+        },
+        {
+          "id": "d1m3",
+          "s": "m",
+          "pl": "Mama jest lekarką, a tata jest nauczycielem.",
+          "tr": "Мама лікарка, а тато вчитель.",
+          "a": "d1m3"
+        },
+        {
+          "id": "d1k3",
+          "s": "k",
+          "pl": "Masz brata?",
+          "tr": "У тебе є брат?",
+          "a": "d1k3"
+        },
+        {
+          "id": "d1m4",
+          "s": "m",
+          "pl": "Tak, Piotr. Jest programistą w Warszawie. A twój brat?",
+          "tr": "Так, Пйотр. Він програміст у Варшаві. А твій брат?",
+          "a": "d1m4"
+        },
+        {
+          "id": "d1k4",
+          "s": "k",
+          "pl": "Taras jest studentem. Mieszka we Wrocławiu.",
+          "tr": "Тарас студент. Живе у Вроцлаві.",
+          "a": "d1k4"
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "t": "Marek: wieczorem, na schodach",
+      "lines": [
+        {
+          "id": "d2m1",
+          "s": "m",
+          "pl": "Cześć, Olena! I jak praca?",
+          "tr": "Привіт, Олено! Ну як робота?",
+          "a": "d2m1"
+        },
+        {
+          "id": "d2k1",
+          "s": "k",
+          "pl": "Super! Firma jest mała, ale zespół jest bardzo miły.",
+          "tr": "Супер! Фірма маленька, але команда дуже приємна.",
+          "a": "d2k1"
+        },
+        {
+          "id": "d2m2",
+          "s": "m",
+          "pl": "Co robisz w firmie?",
+          "tr": "Що ти робиш у фірмі?",
+          "a": "d2m2"
+        },
+        {
+          "id": "d2k2",
+          "s": "k",
+          "pl": "Pracuję jako graficzka. A ty jesteś kucharzem, tak?",
+          "tr": "Працюю графічною дизайнеркою. А ти кухар, так?",
+          "a": "d2k2"
+        },
+        {
+          "id": "d2m3",
+          "s": "m",
+          "pl": "Tak, pracuję jako kucharz w restauracji na Kazimierzu.",
+          "tr": "Так, працюю кухарем у ресторані на Казімєжі.",
+          "a": "d2m3"
+        },
+        {
+          "id": "d2k3",
+          "s": "k",
+          "pl": "Super! A pani Ewa? Kim jest z zawodu?",
+          "tr": "Супер! А пані Ева? Хто вона за фахом?",
+          "a": "d2k3"
+        },
+        {
+          "id": "d2m4",
+          "s": "m",
+          "pl": "Pani Ewa jest nauczycielką, ale teraz nie pracuje.",
+          "tr": "Пані Ева вчителька, але тепер не працює.",
+          "a": "d2m4"
+        }
+      ]
+    }
+  ],
+  "credits": "Озвучка — ElevenLabs. Анімації — Noto Animated Emoji (Google), CC BY 4.0."
+}

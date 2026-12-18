@@ -1,0 +1,389 @@
+{
+  "lesson_id": "pl-a1-06-co-robisz",
+  "model": "eleven_v3",
+  "language": "pl",
+  "voices": {
+    "W1": "mQq2zdGT1zEfDbh8W95l",
+    "M1": "p0KQaxqGrT7xcRWSJiHp",
+    "M2": "bwhymd1UcFEihyvPSEoR",
+    "KASIA": "F4S1QHSHuBfGEaPzx8aN"
+  },
+  "files": {
+    "pl-a1-06-co-robisz/audio/s_lekarz.mp3": {
+      "lines": [
+        {
+          "who": "M1",
+          "text": "Jestem lekarzem."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/s_lekarka.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Jestem lekarką."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/s_programista.mp3": {
+      "lines": [
+        {
+          "who": "M1",
+          "text": "Jestem programistą."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/s_programistka.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Jestem programistką."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/s_nauczyciel.mp3": {
+      "lines": [
+        {
+          "who": "M1",
+          "text": "Jestem nauczycielem."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/s_nauczycielka.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Jestem nauczycielką."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/s_student.mp3": {
+      "lines": [
+        {
+          "who": "M1",
+          "text": "Jestem studentem."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/s_studentka.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Jestem studentką."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/s_grafik.mp3": {
+      "lines": [
+        {
+          "who": "M1",
+          "text": "Jestem grafikiem."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/s_graficzka.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Jestem graficzką."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/d1m1.mp3": {
+      "lines": [
+        {
+          "who": "KASIA",
+          "text": "Olena, kawa czy herbata?"
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/d1k1.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Kawa, dziękuję. Kasia, kim jesteś z zawodu?"
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/d1m2.mp3": {
+      "lines": [
+        {
+          "who": "KASIA",
+          "text": "Jestem graficzką, tak jak ty."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/d1k2.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "A twoja mama? Co robi?"
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/d1m3.mp3": {
+      "lines": [
+        {
+          "who": "KASIA",
+          "text": "Mama jest lekarką, a tata jest nauczycielem."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/d1k3.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Masz brata?"
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/d1m4.mp3": {
+      "lines": [
+        {
+          "who": "KASIA",
+          "text": "Tak, Piotr. Jest programistą w Warszawie. A twój brat?"
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/d1k4.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Taras jest studentem. Mieszka we Wrocławiu."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/d2m1.mp3": {
+      "lines": [
+        {
+          "who": "M2",
+          "text": "Cześć, Olena! I jak praca?"
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/d2k1.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Super! Firma jest mała, ale zespół jest bardzo miły."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/d2m2.mp3": {
+      "lines": [
+        {
+          "who": "M2",
+          "text": "Co robisz w firmie?"
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/d2k2.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Pracuję jako graficzka. A ty jesteś kucharzem, tak?"
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/d2m3.mp3": {
+      "lines": [
+        {
+          "who": "M2",
+          "text": "Tak, pracuję jako kucharz w restauracji na Kazimierzu."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/d2k3.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Super! A pani Ewa? Kim jest z zawodu?"
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/d2m4.mp3": {
+      "lines": [
+        {
+          "who": "M2",
+          "text": "Pani Ewa jest nauczycielką, ale teraz nie pracuje."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/r1.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Olena Kowalenko. Graficzka. Kraków. Firma: Studio Wisła."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/r2.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "doktor Anna Wójcik. Lekarka. Gdańsk."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/r3.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Piotr Wójcik. Programista. Warszawa."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/r4.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Taras Kowalenko. Student. Uniwersytet Wrocławski."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/r5.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Hej! Jesteś już graficzką w Krakowie? Gratulacje!"
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/r6.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Tak! A Kasia jest graficzką, tak jak ja. Jej mama jest lekarką."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/c01.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Kim jesteś z zawodu?"
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/c02.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Co robisz?"
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/c03.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Jestem graficzką."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/c04.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Jestem lekarzem."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/c05.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Jestem lekarką."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/c06.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Pracuję jako lekarz."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/c07.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Jestem programistą."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/c08.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Jestem nauczycielką."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/c09.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Jestem studentem."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/c10.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Jestem Ukrainką."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/c11.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Jestem Ukraińcem."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/c12.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Marek jest kucharzem."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/c13.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Pracuję w firmie."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/c14.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Biuro jest w centrum."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/c15.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Kasia jest graficzką, tak jak ja."
+        }
+      ]
+    },
+    "pl-a1-06-co-robisz/audio/c16.mp3": {
+      "lines": [
+        {
+          "who": "W1",
+          "text": "Mama jest lekarką, a tata nauczycielem."
+        }
+      ]
+    }
+  }
+}

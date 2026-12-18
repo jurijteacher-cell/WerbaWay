@@ -236,6 +236,7 @@ lessons:
     slug: co-robisz
     kind: lesson
     title: "Co robisz?"
+    status: done
     story: "Olena i Kasia rozmawiają o pracy przy kawie."
     new: [narzednik-zawod-z, rodzaj-rzeczownika]
     rec: [byc, pytajniki]
@@ -244,6 +245,7 @@ lessons:
     comm: ["Opowiedz, gdzie i kim pracujesz.", "Zapytaj koleżankę o jej pracę."]
     write: "Profil na portalu zawodowym: 4 zdania."
     traps: ["pracuję jako lekarz, ale jestem lekarzem", "✗ jestem lekarz → ✓ jestem lekarzem", "graficzka ≠ «графік роботи»"]
+    note: "18.12.2026 зроблено (`pl-a1-06-co-robisz`): on → ona (+ka, -sta → -stka, -k → -czka, inaczej) + Jestem lekarzem / lekarką / programistą / grafikiem (лише після być: професії й національності, «орудний» не називаємо) vs Pracuję jako lekarz; Jestem Ukrainką / Ukraińcem. Канон: мама Касі — лекарка в Гданську, тато — вчитель, брат Piotr — програміст у Варшаві; Марек — кухар на Казімєжі; пані Ева — вчителька, зараз не працює. Озвучка — сайт (ElevenLabs)."
   - n: 7
     cid: "1.3"
     slug: codziennie

@@ -5004,6 +5004,32 @@
       ],
       "status": "published",
       "notes": "Новий курс ka-a0 (грузинська з нуля для Юри, пояснення укр.); тренажери A0; анімації Noto; озвучка eleven_v3 ka, голоси Alice/George — не носії"
+    },
+    {
+      "lesson_id": "pl-a1-06-co-robisz",
+      "module": "pl-a1",
+      "title": "Co robisz?",
+      "course_order": 6,
+      "curriculum_id": "1.2",
+      "published_at": "2026-12-18T09:00:00Z",
+      "embeds": {
+        "sluchaj_wybierz": "https://werba-way.vercel.app/embed/pl-a1-06-co-robisz/sluchaj-wybierz",
+        "dialogi": "https://werba-way.vercel.app/embed/pl-a1-06-co-robisz/dialogi",
+        "czytanie": "https://werba-way.vercel.app/embed/pl-a1-06-co-robisz/czytanie",
+        "vocab": "https://werba-way.vercel.app/embed/pl-a1-06-co-robisz/vocab",
+        "czytaj_glosno": "https://werba-way.vercel.app/embed/pl-a1-06-co-robisz/czytaj-glosno",
+        "hw": "https://werba-way.vercel.app/embed/pl-a1-06-co-robisz/hw",
+        "comm_tasks": "https://werba-way.vercel.app/embed/pl-a1-06-co-robisz/comm-tasks",
+        "grammar": "https://werba-way.vercel.app/embed/pl-a1-06-co-robisz/grammar?blocks=t1,t2,g1,g2,g3,g4,g5,g6,g7,g8,g9,gz"
+      },
+      "images": {
+        "header": "unsplash photo-1758525225816-8dd1901ef6ec (dwie kobiety przy kawie)"
+      },
+      "audio": "/audio/pl-a1-06-co-robisz/audio/*.mp3 — сайт генерує ElevenLabs за src/content/audio/pl-a1-06-co-robisz.json",
+      "status": "published",
+      "animations": "public/content/pl-a1-06-co-robisz/anim (Noto Animated Emoji, CC BY 4.0)",
+      "updated_at": "2026-12-18T09:00:00Z",
+      "notes": "18.12.2026: on → ona (zawody, 4 grupy) + Jestem lekarzem / lekarką vs Pracuję jako lekarz; Jestem Ukrainką / Ukraińcem. Озвучка — сайт, ElevenLabs."
     }
   ]
 }

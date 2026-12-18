@@ -1,0 +1,349 @@
+{
+  "lesson_id": "pl-a1-06-co-robisz",
+  "exercise_type": "fill-in-blank",
+  "title": "Praca domowa: kim jesteś?",
+  "instruction": "Pięć krótkich bloków: on i ona, jestem lekarzem, pracuję jako lekarz.",
+  "instruction_uk": "П'ять коротких блоків на 5–7 хвилин: він і вона, «jestem lekarzem», «pracuję jako lekarz».",
+  "estimated_minutes": 7,
+  "blocks": [
+    {
+      "block_id": "h1",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "1. On czy ona?",
+      "instruction": "Wybierz formę dla kobiety.",
+      "items": [
+        {
+          "id": "h1-1",
+          "text": "lekarz → ___",
+          "options": [
+            "lekarka",
+            "lekarza"
+          ],
+          "answer": "lekarka",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "h1-2",
+          "text": "student → ___",
+          "options": [
+            "studenta",
+            "studentka"
+          ],
+          "answer": "studentka",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "h1-3",
+          "text": "programista → ___",
+          "options": [
+            "programistka",
+            "programista"
+          ],
+          "answer": "programistka",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "h1-4",
+          "text": "grafik → ___",
+          "options": [
+            "grafika",
+            "graficzka"
+          ],
+          "answer": "graficzka",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "h1-5",
+          "text": "nauczyciel → ___",
+          "options": [
+            "nauczycielka",
+            "nauczyciela"
+          ],
+          "answer": "nauczycielka",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "h1-6",
+          "text": "kelner → ___",
+          "options": [
+            "kelnera",
+            "kelnerka"
+          ],
+          "answer": "kelnerka",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "h1-7",
+          "text": "pianista → ___",
+          "options": [
+            "pianistka",
+            "pianista"
+          ],
+          "answer": "pianistka",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "h1-8",
+          "text": "informatyk → ___",
+          "options": [
+            "informatyczka",
+            "informatyka"
+          ],
+          "answer": "informatyczka",
+          "grammar_point": "rodzaj-rzeczownika"
+        }
+      ]
+    },
+    {
+      "block_id": "h2",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "2. Moja rodzina: wpisz zawód",
+      "instruction": "Wpisz zawód z nawiasu po „jest”.",
+      "text": "Mam na imię Oksana. Jestem {h2-1} (lekarka). Mój mąż Tomasz jest {h2-2} (informatyk). Moja siostra jest {h2-3} (studentka) w Lublinie. Mój tata jest {h2-4} (kierowca), a mama jest {h2-5} (nauczycielka). Mój brat jest {h2-6} (kucharz) w Warszawie.",
+      "items": [
+        {
+          "id": "h2-1",
+          "answer": "lekarką",
+          "accept": [],
+          "hint": "lekarka",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "h2-2",
+          "answer": "informatykiem",
+          "accept": [],
+          "hint": "informatyk",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "h2-3",
+          "answer": "studentką",
+          "accept": [],
+          "hint": "studentka",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "h2-4",
+          "answer": "kierowcą",
+          "accept": [],
+          "hint": "kierowca",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "h2-5",
+          "answer": "nauczycielką",
+          "accept": [],
+          "hint": "nauczycielka",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "h2-6",
+          "answer": "kucharzem",
+          "accept": [],
+          "hint": "kucharz",
+          "grammar_point": "narzednik-zawod-z"
+        }
+      ]
+    },
+    {
+      "block_id": "h3",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "3. Pułapka: jestem … czy pracuję jako …?",
+      "instruction": "Wybierz poprawną formę.",
+      "items": [
+        {
+          "id": "h3-1",
+          "text": "Jestem ___.",
+          "options": [
+            "lekarz",
+            "lekarzem"
+          ],
+          "answer": "lekarzem",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "h3-2",
+          "text": "Pracuję jako ___.",
+          "options": [
+            "lekarz",
+            "lekarzem"
+          ],
+          "answer": "lekarz",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "h3-3",
+          "text": "To jest ___.",
+          "options": [
+            "nauczycielka",
+            "nauczycielką"
+          ],
+          "answer": "nauczycielka",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "h3-4",
+          "text": "Ona jest ___.",
+          "options": [
+            "nauczycielka",
+            "nauczycielką"
+          ],
+          "answer": "nauczycielką",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "h3-5",
+          "text": "Pracuję jako ___.",
+          "options": [
+            "graficzką",
+            "graficzka"
+          ],
+          "answer": "graficzka",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "h3-6",
+          "text": "Marek jest ___.",
+          "options": [
+            "kucharzem",
+            "kucharz"
+          ],
+          "answer": "kucharzem",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "h3-7",
+          "text": "Mój brat to ___.",
+          "options": [
+            "student",
+            "studentem"
+          ],
+          "answer": "student",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "h3-8",
+          "text": "Taras jest ___.",
+          "options": [
+            "student",
+            "studentem"
+          ],
+          "answer": "studentem",
+          "grammar_point": "narzednik-zawod-z"
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "part": 1,
+      "exercise_type": "sentence-building",
+      "title": "4. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "items": [
+        {
+          "id": "h4-1",
+          "prompt": "Jestem nauczycielka.",
+          "answer": "Jestem nauczycielką.",
+          "accept": [],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Po „jestem”: -a → -ą."
+        },
+        {
+          "id": "h4-2",
+          "prompt": "Mój tata jest lekarz.",
+          "answer": "Mój tata jest lekarzem.",
+          "accept": [],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": null
+        },
+        {
+          "id": "h4-3",
+          "prompt": "Pracuję jako programistą.",
+          "answer": "Pracuję jako programista.",
+          "accept": [],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Po „jako” — forma ze słownika."
+        },
+        {
+          "id": "h4-4",
+          "prompt": "Ona jest grafikiem.",
+          "answer": "Ona jest graficzką.",
+          "accept": [],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Kobieta: graficzka → graficzką."
+        },
+        {
+          "id": "h4-5",
+          "prompt": "Jestem Ukrainiecem.",
+          "answer": "Jestem Ukraińcem.",
+          "accept": [],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Ukrainiec → Ukraińcem."
+        },
+        {
+          "id": "h4-6",
+          "prompt": "Piotr jest programistem.",
+          "answer": "Piotr jest programistą.",
+          "accept": [],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "programista → programistą."
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "5. Profil na portalu: wpisz słowo",
+      "instruction": "Wpisz słowo z nawiasu w poprawnej formie.",
+      "text": "Cześć! Mam na {h5-1} (imię) Marta. Jestem z {h5-2} (Polska), z Torunia. Jestem {h5-3} (fotografka). Pracuję jako {h5-4} (fotografka) w małej firmie w Toruniu. Mój partner jest {h5-5} (programista), a moja siostra jest {h5-6} (studentka).",
+      "items": [
+        {
+          "id": "h5-1",
+          "answer": "imię",
+          "accept": [],
+          "hint": "imię",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "h5-2",
+          "answer": "Polski",
+          "accept": [],
+          "hint": "Polska",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "h5-3",
+          "answer": "fotografką",
+          "accept": [],
+          "hint": "fotografka",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "h5-4",
+          "answer": "fotografka",
+          "accept": [],
+          "hint": "fotografka",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "h5-5",
+          "answer": "programistą",
+          "accept": [],
+          "hint": "programista",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "h5-6",
+          "answer": "studentką",
+          "accept": [],
+          "hint": "studentka",
+          "grammar_point": "narzednik-zawod-z"
+        }
+      ]
+    }
+  ]
+}

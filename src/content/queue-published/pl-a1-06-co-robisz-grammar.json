@@ -1,0 +1,1192 @@
+{
+  "lesson_id": "pl-a1-06-co-robisz",
+  "exercise_type": "fill-in-blank",
+  "title": "Co robisz? — tekst i gramatyka",
+  "instruction": "Zadania do tekstu, dwie porcje gramatyki i powtórka.",
+  "estimated_minutes": 30,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "Tekst 1. Ułóż w kolejności",
+      "instruction": "Co jest w tekście najpierw, a co potem? Klikaj zdania po kolei.",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Olena i Kasia są w kawiarni.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Kasia pyta: „Olena, kim jesteś z zawodu?”",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Olena jest graficzką, tak jak Kasia.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "Kasia: mama jest lekarką, a tata jest nauczycielem.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "Marek jest kucharzem na Kazimierzu.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Tekst 2. Prawda czy fałsz?",
+      "instruction": "Przeczytaj tekst i rozmowy. Wybierz: prawda czy fałsz.",
+      "items": [
+        {
+          "id": "t2-1",
+          "text": "Olena jest graficzką.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "prawda",
+          "grammar_point": "czytanie",
+          "explanation": "„Jestem graficzką, tak jak ty.”"
+        },
+        {
+          "id": "t2-2",
+          "text": "Kasia jest lekarką.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "fałsz",
+          "grammar_point": "czytanie",
+          "explanation": "Kasia jest graficzką. Jej mama jest lekarką."
+        },
+        {
+          "id": "t2-3",
+          "text": "Kasia mówi: „Mój tata jest nauczycielem.”",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "prawda",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-4",
+          "text": "Piotr jest programistą w Krakowie.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "fałsz",
+          "grammar_point": "czytanie",
+          "explanation": "Piotr jest programistą w Warszawie."
+        },
+        {
+          "id": "t2-5",
+          "text": "Taras jest studentem.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "prawda",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-6",
+          "text": "Pani Ewa teraz pracuje w szkole.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "fałsz",
+          "grammar_point": "czytanie",
+          "explanation": "Pani Ewa jest nauczycielką, ale teraz nie pracuje."
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "1. Jaka grupa?",
+      "instruction": "On → ona. Popatrz na koniec słowa i wybierz grupę.",
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "student → studentka",
+          "options": [
+            "1️⃣ + ka",
+            "2️⃣ -sta → -stka",
+            "3️⃣ -k → -czka",
+            "4️⃣ inaczej"
+          ],
+          "answer": "1️⃣ + ka",
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "Spółgłoska t (nie k) → + ka."
+        },
+        {
+          "id": "g1-2",
+          "text": "lekarz → lekarka",
+          "options": [
+            "1️⃣ + ka",
+            "2️⃣ -sta → -stka",
+            "3️⃣ -k → -czka",
+            "4️⃣ inaczej"
+          ],
+          "answer": "1️⃣ + ka",
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "rz → + ka."
+        },
+        {
+          "id": "g1-3",
+          "text": "programista → programistka",
+          "options": [
+            "1️⃣ + ka",
+            "2️⃣ -sta → -stka",
+            "3️⃣ -k → -czka",
+            "4️⃣ inaczej"
+          ],
+          "answer": "2️⃣ -sta → -stka",
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "-sta → -stka."
+        },
+        {
+          "id": "g1-4",
+          "text": "grafik → graficzka",
+          "options": [
+            "1️⃣ + ka",
+            "2️⃣ -sta → -stka",
+            "3️⃣ -k → -czka",
+            "4️⃣ inaczej"
+          ],
+          "answer": "3️⃣ -k → -czka",
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "-k → -czka."
+        },
+        {
+          "id": "g1-5",
+          "text": "nauczyciel → nauczycielka",
+          "options": [
+            "1️⃣ + ka",
+            "2️⃣ -sta → -stka",
+            "3️⃣ -k → -czka",
+            "4️⃣ inaczej"
+          ],
+          "answer": "1️⃣ + ka",
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "l → + ka."
+        },
+        {
+          "id": "g1-6",
+          "text": "Polak → Polka",
+          "options": [
+            "1️⃣ + ka",
+            "2️⃣ -sta → -stka",
+            "3️⃣ -k → -czka",
+            "4️⃣ inaczej"
+          ],
+          "answer": "4️⃣ inaczej",
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "Wyjątek: -k znika."
+        },
+        {
+          "id": "g1-7",
+          "text": "dentysta → dentystka",
+          "options": [
+            "1️⃣ + ka",
+            "2️⃣ -sta → -stka",
+            "3️⃣ -k → -czka",
+            "4️⃣ inaczej"
+          ],
+          "answer": "2️⃣ -sta → -stka",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "g1-8",
+          "text": "informatyk → informatyczka",
+          "options": [
+            "1️⃣ + ka",
+            "2️⃣ -sta → -stka",
+            "3️⃣ -k → -czka",
+            "4️⃣ inaczej"
+          ],
+          "answer": "3️⃣ -k → -czka",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "g1-9",
+          "text": "kucharz → kucharka",
+          "options": [
+            "1️⃣ + ka",
+            "2️⃣ -sta → -stka",
+            "3️⃣ -k → -czka",
+            "4️⃣ inaczej"
+          ],
+          "answer": "1️⃣ + ka",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "g1-10",
+          "text": "szef → szefowa",
+          "options": [
+            "1️⃣ + ka",
+            "2️⃣ -sta → -stka",
+            "3️⃣ -k → -czka",
+            "4️⃣ inaczej"
+          ],
+          "answer": "4️⃣ inaczej",
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "Wyjątek: + owa."
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "2. Ona: jaka forma?",
+      "instruction": "Wybierz formę dla kobiety.",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "student → ___",
+          "options": [
+            "studenta",
+            "studentka",
+            "studentczka"
+          ],
+          "answer": "studentka",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "g2-2",
+          "text": "lekarz → ___",
+          "options": [
+            "lekarka",
+            "lekarczka",
+            "lekarza"
+          ],
+          "answer": "lekarka",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "g2-3",
+          "text": "nauczyciel → ___",
+          "options": [
+            "nauczyciela",
+            "nauczycielka",
+            "nauczycielczka"
+          ],
+          "answer": "nauczycielka",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "g2-4",
+          "text": "kucharz → ___",
+          "options": [
+            "kucharza",
+            "kucharka",
+            "kucharzka"
+          ],
+          "answer": "kucharka",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "g2-5",
+          "text": "programista → ___",
+          "options": [
+            "programistka",
+            "programistaka",
+            "programista"
+          ],
+          "answer": "programistka",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "g2-6",
+          "text": "grafik → ___",
+          "options": [
+            "grafika",
+            "grafikka",
+            "graficzka"
+          ],
+          "answer": "graficzka",
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "-k → -czka: grafik → graficzka."
+        },
+        {
+          "id": "g2-7",
+          "text": "Ukrainiec → ___",
+          "options": [
+            "Ukrainka",
+            "Ukrainiecka",
+            "Ukrainieczka"
+          ],
+          "answer": "Ukrainka",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "g2-8",
+          "text": "Polak → ___",
+          "options": [
+            "Polaka",
+            "Polaczka",
+            "Polka"
+          ],
+          "answer": "Polka",
+          "grammar_point": "rodzaj-rzeczownika"
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "3. Nowe zawody",
+      "instruction": "Reguła działa sama — także w nowych słowach. Wybierz formę dla kobiety.",
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "aktor (актор) → ___",
+          "options": [
+            "aktorka",
+            "aktora",
+            "aktorczka"
+          ],
+          "answer": "aktorka",
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "r → + ka."
+        },
+        {
+          "id": "g3-2",
+          "text": "kelner (офіціант) → ___",
+          "options": [
+            "kelnerka",
+            "kelnera",
+            "kelnerczka"
+          ],
+          "answer": "kelnerka",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "g3-3",
+          "text": "dziennikarz (журналіст) → ___",
+          "options": [
+            "dziennikarza",
+            "dziennikarzka",
+            "dziennikarka"
+          ],
+          "answer": "dziennikarka",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "g3-4",
+          "text": "fryzjer (перукар) → ___",
+          "options": [
+            "fryzjera",
+            "fryzjerstka",
+            "fryzjerka"
+          ],
+          "answer": "fryzjerka",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "g3-5",
+          "text": "pianista (піаніст) → ___",
+          "options": [
+            "pianistka",
+            "pianistczka",
+            "pianistaka"
+          ],
+          "answer": "pianistka",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "g3-6",
+          "text": "turysta (турист) → ___",
+          "options": [
+            "turystczka",
+            "turystka",
+            "turysta"
+          ],
+          "answer": "turystka",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "g3-7",
+          "text": "artysta (митець) → ___",
+          "options": [
+            "artystaka",
+            "artystyczka",
+            "artystka"
+          ],
+          "answer": "artystka",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "g3-8",
+          "text": "matematyk (математик) → ___",
+          "options": [
+            "matematyka",
+            "matematyczka",
+            "matematykka"
+          ],
+          "answer": "matematyczka",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "g3-9",
+          "text": "fizyk (фізик) → ___",
+          "options": [
+            "fizyka",
+            "fizyczka",
+            "fizykka"
+          ],
+          "answer": "fizyczka",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "g3-10",
+          "text": "Niemiec (німець) → ___",
+          "options": [
+            "Niemieczka",
+            "Niemiecka",
+            "Niemka"
+          ],
+          "answer": "Niemka",
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "Jak Ukrainiec → Ukrainka: -iec znika."
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "4. Jaka końcówka?",
+      "instruction": "Kim jest? Popatrz na koniec słowa i wybierz końcówkę.",
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "lekarz → jestem lekarz___",
+          "options": [
+            "-em",
+            "-ą",
+            "-iem"
+          ],
+          "answer": "-em",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Spółgłoska (nie k, g) → -em."
+        },
+        {
+          "id": "g4-2",
+          "text": "lekarka → jestem lekark___",
+          "options": [
+            "-em",
+            "-ą",
+            "-iem"
+          ],
+          "answer": "-ą",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "-a → -ą."
+        },
+        {
+          "id": "g4-3",
+          "text": "grafik → jestem grafik___",
+          "options": [
+            "-em",
+            "-ą",
+            "-iem"
+          ],
+          "answer": "-iem",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "k → -iem."
+        },
+        {
+          "id": "g4-4",
+          "text": "student → jestem student___",
+          "options": [
+            "-em",
+            "-ą",
+            "-iem"
+          ],
+          "answer": "-em",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g4-5",
+          "text": "programista → jestem programist___",
+          "options": [
+            "-em",
+            "-ą",
+            "-iem"
+          ],
+          "answer": "-ą",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "On, ale na -a → -ą."
+        },
+        {
+          "id": "g4-6",
+          "text": "nauczycielka → jestem nauczycielk___",
+          "options": [
+            "-em",
+            "-ą",
+            "-iem"
+          ],
+          "answer": "-ą",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g4-7",
+          "text": "Polak → jestem Polak___",
+          "options": [
+            "-em",
+            "-ą",
+            "-iem"
+          ],
+          "answer": "-iem",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g4-8",
+          "text": "kucharz → jestem kucharz___",
+          "options": [
+            "-em",
+            "-ą",
+            "-iem"
+          ],
+          "answer": "-em",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g4-9",
+          "text": "biolog → jestem biolog___",
+          "options": [
+            "-em",
+            "-ą",
+            "-iem"
+          ],
+          "answer": "-iem",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "g → -iem."
+        },
+        {
+          "id": "g4-10",
+          "text": "studentka → jestem studentk___",
+          "options": [
+            "-em",
+            "-ą",
+            "-iem"
+          ],
+          "answer": "-ą",
+          "grammar_point": "narzednik-zawod-z"
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "5. Kim jest?",
+      "instruction": "Wybierz formę po „jestem / jest”.",
+      "items": [
+        {
+          "id": "g5-1",
+          "text": "Olena jest ___.",
+          "options": [
+            "graficzkiem",
+            "graficzką",
+            "graficzka"
+          ],
+          "answer": "graficzką",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g5-2",
+          "text": "Kasia: „Mój tata jest ___.”",
+          "options": [
+            "nauczycielem",
+            "nauczyciel",
+            "nauczycielą"
+          ],
+          "answer": "nauczycielem",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g5-3",
+          "text": "Marek jest ___.",
+          "options": [
+            "kucharz",
+            "kucharzą",
+            "kucharzem"
+          ],
+          "answer": "kucharzem",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g5-4",
+          "text": "Kasia: „Moja mama jest ___.”",
+          "options": [
+            "lekarką",
+            "lekarkem",
+            "lekarka"
+          ],
+          "answer": "lekarką",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g5-5",
+          "text": "Taras jest ___.",
+          "options": [
+            "studentiem",
+            "student",
+            "studentem"
+          ],
+          "answer": "studentem",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g5-6",
+          "text": "Piotr jest ___.",
+          "options": [
+            "programista",
+            "programistą",
+            "programistem"
+          ],
+          "answer": "programistą",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "programista kończy się na -a → -ą."
+        },
+        {
+          "id": "g5-7",
+          "text": "Pan Adam jest ___.",
+          "options": [
+            "grafik",
+            "grafikem",
+            "grafikiem"
+          ],
+          "answer": "grafikiem",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g5-8",
+          "text": "Jestem ___. (Ukrainka)",
+          "options": [
+            "Ukrainką",
+            "Ukrainkiem",
+            "Ukrainka"
+          ],
+          "answer": "Ukrainką",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g5-9",
+          "text": "Taras jest ___. (Ukrainiec)",
+          "options": [
+            "Ukraińcem",
+            "Ukrainiecem",
+            "Ukrainiec"
+          ],
+          "answer": "Ukraińcem",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Ukrainiec → Ukraińcem: -ie- znika, ni → ń."
+        },
+        {
+          "id": "g5-10",
+          "text": "Pan Adam jest ___. (Polak)",
+          "options": [
+            "Polak",
+            "Polakiem",
+            "Polakem"
+          ],
+          "answer": "Polakiem",
+          "grammar_point": "narzednik-zawod-z"
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "6. Nowe zawody: kim jest?",
+      "instruction": "Reguła działa sama. Wybierz formę.",
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "Tomek jest ___. (kelner)",
+          "options": [
+            "kelnerem",
+            "kelnerą",
+            "kelneriem"
+          ],
+          "answer": "kelnerem",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g6-2",
+          "text": "Ania jest ___. (kelnerka)",
+          "options": [
+            "kelnerka",
+            "kelnerkiem",
+            "kelnerką"
+          ],
+          "answer": "kelnerką",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g6-3",
+          "text": "Mój brat jest ___. (informatyk)",
+          "options": [
+            "informatykiem",
+            "informatykem",
+            "informatyką"
+          ],
+          "answer": "informatykiem",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g6-4",
+          "text": "Zosia jest ___. (fryzjerka)",
+          "options": [
+            "fryzjerkiem",
+            "fryzjera",
+            "fryzjerką"
+          ],
+          "answer": "fryzjerką",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g6-5",
+          "text": "Pan Jan jest ___. (kierowca — водій)",
+          "options": [
+            "kierowcą",
+            "kierowcem",
+            "kierowca"
+          ],
+          "answer": "kierowcą",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Kierowca to on, ale kończy się na -a → -ą."
+        },
+        {
+          "id": "g6-6",
+          "text": "Ewa jest ___. (dentystka)",
+          "options": [
+            "dentystkiem",
+            "dentystką",
+            "dentystka"
+          ],
+          "answer": "dentystką",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g6-7",
+          "text": "Paweł jest ___. (aktor)",
+          "options": [
+            "aktorą",
+            "aktorem",
+            "aktoriem"
+          ],
+          "answer": "aktorem",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g6-8",
+          "text": "Mój tata jest ___. (mechanik — механік)",
+          "options": [
+            "mechanikem",
+            "mechaniką",
+            "mechanikiem"
+          ],
+          "answer": "mechanikiem",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g6-9",
+          "text": "Pan Leszek jest ___. (dentysta)",
+          "options": [
+            "dentystiem",
+            "dentystą",
+            "dentystem"
+          ],
+          "answer": "dentystą",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g6-10",
+          "text": "Marta jest ___. (psycholog)",
+          "options": [
+            "psychologą",
+            "psychologiem",
+            "psychologem"
+          ],
+          "answer": "psychologiem",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Kobieta też może powiedzieć: „Jestem psychologiem”."
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "7. Pułapki: jestem lekarzem, pracuję jako lekarz",
+      "instruction": "Wybierz poprawne zdanie.",
+      "items": [
+        {
+          "id": "g7-1",
+          "text": "Я лікар.",
+          "options": [
+            "Ja lekarz.",
+            "Jestem lekarzem.",
+            "Jestem lekarz."
+          ],
+          "answer": "Jestem lekarzem.",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Po „jestem” zawód ma końcówkę: lekarz → lekarzem."
+        },
+        {
+          "id": "g7-2",
+          "text": "Працюю лікарем.",
+          "options": [
+            "Pracuję jako lekarzem.",
+            "Pracuję jako lekarz.",
+            "Pracuję lekarz."
+          ],
+          "answer": "Pracuję jako lekarz.",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Po „jako” — forma ze słownika."
+        },
+        {
+          "id": "g7-3",
+          "text": "Це лікар.",
+          "options": [
+            "To jest lekarzem.",
+            "To lekarzem.",
+            "To jest lekarz."
+          ],
+          "answer": "To jest lekarz.",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Po „to jest” — forma ze słownika."
+        },
+        {
+          "id": "g7-4",
+          "text": "Вона вчителька.",
+          "options": [
+            "Ona jest nauczycielką.",
+            "Ona nauczycielką.",
+            "Ona jest nauczycielka."
+          ],
+          "answer": "Ona jest nauczycielką.",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g7-5",
+          "text": "Я графічна дизайнерка.",
+          "options": [
+            "Jestem graficzką.",
+            "Jestem graficzka.",
+            "Jestem grafiką."
+          ],
+          "answer": "Jestem graficzką.",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Grafika to «графіка», nie zawód."
+        },
+        {
+          "id": "g7-6",
+          "text": "Працюю програмісткою.",
+          "options": [
+            "Pracuję programistka.",
+            "Pracuję jako programistka.",
+            "Pracuję jako programistką."
+          ],
+          "answer": "Pracuję jako programistka.",
+          "grammar_point": "narzednik-zawod-z"
+        }
+      ]
+    },
+    {
+      "block_id": "g8",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "8. Rodzina Kasi: wpisz słowo",
+      "instruction": "Wpisz zawód z nawiasu w poprawnej formie (po „jest” albo po „jako”).",
+      "text": "Kasia jest {g8-1} (graficzka). Jej mama jest {g8-2} (lekarka) w Gdańsku, a tata jest {g8-3} (nauczyciel). Jej brat Piotr jest {g8-4} (programista) w Warszawie. Kasia mówi: „Mój dziadek jest {g8-5} (Polak), a babcia jest {g8-6} (Ukrainka)”. Piotr pracuje jako {g8-7} (programista) w dużej firmie.",
+      "items": [
+        {
+          "id": "g8-1",
+          "answer": "graficzką",
+          "accept": [],
+          "hint": "graficzka",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g8-2",
+          "answer": "lekarką",
+          "accept": [],
+          "hint": "lekarka",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g8-3",
+          "answer": "nauczycielem",
+          "accept": [],
+          "hint": "nauczyciel",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g8-4",
+          "answer": "programistą",
+          "accept": [],
+          "hint": "programista",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g8-5",
+          "answer": "Polakiem",
+          "accept": [],
+          "hint": "Polak",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g8-6",
+          "answer": "Ukrainką",
+          "accept": [],
+          "hint": "Ukrainka",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g8-7",
+          "answer": "programista",
+          "accept": [],
+          "hint": "programista",
+          "grammar_point": "narzednik-zawod-z"
+        }
+      ]
+    },
+    {
+      "block_id": "g9",
+      "part": 1,
+      "exercise_type": "sentence-building",
+      "title": "9. Przebuduj zdanie",
+      "instruction": "Napisz to samo inaczej: zacznij od „Jestem…” albo „Jest…”.",
+      "items": [
+        {
+          "id": "g9-1",
+          "prompt": "Pracuję jako lekarz.",
+          "answer": "Jestem lekarzem.",
+          "accept": [],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "jako lekarz → jestem lekarzem"
+        },
+        {
+          "id": "g9-2",
+          "prompt": "Pracuję jako nauczycielka.",
+          "answer": "Jestem nauczycielką.",
+          "accept": [],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": null
+        },
+        {
+          "id": "g9-3",
+          "prompt": "Marek pracuje jako kucharz.",
+          "answer": "Marek jest kucharzem.",
+          "accept": [],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": null
+        },
+        {
+          "id": "g9-4",
+          "prompt": "Piotr pracuje jako programista.",
+          "answer": "Piotr jest programistą.",
+          "accept": [],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": null
+        },
+        {
+          "id": "g9-5",
+          "prompt": "Olena to Ukrainka.",
+          "answer": "Olena jest Ukrainką.",
+          "accept": [],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "to + Ukrainka, jest + Ukrainką"
+        },
+        {
+          "id": "g9-6",
+          "prompt": "Pan Adam to grafik.",
+          "answer": "Pan Adam jest grafikiem.",
+          "accept": [],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": null
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Powtórka: on, ona i kim jesteś",
+      "instruction": "Wybierz poprawną odpowiedź — wszystko z lekcji.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "nauczyciel → ona: ___",
+          "options": [
+            "nauczycielka",
+            "nauczyciela",
+            "nauczycielą"
+          ],
+          "answer": "nauczycielka",
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "Porcja 1, grupa 1️⃣: + ka."
+        },
+        {
+          "id": "gz-2",
+          "text": "grafik → ona: ___",
+          "options": [
+            "grafika",
+            "graficzka",
+            "grafikka"
+          ],
+          "answer": "graficzka",
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "Porcja 1, grupa 3️⃣: -k → -czka."
+        },
+        {
+          "id": "gz-3",
+          "text": "dentysta → ona: ___",
+          "options": [
+            "dentystka",
+            "dentystczka",
+            "dentysta"
+          ],
+          "answer": "dentystka",
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "Porcja 1, grupa 2️⃣."
+        },
+        {
+          "id": "gz-4",
+          "text": "Jestem ___. (student)",
+          "options": [
+            "studentiem",
+            "studentem",
+            "student"
+          ],
+          "answer": "studentem",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Porcja 2: -em."
+        },
+        {
+          "id": "gz-5",
+          "text": "Jestem ___. (Polak)",
+          "options": [
+            "Polaką",
+            "Polakiem",
+            "Polakem"
+          ],
+          "answer": "Polakiem",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Porcja 2: k → -iem."
+        },
+        {
+          "id": "gz-6",
+          "text": "Kasia jest ___.",
+          "options": [
+            "graficzka",
+            "graficzkiem",
+            "graficzką"
+          ],
+          "answer": "graficzką",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Porcja 2: -a → -ą."
+        },
+        {
+          "id": "gz-7",
+          "text": "Pracuję jako ___.",
+          "options": [
+            "lekarz",
+            "lekarzem",
+            "lekarzą"
+          ],
+          "answer": "lekarz",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Po „jako” — forma ze słownika."
+        },
+        {
+          "id": "gz-8",
+          "text": "— ___ jesteś z zawodu? — Lekarką.",
+          "options": [
+            "Kto",
+            "Co",
+            "Kim"
+          ],
+          "answer": "Kim",
+          "grammar_point": "pytajniki",
+          "explanation": "Kim? — jak lekarzem, lekarką."
+        },
+        {
+          "id": "gz-9",
+          "text": "— ___ to jest? — To Marek, mój sąsiad.",
+          "options": [
+            "Kto",
+            "Kim",
+            "Co"
+          ],
+          "answer": "Kto",
+          "grammar_point": "pytajniki"
+        },
+        {
+          "id": "gz-10",
+          "text": "— ___ pracujesz? — W biurze, w centrum.",
+          "options": [
+            "Kim",
+            "Gdzie",
+            "Skąd"
+          ],
+          "answer": "Gdzie",
+          "grammar_point": "pytajniki"
+        },
+        {
+          "id": "gz-11",
+          "text": "Mama i tata ___ w Gdańsku.",
+          "options": [
+            "jesteś",
+            "są",
+            "jest"
+          ],
+          "answer": "są",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "gz-12",
+          "text": "Ty ___ studentką?",
+          "options": [
+            "jesteś",
+            "jest",
+            "jestem"
+          ],
+          "answer": "jesteś",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "gz-13",
+          "text": "Pan Adam ___ szefem.",
+          "options": [
+            "jestem",
+            "są",
+            "jest"
+          ],
+          "answer": "jest",
+          "grammar_point": "byc"
+        }
+      ]
+    }
+  ]
+}
