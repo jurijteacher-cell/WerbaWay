@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { RealtimeChannel } from '@supabase/supabase-js';
 import { createClient } from '@/lib/supabase/client';
+import { queueFor, sendWithTimeout } from '@/lib/realtime-send';
 import { CLASS_EVENT, ChunkAssembler, toChunks, type Chunk, type ClassMsg, type Presence } from '@/lib/live/protocol';
 
 export type LinkState = 'connecting' | 'online' | 'offline';
@@ -33,10 +34,31 @@ export function useLiveChannel(opts: Opts) {
   /** коли прийшов останній шматок БАГАТОШМАТКОВОГО повідомлення (знімка) — викладач не просить
    *  новий знімок, поки йде старий. Дрібні повідомлення (якір прокрутки) сюди не рахуються. */
   const lastRx = useRef(0);
-  // канал закрився (сервер викинув: протух токен, мережа) — сам supabase-js його не відновлює,
-  // тож створюємо заново: gen++ перезапускає ефект; пауза росте 2 → 4 → … → 30 с
+  // канал закрився (сервер викинув: протух токен, мережа) — сам supabase-js його не завжди відновлює,
+  // тож створюємо заново: gen++ перезапускає ефект; пауза росте 2 → 4 → … → 30 с.
+  // Якщо supabase-js встиг перепідключитись сам (SUBSCRIBED) — перезапуск скасовуємо.
   const [gen, setGen] = useState(0);
   const failsRef = useRef(0);
+  /** скільки разів канал (пере)підписався — іде в присутність (`cn`): друга сторона бачить, що був обрив */
+  const connRef = useRef(0);
+  const linkRef = useRef<LinkState>('connecting');
+  linkRef.current = link;
+  const withConn = (p: Presence): Presence => ({ ...p, cn: connRef.current });
+
+  // інтернет повернувся / вкладку знову відкрили, а каналу немає — не чекаємо паузи, пробуємо одразу
+  useEffect(() => {
+    const kick = () => {
+      if (document.visibilityState === 'hidden' || linkRef.current !== 'offline') return;
+      failsRef.current = 0;
+      setGen((g) => g + 1);
+    };
+    window.addEventListener('online', kick);
+    document.addEventListener('visibilitychange', kick);
+    return () => {
+      window.removeEventListener('online', kick);
+      document.removeEventListener('visibilitychange', kick);
+    };
+  }, []);
 
   useEffect(() => {
     let alive = true;
@@ -70,22 +92,31 @@ export function useLiveChannel(opts: Opts) {
       ch.subscribe(async (status) => {
         if (!alive) return;
         if (status === 'SUBSCRIBED') {
+          if (retry) clearTimeout(retry);
+          retry = null;
           failsRef.current = 0;
+          connRef.current += 1;
           readyRef.current = true;
           setLink('online');
-          await ch?.track(optsRef.current.presence());
+          await ch?.track(withConn(optsRef.current.presence()));
           optsRef.current.onSubscribed?.();
         } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT' || status === 'CLOSED') {
           readyRef.current = false;
           setLink('offline');
-          if ((status === 'CLOSED' || status === 'CHANNEL_ERROR') && !retry) {
+          // TIMED_OUT теж: join без мережі вичерпав час — раніше тут чекали вічно
+          if (!retry) {
             const wait = Math.min(30_000, 2_000 * 2 ** failsRef.current++);
             retry = setTimeout(() => alive && setGen((g) => g + 1), wait);
           }
         }
       });
       chRef.current = ch;
-    })();
+    })().catch(() => {
+      // getSession / канал упали (мережі немає) — спробуємо ще раз за паузою
+      if (!alive || retry) return;
+      setLink('offline');
+      retry = setTimeout(() => alive && setGen((g) => g + 1), Math.min(30_000, 2_000 * 2 ** failsRef.current++));
+    });
 
     return () => {
       alive = false;
@@ -101,25 +132,30 @@ export function useLiveChannel(opts: Opts) {
   // а загублений шматок означав, що весь пакет змін до викладача не доїде.
   // Результат — чи дійшло САМЕ це повідомлення: шматок не прийнято → решту не шлемо (без нього
   // вони марні), а викладач побачить розрив у номерах пакетів і попросить свіжий знімок.
-  const queue = useRef<Promise<unknown>>(Promise.resolve());
+  //
+  // Черга — своя для кожного каналу, і кожен шматок чекаємо не довше 12 с (sendWithTimeout): після
+  // обриву зв'язку один «завислий» шматок зупиняв її назавжди, і викладач не бачив нічого до
+  // оновлення сторінки учня (Юра, 18.12).
+  const queue = useRef<{ ch: RealtimeChannel | null; p: Promise<unknown> }>({ ch: null, p: Promise.resolve() });
   const send = (m: ClassMsg): Promise<boolean> => {
     const ch = chRef.current;
     if (!ch || !readyRef.current) return Promise.resolve(false);
     const chunks = toChunks(m);
-    const done = queue.current.then(async () => {
+    const prev = queueFor(queue.current, ch);
+    const done = prev.then(async () => {
       for (const c of chunks) {
         if (!readyRef.current || chRef.current !== ch) return false;
-        const r = await ch.send({ type: 'broadcast', event: CLASS_EVENT, payload: c });
+        const r = await sendWithTimeout(ch, { type: 'broadcast', event: CLASS_EVENT, payload: c });
         if (r !== 'ok') return false;
       }
       return true;
     }).catch(() => false);
-    queue.current = done;
+    queue.current = { ch, p: done };
     return done;
   };
 
   const track = (p: Presence) => {
-    if (chRef.current && readyRef.current) void chRef.current.track(p);
+    if (chRef.current && readyRef.current) void chRef.current.track(withConn(p));
   };
 
   return { link, send, track, supabase, lastRx };

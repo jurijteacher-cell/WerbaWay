@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { RealtimeChannel } from '@supabase/supabase-js';
 import { createClient } from '@/lib/supabase/client';
+import { queueFor, sendWithTimeout } from '@/lib/realtime-send';
 import { BOARD_EVENT, boardTopic, type BoardMsg, type BoardPresence } from '@/lib/board/types';
 
 /**
@@ -80,14 +81,15 @@ export function useBoardChannel({
     };
   }, [enabled, supabase, gen]);
 
-  const queue = useRef<Promise<unknown>>(Promise.resolve());
+  // черга своя для кожного каналу, і відправка завжди закінчується (див. lib/realtime-send.ts)
+  const queue = useRef<{ ch: RealtimeChannel | null; p: Promise<unknown> }>({ ch: null, p: Promise.resolve() });
   const send = useCallback((m: BoardMsg): Promise<boolean> => {
     const ch = chRef.current;
     if (!ch || !readyRef.current) return Promise.resolve(false);
-    const done = queue.current
-      .then(async () => (readyRef.current && chRef.current === ch ? (await ch.send({ type: 'broadcast', event: BOARD_EVENT, payload: m })) === 'ok' : false))
+    const done = queueFor(queue.current, ch)
+      .then(async () => (readyRef.current && chRef.current === ch ? (await sendWithTimeout(ch, { type: 'broadcast', event: BOARD_EVENT, payload: m })) === 'ok' : false))
       .catch(() => false);
-    queue.current = done;
+    queue.current = { ch, p: done };
     return done;
   }, []);
 
