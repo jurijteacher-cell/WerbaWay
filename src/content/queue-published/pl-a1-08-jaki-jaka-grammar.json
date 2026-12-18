@@ -1,0 +1,1152 @@
+{
+  "lesson_id": "pl-a1-08-jaki-jaka",
+  "exercise_type": "fill-in-blank",
+  "title": "Jaki? Jaka? Jakie? — tekst i gramatyka",
+  "instruction": "Zadania do tekstu, dwie porcje gramatyki i powtórka.",
+  "estimated_minutes": 30,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "Tekst 1. Ułóż w kolejności",
+      "instruction": "Co jest w e-mailu najpierw, a co potem? Klikaj zdania po kolei.",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Mieszkanie Oleny jest małe, ale ładne i jasne.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Kasia jest wysoka, miła i zabawna.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Pan Adam jest młody, spokojny i sympatyczny.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "Pies Marka jest duży, ale grzeczny.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "Kot pani Ewy jest stary i leniwy.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Tekst 2. Prawda czy fałsz?",
+      "instruction": "Przeczytaj e-mail i rozmowy. Wybierz: prawda czy fałsz.",
+      "items": [
+        {
+          "id": "t2-1",
+          "text": "Mieszkanie Oleny jest duże.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "fałsz",
+          "grammar_point": "czytanie",
+          "explanation": "„Moje mieszkanie jest małe, ale ładne.”"
+        },
+        {
+          "id": "t2-2",
+          "text": "Kasia jest wysoka.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "prawda",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-3",
+          "text": "Pan Adam jest stary.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "fałsz",
+          "grammar_point": "czytanie",
+          "explanation": "Pan Adam jest młody."
+        },
+        {
+          "id": "t2-4",
+          "text": "Marek jest kucharzem.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "prawda",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-5",
+          "text": "Pani Ewa jest energiczna.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "prawda",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-6",
+          "text": "Kot pani Ewy jest młody.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "fałsz",
+          "grammar_point": "czytanie",
+          "explanation": "„Jej kot jest stary i leniwy.”"
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "1. Jaki, jaka czy jakie?",
+      "instruction": "Popatrz na koniec słowa. Wybierz pytanie.",
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "___ jest twój dom?",
+          "options": [
+            "jaki",
+            "jaka",
+            "jakie"
+          ],
+          "answer": "jaki",
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "dom — spółgłoska → on → jaki."
+        },
+        {
+          "id": "g1-2",
+          "text": "___ jest kawa?",
+          "options": [
+            "jaki",
+            "jaka",
+            "jakie"
+          ],
+          "answer": "jaka",
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "kawa — -a → ona → jaka."
+        },
+        {
+          "id": "g1-3",
+          "text": "___ jest mieszkanie?",
+          "options": [
+            "jaki",
+            "jaka",
+            "jakie"
+          ],
+          "answer": "jakie",
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "mieszkanie — -e → ono → jakie."
+        },
+        {
+          "id": "g1-4",
+          "text": "___ jest twój sąsiad?",
+          "options": [
+            "jaki",
+            "jaka",
+            "jakie"
+          ],
+          "answer": "jaki",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "g1-5",
+          "text": "___ jest twoja koleżanka?",
+          "options": [
+            "jaki",
+            "jaka",
+            "jakie"
+          ],
+          "answer": "jaka",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "g1-6",
+          "text": "___ jest biuro?",
+          "options": [
+            "jaki",
+            "jaka",
+            "jakie"
+          ],
+          "answer": "jakie",
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "biuro — -o → ono."
+        },
+        {
+          "id": "g1-7",
+          "text": "___ jest Kraków?",
+          "options": [
+            "jaki",
+            "jaka",
+            "jakie"
+          ],
+          "answer": "jaki",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "g1-8",
+          "text": "___ jest twój kot?",
+          "options": [
+            "jaki",
+            "jaka",
+            "jakie"
+          ],
+          "answer": "jaki",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "g1-9",
+          "text": "___ jest twoja szefowa?",
+          "options": [
+            "jaki",
+            "jaka",
+            "jakie"
+          ],
+          "answer": "jaka",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "g1-10",
+          "text": "___ jest twój tata?",
+          "options": [
+            "jaki",
+            "jaka",
+            "jakie"
+          ],
+          "answer": "jaki",
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "tata kończy się na -a, ale to mężczyzna → jaki."
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "2. Jaka forma?",
+      "instruction": "Wybierz przymiotnik w poprawnej formie.",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "Kasia jest ___.",
+          "options": [
+            "miły",
+            "miłe",
+            "miła"
+          ],
+          "answer": "miła",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g2-2",
+          "text": "Pan Adam jest ___.",
+          "options": [
+            "młoda",
+            "młode",
+            "młody"
+          ],
+          "answer": "młody",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g2-3",
+          "text": "Mieszkanie jest ___.",
+          "options": [
+            "mały",
+            "małe",
+            "mała"
+          ],
+          "answer": "małe",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g2-4",
+          "text": "Pies jest ___.",
+          "options": [
+            "duży",
+            "duże",
+            "duża"
+          ],
+          "answer": "duży",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g2-5",
+          "text": "Pani Ewa jest ___.",
+          "options": [
+            "spokojna",
+            "spokojny",
+            "spokojne"
+          ],
+          "answer": "spokojna",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g2-6",
+          "text": "Marek jest ___.",
+          "options": [
+            "wysokie",
+            "wysoka",
+            "wysoki"
+          ],
+          "answer": "wysoki",
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "Po k: -i: wysoki."
+        },
+        {
+          "id": "g2-7",
+          "text": "Biuro jest ___.",
+          "options": [
+            "nowy",
+            "nowe",
+            "nowa"
+          ],
+          "answer": "nowe",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g2-8",
+          "text": "Koleżanka jest ___.",
+          "options": [
+            "niski",
+            "niska",
+            "niskie"
+          ],
+          "answer": "niska",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g2-9",
+          "text": "Kot jest ___.",
+          "options": [
+            "stara",
+            "stare",
+            "stary"
+          ],
+          "answer": "stary",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g2-10",
+          "text": "Okno jest ___.",
+          "options": [
+            "wysoka",
+            "wysokie",
+            "wysoki"
+          ],
+          "answer": "wysokie",
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "Po k: -ie: wysokie."
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "3. Nowe przymiotniki",
+      "instruction": "Nowe słowa, ta sama zasada. Wybierz formę.",
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "zimny (холодний): Kawa jest ___.",
+          "options": [
+            "zimny",
+            "zimne",
+            "zimna"
+          ],
+          "answer": "zimna",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g3-2",
+          "text": "ciepły (теплий): Mieszkanie jest ___.",
+          "options": [
+            "ciepły",
+            "ciepła",
+            "ciepłe"
+          ],
+          "answer": "ciepłe",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g3-3",
+          "text": "głośny (гучний): Sąsiad jest ___.",
+          "options": [
+            "głośne",
+            "głośny",
+            "głośna"
+          ],
+          "answer": "głośny",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g3-4",
+          "text": "cichy (тихий): Ulica jest ___.",
+          "options": [
+            "ciche",
+            "cicha",
+            "cichy"
+          ],
+          "answer": "cicha",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g3-5",
+          "text": "długi (довгий): Tydzień jest ___.",
+          "options": [
+            "długi",
+            "długie",
+            "długa"
+          ],
+          "answer": "długi",
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "Po g: -i: długi."
+        },
+        {
+          "id": "g3-6",
+          "text": "krótki (короткий): Film jest ___.",
+          "options": [
+            "krótka",
+            "krótkie",
+            "krótki"
+          ],
+          "answer": "krótki",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g3-7",
+          "text": "czysty (чистий): Biuro jest ___.",
+          "options": [
+            "czyste",
+            "czysty",
+            "czysta"
+          ],
+          "answer": "czyste",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g3-8",
+          "text": "drogi (дорогий): Telefon jest ___.",
+          "options": [
+            "drogi",
+            "droga",
+            "drogie"
+          ],
+          "answer": "drogi",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g3-9",
+          "text": "wolny (вільний): Pokój jest ___.",
+          "options": [
+            "wolne",
+            "wolny",
+            "wolna"
+          ],
+          "answer": "wolny",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g3-10",
+          "text": "smaczny (смачний): Kawa jest ___.",
+          "options": [
+            "smaczne",
+            "smaczna",
+            "smaczny"
+          ],
+          "answer": "smaczna",
+          "grammar_point": "przymiotnik-mianownik"
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "4. Olena o sobie: wpisz formę",
+      "instruction": "Wpisz przymiotnik z nawiasu w poprawnej formie.",
+      "text": "Mój pokój jest {g4-1} (mały), ale kuchnia jest {g4-2} (duży). Moje okno jest {g4-3} (wysoki). Ulica Krakowska jest {g4-4} (cichy). Mój sąsiad Marek jest {g4-5} (zabawny), a jego pies jest {g4-6} (spokojny).",
+      "items": [
+        {
+          "id": "g4-1",
+          "answer": "mały",
+          "accept": [],
+          "hint": "mały",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g4-2",
+          "answer": "duża",
+          "accept": [],
+          "hint": "duży",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g4-3",
+          "answer": "wysokie",
+          "accept": [],
+          "hint": "wysoki",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g4-4",
+          "answer": "cicha",
+          "accept": [],
+          "hint": "cichy",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g4-5",
+          "answer": "zabawny",
+          "accept": [],
+          "hint": "zabawny",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g4-6",
+          "answer": "spokojny",
+          "accept": [],
+          "hint": "spokojny",
+          "grammar_point": "przymiotnik-mianownik"
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "5. Mój, moja czy moje?",
+      "instruction": "Wybierz poprawną formę.",
+      "items": [
+        {
+          "id": "g5-1",
+          "text": "___ sąsiad",
+          "options": [
+            "mój",
+            "moja",
+            "moje"
+          ],
+          "answer": "mój",
+          "grammar_point": "zaimek-dzierzawczy",
+          "explanation": "sąsiad — on → mój."
+        },
+        {
+          "id": "g5-2",
+          "text": "___ koleżanka",
+          "options": [
+            "mój",
+            "moja",
+            "moje"
+          ],
+          "answer": "moja",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "g5-3",
+          "text": "___ mieszkanie",
+          "options": [
+            "mój",
+            "moja",
+            "moje"
+          ],
+          "answer": "moje",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "g5-4",
+          "text": "___ szef",
+          "options": [
+            "mój",
+            "moja",
+            "moje"
+          ],
+          "answer": "mój",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "g5-5",
+          "text": "___ biuro",
+          "options": [
+            "mój",
+            "moja",
+            "moje"
+          ],
+          "answer": "moje",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "g5-6",
+          "text": "___ mama",
+          "options": [
+            "mój",
+            "moja",
+            "moje"
+          ],
+          "answer": "moja",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "g5-7",
+          "text": "___ tata",
+          "options": [
+            "mój",
+            "moja",
+            "moje"
+          ],
+          "answer": "mój",
+          "grammar_point": "zaimek-dzierzawczy",
+          "explanation": "tata — mężczyzna → mój."
+        },
+        {
+          "id": "g5-8",
+          "text": "___ kawa",
+          "options": [
+            "mój",
+            "moja",
+            "moje"
+          ],
+          "answer": "moja",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "g5-9",
+          "text": "___ miasto",
+          "options": [
+            "mój",
+            "moja",
+            "moje"
+          ],
+          "answer": "moje",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "g5-10",
+          "text": "___ kot",
+          "options": [
+            "mój",
+            "moja",
+            "moje"
+          ],
+          "answer": "mój",
+          "grammar_point": "zaimek-dzierzawczy"
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "6. Twój, twoja czy twoje?",
+      "instruction": "Wybierz formę. Uwaga na przymiotnik!",
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "Jaki jest ___ nowy szef?",
+          "options": [
+            "twoja",
+            "twój",
+            "twoje"
+          ],
+          "answer": "twój",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "g6-2",
+          "text": "Jaka jest ___ koleżanka?",
+          "options": [
+            "twój",
+            "twoja",
+            "twoje"
+          ],
+          "answer": "twoja",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "g6-3",
+          "text": "Jakie jest ___ mieszkanie?",
+          "options": [
+            "twoje",
+            "twoja",
+            "twój"
+          ],
+          "answer": "twoje",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "g6-4",
+          "text": "___ biuro jest duże?",
+          "options": [
+            "Twoja",
+            "Twoje",
+            "Twój"
+          ],
+          "answer": "Twoje",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "g6-5",
+          "text": "___ mama jest miła.",
+          "options": [
+            "Twój",
+            "Twoje",
+            "Twoja"
+          ],
+          "answer": "Twoja",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "g6-6",
+          "text": "To jest mój pokój. Jest ___.",
+          "options": [
+            "mały",
+            "mała",
+            "małe"
+          ],
+          "answer": "mały",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g6-7",
+          "text": "To moja ulica. Jest ___.",
+          "options": [
+            "ciche",
+            "cichy",
+            "cicha"
+          ],
+          "answer": "cicha",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g6-8",
+          "text": "To moje miasto. Jest ___.",
+          "options": [
+            "piękna",
+            "piękny",
+            "piękne"
+          ],
+          "answer": "piękne",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g6-9",
+          "text": "Twój tata jest ___?",
+          "options": [
+            "wysoki",
+            "wysoka",
+            "wysokie"
+          ],
+          "answer": "wysoki",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g6-10",
+          "text": "Twoja kawa jest ___.",
+          "options": [
+            "zimny",
+            "zimna",
+            "zimne"
+          ],
+          "answer": "zimna",
+          "grammar_point": "przymiotnik-mianownik"
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "7. Jego czy jej?",
+      "instruction": "Kto ma? On — jego, ona — jej.",
+      "items": [
+        {
+          "id": "g7-1",
+          "text": "To jest Marek, a to ___ pies.",
+          "options": [
+            "jego",
+            "jej"
+          ],
+          "answer": "jego",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "g7-2",
+          "text": "To jest pani Ewa, a to ___ kot.",
+          "options": [
+            "jego",
+            "jej"
+          ],
+          "answer": "jej",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "g7-3",
+          "text": "Olena ma mieszkanie. To ___ mieszkanie.",
+          "options": [
+            "jego",
+            "jej"
+          ],
+          "answer": "jej",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "g7-4",
+          "text": "Pan Adam ma biuro. To ___ biuro.",
+          "options": [
+            "jego",
+            "jej"
+          ],
+          "answer": "jego",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "g7-5",
+          "text": "To jest Kasia. ___ mama jest lekarką.",
+          "options": [
+            "Jego",
+            "Jej"
+          ],
+          "answer": "Jej",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g7-6",
+          "text": "To jest Taras. ___ kolega jest miły.",
+          "options": [
+            "Jego",
+            "Jej"
+          ],
+          "answer": "Jego",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "g7-7",
+          "text": "To jest Olena. ___ szef jest młody.",
+          "options": [
+            "Jego",
+            "Jej"
+          ],
+          "answer": "Jej",
+          "grammar_point": "zaimek-dzierzawczy",
+          "explanation": "Czyj szef? Oleny — ona → jej."
+        },
+        {
+          "id": "g7-8",
+          "text": "To jest Marek. ___ sąsiadka to Olena.",
+          "options": [
+            "Jego",
+            "Jej"
+          ],
+          "answer": "Jego",
+          "grammar_point": "zaimek-dzierzawczy",
+          "explanation": "Czyja sąsiadka? Marka — on → jego."
+        }
+      ]
+    },
+    {
+      "block_id": "g8",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "8. Pułapki",
+      "instruction": "Wybierz poprawną formę.",
+      "items": [
+        {
+          "id": "g8-1",
+          "text": "___ sąsiad jest miły.",
+          "options": [
+            "Mój",
+            "Moja"
+          ],
+          "answer": "Mój",
+          "grammar_point": "zaimek-dzierzawczy",
+          "explanation": "sąsiad — on: mój sąsiad (moja sąsiadka)."
+        },
+        {
+          "id": "g8-2",
+          "text": "Mój tata jest ___.",
+          "options": [
+            "wysoka",
+            "wysoki"
+          ],
+          "answer": "wysoki",
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "tata — mężczyzna: wysoki."
+        },
+        {
+          "id": "g8-3",
+          "text": "Kasia jest ___ (гарна).",
+          "options": [
+            "miła",
+            "ładna"
+          ],
+          "answer": "ładna",
+          "grammar_point": "slownictwo",
+          "explanation": "ładna = гарна; miła = приємна, привітна."
+        },
+        {
+          "id": "g8-4",
+          "text": "Pani Ewa jest ___ (привітна).",
+          "options": [
+            "miła",
+            "ładna"
+          ],
+          "answer": "miła",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g8-5",
+          "text": "Moje mieszkanie jest ___.",
+          "options": [
+            "małe",
+            "mały"
+          ],
+          "answer": "małe",
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "mieszkanie — ono → małe."
+        },
+        {
+          "id": "g8-6",
+          "text": "Marek jest ___.",
+          "options": [
+            "wysoky",
+            "wysoki"
+          ],
+          "answer": "wysoki",
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "Po k zawsze -i: wysoki."
+        }
+      ]
+    },
+    {
+      "block_id": "g9",
+      "part": 1,
+      "exercise_type": "sentence-building",
+      "title": "9. Przebuduj zdanie",
+      "instruction": "Zmień osobę w nawiasie. Napisz całe zdanie.",
+      "items": [
+        {
+          "id": "g9-1",
+          "prompt": "Mój sąsiad jest miły. (sąsiadka)",
+          "answer": "Moja sąsiadka jest miła.",
+          "accept": [
+            "Miła jest moja sąsiadka."
+          ],
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g9-2",
+          "prompt": "Mój kolega jest wysoki. (koleżanka)",
+          "answer": "Moja koleżanka jest wysoka.",
+          "accept": [
+            "Wysoka jest moja koleżanka."
+          ],
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g9-3",
+          "prompt": "Moje biuro jest małe. (pokój)",
+          "answer": "Mój pokój jest mały.",
+          "accept": [
+            "Mały jest mój pokój."
+          ],
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g9-4",
+          "prompt": "Twoja kawa jest zimna. (mleko)",
+          "answer": "Twoje mleko jest zimne.",
+          "accept": [
+            "Zimne jest twoje mleko."
+          ],
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g9-5",
+          "prompt": "Mój szef jest spokojny. (szefowa)",
+          "answer": "Moja szefowa jest spokojna.",
+          "accept": [
+            "Spokojna jest moja szefowa."
+          ],
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "g9-6",
+          "prompt": "Moja mama jest niska. (tata)",
+          "answer": "Mój tata jest niski.",
+          "accept": [
+            "Niski jest mój tata."
+          ],
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "tata — on: mój, niski."
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Powtórka: ludzie wokół mnie",
+      "instruction": "Powtórka: przymiotniki, mój / moja, zawody i czasowniki.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Kasia jest ___.",
+          "options": [
+            "zabawne",
+            "zabawny",
+            "zabawna"
+          ],
+          "answer": "zabawna",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "gz-2",
+          "text": "___ mieszkanie jest jasne.",
+          "options": [
+            "Moje",
+            "Moja",
+            "Mój"
+          ],
+          "answer": "Moje",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "gz-3",
+          "text": "Jaki jest ___ szef?",
+          "options": [
+            "twoje",
+            "twój",
+            "twoja"
+          ],
+          "answer": "twój",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "gz-4",
+          "text": "Pies Marka jest ___.",
+          "options": [
+            "duża",
+            "duże",
+            "duży"
+          ],
+          "answer": "duży",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "gz-5",
+          "text": "___ jest twoja mama?",
+          "options": [
+            "Jakie",
+            "Jaki",
+            "Jaka"
+          ],
+          "answer": "Jaka",
+          "grammar_point": "rodzaj-rzeczownika"
+        },
+        {
+          "id": "gz-6",
+          "text": "To jest Marek, a to ___ pies.",
+          "options": [
+            "jej",
+            "jego"
+          ],
+          "answer": "jego",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "gz-7",
+          "text": "Okno jest ___.",
+          "options": [
+            "wysoki",
+            "wysoka",
+            "wysokie"
+          ],
+          "answer": "wysokie",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "gz-8",
+          "text": "Kasia ___ dobry humor.",
+          "options": [
+            "masz",
+            "ma",
+            "mam"
+          ],
+          "answer": "ma",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "gz-9",
+          "text": "Wieczorem ___ filmy. (ja, oglądać)",
+          "options": [
+            "oglądam",
+            "ogląda",
+            "oglądają"
+          ],
+          "answer": "oglądam",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "gz-10",
+          "text": "Marek jest ___.",
+          "options": [
+            "kucharzem",
+            "kucharza",
+            "kucharz"
+          ],
+          "answer": "kucharzem",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "gz-11",
+          "text": "Pan Adam jest ___.",
+          "options": [
+            "grafik",
+            "grafikem",
+            "grafikiem"
+          ],
+          "answer": "grafikiem",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "gz-12",
+          "text": "Ty ___ miła.",
+          "options": [
+            "jestem",
+            "jesteś",
+            "jest"
+          ],
+          "answer": "jesteś",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "gz-13",
+          "text": "Oni ___ z Ukrainy.",
+          "options": [
+            "są",
+            "jesteś",
+            "jest"
+          ],
+          "answer": "są",
+          "grammar_point": "byc"
+        }
+      ]
+    }
+  ]
+}

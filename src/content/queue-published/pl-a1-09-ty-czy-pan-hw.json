@@ -1,0 +1,355 @@
+{
+  "lesson_id": "pl-a1-09-ty-czy-pan",
+  "exercise_type": "fill-in-blank",
+  "title": "Praca domowa: ty czy Pan?",
+  "instruction": "Pięć krótkich bloków: zwroty do ludzi i formy Pan / Pani.",
+  "instruction_uk": "П'ять коротких блоків на 5–7 хвилин: звертання й форми Pan / Pani.",
+  "estimated_minutes": 7,
+  "blocks": [
+    {
+      "block_id": "h1",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "1. Jak się zwracasz?",
+      "instruction": "Wybierz formę imienia.",
+      "items": [
+        {
+          "id": "h1-1",
+          "text": "Cześć, ___! (Kasia)",
+          "options": [
+            "Kasia",
+            "Kasiu"
+          ],
+          "answer": "Kasiu",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "h1-2",
+          "text": "Dzień dobry, Pani ___! (Ewa)",
+          "options": [
+            "Ewo",
+            "Ewa"
+          ],
+          "answer": "Ewo",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "h1-3",
+          "text": "Hej, ___! (Marek)",
+          "options": [
+            "Marek",
+            "Marku"
+          ],
+          "answer": "Marku",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "h1-4",
+          "text": "Dzień dobry, Panie ___! (Adam)",
+          "options": [
+            "Adamie",
+            "Adam"
+          ],
+          "answer": "Adamie",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "h1-5",
+          "text": "Dziękuję, ___! (mama)",
+          "options": [
+            "mama",
+            "mamo"
+          ],
+          "answer": "mamo",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "h1-6",
+          "text": "Cześć, ___! (Zosia)",
+          "options": [
+            "Zosio",
+            "Zosiu"
+          ],
+          "answer": "Zosiu",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "h1-7",
+          "text": "Pani ___, mam pytanie. (Marta)",
+          "options": [
+            "Marto",
+            "Martu"
+          ],
+          "answer": "Marto",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "h1-8",
+          "text": "Cześć, ___! (Bartek)",
+          "options": [
+            "Bartku",
+            "Bartek"
+          ],
+          "answer": "Bartku",
+          "grammar_point": "wolacz"
+        }
+      ]
+    },
+    {
+      "block_id": "h2",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "2. E-mail do pani Ewy: wpisz słowo",
+      "instruction": "Wpisz słowo z nawiasu w poprawnej formie.",
+      "text": "Dzień dobry, Pani {h2-1} (Ewa)! Mam pytanie. Czy {h2-2} (mieć) Pani drugi klucz? Mój brat {h2-3} (być) w Krakowie w {h2-4} (sobota). Czy mogę dostać klucz jutro? Bardzo dziękuję! {h2-5} (pozdrawiać) serdecznie, Olena",
+      "items": [
+        {
+          "id": "h2-1",
+          "answer": "Ewo",
+          "accept": [],
+          "hint": "Ewa",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "h2-2",
+          "answer": "ma",
+          "accept": [],
+          "hint": "mieć",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "h2-3",
+          "answer": "jest",
+          "accept": [],
+          "hint": "być",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "h2-4",
+          "answer": "sobotę",
+          "accept": [],
+          "hint": "sobota",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h2-5",
+          "answer": "Pozdrawiam",
+          "accept": [
+            "pozdrawiam"
+          ],
+          "hint": "pozdrawiać",
+          "grammar_point": "koniugacja-am-asz"
+        }
+      ]
+    },
+    {
+      "block_id": "h3",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "3. Ty czy Pan / Pani?",
+      "instruction": "Wybierz formę.",
+      "items": [
+        {
+          "id": "h3-1",
+          "text": "Kasiu, ___ chwilę?",
+          "options": [
+            "masz",
+            "ma"
+          ],
+          "answer": "masz",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h3-2",
+          "text": "Pani Ewo, czy ___ Pani chwilę?",
+          "options": [
+            "masz",
+            "ma"
+          ],
+          "answer": "ma",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "h3-3",
+          "text": "Panie Adamie, czy Pan ___ jutro?",
+          "options": [
+            "pracuje",
+            "pracujesz"
+          ],
+          "answer": "pracuje",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "h3-4",
+          "text": "Marku, ___ w Krakowie?",
+          "options": [
+            "mieszka",
+            "mieszkasz"
+          ],
+          "answer": "mieszkasz",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h3-5",
+          "text": "Czy Państwo ___ czas?",
+          "options": [
+            "mają",
+            "macie"
+          ],
+          "answer": "mają",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "h3-6",
+          "text": "Mamo, ___ wiadomość?",
+          "options": [
+            "czytasz",
+            "czyta"
+          ],
+          "answer": "czytasz",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h3-7",
+          "text": "Czy Pani ___ po polsku?",
+          "options": [
+            "czytasz",
+            "czyta"
+          ],
+          "answer": "czyta",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "h3-8",
+          "text": "Oleno, ___ klucz?",
+          "options": [
+            "masz",
+            "ma"
+          ],
+          "answer": "masz",
+          "grammar_point": "koniugacja-am-asz"
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "part": 1,
+      "exercise_type": "sentence-building",
+      "title": "4. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "items": [
+        {
+          "id": "h4-1",
+          "prompt": "Czy Pan masz chwilę?",
+          "answer": "Czy Pan ma chwilę?",
+          "accept": [
+            "Czy ma Pan chwilę?"
+          ],
+          "grammar_point": "pan-pani",
+          "explanation": "Pan + forma jak „on”."
+        },
+        {
+          "id": "h4-2",
+          "prompt": "Dzień dobry, Pani Ewa!",
+          "answer": "Dzień dobry, Pani Ewo!",
+          "accept": [
+            "Pani Ewo, dzień dobry!"
+          ],
+          "grammar_point": "wolacz",
+          "explanation": "Do pani Ewy: Pani Ewo."
+        },
+        {
+          "id": "h4-3",
+          "prompt": "Kasia, cześć!",
+          "answer": "Kasiu, cześć!",
+          "accept": [
+            "Cześć, Kasiu!"
+          ],
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "h4-4",
+          "prompt": "Dzień dobry, Pan Adam!",
+          "answer": "Dzień dobry, Panie Adamie!",
+          "accept": [
+            "Panie Adamie, dzień dobry!"
+          ],
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "h4-5",
+          "prompt": "Czy Państwo macie czas?",
+          "answer": "Czy Państwo mają czas?",
+          "accept": [
+            "Czy mają Państwo czas?"
+          ],
+          "grammar_point": "pan-pani",
+          "explanation": "Państwo + forma jak „oni”."
+        },
+        {
+          "id": "h4-6",
+          "prompt": "Pani Ewo, czy masz klucz?",
+          "answer": "Pani Ewo, czy ma Pani klucz?",
+          "accept": [
+            "Pani Ewo, czy Pani ma klucz?"
+          ],
+          "grammar_point": "pan-pani"
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "5. SMS do Marka: wpisz słowo",
+      "instruction": "Wpisz słowo z nawiasu w poprawnej formie.",
+      "text": "Cześć, {h5-1} (Marek)! {h5-2} (ty, mieć) chwilę jutro? Kawa po pracy? A może w piątek? {h5-3} (Kasia) też ma czas. Na razie! Olena · Odpowiedź: Hej, {h5-4} (Olena)! Jutro {h5-5} (ja, pracować), ale w piątek — {h5-6} (oczywiście)!",
+      "items": [
+        {
+          "id": "h5-1",
+          "answer": "Marku",
+          "accept": [],
+          "hint": "Marek",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "h5-2",
+          "answer": "Masz",
+          "accept": [
+            "masz"
+          ],
+          "hint": "mieć",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h5-3",
+          "answer": "Kasia",
+          "accept": [],
+          "hint": "Kasia",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "h5-4",
+          "answer": "Oleno",
+          "accept": [],
+          "hint": "Olena",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "h5-5",
+          "answer": "pracuję",
+          "accept": [],
+          "hint": "pracować",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h5-6",
+          "answer": "oczywiście",
+          "accept": [],
+          "hint": "oczywiście",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    }
+  ]
+}

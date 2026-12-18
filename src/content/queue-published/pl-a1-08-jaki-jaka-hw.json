@@ -1,0 +1,372 @@
+{
+  "lesson_id": "pl-a1-08-jaki-jaka",
+  "exercise_type": "fill-in-blank",
+  "title": "Praca domowa: jaki on jest?",
+  "instruction": "Pięć krótkich bloków: przymiotniki i mój / moja / moje.",
+  "instruction_uk": "П'ять коротких блоків на 5–7 хвилин: прикметники й mój / moja / moje.",
+  "estimated_minutes": 7,
+  "blocks": [
+    {
+      "block_id": "h1",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "1. Jaka forma?",
+      "instruction": "Wybierz przymiotnik.",
+      "items": [
+        {
+          "id": "h1-1",
+          "text": "Moja koleżanka jest ___.",
+          "options": [
+            "wysoki",
+            "wysoka"
+          ],
+          "answer": "wysoka",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "h1-2",
+          "text": "Mój brat jest ___.",
+          "options": [
+            "młoda",
+            "młody"
+          ],
+          "answer": "młody",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "h1-3",
+          "text": "Biuro jest ___.",
+          "options": [
+            "nowe",
+            "nowy"
+          ],
+          "answer": "nowe",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "h1-4",
+          "text": "Kawa jest ___.",
+          "options": [
+            "ciepłe",
+            "ciepła"
+          ],
+          "answer": "ciepła",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "h1-5",
+          "text": "Pokój jest ___.",
+          "options": [
+            "mały",
+            "małe"
+          ],
+          "answer": "mały",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "h1-6",
+          "text": "Mieszkanie jest ___.",
+          "options": [
+            "ładne",
+            "ładna"
+          ],
+          "answer": "ładne",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "h1-7",
+          "text": "Pan Adam jest ___.",
+          "options": [
+            "spokojna",
+            "spokojny"
+          ],
+          "answer": "spokojny",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "h1-8",
+          "text": "Mój tata jest ___.",
+          "options": [
+            "niski",
+            "niska"
+          ],
+          "answer": "niski",
+          "grammar_point": "przymiotnik-mianownik"
+        }
+      ]
+    },
+    {
+      "block_id": "h2",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "2. E-mail Tarasa: wpisz formę",
+      "instruction": "Wpisz słowo z nawiasu w poprawnej formie.",
+      "text": "Hej! Mój pokój we Wrocławiu jest {h2-1} (mały), ale {h2-2} (jasny). {h2-3} (mój) kolega Ihor jest {h2-4} (zabawny). Kuchnia jest {h2-5} (duży), a {h2-6} (mój) biurko jest nowe. Pozdrawiam, Taras",
+      "items": [
+        {
+          "id": "h2-1",
+          "answer": "mały",
+          "accept": [],
+          "hint": "mały",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "h2-2",
+          "answer": "jasny",
+          "accept": [],
+          "hint": "jasny",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "h2-3",
+          "answer": "Mój",
+          "accept": [
+            "mój"
+          ],
+          "hint": "mój",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "h2-4",
+          "answer": "zabawny",
+          "accept": [],
+          "hint": "zabawny",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "h2-5",
+          "answer": "duża",
+          "accept": [],
+          "hint": "duży",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "h2-6",
+          "answer": "moje",
+          "accept": [],
+          "hint": "mój",
+          "grammar_point": "zaimek-dzierzawczy"
+        }
+      ]
+    },
+    {
+      "block_id": "h3",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "3. Mój, moja, moje?",
+      "instruction": "Wybierz formę.",
+      "items": [
+        {
+          "id": "h3-1",
+          "text": "___ szef",
+          "options": [
+            "mój",
+            "moja",
+            "moje"
+          ],
+          "answer": "mój",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "h3-2",
+          "text": "___ koleżanka",
+          "options": [
+            "mój",
+            "moja",
+            "moje"
+          ],
+          "answer": "moja",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "h3-3",
+          "text": "___ biuro",
+          "options": [
+            "mój",
+            "moja",
+            "moje"
+          ],
+          "answer": "moje",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "h3-4",
+          "text": "___ tata",
+          "options": [
+            "mój",
+            "moja",
+            "moje"
+          ],
+          "answer": "mój",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "h3-5",
+          "text": "___ mieszkanie",
+          "options": [
+            "mój",
+            "moja",
+            "moje"
+          ],
+          "answer": "moje",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "h3-6",
+          "text": "___ sąsiadka",
+          "options": [
+            "mój",
+            "moja",
+            "moje"
+          ],
+          "answer": "moja",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "h3-7",
+          "text": "___ pies",
+          "options": [
+            "mój",
+            "moja",
+            "moje"
+          ],
+          "answer": "mój",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "h3-8",
+          "text": "___ ulica",
+          "options": [
+            "mój",
+            "moja",
+            "moje"
+          ],
+          "answer": "moja",
+          "grammar_point": "zaimek-dzierzawczy"
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "part": 1,
+      "exercise_type": "sentence-building",
+      "title": "4. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "items": [
+        {
+          "id": "h4-1",
+          "prompt": "Moja sąsiad jest miły.",
+          "answer": "Mój sąsiad jest miły.",
+          "accept": [
+            "Miły jest mój sąsiad."
+          ],
+          "grammar_point": "zaimek-dzierzawczy",
+          "explanation": "sąsiad — on → mój."
+        },
+        {
+          "id": "h4-2",
+          "prompt": "Kasia jest wysoki.",
+          "answer": "Kasia jest wysoka.",
+          "accept": [
+            "Wysoka jest Kasia."
+          ],
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "h4-3",
+          "prompt": "Moje mieszkanie jest mały.",
+          "answer": "Moje mieszkanie jest małe.",
+          "accept": [
+            "Małe jest moje mieszkanie."
+          ],
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "h4-4",
+          "prompt": "Mój tata jest wysoka.",
+          "answer": "Mój tata jest wysoki.",
+          "accept": [
+            "Wysoki jest mój tata."
+          ],
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "tata — mężczyzna."
+        },
+        {
+          "id": "h4-5",
+          "prompt": "Mój pies jest duże.",
+          "answer": "Mój pies jest duży.",
+          "accept": [
+            "Duży jest mój pies."
+          ],
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "h4-6",
+          "prompt": "Jaka jest twoje biuro?",
+          "answer": "Jakie jest twoje biuro?",
+          "accept": [
+            "Jakie jest Twoje biuro?"
+          ],
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "biuro — ono → jakie."
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "5. Opis koleżanki: wpisz słowo",
+      "instruction": "Wpisz słowo z nawiasu w poprawnej formie.",
+      "text": "{h5-1} (mój) koleżanka ma na imię Ania. Jest {h5-2} (młody) i {h5-3} (wysoki). Jest bardzo {h5-4} (miły). {h5-5} (jej) mieszkanie jest {h5-6} (nowy).",
+      "items": [
+        {
+          "id": "h5-1",
+          "answer": "Moja",
+          "accept": [
+            "moja"
+          ],
+          "hint": "mój",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "h5-2",
+          "answer": "młoda",
+          "accept": [],
+          "hint": "młody",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "h5-3",
+          "answer": "wysoka",
+          "accept": [],
+          "hint": "wysoki",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "h5-4",
+          "answer": "miła",
+          "accept": [],
+          "hint": "miły",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "h5-5",
+          "answer": "Jej",
+          "accept": [
+            "jej"
+          ],
+          "hint": "jej",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "h5-6",
+          "answer": "nowe",
+          "accept": [],
+          "hint": "nowy",
+          "grammar_point": "przymiotnik-mianownik"
+        }
+      ]
+    }
+  ]
+}

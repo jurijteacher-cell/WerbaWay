@@ -1,0 +1,1141 @@
+{
+  "lesson_id": "pl-a1-09-ty-czy-pan",
+  "exercise_type": "fill-in-blank",
+  "title": "Ty czy Pan / Pani? — tekst i gramatyka",
+  "instruction": "Zadania do tekstu, dwie porcje gramatyki i powtórka.",
+  "estimated_minutes": 30,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "Tekst 1. Ułóż w kolejności",
+      "instruction": "Co jest w tekście najpierw, a co potem? Klikaj zdania po kolei.",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Olena pisze e-mail do pani Ewy.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Olena pyta o drugi klucz.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Olena pisze SMS do Marka.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "Marek odpowiada: „Niestety jutro pracuję.”",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "Pani Ewa odpowiada: „Oczywiście!”",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Tekst 2. Prawda czy fałsz?",
+      "instruction": "Przeczytaj tekst i rozmowy. Wybierz: prawda czy fałsz.",
+      "items": [
+        {
+          "id": "t2-1",
+          "text": "Olena pisze do pani Ewy na „ty”.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "fałsz",
+          "grammar_point": "czytanie",
+          "explanation": "„Szanowna Pani… Czy ma Pani…?”"
+        },
+        {
+          "id": "t2-2",
+          "text": "Taras jest w Krakowie w weekend.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "prawda",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-3",
+          "text": "Marek ma czas jutro.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "fałsz",
+          "grammar_point": "czytanie",
+          "explanation": "„Niestety jutro pracuję.”"
+        },
+        {
+          "id": "t2-4",
+          "text": "Pani Ewa ma drugi klucz.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "prawda",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-5",
+          "text": "Jutro Olena pracuje w domu.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "fałsz",
+          "grammar_point": "czytanie",
+          "explanation": "Jutro jest spotkanie. W domu — w piątek."
+        },
+        {
+          "id": "t2-6",
+          "text": "Pan Adam ma klucz do biura.",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "answer": "prawda",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "1. Jak się zwracasz?",
+      "instruction": "Wybierz formę imienia, kiedy mówisz do tej osoby.",
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "Dzień dobry, Pani ___! (Ewa)",
+          "options": [
+            "Ewa",
+            "Ewo",
+            "Ewu"
+          ],
+          "answer": "Ewo",
+          "grammar_point": "wolacz",
+          "explanation": "-a → -o: Ewa → Ewo."
+        },
+        {
+          "id": "g1-2",
+          "text": "Cześć, ___! (Kasia)",
+          "options": [
+            "Kasio",
+            "Kasia",
+            "Kasiu"
+          ],
+          "answer": "Kasiu",
+          "grammar_point": "wolacz",
+          "explanation": "-sia → -siu: Kasia → Kasiu."
+        },
+        {
+          "id": "g1-3",
+          "text": "Cześć, ___! (Marek)",
+          "options": [
+            "Marko",
+            "Marku",
+            "Marek"
+          ],
+          "answer": "Marku",
+          "grammar_point": "wolacz",
+          "explanation": "-ek → -ku: Marek → Marku."
+        },
+        {
+          "id": "g1-4",
+          "text": "Dzień dobry, Panie ___! (Adam)",
+          "options": [
+            "Adamie",
+            "Adamu",
+            "Adam"
+          ],
+          "answer": "Adamie",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g1-5",
+          "text": "Dziękuję, ___! (mama)",
+          "options": [
+            "mama",
+            "mamu",
+            "mamo"
+          ],
+          "answer": "mamo",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g1-6",
+          "text": "Hej, ___! (Olena)",
+          "options": [
+            "Olena",
+            "Olenu",
+            "Oleno"
+          ],
+          "answer": "Oleno",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g1-7",
+          "text": "Cześć, ___! (Taras)",
+          "options": [
+            "Tarasie",
+            "Tarasu",
+            "Taras"
+          ],
+          "answer": "Tarasie",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g1-8",
+          "text": "Pani ___, mam pytanie. (Anna)",
+          "options": [
+            "Annu",
+            "Anna",
+            "Anno"
+          ],
+          "answer": "Anno",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g1-9",
+          "text": "___, masz chwilę? (Ania)",
+          "options": [
+            "Aniu",
+            "Anio",
+            "Ania"
+          ],
+          "answer": "Aniu",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g1-10",
+          "text": "Dobranoc, ___! (Ola)",
+          "options": [
+            "Olo",
+            "Olu",
+            "Ola"
+          ],
+          "answer": "Olu",
+          "grammar_point": "wolacz",
+          "explanation": "-la → -lu: Ola → Olu."
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "2. Pan czy Panie?",
+      "instruction": "Wybierz poprawny zwrot.",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "Dzień dobry, ___!",
+          "options": [
+            "Panie Adamie",
+            "Pan Adam",
+            "Pana Adama"
+          ],
+          "answer": "Panie Adamie",
+          "grammar_point": "wolacz",
+          "explanation": "Kiedy mówimy do pana: Panie + imię."
+        },
+        {
+          "id": "g2-2",
+          "text": "___, czy ma Pani chwilę?",
+          "options": [
+            "Panie Ewo",
+            "Pani Ewa",
+            "Pani Ewo"
+          ],
+          "answer": "Pani Ewo",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g2-3",
+          "text": "___, mam pytanie.",
+          "options": [
+            "Pan Marek",
+            "Panie Marku",
+            "Pani Marku"
+          ],
+          "answer": "Panie Marku",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g2-4",
+          "text": "Dziękuję, ___!",
+          "options": [
+            "Pani Anno",
+            "Pani Anna",
+            "Panie Anno"
+          ],
+          "answer": "Pani Anno",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g2-5",
+          "text": "Do widzenia, ___!",
+          "options": [
+            "Pan Jan",
+            "Panie Janie",
+            "Panie Jan"
+          ],
+          "answer": "Panie Janie",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g2-6",
+          "text": "Szanowna ___, …",
+          "options": [
+            "Pan",
+            "Panie",
+            "Pani"
+          ],
+          "answer": "Pani",
+          "grammar_point": "wolacz",
+          "explanation": "Szanowna Pani — początek e-maila do kobiety."
+        },
+        {
+          "id": "g2-7",
+          "text": "Szanowny ___, …",
+          "options": [
+            "Panie",
+            "Pani",
+            "Pan"
+          ],
+          "answer": "Panie",
+          "grammar_point": "wolacz",
+          "explanation": "Szanowny Panie — do mężczyzny."
+        },
+        {
+          "id": "g2-8",
+          "text": "To jest ___. Jest moim szefem.",
+          "options": [
+            "panie Adam",
+            "Panie Adamie",
+            "pan Adam"
+          ],
+          "answer": "pan Adam",
+          "grammar_point": "wolacz",
+          "explanation": "Mówimy O nim, nie DO niego → pan Adam."
+        },
+        {
+          "id": "g2-9",
+          "text": "Moja koleżanka to ___.",
+          "options": [
+            "Kasio",
+            "Kasia",
+            "Kasiu"
+          ],
+          "answer": "Kasia",
+          "grammar_point": "wolacz",
+          "explanation": "O niej, nie do niej → Kasia."
+        },
+        {
+          "id": "g2-10",
+          "text": "___, gdzie jest klucz?",
+          "options": [
+            "Mamo",
+            "Mamu",
+            "Mama"
+          ],
+          "answer": "Mamo",
+          "grammar_point": "wolacz"
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "3. Nowe imiona",
+      "instruction": "Nowe imiona, te same zasady. Jak powiesz DO tej osoby?",
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "Monika",
+          "options": [
+            "Monika",
+            "Moniku",
+            "Moniko"
+          ],
+          "answer": "Moniko",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g3-2",
+          "text": "Marta",
+          "options": [
+            "Marta",
+            "Marto",
+            "Martu"
+          ],
+          "answer": "Marto",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g3-3",
+          "text": "Agnieszka",
+          "options": [
+            "Agnieszku",
+            "Agnieszka",
+            "Agnieszko"
+          ],
+          "answer": "Agnieszko",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g3-4",
+          "text": "Zosia",
+          "options": [
+            "Zosio",
+            "Zosia",
+            "Zosiu"
+          ],
+          "answer": "Zosiu",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g3-5",
+          "text": "Basia",
+          "options": [
+            "Basiu",
+            "Basia",
+            "Basio"
+          ],
+          "answer": "Basiu",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g3-6",
+          "text": "babcia",
+          "options": [
+            "babciu",
+            "babcio",
+            "babcia"
+          ],
+          "answer": "babciu",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g3-7",
+          "text": "Jacek",
+          "options": [
+            "Jacek",
+            "Jacku",
+            "Jackie"
+          ],
+          "answer": "Jacku",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g3-8",
+          "text": "Bartek",
+          "options": [
+            "Bartek",
+            "Bartkie",
+            "Bartku"
+          ],
+          "answer": "Bartku",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g3-9",
+          "text": "Jan",
+          "options": [
+            "Janu",
+            "Janie",
+            "Jan"
+          ],
+          "answer": "Janie",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g3-10",
+          "text": "Roman",
+          "options": [
+            "Romanie",
+            "Romanu",
+            "Roman"
+          ],
+          "answer": "Romanie",
+          "grammar_point": "wolacz"
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "4. Wiadomości Oleny: wpisz formę",
+      "instruction": "Wpisz imię z nawiasu w formie, kiedy mówisz DO tej osoby.",
+      "text": "Dzień dobry, Pani {g4-1} (Ewa)! Mam pytanie… · Cześć, {g4-2} (Marek)! Masz chwilę? · {g4-3} (Kasia), dzięki! · {g4-4} (mama), dzwonię wieczorem. · Dzień dobry, Panie {g4-5} (Adam)! · Hej, {g4-6} (Taras)! Co słychać?",
+      "items": [
+        {
+          "id": "g4-1",
+          "answer": "Ewo",
+          "accept": [],
+          "hint": "Ewa",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g4-2",
+          "answer": "Marku",
+          "accept": [],
+          "hint": "Marek",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g4-3",
+          "answer": "Kasiu",
+          "accept": [],
+          "hint": "Kasia",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g4-4",
+          "answer": "Mamo",
+          "accept": [
+            "mamo"
+          ],
+          "hint": "mama",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g4-5",
+          "answer": "Adamie",
+          "accept": [],
+          "hint": "Adam",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g4-6",
+          "answer": "Tarasie",
+          "accept": [],
+          "hint": "Taras",
+          "grammar_point": "wolacz"
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "5. Ty czy Pan / Pani?",
+      "instruction": "Do kogo Olena mówi: na „ty” czy na „Pan / Pani”?",
+      "items": [
+        {
+          "id": "g5-1",
+          "text": "Masz chwilę?",
+          "options": [
+            "ty",
+            "Pan / Pani"
+          ],
+          "answer": "ty",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g5-2",
+          "text": "Czy ma Pani chwilę?",
+          "options": [
+            "ty",
+            "Pan / Pani"
+          ],
+          "answer": "Pan / Pani",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g5-3",
+          "text": "Kasiu, czekasz?",
+          "options": [
+            "ty",
+            "Pan / Pani"
+          ],
+          "answer": "ty",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g5-4",
+          "text": "Panie Adamie, czy Pan czeka?",
+          "options": [
+            "ty",
+            "Pan / Pani"
+          ],
+          "answer": "Pan / Pani",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g5-5",
+          "text": "Pytasz o klucz?",
+          "options": [
+            "ty",
+            "Pan / Pani"
+          ],
+          "answer": "ty",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g5-6",
+          "text": "Pani Ewo, czy Pani pyta o klucz?",
+          "options": [
+            "ty",
+            "Pan / Pani"
+          ],
+          "answer": "Pan / Pani",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g5-7",
+          "text": "Czy możesz pomóc?",
+          "options": [
+            "ty",
+            "Pan / Pani"
+          ],
+          "answer": "ty",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g5-8",
+          "text": "Czy może Pan pomóc?",
+          "options": [
+            "ty",
+            "Pan / Pani"
+          ],
+          "answer": "Pan / Pani",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g5-9",
+          "text": "Gdzie mieszkasz?",
+          "options": [
+            "ty",
+            "Pan / Pani"
+          ],
+          "answer": "ty",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g5-10",
+          "text": "Gdzie Pani mieszka?",
+          "options": [
+            "ty",
+            "Pan / Pani"
+          ],
+          "answer": "Pan / Pani",
+          "grammar_point": "pan-pani"
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "6. Jaka forma?",
+      "instruction": "Wybierz czasownik.",
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "Kasiu, ___ chwilę?",
+          "options": [
+            "ma",
+            "mają",
+            "masz"
+          ],
+          "answer": "masz",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g6-2",
+          "text": "Panie Adamie, czy ___ Pan chwilę?",
+          "options": [
+            "mają",
+            "ma",
+            "masz"
+          ],
+          "answer": "ma",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g6-3",
+          "text": "Czy ___ Państwo czas w piątek?",
+          "options": [
+            "mają",
+            "macie",
+            "ma"
+          ],
+          "answer": "mają",
+          "grammar_point": "pan-pani",
+          "explanation": "Państwo + forma jak „oni”: mają."
+        },
+        {
+          "id": "g6-4",
+          "text": "Pani Ewo, czy Pani ___ drugi klucz?",
+          "options": [
+            "masz",
+            "macie",
+            "ma"
+          ],
+          "answer": "ma",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g6-5",
+          "text": "Marku, ___ jutro?",
+          "options": [
+            "pracujesz",
+            "pracuje",
+            "pracują"
+          ],
+          "answer": "pracujesz",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g6-6",
+          "text": "Czy Pan ___ w Krakowie?",
+          "options": [
+            "mieszkasz",
+            "mieszkają",
+            "mieszka"
+          ],
+          "answer": "mieszka",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g6-7",
+          "text": "Oleno, ___ na mnie?",
+          "options": [
+            "czekają",
+            "czeka",
+            "czekasz"
+          ],
+          "answer": "czekasz",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g6-8",
+          "text": "Czy Pani ___ po polsku?",
+          "options": [
+            "czytają",
+            "czyta",
+            "czytasz"
+          ],
+          "answer": "czyta",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g6-9",
+          "text": "Czy Państwo ___ w Polsce?",
+          "options": [
+            "mieszkają",
+            "mieszkacie",
+            "mieszka"
+          ],
+          "answer": "mieszkają",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g6-10",
+          "text": "Mamo, ___ chwilę?",
+          "options": [
+            "ma",
+            "masz",
+            "macie"
+          ],
+          "answer": "masz",
+          "grammar_point": "koniugacja-am-asz"
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "7. Formalnie czy nieformalnie?",
+      "instruction": "Wybierz zwrot, który pasuje.",
+      "items": [
+        {
+          "id": "g7-1",
+          "text": "E-mail do szefa — początek:",
+          "options": [
+            "Cześć, Adam!",
+            "Szanowny Panie,"
+          ],
+          "answer": "Szanowny Panie,",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g7-2",
+          "text": "SMS do Kasi — początek:",
+          "options": [
+            "Szanowna Pani,",
+            "Cześć, Kasiu!"
+          ],
+          "answer": "Cześć, Kasiu!",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g7-3",
+          "text": "E-mail do pani Ewy — koniec:",
+          "options": [
+            "Pozdrawiam serdecznie,",
+            "Na razie!"
+          ],
+          "answer": "Pozdrawiam serdecznie,",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g7-4",
+          "text": "SMS do Marka — koniec:",
+          "options": [
+            "Z poważaniem,",
+            "Na razie!"
+          ],
+          "answer": "Na razie!",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g7-5",
+          "text": "Do pana Adama rano:",
+          "options": [
+            "Dzień dobry!",
+            "Hej!"
+          ],
+          "answer": "Dzień dobry!",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g7-6",
+          "text": "Do Kasi rano:",
+          "options": [
+            "Cześć!",
+            "Dzień dobry, Pani Kasiu!"
+          ],
+          "answer": "Cześć!",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g7-7",
+          "text": "Pani Ewa daje klucz. Mówisz:",
+          "options": [
+            "Dzięki!",
+            "Bardzo dziękuję!"
+          ],
+          "answer": "Bardzo dziękuję!",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g7-8",
+          "text": "Kasia daje kawę. Mówisz:",
+          "options": [
+            "Dzięki!",
+            "Bardzo Pani dziękuję!"
+          ],
+          "answer": "Dzięki!",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "g8",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "8. Pułapki",
+      "instruction": "Wybierz poprawną formę.",
+      "items": [
+        {
+          "id": "g8-1",
+          "text": "Czy Pan ___ chwilę?",
+          "options": [
+            "masz",
+            "ma"
+          ],
+          "answer": "ma",
+          "grammar_point": "pan-pani",
+          "explanation": "Pan / Pani + forma jak „on / ona”."
+        },
+        {
+          "id": "g8-2",
+          "text": "Dzień dobry, Pani ___!",
+          "options": [
+            "Ewa",
+            "Ewo"
+          ],
+          "answer": "Ewo",
+          "grammar_point": "wolacz",
+          "explanation": "Mówimy do pani Ewy → Pani Ewo."
+        },
+        {
+          "id": "g8-3",
+          "text": "___, cześć!",
+          "options": [
+            "Kasiu",
+            "Kasia"
+          ],
+          "answer": "Kasiu",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g8-4",
+          "text": "Dzień dobry, ___ Adamie!",
+          "options": [
+            "Pan",
+            "Panie"
+          ],
+          "answer": "Panie",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "g8-5",
+          "text": "Czy Państwo ___ czas?",
+          "options": [
+            "macie",
+            "mają"
+          ],
+          "answer": "mają",
+          "grammar_point": "pan-pani",
+          "explanation": "Państwo = „Ви” do grupy, forma jak „oni”."
+        },
+        {
+          "id": "g8-6",
+          "text": "Pani ___ drugi klucz?",
+          "options": [
+            "ma",
+            "masz"
+          ],
+          "answer": "ma",
+          "grammar_point": "pan-pani"
+        }
+      ]
+    },
+    {
+      "block_id": "g9",
+      "part": 1,
+      "exercise_type": "sentence-building",
+      "title": "9. Grzecznie!",
+      "instruction": "Zmień pytanie na formalne (Pan / Pani). Napisz całe zdanie.",
+      "items": [
+        {
+          "id": "g9-1",
+          "prompt": "Kasiu, masz chwilę? (pani Ewa)",
+          "answer": "Pani Ewo, ma Pani chwilę?",
+          "accept": [
+            "Pani Ewo, czy ma Pani chwilę?"
+          ],
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g9-2",
+          "prompt": "Marku, masz klucz? (pan Adam)",
+          "answer": "Panie Adamie, ma Pan klucz?",
+          "accept": [
+            "Panie Adamie, czy ma Pan klucz?"
+          ],
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g9-3",
+          "prompt": "Gdzie mieszkasz? (Pani)",
+          "answer": "Gdzie Pani mieszka?",
+          "accept": [
+            "Gdzie mieszka Pani?"
+          ],
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g9-4",
+          "prompt": "Czekasz? (Pan)",
+          "answer": "Czy Pan czeka?",
+          "accept": [
+            "Pan czeka?"
+          ],
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g9-5",
+          "prompt": "Masz czas jutro? (Państwo)",
+          "answer": "Czy mają Państwo czas jutro?",
+          "accept": [
+            "Mają Państwo czas jutro?",
+            "Czy Państwo mają czas jutro?"
+          ],
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g9-6",
+          "prompt": "Czy możesz pomóc? (Pani)",
+          "answer": "Czy może Pani pomóc?",
+          "accept": [
+            "Czy Pani może pomóc?"
+          ],
+          "grammar_point": "pan-pani"
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Powtórka: ludzie wokół mnie",
+      "instruction": "Powtórka: zwroty, Pan / Pani, przymiotniki i mój / moja.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Dzień dobry, Pani ___!",
+          "options": [
+            "Ewa",
+            "Ewo",
+            "Ewu"
+          ],
+          "answer": "Ewo",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "gz-2",
+          "text": "Czy ___ Pan chwilę?",
+          "options": [
+            "masz",
+            "macie",
+            "ma"
+          ],
+          "answer": "ma",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "gz-3",
+          "text": "Cześć, ___! (Marek)",
+          "options": [
+            "Marku",
+            "Marko",
+            "Marek"
+          ],
+          "answer": "Marku",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "gz-4",
+          "text": "___ koleżanka jest miła.",
+          "options": [
+            "Moje",
+            "Mój",
+            "Moja"
+          ],
+          "answer": "Moja",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "gz-5",
+          "text": "Moje mieszkanie jest ___.",
+          "options": [
+            "jasna",
+            "jasny",
+            "jasne"
+          ],
+          "answer": "jasne",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "gz-6",
+          "text": "Jaki jest ___ szef?",
+          "options": [
+            "twoje",
+            "twój",
+            "twoja"
+          ],
+          "answer": "twój",
+          "grammar_point": "zaimek-dzierzawczy"
+        },
+        {
+          "id": "gz-7",
+          "text": "Pan Adam jest ___.",
+          "options": [
+            "spokojny",
+            "spokojne",
+            "spokojna"
+          ],
+          "answer": "spokojny",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "gz-8",
+          "text": "Czy Państwo ___ w Krakowie?",
+          "options": [
+            "mieszkacie",
+            "mieszkają",
+            "mieszka"
+          ],
+          "answer": "mieszkają",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "gz-9",
+          "text": "We wtorek ___ w tenisa. (my, grać)",
+          "options": [
+            "gramy",
+            "grają",
+            "gracie"
+          ],
+          "answer": "gramy",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "gz-10",
+          "text": "Kasia ___ wysoka.",
+          "options": [
+            "jest",
+            "są",
+            "jesteś"
+          ],
+          "answer": "jest",
+          "grammar_point": "byc"
+        },
+        {
+          "id": "gz-11",
+          "text": "Jutro ___ spotkanie. (my, mieć)",
+          "options": [
+            "macie",
+            "mają",
+            "mamy"
+          ],
+          "answer": "mamy",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "gz-12",
+          "text": "Szanowna ___, mam pytanie.",
+          "options": [
+            "Panie",
+            "Pani",
+            "Pan"
+          ],
+          "answer": "Pani",
+          "grammar_point": "wolacz"
+        },
+        {
+          "id": "gz-13",
+          "text": "Oleno, ___ mój numer?",
+          "options": [
+            "ma",
+            "mają",
+            "masz"
+          ],
+          "answer": "masz",
+          "grammar_point": "koniugacja-am-asz"
+        }
+      ]
+    }
+  ]
+}

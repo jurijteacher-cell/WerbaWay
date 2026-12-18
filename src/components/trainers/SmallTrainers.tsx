@@ -30,7 +30,7 @@ export function SluchajWybierz({ data }: { data: SluchajData }) {
 
 export type CzytajData = TrainerBase & {
   done_note_uk?: string;
-  items: { id: string; w: string; h: string; a: string; anim?: string }[];
+  items: { id: string; w: string; h: string; a?: string; anim?: string }[];
 };
 
 function fmt(sec: number) {
@@ -107,9 +107,11 @@ export function CzytajGlosno({ data }: { data: CzytajData }) {
         </div>
         <div className="readhint">{hint ? it.h : ''}</div>
         <div className="readbtns">
-          <button type="button" className="ww-btn" data-role="play" onClick={() => say(it.a, it.w)}>
-            🔊 Posłuchaj wzór
-          </button>
+          {it.a ? (
+            <button type="button" className="ww-btn" data-role="play" onClick={() => say(it.a, it.w)}>
+              🔊 Posłuchaj wzór
+            </button>
+          ) : null}
           <button type="button" className="ww-btn" onClick={() => setHint(true)}>
             💡 Podpowiedź
           </button>
@@ -180,7 +182,7 @@ export function Liczby({ data }: { data: LiczbyData }) {
 
 export type DialogiData = TrainerBase & {
   speakers: Record<string, string>;
-  dialogs: { id: string; t: string; lines: { id: string; s: string; pl: string; tr: string; a: string }[] }[];
+  dialogs: { id: string; t: string; lines: { id: string; s: string; pl: string; tr: string; a?: string }[] }[];
 };
 
 export function Dialogi({ data }: { data: DialogiData }) {
@@ -206,9 +208,11 @@ export function Dialogi({ data }: { data: DialogiData }) {
         <button type="button" className="ww-btn" onClick={() => setShowTr((x) => !x)}>
           🌐 {showTr ? 'Ukryj tłumaczenie' : 'Pokaż tłumaczenie'}
         </button>
-        <button type="button" className="ww-btn ww-btn-primary" onClick={playAll}>
-          ▶ Odtwórz cały dialog
-        </button>
+        {data.dialogs.some((d) => d.lines.some((l) => l.a)) ? (
+          <button type="button" className="ww-btn ww-btn-primary" onClick={playAll}>
+            ▶ Odtwórz cały dialog
+          </button>
+        ) : null}
       </div>
       {data.dialogs.map((d) => (
         <div key={d.id} className={`dlg${showTr ? ' show' : ''}`}>
@@ -237,7 +241,7 @@ export function Dialogi({ data }: { data: DialogiData }) {
 
 /* ── Czytanie: mikroteksty ──────────────────────────────────────────────── */
 
-export type CzytanieData = TrainerBase & { items: { id: string; k: string; style?: string; t: string; tr: string; a: string }[] };
+export type CzytanieData = TrainerBase & { items: { id: string; k: string; style?: string; t: string; tr: string; a?: string }[] };
 
 export function Czytanie({ data }: { data: CzytanieData }) {
   const say = useSay(data.audio_base ?? data.asset_base);

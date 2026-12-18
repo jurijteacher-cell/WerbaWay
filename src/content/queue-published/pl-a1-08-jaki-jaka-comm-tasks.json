@@ -1,0 +1,68 @@
+{
+  "lesson_id": "pl-a1-08-jaki-jaka",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: jaki on jest?",
+  "instruction": "Odwróć kartę, przeczytaj sytuację i odegraj rozmowę. Gotowe zwroty są na karcie.",
+  "instruction_uk": "Переверни картку, прочитай ситуацію і розіграй розмову. Готові фрази є на картці.",
+  "estimated_minutes": 12,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Jaka jest twoja koleżanka?",
+      "comm_group": "Charakter",
+      "back_scenario": "Nauczyciel pyta o ludzi z twojej pracy albo z domu. Najpierw przeczytaj rozmowę Oleny i Kasi, potem odegraj swoją. Gotowe zwroty: „Jaki on jest?” „Jaka ona jest?” „Jest bardzo miła.” „Jest wysoki i spokojny.” „Mój szef… Moja koleżanka…”",
+      "back_checklist": [
+        "Opisz dwie osoby: jedną „on”, jedną „ona”.",
+        "Dwa słowa na osobę: wysoki i miły, młoda i zabawna.",
+        "Zapytaj: „A jaki jest twój…?”"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Kasia",
+          "voice": "pl-PL-female",
+          "line": "Olena, jaka jest twoja właścicielka?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Pani Ewa? Jest bardzo miła i energiczna."
+        },
+        {
+          "speaker": "Kasia",
+          "voice": "pl-PL-female",
+          "line": "A jakie jest twoje mieszkanie?"
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Małe, ale ładne. I bardzo jasne."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Zgadnij, kto to!",
+      "comm_group": "Wygląd",
+      "back_scenario": "Pomyśl o osobie, którą zna nauczyciel (aktor, sportowiec, ktoś z kursu). Opisz ją w trzech zdaniach — bez imienia. Nauczyciel zgaduje. Potem zamiana: nauczyciel opisuje, ty zgadujesz. Gotowe zwroty: „To jest kobieta / mężczyzna.” „Jest wysoka / niski…” „Jest zabawny / spokojna…”",
+      "back_checklist": [
+        "Trzy zdania, bez imienia.",
+        "Końcówka pasuje: on — -y / -i, ona — -a.",
+        "Zapytaj: „Kto to jest?”"
+      ]
+    },
+    {
+      "id": "c3",
+      "mode": "play",
+      "front_title": "Mój nowy sąsiad",
+      "comm_group": "Charakter",
+      "back_scenario": "Opowiedz nauczycielowi o swoim sąsiedzie albo sąsiadce i o swoim mieszkaniu. Nauczyciel pyta: „Jaki jest twój sąsiad?” „Jakie jest twoje mieszkanie?” „A jego pies / jej kot?” Gotowe zwroty: „Mój sąsiad jest…” „Moje mieszkanie jest…” „Jego / jej…”",
+      "back_checklist": [
+        "Mój sąsiad / moja sąsiadka — poprawna forma.",
+        "Moje mieszkanie jest + przymiotnik na -e.",
+        "Jedno zdanie z „jego” albo „jej”."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "lesson_id": "pl-a1-09-ty-czy-pan",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: ty czy Pan?",
+  "instruction": "Odwróć kartę, przeczytaj sytuację i odegraj rozmowę. Gotowe zwroty są na karcie.",
+  "instruction_uk": "Переверни картку, прочитай ситуацію і розіграй розмову. Готові фрази є на картці.",
+  "estimated_minutes": 12,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Szef i koleżanka: to samo pytanie",
+      "comm_group": "Pytanie",
+      "back_scenario": "Najpierw przeczytaj rozmowę Oleny i pana Adama. Potem zapytaj o to samo dwie osoby: szefa (nauczyciel, „Pan”) i koleżankę (nauczyciel, „ty”). Gotowe zwroty: „Panie …, czy ma Pan chwilę?” „Kasiu, masz chwilę?” „Czy mogę…?” „Oczywiście.” „Niestety nie.”",
+      "back_checklist": [
+        "Do szefa: Panie + imię, „ma Pan”.",
+        "Do koleżanki: imię na -u / -o, „masz”.",
+        "Jedno pytanie „Czy mogę…?”"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Dzień dobry, Panie Adamie. Czy ma Pan chwilę?"
+        },
+        {
+          "speaker": "pan Adam",
+          "voice": "pl-PL-male",
+          "line": "Tak, oczywiście. Słucham Panią."
+        },
+        {
+          "speaker": "Olena",
+          "voice": "pl-PL-female",
+          "line": "Mam pytanie. Czy mogę jutro pracować w domu?"
+        },
+        {
+          "speaker": "pan Adam",
+          "voice": "pl-PL-male",
+          "line": "Jutro? Niestety nie. Jutro mamy spotkanie."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Drugi klucz",
+      "comm_group": "Pytanie",
+      "back_scenario": "Nauczyciel to Twoja właścicielka, pani Ewa. Twój brat przyjeżdża w sobotę. Poproś grzecznie o drugi klucz i umów się, kiedy go dostaniesz. Gotowe zwroty: „Dzień dobry, Pani Ewo.” „Mam pytanie.” „Czy ma Pani drugi klucz?” „Czy mogę… jutro?” „Bardzo dziękuję!”",
+      "back_checklist": [
+        "Zwrot: Pani Ewo (nie „Pani Ewa”).",
+        "Forma „ma Pani”, nie „masz”.",
+        "Podziękuj na koniec."
+      ]
+    },
+    {
+      "id": "c3",
+      "mode": "play",
+      "front_title": "E-mail i SMS",
+      "comm_group": "Odpowiedź",
+      "back_scenario": "Powiedz na głos dwie wiadomości o tej samej sprawie (spotkanie jutro): formalny e-mail do szefa i SMS do koleżanki. Nauczyciel odpowiada raz „Oczywiście”, raz „Niestety nie”. Gotowe zwroty: „Szanowny Panie,” „Pozdrawiam” · „Cześć, …!” „Na razie!”",
+      "back_checklist": [
+        "E-mail: Szanowny Panie / Szanowna Pani + Pozdrawiam.",
+        "SMS: Cześć + imię na -u / -o.",
+        "Odpowiedz na „Niestety nie” — zaproponuj inny dzień."
+      ]
+    }
+  ]
+}
