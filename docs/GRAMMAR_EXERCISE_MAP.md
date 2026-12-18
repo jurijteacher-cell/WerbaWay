@@ -1,7 +1,7 @@
 # Карта граматики: тема → конкретні вправи на сайті
 
 Згенеровано `python3 scripts/grammar_map.py` (не правити вручну, перегенерувати після нових лекцій).
-Сторінок лекцій: 206 · вікон вправ (grammar / grammar-board / hw / exam): 1576 · тем: 136.
+Сторінок лекцій: 208 · вікон вправ (grammar / grammar-board / hw / exam): 1592 · тем: 136.
 Теги канонізовані через `docs/grammar-registry.json`. Розділ 1: лекція → блоки (gN — вікно grammar, hw:/exam:/grammar-board: — інші вікна). Розділ 2: кожне вікно embed з назвами блоків.
 Службові теги (slownictwo, kalki-*, czytanie…) не показано.
 
@@ -10,12 +10,14 @@
 ### `akcent` — наголос · A0 — 1 блоків у 1 лекціях
 - pl-a0-04-liczby-kontakt: k1
 
-### `byc` — być · A0 — 29 блоків у 9 лекціях
+### `byc` — być · A0 — 32 блоків у 11 лекціях
 - pl-a0-02-glosk: g1, g2, g3, g6, g7, gz, hw:h1, hw:h4
 - pl-a0-04-liczby-kontakt: k1
 - pl-a1-05-kim-jestes: g5, g6, g7, g8, g9, gz, hw:h3, hw:h4, hw:h5
 - pl-a1-06-co-robisz: gz, hw:h5
 - pl-a1-07-codziennie: gz
+- pl-a1-08-jaki-jaka: gz
+- pl-a1-09-ty-czy-pan: gz, hw:h2
 - pl-a1-en-02-rodzaj-przymiotniki: g4, g5, g6, hw:h3
 - pl-kp-03-o-sobie-korzenie: g3
 - pl-nier-03-czas-terazniejszy: g7, hw:h3
@@ -39,11 +41,12 @@
 - pl-nier-04-rodzaj-i-przymiotnik: gz
 - ru-a0-04-my-vy-oni: g7
 
-### `pan-pani` — ввічливі форми · A0 — 55 блоків у 13 лекціях
+### `pan-pani` — ввічливі форми · A0 — 63 блоків у 14 лекціях
 - pl-a0-03-pan-czy-ty: g1, g2, g3, g4, g5, g6, gz, hw:h1, hw:h2, hw:h3, hw:h4
 - pl-a0-04-liczby-kontakt: k1
 - pl-a1-05-kim-jestes: gz, hw:h4
 - pl-a1-07-codziennie: g2, g3, g4, g6, g7, g8, g9, gz, hw:h1, hw:h4
+- pl-a1-09-ty-czy-pan: g5, g6, g8, g9, gz, hw:h2, hw:h3, hw:h4
 - pl-a1-en-01-czas-terazniejszy: g3, g5, hw:h2, hw:h3
 - pl-a1-en-02-rodzaj-przymiotniki: g6
 - pl-a2-52-poznaje-zespol: g4, g5, gz, hw:h2, hw:h3, hw:h5
@@ -201,11 +204,13 @@
 ### `jesc-pic` — jeść / pić · A1 — 7 блоків у 1 лекціях
 - pl-a0-en-05-co-robisz: g6, g8, g9, g10, gz, hw:h2, hw:h3
 
-### `koniugacja-am-asz` — дієвідміна -am/-asz · A1 — 54 блоків у 10 лекціях
+### `koniugacja-am-asz` — дієвідміна -am/-asz · A1 — 60 блоків у 12 лекціях
 - pl-a0-en-05-co-robisz: g3, g4, g5, g6, g7, g9, g10, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-a0-02-glosk: g4, g9, gz, hw:h2, hw:h6
 - pl-a0-04-liczby-kontakt: k1
 - pl-a1-07-codziennie: g1, g2, g3, g4, g5, g6, g7, g8, g9, gz, hw:h1, hw:h2, hw:h4, hw:h5
+- pl-a1-08-jaki-jaka: gz
+- pl-a1-09-ty-czy-pan: g6, gz, hw:h2, hw:h3, hw:h5
 - pl-a1-en-01-czas-terazniejszy: g4, hw:h1
 - pl-exam-01-pasje: g1, g3, g5, g6, hw:h2, hw:h3
 - pl-kpk1-r02-powtorka: g3, hw:h3
@@ -290,9 +295,10 @@
 - pl-trener-01-zawod-trenera: g6, hw:h2
 - ru-a0-07-v-kafe: g1, g2, gz, hw:h1, hw:h4
 
-### `narzednik-zawod-z` — орудний: професія, з ким, чим · A1 — 64 блоків у 12 лекціях
+### `narzednik-zawod-z` — орудний: професія, з ким, чим · A1 — 66 блоків у 13 лекціях
 - pl-a1-06-co-robisz: g4, g5, g6, g7, g8, g9, gz, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-a1-07-codziennie: gz
+- pl-a1-08-jaki-jaka: g7, gz
 - pl-a2-mow-07-praca: t2, g2, g7, gz, hw:h1, hw:h2, hw:h4
 - pl-a2-53-z-kim-pracuje: t2, g4, g5, hw:h2, hw:h3
 - pl-a2-54-powtorka-praca: g1, g2, g3, g4, hw:h1, hw:h3
@@ -332,7 +338,9 @@
 - pl-preg-r4-powtorka: g3, g4, hw:h2, hw:h3
 - pl-telc-mow-02-jak-wyglada: hw:h3
 
-### `przymiotnik-mianownik` — прикметник у називному · A1 — 16 блоків у 5 лекціях
+### `przymiotnik-mianownik` — прикметник у називному · A1 — 28 блоків у 7 лекціях
+- pl-a1-08-jaki-jaka: g2, g3, g4, g6, g8, g9, gz, hw:h1, hw:h2, hw:h4, hw:h5
+- pl-a1-09-ty-czy-pan: gz
 - pl-a1-29-moje-mieszkanie: g8, gz, hw:h1, hw:h4
 - pl-a1-en-02-rodzaj-przymiotniki: g4, g5, g6, hw:h1, hw:h3
 - pl-kpk1-r02-powtorka: g1
@@ -346,8 +354,9 @@
 - pl-kpk1-r02-powtorka: g7
 - pl-trener-01-zawod-trenera: g7
 
-### `rodzaj-rzeczownika` — рід іменника · A1 — 18 блоків у 4 лекціях
+### `rodzaj-rzeczownika` — рід іменника · A1 — 21 блоків у 5 лекціях
 - pl-a1-06-co-robisz: g1, g2, g3, gz, hw:h1
+- pl-a1-08-jaki-jaka: g1, gz, hw:h4
 - pl-a1-en-02-rodzaj-przymiotniki: g2, g3, g5, g6, hw:h1, hw:h2
 - pl-kpk1-r02-powtorka: g2
 - pl-nier-04-rodzaj-i-przymiotnik: g2, g3, g6, gz, hw:h2, hw:h5
@@ -355,12 +364,15 @@
 ### `rozkaznik-podstawowy` — наказовий спосіб · A1 — 1 блоків у 1 лекціях
 - pl-a2-65-zdrowy-styl-zycia: g3
 
-### `wolacz` — кличний відмінок · A1 — 12 блоків у 3 лекціях
+### `wolacz` — кличний відмінок · A1 — 22 блоків у 4 лекціях
+- pl-a1-09-ty-czy-pan: g1, g2, g3, g4, g8, gz, hw:h1, hw:h2, hw:h4, hw:h5
 - pl-a2-84-formalny-e-mail: g9, g10, g11, g12, gz, hw:h6
 - pl-telc-b1-korekta-02-kalki-i-kolokacje: g8, gz
 - pl-gram-b2-01-przypadki: g7, g9, g10, hw:h5
 
-### `zaimek-dzierzawczy` — присвійні займенники · A1 — 8 блоків у 3 лекціях
+### `zaimek-dzierzawczy` — присвійні займенники · A1 — 18 блоків у 5 лекціях
+- pl-a1-08-jaki-jaka: g5, g6, g7, g8, gz, hw:h2, hw:h3, hw:h4, hw:h5
+- pl-a1-09-ty-czy-pan: gz
 - pl-a1-29-moje-mieszkanie: g8, hw:h3
 - pl-a2-80-ten-tamten-ktos: g6, g5, gz, hw:h4, hw:h5
 - ru-a0-04-my-vy-oni: g7
@@ -1379,6 +1391,22 @@
 - `pl-a1-07-codziennie/grammar?blocks=g8,g9` (§🧩 4. Gramatyka: czytam, czytasz, czyta): g8 «8. Pułapki» → `koniugacja-am-asz`, `pan-pani`, `pisownia` · g9 «9. Przebuduj zdanie» → `koniugacja-am-asz`, `pan-pani`
 - `pl-a1-07-codziennie/grammar?blocks=gz` (§🧩 4. Gramatyka: czytam, czytasz, czyta): gz «Powtórka: mój tydzień» → `koniugacja-am-asz`, `narzednik-zawod-z`, `byc`, `pan-pani`
 - `pl-a1-07-codziennie/hw` (§🏠 7. Praca domowa): h1 «1. Jaka forma?» → `koniugacja-am-asz`, `pan-pani` · h2 «2. Tydzień Tarasa: wpisz formę» → `koniugacja-am-asz` · h3 «3. Pułapka: w środę, we wtorek» → `pisownia` · h4 «4. Popraw błąd» → `koniugacja-am-asz`, `pan-pani`, `pisownia` · h5 «5. Mój plan tygodnia: wpisz słowo» → `koniugacja-am-asz`
+
+### pl-a1-08-jaki-jaka — Jaki? Jaka? Jakie? (A1, №8)
+- `pl-a1-08-jaki-jaka/grammar?blocks=g1,g2` (§🧩 3. Gramatyka: jaki, jaka, jakie): g1 «1. Jaki, jaka czy jakie?» → `rodzaj-rzeczownika` · g2 «2. Jaka forma?» → `przymiotnik-mianownik`
+- `pl-a1-08-jaki-jaka/grammar?blocks=g3,g4` (§🧩 3. Gramatyka: jaki, jaka, jakie): g3 «3. Nowe przymiotniki» → `przymiotnik-mianownik` · g4 «4. Olena o sobie: wpisz formę» → `przymiotnik-mianownik`
+- `pl-a1-08-jaki-jaka/grammar?blocks=g5,g6,g7` (§🧩 3. Gramatyka: jaki, jaka, jakie): g5 «5. Mój, moja czy moje?» → `zaimek-dzierzawczy` · g6 «6. Twój, twoja czy twoje?» → `zaimek-dzierzawczy`, `przymiotnik-mianownik` · g7 «7. Jego czy jej?» → `zaimek-dzierzawczy`, `narzednik-zawod-z`
+- `pl-a1-08-jaki-jaka/grammar?blocks=g8,g9` (§🧩 3. Gramatyka: jaki, jaka, jakie): g8 «8. Pułapki» → `przymiotnik-mianownik`, `zaimek-dzierzawczy` · g9 «9. Przebuduj zdanie» → `przymiotnik-mianownik`
+- `pl-a1-08-jaki-jaka/grammar?blocks=gz` (§🧩 3. Gramatyka: jaki, jaka, jakie): gz «Powtórka: ludzie wokół mnie» → `przymiotnik-mianownik`, `zaimek-dzierzawczy`, `koniugacja-am-asz`, `narzednik-zawod-z`, `byc`, `rodzaj-rzeczownika`
+- `pl-a1-08-jaki-jaka/hw` (§🏠 6. Praca domowa): h1 «1. Jaka forma?» → `przymiotnik-mianownik` · h2 «2. E-mail Tarasa: wpisz formę» → `przymiotnik-mianownik`, `zaimek-dzierzawczy` · h3 «3. Mój, moja, moje?» → `zaimek-dzierzawczy` · h4 «4. Popraw błąd» → `przymiotnik-mianownik`, `zaimek-dzierzawczy`, `rodzaj-rzeczownika` · h5 «5. Opis koleżanki: wpisz słowo» → `przymiotnik-mianownik`, `zaimek-dzierzawczy`
+
+### pl-a1-09-ty-czy-pan — Ty czy Pan / Pani? (A1, №9)
+- `pl-a1-09-ty-czy-pan/grammar?blocks=g1,g2` (§🧩 3. Gramatyka: Pani Ewo, Kasiu, Panie Adamie): g1 «1. Jak się zwracasz?» → `wolacz` · g2 «2. Pan czy Panie?» → `wolacz`
+- `pl-a1-09-ty-czy-pan/grammar?blocks=g3,g4` (§🧩 3. Gramatyka: Pani Ewo, Kasiu, Panie Adamie): g3 «3. Nowe imiona» → `wolacz` · g4 «4. Wiadomości Oleny: wpisz formę» → `wolacz`
+- `pl-a1-09-ty-czy-pan/grammar?blocks=g5,g6,g7` (§🧩 3. Gramatyka: Pani Ewo, Kasiu, Panie Adamie): g5 «5. Ty czy Pan / Pani?» → `pan-pani` · g6 «6. Jaka forma?» → `pan-pani`, `koniugacja-am-asz`
+- `pl-a1-09-ty-czy-pan/grammar?blocks=g8,g9` (§🧩 3. Gramatyka: Pani Ewo, Kasiu, Panie Adamie): g8 «8. Pułapki» → `pan-pani`, `wolacz` · g9 «9. Grzecznie!» → `pan-pani`
+- `pl-a1-09-ty-czy-pan/grammar?blocks=gz` (§🧩 3. Gramatyka: Pani Ewo, Kasiu, Panie Adamie): gz «Powtórka: ludzie wokół mnie» → `wolacz`, `koniugacja-am-asz`, `pan-pani`, `zaimek-dzierzawczy`, `przymiotnik-mianownik`, `byc`
+- `pl-a1-09-ty-czy-pan/hw` (§🏠 6. Praca domowa): h1 «1. Jak się zwracasz?» → `wolacz` · h2 «2. E-mail do pani Ewy: wpisz słowo» → `wolacz`, `pan-pani`, `byc`, `koniugacja-am-asz` · h3 «3. Ty czy Pan / Pani?» → `koniugacja-am-asz`, `pan-pani` · h4 «4. Popraw błąd» → `pan-pani`, `wolacz` · h5 «5. SMS do Marka: wpisz słowo» → `wolacz`, `koniugacja-am-asz`
 
 ### pl-a1-29a-na-targu — 29a · Na targu: warzywa, owoce, ryby (A1, №28.5)
 - `pl-a1-29a-na-targu/grammar?blocks=g1,g2,g3` (§🧩 3. Gramatyka: liczba mnoga): g1 «1. Jaka to spółgłoska?» → `liczba-mnoga-mianownik` · g2 «2. Jeden czy dużo? -y, -i, -e, -a» → `liczba-mnoga-mianownik` · g3 «3. Nowe słowa: zrób liczbę mnogą» → `liczba-mnoga-mianownik`

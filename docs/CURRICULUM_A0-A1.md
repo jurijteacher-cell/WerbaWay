@@ -274,6 +274,8 @@ lessons:
     comm: ["Opisz koleżankę tak, żeby partner zgadł, kto to.", "Opowiedz o swoim nowym sąsiedzie."]
     write: "Opis przyjaciela, 40 słów."
     traps: ["miły = приємний, не «милий»", "uroda = краса", "✗ ona jest miły → ✓ miła", "✗ moja sąsiad → ✓ mój sąsiad"]
+    status: done
+    note: "18.12.2026 зроблено (`pl-a1-08-jaki-jaka`), без озвучки (Юра: «без аудіювання», кредити ElevenLabs вичерпано): прикметник у називному однини — 4 групи (-y; k, g → -i; -a; -e / -ie) + mój / twój у 3 родах, jego / jej; tata / kolega — чоловічий рід. Лише однина. Сюжет: e-mail Олени мамі в Івано-Франківськ. Канон: Кася висока, приємна, весела; пан Адам (szef) молодий, спокійний; пес Марека Рекс великий, слухняний; пані Ева — власниця квартири, енергійна, її кіт старий і лінивий; квартира Олени мала, гарна, світла. uroda не вводили."
   - n: 9
     cid: "1.5"
     slug: ty-czy-pan
@@ -287,7 +289,8 @@ lessons:
     comm: ["Zapytaj szefa (Pan) i koleżankę (ty) o to samo.", "Poproś właścicielkę o drugi klucz."]
     write: "Formalny e-mail i nieformalny SMS — ta sama sprawa, z poprawnym zwrotem do adresata."
     traps: ["✗ Czy Pan masz → ✓ Czy Pan ma", "«пані Ево» → ✓ Pani Ewo (не Pani Ewa)", "✗ Kasia, cześć! → ✓ Kasiu, cześć!", "Państwo = ви до групи"]
-    note: "Кличний відмінок уводиться тут, бо з уроку 03 учень пише звертання в SMS і листах. Обсяг: Pani + ім'я, Panie + ім'я, жіночі імена на -o/-u, Szanowny Panie / Szanowna Pani як готова форма."
+    status: done
+    note: "Кличний відмінок уводиться тут, бо з уроку 03 учень пише звертання в SMS і листах. Обсяг: Pani + ім'я, Panie + ім'я, жіночі імена на -o/-u, Szanowny Panie / Szanowna Pani як готова форма. 18.12.2026 зроблено (`pl-a1-09-ty-czy-pan`), без озвучки: 4 групи (-a → -o; -sia/-nia/-cia/-la → -u; -ek → -ku; m, n, s → -ie) + ty / Pan / Pani / Państwo у проханнях, Czy mogę…? (móc — chunk). Канон: Тарас приїжджає на вихідні, пані Ева дає другий ключ («Pani Oleno, oczywiście!»), Марек завтра працює — кава в п'ятницю; пан Адам: завтра зустріч, у п'ятницю можна працювати вдома; ключ від офісу в пана Адама."
   - n: 10
     cid: "1.6"
     slug: powtorka-m1
