@@ -3,6 +3,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { RealtimeChannel } from '@supabase/supabase-js';
 import { createClient } from '@/lib/supabase/client';
+import { queueFor, sendWithTimeout } from '@/lib/realtime-send';
 import { DOCK_EVENT, type DockMsg, type DockPresence } from '@/lib/dock/protocol';
 
 export type DockLink = 'connecting' | 'online' | 'offline';
@@ -115,18 +116,19 @@ export function DockChannelProvider({
     };
   }, [topic, supabase, gen]);
 
-  const queue = useRef<Promise<unknown>>(Promise.resolve());
+  // черга своя для кожного каналу, і відправка завжди закінчується (див. lib/realtime-send.ts)
+  const queue = useRef<{ ch: RealtimeChannel | null; p: Promise<unknown> }>({ ch: null, p: Promise.resolve() });
   const send = useCallback((m: DockMsg): Promise<boolean> => {
     const ch = chRef.current;
     if (!ch || !readyRef.current) return Promise.resolve(false);
-    const done = queue.current
+    const done = queueFor(queue.current, ch)
       .then(async () => {
         if (!readyRef.current || chRef.current !== ch) return false;
-        const r = await ch.send({ type: 'broadcast', event: DOCK_EVENT, payload: m });
+        const r = await sendWithTimeout(ch, { type: 'broadcast', event: DOCK_EVENT, payload: m });
         return r === 'ok';
       })
       .catch(() => false);
-    queue.current = done;
+    queue.current = { ch, p: done };
     return done;
   }, []);
 

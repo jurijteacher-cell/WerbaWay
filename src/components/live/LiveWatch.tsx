@@ -102,6 +102,8 @@ export function LiveWatch({ topic, name, studentId }: { topic: string; name: str
   const lastAll = useRef<Presence[]>([]);
   const hiddenSince = useRef<number | null>(null);
   const lostSince = useRef<number | null>(null);
+  /** `cn` поточної вкладки учня (скільки разів її канал перепідписувався) */
+  const lastCn = useRef<number | undefined>(undefined);
   const studentRef = useRef<Presence | null>(null);
   const recheck = useRef<ReturnType<typeof setTimeout> | null>(null);
   const trackRef = useRef<(p: Presence) => void>(() => undefined);
@@ -142,6 +144,13 @@ export function LiveWatch({ topic, name, studentId }: { topic: string; name: str
     studentRef.current = s;
     setStudent(s);
     const tab = s?.mode === 'lesson' ? s.tab : undefined;
+    // та сама вкладка учня перепідключилась (обрив інтернету, телефон заснув): поки зв'язку не було,
+    // її зміни до нас не доходили, а нових може й не бути — просимо повний стан, щойно вона знову бачить нас
+    const cn = tab && tab === tabRef.current ? s?.cn : undefined;
+    if (cn !== undefined && lastCn.current !== undefined && cn !== lastCn.current) {
+      for (const ms of [1500, 4000]) setTimeout(() => askState(), ms);
+    }
+    lastCn.current = tab ? s?.cn : undefined;
     if (tab !== tabRef.current) {
       const hadTab = !!tabRef.current;
       tabRef.current = tab;
@@ -153,7 +162,12 @@ export function LiveWatch({ topic, name, studentId }: { topic: string; name: str
         // та сама лекція в новій вкладці (учень оновив сторінку): блокнот не перемонтовуємо,
         // лише просимо в нової вкладки повний стан — коли вона вже побачить, що її дивляться
         for (const ms of [1500, 4000]) setTimeout(() => askState(), ms);
-      } else setGen((g) => g + 1);
+      } else {
+        setGen((g) => g + 1);
+        // вікна вправ після перемонтування просять стан одразу — учень міг ще не побачити, що його
+        // дивляться (і промовчати); повторюємо, коли побачить
+        if (tab) for (const ms of [1500, 4000]) setTimeout(() => askState(), ms);
+      }
     }
   };
   useEffect(() => () => {
