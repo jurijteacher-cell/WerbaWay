@@ -222,6 +222,8 @@ Zadania komunikacyjne
 | ona | Ona <b>należała do</b> najlepszych uczennic. |
 | my | <b>Należeliśmy do</b> harcerstwa. |
 
+📌 Inne osoby: <i>ty należałeś / należałaś, on należał, wy należeliście / należałyście, oni należeli / one należały</i>.
+
 📌 Zawsze należeć do + dopełniacz. Nigdy „należeć w”.
 
 ### ⚠️ Wyjątki: Nie każde -eć daje -ał

@@ -123,6 +123,8 @@ Klient ocenia Cię w pierwszych trzydziestu sekundach. Trzy narzędzia, które r
 | zapytać | zapytałbym / zapytałabym | zapytałby / zapytałaby | zapytalibyśmy / zapytaliby |
 | być | byłbym / byłabym | byłby / byłaby | bylibyśmy / byliby |
 
+📌 Ty i wy: <i>mógłbyś / mogłabyś, moglibyście / mogłybyście</i>.
+
 📌 Formuła: <b>czas przeszły (-ł-) + by + końcówka osoby</b>. Mieszana grupa → forma męskoosobowa (-li-); same kobiety → <i>-ły-</i>: <i>chciałybyśmy</i>.
 
 ✍️ <b>Ćwiczenia 2–3</b> — Pan, Pani, Państwo · grzeczna prośba.

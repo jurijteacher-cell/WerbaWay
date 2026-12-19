@@ -219,11 +219,11 @@ One verb → six forms. The good news: you don't have to memorise six. Learn eve
 
 ### 🔤 -ować → -uję
 
-| Dictionary | ja | ty | oni / one |
-| --- | --- | --- | --- |
-| pracować (work) | prac<b>uję</b> | prac<b>ujesz</b> | prac<b>ują</b> |
-| gotować (cook) | got<b>uję</b> | got<b>ujesz</b> | got<b>ują</b> |
-| kupować (buy) | kup<b>uję</b> | kup<b>ujesz</b> | kup<b>ują</b> |
+| Dictionary | ja | ty | my | wy | oni / one |
+| --- | --- | --- | --- | --- | --- |
+| pracować (work) | prac<b>uję</b> | prac<b>ujesz</b> | prac<b>ujemy</b> | prac<b>ujecie</b> | prac<b>ują</b> |
+| gotować (cook) | got<b>uję</b> | got<b>ujesz</b> | got<b>ujemy</b> | got<b>ujecie</b> | got<b>ują</b> |
+| kupować (buy) | kup<b>uję</b> | kup<b>ujesz</b> | kup<b>ujemy</b> | kup<b>ujecie</b> | kup<b>ują</b> |
 
 📌 Almost every <b>-ować</b> verb works like this — hundreds of verbs, one rule.
 

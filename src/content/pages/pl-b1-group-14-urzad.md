@@ -167,6 +167,9 @@ Czasownik modalny + <b>bezokolicznik</b>: <i>muszę iść, mogę zapłacić, umi
 | --- | --- | --- |
 | ja (m. / ż.) | <b>powinienem był / powinnam była</b> | Powinnam była zapytać wcześniej. |
 | ty (m. / ż.) | <b>powinieneś był / powinnaś była</b> | Powinieneś był zadzwonić! |
+| on / ona | <b>powinien był / powinna była</b> | Powinien był to sprawdzić. |
+| my (m. / ż.) | <b>powinniśmy byli / powinnyśmy były</b> | Powinniśmy byli przyjść rano. |
+| wy (m. / ż.) | <b>powinniście byli / powinnyście były</b> | Powinniście byli wziąć paszport. |
 | oni / one | <b>powinni byli / powinny były</b> | Powinni byli zgłosić sprzedaż. |
 
 📌 Najpierw <i>powinien</i>, potem <i>był</i>. Znaczy: trzeba było, ale tego nie zrobiłeś.

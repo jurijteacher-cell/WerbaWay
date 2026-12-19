@@ -170,6 +170,7 @@ Słownictwo — karty
 | ty (m. / ż.) | przyszedłeś / przyszłaś | wszedłeś / weszłaś | przyjechałeś / przyjechałaś |
 | on / ona | przyszedł / przyszła | wszedł / weszła | przyjechał / przyjechała |
 | my (m. / ż.) | przyszliśmy / przyszłyśmy | weszliśmy / weszłyśmy | przyjechaliśmy / przyjechałyśmy |
+| wy (m. / ż.) | przyszliście / przyszłyście | weszliście / weszłyście | przyjechaliście / przyjechałyście |
 | oni / one | przyszli / przyszły | weszli / weszły | przyjechali / przyjechały |
 
 📌 <i>Jechać</i> z przedrostkiem odmienia się regularnie. <i>Iść</i> — nie: <b>-szedł</b> (on), ale <b>-szła</b> (ona). Tak samo: <i>wyszedł / wyszła, doszedł / doszła, zeszedł / zeszła</i>.
@@ -182,6 +183,7 @@ Słownictwo — karty
 | ty | przyjdziesz | przyjedziesz |
 | on / ona | przyjdzie | przyjedzie |
 | my | przyjdziemy | przyjedziemy |
+| wy | przyjdziecie | przyjedziecie |
 | oni / one | przyjdą | przyjadą |
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">

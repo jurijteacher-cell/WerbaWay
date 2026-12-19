@@ -122,6 +122,8 @@ Kilka częstych czasowników ma w czasie przeszłym <b>inną podstawę</b>. Trze
 | wyjść | wy<b>szedł</b>em | wy<b>szł</b>am | wy<b>szedł</b> | wy<b>szł</b>a | wy<b>szl</b>i | wy<b>szł</b>y |
 | wejść | w<b>szedł</b>em | we<b>szł</b>am | w<b>szedł</b> | we<b>szł</b>a | we<b>szl</b>i | we<b>szł</b>y |
 
+📌 <i>Ty, my, wy</i> — ta sama zasada: <i>szedłeś / szłaś, szliśmy / szłyśmy, szliście / szłyście</i>.
+
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
 <b>Чому <i>szedł</i>, але <i>szła</i>?</b> Як українською: «йш<b>о</b>в — йшла, йшли»: голосна є лише в чоловічому однини. Польською <i>sz<b>e</b>dł</i> → <i>szła, szli</i>. Увага на <i>wejść</i>: <i>w<b>sz</b>edł</i>, але <i>w<b>e</b>szła, w<b>e</b>szli</i> — щоб вимовити <i>w + szła</i>, з'являється <i>e</i>.
@@ -153,6 +155,7 @@ Kilka częstych czasowników ma w czasie przeszłym <b>inną podstawę</b>. Trze
 | ty | m<b>o</b>głeś | m<b>o</b>głaś |
 | on / ona | m<b>ó</b>gł | m<b>o</b>gła |
 | my | m<b>o</b>gliśmy | m<b>o</b>głyśmy |
+| wy | m<b>o</b>gliście | m<b>o</b>głyście |
 | oni / one | m<b>o</b>gli | m<b>o</b>gły |
 
 Tak samo: <i>pomóc → pom<b>ó</b>gł, pom<b>o</b>gła, pom<b>o</b>głem</i>.
@@ -163,6 +166,8 @@ Tak samo: <i>pomóc → pom<b>ó</b>gł, pom<b>o</b>gła, pom<b>o</b>głem</i>.
 | --- | --- | --- | --- | --- | --- |
 | (przy)nieść | (przy)ni<b>ó</b>sł | (przy)ni<b>o</b>sła | (przy)ni<b>o</b>słem | (przy)ni<b>e</b>śli | (przy)ni<b>o</b>sły |
 | (przy)wieźć | (przy)wi<b>ó</b>zł | (przy)wi<b>o</b>zła | (przy)wi<b>o</b>złem | (przy)wi<b>e</b>źli | (przy)wi<b>o</b>zły |
+
+📌 <i>Ja (ona), ty, my, wy</i> — ta sama zasada: <i>niosłam, niosłeś / niosłaś, nieśliśmy / niosłyśmy, nieśliście / niosłyście</i>.
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -206,6 +211,8 @@ Spójrz na bezokolicznik: kończy się na <b>-ąć</b>? Wtedy w formie <i>on</i>
 | zamkn<b>ąć</b> | zamkn<b>ą</b>łem | zamkn<b>ę</b>łam | zamkn<b>ą</b>ł | zamkn<b>ę</b>ła | zamkn<b>ę</b>li | zamkn<b>ę</b>ły |
 | odpocz<b>ąć</b> | odpocz<b>ą</b>łem | odpocz<b>ę</b>łam | odpocz<b>ą</b>ł | odpocz<b>ę</b>ła | odpocz<b>ę</b>li | odpocz<b>ę</b>ły |
 | zasn<b>ąć</b> | zasn<b>ą</b>łem | zasn<b>ę</b>łam | zasn<b>ą</b>ł | zasn<b>ę</b>ła | zasn<b>ę</b>li | zasn<b>ę</b>ły |
+
+📌 <i>Ty, my, wy</i> — ta sama zasada: <i>zacząłeś / zaczęłaś, zaczęliśmy / zaczęłyśmy, zaczęliście / zaczęłyście</i>.
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 

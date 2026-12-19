@@ -249,6 +249,8 @@ Liczebniki
 | państwo | niech państwo + 3. os. lm. | <i>Niech państwo wejdą.</i> |
 | ja (potocznie) | niech + 1. os. | <i>Niech pomyślę. Niech zobaczę.</i> |
 
+📌 <i>Ty</i> i <i>wy</i> — bez <i>niech</i>, tryb rozkazujący: <i>Zadzwoń! Zadzwońcie!</i>
+
 | Do czego służy | Przykład | Inaczej |
 | --- | --- | --- |
 | polecenie przez kogoś | <i>Powiedz mu, niech zadzwoni.</i> | <i>Powiedz mu, żeby zadzwonił.</i> |

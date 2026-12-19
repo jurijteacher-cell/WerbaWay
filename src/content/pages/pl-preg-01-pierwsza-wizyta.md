@@ -80,8 +80,12 @@ Czas teraźniejszy (muszę, mogę, powinnam) to poziom A1, który już znasz. W 
 | ty (kobieta) | musiałaś | mogłaś | powinnaś była |
 | ona | musiała | mogła | powinna była |
 | ja (mężczyzna) | musiałem | mogłem | powinienem był |
+| ty (mężczyzna) | musiałeś | mogłeś | powinieneś był |
 | on | musiał | mógł | powinien był |
+| my (mężczyźni) | musieliśmy | mogliśmy | powinniśmy byli |
 | my (kobiety) | musiałyśmy | mogłyśmy | powinnyśmy były |
+| wy (kobiety) | musiałyście | mogłyście | powinnyście były |
+| wy (mężczyźni) | musieliście | mogliście | powinniście byli |
 | oni/one | musieli / musiały | mogli / mogły | powinni byli / powinny były |
 
 Przykład: "Powinnam była zapytać lekarza o wyniki wcześniej." "Musiałam czekać godzinę w kolejce."

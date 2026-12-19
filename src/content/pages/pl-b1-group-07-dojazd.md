@@ -139,8 +139,11 @@ Zadania komunikacyjne
 | --- | --- | --- | --- |
 | ja (m.) | <b>szedłem</b> | jechałem | jeździłem |
 | ja (ż.) | <b>szłam</b> | jechałam | jeździłam |
+| ty (m. / ż.) | <b>szedłeś / szłaś</b> | jechałeś / jechałaś | jeździłeś / jeździłaś |
 | on | <b>szedł</b> | jechał | jeździł |
 | ona | <b>szła</b> | jechała | jeździła |
+| my (m. / ż.) | <b>szliśmy / szłyśmy</b> | jechaliśmy / jechałyśmy | jeździliśmy / jeździłyśmy |
+| wy (m. / ż.) | <b>szliście / szłyście</b> | jechaliście / jechałyście | jeździliście / jeździłyście |
 | oni | <b>szli</b> | jechali | jeździli |
 | one | szły | jechały | jeździły |
 

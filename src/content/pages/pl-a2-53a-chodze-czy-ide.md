@@ -188,8 +188,10 @@ Polski ma dwie pary czasowników ruchu. Zadaj sobie dwa pytania: <b>pieszo czy p
 | --- | --- | --- | --- | --- |
 | ja (on) | szedłem | chodziłem | jechałem | jeździłem |
 | ja (ona) | szłam | chodziłam | jechałam | jeździłam |
+| ty (on / ona) | szedłeś / szłaś | chodziłeś / chodziłaś | jechałeś / jechałaś | jeździłeś / jeździłaś |
 | on / ona | szedł / szła | chodził / chodziła | jechał / jechała | jeździł / jeździła |
 | my (z mężczyzną / same kobiety) | szliśmy / szłyśmy | chodziliśmy / chodziłyśmy | jechaliśmy / jechałyśmy | jeździliśmy / jeździłyśmy |
+| wy (z mężczyzną / same kobiety) | szliście / szłyście | chodziliście / chodziłyście | jechaliście / jechałyście | jeździliście / jeździłyście |
 | oni / one | szli / szły | chodzili / chodziły | jechali / jechały | jeździli / jeździły |
 
 📌 <b>Szłam</b> = byłam w drodze: <i>Kiedy szłam przez Rynek, zadzwoniła mama.</i> <b>Chodziłam</b> = regularnie albo tam i z powrotem. Jedna droga z wynikiem — <b>poszłam / pojechałam</b> (znasz z A1): <i>Rano poszłam pieszo.</i>

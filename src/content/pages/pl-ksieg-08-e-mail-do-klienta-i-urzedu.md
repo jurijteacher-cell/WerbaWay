@@ -147,6 +147,8 @@ Bierzemy formę <b>3. osoby czasu przeszłego</b> (<i>chciał, chciała, chcieli
 | wziąć | wzięła / wziął | wzięłabym / wziąłbym | wzięliby |
 | przyjść | przyszła / przyszedł | przyszłabym / przyszedłbym | przyszliby |
 
+📌 Ty, my, wy: <i>byłabyś / byłbyś, byłybyśmy / bylibyśmy, byłybyście / bylibyście</i> — tak samo <i>mogłabyś, moglibyśmy, moglibyście</i>.
+
 📌 <i>By</i> piszemy <b>razem</b> z czasownikiem: <i>chciałabym</i>, nie: <i>chciała bym</i>. Formy „nieregularne” (<i>mógł, wziął, przyszedł</i>) nie są wyjątkami — tryb przypuszczający bierze je prosto z czasu przeszłego. Osoba „siedzi” w końcówce, więc zaimek <i>ja, ty, my</i> zwykle opuszczamy.
 
 ✍️ <b>Ćwiczenie 2</b> — wybierz właściwą formę.

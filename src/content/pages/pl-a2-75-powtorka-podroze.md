@@ -117,6 +117,8 @@ Pięć tematów z ostatnich lekcji na jednej mapie. Każdy blok: zasada, przykł
 | do Pan / Pani | mógłby Pan / mogłaby Pani | Czy <b>mógłby Pan</b> powiedzieć, z którego peronu…? |
 | my | chcielibyśmy | <b>Chcielibyśmy</b> wrócić wcześniej. |
 
+📌 <i>Do was</i> (wy): <i>moglibyście / mogłybyście</i> — <b>Moglibyście</b> nam pomóc?
+
 📌 Najczęstszy błąd: <i>mógłby Pani</i> → <b>mogłaby Pani</b>. Forma idzie za osobą, nie za słowem „Pani”.
 
 ### 🏨 Liczba mnoga w przypadkach (lekcja 35)

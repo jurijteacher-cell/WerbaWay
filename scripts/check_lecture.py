@@ -191,6 +191,44 @@ def check_gz(lid, errs):
         errs.append("у grammar.json немає збірного блоку `gz` (GRAMMAR_METHOD §1.5)")
 
 
+PERS = ["ja", "ty", "on", "ona", "my", "wy", "oni", "one"]
+
+
+def _persons(cells):
+    found = set()
+    for h in cells:
+        h = re.sub(r"<[^>]+>", "", h).strip().lower()
+        for p in PERS:
+            if re.search(r"(^|[\s/(,·])" + p + r"($|[\s/),·:])", h):
+                found.add(p)
+    return found
+
+
+def check_paradigms(body, warns):
+    """Таблиця відмінювання (ja + my/oni у шапці чи першому стовпчику) без «wy» — WARN
+    (скарга Юри 19.12.2026: «не вистачає особи ви»). Свідомо неповну таблицю (лише форми
+    з чергуванням) доповни рядком 📌 з рештою форм."""
+    lines = body.split("\n")
+    i = 0
+    while i < len(lines):
+        if lines[i].startswith("|") and i + 1 < len(lines) and re.match(r"^\|\s*:?-{3}", lines[i + 1]):
+            hdr = lines[i].strip().strip("|").split("|")
+            j = i + 2
+            first = []
+            while j < len(lines) and lines[j].startswith("|"):
+                first.append(lines[j].strip().strip("|").split("|")[0])
+                j += 1
+            nxt = "\n".join(lines[j:j + 3])
+            for cells in (hdr, first):
+                s = _persons(cells)
+                if "ja" in s and s & {"my", "oni", "one"} and "wy" not in s and not re.search(r"📌[^\n]*\bwy\b", nxt, re.I):
+                    warns.append(f"таблиця відмінювання без «wy» (рядок таблиці: {lines[i][:60]}…) — додай wy або 📌 з рештою форм")
+                    break
+            i = j
+        else:
+            i += 1
+
+
 def check_one(lid, strict_gz=True):
     errs, warns = [], []
     check_files(lid, errs, warns)
@@ -202,6 +240,7 @@ def check_one(lid, strict_gz=True):
         r, _, _ = check_cycle(lines, title.strip("# ").strip(), errs, warns)
         stats["run"] = max(stats["run"], r)
     stats["traps"] = check_traps(body, errs)
+    check_paradigms(body, warns)
     if secs and strict_gz:
         before = len(errs)
         check_gz(lid, errs)

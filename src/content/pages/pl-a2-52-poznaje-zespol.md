@@ -233,6 +233,8 @@ Zaimki <i>ja, ty, on, ona, ono…</i> zmieniają formę jak rzeczowniki. Dziś t
 | oni, one | ich, je, im | do <b>nich</b>, z <b>nimi</b> |
 | ja | mnie, mi | do <b>mnie</b>, u <b>mnie</b> |
 | ty | cię, ci | do <b>ciebie</b>, z <b>tobą</b> |
+| my | nas, nam | do <b>nas</b>, z <b>nami</b> |
+| wy | was, wam | do <b>was</b>, z <b>wami</b> |
 
 📌 Po przyimku <i>on, ona, ono, oni, one</i> dostają <b>n-</b>: nie „dla go”, tylko <b>dla niego</b>.
 

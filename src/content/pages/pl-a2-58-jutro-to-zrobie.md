@@ -110,16 +110,16 @@ Czasownik dokonany nie ma czasu teraźniejszego. Jego „teraźniejsza” forma 
 
 #### 2️⃣ Formy, które trzeba znać
 
-| Bezokolicznik | ja | ty | on / ona | my | oni |
-| --- | --- | --- | --- | --- | --- |
-| wziąć | <b>wezmę</b> | weźmiesz | weźmie | weźmiemy | wezmą |
-| przyjechać | <b>przyjadę</b> | przyjedziesz | przyjedzie | przyjedziemy | przyjadą |
-| pójść | <b>pójdę</b> | pójdziesz | pójdzie | pójdziemy | pójdą |
-| wstać | <b>wstanę</b> | wstaniesz | wstanie | wstaniemy | wstaną |
-| powiedzieć | <b>powiem</b> | powiesz | powie | powiemy | powiedzą |
-| zjeść | <b>zjem</b> | zjesz | zje | zjemy | zjedzą |
-| dać | <b>dam</b> | dasz | da | damy | dadzą |
-| odpocząć | <b>odpocznę</b> | odpoczniesz | odpocznie | odpoczniemy | odpoczną |
+| Bezokolicznik | ja | ty | on / ona | my | wy | oni |
+| --- | --- | --- | --- | --- | --- | --- |
+| wziąć | <b>wezmę</b> | weźmiesz | weźmie | weźmiemy | weźmiecie | wezmą |
+| przyjechać | <b>przyjadę</b> | przyjedziesz | przyjedzie | przyjedziemy | przyjedziecie | przyjadą |
+| pójść | <b>pójdę</b> | pójdziesz | pójdzie | pójdziemy | pójdziecie | pójdą |
+| wstać | <b>wstanę</b> | wstaniesz | wstanie | wstaniemy | wstaniecie | wstaną |
+| powiedzieć | <b>powiem</b> | powiesz | powie | powiemy | powiecie | powiedzą |
+| zjeść | <b>zjem</b> | zjesz | zje | zjemy | zjecie | zjedzą |
+| dać | <b>dam</b> | dasz | da | damy | dacie | dadzą |
+| odpocząć | <b>odpocznę</b> | odpoczniesz | odpocznie | odpoczniemy | odpoczniecie | odpoczną |
 
 📌 <i>wezmę</i> (e), ale <i>weźmiesz</i> (ź). <i>przyjadę</i> (a), ale <i>przyjedziesz</i> (e).
 

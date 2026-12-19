@@ -179,10 +179,23 @@
 .lp-prose b, .lp-prose strong { font-weight: 700; }
 .lp-img { width: 100%; border-radius: .9rem; display: block; margin: 1.6rem 0; box-shadow: 0 14px 30px -22px rgba(28, 35, 72, .6); }
 
-.lp-prose table { width: 100%; border-collapse: collapse; table-layout: fixed; margin: .4rem 0 1.8rem; font-size: .97rem; }
-/* слівник: однакові колонки в усіх таблицях */
-.lp-prose th:nth-child(1) { width: 26%; }
-.lp-prose th:nth-child(2) { width: 27%; }
+.lp-prose table { width: 100%; border-collapse: collapse; table-layout: auto; margin: .4rem 0 1.8rem; font-size: .97rem; }
+/* слівник (до 3 стовпчиків): однакові колонки в усіх таблицях.
+   Ширші таблиці (відмінювання на 4–8 стовпчиків) — авто-ширина, інакше довгі форми
+   («przyjedziecie») наїжджають на сусідній стовпчик (скарга Юри 19.12.2026). */
+.lp-prose table:not(:has(tr > :nth-child(4))) { table-layout: fixed; }
+.lp-prose table:not(:has(tr > :nth-child(4))) th:nth-child(1) { width: 26%; }
+.lp-prose table:not(:has(tr > :nth-child(4))) th:nth-child(2) { width: 27%; }
+/* 6+ стовпчиків: трохи щільніше, а якщо й так не влазить — прокрутка вбік, а не накладання */
+.lp-prose table:has(tr > :nth-child(6)) {
+  display: block; overflow-x: auto; font-size: .92rem;
+  background:
+    linear-gradient(90deg, #fff 30%, rgba(255, 255, 255, 0)) left / 2rem 100% no-repeat local,
+    linear-gradient(270deg, #fff 30%, rgba(255, 255, 255, 0)) right / 2rem 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgba(28, 35, 72, .2), transparent) left / .7rem 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgba(28, 35, 72, .2), transparent) right / .7rem 100% no-repeat scroll;
+}
+.lp-prose table:has(tr > :nth-child(6)) th, .lp-prose table:has(tr > :nth-child(6)) td { padding-left: .5rem; padding-right: .5rem; }
 .lp-prose th { text-align: left; font: 600 .85rem var(--font-onest), sans-serif; color: var(--lp-muted); border-bottom: 2px solid var(--lp-line); padding: .5rem .7rem; }
 .lp-prose td { padding: .55rem .7rem; border-bottom: 1px solid var(--lp-line); vertical-align: top; }
 .lp-prose tbody tr:hover { background: rgba(122, 79, 224, .18); }

@@ -133,8 +133,11 @@ Pięć tematów z ostatnich lekcji na jednej mapie. Każdy blok: zasada, przykł
 | Kto? | Kogo? (pytam, znam) | Komu? (pomagam, daję) | Po przyimku |
 | --- | --- | --- | --- |
 | ja | mnie | mi / mnie | do mnie · ze mną |
+| ty | cię / ciebie | ci / tobie | do ciebie · z tobą |
 | on | go | mu | do niego · z nim |
 | ona | ją | jej | do niej · z nią |
+| my | nas | nam | do nas · z nami |
+| wy | was | wam | do was · z wami |
 | oni / one | ich / je | im | do nich · z nimi |
 
 📌 Najczęstszy błąd: „rozmawiam z jego”. Po przyimku — forma z <b>n-</b>: <b>z nim, dla niego, u niej</b>.

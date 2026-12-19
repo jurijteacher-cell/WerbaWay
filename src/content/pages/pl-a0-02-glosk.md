@@ -232,13 +232,13 @@ Tekst 2. Prawda czy fałsz
 
 #### 7️⃣ Ten sam wzór: wszystkie czasowniki z lekcji
 
-| Bezokolicznik | ja | ty | on / ona | oni / one |
-| --- | --- | --- | --- | --- |
-| mieszkać | mieszka<b>m</b> | mieszka<b>sz</b> | mieszka | mieszka<b>ją</b> |
-| czytać | czyta<b>m</b> | czyta<b>sz</b> | czyta | czyta<b>ją</b> |
-| umieć | umie<b>m</b> | umie<b>sz</b> | umie | umie<b>ją</b> |
-| rozumieć | rozumie<b>m</b> | rozumie<b>sz</b> | rozumie | rozumie<b>ją</b> |
-| nazywać się | nazywa<b>m</b> się | nazywa<b>sz</b> się | nazywa się | nazywa<b>ją</b> się |
+| Bezokolicznik | ja | ty | on / ona | my | wy | oni / one |
+| --- | --- | --- | --- | --- | --- | --- |
+| mieszkać | mieszka<b>m</b> | mieszka<b>sz</b> | mieszka | mieszka<b>my</b> | mieszka<b>cie</b> | mieszka<b>ją</b> |
+| czytać | czyta<b>m</b> | czyta<b>sz</b> | czyta | czyta<b>my</b> | czyta<b>cie</b> | czyta<b>ją</b> |
+| umieć | umie<b>m</b> | umie<b>sz</b> | umie | umie<b>my</b> | umie<b>cie</b> | umie<b>ją</b> |
+| rozumieć | rozumie<b>m</b> | rozumie<b>sz</b> | rozumie | rozumie<b>my</b> | rozumie<b>cie</b> | rozumie<b>ją</b> |
+| nazywać się | nazywa<b>m</b> się | nazywa<b>sz</b> się | nazywa się | nazywa<b>my</b> się | nazywa<b>cie</b> się | nazywa<b>ją</b> się |
 
 #### 8️⃣ Mieć: krótko — ma-
 
