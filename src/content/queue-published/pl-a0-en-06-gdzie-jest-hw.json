@@ -1,0 +1,378 @@
+{
+ "lesson_id": "pl-a0-en-06-gdzie-jest",
+ "exercise_type": "fill-in-blank",
+ "title": "Praca domowa: gdzie?",
+ "instruction": "Pięć ćwiczeń. 20 minut.",
+ "instruction_uk": "Five exercises, 20 minutes. New places, new situations.",
+ "estimated_minutes": 20,
+ "blocks": [
+  {
+   "block_id": "h1",
+   "exercise_type": "cloze-text",
+   "title": "1. Pocztówka z Wrocławia",
+   "instruction": "Wpisz słowa z nawiasu w dobrej formie.",
+   "instruction_uk": "A postcard from Wrocław. Write the word after w / na.",
+   "text": "Pozdrowienia z Wrocławia! Mieszkamy w {h1-1} (hotel) blisko Rynku. Rano spacerujemy w {h1-2} (park), a potem jemy obiad na {h1-3} (wyspa) — tu są małe restauracje. Po południu jesteśmy w {h1-4} (muzeum). Wieczorem jesteśmy w {h1-5} (opera). Wrocław jest piękny, a krasnale są wszędzie: na {h1-6} (ulica), na {h1-7} (most), a nawet w {h1-8} (bank)!",
+   "items": [
+    {
+     "id": "h1-1",
+     "answer": "hotelu",
+     "accept": [],
+     "hint": "hotel",
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "5️⃣ he-word + l → -u"
+    },
+    {
+     "id": "h1-2",
+     "answer": "parku",
+     "accept": [],
+     "hint": "park",
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "4️⃣ he-word + k → -u"
+    },
+    {
+     "id": "h1-3",
+     "answer": "wyspie",
+     "accept": [],
+     "hint": "wyspa",
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "1️⃣ p → + ie"
+    },
+    {
+     "id": "h1-4",
+     "answer": "muzeum",
+     "accept": [],
+     "hint": "muzeum",
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "-um: no change"
+    },
+    {
+     "id": "h1-5",
+     "answer": "operze",
+     "accept": [],
+     "hint": "opera",
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "2️⃣ r → rze"
+    },
+    {
+     "id": "h1-6",
+     "answer": "ulicy",
+     "accept": [],
+     "hint": "ulica",
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "5️⃣ she-word + c → -y"
+    },
+    {
+     "id": "h1-7",
+     "answer": "moście",
+     "accept": [],
+     "hint": "most",
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "2️⃣ st → ście"
+    },
+    {
+     "id": "h1-8",
+     "answer": "banku",
+     "accept": [],
+     "hint": "bank",
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "4️⃣ he-word + k → -u"
+    }
+   ]
+  },
+  {
+   "block_id": "h2",
+   "exercise_type": "cloze-text",
+   "title": "2. Kto gdzie pracuje?",
+   "instruction": "Wpisz słowa z nawiasu w dobrej formie.",
+   "instruction_uk": "People and their workplaces. Write the place after w / na.",
+   "text": "Pani Anna jest lekarką i pracuje w {h2-1} (szpital). Pan Marek jest kelnerem w {h2-2} (restauracja). Ola uczy angielskiego w {h2-3} (szkoła). Pan Jan pracuje na {h2-4} (poczta). Kasia sprzedaje bilety na {h2-5} (dworzec). Pan Tomasz jest pilotem, więc często jest na {h2-6} (lotnisko). A Ewa? Ona pracuje w {h2-7} (dom), przy komputerze.",
+   "items": [
+    {
+     "id": "h2-1",
+     "answer": "szpitalu",
+     "accept": [],
+     "hint": "szpital",
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "5️⃣ he-word + l → -u"
+    },
+    {
+     "id": "h2-2",
+     "answer": "restauracji",
+     "accept": [],
+     "hint": "restauracja",
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "5️⃣ she-word + j → -i"
+    },
+    {
+     "id": "h2-3",
+     "answer": "szkole",
+     "accept": [],
+     "hint": "szkoła",
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "2️⃣ ł → le"
+    },
+    {
+     "id": "h2-4",
+     "answer": "poczcie",
+     "accept": [],
+     "hint": "poczta",
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "2️⃣ t → cie"
+    },
+    {
+     "id": "h2-5",
+     "answer": "dworcu",
+     "accept": [],
+     "hint": "dworzec",
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "5️⃣ he-word + c → -u; e drops out"
+    },
+    {
+     "id": "h2-6",
+     "answer": "lotnisku",
+     "accept": [],
+     "hint": "lotnisko",
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "4️⃣ it-word + k → -u"
+    },
+    {
+     "id": "h2-7",
+     "answer": "domu",
+     "accept": [],
+     "hint": "dom",
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "Wyjątek: w domu"
+    }
+   ]
+  },
+  {
+   "block_id": "h3",
+   "exercise_type": "fill-in-blank",
+   "title": "3. W czy na?",
+   "instruction": "Wybierz dobrą odpowiedź.",
+   "instruction_uk": "Inside a building, city, country → w. Square, street, stop, station, post office, university → na.",
+   "items": [
+    {
+     "id": "h3-1",
+     "text": "Pracuję ___ banku.",
+     "answer": "w",
+     "options": [
+      "w",
+      "na"
+     ],
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "Inside a building → w."
+    },
+    {
+     "id": "h3-2",
+     "text": "Leki są ___ aptece.",
+     "answer": "w",
+     "options": [
+      "na",
+      "w"
+     ],
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "Inside a building → w."
+    },
+    {
+     "id": "h3-3",
+     "text": "Czekamy ___ przystanku.",
+     "answer": "na",
+     "options": [
+      "na",
+      "w"
+     ],
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "Stop → na."
+    },
+    {
+     "id": "h3-4",
+     "text": "Dzieci bawią się ___ plaży.",
+     "answer": "na",
+     "options": [
+      "w",
+      "na"
+     ],
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "Open place → na."
+    },
+    {
+     "id": "h3-5",
+     "text": "Pociąg stoi ___ dworcu.",
+     "answer": "na",
+     "options": [
+      "na",
+      "w"
+     ],
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "Station → na."
+    },
+    {
+     "id": "h3-6",
+     "text": "Moja siostra studiuje ___ uniwersytecie.",
+     "answer": "na",
+     "options": [
+      "na",
+      "w"
+     ],
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "University → na."
+    }
+   ]
+  },
+  {
+   "block_id": "h4",
+   "exercise_type": "sentence-building",
+   "title": "4. Popraw błąd",
+   "instruction": "Napisz zdanie poprawnie.",
+   "instruction_uk": "Each sentence has one mistake. Write it correctly.",
+   "items": [
+    {
+     "id": "h4-1",
+     "prompt": "Moja ciocia mieszka w Londyn.",
+     "answer": "Moja ciocia mieszka w Londynie.",
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "w + Gdzie? → Londynie.",
+     "accept": [
+      "W Londynie mieszka moja ciocia.",
+      "Ciocia mieszka w Londynie."
+     ]
+    },
+    {
+     "id": "h4-2",
+     "prompt": "Ben jest teraz w Kraków.",
+     "answer": "Ben jest teraz w Krakowie.",
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "Kraków → w Krakowie.",
+     "accept": [
+      "Ben teraz jest w Krakowie.",
+      "Teraz Ben jest w Krakowie."
+     ]
+    },
+    {
+     "id": "h4-3",
+     "prompt": "Kupuję owoce w sklepu.",
+     "answer": "Kupuję owoce w sklepie.",
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "1️⃣ p → + ie.",
+     "accept": [
+      "W sklepie kupuję owoce."
+     ]
+    },
+    {
+     "id": "h4-4",
+     "prompt": "Wieczorem jestem w domie.",
+     "answer": "Wieczorem jestem w domu.",
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "Wyjątek: w domu.",
+     "accept": [
+      "Jestem w domu wieczorem.",
+      "Wieczorem jestem w domu."
+     ]
+    },
+    {
+     "id": "h4-5",
+     "prompt": "Czekam w poczcie.",
+     "answer": "Czekam na poczcie.",
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "Post office → na.",
+     "accept": [
+      "Na poczcie czekam."
+     ]
+    },
+    {
+     "id": "h4-6",
+     "prompt": "Jemy lody w kawiarnie.",
+     "answer": "Jemy lody w kawiarni.",
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "5️⃣ she-word + ni → -i.",
+     "accept": [
+      "W kawiarni jemy lody."
+     ]
+    }
+   ]
+  },
+  {
+   "block_id": "h5",
+   "exercise_type": "fill-in-blank",
+   "title": "5. Pułapka: „at …”",
+   "instruction": "Wybierz dobrą odpowiedź.",
+   "instruction_uk": "English „at” is sometimes w and sometimes na — and the noun always changes.",
+   "items": [
+    {
+     "id": "h5-1",
+     "text": "I'm at the bank. → Jestem ___.",
+     "answer": "w banku",
+     "options": [
+      "w banku",
+      "w bank",
+      "na banku"
+     ],
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "Inside → w; k → -u."
+    },
+    {
+     "id": "h5-2",
+     "text": "I'm at the post office. → Jestem ___.",
+     "answer": "na poczcie",
+     "options": [
+      "na poczcie",
+      "w poczcie",
+      "na pocztę"
+     ],
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "na poczcie."
+    },
+    {
+     "id": "h5-3",
+     "text": "I'm at the station. → Jestem ___.",
+     "answer": "na dworcu",
+     "options": [
+      "w dworcu",
+      "na dworzec",
+      "na dworcu"
+     ],
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "na dworcu."
+    },
+    {
+     "id": "h5-4",
+     "text": "I'm at the bus stop. → Jestem ___.",
+     "answer": "na przystanku",
+     "options": [
+      "na przystanku",
+      "w przystanku",
+      "na przystanek"
+     ],
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "na przystanku."
+    },
+    {
+     "id": "h5-5",
+     "text": "I'm at the airport. → Jestem ___.",
+     "answer": "na lotnisku",
+     "options": [
+      "na lotnisko",
+      "na lotnisku",
+      "w lotnisku"
+     ],
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "na lotnisku."
+    },
+    {
+     "id": "h5-6",
+     "text": "I'm at home. → Jestem ___.",
+     "answer": "w domu",
+     "options": [
+      "w domie",
+      "na domu",
+      "w domu"
+     ],
+     "grammar_point": "miejscownik-miejsce",
+     "explanation": "Wyjątek: w domu."
+    }
+   ]
+  }
+ ]
+}
