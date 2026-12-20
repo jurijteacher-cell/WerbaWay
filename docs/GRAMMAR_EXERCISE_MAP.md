@@ -1,7 +1,7 @@
 # Карта граматики: тема → конкретні вправи на сайті
 
 Згенеровано `python3 scripts/grammar_map.py` (не правити вручну, перегенерувати після нових лекцій).
-Сторінок лекцій: 209 · вікон вправ (grammar / grammar-board / hw / exam): 1601 · тем: 136.
+Сторінок лекцій: 209 · вікон вправ (grammar / grammar-board / hw / exam): 1600 · тем: 136.
 Теги канонізовані через `docs/grammar-registry.json`. Розділ 1: лекція → блоки (gN — вікно grammar, hw:/exam:/grammar-board: — інші вікна). Розділ 2: кожне вікно embed з назвами блоків.
 Службові теги (slownictwo, kalki-*, czytanie…) не показано.
 
@@ -272,8 +272,7 @@
 - pl-b1-group-12-jedzenie: g5, gz, hw:h3
 - pl-b1-group-r4-powtorka: exam:e3
 
-### `miejscownik-miejsce` — місцевий: де · A1 — 77 блоків у 17 лекціях
-- pl-a0-en-06-gdzie-jest: g3, g4, g5, g6, g7, g8, g9, g10, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
+### `miejscownik-miejsce` — місцевий: де · A1 — 63 блоків у 16 лекціях
 - pl-a0-02-glosk: g5, gz, hw:h3
 - pl-a0-04-liczby-kontakt: k1
 - pl-a1-29-moje-mieszkanie: g2, gz, hw:h2, hw:h3, hw:h5
@@ -352,14 +351,16 @@
 - pl-nier-04-rodzaj-i-przymiotnik: g7, gz
 - pl-telc-mow-02-jak-wyglada: g1, g2, gz, hw:h3
 
-### `pytajniki` — питальні слова · A1 — 14 блоків у 5 лекціях
+### `pytajniki` — питальні слова · A1 — 17 блоків у 6 лекціях
+- pl-a0-en-06-gdzie-jest: gz, hw:h3, hw:h4
 - pl-a1-05-kim-jestes: g1, g2, g3, g4, gz, hw:h1, hw:h2, hw:h4
 - pl-a1-06-co-robisz: gz
 - pl-b1-group-20-pieniadze: g4, gz, hw:h2
 - pl-kpk1-r02-powtorka: g7
 - pl-trener-01-zawod-trenera: g7
 
-### `rodzaj-rzeczownika` — рід іменника · A1 — 21 блоків у 5 лекціях
+### `rodzaj-rzeczownika` — рід іменника · A1 — 32 блоків у 6 лекціях
+- pl-a0-en-06-gdzie-jest: g3, g4, g5, g6, g7, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-a1-06-co-robisz: g1, g2, g3, gz, hw:h1
 - pl-a1-08-jaki-jaka: g1, gz, hw:h4
 - pl-a1-en-02-rodzaj-przymiotniki: g2, g3, g5, g6, hw:h1, hw:h2
@@ -1344,15 +1345,14 @@
 - `pl-a0-en-05-co-robisz/grammar?blocks=gz` (§✅ 8. Podsumowanie): gz «11. Wszystko razem» → `koniugacja-am-asz`, `koniugacja-e-esz`, `koniugacja-e-isz`, `lubic-podobac`, `czasownik-sie`, `jesc-pic`, `isc-jechac`, `czasowniki-nieregularne`
 - `pl-a0-en-05-co-robisz/hw` (§🏠 9. Praca domowa — 20 minutes): h1 «1. E-mail do mamy» → `koniugacja-e-esz`, `koniugacja-e-isz`, `czasownik-sie`, `koniugacja-am-asz` · h2 «2. Sąsiedzi» → `koniugacja-am-asz`, `koniugacja-e-esz`, `jesc-pic` · h3 «3. Wybierz formę» → `koniugacja-e-isz`, `koniugacja-e-esz`, `koniugacja-am-asz`, `jesc-pic`, `isc-jechac` · h4 «4. Popraw błąd» → `koniugacja-am-asz`, `koniugacja-e-esz`, `koniugacja-e-isz`, `lubic-podobac` · h5 «5. Pułapka: lubię + …» → `modalne-bezokolicznik`, `lubic-podobac`, `koniugacja-e-esz`, `koniugacja-am-asz`, `koniugacja-e-isz`
 
-### pl-a0-en-06-gdzie-jest — Gdzie jest apteka? Tom in the city and the locative (A0, №6)
+### pl-a0-en-06-gdzie-jest — Gdzie jest apteka? In the city — on, ona, ono (A0, №6)
 - `pl-a0-en-06-gdzie-jest/grammar?blocks=g1` (§🔁 2. Powtórka — Lesson 5): g1 «1. Powtórka: czas teraźniejszy» → `koniugacja-e-esz`, `koniugacja-e-isz`, `jesc-pic`, `koniugacja-am-asz`
-- `pl-a0-en-06-gdzie-jest/grammar?blocks=g3,g4` (§🧩 5. Gramatyka, porcja 1: Gdzie? → -e): g3 «3. Która grupa?» → `miejscownik-miejsce` · g4 «4. Gdzie? Wybierz formę» → `miejscownik-miejsce`
-- `pl-a0-en-06-gdzie-jest/grammar?blocks=g5,g6` (§🧩 5. Gramatyka, porcja 1: Gdzie? → -e): g5 «5. Nowe słowa: napisz formę» → `miejscownik-miejsce` · g6 «6. Gdzie jest rodzina?» → `miejscownik-miejsce`
-- `pl-a0-en-06-gdzie-jest/grammar?blocks=g7` (§🧩 6. Gramatyka, porcja 2: -u, -i, -y — and w or na): g7 «7. -u, -i czy -y?» → `miejscownik-miejsce`
-- `pl-a0-en-06-gdzie-jest/grammar?blocks=g8` (§🧩 6. Gramatyka, porcja 2: -u, -i, -y — and w or na): g8 «8. Wyjątki i w czy na?» → `miejscownik-miejsce`
-- `pl-a0-en-06-gdzie-jest/grammar?blocks=g9,g10` (§🧩 6. Gramatyka, porcja 2: -u, -i, -y — and w or na): g9 «9. SMS od mamy» → `miejscownik-miejsce` · g10 «10. Gdzie jest…? Odpowiedz» → `miejscownik-miejsce`
-- `pl-a0-en-06-gdzie-jest/grammar?blocks=gz` (§✅ 8. Podsumowanie): gz «11. Wszystko razem» → `miejscownik-miejsce`
-- `pl-a0-en-06-gdzie-jest/hw` (§🏠 9. Praca domowa — 20 minutes): h1 «1. Pocztówka z Wrocławia» → `miejscownik-miejsce` · h2 «2. Kto gdzie pracuje?» → `miejscownik-miejsce` · h3 «3. W czy na?» → `miejscownik-miejsce` · h4 «4. Popraw błąd» → `miejscownik-miejsce` · h5 «5. Pułapka: „at …”» → `miejscownik-miejsce`
+- `pl-a0-en-06-gdzie-jest/grammar?blocks=g3` (§🧩 5. Gramatyka, porcja 1: on, ona, ono): g3 «3. On, ona czy ono?» → `rodzaj-rzeczownika`
+- `pl-a0-en-06-gdzie-jest/grammar?blocks=g4` (§🧩 5. Gramatyka, porcja 1: on, ona, ono): g4 «4. Gdzie jest…? On, ona czy ono?» → `rodzaj-rzeczownika`
+- `pl-a0-en-06-gdzie-jest/grammar?blocks=g5,g6` (§🧩 6. Gramatyka, porcja 2: ten, ta, to — this): g5 «5. Ten, ta czy to?» → `rodzaj-rzeczownika` · g6 «6. Turysta pyta» → `rodzaj-rzeczownika`
+- `pl-a0-en-06-gdzie-jest/grammar?blocks=g7` (§🧩 6. Gramatyka, porcja 2: ten, ta, to — this): g7 «7. Krótko: on, ona, ono» → `rodzaj-rzeczownika`
+- `pl-a0-en-06-gdzie-jest/grammar?blocks=gz` (§✅ 8. Podsumowanie): gz «8. Wszystko razem» → `rodzaj-rzeczownika`, `pytajniki`
+- `pl-a0-en-06-gdzie-jest/hw` (§🏠 9. Praca domowa — 20 minutes): h1 «1. On, ona czy ono? Nowe słowa» → `rodzaj-rzeczownika` · h2 «2. Plan miasta» → `rodzaj-rzeczownika` · h3 «3. Gdzie jest…?» → `rodzaj-rzeczownika`, `pytajniki` · h4 «4. Popraw błąd» → `rodzaj-rzeczownika`, `pytajniki` · h5 «5. Pułapka: „it” = on, ona, ono» → `rodzaj-rzeczownika`
 
 ### pl-a0-01-alfabet — 01 · Alfabet i czytanie (A0, №1)
 - `pl-a0-01-alfabet/hw` (§🏠 9. Praca domowa): hw1 «1. Jaka litera?» → `pisownia` · hw2 «2. Ile to jest?» → `liczebniki-glowne`

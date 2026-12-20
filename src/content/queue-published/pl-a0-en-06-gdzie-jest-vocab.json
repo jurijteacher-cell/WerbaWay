@@ -1,181 +1,192 @@
 {
  "lesson_id": "pl-a0-en-06-gdzie-jest",
  "exercise_type": "vocab-cards",
- "title": "Słownictwo — miejsca w mieście",
- "instruction": "18 words in three groups. Every place comes with its Gdzie? form. Say the word, then flip the card.",
+ "title": "Słownictwo — miasto: on, ona, ono",
+ "instruction": "19 words in four groups: places by gender and the words for Gdzie? Say the word, then flip the card.",
  "estimated_minutes": 6,
  "groups": [
-  "Gdzie? — w …",
-  "Gdzie? — na …",
-  "Jak tam dojść? — directions"
+  "On — ten …",
+  "Ona — ta …",
+  "Ono — to …",
+  "Gdzie? — where?"
  ],
  "comm_groups": [
-  "Gdzie? — w …",
-  "Gdzie? — na …",
-  "Jak tam dojść? — directions"
+  "On — ten …",
+  "Ona — ta …",
+  "Ono — to …",
+  "Gdzie? — where?"
  ],
  "items": [
   {
    "id": "v01",
    "term": "sklep",
-   "group": "Gdzie? — w …",
-   "part_of_speech": "rzeczownik · on · w sklepie",
+   "group": "On — ten …",
+   "part_of_speech": "rzeczownik · on · ten sklep",
    "definition": "shop",
-   "example": "W tym sklepie jest dobry chleb. — This shop has good bread.",
+   "example": "Ten sklep jest mały, ale dobry. — This shop is small but good.",
    "translation_uk": "shop"
   },
   {
    "id": "v02",
+   "term": "bank",
+   "group": "On — ten …",
+   "part_of_speech": "rzeczownik · on · ten bank",
+   "definition": "bank",
+   "example": "Dzisiaj bank jest zamknięty. — Today the bank is closed.",
+   "translation_uk": "bank"
+  },
+  {
+   "id": "v03",
+   "term": "hotel",
+   "group": "On — ten …",
+   "part_of_speech": "rzeczownik · on · ten hotel",
+   "definition": "hotel",
+   "example": "Ten hotel jest drogi. — This hotel is expensive.",
+   "translation_uk": "hotel"
+  },
+  {
+   "id": "v04",
+   "term": "dworzec",
+   "group": "On — ten …",
+   "part_of_speech": "rzeczownik · on · ten dworzec",
+   "definition": "(railway / bus) station",
+   "example": "Dworzec jest duży i nowy. — The station is big and new.",
+   "translation_uk": "(railway / bus) station"
+  },
+  {
+   "id": "v05",
+   "term": "przystanek",
+   "group": "On — ten …",
+   "part_of_speech": "rzeczownik · on · ten przystanek",
+   "definition": "(bus / tram) stop",
+   "example": "Gdzie jest przystanek autobusowy? — Where is the bus stop?",
+   "translation_uk": "(bus / tram) stop"
+  },
+  {
+   "id": "v06",
    "term": "apteka",
-   "group": "Gdzie? — w …",
-   "part_of_speech": "rzeczownik · ona · w aptece",
+   "group": "Ona — ta …",
+   "part_of_speech": "rzeczownik · ona · ta apteka",
    "definition": "pharmacy",
    "example": "Apteka jest czynna całą noc. — The pharmacy is open all night.",
    "translation_uk": "pharmacy"
   },
   {
-   "id": "v03",
-   "term": "bank",
-   "group": "Gdzie? — w …",
-   "part_of_speech": "rzeczownik · on · w banku",
-   "definition": "bank",
-   "example": "Bank jest zamknięty w niedzielę. — The bank is closed on Sunday.",
-   "translation_uk": "bank"
-  },
-  {
-   "id": "v04",
+   "id": "v07",
    "term": "kawiarnia",
-   "group": "Gdzie? — w …",
-   "part_of_speech": "rzeczownik · ona · w kawiarni",
+   "group": "Ona — ta …",
+   "part_of_speech": "rzeczownik · ona · ta kawiarnia",
    "definition": "café",
-   "example": "Ta kawiarnia ma szybkie wi-fi. — This café has fast wi-fi.",
+   "example": "Ta kawiarnia ma dobrą kawę. — This café has good coffee.",
    "translation_uk": "café"
   },
   {
-   "id": "v05",
-   "term": "restauracja",
-   "group": "Gdzie? — w …",
-   "part_of_speech": "rzeczownik · ona · w restauracji",
-   "definition": "restaurant",
-   "example": "Ta restauracja ma polską kuchnię. — This restaurant serves Polish food.",
-   "translation_uk": "restaurant"
-  },
-  {
-   "id": "v06",
+   "id": "v08",
    "term": "poczta",
-   "group": "Gdzie? — na …",
-   "part_of_speech": "rzeczownik · ona · na poczcie",
+   "group": "Ona — ta …",
+   "part_of_speech": "rzeczownik · ona · ta poczta",
    "definition": "post office",
-   "example": "Na poczcie zawsze jest kolejka. — There's always a queue at the post office.",
+   "example": "Poczta jest dzisiaj zamknięta. — The post office is closed today.",
    "translation_uk": "post office"
   },
   {
-   "id": "v07",
-   "term": "dworzec",
-   "group": "Gdzie? — na …",
-   "part_of_speech": "rzeczownik · on · na dworcu",
-   "definition": "(railway / bus) station",
-   "example": "Dworzec jest blisko centrum. — The station is close to the centre.",
-   "translation_uk": "(railway / bus) station"
-  },
-  {
-   "id": "v08",
-   "term": "przystanek",
-   "group": "Gdzie? — na …",
-   "part_of_speech": "rzeczownik · on · na przystanku",
-   "definition": "(bus / tram) stop",
-   "example": "Autobus stoi na przystanku. — The bus is standing at the stop.",
-   "translation_uk": "(bus / tram) stop"
-  },
-  {
    "id": "v09",
-   "term": "ulica",
-   "group": "Gdzie? — na …",
-   "part_of_speech": "rzeczownik · ona · na ulicy",
-   "definition": "street",
-   "example": "Ta ulica jest bardzo długa. — This street is very long.",
-   "translation_uk": "street"
+   "term": "toaleta",
+   "group": "Ona — ta …",
+   "part_of_speech": "rzeczownik · ona · ta toaleta",
+   "definition": "toilet",
+   "example": "Przepraszam, gdzie jest toaleta? — Excuse me, where is the toilet?",
+   "translation_uk": "toilet"
   },
   {
    "id": "v10",
-   "term": "rynek",
-   "group": "Gdzie? — na …",
-   "part_of_speech": "rzeczownik · on · na rynku",
-   "definition": "market square",
-   "example": "Na rynku jest dużo turystów. — There are lots of tourists on the market square.",
-   "translation_uk": "market square"
+   "term": "kino",
+   "group": "Ono — to …",
+   "part_of_speech": "rzeczownik · ono · to kino",
+   "definition": "cinema",
+   "example": "To kino jest bardzo stare. — This cinema is very old.",
+   "translation_uk": "cinema"
   },
   {
    "id": "v11",
-   "term": "lotnisko",
-   "group": "Gdzie? — na …",
-   "part_of_speech": "rzeczownik · ono · na lotnisku",
-   "definition": "airport",
-   "example": "Lotnisko jest daleko od miasta. — The airport is far from the city.",
-   "translation_uk": "airport"
+   "term": "muzeum",
+   "group": "Ono — to …",
+   "part_of_speech": "rzeczownik · ono · to muzeum",
+   "definition": "museum",
+   "example": "To muzeum jest ciekawe. — This museum is interesting.",
+   "translation_uk": "museum"
   },
   {
    "id": "v12",
-   "term": "blisko",
-   "group": "Jak tam dojść? — directions",
-   "part_of_speech": "przysłówek",
-   "definition": "near, close",
-   "example": "Mieszkam blisko pracy. — I live close to work.",
-   "translation_uk": "near, close"
+   "term": "lotnisko",
+   "group": "Ono — to …",
+   "part_of_speech": "rzeczownik · ono · to lotnisko",
+   "definition": "airport",
+   "example": "Lotnisko jest daleko. — The airport is far away.",
+   "translation_uk": "airport"
   },
   {
    "id": "v13",
-   "term": "daleko",
-   "group": "Jak tam dojść? — directions",
+   "term": "tu",
+   "group": "Gdzie? — where?",
    "part_of_speech": "przysłówek",
-   "definition": "far",
-   "example": "Morze jest daleko stąd. — The sea is far from here.",
-   "translation_uk": "far"
+   "definition": "here",
+   "example": "Tu jest mój dom. — Here is my house.",
+   "translation_uk": "here"
   },
   {
    "id": "v14",
-   "term": "obok",
-   "group": "Jak tam dojść? — directions",
-   "part_of_speech": "przyimek · + dopełniacz",
-   "definition": "next to",
-   "example": "Kot śpi obok psa. — The cat sleeps next to the dog.",
-   "translation_uk": "next to"
+   "term": "tam",
+   "group": "Gdzie? — where?",
+   "part_of_speech": "przysłówek",
+   "definition": "there",
+   "example": "Tam jest Wawel. — There is Wawel (castle).",
+   "translation_uk": "there"
   },
   {
    "id": "v15",
+   "term": "na lewo",
+   "group": "Gdzie? — where?",
+   "part_of_speech": "wyrażenie",
+   "definition": "on the left",
+   "example": "Kino jest na lewo. — The cinema is on the left.",
+   "translation_uk": "on the left"
+  },
+  {
+   "id": "v16",
+   "term": "na prawo",
+   "group": "Gdzie? — where?",
+   "part_of_speech": "wyrażenie",
+   "definition": "on the right",
+   "example": "Na prawo jest park. — On the right there's a park.",
+   "translation_uk": "on the right"
+  },
+  {
+   "id": "v17",
    "term": "prosto",
-   "group": "Jak tam dojść? — directions",
+   "group": "Gdzie? — where?",
    "part_of_speech": "przysłówek",
    "definition": "straight on",
    "example": "Proszę iść prosto. — Please go straight on.",
    "translation_uk": "straight on"
   },
   {
-   "id": "v16",
-   "term": "w lewo",
-   "group": "Jak tam dojść? — directions",
-   "part_of_speech": "przysłówek",
-   "definition": "(to the) left",
-   "example": "Na skrzyżowaniu skręć w lewo. — Turn left at the crossroads.",
-   "translation_uk": "(to the) left"
-  },
-  {
-   "id": "v17",
-   "term": "w prawo",
-   "group": "Jak tam dojść? — directions",
-   "part_of_speech": "przysłówek",
-   "definition": "(to the) right",
-   "example": "Teraz w prawo, potem prosto. — Now right, then straight on.",
-   "translation_uk": "(to the) right"
-  },
-  {
    "id": "v18",
-   "term": "na rogu",
-   "group": "Jak tam dojść? — directions",
-   "part_of_speech": "wyrażenie",
-   "definition": "on the corner",
-   "example": "Na rogu jest piekarnia. — There's a bakery on the corner.",
-   "translation_uk": "on the corner"
+   "term": "blisko",
+   "group": "Gdzie? — where?",
+   "part_of_speech": "przysłówek",
+   "definition": "near, close",
+   "example": "Sklep jest blisko. — The shop is close.",
+   "translation_uk": "near, close"
+  },
+  {
+   "id": "v19",
+   "term": "daleko",
+   "group": "Gdzie? — where?",
+   "part_of_speech": "przysłówek",
+   "definition": "far",
+   "example": "Morze jest daleko. — The sea is far away.",
+   "translation_uk": "far"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "lesson_id": "pl-a0-en-06-gdzie-jest",
  "exercise_type": "fill-in-blank",
- "title": "Ćwiczenia: gdzie? — miejscownik",
+ "title": "Ćwiczenia: on, ona, ono · ten, ta, to",
  "instruction": "Try first, then press Sprawdź (check).",
  "eyebrow": "ćwiczenia",
  "estimated_minutes": 30,
@@ -92,48 +92,48 @@
    "exercise_type": "true-false",
    "title": "2. Prawda czy fałsz?",
    "instruction": "Przeczytaj zdanie i wybierz: prawda czy fałsz.",
-   "instruction_uk": "The text „Sobota na Rynku” and the messages. Prawda = true, fałsz = false.",
+   "instruction_uk": "The text „Sobota w Krakowie” and the messages. Prawda = true, fałsz = false.",
    "items": [
     {
      "id": "g2-1",
-     "statement": "Tom siedzi w kawiarni na Rynku.",
+     "statement": "Jest sobota.",
      "answer": true,
-     "explanation": "„Tom siedzi w kawiarni i czeka na brata.”",
+     "explanation": "„Jest sobota.”",
      "grammar_point": "czytanie"
     },
     {
      "id": "g2-2",
-     "statement": "Sukiennice są po prawej stronie.",
+     "statement": "Sukiennice są na prawo.",
      "answer": false,
-     "explanation": "„Po lewej stronie są Sukiennice.”",
+     "explanation": "„Na lewo są Sukiennice.”",
      "grammar_point": "czytanie"
     },
     {
      "id": "g2-3",
-     "statement": "Ludzie siedzą na schodach w cieniu.",
+     "statement": "Parasole w kawiarni są białe.",
      "answer": true,
-     "explanation": "„Ludzie siedzą na schodach w cieniu i rozmawiają.”",
+     "explanation": "„Parasole są białe.”",
      "grammar_point": "czytanie"
     },
     {
      "id": "g2-4",
-     "statement": "Ben też jest na Rynku.",
+     "statement": "Ben pije kawę z Tomem.",
      "answer": false,
-     "explanation": "„Ben nie jest na Rynku. Jest jeszcze na uniwersytecie, w bibliotece.”",
+     "explanation": "„Tom pije kawę i czeka na Bena.”",
      "grammar_point": "czytanie"
     },
     {
      "id": "g2-5",
-     "statement": "Mama jest w Londynie.",
+     "statement": "Kawiarnia jest na prawo.",
      "answer": true,
-     "explanation": "„Mama jest w Londynie, w domu.”",
+     "explanation": "„Tu, na prawo. Białe parasole!”",
      "grammar_point": "czytanie"
     },
     {
      "id": "g2-6",
-     "statement": "Kawiarnia jest daleko od kościoła Mariackiego.",
+     "statement": "Ben jest daleko.",
      "answer": false,
-     "explanation": "„Blisko kościoła Mariackiego.”",
+     "explanation": "„Jestem blisko.”",
      "grammar_point": "czytanie"
     }
    ]
@@ -141,729 +141,492 @@
   {
    "block_id": "g3",
    "exercise_type": "fill-in-blank",
-   "title": "3. Która grupa?",
-   "instruction": "Przeczytaj słowo i wybierz grupę.",
-   "instruction_uk": "Cut off -a / -o and look at the last consonant. Which group is it?",
+   "title": "3. On, ona czy ono?",
+   "instruction": "Przeczytaj słowo i wybierz: on, ona czy ono.",
+   "instruction_uk": "Look at the last letter: consonant → on · -a → ona · -o, -e, -um → ono.",
    "items": [
     {
      "id": "g3-1",
-     "text": "sklep",
-     "answer": "1️⃣ p, b, f, w, m, n, s, z → + ie",
+     "text": "bank",
+     "answer": "on (he)",
      "options": [
-      "1️⃣ p, b, f, w, m, n, s, z → + ie",
-      "3️⃣ k, g (she-words) → ce, dze",
-      "2️⃣ t, d, ł, r, st → cie, dzie, le, rze, ście"
+      "on (he)",
+      "ono (it)",
+      "ona (she)"
      ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "p → w sklepie."
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "consonant → on"
     },
     {
      "id": "g3-2",
-     "text": "poczta",
-     "answer": "2️⃣ t, d, ł, r, st → cie, dzie, le, rze, ście",
+     "text": "apteka",
+     "answer": "ona (she)",
      "options": [
-      "1️⃣ p, b, f, w, m, n, s, z → + ie",
-      "3️⃣ k, g (she-words) → ce, dze",
-      "2️⃣ t, d, ł, r, st → cie, dzie, le, rze, ście"
+      "on (he)",
+      "ono (it)",
+      "ona (she)"
      ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "t → na poczcie."
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "-a → ona"
     },
     {
      "id": "g3-3",
-     "text": "apteka",
-     "answer": "3️⃣ k, g (she-words) → ce, dze",
+     "text": "kino",
+     "answer": "ono (it)",
      "options": [
-      "1️⃣ p, b, f, w, m, n, s, z → + ie",
-      "3️⃣ k, g (she-words) → ce, dze",
-      "2️⃣ t, d, ł, r, st → cie, dzie, le, rze, ście"
+      "on (he)",
+      "ono (it)",
+      "ona (she)"
      ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "k → w aptece."
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "-o → ono"
     },
     {
      "id": "g3-4",
-     "text": "Londyn",
-     "answer": "1️⃣ p, b, f, w, m, n, s, z → + ie",
+     "text": "hotel",
+     "answer": "on (he)",
      "options": [
-      "1️⃣ p, b, f, w, m, n, s, z → + ie",
-      "3️⃣ k, g (she-words) → ce, dze",
-      "2️⃣ t, d, ł, r, st → cie, dzie, le, rze, ście"
+      "on (he)",
+      "ono (it)",
+      "ona (she)"
      ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "n → w Londynie."
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "consonant → on"
     },
     {
      "id": "g3-5",
-     "text": "szkoła",
-     "answer": "2️⃣ t, d, ł, r, st → cie, dzie, le, rze, ście",
+     "text": "poczta",
+     "answer": "ona (she)",
      "options": [
-      "1️⃣ p, b, f, w, m, n, s, z → + ie",
-      "3️⃣ k, g (she-words) → ce, dze",
-      "2️⃣ t, d, ł, r, st → cie, dzie, le, rze, ście"
+      "on (he)",
+      "ono (it)",
+      "ona (she)"
      ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "ł → w szkole."
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "-a → ona"
     },
     {
      "id": "g3-6",
-     "text": "Polska",
-     "answer": "3️⃣ k, g (she-words) → ce, dze",
+     "text": "lotnisko",
+     "answer": "ono (it)",
      "options": [
-      "1️⃣ p, b, f, w, m, n, s, z → + ie",
-      "3️⃣ k, g (she-words) → ce, dze",
-      "2️⃣ t, d, ł, r, st → cie, dzie, le, rze, ście"
+      "on (he)",
+      "ono (it)",
+      "ona (she)"
      ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "k → w Polsce."
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "-o → ono"
     },
     {
      "id": "g3-7",
-     "text": "teatr",
-     "answer": "2️⃣ t, d, ł, r, st → cie, dzie, le, rze, ście",
+     "text": "dworzec",
+     "answer": "on (he)",
      "options": [
-      "1️⃣ p, b, f, w, m, n, s, z → + ie",
-      "3️⃣ k, g (she-words) → ce, dze",
-      "2️⃣ t, d, ł, r, st → cie, dzie, le, rze, ście"
+      "on (he)",
+      "ono (it)",
+      "ona (she)"
      ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "r → w teatrze."
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "consonant → on"
     },
     {
      "id": "g3-8",
-     "text": "kino",
-     "answer": "1️⃣ p, b, f, w, m, n, s, z → + ie",
+     "text": "kawiarnia",
+     "answer": "ona (she)",
      "options": [
-      "1️⃣ p, b, f, w, m, n, s, z → + ie",
-      "3️⃣ k, g (she-words) → ce, dze",
-      "2️⃣ t, d, ł, r, st → cie, dzie, le, rze, ście"
+      "on (he)",
+      "ono (it)",
+      "ona (she)"
      ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "n → w kinie."
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "-a → ona"
     },
     {
      "id": "g3-9",
-     "text": "Praga",
-     "answer": "3️⃣ k, g (she-words) → ce, dze",
+     "text": "muzeum",
+     "answer": "ono (it)",
      "options": [
-      "1️⃣ p, b, f, w, m, n, s, z → + ie",
-      "3️⃣ k, g (she-words) → ce, dze",
-      "2️⃣ t, d, ł, r, st → cie, dzie, le, rze, ście"
+      "on (he)",
+      "ono (it)",
+      "ona (she)"
      ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "g → w Pradze."
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "-um → ono"
     },
     {
      "id": "g3-10",
-     "text": "Warszawa",
-     "answer": "1️⃣ p, b, f, w, m, n, s, z → + ie",
+     "text": "przystanek",
+     "answer": "on (he)",
      "options": [
-      "1️⃣ p, b, f, w, m, n, s, z → + ie",
-      "3️⃣ k, g (she-words) → ce, dze",
-      "2️⃣ t, d, ł, r, st → cie, dzie, le, rze, ście"
+      "on (he)",
+      "ono (it)",
+      "ona (she)"
      ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "w → w Warszawie."
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "consonant → on"
     }
    ]
   },
   {
    "block_id": "g4",
    "exercise_type": "fill-in-blank",
-   "title": "4. Gdzie? Wybierz formę",
+   "title": "4. Gdzie jest…? On, ona czy ono?",
    "instruction": "Wybierz dobrą odpowiedź.",
-   "instruction_uk": "Words from the lesson. Group 1, then 2, then 3.",
+   "instruction_uk": "Answer about the place with on, ona or ono — not with „to”.",
    "items": [
     {
      "id": "g4-1",
-     "text": "Mama mieszka w ___. (Londyn)",
-     "answer": "Londynie",
+     "text": "Gdzie jest bank? — ___ jest tam.",
+     "answer": "On",
      "options": [
-      "Londynu",
-      "Londyn",
-      "Londynie"
+      "Ona",
+      "Ono",
+      "On"
      ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "1️⃣ n → + ie."
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "bank → on."
     },
     {
      "id": "g4-2",
-     "text": "Jesteśmy w ___. (kino)",
-     "answer": "kinie",
+     "text": "Gdzie jest apteka? — ___ jest tu.",
+     "answer": "Ona",
      "options": [
-      "kino",
-      "kinie",
-      "kinu"
+      "Ono",
+      "Ona",
+      "On"
      ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "1️⃣ n → + ie."
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "apteka → ona."
     },
     {
      "id": "g4-3",
-     "text": "Tom pracuje w ___. (biuro)",
-     "answer": "biurze",
+     "text": "Gdzie jest kino? — ___ jest na lewo.",
+     "answer": "Ono",
      "options": [
-      "biuru",
-      "biurie",
-      "biurze"
+      "On",
+      "Ona",
+      "Ono"
      ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "2️⃣ r → rze."
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "kino → ono."
     },
     {
      "id": "g4-4",
-     "text": "Moja córka jest w ___. (szkoła)",
-     "answer": "szkole",
+     "text": "Gdzie jest hotel? — ___ jest blisko.",
+     "answer": "On",
      "options": [
-      "szkole",
-      "szkoła",
-      "szkołie"
+      "On",
+      "Ono",
+      "Ona"
      ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "2️⃣ ł → le."
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "hotel → on."
     },
     {
      "id": "g4-5",
-     "text": "Oglądamy sztukę w ___. (teatr)",
-     "answer": "teatrze",
+     "text": "Gdzie jest poczta? — ___ jest daleko.",
+     "answer": "Ona",
      "options": [
-      "teatrze",
-      "teatru",
-      "teatrie"
+      "Ona",
+      "Ono",
+      "On"
      ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "2️⃣ r → rze."
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "poczta → ona."
     },
     {
      "id": "g4-6",
-     "text": "Ben jest na ___. (poczta)",
-     "answer": "poczcie",
+     "text": "Gdzie jest muzeum? — ___ jest na prawo.",
+     "answer": "Ono",
      "options": [
-      "pocztie",
-      "poczcie",
-      "poczta"
+      "On",
+      "Ono",
+      "Ona"
      ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "2️⃣ t → cie."
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "-um → ono."
     },
     {
      "id": "g4-7",
-     "text": "Kupuję leki w ___. (apteka)",
-     "answer": "aptece",
+     "text": "Gdzie jest dworzec? — ___ jest tam, prosto.",
+     "answer": "On",
      "options": [
-      "apteka",
-      "aptekie",
-      "aptece"
+      "Ona",
+      "Ono",
+      "On"
      ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "3️⃣ k → ce."
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "dworzec → on."
     },
     {
      "id": "g4-8",
-     "text": "Mieszkam w ___. (Polska)",
-     "answer": "Polsce",
+     "text": "Gdzie jest toaleta? — ___ jest tu, na lewo.",
+     "answer": "Ona",
      "options": [
-      "Polsce",
-      "Polsku",
-      "Polskie"
+      "Ona",
+      "On",
+      "Ono"
      ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "3️⃣ k → ce."
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "toaleta → ona."
     }
    ]
   },
   {
    "block_id": "g5",
    "exercise_type": "fill-in-blank",
-   "title": "5. Nowe słowa: napisz formę",
-   "instruction": "Napisz formę.",
-   "instruction_uk": "New words — the rule works by itself. Write the form after w / na.",
+   "title": "5. Ten, ta czy to?",
+   "instruction": "Wybierz dobrą odpowiedź.",
+   "instruction_uk": "on → ten · ona → ta · ono → to. Some words are new — the rule works by itself.",
    "items": [
     {
      "id": "g5-1",
-     "text": "Jestem w ___. (Rzym)",
-     "answer": "Rzymie",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "1️⃣ m → + ie."
+     "text": "___ sklep jest blisko.",
+     "answer": "Ten",
+     "options": [
+      "Ta",
+      "Ten",
+      "To"
+     ],
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "sklep → on → ten."
     },
     {
      "id": "g5-2",
-     "text": "Czekam w ___. (autobus)",
-     "answer": "autobusie",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "1️⃣ s → + ie."
+     "text": "___ kawiarnia jest tu.",
+     "answer": "Ta",
+     "options": [
+      "Ten",
+      "To",
+      "Ta"
+     ],
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "kawiarnia → ona → ta."
     },
     {
      "id": "g5-3",
-     "text": "Kot śpi na ___. (kanapa)",
-     "answer": "kanapie",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "1️⃣ p → + ie."
+     "text": "___ lotnisko jest daleko.",
+     "answer": "To",
+     "options": [
+      "To",
+      "Ten",
+      "Ta"
+     ],
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "lotnisko → ono → to."
     },
     {
      "id": "g5-4",
-     "text": "Jesteśmy na ___. (koncert)",
-     "answer": "koncercie",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "2️⃣ t → cie."
+     "text": "___ park jest na lewo.",
+     "answer": "Ten",
+     "options": [
+      "Ten",
+      "To",
+      "Ta"
+     ],
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "park → on → ten."
     },
     {
      "id": "g5-5",
-     "text": "Mój brat mieszka w ___. (Kanada)",
-     "answer": "Kanadzie",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "2️⃣ d → dzie."
+     "text": "___ ulica to Floriańska.",
+     "answer": "Ta",
+     "options": [
+      "Ten",
+      "To",
+      "Ta"
+     ],
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "ulica → ona → ta."
     },
     {
      "id": "g5-6",
-     "text": "Ona pracuje w ___. (fabryka)",
-     "answer": "fabryce",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "3️⃣ k → ce."
+     "text": "___ okno jest na prawo.",
+     "answer": "To",
+     "options": [
+      "Ta",
+      "To",
+      "Ten"
+     ],
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "okno → ono → to."
     },
     {
      "id": "g5-7",
-     "text": "Moja siostra jest w ___. (Ameryka)",
-     "answer": "Ameryce",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "3️⃣ k → ce."
+     "text": "___ zdjęcie to Rynek.",
+     "answer": "To",
+     "options": [
+      "To",
+      "Ten",
+      "Ta"
+     ],
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "-e → ono → to."
     },
     {
      "id": "g5-8",
-     "text": "Konferencja jest w ___. (Ryga)",
-     "answer": "Rydze",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "3️⃣ g → dze."
+     "text": "___ centrum jest blisko.",
+     "answer": "To",
+     "options": [
+      "Ten",
+      "Ta",
+      "To"
+     ],
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "-um → ono → to."
     }
    ]
   },
   {
    "block_id": "g6",
    "exercise_type": "cloze-text",
-   "title": "6. Gdzie jest rodzina?",
-   "instruction": "Wpisz słowa z nawiasu w dobrej formie.",
-   "instruction_uk": "Sunday in Tom's family. Write the word after w / na.",
-   "text": "Jest niedziela. Tata jest w {g6-1}, w {g6-2} — on pracuje też w weekend! Mama jest na {g6-3}. Ciocia Kate mieszka w {g6-4}, a wujek Paul w {g6-5}. Kuzynka Amy jest w {g6-6} na lekcji muzyki. Ben jest w {g6-7}, a Tom ogląda film w {g6-8}.",
+   "title": "6. Turysta pyta",
+   "instruction": "Wpisz: on, ona, ono albo ten, ta, to.",
+   "instruction_uk": "A tourist asks Tom the way. Write on / ona / ono or ten / ta / to.",
+   "text": "Turysta: Przepraszam, gdzie jest apteka? Tom: {g6-1} jest tam, na lewo. Turysta: A {g6-2} hotel? Tom: {g6-3} jest blisko, prosto. Turysta: Dziękuję! A gdzie jest muzeum? Tom: {g6-4} jest daleko. Ale {g6-5} kawiarnia tu jest bardzo dobra! Turysta: A {g6-6} kino? Tom: {g6-7} jest stare i piękne. Turysta: Gdzie jest dworzec? Tom: {g6-8} jest na prawo.",
    "items": [
     {
      "id": "g6-1",
-     "answer": "Londynie",
-     "accept": [],
-     "hint": "Londyn",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "1️⃣ n → + ie"
+     "answer": "Ona",
+     "accept": [
+      "ona"
+     ],
+     "hint": "apteka",
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "apteka → ona"
     },
     {
      "id": "g6-2",
-     "answer": "biurze",
+     "answer": "ten",
      "accept": [],
-     "hint": "biuro",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "2️⃣ r → rze"
+     "hint": "hotel",
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "hotel → ten"
     },
     {
      "id": "g6-3",
-     "answer": "poczcie",
-     "accept": [],
-     "hint": "poczta",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "2️⃣ t → cie"
+     "answer": "On",
+     "accept": [
+      "on"
+     ],
+     "hint": "hotel",
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "hotel → on"
     },
     {
      "id": "g6-4",
-     "answer": "Ameryce",
-     "accept": [],
-     "hint": "Ameryka",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "3️⃣ k → ce"
+     "answer": "Ono",
+     "accept": [
+      "ono"
+     ],
+     "hint": "muzeum",
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "-um → ono"
     },
     {
      "id": "g6-5",
-     "answer": "Kanadzie",
+     "answer": "ta",
      "accept": [],
-     "hint": "Kanada",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "2️⃣ d → dzie"
+     "hint": "kawiarnia",
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "kawiarnia → ta"
     },
     {
      "id": "g6-6",
-     "answer": "szkole",
+     "answer": "to",
      "accept": [],
-     "hint": "szkoła",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "2️⃣ ł → le"
+     "hint": "kino",
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "kino → to"
     },
     {
      "id": "g6-7",
-     "answer": "teatrze",
-     "accept": [],
-     "hint": "teatr",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "2️⃣ r → rze"
+     "answer": "Ono",
+     "accept": [
+      "ono"
+     ],
+     "hint": "kino",
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "kino → ono"
     },
     {
      "id": "g6-8",
-     "answer": "kinie",
-     "accept": [],
-     "hint": "kino",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "1️⃣ n → + ie"
+     "answer": "On",
+     "accept": [
+      "on"
+     ],
+     "hint": "dworzec",
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "dworzec → on"
     }
    ]
   },
   {
    "block_id": "g7",
-   "exercise_type": "fill-in-blank",
-   "title": "7. -u, -i czy -y?",
-   "instruction": "Wybierz dobrą odpowiedź.",
-   "instruction_uk": "he / it-words with k, g → -u · soft letters → -u (he / it) or -i / -y (she).",
+   "exercise_type": "sentence-building",
+   "title": "7. Krótko: on, ona, ono",
+   "instruction": "Napisz zdanie z on, ona albo ono.",
+   "instruction_uk": "Don't repeat the place — say on, ona or ono instead.",
    "items": [
     {
      "id": "g7-1",
-     "text": "Spacerujemy w ___. (park)",
-     "answer": "parku",
-     "options": [
-      "parku",
-      "parkie",
-      "parce"
-     ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "4️⃣ he-word + k → -u."
+     "prompt": "Apteka jest tam.",
+     "answer": "Ona jest tam.",
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "apteka → ona.",
+     "accept": [
+      "Jest tam."
+     ]
     },
     {
      "id": "g7-2",
-     "text": "Mam pieniądze w ___. (bank)",
-     "answer": "banku",
-     "options": [
-      "banku",
-      "bankie",
-      "bance"
-     ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "4️⃣ he-word + k → -u."
+     "prompt": "Sklep jest blisko.",
+     "answer": "On jest blisko.",
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "sklep → on.",
+     "accept": [
+      "Jest blisko."
+     ]
     },
     {
      "id": "g7-3",
-     "text": "Tom czeka na ___. (przystanek)",
-     "answer": "przystanku",
-     "options": [
-      "przystanek",
-      "przystanece",
-      "przystanku"
-     ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "4️⃣ k → -u; e drops out: przystan(e)k → przystanku."
+     "prompt": "Kino jest na lewo.",
+     "answer": "Ono jest na lewo.",
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "kino → ono.",
+     "accept": [
+      "Jest na lewo."
+     ]
     },
     {
      "id": "g7-4",
-     "text": "Mieszkam w ___. (hotel)",
-     "answer": "hotelu",
-     "options": [
-      "hotelu",
-      "hoteli",
-      "hotelie"
-     ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "5️⃣ he-word + l → -u."
+     "prompt": "Przystanek jest tu.",
+     "answer": "On jest tu.",
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "przystanek → on.",
+     "accept": [
+      "Jest tu.",
+      "On jest tutaj."
+     ]
     },
     {
      "id": "g7-5",
-     "text": "Ona pracuje w ___. (szpital)",
-     "answer": "szpitalu",
-     "options": [
-      "szpitale",
-      "szpitalu",
-      "szpitali"
-     ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "5️⃣ he-word + l → -u."
+     "prompt": "Poczta jest daleko.",
+     "answer": "Ona jest daleko.",
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "poczta → ona.",
+     "accept": [
+      "Jest daleko."
+     ]
     },
     {
      "id": "g7-6",
-     "text": "Pijemy kawę w ___. (kawiarnia)",
-     "answer": "kawiarni",
-     "options": [
-      "kawiarnie",
-      "kawiarniu",
-      "kawiarni"
-     ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "5️⃣ she-word + ni → -i."
-    },
-    {
-     "id": "g7-7",
-     "text": "Tom jest na ___. (ulica)",
-     "answer": "ulicy",
-     "options": [
-      "ulice",
-      "ulici",
-      "ulicy"
-     ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "5️⃣ she-word + c → -y."
-    },
-    {
-     "id": "g7-8",
-     "text": "Ben jest w ___. (praca)",
-     "answer": "pracy",
-     "options": [
-      "praci",
-      "pracy",
-      "pracie"
-     ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "5️⃣ she-word + c → -y."
-    }
-   ]
-  },
-  {
-   "block_id": "g8",
-   "exercise_type": "fill-in-blank",
-   "title": "8. Wyjątki i w czy na?",
-   "instruction": "Wybierz dobrą odpowiedź.",
-   "instruction_uk": "dom, muzeum, centrum — and: inside → w · open places, stations, post office → na.",
-   "items": [
-    {
-     "id": "g8-1",
-     "text": "Wieczorem jestem w ___. (dom)",
-     "answer": "domu",
-     "options": [
-      "dom",
-      "domie",
-      "domu"
-     ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "Wyjątek: dom → w domu."
-    },
-    {
-     "id": "g8-2",
-     "text": "Jesteśmy w ___. (centrum)",
-     "answer": "centrum",
-     "options": [
-      "centrumie",
-      "centrum",
-      "centru"
-     ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "-um: no change."
-    },
-    {
-     "id": "g8-3",
-     "text": "Obrazy są w ___. (muzeum)",
-     "answer": "muzeum",
-     "options": [
-      "muzeu",
-      "muzeumie",
-      "muzeum"
-     ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "-um: no change."
-    },
-    {
-     "id": "g8-4",
-     "text": "Kupuję chleb ___ sklepie.",
-     "answer": "w",
-     "options": [
-      "w",
-      "na"
-     ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "Inside a building → w."
-    },
-    {
-     "id": "g8-5",
-     "text": "Mój syn jest ___ szkole.",
-     "answer": "w",
-     "options": [
-      "na",
-      "w"
-     ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "Inside a building → w."
-    },
-    {
-     "id": "g8-6",
-     "text": "Turyści są ___ Rynku.",
-     "answer": "na",
-     "options": [
-      "na",
-      "w"
-     ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "Open square → na."
-    },
-    {
-     "id": "g8-7",
-     "text": "Czekam ___ dworcu.",
-     "answer": "na",
-     "options": [
-      "na",
-      "w"
-     ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "Station → na."
-    },
-    {
-     "id": "g8-8",
-     "text": "Wysyłam list ___ poczcie.",
-     "answer": "na",
-     "options": [
-      "w",
-      "na"
-     ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "Post office → na (learn it with the word)."
-    }
-   ]
-  },
-  {
-   "block_id": "g9",
-   "exercise_type": "cloze-text",
-   "title": "9. SMS od mamy",
-   "instruction": "Wpisz słowa z nawiasu w dobrej formie.",
-   "instruction_uk": "Mum is flying to Kraków. All groups together — and dom.",
-   "text": "Tom, jestem już na {g9-1} w {g9-2}. Za dwie godziny jestem w {g9-3}! Mieszkam w {g9-4} na {g9-5}. Wieczorem kolacja w {g9-6} czy w {g9-7}? A gdzie jest Ben? W {g9-8}?",
-   "items": [
-    {
-     "id": "g9-1",
-     "answer": "lotnisku",
-     "accept": [],
-     "hint": "lotnisko",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "4️⃣ it-word + k → -u"
-    },
-    {
-     "id": "g9-2",
-     "answer": "Londynie",
-     "accept": [],
-     "hint": "Londyn",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "1️⃣ n → + ie"
-    },
-    {
-     "id": "g9-3",
-     "answer": "Polsce",
-     "accept": [],
-     "hint": "Polska",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "3️⃣ k → ce"
-    },
-    {
-     "id": "g9-4",
-     "answer": "hotelu",
-     "accept": [],
-     "hint": "hotel",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "5️⃣ he-word + l → -u"
-    },
-    {
-     "id": "g9-5",
-     "answer": "Kazimierzu",
-     "accept": [],
-     "hint": "Kazimierz",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "5️⃣ he-word + rz → -u"
-    },
-    {
-     "id": "g9-6",
-     "answer": "restauracji",
-     "accept": [],
-     "hint": "restauracja",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "5️⃣ she-word + j → -i"
-    },
-    {
-     "id": "g9-7",
-     "answer": "domu",
-     "accept": [],
-     "hint": "dom",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "Wyjątek: w domu"
-    },
-    {
-     "id": "g9-8",
-     "answer": "pracy",
-     "accept": [],
-     "hint": "praca",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "5️⃣ she-word + c → -y"
-    }
-   ]
-  },
-  {
-   "block_id": "g10",
-   "exercise_type": "sentence-building",
-   "title": "10. Gdzie jest…? Odpowiedz",
-   "instruction": "Napisz całe zdanie.",
-   "instruction_uk": "Answer the question with the place in brackets. A full sentence.",
-   "items": [
-    {
-     "id": "g10-1",
-     "prompt": "Gdzie jest Tom? (kawiarnia)",
-     "answer": "Tom jest w kawiarni.",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "5️⃣ she-word + ni → -i.",
+     "prompt": "Muzeum jest na prawo.",
+     "answer": "Ono jest na prawo.",
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "-um → ono.",
      "accept": [
-      "Jest w kawiarni.",
-      "W kawiarni."
-     ]
-    },
-    {
-     "id": "g10-2",
-     "prompt": "Gdzie jest Ben? (uniwersytet)",
-     "answer": "Ben jest na uniwersytecie.",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "2️⃣ t → cie; na uniwersytecie.",
-     "accept": [
-      "Jest na uniwersytecie.",
-      "Na uniwersytecie."
-     ]
-    },
-    {
-     "id": "g10-3",
-     "prompt": "Gdzie jest mama? (Londyn)",
-     "answer": "Mama jest w Londynie.",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "1️⃣ n → + ie.",
-     "accept": [
-      "Jest w Londynie.",
-      "W Londynie."
-     ]
-    },
-    {
-     "id": "g10-4",
-     "prompt": "Gdzie jest apteka? (rynek)",
-     "answer": "Apteka jest na rynku.",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "4️⃣ k → -u; e drops out.",
-     "accept": [
-      "Jest na rynku.",
-      "Na rynku.",
-      "Apteka jest na Rynku.",
-      "Jest na Rynku.",
-      "Na Rynku."
-     ]
-    },
-    {
-     "id": "g10-5",
-     "prompt": "Gdzie są turyści? (Wawel)",
-     "answer": "Turyści są na Wawelu.",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "5️⃣ he-word + l → -u; a hill → na.",
-     "accept": [
-      "Są na Wawelu.",
-      "Na Wawelu."
-     ]
-    },
-    {
-     "id": "g10-6",
-     "prompt": "Gdzie jesteś? (dworzec)",
-     "answer": "Jestem na dworcu.",
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "5️⃣ he-word + c → -u; e drops out.",
-     "accept": [
-      "Na dworcu.",
-      "Ja jestem na dworcu."
+      "Jest na prawo."
      ]
     }
    ]
@@ -871,152 +634,129 @@
   {
    "block_id": "gz",
    "exercise_type": "fill-in-blank",
-   "title": "11. Wszystko razem",
+   "title": "8. Wszystko razem",
    "instruction": "Wybierz dobrą odpowiedź.",
-   "instruction_uk": "Mixed: porcja 1 and porcja 2. Say which group it is.",
+   "instruction_uk": "Mixed: on / ona / ono, ten / ta / to and directions.",
    "items": [
     {
      "id": "gz-1",
-     "text": "Mieszkam w ___. (Kraków)",
-     "answer": "Krakowie",
+     "text": "Przepraszam, gdzie ___ toaleta?",
+     "answer": "jest",
      "options": [
-      "Krakowie",
-      "Krakówie",
-      "Krakowu"
+      "to",
+      "są",
+      "jest"
      ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "Porcja 1: 1️⃣ w → wie, ó → o."
+     "grammar_point": "pytajniki",
+     "explanation": "Gdzie jest…? — one place."
     },
     {
      "id": "gz-2",
-     "text": "Kupuję w ___. (sklep)",
-     "answer": "sklepie",
+     "text": "Gdzie jest bank? — ___ jest tam.",
+     "answer": "On",
      "options": [
-      "sklepe",
-      "sklepu",
-      "sklepie"
+      "On",
+      "To",
+      "Ona"
      ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "Porcja 1: 1️⃣ p → + ie."
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "bank → on; not „to”."
     },
     {
      "id": "gz-3",
-     "text": "Tom pracuje w ___. (biuro)",
-     "answer": "biurze",
+     "text": "Gdzie jest poczta? — ___ jest blisko.",
+     "answer": "Ona",
      "options": [
-      "biurze",
-      "biurie",
-      "biuru"
+      "Ono",
+      "Ona",
+      "To"
      ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "Porcja 1: 2️⃣ r → rze."
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "poczta → ona."
     },
     {
      "id": "gz-4",
-     "text": "Spotkanie jest na ___. (uniwersytet)",
-     "answer": "uniwersytecie",
+     "text": "___ hotel jest tam.",
+     "answer": "Ten",
      "options": [
-      "uniwersytetu",
-      "uniwersytecie",
-      "uniwersytetie"
+      "Ta",
+      "Ten",
+      "To"
      ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "Porcja 1: 2️⃣ t → cie."
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "hotel → ten."
     },
     {
      "id": "gz-5",
-     "text": "Ona jest w ___. (Polska)",
-     "answer": "Polsce",
+     "text": "___ apteka jest na rogu.",
+     "answer": "Ta",
      "options": [
-      "Polsce",
-      "Polsku",
-      "Polskie"
+      "To",
+      "Ten",
+      "Ta"
      ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "Porcja 1: 3️⃣ k → ce."
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "apteka → ta."
     },
     {
      "id": "gz-6",
-     "text": "Pracuję w ___. (Gdańsk)",
-     "answer": "Gdańsku",
+     "text": "___ muzeum jest daleko.",
+     "answer": "To",
      "options": [
-      "Gdańsce",
-      "Gdańsku",
-      "Gdańskie"
+      "To",
+      "Ta",
+      "Ten"
      ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "Porcja 2: 4️⃣ he-word + k → -u."
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "-um → to."
     },
     {
      "id": "gz-7",
-     "text": "Czekam na ___. (lotnisko)",
-     "answer": "lotnisku",
+     "text": "Kino nie jest daleko. Jest ___.",
+     "answer": "blisko",
      "options": [
-      "lotnisku",
-      "lotniskie",
-      "lotnisce"
+      "tam",
+      "prosto",
+      "blisko"
      ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "Porcja 2: 4️⃣ it-word + k → -u."
+     "grammar_point": "pytajniki",
+     "explanation": "daleko ↔ blisko."
     },
     {
      "id": "gz-8",
-     "text": "Jesteśmy w ___. (restauracja)",
-     "answer": "restauracji",
+     "text": "Nie na lewo — na ___!",
+     "answer": "prawo",
      "options": [
-      "restauracjie",
-      "restauracje",
-      "restauracji"
+      "prawo",
+      "prosto",
+      "tu"
      ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "Porcja 2: 5️⃣ she-word + j → -i."
+     "grammar_point": "pytajniki",
+     "explanation": "na lewo ↔ na prawo."
     },
     {
      "id": "gz-9",
-     "text": "Ben jest w ___. (Szkocja)",
-     "answer": "Szkocji",
+     "text": "Przystanek? Proszę iść ___.",
+     "answer": "prosto",
      "options": [
-      "Szkocjie",
-      "Szkocji",
-      "Szkocje"
+      "daleko",
+      "ten",
+      "prosto"
      ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "Porcja 2: 5️⃣ she-word + j → -i."
+     "grammar_point": "pytajniki",
+     "explanation": "Proszę iść prosto."
     },
     {
      "id": "gz-10",
-     "text": "Dzieci są na ___. (plaża)",
-     "answer": "plaży",
+     "text": "Gdzie jest dworzec? — ___ jest daleko.",
+     "answer": "On",
      "options": [
-      "plażie",
-      "plaże",
-      "plaży"
+      "Ono",
+      "On",
+      "Ona"
      ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "Porcja 2: 5️⃣ she-word + ż → -y."
-    },
-    {
-     "id": "gz-11",
-     "text": "Jesteś w ___? (dom)",
-     "answer": "domu",
-     "options": [
-      "dom",
-      "domie",
-      "domu"
-     ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "Porcja 2: wyjątek — w domu."
-    },
-    {
-     "id": "gz-12",
-     "text": "Ludzie spacerują ___ Rynku.",
-     "answer": "na",
-     "options": [
-      "w",
-      "na"
-     ],
-     "grammar_point": "miejscownik-miejsce",
-     "explanation": "Porcja 2: open square → na."
+     "grammar_point": "rodzaj-rzeczownika",
+     "explanation": "dworzec → on."
     }
    ]
   }
