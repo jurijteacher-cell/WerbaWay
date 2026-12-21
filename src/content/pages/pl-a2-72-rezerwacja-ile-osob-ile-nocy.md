@@ -123,11 +123,11 @@ Mianownik liczby mnogiej już znasz: <i>pokoje, osoby, bilety</i>. Dziś — poz
 
 ### ✨ Trzy łatwe przypadki
 
-| Przypadek | Pytanie | Końcówka | Przykłady |
-| --- | --- | --- | --- |
-| celownik | komu? czemu? | <b>-om</b> | goście → <b>gościom</b>, turyści → <b>turystom</b>, dzieci → <b>dzieciom</b> |
-| narzędnik | z kim? z czym? | <b>-ami</b> | bilety → z <b>biletami</b>, koleżanki → z <b>koleżankami</b>, okna → z <b>oknami</b> |
-| miejscownik | gdzie? o kim? o czym? | <b>-ach</b> | pokoje → w <b>pokojach</b>, góry → w <b>górach</b>, narty → na <b>nartach</b> |
+<div class="lp-conj lp-conj-2">
+<div class="lp-conj-card"><div class="lp-conj-label">Komu? Czemu? → -om</div><div class="lp-conj-line">одне закінчення для всіх родів</div><div class="lp-conj-line">goście – gości<b>om</b></div><div class="lp-conj-line">turyści – turyst<b>om</b> · dzieci – dzieci<b>om</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">Z kim? Z czym? → -ami</div><div class="lp-conj-line">одне закінчення для всіх родів</div><div class="lp-conj-line">bilety – z bilet<b>ami</b></div><div class="lp-conj-line">koleżanki – z koleżank<b>ami</b> · okna – z okn<b>ami</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">Gdzie? O kim? O czym? → -ach</div><div class="lp-conj-line">одне закінчення для всіх родів</div><div class="lp-conj-line">pokoje – w pokoj<b>ach</b></div><div class="lp-conj-line">góry – w gór<b>ach</b> · narty – na nart<b>ach</b></div></div>
+</div>
 
 📌 Działa dla rodzaju męskiego, żeńskiego i nijakiego: <i>w hotelach, w łazienkach, w miastach</i>.
 
@@ -143,27 +143,22 @@ Mianownik liczby mnogiej już znasz: <i>pokoje, osoby, bilety</i>. Dziś — poz
 
 ### 🔢 Ile? 1 · 2–4 · 5+
 
-| 1 | 2, 3, 4 (22, 23, 24…) | 5–21 (25–31…), ile?, dużo, kilka |
-| --- | --- | --- |
-| jeden pokój | dwa <b>pokoje</b> | pięć <b>pokoi</b> |
-| jedna noc | dwie <b>noce</b> | pięć <b>nocy</b> |
-| jedna osoba | trzy <b>osoby</b> | dziewięć <b>osób</b> |
-| jeden bilet | cztery <b>bilety</b> | sześć <b>biletów</b> |
-| jeden złoty | dwa <b>złote</b> | dwadzieścia <b>złotych</b> |
-
-📌 2–4 → mianownik liczby mnogiej. 5 i więcej, a także <i>ile, dużo, mało, kilka</i> → <b>dopełniacz</b> liczby mnogiej. Uwaga: 12, 13, 14 → jak 5: <i>dwanaście złotych</i>.
+<div class="lp-conj lp-conj-2">
+<div class="lp-conj-card"><div class="lp-conj-label">1 → звичайна однина (kto? co?)</div><div class="lp-conj-line">jeden pokój · jedna noc</div><div class="lp-conj-line">jedna osoba · jeden bilet</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">2, 3, 4 і все, що на них закінчується (22, 34, 103), крім 12, 13, 14 → звичайна множина (kto? co?)</div><div class="lp-conj-line">dwa pokoj<b>e</b> · dwie noc<b>e</b></div><div class="lp-conj-line">trzy osob<b>y</b> · dwadzieścia cztery bilet<b>y</b></div><div class="lp-conj-line">dwa złot<b>e</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">5–9 і все, що на них закінчується, 12, 13, 14, а також числа на 0 і на 1 (21, 30, 101) → множина родового (kogo? czego?)</div><div class="lp-conj-line">pięć poko<b>i</b> · pięć noc<b>y</b></div><div class="lp-conj-line">dziewięć os<b>ób</b> · sześć bilet<b>ów</b></div><div class="lp-conj-line">dwanaście złot<b>ych</b> · dwadzieścia jeden os<b>ób</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">ile? dużo, mało, kilka, wiele → теж множина родового</div><div class="lp-conj-line">Ile nocy? · Ile osób?</div><div class="lp-conj-line">dużo bilet<b>ów</b> · kilka dni</div></div>
+</div>
 
 ### 🧩 Dopełniacz liczby mnogiej
 
-| Rodzaj | Kto? Co? (l.mn.) | Kogo? Czego? (l.mn.) | Końcówka |
-| --- | --- | --- | --- |
-| męski (twardy) | bilety, koledzy | <b>biletów</b>, <b>kolegów</b> | -ów |
-| męski (miękki) | hotele, pokoje | <b>hoteli</b>, <b>pokoi</b> (pokojów) | -i |
-| żeński na -a | osoby, góry, koleżanki | <b>osób</b>, <b>gór</b>, <b>koleżanek</b> | bez końcówki |
-| żeński na -ja, -ć, -c | restauracje, noce | <b>restauracji</b>, <b>nocy</b> | -i / -y |
-| nijaki | miejsca, łóżka, śniadania | <b>miejsc</b>, <b>łóżek</b>, <b>śniadań</b> | bez końcówki |
+Йди крок за кроком: спершу рід, потім остання літера.
 
-📌 Bez końcówki często pojawia się <b>-e-</b> albo zmienia się samogłoska: <i>łóżko → łóżek, piętro → pięter, osoba → osób</i>.
+<div class="lp-conj lp-conj-2">
+<div class="lp-conj-card"><div class="lp-conj-label">Іменник чоловічий</div><div class="lp-conj-line">після м'яких (ś, ć, ń, ź, si, ci, ni, zi) і після l, j додаємо <b>-i</b>:</div><div class="lp-conj-line">hotel – hotel<b>i</b> · pokój – poko<b>i</b> (rzadziej pokoj<b>ów</b>) · gość – gośc<b>i</b></div><div class="lp-conj-line">після шиплячих (cz, sz, ż, rz, c) зазвичай додаємо <b>-y</b>:</div><div class="lp-conj-line">lekarz – lekarz<b>y</b> · listonosz – listonosz<b>y</b></div><div class="lp-conj-line">решта випадків — <b>-ów</b>:</div><div class="lp-conj-line">bilet – bilet<b>ów</b> · kolega – koleg<b>ów</b> · ogórek – ogórk<b>ów</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">Жіночий на -a і середній</div><div class="lp-conj-line">забираємо останню голосну:</div><div class="lp-conj-line">miejsce – miejsc · góra – gór · śniadanie – śniada<b>ń</b></div><div class="lp-conj-line">якщо в кінці лишилися дві приголосні — ставимо між ними <b>e</b>:</div><div class="lp-conj-line">koleżanka – koleżan<b>e</b>k · łóżko – łóż<b>e</b>k · piętro – pięt<b>e</b>r</div><div class="lp-conj-line">якщо перед вставним e стоїть k або g — пишемо <b>ie</b>:</div><div class="lp-conj-line">okno – ok<b>ie</b>n · szkło – szk<b>ie</b>ł</div><div class="lp-conj-line">часто o → <b>ó</b>: osoba – os<b>ó</b>b · droga – dr<b>ó</b>g</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">Жіночий на -ja, -ia, -ć, -c, -l</div><div class="lp-conj-line">додаємо <b>-i</b> або <b>-y</b> (як у kogo? czego? однини):</div><div class="lp-conj-line">restauracja – restauracj<b>i</b> · kawiarnia – kawiarn<b>i</b></div><div class="lp-conj-line">noc – noc<b>y</b> · rzecz – rzecz<b>y</b></div></div>
+</div>
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
 
@@ -179,14 +174,11 @@ Mianownik liczby mnogiej już znasz: <i>pokoje, osoby, bilety</i>. Dziś — poz
 
 <i>Jeden</i> zgadza się z rzeczownikiem jak przymiotnik: <b>rodzaj</b> i <b>przypadek</b> są te same. <i>Rezerwuję <b>jeden</b> pokój <b>na jedną</b> noc <b>dla jednej</b> osoby.</i>
 
-| Przypadek | męski (pokój, kolega) | żeński (noc, osoba) | nijaki (miejsce, łóżko) |
-| --- | --- | --- | --- |
-| kto? co? | jed<b>en</b> pokój | jedn<b>a</b> noc | jedn<b>o</b> miejsce |
-| kogo? czego? | jedn<b>ego</b> pokoju | jedn<b>ej</b> nocy | jedn<b>ego</b> miejsca |
-| komu? czemu? | jedn<b>emu</b> koledze | jedn<b>ej</b> osobie | jedn<b>emu</b> dziecku |
-| kogo? co? | jed<b>en</b> pokój · jedn<b>ego</b> kolegę | jedn<b>ą</b> noc | jedn<b>o</b> miejsce |
-| z kim? z czym? | z jedn<b>ym</b> kolegą | z jedn<b>ą</b> osobą | z jedn<b>ym</b> łóżkiem |
-| o kim? o czym? | w jedn<b>ym</b> pokoju | o jedn<b>ej</b> nocy | w jedn<b>ym</b> miejscu |
+<div class="lp-conj lp-conj-2">
+<div class="lp-conj-card"><div class="lp-conj-label">męski: jeden pokój, jeden kolega</div><div class="lp-conj-line">kogo? czego? – jedn<b>ego</b> pokoju</div><div class="lp-conj-line">komu? – jedn<b>emu</b> koledze</div><div class="lp-conj-line">kogo? co? – jeden pokój · jedn<b>ego</b> kolegę</div><div class="lp-conj-line">z kim? – z jedn<b>ym</b> kolegą</div><div class="lp-conj-line">o czym? – w jedn<b>ym</b> pokoju</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">żeński: jedna noc, jedna osoba</div><div class="lp-conj-line">kogo? czego? – jedn<b>ej</b> nocy</div><div class="lp-conj-line">komu? – jedn<b>ej</b> osobie</div><div class="lp-conj-line">kogo? co? – jedn<b>ą</b> noc</div><div class="lp-conj-line">z kim? – z jedn<b>ą</b> osobą</div><div class="lp-conj-line">o czym? – o jedn<b>ej</b> nocy</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">nijaki: jedno miejsce, jedno łóżko</div><div class="lp-conj-line">kogo? czego? – jedn<b>ego</b> miejsca</div><div class="lp-conj-line">komu? – jedn<b>emu</b> dziecku</div><div class="lp-conj-line">kogo? co? – jedn<b>o</b> miejsce</div><div class="lp-conj-line">z czym? – z jedn<b>ym</b> łóżkiem</div><div class="lp-conj-line">o czym? – w jedn<b>ym</b> miejscu</div></div>
+</div>
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -200,10 +192,12 @@ Mianownik liczby mnogiej już znasz: <i>pokoje, osoby, bilety</i>. Dziś — poz
 
 ### 📌 Ściąga: porcja 1
 
-- Komu? <i>-om</i> · z kim? z czym? <i>-ami</i> · gdzie? o czym? <i>-ach</i> — dla wszystkich rodzajów.
-- 1 <i>pokój</i> · 2–4 (22–24) <i>pokoje</i> · 5–21, 12–14, <i>ile, dużo</i> — <i>pokoi</i> (dopełniacz).
-- Dopełniacz l.mn.: <i>-ów</i> (biletów), <i>-i / -y</i> (pokoi, nocy), bez końcówki (osób, miejsc, łóżek).
-- <i>Jeden</i> jak przymiotnik: <i>jednego pokoju, jedną noc, z jednym kolegą, w jednym pokoju</i>.
+<div class="lp-conj lp-conj-2">
+<div class="lp-conj-card"><div class="lp-conj-label">trzy łatwe przypadki</div><div class="lp-conj-line">komu? -om · z kim? -ami · gdzie? -ach</div><div class="lp-conj-line">dla wszystkich rodzajów</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">ile?</div><div class="lp-conj-line">1 pokój · 2–4 pokoje</div><div class="lp-conj-line">5+, 12–14, ile, dużo — pokoi</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">dopełniacz l.mn.</div><div class="lp-conj-line">męski: -i (pokoi) · -y (lekarzy) · -ów (biletów)</div><div class="lp-conj-line">żeński i nijaki: bez końcówki (osób, miejsc, łóżek)</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">jeden jak przymiotnik</div><div class="lp-conj-line">jednego pokoju · jedną noc</div><div class="lp-conj-line">z jednym kolegą · w jednym pokoju</div></div>
+</div>
 
 ---
 
@@ -211,18 +205,20 @@ Mianownik liczby mnogiej już znasz: <i>pokoje, osoby, bilety</i>. Dziś — poz
 
 ### 🎨 Przymiotnik w liczbie mnogiej
 
-| Pytanie | Końcówka | Przykład |
-| --- | --- | --- |
-| czego? gdzie? o czym? | <b>-ych / -ich</b> | nie ma <b>tanich</b> biletów · w <b>polskich</b> górach |
-| komu? | <b>-ym / -im</b> | dziękujemy <b>naszym</b> gościom |
-| z kim? z czym? | <b>-ymi / -imi</b> | pokoje z <b>dużymi</b> balkonami · z <b>nowymi</b> kolegami |
+Прикметник однаковий для всіх трьох родів. Після <b>k, g</b> і після м'якого <b>-i</b> (<i>tani</i>) пишемо <b>-ich / -im / -imi</b>, у решті випадків — <b>-ych / -ym / -ymi</b>.
+
+<div class="lp-conj lp-conj-2">
+<div class="lp-conj-card"><div class="lp-conj-label">czego? gdzie? o czym? → -ych / -ich</div><div class="lp-conj-line">duże – duż<b>ych</b> · dobre – dobr<b>ych</b></div><div class="lp-conj-line">polskie – w polsk<b>ich</b> górach · tanie – tan<b>ich</b> biletów</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">komu? → -ym / -im</div><div class="lp-conj-line">nasi goście – nasz<b>ym</b> gościom</div><div class="lp-conj-line">drodzy klienci – drog<b>im</b> klientom</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">z kim? z czym? → -ymi / -imi</div><div class="lp-conj-line">duże balkony – z duż<b>ymi</b> balkonami</div><div class="lp-conj-line">nowi koledzy – z now<b>ymi</b> kolegami</div></div>
+</div>
 
 ### 👥 Kogo? Co? — rzeczy czy mężczyźni?
 
-| Kto? Co? | Kogo? Co? | Przykład |
-| --- | --- | --- |
-| rzeczy, kobiety, dzieci, zwierzęta | = mianownik | Rezerwuję <b>pokoje</b>. Zapraszam <b>koleżanki</b>. |
-| mężczyźni albo grupa z mężczyzną | = dopełniacz | Zapraszam <b>moich kolegów</b>. Znasz <b>tych panów</b>? |
+<div class="lp-conj lp-conj-2">
+<div class="lp-conj-card"><div class="lp-conj-label">rzeczy, kobiety, dzieci, zwierzęta → як kto? co?</div><div class="lp-conj-line">Rezerwuję <b>pokoje</b>.</div><div class="lp-conj-line">Zapraszam <b>koleżanki</b>.</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">mężczyźni albo grupa z mężczyzną → як kogo? czego?</div><div class="lp-conj-line">Zapraszam <b>moich kolegów</b>.</div><div class="lp-conj-line">Znasz <b>tych panów</b>?</div></div>
+</div>
 
 📌 To obiecaliśmy w lekcji 25: <i>znam go → znam ich → znam twoich kolegów</i>.
 
@@ -238,13 +234,13 @@ Mianownik liczby mnogiej już znasz: <i>pokoje, osoby, bilety</i>. Dziś — poz
 
 ### ⚠️ Wyjątki
 
-| Kto? | Kogo? Czego? | Komu? | Z kim? | Gdzie? O kim? |
-| --- | --- | --- | --- | --- |
-| dzieci | dzieci | dzieciom | z <b>dziećmi</b> | o dzieciach |
-| ludzie | ludzi | ludziom | z <b>ludźmi</b> | o ludziach |
-| przyjaciele | <b>przyjaciół</b> | przyjaciołom | z <b>przyjaciółmi</b> | o przyjaciołach |
-| goście | gości | gościom | z <b>gośćmi</b> | o gościach |
-| dni (dzień) | <b>dni</b> | dniom | z dniami | w dniach |
+<div class="lp-conj lp-conj-2">
+<div class="lp-conj-card"><div class="lp-conj-label">dzieci</div><div class="lp-conj-line">kogo? – dzieci · komu? – dzieciom</div><div class="lp-conj-line">z kim? – z <b>dziećmi</b> · o kim? – o dzieciach</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">ludzie</div><div class="lp-conj-line">kogo? – ludzi · komu? – ludziom</div><div class="lp-conj-line">z kim? – z <b>ludźmi</b> · o kim? – o ludziach</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">przyjaciele</div><div class="lp-conj-line">kogo? – <b>przyjaciół</b> · komu? – przyjaciołom</div><div class="lp-conj-line">z kim? – z <b>przyjaciółmi</b> · o kim? – o przyjaciołach</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">goście</div><div class="lp-conj-line">kogo? – gości · komu? – gościom</div><div class="lp-conj-line">z kim? – z <b>gośćmi</b> · o kim? – o gościach</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">dni (dzień)</div><div class="lp-conj-line">czego? – <b>dni</b> · komu? – dniom</div><div class="lp-conj-line">z czym? – z dniami · w czym? – w dniach</div></div>
+</div>
 
 📌 <i>Tatry</i> mają tylko liczbę mnogą: <i>jadę w Tatry, jestem w Tatrach</i>.
 
@@ -264,9 +260,11 @@ Mianownik liczby mnogiej już znasz: <i>pokoje, osoby, bilety</i>. Dziś — poz
 
 ### 📌 Ściąga: porcja 2
 
-- Przymiotnik l.mn.: <i>tanich</i> biletów, w <i>polskich</i> górach · <i>naszym</i> gościom · z <i>dużymi</i> balkonami.
-- Kogo? — mężczyźni = dopełniacz (<i>moich kolegów</i>); rzeczy i kobiety = mianownik (<i>pokoje, koleżanki</i>).
-- Wyjątki: <i>z dziećmi, z ludźmi, z przyjaciółmi, z gośćmi</i>; <i>przyjaciół, dni</i>.
+<div class="lp-conj lp-conj-2">
+<div class="lp-conj-card"><div class="lp-conj-label">przymiotnik l.mn.</div><div class="lp-conj-line">tanich biletów · w polskich górach</div><div class="lp-conj-line">naszym gościom · z dużymi balkonami</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">kogo? co?</div><div class="lp-conj-line">mężczyźni → moich kolegów</div><div class="lp-conj-line">rzeczy i kobiety → pokoje, koleżanki</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">wyjątki</div><div class="lp-conj-line">z dziećmi · z ludźmi · z przyjaciółmi · z gośćmi</div><div class="lp-conj-line">przyjaciół · dni</div></div>
+</div>
 
 ### 🔁 Ćwiczenia zbiorcze
 
