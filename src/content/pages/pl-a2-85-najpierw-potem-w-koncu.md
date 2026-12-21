@@ -249,7 +249,19 @@ Komentuję historię — ćwiczenia
 
 ---
 
-## 🎭 6. Zadania komunikacyjne
+## 🗣️ 6. Praktyka mówienia
+
+Odpowiedz na każde pytanie 2–3 zdaniami. Użyj słów i form z tej lekcji.
+
+1. Opowiedz po kolei o swoim poranku: <i>najpierw…, potem…, w końcu…</i>
+1. Jak zacząłeś / zaczęłaś uczyć się polskiego? <i>Na początku…, później…</i>
+1. Co lubisz w swoim mieście? Powiedz trzy rzeczy: <i>poza tym…, oprócz tego…, na przykład…</i>
+1. Opowiedz o dniu, który był lepszy, niż myślałeś / myślałaś. <i>Na szczęście…, okazało się, że…</i>
+1. Jak minął Twój tydzień? <i>W sumie</i> dobrze czy źle? Dlaczego?
+
+---
+
+## 🎭 7. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -276,7 +288,7 @@ Elementy języka
 
 ---
 
-## ✅ 7. Podsumowanie
+## ✅ 8. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -292,7 +304,7 @@ Elementy języka
 
 ---
 
-## 🏠 8. Praca domowa
+## 🏠 9. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>historia</b>.
 

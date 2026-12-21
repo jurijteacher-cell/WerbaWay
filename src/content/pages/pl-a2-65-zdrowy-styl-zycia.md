@@ -239,7 +239,19 @@ Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
 
 ---
 
-## 🎭 5. Zadania komunikacyjne
+## 🗣️ 5. Praktyka mówienia
+
+Odpowiedz na każde pytanie 2–3 zdaniami. Użyj słów i form z tej lekcji.
+
+1. Co robisz dla zdrowia? Co chcesz zmienić?
+1. Twój kolega je tylko fast foody. Daj mu trzy rady.
+1. Powiedz koledze, czego nie robić wieczorem przed snem: <i>Nie…</i> (trzy zakazy).
+1. Zaproponuj grupie coś zdrowego na weekend: <i>Chodźmy…, Zróbmy…</i>
+1. Jakie ćwiczenie robisz w domu? Wytłumacz je jak trener: <i>Proszę…, Niech pan / pani…</i>
+
+---
+
+## 🎭 6. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -269,7 +281,7 @@ Elementy języka
 
 ---
 
-## ✅ 6. Podsumowanie
+## ✅ 7. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -285,7 +297,7 @@ Elementy języka
 
 ---
 
-## 🏠 7. Praca domowa
+## 🏠 8. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>wiadomość do znajomego</b>.
 

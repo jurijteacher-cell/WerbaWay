@@ -297,7 +297,19 @@ Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
 
 ---
 
-## 🎭 5. Zadania komunikacyjne
+## 🗣️ 5. Praktyka mówienia
+
+Odpowiedz na każde pytanie 2–3 zdaniami. Użyj słów i form z tej lekcji.
+
+1. Kogo z pracy albo z kursu znasz najlepiej? Często go albo ją widzisz?
+1. Komu najczęściej pomagasz? Jak mu albo jej pomagasz?
+1. Z kim lubisz pić kawę albo jeść obiad? Dlaczego z nim albo z nią?
+1. Dla kogo kupujesz prezenty na święta? Co dla niego albo dla niej kupujesz?
+1. Jesteś pierwszy dzień w nowej pracy. Co mówisz szefowi albo szefowej? Mów do niego „pan”, do niej „pani”.
+
+---
+
+## 🎭 6. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -327,7 +339,7 @@ Elementy języka
 
 ---
 
-## ✅ 6. Podsumowanie
+## ✅ 7. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -343,7 +355,7 @@ Elementy języka
 
 ---
 
-## 🏠 7. Praca domowa
+## 🏠 8. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>wiadomość do przyjaciela</b>.
 

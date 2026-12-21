@@ -209,7 +209,19 @@ Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
 
 ---
 
-## 🎭 5. Zadania komunikacyjne
+## 🗣️ 5. Praktyka mówienia
+
+Odpowiedz na każde pytanie 2–3 zdaniami. Użyj słów i form z tej lekcji.
+
+1. Co zrobisz dziś wieczorem, jeśli będziesz mieć dużo energii? A jeśli będziesz zmęczony / zmęczona?
+1. Co robisz, jeśli rano nie masz czasu na śniadanie?
+1. Co zrobisz, jeśli wygrasz dużo pieniędzy?
+1. Kiedy skończysz kurs polskiego, co będziesz robić dalej?
+1. Jak będziesz świętować, jeśli zdasz egzamin z polskiego?
+
+---
+
+## 🎭 6. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -236,7 +248,7 @@ Elementy języka
 
 ---
 
-## ✅ 6. Podsumowanie
+## ✅ 7. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -252,7 +264,7 @@ Elementy języka
 
 ---
 
-## 🏠 7. Praca domowa
+## 🏠 8. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>tekst</b>.
 

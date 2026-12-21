@@ -220,7 +220,19 @@ Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
 
 ---
 
-## 🎭 5. Zadania komunikacyjne
+## 🗣️ 5. Praktyka mówienia
+
+Odpowiedz na każde pytanie 2–3 zdaniami. Użyj słów i form z tej lekcji.
+
+1. Co powiedział Ci ostatnio ktoś z rodziny? <i>Mama powiedziała, że…</i>
+1. O co zapytał Cię ostatnio nauczyciel albo szef? <i>Zapytał, czy… / kiedy…</i>
+1. Kto ostatnio poprosił Cię o pomoc? O co poprosił?
+1. Co mówili Ci rodzice, kiedy byłeś mały / byłaś mała? <i>Mówili, że…</i>
+1. Jaką dobrą wiadomość usłyszałeś / usłyszałaś w tym tygodniu? Kto Ci powiedział i co dokładnie?
+
+---
+
+## 🎭 6. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -250,7 +262,7 @@ Elementy języka
 
 ---
 
-## ✅ 6. Podsumowanie
+## ✅ 7. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -266,7 +278,7 @@ Elementy języka
 
 ---
 
-## 🏠 7. Praca domowa
+## 🏠 8. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>wiadomość o ważnej rozmowie</b>.
 

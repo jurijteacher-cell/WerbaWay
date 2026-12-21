@@ -378,7 +378,19 @@ Prośba i skarga — ćwiczenia
 
 ---
 
-## 🎭 6. Zadania komunikacyjne
+## 🗣️ 6. Praktyka mówienia
+
+Odpowiedz na każde pytanie 2–3 zdaniami. Użyj słów i form z tej lekcji.
+
+1. Do kogo piszesz oficjalne e-maile: do szkoły, do urzędu, do szefa? W jakiej sprawie?
+1. Jak mówisz do nauczyciela albo lekarza: „pan”, „pani” czy po imieniu? A jak jest w Twoim kraju?
+1. Zadzwoń do szkoły językowej i grzecznie poproś o zmianę godziny lekcji: <i>Czy mógłby pan…? Uprzejmie proszę o…</i>
+1. Kiedy ostatnio coś reklamowałeś / reklamowałaś albo na coś się skarżyłeś / skarżyłaś? Co się stało?
+1. Co jest dla Ciebie trudne w oficjalnych rozmowach po polsku? Co Ci pomaga?
+
+---
+
+## 🎭 7. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -404,7 +416,7 @@ Elementy języka
 
 ---
 
-## ✅ 7. Podsumowanie
+## ✅ 8. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -420,7 +432,7 @@ Elementy języka
 
 ---
 
-## 🏠 8. Praca domowa
+## 🏠 9. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>e-mail</b>.
 

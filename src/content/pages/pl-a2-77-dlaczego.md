@@ -221,7 +221,19 @@ Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
 
 ---
 
-## 🎭 5. Zadania komunikacyjne
+## 🗣️ 5. Praktyka mówienia
+
+Odpowiedz na każde pytanie 2–3 zdaniami. Użyj słów i form z tej lekcji.
+
+1. Dlaczego uczysz się polskiego? Podaj dwa powody.
+1. Co myślisz o pracy z domu? Odpowiedz: <i>Myślę, że…, bo…</i>
+1. Z czego cieszysz się w tym miesiącu? <i>Cieszę się, że…</i>
+1. Mieszkasz w dużym czy w małym mieście? Co z tego wynika? <i>…, dlatego…</i>
+1. Co wiesz na pewno o Polsce, a co tylko słyszałeś / słyszałaś? <i>Wiem, że… Słyszałem / słyszałam, że…</i>
+
+---
+
+## 🎭 6. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -251,7 +263,7 @@ Elementy języka
 
 ---
 
-## ✅ 6. Podsumowanie
+## ✅ 7. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -267,7 +279,7 @@ Elementy języka
 
 ---
 
-## 🏠 7. Praca domowa
+## 🏠 8. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>wiadomość o zmianie</b>.
 

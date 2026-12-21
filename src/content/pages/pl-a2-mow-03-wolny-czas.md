@@ -185,7 +185,19 @@ Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
 
 ---
 
-## 🎭 5. Zadania komunikacyjne
+## 🗣️ 5. Praktyka mówienia
+
+Odpowiedz na każde pytanie 2–3 zdaniami. Użyj słów i form z tej lekcji.
+
+1. Co lubisz robić w wolnym czasie, a czego nie lubisz? Dlaczego?
+1. Co wolisz: książkę czy film, góry czy morze? Powiedz: <i>Wolę… niż…</i>
+1. Czym się interesujesz? Jak często masz na to czas?
+1. Grasz na jakimś instrumencie albo w jakąś grę? Na czym albo w co chcesz nauczyć się grać?
+1. Dokąd chodzisz w weekend: do kina, na basen, na koncert? Z kim?
+
+---
+
+## 🎭 6. Zadania komunikacyjne
 
 <b>Warto użyć</b>
 
@@ -211,7 +223,7 @@ Elementy języka
 
 ---
 
-## ✅ 6. Podsumowanie
+## ✅ 7. Podsumowanie
 
 Sprawdź, czy umiesz to, co obiecaliśmy na początku:
 
@@ -222,7 +234,7 @@ Sprawdź, czy umiesz to, co obiecaliśmy na początku:
 
 ---
 
-## 🏠 7. Praca domowa
+## 🏠 8. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>pisanie</b>.
 

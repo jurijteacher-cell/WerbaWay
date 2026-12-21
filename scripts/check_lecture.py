@@ -12,6 +12,8 @@
   3. пастки: ✗ ≠ ✓, укр/рос-колонка з кирилицею, «Dlaczego» непорожнє, ≤ 6 (мінімуму немає)
   4. слухання: у лекціях його НЕМАЄ (CLAUDE.md п. 6, 25.11): жодних audio_id / audio_url / exam_skill=sluchanie,
      `<audio>`-плеєрів, mode listen-then-play і «nauczyciel czyta / posłuchaj». Аудіювання — лише в пробних екзаменах
+  5. A2 (`module: pl-a2`, урок із граматикою й Zadania): розділ «🗣️ N. Praktyka mówienia» перед Zadania, ≥ 4 питання
+     (Юра, 21.12.2026; CURRICULUM_A2 §2)
 Виводить лише ERR/WARN (економія токенів).
 """
 import json
@@ -229,6 +231,25 @@ def check_paradigms(body, warns):
             i += 1
 
 
+def check_speaking(page, body, errs):
+    """A2: перед Zadania komunikacyjne — розділ Praktyka mówienia з ≥ 4 питаннями (CURRICULUM_A2 §2)."""
+    if not re.search(r"^module:\s*pl-a2\s*$", page, re.M):
+        return
+    heads = [(i, l) for i, l in enumerate(body.split("\n")) if l.startswith("## ")]
+    z = next((i for i, l in heads if "Zadania komunikacyjne" in l), None)
+    if z is None or not any("Gramatyka" in l or "Biernik" in l for _, l in heads):
+        return
+    sp = next((i for i, l in heads if "Praktyka mówienia" in l), None)
+    if sp is None:
+        errs.append("A2: немає розділу «🗣️ N. Praktyka mówienia» перед Zadania komunikacyjne (CURRICULUM_A2 §2)")
+        return
+    lines = body.split("\n")
+    nxt = next((i for i, _ in heads if i > sp), len(lines))
+    n = sum(1 for l in lines[sp:nxt] if re.match(r"^\s*(\d+\.|-)\s+\S", l))
+    if n < 4:
+        errs.append(f"A2: у Praktyce mówienia {n} питань, треба ≥ 4")
+
+
 def check_one(lid, strict_gz=True):
     errs, warns = [], []
     check_files(lid, errs, warns)
@@ -241,6 +262,7 @@ def check_one(lid, strict_gz=True):
         stats["run"] = max(stats["run"], r)
     stats["traps"] = check_traps(body, errs)
     check_paradigms(body, warns)
+    check_speaking(page, body, errs)
     if secs and strict_gz:
         before = len(errs)
         check_gz(lid, errs)

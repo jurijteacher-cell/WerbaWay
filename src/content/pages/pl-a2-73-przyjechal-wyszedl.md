@@ -236,7 +236,19 @@ Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
 
 ---
 
-## 🎭 5. Zadania komunikacyjne
+## 🗣️ 5. Praktyka mówienia
+
+Odpowiedz na każde pytanie 2–3 zdaniami. Użyj słów i form z tej lekcji.
+
+1. O której zwykle wychodzisz z domu? A o której wyszedłeś / wyszłaś dzisiaj?
+1. Jak dojeżdżasz do pracy albo do szkoły? Gdzie wsiadasz, a gdzie wysiadasz?
+1. Kiedy przyjechałeś / przyjechałaś do Polski albo do swojego miasta? Jak minął pierwszy dzień?
+1. Wytłumacz, jak dojść z Twojego domu do najbliższego sklepu: <i>wyjdź…, przejdź…, skręć…</i>
+1. Kto ostatnio przyszedł do Ciebie w gości? A do kogo Ty przyjdziesz w ten weekend?
+
+---
+
+## 🎭 6. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -266,7 +278,7 @@ Elementy języka
 
 ---
 
-## ✅ 6. Podsumowanie
+## ✅ 7. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -282,7 +294,7 @@ Elementy języka
 
 ---
 
-## 🏠 7. Praca domowa
+## 🏠 8. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>relacja z podróży</b>.
 

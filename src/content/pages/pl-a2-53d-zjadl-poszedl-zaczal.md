@@ -243,7 +243,19 @@ Wszystkie trzy porcje razem. Przy każdym zdaniu powiedz, która to porcja.
 
 ---
 
-## 🎭 6. Zadania komunikacyjne
+## 🗣️ 6. Praktyka mówienia
+
+Odpowiedz na każde pytanie 2–3 zdaniami. Użyj słów i form z tej lekcji.
+
+1. Co zjadłeś / zjadłaś dziś na śniadanie?
+1. Dokąd poszedłeś / poszłaś w zeszłą sobotę?
+1. Kiedy zacząłeś / zaczęłaś uczyć się polskiego?
+1. Komu ostatnio pomogłeś / pomogłaś? Jak?
+1. Co wziąłeś / wzięłaś ze sobą w ostatnią podróż? Czego nie mogłeś / nie mogłaś wziąć?
+
+---
+
+## 🎭 7. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -270,7 +282,7 @@ Elementy języka
 
 ---
 
-## ✅ 7. Podsumowanie
+## ✅ 8. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -286,7 +298,7 @@ Elementy języka
 
 ---
 
-## 🏠 8. Praca domowa
+## 🏠 9. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>tekst</b>.
 

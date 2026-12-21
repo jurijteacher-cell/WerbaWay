@@ -241,7 +241,19 @@ Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
 
 ---
 
-## 🎭 5. Zadania komunikacyjne
+## 🗣️ 5. Praktyka mówienia
+
+Odpowiedz na każde pytanie 2–3 zdaniami. Użyj słów i form z tej lekcji.
+
+1. Jak wygląda Twój najlepszy przyjaciel albo Twoja najlepsza przyjaciółka?
+1. W czym chodzisz zimą, a w czym latem?
+1. Jak wygląda Twoja ulubiona kurtka albo sukienka? Jaki ma kolor, z czym jest?
+1. Bez jakiej rzeczy nie wychodzisz zimą z domu?
+1. Jak wygląda Twój ulubiony aktor albo Twoja ulubiona aktorka?
+
+---
+
+## 🎭 6. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -271,7 +283,7 @@ Elementy języka
 
 ---
 
-## ✅ 6. Podsumowanie
+## ✅ 7. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -287,7 +299,7 @@ Elementy języka
 
 ---
 
-## 🏠 7. Praca domowa
+## 🏠 8. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>zgłoszenie do Biura Rzeczy Znalezionych</b>.
 

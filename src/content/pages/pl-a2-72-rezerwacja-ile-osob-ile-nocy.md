@@ -278,7 +278,19 @@ Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
 
 ---
 
-## 🎭 5. Zadania komunikacyjne
+## 🗣️ 5. Praktyka mówienia
+
+Odpowiedz na każde pytanie 2–3 zdaniami. Użyj słów i form z tej lekcji.
+
+1. Ile pokoi jest w Twoim mieszkaniu albo domu? Ile osób w nim mieszka?
+1. Gdzie lubisz spać w podróży: w hotelach, w hostelach, u znajomych? Dlaczego?
+1. Z kim najchętniej podróżujesz: z przyjaciółmi, z rodzicami, z dziećmi, sam / sama?
+1. Ile nocy spędziłeś / spędziłaś w ostatniej podróży? Ile kosztowały bilety?
+1. Dla jakich gości warto robić zniżki: dla studentów, dla rodzin z dziećmi, dla seniorów? Dlaczego?
+
+---
+
+## 🎭 6. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -308,7 +320,7 @@ Elementy języka
 
 ---
 
-## ✅ 6. Podsumowanie
+## ✅ 7. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -324,7 +336,7 @@ Elementy języka
 
 ---
 
-## 🏠 7. Praca domowa
+## 🏠 8. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>e-mail z rezerwacją</b>.
 

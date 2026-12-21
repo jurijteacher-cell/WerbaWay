@@ -228,7 +228,19 @@ Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
 
 ---
 
-## 🎭 5. Zadania komunikacyjne
+## 🗣️ 5. Praktyka mówienia
+
+Odpowiedz na każde pytanie 2–3 zdaniami. Użyj słów i form z tej lekcji.
+
+1. Jaka jest rzecz, której nie możesz zgubić? Dlaczego jest dla Ciebie ważna?
+1. Opowiedz o człowieku, który dużo Ci pomógł w życiu.
+1. Jakie jest miasto, które bardzo chcesz zobaczyć? Dlaczego?
+1. Która pora roku jest dla Ciebie najlepsza: wiosna, lato, jesień czy zima?
+1. Jaką książkę albo jaki film, który dobrze znasz, polecasz koledze? Dlaczego?
+
+---
+
+## 🎭 6. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -258,7 +270,7 @@ Elementy języka
 
 ---
 
-## ✅ 6. Podsumowanie
+## ✅ 7. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -274,7 +286,7 @@ Elementy języka
 
 ---
 
-## 🏠 7. Praca domowa
+## 🏠 8. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>tekst o ulubionym miejscu</b>.
 

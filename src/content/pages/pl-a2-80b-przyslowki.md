@@ -234,7 +234,19 @@ Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
 
 ---
 
-## 🎭 5. Zadania komunikacyjne
+## 🗣️ 5. Praktyka mówienia
+
+Odpowiedz na każde pytanie 2–3 zdaniami. Użyj słów i form z tej lekcji.
+
+1. Co robisz szybko, a co powoli?
+1. Jak mówisz po polsku: dobrze, średnio, płynnie? Co robisz najlepiej, a co musisz jeszcze poćwiczyć?
+1. Jak jest w Twoim mieście wieczorem: cicho czy głośno? Jak jest dziś na dworze?
+1. Jak się dzisiaj czujesz i dlaczego?
+1. Pochwal kolegę z pracy albo z kursu: co robi dobrze? A jak grzecznie powiesz, co Ci przeszkadza?
+
+---
+
+## 🎭 6. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -261,7 +273,7 @@ Elementy języka
 
 ---
 
-## ✅ 6. Podsumowanie
+## ✅ 7. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -277,7 +289,7 @@ Elementy języka
 
 ---
 
-## 🏠 7. Praca domowa
+## 🏠 8. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>tekst</b>.
 

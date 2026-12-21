@@ -343,7 +343,19 @@ Obie porcje razem. Przy każdym zdaniu powiedz, która to porcja.
 
 ---
 
-## 🎭 5. Zadania komunikacyjne
+## 🗣️ 5. Praktyka mówienia
+
+Odpowiedz na każde pytanie 2–3 zdaniami. Użyj słów i form z tej lekcji.
+
+1. Kim chciałeś / chciałaś być jako dziecko?
+1. Co musiałeś / musiałaś zrobić w tym tygodniu, a czego nie chciałeś / nie chciałaś robić?
+1. Co umiałeś / umiałaś robić jako dziecko, a czego nie umiałeś / nie umiałaś?
+1. Jaki film ostatnio widziałeś / widziałaś? Podobał Ci się?
+1. Co wiedziałeś / wiedziałaś o Polsce na początku? Czego nie rozumiałeś / nie rozumiałaś?
+
+---
+
+## 🎭 6. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -370,7 +382,7 @@ Elementy języka
 
 ---
 
-## ✅ 6. Podsumowanie
+## ✅ 7. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -386,7 +398,7 @@ Elementy języka
 
 ---
 
-## 🏠 7. Praca domowa
+## 🏠 8. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>tekst</b>.
 

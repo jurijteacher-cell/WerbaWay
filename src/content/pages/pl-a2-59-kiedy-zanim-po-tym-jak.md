@@ -172,7 +172,19 @@ Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
 
 ---
 
-## 🎭 5. Zadania komunikacyjne
+## 🗣️ 5. Praktyka mówienia
+
+Odpowiedz na każde pytanie 2–3 zdaniami. Użyj słów i form z tej lekcji.
+
+1. Co robisz rano, zanim pójdziesz do pracy albo do szkoły?
+1. Co robisz zwykle po pracy albo po lekcjach? A co po tym, jak wrócisz do domu?
+1. Co robisz podczas podróży pociągiem albo autobusem?
+1. Co lubisz robić przed snem? A co robiłeś / robiłaś, kiedy jako dziecko nie mogłeś / nie mogłaś zasnąć?
+1. Co musisz zrobić, zanim pojedziesz na urlop?
+
+---
+
+## 🎭 6. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -199,7 +211,7 @@ Elementy języka
 
 ---
 
-## ✅ 6. Podsumowanie
+## ✅ 7. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -215,7 +227,7 @@ Elementy języka
 
 ---
 
-## 🏠 7. Praca domowa
+## 🏠 8. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>tekst</b>.
 

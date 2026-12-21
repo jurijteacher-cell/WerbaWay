@@ -277,7 +277,19 @@ Wszystkie trzy porcje razem. Przy każdym zdaniu powiedz, która to porcja.
 
 ---
 
-## 🎭 6. Zadania komunikacyjne
+## 🗣️ 6. Praktyka mówienia
+
+Odpowiedz na każde pytanie 2–3 zdaniami. Użyj słów i form z tej lekcji.
+
+1. Która jest teraz godzina? Powiedz oficjalnie i potocznie.
+1. O której wstajesz w weekend, a o której w poniedziałek?
+1. O której zaczyna się i kończy Twój ulubiony program albo serial?
+1. O której godzinie masz najwięcej energii, a o której jesteś zmęczony / zmęczona?
+1. Jaka jest różnica czasu między Polską a Twoim krajem? Która godzina jest tam teraz?
+
+---
+
+## 🎭 7. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -304,7 +316,7 @@ Elementy języka
 
 ---
 
-## ✅ 7. Podsumowanie
+## ✅ 8. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -320,7 +332,7 @@ Elementy języka
 
 ---
 
-## 🏠 8. Praca domowa
+## 🏠 9. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>tekst</b>.
 

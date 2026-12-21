@@ -270,7 +270,19 @@ Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
 
 ---
 
-## 🎭 5. Zadania komunikacyjne
+## 🗣️ 5. Praktyka mówienia
+
+Odpowiedz na każde pytanie 2–3 zdaniami. Użyj słów i form z tej lekcji.
+
+1. W jakim mieście albo w jakiej wsi mieszkałeś / mieszkałaś jako dziecko?
+1. O kim często myślisz, kiedy wspominasz dzieciństwo? Dlaczego o nim albo o niej?
+1. Gdzie bawiłeś / bawiłaś się po szkole: na podwórku, w parku, w domu?
+1. O czym rozmawialiście przy stole w Twojej rodzinie?
+1. Jakie wspomnienie z wakacji pamiętasz najlepiej? Gdzie to było?
+
+---
+
+## 🎭 6. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -300,7 +312,7 @@ Elementy języka
 
 ---
 
-## ✅ 6. Podsumowanie
+## ✅ 7. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -316,7 +328,7 @@ Elementy języka
 
 ---
 
-## 🏠 7. Praca domowa
+## 🏠 8. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>wiadomość o pierwszym domu</b>.
 

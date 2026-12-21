@@ -235,7 +235,19 @@ Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
 
 ---
 
-## 🎭 5. Zadania komunikacyjne
+## 🗣️ 5. Praktyka mówienia
+
+Odpowiedz na każde pytanie 2–3 zdaniami. Użyj słów i form z tej lekcji.
+
+1. Co zwykle jesz na śniadanie, a czego nigdy nie jesz?
+1. Jakie polskie danie Ci smakuje, a jakie nie bardzo? Dlaczego?
+1. Co zamawiasz do picia w kawiarni, a co w restauracji?
+1. Jesteś w restauracji z przyjacielem. Co zamawiasz? Zacznij od <i>Poproszę…</i>
+1. Wolisz gotować w domu czy jeść w restauracji? Dlaczego?
+
+---
+
+## 🎭 6. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -265,7 +277,7 @@ Elementy języka
 
 ---
 
-## ✅ 6. Podsumowanie
+## ✅ 7. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -280,7 +292,7 @@ Elementy języka
 
 ---
 
-## 🏠 7. Praca domowa
+## 🏠 8. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>pisanie</b>.
 

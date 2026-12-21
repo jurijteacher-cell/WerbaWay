@@ -265,7 +265,19 @@ Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
 
 ---
 
-## 🎭 5. Zadania komunikacyjne
+## 🗣️ 5. Praktyka mówienia
+
+Odpowiedz na każde pytanie 2–3 zdaniami. Użyj słów i form z tej lekcji.
+
+1. Masz zwierzę albo chcesz mieć? Jakie? (<i>mam małego psa, chcę mieć czarnego kota</i>)
+1. Kogo często odwiedzasz i kto często odwiedza Ciebie?
+1. Znasz jakiegoś znanego Polaka albo jakąś znaną Polkę? Skąd go albo ją znasz?
+1. Na kogo czekasz najczęściej i kto zawsze czeka na Ciebie?
+1. Jaki prezent dostałeś / dostałaś ostatnio? Od kogo?
+
+---
+
+## 🎭 6. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -295,7 +307,7 @@ Elementy języka
 
 ---
 
-## ✅ 6. Podsumowanie
+## ✅ 7. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -311,7 +323,7 @@ Elementy języka
 
 ---
 
-## 🏠 7. Praca domowa
+## 🏠 8. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>wiadomość o rodzinie</b>.
 

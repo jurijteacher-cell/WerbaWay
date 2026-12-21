@@ -190,7 +190,19 @@ Obie porcje razem. Przy każdym zdaniu powiedz, która to reguła.
 
 ---
 
-## 🎭 5. Zadania komunikacyjne
+## 🗣️ 5. Praktyka mówienia
+
+Odpowiedz na każde pytanie 2–3 zdaniami. Użyj słów i form z tej lekcji.
+
+1. Co już zrobiłeś / zrobiłaś dzisiaj, a czego jeszcze nie?
+1. Jaki film albo serial ostatnio obejrzałeś / obejrzałaś? A co oglądałeś / oglądałaś jako dziecko?
+1. Co zawsze robiłeś / robiłaś w niedzielę, kiedy byłeś mały / byłaś mała?
+1. Co zawsze brałeś / brałaś do szkoły, a co wziąłeś / wzięłaś dziś z domu?
+1. Jaką książkę zacząłeś / zaczęłaś czytać, ale jej nie skończyłeś / nie skończyłaś?
+
+---
+
+## 🎭 6. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -217,7 +229,7 @@ Elementy języka
 
 ---
 
-## ✅ 6. Podsumowanie
+## ✅ 7. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -233,7 +245,7 @@ Elementy języka
 
 ---
 
-## 🏠 7. Praca domowa
+## 🏠 8. Praca domowa
 
 Trzy części — <b>ćwiczenia</b>, <b>wideo</b> i <b>tekst</b>.
 

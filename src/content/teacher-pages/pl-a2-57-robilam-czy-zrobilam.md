@@ -23,8 +23,9 @@ teacherOf: pl-a2-57-robilam-czy-zrobilam
 | 13–16 | 2. Słownictwo | Картки; акцент на «Pary, które trzeba znać». |
 | 16–28 | 3. Porcja 1 | Регулярно / раз, пари з різних слів, Ściąga. g1–g2 → g3. |
 | 28–40 | 4. Porcja 2 + gz | <i>zacząć + niedok.</i>, <i>już / jeszcze nie / nie zdążyć</i> → g4 → пастка → g5; gz. |
-| 40–56 | 5. Zadania | c1 «Jak ci minął tydzień?» (ти — колега, «ty»), c2 — звіт на нараді (ти — kierownik, «Pan»). el1 — на уроці, el2 — у ДЗ. |
-| 56–60 | 6. Podsumowanie + ДЗ | Три речення про тиждень. Поясни відео й письмо. |
+| ≈5 | 5. Praktyka mówienia | 5 питань, 2–3 речення на кожне; помилки в цільових формах — після відповіді |
+| 40–56 | 6. Zadania | c1 «Jak ci minął tydzień?» (ти — колега, «ty»), c2 — звіт на нараді (ти — kierownik, «Pan»). el1 — на уроці, el2 — у ДЗ. |
+| 56–60 | 7. Podsumowanie + ДЗ | Три речення про тиждень. Поясни відео й письмо. |
 
 <b>Формат 2 × 45 хв:</b> ① Czytanie, Słownictwo, Porcja 1 · ② Porcja 2, gz, Zadania, el1–el2, Podsumowanie, ДЗ.
 
@@ -32,6 +33,10 @@ teacherOf: pl-a2-57-robilam-czy-zrobilam
 
 - <b>Швидший:</b> <i>przestać / przestawać</i>, <i>wreszcie vs w końcu</i>; c2 — ти перепитуєш деталі («A kiedy dokładnie…?»).
 - <b>Повільніший:</b> Porcja 2 — лише <i>zacząć / skończyć + niedok.</i> і <i>jeszcze nie</i>; g5 і gz — у ДЗ.
+
+## 🗣️ Praktyka mówienia (≈5 хв)
+
+Після граматики, перед задачами: 5 відкритих питань на сторінці учня, кожне — на форми порцій цього уроку. Учень відповідає 2–3 реченнями; ти не перебиваєш, записуєш 2–3 помилки в цільових формах і розбираєш їх після відповіді. Бракує часу — 2–3 питання на уроці, решта — розминка наступного уроку.
 
 ## 🧩 Порції граматики
 
