@@ -31,7 +31,7 @@ export const CATEGORIES: CategoryDef[] = [
 const MODULE_CATEGORY: Record<string, CategoryId> = {
   'pl-a1': 'a0', 'pl-a0-en': 'a0', 'ru-a0': 'a0', 'ka-a0': 'a0',
   'pl-a1-en': 'a1', 'pl-kpk1': 'a1',
-  'pl-a2': 'a2',
+  'pl-a2': 'a2', 'pl-czasy': 'a2',
   'pl-b1-group': 'b1', 'pl-gram-ru': 'b1', 'pl-bledy': 'b1',
   'pl-gram-b2': 'b2',
   'pl-telc-mow': 'exam', 'pl-telc-b1': 'exam', 'pl-telc-probny': 'exam', 'pl-b1-cert': 'exam',

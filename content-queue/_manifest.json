@@ -1,6 +1,28 @@
 {
   "lessons": [
     {
+      "lesson_id": "pl-czasy-01-czas-terazniejszy",
+      "module": "pl-czasy",
+      "course_order": 1,
+      "level": "A2",
+      "title": "Czas teraźniejszy: wszystkie koniugacje",
+      "published_at": "2026-12-21T00:00:00Z",
+      "template": "grammar-90",
+      "embeds": {
+        "vocab": "https://werba-way.vercel.app/embed/pl-czasy-01-czas-terazniejszy/vocab",
+        "grammar": "https://werba-way.vercel.app/embed/pl-czasy-01-czas-terazniejszy/grammar",
+        "comm_tasks": "https://werba-way.vercel.app/embed/pl-czasy-01-czas-terazniejszy/comm-tasks",
+        "hw": "https://werba-way.vercel.app/embed/pl-czasy-01-czas-terazniejszy/hw"
+      },
+      "images": {
+        "cover": "https://images.unsplash.com/photo-1783633308173-2ed338826ba8?fm=jpg&q=80&w=1600&fit=max",
+        "cover_credit": "Aga Silva / Unsplash"
+      },
+      "status": "published",
+      "published_by": "claude",
+      "notes": "kurs czasów 1/4: 4 koniugacje + podgrupy, wymiany ja/oni, wyjątki, IV i nieregularne, użycie; karty lp-conj (--present), 9 wideo; ref docs/ref/czas-terazniejszy.md"
+    },
+    {
       "lesson_id": "pl-preg-01-pierwsza-wizyta",
       "module": "pl-preg",
       "title": "Pierwsza wizyta u ginekologa",

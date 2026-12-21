@@ -572,7 +572,7 @@ export function listTeacherPages(): PageMeta[] {
  */
 const COURSE_RANK: Record<string, number> = {
   'pl-a1': 10, 'pl-a0-en': 11, 'ru-a0': 12, 'ka-a0': 16, 'pl-a1-en': 13, 'pl-kpk1': 14, 'pl-kp': 15,
-  'pl-a2': 20,
+  'pl-a2': 20, 'pl-czasy': 21,
   'pl-b1-group': 30, 'pl-gram-ru': 31, 'pl-gram-b2': 32, 'pl-bledy': 33,
   'pl-ksieg': 40, 'pl-nier': 41, 'pl-trener': 42, 'pl-preg': 43, 'pl-remont': 44, 'pl-arch': 45, 'pl-b1-auto': 46, 'pl-prawko': 47,
   'pl-telc-mow': 49, 'pl-telc-b1': 50, 'pl-telc-probny': 51, 'pl-b1-cert': 52,
