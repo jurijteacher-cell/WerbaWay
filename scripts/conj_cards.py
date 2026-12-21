@@ -5,6 +5,12 @@
   python3 scripts/conj_cards.py --toggle mieć widzieć   # кожне дієслово в згорнутій «Tak samo»-картці
   python3 scripts/conj_cards.py 'zjeść:zjad:zjed'       # свої основи: інфінітив:основа-ł:основа-li
 
+Теперішній час (--present), спец «інфінітив:група:основа-ja[:основа-ty…wy[:основа-oni]]»:
+  python3 scripts/conj_cards.py --present 'pisać:I:pisz' 'iść:I:id:idzi' 'prosić:II:prosz:pros'
+  групи: I (-ę, -esz) · II (-ę, -isz) · IIy (-ę, -ysz) · III (-am, -asz) · IV (-em, -esz);
+  основа oni за замовчуванням = основа ja; основа ty…wy за замовчуванням = основа ja.
+  Картки: liczba pojedyncza (ja / ty / on, ona, ono) · liczba mnoga (my / wy / oni, one).
+
 Минулий час. Основа без -ć; для -eć: перед ł → a (chcia-), перед li → e (chcie-).
 Неправильні (iść → szedł/szła, móc → mógł/mogła) пиши руками в тій самій розмітці.
 Вивід — HTML без порожніх рядків (інакше markdown розірве блок); вставити в .md як є.
@@ -47,10 +53,35 @@ def past(arg: str) -> str:
     ])
 
 
+PRESENT_ENDS = {
+    'I': ('ę', 'esz', 'e', 'emy', 'ecie', 'ą'),
+    'II': ('ę', 'isz', 'i', 'imy', 'icie', 'ą'),
+    'IIy': ('ę', 'ysz', 'y', 'ymy', 'ycie', 'ą'),
+    'III': ('am', 'asz', 'a', 'amy', 'acie', 'ają'),
+    'IV': ('em', 'esz', 'e', 'emy', 'ecie', 'eją'),
+}
+
+
+def present(arg: str) -> str:
+    parts = arg.split(':')
+    inf, grp, a = parts[0], parts[1], parts[2]
+    b = parts[3] if len(parts) > 3 and parts[3] else a
+    c = parts[4] if len(parts) > 4 and parts[4] else a
+    e = PRESENT_ENDS[grp]
+    return '\n'.join([
+        '<div class="lp-conj">',
+        f'<div class="lp-conj-head"><span class="lp-conj-inf">{inf} → {a}-' + (f' / {b}-' if b != a else '') + '</span></div>',
+        card('liczba pojedyncza', [('ja', e[0], a), ('ty', e[1], b), ('on, ona, ono', e[2], b)], 'pl'),
+        card('liczba mnoga', [('my', e[3], b), ('wy', e[4], b), ('oni, one', e[5], c)], 'pl'),
+        '</div>',
+    ])
+
+
 def main(argv):
     toggle = '--toggle' in argv
-    for arg in [x for x in argv if x != '--toggle']:
-        html = past(arg)
+    pres = '--present' in argv
+    for arg in [x for x in argv if x not in ('--toggle', '--present')]:
+        html = present(arg) if pres else past(arg)
         if toggle:
             html = f'<details class="lp-toggle"><summary>{arg.split(":")[0]}</summary>\n{html}\n</details>'
         print(html)

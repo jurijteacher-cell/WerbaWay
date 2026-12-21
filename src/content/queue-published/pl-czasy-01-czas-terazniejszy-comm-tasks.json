@@ -1,0 +1,89 @@
+{
+  "lesson_id": "pl-czasy-01-czas-terazniejszy",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: co robisz?",
+  "instruction": "Odwróć kartę, przeczytaj sytuację i porozmawiaj.",
+  "estimated_minutes": 15,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Mój zwykły dzień",
+      "back_scenario": "Nowy kolega z kursu pyta, jak wygląda Twój zwykły dzień. Najpierw przeczytajcie w rolach rozmowę Kasi i Tarasa, potem opowiedzcie o sobie.",
+      "back_checklist": [
+        "Codziennie wstaję o… · Rano piję…",
+        "Jeżdżę / chodzę do pracy…",
+        "W pracy piszę… · rozmawiam…",
+        "Wieczorem uczę się… · oglądam…"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Kasia",
+          "voice": "pl-PL-female",
+          "line": "O której wstajesz?"
+        },
+        {
+          "speaker": "Taras",
+          "voice": "pl-PL-male",
+          "line": "Wstaję o szóstej. Piję kawę i jadę tramwajem do pracy."
+        },
+        {
+          "speaker": "Kasia",
+          "voice": "pl-PL-female",
+          "line": "A co robisz w pracy?"
+        },
+        {
+          "speaker": "Taras",
+          "voice": "pl-PL-male",
+          "line": "Dużo piszę i rozmawiam z klientami. Koledzy mówią szybko, ale już prawie wszystko rozumiem."
+        },
+        {
+          "speaker": "Kasia",
+          "voice": "pl-PL-female",
+          "line": "A wieczorem?"
+        },
+        {
+          "speaker": "Taras",
+          "voice": "pl-PL-male",
+          "line": "Uczę się polskiego, a w weekend chodzę z żoną na Rynek. A ty?"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Co oni teraz robią?",
+      "back_scenario": "Spójrz na zdjęcie Rynku na górze lekcji. Powiedz w 6–8 zdaniach, co teraz robią ludzie i zwierzęta. Partner pyta: „A ty? Co teraz robisz?”.",
+      "back_checklist": [
+        "Turyści siedzą… · odpoczywają…",
+        "Ludzie jedzą… · piją…",
+        "Mężczyzna idzie… · Gołębie chodzą…",
+        "A ja teraz…"
+      ]
+    },
+    {
+      "id": "c3",
+      "mode": "play",
+      "front_title": "Od kiedy?",
+      "back_scenario": "Rozmowa w urzędzie albo z sąsiadem. Partner pyta, od kiedy mieszkasz w Polsce, gdzie pracujesz, czego się uczysz i co umiesz już robić po polsku. Odpowiadaj pełnymi zdaniami z „od…”.",
+      "back_checklist": [
+        "Mieszkam w Polsce od roku / od dwóch lat.",
+        "Pracuję w… od…",
+        "Uczę się polskiego od…",
+        "Umiem już… · Jeszcze nie umiem…"
+      ]
+    },
+    {
+      "id": "c4",
+      "mode": "play",
+      "front_title": "Wywiad: ja i ty",
+      "back_scenario": "Zadaj partnerowi 6 pytań — po jednym czasowniku z każdej grupy: pisać, mówić, czytać, umieć, wiedzieć, jeść. Partner odpowiada pełnym zdaniem. Potem zmiana.",
+      "back_checklist": [
+        "Czy piszesz…? — Tak, piszę…",
+        "Mówisz…? · Czytasz…?",
+        "Umiesz…? · Wiesz, gdzie…?",
+        "Co jesz na śniadanie?"
+      ]
+    }
+  ]
+}
