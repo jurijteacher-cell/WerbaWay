@@ -105,24 +105,163 @@ Czasowniki na <b>-eć</b> tworzą czas przeszły tak samo (bez <i>-ć</i> + <b>�
 
 #### 1️⃣ Grupa -ieć: mieć, chcieć, widzieć…
 
-| Bezokolicznik | on | ona | ja (on) | ja (ona) |
-| --- | --- | --- | --- | --- |
-| mi<b>e</b>ć | mi<b>a</b>ł | mi<b>a</b>ła | mi<b>a</b>łem | mi<b>a</b>łam |
-| chci<b>e</b>ć | chci<b>a</b>ł | chci<b>a</b>ła | chci<b>a</b>łem | chci<b>a</b>łam |
-| widzi<b>e</b>ć | widzi<b>a</b>ł | widzi<b>a</b>ła | widzi<b>a</b>łem | widzi<b>a</b>łam |
-| wiedzi<b>e</b>ć | wiedzi<b>a</b>ł | wiedzi<b>a</b>ła | wiedzi<b>a</b>łem | wiedzi<b>a</b>łam |
-| musi<b>e</b>ć | musi<b>a</b>ł | musi<b>a</b>ła | musi<b>a</b>łem | musi<b>a</b>łam |
-| rozumi<b>e</b>ć · umi<b>e</b>ć | rozumi<b>a</b>ł · umi<b>a</b>ł | rozumi<b>a</b>ła · umi<b>a</b>ła | rozumi<b>a</b>łem | rozumi<b>a</b>łam |
-| siedzi<b>e</b>ć · powiedzi<b>e</b>ć · zapomni<b>e</b>ć | siedzi<b>a</b>ł · powiedzi<b>a</b>ł · zapomni<b>a</b>ł | siedzi<b>a</b>ła · powiedzi<b>a</b>ła · zapomni<b>a</b>ła | powiedzi<b>a</b>łem | powiedzi<b>a</b>łam |
+Odetnij <i>-ć</i> i dodaj końcówkę. Przed <b>ł</b> — <b>a</b>, przed <b>li</b> — <b>e</b>.
+
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">chcieć − ć</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – chcia<b>łem</b></div><div class="lp-conj-line">ty(łeś) – chcia<b>łeś</b></div><div class="lp-conj-line">on(ł) – chcia<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – chcia<b>łam</b></div><div class="lp-conj-line">ty(łaś) – chcia<b>łaś</b></div><div class="lp-conj-line">ona(ła) – chcia<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – chcia<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – chcie<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – chcie<b>liście</b></div><div class="lp-conj-line">oni(li) – chcie<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – chcia<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – chcia<b>łyście</b></div><div class="lp-conj-line">one(ły) – chcia<b>ły</b></div></div>
+</div>
+
+<b>Tak samo</b> — otwórz kartę czasownika:
+
+<details class="lp-toggle"><summary>mieć</summary>
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">mieć − ć</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – mia<b>łem</b></div><div class="lp-conj-line">ty(łeś) – mia<b>łeś</b></div><div class="lp-conj-line">on(ł) – mia<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – mia<b>łam</b></div><div class="lp-conj-line">ty(łaś) – mia<b>łaś</b></div><div class="lp-conj-line">ona(ła) – mia<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – mia<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – mie<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – mie<b>liście</b></div><div class="lp-conj-line">oni(li) – mie<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – mia<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – mia<b>łyście</b></div><div class="lp-conj-line">one(ły) – mia<b>ły</b></div></div>
+</div>
+</details>
+<details class="lp-toggle"><summary>widzieć</summary>
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">widzieć − ć</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – widzia<b>łem</b></div><div class="lp-conj-line">ty(łeś) – widzia<b>łeś</b></div><div class="lp-conj-line">on(ł) – widzia<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – widzia<b>łam</b></div><div class="lp-conj-line">ty(łaś) – widzia<b>łaś</b></div><div class="lp-conj-line">ona(ła) – widzia<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – widzia<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – widzie<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – widzie<b>liście</b></div><div class="lp-conj-line">oni(li) – widzie<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – widzia<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – widzia<b>łyście</b></div><div class="lp-conj-line">one(ły) – widzia<b>ły</b></div></div>
+</div>
+</details>
+<details class="lp-toggle"><summary>wiedzieć</summary>
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">wiedzieć − ć</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – wiedzia<b>łem</b></div><div class="lp-conj-line">ty(łeś) – wiedzia<b>łeś</b></div><div class="lp-conj-line">on(ł) – wiedzia<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – wiedzia<b>łam</b></div><div class="lp-conj-line">ty(łaś) – wiedzia<b>łaś</b></div><div class="lp-conj-line">ona(ła) – wiedzia<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – wiedzia<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – wiedzie<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – wiedzie<b>liście</b></div><div class="lp-conj-line">oni(li) – wiedzie<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – wiedzia<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – wiedzia<b>łyście</b></div><div class="lp-conj-line">one(ły) – wiedzia<b>ły</b></div></div>
+</div>
+</details>
+<details class="lp-toggle"><summary>musieć</summary>
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">musieć − ć</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – musia<b>łem</b></div><div class="lp-conj-line">ty(łeś) – musia<b>łeś</b></div><div class="lp-conj-line">on(ł) – musia<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – musia<b>łam</b></div><div class="lp-conj-line">ty(łaś) – musia<b>łaś</b></div><div class="lp-conj-line">ona(ła) – musia<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – musia<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – musie<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – musie<b>liście</b></div><div class="lp-conj-line">oni(li) – musie<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – musia<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – musia<b>łyście</b></div><div class="lp-conj-line">one(ły) – musia<b>ły</b></div></div>
+</div>
+</details>
+<details class="lp-toggle"><summary>rozumieć</summary>
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">rozumieć − ć</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – rozumia<b>łem</b></div><div class="lp-conj-line">ty(łeś) – rozumia<b>łeś</b></div><div class="lp-conj-line">on(ł) – rozumia<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – rozumia<b>łam</b></div><div class="lp-conj-line">ty(łaś) – rozumia<b>łaś</b></div><div class="lp-conj-line">ona(ła) – rozumia<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – rozumia<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – rozumie<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – rozumie<b>liście</b></div><div class="lp-conj-line">oni(li) – rozumie<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – rozumia<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – rozumia<b>łyście</b></div><div class="lp-conj-line">one(ły) – rozumia<b>ły</b></div></div>
+</div>
+</details>
+<details class="lp-toggle"><summary>umieć</summary>
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">umieć − ć</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – umia<b>łem</b></div><div class="lp-conj-line">ty(łeś) – umia<b>łeś</b></div><div class="lp-conj-line">on(ł) – umia<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – umia<b>łam</b></div><div class="lp-conj-line">ty(łaś) – umia<b>łaś</b></div><div class="lp-conj-line">ona(ła) – umia<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – umia<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – umie<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – umie<b>liście</b></div><div class="lp-conj-line">oni(li) – umie<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – umia<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – umia<b>łyście</b></div><div class="lp-conj-line">one(ły) – umia<b>ły</b></div></div>
+</div>
+</details>
+<details class="lp-toggle"><summary>siedzieć</summary>
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">siedzieć − ć</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – siedzia<b>łem</b></div><div class="lp-conj-line">ty(łeś) – siedzia<b>łeś</b></div><div class="lp-conj-line">on(ł) – siedzia<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – siedzia<b>łam</b></div><div class="lp-conj-line">ty(łaś) – siedzia<b>łaś</b></div><div class="lp-conj-line">ona(ła) – siedzia<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – siedzia<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – siedzie<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – siedzie<b>liście</b></div><div class="lp-conj-line">oni(li) – siedzie<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – siedzia<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – siedzia<b>łyście</b></div><div class="lp-conj-line">one(ły) – siedzia<b>ły</b></div></div>
+</div>
+</details>
+<details class="lp-toggle"><summary>powiedzieć</summary>
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">powiedzieć − ć</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – powiedzia<b>łem</b></div><div class="lp-conj-line">ty(łeś) – powiedzia<b>łeś</b></div><div class="lp-conj-line">on(ł) – powiedzia<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – powiedzia<b>łam</b></div><div class="lp-conj-line">ty(łaś) – powiedzia<b>łaś</b></div><div class="lp-conj-line">ona(ła) – powiedzia<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – powiedzia<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – powiedzie<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – powiedzie<b>liście</b></div><div class="lp-conj-line">oni(li) – powiedzie<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – powiedzia<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – powiedzia<b>łyście</b></div><div class="lp-conj-line">one(ły) – powiedzia<b>ły</b></div></div>
+</div>
+</details>
+<details class="lp-toggle"><summary>zapomnieć</summary>
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">zapomnieć − ć</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – zapomnia<b>łem</b></div><div class="lp-conj-line">ty(łeś) – zapomnia<b>łeś</b></div><div class="lp-conj-line">on(ł) – zapomnia<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – zapomnia<b>łam</b></div><div class="lp-conj-line">ty(łaś) – zapomnia<b>łaś</b></div><div class="lp-conj-line">ona(ła) – zapomnia<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – zapomnia<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – zapomnie<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – zapomnie<b>liście</b></div><div class="lp-conj-line">oni(li) – zapomnie<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – zapomnia<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – zapomnia<b>łyście</b></div><div class="lp-conj-line">one(ły) – zapomnia<b>ły</b></div></div>
+</div>
+</details>
 
 #### 2️⃣ Grupa -eć po <i>sz, cz, ż, l</i>: słyszeć, milczeć, leżeć, myśleć, woleć
 
-| Bezokolicznik | on | ona | ja (on) | ja (ona) |
-| --- | --- | --- | --- | --- |
-| słysz<b>e</b>ć | słysz<b>a</b>ł | słysz<b>a</b>ła | słysz<b>a</b>łem | słysz<b>a</b>łam |
-| milcz<b>e</b>ć | milcz<b>a</b>ł | milcz<b>a</b>ła | milcz<b>a</b>łem | milcz<b>a</b>łam |
-| leż<b>e</b>ć | leż<b>a</b>ł | leż<b>a</b>ła | leż<b>a</b>łem | leż<b>a</b>łam |
-| myśl<b>e</b>ć · wol<b>e</b>ć | myśl<b>a</b>ł · wol<b>a</b>ł | myśl<b>a</b>ła · wol<b>a</b>ła | myśl<b>a</b>łem | myśl<b>a</b>łam |
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">słyszeć − ć</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – słysza<b>łem</b></div><div class="lp-conj-line">ty(łeś) – słysza<b>łeś</b></div><div class="lp-conj-line">on(ł) – słysza<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – słysza<b>łam</b></div><div class="lp-conj-line">ty(łaś) – słysza<b>łaś</b></div><div class="lp-conj-line">ona(ła) – słysza<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – słysza<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – słysze<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – słysze<b>liście</b></div><div class="lp-conj-line">oni(li) – słysze<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – słysza<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – słysza<b>łyście</b></div><div class="lp-conj-line">one(ły) – słysza<b>ły</b></div></div>
+</div>
+
+<b>Tak samo</b> — otwórz kartę czasownika:
+
+<details class="lp-toggle"><summary>milczeć</summary>
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">milczeć − ć</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – milcza<b>łem</b></div><div class="lp-conj-line">ty(łeś) – milcza<b>łeś</b></div><div class="lp-conj-line">on(ł) – milcza<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – milcza<b>łam</b></div><div class="lp-conj-line">ty(łaś) – milcza<b>łaś</b></div><div class="lp-conj-line">ona(ła) – milcza<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – milcza<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – milcze<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – milcze<b>liście</b></div><div class="lp-conj-line">oni(li) – milcze<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – milcza<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – milcza<b>łyście</b></div><div class="lp-conj-line">one(ły) – milcza<b>ły</b></div></div>
+</div>
+</details>
+<details class="lp-toggle"><summary>leżeć</summary>
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">leżeć − ć</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – leża<b>łem</b></div><div class="lp-conj-line">ty(łeś) – leża<b>łeś</b></div><div class="lp-conj-line">on(ł) – leża<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – leża<b>łam</b></div><div class="lp-conj-line">ty(łaś) – leża<b>łaś</b></div><div class="lp-conj-line">ona(ła) – leża<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – leża<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – leże<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – leże<b>liście</b></div><div class="lp-conj-line">oni(li) – leże<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – leża<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – leża<b>łyście</b></div><div class="lp-conj-line">one(ły) – leża<b>ły</b></div></div>
+</div>
+</details>
+<details class="lp-toggle"><summary>myśleć</summary>
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">myśleć − ć</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – myśla<b>łem</b></div><div class="lp-conj-line">ty(łeś) – myśla<b>łeś</b></div><div class="lp-conj-line">on(ł) – myśla<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – myśla<b>łam</b></div><div class="lp-conj-line">ty(łaś) – myśla<b>łaś</b></div><div class="lp-conj-line">ona(ła) – myśla<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – myśla<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – myśle<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – myśle<b>liście</b></div><div class="lp-conj-line">oni(li) – myśle<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – myśla<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – myśla<b>łyście</b></div><div class="lp-conj-line">one(ły) – myśla<b>ły</b></div></div>
+</div>
+</details>
+<details class="lp-toggle"><summary>woleć</summary>
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">woleć − ć</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – wola<b>łem</b></div><div class="lp-conj-line">ty(łeś) – wola<b>łeś</b></div><div class="lp-conj-line">on(ł) – wola<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – wola<b>łam</b></div><div class="lp-conj-line">ty(łaś) – wola<b>łaś</b></div><div class="lp-conj-line">ona(ła) – wola<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – wola<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – wole<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – wole<b>liście</b></div><div class="lp-conj-line">oni(li) – wole<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – wola<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – wola<b>łyście</b></div><div class="lp-conj-line">one(ły) – wola<b>ły</b></div></div>
+</div>
+</details>
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -158,16 +297,14 @@ Czasowniki na <b>-eć</b> tworzą czas przeszły tak samo (bez <i>-ć</i> + <b>�
 
 W formach <b>-li</b> (oni, my i wy z mężczyzną) <b>a</b> nie ma: zostaje <b>e</b> z bezokolicznika. W formach <b>-ły</b> (one) — <b>a</b>, jak w liczbie pojedynczej.
 
-| Bezokolicznik | oni (-<b>li</b>) | one (-<b>ły</b>) | my (z mężczyzną) | my (same kobiety) |
-| --- | --- | --- | --- | --- |
-| mi<b>e</b>ć | mi<b>e</b>li | mi<b>a</b>ły | mi<b>e</b>liśmy | mi<b>a</b>łyśmy |
-| chci<b>e</b>ć | chci<b>e</b>li | chci<b>a</b>ły | chci<b>e</b>liśmy | chci<b>a</b>łyśmy |
-| widzi<b>e</b>ć | widzi<b>e</b>li | widzi<b>a</b>ły | widzi<b>e</b>liśmy | widzi<b>a</b>łyśmy |
-| musi<b>e</b>ć | musi<b>e</b>li | musi<b>a</b>ły | musi<b>e</b>liśmy | musi<b>a</b>łyśmy |
-| wiedzi<b>e</b>ć | wiedzi<b>e</b>li | wiedzi<b>a</b>ły | wiedzi<b>e</b>liśmy | wiedzi<b>a</b>łyśmy |
-| milcz<b>e</b>ć | milcz<b>e</b>li | milcz<b>a</b>ły | milcz<b>e</b>liśmy | milcz<b>a</b>łyśmy |
-
-📌 <i>Wy</i>: <i>mieliście, chcieliście</i> (jest mężczyzna) · <i>miałyście, chciałyście</i> (same kobiety).
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">mieć − ć</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – mia<b>łem</b></div><div class="lp-conj-line">ty(łeś) – mia<b>łeś</b></div><div class="lp-conj-line">on(ł) – mia<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – mia<b>łam</b></div><div class="lp-conj-line">ty(łaś) – mia<b>łaś</b></div><div class="lp-conj-line">ona(ła) – mia<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – mia<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – mie<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – mie<b>liście</b></div><div class="lp-conj-line">oni(li) – mie<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – mia<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – mia<b>łyście</b></div><div class="lp-conj-line">one(ły) – mia<b>ły</b></div></div>
+</div>
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 

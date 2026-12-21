@@ -556,3 +556,27 @@
 @keyframes lp-eye-pulse { 50% { box-shadow: 0 0 0 4px rgba(46,170,110,.18); } }
 @media (prefers-reduced-motion: reduce) { .lp-stu-eye { animation: none; } }
 .lp-pagelist-item.has-stu { grid-template-columns: 1.75rem 1fr auto; }
+
+/* ── картки відмінювання (стандарт Юри 21.12.2026, docs/GRAMMAR_FORMAT_A0-A2.md §6) ──
+   вгорі картка-інфінітив «chcieć − ć», нижче картки за родом і числом:
+   r/m · r/ż · r/n в один ряд, r/m/os · r/n/m/os — другий ряд; закінчення жирним */
+.lp-conj { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .7rem; margin: 1rem 0 1.8rem; font: 500 1.02rem/1.55 var(--font-onest), system-ui, sans-serif; }
+.lp-conj-head, .lp-conj-card { background: var(--lp-marker); border-radius: .7rem; padding: .7rem .95rem; box-shadow: 0 3px 0 rgba(107, 70, 214, .18); }
+.lp-conj-head { grid-column: 2 / span 4; justify-self: center; min-width: 14rem; text-align: center; border: 2px solid var(--lp-gold); padding: .9rem 1.4rem; }
+.lp-conj-inf { display: block; font-size: 1.3rem; font-weight: 600; }
+.lp-conj-note { display: block; margin-top: .2rem; font-size: .88rem; color: var(--lp-muted); }
+.lp-conj-card { grid-column: span 2; }
+.lp-conj-card.lp-conj-pl { grid-column: span 3; }
+.lp-conj-label { color: var(--lp-ink); font-size: .95rem; margin-bottom: .15rem; }
+.lp-conj-line { white-space: nowrap; }
+.lp-conj b { font-weight: 800; }
+.lp-toggle > .lp-conj { margin-bottom: .4rem; }
+@media (max-width: 760px) {
+  .lp-conj { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lp-conj-head { grid-column: 1 / -1; }
+  .lp-conj-card, .lp-conj-card.lp-conj-pl { grid-column: span 1; }
+}
+@media (max-width: 480px) {
+  .lp-conj { grid-template-columns: minmax(0, 1fr); }
+  .lp-conj-head { justify-self: stretch; min-width: 0; }
+}
