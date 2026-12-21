@@ -580,3 +580,8 @@
   .lp-conj { grid-template-columns: minmax(0, 1fr); }
   .lp-conj-head { justify-self: stretch; min-width: 0; }
 }
+/* дві однакові колонки: модальні + bezokolicznik, Ściąga */
+.lp-conj.lp-conj-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.lp-conj.lp-conj-2 .lp-conj-card { grid-column: span 1; }
+.lp-conj.lp-conj-2 .lp-conj-line { white-space: normal; }
+@media (max-width: 480px) { .lp-conj.lp-conj-2 { grid-template-columns: minmax(0, 1fr); } }

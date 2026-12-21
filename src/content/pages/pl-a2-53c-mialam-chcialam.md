@@ -271,19 +271,19 @@ Odetnij <i>-ć</i> i dodaj końcówkę. Przed <b>ł</b> — <b>a</b>, przed <b>l
 
 #### 3️⃣ Musiałam, chciałam, umiałam + bezokolicznik
 
-| Forma | Przykład |
-| --- | --- |
-| musiałem / musiałam | <b>Musiałam</b> mówić po polsku. |
-| chciałem / chciałam | <b>Chciałem</b> zostać dłużej. |
-| umiałem / umiałam | Jako dziecko <b>nie umiałam</b> pływać. |
-| wolałem / wolałam | <b>Wolałam</b> zostać w domu. |
+<div class="lp-conj lp-conj-2">
+<div class="lp-conj-card"><div class="lp-conj-label">musieć + bezokolicznik</div><div class="lp-conj-line">musia<b>łem</b> / musia<b>łam</b></div><div class="lp-conj-line"><b>Musiałam</b> mówić po polsku.</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">chcieć + bezokolicznik</div><div class="lp-conj-line">chcia<b>łem</b> / chcia<b>łam</b></div><div class="lp-conj-line"><b>Chciałem</b> zostać dłużej.</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">umieć + bezokolicznik</div><div class="lp-conj-line">umia<b>łem</b> / umia<b>łam</b></div><div class="lp-conj-line">Jako dziecko <b>nie umiałam</b> pływać.</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">woleć + bezokolicznik</div><div class="lp-conj-line">wola<b>łem</b> / wola<b>łam</b></div><div class="lp-conj-line"><b>Wolałam</b> zostać w domu.</div></div>
+</div>
 
 ### 📌 Ściąga: porcja 1
 
-| Bezokolicznik | Zmiana | Formy |
-| --- | --- | --- |
-| -eć | <b>e → a</b> przed <b>ł</b> | miałem · miałam · miałeś · miał · miała · miało |
-| -ieć / -szeć / -czeć / -żeć / -leć | tak samo | chciał · słyszała · milczał · myślałam |
+<div class="lp-conj lp-conj-2">
+<div class="lp-conj-card"><div class="lp-conj-label">-eć → przed ł: a</div><div class="lp-conj-line">mi<b>e</b>ć → mi<b>a</b>ł, mi<b>a</b>ła, mi<b>a</b>ło</div><div class="lp-conj-line">mi<b>a</b>łem · mi<b>a</b>łam · mi<b>a</b>łeś</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">-ieć, -szeć, -czeć, -żeć, -leć — tak samo</div><div class="lp-conj-line">chci<b>a</b>ł · słysz<b>a</b>ła</div><div class="lp-conj-line">milcz<b>a</b>ł · myśl<b>a</b>łam</div></div>
+</div>
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-53c-mialam-chcialam/grammar?blocks=g1,g2,g3">
 1–3. E zmienia się w a
@@ -314,10 +314,10 @@ W formach <b>-li</b> (oni, my i wy z mężczyzną) <b>a</b> nie ma: zostaje <b>e
 
 ### 📌 Ściąga: porcja 2
 
-| Forma | Samogłoska | Przykład |
-| --- | --- | --- |
-| -ł, -ła, -ło, -ły, -łam, -łem, -łyśmy | <b>a</b> | miał, miała, miały, miałyśmy |
-| -li, -liśmy, -liście | <b>e</b> | mieli, mieliśmy, mieliście |
+<div class="lp-conj lp-conj-2">
+<div class="lp-conj-card"><div class="lp-conj-label">-ł, -ła, -ło, -ły, -łyśmy → a</div><div class="lp-conj-line">mi<b>a</b>ł, mi<b>a</b>ła, mi<b>a</b>ły</div><div class="lp-conj-line">mi<b>a</b>łyśmy, mi<b>a</b>łyście</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">-li, -liśmy, -liście → e</div><div class="lp-conj-line">mi<b>e</b>li</div><div class="lp-conj-line">mi<b>e</b>liśmy, mi<b>e</b>liście</div></div>
+</div>
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-53c-mialam-chcialam/grammar?blocks=g4">
 4. Mieli czy miały?
