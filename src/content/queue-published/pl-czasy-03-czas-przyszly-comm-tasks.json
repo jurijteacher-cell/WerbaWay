@@ -1,0 +1,89 @@
+{
+  "lesson_id": "pl-czasy-03-czas-przyszly",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: co będzie?",
+  "instruction": "Odwróć kartę, przeczytaj sytuację i porozmawiaj.",
+  "estimated_minutes": 15,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Plany na nowy rok",
+      "back_scenario": "Koniec grudnia. Przyjaciółka pyta o Twoje plany na nowy rok. Najpierw przeczytajcie w rolach rozmowę Nadii i Kasi, potem opowiedzcie o swoich planach.",
+      "back_checklist": [
+        "Jakie masz plany na nowy rok?",
+        "W styczniu zapiszę się… · zrobię…",
+        "Będę chodził / chodziła… · będę uczyć się…",
+        "Za rok… · Od września…"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Kasia",
+          "voice": "pl-PL-female",
+          "line": "Jaki ładny kalendarz! Masz już plany na nowy rok?"
+        },
+        {
+          "speaker": "Nadia",
+          "voice": "pl-PL-female",
+          "line": "Tak! W styczniu zapiszę się na kurs polskiego. Będę chodziła na zajęcia dwa razy w tygodniu."
+        },
+        {
+          "speaker": "Kasia",
+          "voice": "pl-PL-female",
+          "line": "Super. A prawo jazdy? Mówiłaś o tym latem."
+        },
+        {
+          "speaker": "Nadia",
+          "voice": "pl-PL-female",
+          "line": "Zrobię je w lutym. Kupiłam już podręcznik."
+        },
+        {
+          "speaker": "Kasia",
+          "voice": "pl-PL-female",
+          "line": "A wakacje?"
+        },
+        {
+          "speaker": "Nadia",
+          "voice": "pl-PL-female",
+          "line": "Latem pojedziemy z siostrą nad morze. Będziemy pływały i nic nie będziemy robiły! A ty?"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Umawiamy się",
+      "back_scenario": "Chcesz spotkać się z kolegą w przyszłym tygodniu. Oboje macie dużo planów. Porównajcie kalendarze i znajdźcie wolny czas. Używaj: będę…, zrobię…, za…, w…, od… do…",
+      "back_checklist": [
+        "Co będziesz robić w poniedziałek?",
+        "W poniedziałek będę pracował / pracowała do…",
+        "We wtorek pójdę… · W środę pojadę…",
+        "To może w czwartek o…?"
+      ]
+    },
+    {
+      "id": "c3",
+      "mode": "play",
+      "front_title": "Wróżka",
+      "back_scenario": "Jedna osoba jest wróżką i przepowiada partnerowi przyszłość: pracę, miłość, podróże, pieniądze. Partner pyta i komentuje. Potem zmiana ról.",
+      "back_checklist": [
+        "Za rok będziesz mieszkać / mieszkał… · Poznasz…",
+        "Dostaniesz… · Pojedziesz…",
+        "Czy będę bogaty / bogata?",
+        "Nie wierzę! · Kiedy to będzie?"
+      ]
+    },
+    {
+      "id": "c4",
+      "mode": "play",
+      "front_title": "Za dziesięć lat",
+      "back_scenario": "Opowiedz minutę o tym, jak będzie wyglądało Twoje życie za dziesięć lat: gdzie będziesz mieszkać, co będziesz robić, co zrobisz wcześniej. Partner zadaje dwa pytania.",
+      "back_checklist": [
+        "Za dziesięć lat będę mieszkał / mieszkała…",
+        "Będę pracować jako…",
+        "Zanim to się stanie, skończę… · kupię…",
+        "Będę szczęśliwy / szczęśliwa, bo…"
+      ]
+    }
+  ]
+}
