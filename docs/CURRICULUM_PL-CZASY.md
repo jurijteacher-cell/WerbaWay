@@ -7,8 +7,8 @@
 | # | lesson_id | Тема | Статус |
 |---|---|---|---|
 | 1 | `pl-czasy-01-czas-terazniejszy` | Теперішній: 4 дієвідміни (ja/ty), підгрупи I, чергування ja/oni, винятки, IV і нерегулярні, вживання | ✅ затверджено Юрою 21.12 |
-| 2 | `pl-czasy-02-czas-przeszly` | Минулий: утворення, oni/one, -eć (e→a), -ąć, нерегулярні (iść, móc, nieść, jeść, usiąść, znaleźć), процес/результат | зроблено 21.12, чекає затвердження Юри |
-| 3 | `pl-czasy-03-czas-przyszly` | Майбутній: będę + інфінітив / -ł, доконаний (zrobię), być | після 2 |
+| 2 | `pl-czasy-02-czas-przeszly` | Минулий: утворення, oni/one, -eć (e→a), -ąć, нерегулярні (iść, móc, nieść, jeść, usiąść, znaleźć), процес/результат | ✅ затверджено Юрою 21.12 |
+| 3 | `pl-czasy-03-czas-przyszly` | Майбутній: być, będę + інфінітив / -ł, модальні, доконаний (zrobię, pójdę, wezmę, dadzą), вибір виду, za / przez | зроблено 21.12, чекає затвердження Юри |
 | 4 | `pl-czasy-04-aspekt` | Вид: пари (префікс, -ywać/-iwać, суплетивні), вибір у кожному часі | після 3 |
 
 Довідники: `docs/ref/czas-terazniejszy.md`, `czas-przeszly.md`, `czas-przyszly-przyimki-czasu.md`.
