@@ -12,7 +12,7 @@
   Картки: liczba pojedyncza (ja / ty / on, ona, ono) · liczba mnoga (my / wy / oni, one).
 
 Минулий час. Основа без -ć; для -eć: перед ł → a (chcia-), перед li → e (chcie-).
-Неправильні (iść → szedł/szła, móc → mógł/mogła) пиши руками в тій самій розмітці.
+Неправильні — 5 частин: 'iść:szed:szed:sz:sz', 'móc:mog:móg:mog:mog', 'zacząć:zaczą:zaczą:zaczę:zaczę'.
 Вивід — HTML без порожніх рядків (інакше markdown розірве блок); вставити в .md як є.
 """
 import sys
@@ -39,12 +39,19 @@ def card(label: str, rows, extra: str = '') -> str:
 
 
 def past(arg: str) -> str:
-    inf, a, e = stems(arg)
-    cut = 'ć' if inf.endswith('ć') else inf[-1]
+    parts = arg.split(':')
+    if len(parts) == 5:  # нерегулярне: інфінітив:основа-łem:основа-on:основа-ła/ło/ły:основа-li
+        inf, m, on, a, e = parts
+        head = f'{inf} → {on}ł · {a}ła · {e}li'
+    else:
+        inf, a, e = stems(arg)
+        m = on = a
+        cut = 'ć' if inf.endswith('ć') else inf[-1]
+        head = f'{inf} − {cut}'
     return '\n'.join([
         '<div class="lp-conj">',
-        f'<div class="lp-conj-head"><span class="lp-conj-inf">{inf} − {cut}</span></div>',
-        card('r/m', [('ja', 'łem', a), ('ty', 'łeś', a), ('on', 'ł', a)]),
+        f'<div class="lp-conj-head"><span class="lp-conj-inf">{head}</span></div>',
+        card('r/m', [('ja', 'łem', m), ('ty', 'łeś', m), ('on', 'ł', on)]),
         card('r/ż', [('ja', 'łam', a), ('ty', 'łaś', a), ('ona', 'ła', a)]),
         card('r/n', [('ono', 'ło', a)]),
         card('r/m/os (oni)', [('my', 'liśmy', e), ('wy', 'liście', e), ('oni', 'li', e)], 'pl'),
