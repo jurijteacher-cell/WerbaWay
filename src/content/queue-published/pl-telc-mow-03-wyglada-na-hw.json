@@ -1,0 +1,358 @@
+{
+  "lesson_id": "pl-telc-mow-03-wyglada-na",
+  "exercise_type": "fill-in-blank",
+  "title": "Praca domowa: emocje, charakter, relacje",
+  "instruction": "6 zadań. Potem napisz tekst (zadanie pod ćwiczeniami).",
+  "estimated_minutes": 30,
+  "blocks": [
+    {
+      "block_id": "h1",
+      "exercise_type": "ordering",
+      "title": "E-mail o babci: ułóż w kolejności",
+      "instruction": "To e-mail Wojtka do kolegi. Ułóż części po kolei.",
+      "items": [
+        {
+          "id": "h1-1",
+          "prompt": "Cześć Igor!",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "h1-2",
+          "prompt": "Pytasz, kto jest dla mnie najważniejszy w rodzinie. To moja babcia Zosia.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "h1-3",
+          "prompt": "Babcia ma siedemdziesiąt lat, ale wygląda na młodszą. Ma krótkie siwe włosy i wesołe oczy.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "h1-4",
+          "prompt": "Jest bardzo cierpliwa i hojna. Kiedy byłem mały, codziennie czytała mi książki.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "h1-5",
+          "prompt": "Teraz rozmawiamy przez telefon w każdą niedzielę. Wydaje mi się, że ona wie o mnie wszystko!",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "h1-6",
+          "prompt": "Pozdrawiam, Wojtek",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "h2",
+      "exercise_type": "cloze-text",
+      "title": "E-mail po imprezie: wybierz formę",
+      "instruction": "Wybierz formę, która pasuje.",
+      "items": [
+        {
+          "id": "h2-1",
+          "answer": "miłego",
+          "options": [
+            "miłym",
+            "miłego",
+            "miły"
+          ],
+          "explanation": "wygląda na + biernik: on → -ego",
+          "grammar_point": "biernik-przymiotnik"
+        },
+        {
+          "id": "h2-2",
+          "answer": "chyba",
+          "options": [
+            "na pewno",
+            "wcale",
+            "chyba"
+          ],
+          "explanation": "przypuszczenie: chyba",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h2-3",
+          "answer": "sympatyczna",
+          "options": [
+            "sympatycznej",
+            "sympatyczną",
+            "sympatyczna"
+          ],
+          "explanation": "wydaje się = jak po „jest”",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "h2-4",
+          "answer": "małżeństwem",
+          "options": [
+            "małżeństwa",
+            "małżeństwem",
+            "małżeństwo"
+          ],
+          "explanation": "są + narzędnik",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "h2-5",
+          "answer": "Pewnie",
+          "options": [
+            "Pewnie",
+            "Wcale",
+            "Nigdy"
+          ],
+          "explanation": "przypuszczenie: pewnie",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h2-6",
+          "answer": "Buziaki",
+          "options": [
+            "Z poważaniem",
+            "Szanowna Pani",
+            "Buziaki"
+          ],
+          "explanation": "do koleżanki — nieoficjalnie",
+          "grammar_point": "rejestr-formalny"
+        }
+      ],
+      "text": "Cześć Olu!\n\nWczoraj na imprezie poznałam twojego brata. Wygląda na {h2-1} chłopaka, ale {h2-2} jest trochę nieśmiały, bo prawie nic nie mówił. Twoja mama wydaje się bardzo {h2-3}. Czy ona i tata są {h2-4} od trzydziestu lat? {h2-5} mają w domu mnóstwo zdjęć z podróży! Napisz, kiedy znowu się spotkamy.\n\n{h2-6}\nMonika"
+    },
+    {
+      "block_id": "h3",
+      "exercise_type": "cloze-text",
+      "title": "Mój sąsiad: wpisz formę",
+      "instruction": "Wpisz formę słów z nawiasu.",
+      "items": [
+        {
+          "id": "h3-1",
+          "answer": "emerytem",
+          "accept": [],
+          "hint": "emeryt",
+          "explanation": "jest + kim? → -em",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "h3-2",
+          "answer": "surowego",
+          "accept": [],
+          "hint": "surowy",
+          "explanation": "wygląda na + biernik: on → -ego",
+          "grammar_point": "biernik-przymiotnik"
+        },
+        {
+          "id": "h3-3",
+          "answer": "bardzo miłym człowiekiem",
+          "accept": [
+            "miłym człowiekiem"
+          ],
+          "hint": "bardzo miły człowiek",
+          "explanation": "jest + przymiotnik i rzeczownik → narzędnik",
+          "grammar_point": "narzednik-pelny"
+        },
+        {
+          "id": "h3-4",
+          "answer": "lekarką",
+          "accept": [],
+          "hint": "lekarka",
+          "explanation": "-a → -ą",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "h3-5",
+          "answer": "dobrymi sąsiadami",
+          "accept": [],
+          "hint": "dobrzy sąsiedzi",
+          "explanation": "lm. → -ymi -ami",
+          "grammar_point": "narzednik-pelny"
+        },
+        {
+          "id": "h3-6",
+          "answer": "zadowolone",
+          "accept": [],
+          "hint": "zadowolony",
+          "explanation": "one → na -e",
+          "grammar_point": "biernik-przymiotnik"
+        },
+        {
+          "id": "h3-7",
+          "answer": "bliźniaczkami",
+          "accept": [],
+          "hint": "bliźniaczki",
+          "explanation": "lm. → -ami",
+          "grammar_point": "narzednik-pelny"
+        }
+      ],
+      "text": "Mój sąsiad pan Leon jest {h3-1}. Wygląda na {h3-2}, ale naprawdę jest {h3-3}. Jego żona jest {h3-4}. Oni są {h3-5}. Ich wnuczki wyglądają na {h3-6}, kiedy przyjeżdżają na wakacje. Dziewczynki są {h3-7}."
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "fill-in-blank",
+      "title": "Na pewno, pewnie, chyba czy może?",
+      "instruction": "Wybierz słowo, które pasuje do sytuacji.",
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "Mam gorączkę i boli mnie gardło. To ___ grypa.",
+          "answer": "pewnie",
+          "options": [
+            "wcale",
+            "na pewno nie",
+            "pewnie"
+          ],
+          "explanation": "logiczny wniosek → pewnie",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h4-2",
+          "text": "Sam mi to powiedział: on ___ jest nauczycielem.",
+          "answer": "na pewno",
+          "options": [
+            "na pewno",
+            "chyba nie",
+            "może"
+          ],
+          "explanation": "wiem od niego → na pewno",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h4-3",
+          "text": "Nie wiem, gdzie jest Marek. ___ jest w pracy, a może w domu.",
+          "answer": "Może",
+          "options": [
+            "Na pewno",
+            "Może",
+            "Wcale"
+          ],
+          "explanation": "nie wiem → może",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h4-4",
+          "text": "Ona ___ nie przyjdzie, bo jest chora, ale jeszcze do niej zadzwonię.",
+          "answer": "chyba",
+          "options": [
+            "wcale",
+            "na pewno",
+            "chyba"
+          ],
+          "explanation": "nie jestem pewny → chyba",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h4-5",
+          "text": "Jest jedenasta w nocy i w oknach jest ciemno. Sąsiedzi ___ już śpią.",
+          "answer": "pewnie",
+          "options": [
+            "pewnie",
+            "wcale",
+            "nigdy"
+          ],
+          "explanation": "logiczny wniosek → pewnie",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "sentence-building",
+      "title": "Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz zdanie poprawnie.",
+      "items": [
+        {
+          "id": "h5-1",
+          "prompt": "Ona wygląda zmęczoną.",
+          "answer": "Ona wygląda na zmęczoną.",
+          "accept": [
+            "Wygląda na zmęczoną.",
+            "Ona wygląda na zmęczoną"
+          ],
+          "explanation": "wygląda na + biernik",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "h5-2",
+          "prompt": "Oni są przyjacielami.",
+          "answer": "Oni są przyjaciółmi.",
+          "accept": [
+            "Są przyjaciółmi.",
+            "Oni są przyjaciółmi"
+          ],
+          "explanation": "wyjątek: przyjaciółmi",
+          "grammar_point": "narzednik-pelny"
+        },
+        {
+          "id": "h5-3",
+          "prompt": "On jest moim brat.",
+          "answer": "On jest moim bratem.",
+          "accept": [
+            "Jest moim bratem.",
+            "On jest moim bratem"
+          ],
+          "explanation": "jest + kim? → bratem",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "h5-4",
+          "prompt": "Ona wydaje się smutną.",
+          "answer": "Ona wydaje się smutna.",
+          "accept": [
+            "Wydaje się smutna.",
+            "Ona wydaje się smutna"
+          ],
+          "explanation": "wydaje się = jak po „jest”",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "h5-5",
+          "prompt": "Oni wyglądają na zadowoleni.",
+          "answer": "Oni wyglądają na zadowolonych.",
+          "accept": [
+            "Wyglądają na zadowolonych.",
+            "Oni wyglądają na zadowolonych"
+          ],
+          "explanation": "oni → na -ych",
+          "grammar_point": "biernik-przymiotnik"
+        }
+      ]
+    },
+    {
+      "block_id": "h6",
+      "exercise_type": "matching",
+      "title": "Widzę… więc przypuszczam…",
+      "instruction": "Połącz to, co widać na zdjęciu, z przypuszczeniem.",
+      "items": [
+        {
+          "id": "h6-1",
+          "left": "Ma kask i rower.",
+          "right": "Pewnie jeździ na rowerze.",
+          "grammar_point": "zdania-zlozone-ze"
+        },
+        {
+          "id": "h6-2",
+          "left": "Oboje mają obrączki.",
+          "right": "Chyba są małżeństwem.",
+          "grammar_point": "zdania-zlozone-ze"
+        },
+        {
+          "id": "h6-3",
+          "left": "Wszyscy mają kurtki i szaliki.",
+          "right": "Prawdopodobnie jest zima albo późna jesień.",
+          "grammar_point": "zdania-zlozone-ze"
+        },
+        {
+          "id": "h6-4",
+          "left": "Ona trzyma głowę w rękach.",
+          "right": "Wygląda na zmęczoną albo zestresowaną.",
+          "grammar_point": "zdania-zlozone-ze"
+        },
+        {
+          "id": "h6-5",
+          "left": "Na stole jest tort ze świeczkami.",
+          "right": "Przypuszczam, że to urodziny.",
+          "grammar_point": "zdania-zlozone-ze"
+        }
+      ]
+    }
+  ]
+}
