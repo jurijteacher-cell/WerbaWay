@@ -14,7 +14,7 @@
 | 02 | `pl-remont-02-sklep-budowlany` | Co trzeba kupić? Materiały i ilości | числівники + іменник, родовий мн./одн. після кількості, potrzebować + G | на сайті |
 | 03 | `pl-remont-03-harmonogram-prac` | Kiedy skończymy? Terminy i harmonogram prac | майбутній dk (zrobię), będę + ndk і вибір виду, прийменники часу (w, o, za, przez, od … do, przed, po, temu) | на сайті |
 | **Блок B — робота** | | | | |
-| 04 | _(slug при створенні)_ | Ściany i sufity: skuwanie, szpachlowanie, malowanie | наказовий спосіб, послідовність (najpierw, potem) | план |
+| 04 | `pl-remont-04-sciany-i-sufity` | Ściany i sufity: szpachlowanie, szlifowanie, malowanie | наказовий (ty; wy, my, niech pan / pani, proszę), nie + ndk і застереження, послідовність (najpierw, potem, zanim, aż) | на сайті |
 | 05 | _(slug при створенні)_ | Podłoga i płytki | порівняння, przymiotniki, dopasowanie | план |
 | 06 | _(slug при створенні)_ | Łazienka i kuchnia: hydraulika i montaż | czas przeszły dokonany/niedokonany | план |
 | **Блок C — клієнт і здача** | | | | |
@@ -43,3 +43,7 @@ JSON: vocab (24 слова), grammar (t1–t3, w1, g1–g8, gz), comm-tasks (c1�
 ## Урок 03: що вже є
 
 JSON: vocab (22 слова), grammar (t1–t3, w1, g1–g7, gz, el1–el2), comm-tasks (c1 read-then-play, c2–c3), exam (e1), hw (h1–h5). Довідник `docs/ref/czas-przyszly-przyimki-czasu.md`. Сторінка учня, TEACHER, маніфест, переклади ru/pl/en. Аудіо немає (рішення 25.11). Відео ДЗ: Murator Remontuje `IWGv17-2ElQ`. Сюжет: ремонт ванної пані Йоанни 11–29.01.2027, гідравлік пан Марек; c1 — кухня пані Еви 22.02–5.03.2027. Прізвище Артура — Nowicki (уперше в el2).
+
+## Урок 04: що вже є
+
+JSON: vocab (22 слова), grammar (t1–t3, w1, g1–g12, gz, el1–el2), comm-tasks (c1 read-then-play, c2–c3), exam (e1), hw (h1–h5). Довідник `docs/ref/tryb-rozkazujacy.md`. Граматика картками (GRAMMAR_FORMAT §6–7), Praktyka mówienia — після граматики. Сюжет: спальня пані Йоанни після ванної; нові персонажі — помічники Kuba і Olek. Відео ДЗ: Remonty & WTOPY `TLbT888rpP8` (не переглянуто).

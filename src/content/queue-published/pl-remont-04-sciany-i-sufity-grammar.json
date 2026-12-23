@@ -1,0 +1,1675 @@
+{
+  "lesson_id": "pl-remont-04-sciany-i-sufity",
+  "exercise_type": "fill-in-blank",
+  "title": "Ściany i sufity. Tryb rozkazujący — tekst i gramatyka",
+  "instruction": "Zadania do tekstu, słowa, cztery porcje gramatyki, zadania zbiorcze i elementy języka.",
+  "estimated_minutes": 45,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "Tekst 1. Sypialnia: ułóż w kolejności",
+      "instruction": "Co Kuba zrobi najpierw, a co potem? Klikaj zdania po kolei.",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Kuba wynosi krzesła i przykrywa podłogę folią.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Kuba skuwa stary tynk przy oknie i gruntuje to miejsce.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Kuba szpachluje dziury po kołkach.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "Kuba zakłada maskę i szlifuje suchą gładź.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "Kuba odkurza ściany i gruntuje je jeszcze raz.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "prompt": "Kuba maluje sufit.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-7",
+          "prompt": "Kuba maluje ściany.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Tekst 2. Detektyw: dlaczego?",
+      "instruction": "Znajdź wskazówki w tekście i wybierz odpowiedź.",
+      "items": [
+        {
+          "id": "t2-1",
+          "text": "Dlaczego Artur daje dziś instrukcje, a nie pracuje sam?",
+          "answer": "Bo jedzie na oględziny do innego klienta.",
+          "options": [
+            "Bo jedzie na oględziny do innego klienta.",
+            "Bo jest chory.",
+            "Bo kończy łazienkę."
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Artur jedzie na oględziny do innego klienta."
+        },
+        {
+          "id": "t2-2",
+          "text": "Kiedy Kuba zacznie szlifować?",
+          "answer": "Następnego dnia.",
+          "options": [
+            "Następnego dnia.",
+            "Tego samego dnia po południu.",
+            "Za tydzień."
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Zacznij dopiero jutro, kiedy będzie sucha."
+        },
+        {
+          "id": "t2-3",
+          "text": "Po co Kubie maska i okulary?",
+          "answer": "Bo przy szlifowaniu jest dużo pyłu.",
+          "options": [
+            "Bo w pokoju jest zimno.",
+            "Bo farba brzydko pachnie.",
+            "Bo przy szlifowaniu jest dużo pyłu."
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Załóż maskę i okulary, bo będzie dużo pyłu."
+        },
+        {
+          "id": "t2-4",
+          "text": "Co się stanie, jeśli Kuba zdejmie taśmę za późno?",
+          "answer": "Farba odejdzie razem z taśmą.",
+          "options": [
+            "Taśma spadnie na podłogę.",
+            "Farba odejdzie razem z taśmą.",
+            "Gładź popęka."
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Zdejmij ją, zanim farba całkiem wyschnie. Inaczej farba odejdzie razem z taśmą."
+        },
+        {
+          "id": "t2-5",
+          "text": "Dlaczego pani Joanna ma zamknąć drzwi do salonu?",
+          "answer": "Żeby pył nie wszedł do salonu.",
+          "options": [
+            "Żeby farba szybciej wyschła.",
+            "Żeby pył nie wszedł do salonu.",
+            "Żeby Kuba mógł pomalować drzwi."
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Jutro Kuba będzie szlifował, a wtedy jest dużo pyłu."
+        }
+      ]
+    },
+    {
+      "block_id": "t3",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Tekst 3. Kartka na drzwiach",
+      "instruction": "Artur zostawił Kubie kartkę. Wybierz czasownik, który pasuje do zdania.",
+      "text": "Kuba, to jest plan na dwa dni.\n\nDziś: {t3-1} podłogę folią. {t3-2} listwy taśmą. Skuj stary tynk i {t3-3} ścianę przy oknie. {t3-4} dziury po kołkach.\n\nJutro: {t3-5} maskę i wyszlifuj gładź. {t3-6} ściany i podłogę. Potem {t3-7} sufit, a na końcu ściany. {t3-8} taśmę, zanim farba całkiem wyschnie.\n\nArtur",
+      "items": [
+        {
+          "id": "t3-1",
+          "answer": "Przykryj",
+          "grammar_point": "slownictwo",
+          "explanation": "Podłogę przykrywamy folią.",
+          "options": [
+            "Odkurz",
+            "Pomaluj",
+            "Przykryj"
+          ]
+        },
+        {
+          "id": "t3-2",
+          "answer": "Oklej",
+          "grammar_point": "slownictwo",
+          "explanation": "Listwy oklejamy taśmą.",
+          "options": [
+            "Wynieś",
+            "Oklej",
+            "Skuj"
+          ]
+        },
+        {
+          "id": "t3-3",
+          "answer": "zagruntuj",
+          "grammar_point": "slownictwo",
+          "explanation": "Po skuciu tynku gruntujemy ścianę.",
+          "options": [
+            "zagruntuj",
+            "wynieś",
+            "zdejmij"
+          ]
+        },
+        {
+          "id": "t3-4",
+          "answer": "Zaszpachluj",
+          "grammar_point": "slownictwo",
+          "explanation": "Dziury szpachlujemy gładzią.",
+          "options": [
+            "Odkurz",
+            "Zaszpachluj",
+            "Przykryj"
+          ]
+        },
+        {
+          "id": "t3-5",
+          "answer": "Załóż",
+          "grammar_point": "slownictwo",
+          "explanation": "Maskę zakładamy na twarz. Nakładamy gładź albo farbę.",
+          "options": [
+            "Załóż",
+            "Zdejmij",
+            "Nałóż"
+          ]
+        },
+        {
+          "id": "t3-6",
+          "answer": "Odkurz",
+          "grammar_point": "slownictwo",
+          "explanation": "Pył usuwamy odkurzaczem.",
+          "options": [
+            "Odkurz",
+            "Skuj",
+            "Oklej"
+          ]
+        },
+        {
+          "id": "t3-7",
+          "answer": "pomaluj",
+          "grammar_point": "slownictwo",
+          "explanation": "Sufit malujemy przed ścianami.",
+          "options": [
+            "wyrównaj",
+            "przykryj",
+            "pomaluj"
+          ]
+        },
+        {
+          "id": "t3-8",
+          "answer": "Zdejmij",
+          "grammar_point": "slownictwo",
+          "explanation": "Taśmę zdejmujemy, zanim farba całkiem wyschnie.",
+          "options": [
+            "Załóż",
+            "Zdejmij",
+            "Zostaw"
+          ]
+        }
+      ]
+    },
+    {
+      "block_id": "w1",
+      "part": 1,
+      "exercise_type": "matching",
+      "title": "Słowa: co to znaczy?",
+      "instruction": "Połącz słowo z opisem.",
+      "items": [
+        {
+          "id": "w1-1",
+          "left": "gładź",
+          "right": "biała masa, dzięki której ściana jest równa",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "w1-2",
+          "left": "papier ścierny",
+          "right": "szlifujemy nim suchą gładź",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "w1-3",
+          "left": "kuweta",
+          "right": "wlewamy do niej farbę, żeby nabrać ją wałkiem",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "w1-4",
+          "left": "smuga",
+          "right": "widoczny pasek na źle pomalowanej ścianie",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "w1-5",
+          "left": "pył",
+          "right": "jest wszędzie po szlifowaniu",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "w1-6",
+          "left": "przeciąg",
+          "right": "zimne powietrze, kiedy dwa okna są otwarte",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "Która to grupa?",
+      "instruction": "Patrz na formę „on”. Co trzeba zrobić, żeby powstał rozkaz dla „ty”?",
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "on wyrówna → ty ___",
+          "answer": "dodaję -j",
+          "options": [
+            "odcinam ostatnią literę",
+            "dodaję -j",
+            "dodaję -ij albo -yj"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "on wyrówna kończy się na -a → wyrównaj."
+        },
+        {
+          "id": "g1-2",
+          "text": "on pomaluje → ty ___",
+          "answer": "odcinam ostatnią literę",
+          "options": [
+            "dodaję -j",
+            "dodaję -ij albo -yj",
+            "odcinam ostatnią literę"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "on pomaluj|e → pomaluj."
+        },
+        {
+          "id": "g1-3",
+          "text": "on zdejmie → ty ___",
+          "answer": "dodaję -ij albo -yj",
+          "options": [
+            "dodaję -j",
+            "dodaję -ij albo -yj",
+            "odcinam -e i nic więcej"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "„zdejm” trudno wymówić → zdejmij."
+        },
+        {
+          "id": "g1-4",
+          "text": "on odkurzy → ty ___",
+          "answer": "odcinam ostatnią literę",
+          "options": [
+            "odcinam ostatnią literę",
+            "dodaję -ij albo -yj",
+            "dodaję -j"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "on odkurz|y → odkurz."
+        },
+        {
+          "id": "g1-5",
+          "text": "on wymiesza → ty ___",
+          "answer": "dodaję -j",
+          "options": [
+            "dodaję -j",
+            "dodaję -ij albo -yj",
+            "odcinam ostatnią literę"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "on wymiesza kończy się na -a → wymieszaj."
+        },
+        {
+          "id": "g1-6",
+          "text": "on nałoży → ty ___",
+          "answer": "odcinam ostatnią literę i zmieniam o na ó",
+          "options": [
+            "odcinam tylko ostatnią literę",
+            "odcinam ostatnią literę i zmieniam o na ó",
+            "dodaję -j"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "on nałoż|y → nałóż."
+        },
+        {
+          "id": "g1-7",
+          "text": "on zamknie → ty ___",
+          "answer": "dodaję -ij albo -yj",
+          "options": [
+            "dodaję -j",
+            "odcinam -e i nic więcej",
+            "dodaję -ij albo -yj"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "„zamkn” trudno wymówić → zamknij."
+        },
+        {
+          "id": "g1-8",
+          "text": "on wyniesie → ty ___",
+          "answer": "odcinam -ie i piszę ś",
+          "options": [
+            "dodaję -j",
+            "odcinam -ie i piszę ś",
+            "odcinam tylko -e"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "on wynies|ie → wynieś."
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "Wybierz formę „ty”",
+      "instruction": "Mówisz do kolegi. Wybierz poprawną formę.",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "___ ścianę szpachelką. (wyrównać)",
+          "answer": "Wyrównaj",
+          "options": [
+            "Wyrównaj",
+            "Wyrówna",
+            "Wyrównij"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "on wyrówna → + j."
+        },
+        {
+          "id": "g2-2",
+          "text": "___ farbę przed malowaniem. (wymieszać)",
+          "answer": "Wymieszaj",
+          "options": [
+            "Wymiesza",
+            "Wymiesz",
+            "Wymieszaj"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "on wymiesza → + j."
+        },
+        {
+          "id": "g2-3",
+          "text": "___ ścianę przy oknie. (zagruntować)",
+          "answer": "Zagruntuj",
+          "options": [
+            "Zagruntuje",
+            "Zagruntuj",
+            "Zagruntowaj"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "on zagruntuje → zagruntuj. Nie patrz na bezokolicznik."
+        },
+        {
+          "id": "g2-4",
+          "text": "___ sufit na biało. (pomalować)",
+          "answer": "Pomaluj",
+          "options": [
+            "Pomaluje",
+            "Pomalowaj",
+            "Pomaluj"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "on pomaluje → pomaluj."
+        },
+        {
+          "id": "g2-5",
+          "text": "___ cienką warstwę gładzi. (nałożyć)",
+          "answer": "Nałóż",
+          "options": [
+            "Nałożyj",
+            "Nałoż",
+            "Nałóż"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "on nałoży → nałóż (o → ó)."
+        },
+        {
+          "id": "g2-6",
+          "text": "___ to dokładnie. (zrobić)",
+          "answer": "Zrób",
+          "options": [
+            "Zrób",
+            "Zrob",
+            "Zrobij"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "on zrobi → zrób (o → ó)."
+        },
+        {
+          "id": "g2-7",
+          "text": "___ krzesła do salonu. (wynieść)",
+          "answer": "Wynieś",
+          "options": [
+            "Wynieś",
+            "Wynies",
+            "Wyniesij"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "on wyniesie → wynieś."
+        },
+        {
+          "id": "g2-8",
+          "text": "___ taśmę z listew. (zdjąć)",
+          "answer": "Zdejmij",
+          "options": [
+            "Zdejm",
+            "Zdejmij",
+            "Zdjąj"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "on zdejmie → zdejmij."
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "Nowe czasowniki: reguła działa",
+      "instruction": "Tych czasowników nie ma w tekście. Masz formę „on”, wybierz formę „ty”.",
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "on poskłada → ___ folię!",
+          "answer": "Poskładaj",
+          "options": [
+            "Poskłada",
+            "Poskładaj",
+            "Poskład"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "-a → + j: poskładaj."
+        },
+        {
+          "id": "g3-2",
+          "text": "on przywiezie → ___ drabinę!",
+          "answer": "Przywieź",
+          "options": [
+            "Przywieź",
+            "Przywiez",
+            "Przywiezij"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "-zie → ź: przywieź."
+        },
+        {
+          "id": "g3-3",
+          "text": "on naprawi → ___ gniazdko!",
+          "answer": "Napraw",
+          "options": [
+            "Naprawij",
+            "Naprawi",
+            "Napraw"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "on napraw|i → napraw."
+        },
+        {
+          "id": "g3-4",
+          "text": "on wytrze → ___ podłogę!",
+          "answer": "Wytrzyj",
+          "options": [
+            "Wytrzyj",
+            "Wytrzej",
+            "Wytrz"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "„wytrz” trudno wymówić, po rz piszemy -yj → wytrzyj."
+        },
+        {
+          "id": "g3-5",
+          "text": "on otworzy → ___ wiadro z farbą!",
+          "answer": "Otwórz",
+          "options": [
+            "Otworz",
+            "Otworzyj",
+            "Otwórz"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "on otworz|y → otwórz (o → ó)."
+        },
+        {
+          "id": "g3-6",
+          "text": "on sprawdzi → ___ poziom!",
+          "answer": "Sprawdź",
+          "options": [
+            "Sprawdź",
+            "Sprawdzij",
+            "Sprawdz"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "-dzi → dź: sprawdź."
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "Wyjątki: weź, powiedz, bądź",
+      "instruction": "Te formy trzeba zapamiętać. Wybierz właściwą.",
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "___ szpachelkę i chodź tutaj. (wziąć)",
+          "answer": "Weź",
+          "options": [
+            "Weźmij",
+            "Wzięj",
+            "Weź"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "on weźmie, ale: weź."
+        },
+        {
+          "id": "g4-2",
+          "text": "___ mi, ile farby zostało. (powiedzieć)",
+          "answer": "Powiedz",
+          "options": [
+            "Powiej",
+            "Powiedz",
+            "Powiedzij"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "on powie, ale: powiedz."
+        },
+        {
+          "id": "g4-3",
+          "text": "___ ostrożny na drabinie. (być)",
+          "answer": "Bądź",
+          "options": [
+            "Będziesz",
+            "Bądź",
+            "Jesteś"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "być → bądź."
+        },
+        {
+          "id": "g4-4",
+          "text": "___ kanapkę, mamy przerwę. (zjeść)",
+          "answer": "Zjedz",
+          "options": [
+            "Zje",
+            "Zjej",
+            "Zjedz"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "on zje, ale: zjedz."
+        },
+        {
+          "id": "g4-5",
+          "text": "___ telefon przy sobie, zadzwonię. (mieć)",
+          "answer": "Miej",
+          "options": [
+            "Maj",
+            "Miej",
+            "Masz"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "on ma, ale: miej."
+        },
+        {
+          "id": "g4-6",
+          "text": "___ maskę z torby, jest nowa. (wziąć)",
+          "answer": "Weź",
+          "options": [
+            "Weź",
+            "Wezmę",
+            "Weźmij"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Wziąć jeszcze raz: weź."
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "part": 3,
+      "exercise_type": "fill-in-blank",
+      "title": "Do kogo mówisz?",
+      "instruction": "Patrz, do kogo mówi fachowiec, i wybierz formę.",
+      "items": [
+        {
+          "id": "g5-1",
+          "text": "Do dwóch kolegów: ___ te worki na dół.",
+          "answer": "Wynieście",
+          "options": [
+            "Niech pan wyniesie",
+            "Wynieście",
+            "Wynieś"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "dwóch kolegów = wy → -cie."
+        },
+        {
+          "id": "g5-2",
+          "text": "Do Kuby i Olka: ___ drzwi folią.",
+          "answer": "Zabezpieczcie",
+          "options": [
+            "Zabezpiecz",
+            "Zabezpieczcie",
+            "Zabezpieczmy"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Kuba i Olek = wy → zabezpiecz + cie."
+        },
+        {
+          "id": "g5-3",
+          "text": "Do kolegi, robicie to razem: Jest ósma, ___!",
+          "answer": "zacznijmy",
+          "options": [
+            "zacznijcie",
+            "zacznij",
+            "zacznijmy"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "my razem → zacznij + my."
+        },
+        {
+          "id": "g5-4",
+          "text": "Do kolegi, robicie to razem: Najpierw ___ sufit.",
+          "answer": "pomalujmy",
+          "options": [
+            "pomalujmy",
+            "pomalujcie",
+            "pomaluj"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "my razem → pomaluj + my."
+        },
+        {
+          "id": "g5-5",
+          "text": "Do klientki: ___ chwilę, już otwieram.",
+          "answer": "Niech pani poczeka",
+          "options": [
+            "Poczekajcie",
+            "Poczekaj",
+            "Niech pani poczeka"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "klientka = pani → niech pani + forma „ona”."
+        },
+        {
+          "id": "g5-6",
+          "text": "Do klienta: ___ kolor na próbniku.",
+          "answer": "Niech pan wybierze",
+          "options": [
+            "Wybierzcie",
+            "Niech pan wybierze",
+            "Niech pan wybierz"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Po niech pan jest zwykła forma „on”: wybierze."
+        },
+        {
+          "id": "g5-7",
+          "text": "Do klienta: Proszę ___ do kuchni drugimi drzwiami.",
+          "answer": "wejść",
+          "options": [
+            "wejdzie",
+            "wejdź",
+            "wejść"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "proszę + bezokolicznik."
+        },
+        {
+          "id": "g5-8",
+          "text": "Do klientów (pan i pani): ___ nie dotykają ścian.",
+          "answer": "Niech państwo",
+          "options": [
+            "Niech państwo",
+            "Proszę państwo",
+            "Niech pani"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "państwo = oni → niech państwo nie dotykają."
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "part": 3,
+      "exercise_type": "sentence-building",
+      "title": "Powiedz to klientce",
+      "instruction": "Tak mówisz do kolegi. Powiedz to samo do klientki: zacznij od „Niech pani…”.",
+      "items": [
+        {
+          "id": "g6-1",
+          "prompt": "Zamknij drzwi do salonu.",
+          "answer": "Niech pani zamknie drzwi do salonu.",
+          "accept": [
+            "Proszę zamknąć drzwi do salonu."
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "niech pani + ona zamknie."
+        },
+        {
+          "id": "g6-2",
+          "prompt": "Poczekaj do jutra.",
+          "answer": "Niech pani poczeka do jutra.",
+          "accept": [
+            "Proszę poczekać do jutra."
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "niech pani + ona poczeka."
+        },
+        {
+          "id": "g6-3",
+          "prompt": "Wybierz kolor.",
+          "answer": "Niech pani wybierze kolor.",
+          "accept": [
+            "Proszę wybrać kolor."
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "niech pani + ona wybierze."
+        },
+        {
+          "id": "g6-4",
+          "prompt": "Zadzwoń wieczorem.",
+          "answer": "Niech pani zadzwoni wieczorem.",
+          "accept": [
+            "Proszę zadzwonić wieczorem.",
+            "Niech pani wieczorem zadzwoni."
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "niech pani + ona zadzwoni."
+        },
+        {
+          "id": "g6-5",
+          "prompt": "Zobacz sufit.",
+          "answer": "Niech pani zobaczy sufit.",
+          "accept": [
+            "Proszę zobaczyć sufit."
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "niech pani + ona zobaczy."
+        },
+        {
+          "id": "g6-6",
+          "prompt": "Zostaw klucz u sąsiadki.",
+          "answer": "Niech pani zostawi klucz u sąsiadki.",
+          "accept": [
+            "Proszę zostawić klucz u sąsiadki.",
+            "Niech pani zostawi u sąsiadki klucz."
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "niech pani + ona zostawi."
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "part": 3,
+      "exercise_type": "sentence-building",
+      "title": "Popraw błąd: pani i my",
+      "instruction": "W każdym zdaniu jest jeden błąd z ukraińskiego. Napisz całe zdanie poprawnie.",
+      "items": [
+        {
+          "id": "g7-1",
+          "prompt": "Pani Joanno, poczekajcie chwilę.",
+          "answer": "Pani Joanno, niech pani poczeka chwilę.",
+          "accept": [
+            "Pani Joanno, proszę poczekać chwilę.",
+            "Pani Joanno, proszę chwilę poczekać.",
+            "Pani Joanno, niech pani chwilę poczeka."
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Forma na -cie jest dla kilku osób. Do jednej klientki: niech pani albo proszę."
+        },
+        {
+          "id": "g7-2",
+          "prompt": "Dawaj zaczniemy od sufitu.",
+          "answer": "Zacznijmy od sufitu.",
+          "accept": [
+            "Zaczynajmy od sufitu."
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Rozkaz dla „my” to jedna forma: zacznijmy."
+        },
+        {
+          "id": "g7-3",
+          "prompt": "Panie Tomaszu, wybierzcie kolor farby.",
+          "answer": "Panie Tomaszu, niech pan wybierze kolor farby.",
+          "accept": [
+            "Panie Tomaszu, proszę wybrać kolor farby."
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Jeden klient = pan → niech pan wybierze."
+        },
+        {
+          "id": "g7-4",
+          "prompt": "Dawaj zrobimy przerwę.",
+          "answer": "Zróbmy przerwę.",
+          "accept": [],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "zrób + my → zróbmy."
+        }
+      ]
+    },
+    {
+      "block_id": "g8",
+      "part": 4,
+      "exercise_type": "fill-in-blank",
+      "title": "Zrób, ale nie rób",
+      "instruction": "Wybierz formę po słowie „nie”.",
+      "items": [
+        {
+          "id": "g8-1",
+          "text": "Nie ___ mokrej gładzi!",
+          "answer": "szlifuj",
+          "options": [
+            "szlifuj",
+            "szlifujesz",
+            "wyszlifuj"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "nie + niedokonany: nie szlifuj."
+        },
+        {
+          "id": "g8-2",
+          "text": "Nie ___ grubej warstwy.",
+          "answer": "nakładaj",
+          "options": [
+            "nakłada",
+            "nałóż",
+            "nakładaj"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "nałóż → nie nakładaj."
+        },
+        {
+          "id": "g8-3",
+          "text": "Nie ___ taśmy za późno.",
+          "answer": "zdejmuj",
+          "options": [
+            "zdejmij",
+            "zdejmować",
+            "zdejmuj"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "zdejmij → nie zdejmuj."
+        },
+        {
+          "id": "g8-4",
+          "text": "Nie ___ okna, farba schnie.",
+          "answer": "otwieraj",
+          "options": [
+            "otwieraj",
+            "otwierasz",
+            "otwórz"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "otwórz → nie otwieraj."
+        },
+        {
+          "id": "g8-5",
+          "text": "Nie ___ ścian przed gruntowaniem.",
+          "answer": "maluj",
+          "options": [
+            "pomaluj",
+            "malować",
+            "maluj"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "pomaluj → nie maluj."
+        },
+        {
+          "id": "g8-6",
+          "text": "Nie ___ jeszcze mebli do pokoju.",
+          "answer": "wnoś",
+          "options": [
+            "wnieś",
+            "wnosisz",
+            "wnoś"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "wnieś → nie wnoś."
+        },
+        {
+          "id": "g8-7",
+          "text": "Niech pani nie ___ tej ściany.",
+          "answer": "dotyka",
+          "options": [
+            "dotykaj",
+            "dotyka",
+            "dotknie"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Po nie też tu jest niedokonany: niech pani nie dotyka."
+        },
+        {
+          "id": "g8-8",
+          "text": "Chłopaki, nie ___ bez masek!",
+          "answer": "zaczynajcie",
+          "options": [
+            "zacznijcie",
+            "zaczynajcie",
+            "zaczynaj"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "zacznijcie → nie zaczynajcie. Chłopaki = wy."
+        }
+      ]
+    },
+    {
+      "block_id": "g9",
+      "part": 4,
+      "exercise_type": "sentence-building",
+      "title": "Powiedz: nie!",
+      "instruction": "Zmień zdanie: teraz tego nie wolno robić. Zacznij od „Nie”.",
+      "items": [
+        {
+          "id": "g9-1",
+          "prompt": "Otwórz okno.",
+          "answer": "Nie otwieraj okna.",
+          "accept": [],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "otworzyć → otwierać. Po nie: okna (dopełniacz)."
+        },
+        {
+          "id": "g9-2",
+          "prompt": "Zdejmij folię.",
+          "answer": "Nie zdejmuj folii.",
+          "accept": [],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "zdjąć → zdejmować. Po nie: folii."
+        },
+        {
+          "id": "g9-3",
+          "prompt": "Pomaluj drzwi.",
+          "answer": "Nie maluj drzwi.",
+          "accept": [],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "pomalować → malować."
+        },
+        {
+          "id": "g9-4",
+          "prompt": "Wynieś drabinę.",
+          "answer": "Nie wynoś drabiny.",
+          "accept": [],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "wynieść → wynosić. Po nie: drabiny."
+        },
+        {
+          "id": "g9-5",
+          "prompt": "Zamknij wiadro.",
+          "answer": "Nie zamykaj wiadra.",
+          "accept": [],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "zamknąć → zamykać. Po nie: wiadra."
+        },
+        {
+          "id": "g9-6",
+          "prompt": "Włącz światło.",
+          "answer": "Nie włączaj światła.",
+          "accept": [],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "włączyć → włączać. Po nie: światła."
+        }
+      ]
+    },
+    {
+      "block_id": "g10",
+      "part": 4,
+      "exercise_type": "fill-in-blank",
+      "title": "Uwaga! Nie spadnij!",
+      "instruction": "To ostrzeżenia: coś może się stać przypadkiem. Wybierz formę.",
+      "items": [
+        {
+          "id": "g10-1",
+          "text": "Uważaj na drabinie, nie ___!",
+          "answer": "spadnij",
+          "options": [
+            "spadnij",
+            "spadniesz",
+            "spadaj"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Ostrzeżenie: nie spadnij!"
+        },
+        {
+          "id": "g10-2",
+          "text": "Nie ___ kupić taśmy!",
+          "answer": "zapomnij",
+          "options": [
+            "zapomni",
+            "zapominasz",
+            "zapomnij"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Przypominamy: nie zapomnij!"
+        },
+        {
+          "id": "g10-3",
+          "text": "Wiadro jest pełne. Nie ___ farby!",
+          "answer": "rozlej",
+          "options": [
+            "rozlewać",
+            "rozlej",
+            "rozleje"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Ostrzeżenie: nie rozlej!"
+        },
+        {
+          "id": "g10-4",
+          "text": "Podłoga jest nowa. Nie ___ jej!",
+          "answer": "porysuj",
+          "options": [
+            "porysować",
+            "porysuj",
+            "porysuje"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Ostrzeżenie: nie porysuj!"
+        },
+        {
+          "id": "g10-5",
+          "text": "To mały klucz. Nie ___ go!",
+          "answer": "zgub",
+          "options": [
+            "zgubij",
+            "zgubisz",
+            "zgub"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Ostrzeżenie: nie zgub!"
+        },
+        {
+          "id": "g10-6",
+          "text": "Folia jest śliska. Nie ___ się!",
+          "answer": "przewróć",
+          "options": [
+            "przewrócić",
+            "przewróć",
+            "przewróci"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Ostrzeżenie: nie przewróć się!"
+        }
+      ]
+    },
+    {
+      "block_id": "g11",
+      "part": 5,
+      "exercise_type": "cloze-text",
+      "title": "Instrukcja: kuchnia",
+      "instruction": "Wybierz słowo, które pokazuje kolejność.",
+      "text": "Olek, posłuchaj, tak robimy kuchnię.\n\n{g11-1} umyj ściany, bo są tłuste. {g11-2} zaszpachluj dziury i poczekaj, {g11-3} gładź wyschnie. Będzie sucha jutro i {g11-4} wtedy zacznij szlifować. {g11-5} pomalujesz ściany, dobrze wymieszaj farbę. Drugą warstwę nałóż, {g11-6} pierwsza będzie sucha. {g11-7} zdejmij taśmę i posprzątaj.",
+      "items": [
+        {
+          "id": "g11-1",
+          "answer": "Najpierw",
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Pierwszy krok → najpierw.",
+          "options": [
+            "Najpierw",
+            "Potem",
+            "Na końcu"
+          ]
+        },
+        {
+          "id": "g11-2",
+          "answer": "Potem",
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Następny krok → potem.",
+          "options": [
+            "Zanim",
+            "Potem",
+            "Najpierw"
+          ]
+        },
+        {
+          "id": "g11-3",
+          "answer": "aż",
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Poczekaj, aż… = do momentu, kiedy…",
+          "options": [
+            "zanim",
+            "potem",
+            "aż"
+          ]
+        },
+        {
+          "id": "g11-4",
+          "answer": "dopiero",
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Nie wcześniej → dopiero wtedy.",
+          "options": [
+            "dopiero",
+            "najpierw",
+            "zanim"
+          ]
+        },
+        {
+          "id": "g11-5",
+          "answer": "Zanim",
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Mieszamy przed malowaniem → zanim pomalujesz.",
+          "options": [
+            "Kiedy",
+            "Potem",
+            "Zanim"
+          ]
+        },
+        {
+          "id": "g11-6",
+          "answer": "kiedy",
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Pierwsza warstwa jest już sucha → kiedy.",
+          "options": [
+            "zanim",
+            "kiedy",
+            "najpierw"
+          ]
+        },
+        {
+          "id": "g11-7",
+          "answer": "Na końcu",
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Ostatni krok → na końcu.",
+          "options": [
+            "Najpierw",
+            "Na końcu",
+            "Zanim"
+          ]
+        }
+      ]
+    },
+    {
+      "block_id": "g12",
+      "part": 5,
+      "exercise_type": "ordering",
+      "title": "Pomaluj sufit: ułóż instrukcję",
+      "instruction": "Ułóż kroki w dobrej kolejności.",
+      "items": [
+        {
+          "id": "g12-1",
+          "prompt": "Najpierw przykryj podłogę i meble folią.",
+          "grammar_point": "spojniki-narracyjne"
+        },
+        {
+          "id": "g12-2",
+          "prompt": "Potem wymieszaj farbę i wlej ją do kuwety.",
+          "grammar_point": "spojniki-narracyjne"
+        },
+        {
+          "id": "g12-3",
+          "prompt": "Pomaluj pędzlem rogi sufitu.",
+          "grammar_point": "spojniki-narracyjne"
+        },
+        {
+          "id": "g12-4",
+          "prompt": "Od razu po pędzlu pomaluj resztę wałkiem.",
+          "grammar_point": "spojniki-narracyjne"
+        },
+        {
+          "id": "g12-5",
+          "prompt": "Poczekaj, aż pierwsza warstwa wyschnie.",
+          "grammar_point": "spojniki-narracyjne"
+        },
+        {
+          "id": "g12-6",
+          "prompt": "Dopiero wtedy nałóż drugą warstwę.",
+          "grammar_point": "spojniki-narracyjne"
+        },
+        {
+          "id": "g12-7",
+          "prompt": "Na końcu umyj wałek i pędzel.",
+          "grammar_point": "spojniki-narracyjne"
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "part": 6,
+      "exercise_type": "fill-in-blank",
+      "title": "Zadania zbiorcze: wszystkie porcje razem",
+      "instruction": "Wybierz właściwą formę. Przy każdym zdaniu zapytaj: do kogo mówię i czy jest „nie”?",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Kuba, ___ ściany z pyłu.",
+          "answer": "odkurz",
+          "options": [
+            "odkurzij",
+            "odkurz",
+            "odkurzy"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Porcja 1: on odkurzy → odkurz."
+        },
+        {
+          "id": "gz-2",
+          "text": "Panowie, ___ folię na podłodze.",
+          "answer": "połóżcie",
+          "options": [
+            "niech pan położy",
+            "połóż",
+            "połóżcie"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Porcja 2: panowie z ekipy = wy → połóż + cie."
+        },
+        {
+          "id": "gz-3",
+          "text": "Olek, nie ___ tej drabiny, jest zepsuta.",
+          "answer": "bierz",
+          "options": [
+            "bierz",
+            "bierzesz",
+            "weź"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Porcja 3: weź → nie bierz."
+        },
+        {
+          "id": "gz-4",
+          "text": "___ zaczniesz szlifować, załóż maskę.",
+          "answer": "Zanim",
+          "options": [
+            "Potem",
+            "Aż",
+            "Zanim"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Porcja 4: maska jest pierwsza → zanim."
+        },
+        {
+          "id": "gz-5",
+          "text": "Pani Joanno, ___ na schody, są mokre.",
+          "answer": "niech pani uważa",
+          "options": [
+            "uważajcie",
+            "niech pani uważa",
+            "uważaj"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Porcja 2: klientka → niech pani uważa."
+        },
+        {
+          "id": "gz-6",
+          "text": "___ taśmę, farba jest prawie sucha.",
+          "answer": "Zdejmij",
+          "options": [
+            "Zdejmij",
+            "Zdejm",
+            "Zdejmuję"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Porcja 1: on zdejmie → zdejmij."
+        },
+        {
+          "id": "gz-7",
+          "text": "Stoisz wysoko. Nie ___!",
+          "answer": "spadnij",
+          "options": [
+            "spadasz",
+            "spadnij",
+            "spadaj"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Porcja 3: ostrzeżenie → nie spadnij!"
+        },
+        {
+          "id": "gz-8",
+          "text": "Jesteśmy zmęczeni. ___ przerwę!",
+          "answer": "Zróbmy",
+          "options": [
+            "Zróbmy",
+            "Dawaj zrobimy",
+            "Zróbcie"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Porcja 2: my razem → zróbmy."
+        },
+        {
+          "id": "gz-9",
+          "text": "Poczekaj, ___ grunt wyschnie.",
+          "answer": "aż",
+          "options": [
+            "dopiero",
+            "zanim",
+            "aż"
+          ],
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Porcja 4: do momentu, kiedy → aż."
+        },
+        {
+          "id": "gz-10",
+          "text": "„Nie otwieraj!” — dlaczego nie „nie otwórz”?",
+          "answer": "Bo po „nie” zwykle stoi czasownik niedokonany.",
+          "options": [
+            "Bo „otwórz” jest dla pani.",
+            "Bo okno jest rodzaju nijakiego.",
+            "Bo po „nie” zwykle stoi czasownik niedokonany."
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Porcja 3: nie + niedokonany."
+        },
+        {
+          "id": "gz-11",
+          "text": "Jutro (ja) ___ sufit i oddam pokój.",
+          "answer": "pomaluję",
+          "options": [
+            "pomaluj",
+            "pomaluję",
+            "będę pomalować"
+          ],
+          "grammar_point": "czas-przyszly-dk",
+          "explanation": "Powtórka (lekcja 3): wynik → czas przyszły dokonany."
+        },
+        {
+          "id": "gz-12",
+          "text": "Farba przyjedzie ___ dwa dni.",
+          "answer": "za",
+          "options": [
+            "od",
+            "przez",
+            "za"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Powtórka (lekcja 3): po jakim czasie od teraz → za."
+        },
+        {
+          "id": "gz-13",
+          "text": "Na sufit potrzebujemy dziesięciu ___ farby.",
+          "answer": "litrów",
+          "options": [
+            "litry",
+            "litrów",
+            "litra"
+          ],
+          "grammar_point": "liczebnik-rzeczownik",
+          "explanation": "Powtórka (lekcja 2): dziesięć → dopełniacz liczby mnogiej."
+        }
+      ]
+    },
+    {
+      "block_id": "el1",
+      "part": 7,
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka: telefon do Artura",
+      "instruction": "Uzupełnij rozmowę. Dwie frazy z listy nie pasują nigdzie.",
+      "text": "— Cześć, Artur, tu Kuba. Mam problem. Gładź przy oknie pękła.\n\n— Warstwa była za gruba. Skuj ten kawałek i {el1-1}.\n\n— Dobrze. Czy mogę dziś szlifować?\n\n— Nie, gładź jest jeszcze mokra, więc {el1-2}.\n\n— A może zrobię przeciąg, żeby szybciej wyschła?\n\n— Nie, {el1-3}. Gładź musi schnąć powoli.\n\n— Jasne. Nie widzę maski. Gdzie ona jest?\n\n— Maska {el1-4}.\n\n— Mam! A co zrobić ze ścianą po szlifowaniu?\n\n— Odkurz ją i {el1-5}.\n\n— A co malujemy pierwsze?\n\n— Jak zawsze: {el1-6}.\n\n— O, przyszła pani Joanna i chce zobaczyć pokój.\n\n— Niech wejdzie, ale powiedz jej grzecznie: „{el1-7}, jest mokra”.\n\n— Dobrze, powiem.\n\n— Super. I {el1-8}.",
+      "items": [
+        {
+          "id": "el1-1",
+          "answer": "nałóż cieńszą warstwę",
+          "options": [
+            "nie otwieraj okna",
+            "zagruntuj ją jeszcze raz",
+            "sprzedaj drabinę",
+            "niech pani nie dotyka ściany",
+            "zadzwoń do mnie, kiedy skończysz",
+            "najpierw sufit, potem ściany",
+            "jest w bagażniku, w czerwonej torbie",
+            "poczekaj do jutra",
+            "pomaluj ją od razu na niebiesko",
+            "nałóż cieńszą warstwę"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Gładź pękła, bo była za gruba."
+        },
+        {
+          "id": "el1-2",
+          "answer": "poczekaj do jutra",
+          "options": [
+            "nie otwieraj okna",
+            "zagruntuj ją jeszcze raz",
+            "sprzedaj drabinę",
+            "niech pani nie dotyka ściany",
+            "zadzwoń do mnie, kiedy skończysz",
+            "najpierw sufit, potem ściany",
+            "jest w bagażniku, w czerwonej torbie",
+            "poczekaj do jutra",
+            "pomaluj ją od razu na niebiesko",
+            "nałóż cieńszą warstwę"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Gładź jest mokra, więc nie szlifujemy dziś."
+        },
+        {
+          "id": "el1-3",
+          "answer": "nie otwieraj okna",
+          "options": [
+            "nie otwieraj okna",
+            "zagruntuj ją jeszcze raz",
+            "sprzedaj drabinę",
+            "niech pani nie dotyka ściany",
+            "zadzwoń do mnie, kiedy skończysz",
+            "najpierw sufit, potem ściany",
+            "jest w bagażniku, w czerwonej torbie",
+            "poczekaj do jutra",
+            "pomaluj ją od razu na niebiesko",
+            "nałóż cieńszą warstwę"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Chodzi o przeciąg."
+        },
+        {
+          "id": "el1-4",
+          "answer": "jest w bagażniku, w czerwonej torbie",
+          "options": [
+            "nie otwieraj okna",
+            "zagruntuj ją jeszcze raz",
+            "sprzedaj drabinę",
+            "niech pani nie dotyka ściany",
+            "zadzwoń do mnie, kiedy skończysz",
+            "najpierw sufit, potem ściany",
+            "jest w bagażniku, w czerwonej torbie",
+            "poczekaj do jutra",
+            "pomaluj ją od razu na niebiesko",
+            "nałóż cieńszą warstwę"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Kuba pyta, gdzie jest maska."
+        },
+        {
+          "id": "el1-5",
+          "answer": "zagruntuj ją jeszcze raz",
+          "options": [
+            "nie otwieraj okna",
+            "zagruntuj ją jeszcze raz",
+            "sprzedaj drabinę",
+            "niech pani nie dotyka ściany",
+            "zadzwoń do mnie, kiedy skończysz",
+            "najpierw sufit, potem ściany",
+            "jest w bagażniku, w czerwonej torbie",
+            "poczekaj do jutra",
+            "pomaluj ją od razu na niebiesko",
+            "nałóż cieńszą warstwę"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Po szlifowaniu i odkurzaniu znowu gruntujemy."
+        },
+        {
+          "id": "el1-6",
+          "answer": "najpierw sufit, potem ściany",
+          "options": [
+            "nie otwieraj okna",
+            "zagruntuj ją jeszcze raz",
+            "sprzedaj drabinę",
+            "niech pani nie dotyka ściany",
+            "zadzwoń do mnie, kiedy skończysz",
+            "najpierw sufit, potem ściany",
+            "jest w bagażniku, w czerwonej torbie",
+            "poczekaj do jutra",
+            "pomaluj ją od razu na niebiesko",
+            "nałóż cieńszą warstwę"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Kuba pyta o kolejność malowania."
+        },
+        {
+          "id": "el1-7",
+          "answer": "niech pani nie dotyka ściany",
+          "options": [
+            "nie otwieraj okna",
+            "zagruntuj ją jeszcze raz",
+            "sprzedaj drabinę",
+            "niech pani nie dotyka ściany",
+            "zadzwoń do mnie, kiedy skończysz",
+            "najpierw sufit, potem ściany",
+            "jest w bagażniku, w czerwonej torbie",
+            "poczekaj do jutra",
+            "pomaluj ją od razu na niebiesko",
+            "nałóż cieńszą warstwę"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "To zdanie do klientki."
+        },
+        {
+          "id": "el1-8",
+          "answer": "zadzwoń do mnie, kiedy skończysz",
+          "options": [
+            "nie otwieraj okna",
+            "zagruntuj ją jeszcze raz",
+            "sprzedaj drabinę",
+            "niech pani nie dotyka ściany",
+            "zadzwoń do mnie, kiedy skończysz",
+            "najpierw sufit, potem ściany",
+            "jest w bagażniku, w czerwonej torbie",
+            "poczekaj do jutra",
+            "pomaluj ją od razu na niebiesko",
+            "nałóż cieńszą warstwę"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Artur kończy rozmowę."
+        }
+      ]
+    },
+    {
+      "block_id": "el2",
+      "part": 7,
+      "exercise_type": "cloze-text",
+      "title": "Elementy języka: e-mail po malowaniu",
+      "instruction": "Wybierz formę, która pasuje do zdania.",
+      "text": "{el2-1} Pani Joanno,\n\n{el2-2}, że sypialnia jest już pomalowana. Farba jeszcze schnie, dlatego przesyłam kilka zasad.\n\n{el2-3} codziennie {el2-4} pokój, ale krótko. Proszę {el2-5} wieszać obrazów w tym tygodniu. Farba musi dobrze wyschnąć, {el2-6} wstawi Pani szafę. Jeśli zobaczy Pani smugę albo pęknięcie, {el2-7} Pani od razu do mnie {el2-8}. Przyjadę {el2-9} tydzień i sprawdzę ściany przy dziennym świetle.\n\n{el2-10}\nArtur Nowicki",
+      "items": [
+        {
+          "id": "el2-1",
+          "answer": "Szanowna",
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Oficjalnie do kobiety: Szanowna Pani Joanno.",
+          "options": [
+            "Droga",
+            "Szanowny",
+            "Szanowna"
+          ]
+        },
+        {
+          "id": "el2-2",
+          "answer": "informuję",
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Artur pisze o sobie: ja informuję.",
+          "options": [
+            "informuj",
+            "informuję",
+            "informować"
+          ]
+        },
+        {
+          "id": "el2-3",
+          "answer": "Proszę",
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Grzeczna instrukcja: proszę + bezokolicznik.",
+          "options": [
+            "Prosi",
+            "Poproś",
+            "Proszę"
+          ]
+        },
+        {
+          "id": "el2-4",
+          "answer": "wietrzyć",
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "proszę + bezokolicznik.",
+          "options": [
+            "wietrzyć",
+            "wietrzy",
+            "wietrz"
+          ]
+        },
+        {
+          "id": "el2-5",
+          "answer": "nie",
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "proszę nie + bezokolicznik.",
+          "options": [
+            "bez",
+            "nigdy",
+            "nie"
+          ]
+        },
+        {
+          "id": "el2-6",
+          "answer": "zanim",
+          "grammar_point": "spojniki-narracyjne",
+          "explanation": "Najpierw farba schnie, potem meble → zanim.",
+          "options": [
+            "zanim",
+            "aż",
+            "potem"
+          ]
+        },
+        {
+          "id": "el2-7",
+          "answer": "niech",
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "niech Pani + forma „ona”.",
+          "options": [
+            "niech",
+            "żeby",
+            "proszę"
+          ]
+        },
+        {
+          "id": "el2-8",
+          "answer": "zadzwoni",
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "niech Pani zadzwoni.",
+          "options": [
+            "zadzwonić",
+            "zadzwoni",
+            "zadzwoń"
+          ]
+        },
+        {
+          "id": "el2-9",
+          "answer": "za",
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Po jakim czasie od teraz → za tydzień.",
+          "options": [
+            "za",
+            "przez",
+            "od"
+          ]
+        },
+        {
+          "id": "el2-10",
+          "answer": "Z poważaniem",
+          "grammar_point": "rejestr-formalny",
+          "explanation": "Oficjalne zakończenie.",
+          "options": [
+            "Na razie",
+            "Trzymaj się",
+            "Z poważaniem"
+          ]
+        }
+      ]
+    }
+  ]
+}

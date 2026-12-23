@@ -1,0 +1,107 @@
+{
+  "lesson_id": "pl-remont-04-sciany-i-sufity",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: instrukcje na budowie",
+  "instruction": "Odwróć kartę, przeczytaj sytuację i odegraj rozmowę z nauczycielem. Zamieńcie się rolami.",
+  "estimated_minutes": 18,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Nowy pomocnik",
+      "back_scenario": "Najpierw przeczytaj przykładową rozmowę Artura z Kubą. Potem Ty jesteś szefem, a nauczyciel — nowym pomocnikiem. Macie pomalować pokój dziecka. Wydaj instrukcje krok po kroku.",
+      "back_checklist": [
+        "Powiedz, co zrobić najpierw, potem i na końcu.",
+        "Użyj co najmniej pięciu rozkazów dla „ty”.",
+        "Powiedz dwie rzeczy, których nie wolno robić: Nie…",
+        "Ostrzeż pomocnika: Nie spadnij! Nie zapomnij…!"
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Artur",
+          "voice": "M1",
+          "line": "Kuba, zanim zaczniesz, sprawdź, czy masz wszystko."
+        },
+        {
+          "speaker": "Kuba",
+          "voice": "M2",
+          "line": "Mam wałek, kuwetę i folię. Nie mam drabiny."
+        },
+        {
+          "speaker": "Artur",
+          "voice": "M1",
+          "line": "Weź moją, stoi na balkonie. Tylko nie porysuj podłogi!"
+        },
+        {
+          "speaker": "Kuba",
+          "voice": "M2",
+          "line": "Dobrze. Od czego zacząć?"
+        },
+        {
+          "speaker": "Artur",
+          "voice": "M1",
+          "line": "Najpierw zdejmij lampę i zabezpiecz szafę folią."
+        },
+        {
+          "speaker": "Kuba",
+          "voice": "M2",
+          "line": "A włącznik światła?"
+        },
+        {
+          "speaker": "Artur",
+          "voice": "M1",
+          "line": "Oklej go taśmą. I wyłącz prąd, zanim zdejmiesz lampę."
+        },
+        {
+          "speaker": "Kuba",
+          "voice": "M2",
+          "line": "Jasne. Ile warstw farby?"
+        },
+        {
+          "speaker": "Artur",
+          "voice": "M1",
+          "line": "Dwie. Nałóż pierwszą, poczekaj, aż wyschnie, i dopiero wtedy nałóż drugą."
+        },
+        {
+          "speaker": "Kuba",
+          "voice": "M2",
+          "line": "A jeśli przyjdzie klient?"
+        },
+        {
+          "speaker": "Artur",
+          "voice": "M1",
+          "line": "Powiedz: „Niech pan nie wchodzi, podłoga jest śliska”."
+        },
+        {
+          "speaker": "Kuba",
+          "voice": "M2",
+          "line": "Dobrze. Zaczynajmy!"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Klientka wchodzi na budowę",
+      "back_scenario": "Szlifujesz ściany. Klientka wchodzi do pokoju z małym psem i chce dotknąć ściany. Jesteś fachowcem. Bądź uprzejmy, ale stanowczy. Nauczyciel gra klientkę.",
+      "back_checklist": [
+        "Poproś, żeby się zatrzymała: Niech pani…",
+        "Powiedz, czego ma nie robić i dlaczego.",
+        "Zaproponuj, kiedy może obejrzeć pokój.",
+        "Poproś o jedną rzecz: Proszę…"
+      ]
+    },
+    {
+      "id": "c3",
+      "mode": "play",
+      "front_title": "Są smugi!",
+      "back_scenario": "Pomocnik pomalował ścianę i widać smugi. Nauczyciel gra pomocnika. Dowiedz się, co zrobił źle, i powiedz mu, jak to poprawić.",
+      "back_checklist": [
+        "Zapytaj, co robił po kolei.",
+        "Powiedz, czego następnym razem nie robić.",
+        "Daj trzy instrukcje, jak poprawić ścianę.",
+        "Zakończ: Zróbmy… / Zacznijmy…"
+      ]
+    }
+  ]
+}
