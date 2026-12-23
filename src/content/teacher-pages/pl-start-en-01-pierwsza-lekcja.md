@@ -9,39 +9,85 @@ moduleTitle: Polish: first lesson
 cover: https://images.unsplash.com/photo-1663523604987-bab741a5fa17?w=1600&q=80&fm=jpg&fit=max
 ---
 
-<b>Перше заняття</b> · 50 хв · рівень учня ще невідомий · пояснення на сторінці англійською, тож говорити англійською треба мінімум
+<b>Перше заняття</b> · 60 хв · рівень учня ще невідомий · пояснення на сторінці англійською, тож говорити англійською треба мінімум
 
 <aside class="lp-callout" data-tone="blue"><span class="lp-callout-icon" aria-hidden="true">🧭</span><div class="lp-callout-body">
 
-<b>Мета.</b> Учень має піти з відчуттям «я вже говорю», а ти маєш знати його рівень і ціль. Граматика займає 5 хвилин. Усе, що довелося б пояснювати англійською, вже написано на сторінці: показуй і читайте разом.
+<b>Мета.</b> Учень має піти з відчуттям «я вже говорю», а ти маєш знати його рівень і ціль. Граматика займає 4 хвилини. Усе, що довелося б пояснювати англійською, вже написано на сторінці: показуй і читайте разом.
 
 </div></aside>
 
 ---
 
-## ⏱️ План на 50 хвилин
+## 🎬 Початок: що сказати англійською
+
+Після знайомства, перед лекцією. Читай з екрана.
+
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💬</span><div class="lp-callout-body">
+
+<b>Thank you! Now I will show you how our lessons look. We will read, talk and play a little. Don't worry about mistakes. Let's start!</b>
+
+(Дякую! Зараз я покажу, як виглядають наші заняття. Будемо читати, говорити й трохи грати. Не хвилюйся через помилки. Почнімо!)
+
+</div></aside>
+
+---
+
+## ⏱️ План на 60 хвилин
 
 | Хв | Розділ | Що робимо |
 | --- | --- | --- |
-| 0–8 | Знайомство англійською | Твій вступ, 4–5 питань про досвід і ціль. |
-| 8–12 | 1. Cześć! | Ти кажеш про себе польською, учень повторює про себе за таблицею. |
-| 12–18 | 2–3. Слова | Вгадує знайомі слова, потім картки. Вимова: повторює за тобою. |
-| 18–25 | 4. Skojarzenia | 3 слова ти, 2 слова учень, потім «зайве слово». |
-| 25–30 | 5. Czytanie | Читає вголос, виправляєш 2–3 слова після тексту. |
-| 30–35 | 6. Gramatyka | Одна думка: ja = -m / -ę, ty = -sz. Вправа. |
-| 35–43 | 7. Rozmowa | 5 питань з готовими відповідями. Після кожної учень питає «A ty?». |
-| 43–47 | 8. Gra | Дві правди і одна неправда. Wywiad, якщо є час. |
-| 47–50 | 9–10. Кінець | Три речення про себе, домашка, наступна дата. |
+| 0–8 | Знайомство англійською | Вступ, 4–5 питань, фраза «Now I will show you…». |
+| 8–12 | 1. Cześć! | Ти про себе польською, потім учениця. |
+| 12–21 | 2. Jak często? | Codziennie в чат, таблиця, вправа, 8 питань. Після кожного вона питає «A ty?». |
+| 21–32 | 3. Emma | Читає вголос, правда / фальш, питання, порівнює свій день з днем Емми. |
+| 32–36 | 4–5. Слова | Вгадує знайомі слова. Картки швидко, лише незнайомі. |
+| 36–41 | 6. Skojarzenia | 3 слова ти, 2 слова вона, потім зайве слово. |
+| 41–45 | 7. Gramatyka | ja = -m / -ę, ty = -sz. Вправа. |
+| 45–52 | 8. Rozmowa | 8 питань, за браком часу: 1, 3, 5, 8. |
+| 52–55 | 9. Gra | Одна картка на вибір. |
+| 55–60 | 10–12. Кінець | Чотири речення, як працюємо, домашка, прощання. |
 
-<b>Якщо заняття 25 хвилин:</b> знайомство → 1 → 4 (3 слова) → 7 (питання 1, 4, 5) → 9.
+---
+
+## 🧲 Якщо треба тягнути час
+
+1. <b>«A ty?»</b> після кожної відповіді: вона питає, ти відповідаєш двома-трьома повільними реченнями. Плюс 5–7 хв.
+1. <b>«Dlaczego?»</b> (Why?) після кожного «lubię» і «nigdy nie». Плюс 3–5 хв.
+1. <b>Emma вдруге:</b> вона читає ще раз, ти закриваєш текст, вона згадує 5 фактів. Плюс 5 хв.
+1. <b>Emma від «ona»:</b> переказ: Emma mieszka… Wstaje… Pije… Pracuje… Плюс 4 хв.
+1. <b>Усі три картки</b> в розділі 9. Плюс 8 хв.
+1. <b>Асоціації далі:</b> lato, szkoła, Ameryka, rodzina, zima. Плюс 1 хв на слово.
+
+---
+
+## 🏁 Кінець: що сказати англійською
+
+<aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">💬</span><div class="lp-callout-body">
+
+<b>It was a great lesson. Thank you!
+
+You already know some Polish. You have a good base. We will make it better.
+
+In our lessons we will speak a lot. But we also need basic grammar. We will practise it when we speak. Then it becomes automatic.
+
+We will use this website. It is my own website. It is like our classroom. When we start, I will help you register.
+
+Video calls and the schedule stay on Preply. Nothing changes there.
+
+It was nice to meet you. I will be happy to see you in my lessons!</b>
+
+</div></aside>
+
+<b>Якщо вона майже нічого не знає,</b> заміни другий абзац: <b>You did very well today. You already speak your first Polish sentences.</b>
 
 ---
 
 ## 🔀 Розвилка після «Cześć!» (12-та хвилина)
 
 - <b>Нуль:</b> іди за планом, читай кожну фразу першим.
-- <b>Трохи знає:</b> пропусти картки, більше часу на розділи 4, 7 і 8.
-- <b>Говорить вільно, але з помилками:</b> після розділу 1 відкрий «Co robisz na co dzień?» (курс Polish grammar: back to basics), тексти і питання для розмови там складніші.
+- <b>Трохи знає:</b> пропусти картки, більше часу на розділи 2, 3 і 8.
+- <b>Говорить вільно, але з помилками:</b> картки пропусти, у розділі 8 проси по 3 речення на питання. Складніший другий текст є в «Co robisz na co dzień?» (курс Polish grammar: back to basics).
 
 ---
 
@@ -96,8 +142,9 @@ cover: https://images.unsplash.com/photo-1663523604987-bab741a5fa17?w=1600&q=80&
 
 ## 🔑 Ключі
 
+- <b>Jak często:</b> codziennie · rzadko · nigdy nie · często · czasem
 - <b>Зайве слово:</b> dom · chleb · kot · praca · kawa
-- <b>Prawda czy fałsz:</b> F · P · F · P
+- <b>Prawda czy fałsz:</b> P · F · P · F · P · F
 - <b>Ja czy ty:</b> mieszkasz · mieszkam · pijesz · piję · lubisz · lubię
 
 ---

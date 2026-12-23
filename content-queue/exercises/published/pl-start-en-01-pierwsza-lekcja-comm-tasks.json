@@ -1,7 +1,7 @@
 {
   "lesson_id": "pl-start-en-01-pierwsza-lekcja",
   "exercise_type": "flip-task",
-  "title": "Gry: prawda czy fałsz, wywiad",
+  "title": "Gry: prawda, zgadywanka, wywiad",
   "instruction": "Odwróć kartę i rozmawiaj.",
   "instruction_uk": "Flip the card and talk. Short sentences are fine.",
   "estimated_minutes": 10,
@@ -20,8 +20,20 @@
     {
       "id": "c2",
       "mode": "play",
+      "front_title": "Zgadnij: jak często? — guess how often",
+      "back_scenario": "Guess how often Yurii does these things. He says: Prawda! or Fałsz! Then swap: he guesses about you.",
+      "back_checklist": [
+        "Zgadnij: Często pijesz kawę. — You often drink coffee.",
+        "Zgadnij: Rzadko gotujesz. — You rarely cook.",
+        "Zgadnij: Codziennie trenujesz. — You train every day.",
+        "Zgadnij: Nigdy nie oglądasz seriali. — You never watch series."
+      ]
+    },
+    {
+      "id": "c3",
+      "mode": "play",
       "front_title": "Wywiad — interview your teacher",
-      "back_scenario": "Now you are the teacher. Ask Yurii four questions. All the questions are in part 7, you can read them.",
+      "back_scenario": "Now you are the teacher. Ask Yurii four questions. The questions are in parts 2 and 8, you can read them.",
       "back_checklist": [
         "Zapytaj: Gdzie mieszkasz? — Ask where he lives.",
         "Zapytaj: Co robisz rano? — Ask about his morning.",

@@ -4,13 +4,135 @@
   "title": "Ćwiczenia: pierwsza lekcja",
   "instruction": "Try first, then press Sprawdź (check).",
   "eyebrow": "ćwiczenia",
-  "estimated_minutes": 12,
+  "estimated_minutes": 15,
   "blocks": [
+    {
+      "block_id": "g3",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "1. Jak często?",
+      "instruction": "Wybierz dobre słowo.",
+      "instruction_uk": "Read the situation and choose the word.",
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "Poniedziałek ✅ wtorek ✅ środa ✅ czwartek ✅ piątek ✅ sobota ✅ niedziela ✅ → Anna pije kawę ___.",
+          "answer": "codziennie",
+          "options": [
+            "czasem",
+            "codziennie",
+            "rzadko"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Seven days out of seven → codziennie."
+        },
+        {
+          "id": "g3-2",
+          "text": "Jeden raz w roku → Tomek ___ gotuje.",
+          "answer": "rzadko",
+          "options": [
+            "często",
+            "rzadko",
+            "zawsze"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Jeden raz w roku = once a year → rzadko."
+        },
+        {
+          "id": "g3-3",
+          "text": "Zero razy → Ola ___ ogląda telewizji.",
+          "answer": "nigdy nie",
+          "options": [
+            "nigdy nie",
+            "czasem",
+            "często"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Zero times → nigdy nie."
+        },
+        {
+          "id": "g3-4",
+          "text": "Cztery razy w tygodniu → Marek ___ biega.",
+          "answer": "często",
+          "options": [
+            "nigdy nie",
+            "rzadko",
+            "często"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Four times a week → często."
+        },
+        {
+          "id": "g3-5",
+          "text": "Dwa razy w miesiącu → Ewa ___ pracuje w domu.",
+          "answer": "czasem",
+          "options": [
+            "czasem",
+            "codziennie",
+            "zawsze"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Twice a month → czasem."
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "part": 1,
+      "exercise_type": "true-false",
+      "title": "2. Prawda czy fałsz?",
+      "instruction": "Przeczytaj zdanie i wybierz: prawda czy fałsz.",
+      "instruction_uk": "The text about Emma. Prawda = true, fałsz = false.",
+      "items": [
+        {
+          "id": "g4-1",
+          "statement": "Emma mieszka we Wrocławiu od trzech lat.",
+          "answer": true,
+          "explanation": "„Od trzech lat mieszkam we Wrocławiu.”",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "g4-2",
+          "statement": "Emma wstaje o dziewiątej.",
+          "answer": false,
+          "explanation": "Wstaje o siódmej. O dziewiątej zaczyna lekcje.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "g4-3",
+          "statement": "Rano Emma pije kawę.",
+          "answer": true,
+          "explanation": "„Najpierw piję kawę i czytam wiadomości.”",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "g4-4",
+          "statement": "Emma jedzie do pracy autobusem.",
+          "answer": false,
+          "explanation": "Jedzie tramwajem.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "g4-5",
+          "statement": "Mama Emmy mieszka w Leeds.",
+          "answer": true,
+          "explanation": "„Mama mieszka w Leeds.”",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "g4-6",
+          "statement": "Emma rzadko spotyka się z przyjaciółmi.",
+          "answer": false,
+          "explanation": "„W weekend często spotykam się z przyjaciółmi.”",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
     {
       "block_id": "g1",
       "part": 1,
       "exercise_type": "matching",
-      "title": "1. Co to znaczy?",
+      "title": "3. Co to znaczy?",
       "instruction": "Połącz słowa.",
       "instruction_uk": "Match the Polish word with the English one.",
       "items": [
@@ -68,7 +190,7 @@
       "block_id": "g2",
       "part": 1,
       "exercise_type": "fill-in-blank",
-      "title": "2. Co nie pasuje?",
+      "title": "4. Co nie pasuje?",
       "instruction": "Wybierz słowo, które nie pasuje.",
       "instruction_uk": "Choose the word that does not fit.",
       "items": [
@@ -140,48 +262,10 @@
       ]
     },
     {
-      "block_id": "g3",
-      "part": 1,
-      "exercise_type": "true-false",
-      "title": "3. Prawda czy fałsz?",
-      "instruction": "Przeczytaj zdanie i wybierz: prawda czy fałsz.",
-      "instruction_uk": "The text about Emma. Prawda = true, fałsz = false.",
-      "items": [
-        {
-          "id": "g3-1",
-          "statement": "Emma mieszka w Anglii.",
-          "answer": false,
-          "explanation": "„Jestem z Anglii, ale mieszkam w Polsce.”",
-          "grammar_point": "czytanie"
-        },
-        {
-          "id": "g3-2",
-          "statement": "Rano Emma pije kawę.",
-          "answer": true,
-          "explanation": "„Rano piję kawę i czytam wiadomości.”",
-          "grammar_point": "czytanie"
-        },
-        {
-          "id": "g3-3",
-          "statement": "Wieczorem Emma pracuje.",
-          "answer": false,
-          "explanation": "„Wieczorem gotuję albo oglądam film.”",
-          "grammar_point": "czytanie"
-        },
-        {
-          "id": "g3-4",
-          "statement": "Emma lubi koty.",
-          "answer": true,
-          "explanation": "„Lubię muzykę i koty.”",
-          "grammar_point": "czytanie"
-        }
-      ]
-    },
-    {
       "block_id": "gz",
       "part": 1,
       "exercise_type": "fill-in-blank",
-      "title": "4. Ja czy ty?",
+      "title": "5. Ja czy ty?",
       "instruction": "Wybierz dobrą formę.",
       "instruction_uk": "A question to you → -sz. An answer about me → -m or -ę.",
       "items": [
