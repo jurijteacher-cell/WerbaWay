@@ -5227,6 +5227,26 @@
       "published_by": "claude",
       "status": "published",
       "notes": "EN format; przerobione 20.12 (Юра: без відмінків для початківця): rodzaj on/ona/ono za końcówką + ten/ta/to, kierunki jako gotowe zwroty; HW video hIUU_ZEZxKI; site only"
+    },
+    {
+      "lesson_id": "pl-start-en-01-pierwsza-lekcja",
+      "module": "pl-start-en",
+      "course_order": 1,
+      "title": "Cześć! Your first Polish lesson",
+      "published_at": "2026-12-23T09:00:00Z",
+      "template": "standard",
+      "level": "A1",
+      "embeds": {
+        "vocab": "https://werba-way.vercel.app/embed/pl-start-en-01-pierwsza-lekcja/vocab",
+        "grammar": [
+          "https://werba-way.vercel.app/embed/pl-start-en-01-pierwsza-lekcja/grammar?blocks=g1",
+          "https://werba-way.vercel.app/embed/pl-start-en-01-pierwsza-lekcja/grammar?blocks=g2",
+          "https://werba-way.vercel.app/embed/pl-start-en-01-pierwsza-lekcja/grammar?blocks=g3",
+          "https://werba-way.vercel.app/embed/pl-start-en-01-pierwsza-lekcja/grammar?blocks=gz"
+        ],
+        "comm_tasks": "https://werba-way.vercel.app/embed/pl-start-en-01-pierwsza-lekcja/comm-tasks",
+        "hw": "https://werba-way.vercel.app/embed/pl-start-en-01-pierwsza-lekcja/hw"
+      }
     }
   ]
 }

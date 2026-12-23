@@ -1,0 +1,115 @@
+{
+  "lesson_id": "pl-start-en-01-pierwsza-lekcja",
+  "exercise_type": "fill-in-blank",
+  "title": "Praca domowa: pierwsza lekcja",
+  "instruction": "Dwa ćwiczenia. 5 minut.",
+  "instruction_uk": "Two short exercises, 5 minutes.",
+  "estimated_minutes": 5,
+  "blocks": [
+    {
+      "block_id": "h1",
+      "part": 1,
+      "exercise_type": "matching",
+      "title": "1. Pytanie i odpowiedź",
+      "instruction": "Połącz pytanie z odpowiedzią.",
+      "instruction_uk": "Match the question with the answer.",
+      "items": [
+        {
+          "id": "h1-1",
+          "left": "Jak masz na imię?",
+          "right": "Mam na imię Kate.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h1-2",
+          "left": "Skąd jesteś?",
+          "right": "Jestem z Kanady.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h1-3",
+          "left": "Gdzie mieszkasz?",
+          "right": "Mieszkam w Toronto.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h1-4",
+          "left": "Co czytasz?",
+          "right": "Czytam gazetę.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h1-5",
+          "left": "Co robisz wieczorem?",
+          "right": "Wieczorem oglądam mecz.",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "h2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "2. Ja czy ty?",
+      "instruction": "Wybierz dobrą formę.",
+      "instruction_uk": "Look for ja (I) or ty (you).",
+      "items": [
+        {
+          "id": "h2-1",
+          "text": "Ty dużo ___!",
+          "answer": "czytasz",
+          "options": [
+            "czytam",
+            "czytasz"
+          ],
+          "grammar_point": "osoby-koncowki",
+          "explanation": "Ty → -sz."
+        },
+        {
+          "id": "h2-2",
+          "text": "Ja ___ w szkole.",
+          "answer": "pracuję",
+          "options": [
+            "pracuję",
+            "pracujesz"
+          ],
+          "grammar_point": "osoby-koncowki",
+          "explanation": "Ja → -ę."
+        },
+        {
+          "id": "h2-3",
+          "text": "Czy ty ___ czekoladę?",
+          "answer": "lubisz",
+          "options": [
+            "lubisz",
+            "lubię"
+          ],
+          "grammar_point": "osoby-koncowki",
+          "explanation": "Ty → -sz."
+        },
+        {
+          "id": "h2-4",
+          "text": "Ja nie ___ kawy.",
+          "answer": "piję",
+          "options": [
+            "pijesz",
+            "piję"
+          ],
+          "grammar_point": "osoby-koncowki",
+          "explanation": "Ja → -ę."
+        },
+        {
+          "id": "h2-5",
+          "text": "Co ty ___ w weekend?",
+          "answer": "oglądasz",
+          "options": [
+            "oglądam",
+            "oglądasz"
+          ],
+          "grammar_point": "osoby-koncowki",
+          "explanation": "Ty → -sz."
+        }
+      ]
+    }
+  ]
+}

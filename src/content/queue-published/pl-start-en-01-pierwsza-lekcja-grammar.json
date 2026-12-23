@@ -1,0 +1,257 @@
+{
+  "lesson_id": "pl-start-en-01-pierwsza-lekcja",
+  "exercise_type": "fill-in-blank",
+  "title": "Ćwiczenia: pierwsza lekcja",
+  "instruction": "Try first, then press Sprawdź (check).",
+  "eyebrow": "ćwiczenia",
+  "estimated_minutes": 12,
+  "blocks": [
+    {
+      "block_id": "g1",
+      "part": 1,
+      "exercise_type": "matching",
+      "title": "1. Co to znaczy?",
+      "instruction": "Połącz słowa.",
+      "instruction_uk": "Match the Polish word with the English one.",
+      "items": [
+        {
+          "id": "g1-1",
+          "left": "muzyka",
+          "right": "music",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-2",
+          "left": "szkoła",
+          "right": "school",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-3",
+          "left": "siostra",
+          "right": "sister",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-4",
+          "left": "czekolada",
+          "right": "chocolate",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-5",
+          "left": "mleko",
+          "right": "milk",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-6",
+          "left": "cukier",
+          "right": "sugar",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-7",
+          "left": "kot",
+          "right": "cat",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g1-8",
+          "left": "brat",
+          "right": "brother",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "2. Co nie pasuje?",
+      "instruction": "Wybierz słowo, które nie pasuje.",
+      "instruction_uk": "Choose the word that does not fit.",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "kawa · herbata · dom · woda → ___",
+          "answer": "dom",
+          "options": [
+            "herbata",
+            "kawa",
+            "woda",
+            "dom"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "You can drink the others."
+        },
+        {
+          "id": "g2-2",
+          "text": "mama · brat · chleb · siostra → ___",
+          "answer": "chleb",
+          "options": [
+            "chleb",
+            "mama",
+            "brat",
+            "siostra"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "The others are family. Chleb = bread."
+        },
+        {
+          "id": "g2-3",
+          "text": "rano · kot · wieczorem · w nocy → ___",
+          "answer": "kot",
+          "options": [
+            "rano",
+            "kot",
+            "wieczorem",
+            "w nocy"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "The others tell you when. W nocy = at night."
+        },
+        {
+          "id": "g2-4",
+          "text": "mleko · cukier · chleb · praca → ___",
+          "answer": "praca",
+          "options": [
+            "cukier",
+            "mleko",
+            "praca",
+            "chleb"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "The others are food and drink."
+        },
+        {
+          "id": "g2-5",
+          "text": "piję · czytam · oglądam · kawa → ___",
+          "answer": "kawa",
+          "options": [
+            "kawa",
+            "piję",
+            "czytam",
+            "oglądam"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "The others are verbs: I drink, I read, I watch."
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "part": 1,
+      "exercise_type": "true-false",
+      "title": "3. Prawda czy fałsz?",
+      "instruction": "Przeczytaj zdanie i wybierz: prawda czy fałsz.",
+      "instruction_uk": "The text about Emma. Prawda = true, fałsz = false.",
+      "items": [
+        {
+          "id": "g3-1",
+          "statement": "Emma mieszka w Anglii.",
+          "answer": false,
+          "explanation": "„Jestem z Anglii, ale mieszkam w Polsce.”",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "g3-2",
+          "statement": "Rano Emma pije kawę.",
+          "answer": true,
+          "explanation": "„Rano piję kawę i czytam wiadomości.”",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "g3-3",
+          "statement": "Wieczorem Emma pracuje.",
+          "answer": false,
+          "explanation": "„Wieczorem gotuję albo oglądam film.”",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "g3-4",
+          "statement": "Emma lubi koty.",
+          "answer": true,
+          "explanation": "„Lubię muzykę i koty.”",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "4. Ja czy ty?",
+      "instruction": "Wybierz dobrą formę.",
+      "instruction_uk": "A question to you → -sz. An answer about me → -m or -ę.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "— Gdzie ___?",
+          "answer": "mieszkasz",
+          "options": [
+            "mieszkam",
+            "mieszkasz"
+          ],
+          "grammar_point": "osoby-koncowki",
+          "explanation": "A question to you → -sz."
+        },
+        {
+          "id": "gz-2",
+          "text": "— Ja ___ w Chicago.",
+          "answer": "mieszkam",
+          "options": [
+            "mieszkasz",
+            "mieszkam"
+          ],
+          "grammar_point": "osoby-koncowki",
+          "explanation": "Ja → -m."
+        },
+        {
+          "id": "gz-3",
+          "text": "— Co ty ___ rano?",
+          "answer": "pijesz",
+          "options": [
+            "pijesz",
+            "piję"
+          ],
+          "grammar_point": "osoby-koncowki",
+          "explanation": "Ty → -sz."
+        },
+        {
+          "id": "gz-4",
+          "text": "— Rano ja ___ herbatę.",
+          "answer": "piję",
+          "options": [
+            "pijesz",
+            "piję"
+          ],
+          "grammar_point": "osoby-koncowki",
+          "explanation": "Ja → -ę."
+        },
+        {
+          "id": "gz-5",
+          "text": "— Czy ty ___ muzykę?",
+          "answer": "lubisz",
+          "options": [
+            "lubisz",
+            "lubię"
+          ],
+          "grammar_point": "osoby-koncowki",
+          "explanation": "Ty → -sz."
+        },
+        {
+          "id": "gz-6",
+          "text": "— Tak, ja bardzo ___ muzykę!",
+          "answer": "lubię",
+          "options": [
+            "lubię",
+            "lubisz"
+          ],
+          "grammar_point": "osoby-koncowki",
+          "explanation": "Ja → -ę."
+        }
+      ]
+    }
+  ]
+}
