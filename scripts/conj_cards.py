@@ -84,7 +84,28 @@ def present(arg: str) -> str:
     ])
 
 
+def prefixes(base: str, pairs) -> str:
+    """Крок 2 після повного базового дієслова (Юра, 23.12.2026): префікс + готова форма.
+    base 'iść=szedł,szła,szli'; pairs ['po=pójść', 'w/we=wejść'] → картки «po + szedł → poszedł».
+    «w/we»: перша форма бере перший варіант (w + szedł), решта — другий (we + szła)."""
+    forms = base.split('=')[1].split(',')
+    out = ['<div class="lp-conj lp-conj-2">']
+    for pr in pairs:
+        px, verb = pr.split('=')
+        alts = px.split('/')
+        rows = []
+        for i, fm in enumerate(forms):
+            x = alts[0] if (i == 0 or len(alts) == 1) else alts[1]
+            rows.append(f'<div class="lp-conj-line">{x} + {fm} → {x}<b>{fm}</b></div>')
+        out.append(f'<div class="lp-conj-card"><div class="lp-conj-label">{verb}</div>' + ''.join(rows) + '</div>')
+    out.append('</div>')
+    return '\n'.join(out)
+
+
 def main(argv):
+    if argv and argv[0] == '--prefix':  # --prefix 'iść=szedł,szła,szli' 'po=pójść' 'w/we=wejść'
+        print(prefixes(argv[1], argv[2:]))
+        return
     toggle = '--toggle' in argv
     pres = '--present' in argv
     for arg in [x for x in argv if x not in ('--toggle', '--present')]:

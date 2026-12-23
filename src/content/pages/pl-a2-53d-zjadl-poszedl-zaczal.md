@@ -100,29 +100,69 @@ Słownictwo — karty
 
 Kilka częstych czasowników ma w czasie przeszłym <b>inną podstawę</b>. Trzeba je znać na pamięć — ale jest w nich porządek.
 
-#### 1️⃣ Jeść i zjeść: jad- / jed-
+#### 1️⃣ Jeść: jad- / jed-
 
-| Kto? | Mężczyzna | Kobieta |
-| --- | --- | --- |
-| ja | (z)<b>jadł</b>em | (z)<b>jadł</b>am |
-| ty | (z)<b>jadł</b>eś | (z)<b>jadł</b>aś |
-| on / ona / ono | (z)<b>jadł</b> | (z)<b>jadł</b>a · (z)<b>jadł</b>o |
-| my / wy | (z)<b>jed</b>liśmy · (z)<b>jed</b>liście | (z)<b>jadł</b>yśmy · (z)<b>jadł</b>yście |
-| oni / one | (z)<b>jed</b>li | (z)<b>jadł</b>y |
+<b>Krok 1.</b> Najpierw jeden czasownik — wszystkie osoby po kolei.
 
-📌 Jak przy <i>-eć</i>: <b>a</b> przed <i>ł</i>, <b>e</b> przed <i>-li</i>: <i>jadł — jedli</i>. Tak samo <i>znaleźć → znalazł, znalazła — znaleźli</i> i <i>usiąść → usiadł, usiadła — usiedli</i>.
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">jeść → jadł · jadła · jedli</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – jad<b>łem</b></div><div class="lp-conj-line">ty(łeś) – jad<b>łeś</b></div><div class="lp-conj-line">on(ł) – jad<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – jad<b>łam</b></div><div class="lp-conj-line">ty(łaś) – jad<b>łaś</b></div><div class="lp-conj-line">ona(ła) – jad<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – jad<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – jed<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – jed<b>liście</b></div><div class="lp-conj-line">oni(li) – jed<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – jad<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – jad<b>łyście</b></div><div class="lp-conj-line">one(ły) – jad<b>ły</b></div></div>
+</div>
 
-#### 2️⃣ Iść i czasowniki z przedrostkiem: szedł / szła
+<b>Krok 2.</b> Przedrostek <b>z-</b> dodajemy do gotowej formy — reszta się nie zmienia.
 
-| Bezokolicznik | ja (on) | ja (ona) | on | ona | oni | one |
-| --- | --- | --- | --- | --- | --- | --- |
-| iść | <b>szedł</b>em | <b>szł</b>am | <b>szedł</b> | <b>szł</b>a | <b>szl</b>i | <b>szł</b>y |
-| pójść | po<b>szedł</b>em | po<b>szł</b>am | po<b>szedł</b> | po<b>szł</b>a | po<b>szl</b>i | po<b>szł</b>y |
-| przyjść | przy<b>szedł</b>em | przy<b>szł</b>am | przy<b>szedł</b> | przy<b>szł</b>a | przy<b>szl</b>i | przy<b>szł</b>y |
-| wyjść | wy<b>szedł</b>em | wy<b>szł</b>am | wy<b>szedł</b> | wy<b>szł</b>a | wy<b>szl</b>i | wy<b>szł</b>y |
-| wejść | w<b>szedł</b>em | we<b>szł</b>am | w<b>szedł</b> | we<b>szł</b>a | we<b>szl</b>i | we<b>szł</b>y |
+<div class="lp-conj lp-conj-2">
+<div class="lp-conj-card"><div class="lp-conj-label">zjeść</div><div class="lp-conj-line">z + jadłem → z<b>jadłem</b></div><div class="lp-conj-line">z + jadła → z<b>jadła</b></div><div class="lp-conj-line">z + jedli → z<b>jedli</b></div></div>
+</div>
 
-📌 <i>Ty, my, wy</i> — ta sama zasada: <i>szedłeś / szłaś, szliśmy / szłyśmy, szliście / szłyście</i>.
+<b>Tak samo</b> (a przed ł, e przed li) — otwórz kartę czasownika:
+
+<details class="lp-toggle"><summary>znaleźć</summary>
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">znaleźć → znalazł · znalazła · znalezli</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – znalaz<b>łem</b></div><div class="lp-conj-line">ty(łeś) – znalaz<b>łeś</b></div><div class="lp-conj-line">on(ł) – znalaz<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – znalaz<b>łam</b></div><div class="lp-conj-line">ty(łaś) – znalaz<b>łaś</b></div><div class="lp-conj-line">ona(ła) – znalaz<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – znalaz<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – znalez<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – znalez<b>liście</b></div><div class="lp-conj-line">oni(li) – znalez<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – znalaz<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – znalaz<b>łyście</b></div><div class="lp-conj-line">one(ły) – znalaz<b>ły</b></div></div>
+</div>
+</details>
+<details class="lp-toggle"><summary>usiąść</summary>
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">usiąść → usiadł · usiadła · usiedli</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – usiad<b>łem</b></div><div class="lp-conj-line">ty(łeś) – usiad<b>łeś</b></div><div class="lp-conj-line">on(ł) – usiad<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – usiad<b>łam</b></div><div class="lp-conj-line">ty(łaś) – usiad<b>łaś</b></div><div class="lp-conj-line">ona(ła) – usiad<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – usiad<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – usied<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – usied<b>liście</b></div><div class="lp-conj-line">oni(li) – usied<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – usiad<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – usiad<b>łyście</b></div><div class="lp-conj-line">one(ły) – usiad<b>ły</b></div></div>
+</div>
+</details>
+
+#### 2️⃣ Iść: szedł / szła
+
+<b>Krok 1.</b> Najpierw <i>iść</i> — wszystkie osoby po kolei. Uwaga: <b>e</b> jest tylko w rodzaju męskim liczby pojedynczej (<i>szedłem, szedłeś, szedł</i>).
+
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">iść → szedł · szła · szli</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – szed<b>łem</b></div><div class="lp-conj-line">ty(łeś) – szed<b>łeś</b></div><div class="lp-conj-line">on(ł) – szed<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – sz<b>łam</b></div><div class="lp-conj-line">ty(łaś) – sz<b>łaś</b></div><div class="lp-conj-line">ona(ła) – sz<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – sz<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – sz<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – sz<b>liście</b></div><div class="lp-conj-line">oni(li) – sz<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – sz<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – sz<b>łyście</b></div><div class="lp-conj-line">one(ły) – sz<b>ły</b></div></div>
+</div>
+
+<b>Krok 2.</b> Przedrostek dodajemy do gotowej formy: <i>po + szedł → poszedł</i>. Nic więcej się nie zmienia.
+
+<div class="lp-conj lp-conj-2">
+<div class="lp-conj-card"><div class="lp-conj-label">pójść</div><div class="lp-conj-line">po + szedł → po<b>szedł</b></div><div class="lp-conj-line">po + szła → po<b>szła</b></div><div class="lp-conj-line">po + szli → po<b>szli</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">przyjść</div><div class="lp-conj-line">przy + szedł → przy<b>szedł</b></div><div class="lp-conj-line">przy + szła → przy<b>szła</b></div><div class="lp-conj-line">przy + szli → przy<b>szli</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">wyjść</div><div class="lp-conj-line">wy + szedł → wy<b>szedł</b></div><div class="lp-conj-line">wy + szła → wy<b>szła</b></div><div class="lp-conj-line">wy + szli → wy<b>szli</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">wejść</div><div class="lp-conj-line">w + szedł → w<b>szedł</b></div><div class="lp-conj-line">we + szła → we<b>szła</b></div><div class="lp-conj-line">we + szli → we<b>szli</b></div></div>
+</div>
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -130,14 +170,57 @@ Kilka częstych czasowników ma w czasie przeszłym <b>inną podstawę</b>. Trze
 
 </div></aside>
 
+<b>Pełne karty</b> — otwórz, jeśli chcesz zobaczyć wszystkie osoby:
+
+<details class="lp-toggle"><summary>pójść</summary>
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">pójść → poszedł · poszła · poszli</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – poszed<b>łem</b></div><div class="lp-conj-line">ty(łeś) – poszed<b>łeś</b></div><div class="lp-conj-line">on(ł) – poszed<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – posz<b>łam</b></div><div class="lp-conj-line">ty(łaś) – posz<b>łaś</b></div><div class="lp-conj-line">ona(ła) – posz<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – posz<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – posz<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – posz<b>liście</b></div><div class="lp-conj-line">oni(li) – posz<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – posz<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – posz<b>łyście</b></div><div class="lp-conj-line">one(ły) – posz<b>ły</b></div></div>
+</div>
+</details>
+<details class="lp-toggle"><summary>przyjść</summary>
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">przyjść → przyszedł · przyszła · przyszli</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – przyszed<b>łem</b></div><div class="lp-conj-line">ty(łeś) – przyszed<b>łeś</b></div><div class="lp-conj-line">on(ł) – przyszed<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – przysz<b>łam</b></div><div class="lp-conj-line">ty(łaś) – przysz<b>łaś</b></div><div class="lp-conj-line">ona(ła) – przysz<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – przysz<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – przysz<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – przysz<b>liście</b></div><div class="lp-conj-line">oni(li) – przysz<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – przysz<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – przysz<b>łyście</b></div><div class="lp-conj-line">one(ły) – przysz<b>ły</b></div></div>
+</div>
+</details>
+<details class="lp-toggle"><summary>wyjść</summary>
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">wyjść → wyszedł · wyszła · wyszli</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – wyszed<b>łem</b></div><div class="lp-conj-line">ty(łeś) – wyszed<b>łeś</b></div><div class="lp-conj-line">on(ł) – wyszed<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – wysz<b>łam</b></div><div class="lp-conj-line">ty(łaś) – wysz<b>łaś</b></div><div class="lp-conj-line">ona(ła) – wysz<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – wysz<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – wysz<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – wysz<b>liście</b></div><div class="lp-conj-line">oni(li) – wysz<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – wysz<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – wysz<b>łyście</b></div><div class="lp-conj-line">one(ły) – wysz<b>ły</b></div></div>
+</div>
+</details>
+<details class="lp-toggle"><summary>wejść</summary>
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">wejść → wszedł · weszła · weszli</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – wszed<b>łem</b></div><div class="lp-conj-line">ty(łeś) – wszed<b>łeś</b></div><div class="lp-conj-line">on(ł) – wszed<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – wesz<b>łam</b></div><div class="lp-conj-line">ty(łaś) – wesz<b>łaś</b></div><div class="lp-conj-line">ona(ła) – wesz<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – wesz<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – wesz<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – wesz<b>liście</b></div><div class="lp-conj-line">oni(li) – wesz<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – wesz<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – wesz<b>łyście</b></div><div class="lp-conj-line">one(ły) – wesz<b>ły</b></div></div>
+</div>
+</details>
+
 ### 📌 Ściąga: porcja 1
 
-| Bezokolicznik | on | ona | oni |
-| --- | --- | --- | --- |
-| jeść · zjeść | (z)jadł | (z)jadła | (z)jedli |
-| iść · pójść · przyjść · wyjść | szedł · poszedł · przyszedł · wyszedł | szła · poszła · przyszła · wyszła | szli · poszli · przyszli · wyszli |
-| wejść | wszedł | weszła | weszli |
-| znaleźć · usiąść | znalazł · usiadł | znalazła · usiadła | znaleźli · usiedli |
+<div class="lp-conj lp-conj-2">
+<div class="lp-conj-card"><div class="lp-conj-label">jeść → jad- · jed-</div><div class="lp-conj-line">(z)ja<b>dł</b>, (z)ja<b>dła</b></div><div class="lp-conj-line">(z)je<b>dli</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">iść → szed- · sz-</div><div class="lp-conj-line">szedł · szła · szli</div><div class="lp-conj-line">po-, przy-, wy- + forma: poszedł · przyszła · wyszli</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">wejść: w- / we-</div><div class="lp-conj-line">w<b>szedł</b></div><div class="lp-conj-line">we<b>szła</b> · we<b>szli</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">znaleźć · usiąść</div><div class="lp-conj-line">znalazł · usiadła</div><div class="lp-conj-line">znaleźli · usiedli</div></div>
+</div>
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-53d-zjadl-poszedl-zaczal/grammar?blocks=g1,g2">
 1–2. Zjadł, poszedł, weszła
@@ -147,27 +230,56 @@ Kilka częstych czasowników ma w czasie przeszłym <b>inną podstawę</b>. Trze
 
 ## 🧩 4. Gramatyka: mógł, ale mogłam
 
-#### 1️⃣ Móc i pomóc: ó tylko w formie <i>on</i>
+#### 1️⃣ Móc: ó tylko w formie <i>on</i>
 
-| Kto? | Mężczyzna | Kobieta |
-| --- | --- | --- |
-| ja | m<b>o</b>głem | m<b>o</b>głam |
-| ty | m<b>o</b>głeś | m<b>o</b>głaś |
-| on / ona | m<b>ó</b>gł | m<b>o</b>gła |
-| my | m<b>o</b>gliśmy | m<b>o</b>głyśmy |
-| wy | m<b>o</b>gliście | m<b>o</b>głyście |
-| oni / one | m<b>o</b>gli | m<b>o</b>gły |
+<b>Krok 1.</b> Najpierw <i>móc</i> — wszystkie osoby po kolei.
 
-Tak samo: <i>pomóc → pom<b>ó</b>gł, pom<b>o</b>gła, pom<b>o</b>głem</i>.
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">móc → mógł · mogła · mogli</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – mog<b>łem</b></div><div class="lp-conj-line">ty(łeś) – mog<b>łeś</b></div><div class="lp-conj-line">on(ł) – móg<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – mog<b>łam</b></div><div class="lp-conj-line">ty(łaś) – mog<b>łaś</b></div><div class="lp-conj-line">ona(ła) – mog<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – mog<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – mog<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – mog<b>liście</b></div><div class="lp-conj-line">oni(li) – mog<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – mog<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – mog<b>łyście</b></div><div class="lp-conj-line">one(ły) – mog<b>ły</b></div></div>
+</div>
 
-#### 2️⃣ Nieść, przynieść, wieźć: ó w <i>on</i>, e w <i>oni</i>
+<b>Krok 2.</b> Przedrostek <b>po-</b> do gotowej formy:
 
-| Bezokolicznik | on | ona | ja (on) | oni | one |
-| --- | --- | --- | --- | --- | --- |
-| (przy)nieść | (przy)ni<b>ó</b>sł | (przy)ni<b>o</b>sła | (przy)ni<b>o</b>słem | (przy)ni<b>e</b>śli | (przy)ni<b>o</b>sły |
-| (przy)wieźć | (przy)wi<b>ó</b>zł | (przy)wi<b>o</b>zła | (przy)wi<b>o</b>złem | (przy)wi<b>e</b>źli | (przy)wi<b>o</b>zły |
+<div class="lp-conj lp-conj-2">
+<div class="lp-conj-card"><div class="lp-conj-label">pomóc</div><div class="lp-conj-line">po + mógł → po<b>mógł</b></div><div class="lp-conj-line">po + mogła → po<b>mogła</b></div><div class="lp-conj-line">po + mogli → po<b>mogli</b></div></div>
+</div>
 
-📌 <i>Ja (ona), ty, my, wy</i> — ta sama zasada: <i>niosłam, niosłeś / niosłaś, nieśliśmy / niosłyśmy, nieśliście / niosłyście</i>.
+#### 2️⃣ Nieść: ó w <i>on</i>, e w <i>oni</i>
+
+<b>Krok 1.</b> Najpierw <i>nieść</i> — wszystkie osoby po kolei.
+
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">nieść → niósł · niosła · nieśli</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – nios<b>łem</b></div><div class="lp-conj-line">ty(łeś) – nios<b>łeś</b></div><div class="lp-conj-line">on(ł) – niós<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – nios<b>łam</b></div><div class="lp-conj-line">ty(łaś) – nios<b>łaś</b></div><div class="lp-conj-line">ona(ła) – nios<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – nios<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – nieś<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – nieś<b>liście</b></div><div class="lp-conj-line">oni(li) – nieś<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – nios<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – nios<b>łyście</b></div><div class="lp-conj-line">one(ły) – nios<b>ły</b></div></div>
+</div>
+
+<b>Krok 2.</b> Przedrostek <b>przy-</b> do gotowej formy:
+
+<div class="lp-conj lp-conj-2">
+<div class="lp-conj-card"><div class="lp-conj-label">przynieść</div><div class="lp-conj-line">przy + niósł → przy<b>niósł</b></div><div class="lp-conj-line">przy + niosła → przy<b>niosła</b></div><div class="lp-conj-line">przy + nieśli → przy<b>nieśli</b></div></div>
+</div>
+
+<b>Tak samo</b> — otwórz kartę czasownika:
+
+<details class="lp-toggle"><summary>wieźć</summary>
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">wieźć → wiózł · wiozła · wieźli</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – wioz<b>łem</b></div><div class="lp-conj-line">ty(łeś) – wioz<b>łeś</b></div><div class="lp-conj-line">on(ł) – wióz<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – wioz<b>łam</b></div><div class="lp-conj-line">ty(łaś) – wioz<b>łaś</b></div><div class="lp-conj-line">ona(ła) – wioz<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – wioz<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – wieź<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – wieź<b>liście</b></div><div class="lp-conj-line">oni(li) – wieź<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – wioz<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – wioz<b>łyście</b></div><div class="lp-conj-line">one(ły) – wioz<b>ły</b></div></div>
+</div>
+</details>
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -177,10 +289,11 @@ Tak samo: <i>pomóc → pom<b>ó</b>gł, pom<b>o</b>gła, pom<b>o</b>głem</i>.
 
 ### 📌 Ściąga: porcja 2
 
-| | ó | o | e |
-| --- | --- | --- | --- |
-| móc · pomóc | on: mógł, pomógł | ja, ty, ona, my, one: mogłem, mogła, mogli | — |
-| nieść · wieźć | on: niósł, wiózł | ja, ona, one: niosłam, wiozła | oni: nieśli, wieźli |
+<div class="lp-conj lp-conj-2">
+<div class="lp-conj-card"><div class="lp-conj-label">ó — tylko on</div><div class="lp-conj-line">m<b>ó</b>gł, pom<b>ó</b>gł</div><div class="lp-conj-line">ni<b>ó</b>sł, wi<b>ó</b>zł</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">o — ja, ty, ona, one</div><div class="lp-conj-line">m<b>o</b>głem, m<b>o</b>gła, m<b>o</b>gli</div><div class="lp-conj-line">ni<b>o</b>słam, wi<b>o</b>zły</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">e — oni przy nieść, wieźć</div><div class="lp-conj-line">ni<b>e</b>śli, wi<b>e</b>źli</div><div class="lp-conj-line">ale: m<b>o</b>gli</div></div>
+</div>
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-53d-zjadl-poszedl-zaczal/grammar?blocks=g3">
 3. Mógł, mogła, mogli
@@ -200,19 +313,63 @@ Tak samo: <i>pomóc → pom<b>ó</b>gł, pom<b>o</b>gła, pom<b>o</b>głem</i>.
 
 ## 🧩 5. Gramatyka: zaczął, ale zaczęła
 
-#### 1️⃣ Czasowniki na -ąć: ą tylko w <i>on</i> (i w <i>ja / ty</i> mężczyzny)
+#### 1️⃣ Czasowniki na -ąć: ą tylko w rodzaju męskim liczby pojedynczej
 
-Spójrz na bezokolicznik: kończy się na <b>-ąć</b>? Wtedy w formie <i>on</i> jest <b>ą</b>: <i>zacz<b>ą</b>ł</i>. W formach z <b>-ła, -ło, -li, -ły</b> i w <i>ja / ty</i> kobiety — <b>ę</b>: <i>zacz<b>ę</b>ła, zacz<b>ę</b>li</i>.
+Spójrz na bezokolicznik: kończy się na <b>-ąć</b>? Wtedy w <i>ja, ty, on</i> (mężczyzna) jest <b>ą</b>: <i>zacz<b>ą</b>łem, zacz<b>ą</b>ł</i>. Wszędzie indziej — <b>ę</b>: <i>zacz<b>ę</b>ła, zacz<b>ę</b>li</i>.
 
-| Bezokolicznik | ja (on) | ja (ona) | on | ona | oni | one |
-| --- | --- | --- | --- | --- | --- | --- |
-| zacz<b>ąć</b> | zacz<b>ą</b>łem | zacz<b>ę</b>łam | zacz<b>ą</b>ł | zacz<b>ę</b>ła | zacz<b>ę</b>li | zacz<b>ę</b>ły |
-| wzi<b>ąć</b> | wzi<b>ą</b>łem | wzi<b>ę</b>łam | wzi<b>ą</b>ł | wzi<b>ę</b>ła | wzi<b>ę</b>li | wzi<b>ę</b>ły |
-| zamkn<b>ąć</b> | zamkn<b>ą</b>łem | zamkn<b>ę</b>łam | zamkn<b>ą</b>ł | zamkn<b>ę</b>ła | zamkn<b>ę</b>li | zamkn<b>ę</b>ły |
-| odpocz<b>ąć</b> | odpocz<b>ą</b>łem | odpocz<b>ę</b>łam | odpocz<b>ą</b>ł | odpocz<b>ę</b>ła | odpocz<b>ę</b>li | odpocz<b>ę</b>ły |
-| zasn<b>ąć</b> | zasn<b>ą</b>łem | zasn<b>ę</b>łam | zasn<b>ą</b>ł | zasn<b>ę</b>ła | zasn<b>ę</b>li | zasn<b>ę</b>ły |
+Najpierw <i>zacząć</i> — wszystkie osoby po kolei.
 
-📌 <i>Ty, my, wy</i> — ta sama zasada: <i>zacząłeś / zaczęłaś, zaczęliśmy / zaczęłyśmy, zaczęliście / zaczęłyście</i>.
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">zacząć → zaczął · zaczęła · zaczęli</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – zaczą<b>łem</b></div><div class="lp-conj-line">ty(łeś) – zaczą<b>łeś</b></div><div class="lp-conj-line">on(ł) – zaczą<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – zaczę<b>łam</b></div><div class="lp-conj-line">ty(łaś) – zaczę<b>łaś</b></div><div class="lp-conj-line">ona(ła) – zaczę<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – zaczę<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – zaczę<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – zaczę<b>liście</b></div><div class="lp-conj-line">oni(li) – zaczę<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – zaczę<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – zaczę<b>łyście</b></div><div class="lp-conj-line">one(ły) – zaczę<b>ły</b></div></div>
+</div>
+
+<b>Tak samo</b> — otwórz kartę czasownika:
+
+<details class="lp-toggle"><summary>wziąć</summary>
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">wziąć → wziął · wzięła · wzięli</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – wzią<b>łem</b></div><div class="lp-conj-line">ty(łeś) – wzią<b>łeś</b></div><div class="lp-conj-line">on(ł) – wzią<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – wzię<b>łam</b></div><div class="lp-conj-line">ty(łaś) – wzię<b>łaś</b></div><div class="lp-conj-line">ona(ła) – wzię<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – wzię<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – wzię<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – wzię<b>liście</b></div><div class="lp-conj-line">oni(li) – wzię<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – wzię<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – wzię<b>łyście</b></div><div class="lp-conj-line">one(ły) – wzię<b>ły</b></div></div>
+</div>
+</details>
+<details class="lp-toggle"><summary>zamknąć</summary>
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">zamknąć → zamknął · zamknęła · zamknęli</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – zamkną<b>łem</b></div><div class="lp-conj-line">ty(łeś) – zamkną<b>łeś</b></div><div class="lp-conj-line">on(ł) – zamkną<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – zamknę<b>łam</b></div><div class="lp-conj-line">ty(łaś) – zamknę<b>łaś</b></div><div class="lp-conj-line">ona(ła) – zamknę<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – zamknę<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – zamknę<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – zamknę<b>liście</b></div><div class="lp-conj-line">oni(li) – zamknę<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – zamknę<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – zamknę<b>łyście</b></div><div class="lp-conj-line">one(ły) – zamknę<b>ły</b></div></div>
+</div>
+</details>
+<details class="lp-toggle"><summary>odpocząć</summary>
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">odpocząć → odpoczął · odpoczęła · odpoczęli</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – odpoczą<b>łem</b></div><div class="lp-conj-line">ty(łeś) – odpoczą<b>łeś</b></div><div class="lp-conj-line">on(ł) – odpoczą<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – odpoczę<b>łam</b></div><div class="lp-conj-line">ty(łaś) – odpoczę<b>łaś</b></div><div class="lp-conj-line">ona(ła) – odpoczę<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – odpoczę<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – odpoczę<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – odpoczę<b>liście</b></div><div class="lp-conj-line">oni(li) – odpoczę<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – odpoczę<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – odpoczę<b>łyście</b></div><div class="lp-conj-line">one(ły) – odpoczę<b>ły</b></div></div>
+</div>
+</details>
+<details class="lp-toggle"><summary>zasnąć</summary>
+<div class="lp-conj">
+<div class="lp-conj-head"><span class="lp-conj-inf">zasnąć → zasnął · zasnęła · zasnęli</span></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – zasną<b>łem</b></div><div class="lp-conj-line">ty(łeś) – zasną<b>łeś</b></div><div class="lp-conj-line">on(ł) – zasną<b>ł</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – zasnę<b>łam</b></div><div class="lp-conj-line">ty(łaś) – zasnę<b>łaś</b></div><div class="lp-conj-line">ona(ła) – zasnę<b>ła</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – zasnę<b>ło</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – zasnę<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – zasnę<b>liście</b></div><div class="lp-conj-line">oni(li) – zasnę<b>li</b></div></div>
+<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – zasnę<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – zasnę<b>łyście</b></div><div class="lp-conj-line">one(ły) – zasnę<b>ły</b></div></div>
+</div>
+</details>
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -220,14 +377,12 @@ Spójrz na bezokolicznik: kończy się na <b>-ąć</b>? Wtedy w formie <i>on</i>
 
 </div></aside>
 
-📌 Ty: <i>zacząłeś</i> (on) · <i>zaczęłaś</i> (ona). My: <i>zaczęliśmy · zaczęłyśmy</i>.
-
 ### 📌 Ściąga: porcja 3
 
-| Forma | Samogłoska | Przykład |
-| --- | --- | --- |
-| on · ja (on) · ty (on) | <b>ą</b> | zaczął · wziąłem · zamknąłeś |
-| wszystkie inne | <b>ę</b> | zaczęła · wzięłam · zamknęli · zasnęły |
+<div class="lp-conj lp-conj-2">
+<div class="lp-conj-card"><div class="lp-conj-label">ą — ja, ty, on (mężczyzna)</div><div class="lp-conj-line">zacz<b>ą</b>ł · wzi<b>ą</b>łem · zamkn<b>ą</b>łeś</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">ę — wszystkie inne</div><div class="lp-conj-line">zacz<b>ę</b>ła · wzi<b>ę</b>łam</div><div class="lp-conj-line">zamkn<b>ę</b>li · zasn<b>ę</b>ły</div></div>
+</div>
 
 <embed source="https://werba-way.vercel.app/embed/pl-a2-53d-zjadl-poszedl-zaczal/grammar?blocks=g6,g7">
 6–7. Zaczął, zaczęła
