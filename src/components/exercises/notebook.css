@@ -704,9 +704,48 @@
   font-size: 18px;
   border-color: var(--nb-edge-strong);
   box-shadow: 0 2px 0 var(--nb-edge-strong);
+  display: inline-flex;
+  align-items: stretch;
   min-height: 44px;
-  padding: 8px 13px;
+  padding: 0;
   max-width: 100%;
+}
+.nb-fix-word {
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+  padding: 8px 4px 8px 13px;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  cursor: inherit;
+}
+.nb-fix-tool {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 34px;
+  padding: 0;
+  border: 0;
+  border-radius: 10px;
+  background: none;
+  color: var(--nb-ink-faint);
+  cursor: pointer;
+}
+.nb-fix-tool:hover {
+  color: var(--nb-no);
+}
+.nb-fix-tile.sel .nb-fix-tool,
+.nb-fix-tile.no .nb-fix-tool {
+  color: var(--nb-ink);
+}
+.nb-fix-word:focus-visible,
+.nb-fix-tool:focus-visible {
+  outline: none;
+  border-radius: 10px;
+  box-shadow: var(--nb-ring);
 }
 .nb-chip.nb-fix-tile.sel {
   border-color: var(--nb-gold);
@@ -716,15 +755,8 @@
   border-color: var(--nb-no);
   box-shadow: 0 2px 0 var(--nb-no-line);
 }
-.nb-chip.nb-fix-tile:focus-visible {
-  outline: none;
-  border-color: var(--nb-gold);
-  box-shadow: var(--nb-ring);
-}
 span.nb-chip.nb-fix-tile.active,
 span.nb-chip.nb-fix-tile.active:hover {
-  display: inline-flex;
-  align-items: center;
   cursor: text;
   transform: none;
   animation: none;
@@ -733,7 +765,7 @@ span.nb-chip.nb-fix-tile.active:hover {
   border-color: var(--nb-gold);
   box-shadow: var(--nb-ring);
 }
-.nb-chip.nb-fix-tile.removed {
+.nb-fix-tile.removed .nb-fix-word {
   text-decoration: line-through;
   opacity: 0.55;
 }

@@ -233,7 +233,7 @@ export function TaskTip({ kind }: { kind: TipKind }) {
       case 'fix':
         return (
           <>
-            Kliknij błędne słowo, popraw je i naciśnij <Key />. Resztę zdania zostaw. Brakuje słowa? Dopisz je obok sąsiedniego.
+            Kliknij błędne słowo, popraw je i naciśnij <Key />. Zbędne słowo usuń krzyżykiem ×, a strzałka ↩ je przywróci. Brakuje słowa? Dopisz je obok sąsiedniego.
           </>
         );
       case 'pick':

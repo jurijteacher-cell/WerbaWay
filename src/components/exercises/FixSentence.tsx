@@ -5,7 +5,8 @@ import { changedWords, type FixEdits, type FixToken } from '@/lib/fix-sentence';
 
 /**
  * «Popraw zdanie»: every word is a separate tile; a click turns the tile into a field in place.
- * Several words may be typed in one field; an emptied field removes the word; Esc brings the word back.
+ * Several words may be typed in one field. Every tile has one small button: × removes the word,
+ * and once the word is removed or changed the same button (↩) brings it back. Esc does the same as ↩.
  */
 export function FixSentence({
   k,
@@ -25,6 +26,10 @@ export function FixSentence({
   onFocusChange: (focused: boolean) => void;
 }) {
   const [active, setActive] = useState<number | null>(null);
+  const close = () => {
+    setActive(null);
+    onFocusChange(false);
+  };
 
   return (
     <div
@@ -40,57 +45,77 @@ export function FixSentence({
         const value = typed ?? t.core;
         const removed = typed !== undefined && !typed.trim();
         const post = typed !== undefined && /[.,!?;:…]$/.test(typed.trim()) ? '' : t.post;
+        const changed = typed !== undefined;
+        const open = active === i;
+        const state = `${changed ? (wrong ? ' no' : ' sel') : ''}${removed && !open ? ' removed' : ''}${open ? ' active' : ''}`;
         return (
-          active === i ? (
-            <span key={i} className={`nb-chip nb-fix-tile active${wrong && typed !== undefined ? ' no' : ''}`}>
-              {t.pre}
-              {/* the hidden twin text sizes the field, so the tile keeps its size when it opens */}
-              <span className="nb-fix-size" data-value={value || t.core}>
-                <input
-                  className="nb-fix-input"
-                  size={1}
-                  value={value}
-                  autoFocus
-                  aria-label={`Popraw słowo: ${t.core}`}
-                  autoComplete="off"
-                  autoCapitalize="off"
-                  spellCheck={false}
-                  enterKeyHint="done"
-                  onFocus={(e) => {
-                    e.currentTarget.select();
-                    onFocusChange(true);
-                  }}
-                  onBlur={() => {
-                    setActive((a) => (a === i ? null : a));
-                    onFocusChange(false);
-                  }}
-                  onChange={(e) => onEdit(i, e.target.value === t.core ? null : e.target.value)}
-                  onKeyDown={(e) => {
-                    if (e.key === 'Escape') {
-                      e.preventDefault();
-                      onEdit(i, null);
-                      setActive(null);
-                      return;
-                    }
-                    onEnter(e);
-                  }}
-                />
+          <span key={i} className={`nb-chip nb-fix-tile${state}`}>
+            {open ? (
+              <span className="nb-fix-word">
+                {t.pre}
+                {/* the hidden twin text sizes the field, so the tile keeps its size when it opens */}
+                <span className="nb-fix-size" data-value={value || t.core}>
+                  <input
+                    className="nb-fix-input"
+                    size={1}
+                    value={value}
+                    autoFocus
+                    aria-label={`Popraw słowo: ${t.core}`}
+                    autoComplete="off"
+                    autoCapitalize="off"
+                    spellCheck={false}
+                    enterKeyHint="done"
+                    onFocus={(e) => {
+                      e.currentTarget.select();
+                      onFocusChange(true);
+                    }}
+                    onBlur={() => {
+                      setActive((a) => (a === i ? null : a));
+                      onFocusChange(false);
+                    }}
+                    onChange={(e) => onEdit(i, e.target.value === t.core ? null : e.target.value)}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Escape') {
+                        e.preventDefault();
+                        onEdit(i, null);
+                        close();
+                        return;
+                      }
+                      onEnter(e);
+                    }}
+                  />
+                </span>
+                {post}
               </span>
-              {post}
-            </span>
-          ) : (
+            ) : (
+              <button
+                type="button"
+                className="nb-fix-word"
+                aria-label={removed ? `${t.core} (usunięte)` : undefined}
+                onClick={() => setActive(i)}
+              >
+                {t.pre}
+                {removed ? t.core : value.trim()}
+                {post}
+              </button>
+            )}
             <button
-              key={i}
               type="button"
-              className={`nb-chip nb-fix-tile${typed !== undefined ? (wrong ? ' no' : ' sel') : ''}${removed ? ' removed' : ''}`}
-              aria-label={removed ? `${t.core} (usunięte)` : undefined}
-              onClick={() => setActive(i)}
+              className="nb-fix-tool"
+              aria-label={changed ? `Przywróć słowo: ${t.core}` : `Usuń słowo: ${t.core}`}
+              title={changed ? 'Przywróć' : 'Usuń'}
+              // the open field must not collapse and move the button under the cursor
+              onMouseDown={(e) => e.preventDefault()}
+              onClick={() => {
+                onEdit(i, changed ? null : '');
+                if (open) close();
+              }}
             >
-              {t.pre}
-              {removed ? t.core : value.trim()}
-              {post}
+              <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d={changed ? 'M6 3 2.5 6.5 6 10M2.5 6.5H10a3.5 3.5 0 0 1 0 7H7' : 'M4 4l8 8M12 4l-8 8'} />
+              </svg>
             </button>
-          )
+          </span>
         );
       })}
     </div>
