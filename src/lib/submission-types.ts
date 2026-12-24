@@ -9,11 +9,6 @@ export type SavedSubmission = {
   gradedAt: string | null;
 };
 
-export type SubmissionRow = {
-  lesson_slug: string;
-  exercise_id: string;
-};
-
 export function submissionKey(lessonSlug: string, exerciseId: string) {
   return `${lessonSlug}:${exerciseId}`;
 }

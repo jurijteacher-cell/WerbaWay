@@ -5,7 +5,6 @@ import { groupByCourse, listPages, numberCourses } from '@/lib/pages/pages';
 import { applyCourseOverrides } from '@/lib/pages/course';
 import { getLocale, t } from '@/i18n/server';
 import { canSee, getAccess } from '@/lib/pages/access';
-import { lectures } from '@/content/lectures';
 import { LearnCategories, type LearnCategory } from '@/components/lesson/LearnCategories';
 import { CATEGORIES, categoryOf, type CategoryId } from '@/lib/pages/categories';
 
@@ -23,10 +22,6 @@ export default async function LearnIndex({ searchParams }: { searchParams?: { ca
   const pages = numberCourses(
     applyCourseOverrides(listPages(getLocale()), access.courses).filter((p) => !access.trashed.has(p.slug))
   ).filter((p) => canSee(p, access));
-  // старі інтерактивні лекції («Кіно») — тільки призначені учневі
-  const { data: assigned } = await supabase.from('assignments').select('lecture_slug').eq('student_id', user.id);
-  const assignedSet = new Set((assigned ?? []).map((a) => a.lecture_slug as string));
-  const extraLectures = lectures.filter((l) => access.isTeacher || assignedSet.has(l.slug));
   // по курсах: де більше лекцій — вище
   const groups = groupByCourse(pages);
   // усі категорії — для кнопки «Перенести» (лише викладач; кошик не рахуємо)
@@ -55,7 +50,7 @@ export default async function LearnIndex({ searchParams }: { searchParams?: { ca
         )}
       </div>
       <p className="mb-8 text-paper-muted">{t("Лекції з текстами, вправами й домашкою.")}</p>
-      {pages.length === 0 && extraLectures.length === 0 && (
+      {pages.length === 0 && (
         <p className="text-paper-muted">{t("Тут з’являться лекції, щойно викладач відкриє тобі курс.")}</p>
       )}
       <LearnCategories
@@ -64,18 +59,6 @@ export default async function LearnIndex({ searchParams }: { searchParams?: { ca
         canShare={access.isTeacher}
         courseOptions={courseOptions}
       />
-      {extraLectures.length > 0 && (
-        <section className="mt-14 border-t border-ink-line pt-8">
-          <h2 className="mb-4 font-display text-xl text-paper">{t("Інтерактивні лекції")}</h2>
-          <div className="flex flex-wrap gap-3">
-            {extraLectures.map((l) => (
-              <Link key={l.slug} href={`/lectures/${l.slug}`} className="ww-btn ww-btn-secondary ww-btn-lg">
-                {l.title}
-              </Link>
-            ))}
-          </div>
-        </section>
-      )}
     </main>
   );
 }

@@ -24,7 +24,6 @@ const SKIP = [
   'lib/embed-results/notion-sync.ts',
   'app/diag/route.ts',
   'content/lessons/',
-  'content/lectures/',
   `${path.sep}i18n${path.sep}`,
 ];
 

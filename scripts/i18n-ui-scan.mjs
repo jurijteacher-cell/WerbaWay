@@ -17,13 +17,12 @@ const ROOT = path.join(process.cwd(), 'src');
  *  · notion-sync — це НАЗВИ ВЛАСТИВОСТЕЙ у базах Notion, а не текст на екрані;
  *    переклад зламав би синхронізацію результатів;
  *  · diag — службова сторінка діагностики для викладача;
- *  · content/lessons, content/lectures — старий формат лекцій, з якого школа йде.
+ *  · content/lessons — старий формат уроків, з якого школа йде.
  */
 const SKIP = [
   'lib/embed-results/notion-sync.ts',
   'app/diag/route.ts',
   'content/lessons/',
-  'content/lectures/',
 ];
 const CYR = /[Ѐ-ӿ]/;
 

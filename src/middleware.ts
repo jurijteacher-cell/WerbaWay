@@ -49,7 +49,7 @@ function findBrokenAuthCookies(request: NextRequest): string[] {
   return broken;
 }
 
-const PROTECTED_PREFIXES = ['/lessons', '/lectures', '/teacher', '/dashboard', '/learn', '/words', '/grammar'];
+const PROTECTED_PREFIXES = ['/lessons', '/teacher', '/dashboard', '/learn', '/words', '/grammar'];
 
 /** Public surfaces opened from Notion iframes — no auth, no Supabase round-trip. */
 const PUBLIC_PREFIXES = ['/embed', '/slides', '/brand', '/api/embed', '/api/audio', '/api/unsplash'];

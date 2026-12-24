@@ -1,8 +1,8 @@
 import { createClient } from '@/lib/supabase/server';
-import type { SavedSubmission, SubmissionRow } from '@/lib/submission-types';
+import type { SavedSubmission } from '@/lib/submission-types';
 import { submissionKey } from '@/lib/submission-types';
 
-export type { SavedSubmission, SubmissionRow } from '@/lib/submission-types';
+export type { SavedSubmission } from '@/lib/submission-types';
 export { submissionKey } from '@/lib/submission-types';
 
 export async function getSubmissionsForLessons(
@@ -34,17 +34,4 @@ export async function getSubmissionsForLessons(
     });
   }
   return map;
-}
-
-export async function getSubmissionRowsForUser(userId: string): Promise<SubmissionRow[]> {
-  const supabase = createClient();
-  const { data } = await supabase
-    .from('submissions')
-    .select('lesson_slug, exercise_id')
-    .eq('student_id', userId);
-  return data ?? [];
-}
-
-export function countDoneForLesson(lessonSlug: string, rows: SubmissionRow[]) {
-  return rows.filter((r) => r.lesson_slug === lessonSlug).length;
 }

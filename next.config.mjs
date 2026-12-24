@@ -49,6 +49,13 @@ const nextConfig = {
       '/api/media/[...path]': ['./src/content/media/**/*'],
     },
   },
+  async redirects() {
+    // стара система лекцій («Кіно») прибрана 24.12.2026 — збережені посилання ведуть у курс
+    return [
+      { source: '/lectures', destination: '/learn', permanent: false },
+      { source: '/lectures/:path*', destination: '/learn', permanent: false },
+    ];
+  },
   async rewrites() {
     // mp3, якого немає в public/audio/, сайт генерує сам: ElevenLabs → Supabase Storage (src/app/api/audio)
     return {
