@@ -213,7 +213,7 @@ export function Key({ children = 'Enter' }: { children?: ReactNode }) {
 }
 
 /* ── «how it works» line under a level heading ────────────────────────────── */
-export type TipKind = 'type' | 'type-long' | 'pick' | 'true-false' | 'match' | 'build' | 'write' | 'order';
+export type TipKind = 'type' | 'type-long' | 'pick' | 'true-false' | 'match' | 'build' | 'write' | 'order' | 'fix';
 
 export function TaskTip({ kind }: { kind: TipKind }) {
   const kb = (() => {
@@ -228,6 +228,12 @@ export function TaskTip({ kind }: { kind: TipKind }) {
         return (
           <>
             Napisz zdanie i naciśnij <Key />. Nowa linia: <Key>Shift + Enter</Key>.
+          </>
+        );
+      case 'fix':
+        return (
+          <>
+            Kliknij błędne słowo, popraw je i naciśnij <Key />. Resztę zdania zostaw. Brakuje słowa? Dopisz je obok sąsiedniego.
           </>
         );
       case 'pick':
@@ -249,7 +255,9 @@ export function TaskTip({ kind }: { kind: TipKind }) {
       ? 'Wpisz odpowiedź i dotknij „Sprawdź” albo „Dalej” na klawiaturze.'
       : kind === 'type-long'
         ? 'Napisz zdanie i dotknij „Sprawdź”.'
-        : null;
+        : kind === 'fix'
+          ? 'Dotknij błędnego słowa, popraw je i dotknij „Sprawdź”. Brakuje słowa? Dopisz je obok sąsiedniego.'
+          : null;
   const Icon = kind === 'type' || kind === 'type-long' || kind === 'write' ? CornerDownLeft : MousePointerClick;
   return (
     <p className="nb-tip">

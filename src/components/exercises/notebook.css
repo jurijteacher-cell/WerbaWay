@@ -417,6 +417,8 @@
 }
 .nb-peek-row {
   display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
   margin-top: 10px;
 }
 .nb-btn.icon {
@@ -681,6 +683,70 @@
   color: var(--nb-ink-faint);
   font-variant-numeric: tabular-nums;
   margin-left: auto;
+}
+
+/* «popraw»: words of the sentence are buttons, a click opens a field in place */
+.nb-fix {
+  margin: 0 0 10px;
+  line-height: 2;
+}
+.nb-fix:focus {
+  outline: none;
+}
+.nb-fix-unit {
+  white-space: nowrap;
+}
+.nb-fix-word {
+  font: inherit;
+  color: inherit;
+  line-height: 1.35;
+  padding: 2px 3px;
+  margin: 0 -1px;
+  border: 0;
+  border-bottom: 2px dotted var(--nb-edge-strong);
+  border-radius: 6px 6px 0 0;
+  background: none;
+  cursor: pointer;
+  white-space: normal;
+  transition: background var(--nb-fast) var(--nb-ease), border-color var(--nb-fast) var(--nb-ease);
+}
+.nb-fix-word:hover {
+  background: var(--nb-yellow-soft);
+  border-color: var(--nb-gold);
+}
+.nb-fix-word:focus-visible {
+  outline: none;
+  box-shadow: var(--nb-ring);
+  border-radius: 6px;
+}
+.nb-fix-word.edited {
+  color: var(--nb-gold);
+  background: var(--nb-yellow-soft);
+  border-bottom: 2px solid var(--nb-gold);
+}
+.nb-fix-word.no {
+  color: var(--nb-no);
+  background: var(--nb-no-bg);
+  border-color: var(--nb-no);
+}
+.nb-fix-word.removed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+.nb-fix .nb-fix-input {
+  max-width: 100%;
+}
+.nb-fix-mark {
+  color: var(--nb-ok);
+  background: var(--nb-ok-bg);
+  border-radius: 6px;
+  padding: 2px 4px;
+  font-weight: 600;
+}
+.nb-fix-note {
+  margin: -4px 0 10px;
+  font-size: 14px;
+  color: var(--nb-ink-soft);
 }
 
 /* Polish keyboard helper */

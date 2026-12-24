@@ -6,6 +6,17 @@ import type { GrammarPyramidExercise, GrammarPyramidItem } from '@/content/queue
 import { answersMatch, stripDiacritics } from '@/lib/answer-match';
 import { trackAttempt } from '@/lib/embed-tracker';
 import { clearProgress, hasAny, loadProgress, saveProgress, useLiveTick } from '@/lib/embed-progress';
+import {
+  alignPunctuation,
+  canFixByWord,
+  fixInstruction,
+  fixTokens,
+  isFixText,
+  joinFix,
+  splitNote,
+  type FixEdits,
+} from '@/lib/fix-sentence';
+import { FixSentence, FixedSentence } from './FixSentence';
 import { SentenceBuilding } from './SentenceBuilding';
 import { SendToTeacher } from './SendToTeacher';
 import {
@@ -67,7 +78,19 @@ const hasKey = (l: Level, item: GrammarPyramidItem) =>
     ? Boolean(item.answer_hint ?? item.answer)
     : true;
 
+/** «W każdym zdaniu jest błąd…»: click the wrong word and correct only it (Yura, 24.12.2026) */
+const isFixLevel = (l: Level) =>
+  (l.task_type === 'text-transform' || l.task_type === 'open-answer') &&
+  isFixText(l.instruction, l.name) &&
+  l.items.some((it) => isFixItem(it));
+const isFixItem = (it: GrammarPyramidItem) => {
+  const expected = String(it.answer_hint ?? it.answer ?? '');
+  if (!expected || !it.prompt) return false;
+  return canFixByWord(splitNote(it.prompt, expected).sentence, expected);
+};
+
 function tipFor(l: Level): TipKind {
+  if (isFixLevel(l)) return 'fix';
   switch (l.task_type) {
     case 'matching':
       return 'match';
@@ -125,6 +148,9 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
   const [matchPairs, setMatchPairs] = useState<Record<string, Record<string, string>>>({});
   const [matchWrong, setMatchWrong] = useState<string | null>(null);
   const [openAnswers, setOpenAnswers] = useState<Record<string, string>>({});
+  /** «popraw»: corrected words per item, and items switched to typing the whole sentence */
+  const [fixEdits, setFixEdits] = useState<Record<string, FixEdits>>({});
+  const [fixWhole, setFixWhole] = useState<Record<string, boolean>>({});
   const [feedback, setFeedback] = useState<Record<string, boolean | null>>({});
   const [hints, setHints] = useState<Record<string, string | null>>({});
   const [failCounts, setFailCounts] = useState<Record<string, number>>({});
@@ -157,6 +183,8 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
     fill: Record<string, string>;
     open: Record<string, string>;
     pairs: Record<string, Record<string, string>>;
+    fix?: Record<string, FixEdits>;
+    fixWhole?: Record<string, boolean>;
     feedback: Record<string, boolean | null>;
     hints: Record<string, string | null>;
     fails: Record<string, number>;
@@ -173,6 +201,8 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
       setFillAnswers(snap.fill ?? {});
       setOpenAnswers(snap.open ?? {});
       setMatchPairs(snap.pairs ?? {});
+      setFixEdits(snap.fix ?? {});
+      setFixWhole(snap.fixWhole ?? {});
       setFeedback(snap.feedback ?? {});
       setHints(snap.hints ?? {});
       setFailCounts(snap.fails ?? {});
@@ -197,6 +227,8 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
       fill: fillAnswers,
       open: openAnswers,
       pairs: matchPairs,
+      fix: fixEdits,
+      fixWhole,
       feedback,
       hints,
       fails: failCounts,
@@ -206,7 +238,7 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
       sbGiven,
       also,
     });
-  }, [ready, scope, levelIdx, fillAnswers, openAnswers, matchPairs, feedback, hints, failCounts, showAnswer, sbOk, revealed, sbGiven, also]);
+  }, [ready, scope, levelIdx, fillAnswers, openAnswers, matchPairs, fixEdits, fixWhole, feedback, hints, failCounts, showAnswer, sbOk, revealed, sbGiven, also]);
 
   /** Drop answers of one level (prefix `${level}-`) or of everything. */
   const resetProgress = (lvl: Level | null) => {
@@ -215,6 +247,8 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
       lvl ? Object.fromEntries(Object.entries(r).filter(([k]) => !k.startsWith(prefix))) : {};
     setFillAnswers(drop);
     setOpenAnswers(drop);
+    setFixEdits(drop);
+    setFixWhole(drop);
     setFeedback(drop);
     setHints(drop);
     setFailCounts(drop);
@@ -281,6 +315,7 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
       : []
   );
   const blockId = level.block_id ?? `g${level.level}`;
+  const fixLevel = isFixLevel(level);
 
   const record = (item: GrammarPyramidItem, given: string, expected: string, ok: boolean | null) =>
     trackAttempt({
@@ -511,11 +546,11 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                   : { margin: 0, color: 'var(--nb-ink-soft)', fontSize: 15 }
               }
             >
-              {level.instruction}
+              {fixLevel ? fixInstruction(level.instruction) : level.instruction}
             </p>
           ) : null}
           {level.instruction_uk ? <p className="nb-instruction-uk" style={{ margin: '4px 0 0' }}>{level.instruction_uk}</p> : null}
-          {!levelDone && (!level.instruction || ['type', 'type-long', 'build', 'order'].includes(tipFor(level))) ? (
+          {!levelDone && (!level.instruction || ['type', 'type-long', 'build', 'order', 'fix'].includes(tipFor(level))) ? (
             <TaskTip kind={tipFor(level)} />
           ) : null}
         </div>
@@ -1269,7 +1304,28 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
             const expected = item.answer_hint ?? item.answer ?? '';
             const fb = feedback[k];
             const value = openAnswers[k] ?? '';
-            const check = () => applyCheck(k, value, expected, item.accept, item);
+            /* «popraw»: words are buttons. A sentence half-typed before this mode existed stays a text field. */
+            const canFix = fixLevel && isFixItem(item);
+            const { sentence: fixFrom, note: fixNote } = splitNote(item.prompt ?? '', String(expected));
+            const edits = fixEdits[k] ?? {};
+            const byWord = canFix && !(fixWhole[k] ?? (!fixEdits[k] && Boolean(value.trim())));
+            const closed = canFix && fb === true;
+            const check = () =>
+              applyCheck(
+                k,
+                byWord
+                  ? alignPunctuation(value, [String(expected), ...(item.accept ?? [])], level.letter_case === 'strict')
+                  : value,
+                expected,
+                item.accept,
+                item
+              );
+            const setEdits = (next: FixEdits) => {
+              doneRef.current[k] = false;
+              setFixEdits((f) => ({ ...f, [k]: next }));
+              setOpenAnswers((o) => ({ ...o, [k]: Object.keys(next).length ? joinFix(fixTokens(fixFrom), next) : '' }));
+              setFeedback((f) => ({ ...f, [k]: null }));
+            };
             return (
               <div
                 key={k}
@@ -1279,27 +1335,51 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                 <Num n={idx + 1} ok={fb === true} />
                 <div>
                   <ItemPhoto item={item} />
-                  <p className="nb-q" style={{ marginBottom: 10 }}>
-                    {item.prompt}
-                  </p>
-                  <textarea
-                    className={`nb-open${fb === true ? ' ok' : ''}${fb === false ? ' no' : ''}`}
-                    value={value}
-                    rows={expected ? 1 : 4}
-                    style={expected ? { minHeight: 48 } : undefined}
-                    placeholder="Twoja odpowiedź…"
-                    spellCheck={false}
-                    data-k={expected ? k : undefined}
-                    enterKeyHint={expected ? 'next' : 'enter'}
-                    onFocus={() => setFocusKey(k)}
-                    onBlur={() => setFocusKey((f) => (f === k ? null : f))}
-                    onKeyDown={expected ? onEnter(k, value, check) : undefined}
-                    onChange={(e) => {
-                      doneRef.current[k] = false;
-                      setOpenAnswers((a) => ({ ...a, [k]: e.target.value }));
-                      setFeedback((f) => ({ ...f, [k]: null }));
-                    }}
-                  />
+                  {closed ? (
+                    <FixedSentence k={k} from={fixFrom} text={value} />
+                  ) : byWord ? (
+                    <>
+                      <FixSentence
+                        k={k}
+                        tokens={fixTokens(fixFrom)}
+                        edits={edits}
+                        wrong={fb === false}
+                        onEdit={(i, v) => {
+                          const next = { ...edits };
+                          if (v === null) delete next[i];
+                          else next[i] = v;
+                          setEdits(next);
+                        }}
+                        onEnter={onEnter(k, value, check)}
+                        onFocusChange={(on) => setFocusKey((f) => (on ? k : f === k ? null : f))}
+                      />
+                      {fixNote ? <p className="nb-fix-note">{fixNote}</p> : null}
+                    </>
+                  ) : (
+                    <>
+                      <p className="nb-q" style={{ marginBottom: 10 }}>
+                        {item.prompt}
+                      </p>
+                      <textarea
+                        className={`nb-open${fb === true ? ' ok' : ''}${fb === false ? ' no' : ''}`}
+                        value={value}
+                        rows={expected ? 1 : 4}
+                        style={expected ? { minHeight: 48 } : undefined}
+                        placeholder="Twoja odpowiedź…"
+                        spellCheck={false}
+                        data-k={expected ? k : undefined}
+                        enterKeyHint={expected ? 'next' : 'enter'}
+                        onFocus={() => setFocusKey(k)}
+                        onBlur={() => setFocusKey((f) => (f === k ? null : f))}
+                        onKeyDown={expected ? onEnter(k, value, check) : undefined}
+                        onChange={(e) => {
+                          doneRef.current[k] = false;
+                          setOpenAnswers((a) => ({ ...a, [k]: e.target.value }));
+                          setFeedback((f) => ({ ...f, [k]: null }));
+                        }}
+                      />
+                    </>
+                  )}
                   {/* «Sprawdź» goes ABOVE the Polish keys: clicking it blurs the field, the keys
                       unmount, and a button below them would jump up from under the cursor
                       (first mouse click lost). Same order as in fill-in-blank items. */}
@@ -1308,6 +1388,8 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                       <button
                         type="button"
                         className="nb-btn sm nb-appear"
+                        // the open word field must not collapse and move the button under the cursor
+                        onMouseDown={byWord ? (e) => e.preventDefault() : undefined}
                         onClick={() => {
                           if (check()) focusNext(k);
                         }}
@@ -1329,7 +1411,29 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                   ) : null}
                   {expected ? (
                     <>
-                      {fb !== true ? peekRow(() => peek(k, String(expected), item)) : null}
+                      {fb !== true ? (
+                        <div className="nb-peek-row">
+                          <PeekButton onPeek={() => peek(k, String(expected), item)} />
+                          {canFix ? (
+                            <button
+                              type="button"
+                              className="nb-btn ghost sm nb-peek"
+                              onClick={() => {
+                                if (byWord) {
+                                  // the field opens with the sentence already in it: nothing to retype
+                                  setOpenAnswers((o) => ({ ...o, [k]: value || fixFrom }));
+                                  setFixWhole((f) => ({ ...f, [k]: true }));
+                                } else {
+                                  setEdits({});
+                                  setFixWhole((f) => ({ ...f, [k]: false }));
+                                }
+                              }}
+                            >
+                              {byWord ? 'Edytuj całe zdanie' : 'Poprawiaj słowa'}
+                            </button>
+                          ) : null}
+                        </div>
+                      ) : null}
                       {revealedNote(k, String(expected), item)}
                       {whyNote(k, item)}
                       {fb === true && !revealed[k] ? (
