@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type KeyboardEvent } from 'react';
-import { ArrowLeft, ArrowRight, Check } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Check, Pencil } from 'lucide-react';
 import type { GrammarPyramidExercise, GrammarPyramidItem } from '@/content/queue-types';
 import { answersMatch, stripDiacritics } from '@/lib/answer-match';
 import { trackAttempt } from '@/lib/embed-tracker';
@@ -1429,7 +1429,7 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                                 }
                               }}
                             >
-                              {byWord ? 'Edytuj całe zdanie' : 'Poprawiaj słowa'}
+                              <Pencil aria-hidden /> {byWord ? 'Edytuj całe zdanie' : 'Poprawiaj słowa'}
                             </button>
                           ) : null}
                         </div>

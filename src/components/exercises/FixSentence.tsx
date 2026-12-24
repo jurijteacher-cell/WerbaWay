@@ -4,7 +4,7 @@ import { Fragment, useState, type KeyboardEvent } from 'react';
 import { changedWords, type FixEdits, type FixToken } from '@/lib/fix-sentence';
 
 /**
- * «Popraw zdanie»: every word is a button; a click turns it into a small field.
+ * «Popraw zdanie»: every word is a separate tile; a click turns the tile into a field in place.
  * Several words may be typed in one field; an emptied field removes the word; Esc brings the word back.
  */
 export function FixSentence({
@@ -28,30 +28,27 @@ export function FixSentence({
 
   return (
     <div
-      className="nb-q nb-fix"
+      className="nb-q nb-fix nb-fix-tiles"
       role="group"
       aria-label="Kliknij błędne słowo i popraw je"
       data-k={k}
       tabIndex={-1}
-      onFocus={(e) => {
-        // «next item» focuses the sentence itself → pass the focus on to its first word
-        if (e.target === e.currentTarget) e.currentTarget.querySelector<HTMLElement>('button')?.focus({ preventScroll: true });
-      }}
     >
       {tokens.map((t, i) => {
-        if (!t.core) return <Fragment key={i}>{t.pre} </Fragment>;
+        if (!t.core) return <span key={i}>{t.pre}</span>;
         const typed = edits[i];
         const value = typed ?? t.core;
         const removed = typed !== undefined && !typed.trim();
         const post = typed !== undefined && /[.,!?;:…]$/.test(typed.trim()) ? '' : t.post;
         return (
-          <Fragment key={i}>
-            <span className="nb-fix-unit">
+          active === i ? (
+            <span key={i} className={`nb-chip nb-fix-tile active${wrong && typed !== undefined ? ' no' : ''}`}>
               {t.pre}
-              {active === i ? (
+              {/* the hidden twin text sizes the field, so the tile keeps its size when it opens */}
+              <span className="nb-fix-size" data-value={value || t.core}>
                 <input
-                  className="nb-blank nb-gap nb-fix-input"
-                  style={{ width: `${Math.max(value.length, 3) + 2}ch` }}
+                  className="nb-fix-input"
+                  size={1}
                   value={value}
                   autoFocus
                   aria-label={`Popraw słowo: ${t.core}`}
@@ -78,21 +75,22 @@ export function FixSentence({
                     onEnter(e);
                   }}
                 />
-              ) : (
-                <button
-                  type="button"
-                  className={`nb-fix-word${typed !== undefined ? ' edited' : ''}${removed ? ' removed' : ''}${
-                    wrong && typed !== undefined ? ' no' : ''
-                  }`}
-                  aria-label={removed ? `${t.core} (usunięte)` : undefined}
-                  onClick={() => setActive(i)}
-                >
-                  {removed ? t.core : value.trim()}
-                </button>
-              )}
+              </span>
               {post}
-            </span>{' '}
-          </Fragment>
+            </span>
+          ) : (
+            <button
+              key={i}
+              type="button"
+              className={`nb-chip nb-fix-tile${typed !== undefined ? (wrong ? ' no' : ' sel') : ''}${removed ? ' removed' : ''}`}
+              aria-label={removed ? `${t.core} (usunięte)` : undefined}
+              onClick={() => setActive(i)}
+            >
+              {t.pre}
+              {removed ? t.core : value.trim()}
+              {post}
+            </button>
+          )
         );
       })}
     </div>

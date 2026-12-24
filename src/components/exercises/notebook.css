@@ -410,6 +410,7 @@
 }
 .nb-btn.nb-peek:hover:not(:disabled) {
   background: none;
+  border-color: transparent;
   color: var(--nb-ink);
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -685,56 +686,93 @@
   margin-left: auto;
 }
 
-/* «popraw»: words of the sentence are buttons, a click opens a field in place */
+/* «popraw»: every word is a tile (.nb-chip), a click opens a field inside the same tile */
 .nb-fix {
-  margin: 0 0 10px;
-  line-height: 2;
+  margin: 0 0 12px;
+  line-height: 1.8;
 }
 .nb-fix:focus {
   outline: none;
 }
-.nb-fix-unit {
-  white-space: nowrap;
+.nb-fix-tiles {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 8px;
 }
-.nb-fix-word {
-  font: inherit;
-  color: inherit;
-  line-height: 1.35;
-  padding: 2px 3px;
-  margin: 0 -1px;
-  border: 0;
-  border-bottom: 2px dotted var(--nb-edge-strong);
-  border-radius: 6px 6px 0 0;
-  background: none;
-  cursor: pointer;
-  white-space: normal;
-  transition: background var(--nb-fast) var(--nb-ease), border-color var(--nb-fast) var(--nb-ease);
-}
-.nb-fix-word:hover {
-  background: var(--nb-yellow-soft);
-  border-color: var(--nb-gold);
-}
-.nb-fix-word:focus-visible {
-  outline: none;
-  box-shadow: var(--nb-ring);
-  border-radius: 6px;
-}
-.nb-fix-word.edited {
-  color: var(--nb-gold);
-  background: var(--nb-yellow-soft);
-  border-bottom: 2px solid var(--nb-gold);
-}
-.nb-fix-word.no {
-  color: var(--nb-no);
-  background: var(--nb-no-bg);
-  border-color: var(--nb-no);
-}
-.nb-fix-word.removed {
-  text-decoration: line-through;
-  opacity: 0.6;
-}
-.nb-fix .nb-fix-input {
+.nb-chip.nb-fix-tile {
+  font-size: 18px;
+  border-color: var(--nb-edge-strong);
+  box-shadow: 0 2px 0 var(--nb-edge-strong);
+  min-height: 44px;
+  padding: 8px 13px;
   max-width: 100%;
+}
+.nb-chip.nb-fix-tile.sel {
+  border-color: var(--nb-gold);
+  box-shadow: 0 2px 0 var(--nb-gold);
+}
+.nb-chip.nb-fix-tile.no {
+  border-color: var(--nb-no);
+  box-shadow: 0 2px 0 var(--nb-no-line);
+}
+.nb-chip.nb-fix-tile:focus-visible {
+  outline: none;
+  border-color: var(--nb-gold);
+  box-shadow: var(--nb-ring);
+}
+span.nb-chip.nb-fix-tile.active,
+span.nb-chip.nb-fix-tile.active:hover {
+  display: inline-flex;
+  align-items: center;
+  cursor: text;
+  transform: none;
+  animation: none;
+  background: #fff;
+  color: var(--nb-ink);
+  border-color: var(--nb-gold);
+  box-shadow: var(--nb-ring);
+}
+.nb-chip.nb-fix-tile.removed {
+  text-decoration: line-through;
+  opacity: 0.55;
+}
+.nb-fix-size {
+  display: inline-grid;
+  max-width: 100%;
+}
+.nb-fix-size::after {
+  content: attr(data-value);
+  visibility: hidden;
+  white-space: pre;
+  overflow: hidden;
+  min-width: 1ch;
+}
+.nb-fix-size::after,
+.nb-fix-size > .nb-fix-input {
+  grid-area: 1 / 1;
+}
+.nb-wrap .nb-fix-tile .nb-fix-size > input.nb-fix-input,
+.nb-wrap .nb-fix-tile .nb-fix-size > input.nb-fix-input:focus-visible {
+  min-height: 0;
+  height: auto;
+  border-radius: 0;
+  box-shadow: none;
+  text-align: left;
+  width: 0;
+  min-width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  outline: none;
+  background: none;
+  font: inherit;
+  font-size: 18px !important; /* same as the tile; ≥ 16px, so iOS doesn't zoom */
+  line-height: inherit;
+  color: inherit;
+}
+.nb-fix-input::selection {
+  background: var(--nb-yellow);
 }
 .nb-fix-mark {
   color: var(--nb-ok);
