@@ -1111,3 +1111,34 @@
 }
 .ww-watch-chip.is-stu:not(.is-cur) { border-color: var(--ww-ok); color: var(--ww-ok); }
 .ww-watch-away { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 12px; background: var(--ww-yellow-fill, #fff4d6); color: var(--ww-ink); font-size: 14px; }
+
+/* ═══ /words: панель вибору колод ═══
+   Телефон і планшет: верхній рядок — текст і місце праворуч для кнопок дока, нижній — «Картки / Пари / Тест».
+   Кнопки дока стають у цей рядок, тому не закривають ні режимів, ні колод. */
+@layer components {
+  .ww-deckbar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; padding: 12px 16px;
+    border-top: 1px solid var(--ww-line); background: rgba(255, 255, 255, .95); backdrop-filter: blur(8px);
+  }
+  .ww-deckbar-in { display: flex; align-items: center; gap: 12px; max-width: 56rem; margin: 0 auto; }
+  .ww-deckbar-text { flex: 1; min-width: 0; margin: 0; color: var(--ww-muted); font-size: 14px; line-height: 20px; }
+  @media (min-width: 1024px) {
+    body.ww-dock-open .ww-deckbar { right: var(--ww-dock-w, 380px); }
+    body:has(.ww-deckbar) .ww-report-btn { bottom: 84px; }
+  }
+  @media (max-width: 1023px) {
+    /* панель заходить на 12px під вкладки, щоб між ними не було щілини */
+    .ww-deckbar { bottom: calc(56px + env(safe-area-inset-bottom)); padding-bottom: 24px; }
+    .ww-deckbar-in { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    .ww-deckbar-text {
+      grid-column: 1 / -1; height: 44px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden;
+      font-size: 13px; line-height: 22px;
+    }
+    body:has(.ww-deckbar):has(.ww-dock-launch) .ww-deckbar-text { margin-right: 152px; }
+    .ww-deckbar-mode { display: flex; align-items: center; justify-content: center; height: 44px; padding: 0 8px; }
+    /* 68 панель вкладок + 12 відступ + 44 режими + 10 проміжок */
+    body:has(.ww-deckbar) .ww-dock-launch { flex-direction: row-reverse; gap: 6px; bottom: calc(env(safe-area-inset-bottom) + 134px); }
+    body:has(.ww-deckbar) .ww-dock-toggle { width: 44px; height: 44px; box-shadow: none; }
+    body:has(.ww-deckbar) .ww-board-chip, body:has(.ww-deckbar) .ww-board-invite { bottom: calc(env(safe-area-inset-bottom) + 200px); }
+  }
+}

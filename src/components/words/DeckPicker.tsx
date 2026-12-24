@@ -90,7 +90,7 @@ export function DeckPicker({ decks: lectureDecks, mine = [], userId }: { decks: 
         </div>
       )}
 
-      <div className="grid gap-4 pb-32 md:grid-cols-2">
+      <div className="grid gap-4 pb-36 md:grid-cols-2">
         {decks.map((d) => {
           const on = sel.includes(d.slug);
           const pct = d.total ? Math.round((d.known / d.total) * 100) : 0;
@@ -135,9 +135,9 @@ export function DeckPicker({ decks: lectureDecks, mine = [], userId }: { decks: 
         })}
       </div>
 
-      <div className="fixed inset-x-0 bottom-[calc(68px+env(safe-area-inset-bottom))] z-10 border-t lg:bottom-0 border-ink-line bg-ink-raised/95 px-4 py-3 backdrop-blur">
-        <div className="mx-auto flex max-w-4xl flex-wrap items-center gap-3">
-          <p className="min-w-0 flex-1 text-sm text-paper-muted">
+      <div className="ww-deckbar" data-testid="deck-bar">
+        <div className="ww-deckbar-in">
+          <p className="ww-deckbar-text">
             {sel.length === 0 ? (
               t("Обери колоду (або кілька — вони зіллються в одну)")
             ) : (
@@ -153,12 +153,12 @@ export function DeckPicker({ decks: lectureDecks, mine = [], userId }: { decks: 
                 key={m.id}
                 href={href(m.id)}
                 title={t(m.hint)}
-                className="ww-btn ww-btn-primary"
+                className="ww-btn ww-btn-primary ww-deckbar-mode"
               >
                 {t(m.label)}
               </Link>
             ) : (
-              <span key={m.id} className="rounded-lg bg-ink-soft px-4 py-2 text-sm text-paper-muted opacity-60">
+              <span key={m.id} className="ww-deckbar-mode rounded-lg bg-ink-soft px-4 py-2 text-center text-sm text-paper-muted opacity-60">
                 {t(m.label)}
               </span>
             )
