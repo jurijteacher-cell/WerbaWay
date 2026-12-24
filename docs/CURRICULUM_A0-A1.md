@@ -291,6 +291,20 @@ lessons:
     traps: ["✗ Czy Pan masz → ✓ Czy Pan ma", "«пані Ево» → ✓ Pani Ewo (не Pani Ewa)", "✗ Kasia, cześć! → ✓ Kasiu, cześć!", "Państwo = ви до групи"]
     status: done
     note: "Кличний відмінок уводиться тут, бо з уроку 03 учень пише звертання в SMS і листах. Обсяг: Pani + ім'я, Panie + ім'я, жіночі імена на -o/-u, Szanowny Panie / Szanowna Pani як готова форма. 18.12.2026 зроблено (`pl-a1-09-ty-czy-pan`), без озвучки: 4 групи (-a → -o; -sia/-nia/-cia/-la → -u; -ek → -ku; m, n, s → -ie) + ty / Pan / Pani / Państwo у проханнях, Czy mogę…? (móc — chunk). Канон: Тарас приїжджає на вихідні, пані Ева дає другий ключ («Pani Oleno, oczywiście!»), Марек завтра працює — кава в п'ятницю; пан Адам: завтра зустріч, у п'ятницю можна працювати вдома; ключ від офісу в пана Адама."
+  # Розмовні уроки про відмінки 9.1–9.3 (рішення Юри 24.12.2026; свідомий виняток із черги тегів §5: знахідний раніше за урок 21)
+  - n: 9.1
+    cid: "1.5a"
+    slug: z-kim-czym
+    kind: lesson
+    status: done
+    title: "Z kim? Czym?"
+    story: "Taras w Krakowie na weekend: kawa z Markiem, tramwaj, park, film."
+    new: [narzednik-zawod-z]
+    rec: [pan-pani, przymiotnik-mianownik, koniugacja-am-asz]
+    core: [przyjaciel, siostra, rodzina, mleko, cukier, cytryna, kanapka, autobus, tramwaj, pociąg, samochód, rower, razem, rozmawiać]
+    chunks: ["Dla mnie kawa z mlekiem.", "Jadę tramwajem.", "ze mną", "z tobą"]
+    note: "24.12.2026 зроблено (`pl-a1-09a-z-kim-czym`), без озвучки: лише однина; z + narzędnik, czym? без z; gotowe formy ze mną, z nim…; половина уроку — розмова (готові відповіді, skojarzenia, jak często, gry) за зразком `pl-start-en-01`. Урок 20 тепер лише повторює jadę tramwajem."
+  # 9.2 — знахідний (розмовний), 9.3 — орудний + знахідний: робити після того, як Юра затвердить 9.1. Урок 21 після цього — поглиблення знахідного.
   - n: 10
     cid: "1.6"
     slug: powtorka-m1

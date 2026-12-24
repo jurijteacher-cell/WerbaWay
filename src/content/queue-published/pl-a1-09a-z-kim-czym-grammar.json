@@ -1,0 +1,1079 @@
+{
+  "lesson_id": "pl-a1-09a-z-kim-czym",
+  "exercise_type": "fill-in-blank",
+  "title": "Z kim? Czym? Ćwiczenia",
+  "instruction": "Wybierz odpowiedź i sprawdź.",
+  "instruction_uk": "Вибери відповідь і перевір себе.",
+  "estimated_minutes": 30,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "Tekst 1. Ułóż w kolejności",
+      "instruction": "Klikaj zdania po kolei.",
+      "instruction_uk": "Що було спочатку, а що потім? Натискай речення по черзі.",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Rano Olena jest z Tarasem i z Markiem w kawiarni.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Olena jedzie z bratem tramwajem do centrum.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Po południu Olena rozmawia z mamą.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "Wieczorem Olena ogląda z Tarasem film.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "W niedzielę Olena gra w tenisa z Kasią.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "prompt": "W poniedziałek Taras wraca pociągiem do domu.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Tekst 2. Prawda czy fałsz?",
+      "instruction": "Przeczytaj zdanie i wybierz.",
+      "instruction_uk": "Прочитай речення й вибери: prawda чи fałsz.",
+      "items": [
+        {
+          "id": "t2-1",
+          "text": "Olena: kawa z mlekiem.",
+          "answer": "prawda",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Moja kawa jest z mlekiem."
+        },
+        {
+          "id": "t2-2",
+          "text": "Marek: kawa z cukrem.",
+          "answer": "fałsz",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Marek: herbata z cytryną."
+        },
+        {
+          "id": "t2-3",
+          "text": "Olena i Taras jadą do centrum tramwajem.",
+          "answer": "prawda",
+          "options": [
+            "fałsz",
+            "prawda"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Jadę z bratem tramwajem do centrum."
+        },
+        {
+          "id": "t2-4",
+          "text": "Marek jest w parku z kotem.",
+          "answer": "fałsz",
+          "options": [
+            "fałsz",
+            "prawda"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Marek jest w parku z psem."
+        },
+        {
+          "id": "t2-5",
+          "text": "Olena ogląda film z Kasią.",
+          "answer": "fałsz",
+          "options": [
+            "fałsz",
+            "prawda"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Wieczorem oglądam film z Tarasem."
+        },
+        {
+          "id": "t2-6",
+          "text": "Taras wraca do domu pociągiem.",
+          "answer": "prawda",
+          "options": [
+            "fałsz",
+            "prawda"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "W poniedziałek Taras wraca pociągiem."
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "1. Jaka grupa?",
+      "instruction": "Popatrz na koniec słowa. Wybierz końcówkę.",
+      "instruction_uk": "Подивись на кінець слова й вибери закінчення.",
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "brat → -___",
+          "answer": "em",
+          "options": [
+            "em",
+            "ą",
+            "iem"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "brat: t → -em"
+        },
+        {
+          "id": "g1-2",
+          "text": "mama → -___",
+          "answer": "ą",
+          "options": [
+            "em",
+            "ą",
+            "iem"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "mama: -a → -ą"
+        },
+        {
+          "id": "g1-3",
+          "text": "autobus → -___",
+          "answer": "em",
+          "options": [
+            "em",
+            "ą",
+            "iem"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "autobus: s → -em"
+        },
+        {
+          "id": "g1-4",
+          "text": "kawa → -___",
+          "answer": "ą",
+          "options": [
+            "em",
+            "iem",
+            "ą"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "kawa: -a → -ą"
+        },
+        {
+          "id": "g1-5",
+          "text": "pociąg → -___",
+          "answer": "iem",
+          "options": [
+            "ą",
+            "em",
+            "iem"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "pociąg: g → -iem"
+        },
+        {
+          "id": "g1-6",
+          "text": "siostra → -___",
+          "answer": "ą",
+          "options": [
+            "iem",
+            "ą",
+            "em"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "siostra: -a → -ą"
+        },
+        {
+          "id": "g1-7",
+          "text": "mleko → -___",
+          "answer": "iem",
+          "options": [
+            "iem",
+            "ą",
+            "em"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "mlek|o: k → -iem"
+        },
+        {
+          "id": "g1-8",
+          "text": "ser → -___",
+          "answer": "em",
+          "options": [
+            "ą",
+            "iem",
+            "em"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "ser: r → -em"
+        },
+        {
+          "id": "g1-9",
+          "text": "kolega → -___",
+          "answer": "ą",
+          "options": [
+            "em",
+            "ą",
+            "iem"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "kolega: -a → -ą, on też!"
+        },
+        {
+          "id": "g1-10",
+          "text": "auto → -___",
+          "answer": "em",
+          "options": [
+            "em",
+            "ą",
+            "iem"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "aut|o: t → -em"
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "2. Z kim? Z czym?",
+      "instruction": "Wybierz formę.",
+      "instruction_uk": "Вибери правильну форму слова.",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "Rozmawiam z ___. (mama)",
+          "answer": "mamą",
+          "options": [
+            "mamem",
+            "mamą",
+            "mama"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "-a → -ą"
+        },
+        {
+          "id": "g2-2",
+          "text": "Mieszkam z ___. (brat)",
+          "answer": "bratem",
+          "options": [
+            "brat",
+            "bratą",
+            "bratem"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "t → -em"
+        },
+        {
+          "id": "g2-3",
+          "text": "To jest kawa z ___. (mleko)",
+          "answer": "mlekiem",
+          "options": [
+            "mlekem",
+            "mlekiem",
+            "mleką"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "k → -iem"
+        },
+        {
+          "id": "g2-4",
+          "text": "To jest herbata z ___. (cytryna)",
+          "answer": "cytryną",
+          "options": [
+            "cytrynem",
+            "cytryną",
+            "cytryna"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "-a → -ą"
+        },
+        {
+          "id": "g2-5",
+          "text": "To jest kanapka z ___. (ser)",
+          "answer": "serem",
+          "options": [
+            "serem",
+            "seriem",
+            "serą"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "r → -em"
+        },
+        {
+          "id": "g2-6",
+          "text": "Gram w tenisa z ___. (Kasia)",
+          "answer": "Kasią",
+          "options": [
+            "Kasią",
+            "Kasiem",
+            "Kasia"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "-a → -ą"
+        },
+        {
+          "id": "g2-7",
+          "text": "Oglądam film z ___. (Taras)",
+          "answer": "Tarasem",
+          "options": [
+            "Tarasą",
+            "Taras",
+            "Tarasem"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "s → -em"
+        },
+        {
+          "id": "g2-8",
+          "text": "Pracuję z ___. (kolega)",
+          "answer": "kolegą",
+          "options": [
+            "kolega",
+            "kolegą",
+            "kolegiem"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "kolega ma na końcu -a → -ą"
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "3. Nowe słowa: reguła działa",
+      "instruction": "Tych słów nie ma w lekcji. Popatrz na koniec i wybierz.",
+      "instruction_uk": "Цих слів в уроці немає. Подивись на кінець і вибери форму.",
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "kawa z ___ (czekolada)",
+          "answer": "czekoladą",
+          "options": [
+            "czekolada",
+            "czekoladem",
+            "czekoladą"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "-a → -ą"
+        },
+        {
+          "id": "g3-2",
+          "text": "chleb z ___ (masło)",
+          "answer": "masłem",
+          "options": [
+            "masłem",
+            "masłą",
+            "masłiem"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "masł|o: ł → -em"
+        },
+        {
+          "id": "g3-3",
+          "text": "Jestem w kinie z ___. (sąsiad)",
+          "answer": "sąsiadem",
+          "options": [
+            "sąsiadiem",
+            "sąsiadą",
+            "sąsiadem"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "d → -em"
+        },
+        {
+          "id": "g3-4",
+          "text": "tort z ___ (jabłko)",
+          "answer": "jabłkiem",
+          "options": [
+            "jabłkiem",
+            "jabłką",
+            "jabłkem"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "jabłk|o: k → -iem"
+        },
+        {
+          "id": "g3-5",
+          "text": "Rozmawiam z ___. (sąsiadka)",
+          "answer": "sąsiadką",
+          "options": [
+            "sąsiadkiem",
+            "sąsiadką",
+            "sąsiadkem"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "-a → -ą"
+        },
+        {
+          "id": "g3-6",
+          "text": "Piszę ___. (długopis)",
+          "answer": "długopisem",
+          "options": [
+            "długopisiem",
+            "długopisem",
+            "długopisą"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "s → -em"
+        },
+        {
+          "id": "g3-7",
+          "text": "Jadę ___. (taksówka)",
+          "answer": "taksówką",
+          "options": [
+            "taksówką",
+            "taksówkem",
+            "taksówka"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "-a → -ą"
+        },
+        {
+          "id": "g3-8",
+          "text": "Rozmawiam z ___. (dentysta)",
+          "answer": "dentystą",
+          "options": [
+            "dentystą",
+            "dentysta",
+            "dentystem"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "on, ale -a → -ą"
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "4. Uwaga: słowo się zmienia",
+      "instruction": "Te słowa zmieniają się w środku.",
+      "instruction_uk": "Ці слова змінюються всередині. Вибери форму.",
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "Jestem w parku z ___. (pies)",
+          "answer": "psem",
+          "options": [
+            "psem",
+            "pisem",
+            "piesem"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "pies → psem"
+        },
+        {
+          "id": "g4-2",
+          "text": "Kawa z ___. (Marek)",
+          "answer": "Markiem",
+          "options": [
+            "Marekiem",
+            "Markem",
+            "Markiem"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Marek → Markiem"
+        },
+        {
+          "id": "g4-3",
+          "text": "Herbata z ___. (cukier)",
+          "answer": "cukrem",
+          "options": [
+            "cukierem",
+            "cukrem",
+            "cukriem"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "cukier → cukrem"
+        },
+        {
+          "id": "g4-4",
+          "text": "Jadę ___. (samochód)",
+          "answer": "samochodem",
+          "options": [
+            "samochódem",
+            "samochodą",
+            "samochodem"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "samochód → samochodem"
+        },
+        {
+          "id": "g4-5",
+          "text": "Ona jest w domu z ___. (mąż)",
+          "answer": "mężem",
+          "options": [
+            "mążem",
+            "mężą",
+            "mężem"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "mąż → mężem"
+        },
+        {
+          "id": "g4-6",
+          "text": "Rozmawiam z ___ Ewą. (pani)",
+          "answer": "panią",
+          "options": [
+            "panią",
+            "panem",
+            "pani"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "pani → panią"
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "part": 3,
+      "exercise_type": "fill-in-blank",
+      "title": "5. Z czy bez „z”?",
+      "instruction": "Razem? Wybierz „z”. Czym jedziesz albo piszesz? Wybierz „—”.",
+      "instruction_uk": "Разом із кимось чи чимось → «z». Чим їдеш, чим пишеш, ким є → «—» (нічого).",
+      "items": [
+        {
+          "id": "g5-1",
+          "text": "Rozmawiam ___ siostrą.",
+          "answer": "z",
+          "options": [
+            "z",
+            "—"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Z kim? Razem → z"
+        },
+        {
+          "id": "g5-2",
+          "text": "Jadę ___ autobusem.",
+          "answer": "—",
+          "options": [
+            "z",
+            "—"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Czym? Transport → bez „z”"
+        },
+        {
+          "id": "g5-3",
+          "text": "To jest kawa ___ mlekiem.",
+          "answer": "z",
+          "options": [
+            "—",
+            "z"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Z czym? Razem → z"
+        },
+        {
+          "id": "g5-4",
+          "text": "Jestem ___ kucharzem.",
+          "answer": "—",
+          "options": [
+            "—",
+            "z"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Kim? Zawód → bez „z”"
+        },
+        {
+          "id": "g5-5",
+          "text": "Piszę ___ długopisem.",
+          "answer": "—",
+          "options": [
+            "z",
+            "—"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Czym? → bez „z”"
+        },
+        {
+          "id": "g5-6",
+          "text": "Gram w piłkę ___ kolegą.",
+          "answer": "z",
+          "options": [
+            "z",
+            "—"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Z kim? Razem → z"
+        },
+        {
+          "id": "g5-7",
+          "text": "Taras wraca ___ pociągiem.",
+          "answer": "—",
+          "options": [
+            "—",
+            "z"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Czym? Transport → bez „z”"
+        },
+        {
+          "id": "g5-8",
+          "text": "Mieszkam ___ bratem.",
+          "answer": "z",
+          "options": [
+            "—",
+            "z"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Z kim? Razem → z"
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "part": 3,
+      "exercise_type": "fill-in-blank",
+      "title": "6. Jakie pytanie?",
+      "instruction": "Przeczytaj odpowiedź. Wybierz pytanie.",
+      "instruction_uk": "Прочитай відповідь. Яке до неї питання?",
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "— ___ jedziesz? — Tramwajem.",
+          "answer": "Czym",
+          "options": [
+            "Kim",
+            "Czym",
+            "Z kim"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "tramwajem → czym?"
+        },
+        {
+          "id": "g6-2",
+          "text": "— ___ mieszkasz? — Z siostrą.",
+          "answer": "Z kim",
+          "options": [
+            "Z kim",
+            "Kim",
+            "Czym"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "z siostrą → z kim?"
+        },
+        {
+          "id": "g6-3",
+          "text": "— ___ jesteś z zawodu? — Nauczycielem.",
+          "answer": "Kim",
+          "options": [
+            "Z kim",
+            "Czym",
+            "Kim"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "nauczycielem → kim?"
+        },
+        {
+          "id": "g6-4",
+          "text": "— ___ jest ta kanapka? — Z serem.",
+          "answer": "Z czym",
+          "options": [
+            "Z czym",
+            "Z kim",
+            "Czym"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "z serem → z czym?"
+        },
+        {
+          "id": "g6-5",
+          "text": "— ___ grasz w tenisa? — Z Kasią.",
+          "answer": "Z kim",
+          "options": [
+            "Kim",
+            "Z czym",
+            "Z kim"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "z Kasią → z kim?"
+        },
+        {
+          "id": "g6-6",
+          "text": "— ___ wracasz do domu? — Rowerem.",
+          "answer": "Czym",
+          "options": [
+            "Z czym",
+            "Czym",
+            "Kim"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "rowerem → czym?"
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "part": 3,
+      "exercise_type": "fill-in-blank",
+      "title": "7. Ze mną, z tobą",
+      "instruction": "Wybierz gotową formę.",
+      "instruction_uk": "Вибери готову форму: зі мною, з тобою, з ним, з нею, з нами.",
+      "items": [
+        {
+          "id": "g7-1",
+          "text": "To mój brat. Mieszkam z ___.",
+          "answer": "nim",
+          "options": [
+            "on",
+            "nim",
+            "nią"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "on → z nim"
+        },
+        {
+          "id": "g7-2",
+          "text": "To Kasia. Pracuję z ___.",
+          "answer": "nią",
+          "options": [
+            "nią",
+            "nim",
+            "ona"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "ona → z nią"
+        },
+        {
+          "id": "g7-3",
+          "text": "Masz czas? Mogę z ___ porozmawiać?",
+          "answer": "tobą",
+          "options": [
+            "tobą",
+            "ty",
+            "mną"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "ty → z tobą"
+        },
+        {
+          "id": "g7-4",
+          "text": "Gram w tenisa. Grasz ze ___?",
+          "answer": "mną",
+          "options": [
+            "tobą",
+            "mną",
+            "mnie"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "ja → ze mną"
+        },
+        {
+          "id": "g7-5",
+          "text": "Jesteśmy w kawiarni. Marek jest z ___.",
+          "answer": "nami",
+          "options": [
+            "nim",
+            "my",
+            "nami"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "my → z nami"
+        },
+        {
+          "id": "g7-6",
+          "text": "Taras jest w Krakowie. Oglądam z ___ film.",
+          "answer": "nim",
+          "options": [
+            "nim",
+            "nią",
+            "nami"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Taras = on → z nim"
+        }
+      ]
+    },
+    {
+      "block_id": "g8",
+      "part": 3,
+      "exercise_type": "sentence-building",
+      "title": "8. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "instruction_uk": "У кожному реченні одна помилка. Напиши речення правильно.",
+      "items": [
+        {
+          "id": "g8-1",
+          "prompt": "Jadę na tramwaju.",
+          "answer": "Jadę tramwajem.",
+          "accept": [],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Czym? → tramwajem, bez „na”."
+        },
+        {
+          "id": "g8-2",
+          "prompt": "Rozmawiam z mama.",
+          "answer": "Rozmawiam z mamą.",
+          "accept": [],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "-a → -ą"
+        },
+        {
+          "id": "g8-3",
+          "prompt": "Kawa z mlekem.",
+          "answer": "Kawa z mlekiem.",
+          "accept": [
+            "To jest kawa z mlekiem."
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "k → -iem"
+        },
+        {
+          "id": "g8-4",
+          "prompt": "Grasz z mną?",
+          "answer": "Grasz ze mną?",
+          "accept": [],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "ze mną"
+        },
+        {
+          "id": "g8-5",
+          "prompt": "Jestem w parku z piesem.",
+          "answer": "Jestem w parku z psem.",
+          "accept": [],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "pies → psem"
+        },
+        {
+          "id": "g8-6",
+          "prompt": "Jadę z autobusem.",
+          "answer": "Jadę autobusem.",
+          "accept": [],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Transport → bez „z”."
+        }
+      ]
+    },
+    {
+      "block_id": "g9",
+      "part": 3,
+      "exercise_type": "cloze-text",
+      "title": "9. SMS-y: wpisz formę",
+      "instruction": "Wpisz słowo z podpowiedzi w dobrej formie.",
+      "instruction_uk": "Впиши слово з підказки в правильній формі.",
+      "text": "Taras: Cześć, Oleno! Rozmawiasz z {g9-1}?\n\nOlena: Nie, jadę {g9-2} do centrum. A ty?\n\nTaras: Jestem w kawiarni z {g9-3}. On jest tu z {g9-4}! Pies jest bardzo miły.\n\nOlena: Super! Kawa z mlekiem?\n\nTaras: Nie, herbata z {g9-5}. A wieczorem mam film z {g9-6}. Masz czas, Oleno?",
+      "items": [
+        {
+          "id": "g9-1",
+          "answer": "mamą",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "-a → -ą",
+          "hint": "mama"
+        },
+        {
+          "id": "g9-2",
+          "answer": "autobusem",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "s → -em",
+          "hint": "autobus"
+        },
+        {
+          "id": "g9-3",
+          "answer": "kolegą",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "-a → -ą",
+          "hint": "kolega"
+        },
+        {
+          "id": "g9-4",
+          "answer": "psem",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "pies → psem",
+          "hint": "pies"
+        },
+        {
+          "id": "g9-5",
+          "answer": "cukrem",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "cukier → cukrem",
+          "hint": "cukier"
+        },
+        {
+          "id": "g9-6",
+          "answer": "siostrą",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "-a → -ą",
+          "hint": "siostra"
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "part": 4,
+      "exercise_type": "fill-in-blank",
+      "title": "Powtórka: z kim, z czym, czym",
+      "instruction": "Wybierz dobrą odpowiedź.",
+      "instruction_uk": "Усе разом: закінчення, «z» чи без «z», готові форми.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Wieczorem rozmawiam z ___. (tata)",
+          "answer": "tatą",
+          "options": [
+            "tatą",
+            "tatem",
+            "tata"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "-a → -ą"
+        },
+        {
+          "id": "gz-2",
+          "text": "Kanapka z ___ i herbata. (ser)",
+          "answer": "serem",
+          "options": [
+            "serą",
+            "serem",
+            "ser"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "r → -em"
+        },
+        {
+          "id": "gz-3",
+          "text": "Często jadę ___. (rower)",
+          "answer": "rowerem",
+          "options": [
+            "z rowerem",
+            "rowerem",
+            "rowerą"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Czym? → rowerem"
+        },
+        {
+          "id": "gz-4",
+          "text": "Kasia jest w pracy z ___. (Marek)",
+          "answer": "Markiem",
+          "options": [
+            "Markiem",
+            "Marekiem",
+            "Marek"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Marek → Markiem"
+        },
+        {
+          "id": "gz-5",
+          "text": "Moja siostra jest ___. (lekarka)",
+          "answer": "lekarką",
+          "options": [
+            "lekarkiem",
+            "z lekarką",
+            "lekarką"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Kim? → bez „z”"
+        },
+        {
+          "id": "gz-6",
+          "text": "To Taras. Gram z ___ w piłkę.",
+          "answer": "nim",
+          "options": [
+            "nią",
+            "on",
+            "nim"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "on → z nim"
+        },
+        {
+          "id": "gz-7",
+          "text": "___ jedziesz do pracy? — Samochodem.",
+          "answer": "Czym",
+          "options": [
+            "Czym",
+            "Kim",
+            "Z kim"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "samochodem → czym?"
+        },
+        {
+          "id": "gz-8",
+          "text": "Odpoczywam z ___. (pies)",
+          "answer": "psem",
+          "options": [
+            "piesem",
+            "psem",
+            "psą"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "pies → psem"
+        },
+        {
+          "id": "gz-9",
+          "text": "Herbata z ___ czy z cukrem? (cytryna)",
+          "answer": "cytryną",
+          "options": [
+            "cytryna",
+            "cytryną",
+            "cytrynem"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "-a → -ą"
+        },
+        {
+          "id": "gz-10",
+          "text": "Masz chwilę? Kawa ze ___?",
+          "answer": "mną",
+          "options": [
+            "mną",
+            "ja",
+            "mnie"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "ja → ze mną"
+        },
+        {
+          "id": "gz-11",
+          "text": "Pani Ewo, czy ___ Pani kota?",
+          "answer": "ma",
+          "options": [
+            "masz",
+            "ma",
+            "mają"
+          ],
+          "grammar_point": "pan-pani",
+          "explanation": "Powtórka: Pani + ma"
+        },
+        {
+          "id": "gz-12",
+          "text": "Mój brat jest ___.",
+          "answer": "wysoki",
+          "options": [
+            "wysoka",
+            "wysokie",
+            "wysoki"
+          ],
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "Powtórka: brat → wysoki"
+        }
+      ]
+    }
+  ]
+}
