@@ -10,7 +10,7 @@ teacherOf: pl-a0-01-alfabet
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Польська з нуля A0–A1», урок 01 (M0 · Start, cid 0.1).</b> Тема: алфавіт, читання, перші фрази, числа 1–10. Нове: <code>wymowa-glosek</code>, <code>akcent</code>, <code>pisownia</code>. Повторення: — (перший урок). Формат: індивідуально або міні-група, 90 хв; учень клікає сам, ти ведеш кроки заняття. Сторінка учня: <a href="/learn/pl-a0-01-alfabet">01 · Alfabet i czytanie</a><br>Урок зібраний із прототипу-тренажера Юри (27.11.2026) за <code>LESSON_PROTOCOL_A0-A1.md</code>: сім окремих вікон — <code>alfabet</code>, <code>sluchaj-wybierz</code>, <code>liczby</code>, <code>dialogi</code>, <code>czytanie</code>, <code>mapa-pl</code>, <code>czytaj-glosno</code> — плюс <code>vocab</code> і <code>hw</code>. Старий урок (діалог у потязі, слайди, граматика g1–g4) знесено.<br>Озвучка — ElevenLabs (Maciej / Melania / дитячий голос), анімації — Noto Animated Emoji (Google), CC BY 4.0. Обкладинка — без змін.
+<b>Курс «Польська з нуля A0–A1», урок 01 (M0 · Start, cid 0.1).</b> Тема: алфавіт, читання, перші фрази, числа 1–10. Нове: <code>wymowa-glosek</code>, <code>akcent</code>, <code>pisownia</code>. Повторення: — (перший урок). Формат: індивідуально або міні-група, 90 хв; учень клікає сам, ти ведеш кроки заняття. Сторінка учня: <a href="/learn/pl-a0-01-alfabet">01 · Alfabet i czytanie</a><br>Урок зібраний із прототипу-тренажера Юри (27.11.2026) за <code>LESSON_PROTOCOL_A0-A1.md</code>: сім окремих вікон — <code>alfabet</code>, <code>sluchaj-wybierz</code>, <code>liczby</code>, <code>dialogi</code>, <code>czytanie</code>, <code>czytaj-glosno</code> — плюс <code>vocab</code> і <code>hw</code>. Старий урок (діалог у потязі, слайди, граматика g1–g4) знесено.<br>Озвучка — ElevenLabs (Maciej / Melania / дитячий голос), анімації — Noto Animated Emoji (Google), CC BY 4.0. Обкладинка — без змін.
 
 </div></aside>
 
@@ -33,16 +33,16 @@ teacherOf: pl-a0-01-alfabet
 | 44–55 | 4. Pierwsze rozmowy | Учень натискає репліку й повторює. Потім розіграйте розмову на курсі: ти питаєш «Jak się nazywasz? Jak to się pisze?», учень літерує своє прізвище. Магазин — ти продавець. |
 | 55–62 | 5. Słownictwo | 14 карток; учень читає слово до перевороту. |
 | 62–68 | 6. Czytanie | Чотири картки: спершу вголос, потім перевірка. Питай «Co tu jest napisane?» — учень показує пальцем слово. |
-| 68–80 | 7. Mapa Polski | Учень «їде» з Варшави в 3–4 міста й читає вголос візитівки. Дай завдання: знайти Tatry, Mazury, Wisłę й одного сусіда. |
-| 80–86 | 8. Wyzwanie | 18 слів на час. Повернись до Wejścia: учень сам каже, що змінилося. Якщо є час — друга спроба на рекорд. |
-| 86–90 | 9. Praca domowa | Покажи вікно hw, shadowing у тренажері, письмо від руки (ім'я, прізвище, місто). |
+| 68–74 | Розмова ще раз | Повторіть «Jak się nazywasz? Jak to się pisze?» без екрана, помінявшись ролями: тепер питає учень. |
+| 74–86 | 7. Wyzwanie | 18 слів на час. Повернись до Wejścia: учень сам каже, що змінилося. Якщо є час — друга спроба на рекорд. |
+| 86–90 | 8. Praca domowa | Покажи вікно hw, shadowing у тренажері, письмо від руки (ім'я, прізвище, місто). |
 
-<b>Формат 2 × 45 хв:</b> ① Wejście, Alfabet, Usłysz i wybierz, Liczby · ② Rozmowy, Słownictwo, Czytanie, Mapa, Wyzwanie, ДЗ.
+<b>Формат 2 × 45 хв:</b> ① Wejście, Alfabet, Usłysz i wybierz, Liczby · ② Rozmowy, Słownictwo, Czytanie, Wyzwanie, ДЗ.
 
 ### Учень швидший / повільніший
 
-- <b>Швидший:</b> на карті — усі 12 міст і по одному факту з кожного; у Wyzwaniu — третя спроба на рекорд; у розмові — літерувати ще й назву свого міста.
-- <b>Повільніший:</b> 🟣 двознаки — лише CH, CZ, SZ, RZ, решту в ДЗ; мапу скороти до 2 міст; Usłysz i wybierz — один прохід замість двох.
+- <b>Швидший:</b> у Wyzwaniu — третя спроба на рекорд; у розмові — літерувати ще й назву свого міста.
+- <b>Повільніший:</b> 🟣 двознаки — лише CH, CZ, SZ, RZ, решту в ДЗ; Usłysz i wybierz — один прохід замість двох.
 
 ## 🧩 Що казати
 

@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useMemo, useRef, useState, type CSSProperties, type KeyboardEvent } from 'react';
+import { Fragment, useEffect, useMemo, useRef, useState, type CSSProperties, type KeyboardEvent } from 'react';
 import { ArrowLeft, ArrowRight, Check, Pencil } from 'lucide-react';
 import type { GrammarPyramidExercise, GrammarPyramidItem } from '@/content/queue-types';
 import { answersMatch, stripDiacritics } from '@/lib/answer-match';
@@ -8,18 +8,26 @@ import { trackAttempt } from '@/lib/embed-tracker';
 import { clearProgress, hasAny, loadProgress, saveProgress, useLiveTick } from '@/lib/embed-progress';
 import {
   alignPunctuation,
+  completeSentence,
   canEditByWord,
   canFixByWord,
   editInstruction,
   fixInstruction,
   fixTokens,
   isEditBlock,
+  joinGaps,
+  onlyPunctuationDiffers,
+  trainsCommas,
+  wordToInsert,
   isFixText,
   joinFix,
   splitNote,
   type FixEdits,
 } from '@/lib/fix-sentence';
+import { CompleteSentence } from './CompleteSentence';
 import { FixSentence, FixedSentence } from './FixSentence';
+import { GapMenu } from './GapMenu';
+import { OrderTask } from './OrderTask';
 import { SentenceBuilding } from './SentenceBuilding';
 import { SendToTeacher } from './SendToTeacher';
 import {
@@ -37,6 +45,7 @@ import {
   type TipKind,
   ResetControl,
   RestoredNote,
+  TfLabel,
 } from './nb-ui';
 
 /**
@@ -86,6 +95,11 @@ const isFixLevel = (l: Level) =>
   (l.task_type === 'text-transform' || l.task_type === 'open-answer') &&
   isFixText(l.instruction, l.name) &&
   l.items.some((it) => isFixItem(it));
+/** the other «write the sentence» items: the ready part is printed, the student fills the gaps */
+const gapsOf = (l: Level, it: GrammarPyramidItem) =>
+  l.task_type === 'text-transform' || l.task_type === 'open-answer'
+    ? completeSentence(it.prompt ?? '', String(it.answer_hint ?? it.answer ?? ''), trainsCommas(l))
+    : null;
 /** «Dodaj słowo z nawiasu», «zmień osobę»…: the sentence is given, the student changes only what is needed */
 const isEditLevel = (l: Level) =>
   (l.task_type === 'text-transform' || l.task_type === 'open-answer') &&
@@ -100,6 +114,7 @@ const isFixItem = (it: GrammarPyramidItem) => {
 function tipFor(l: Level): TipKind {
   if (isFixLevel(l)) return 'fix';
   if (isEditLevel(l)) return 'edit';
+  if (l.items.some((it) => gapsOf(l, it))) return trainsCommas(l) ? 'complete-commas' : 'complete';
   switch (l.task_type) {
     case 'matching':
       return 'match';
@@ -170,8 +185,6 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
   const [focusKey, setFocusKey] = useState<string | null>(null);
   /** cloze with a shared bank of fragments (Elementy języka): the gap that the next card goes into */
   const [clozeActive, setClozeActive] = useState<string | null>(null);
-  /** ordering: the card that was just put in the wrong place (red flash, goes back) */
-  const [orderFlash, setOrderFlash] = useState<string | null>(null);
   const [also, setAlso] = useState<Record<string, string[]>>({});
   /** «ułóż» order the student got right — to show the solved line again after reopening */
   const [sbGiven, setSbGiven] = useState<Record<string, string>>({});
@@ -326,7 +339,8 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
   const blockId = level.block_id ?? `g${level.level}`;
   const fixLevel = isFixLevel(level);
   const editLevel = isEditLevel(level);
-  const shownInstruction = (s: string) => (fixLevel ? fixInstruction(s) : editLevel ? editInstruction(s) : s);
+  const shownInstruction = (s: string) =>
+    fixLevel ? fixInstruction(s) : editLevel || level.items.some((it) => gapsOf(level, it)) ? editInstruction(s) : s;
 
   const record = (item: GrammarPyramidItem, given: string, expected: string, ok: boolean | null) =>
     trackAttempt({
@@ -361,7 +375,11 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
       !result.ok &&
       !result.hint &&
       [expected, ...(accept ?? [])].some((a) => stripDiacritics(a) === stripDiacritics(given));
-    setHints((h) => ({ ...h, [k]: almost ? 'Prawie! Dodaj polskie znaki: ą ć ę ł ń ó ś ź ż.' : result.hint }));
+    setHints((h) => ({ ...h, [k]: almost
+        ? 'Prawie! Dodaj polskie znaki: ą ć ę ł ń ó ś ź ż.'
+        : !result.ok && !result.hint && onlyPunctuationDiffers(given, [expected, ...(accept ?? [])])
+          ? 'Słowa są dobre. Sprawdź przecinki.'
+          : result.hint }));
     if (!result.ok) {
       const n = (failCounts[k] ?? 0) + 1;
       setFailCounts((c) => ({ ...c, [k]: n }));
@@ -561,7 +579,7 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
             </p>
           ) : null}
           {level.instruction_uk ? <p className="nb-instruction-uk" style={{ margin: '4px 0 0' }}>{shownInstruction(level.instruction_uk)}</p> : null}
-          {!levelDone && (!level.instruction || ['type', 'type-long', 'build', 'order', 'fix', 'edit'].includes(tipFor(level))) ? (
+          {!levelDone && (!level.instruction || ['type', 'type-long', 'build', 'order', 'fix', 'edit', 'complete', 'complete-commas'].includes(tipFor(level))) ? (
             <TaskTip kind={tipFor(level)} />
           ) : null}
         </div>
@@ -769,7 +787,7 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                                 check(opt);
                               }}
                             >
-                              {opt}
+                              <TfLabel v={opt} />
                             </button>
                           );
                         })}
@@ -908,7 +926,11 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
           );
           /* «Elementy języka»: один спільний банк фрагментів a–j для всіх пропусків.
              Вибір — карткою з банку; правильно вставлений фрагмент зникає з банку. */
-          const bank = level.bank ?? [];
+          /* усі пропуски мають той самий набір варіантів → це теж спільний банк, навіть якщо в JSON його не названо */
+          const firstSet = [...(level.items[0]?.options ?? [])].sort().join('\u0001');
+          const sameSet =
+            level.items.length > 1 && Boolean(firstSet) && level.items.every((it) => [...(it.options ?? [])].sort().join('\u0001') === firstSet);
+          const bank = level.bank?.length ? level.bank : sameSet ? level.items[0].options! : [];
           const bankMode =
             bank.length > 0 &&
             level.items.length > 0 &&
@@ -920,7 +942,9 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
             cardMode && unsolved.length
               ? clozeActive && unsolved.some((id) => key(id) === clozeActive)
                 ? clozeActive
-                : key(unsolved[0])
+                : bankMode
+                  ? key(unsolved[0])
+                  : null // a/b/c: the menu opens under the gap the student clicks
               : null;
           const letterOf = (o: string) => /^([a-zA-Z])\)\s*/.exec(o)?.[1]?.toLowerCase() ?? '';
           const bodyOf = (o: string) => o.replace(/^[a-zA-Z]\)\s*/, '');
@@ -957,8 +981,8 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
             if (cardMode) {
               const isActive = active === k;
               return (
+                <Fragment key={k}>
                 <button
-                  key={k}
                   type="button"
                   className={`nb-cloze-slot${fb === true ? ' ok' : ''}${fb === false ? ' no' : ''}${isActive ? ' active' : ''}${value ? '' : ' empty'}`}
                   data-item-id={String(item.id)}
@@ -968,7 +992,7 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                   disabled={fb === true}
                   aria-label={`Luka ${n}${value ? `: ${bodyOf(value)}` : ''}`}
                   aria-pressed={isActive}
-                  onClick={() => setClozeActive(k)}
+                  onClick={() => setClozeActive(isActive && !bankMode ? null : k)}
                   onKeyDown={(e) => {
                     const card = deckFor(k).find((w) => letterOf(w) === e.key.toLowerCase());
                     if (card) {
@@ -982,12 +1006,15 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                   </span>
                   {value ? (
                     <span className="nb-cloze-slot-text">
-                      <b>{letterOf(value)}</b> {bodyOf(value)}
+                      {letterOf(value) ? <b>{letterOf(value)} </b> : null}
+                      {bodyOf(value)}
                     </span>
                   ) : (
-                    <span className="nb-cloze-slot-text">{isActive ? 'wybierz fragment…' : '…'}</span>
+                    <span className="nb-cloze-slot-text">{isActive && bankMode ? 'wybierz fragment…' : '…'}</span>
                   )}
                 </button>
+                {isActive && !bankMode ? <GapMenu label={`Luka ${n}: wybierz odpowiedź`}>{cardsEl()}</GapMenu> : null}
+                </Fragment>
               );
             }
             /* спільний банк без режиму карток: правильно використане слово зникає з інших списків */
@@ -1074,14 +1101,14 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
           };
           const cardsLeft = (active ? deckFor(active) : bankMode ? bank.filter((w) => !usedOk.has(w)) : []).slice().sort((x, y) => letterOf(x).localeCompare(letterOf(y)));
           const activeId = active ? order.find((x) => key(x) === active) ?? null : null;
-          const deckEl = () =>
-            active ? (
-              <div className="nb-cloze-deck" aria-label="Fragmenty do wstawienia" key="deck">
-                <div className="nb-cloze-deck-head">
-                  Luka <b>{order.findIndex((x) => key(x) === active) + 1}</b> — {bankMode ? 'wybierz fragment' : 'wybierz odpowiedź'}
-                  <span className="nb-cloze-deck-sub"> · kliknij kartę albo naciśnij literę</span>
-                </div>
-                <div className="nb-cloze-deck-cards">
+          /** the options for the open gap + «Podejrzyj» + a note after a wrong try (function: gapEl above uses it) */
+          function cardsEl() {
+            if (!active) return null;
+            const it = level.items.find((x) => key(x.id) === active);
+            const expected = String(it?.answer ?? '');
+            return (
+              <>
+                <span className="nb-cloze-deck-cards">
                   {cardsLeft.map((w) => {
                     const tried = fillAnswers[active] === w && feedback[active] === false;
                     return (
@@ -1092,37 +1119,45 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                         data-role="option"
                         onClick={() => pickCard(w)}
                       >
-                        <span className="nb-cloze-card-l">{letterOf(w)}</span>
+                        {letterOf(w) ? <span className="nb-cloze-card-l">{letterOf(w)}</span> : null}
                         <span className="nb-cloze-card-t">{bodyOf(w)}</span>
                       </button>
                     );
                   })}
+                </span>
+                {it ? (
+                  <span className="nb-peek-row">
+                    <PeekButton
+                      label={`Podejrzyj lukę ${order.indexOf(String(it.id)) + 1}`}
+                      onPeek={() => {
+                        peek(active, expected, it);
+                        const id = String(it.id);
+                        const rest = unsolved.filter((x) => x !== id);
+                        const after = rest.find((x) => order.indexOf(x) > order.indexOf(id)) ?? rest[0];
+                        setClozeActive(after ? key(after) : null);
+                      }}
+                    />
+                  </span>
+                ) : null}
+                {it && feedback[active] === false ? (
+                  <span className="nb-cloze-deck-note">
+                    {wrongNote(active, it, expected, () => {
+                      setFillAnswers((a) => ({ ...a, [active]: expected }));
+                      setFeedback((f) => ({ ...f, [active]: null }));
+                    })}
+                  </span>
+                ) : null}
+              </>
+            );
+          }
+          const deckEl = () =>
+            active && bankMode ? (
+              <div className="nb-cloze-deck" aria-label="Fragmenty do wstawienia" key="deck">
+                <div className="nb-cloze-deck-head">
+                  Luka <b>{order.findIndex((x) => key(x) === active) + 1}</b> — wybierz fragment
+                  <span className="nb-cloze-deck-sub"> · kliknij kartę{letterOf(cardsLeft[0] ?? '') ? ' albo naciśnij literę' : ''}</span>
                 </div>
-                {(() => {
-                  const it = level.items.find((x) => key(x.id) === active);
-                  return it ? peekRow(() => {
-                    const expected = String(it.answer ?? '');
-                    peek(active, expected, it);
-                    const id = String(it.id);
-                    const rest = unsolved.filter((x) => x !== id);
-                    const after = rest.find((x) => order.indexOf(x) > order.indexOf(id)) ?? rest[0];
-                    setClozeActive(after ? key(after) : null);
-                  }, `Podejrzyj lukę ${order.findIndex((x) => key(x) === active) + 1}`) : null;
-                })()}
-                {feedback[active] === false
-                  ? (() => {
-                      const it = level.items.find((x) => key(x.id) === active)!;
-                      const expected = String(it.answer ?? '');
-                      return (
-                        <div className="nb-cloze-deck-note">
-                          {wrongNote(active, it, expected, () => {
-                            setFillAnswers((a) => ({ ...a, [active]: expected }));
-                            setFeedback((f) => ({ ...f, [active]: null }));
-                          })}
-                        </div>
-                      );
-                    })()
-                  : null}
+                {cardsEl()}
               </div>
             ) : null;
           return (
@@ -1137,7 +1172,7 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                   ))}
                 </div>
               ) : null}
-              <div className="nb-cloze-text">
+              <div className="nb-cloze-text nb-gap-host">
                 {paragraphs.map((para, pi) =>
                   activeId && para.includes(`{${activeId}}`) ? [renderPara(para, pi), deckEl()] : renderPara(para, pi)
                 )}
@@ -1206,105 +1241,51 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
           const ok = key('__order');
           const ids = level.items.map((it) => String(it.id));
           const byId = new Map(level.items.map((it) => [String(it.id), it]));
-          const saved = (fillAnswers[ok] ?? '').split('|');
-          let solved = 0;
-          while (solved < ids.length && saved[solved] === ids[solved] && feedback[key(ids[solved])] === true) solved++;
-          const placed = ids.slice(0, solved);
+          /* a number may be placed in any order; older progress kept only the solved beginning, the same flags work */
+          const isPlaced = (id: string) => feedback[key(id)] === true;
           let mixed = shuffle(ids, `order-${blockId}`);
           if (mixed.every((id, i) => id === ids[i])) mixed = [...mixed.slice(1), mixed[0]];
-          const pool = mixed.filter((id) => !placed.includes(id));
-          const slotKey = `${ok}-${solved}`;
-          const left = MAX_TRIES - (failCounts[slotKey] ?? 0);
-          const done = solved === ids.length;
-          const missed = ids.filter((id) => revealed[key(id)]).length;
-          const pick = (id: string) => {
-            if (done) return;
-            const want = ids[solved];
-            const target = byId.get(want)!;
-            const chosen = byId.get(id);
-            const good = id === want;
-            record(target, chosen?.prompt ?? id, target.prompt ?? '', good);
-            if (good) {
-              doneRef.current[key(want)] = true;
-              setFeedback((f) => ({ ...f, [key(want)]: true }));
-              setFillAnswers((a) => ({ ...a, [ok]: [...placed, want].join('|') }));
-              setOrderFlash(null);
-              return;
-            }
-            const n = (failCounts[slotKey] ?? 0) + 1;
-            setFailCounts((c) => ({ ...c, [slotKey]: n }));
-            setOrderFlash(id);
-            window.setTimeout(() => setOrderFlash((f) => (f === id ? null : f)), 900);
-            if (n >= MAX_TRIES) {
-              doneRef.current[key(want)] = true;
-              setFeedback((f) => ({ ...f, [key(want)]: true }));
-              setRevealed((r) => ({ ...r, [key(want)]: true }));
-              setFillAnswers((a) => ({ ...a, [ok]: [...placed, want].join('|') }));
-            }
+          const failKey = (pos: number) => `${ok}-${pos}`;
+          const place = (id: string, shown: boolean) => {
+            doneRef.current[key(id)] = true;
+            setFeedback((f) => ({ ...f, [key(id)]: true }));
+            if (shown) setRevealed((r) => ({ ...r, [key(id)]: true }));
+            setFillAnswers((a) => ({ ...a, [ok]: ids.filter((x) => x === id || isPlaced(x)).join('|') }));
           };
+          const tryNumber = (pos: number, id: string) => {
+            const want = ids[pos];
+            const target = byId.get(want)!;
+            const good = id === want;
+            record(target, byId.get(id)?.prompt ?? id, target.prompt ?? '', good);
+            if (good) {
+              place(want, false);
+              return true;
+            }
+            const n = (failCounts[failKey(pos)] ?? 0) + 1;
+            setFailCounts((c) => ({ ...c, [failKey(pos)]: n }));
+            if (n >= MAX_TRIES) place(want, true);
+            return false;
+          };
+          const nextId = ids.find((id) => !isPlaced(id));
           return (
             <div className="nb-panel nb-order">
-              <ol className="nb-order-list">
-                {ids.map((id, i) => {
-                  const item = i < solved ? byId.get(id) : undefined;
-                  const miss = item ? revealed[key(id)] : false;
-                  const next = i === solved;
-                  return (
-                    <li
-                      key={`slot-${i}`}
-                      className={`nb-order-slot${item ? (miss ? ' filled miss' : ' filled ok') : ''}${next ? ' next' : ''}`}
-                      data-item-id={item ? id : undefined}
-                      data-state={item ? 'correct' : 'pending'}
-                    >
-                      <span className="nb-order-n">{item && !miss ? <Check strokeWidth={3} /> : i + 1}</span>
-                      {item ? (
-                        <span className="nb-order-text">{item.prompt}</span>
-                      ) : (
-                        <span className="nb-order-empty">{next ? (i === 0 ? 'Co było najpierw? Wybierz kartę poniżej.' : 'Co było potem? Wybierz kartę poniżej.') : ''}</span>
-                      )}
-                    </li>
-                  );
-                })}
-              </ol>
-              {!done ? (
-                <>
-                  <div className="nb-order-pool">
-                    {pool.map((id) => (
-                      <button
-                        key={id}
-                        type="button"
-                        className={`nb-order-chip${orderFlash === id ? ' no' : ''}`}
-                        data-role="option"
-                        onClick={() => pick(id)}
-                      >
-                        {byId.get(id)?.prompt}
-                      </button>
-                    ))}
-                  </div>
-                  {(failCounts[slotKey] ?? 0) > 0 ? (
-                    <Feedback kind="no">
-                      {solved ? `To jeszcze nie ten moment. Co wydarzyło się zaraz po punkcie ${solved}?` : 'To jeszcze nie początek. Od czego wszystko się zaczęło?'}{' '}
-                      {left === 1 ? 'Ostatnia próba.' : `Zostały ${left} próby.`}
-                    </Feedback>
-                  ) : null}
-                  {peekRow(() => {
-                    const want = ids[solved];
-                    const target = byId.get(want)!;
+              <OrderTask
+                ids={ids}
+                mixed={mixed}
+                text={(id) => byId.get(id)?.prompt ?? ''}
+                placed={isPlaced}
+                missed={(id) => Boolean(revealed[key(id)])}
+                fails={(pos) => failCounts[failKey(pos)] ?? 0}
+                maxTries={MAX_TRIES}
+                onTry={tryNumber}
+              />
+              {nextId
+                ? peekRow(() => {
+                    const target = byId.get(nextId)!;
                     record(target, PEEKED, target.prompt ?? '', false);
-                    doneRef.current[key(want)] = true;
-                    setFeedback((f) => ({ ...f, [key(want)]: true }));
-                    setRevealed((r) => ({ ...r, [key(want)]: true }));
-                    setFillAnswers((a) => ({ ...a, [ok]: [...placed, want].join('|') }));
-                    setOrderFlash(null);
-                  }, solved ? 'Podejrzyj, co dalej' : 'Podejrzyj początek')}
-                </>
-              ) : (
-                <Feedback kind={missed ? 'info' : 'ok'}>
-                  {missed
-                    ? `Kolejność ułożona. ${missed === 1 ? 'Jeden punkt pokazaliśmy' : `${missed} punkty pokazaliśmy`} za ciebie (szare) — nie liczą się do wyniku.`
-                    : 'Brawo! Cała kolejność poprawna.'}
-                </Feedback>
-              )}
+                    place(nextId, true);
+                  }, `Podejrzyj numer ${ids.indexOf(nextId) + 1}`)
+                : null}
             </div>
           );
         })()}
@@ -1319,12 +1300,17 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
             const canFix = (fixLevel && isFixItem(item)) || (editLevel && canEditByWord(item, 0.01));
             const { sentence: fixFrom, note: fixNote } = splitNote(item.prompt ?? '', String(expected));
             const edits = fixEdits[k] ?? {};
+            /* «Dokończ zdanie»: ready words are printed, the rest are gaps; half-typed old answers stay a text field */
+            const gaps = canFix ? null : gapsOf(level, item);
+            const commas = trainsCommas(level);
+            const byGap = Boolean(gaps) && !(fixWhole[k] ?? (!fixEdits[k] && Boolean(value.trim())));
+            const gapsFull = !byGap || gaps!.every((p) => 'text' in p || (edits[p.gap] ?? '').trim());
             const byWord = canFix && !(fixWhole[k] ?? (!fixEdits[k] && Boolean(value.trim())));
-            const closed = canFix && fb === true;
+            const closed = (canFix || Boolean(gaps)) && fb === true;
             const check = () =>
               applyCheck(
                 k,
-                byWord
+                byWord || (byGap && !commas)
                   ? alignPunctuation(value, [String(expected), ...(item.accept ?? [])], level.letter_case === 'strict')
                   : value,
                 expected,
@@ -1347,7 +1333,10 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                 <div>
                   <ItemPhoto item={item} />
                   {closed ? (
-                    <FixedSentence k={k} from={fixFrom} text={alignPunctuation(value, [String(expected), ...(item.accept ?? [])])} />
+                    <FixedSentence
+                      k={k}
+                      from={gaps ? gaps.map((p) => ('text' in p ? p.text : '')).join(' ') : fixFrom}
+                      text={alignPunctuation(value, [String(expected), ...(item.accept ?? [])])} />
                   ) : byWord ? (
                     <>
                       <FixSentence
@@ -1357,6 +1346,7 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                         wrong={fb === false}
                         label={editLevel ? 'Zmień zdanie' : 'Kliknij błędne słowo i popraw je'}
                         note={editLevel ? fixNote : undefined}
+                        insert={editLevel ? wordToInsert(fixNote, fixFrom, String(expected)) : null}
                         onEdit={(i, v) => {
                           const next = { ...edits };
                           if (v === null) delete next[i];
@@ -1367,6 +1357,26 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                         onFocusChange={(on) => setFocusKey((f) => (on ? k : f === k ? null : f))}
                       />
                       {fixNote && !editLevel ? <p className="nb-fix-note">{fixNote}</p> : null}
+                    </>
+                  ) : byGap ? (
+                    <>
+                      <p className="nb-complete-task">{item.prompt}</p>
+                      <CompleteSentence
+                        k={k}
+                        parts={gaps!}
+                        values={edits}
+                        state={fb === false ? ' no' : ''}
+                        onChange={(g, v) => {
+                          const next = { ...edits, [g]: v };
+                          doneRef.current[k] = false;
+                          setFixEdits((f) => ({ ...f, [k]: next }));
+                          setOpenAnswers((o) => ({ ...o, [k]: Object.values(next).some((x) => x.trim()) ? joinGaps(gaps!, next) : '' }));
+                          setFeedback((f) => ({ ...f, [k]: null }));
+                          setHints((h) => ({ ...h, [k]: null }));
+                        }}
+                        onEnter={onEnter(k, gapsFull ? value : '', check)}
+                        onFocusChange={(on) => setFocusKey((f) => (on ? k : f === k ? null : f))}
+                      />
                     </>
                   ) : (
                     <>
@@ -1396,13 +1406,13 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                   {/* «Sprawdź» goes ABOVE the Polish keys: clicking it blurs the field, the keys
                       unmount, and a button below them would jump up from under the cursor
                       (first mouse click lost). Same order as in fill-in-blank items. */}
-                  {expected && value.trim() && fb !== true ? (
+                  {expected && value.trim() && gapsFull && fb !== true ? (
                     <div className="nb-row">
                       <button
                         type="button"
                         className="nb-btn sm nb-appear"
                         // the open word field must not collapse and move the button under the cursor
-                        onMouseDown={byWord ? (e) => e.preventDefault() : undefined}
+                        onMouseDown={byWord || byGap ? (e) => e.preventDefault() : undefined}
                         onClick={() => {
                           if (check()) focusNext(k);
                         }}
@@ -1427,12 +1437,20 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                       {fb !== true ? (
                         <div className="nb-peek-row">
                           <PeekButton onPeek={() => peek(k, String(expected), item)} />
-                          {canFix ? (
+                          {canFix || gaps ? (
                             <button
                               type="button"
                               className="nb-btn ghost sm nb-peek"
                               onClick={() => {
-                                if (byWord) {
+                                if (byGap) {
+                                  setOpenAnswers((o) => ({ ...o, [k]: value }));
+                                  setFixWhole((f) => ({ ...f, [k]: true }));
+                                } else if (gaps) {
+                                  setFixEdits((f) => ({ ...f, [k]: {} }));
+                                  setOpenAnswers((o) => ({ ...o, [k]: '' }));
+                                  setFeedback((f) => ({ ...f, [k]: null }));
+                                  setFixWhole((f) => ({ ...f, [k]: false }));
+                                } else if (byWord) {
                                   // the field opens with the sentence already in it: nothing to retype
                                   setOpenAnswers((o) => ({ ...o, [k]: value || fixFrom }));
                                   setFixWhole((f) => ({ ...f, [k]: true }));
@@ -1442,7 +1460,7 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                                 }
                               }}
                             >
-                              <Pencil aria-hidden /> {byWord ? 'Edytuj całe zdanie' : editLevel ? 'Zmieniaj słowa' : 'Poprawiaj słowa'}
+                              <Pencil aria-hidden /> {byGap ? 'Napisz całe zdanie' : gaps ? 'Uzupełnij luki' : byWord ? 'Edytuj całe zdanie' : editLevel ? 'Zmieniaj słowa' : 'Poprawiaj słowa'}
                             </button>
                           ) : null}
                         </div>

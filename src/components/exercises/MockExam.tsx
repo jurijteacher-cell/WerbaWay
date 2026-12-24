@@ -2,6 +2,8 @@
 
 import { Fragment, useEffect, useMemo, useRef, useState, useSyncExternalStore, type ReactNode } from 'react';
 import { AudioTransport } from './AudioTransport';
+import { GapMenu } from './GapMenu';
+import { TfLabel } from './nb-ui';
 import { getAccessToken, getServerState, getState, subscribe } from '@/lib/embed-auth';
 import { clearProgress, isSpectator, loadProgress, saveProgress, useLiveTick } from '@/lib/embed-progress';
 import type { PublicMockExam, MockScore, ItemResult } from '@/lib/mock-exam/core';
@@ -951,7 +953,7 @@ function McPassages({ task, ctx }: { task: Task; ctx: Ctx }) {
         it.kind === 'tf' ? (
           <TfRow
             key={it.id}
-            num={<span className="mx-num">{itemNum(task, i)}. </span>}
+            num={itemNum(task, i)}
             heading={it.passage}
             text={it.stem ?? it.text ?? ''}
             labels={task.tf_labels ?? ['TAK', 'NIE']}
@@ -995,47 +997,18 @@ function TfRow({
   r?: ItemResult;
   exm?: boolean;
 }) {
+  const state = r ? (r.status === 'ok' ? ' is-ok' : ' is-no') : '';
   return (
-    <div className={`mx-tf-row${exm ? ' mx-example' : ''}`}>
-      {heading ? <p className="mx-mc-pass">{heading}</p> : null}
-      <p>
+    <div className={`nb-panel nb-item mx-tf${exm ? ' mx-example' : ''}${state}`}>
+      <span className="nb-item-num" aria-hidden={exm}>
         {num}
-        {text}
-      </p>
-      <div className="mx-tf-btns">
-        {labels.map((v) => {
-          const on = value === v;
-          const cls = r ? (r.expected === v ? ' good' : on ? ' bad' : '') : '';
-          return (
-            <button
-              key={v}
-              type="button"
-              className={`nb-tf${on ? ' sel' : ''}${cls}`}
-              disabled={!onPick}
-              onClick={() => onPick?.(v)}
-            >
-              {v}
-            </button>
-          );
-        })}
-      </div>
-      {r ? <Verdict r={r} /> : null}
-    </div>
-  );
-}
-
-function TrueFalse({ task, ctx }: { task: Task; ctx: Ctx }) {
-  const ex = task.example as Ex | undefined;
-  const row = (key: string, num: ReactNode, text: string, value: string, id: string | null, exm = false) => {
-    const r = id ? ctx.results.get(id) : undefined;
-    return (
-      <div key={key} className={`mx-tf-row${exm ? ' mx-example' : ''}`}>
-        <p>
-          {num}
-          {text}
-        </p>
-        <div className="mx-tf-btns">
-          {(task.tf_labels ?? ['TAK', 'NIE']).map((v) => {
+      </span>
+      <div>
+        {heading ? <p className="mx-mc-pass">{heading}</p> : null}
+        {exm ? <p className="mx-exlabel">Przykład</p> : null}
+        <p className="nb-q">{text}</p>
+        <div className="nb-tf-row" role="group" aria-label={labels.join(' / ')}>
+          {labels.map((v) => {
             const on = value === v;
             const cls = r ? (r.expected === v ? ' good' : on ? ' bad' : '') : '';
             return (
@@ -1043,27 +1016,39 @@ function TrueFalse({ task, ctx }: { task: Task; ctx: Ctx }) {
                 key={v}
                 type="button"
                 className={`nb-tf${on ? ' sel' : ''}${cls}`}
-                disabled={!id || ctx.locked}
-                onClick={() => id && ctx.set(id, v)}
+                aria-pressed={on}
+                disabled={!onPick}
+                onClick={() => onPick?.(v)}
               >
-                {v}
+                <TfLabel v={v} />
               </button>
             );
           })}
         </div>
         {r ? <Verdict r={r} /> : null}
       </div>
-    );
-  };
+    </div>
+  );
+}
+
+function TrueFalse({ task, ctx }: { task: Task; ctx: Ctx }) {
+  const ex = task.example as Ex | undefined;
+  const labels = task.tf_labels ?? ['TAK', 'NIE'];
   return (
     <>
       <Passage title={task.passage_title} text={task.passage} />
-      <div className="mx-stack">
-        {ex ? row('ex', <span className="mx-exlabel">Przykład: </span>, String(ex.text), String(ex.answer), null, true) : null}
-        {(task.items ?? []).map((it, i) =>
-          row(it.id, <span className="mx-num">{itemNum(task, i)}. </span>, it.text ?? '', ctx.answers[it.id] ?? '', it.id)
-        )}
-      </div>
+      {ex ? <TfRow num="★" text={String(ex.text)} labels={labels} value={String(ex.answer)} onPick={null} exm /> : null}
+      {(task.items ?? []).map((it, i) => (
+        <TfRow
+          key={it.id}
+          num={itemNum(task, i)}
+          text={it.text ?? ''}
+          labels={labels}
+          value={ctx.answers[it.id] ?? ''}
+          onPick={ctx.locked ? null : (v) => ctx.set(it.id, v)}
+          r={ctx.results.get(it.id)}
+        />
+      ))}
     </>
   );
 }
@@ -1071,9 +1056,26 @@ function TrueFalse({ task, ctx }: { task: Task; ctx: Ctx }) {
 function Cloze({ task, ctx }: { task: Task; ctx: Ctx }) {
   const ex = task.example as Ex | undefined;
   const gaps = new Map((task.gaps ?? []).map((g) => [String(g.n), g]));
-  const bankOptions: Array<{ value: string; label: string }> = task.bank
-    ? task.bank.map((b) => ({ value: b.key, label: `${b.key}. ${b.text}` }))
+  /** the gap whose menu is open (Yura, 24.12.2026: options come up under the clicked gap, no drop-down lists) */
+  const [open, setOpen] = useState<string | null>(null);
+  const exKey = task.bank && ex ? String(ex.answer ?? '') : '';
+  const bankCards = task.bank
+    ? task.bank.filter((b) => b.key !== exKey).map((b) => ({ value: b.key, label: b.text }))
     : (task.bank_words ?? []).map((w) => ({ value: w, label: w }));
+  const picks = (task.gaps ?? []).filter((g) => g.kind !== 'input');
+  /** put a card into a gap; a card used elsewhere moves here; then the next empty gap opens */
+  const put = (id: string, value: string) => {
+    const gap = picks.find((g) => g.id === id);
+    if (!gap || ctx.locked) return;
+    if (gap.kind === 'bank')
+      picks.forEach((g) => {
+        if (g.id !== id && g.kind === 'bank' && ctx.answers[g.id] === value) ctx.set(g.id, '');
+      });
+    ctx.set(id, value);
+    const at = picks.indexOf(gap);
+    const next = [...picks.slice(at + 1), ...picks.slice(0, at)].find((g) => !ctx.answers[g.id]);
+    setOpen(next?.id ?? null);
+  };
 
   /** bank letters / words already chosen in some gap — shown as used (exam: no checking, only a reminder) */
   const chosen = new Set(
@@ -1114,50 +1116,71 @@ function Cloze({ task, ctx }: { task: Task; ctx: Ctx }) {
     const v = ctx.answers[g.id] ?? '';
     const state = r ? (r.status === 'ok' ? ' ok' : ' no') : '';
     let control: ReactNode;
-    if (g.kind === 'options') {
+    if (g.kind === 'options' || g.kind === 'bank') {
+      const cards = g.kind === 'options' ? (g.options ?? []).map((o) => ({ value: o, label: o })) : bankCards;
+      const letters = g.kind === 'bank' && Boolean(task.bank);
+      const isOpen = open === g.id && !ctx.locked;
       control = (
-        <span className={`mx-choice${state}`}>
-          <sup className="mx-gapnum">{g.n}</sup>
-          {(g.options ?? []).map((o) => {
-            const on = v === o;
-            const cls = r ? (r.expected === o ? ' good' : on ? ' bad' : '') : '';
-            return (
-              <button
-                key={o}
-                type="button"
-                className={`mx-pick${on ? ' on' : ''}${cls}`}
-                disabled={ctx.locked}
-                onClick={() => ctx.set(g.id, on ? '' : o)}
-              >
-                {o}
-              </button>
-            );
-          })}
-        </span>
-      );
-    } else if (g.kind === 'bank') {
-      control = (
-        <span className={`mx-selwrap${state}`}>
-          <sup className="mx-gapnum">{g.n}</sup>
-          <select
-            className={`mx-select${task.bank ? ' letters' : ''}`}
-            value={v}
+        <>
+          <button
+            type="button"
+            className={`nb-cloze-slot mx-slot${state}${isOpen ? ' active' : ''}${v ? ' filled' : ' empty'}`}
             disabled={ctx.locked}
-            onChange={(e) => ctx.set(g.id, e.target.value)}
-            aria-label={`Luka ${g.n}`}
+            aria-expanded={isOpen}
+            aria-label={`Luka ${g.n}${v ? `: ${v}` : ''}`}
+            onClick={() => setOpen(isOpen ? null : g.id)}
           >
-            <option value="">{task.bank ? '—' : '……'}</option>
-            {bankOptions.map((o) => (
-              <option key={o.value} value={o.value}>
-                {task.bank ? o.value : o.label}
-                {o.value !== v && chosen.has(o.value) ? ' · użyte' : ''}
-              </option>
-            ))}
-          </select>
-          {task.bank && v ? (
-            <span className="mx-bank-echo">{task.bank.find((b) => b.key === v)?.text}</span>
+            <span className="nb-cloze-slot-n" aria-hidden>
+              {g.n}
+            </span>
+            <span className="nb-cloze-slot-text">
+              {v ? (
+                letters ? (
+                  <>
+                    <b>{v}. </b>
+                    {task.bank!.find((b) => b.key === v)?.text}
+                  </>
+                ) : (
+                  v
+                )
+              ) : (
+                '…'
+              )}
+            </span>
+          </button>
+          {isOpen ? (
+            <GapMenu label={`Luka ${g.n}: wybierz odpowiedź`}>
+              <span className="nb-cloze-deck-cards">
+                {cards.map((c) => {
+                  const used = g.kind === 'bank' && c.value !== v && chosen.has(c.value);
+                  return (
+                    <button
+                      key={c.value}
+                      type="button"
+                      className={`nb-cloze-card${c.value === v ? ' on' : ''}${used ? ' used' : ''}`}
+                      onClick={() => put(g.id, c.value)}
+                    >
+                      {letters ? <span className="nb-cloze-card-l">{c.value}</span> : null}
+                      <span className="nb-cloze-card-t">{c.label}</span>
+                    </button>
+                  );
+                })}
+              </span>
+              {v ? (
+                <button
+                  type="button"
+                  className="nb-btn ghost sm"
+                  onClick={() => {
+                    ctx.set(g.id, '');
+                    setOpen(null);
+                  }}
+                >
+                  Wyczyść lukę
+                </button>
+              ) : null}
+            </GapMenu>
           ) : null}
-        </span>
+        </>
       );
     } else {
       control = (
@@ -1181,7 +1204,7 @@ function Cloze({ task, ctx }: { task: Task; ctx: Ctx }) {
     return (
       <>
         {control}
-        {r && r.status !== 'ok' && g.kind !== 'options' ? (
+        {r && r.status !== 'ok' ? (
           <span className="mx-fix">→ {r.expected}</span>
         ) : r?.note ? (
           <span className="mx-fixnote">({r.note})</span>
@@ -1210,8 +1233,17 @@ function Cloze({ task, ctx }: { task: Task; ctx: Ctx }) {
       {task.bank ? (
         <ul className="mx-bank">
           {task.bank.map((b) => (
-            <li key={b.key} className={chosen.has(b.key) ? 'used' : undefined}>
-              <b>{b.key}.</b> {b.text}
+            <li key={b.key} className={chosen.has(b.key) || b.key === exKey ? 'used' : undefined}>
+              <button
+                type="button"
+                disabled={ctx.locked || chosen.has(b.key) || b.key === exKey}
+                onClick={() => {
+                  const target = open ?? picks.find((g) => !ctx.answers[g.id])?.id;
+                  if (target) put(target, b.key);
+                }}
+              >
+                <b>{b.key}.</b> {b.text}
+              </button>
             </li>
           ))}
         </ul>
@@ -1223,7 +1255,7 @@ function Cloze({ task, ctx }: { task: Task; ctx: Ctx }) {
           ))}
         </div>
       ) : null}
-      <div className="mx-cloze">
+      <div className="mx-cloze nb-gap-host">
         {task.passage_title ? <h4>{task.passage_title}</h4> : null}
         {(task.text ?? '').split('\n\n').map((para, pi) => (
           <p key={pi}>

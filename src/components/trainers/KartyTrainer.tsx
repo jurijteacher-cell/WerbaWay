@@ -284,6 +284,12 @@ export function KartyTrainer({ data }: { data: KartyData }) {
         )}
       </div>
 
+      {/* under a check the cards are hidden: the answer must not be readable on them (Yura, 24.12.2026) */}
+      {filter !== 'all' && checking === filter ? (
+        <button type="button" className="ww-btn ww-btn-ghost ww-btn-sm" onClick={() => setChecking(null)}>
+          ← Wróć do kart
+        </button>
+      ) : (
       <div className="grid kgrid" key={filter}>
         {list.map((l, idx) => (
           <button
@@ -307,6 +313,7 @@ export function KartyTrainer({ data }: { data: KartyData }) {
           </button>
         ))}
       </div>
+      )}
 
       {filter !== 'all' && (
         <div className="check">
@@ -317,7 +324,7 @@ export function KartyTrainer({ data }: { data: KartyData }) {
             </>
           ) : (
             <div className="row" style={{ justifyContent: 'center', display: 'flex', marginTop: 16 }}>
-              <button type="button" className={`ww-btn${groupDone ? ' ww-btn-primary pulse' : ''}`} onClick={() => setChecking(filter)}>
+              <button type="button" className={`ww-btn${groupDone ? ' ww-btn-primary pulse' : ''}`} onClick={() => { setCur(null); setChecking(filter); }}>
                 ✅ Sprawdź się: {Math.min(6, list.length)} pytań
               </button>
             </div>

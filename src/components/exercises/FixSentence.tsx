@@ -1,6 +1,7 @@
 'use client';
 
 import { Fragment, useState, type KeyboardEvent } from 'react';
+import { useDrag } from './useDrag';
 import { changedWords, type FixEdits, type FixToken } from '@/lib/fix-sentence';
 
 /**
@@ -15,6 +16,7 @@ export function FixSentence({
   wrong,
   label,
   note,
+  insert,
   onEdit,
   onEnter,
   onFocusChange,
@@ -26,12 +28,29 @@ export function FixSentence({
   label: string;
   /** «(nowy)»: the word to use, shown next to the sentence */
   note?: string;
+  /** the same word when it has to be put into the sentence: a tile like the others */
+  insert?: string | null;
   onEdit: (id: string, value: string | null) => void;
   onEnter: (e: KeyboardEvent<HTMLElement>) => void;
   onFocusChange: (focused: boolean) => void;
 }) {
   // token index, or «+i» for a word being added before token i
   const [active, setActive] = useState<string | null>(null);
+  // the new word is picked up: the places between the words light up
+  const [armed, setArmed] = useState(false);
+  const inserted = Boolean(insert) && Object.entries(edits).some(([id, v]) => id.startsWith('+') && Boolean(v.trim()));
+  /** the word goes in as it stands in the brackets; the field opens so that the student changes its form */
+  const put = (i: number) => {
+    if (!insert) return;
+    const id = `+${i}`;
+    onEdit(id, insert);
+    setArmed(false);
+    setActive(id);
+  };
+  const drag = useDrag((_, target, side) => {
+    const [kind, n] = [target[0], Number(target.slice(1))];
+    put(kind === '+' || side === 'before' ? n : n + 1);
+  });
   const close = () => {
     setActive(null);
     onFocusChange(false);
@@ -51,7 +70,9 @@ export function FixSentence({
         spellCheck={false}
         enterKeyHint="done"
         onFocus={(e) => {
-          e.currentTarget.select();
+          // a new word usually needs only another ending → the cursor waits at the end
+          if (id.startsWith('+')) e.currentTarget.setSelectionRange(value.length, value.length);
+          else e.currentTarget.select();
           onFocusChange(true);
         }}
         onBlur={() => {
@@ -96,7 +117,12 @@ export function FixSentence({
     const open = active === id;
     if (!open && !word.trim()) {
       return (
-        <button type="button" className="nb-fix-add" aria-label="Dodaj słowo tutaj" title="Dodaj słowo" onClick={() => setActive(id)}>
+        <button type="button" className={`nb-fix-add${armed ? ' armed' : ''}`}
+          data-drop={id}
+          aria-label="Dodaj słowo tutaj"
+          title="Dodaj słowo"
+          onClick={() => (insert && !inserted ? put(i) : setActive(id))}
+        >
           <Glyph d="M8 3.5v9M3.5 8h9" />
         </button>
       );
@@ -116,7 +142,7 @@ export function FixSentence({
   };
 
   return (
-    <div className="nb-q nb-fix nb-fix-tiles" role="group" aria-label={label} data-k={k} tabIndex={-1}>
+    <div className="nb-q nb-fix nb-fix-tiles" role="group" aria-label={label} data-k={k} data-drag-scope tabIndex={-1}>
       {tokens.map((t, i) => {
         if (!t.core) {
           return (
@@ -137,7 +163,7 @@ export function FixSentence({
         return (
           <Fragment key={i}>
             {slot(i)}
-            <span className={`nb-chip nb-fix-tile${state}`}>
+            <span className={`nb-chip nb-fix-tile${state}`} data-drop={insert ? `w${i}` : undefined}>
               {open ? (
                 <span className="nb-fix-word">
                   {t.pre}
@@ -162,7 +188,21 @@ export function FixSentence({
         );
       })}
       {slot(tokens.length)}
-      {note ? <span className="nb-fix-cue">{note}</span> : null}
+      {insert ? (
+        <button
+          type="button"
+          className={`nb-chip nb-fix-src${inserted ? ' used' : ''}${armed ? ' active' : ''}`}
+          disabled={inserted}
+          aria-pressed={armed}
+          title="Wstaw to słowo"
+          {...drag('new', !inserted)}
+          onClick={() => setArmed((a) => !a)}
+        >
+          {insert}
+        </button>
+      ) : note ? (
+        <span className="nb-chip nb-fix-cue">{note.replace(/^\(|\)$/g, '')}</span>
+      ) : null}
     </div>
   );
 }

@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react';
 import { RotateCcw } from 'lucide-react';
 import { answersMatch } from '@/lib/answer-match';
 import { Feedback, PeekButton } from './nb-ui';
+import { useDrag } from './useDrag';
 
 type Props = {
   words: string[];
@@ -52,7 +53,8 @@ function orderFromText(words: string[], text: string): Tile[] | null {
 }
 
 /**
- * «Ułóż zdanie» — tap tiles into the line, tap again to send them back.
+ * «Ułóż zdanie» — tap tiles into the line, tap again to send them back; any tile can also be dragged:
+ * into the line, to another place in it, or back to the bank (Yura, 24.12.2026).
  * Rendered only inside embeds (light notebook theme).
  * Use ONLY `nb-*` classes / `--nb-*` variables here — never the dark site tokens
  * (`text-paper`, `bg-ink*`, `border-ink-line`, `text-gold`…): on notebook paper
@@ -96,6 +98,23 @@ export function SentenceBuilding({ words, answer, accept, disabled, solved, onCh
     setRemaining((r) => [...r, t]);
   };
 
+  /** target: id of a tile in the line, «end» of the line, or the «bank» */
+  const drag = useDrag((id, target, side) => {
+    const t = [...picked, ...remaining].find((x) => String(x.id) === id);
+    if (!t || locked) return;
+    setChecked(null);
+    if (target === 'bank') {
+      setPicked((p) => p.filter((x) => x.id !== t.id));
+      setRemaining((r) => (r.some((x) => x.id === t.id) ? r : [...r, t]));
+      return;
+    }
+    const line = picked.filter((x) => x.id !== t.id);
+    const at = line.findIndex((x) => String(x.id) === target);
+    line.splice(at < 0 ? line.length : side === 'before' ? at : at + 1, 0, t);
+    setPicked(line);
+    setRemaining((r) => r.filter((x) => x.id !== t.id));
+  });
+
   const check = () => {
     const given = picked.map((t) => t.word).join(' ');
     const ok = answersMatch(given, answer, accept).ok;
@@ -112,13 +131,15 @@ export function SentenceBuilding({ words, answer, accept, disabled, solved, onCh
   const lineState = checked === true ? ' ok' : checked === false ? ' no' : '';
 
   return (
-    <div>
-      <div className={`nb-build-line${lineState}`} aria-live="polite">
-        {picked.length === 0 && <span className="nb-build-ph">Kliknij słowa w dobrej kolejności…</span>}
+    <div data-drag-scope>
+      <div className={`nb-build-line${lineState}`} aria-live="polite" data-drop={locked ? undefined : 'end'}>
+        {picked.length === 0 && <span className="nb-build-ph">Klikaj słowa po kolei albo przeciągnij je tutaj…</span>}
         {picked.map((t) => (
           <button
             key={`p-${t.id}`}
             type="button"
+            data-drop={locked ? undefined : t.id}
+            {...drag(String(t.id), !locked)}
             onClick={() => giveBack(t)}
             disabled={locked}
             className={`nb-chip${checked === true ? ' ok' : ' sel'}`}
@@ -128,9 +149,9 @@ export function SentenceBuilding({ words, answer, accept, disabled, solved, onCh
         ))}
       </div>
       {remaining.length > 0 ? (
-        <div className="nb-build-bank">
+        <div className="nb-build-bank" data-drop="bank">
           {remaining.map((t) => (
-            <button key={`r-${t.id}`} type="button" onClick={() => take(t)} className="nb-chip">
+            <button key={`r-${t.id}`} type="button" {...drag(String(t.id), !locked)} onClick={() => take(t)} className="nb-chip">
               {t.word}
             </button>
           ))}
@@ -151,7 +172,7 @@ export function SentenceBuilding({ words, answer, accept, disabled, solved, onCh
         </div>
       ) : null}
       {checked === false ? (
-        <Feedback kind="no">Kolejność nie jest dobra. Kliknij słowo w linijce, żeby je cofnąć.</Feedback>
+        <Feedback kind="no">Kolejność nie jest dobra. Przeciągnij słowo w inne miejsce albo kliknij je, żeby wróciło na dół.</Feedback>
       ) : null}
       {onPeek && checked !== true ? (
         <div className="nb-peek-row">

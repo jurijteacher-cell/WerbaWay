@@ -2,7 +2,8 @@ import { redirect } from 'next/navigation';
 import { createClient } from '@/lib/supabase/server';
 import { listPages } from '@/lib/pages/pages';
 import { getLocale } from '@/i18n/server';
-import { loadDeck, type Word, type WordStat } from '@/lib/words';
+import { applyUkMap } from '@/i18n/explicit';
+import { isEnglishDeck, loadDeck, type Word, type WordStat } from '@/lib/words';
 import { MY_SLUG } from '@/lib/my-words';
 import { loadMyDecks } from '@/lib/word-i18n';
 import { t } from '@/i18n/server';
@@ -29,10 +30,13 @@ export default async function PlayPage({ searchParams }: { searchParams?: { deck
   const slugs = [...(profile?.role === 'teacher' ? lectureAsked : lectureAsked.filter((s) => allowed.has(s))), ...mineAsked];
   const myDecks = new Map((mineAsked.length ? await loadMyDecks(supabase, user.id, (n) => t('Мої слова · {n}', { n }), getLocale()) : []).map((d) => [d.slug, d]));
   const titles = new Map(listPages(getLocale()).map((p) => [p.slug, p.title]));
+  // Англомовний учень, який мови сайту не обирав (типова — укр.), бачить англійський переклад, як у своїх лекціях
+  const keepSource =
+    profile?.role !== 'teacher' && getLocale() === 'uk' && !applyUkMap('uk') && allowed.size > 0 && [...allowed].every(isEnglishDeck);
   const words: Word[] = [];
   const names: string[] = [];
   for (const s of slugs) {
-    const d = MY_SLUG.test(s) ? myDecks.get(s) ?? null : loadDeck(s, titles.get(s), getLocale());
+    const d = MY_SLUG.test(s) ? myDecks.get(s) ?? null : loadDeck(s, titles.get(s), getLocale(), keepSource);
     if (d) {
       words.push(...d.words);
       names.push(d.title);

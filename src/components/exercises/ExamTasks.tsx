@@ -5,7 +5,7 @@ import { stripExNum } from '@/lib/exnum';
 import { Lightbulb, Play } from 'lucide-react';
 import { AudioTransport } from './AudioTransport';
 import { trackAttempt } from '@/lib/embed-tracker';
-import { Feedback, PeekButton, ResetControl, RestoredNote } from './nb-ui';
+import { Feedback, PeekButton, ResetControl, RestoredNote, TfLabel } from './nb-ui';
 import { usePersistentState } from '@/lib/embed-progress';
 
 export type ExamItem = {
@@ -241,7 +241,7 @@ export function ExamTasks({ data, blockIds }: Props) {
                             className={`nb-tf${sel ? ' sel' : ''}${sel && ok === true ? ' ok' : ''}${sel && ok === false ? ' no' : ''}`}
                             onClick={() => check(opt.v)}
                           >
-                            {opt.label}
+                            <TfLabel v={opt.label} />
                           </button>
                         );
                       })}

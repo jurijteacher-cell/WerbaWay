@@ -728,9 +728,35 @@
 .nb-fix-tile.added .nb-fix-size::after {
   min-width: 4ch;
 }
-.nb-fix-cue {
-  margin-left: 6px;
-  font-weight: 600;
+/* the word from the brackets: a tile like the others, only waiting outside the sentence */
+.nb-chip.nb-fix-src,
+.nb-chip.nb-fix-cue {
+  margin-left: 10px;
+  min-height: 44px;
+  font-size: 18px;
+  background: var(--nb-gold-soft);
+  border-style: dashed;
+  border-color: var(--nb-gold);
+}
+.nb-chip.nb-fix-cue {
+  display: inline-flex;
+  align-items: center;
+  cursor: default;
+  box-shadow: none;
+  border-color: transparent;
+}
+.nb-chip.nb-fix-src.used {
+  opacity: 0.4;
+  cursor: default;
+}
+.nb-chip.nb-fix-src.active {
+  border-style: solid;
+  box-shadow: var(--nb-ring);
+}
+.nb-fix-add.armed,
+.nb-fix-add.nb-drop-on {
+  color: var(--nb-gold);
+  background: var(--nb-gold-soft);
 }
 .nb-chip.nb-fix-tile {
   font-size: 18px;
@@ -4013,3 +4039,316 @@ span.nb-chip.nb-fix-tile.active:hover {
 
 /* іспит-лекція: одна частина в iframe — без бокового меню (його роль виконує список сторінок лекції) */
 .mx-body.mx-single { display: block; }
+
+/* ── перетягування (useDrag) ─────────────────────────────────────────────── */
+[data-drag] {
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+[data-drag]:not(:disabled) {
+  cursor: grab;
+}
+.nb-drag-ghost {
+  position: fixed !important;
+  left: 0;
+  top: 0;
+  z-index: 60;
+  margin: 0 !important;
+  pointer-events: none;
+  animation: none !important;
+  transition: none !important;
+  box-shadow: 0 14px 28px -10px rgba(28, 35, 72, 0.45) !important;
+}
+.nb-dragging {
+  opacity: 0.35;
+}
+.nb-build-line.nb-drop-on,
+.nb-build-bank.nb-drop-on {
+  border-color: var(--nb-gold);
+  background-color: var(--nb-gold-soft);
+}
+.nb-chip.nb-drop-on::after {
+  content: '';
+  position: absolute;
+  top: -2px;
+  bottom: -2px;
+  width: 4px;
+  border-radius: 4px;
+  background: var(--nb-gold);
+}
+.nb-chip.nb-drop-on[data-side='before']::after {
+  left: -7px;
+}
+.nb-chip.nb-drop-on[data-side='after']::after {
+  right: -7px;
+}
+
+/* ── ordering: цифри в ряд, гнізда на реченнях ───────────────────────────── */
+.nb-nums {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 14px;
+}
+.nb-num,
+.nb-nest {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  font-family: var(--nb-body);
+  font-size: 17px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.nb-num {
+  padding: 0;
+  border: 1.5px solid var(--nb-edge-strong);
+  background: var(--nb-card);
+  color: var(--nb-ink);
+  box-shadow: 0 2px 0 var(--nb-edge);
+}
+.nb-num.next {
+  background: var(--nb-gold);
+  border-color: var(--nb-gold);
+  color: #fff;
+}
+.nb-num.used {
+  opacity: 0.25;
+  box-shadow: none;
+}
+.nb-order-cards {
+  display: grid;
+  gap: 8px;
+  margin: 0 0 12px;
+}
+.nb-order-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 7px 14px 7px 8px;
+  text-align: left;
+  color: var(--nb-ink);
+  border: 1.5px solid var(--nb-edge);
+  border-radius: var(--nb-r);
+  background: var(--nb-card);
+  box-shadow: var(--nb-shadow-xs);
+  cursor: pointer;
+  transition: border-color var(--nb-mid) var(--nb-ease), background var(--nb-mid) var(--nb-ease);
+}
+.nb-order-card:not(:disabled):hover,
+.nb-order-card.nb-drop-on {
+  border-color: var(--nb-gold);
+}
+.nb-order-card.nb-drop-on {
+  background: var(--nb-gold-soft);
+}
+.nb-num:focus-visible,
+.nb-order-card:focus-visible,
+.nb-fix-src:focus-visible {
+  outline: none;
+  box-shadow: var(--nb-ring);
+}
+.nb-nest {
+  position: relative;
+  border: 2px dashed var(--nb-edge-strong);
+  background: var(--nb-paper-2);
+}
+.nb-order-card.ok {
+  border-color: var(--nb-ok);
+  cursor: default;
+}
+.nb-order-card.ok .nb-nest {
+  border: 2px solid var(--nb-ok);
+  background: var(--nb-ok);
+  color: #fff;
+}
+.nb-order-card.miss {
+  cursor: default;
+}
+.nb-order-card.miss .nb-nest {
+  border-style: solid;
+  color: var(--nb-ink-soft);
+}
+.nb-order-card.miss .nb-order-text {
+  color: var(--nb-ink-soft);
+}
+.nb-order-card.no {
+  border-color: var(--nb-no-line);
+  background: var(--nb-no-bg);
+  animation: nb-shake 0.45s ease;
+}
+.nb-order-ok {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  color: var(--nb-ok);
+}
+
+/* ── варіанти під клікнутою лукою (GapMenu) ──────────────────────────────── */
+.nb-gap-host {
+  position: relative;
+}
+.nb-gap-menu {
+  position: absolute;
+  z-index: 6;
+  display: block;
+  box-sizing: border-box;
+  width: max-content;
+  max-width: min(100%, 540px);
+  padding: 10px;
+  border: 1.5px solid var(--nb-gold);
+  border-radius: var(--nb-r);
+  background: var(--nb-card);
+  box-shadow: 0 12px 26px -12px rgba(28, 35, 72, 0.35);
+  font-family: var(--nb-body);
+  font-size: 15px;
+  line-height: 1.4;
+}
+.nb-gap-menu::before {
+  content: '';
+  position: absolute;
+  top: -7px;
+  left: calc(var(--tip, 20px) - 6px);
+  width: 11px;
+  height: 11px;
+  transform: rotate(45deg);
+  border: solid var(--nb-gold);
+  border-width: 1.5px 0 0 1.5px;
+  background: var(--nb-card);
+}
+.nb-gap-menu .nb-cloze-deck-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.nb-gap-menu .nb-cloze-card {
+  min-height: 42px;
+  align-items: center;
+  font-size: 16px;
+}
+.nb-gap-menu .nb-peek-row,
+.nb-gap-menu > .nb-btn {
+  margin-top: 8px;
+}
+.nb-cloze-deck-note {
+  display: block;
+}
+.nb-cloze-card.on {
+  border-color: var(--nb-gold);
+  background: var(--nb-gold-soft);
+}
+.nb-cloze-card.used {
+  opacity: 0.45;
+}
+.nb-cloze-slot {
+  transition-property: background, border-color, color, box-shadow;
+}
+
+/* ── «Dokończ zdanie» ────────────────────────────────────────────────────── */
+.nb-complete-task {
+  margin: 0 0 6px;
+  font-family: var(--nb-text);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--nb-ink-soft);
+}
+.nb-complete {
+  line-height: 2.1;
+}
+.nb-complete .nb-gap {
+  max-width: 100%;
+}
+
+/* ── діалог-зразок: хто говорить ─────────────────────────────────────────── */
+.nb-turn {
+  display: grid;
+  width: fit-content;
+  max-width: 88%;
+  margin: 0 0 7px;
+  padding: 7px 12px;
+  border-radius: 14px 14px 14px 4px;
+  background: var(--nb-paper-2);
+}
+.nb-turn.b {
+  margin-left: auto;
+  border-radius: 14px 14px 4px 14px;
+  background: var(--nb-gold-soft);
+}
+
+/* ── словничок: категорії ────────────────────────────────────────────────── */
+.nb-cats {
+  margin: 0 0 16px;
+  padding: 14px 14px 0;
+  border: 1.5px solid var(--nb-gold);
+  border-radius: var(--nb-r-lg);
+  background: var(--nb-gold-soft);
+  scroll-margin-top: 12px;
+}
+.nb-cats-head {
+  margin: 0 0 10px;
+  font-weight: 600;
+  font-size: 16px;
+  color: var(--nb-ink);
+}
+.nb-cats-head span {
+  font-weight: 500;
+  color: var(--nb-ink-soft);
+}
+.nb-cats .nb-idx {
+  margin-bottom: 14px;
+}
+.nb-cats .nb-idx button {
+  font-size: 15px;
+  min-height: 42px;
+}
+.nb-cats-next {
+  display: flex;
+  justify-content: center;
+  margin-top: 18px;
+}
+
+/* ── пробні іспити: рядок «prawda / fałsz» і луки як у вправах ───────────── */
+.nb-item.mx-tf .nb-q {
+  margin: 0 0 10px;
+}
+.mx-tf .mx-exlabel {
+  margin: 0;
+}
+.mx-cloze .mx-slot {
+  line-height: 1.5;
+}
+.mx-slot.filled {
+  border-style: solid;
+  border-color: var(--nb-gold);
+  color: var(--nb-ink);
+}
+.mx-slot.ok {
+  border-color: var(--nb-ok);
+}
+.mx-slot.no {
+  border-color: var(--nb-no);
+}
+.mx-bank button {
+  display: block;
+  width: 100%;
+  padding: 5px 8px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.mx-bank button:disabled {
+  cursor: default;
+}
+.mx-bank button:not(:disabled):hover {
+  background: var(--nb-card);
+}

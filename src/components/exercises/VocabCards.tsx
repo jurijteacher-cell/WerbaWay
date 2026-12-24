@@ -1,7 +1,7 @@
 'use client';
 
-import { useMemo, useState, type CSSProperties } from 'react';
-import { Check, RefreshCw, RotateCcw, Repeat } from 'lucide-react';
+import { useMemo, useRef, useState, type CSSProperties } from 'react';
+import { ArrowRight, Check, RefreshCw, RotateCcw, Repeat } from 'lucide-react';
 import { usePersistentState } from '@/lib/embed-progress';
 import { ResetControl, RestoredNote } from './nb-ui';
 
@@ -35,7 +35,10 @@ export function VocabCards({ title, instructions, items, groups }: Props) {
     return [...seen];
   }, [groups, items]);
 
-  const [group, setGroup] = useState<string | 'all' | 'again'>('all');
+  const [group, setGroup] = useState<string | 'all' | 'again'>(groupList.length > 1 ? groupList[0] : 'all');
+  const first = groupList.length > 1 ? groupList[0] : 'all';
+  const rootRef = useRef<HTMLDivElement>(null);
+  const nextGroup = groupList[groupList.indexOf(group) + 1];
   const [flipped, setFlipped] = useState<Record<string, boolean>>({});
   const prog = usePersistentState<{ marks: Record<string, Mark> }>('vocab', { marks: {} });
   const marks = prog.value.marks;
@@ -81,22 +84,41 @@ export function VocabCards({ title, instructions, items, groups }: Props) {
       <RestoredNote show={prog.restored} onDismiss={prog.dismissRestored} />
 
       {groupList.length > 0 && (
+        <div className="nb-cats" ref={rootRef}>
+          {groupList.length > 1 ? (
+            <p className="nb-cats-head">
+              Kategorie: <b>{groupList.length}</b>
+              <span> · teraz {group === 'all' ? 'wszystkie słowa' : group === 'again' ? 'powtórka' : `${groupList.indexOf(group) + 1} z ${groupList.length}`}</span>
+            </p>
+          ) : null}
         <div className="nb-idx" role="tablist">
+          {groupList.map((g) => {
+            const own = items.filter((it) => it.group === g);
+            const knownHere = own.filter((it) => marks[String(it.id)] === 'known').length;
+            const full = own.length > 0 && knownHere === own.length;
+            return (
+              <button key={g} type="button" role="tab" aria-selected={group === g} onClick={() => setGroup(g)}>
+                {full ? (
+                  <span className="nb-tab-badge done">
+                    <Check size={13} strokeWidth={3.2} aria-label="gotowe" />
+                  </span>
+                ) : null}
+                {g}
+                <span className="nb-tab-count">{knownHere ? `${knownHere}/${own.length}` : own.length}</span>
+              </button>
+            );
+          })}
           <button type="button" role="tab" aria-selected={group === 'all'} onClick={() => setGroup('all')}>
             wszystkie
             <span className="nb-tab-count">{items.length}</span>
           </button>
-          {groupList.map((g) => (
-            <button key={g} type="button" role="tab" aria-selected={group === g} onClick={() => setGroup(g)}>
-              {g}
-            </button>
-          ))}
           {again > 0 ? (
             <button type="button" role="tab" aria-selected={group === 'again'} onClick={() => setGroup('again')}>
               <Repeat size={14} aria-hidden /> do powtórki
               <span className="nb-tab-count">{again}</span>
             </button>
           ) : null}
+        </div>
         </div>
       )}
 
@@ -114,7 +136,7 @@ export function VocabCards({ title, instructions, items, groups }: Props) {
             onResetAll={() => {
               prog.reset();
               setFlipped({});
-              setGroup('all');
+              setGroup(first);
             }}
           />
         ) : null}
@@ -189,6 +211,20 @@ export function VocabCards({ title, instructions, items, groups }: Props) {
           );
         })}
       </div>
+      {nextGroup ? (
+        <div className="nb-cats-next">
+          <button
+            type="button"
+            className="nb-btn"
+            onClick={() => {
+              setGroup(nextGroup);
+              rootRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }}
+          >
+            Następna kategoria: {nextGroup} <ArrowRight aria-hidden />
+          </button>
+        </div>
+      ) : null}
     </div>
   );
 }

@@ -168,7 +168,7 @@ lessons:
     comm: ["Przedstaw się na kursie i przeliteruj nazwisko.", "Kup chleb w sklepie."]
     write: "Imię, nazwisko i miasto z ogonkami."
     traps: ["ch i h czyta się tak samo", "rz ≠ «рз»", "ę na końcu słowa czyta się prawie jak e"]
-    note: "27.11.2026 перероблено під тренажери A0 (прототип Юри): alfabet, sluchaj-wybierz, liczby 1–10, dialogi, czytanie, mapa-pl, czytaj-glosno + vocab + hw. Числа 1–10 — тепер з уроку 01 (закриті зразки); урок 04 дає 11–100 і номери."
+    note: "27.11.2026 перероблено під тренажери A0 (прототип Юри): alfabet, sluchaj-wybierz, liczby 1–10, dialogi, czytanie, czytaj-glosno + vocab + hw (mapa-pl прибрано 24.12.2026). Числа 1–10 — тепер з уроку 01 (закриті зразки); урок 04 дає 11–100 і номери."
   - n: 2
     cid: "0.2"
     slug: glosk

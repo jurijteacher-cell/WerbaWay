@@ -49,6 +49,7 @@ export function LetterQuiz({
   all,
   n,
   blockId,
+  pics = true,
   onDone,
 }: {
   base: string;
@@ -58,6 +59,8 @@ export function LetterQuiz({
   all: QuizLetter[];
   n: number;
   blockId: string;
+  /** false — the words of this lesson have no pictures (numbers, days, questions) */
+  pics?: boolean;
   onDone?: (score: number, total: number) => void;
 }) {
   const say = useSay(audioBase ?? base);
@@ -97,7 +100,7 @@ export function LetterQuiz({
         if (nx >= s.q.length) onDone?.(s.score, s.q.length);
         return { ...s, picked: null, played: false, i: nx };
       });
-    }, ok ? 1100 : 1900);
+    }, ok ? 2000 : 3000);
     return () => window.clearTimeout(tm);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [picked, i, spectator]);
@@ -175,19 +178,21 @@ export function LetterQuiz({
       >
         🔊 Posłuchaj
       </button>
-      {spectator && (
-        <div className="readhint" style={{ fontStyle: 'normal' }}>
-          {played ? '🔊 ' : ''}
-          <b>{q!.target.w}</b> · ✓ {q!.target.c}
+      {/* the picture loads together with the question and only becomes visible after the answer: no late pop-in.
+          The word is written nowhere before the answer, for the teacher too (Yura, 24.12.2026). */}
+      {pics && (
+        <div className={`qanim${word ? ' on' : ''}`} key={`${i}-${q!.target.c}`}>
+          <Anim base={base} slug={q!.target.ma ?? q!.target.a} eager />
         </div>
       )}
-      <div className={`qanim${word ? ' on' : ''}`}>{word && <Anim base={base} slug={word.ma ?? word.a} eager />}</div>
-      {word && !spectator && (
-        <div className="readhint" style={{ fontStyle: 'normal' }}>
-          <b>{word.w}</b>
-          {word.t ? ` — ${word.t}` : ''}
-        </div>
-      )}
+      <div className="qword">
+        {word ? (
+          <>
+            <b>{word.w}</b>
+            {word.t ? ` — ${word.t}` : ''}
+          </>
+        ) : null}
+      </div>
       <div className="qopts">
         {q!.opts.map((o) => {
           const state = !picked ? 'pending' : o.c === q!.target.c ? 'correct' : o.c === picked ? 'wrong' : 'pending';

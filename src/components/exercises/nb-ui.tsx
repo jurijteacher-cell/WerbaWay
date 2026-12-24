@@ -213,7 +213,19 @@ export function Key({ children = 'Enter' }: { children?: ReactNode }) {
 }
 
 /* ── «how it works» line under a level heading ────────────────────────────── */
-export type TipKind = 'type' | 'type-long' | 'pick' | 'true-false' | 'match' | 'build' | 'write' | 'order' | 'fix' | 'edit';
+export type TipKind = 'type' | 'type-long' | 'pick' | 'true-false' | 'match' | 'build' | 'write' | 'order' | 'fix' | 'edit' | 'complete' | 'complete-commas';
+
+/** «✅ Prawda / ❌ Fałsz», the same mark in lessons and exams (Yura, 24.12.2026) */
+export function TfLabel({ v }: { v: string }) {
+  const yes = /^(prawda|tak|p|true)$/i.test(v.trim());
+  const no = /^(fałsz|nie|f|false)$/i.test(v.trim());
+  return (
+    <>
+      {yes || no ? <span aria-hidden>{yes ? '✅' : '❌'} </span> : null}
+      {v}
+    </>
+  );
+}
 
 export function TaskTip({ kind }: { kind: TipKind }) {
   const kb = (() => {
@@ -239,7 +251,7 @@ export function TaskTip({ kind }: { kind: TipKind }) {
       case 'edit':
         return (
           <>
-            Kliknij słowo i zmień je. Plus + dodaje słowo, krzyżyk × usuwa, strzałka ↩ przywraca. Gotowe? Naciśnij <Key />.
+            Kliknij słowo i zmień je. Nowe słowo przeciągnij do zdania albo kliknij plus +. Krzyżyk × usuwa, strzałka ↩ przywraca. Gotowe? Naciśnij <Key />.
           </>
         );
       case 'pick':
@@ -248,12 +260,24 @@ export function TaskTip({ kind }: { kind: TipKind }) {
         return <>Wybierz „Prawda” albo „Fałsz”. Sprawdzamy od razu.</>;
       case 'match':
         return <>Kliknij element po lewej, potem jego parę po prawej.</>;
+      case 'complete':
+        return (
+          <>
+            Dokończ zdanie: wpisz w luki to, czego brakuje, i naciśnij <Key />. W jednej luce może być kilka słów.
+          </>
+        );
+      case 'complete-commas':
+        return (
+          <>
+            Dokończ zdanie: wpisz w lukę słowo razem z przecinkiem, jeśli jest potrzebny, i naciśnij <Key />.
+          </>
+        );
       case 'build':
-        return <>Klikaj słowa po kolei. Pomyłka? Kliknij słowo w linijce, a wróci na dół.</>;
+        return <>Klikaj słowa po kolei albo przeciągaj je. Gotowe zdanie też możesz poprawić: złap słowo i przesuń.</>;
       case 'write':
         return <>Napisz odpowiedź i wyślij ją nauczycielowi.</>;
       case 'order':
-        return <>Klikaj zdania po kolei: co było najpierw, co potem. Dobre zdanie od razu zielenieje i staje na swoim miejscu, złe mruga na czerwono i zostaje na dole.</>;
+        return <>Kliknij zdanie, które było pierwsze, potem następne: numer sam wskoczy. Możesz też przeciągnąć numer na zdanie.</>;
     }
   })();
   const touch =
@@ -263,10 +287,14 @@ export function TaskTip({ kind }: { kind: TipKind }) {
         ? 'Napisz zdanie i dotknij „Sprawdź”.'
         : kind === 'fix'
           ? 'Dotknij błędnego słowa, popraw je i dotknij „Sprawdź”. Brakuje słowa? Dodaj je plusem +.'
+          : kind === 'complete'
+            ? 'Dokończ zdanie: wpisz w luki to, czego brakuje. W jednej luce może być kilka słów.'
+          : kind === 'complete-commas'
+            ? 'Dokończ zdanie: wpisz w lukę słowo razem z przecinkiem, jeśli jest potrzebny.'
           : kind === 'edit'
-            ? 'Dotknij słowa i zmień je. Plus + dodaje słowo, krzyżyk × usuwa, strzałka ↩ przywraca. Gotowe? Dotknij „Sprawdź”.'
+            ? 'Dotknij słowa i zmień je. Nowe słowo dodaje plus +, krzyżyk × usuwa, strzałka ↩ przywraca. Gotowe? Dotknij „Sprawdź”.'
           : null;
-  const Icon = kind === 'type' || kind === 'type-long' || kind === 'write' ? CornerDownLeft : MousePointerClick;
+  const Icon = kind === 'type' || kind.startsWith('complete') || kind === 'type-long' || kind === 'write' ? CornerDownLeft : MousePointerClick;
   return (
     <p className="nb-tip">
       <Icon aria-hidden />

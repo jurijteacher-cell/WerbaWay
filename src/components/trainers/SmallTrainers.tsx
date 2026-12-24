@@ -12,7 +12,7 @@ import { LetterQuiz, type QuizLetter } from './LetterQuiz';
 
 /* ── Usłysz i wybierz ───────────────────────────────────────────────────── */
 
-export type SluchajData = TrainerBase & { questions?: number; pool_groups?: string[]; letters: QuizLetter[] };
+export type SluchajData = TrainerBase & { questions?: number; pool_groups?: string[]; letters: QuizLetter[]; pics?: boolean };
 
 export function SluchajWybierz({ data }: { data: SluchajData }) {
   const pool = useMemo(
@@ -21,7 +21,7 @@ export function SluchajWybierz({ data }: { data: SluchajData }) {
   );
   return (
     <TrainerShell data={data}>
-      <LetterQuiz base={data.asset_base} audioBase={data.audio_base} pool={pool} all={data.letters} n={data.questions ?? 12} blockId="sluchaj-wybierz" />
+      <LetterQuiz base={data.asset_base} audioBase={data.audio_base} pool={pool} all={data.letters} n={data.questions ?? 12} blockId="sluchaj-wybierz" pics={data.pics !== false} />
     </TrainerShell>
   );
 }

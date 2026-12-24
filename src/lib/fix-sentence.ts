@@ -32,6 +32,7 @@ export function editInstruction(s: string): string {
     .replace(/(^|[.!?)]\s+)(?:Napisz|Zapisz) (?:całe|nowe|pełne) zdanie\.\s*/gu, '$1')
     .replace(/(^|[.!?)]\s+)Напиши (?:все|ціле|повне|всё|целое|полное) (?:речення|предложение)\.\s*/gu, '$1')
     .replace(/\s+[йі]\s+напиши (?:все|ціле) речення/gu, '')
+    .replace(/(^|[.!?)]\s+)Napisz całe zdanie i pamiętaj/gu, '$1Pamiętaj')
     .trim();
   return out || s;
 }
@@ -177,4 +178,93 @@ export function changedWords(from: string, text: string): { word: string; change
     else j++;
   }
   return words.map((word, j) => ({ word, changed: !keep.has(j) }));
+}
+
+/* ── «Dokończ zdanie»: the answer as a line with gaps ─────────────────────────────────────────── */
+
+export type GapPart = { text: string } | { gap: string; answer: string };
+
+/**
+ * The sentence to write, with the words the student already sees in the task printed and only the new
+ * or changed ones left as gaps (Yura, 24.12.2026: not an empty line below the task).
+ * null — nothing to print (a translation, a single word): the student types the whole line.
+ * `commas` — the block trains commas: a comma next to a gap belongs to the gap.
+ */
+export function completeSentence(prompt: string, expected: string, commas = false): GapPart[] | null {
+  const words = expected.trim().split(/\s+/).filter(Boolean);
+  if (words.length < 2) return null;
+  const { sentence, note } = splitNote(prompt, expected);
+  const pool = new Map<string, number>();
+  for (const x of sentence.split(/\s+/)) {
+    const w = bare(x);
+    if (w) pool.set(w, (pool.get(w) ?? 0) + 1);
+  }
+  // «→ Adam i Ola…», «(Już jestem …)»: the beginning is given
+  let start = 0;
+  for (const m of `${sentence} ${note ?? ''}`.matchAll(/([^→(.!?…]+?)\s*(?:…|\.\.\.)/gu)) {
+    const given = bare(m[1]).split(' ').filter(Boolean);
+    if (given.length && given.every((w, i) => bare(words[i] ?? '') === w)) start = Math.max(start, given.length);
+  }
+  const shown = words.map((w, i) => {
+    const b = bare(w);
+    const left = pool.get(b) ?? 0;
+    if (left > 0) pool.set(b, left - 1);
+    return i < start || left > 0 || !b;
+  });
+  // one tiny word between two gaps would only cut the answer in pieces
+  words.forEach((w, i) => {
+    if (i >= start && shown[i] && shown[i - 1] === false && shown[i + 1] === false && bare(w).length <= 2) shown[i] = false;
+  });
+  if (shown.every(Boolean)) {
+    const c = words.findIndex((w) => /,$/.test(w));
+    if (c < 0 || c === words.length - 1) return null;
+    for (let i = c + 1; i < words.length; i++) shown[i] = false;
+  }
+  if (!words.some((w, i) => shown[i] && bare(w).length > 1)) return null;
+  const out: GapPart[] = [];
+  let n = 0;
+  for (let i = 0; i < words.length; ) {
+    let j = i;
+    while (j < words.length && shown[j] === shown[i]) j++;
+    let run = words.slice(i, j).join(' ');
+    if (shown[i]) {
+      if (commas && j < words.length) run = run.replace(/,$/, '');
+      out.push({ text: run });
+    } else {
+      const open = /^[„"(]+/.exec(run)?.[0] ?? '';
+      const tail = (commas ? /[.!?…”")]+$/ : /[.,!?…:;”")]+$/).exec(run)?.[0] ?? '';
+      if (open) out.push({ text: open });
+      out.push({ gap: `g${n++}`, answer: run.slice(open.length, run.length - tail.length) });
+      if (tail) out.push({ text: tail });
+    }
+    i = j;
+  }
+  return out;
+}
+
+export function joinGaps(parts: GapPart[], values: FixEdits): string {
+  let out = '';
+  for (const p of parts) {
+    const t = 'text' in p ? p.text : (values[p.gap] ?? '').trim();
+    if (!t) continue;
+    out += out && !/^[.,!?…:;”)]/.test(t) && !/[„(]$/.test(out) ? ` ${t}` : t;
+  }
+  return out;
+}
+
+/** The block says «pamiętaj o przecinku» → commas are part of the answer. */
+export const trainsCommas = (l: { instruction?: string; name?: string }) => /przecin/i.test(`${l.instruction ?? ''} ${l.name ?? ''}`);
+
+/** Same words, but the commas are missing or wrong. */
+export const onlyPunctuationDiffers = (given: string, answers: string[]) =>
+  answers.some((a) => bare(a) === bare(given) && normalizeAnswer(a) !== normalizeAnswer(given));
+
+/** «(nowy)»: the word from the brackets that has to go into the sentence, if the task is of that kind. */
+export function wordToInsert(note: string | undefined, sentence: string, expected: string): string | null {
+  const w = bare(note ?? '', true);
+  if (!w || w.split(' ').length > 3 || /…|\.\.\./.test(note ?? '')) return null;
+  const old = bare(sentence).split(' ');
+  const added = bare(expected).split(' ').filter((x) => !old.includes(x));
+  const used = w.toLowerCase().split(' ').every((x) => added.some((y) => sameWord(x, y)));
+  return used && added.length >= w.split(' ').length && bare(expected).split(' ').length > old.length ? w : null;
 }

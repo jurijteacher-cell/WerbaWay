@@ -90,6 +90,12 @@ Trenażer: alfabet polski
 
 </div></aside>
 
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Ciekawostka.</b> Ще в першій половині XX століття <b>ł</b> у багатьох регіонах вимовляли як українське «л». Тепер це звук, як англійське <b>w</b>: <i>Łódź</i> звучить «Вучь», а <i>Wrocław</i> — «Вроцваф».
+
+</div></aside>
+
 ---
 
 ## 👂 2. Usłysz i wybierz
@@ -160,23 +166,7 @@ Czytanie: krótkie teksty
 
 ---
 
-## 🗺️ 7. Mapa Polski
-
-<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
-
-<b>Ciekawostka.</b> Ще в першій половині XX століття <b>ł</b> у багатьох регіонах вимовляли як українське «л». Тепер це звук, як англійське <b>w</b>: <i>Łódź</i> звучить «Вучь», а <i>Wrocław</i> — «Вроцваф».
-
-</div></aside>
-
-Сідай у потяг Intercity: натисни місто — потяг поїде через станції дорогою. На візитівці міста кожне слово можна натиснути. Шукай на карті гори, озера, річки й сусідів Польщі.
-
-<embed source="https://werba-way.vercel.app/embed/pl-a0-01-alfabet/mapa-pl">
-Mapa Polski — Intercity
-</embed>
-
----
-
-## 🏁 8. Wyzwanie
+## 🏁 7. Wyzwanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
@@ -196,7 +186,7 @@ Wyzwanie: czytaj na głos
 
 ---
 
-## 🏠 9. Praca domowa
+## 🏠 8. Praca domowa
 
 5–7 хвилин на день. Три блоки — лише натискаєш, нічого не друкуєш.
 

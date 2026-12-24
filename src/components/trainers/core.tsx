@@ -1,7 +1,7 @@
 'use client';
 
 /**
- * Спільне для тренажерів A0 (alfabet, sluchaj-wybierz, czytaj-glosno, liczby, dialogi, czytanie, mapa-pl):
+ * Спільне для тренажерів A0 (alfabet, sluchaj-wybierz, czytaj-glosno, liczby, dialogi, czytanie):
  * озвучка з файлів уроку, анімації Lottie (Noto Animated Emoji), конфеті, шапка вправи.
  * Файли лежать у public{asset_base}/audio/{slug}.mp3 і public{asset_base}/anim/{slug}.json —
  * один слаг на обидва (LESSON_PROTOCOL_A0-A1 §5.3).

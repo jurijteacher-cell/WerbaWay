@@ -6,6 +6,8 @@ import { AudioCassette } from './AudioCassette';
 
 type DialogueLine = {
   speaker?: string;
+  /** older lessons call the speaker «role» */
+  role?: string;
   line?: string;
   text?: string;
 };
@@ -17,7 +19,7 @@ type Item = {
   back_scenario: string;
   back_checklist: string[];
   audio_url?: string;
-  model_dialogue?: DialogueLine[];
+  model_dialogue?: (DialogueLine | string)[];
 };
 
 type Props = {
@@ -31,18 +33,27 @@ type Props = {
 
 const COLORS = ['c-y', 'c-m', 'c-s', 'c-c'] as const;
 
-function DialogueScript({ lines }: { lines: DialogueLine[] }) {
+/** Lessons store a line as {speaker, line}, {role, text} or «Klient: …» → always who + what. */
+function toTurn(l: DialogueLine | string): { who: string; text: string } {
+  const text = (typeof l === 'string' ? l : (l.line ?? l.text ?? '')).trim();
+  const who = typeof l === 'string' ? '' : (l.speaker ?? l.role ?? '').trim();
+  if (who) return { who: who.replace(/:$/, ''), text };
+  const m = /^([A-ZĄĆĘŁŃÓŚŹŻ][\p{L}. ]{0,28}):\s+([\s\S]+)$/u.exec(text);
+  return m ? { who: m[1], text: m[2] } : { who: '', text };
+}
+
+function DialogueScript({ lines }: { lines: (DialogueLine | string)[] }) {
+  const turns = lines.map(toTurn);
+  const people = [...new Set(turns.map((t) => t.who))];
   return (
     <div className="nb-dialogue" data-role="model-dialogue">
-      {lines.map((turn, i) => {
-        const text = turn.line ?? turn.text ?? '';
-        return (
-          <p key={i}>
-            {turn.speaker ? <strong>{turn.speaker}</strong> : null}
-            {text}
-          </p>
-        );
-      })}
+      {turns.map((t, i) => (
+        <div key={i} className={`nb-turn${people.indexOf(t.who) % 2 ? ' b' : ' a'}`}>
+          {/* the name stays when the speaker changes; two lines in a row share one name */}
+          {t.who && turns[i - 1]?.who !== t.who ? <strong>{t.who}</strong> : null}
+          <span>{t.text}</span>
+        </div>
+      ))}
     </div>
   );
 }

@@ -143,6 +143,12 @@ export function AlfabetTrainer({ data }: { data: AlfabetData }) {
         )}
       </div>
 
+      {/* under a check the cards are hidden: the answer must not be readable on them (Yura, 24.12.2026) */}
+      {filter !== 'all' && checking === filter ? (
+        <button type="button" className="ww-btn ww-btn-ghost ww-btn-sm" onClick={() => setChecking(null)}>
+          ← Wróć do kart
+        </button>
+      ) : (
       <div className="grid">
         {list.map((l) => (
           <button
@@ -163,6 +169,7 @@ export function AlfabetTrainer({ data }: { data: AlfabetData }) {
           </button>
         ))}
       </div>
+      )}
 
       {filter !== 'all' && (
         <div className="check">
@@ -181,7 +188,7 @@ export function AlfabetTrainer({ data }: { data: AlfabetData }) {
             </>
           ) : (
             <div className="row" style={{ justifyContent: 'center' }}>
-              <button type="button" className={`ww-btn${groupDone ? ' ww-btn-primary' : ''}`} onClick={() => setChecking(filter)}>
+              <button type="button" className={`ww-btn${groupDone ? ' ww-btn-primary' : ''}`} onClick={() => { setCur(null); setChecking(filter); }}>
                 ✅ Sprawdź się: {Math.min(5, Math.max(3, list.length))} pytań
               </button>
             </div>
