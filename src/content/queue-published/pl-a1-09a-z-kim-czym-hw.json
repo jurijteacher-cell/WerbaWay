@@ -2,9 +2,9 @@
   "lesson_id": "pl-a1-09a-z-kim-czym",
   "exercise_type": "fill-in-blank",
   "title": "Praca domowa: z kim i czym?",
-  "instruction": "Pięć krótkich ćwiczeń.",
-  "instruction_uk": "П'ять коротких вправ, 5–7 хвилин на день.",
-  "estimated_minutes": 12,
+  "instruction": "Sześć krótkich ćwiczeń.",
+  "instruction_uk": "Шість коротких вправ, 5–7 хвилин на день.",
+  "estimated_minutes": 15,
   "blocks": [
     {
       "block_id": "h1",
@@ -195,8 +195,8 @@
           "grammar_point": "narzednik-zawod-z",
           "explanation": "-a → -ą",
           "options": [
-            "babcia",
             "babciem",
+            "babcia",
             "babcią"
           ]
         },
@@ -206,8 +206,8 @@
           "grammar_point": "narzednik-zawod-z",
           "explanation": "t → -em",
           "options": [
-            "kot",
             "kotą",
+            "kot",
             "kotem"
           ]
         }
@@ -293,6 +293,52 @@
           "explanation": "ze mną"
         }
       ]
+    },
+    {
+      "block_id": "h6",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "6. Z moim, z miłą: wpisz formę",
+      "instruction": "Wpisz słowo z podpowiedzi.",
+      "instruction_uk": "Впиши слово з підказки в правильній формі.",
+      "items": [
+        {
+          "id": "h6-1",
+          "answer": "moją",
+          "grammar_point": "narzednik-pelny",
+          "explanation": "ona: moja → moją",
+          "hint": "moja"
+        },
+        {
+          "id": "h6-2",
+          "answer": "świeżą",
+          "grammar_point": "narzednik-pelny",
+          "explanation": "ona: świeża → świeżą",
+          "hint": "świeża"
+        },
+        {
+          "id": "h6-3",
+          "answer": "starym",
+          "grammar_point": "narzednik-pelny",
+          "explanation": "on: stary → starym",
+          "hint": "stary"
+        },
+        {
+          "id": "h6-4",
+          "answer": "miłym",
+          "grammar_point": "narzednik-pelny",
+          "explanation": "kolega = on: miły → miłym",
+          "hint": "miły"
+        },
+        {
+          "id": "h6-5",
+          "answer": "twoim",
+          "grammar_point": "narzednik-pelny",
+          "explanation": "on: twój → twoim",
+          "hint": "twój"
+        }
+      ],
+      "text": "Cześć! Jestem w kawiarni z {h6-1} siostrą. Moja herbata jest z {h6-2} cytryną. Potem jadę {h6-3} tramwajem do domu. Wieczorem oglądam film z {h6-4} kolegą. Czy grasz w sobotę w piłkę z {h6-5} bratem?"
     }
   ]
 }

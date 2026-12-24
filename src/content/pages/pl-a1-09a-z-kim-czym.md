@@ -138,8 +138,48 @@ Tekst 2. Prawda czy fałsz
 8–9. Popraw błąd · SMS-y
 </embed>
 
+### Porcja 3. Z moim bratem, z miłą siostrą
+
+Тепер додаємо прикметник: <b>який? яка?</b> → <b>z jakim? z jaką?</b> <b>Звідки дивитися:</b> спершу на іменник (він, вона чи воно), потім на кінець прикметника.
+
+<div class="lp-conj lp-conj-2">
+<div class="lp-conj-card"><div class="lp-conj-label">1️⃣ Він, прикметник на -y → додаємо -m</div><div class="lp-conj-line">now<b>y</b> – now<b>ym</b> tramwajem</div><div class="lp-conj-line">mił<b>y</b> – z mił<b>ym</b> bratem</div><div class="lp-conj-line">duż<b>y</b> – z duż<b>ym</b> psem</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">2️⃣ Він, прикметник на -i → теж додаємо -m</div><div class="lp-conj-line">wysok<b>i</b> – z wysok<b>im</b> sąsiadem</div><div class="lp-conj-line">drog<b>i</b> – drog<b>im</b> samochodem</div><div class="lp-conj-line">tan<b>i</b> – tan<b>im</b> autobusem</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">3️⃣ Воно → так само, як він</div><div class="lp-conj-line">now<b>e</b> auto – now<b>ym</b> autem</div><div class="lp-conj-line">zimn<b>e</b> mleko – z zimn<b>ym</b> mlekiem</div><div class="lp-conj-line">wysok<b>ie</b> okno – z wysok<b>im</b> oknem</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">4️⃣ Вона → міняємо -a на -ą</div><div class="lp-conj-line">mił<b>a</b> – z mił<b>ą</b> siostrą</div><div class="lp-conj-line">now<b>a</b> – z now<b>ą</b> koleżanką</div><div class="lp-conj-line">wysok<b>a</b> – z wysok<b>ą</b> Kasią</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">5️⃣ Мій, твій</div><div class="lp-conj-line">mój, moje – z mo<b>im</b> bratem</div><div class="lp-conj-line">twój, twoje – z two<b>im</b> psem</div><div class="lp-conj-line">moja – z moj<b>ą</b> mamą</div><div class="lp-conj-line">twoja – z twoj<b>ą</b> siostrą</div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">6️⃣ Його, її → без змін</div><div class="lp-conj-line"><b>jego</b> brat – z <b>jego</b> bratem</div><div class="lp-conj-line"><b>jej</b> mama – z <b>jej</b> mamą</div></div>
+</div>
+
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Легко запам'ятати.</b> Вона: два слова, два однакові закінчення: <i>z mił<b>ą</b> siostr<b>ą</b></i>. Він і воно: обидва слова закінчуються на <b>m</b>: <i>z mił<b>ym</b> brat<b>em</b></i>.
+
+</div></aside>
+
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
+
+<b>Пастка:</b> ✗ <i>z miłą kolegą</i> → ✓ <i>z mił<b>ym</b> kolegą</i>. <br><b>Dlaczego:</b> <i>kolega</i> і <i>tata</i> мають на кінці <b>-a</b>, але це він. Тому <i>z mo<b>im</b> tatą, z now<b>ym</b> kolegą</i>.
+
+</div></aside>
+
+### 📌 Ściąga: przymiotnik
+
+<div class="lp-conj lp-conj-2">
+<div class="lp-conj-card"><div class="lp-conj-label">Він, воно</div><div class="lp-conj-line">-y → <b>-ym</b>: nowym</div><div class="lp-conj-line">-i → <b>-im</b>: wysokim</div><div class="lp-conj-line">mój → <b>moim</b></div></div>
+<div class="lp-conj-card"><div class="lp-conj-label">Вона</div><div class="lp-conj-line">-a → <b>-ą</b>: nową</div><div class="lp-conj-line">moja → <b>moją</b></div></div>
+</div>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a1-09a-z-kim-czym/grammar?blocks=g10,g11">
+10–11. Jaka końcówka? · Z jakim? Z jaką?
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a1-09a-z-kim-czym/grammar?blocks=g12,g13">
+12–13. Z moim, z twoją · Powiedz więcej
+</embed>
+
 <embed source="https://werba-way.vercel.app/embed/pl-a1-09a-z-kim-czym/grammar?blocks=gz">
-Powtórka: z kim, z czym, czym
+Powtórka: z kim, z czym, czym, z jakim
 </embed>
 
 ---
@@ -231,6 +271,19 @@ Słownictwo — fiszki
 - <b>Z serem i z pomidorem.</b> (з сиром і помідором)
 - <b>Z szynką.</b> (з шинкою)
 
+### ➕ Powiedz więcej
+
+Скажи коротке речення, потім додай одне або два слова з підказки.
+
+| Krótko | Więcej | Pomysły |
+| --- | --- | --- |
+| Rozmawiam z mamą. | Rozmawiam z … mamą. | moja · miła |
+| Jadę tramwajem. | Jadę … tramwajem. | nowy · stary |
+| Moja kawa jest z mlekiem. | Moja kawa jest z … mlekiem. | zimne · ciepłe |
+| Pracuję z kolegą. | Pracuję z … kolegą. | miły · wysoki |
+| Marek jest w parku z psem. | Marek jest w parku z … psem. | jego · duży |
+| Oglądam film z siostrą. | Oglądam film z … siostrą. | moja · mała |
+
 ### 🔁 Jak często?
 
 Викладач питає: <b>Jak często…?</b> Почни відповідь зі слова: <b>zawsze</b> (завжди) · <b>codziennie</b> (щодня) · <b>często</b> (часто) · <b>czasem</b> (іноді) · <b>rzadko</b> (рідко) · <b>nigdy nie</b> (ніколи не).
@@ -267,7 +320,7 @@ Gry: z kim i czym?
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
-14 рядків з уроку. Читай кожен уголос і тисни «Umiem». Годинник рахує час, рекорд зберігається.
+16 рядків з уроку. Читай кожен уголос і тисни «Umiem». Годинник рахує час, рекорд зберігається.
 
 <b>Na koniec:</b> слово дня було <b>razem</b>. Скажи чотири речення про себе: <b>Mieszkam z</b> … · <b>Często rozmawiam z</b> … · <b>Jadę</b> … · <b>Moja kawa jest z</b> …
 
@@ -289,7 +342,7 @@ Praca domowa
 
 ### Nagranie
 
-Запиши 30 секунд про свій тиждень і надішли викладачеві. Мінімум чотири речення: <i>z kim</i> і <i>czym</i>.
+Запиши 30 секунд про свій тиждень і надішли викладачеві. Мінімум чотири речення: <i>z kim</i> і <i>czym</i>. Додай два прикметники: <i>z moją mamą, nowym tramwajem</i>.
 
 ### Pisanie
 

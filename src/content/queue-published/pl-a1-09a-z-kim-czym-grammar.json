@@ -4,7 +4,7 @@
   "title": "Z kim? Czym? Ćwiczenia",
   "instruction": "Wybierz odpowiedź i sprawdź.",
   "instruction_uk": "Вибери відповідь і перевір себе.",
-  "estimated_minutes": 30,
+  "estimated_minutes": 38,
   "blocks": [
     {
       "block_id": "t1",
@@ -136,8 +136,8 @@
           "answer": "em",
           "options": [
             "em",
-            "ą",
-            "iem"
+            "iem",
+            "ą"
           ],
           "grammar_point": "narzednik-zawod-z",
           "explanation": "brat: t → -em"
@@ -171,8 +171,8 @@
           "text": "kawa → -___",
           "answer": "ą",
           "options": [
-            "em",
             "iem",
+            "em",
             "ą"
           ],
           "grammar_point": "narzednik-zawod-z",
@@ -183,8 +183,8 @@
           "text": "pociąg → -___",
           "answer": "iem",
           "options": [
-            "ą",
             "em",
+            "ą",
             "iem"
           ],
           "grammar_point": "narzednik-zawod-z",
@@ -195,9 +195,9 @@
           "text": "siostra → -___",
           "answer": "ą",
           "options": [
-            "iem",
+            "em",
             "ą",
-            "em"
+            "iem"
           ],
           "grammar_point": "narzednik-zawod-z",
           "explanation": "siostra: -a → -ą"
@@ -208,8 +208,8 @@
           "answer": "iem",
           "options": [
             "iem",
-            "ą",
-            "em"
+            "em",
+            "ą"
           ],
           "grammar_point": "narzednik-zawod-z",
           "explanation": "mlek|o: k → -iem"
@@ -219,8 +219,8 @@
           "text": "ser → -___",
           "answer": "em",
           "options": [
-            "ą",
             "iem",
+            "ą",
             "em"
           ],
           "grammar_point": "narzednik-zawod-z",
@@ -231,9 +231,9 @@
           "text": "kolega → -___",
           "answer": "ą",
           "options": [
-            "em",
+            "iem",
             "ą",
-            "iem"
+            "em"
           ],
           "grammar_point": "narzednik-zawod-z",
           "explanation": "kolega: -a → -ą, on też!"
@@ -244,8 +244,8 @@
           "answer": "em",
           "options": [
             "em",
-            "ą",
-            "iem"
+            "iem",
+            "ą"
           ],
           "grammar_point": "narzednik-zawod-z",
           "explanation": "aut|o: t → -em"
@@ -277,8 +277,8 @@
           "text": "Mieszkam z ___. (brat)",
           "answer": "bratem",
           "options": [
-            "brat",
             "bratą",
+            "brat",
             "bratem"
           ],
           "grammar_point": "narzednik-zawod-z",
@@ -314,8 +314,8 @@
           "answer": "serem",
           "options": [
             "serem",
-            "seriem",
-            "serą"
+            "serą",
+            "seriem"
           ],
           "grammar_point": "narzednik-zawod-z",
           "explanation": "r → -em"
@@ -349,9 +349,9 @@
           "text": "Pracuję z ___. (kolega)",
           "answer": "kolegą",
           "options": [
-            "kolega",
+            "kolegiem",
             "kolegą",
-            "kolegiem"
+            "kolega"
           ],
           "grammar_point": "narzednik-zawod-z",
           "explanation": "kolega ma na końcu -a → -ą"
@@ -371,8 +371,8 @@
           "text": "kawa z ___ (czekolada)",
           "answer": "czekoladą",
           "options": [
-            "czekolada",
             "czekoladem",
+            "czekolada",
             "czekoladą"
           ],
           "grammar_point": "narzednik-zawod-z",
@@ -395,8 +395,8 @@
           "text": "Jestem w kinie z ___. (sąsiad)",
           "answer": "sąsiadem",
           "options": [
-            "sąsiadiem",
             "sąsiadą",
+            "sąsiadiem",
             "sąsiadem"
           ],
           "grammar_point": "narzednik-zawod-z",
@@ -408,8 +408,8 @@
           "answer": "jabłkiem",
           "options": [
             "jabłkiem",
-            "jabłką",
-            "jabłkem"
+            "jabłkem",
+            "jabłką"
           ],
           "grammar_point": "narzednik-zawod-z",
           "explanation": "jabłk|o: k → -iem"
@@ -431,9 +431,9 @@
           "text": "Piszę ___. (długopis)",
           "answer": "długopisem",
           "options": [
-            "długopisiem",
+            "długopisą",
             "długopisem",
-            "długopisą"
+            "długopisiem"
           ],
           "grammar_point": "narzednik-zawod-z",
           "explanation": "s → -em"
@@ -456,8 +456,8 @@
           "answer": "dentystą",
           "options": [
             "dentystą",
-            "dentysta",
-            "dentystem"
+            "dentystem",
+            "dentysta"
           ],
           "grammar_point": "narzednik-zawod-z",
           "explanation": "on, ale -a → -ą"
@@ -478,8 +478,8 @@
           "answer": "psem",
           "options": [
             "psem",
-            "pisem",
-            "piesem"
+            "piesem",
+            "pisem"
           ],
           "grammar_point": "narzednik-zawod-z",
           "explanation": "pies → psem"
@@ -657,9 +657,9 @@
           "text": "— ___ jedziesz? — Tramwajem.",
           "answer": "Czym",
           "options": [
-            "Kim",
+            "Z kim",
             "Czym",
-            "Z kim"
+            "Kim"
           ],
           "grammar_point": "narzednik-zawod-z",
           "explanation": "tramwajem → czym?"
@@ -670,8 +670,8 @@
           "answer": "Z kim",
           "options": [
             "Z kim",
-            "Kim",
-            "Czym"
+            "Czym",
+            "Kim"
           ],
           "grammar_point": "narzednik-zawod-z",
           "explanation": "z siostrą → z kim?"
@@ -681,8 +681,8 @@
           "text": "— ___ jesteś z zawodu? — Nauczycielem.",
           "answer": "Kim",
           "options": [
-            "Z kim",
             "Czym",
+            "Z kim",
             "Kim"
           ],
           "grammar_point": "narzednik-zawod-z",
@@ -694,8 +694,8 @@
           "answer": "Z czym",
           "options": [
             "Z czym",
-            "Z kim",
-            "Czym"
+            "Czym",
+            "Z kim"
           ],
           "grammar_point": "narzednik-zawod-z",
           "explanation": "z serem → z czym?"
@@ -705,8 +705,8 @@
           "text": "— ___ grasz w tenisa? — Z Kasią.",
           "answer": "Z kim",
           "options": [
-            "Kim",
             "Z czym",
+            "Kim",
             "Z kim"
           ],
           "grammar_point": "narzednik-zawod-z",
@@ -739,9 +739,9 @@
           "text": "To mój brat. Mieszkam z ___.",
           "answer": "nim",
           "options": [
-            "on",
+            "nią",
             "nim",
-            "nią"
+            "on"
           ],
           "grammar_point": "narzednik-zawod-z",
           "explanation": "on → z nim"
@@ -775,9 +775,9 @@
           "text": "Gram w tenisa. Grasz ze ___?",
           "answer": "mną",
           "options": [
-            "tobą",
+            "mnie",
             "mną",
-            "mnie"
+            "tobą"
           ],
           "grammar_point": "narzednik-zawod-z",
           "explanation": "ja → ze mną"
@@ -787,8 +787,8 @@
           "text": "Jesteśmy w kawiarni. Marek jest z ___.",
           "answer": "nami",
           "options": [
-            "nim",
             "my",
+            "nim",
             "nami"
           ],
           "grammar_point": "narzednik-zawod-z",
@@ -922,12 +922,436 @@
       ]
     },
     {
-      "block_id": "gz",
+      "block_id": "g10",
       "part": 4,
       "exercise_type": "fill-in-blank",
-      "title": "Powtórka: z kim, z czym, czym",
+      "title": "10. Jaka końcówka przymiotnika?",
+      "instruction": "On czy ona? Popatrz na przymiotnik i wybierz końcówkę.",
+      "instruction_uk": "Він чи вона? Подивись на прикметник і вибери закінчення.",
+      "items": [
+        {
+          "id": "g10-1",
+          "text": "miły brat → z mił___ bratem",
+          "answer": "ym",
+          "options": [
+            "ym",
+            "im",
+            "ą"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "miły: -y → -ym"
+        },
+        {
+          "id": "g10-2",
+          "text": "stary tramwaj → star___ tramwajem",
+          "answer": "ym",
+          "options": [
+            "im",
+            "ą",
+            "ym"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "stary: -y → -ym"
+        },
+        {
+          "id": "g10-3",
+          "text": "nowa koleżanka → z now___ koleżanką",
+          "answer": "ą",
+          "options": [
+            "ą",
+            "ym",
+            "im"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "ona: nowa → nową"
+        },
+        {
+          "id": "g10-4",
+          "text": "mała siostra → z mał___ siostrą",
+          "answer": "ą",
+          "options": [
+            "ym",
+            "im",
+            "ą"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "ona: mała → małą"
+        },
+        {
+          "id": "g10-5",
+          "text": "duże auto → duż___ autem",
+          "answer": "ym",
+          "options": [
+            "ą",
+            "ym",
+            "im"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "ono = jak on: dużym"
+        },
+        {
+          "id": "g10-6",
+          "text": "zimne mleko → z zimn___ mlekiem",
+          "answer": "ym",
+          "options": [
+            "ą",
+            "im",
+            "ym"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "ono = jak on: zimnym"
+        },
+        {
+          "id": "g10-7",
+          "text": "niski sąsiad → z nisk___ sąsiadem",
+          "answer": "im",
+          "options": [
+            "im",
+            "ą",
+            "ym"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "niski: -i → -im"
+        },
+        {
+          "id": "g10-8",
+          "text": "drogi samochód → drog___ samochodem",
+          "answer": "im",
+          "options": [
+            "im",
+            "ą",
+            "ym"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "drogi: -i → -im"
+        },
+        {
+          "id": "g10-9",
+          "text": "wysoka Kasia → z wysok___ Kasią",
+          "answer": "ą",
+          "options": [
+            "ym",
+            "ą",
+            "im"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "ona: wysoka → wysoką"
+        },
+        {
+          "id": "g10-10",
+          "text": "miły kolega → z mił___ kolegą",
+          "answer": "ym",
+          "options": [
+            "im",
+            "ym",
+            "ą"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "kolega = on → miłym"
+        }
+      ]
+    },
+    {
+      "block_id": "g11",
+      "part": 4,
+      "exercise_type": "fill-in-blank",
+      "title": "11. Z jakim? Z jaką?",
+      "instruction": "Wybierz formę przymiotnika.",
+      "instruction_uk": "Вибери форму прикметника. Два останні слова нові: правило те саме.",
+      "items": [
+        {
+          "id": "g11-1",
+          "text": "Rozmawiam z ___ sąsiadem. (miły)",
+          "answer": "miłym",
+          "options": [
+            "miły",
+            "miłym",
+            "miłą"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "on: miły → miłym"
+        },
+        {
+          "id": "g11-2",
+          "text": "Jadę ___ autobusem. (stary)",
+          "answer": "starym",
+          "options": [
+            "starą",
+            "starim",
+            "starym"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "on: stary → starym"
+        },
+        {
+          "id": "g11-3",
+          "text": "Jestem w parku z ___ psem. (duży)",
+          "answer": "dużym",
+          "options": [
+            "dużym",
+            "duży",
+            "dużą"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "on: duży → dużym"
+        },
+        {
+          "id": "g11-4",
+          "text": "Gram w tenisa z ___ koleżanką. (nowa)",
+          "answer": "nową",
+          "options": [
+            "nowa",
+            "nowym",
+            "nową"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "ona: nowa → nową"
+        },
+        {
+          "id": "g11-5",
+          "text": "Moja kawa jest z ___ mlekiem. (zimne)",
+          "answer": "zimnym",
+          "options": [
+            "zimnym",
+            "zimną",
+            "zimne"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "ono = jak on: zimnym"
+        },
+        {
+          "id": "g11-6",
+          "text": "Marek jedzie ___ samochodem. (drogi)",
+          "answer": "drogim",
+          "options": [
+            "drogą",
+            "drogym",
+            "drogim"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "drogi: -i → -im"
+        },
+        {
+          "id": "g11-7",
+          "text": "Oglądam film z ___ siostrą. (mała)",
+          "answer": "małą",
+          "options": [
+            "małą",
+            "mała",
+            "małym"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "ona: mała → małą"
+        },
+        {
+          "id": "g11-8",
+          "text": "Pracuję z ___ kolegą. (wysoki)",
+          "answer": "wysokim",
+          "options": [
+            "wysokym",
+            "wysoką",
+            "wysokim"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "kolega = on: wysoki → wysokim"
+        },
+        {
+          "id": "g11-9",
+          "text": "Kanapka z ___ serem. (żółty)",
+          "answer": "żółtym",
+          "options": [
+            "żółtim",
+            "żółtym",
+            "żółtą"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "on: żółty → żółtym"
+        },
+        {
+          "id": "g11-10",
+          "text": "Herbata z ___ cytryną. (świeża)",
+          "answer": "świeżą",
+          "options": [
+            "świeżą",
+            "świeża",
+            "świeżym"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "ona: świeża → świeżą"
+        }
+      ]
+    },
+    {
+      "block_id": "g12",
+      "part": 4,
+      "exercise_type": "fill-in-blank",
+      "title": "12. Z moim, z twoją, z jego",
+      "instruction": "Wybierz formę.",
+      "instruction_uk": "Мій, твій, його, її. Вибери форму.",
+      "items": [
+        {
+          "id": "g12-1",
+          "text": "Mieszkam z ___ bratem. (mój)",
+          "answer": "moim",
+          "options": [
+            "mój",
+            "moją",
+            "moim"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "on: mój → moim"
+        },
+        {
+          "id": "g12-2",
+          "text": "Rozmawiam z ___ mamą. (moja)",
+          "answer": "moją",
+          "options": [
+            "moim",
+            "moja",
+            "moją"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "ona: moja → moją"
+        },
+        {
+          "id": "g12-3",
+          "text": "Jadę do pracy ___ autem. (moje)",
+          "answer": "moim",
+          "options": [
+            "moim",
+            "moją",
+            "moje"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "ono = jak on: moim"
+        },
+        {
+          "id": "g12-4",
+          "text": "Czy pracujesz z ___ siostrą? (twoja)",
+          "answer": "twoją",
+          "options": [
+            "twoja",
+            "twoją",
+            "twoim"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "ona: twoja → twoją"
+        },
+        {
+          "id": "g12-5",
+          "text": "Kto rozmawia z ___ szefem? (twój)",
+          "answer": "twoim",
+          "options": [
+            "twój",
+            "twoją",
+            "twoim"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "on: twój → twoim"
+        },
+        {
+          "id": "g12-6",
+          "text": "Oglądam film z ___ tatą. (mój)",
+          "answer": "moim",
+          "options": [
+            "mój",
+            "moim",
+            "moją"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "tata = on → moim"
+        },
+        {
+          "id": "g12-7",
+          "text": "To jest Marek. Gram w piłkę z ___ bratem.",
+          "answer": "jego",
+          "options": [
+            "jego",
+            "nim",
+            "jegom"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "jego: bez zmiany"
+        },
+        {
+          "id": "g12-8",
+          "text": "To jest Kasia. Rozmawiam z ___ mamą.",
+          "answer": "jej",
+          "options": [
+            "jej",
+            "ją",
+            "nią"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "jej: bez zmiany"
+        }
+      ]
+    },
+    {
+      "block_id": "g13",
+      "part": 4,
+      "exercise_type": "sentence-building",
+      "title": "13. Powiedz więcej",
+      "instruction": "Dodaj słowo z nawiasu. Napisz całe zdanie.",
+      "instruction_uk": "Додай слово з дужок у правильній формі й напиши все речення.",
+      "items": [
+        {
+          "id": "g13-1",
+          "prompt": "Jadę tramwajem. (nowy)",
+          "answer": "Jadę nowym tramwajem.",
+          "accept": [],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "nowy → nowym"
+        },
+        {
+          "id": "g13-2",
+          "prompt": "Rozmawiam z mamą. (moja)",
+          "answer": "Rozmawiam z moją mamą.",
+          "accept": [],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "moja → moją"
+        },
+        {
+          "id": "g13-3",
+          "prompt": "Jestem w parku z psem. (duży)",
+          "answer": "Jestem w parku z dużym psem.",
+          "accept": [],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "duży → dużym"
+        },
+        {
+          "id": "g13-4",
+          "prompt": "Wracam samochodem. (drogi)",
+          "answer": "Wracam drogim samochodem.",
+          "accept": [],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "drogi → drogim"
+        },
+        {
+          "id": "g13-5",
+          "prompt": "Pracuję z kolegą. (miły)",
+          "answer": "Pracuję z miłym kolegą.",
+          "accept": [],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "kolega = on → miłym"
+        },
+        {
+          "id": "g13-6",
+          "prompt": "Mieszkam z bratem. (mój, mały)",
+          "answer": "Mieszkam z moim małym bratem.",
+          "accept": [],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "mój → moim, mały → małym"
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "part": 5,
+      "exercise_type": "fill-in-blank",
+      "title": "Powtórka: z kim, z czym, czym, z jakim",
       "instruction": "Wybierz dobrą odpowiedź.",
-      "instruction_uk": "Усе разом: закінчення, «z» чи без «z», готові форми.",
+      "instruction_uk": "Усе разом: закінчення, «z» чи без «z», готові форми, прикметники.",
       "items": [
         {
           "id": "gz-1",
@@ -958,9 +1382,9 @@
           "text": "Często jadę ___. (rower)",
           "answer": "rowerem",
           "options": [
-            "z rowerem",
+            "rowerą",
             "rowerem",
-            "rowerą"
+            "z rowerem"
           ],
           "grammar_point": "narzednik-zawod-z",
           "explanation": "Czym? → rowerem"
@@ -1007,8 +1431,8 @@
           "answer": "Czym",
           "options": [
             "Czym",
-            "Kim",
-            "Z kim"
+            "Z kim",
+            "Kim"
           ],
           "grammar_point": "narzednik-zawod-z",
           "explanation": "samochodem → czym?"
@@ -1018,9 +1442,9 @@
           "text": "Odpoczywam z ___. (pies)",
           "answer": "psem",
           "options": [
-            "piesem",
+            "psą",
             "psem",
-            "psą"
+            "piesem"
           ],
           "grammar_point": "narzednik-zawod-z",
           "explanation": "pies → psem"
@@ -1030,9 +1454,9 @@
           "text": "Herbata z ___ czy z cukrem? (cytryna)",
           "answer": "cytryną",
           "options": [
-            "cytryna",
+            "cytrynem",
             "cytryną",
-            "cytrynem"
+            "cytryna"
           ],
           "grammar_point": "narzednik-zawod-z",
           "explanation": "-a → -ą"
@@ -1050,13 +1474,61 @@
           "explanation": "ja → ze mną"
         },
         {
+          "id": "gz-13",
+          "text": "Mieszkam z ___ siostrą. (moja)",
+          "answer": "moją",
+          "options": [
+            "moim",
+            "moją",
+            "moja"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "ona: moja → moją"
+        },
+        {
+          "id": "gz-14",
+          "text": "Jadę ___ autobusem. (nowy)",
+          "answer": "nowym",
+          "options": [
+            "nową",
+            "nowy",
+            "nowym"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "on: nowy → nowym"
+        },
+        {
+          "id": "gz-15",
+          "text": "Kasia gra w tenisa z ___ kolegą. (wysoki)",
+          "answer": "wysokim",
+          "options": [
+            "wysokym",
+            "wysoką",
+            "wysokim"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "kolega = on: -i → -im"
+        },
+        {
+          "id": "gz-16",
+          "text": "Kawa z ___ mlekiem. (zimne)",
+          "answer": "zimnym",
+          "options": [
+            "zimne",
+            "zimnym",
+            "zimną"
+          ],
+          "grammar_point": "narzednik-pelny",
+          "explanation": "ono = jak on: zimnym"
+        },
+        {
           "id": "gz-11",
           "text": "Pani Ewo, czy ___ Pani kota?",
           "answer": "ma",
           "options": [
+            "mają",
             "masz",
-            "ma",
-            "mają"
+            "ma"
           ],
           "grammar_point": "pan-pani",
           "explanation": "Powtórka: Pani + ma"
@@ -1066,9 +1538,9 @@
           "text": "Mój brat jest ___.",
           "answer": "wysoki",
           "options": [
-            "wysoka",
             "wysokie",
-            "wysoki"
+            "wysoki",
+            "wysoka"
           ],
           "grammar_point": "przymiotnik-mianownik",
           "explanation": "Powtórka: brat → wysoki"

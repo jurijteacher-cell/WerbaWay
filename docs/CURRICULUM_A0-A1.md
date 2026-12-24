@@ -299,11 +299,11 @@ lessons:
     status: done
     title: "Z kim? Czym?"
     story: "Taras w Krakowie na weekend: kawa z Markiem, tramwaj, park, film."
-    new: [narzednik-zawod-z]
-    rec: [pan-pani, przymiotnik-mianownik, koniugacja-am-asz]
+    new: [narzednik-zawod-z, narzednik-pelny]
+    rec: [pan-pani, przymiotnik-mianownik, zaimek-dzierzawczy, koniugacja-am-asz]
     core: [przyjaciel, siostra, rodzina, mleko, cukier, cytryna, kanapka, autobus, tramwaj, pociąg, samochód, rower, razem, rozmawiać]
     chunks: ["Dla mnie kawa z mlekiem.", "Jadę tramwajem.", "ze mną", "z tobą"]
-    note: "24.12.2026 зроблено (`pl-a1-09a-z-kim-czym`), без озвучки: лише однина; z + narzędnik, czym? без z; gotowe formy ze mną, z nim…; половина уроку — розмова (готові відповіді, skojarzenia, jak często, gry) за зразком `pl-start-en-01`. Урок 20 тепер лише повторює jadę tramwajem."
+    note: "24.12.2026 зроблено (`pl-a1-09a-z-kim-czym`), без озвучки: лише однина; z + narzędnik, czym? без z; gotowe formy ze mną, z nim…; половина уроку — розмова (готові відповіді, skojarzenia, jak często, gry) за зразком `pl-start-en-01`. На прохання Юри (24.12) додано порцію 3: прикметник і mój / twój в орудному (nowym, wysokim, miłą, z moim), g10–g13, h6. Урок 20 тепер лише повторює jadę tramwajem."
   - n: 9.2
     cid: "1.5b"
     slug: kogo-co
