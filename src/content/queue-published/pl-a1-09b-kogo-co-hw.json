@@ -1,0 +1,298 @@
+{
+  "lesson_id": "pl-a1-09b-kogo-co",
+  "exercise_type": "fill-in-blank",
+  "title": "Praca domowa: co i kogo?",
+  "instruction": "Pięć krótkich ćwiczeń.",
+  "instruction_uk": "П'ять коротких вправ, 5–7 хвилин на день.",
+  "estimated_minutes": 12,
+  "blocks": [
+    {
+      "block_id": "h1",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "1. Wybierz formę",
+      "instruction": "Popatrz na słowo.",
+      "instruction_uk": "Подивись на слово й вибери форму.",
+      "items": [
+        {
+          "id": "h1-1",
+          "text": "Kupuję ___. (cebula)",
+          "answer": "cebulę",
+          "options": [
+            "cebulę",
+            "cebulą"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "-a → -ę"
+        },
+        {
+          "id": "h1-2",
+          "text": "Mam ___. (córka)",
+          "answer": "córkę",
+          "options": [
+            "córkę",
+            "córka"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "-a → -ę"
+        },
+        {
+          "id": "h1-3",
+          "text": "Mam ___. (syn)",
+          "answer": "syna",
+          "options": [
+            "syn",
+            "syna"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "człowiek, on → + a"
+        },
+        {
+          "id": "h1-4",
+          "text": "Jem ___. (makaron)",
+          "answer": "makaron",
+          "options": [
+            "makarona",
+            "makaron"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "rzecz, on → bez zmiany"
+        },
+        {
+          "id": "h1-5",
+          "text": "Oglądam ___. (mecz)",
+          "answer": "mecz",
+          "options": [
+            "mecz",
+            "mecza"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "rzecz, on → bez zmiany"
+        },
+        {
+          "id": "h1-6",
+          "text": "Znam ___. (dentysta)",
+          "answer": "dentystę",
+          "options": [
+            "dentystę",
+            "dentystą"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "on, ale -a → -ę"
+        }
+      ]
+    },
+    {
+      "block_id": "h2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "2. To jest… czy mam…?",
+      "instruction": "Wybierz formę.",
+      "instruction_uk": "Вибери форму: зі словника чи знахідний.",
+      "items": [
+        {
+          "id": "h2-1",
+          "text": "To jest ___. (pizza)",
+          "answer": "pizza",
+          "options": [
+            "pizza",
+            "pizzę"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "to jest + pizza"
+        },
+        {
+          "id": "h2-2",
+          "text": "Zamawiam ___. (pizza)",
+          "answer": "pizzę",
+          "options": [
+            "pizza",
+            "pizzę"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "zamawiam co? pizzę"
+        },
+        {
+          "id": "h2-3",
+          "text": "Moja ___ jest studentką. (córka)",
+          "answer": "córka",
+          "options": [
+            "córkę",
+            "córka"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "Kto jest? Córka."
+        },
+        {
+          "id": "h2-4",
+          "text": "Kocham ___. (babcia)",
+          "answer": "babcię",
+          "options": [
+            "babcię",
+            "babcia"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "kocham kogo? babcię"
+        },
+        {
+          "id": "h2-5",
+          "text": "Mój ___ jest stary. (kot)",
+          "answer": "kot",
+          "options": [
+            "kot",
+            "kota"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "Kto jest stary? Kot."
+        }
+      ]
+    },
+    {
+      "block_id": "h3",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "3. Sobota",
+      "instruction": "Wybierz słowo.",
+      "instruction_uk": "Вибери слово, яке підходить.",
+      "text": "W sobotę rano piję {h3-1} i jem {h3-2}. Potem czekam na {h3-3} i na {h3-4}. Oni mieszkają w Gdańsku. Wieczorem oglądamy razem {h3-5}.",
+      "items": [
+        {
+          "id": "h3-1",
+          "answer": "wodę",
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "-a → -ę",
+          "options": [
+            "wodą",
+            "wodę",
+            "woda"
+          ]
+        },
+        {
+          "id": "h3-2",
+          "answer": "jajko",
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "ono → bez zmiany",
+          "options": [
+            "jajko",
+            "jajkę",
+            "jajka"
+          ]
+        },
+        {
+          "id": "h3-3",
+          "answer": "ciocię",
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "-a → -ę",
+          "options": [
+            "ciocią",
+            "ciocię",
+            "ciocia"
+          ]
+        },
+        {
+          "id": "h3-4",
+          "answer": "wujka",
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "wujek → wujka",
+          "options": [
+            "wujka",
+            "wujek",
+            "wujkę"
+          ]
+        },
+        {
+          "id": "h3-5",
+          "answer": "serial",
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "rzecz, on → bez zmiany",
+          "options": [
+            "seriala",
+            "serialem",
+            "serial"
+          ]
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "4. Wpisz formę",
+      "instruction": "Wpisz słowo z podpowiedzi.",
+      "instruction_uk": "Впиши слово з підказки в правильній формі.",
+      "text": "Mam na imię Paweł. Mam {h4-1} i {h4-2}. W piątek jemy {h4-3}. Syn je tylko {h4-4} z masłem!",
+      "items": [
+        {
+          "id": "h4-1",
+          "answer": "żonę",
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "-a → -ę",
+          "hint": "żona"
+        },
+        {
+          "id": "h4-2",
+          "answer": "syna",
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "człowiek, on → + a",
+          "hint": "syn"
+        },
+        {
+          "id": "h4-3",
+          "answer": "rybę",
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "-a → -ę",
+          "hint": "ryba"
+        },
+        {
+          "id": "h4-4",
+          "answer": "chleb",
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "rzecz, on → bez zmiany",
+          "hint": "chleb"
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "part": 1,
+      "exercise_type": "sentence-building",
+      "title": "5. Popraw błąd",
+      "instruction": "Napisz całe zdanie poprawnie.",
+      "instruction_uk": "Одна помилка в реченні. Напиши правильно.",
+      "items": [
+        {
+          "id": "h5-1",
+          "prompt": "Lubię czekolada.",
+          "answer": "Lubię czekoladę.",
+          "accept": [],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "-a → -ę"
+        },
+        {
+          "id": "h5-2",
+          "prompt": "Mam kot.",
+          "answer": "Mam kota.",
+          "accept": [],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "zwierzę, on → + a"
+        },
+        {
+          "id": "h5-3",
+          "prompt": "Czekam autobus.",
+          "answer": "Czekam na autobus.",
+          "accept": [],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "czekam na"
+        },
+        {
+          "id": "h5-4",
+          "prompt": "Znam Kasia.",
+          "answer": "Znam Kasię.",
+          "accept": [],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "-a → -ę"
+        }
+      ]
+    }
+  ]
+}

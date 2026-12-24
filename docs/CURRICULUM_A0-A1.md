@@ -304,7 +304,19 @@ lessons:
     core: [przyjaciel, siostra, rodzina, mleko, cukier, cytryna, kanapka, autobus, tramwaj, pociąg, samochód, rower, razem, rozmawiać]
     chunks: ["Dla mnie kawa z mlekiem.", "Jadę tramwajem.", "ze mną", "z tobą"]
     note: "24.12.2026 зроблено (`pl-a1-09a-z-kim-czym`), без озвучки: лише однина; z + narzędnik, czym? без z; gotowe formy ze mną, z nim…; половина уроку — розмова (готові відповіді, skojarzenia, jak często, gry) за зразком `pl-start-en-01`. Урок 20 тепер лише повторює jadę tramwajem."
-  # 9.2 — знахідний (розмовний), 9.3 — орудний + знахідний: робити після того, як Юра затвердить 9.1. Урок 21 після цього — поглиблення знахідного.
+  - n: 9.2
+    cid: "1.5b"
+    slug: kogo-co
+    kind: lesson
+    status: done
+    title: "Co lubisz? Kogo znasz?"
+    story: "Poniedziałek Oleny: kawa, tramwaj, przerwa z Kasią, Marek i Reks w parku."
+    new: [biernik-rzeczownik, biernik-osobowy, jesc-pic]
+    rec: [narzednik-zawod-z, koniugacja-am-asz, pan-pani]
+    core: [zupa, sałatka, jabłko, ryba, sok, przerwa, książka, muzyka, film, pić, jeść, lubić, znać, widzieć]
+    chunks: ["Poproszę zupę.", "Czekam na Kasię.", "Znam go.", "Lubię ją."]
+    note: "24.12.2026 зроблено (`pl-a1-09b-kogo-co`), без озвучки: лише однина; заперечення (nie piję kawy), słucham muzyki й множина навмисно не вводяться."
+  # 9.3 — орудний + знахідний: робити після того, як Юра затвердить 9.2. Урок 21 після цього — поглиблення знахідного.
   - n: 10
     cid: "1.6"
     slug: powtorka-m1

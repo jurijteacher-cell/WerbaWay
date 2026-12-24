@@ -1,0 +1,1159 @@
+{
+  "lesson_id": "pl-a1-09b-kogo-co",
+  "exercise_type": "fill-in-blank",
+  "title": "Co? Kogo? Ćwiczenia",
+  "instruction": "Wybierz odpowiedź i sprawdź.",
+  "instruction_uk": "Вибери відповідь і перевір себе.",
+  "estimated_minutes": 30,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "Tekst 1. Ułóż w kolejności",
+      "instruction": "Klikaj zdania po kolei.",
+      "instruction_uk": "Що було спочатку, а що потім? Натискай речення по черзі.",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Olena pije kawę i je kanapkę.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Olena czeka na tramwaj.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Olena ma spotkanie w pracy.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "Olena i Kasia mają przerwę.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "Olena widzi Marka i jego psa.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "prompt": "Olena czyta książkę w domu.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Tekst 2. Prawda czy fałsz?",
+      "instruction": "Przeczytaj zdanie i wybierz.",
+      "instruction_uk": "Прочитай речення й вибери: prawda чи fałsz.",
+      "items": [
+        {
+          "id": "t2-1",
+          "text": "Rano Olena pije kawę.",
+          "answer": "prawda",
+          "options": [
+            "fałsz",
+            "prawda"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Rano piję kawę."
+        },
+        {
+          "id": "t2-2",
+          "text": "Olena czeka na autobus.",
+          "answer": "fałsz",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Czekam na tramwaj."
+        },
+        {
+          "id": "t2-3",
+          "text": "Kasia je sałatkę i jabłko.",
+          "answer": "fałsz",
+          "options": [
+            "fałsz",
+            "prawda"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Kasia je zupę. Olena je sałatkę i jabłko."
+        },
+        {
+          "id": "t2-4",
+          "text": "Kasia ma brata.",
+          "answer": "prawda",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Kasia też ma brata, Piotra."
+        },
+        {
+          "id": "t2-5",
+          "text": "Marek ma kota.",
+          "answer": "fałsz",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "On ma psa."
+        },
+        {
+          "id": "t2-6",
+          "text": "Wieczorem Olena czyta książkę.",
+          "answer": "prawda",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "grammar_point": "czytanie",
+          "explanation": "Wieczorem czytam książkę."
+        }
+      ]
+    },
+    {
+      "block_id": "v1",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "Piję, jesz, lubi",
+      "instruction": "Wybierz formę czasownika.",
+      "instruction_uk": "Вибери форму дієслова.",
+      "items": [
+        {
+          "id": "v1-1",
+          "text": "Ja ___ kawę. (pić)",
+          "answer": "piję",
+          "options": [
+            "pijesz",
+            "pije",
+            "piję"
+          ],
+          "grammar_point": "jesc-pic",
+          "explanation": "ja piję"
+        },
+        {
+          "id": "v1-2",
+          "text": "Ty ___ herbatę? (pić)",
+          "answer": "pijesz",
+          "options": [
+            "piję",
+            "pije",
+            "pijesz"
+          ],
+          "grammar_point": "jesc-pic",
+          "explanation": "ty pijesz"
+        },
+        {
+          "id": "v1-3",
+          "text": "Ja ___ zupę. (jeść)",
+          "answer": "jem",
+          "options": [
+            "jem",
+            "jesz",
+            "je"
+          ],
+          "grammar_point": "jesc-pic",
+          "explanation": "ja jem"
+        },
+        {
+          "id": "v1-4",
+          "text": "Kasia ___ sałatkę. (jeść)",
+          "answer": "je",
+          "options": [
+            "jem",
+            "je",
+            "jesz"
+          ],
+          "grammar_point": "jesc-pic",
+          "explanation": "ona je"
+        },
+        {
+          "id": "v1-5",
+          "text": "Czy ty ___ muzykę? (lubić)",
+          "answer": "lubisz",
+          "options": [
+            "lubię",
+            "lubi",
+            "lubisz"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "ty lubisz"
+        },
+        {
+          "id": "v1-6",
+          "text": "Olena ___ psa. (widzieć)",
+          "answer": "widzi",
+          "options": [
+            "widzi",
+            "widzisz",
+            "widzę"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "ona widzi"
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "1. Jaka grupa?",
+      "instruction": "Popatrz na słowo. Co robimy z końcówką?",
+      "instruction_uk": "Подивись на слово. Що робимо із закінченням?",
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "kawa → ___",
+          "answer": "-ę",
+          "options": [
+            "-ę",
+            "bez zmiany",
+            "-a"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "kawa: -a → -ę"
+        },
+        {
+          "id": "g1-2",
+          "text": "siostra → ___",
+          "answer": "-ę",
+          "options": [
+            "-ę",
+            "-a",
+            "bez zmiany"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "siostra: -a → -ę"
+        },
+        {
+          "id": "g1-3",
+          "text": "książka → ___",
+          "answer": "-ę",
+          "options": [
+            "-a",
+            "-ę",
+            "bez zmiany"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "książka: -a → -ę"
+        },
+        {
+          "id": "g1-4",
+          "text": "brat → ___",
+          "answer": "-a",
+          "options": [
+            "bez zmiany",
+            "-ę",
+            "-a"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "brat: człowiek, on → + a"
+        },
+        {
+          "id": "g1-5",
+          "text": "kot → ___",
+          "answer": "-a",
+          "options": [
+            "bez zmiany",
+            "-a",
+            "-ę"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "kot: zwierzę, on → + a"
+        },
+        {
+          "id": "g1-6",
+          "text": "sąsiad → ___",
+          "answer": "-a",
+          "options": [
+            "-a",
+            "bez zmiany",
+            "-ę"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "sąsiad: człowiek, on → + a"
+        },
+        {
+          "id": "g1-7",
+          "text": "ser → ___",
+          "answer": "bez zmiany",
+          "options": [
+            "-ę",
+            "bez zmiany",
+            "-a"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "ser: rzecz, on → bez zmiany"
+        },
+        {
+          "id": "g1-8",
+          "text": "film → ___",
+          "answer": "bez zmiany",
+          "options": [
+            "-ę",
+            "-a",
+            "bez zmiany"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "film: rzecz, on → bez zmiany"
+        },
+        {
+          "id": "g1-9",
+          "text": "mleko → ___",
+          "answer": "bez zmiany",
+          "options": [
+            "-a",
+            "bez zmiany",
+            "-ę"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "mleko: ono → bez zmiany"
+        },
+        {
+          "id": "g1-10",
+          "text": "kolega → ___",
+          "answer": "-ę",
+          "options": [
+            "-ę",
+            "-a",
+            "bez zmiany"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "kolega: on, ale -a → -ę"
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "2. Co? Kogo?",
+      "instruction": "Wybierz formę.",
+      "instruction_uk": "Вибери правильну форму слова.",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "Piję ___. (herbata)",
+          "answer": "herbatę",
+          "options": [
+            "herbatę",
+            "herbatą",
+            "herbata"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "-a → -ę"
+        },
+        {
+          "id": "g2-2",
+          "text": "Jem ___. (zupa)",
+          "answer": "zupę",
+          "options": [
+            "zupa",
+            "zupę",
+            "zupą"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "-a → -ę"
+        },
+        {
+          "id": "g2-3",
+          "text": "Czytam ___. (książka)",
+          "answer": "książkę",
+          "options": [
+            "książką",
+            "książka",
+            "książkę"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "-a → -ę"
+        },
+        {
+          "id": "g2-4",
+          "text": "Mam ___. (brat)",
+          "answer": "brata",
+          "options": [
+            "brat",
+            "bratę",
+            "brata"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "człowiek, on → + a"
+        },
+        {
+          "id": "g2-5",
+          "text": "Widzę ___. (kot)",
+          "answer": "kota",
+          "options": [
+            "kota",
+            "kot",
+            "kotę"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "zwierzę, on → + a"
+        },
+        {
+          "id": "g2-6",
+          "text": "Jem ___. (ser)",
+          "answer": "ser",
+          "options": [
+            "serę",
+            "ser",
+            "sera"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "rzecz, on → bez zmiany"
+        },
+        {
+          "id": "g2-7",
+          "text": "Oglądam ___. (film)",
+          "answer": "film",
+          "options": [
+            "filmę",
+            "filma",
+            "film"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "rzecz, on → bez zmiany"
+        },
+        {
+          "id": "g2-8",
+          "text": "Piję ___. (mleko)",
+          "answer": "mleko",
+          "options": [
+            "mleka",
+            "mleko",
+            "mlekę"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "ono → bez zmiany"
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "3. Nowe słowa: reguła działa",
+      "instruction": "Tych słów nie ma w lekcji. Wybierz formę.",
+      "instruction_uk": "Цих слів в уроці немає. Подивись на слово і вибери форму.",
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "Jem ___. (gruszka)",
+          "answer": "gruszkę",
+          "options": [
+            "gruszką",
+            "gruszkę",
+            "gruszka"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "-a → -ę"
+        },
+        {
+          "id": "g3-2",
+          "text": "Czytam ___. (gazeta)",
+          "answer": "gazetę",
+          "options": [
+            "gazetą",
+            "gazetę",
+            "gazeta"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "-a → -ę"
+        },
+        {
+          "id": "g3-3",
+          "text": "W kawiarni widzę ___. (aktor)",
+          "answer": "aktora",
+          "options": [
+            "aktora",
+            "aktorę",
+            "aktor"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "człowiek, on → + a"
+        },
+        {
+          "id": "g3-4",
+          "text": "Mam ___. (chomik)",
+          "answer": "chomika",
+          "options": [
+            "chomikę",
+            "chomika",
+            "chomik"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "zwierzę, on → + a"
+        },
+        {
+          "id": "g3-5",
+          "text": "Piję ___. (kompot)",
+          "answer": "kompot",
+          "options": [
+            "kompot",
+            "kompotę",
+            "kompota"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "rzecz, on → bez zmiany"
+        },
+        {
+          "id": "g3-6",
+          "text": "Mam ___. (parasol)",
+          "answer": "parasol",
+          "options": [
+            "parasolę",
+            "parasola",
+            "parasol"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "rzecz, on → bez zmiany"
+        },
+        {
+          "id": "g3-7",
+          "text": "Mam ___. (radio)",
+          "answer": "radio",
+          "options": [
+            "radię",
+            "radia",
+            "radio"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "ono → bez zmiany"
+        },
+        {
+          "id": "g3-8",
+          "text": "W parku widzę ___. (turysta)",
+          "answer": "turystę",
+          "options": [
+            "turystą",
+            "turystę",
+            "turysta"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "on, ale -a → -ę"
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "4. Uwaga: słowo się zmienia",
+      "instruction": "Te słowa zmieniają się w środku.",
+      "instruction_uk": "Ці слова змінюються всередині. Вибери форму.",
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "Mam ___. (pies)",
+          "answer": "psa",
+          "options": [
+            "pies",
+            "piesa",
+            "psa"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "pies → psa"
+        },
+        {
+          "id": "g4-2",
+          "text": "Znam ___. (Marek)",
+          "answer": "Marka",
+          "options": [
+            "Mareka",
+            "Marek",
+            "Marka"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "Marek → Marka"
+        },
+        {
+          "id": "g4-3",
+          "text": "Kasia ma ___. (mąż)",
+          "answer": "męża",
+          "options": [
+            "mąż",
+            "męża",
+            "mąża"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "mąż → męża"
+        },
+        {
+          "id": "g4-4",
+          "text": "Kocham mamę i ___. (ojciec)",
+          "answer": "ojca",
+          "options": [
+            "ojcieca",
+            "ojca",
+            "ojciec"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "ojciec → ojca"
+        },
+        {
+          "id": "g4-5",
+          "text": "Znam ___ Ewę. (pani)",
+          "answer": "panią",
+          "options": [
+            "panią",
+            "panię",
+            "pani"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "pani → panią"
+        },
+        {
+          "id": "g4-6",
+          "text": "Widzę ___ Adama. (pan)",
+          "answer": "pana",
+          "options": [
+            "pan",
+            "pana",
+            "panę"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "pan → pana"
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "part": 3,
+      "exercise_type": "fill-in-blank",
+      "title": "5. To jest… czy mam…?",
+      "instruction": "To jest → forma ze słownika. Mam, lubię, widzę → biernik.",
+      "instruction_uk": "«To jest» і той, хто робить → форма зі словника. Mam, lubię, widzę → знахідний.",
+      "items": [
+        {
+          "id": "g5-1",
+          "text": "To jest ___. (kawa)",
+          "answer": "kawa",
+          "options": [
+            "kawa",
+            "kawę"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "to jest + kawa"
+        },
+        {
+          "id": "g5-2",
+          "text": "Piję ___. (kawa)",
+          "answer": "kawę",
+          "options": [
+            "kawę",
+            "kawa"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "piję co? kawę"
+        },
+        {
+          "id": "g5-3",
+          "text": "To jest mój ___. (brat)",
+          "answer": "brat",
+          "options": [
+            "brata",
+            "brat"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "to jest + brat"
+        },
+        {
+          "id": "g5-4",
+          "text": "Mam ___. (brat)",
+          "answer": "brata",
+          "options": [
+            "brat",
+            "brata"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "mam kogo? brata"
+        },
+        {
+          "id": "g5-5",
+          "text": "Moja ___ ma kota. (siostra)",
+          "answer": "siostra",
+          "options": [
+            "siostra",
+            "siostrę"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "Kto ma? Siostra."
+        },
+        {
+          "id": "g5-6",
+          "text": "Lubię ___. (Kasia)",
+          "answer": "Kasię",
+          "options": [
+            "Kasia",
+            "Kasię"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "lubię kogo? Kasię"
+        },
+        {
+          "id": "g5-7",
+          "text": "___ jest w parku. (pies)",
+          "answer": "Pies",
+          "options": [
+            "Psa",
+            "Pies"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "Kto jest w parku? Pies."
+        },
+        {
+          "id": "g5-8",
+          "text": "Widzę ___. (pies)",
+          "answer": "psa",
+          "options": [
+            "psa",
+            "pies"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "widzę kogo? psa"
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "part": 3,
+      "exercise_type": "fill-in-blank",
+      "title": "6. Jakie pytanie?",
+      "instruction": "Przeczytaj odpowiedź. Wybierz pytanie.",
+      "instruction_uk": "Прочитай відповідь. Яке до неї питання?",
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "— ___ pijesz? — Herbatę.",
+          "answer": "Co",
+          "options": [
+            "Kto",
+            "Co",
+            "Kogo"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "rzecz → co?"
+        },
+        {
+          "id": "g6-2",
+          "text": "— ___ znasz w Krakowie? — Kasię.",
+          "answer": "Kogo",
+          "options": [
+            "Kto",
+            "Kogo",
+            "Co"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "człowiek → kogo?"
+        },
+        {
+          "id": "g6-3",
+          "text": "— ___ to jest? — To jest Marek.",
+          "answer": "Kto",
+          "options": [
+            "Kogo",
+            "Co",
+            "Kto"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "to jest → kto?"
+        },
+        {
+          "id": "g6-4",
+          "text": "— ___ czytasz? — Książkę.",
+          "answer": "Co",
+          "options": [
+            "Kogo",
+            "Co",
+            "Kto"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "rzecz → co?"
+        },
+        {
+          "id": "g6-5",
+          "text": "— ___ widzisz? — Pana Adama.",
+          "answer": "Kogo",
+          "options": [
+            "Co",
+            "Kto",
+            "Kogo"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "człowiek → kogo?"
+        },
+        {
+          "id": "g6-6",
+          "text": "— ___ czekasz? — Na siostrę.",
+          "answer": "Na kogo",
+          "options": [
+            "Na kogo",
+            "Na co",
+            "Kogo"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "czekam na + człowiek → na kogo?"
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "part": 3,
+      "exercise_type": "fill-in-blank",
+      "title": "7. Go czy ją?",
+      "instruction": "Wybierz gotową formę.",
+      "instruction_uk": "Вибери готову форму: мене, тебе, його, її.",
+      "items": [
+        {
+          "id": "g7-1",
+          "text": "To Marek. Dobrze ___ znam.",
+          "answer": "go",
+          "options": [
+            "ją",
+            "go",
+            "on"
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "on → go"
+        },
+        {
+          "id": "g7-2",
+          "text": "To Kasia. Bardzo ___ lubię.",
+          "answer": "ją",
+          "options": [
+            "go",
+            "ona",
+            "ją"
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "ona → ją"
+        },
+        {
+          "id": "g7-3",
+          "text": "To nowy film. Znasz ___?",
+          "answer": "go",
+          "options": [
+            "go",
+            "ją",
+            "on"
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "film = on → go"
+        },
+        {
+          "id": "g7-4",
+          "text": "To moja książka. Czytam ___ wieczorem.",
+          "answer": "ją",
+          "options": [
+            "ją",
+            "ona",
+            "go"
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "książka = ona → ją"
+        },
+        {
+          "id": "g7-5",
+          "text": "Halo, mamo! Słyszysz ___?",
+          "answer": "mnie",
+          "options": [
+            "ja",
+            "mnie",
+            "cię"
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "ja → mnie"
+        },
+        {
+          "id": "g7-6",
+          "text": "Jesteś super! Bardzo ___ lubię.",
+          "answer": "cię",
+          "options": [
+            "mnie",
+            "ty",
+            "cię"
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "ty → cię"
+        }
+      ]
+    },
+    {
+      "block_id": "g8",
+      "part": 3,
+      "exercise_type": "sentence-building",
+      "title": "8. Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "instruction_uk": "У кожному реченні одна помилка. Напиши речення правильно.",
+      "items": [
+        {
+          "id": "g8-1",
+          "prompt": "Piję kawa.",
+          "answer": "Piję kawę.",
+          "accept": [],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "-a → -ę"
+        },
+        {
+          "id": "g8-2",
+          "prompt": "Mam brat.",
+          "answer": "Mam brata.",
+          "accept": [],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "człowiek, on → + a"
+        },
+        {
+          "id": "g8-3",
+          "prompt": "Czekam Kasię.",
+          "answer": "Czekam na Kasię.",
+          "accept": [],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "czekam na + biernik"
+        },
+        {
+          "id": "g8-4",
+          "prompt": "Lubię muzyką.",
+          "answer": "Lubię muzykę.",
+          "accept": [],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "Co? → -ę, nie -ą"
+        },
+        {
+          "id": "g8-5",
+          "prompt": "Mam pies.",
+          "answer": "Mam psa.",
+          "accept": [],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "pies → psa"
+        },
+        {
+          "id": "g8-6",
+          "prompt": "Znam pani Ewę.",
+          "answer": "Znam panią Ewę.",
+          "accept": [],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "pani → panią"
+        }
+      ]
+    },
+    {
+      "block_id": "g9",
+      "part": 3,
+      "exercise_type": "cloze-text",
+      "title": "9. SMS-y: wpisz formę",
+      "instruction": "Wpisz słowo z podpowiedzi w dobrej formie.",
+      "instruction_uk": "Впиши слово з підказки в правильній формі.",
+      "text": "Kasia: Cześć, Oleno! Mam przerwę i jem {g9-1}. A ty?\n\nOlena: Ja piję {g9-2} i czytam {g9-3}.\n\nKasia: Super! Masz w domu {g9-4}?\n\nOlena: Nie, ale pani Ewa ma {g9-5}. Lubię go!\n\nKasia: A Taras jest w Krakowie?\n\nOlena: Mam {g9-6} w Krakowie tylko w weekend. Dziś jest we Wrocławiu.",
+      "items": [
+        {
+          "id": "g9-1",
+          "answer": "zupę",
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "-a → -ę",
+          "hint": "zupa"
+        },
+        {
+          "id": "g9-2",
+          "answer": "herbatę",
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "-a → -ę",
+          "hint": "herbata"
+        },
+        {
+          "id": "g9-3",
+          "answer": "książkę",
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "-a → -ę",
+          "hint": "książka"
+        },
+        {
+          "id": "g9-4",
+          "answer": "psa",
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "pies → psa",
+          "hint": "pies"
+        },
+        {
+          "id": "g9-5",
+          "answer": "kota",
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "zwierzę, on → + a",
+          "hint": "kot"
+        },
+        {
+          "id": "g9-6",
+          "answer": "brata",
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "człowiek, on → + a",
+          "hint": "brat"
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "part": 4,
+      "exercise_type": "fill-in-blank",
+      "title": "Powtórka: co, kogo, na kogo",
+      "instruction": "Wybierz dobrą odpowiedź.",
+      "instruction_uk": "Усе разом: закінчення, «to jest» чи «mam», готові форми. Є два речення з минулого уроку.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Rano jem ___. (sałatka)",
+          "answer": "sałatkę",
+          "options": [
+            "sałatką",
+            "sałatka",
+            "sałatkę"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "-a → -ę"
+        },
+        {
+          "id": "gz-2",
+          "text": "Bardzo lubię ___. (Taras)",
+          "answer": "Tarasa",
+          "options": [
+            "Tarasa",
+            "Tarasę",
+            "Taras"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "człowiek, on → + a"
+        },
+        {
+          "id": "gz-3",
+          "text": "Piję ___. (sok)",
+          "answer": "sok",
+          "options": [
+            "sok",
+            "sokę",
+            "soka"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "rzecz, on → bez zmiany"
+        },
+        {
+          "id": "gz-4",
+          "text": "To jest ___. (zupa)",
+          "answer": "zupa",
+          "options": [
+            "zupą",
+            "zupę",
+            "zupa"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "to jest → forma ze słownika"
+        },
+        {
+          "id": "gz-5",
+          "text": "Czy zna Pan ___ Ewę? (pani)",
+          "answer": "panią",
+          "options": [
+            "panię",
+            "panią",
+            "pani"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "pani → panią"
+        },
+        {
+          "id": "gz-6",
+          "text": "Czekam ___ Marka.",
+          "answer": "na",
+          "options": [
+            "na",
+            "—",
+            "z"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "czekam na"
+        },
+        {
+          "id": "gz-7",
+          "text": "Mam ___. (kolega)",
+          "answer": "kolegę",
+          "options": [
+            "kolegą",
+            "kolega",
+            "kolegę"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "on, ale -a → -ę"
+        },
+        {
+          "id": "gz-8",
+          "text": "To Kasia. Znasz ___?",
+          "answer": "ją",
+          "options": [
+            "ona",
+            "ją",
+            "go"
+          ],
+          "grammar_point": "zaimki-osobowe-przypadki",
+          "explanation": "ona → ją"
+        },
+        {
+          "id": "gz-9",
+          "text": "— ___ jesz? — Jabłko.",
+          "answer": "Co",
+          "options": [
+            "Kogo",
+            "Kto",
+            "Co"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "rzecz → co?"
+        },
+        {
+          "id": "gz-10",
+          "text": "Marek ma ___. (pies)",
+          "answer": "psa",
+          "options": [
+            "psa",
+            "piesa",
+            "pies"
+          ],
+          "grammar_point": "biernik-osobowy",
+          "explanation": "pies → psa"
+        },
+        {
+          "id": "gz-11",
+          "text": "Rozmawiam z ___. (mama)",
+          "answer": "mamą",
+          "options": [
+            "mamę",
+            "mama",
+            "mamą"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Powtórka: z kim? → -ą"
+        },
+        {
+          "id": "gz-12",
+          "text": "Jadę do pracy ___. (tramwaj)",
+          "answer": "tramwajem",
+          "options": [
+            "tramwaj",
+            "tramwajem",
+            "tramwaja"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "Powtórka: czym? → -em"
+        }
+      ]
+    }
+  ]
+}
