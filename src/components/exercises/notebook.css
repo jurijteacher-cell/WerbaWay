@@ -698,7 +698,39 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 10px 8px;
+  gap: 10px 2px;
+}
+.nb-fix-add {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 26px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 10px;
+  background: none;
+  color: var(--nb-ink-faint);
+  cursor: pointer;
+}
+.nb-fix-add:hover {
+  color: var(--nb-ink);
+  background: var(--nb-paper-2);
+}
+.nb-fix-add:focus-visible {
+  outline: none;
+  box-shadow: var(--nb-ring);
+}
+.nb-fix-tile.added {
+  margin: 0 6px;
+}
+.nb-fix-tile.added .nb-fix-size::after {
+  min-width: 4ch;
+}
+.nb-fix-cue {
+  margin-left: 6px;
+  font-weight: 600;
 }
 .nb-chip.nb-fix-tile {
   font-size: 18px;

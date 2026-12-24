@@ -7,7 +7,7 @@ import { normalizeAnswer } from './answer-match';
 
 /** A word with its punctuation split off, so fixing «kinie,» doesn't lose the comma. */
 export type FixToken = { pre: string; core: string; post: string };
-/** token index → what the student typed instead («» = the word is removed) */
+/** token index → what the student typed instead («» = the word is removed); «+i» → a word added before token i */
 export type FixEdits = Record<string, string>;
 
 const FIX_RE = /błąd|błęd|popraw|pułapk|ошибк/i;
@@ -17,11 +17,23 @@ export const isFixText = (...texts: (string | undefined)[]) => texts.some((t) =>
 
 /** «Napisz całe zdanie poprawnie» would contradict the click-a-word task. */
 export function fixInstruction(s: string): string {
-  const out = s.replace(
+  const out = s
+    .replace(/Напиши (?:все |ціле )?речення правильно\.?/gu, 'Натисни на слово з помилкою і виправ його.')
+    .replace(
     /(?:Napisz|Popraw)\s+(?:(?:poprawnie|dobrze|całe|poprawne|zdanie|pytanie|nagłówek|je)[\s.]*)+(?=$|[A-ZĄĆĘŁŃÓŚŹŻ])|Напиши предложение правильно\.?/gu,
     (m) => (m.startsWith('Напиши') ? 'Нажми на слово с ошибкой и исправь его. ' : 'Kliknij błędne słowo i popraw je. ')
   );
   return out.trim();
+}
+
+/** Same for «zmień / dodaj»: the sentence is already there, so «Napisz całe zdanie» goes away. */
+export function editInstruction(s: string): string {
+  const out = s
+    .replace(/(^|[.!?)]\s+)(?:Napisz|Zapisz) (?:całe|nowe|pełne) zdanie\.\s*/gu, '$1')
+    .replace(/(^|[.!?)]\s+)Напиши (?:все|ціле|повне|всё|целое|полное) (?:речення|предложение)\.\s*/gu, '$1')
+    .replace(/\s+[йі]\s+напиши (?:все|ціле) речення/gu, '')
+    .trim();
+  return out || s;
 }
 
 export function fixTokens(sentence: string): FixToken[] {
@@ -45,7 +57,12 @@ export function splitNote(prompt: string, expected: string): { sentence: string;
 
 export function joinFix(tokens: FixToken[], edits: FixEdits): string {
   let out = '';
+  const added = (i: number) => {
+    const word = edits[`+${i}`]?.trim();
+    if (word) out += `${out ? ' ' : ''}${word}`;
+  };
   tokens.forEach((t, i) => {
+    added(i);
     const typed = edits[i];
     const core = (typed ?? t.core).trim();
     if (typed !== undefined && !core) {
@@ -57,6 +74,7 @@ export function joinFix(tokens: FixToken[], edits: FixEdits): string {
     const post = typed !== undefined && /[.,!?;:…]$/.test(core) ? '' : t.post;
     out += `${out ? ' ' : ''}${t.pre}${core}${post}`;
   });
+  added(tokens.length);
   return out;
 }
 
@@ -86,6 +104,49 @@ export function canFixByWord(sentence: string, expected: string): boolean {
     return bare(sentence, true) !== bare(expected, true);
   }
   return similarity(a.split(' '), b.split(' ')) >= 0.3;
+}
+
+const plain = (w: string) => w.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ł/g, 'l');
+
+/** The same word, maybe in another form: «mój / moja», «tramwaj / tramwajem», «czytam / przeczytałam». */
+function sameWord(x: string, y: string): boolean {
+  if (x === y) return true;
+  const a = plain(x);
+  const b = plain(y);
+  const need = Math.max(2, Math.ceil(Math.min(a.length, b.length) / 2));
+  let n = 0;
+  while (n < a.length && a[n] === b[n]) n++;
+  if (n >= need) return true;
+  const [short, long] = a.length < b.length ? [a, b] : [b, a];
+  return short.length >= 5 && long.includes(short.slice(0, Math.max(4, need)));
+}
+
+/** «Zmień / dodaj»: one ready sentence that becomes the answer by changing or adding words. */
+function editScore(prompt: string, expected: string): number {
+  const { sentence } = splitNote(prompt, expected);
+  if (!expected || !sentence || !/[.!?]$/.test(sentence) || /[/→=:_…·]|\.\.\./.test(sentence) || /[.!?]\s+\S/.test(sentence)) return 0;
+  if (sentence.endsWith('?') !== expected.trim().endsWith('?')) return 0;
+  const a = bare(sentence).split(' ');
+  const b = bare(expected).split(' ');
+  if (a.length < 2 || a.join(' ') === b.join(' ')) return 0;
+  let row = new Array<number>(b.length + 1).fill(0);
+  for (const x of a) {
+    const next = [0];
+    b.forEach((y, j) => next.push(sameWord(x, y) ? row[j] + 1 : Math.max(row[j + 1], next[j])));
+    row = next;
+  }
+  return (2 * row[b.length]) / (a.length + b.length);
+}
+
+type EditItem = { prompt?: string; answer?: unknown; answer_hint?: unknown };
+const expectedOf = (it: EditItem) => String(it.answer_hint ?? it.answer ?? '');
+
+export const canEditByWord = (it: EditItem, min = 0.5) => editScore(it.prompt ?? '', expectedOf(it)) >= min;
+
+/** Whole block by its majority, so one block doesn't mix tiles and text fields without need. Comma drills are typed. */
+export function isEditBlock(l: { instruction?: string; name?: string; letter_case?: string; items: EditItem[] }): boolean {
+  if (l.letter_case === 'strict' || /przecin/i.test(`${l.instruction ?? ''} ${l.name ?? ''}`)) return false;
+  return l.items.length > 0 && l.items.filter((it) => canEditByWord(it)).length * 2 > l.items.length;
 }
 
 /**

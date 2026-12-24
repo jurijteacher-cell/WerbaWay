@@ -8,9 +8,12 @@ import { trackAttempt } from '@/lib/embed-tracker';
 import { clearProgress, hasAny, loadProgress, saveProgress, useLiveTick } from '@/lib/embed-progress';
 import {
   alignPunctuation,
+  canEditByWord,
   canFixByWord,
+  editInstruction,
   fixInstruction,
   fixTokens,
+  isEditBlock,
   isFixText,
   joinFix,
   splitNote,
@@ -83,6 +86,11 @@ const isFixLevel = (l: Level) =>
   (l.task_type === 'text-transform' || l.task_type === 'open-answer') &&
   isFixText(l.instruction, l.name) &&
   l.items.some((it) => isFixItem(it));
+/** «Dodaj słowo z nawiasu», «zmień osobę»…: the sentence is given, the student changes only what is needed */
+const isEditLevel = (l: Level) =>
+  (l.task_type === 'text-transform' || l.task_type === 'open-answer') &&
+  !isFixText(l.instruction, l.name) &&
+  isEditBlock(l);
 const isFixItem = (it: GrammarPyramidItem) => {
   const expected = String(it.answer_hint ?? it.answer ?? '');
   if (!expected || !it.prompt) return false;
@@ -91,6 +99,7 @@ const isFixItem = (it: GrammarPyramidItem) => {
 
 function tipFor(l: Level): TipKind {
   if (isFixLevel(l)) return 'fix';
+  if (isEditLevel(l)) return 'edit';
   switch (l.task_type) {
     case 'matching':
       return 'match';
@@ -316,6 +325,8 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
   );
   const blockId = level.block_id ?? `g${level.level}`;
   const fixLevel = isFixLevel(level);
+  const editLevel = isEditLevel(level);
+  const shownInstruction = (s: string) => (fixLevel ? fixInstruction(s) : editLevel ? editInstruction(s) : s);
 
   const record = (item: GrammarPyramidItem, given: string, expected: string, ok: boolean | null) =>
     trackAttempt({
@@ -546,11 +557,11 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                   : { margin: 0, color: 'var(--nb-ink-soft)', fontSize: 15 }
               }
             >
-              {fixLevel ? fixInstruction(level.instruction) : level.instruction}
+              {shownInstruction(level.instruction)}
             </p>
           ) : null}
-          {level.instruction_uk ? <p className="nb-instruction-uk" style={{ margin: '4px 0 0' }}>{level.instruction_uk}</p> : null}
-          {!levelDone && (!level.instruction || ['type', 'type-long', 'build', 'order', 'fix'].includes(tipFor(level))) ? (
+          {level.instruction_uk ? <p className="nb-instruction-uk" style={{ margin: '4px 0 0' }}>{shownInstruction(level.instruction_uk)}</p> : null}
+          {!levelDone && (!level.instruction || ['type', 'type-long', 'build', 'order', 'fix', 'edit'].includes(tipFor(level))) ? (
             <TaskTip kind={tipFor(level)} />
           ) : null}
         </div>
@@ -1305,7 +1316,7 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
             const fb = feedback[k];
             const value = openAnswers[k] ?? '';
             /* «popraw»: words are buttons. A sentence half-typed before this mode existed stays a text field. */
-            const canFix = fixLevel && isFixItem(item);
+            const canFix = (fixLevel && isFixItem(item)) || (editLevel && canEditByWord(item, 0.01));
             const { sentence: fixFrom, note: fixNote } = splitNote(item.prompt ?? '', String(expected));
             const edits = fixEdits[k] ?? {};
             const byWord = canFix && !(fixWhole[k] ?? (!fixEdits[k] && Boolean(value.trim())));
@@ -1336,7 +1347,7 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                 <div>
                   <ItemPhoto item={item} />
                   {closed ? (
-                    <FixedSentence k={k} from={fixFrom} text={value} />
+                    <FixedSentence k={k} from={fixFrom} text={alignPunctuation(value, [String(expected), ...(item.accept ?? [])])} />
                   ) : byWord ? (
                     <>
                       <FixSentence
@@ -1344,6 +1355,8 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                         tokens={fixTokens(fixFrom)}
                         edits={edits}
                         wrong={fb === false}
+                        label={editLevel ? 'Zmień zdanie' : 'Kliknij błędne słowo i popraw je'}
+                        note={editLevel ? fixNote : undefined}
                         onEdit={(i, v) => {
                           const next = { ...edits };
                           if (v === null) delete next[i];
@@ -1353,7 +1366,7 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                         onEnter={onEnter(k, value, check)}
                         onFocusChange={(on) => setFocusKey((f) => (on ? k : f === k ? null : f))}
                       />
-                      {fixNote ? <p className="nb-fix-note">{fixNote}</p> : null}
+                      {fixNote && !editLevel ? <p className="nb-fix-note">{fixNote}</p> : null}
                     </>
                   ) : (
                     <>
@@ -1429,7 +1442,7 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
                                 }
                               }}
                             >
-                              <Pencil aria-hidden /> {byWord ? 'Edytuj całe zdanie' : 'Poprawiaj słowa'}
+                              <Pencil aria-hidden /> {byWord ? 'Edytuj całe zdanie' : editLevel ? 'Zmieniaj słowa' : 'Poprawiaj słowa'}
                             </button>
                           ) : null}
                         </div>

@@ -6,13 +6,15 @@ import { changedWords, type FixEdits, type FixToken } from '@/lib/fix-sentence';
 /**
  * «Popraw zdanie»: every word is a separate tile; a click turns the tile into a field in place.
  * Several words may be typed in one field. Every tile has one small button: × removes the word,
- * and once the word is removed or changed the same button (↩) brings it back. Esc does the same as ↩.
+ * and once the word is removed or changed the same button (↩) brings it back. «+» between the tiles adds a word. Esc does the same as ↩.
  */
 export function FixSentence({
   k,
   tokens,
   edits,
   wrong,
+  label,
+  note,
   onEdit,
   onEnter,
   onFocusChange,
@@ -21,106 +23,155 @@ export function FixSentence({
   tokens: FixToken[];
   edits: FixEdits;
   wrong: boolean;
-  onEdit: (i: number, value: string | null) => void;
+  label: string;
+  /** «(nowy)»: the word to use, shown next to the sentence */
+  note?: string;
+  onEdit: (id: string, value: string | null) => void;
   onEnter: (e: KeyboardEvent<HTMLElement>) => void;
   onFocusChange: (focused: boolean) => void;
 }) {
-  const [active, setActive] = useState<number | null>(null);
+  // token index, or «+i» for a word being added before token i
+  const [active, setActive] = useState<string | null>(null);
   const close = () => {
     setActive(null);
     onFocusChange(false);
   };
 
-  return (
-    <div
-      className="nb-q nb-fix nb-fix-tiles"
-      role="group"
-      aria-label="Kliknij błędne słowo i popraw je"
-      data-k={k}
-      tabIndex={-1}
+  const field = (id: string, value: string, label: string, onChange: (v: string) => void) => (
+    /* the hidden twin text sizes the field, so the tile keeps its size when it opens */
+    <span className="nb-fix-size" data-value={value || label}>
+      <input
+        className="nb-fix-input"
+        size={1}
+        value={value}
+        autoFocus
+        aria-label={label ? `Popraw słowo: ${label}` : 'Nowe słowo'}
+        autoComplete="off"
+        autoCapitalize="off"
+        spellCheck={false}
+        enterKeyHint="done"
+        onFocus={(e) => {
+          e.currentTarget.select();
+          onFocusChange(true);
+        }}
+        onBlur={() => {
+          setActive((x) => (x === id ? null : x));
+          onFocusChange(false);
+        }}
+        onChange={(e) => onChange(e.target.value)}
+        onKeyDown={(e) => {
+          if (e.key === 'Escape') {
+            e.preventDefault();
+            onEdit(id, null);
+            close();
+            return;
+          }
+          onEnter(e);
+        }}
+      />
+    </span>
+  );
+
+  const tool = (id: string, label: string, back: boolean, next: string | null) => (
+    <button
+      type="button"
+      className="nb-fix-tool"
+      aria-label={label}
+      title={back ? 'Przywróć' : 'Usuń'}
+      // the open field must not collapse and move the button under the cursor
+      onMouseDown={(e) => e.preventDefault()}
+      onClick={() => {
+        onEdit(id, next);
+        if (active === id) close();
+      }}
     >
+      <Glyph d={back ? 'M6 3 2.5 6.5 6 10M2.5 6.5H10a3.5 3.5 0 0 1 0 7H7' : 'M4 4l8 8M12 4l-8 8'} />
+    </button>
+  );
+
+  /** The place between two words: «+», or the word the student has added there. */
+  const slot = (i: number) => {
+    const id = `+${i}`;
+    const word = edits[id] ?? '';
+    const open = active === id;
+    if (!open && !word.trim()) {
+      return (
+        <button type="button" className="nb-fix-add" aria-label="Dodaj słowo tutaj" title="Dodaj słowo" onClick={() => setActive(id)}>
+          <Glyph d="M8 3.5v9M3.5 8h9" />
+        </button>
+      );
+    }
+    return (
+      <span className={`nb-chip nb-fix-tile added${wrong ? ' no' : ' sel'}${open ? ' active' : ''}`}>
+        {open ? (
+          <span className="nb-fix-word">{field(id, word, '', (v) => onEdit(id, v || null))}</span>
+        ) : (
+          <button type="button" className="nb-fix-word" onClick={() => setActive(id)}>
+            {word.trim()}
+          </button>
+        )}
+        {tool(id, `Usuń słowo: ${word.trim() || 'nowe'}`, false, null)}
+      </span>
+    );
+  };
+
+  return (
+    <div className="nb-q nb-fix nb-fix-tiles" role="group" aria-label={label} data-k={k} tabIndex={-1}>
       {tokens.map((t, i) => {
-        if (!t.core) return <span key={i}>{t.pre}</span>;
-        const typed = edits[i];
+        if (!t.core) {
+          return (
+            <Fragment key={i}>
+              {slot(i)}
+              <span>{t.pre}</span>
+            </Fragment>
+          );
+        }
+        const id = String(i);
+        const typed = edits[id];
         const value = typed ?? t.core;
-        const removed = typed !== undefined && !typed.trim();
-        const post = typed !== undefined && /[.,!?;:…]$/.test(typed.trim()) ? '' : t.post;
         const changed = typed !== undefined;
-        const open = active === i;
+        const removed = changed && !typed.trim();
+        const post = changed && /[.,!?;:…]$/.test(typed.trim()) ? '' : t.post;
+        const open = active === id;
         const state = `${changed ? (wrong ? ' no' : ' sel') : ''}${removed && !open ? ' removed' : ''}${open ? ' active' : ''}`;
         return (
-          <span key={i} className={`nb-chip nb-fix-tile${state}`}>
-            {open ? (
-              <span className="nb-fix-word">
-                {t.pre}
-                {/* the hidden twin text sizes the field, so the tile keeps its size when it opens */}
-                <span className="nb-fix-size" data-value={value || t.core}>
-                  <input
-                    className="nb-fix-input"
-                    size={1}
-                    value={value}
-                    autoFocus
-                    aria-label={`Popraw słowo: ${t.core}`}
-                    autoComplete="off"
-                    autoCapitalize="off"
-                    spellCheck={false}
-                    enterKeyHint="done"
-                    onFocus={(e) => {
-                      e.currentTarget.select();
-                      onFocusChange(true);
-                    }}
-                    onBlur={() => {
-                      setActive((a) => (a === i ? null : a));
-                      onFocusChange(false);
-                    }}
-                    onChange={(e) => onEdit(i, e.target.value === t.core ? null : e.target.value)}
-                    onKeyDown={(e) => {
-                      if (e.key === 'Escape') {
-                        e.preventDefault();
-                        onEdit(i, null);
-                        close();
-                        return;
-                      }
-                      onEnter(e);
-                    }}
-                  />
+          <Fragment key={i}>
+            {slot(i)}
+            <span className={`nb-chip nb-fix-tile${state}`}>
+              {open ? (
+                <span className="nb-fix-word">
+                  {t.pre}
+                  {field(id, value, t.core, (v) => onEdit(id, v === t.core ? null : v))}
+                  {post}
                 </span>
-                {post}
-              </span>
-            ) : (
-              <button
-                type="button"
-                className="nb-fix-word"
-                aria-label={removed ? `${t.core} (usunięte)` : undefined}
-                onClick={() => setActive(i)}
-              >
-                {t.pre}
-                {removed ? t.core : value.trim()}
-                {post}
-              </button>
-            )}
-            <button
-              type="button"
-              className="nb-fix-tool"
-              aria-label={changed ? `Przywróć słowo: ${t.core}` : `Usuń słowo: ${t.core}`}
-              title={changed ? 'Przywróć' : 'Usuń'}
-              // the open field must not collapse and move the button under the cursor
-              onMouseDown={(e) => e.preventDefault()}
-              onClick={() => {
-                onEdit(i, changed ? null : '');
-                if (open) close();
-              }}
-            >
-              <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                <path d={changed ? 'M6 3 2.5 6.5 6 10M2.5 6.5H10a3.5 3.5 0 0 1 0 7H7' : 'M4 4l8 8M12 4l-8 8'} />
-              </svg>
-            </button>
-          </span>
+              ) : (
+                <button
+                  type="button"
+                  className="nb-fix-word"
+                  aria-label={removed ? `${t.core} (usunięte)` : undefined}
+                  onClick={() => setActive(id)}
+                >
+                  {t.pre}
+                  {removed ? t.core : value.trim()}
+                  {post}
+                </button>
+              )}
+              {tool(id, changed ? `Przywróć słowo: ${t.core}` : `Usuń słowo: ${t.core}`, changed, changed ? null : '')}
+            </span>
+          </Fragment>
         );
       })}
+      {slot(tokens.length)}
+      {note ? <span className="nb-fix-cue">{note}</span> : null}
     </div>
   );
 }
+
+const Glyph = ({ d }: { d: string }) => (
+  <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <path d={d} />
+  </svg>
+);
 
 /** A closed item: the right sentence with the corrected words marked. */
 export function FixedSentence({ k, from, text }: { k: string; from: string; text: string }) {

@@ -213,7 +213,7 @@ export function Key({ children = 'Enter' }: { children?: ReactNode }) {
 }
 
 /* ── «how it works» line under a level heading ────────────────────────────── */
-export type TipKind = 'type' | 'type-long' | 'pick' | 'true-false' | 'match' | 'build' | 'write' | 'order' | 'fix';
+export type TipKind = 'type' | 'type-long' | 'pick' | 'true-false' | 'match' | 'build' | 'write' | 'order' | 'fix' | 'edit';
 
 export function TaskTip({ kind }: { kind: TipKind }) {
   const kb = (() => {
@@ -233,7 +233,13 @@ export function TaskTip({ kind }: { kind: TipKind }) {
       case 'fix':
         return (
           <>
-            Kliknij błędne słowo, popraw je i naciśnij <Key />. Zbędne słowo usuń krzyżykiem ×, a strzałka ↩ je przywróci. Brakuje słowa? Dopisz je obok sąsiedniego.
+            Kliknij błędne słowo, popraw je i naciśnij <Key />. Zbędne słowo usuń krzyżykiem ×, a strzałka ↩ je przywróci. Brakuje słowa? Dodaj je plusem +.
+          </>
+        );
+      case 'edit':
+        return (
+          <>
+            Kliknij słowo i zmień je. Plus + dodaje słowo, krzyżyk × usuwa, strzałka ↩ przywraca. Gotowe? Naciśnij <Key />.
           </>
         );
       case 'pick':
@@ -256,7 +262,9 @@ export function TaskTip({ kind }: { kind: TipKind }) {
       : kind === 'type-long'
         ? 'Napisz zdanie i dotknij „Sprawdź”.'
         : kind === 'fix'
-          ? 'Dotknij błędnego słowa, popraw je i dotknij „Sprawdź”. Brakuje słowa? Dopisz je obok sąsiedniego.'
+          ? 'Dotknij błędnego słowa, popraw je i dotknij „Sprawdź”. Brakuje słowa? Dodaj je plusem +.'
+          : kind === 'edit'
+            ? 'Dotknij słowa i zmień je. Plus + dodaje słowo, krzyżyk × usuwa, strzałka ↩ przywraca. Gotowe? Dotknij „Sprawdź”.'
           : null;
   const Icon = kind === 'type' || kind === 'type-long' || kind === 'write' ? CornerDownLeft : MousePointerClick;
   return (
