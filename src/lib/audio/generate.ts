@@ -82,21 +82,6 @@ async function speakBatch(clips: ResolvedClip[], model: string): Promise<Int16Ar
   return splitTurns(decodeWav(wav), clips.map((c) => c.text));
 }
 
-/** Не більше n завдань одночасно. */
-export async function pool<T, R>(items: T[], n: number, fn: (x: T) => Promise<R>): Promise<R[]> {
-  const out: R[] = new Array(items.length);
-  let next = 0;
-  await Promise.all(
-    Array.from({ length: Math.min(n, items.length) }, async () => {
-      while (next < items.length) {
-        const i = next++;
-        out[i] = await fn(items[i]);
-      }
-    })
-  );
-  return out;
-}
-
 export function storage() {
   const admin = createAdminClient();
   if (!admin) return null;
@@ -169,34 +154,4 @@ export async function generateFiles(files: ResolvedFile[], deadline: number): Pr
     }
   }
   return result;
-}
-
-export type AudioCheck = { expected: string; heard: string; seconds: number };
-
-/**
- * Перевірка готових mp3: Gemini записує, що чує, — порівнюємо зі сценарієм (docs/AUDIO_SITE.md). До 20 записів одним
- * запитом; результат лежить поруч із mp3 (.check.json), тож той самий файл удруге не перевіряємо.
- */
-export async function checkFiles(files: ResolvedFile[]): Promise<(AudioCheck & { file: string })[]> {
-  const out: (AudioCheck & { file: string })[] = [];
-  const todo: ResolvedFile[] = [];
-  const checkKey = (f: ResolvedFile) => f.key.replace(/\.mp3$/, '.check.json');
-  await pool(files, 10, async (f) => {
-    const saved = await fetch(publicUrl(checkKey(f))!, { cache: 'no-store' });
-    if (saved.ok) out.push({ file: f.name, ...((await saved.json()) as AudioCheck) });
-    else todo.push(f);
-  });
-  for (let i = 0; i < todo.length; i += 20) {
-    const part = todo.slice(i, i + 20);
-    const mp3 = await pool(part, 10, async (f) => Buffer.from(await (await fetch(publicUrl(f.key)!, { cache: 'no-store' })).arrayBuffer()));
-    const r = await callTts({ op: 'transcribe', audios: mp3.map((b) => b.toString('base64')), language: part[0].language });
-    const { texts } = (await r.json()) as { texts: string[] };
-    if (texts.length !== part.length) throw new Error(`transcribe: ${texts.length} texts for ${part.length} files`);
-    await pool(part.map((f, k) => ({ f, k })), 10, async ({ f, k }) => {
-      const check = { expected: f.clips.map((c) => c.text).join(' '), heard: texts[k], seconds: Math.round(mp3[k].length / 80) / 100 };
-      await storage()!.from(AUDIO_BUCKET).upload(checkKey(f), JSON.stringify(check), { contentType: 'application/json', upsert: true });
-      out.push({ file: f.name, ...check });
-    });
-  }
-  return out;
 }

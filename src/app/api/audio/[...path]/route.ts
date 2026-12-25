@@ -1,5 +1,5 @@
 import { NextResponse, type NextRequest } from 'next/server';
-import { checkFiles, exists, generateFiles, pool, publicUrl, storage } from '@/lib/audio/generate';
+import { exists, generateFiles, publicUrl, storage } from '@/lib/audio/generate';
 import { MAX_CHARS_PER_FILE, findFile, loadScripts, resolveFile } from '@/lib/audio/scripts';
 
 /**
@@ -8,7 +8,7 @@ import { MAX_CHARS_PER_FILE, findFile, loadScripts, resolveFile } from '@/lib/au
  * Storage (бакет `audio`, публічний) і звідти віддаємо редиректом.
  *
  * /api/audio/_status?lesson=<id> — що описано, що вже згенеровано.
- * /api/audio/_warm?lesson=<id> — згенерувати решту; /api/audio/_check?lesson=<id> — що чути в готових записах.
+ * /api/audio/_warm?lesson=<id> — озвучити решту.
  */
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -60,28 +60,6 @@ export async function GET(req: NextRequest, { params }: { params: { path: string
       { lesson, ready_before: ready, generated: made.length, daily_limit: limited, failed, remaining: todo.length - made.length },
       { headers: { 'Cache-Control': 'no-store' } }
     );
-  }
-
-  // /api/audio/_check?lesson=<id> — розпізнати готові записи й показати ті, де чути не те, що в сценарії.
-  // Лише записи Gemini; файл перевіряється один раз, далі — збережений результат.
-  if (name === '_check') {
-    const lesson = req.nextUrl.searchParams.get('lesson');
-    if (!lesson) return NextResponse.json({ error: 'lesson required' }, { status: 400 });
-    const files = loadScripts()
-      .filter((s) => s.lesson_id === lesson)
-      .flatMap((s) => Object.keys(s.files).map((n) => resolveFile(s, n)))
-      .filter((f) => !f.readyBefore);
-    const norm = (t: string) => t.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
-    const ready = (await pool(files, 10, async (f) => ((await exists(f.key)) ? f : null))).filter((f) => f !== null);
-    try {
-      const checked = await checkFiles(ready);
-      return NextResponse.json(
-        { lesson, checked: checked.length, differs: checked.filter((x) => norm(x.expected) !== norm(x.heard)) },
-        { headers: { 'Cache-Control': 'no-store' } }
-      );
-    } catch (e) {
-      return NextResponse.json({ lesson, error: String((e as Error).message) }, { status: 503, headers: { 'Cache-Control': 'no-store' } });
-    }
   }
 
   if (!/^[a-z0-9][a-z0-9/_-]*\.mp3$/.test(name)) return new NextResponse('Not found', { status: 404 });

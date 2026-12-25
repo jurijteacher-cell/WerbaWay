@@ -145,7 +145,7 @@
 
 Що **лишається**: озвучення слів у словничку (`-v-NN.mp3`), запис учня («🎙️ Nagranie») і відео в ДЗ.
 
-Пробні екзамени: аудіо — сценарій `src/content/audio/{id}.json`, сайт озвучує через Gemini TTS і кладе в Supabase (`AUDIO_SITE.md`). Інших синтезаторів і «читає викладач» немає. Після деплою — `/api/audio/_warm?lesson={id}`, `_status` → усі `ready: true`, `_check` → розбіжності зі сценарієм.
+Пробні екзамени: аудіо — сценарій `src/content/audio/{id}.json`, сайт озвучує через Gemini TTS і кладе в Supabase (`AUDIO_SITE.md`). Інших синтезаторів і «читає викладач» немає. Після деплою — `/api/audio/_warm?lesson={id}`, `_status` → усі `ready: true`, `scripts/check_audio.py {id}` → розбіжності зі сценарієм.
 
 Ворота: `scripts/check_lecture.py` дає ERR на будь-яке слухання, `<audio>`, `listen-then-play` і «posłuchaj / czyta nauczyciel» у лекції (пробні екзамени виключені).
 

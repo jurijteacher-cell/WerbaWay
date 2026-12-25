@@ -17,7 +17,7 @@ Telc — інший формат і інша команда: `TELC_PLAYBOOK.md`.
 ## Порядок
 
 1. Репо: `add_repo(jurijteacher-cell/WerbaWay, access=push)` → `git clone --depth 1`.
-2. Озвучення — Gemini TTS (`AUDIO_SITE.md`): 40–70 запитів на екзамен. На безкоштовному рівні (10 запитів/добу) не вийде: `_warm` поверне `daily_limit: true` → слухання не публікуй, скажи Юрі.
+2. Озвучення — Gemini TTS (`AUDIO_SITE.md`): ≈ 6–8 запитів на екзамен із 10 безкоштовних на добу. `_warm` повернув `daily_limit: true` → повторити завтра; без озвучки слухання не публікуй, скажи Юрі.
 3. Подивись теми попередніх номерів і **не повторюй** (скрипт нижче).
 4. Напиши три файли (зручно одним Python-генератором у скретчі, як для 08):
    - `src/content/queue-published/{id}-mock.json` — структура як у 08; `explain` у кожному пункті; транскрипти `Мовець: репліка`, блоки через порожній рядок, **числа словами** (голос читає текст як є);
@@ -31,7 +31,7 @@ Telc — інший формат і інша команда: `TELC_PLAYBOOK.md`.
    ```
    `check_lecture.py` для іспитів не застосовується (вимагає vocab / hw). Ключ у TEACHER будується з JSON — після будь-якої правки JSON (і після `shuffle_options`, він переставляє й літери банків) запусти build ще раз і звір літери в `traps` з ключем.
 6. Коміт і push: `git fetch --depth=50 origin main && git rebase origin/main && git -c push.negotiate=true push origin HEAD:main`. Vercel деплоїть сам (1–3 хв).
-7. Озвучення (робиться один раз): `curl "https://werba-way.vercel.app/api/audio/_warm?lesson={id}"`, далі `_status` (усі `ready: true`) і `_check` (що чути не за сценарієм) — `AUDIO_SITE.md`.
+7. Озвучення (робиться один раз): `curl "https://werba-way.vercel.app/api/audio/_warm?lesson={id}"`, далі `_status` (усі `ready: true`) і `scripts/check_audio.py {id}` (що чути не за сценарієм) — `AUDIO_SITE.md`.
 8. `python3 scripts/check_embeds.py {id} --remote` = ✓. У манифесті `audio.status` → `ready (дата)`. Онови таблицю в `MOCK_EXAM_SPEC.md` і `STATE.md`. Push.
 
 Теми попередніх номерів:
