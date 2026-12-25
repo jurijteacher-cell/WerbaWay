@@ -13,7 +13,7 @@
        src/content/teacher-pages/{id}.md             ключ, письмо, ролі, транскрипти
        src/content/i18n/pages/{id}.{ru,pl,en}.json   (копія з попереднього номера)
        content-queue/_manifest.json                  запис уроку
-Мережі не потребує; кредитів ElevenLabs не витрачає.
+Мережі не потребує; озвучення не запускає (це робить сайт).
 """
 import json
 import os
@@ -24,9 +24,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from build_telc_exam import SITE, callout, dump, entries, path, read, tasks_of, write  # noqa: E402
 from build_telc_exam import manifest as _manifest  # noqa: E402
-from gen_mock_audio import AFTER_LEKTOR, LINE_GAP, plan_task  # noqa: E402
+from exam_audio_plan import AFTER_LEKTOR, LINE_GAP, MODEL, plan_task  # noqa: E402
 
-MODEL = "eleven_v4"
 # id: (кількість пунктів, бали за пункт)
 EXPECTED = {"rs1": (14, .5), "rs2": (7, 1), "rs3": (5, 1), "rs4": (6, 1), "rs5": (10, .5),
             "rt1": (5, 1), "rt2": (7, 1), "rt3": (7, 1), "rt4": (7, 1), "rt5": (8, .5),
@@ -105,7 +104,7 @@ def audio_script(lid, exam, voices):
                 used[code] = cast[code]
                 lines.append(line)
         files[f"{lid}/b1-sluchanie-{n}.mp3"] = {"lines": lines}
-    return {"lesson_id": lid, "model": MODEL, "voices": used, "files": files}
+    return {"lesson_id": lid, "model": MODEL, "language": "pl", "voices": used, "files": files}
 
 
 def frontmatter(o, title, icon, extra=""):
@@ -189,7 +188,7 @@ def teacher_page(lid, exam, o):
         "## 🗣️ Усна частина — ваші ролі\n\n" + roles + "\n- Після монологу — 1–2 дод. питання. Оцінюйте: виконання "
         "завдання, вільність, лексика, граматика, вимова.\n",
         "## 🎧 Транскрипти\n\nЗавдання 1, 2, 5 учень вмикає один раз (у 2 і 5 повтор вшитий у запис), 3 і 4 — двічі. "
-        "Аудіо озвучене на сайті (ElevenLabs), голоси — `scripts/mock_audio/" + lid + ".voices.json`.\n\n" + "\n".join(transcripts),
+        "Аудіо озвучене на сайті, голоси — `scripts/mock_audio/" + lid + ".voices.json`.\n\n" + "\n".join(transcripts),
         f"## 📌 Факти\n\nУсі тексти, люди, установи й ціни вигадані. Фото усної частини: {credits}.\n",
     ]
     fm = frontmatter(o, o.get("teacher_title") or f"Egzamin próbny B1 — {n}", "🔑", extra=f"teacherOf: {lid}\n")

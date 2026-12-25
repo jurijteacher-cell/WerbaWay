@@ -10,8 +10,8 @@ import { TrainerShell, burst, useSay, type TrainerBase } from './core';
  * картинка «оживає» (плаває, підстрибує), у режимі «dużo» розмножується на три; озвучка однини й множини;
  * кольорові групи; картки вилітають по черзі (по 70 мс), персонаж «вистрибує»; «Umiem»; мініперевірка «вибери множину».
  *
- * Картинки: {image_base}/{img}.webp (на сайті — /media/…, дзеркало ElevenLabs → Supabase, src/app/api/media).
- * Озвучка: {audio_base}/audio/{a}.mp3 і {ap}.mp3 (на сайті — /audio/…, ElevenLabs через src/content/audio).
+ * Картинки: {image_base}/{img}.webp (на сайті — /media/…, Supabase Storage, src/app/api/media).
+ * Озвучка: {audio_base}/audio/{a}.mp3 і {ap}.mp3 (на сайті — /audio/…, Gemini TTS через src/content/audio).
  */
 export type KartaItem = {
   id: string;

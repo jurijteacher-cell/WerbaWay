@@ -1,13 +1,14 @@
 import { NextResponse, type NextRequest } from 'next/server';
-import { elevenKey, envNames, ensureAudio, exists, publicUrl, storage } from '@/lib/audio/generate';
-import { MAX_CHARS_PER_FILE, findFile, loadScripts, resolveFile, storageKey } from '@/lib/audio/scripts';
+import { checkAudio, ensureAudio, exists, pool, publicUrl, storage } from '@/lib/audio/generate';
+import { MAX_CHARS_PER_FILE, findFile, loadScripts, resolveFile } from '@/lib/audio/scripts';
 
 /**
  * /audio/<file>.mp3, якого немає в public/audio/, переписується сюди (next.config → rewrites.fallback).
- * Файл описаний у src/content/audio/*.json → генеруємо в ElevenLabs один раз, кладемо в Supabase
+ * Файл описаний у src/content/audio/*.json → генеруємо в Gemini TTS один раз, кладемо в Supabase
  * Storage (бакет `audio`, публічний) і перенаправляємо туди. Наступні запити — одразу редирект.
  *
- * /api/audio/_status?lesson=<id> — що описано, що вже згенеровано, чи є ключі (без значень).
+ * /api/audio/_status?lesson=<id> — що описано, що вже згенеровано.
+ * /api/audio/_warm?lesson=<id> — згенерувати решту; /api/audio/_check?lesson=<id> — що чути в готових записах.
  */
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -24,8 +25,7 @@ export async function GET(req: NextRequest, { params }: { params: { path: string
       for (const n of Object.keys(s.files)) {
         try {
           const f = resolveFile(s, n);
-          const key = storageKey(f);
-          files.push({ lesson: s.lesson_id, file: n, chars: f.chars, lines: f.clips.length, model: f.model, ready: await exists(key), url: `/audio/${n}` });
+          files.push({ lesson: s.lesson_id, file: n, chars: f.chars, lines: f.clips.length, model: f.model, ready: await exists(f.key), url: `/audio/${n}` });
         } catch (e) {
           files.push({ lesson: s.lesson_id, file: n, error: String((e as Error).message) });
         }
@@ -33,9 +33,7 @@ export async function GET(req: NextRequest, { params }: { params: { path: string
     }
     return NextResponse.json(
       {
-        elevenlabs_key: Boolean(elevenKey()),
         supabase_storage: Boolean(storage()),
-        env_names: envNames(/ELEVEN|UNSPLASH/i),
         files,
       },
       { headers: { 'Cache-Control': 'no-store' } }
@@ -53,7 +51,7 @@ export async function GET(req: NextRequest, { params }: { params: { path: string
       if (s.lesson_id !== lesson) continue;
       for (const n of Object.keys(s.files)) {
         const f = resolveFile(s, n);
-        if (await exists(storageKey(f))) ready++;
+        if (await exists(f.key)) ready++;
         else if (f.chars <= MAX_CHARS_PER_FILE) todo.push(f);
       }
     }
@@ -78,6 +76,33 @@ export async function GET(req: NextRequest, { params }: { params: { path: string
     );
   }
 
+  // /api/audio/_check?lesson=<id> — розпізнати готові записи й показати ті, де чути не те, що в сценарії.
+  // Лише записи Gemini; файл перевіряється один раз, далі — збережений результат.
+  if (name === '_check') {
+    const lesson = req.nextUrl.searchParams.get('lesson');
+    if (!lesson) return NextResponse.json({ error: 'lesson required' }, { status: 400 });
+    const files = loadScripts()
+      .filter((s) => s.lesson_id === lesson)
+      .flatMap((s) => Object.keys(s.files).map((n) => resolveFile(s, n)))
+      .filter((f) => !f.readyBefore);
+    const norm = (t: string) => t.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+    const failed: { file: string; error: string }[] = [];
+    const done = await pool(files, 4, async (f) => {
+      try {
+        if (!(await exists(f.key))) return null;
+        return { file: f.name, ...(await checkAudio(f)) };
+      } catch (e) {
+        failed.push({ file: f.name, error: String((e as Error).message).slice(0, 200) });
+        return null;
+      }
+    });
+    const checked = done.filter((x) => x !== null);
+    return NextResponse.json(
+      { lesson, checked: checked.length, failed, differs: checked.filter((x) => norm(x.expected) !== norm(x.heard)) },
+      { headers: { 'Cache-Control': 'no-store' } }
+    );
+  }
+
   if (!/^[a-z0-9][a-z0-9/_-]*\.mp3$/.test(name)) return new NextResponse('Not found', { status: 404 });
   let f;
   try {
@@ -89,7 +114,7 @@ export async function GET(req: NextRequest, { params }: { params: { path: string
   if (f.chars > MAX_CHARS_PER_FILE) return new NextResponse('Script too long', { status: 413 });
 
   try {
-    const url = (await exists(storageKey(f))) ? publicUrl(storageKey(f))! : await ensureAudio(f);
+    const url = (await exists(f.key)) ? publicUrl(f.key)! : await ensureAudio(f);
     return NextResponse.redirect(url, {
       status: 302,
       // кеш CDN Vercel чиститься при кожному деплої, тож зміна сценарію (новий хеш) підхопиться

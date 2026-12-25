@@ -45,7 +45,7 @@ const nextConfig = {
       '/api/placement/[lessonId]/level': ['./src/content/queue-published/**/*', './src/content/i18n/**/*'],
       // сценарії озвучення: /audio/<file>.mp3 генерується з них (docs/AUDIO_SITE.md)
       '/api/audio/[...path]': ['./src/content/audio/**/*'],
-      // дзеркало картинок / відео ElevenLabs: /media/<lesson>/<file> (src/app/api/media)
+      // картинки / відео карток із Supabase Storage: /media/<lesson>/<file> (src/app/api/media)
       '/api/media/[...path]': ['./src/content/media/**/*'],
     },
   },
@@ -57,7 +57,7 @@ const nextConfig = {
     ];
   },
   async rewrites() {
-    // mp3, якого немає в public/audio/, сайт генерує сам: ElevenLabs → Supabase Storage (src/app/api/audio)
+    // mp3, якого немає в public/audio/, сайт генерує сам: Gemini TTS → Supabase Storage (src/app/api/audio)
     return {
       fallback: [
         { source: '/audio/:path*', destination: '/api/audio/:path*' },

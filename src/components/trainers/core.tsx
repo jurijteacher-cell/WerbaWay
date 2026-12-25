@@ -13,7 +13,7 @@ export type TrainerBase = {
   lesson_id: string;
   exercise_type: string;
   asset_base: string;
-  /** Звідки брати озвучку, якщо не з asset_base: `/audio/{lesson_id}` — сайт генерує mp3 в ElevenLabs за сценарієм src/content/audio/{lesson_id}.json (docs/AUDIO_SITE.md). */
+  /** Звідки брати озвучку, якщо не з asset_base: `/audio/{lesson_id}` — сайт генерує mp3 (Gemini TTS) за сценарієм src/content/audio/{lesson_id}.json (docs/AUDIO_SITE.md). */
   audio_base?: string;
   title: string;
   instruction?: string;
@@ -26,7 +26,7 @@ export type TrainerBase = {
 const audioCache = new Map<string, HTMLAudioElement>();
 let current: HTMLAudioElement | null = null;
 
-/** say(slug): грає {base}/audio/{slug}.mp3 (лише ElevenLabs); немає файлу — мовчимо, браузерного синтезу немає (Юра, 03.12.2026). */
+/** say(slug): грає {base}/audio/{slug}.mp3 (лише записи сайту); немає файлу — мовчимо, браузерного синтезу немає (Юра, 03.12.2026). */
 export function useSay(base: string) {
   return useCallback(
     (slug?: string | null, _text?: string) => {
@@ -89,7 +89,7 @@ export function Anim({ base, slug, className, eager }: { base: string; slug?: st
   const ref = useRef<HTMLDivElement>(null);
   // «img:назва.svg» — намальована картинка з {base}/img/ замість анімації Lottie (мнемоніка літер ka-a0)
   const img = slug?.startsWith('img:') ? slug.slice(4) : null;
-  // «vid:/media/…mp4» — коротке зациклене відео (ElevenLabs) замість анімації Lottie
+  // «vid:/media/…mp4» — коротке зациклене відео замість анімації Lottie
   const vid = slug?.startsWith('vid:') ? slug.slice(4) : null;
   useEffect(() => {
     const el = ref.current;

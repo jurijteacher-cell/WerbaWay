@@ -1,11 +1,11 @@
 import 'server-only';
 import { createAdminClient } from '@/lib/supabase/admin';
-import { joinWithGaps } from './mp3';
-import { type ResolvedFile, storageKey } from './scripts';
+import { decodeWav, joinToMp3 } from './pcm';
+import type { ResolvedClip, ResolvedFile } from './scripts';
 
 export const AUDIO_BUCKET = 'audio';
 
-/** Ключ шукаємо за кількома звичними назвами — і за будь-якою змінною з ELEVEN у назві. */
+/** Ключ шукаємо за кількома звичними назвами — і за будь-якою змінною, що підходить під шаблон. */
 export function envKey(names: string[], pattern: RegExp): string | null {
   for (const n of names) {
     const v = process.env[n];
@@ -15,49 +15,35 @@ export function envKey(names: string[], pattern: RegExp): string | null {
   return k ? process.env[k]!.trim() : null;
 }
 
-export const elevenKey = () =>
-  envKey(['ELEVENLABS_API_KEY', 'ELEVEN_LABS_API_KEY', 'ELEVENLABS_KEY', 'XI_API_KEY', 'Eleven_Labs'], /ELEVEN/i);
-
-export function envNames(pattern: RegExp): string[] {
-  return Object.keys(process.env).filter((n) => pattern.test(n));
-}
-
-async function tts(key: string, voiceId: string, text: string, model: string, language?: string): Promise<Buffer> {
-  const url = `https://api.elevenlabs.io/v1/text-to-speech/${voiceId}?output_format=mp3_44100_128`;
-  let lang = language;
-  const call = (m: string) =>
-    fetch(url, {
+/**
+ * Edge Function `tts` у Supabase (supabase/functions/tts): ключ Gemini лежить у секретах Supabase,
+ * на Vercel його немає. 429 і збої Gemini — повтор із паузою.
+ */
+async function callTts(body: Record<string, unknown>): Promise<Response> {
+  const base = process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
+  if (!base || !key) throw new Error('Supabase service role is not configured');
+  for (let attempt = 0; ; attempt++) {
+    const r = await fetch(`${base}/functions/v1/tts`, {
       method: 'POST',
-      headers: { 'xi-api-key': key, 'Content-Type': 'application/json', Accept: 'audio/mpeg' },
-      body: JSON.stringify(lang ? { text, model_id: m, language_code: lang } : { text, model_id: m }),
+      headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify(body),
       cache: 'no-store',
     });
-  let r = await call(model);
-  // модель не приймає language_code → без нього (мова тоді визначається з тексту)
-  if (!r.ok && (r.status === 400 || r.status === 422) && lang) {
-    const body = await r.clone().text();
-    if (/language/i.test(body)) {
-      lang = undefined;
-      r = await call(model);
-    }
+    if (r.ok) return r;
+    const text = (await r.text()).slice(0, 300);
+    if ((r.status !== 429 && r.status < 500) || attempt === 3) throw new Error(`Gemini TTS ${r.status}: ${text}`);
+    await new Promise((res) => setTimeout(res, (r.status === 429 ? 8000 : 1500) * (attempt + 1)));
   }
-  // модель недоступна на тарифі / в API → запасна багатомовна (крім мов, яких multilingual_v2 не знає: там краще помилка, ніж акцент)
-  const NO_V2 = /^(ka|hy|az|kk|uz|be)$/;
-  if (!r.ok && (r.status === 400 || r.status === 422) && model !== 'eleven_multilingual_v2' && !(language && NO_V2.test(language))) {
-    const body = await r.text();
-    if (/model/i.test(body)) r = await call('eleven_multilingual_v2');
-    else throw new Error(`ElevenLabs ${r.status}: ${body.slice(0, 300)}`);
-  }
-  if (r.status === 429) {
-    await new Promise((res) => setTimeout(res, 2500));
-    r = await call(model);
-  }
-  if (!r.ok) throw new Error(`ElevenLabs ${r.status}: ${(await r.text()).slice(0, 300)}`);
-  return Buffer.from(await r.arrayBuffer());
 }
 
-/** Не більше трьох запитів одночасно (ліміт паралельності тарифу Starter / Creator). */
-async function pool<T, R>(items: T[], n: number, fn: (x: T) => Promise<R>): Promise<R[]> {
+async function speak(c: ResolvedClip, model: string): Promise<Int16Array> {
+  const r = await callTts({ model, voice: c.voice, text: c.text, style: c.style });
+  return decodeWav(Buffer.from(await r.arrayBuffer()));
+}
+
+/** Не більше n запитів одночасно (ліміт запитів на хвилину в Gemini). */
+export async function pool<T, R>(items: T[], n: number, fn: (x: T) => Promise<R>): Promise<R[]> {
   const out: R[] = new Array(items.length);
   let next = 0;
   await Promise.all(
@@ -104,20 +90,18 @@ const inflight = new Map<string, Promise<string>>();
 
 /** Згенерувати (якщо ще нема) і повернути публічну адресу mp3. */
 export function ensureAudio(f: ResolvedFile): Promise<string> {
-  const key = storageKey(f);
+  const { key } = f;
   const running = inflight.get(key);
   if (running) return running;
   const job = (async () => {
     if (await exists(key)) return publicUrl(key)!;
-    const apiKey = elevenKey();
-    if (!apiKey) throw new Error('ELEVENLABS key is not configured');
     // однакова репліка (діалог, який на іспиті звучить двічі) озвучується один раз — звучить ідентично й коштує вдвічі менше
-    const uniq = [...new Map(f.clips.map((c) => [`${c.voiceId}|${c.text}`, c] as const)).values()];
-    const done = await pool(uniq, 3, (c) => tts(apiKey, c.voiceId, c.text, f.model, f.language));
-    const byKey = new Map(uniq.map((c, i) => [`${c.voiceId}|${c.text}`, done[i]] as const));
-    const clips = f.clips.map((c) => byKey.get(`${c.voiceId}|${c.text}`)!);
-    const { mp3 } = joinWithGaps(
-      clips,
+    const id = (c: ResolvedClip) => `${c.voice}|${c.style ?? ''}|${c.text}`;
+    const uniq = [...new Map(f.clips.map((c) => [id(c), c] as const)).values()];
+    const done = await pool(uniq, 3, (c) => speak(c, f.model));
+    const byKey = new Map(uniq.map((c, i) => [id(c), done[i]] as const));
+    const mp3 = joinToMp3(
+      f.clips.map((c) => byKey.get(id(c))!),
       f.clips.slice(1).map((c) => c.gapBefore),
       f.pad
     );
@@ -130,4 +114,27 @@ export function ensureAudio(f: ResolvedFile): Promise<string> {
   })().finally(() => inflight.delete(key));
   inflight.set(key, job);
   return job;
+}
+
+export type AudioCheck = { expected: string; heard: string; seconds: number };
+
+/**
+ * Перевірка готового mp3: Gemini записує, що чує, — порівнюємо зі сценарієм (docs/AUDIO_SITE.md).
+ * Результат лежить поруч із mp3 (.check.json), тож за один файл платимо один раз.
+ */
+export async function checkAudio(f: ResolvedFile): Promise<AudioCheck> {
+  const url = publicUrl(f.key);
+  if (!url) throw new Error('Supabase service role is not configured');
+  const checkKey = f.key.replace(/\.mp3$/, '.check.json');
+  const saved = await fetch(publicUrl(checkKey)!, { cache: 'no-store' });
+  if (saved.ok) return (await saved.json()) as AudioCheck;
+  const mp3 = Buffer.from(await (await fetch(url, { cache: 'no-store' })).arrayBuffer());
+  const r = await callTts({ op: 'transcribe', audio: mp3.toString('base64'), language: f.language });
+  const { text } = (await r.json()) as { text: string };
+  const check = { expected: f.clips.map((c) => c.text).join(' '), heard: text, seconds: Math.round(mp3.length / 80) / 100 };
+  const { error } = await storage()!
+    .from(AUDIO_BUCKET)
+    .upload(checkKey, JSON.stringify(check), { contentType: 'application/json', upsert: true });
+  if (error) throw error;
+  return check;
 }

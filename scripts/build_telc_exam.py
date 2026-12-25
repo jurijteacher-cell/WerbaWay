@@ -13,7 +13,7 @@
        src/content/teacher-pages/{id}.md             ключ, усна, транскрипти
        src/content/i18n/pages/{id}.{ru,pl,en}.json   (копія з попереднього номера)
        content-queue/_manifest.json                  запис уроку
-Мережі не потребує; кредитів ElevenLabs не витрачає.
+Мережі не потребує; озвучення не запускає (це робить сайт).
 """
 import datetime
 import json
@@ -24,9 +24,8 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
-from gen_mock_audio import AFTER_LEKTOR, LINE_GAP, plan_task  # noqa: E402
+from exam_audio_plan import AFTER_LEKTOR, LINE_GAP, MODEL, plan_task  # noqa: E402
 
-MODEL = "eleven_v4"
 EXPECTED = {"sl1": 4, "sl2": 10, "sl3": 6, "sl4": 3, "cz1": 4, "cz2": 5, "cz3": 6, "cz4": 3, "el1": 8, "el2": 10}
 START = {"sl1": 1, "sl2": 5, "sl3": 15, "sl4": 21, "cz1": 24, "cz2": 28, "cz3": 33, "cz4": 39, "el1": 42, "el2": 50}
 SITE = "https://werba-way.vercel.app/embed"
@@ -118,7 +117,7 @@ def audio_script(lid, exam, voices):
                 used[code] = cast[code]
                 lines.append(line)
         files[f"{lid}/telc-sluchanie-{n}.mp3"] = {"lines": lines}
-    return {"lesson_id": lid, "model": MODEL, "voices": used, "files": files}
+    return {"lesson_id": lid, "model": MODEL, "language": "pl", "voices": used, "files": files}
 
 
 def frontmatter(o, title, icon, extra=""):
@@ -276,7 +275,7 @@ def main():
     chars = {k: sum(len(l["text"]) for l in v["lines"]) for k, v in script["files"].items()}
     if max(chars.values()) > 8000:
         sys.exit("ERR аудіофайл понад 8000 знаків (ліміт сайту)")
-    print(f"✓ формат telc 23+18+18; озвучення ≈ {sum(chars.values())} знаків (= кредитів ElevenLabs)")
+    print(f"✓ формат telc 23+18+18; озвучення ≈ {sum(chars.values())} знаків")
     if "--check" in sys.argv:
         return
     o = read("scripts", "telc", f"{lid}.oral.json")
