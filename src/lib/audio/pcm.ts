@@ -37,37 +37,59 @@ export function decodeWav(b: Buffer): Int16Array {
   return out;
 }
 
+/** Пауза, коротша за 120 мс, — змичка всередині слова, а не межа фрази. */
+const MIN_PAUSE = 12;
+
 /**
- * Розрізати запис пакета на репліки за найдовшими паузами. Між репліками просимо довгу паузу, тож вона має бути
- * помітно довша за паузи всередині реплік; якщо ні — помилка, а не навмання зсунуті файли.
+ * Розрізати запис пакета на репліки. Самих пауз не досить: між реченнями однієї репліки вони бувають довші, ніж між
+ * репліками. Тому шукаємо такий поділ фрагментів мовлення, де тривалість кожної репліки відповідає довжині її тексту,
+ * а розрізи припадають на довгі паузи. Чи не потрапило слово в сусідній файл, ловить /api/audio/_check.
  */
-export function splitTurns(pcm: Int16Array, count: number): Int16Array[] {
-  if (count === 1) return [pcm];
-  const quiet: boolean[] = [];
-  for (let i = 0; i + WIN <= pcm.length; i += WIN) {
+export function splitTurns(pcm: Int16Array, texts: string[]): Int16Array[] {
+  const n = texts.length;
+  if (n === 1) return [pcm];
+  const segs: { from: number; to: number }[] = [];
+  for (let i = 0, k = 0; i + WIN <= pcm.length; i += WIN, k++) {
     let sum = 0;
     for (let j = i; j < i + WIN; j++) sum += pcm[j] * pcm[j];
-    quiet.push(Math.sqrt(sum / WIN) <= SILENCE);
+    if (Math.sqrt(sum / WIN) <= SILENCE) continue;
+    const prev = segs[segs.length - 1];
+    if (prev && k - prev.to < MIN_PAUSE) prev.to = k + 1;
+    else segs.push({ from: k, to: k + 1 });
   }
-  const first = quiet.indexOf(false);
-  const last = quiet.lastIndexOf(false);
-  const runs: { from: number; len: number }[] = [];
-  for (let i = first, from = -1; i <= last; i++) {
-    if (quiet[i] && from < 0) from = i;
-    if (!quiet[i] && from >= 0) {
-      runs.push({ from, len: i - from });
-      from = -1;
+  const m = segs.length;
+  if (m < n) throw new Error(`split: ${n} turns, only ${m} fragments`);
+  const letters = texts.map((t) => t.replace(/[^\p{L}\p{N}]/gu, '').length);
+  const phrases = texts.map((t) => t.split(/[.,?!;:…–—]+/).filter((x) => x.trim()).length);
+  const speech = segs.map((x) => x.to - x.from);
+  const total = speech.reduce((a, b) => a + b, 0);
+  const BASE = 15; // коротке слово довше, ніж випливає з кількості літер
+  const rate = Math.max(1, total - BASE * n) / letters.reduce((a, b) => a + b, 0);
+  const cost = (turn: number, a: number, b: number) => {
+    let dur = 0;
+    for (let i = a; i < b; i++) dur += speech[i];
+    const off = Math.log(dur / (BASE + letters[turn] * rate));
+    const pause = a ? Math.min(segs[a].from - segs[a - 1].to, 100) / 100 : 0;
+    return off * off * 4 + Math.max(0, b - a - phrases[turn]) * 0.5 - pause;
+  };
+  // best[e] — найкращий поділ перших t реплік на перші e фрагментів
+  type Way = { cost: number; cuts: number[] };
+  let best: (Way | null)[] = Array.from({ length: m + 1 }, (_, e) => (e ? null : { cost: 0, cuts: [] }));
+  for (let t = 0; t < n; t++) {
+    const next: (Way | null)[] = Array.from({ length: m + 1 }, () => null);
+    for (let e = t + 1; e <= m - (n - t - 1); e++) {
+      for (let a = t; a < e; a++) {
+        const w = best[a];
+        if (!w) continue;
+        const c = w.cost + cost(t, a, e);
+        if (!next[e] || c < next[e]!.cost) next[e] = { cost: c, cuts: [...w.cuts, a] };
+      }
     }
+    best = next;
   }
-  runs.sort((a, b) => b.len - a.len);
-  const cuts = runs.slice(0, count - 1);
-  const shortest = cuts[cuts.length - 1]?.len ?? 0;
-  const inner = runs[cuts.length]?.len ?? 0;
-  if (cuts.length < count - 1 || shortest < 30 || shortest < inner * 1.25) {
-    throw new Error(`split: ${count} turns, pauses (x10 ms) ${runs.slice(0, count + 3).map((r) => r.len).join(',')}`);
-  }
-  const at = cuts.map((r) => (r.from + Math.round(r.len / 2)) * WIN).sort((a, b) => a - b);
-  return Array.from({ length: count }, (_, k) => pcm.subarray(k ? at[k - 1] : 0, k < at.length ? at[k] : pcm.length));
+  const win = best[m]!;
+  const at = win.cuts.slice(1).map((c) => Math.round((segs[c - 1].to + segs[c].from) / 2) * WIN);
+  return texts.map((_, k) => pcm.subarray(k ? at[k - 1] : 0, k < at.length ? at[k] : pcm.length));
 }
 
 /** Без тиші на краях (лишаємо 60 мс до й 150 мс після мовлення), з однаковою гучністю. */

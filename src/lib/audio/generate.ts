@@ -79,7 +79,7 @@ async function speakBatch(clips: ResolvedClip[], model: string): Promise<Int16Ar
     const { error } = await storage()!.from(AUDIO_BUCKET).upload(key, wav, { contentType: 'audio/wav', upsert: true });
     if (error) throw error;
   }
-  return splitTurns(decodeWav(wav), clips.length);
+  return splitTurns(decodeWav(wav), clips.map((c) => c.text));
 }
 
 /** Не більше n завдань одночасно. */
