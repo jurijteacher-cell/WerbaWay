@@ -243,10 +243,6 @@ Wiele czasowników łączy się z przypadkiem <b>bez przyimka</b>. Po ukraińsku
 | pytać <b>kogoś o coś</b> | Zapytałam doradcę o opłatę. | osoba w bierniku, rzecz z „o” + biernik |
 | uczyć się <b>czegoś</b> | Uczę się polskiego. | dopełniacz, bez przyimka |
 
-<embed source="https://werba-way.vercel.app/embed/pl-b1-group-20-pieniadze/grammar?blocks=g7">
-7. Popraw zdanie
-</embed>
-
 ### 🇺🇦 Pułapki z ukraińskiego
 
 | Po ukraińsku | ✗ | ✓ | Dlaczego |
@@ -262,6 +258,10 @@ Wiele czasowników łączy się z przypadkiem <b>bez przyimka</b>. Po ukraińsku
 | впевнений в успіху | <s>pewny w sukcesie</s> | pewny <b>sukcesu</b> | Pewny + dopełniacz. |
 
 ✍️ <b>Ćwiczenia 5–8</b> — jaki przypadek bez przyimka; wybierz formę; popraw zdanie; pułapki na koniec.
+
+<embed source="https://werba-way.vercel.app/embed/pl-b1-group-20-pieniadze/grammar?blocks=g7">
+7. Popraw zdanie
+</embed>
 
 <embed source="https://werba-way.vercel.app/embed/pl-b1-group-20-pieniadze/grammar?blocks=g8">
 8. Pułapki z ukraińskiego
