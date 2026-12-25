@@ -37,6 +37,39 @@ export function decodeWav(b: Buffer): Int16Array {
   return out;
 }
 
+/**
+ * Розрізати запис пакета на репліки за найдовшими паузами. Між репліками просимо довгу паузу, тож вона має бути
+ * помітно довша за паузи всередині реплік; якщо ні — помилка, а не навмання зсунуті файли.
+ */
+export function splitTurns(pcm: Int16Array, count: number): Int16Array[] {
+  if (count === 1) return [pcm];
+  const quiet: boolean[] = [];
+  for (let i = 0; i + WIN <= pcm.length; i += WIN) {
+    let sum = 0;
+    for (let j = i; j < i + WIN; j++) sum += pcm[j] * pcm[j];
+    quiet.push(Math.sqrt(sum / WIN) <= SILENCE);
+  }
+  const first = quiet.indexOf(false);
+  const last = quiet.lastIndexOf(false);
+  const runs: { from: number; len: number }[] = [];
+  for (let i = first, from = -1; i <= last; i++) {
+    if (quiet[i] && from < 0) from = i;
+    if (!quiet[i] && from >= 0) {
+      runs.push({ from, len: i - from });
+      from = -1;
+    }
+  }
+  runs.sort((a, b) => b.len - a.len);
+  const cuts = runs.slice(0, count - 1);
+  const shortest = cuts[cuts.length - 1]?.len ?? 0;
+  const inner = runs[cuts.length]?.len ?? 0;
+  if (cuts.length < count - 1 || shortest < 30 || shortest < inner * 1.25) {
+    throw new Error(`split: ${count} turns, pauses (x10 ms) ${runs.slice(0, count + 3).map((r) => r.len).join(',')}`);
+  }
+  const at = cuts.map((r) => (r.from + Math.round(r.len / 2)) * WIN).sort((a, b) => a - b);
+  return Array.from({ length: count }, (_, k) => pcm.subarray(k ? at[k - 1] : 0, k < at.length ? at[k] : pcm.length));
+}
+
 /** Без тиші на краях (лишаємо 60 мс до й 150 мс після мовлення), з однаковою гучністю. */
 export function level(pcm: Int16Array): Int16Array {
   const rms: number[] = [];
