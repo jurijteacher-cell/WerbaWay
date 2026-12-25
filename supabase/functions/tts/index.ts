@@ -2,9 +2,9 @@
 // Доступ: лише сервер сайту (service role / secret key Supabase). Ключ Gemini живе тут, у секретах Edge Functions.
 // Копія в репо: supabase/functions/tts/index.ts (docs/AUDIO_SITE.md).
 const MODELS = ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"];
-/** Проба Google Cloud Text-to-Speech (25.12.2026): голоси звуться так само, як у Gemini (Erinome, Iapetus…). */
-const CHIRP = "chirp3-hd";
-const CHIRP_LOCALES: Record<string, string> = { pl: "pl-PL", uk: "uk-UA", en: "en-US" };
+/** Проба Azure Speech (25.12.2026): голос "Zofia" -> pl-PL-ZofiaNeural. */
+const AZURE = "azure-neural";
+const AZURE_LOCALES: Record<string, string> = { pl: "pl-PL", ka: "ka-GE", uk: "uk-UA" };
 const API = "https://generativelanguage.googleapis.com/v1beta";
 
 const json = (body: unknown, status = 200) =>
@@ -24,25 +24,26 @@ async function allowed(req: Request): Promise<boolean> {
   return r.ok;
 }
 
-async function chirp(text: string, voice: string, language: string): Promise<Response> {
-  const key = Deno.env.get("GOOGLE_TTS_API_KEY")?.trim();
-  if (!key) return json({ error: "GOOGLE_TTS_API_KEY is not set" }, 400);
-  const locale = CHIRP_LOCALES[language];
-  if (!locale) return json({ error: `No Chirp voice for ${language}` }, 400);
-  const r = await fetch("https://texttospeech.googleapis.com/v1/text:synthesize", {
+async function azure(text: string, voice: string, language: string): Promise<Response> {
+  const key = Deno.env.get("AZURE_SPEECH_KEY")?.trim();
+  // регіон могли вписати назвою з порталу: "West Europe" -> westeurope
+  const region = Deno.env.get("AZURE_SPEECH_REGION")?.toLowerCase().replace(/[^a-z0-9]/g, "");
+  if (!key || !region) return json({ error: `Not set: ${[!key && "AZURE_SPEECH_KEY", !region && "AZURE_SPEECH_REGION"].filter(Boolean).join(", ")}` }, 400);
+  const locale = AZURE_LOCALES[language];
+  if (!locale || !/^[A-Za-z]+$/.test(voice)) return json({ error: `No Azure voice ${voice} for ${language}` }, 400);
+  const safe = text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const r = await fetch(`https://${region}.tts.speech.microsoft.com/cognitiveservices/v1`, {
     method: "POST",
-    headers: { "x-goog-api-key": key, "Content-Type": "application/json" },
-    body: JSON.stringify({
-      input: { text },
-      voice: { languageCode: locale, name: `${locale}-Chirp3-HD-${voice}` },
-      audioConfig: { audioEncoding: "LINEAR16", sampleRateHertz: 24000 },
-    }),
+    headers: {
+      "Ocp-Apim-Subscription-Key": key,
+      "Content-Type": "application/ssml+xml",
+      "X-Microsoft-OutputFormat": "riff-24khz-16bit-mono-pcm",
+      "User-Agent": "tts",
+    },
+    body: `<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="${locale}"><voice name="${locale}-${voice}Neural"><prosody rate="-5%">${safe}</prosody></voice></speak>`,
   });
-  const out = await r.json().catch(() => null);
-  if (!r.ok || !out?.audioContent) {
-    return json({ error: "Google TTS error", status: r.status, message: out?.error?.message ?? null }, !r.ok && r.status < 500 ? r.status : 502);
-  }
-  return new Response(Uint8Array.from(atob(out.audioContent), (c) => c.charCodeAt(0)), { headers: { "Content-Type": "audio/wav" } });
+  if (!r.ok) return json({ error: "Azure error", status: r.status, message: (await r.text()).slice(0, 200) }, r.status < 500 ? r.status : 502);
+  return new Response(await r.arrayBuffer(), { headers: { "Content-Type": "audio/wav" } });
 }
 
 Deno.serve(async (req: Request) => {
@@ -74,11 +75,11 @@ Deno.serve(async (req: Request) => {
   }
 
   const model = b?.model ?? MODELS[0];
-  if (model !== CHIRP && !MODELS.includes(model)) return json({ error: "Unknown model" }, 400);
+  if (model !== AZURE && !MODELS.includes(model)) return json({ error: "Unknown model" }, 400);
   if (typeof b?.text !== "string" || !b.text.trim() || b.text.length > 4000 || typeof b?.voice !== "string") {
     return json({ error: "Need text (<= 4000) and voice" }, 400);
   }
-  if (model === CHIRP) return await chirp(b.text, b.voice, b.language ?? "pl");
+  if (model === AZURE) return await azure(b.text, b.voice, b.language ?? "pl");
   if (!key) return json({ error: "Gemini key is not set" }, 400);
   const r = await fetch(`${API}/interactions`, {
     method: "POST",
