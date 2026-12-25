@@ -1,0 +1,925 @@
+{
+ "lesson_id": "pl-telc-probny-09",
+ "exercise_type": "mock-exam",
+ "exam_label": "telc 9",
+ "title": "telc Polski B1·B2 · egzamin próbny 9",
+ "subtitle": "Część pisemna: słuchanie, czytanie, elementy językowe, wypowiedź pisemna",
+ "eyebrow": "egzamin próbny · telc B1·B2",
+ "source": "Materiały własne Werba Way w formacie telc B1·B2.",
+ "pass_ratio": 0.6,
+ "scoring": "telc",
+ "levels": {
+  "B1": 27,
+  "B2": 43
+ },
+ "rules": [
+  "Słuchanie: każde nagranie usłyszysz tylko raz — jak na egzaminie. Włącz dźwięk i słuchaj w ciszy.",
+  "Bez słownika i tłumacza. Możesz przechodzić między częściami.",
+  "Wynik testu (słuchanie + czytanie + elementy językowe, razem 59 p.): od 27 p. — B1, od 43 p. — B2.",
+  "Wypowiedź pisemną oceni od razu AI (ocena orientacyjna), może ją też sprawdzić nauczyciel. Na certyfikat trzeba zdać również egzamin ustny."
+ ],
+ "sections": [
+  {
+   "id": "sl",
+   "tab": "Słuchanie",
+   "title": "Rozumienie ze słuchu",
+   "minutes": 25,
+   "tasks": [
+    {
+     "id": "sl1",
+     "title": "Część 1 · wiadomości głosowe",
+     "layout": "mc-passages",
+     "points_per_item": 1,
+     "start_n": 1,
+     "instruction": "Usłyszysz cztery wiadomości głosowe. Które zdanie jest najbardziej trafne: a, b czy c? Każdą wiadomość usłyszysz jeden raz.",
+     "audio": {
+      "src": "/audio/pl-telc-probny-09/telc-sluchanie-1.mp3",
+      "max_plays": 1
+     },
+     "transcript": "Lektor: Rozumienie ze słuchu, część pierwsza. Za chwilę usłyszysz cztery wiadomości głosowe. Które zdanie jest najbardziej trafne: a, b czy c? Każdą wiadomość usłyszysz jeden raz. Najpierw przykład.\nSerwisant: Dzień dobry, tu serwis pralek. Przyjadę do pani jutro między ósmą a dziesiątą. Proszę przygotować paragon albo gwarancję. Do zobaczenia.\n\nLektor: Numer jeden.\nSekretarka: Dzień dobry, tu szkoła językowa „Dialog”. Niestety lektorka zachorowała i środowe zajęcia się nie odbędą. Odrobimy je w sobotę o dziesiątej, wyjątkowo przez internet. Link wyślemy państwu w piątek. W następnym tygodniu spotykamy się już normalnie w szkole.\n\nLektor: Numer dwa.\nMarta: Cześć Aniu, tu Marta. W sobotę świętujemy nowe mieszkanie, pamiętasz? Jedzenia mamy mnóstwo, więc nic nie gotuj. Mam za to kłopot, bo przyjdzie piętnaście osób, a my mamy sześć krzeseł. Czy mogłabyś przywieźć swoje składane? Paweł może po nie podjechać.\n\nLektor: Numer trzy.\nPracownik firmy: Dzień dobry, dzwonię z firmy „Meblotrans”. Jutro mamy przywieźć państwu szafę. W zamówieniu nie ma informacji, czy w budynku jest winda, a szafa waży dziewięćdziesiąt kilo. Jeśli windy nie ma, przyjedzie trzech pracowników zamiast dwóch. Proszę o krótką odpowiedź do osiemnastej.\n\nLektor: Numer cztery.\nPani z przedszkola: Dzień dobry, tu przedszkole „Słoneczko”. Zosia ma wysoką temperaturę i boli ją gardło. Leży teraz w gabinecie, jest z nią pielęgniarka. Prosimy, żeby ktoś z rodziny odebrał ją jak najszybciej. Jeśli przyjdzie babcia, musi mieć ze sobą dowód osobisty, bo jeszcze jej nie znamy.\n\nLektor: Koniec pierwszej części Rozumienia ze słuchu.",
+     "example": {
+      "stem": "Serwisant dzwoni, aby",
+      "options": [
+       "zaproponować nową pralkę.",
+       "powiedzieć, kiedy przyjedzie.",
+       "odwołać wizytę."
+      ],
+      "answer": "b"
+     },
+     "items": [
+      {
+       "id": "sl1-1",
+       "stem": "Lekcja ze środy",
+       "options": [
+        "nie zostanie odrobiona.",
+        "odbędzie się online w innym dniu.",
+        "odbędzie się w szkole z innym nauczycielem."
+       ],
+       "answer": "b",
+       "explain": "„Odrobimy je w sobotę o dziesiątej, wyjątkowo przez internet”. W szkole grupa spotka się dopiero w następnym tygodniu."
+      },
+      {
+       "id": "sl1-2",
+       "stem": "Marta prosi Anię, żeby",
+       "options": [
+        "pożyczyła jej krzesła.",
+        "przyjechała po Pawła.",
+        "ugotowała coś na sobotę."
+       ],
+       "answer": "a",
+       "explain": "Marta ma za mało krzeseł i pyta: „Czy mogłabyś przywieźć swoje składane?”. O jedzeniu mówi: „nic nie gotuj”."
+      },
+      {
+       "id": "sl1-3",
+       "stem": "Klient ma",
+       "options": [
+        "dopłacić za trzeciego pracownika.",
+        "pomóc wnieść szafę po schodach.",
+        "odpowiedzieć, czy w domu jest winda."
+       ],
+       "answer": "c",
+       "explain": "W zamówieniu „nie ma informacji, czy w budynku jest winda”, a firma prosi „o krótką odpowiedź do osiemnastej”. O dopłacie nikt nie mówi."
+      },
+      {
+       "id": "sl1-4",
+       "stem": "Przedszkole dzwoni, ponieważ",
+       "options": [
+        "Zosia miała wypadek na zajęciach.",
+        "dziecko jest chore i trzeba je odebrać.",
+        "babcia nie zabrała ze sobą dowodu."
+       ],
+       "answer": "b",
+       "explain": "Zosia „ma wysoką temperaturę i boli ją gardło”, więc ktoś z rodziny ma ją odebrać. Dowód jest potrzebny dopiero wtedy, gdy przyjdzie babcia."
+      }
+     ]
+    },
+    {
+     "id": "sl2",
+     "title": "Część 2 · dialogi",
+     "layout": "mc-passages",
+     "points_per_item": 1,
+     "start_n": 5,
+     "tf_labels": [
+      "prawda",
+      "fałsz"
+     ],
+     "instruction": "Usłyszysz pięć dialogów. Do każdego dialogu są dwa zadania: najpierw zdecyduj, czy zdanie jest prawdziwe, czy fałszywe, potem wybierz a, b lub c. Każdy dialog usłyszysz jeden raz.",
+     "audio": {
+      "src": "/audio/pl-telc-probny-09/telc-sluchanie-2.mp3",
+      "max_plays": 1
+     },
+     "transcript": "Lektor: Rozumienie ze słuchu, część druga. Za chwilę usłyszysz pięć dialogów. Na temat każdego dialogu napisano po dwa zdania. Najpierw zdecyduj, czy zdanie jest prawdziwe, czy fałszywe. Następnie zdecyduj, które zdanie jest najbardziej trafne: a, b czy c. Każdy dialog usłyszysz jeden raz.\n\nLektor: Numer pięć i sześć.\nKwiaciarka: Kwiaciarnia „Stokrotka”, słucham?\nKlient: Dzień dobry, chciałbym zamówić bukiet na sobotę. Rodzice mają czterdziestą rocznicę ślubu.\nKwiaciarka: Gratuluję! To może czterdzieści czerwonych róż?\nKlient: Mama woli tulipany. Miała je w bukiecie ślubnym.\nKwiaciarka: Oczywiście. Mamy żółte i białe.\nKlient: Poproszę białe. Czy mogą je państwo dostarczyć do restauracji?\nKwiaciarka: Tak, na terenie miasta dowozimy za darmo, jeśli bukiet kosztuje więcej niż sto złotych.\nKlient: A ile będzie kosztował ten?\nKwiaciarka: Sto sześćdziesiąt.\nKlient: Świetnie. Proszę go przywieźć na czternastą, a ja od razu zrobię przelew.\n\nLektor: Numer siedem i osiem.\nIwona: Rafał, ty też mieszkasz teraz na Zalesiu? Widziałam twój samochód na naszej ulicy.\nRafał: Tak, od miesiąca. Przeprowadziliśmy się, bo dzieci mają stamtąd bliżej do szkoły.\nIwona: To może będziemy razem jeździć do pracy? Raz twoim autem, raz moim.\nRafał: Dobry pomysł, paliwo jest takie drogie. Tylko że ja zaczynam o siódmej.\nIwona: Ja o ósmej, ale mogę przychodzić wcześniej. Szefowa nie będzie miała nic przeciwko.\nRafał: A we wtorki zostaję dłużej, do osiemnastej.\nIwona: Nie szkodzi, we wtorki wrócę autobusem.\nRafał: W takim razie zaczynamy od poniedziałku. Przyjadę po ciebie o szóstej trzydzieści.\n\nLektor: Numer dziewięć i dziesięć.\nKonsultant: Bank „Wisła”, przy telefonie Michał Zięba. W czym mogę pomóc?\nKlientka: Dzień dobry, zgubiłam kartę do bankomatu. Chyba wczoraj wieczorem, w kinie.\nKonsultant: Rozumiem. Chce pani zablokować ją na stałe czy tylko na jakiś czas?\nKlientka: A jaka jest różnica?\nKonsultant: Czasową blokadę może pani sama wyłączyć w aplikacji, jeśli karta się znajdzie. Po zablokowaniu na stałe trzeba zamówić nową.\nKlientka: Szukałam wszędzie, dzwoniłam też do kina. Proszę zablokować na stałe.\nKonsultant: Gotowe. Nową kartę wyślemy pocztą, przyjdzie w ciągu pięciu dni roboczych.\nKlientka: A czym mam płacić do tego czasu?\nKonsultant: Telefonem. Nowa karta będzie w aplikacji już za godzinę.\n\nLektor: Numer jedenaście i dwanaście.\nEwa: Adam, kupiłeś farbę do sypialni?\nAdam: Jeszcze nie. Nie było tej zielonej, którą wybraliśmy. Będzie dopiero za trzy tygodnie.\nEwa: Za dwa tygodnie przyjeżdża moja mama! Musimy skończyć wcześniej.\nAdam: Wiem. Dlatego wziąłem próbki: szarą i beżową.\nEwa: Szara jest za smutna. Weźmy beżową, będzie pasowała do zasłon.\nAdam: Dobrze. Kupię ją jutro po pracy, a w sobotę malujemy.\nEwa: W sobotę mam szkolenie do piętnastej. Może poprosisz brata?\nAdam: Tomka bolą plecy. Trudno, zacznę sam, a ty dołączysz po szkoleniu.\n\nLektor: Numer trzynaście i czternaście.\nZwiedzający: Dzień dobry, dwa bilety normalne i dwa ulgowe. Dzieci mają pięć i dziesięć lat.\nKasjerka: Dzieci do siódmego roku życia wchodzą za darmo. Ale najbardziej opłaca się państwu bilet rodzinny za sześćdziesiąt złotych.\nZwiedzający: To poproszę rodzinny. Czy można zwiedzać z przewodnikiem?\nKasjerka: Dzisiaj wszystkie grupy są już pełne. Mamy za to audioprzewodniki, także w wersji dla dzieci.\nZwiedzający: Ile kosztują?\nKasjerka: Dziesięć złotych za sztukę, ale do biletu rodzinnego dodajemy dwa gratis.\nZwiedzający: Świetnie. A gdzie zaczyna się wystawa?\nKasjerka: Na drugim piętrze. Plecaki proszę zostawić w szatni, nie wolno ich wnosić na sale.\n\nLektor: Koniec drugiej części Rozumienia ze słuchu.",
+     "items": [
+      {
+       "id": "sl2-1",
+       "kind": "tf",
+       "stem": "Klient zamówił bukiet czerwonych róż.",
+       "answer": "fałsz",
+       "passage": "Rozmowa 1 · zadania 5–6",
+       "explain": "Róże proponuje kwiaciarka, ale „Mama woli tulipany” i klient bierze białe."
+      },
+      {
+       "id": "sl2-2",
+       "stem": "Za dostarczenie bukietu do restauracji klient",
+       "options": [
+        "nic nie zapłaci.",
+        "zapłaci kierowcy w sobotę.",
+        "zapłaci dodatkowo sto złotych."
+       ],
+       "answer": "a",
+       "explain": "Dowóz jest „za darmo, jeśli bukiet kosztuje więcej niż sto złotych”, a ten kosztuje sto sześćdziesiąt."
+      },
+      {
+       "id": "sl2-3",
+       "kind": "tf",
+       "stem": "Rafał niedawno zmienił miejsce zamieszkania.",
+       "answer": "prawda",
+       "passage": "Rozmowa 2 · zadania 7–8",
+       "explain": "Rafał mieszka tam „od miesiąca” i mówi: „Przeprowadziliśmy się”."
+      },
+      {
+       "id": "sl2-4",
+       "stem": "We wtorki Iwona będzie",
+       "options": [
+        "jeździć do pracy później niż zwykle.",
+        "pracować do osiemnastej.",
+        "wracać do domu bez Rafała."
+       ],
+       "answer": "c",
+       "explain": "Rafał we wtorki zostaje dłużej, dlatego Iwona mówi: „we wtorki wrócę autobusem”. Do osiemnastej pracuje Rafał."
+      },
+      {
+       "id": "sl2-5",
+       "kind": "tf",
+       "stem": "Klientka blokuje kartę tylko na jakiś czas.",
+       "answer": "fałsz",
+       "passage": "Rozmowa 3 · zadania 9–10",
+       "explain": "Klientka prosi: „Proszę zablokować na stałe”."
+      },
+      {
+       "id": "sl2-6",
+       "stem": "Zanim przyjdzie nowa karta, klientka może",
+       "options": [
+        "wypłacać pieniądze w kinie.",
+        "płacić za pomocą telefonu.",
+        "odebrać w banku kartę zastępczą."
+       ],
+       "answer": "b",
+       "explain": "Konsultant mówi, że może płacić „Telefonem”, bo nowa karta „będzie w aplikacji już za godzinę”."
+      },
+      {
+       "id": "sl2-7",
+       "kind": "tf",
+       "stem": "Sypialnia będzie miała inny kolor, niż planowali Ewa i Adam.",
+       "answer": "prawda",
+       "passage": "Rozmowa 4 · zadania 11–12",
+       "explain": "Zielonej farby, którą wybrali, nie było. Ewa decyduje: „Weźmy beżową”."
+      },
+      {
+       "id": "sl2-8",
+       "stem": "W sobotę Adam",
+       "options": [
+        "pójdzie rano na szkolenie.",
+        "zacznie malowanie bez pomocy.",
+        "będzie malować razem z bratem."
+       ],
+       "answer": "b",
+       "explain": "Brata „bolą plecy”, Ewa ma szkolenie, więc Adam mówi: „zacznę sam”."
+      },
+      {
+       "id": "sl2-9",
+       "kind": "tf",
+       "stem": "Pięcioletnie dziecko może wejść do muzeum bez biletu.",
+       "answer": "prawda",
+       "passage": "Rozmowa 5 · zadania 13–14",
+       "explain": "„Dzieci do siódmego roku życia wchodzą za darmo”, a młodsze dziecko ma pięć lat."
+      },
+      {
+       "id": "sl2-10",
+       "stem": "Dzięki biletowi rodzinnemu mężczyzna",
+       "options": [
+        "zwiedzi muzeum z przewodnikiem.",
+        "może wnieść plecak na wystawę.",
+        "dostanie dwa audioprzewodniki bez dopłaty."
+       ],
+       "answer": "c",
+       "explain": "„Do biletu rodzinnego dodajemy dwa gratis”. Grupy z przewodnikiem są już pełne, a plecaki zostają w szatni."
+      }
+     ]
+    },
+    {
+     "id": "sl3",
+     "title": "Część 3 · wywiad",
+     "layout": "mc-passages",
+     "points_per_item": 1,
+     "start_n": 15,
+     "instruction": "Usłyszysz wywiad radiowy. Wybierz właściwą odpowiedź: a, b lub c. Na początku masz minutę na przeczytanie zadań. Wywiad usłyszysz jeden raz.",
+     "audio": {
+      "src": "/audio/pl-telc-probny-09/telc-sluchanie-3.mp3",
+      "max_plays": 1,
+      "note": "Nagranie usłyszysz jeden raz. Na początku jest minuta ciszy na przeczytanie zadań."
+     },
+     "transcript": "Lektor: Rozumienie ze słuchu, część trzecia. Za chwilę usłyszysz wywiad. Najpierw przeczytaj treść punktów od piętnastego do dwudziestego. Masz na to minutę.\n\nLektor: Teraz posłuchaj wywiadu. Usłyszysz go jeden raz.\nPrezenter: Dzień dobry. W audycji „Niezwykłe miejsca pracy” gościmy panią Ewę Radecką, latarniczkę z Wydmowa nad Bałtykiem. Dzień dobry.\nEwa: Dzień dobry, witam państwa.\nPrezenter: Skąd wziął się pomysł na taką pracę?\nEwa: Z gazety. Przez piętnaście lat byłam księgową w Bydgoszczy. Pewnego dnia przeczytałam ogłoszenie, że urząd morski szuka latarnika. Mąż się śmiał, a ja wysłałam podanie.\nPrezenter: Wiele osób myśli, że latarnik tylko włącza wieczorem światło.\nEwa: Światło włącza się dziś samo, pilnuje go komputer. Ja myję szyby, maluję schody, prowadzę dziennik pogody. A najwięcej czasu zajmują mi drobne naprawy. W starym budynku ciągle coś się psuje.\nPrezenter: Latem przyjeżdża tu dużo turystów. O co pytają?\nEwa: Prawie każdy pyta, czy nie boję się tu spać. A ja wcale tu nie śpię! Mieszkam w zwykłym domu, dwieście metrów dalej.\nPrezenter: Co jest najtrudniejsze?\nEwa: Nie samotność, jak wszyscy sądzą, tylko schody. Jest ich dwieście dwanaście i czasem wchodzę na górę pięć razy dziennie, z narzędziami w ręku.\nPrezenter: Zimą pewnie jest spokojniej?\nEwa: Tak, latarnia jest wtedy zamknięta dla zwiedzających. Lubię ten czas. Piszę książkę o dawnych latarnikach i zbieram zdjęcia od ich rodzin.\nPrezenter: Czy tęskni pani za dawną pracą?\nEwa: Za cyframi na pewno nie. Brakuje mi tylko koleżanek z biura. Dlatego co roku we wrześniu zapraszam je tutaj na weekend.\nPrezenter: Dziękuję za rozmowę.\nEwa: Dziękuję i zapraszam nad morze.\n\nLektor: Koniec trzeciej części Rozumienia ze słuchu.",
+     "items": [
+      {
+       "id": "sl3-1",
+       "stem": "Pani Ewa została latarniczką, ponieważ",
+       "options": [
+        "straciła pracę w Bydgoszczy.",
+        "ten zawód wykonywał jej mąż.",
+        "odpowiedziała na ogłoszenie w gazecie."
+       ],
+       "answer": "c",
+       "explain": "Pani Ewa mówi: „przeczytałam ogłoszenie, że urząd morski szuka latarnika” i wysłała podanie. Mąż tylko się śmiał, a o utracie pracy nie ma mowy."
+      },
+      {
+       "id": "sl3-2",
+       "stem": "Najwięcej czasu w pracy zajmuje jej",
+       "options": [
+        "naprawianie różnych rzeczy.",
+        "oprowadzanie turystów.",
+        "pilnowanie światła."
+       ],
+       "answer": "a",
+       "explain": "„Najwięcej czasu zajmują mi drobne naprawy”. Światła pilnuje komputer."
+      },
+      {
+       "id": "sl3-3",
+       "stem": "Turyści często błędnie myślą, że pani Ewa",
+       "options": [
+        "pracuje tylko w sezonie.",
+        "boi się wysokości.",
+        "mieszka w latarni."
+       ],
+       "answer": "c",
+       "explain": "Turyści pytają, czy nie boi się tam spać. Odpowiedź: „wcale tu nie śpię! Mieszkam w zwykłym domu”."
+      },
+      {
+       "id": "sl3-4",
+       "stem": "Najbardziej męczy ją",
+       "options": [
+        "samotność.",
+        "zimowa pogoda.",
+        "wchodzenie po schodach."
+       ],
+       "answer": "c",
+       "explain": "„Nie samotność, jak wszyscy sądzą, tylko schody”."
+      },
+      {
+       "id": "sl3-5",
+       "stem": "Zimą pani Ewa",
+       "options": [
+        "pracuje nad książką.",
+        "jeździ do rodzin dawnych latarników.",
+        "oprowadza po latarni małe grupy."
+       ],
+       "answer": "a",
+       "explain": "Zimą latarnia jest zamknięta, a pani Ewa mówi: „Piszę książkę o dawnych latarnikach”. Od rodzin zbiera zdjęcia."
+      },
+      {
+       "id": "sl3-6",
+       "stem": "Z dawnego życia zawodowego brakuje jej",
+       "options": [
+        "pracy z liczbami.",
+        "kontaktu z koleżankami.",
+        "wolnych weekendów."
+       ],
+       "answer": "b",
+       "explain": "„Brakuje mi tylko koleżanek z biura”. Za cyframi nie tęskni."
+      }
+     ]
+    },
+    {
+     "id": "sl4",
+     "title": "Część 4 · opinie",
+     "layout": "matching",
+     "points_per_item": 1,
+     "start_n": 21,
+     "instruction": "Usłyszysz audycję radiową „Książka papierowa czy elektroniczna?”. Które zdanie (a–f) pasuje do opinii 21–23? Na początku masz pół minuty na przeczytanie zdań. Audycję usłyszysz jeden raz.",
+     "audio": {
+      "src": "/audio/pl-telc-probny-09/telc-sluchanie-4.mp3",
+      "max_plays": 1,
+      "note": "Nagranie usłyszysz jeden raz. Na początku jest pół minuty ciszy na przeczytanie zdań."
+     },
+     "transcript": "Lektor: Rozumienie ze słuchu, część czwarta. Usłyszysz audycję, w której ludzie wyrażają opinie na dany temat. Które zdanie, od a do f, najlepiej pasuje do opinii dwadzieścia jeden, dwadzieścia dwa i dwadzieścia trzy? Masz pół minuty na przeczytanie zdań.\n\nLektor: Teraz posłuchaj audycji.\nPrezenterka: Dzień dobry. W programie „Głos słuchaczy” pytamy dziś: książka papierowa czy elektroniczna?\n\nLektor: Przykład.\nSłuchacz: W zeszłym roku na urlop zabrałem pięć powieści i zajęły mi połowę walizki. Teraz mam czytnik. Wkładam go do kieszeni kurtki i mam przy sobie sto książek.\n\nLektor: Numer dwadzieścia jeden.\nSłuchaczka: Mam siedemdziesiąt cztery lata i zwykły druk jest już dla mnie za mały. W czytniku ustawiam duże litery i znowu czytam co wieczór. Wnuk pokazał mi, jak to zrobić, i trwało to pięć minut.\n\nLektor: Numer dwadzieścia dwa.\nSłuchacz: Jestem kierowcą ciężarówki, spędzam w trasie dziesięć godzin dziennie. Nie mam kiedy usiąść z książką, więc włączam nagranie. W tym roku poznałem już trzydzieści powieści, choć nie przewróciłem ani jednej strony.\n\nLektor: Numer dwadzieścia trzy.\nSłuchaczka: Kiedy powieść mi się podoba, od razu niosę ją siostrze. Potem czyta ją sąsiadka, a na końcu książka trafia na półkę w naszej kawiarni. Z plikiem w komputerze tak nie zrobię.\n\nPrezenterka: Dziękujemy za wszystkie telefony. Do usłyszenia za tydzień!\n\nLektor: Koniec Rozumienia ze słuchu. Dziękujemy za uwagę.",
+     "left_label": "Opinie",
+     "right_label": "Zdania a–f",
+     "right": [
+      {
+       "key": "a",
+       "text": "Czytnik jest praktyczny w podróży."
+      },
+      {
+       "key": "b",
+       "text": "Papierową książką łatwo podzielić się z innymi."
+      },
+      {
+       "key": "c",
+       "text": "Czytanie z ekranu przed snem męczy oczy."
+      },
+      {
+       "key": "d",
+       "text": "Czytnik pomaga osobom, które słabiej widzą."
+      },
+      {
+       "key": "e",
+       "text": "Książki elektroniczne powinny być tańsze."
+      },
+      {
+       "key": "f",
+       "text": "Książki można też słuchać."
+      }
+     ],
+     "example": {
+      "text": "opinia słuchacza (o walizce)",
+      "answer": "a"
+     },
+     "items": [
+      {
+       "id": "sl4-1",
+       "answer": "d",
+       "text": "Opinia 21",
+       "explain": "Zwykły druk jest „dla mnie za mały”, a w czytniku słuchaczka może ustawić duże litery i znowu czyta."
+      },
+      {
+       "id": "sl4-2",
+       "answer": "f",
+       "text": "Opinia 22",
+       "explain": "Kierowca nie ma czasu usiąść z książką, „więc włączam nagranie” — słucha książek w trasie."
+      },
+      {
+       "id": "sl4-3",
+       "answer": "b",
+       "text": "Opinia 23",
+       "explain": "Książkę po niej czytają siostra i sąsiadka, potem „trafia na półkę w naszej kawiarni”."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cz",
+   "tab": "Czytanie",
+   "title": "Rozumienie tekstu czytanego",
+   "minutes": 40,
+   "tasks": [
+    {
+     "id": "cz1",
+     "title": "Część 1 · wiadomości",
+     "layout": "matching",
+     "points_per_item": 1,
+     "start_n": 24,
+     "instruction": "Przeczytaj teksty 24–27 i dopasuj do każdego temat (a–f). Dwa tematy są niepotrzebne.",
+     "left_label": "Teksty 24–27",
+     "right_label": "Tematy a–f",
+     "right": [
+      {
+       "key": "a",
+       "text": "Podziękowanie za pomoc"
+      },
+      {
+       "key": "b",
+       "text": "Skarga na sąsiadów"
+      },
+      {
+       "key": "c",
+       "text": "Odwołanie spotkania"
+      },
+      {
+       "key": "d",
+       "text": "Prośba o pożyczenie"
+      },
+      {
+       "key": "e",
+       "text": "Zaproszenie na konkurs"
+      },
+      {
+       "key": "f",
+       "text": "Gratulacje"
+      }
+     ],
+     "items": [
+      {
+       "id": "cz1-1",
+       "answer": "c",
+       "text": "Szanowni Państwo,\njutrzejsze zebranie rodziców klasy 4b niestety się nie odbędzie, ponieważ wychowawczyni jest chora. Nowy termin podamy w przyszłym tygodniu. Pytania proszę kierować do sekretariatu.\nDyrekcja szkoły",
+       "explain": "Zebranie „niestety się nie odbędzie” — spotkanie jest odwołane."
+      },
+      {
+       "id": "cz1-2",
+       "answer": "d",
+       "text": "Cześć Kuba,\npodobno masz dobrą wiertarkę. W sobotę wieszam półki w nowym mieszkaniu, a nie chcę kupować sprzętu na jeden dzień. Czy mógłbym ją wziąć w piątek wieczorem? Oddam w niedzielę, razem z ciastem.\nBartek",
+       "explain": "Bartek chce wziąć wiertarkę i pisze: „Oddam w niedzielę”. To prośba o pożyczenie."
+      },
+      {
+       "id": "cz1-3",
+       "answer": "a",
+       "text": "Droga Pani Zofio,\ngdyby nie Pani, szukalibyśmy Mruczka do dziś! Dzieci już nie płaczą, a kot śpi na kanapie. To naprawdę miłe, że chodziła Pani z nami po okolicy aż do północy. Jesteśmy Pani bardzo wdzięczni.\nRodzina Nowickich",
+       "explain": "Pani Zofia pomogła szukać kota. Rodzina pisze: „Jesteśmy Pani bardzo wdzięczni”."
+      },
+      {
+       "id": "cz1-4",
+       "answer": "f",
+       "text": "Kochana Natalio,\nwłaśnie dowiedzieliśmy się od mamy, że zdałaś egzamin na prawo jazdy, i to za pierwszym razem! Jesteśmy z Ciebie dumni. Teraz czekamy, aż nas gdzieś zawieziesz.\nCiocia Basia i wujek Leszek",
+       "explain": "Ciocia i wujek cieszą się, że Natalia zdała egzamin: „Jesteśmy z Ciebie dumni”."
+      }
+     ]
+    },
+    {
+     "id": "cz2",
+     "title": "Część 2 · ogłoszenia",
+     "layout": "matching",
+     "points_per_item": 1,
+     "start_n": 28,
+     "reuse_keys": true,
+     "passage_title": "Miasto na weekend — wydarzenia",
+     "instruction": "Przeczytaj sytuacje 28–32 i ogłoszenia a–h. Które ogłoszenie pasuje do której sytuacji? Każde ogłoszenie możesz wybrać tylko raz. Jeśli żadne ogłoszenie nie pasuje, wybierz x.",
+     "left_label": "Sytuacje 28–32",
+     "right_label": "Ogłoszenia a–h",
+     "right": [
+      {
+       "key": "a",
+       "text": "Giełda starych płyt i kaset. Sobota 10:00–16:00, hala „Mostowa”. Wstęp wolny."
+      },
+      {
+       "key": "b",
+       "text": "Spacer z przewodnikiem po starym mieście w języku angielskim. Niedziela, 11:00, start przy ratuszu."
+      },
+      {
+       "key": "c",
+       "text": "Teatrzyk kukiełkowy dla dzieci od 3 do 6 lat. Niedziela, 10:00, dom kultury."
+      },
+      {
+       "key": "d",
+       "text": "Bieg na 5 km w parku. Zapisy na miejscu, cały dochód dla szpitala dziecięcego."
+      },
+      {
+       "key": "e",
+       "text": "Warsztaty lepienia pierogów. Sobota, 17:00. Liczba miejsc ograniczona, zapisy telefoniczne."
+      },
+      {
+       "key": "f",
+       "text": "Kino pod gwiazdami: polska komedia z angielskimi napisami. Sobota, 21:00, leżaki na miejscu."
+      },
+      {
+       "key": "g",
+       "text": "Targi pracy: czterdzieści firm, bezpłatne konsultacje CV. Sobota 10:00–15:00."
+      },
+      {
+       "key": "h",
+       "text": "Zoo nocą: zwiedzanie z latarkami. Sobota, 21:30. Tylko dla dorosłych."
+      },
+      {
+       "key": "x",
+       "text": "Żadne ogłoszenie nie pasuje."
+      }
+     ],
+     "example": {
+      "text": "Znajomy z Londynu chce poznać historię Twojego miasta.",
+      "answer": "b"
+     },
+     "items": [
+      {
+       "id": "cz2-1",
+       "answer": "g",
+       "text": "Szukasz nowej posady i chcesz, żeby ktoś ocenił Twój życiorys.",
+       "explain": "Ogłoszenie g: targi pracy i „bezpłatne konsultacje CV”."
+      },
+      {
+       "id": "cz2-2",
+       "answer": "e",
+       "text": "Chcesz się nauczyć przygotowywać tradycyjne polskie danie.",
+       "explain": "Ogłoszenie e: „Warsztaty lepienia pierogów”."
+      },
+      {
+       "id": "cz2-3",
+       "answer": "x",
+       "text": "Chcesz pokazać ośmioletniej córce, co zwierzęta robią po zmroku.",
+       "explain": "Zoo nocą (h) jest „tylko dla dorosłych”. Żadne ogłoszenie nie pasuje."
+      },
+      {
+       "id": "cz2-4",
+       "answer": "d",
+       "text": "Lubisz się ruszać, a przy okazji chcesz pomóc chorym dzieciom.",
+       "explain": "Ogłoszenie d: bieg, z którego „cały dochód dla szpitala dziecięcego”."
+      },
+      {
+       "id": "cz2-5",
+       "answer": "a",
+       "text": "Twój ojciec zbiera dawne nagrania muzyczne.",
+       "explain": "Ogłoszenie a: „Giełda starych płyt i kaset”."
+      }
+     ]
+    },
+    {
+     "id": "cz3",
+     "title": "Część 3 · artykuły",
+     "layout": "mc-passages",
+     "points_per_item": 1,
+     "start_n": 33,
+     "instruction": "Przeczytaj trzy teksty. Do każdego tekstu są dwa zadania. Wybierz właściwą odpowiedź: a, b lub c.",
+     "items": [
+      {
+       "id": "cz3-1",
+       "stem": "Osoba, która przynosi zepsutą rzecz,",
+       "options": [
+        "odbiera ją po miesiącu.",
+        "płaci tylko za nowe części.",
+        "bierze udział w naprawie."
+       ],
+       "answer": "c",
+       "passage": "Kawa i śrubokręt\n\nW pierwszą sobotę miesiąca kawiarnia „Zębatka” w Bielsku zamienia się w warsztat. Przy stolikach siedzą emerytowany elektryk, krawcowa i dwóch studentów politechniki. Każdy może przynieść zepsuty czajnik, lampę albo kurtkę z urwanym suwakiem. Naprawa nic nie kosztuje, ale właściciel rzeczy nie może jej po prostu zostawić i wyjść: siada obok i pomaga. „Chodzi o to, żeby następnym razem poradził sobie sam” — tłumaczy pomysłodawczyni, Lena Kubica. Udaje się uratować około dwóch trzecich przedmiotów. Najgorzej jest z tanimi suszarkami i mikserami, bo ich obudowy są sklejone i nie da się ich otworzyć. Kawiarnia też na tym zyskuje: w te soboty sprzedaje najwięcej ciasta.",
+       "explain": "Właściciel rzeczy „siada obok i pomaga”. Naprawa „nic nie kosztuje”."
+      },
+      {
+       "id": "cz3-2",
+       "stem": "Tanich suszarek często nie da się naprawić, ponieważ",
+       "options": [
+        "nikt nie potrafi tego zrobić.",
+        "nie można dostać się do środka.",
+        "części do nich są za drogie."
+       ],
+       "answer": "b",
+       "explain": "Ich obudowy „są sklejone i nie da się ich otworzyć”."
+      },
+      {
+       "id": "cz3-3",
+       "stem": "Miasto zdecydowało się na owce głównie dlatego, że",
+       "options": [
+        "maszyny były tam niebezpieczne.",
+        "rolnik nie chciał pieniędzy.",
+        "mieszkańcy skarżyli się na hałas."
+       ],
+       "answer": "a",
+       "passage": "Owce zamiast kosiarek\n\nOd maja trawę nad rzeką w Lesznicy koszą… owce. Stado, które liczy trzydzieści zwierząt, należy do rolnika z sąsiedniej wsi. Miasto płaci mu mniej niż firmie, która wcześniej przyjeżdżała z kosiarkami. Nie to jednak było najważniejsze. Brzeg rzeki jest tak stromy, że maszyny się tam przewracały, a jeden z pracowników złamał nogę. Owce radzą sobie bez problemu. Mieszkańcy polubili nowych „pracowników” aż za bardzo: karmili je chlebem i chipsami, od czego dwa zwierzęta się rozchorowały. Teraz przy ogrodzeniu wiszą tablice z prośbą, żeby tylko patrzeć i robić zdjęcia. Jesienią owce wrócą do wsi, a wiosną znów przyjadą.",
+       "explain": "O cenie tekst mówi: „Nie to jednak było najważniejsze”. Na stromym brzegu „maszyny się tam przewracały”, a pracownik złamał nogę."
+      },
+      {
+       "id": "cz3-4",
+       "stem": "Tablice przy ogrodzeniu informują, że nie wolno",
+       "options": [
+        "dawać owcom jedzenia.",
+        "robić zwierzętom zdjęć.",
+        "wchodzić nad rzekę."
+       ],
+       "answer": "a",
+       "explain": "Po chlebie i chipsach dwie owce „się rozchorowały”, dlatego można „tylko patrzeć i robić zdjęcia”."
+      },
+      {
+       "id": "cz3-5",
+       "stem": "Bez dzwonków uczniowie",
+       "options": [
+        "mają krótsze lekcje.",
+        "częściej się spóźniają.",
+        "rzadziej się spóźniają."
+       ],
+       "answer": "c",
+       "passage": "Szkoła bez dzwonka\n\nW Szkole Podstawowej nr 3 w Brzezinach od września nie słychać dzwonków. Zaproponowali to uczniowie: jeden z nich zmierzył głośność aplikacją w telefonie i okazało się, że dzwonek jest tak głośny jak młot na budowie. Teraz lekcję kończy nauczyciel, który patrzy na zegar. Rodzice bali się, że dzieci zaczną się spóźniać. Stało się odwrotnie: spóźnień jest mniej, bo uczniowie sami pilnują czasu. Kłopot mieli za to nauczyciele, którym zdarzało się zabierać klasie połowę przerwy. Dlatego w każdej sali wybrano „strażnika czasu”, czyli ucznia, który pięć minut przed końcem podnosi zieloną kartkę. Sąsiednia szkoła chce zrobić to samo.",
+       "explain": "„Spóźnień jest mniej, bo uczniowie sami pilnują czasu”. Rodzice bali się czegoś odwrotnego."
+      },
+      {
+       "id": "cz3-6",
+       "stem": "„Strażnik czasu” jest potrzebny, bo",
+       "options": [
+        "uczniowie nie wracali z przerwy.",
+        "w salach nie ma zegarów.",
+        "nauczyciele przedłużali lekcje."
+       ],
+       "answer": "c",
+       "explain": "Nauczycielom „zdarzało się zabierać klasie połowę przerwy”, czyli za późno kończyli lekcję."
+      }
+     ]
+    },
+    {
+     "id": "cz4",
+     "title": "Część 4 · regulamin",
+     "layout": "true-false",
+     "points_per_item": 1,
+     "start_n": 39,
+     "tf_labels": [
+      "prawda",
+      "fałsz"
+     ],
+     "instruction": "Przeczytaj regulamin i zdecyduj, czy zdania 39–41 są prawdziwe, czy fałszywe.",
+     "passage_title": "Regulamin wypożyczalni sprzętu zimowego „Śnieżka”",
+     "passage": "§1. Wypożyczalnia działa od grudnia do marca, codziennie od 8:00 do 19:00.\n\n§2. Sprzęt wydajemy osobom pełnoletnim po okazaniu dokumentu ze zdjęciem. Sprzęt dla dzieci i młodzieży wypożycza rodzic lub opiekun.\n\n§3. Za każdy komplet pobieramy 200 zł kaucji. Zwracamy ją w dniu oddania sprzętu.\n\n§4. Sprzęt wypożyczony na jeden dzień należy oddać do 18:30. Za oddanie go następnego dnia pobieramy opłatę za kolejną dobę.\n\n§5. Dzieci do 16 lat muszą jeździć w kasku. Wypożyczamy go im bezpłatnie. Dorośli płacą za kask 15 zł.\n\n§6. Za drobne rysy, które powstają przy zwykłym używaniu, klient nie płaci. Za sprzęt złamany lub zgubiony odpowiada osoba, która podpisała umowę.",
+     "example": {
+      "text": "W styczniu można wypożyczyć narty także w niedzielę.",
+      "answer": "prawda"
+     },
+     "items": [
+      {
+       "id": "cz4-1",
+       "answer": "fałsz",
+       "text": "Siedemnastolatek może sam wypożyczyć narty, jeśli ma dokument ze zdjęciem.",
+       "explain": "§2: „Sprzęt wydajemy osobom pełnoletnim”. Dla młodzieży wypożycza go rodzic lub opiekun."
+      },
+      {
+       "id": "cz4-2",
+       "answer": "prawda",
+       "text": "Za kask dla dwunastoletniego syna nic się nie płaci.",
+       "explain": "§5: kask dla dzieci do 16 lat — „Wypożyczamy go im bezpłatnie”."
+      },
+      {
+       "id": "cz4-3",
+       "answer": "fałsz",
+       "text": "Klient musi zapłacić za każdą rysę na nartach.",
+       "explain": "§6: „Za drobne rysy, które powstają przy zwykłym używaniu, klient nie płaci”."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "el",
+   "tab": "Elementy",
+   "title": "Elementy językowe",
+   "minutes": 20,
+   "tasks": [
+    {
+     "id": "el1",
+     "title": "Część 1 · rozmowa telefoniczna",
+     "layout": "cloze",
+     "points_per_item": 1,
+     "instruction": "Uzupełnij rozmowę (42–49) zwrotami a–j. Dwa zwroty są niepotrzebne.",
+     "passage_title": "Telefon do restauracji",
+     "bank": [
+      {
+       "key": "a",
+       "text": "wszystkiego najlepszego"
+      },
+      {
+       "key": "b",
+       "text": "mam jeszcze pytanie"
+      },
+      {
+       "key": "c",
+       "text": "przykro mi"
+      },
+      {
+       "key": "d",
+       "text": "czy dałoby się"
+      },
+      {
+       "key": "e",
+       "text": "chciałbym zarezerwować"
+      },
+      {
+       "key": "f",
+       "text": "nie ma sprawy"
+      },
+      {
+       "key": "g",
+       "text": "pod warunkiem że"
+      },
+      {
+       "key": "h",
+       "text": "mimo to"
+      },
+      {
+       "key": "i",
+       "text": "na jakie nazwisko"
+      },
+      {
+       "key": "j",
+       "text": "na którą godzinę"
+      }
+     ],
+     "text": "Kelnerka: Restauracja „Pod Kasztanem”, dzień dobry.\nKlient: Dzień dobry, {{42}} stolik na sobotę, dla ośmiu osób.\nKelnerka: {{43}}?\nKlient: Na osiemnastą.\nKelnerka: {{44}}, o osiemnastej wszystko jest już zajęte. Duży stół będzie wolny od dziewiętnastej trzydzieści.\nKlient: Trudno, może być. {{45}} postawić go przy oknie?\nKelnerka: Tak, {{46}}, zrobimy to przed państwa przyjściem.\nKlient: Dziękuję. {{47}}: jedna osoba nie je mięsa. Czy coś dla niej państwo przygotują?\nKelnerka: Oczywiście, w karcie jest kilka takich dań.\nKlient: To świetnie. Żona ma urodziny. Możemy przynieść własny tort?\nKelnerka: Tak, {{48}} będzie z cukierni i pokażą nam państwo paragon.\nKlient: Rozumiem, nie ma problemu.\nKelnerka: {{49}} zapisać rezerwację?\nKlient: Marczak. Dziękuję i do soboty!",
+     "gaps": [
+      {
+       "id": "el1-42",
+       "n": 42,
+       "kind": "bank",
+       "answer": "e",
+       "explain": "Początek rozmowy: „chciałbym zarezerwować stolik” (zarezerwować + biernik)."
+      },
+      {
+       "id": "el1-43",
+       "n": 43,
+       "kind": "bank",
+       "answer": "j",
+       "explain": "Odpowiedź brzmi „Na osiemnastą”, więc pytanie to: „Na którą godzinę?”."
+      },
+      {
+       "id": "el1-44",
+       "n": 44,
+       "kind": "bank",
+       "answer": "c",
+       "explain": "Odmowa: stolika o osiemnastej nie ma — „przykro mi”."
+      },
+      {
+       "id": "el1-45",
+       "n": 45,
+       "kind": "bank",
+       "answer": "d",
+       "explain": "Grzeczna prośba z bezokolicznikiem: „Czy dałoby się postawić…?”."
+      },
+      {
+       "id": "el1-46",
+       "n": 46,
+       "kind": "bank",
+       "answer": "f",
+       "explain": "Kelnerka się zgadza: „nie ma sprawy” = to żaden problem."
+      },
+      {
+       "id": "el1-47",
+       "n": 47,
+       "kind": "bank",
+       "answer": "b",
+       "explain": "Po dwukropku klient pyta o coś nowego: „Mam jeszcze pytanie”."
+      },
+      {
+       "id": "el1-48",
+       "n": 48,
+       "kind": "bank",
+       "answer": "g",
+       "explain": "Zgoda z warunkiem: tak, „pod warunkiem że” tort będzie z cukierni."
+      },
+      {
+       "id": "el1-49",
+       "n": 49,
+       "kind": "bank",
+       "answer": "i",
+       "explain": "Odpowiedź brzmi „Marczak”, więc pytanie to: „Na jakie nazwisko?”."
+      }
+     ]
+    },
+    {
+     "id": "el2",
+     "title": "Część 2 · e-mail do firmy komunikacyjnej",
+     "layout": "cloze",
+     "points_per_item": 1,
+     "instruction": "Przeczytaj e-mail i wybierz właściwe słowo lub wyrażenie do każdej luki (50–59).",
+     "passage_title": "Odwołanie od opłaty za przejazd",
+     "text": "Szanowni Państwo,\n\nw poniedziałek 4 listopada podczas kontroli w tramwaju linii 8 otrzymałam {{50}} do zapłaty 280 złotych. Chciałabym się odwołać {{51}} tej decyzji.\n\nMam ważny bilet miesięczny, {{52}} kupiłam 1 listopada. Tego dnia zostawiłam jednak kartę w domu, {{53}} rano bardzo się spieszyłam. Powiedziałam o tym kontrolerowi, a on poradził mi, {{54}} napisała do Państwa.\n\nW załączniku {{55}} skan karty oraz potwierdzenie zakupu. Jak widać, w dniu {{56}} bilet był ważny. Z komunikacji miejskiej korzystam od pięciu {{57}} i zawsze {{58}} za przejazdy.\n\nBardzo proszę o anulowanie opłaty. Będę wdzięczna {{59}} szybką odpowiedź.\n\nZ poważaniem\nIryna Melnyk",
+     "gaps": [
+      {
+       "id": "el2-50",
+       "n": 50,
+       "kind": "options",
+       "options": [
+        "wezwanie",
+        "wezwaniem",
+        "wezwania"
+       ],
+       "answer": "wezwanie",
+       "explain": "„Otrzymać” + biernik: otrzymałam wezwanie."
+      },
+      {
+       "id": "el2-51",
+       "n": 51,
+       "kind": "options",
+       "options": [
+        "z",
+        "na",
+        "od"
+       ],
+       "answer": "od",
+       "explain": "Stałe połączenie: odwołać się od + dopełniacz (od decyzji)."
+      },
+      {
+       "id": "el2-52",
+       "n": 52,
+       "kind": "options",
+       "options": [
+        "która",
+        "który",
+        "którego"
+       ],
+       "answer": "który",
+       "explain": "„Bilet” to rodzaj męski nieżywotny, biernik = mianownik: bilet, który kupiłam."
+      },
+      {
+       "id": "el2-53",
+       "n": 53,
+       "kind": "options",
+       "options": [
+        "ponieważ",
+        "dlatego",
+        "chociaż"
+       ],
+       "answer": "ponieważ",
+       "explain": "Po luce jest przyczyna: zostawiłam kartę, ponieważ się spieszyłam."
+      },
+      {
+       "id": "el2-54",
+       "n": 54,
+       "kind": "options",
+       "options": [
+        "że",
+        "żebym",
+        "czy"
+       ],
+       "answer": "żebym",
+       "explain": "Rada: poradził mi, żebym napisała (żeby + końcówka osoby)."
+      },
+      {
+       "id": "el2-55",
+       "n": 55,
+       "kind": "options",
+       "options": [
+        "przesłać",
+        "przesyłałam",
+        "przesyłam"
+       ],
+       "answer": "przesyłam",
+       "explain": "Stały zwrot w e-mailu: „W załączniku przesyłam…” (czas teraźniejszy, 1. osoba)."
+      },
+      {
+       "id": "el2-56",
+       "n": 56,
+       "kind": "options",
+       "options": [
+        "kontrolą",
+        "kontroli",
+        "kontrolę"
+       ],
+       "answer": "kontroli",
+       "explain": "„W dniu” + dopełniacz: w dniu kontroli."
+      },
+      {
+       "id": "el2-57",
+       "n": 57,
+       "kind": "options",
+       "options": [
+        "lat",
+        "lata",
+        "roku"
+       ],
+       "answer": "lat",
+       "explain": "Od pięciu + dopełniacz liczby mnogiej: od pięciu lat."
+      },
+      {
+       "id": "el2-58",
+       "n": 58,
+       "kind": "options",
+       "options": [
+        "zapłacę",
+        "płacić",
+        "płacę"
+       ],
+       "answer": "płacę",
+       "explain": "„Zawsze” i stały zwyczaj — czas teraźniejszy: zawsze płacę."
+      },
+      {
+       "id": "el2-59",
+       "n": 59,
+       "kind": "options",
+       "options": [
+        "o",
+        "za",
+        "dla"
+       ],
+       "answer": "za",
+       "explain": "Wdzięczny za + biernik: wdzięczna za odpowiedź."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pi",
+   "tab": "Pisanie",
+   "title": "Wypowiedź pisemna",
+   "minutes": 30,
+   "manual": true,
+   "manual_points": 45,
+   "tasks": [
+    {
+     "id": "pi1",
+     "title": "Wypowiedź pisemna · e-mail półformalny",
+     "layout": "writing",
+     "points_per_item": 0,
+     "instruction": "Wybierz jeden temat (A lub B) i napisz e-mail. Odnieś się do wszystkich trzech punktów. Czas: 30 minut.",
+     "choices": [
+      {
+       "id": "A",
+       "label": "Temat A · nieudany pobyt w hotelu",
+       "intro": "E-mail do hotelu „Nad Zatoką”",
+       "parts": [
+        {
+         "id": "A",
+         "label": "E-mail do hotelu",
+         "prompt": "Spędziłeś / spędziłaś weekend w hotelu „Nad Zatoką”. Pobyt nie spełnił Twoich oczekiwań: pokój wyglądał inaczej niż na zdjęciach.\nNapisz e-mail do hotelu. Odnieś się do trzech punktów:\n- kiedy byłeś / byłaś w hotelu i dlaczego go wybrałeś / wybrałaś,\n- co było nie tak i jak zareagowała obsługa,\n- jakiego rozwiązania oczekujesz.\nZacznij i zakończ e-mail w odpowiedni sposób. Napisz ok. 150 słów."
+        }
+       ]
+      },
+      {
+       "id": "B",
+       "label": "Temat B · festiwal kuchni świata",
+       "intro": "E-mail do domu kultury „Pod Lipą”",
+       "parts": [
+        {
+         "id": "B",
+         "label": "E-mail do domu kultury",
+         "prompt": "Dom kultury „Pod Lipą” organizuje festiwal kuchni świata i szuka osób, które przygotują potrawy ze swojego kraju.\nNapisz e-mail do organizatorki, pani Teresy Malickiej. Odnieś się do trzech punktów:\n- dlaczego chcesz wziąć udział w festiwalu,\n- jaką potrawę przygotujesz i co opowiesz o niej gościom,\n- czego potrzebujesz od organizatorów i o co chcesz zapytać.\nZacznij i zakończ e-mail w odpowiedni sposób. Napisz ok. 150 słów."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

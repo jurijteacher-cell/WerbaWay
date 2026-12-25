@@ -1,0 +1,93 @@
+{
+  "model": "gemini-3.8-flash-tts",
+  "cast": {
+    "NAR": "Charon",
+    "W1": "Erinome",
+    "W2": "Gacrux",
+    "W3": "Laomedeia",
+    "W4": "Despina",
+    "W5": "Leda",
+    "M1": "Iapetus",
+    "M2": "Algenib",
+    "M3": "Umbriel",
+    "M4": "Sadaltager"
+  },
+  "tasks": {
+    "sl1": {
+      "block_gap": 2.5,
+      "voices": {
+        "Lektor": "NAR",
+        "Serwisant": "M2",
+        "Sekretarka": "W2",
+        "Marta": "W3",
+        "Pracownik firmy": "M3",
+        "Pani z przedszkola": "W4"
+      }
+    },
+    "sl2": {
+      "block_gap": 2.0,
+      "voices": {
+        "Lektor": "NAR"
+      },
+      "segments": [
+        {},
+        {
+          "Kwiaciarka": "W2",
+          "Klient": "M1"
+        },
+        {
+          "Iwona": "W4",
+          "Rafał": "M3"
+        },
+        {
+          "Konsultant": "M4",
+          "Klientka": "W1"
+        },
+        {
+          "Ewa": "W3",
+          "Adam": "M1"
+        },
+        {
+          "Zwiedzający": "M2",
+          "Kasjerka": "W5"
+        }
+      ]
+    },
+    "sl3": {
+      "gaps": {
+        "1": 60
+      },
+      "voices": {
+        "Lektor": "NAR",
+        "Prezenter": "M4",
+        "Ewa": "W2"
+      }
+    },
+    "sl4": {
+      "block_gap": 1.5,
+      "gaps": {
+        "1": 30
+      },
+      "voices": {
+        "Lektor": "NAR",
+        "Prezenterka": "W5"
+      },
+      "segments": [
+        {},
+        {},
+        {
+          "Słuchacz": "M1"
+        },
+        {
+          "Słuchaczka": "W2"
+        },
+        {
+          "Słuchacz": "M2"
+        },
+        {
+          "Słuchaczka": "W4"
+        }
+      ]
+    }
+  }
+}

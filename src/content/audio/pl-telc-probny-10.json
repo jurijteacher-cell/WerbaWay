@@ -1,0 +1,486 @@
+{
+  "lesson_id": "pl-telc-probny-10",
+  "model": "gemini-3.8-flash-lite-tts",
+  "language": "pl",
+  "voices": {
+    "NAR": "Charon",
+    "W2": "Gacrux",
+    "W4": "Despina",
+    "M1": "Iapetus",
+    "W5": "Leda",
+    "W1": "Erinome",
+    "M2": "Algenib",
+    "W3": "Laomedeia",
+    "M3": "Umbriel",
+    "M4": "Sadaltager"
+  },
+  "files": {
+    "pl-telc-probny-10/telc-sluchanie-1.mp3": {
+      "lines": [
+        {
+          "who": "NAR",
+          "text": "Rozumienie ze słuchu, część pierwsza. Za chwilę usłyszysz cztery wiadomości głosowe. Które zdanie jest najbardziej trafne: a, b czy c? Każdą wiadomość usłyszysz jeden raz. Najpierw przykład."
+        },
+        {
+          "who": "W2",
+          "text": "Dzień dobry, mówi Wanda Król spod piątki. Kurier zostawił u mnie paczkę dla pana. Jestem w domu do dwudziestej, proszę zapukać. Do widzenia.",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Numer jeden.",
+          "gap": 2.5
+        },
+        {
+          "who": "W4",
+          "text": "Dzień dobry, dzwonię z administracji budynku przy ulicy Klonowej. W środę między dziesiątą a czternastą kominiarz będzie sprawdzał wentylację we wszystkich mieszkaniach. Jeśli nie może pani być wtedy w domu, proszę zostawić klucze sąsiadom albo u nas w biurze. Kontrola jest bezpłatna.",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Numer dwa.",
+          "gap": 2.5
+        },
+        {
+          "who": "M1",
+          "text": "Cześć Magda, mówi Bartek. Dzwonię z telefonu brata, bo mój wpadł wczoraj do jeziora. Brat dziś wyjeżdża, a ja nowy telefon kupię dopiero w piątek. Jeśli będziesz miała coś ważnego, napisz maila. I nie martw się, w piątek odbiorę cię z lotniska, jak obiecałem. Będę o szesnastej przy wyjściu.",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Numer trzy.",
+          "gap": 2.5
+        },
+        {
+          "who": "W5",
+          "text": "Dzień dobry, dzwonię w sprawie sobotniej wycieczki do Kazimierza. Autokar odjedzie o siódmej, tak jak w programie, ale nie spod dworca, tylko z parkingu przy stadionie. Ulica Dworcowa będzie zamknięta z powodu biegu. Obiad w restauracji jest już opłacony. Proszę zabrać wygodne buty.",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Numer cztery.",
+          "gap": 2.5
+        },
+        {
+          "who": "W1",
+          "text": "Dzień dobry, tu Joanna Sikora z firmy „Terma”. Bardzo podobała nam się rozmowa z panem w zeszłym tygodniu. Zanim podejmiemy decyzję, kierownik zmiany chciałby pokazać panu halę i osobiście pana poznać. Czy mógłby pan przyjść w czwartek o dziewiątej? Proszę potwierdzić SMS-em.",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Koniec pierwszej części Rozumienia ze słuchu.",
+          "gap": 2.5
+        }
+      ]
+    },
+    "pl-telc-probny-10/telc-sluchanie-2.mp3": {
+      "lines": [
+        {
+          "who": "NAR",
+          "text": "Rozumienie ze słuchu, część druga. Za chwilę usłyszysz pięć dialogów. Na temat każdego dialogu napisano po dwa zdania. Najpierw zdecyduj, czy zdanie jest prawdziwe, czy fałszywe. Następnie zdecyduj, które zdanie jest najbardziej trafne: a, b czy c. Każdy dialog usłyszysz jeden raz."
+        },
+        {
+          "who": "NAR",
+          "text": "Numer pięć i sześć.",
+          "gap": 2.0
+        },
+        {
+          "who": "W1",
+          "text": "Dzień dobry, potrzebuję zdjęć do paszportu.",
+          "gap": 0.7
+        },
+        {
+          "who": "M2",
+          "text": "Dla pani?",
+          "gap": 0.45
+        },
+        {
+          "who": "W1",
+          "text": "Dla córki, ma cztery lata. Może być w czapce? Tylko w niej siedzi spokojnie.",
+          "gap": 0.45
+        },
+        {
+          "who": "M2",
+          "text": "Niestety nie, głowa musi być odkryta. Ale mam tu misia, zwykle pomaga.",
+          "gap": 0.45
+        },
+        {
+          "who": "W1",
+          "text": "Dobrze, spróbujemy. Ile to kosztuje?",
+          "gap": 0.45
+        },
+        {
+          "who": "M2",
+          "text": "Pięćdziesiąt złotych za sześć zdjęć. Plik wysyłam też mailem, bez dopłaty.",
+          "gap": 0.45
+        },
+        {
+          "who": "W1",
+          "text": "Świetnie, bo wniosek składam przez internet. Długo się czeka?",
+          "gap": 0.45
+        },
+        {
+          "who": "M2",
+          "text": "Na wydruk dziesięć minut, a maila wyślę jeszcze dzisiaj.",
+          "gap": 0.45
+        },
+        {
+          "who": "NAR",
+          "text": "Numer siedem i osiem.",
+          "gap": 2.0
+        },
+        {
+          "who": "M2",
+          "text": "Dzień dobry, pani Olgo. W czwartek wyjeżdżam na trzy tygodnie do sanatorium. Mam do pani prośbę.",
+          "gap": 0.7
+        },
+        {
+          "who": "W3",
+          "text": "Słucham, panie Henryku. Podlać kwiaty?",
+          "gap": 0.45
+        },
+        {
+          "who": "M2",
+          "text": "Kwiaty zabiera do siebie córka. Chodzi o skrzynkę na listy. Czekam na ważne pismo z urzędu.",
+          "gap": 0.45
+        },
+        {
+          "who": "W3",
+          "text": "Nie ma problemu, będę zaglądać codziennie. A co zrobić, kiedy przyjdzie?",
+          "gap": 0.45
+        },
+        {
+          "who": "M2",
+          "text": "Proszę zadzwonić, otworzyć kopertę i przeczytać mi wszystko przez telefon.",
+          "gap": 0.45
+        },
+        {
+          "who": "W3",
+          "text": "Oczywiście. A klucz?",
+          "gap": 0.45
+        },
+        {
+          "who": "M2",
+          "text": "Przyniosę wieczorem, razem ze słoikiem miodu.",
+          "gap": 0.45
+        },
+        {
+          "who": "W3",
+          "text": "Naprawdę nie trzeba! Tyle razy naprawiał mi pan rower.",
+          "gap": 0.45
+        },
+        {
+          "who": "NAR",
+          "text": "Numer dziewięć i dziesięć.",
+          "gap": 2.0
+        },
+        {
+          "who": "W4",
+          "text": "Dzień dobry, poproszę paszport. Ile sztuk bagażu pan nadaje?",
+          "gap": 0.7
+        },
+        {
+          "who": "M3",
+          "text": "Jedną walizkę. Plecak biorę do kabiny.",
+          "gap": 0.45
+        },
+        {
+          "who": "W4",
+          "text": "Walizka waży dwadzieścia sześć kilo, a limit to dwadzieścia trzy.",
+          "gap": 0.45
+        },
+        {
+          "who": "M3",
+          "text": "Ojej. Ile kosztuje dopłata?",
+          "gap": 0.45
+        },
+        {
+          "who": "W4",
+          "text": "Sto osiemdziesiąt złotych. Ale może pan coś przełożyć do plecaka.",
+          "gap": 0.45
+        },
+        {
+          "who": "M3",
+          "text": "To przełożę książki. Chwileczkę. A teraz?",
+          "gap": 0.45
+        },
+        {
+          "who": "W4",
+          "text": "Dwadzieścia dwa i pół, wszystko w porządku. Woli pan miejsce przy oknie czy przy przejściu?",
+          "gap": 0.45
+        },
+        {
+          "who": "M3",
+          "text": "Przy przejściu, mam długie nogi.",
+          "gap": 0.45
+        },
+        {
+          "who": "W4",
+          "text": "Proszę bardzo. Samolot jest opóźniony o czterdzieści minut, wyjście numer dwanaście.",
+          "gap": 0.45
+        },
+        {
+          "who": "NAR",
+          "text": "Numer jedenaście i dwanaście.",
+          "gap": 2.0
+        },
+        {
+          "who": "W5",
+          "text": "Filip, w sobotę w straży pożarnej jest kurs pierwszej pomocy. Idziesz ze mną?",
+          "gap": 0.7
+        },
+        {
+          "who": "M1",
+          "text": "W sobotę? Miałem iść z tatą na ryby. A ile to trwa?",
+          "gap": 0.45
+        },
+        {
+          "who": "W5",
+          "text": "Od dziewiątej do czternastej. Trzeba się tylko zapisać do czwartku.",
+          "gap": 0.45
+        },
+        {
+          "who": "M1",
+          "text": "Po co ci to? Przecież pracujesz w księgowości.",
+          "gap": 0.45
+        },
+        {
+          "who": "W5",
+          "text": "Miesiąc temu w autobusie zasłabł starszy pan i nikt nie wiedział, co robić. Ja też nie. Nie chcę tego przeżyć drugi raz.",
+          "gap": 0.45
+        },
+        {
+          "who": "M1",
+          "text": "Masz rację. Tatę też by to zainteresowało. Na ryby pójdziemy w niedzielę.",
+          "gap": 0.45
+        },
+        {
+          "who": "W5",
+          "text": "Super, to zapiszę nas troje.",
+          "gap": 0.45
+        },
+        {
+          "who": "M1",
+          "text": "Zapisz, a ja zawiozę nas samochodem.",
+          "gap": 0.45
+        },
+        {
+          "who": "NAR",
+          "text": "Numer trzynaście i czternaście.",
+          "gap": 2.0
+        },
+        {
+          "who": "W3",
+          "text": "Dzień dobry, chcielibyśmy wypożyczyć na jutro dwa kajaki.",
+          "gap": 0.7
+        },
+        {
+          "who": "M4",
+          "text": "Na jaką trasę? Krótka ma osiem kilometrów, długa dwadzieścia.",
+          "gap": 0.45
+        },
+        {
+          "who": "W3",
+          "text": "Płyniemy pierwszy raz, więc raczej krótka.",
+          "gap": 0.45
+        },
+        {
+          "who": "M4",
+          "text": "Dobry wybór, to około trzech godzin. Kajak kosztuje siedemdziesiąt złotych za dzień, kamizelki są w cenie.",
+          "gap": 0.45
+        },
+        {
+          "who": "W3",
+          "text": "A jak wrócimy? Samochód zostawimy tutaj.",
+          "gap": 0.45
+        },
+        {
+          "who": "M4",
+          "text": "Na końcu trasy czeka nasz bus i przywozi wszystkich z powrotem. Ostatni odjeżdża o siedemnastej.",
+          "gap": 0.45
+        },
+        {
+          "who": "W3",
+          "text": "A jeśli będzie padać?",
+          "gap": 0.45
+        },
+        {
+          "who": "M4",
+          "text": "Przy lekkim deszczu można pływać. Jeśli jest burza, nikogo nie wypuszczamy i oddajemy pieniądze.",
+          "gap": 0.45
+        },
+        {
+          "who": "NAR",
+          "text": "Koniec drugiej części Rozumienia ze słuchu.",
+          "gap": 2.0
+        }
+      ]
+    },
+    "pl-telc-probny-10/telc-sluchanie-3.mp3": {
+      "lines": [
+        {
+          "who": "NAR",
+          "text": "Rozumienie ze słuchu, część trzecia. Za chwilę usłyszysz wywiad. Najpierw przeczytaj treść punktów od piętnastego do dwudziestego. Masz na to minutę."
+        },
+        {
+          "who": "NAR",
+          "text": "Teraz posłuchaj wywiadu. Usłyszysz go jeden raz.",
+          "gap": 60
+        },
+        {
+          "who": "W3",
+          "text": "Dzień dobry. W audycji „Daleko od domu” gościmy Macieja Dudka, kucharza, który dwa razy spędził zimę na stacji polarnej. Dzień dobry.",
+          "gap": 0.7
+        },
+        {
+          "who": "M3",
+          "text": "Dzień dobry.",
+          "gap": 0.45
+        },
+        {
+          "who": "W3",
+          "text": "Jak kucharz z Gdyni trafił na daleką północ?",
+          "gap": 0.45
+        },
+        {
+          "who": "M3",
+          "text": "Namówił mnie stały gość restauracji, naukowiec. Powiedział, że na stacji jest świetny zespół, ale jedzenie okropne. Myślałem, że żartuje, a po miesiącu miałem już bilet na statek.",
+          "gap": 0.45
+        },
+        {
+          "who": "W3",
+          "text": "Jak wygląda tam zwykły dzień?",
+          "gap": 0.45
+        },
+        {
+          "who": "M3",
+          "text": "Wstaję o piątej i piekę chleb. Potem gotuję śniadanie i obiad. Na kolację każdy sam bierze z lodówki to, co zostało. W niedzielę mam wolne i obiad gotują inni. Bywa różnie!",
+          "gap": 0.45
+        },
+        {
+          "who": "W3",
+          "text": "A skąd biorą państwo produkty?",
+          "gap": 0.45
+        },
+        {
+          "who": "M3",
+          "text": "Statek przypływa raz w roku, latem. Wszystko trzeba zaplanować: ile mąki, ile ryżu, ile kawy. Za pierwszym razem źle policzyłem i w marcu skończyła się cebula. Do dziś koledzy się ze mnie śmieją.",
+          "gap": 0.45
+        },
+        {
+          "who": "W3",
+          "text": "Za czym ludzie najbardziej tęsknią?",
+          "gap": 0.45
+        },
+        {
+          "who": "M3",
+          "text": "Nie za mięsem ani słodyczami, bo tego mamy dużo. Za świeżą sałatą, za pomidorem. Dlatego w pustym magazynie założyłem mały ogródek pod lampami.",
+          "gap": 0.45
+        },
+        {
+          "who": "W3",
+          "text": "A noc polarna? Czy nie jest ciężko?",
+          "gap": 0.45
+        },
+        {
+          "who": "M3",
+          "text": "Jest, słońca nie widać przez trzy miesiące. Pomagają wspólne posiłki. Mamy zasadę: przy stole nikt nie używa telefonu ani komputera. Rozmawiamy.",
+          "gap": 0.45
+        },
+        {
+          "who": "W3",
+          "text": "Wróci pan tam jeszcze?",
+          "gap": 0.45
+        },
+        {
+          "who": "M3",
+          "text": "Na całą zimę już nie, bo urodziła mi się córka. Ale szkolę kucharzy, którzy tam jadą. Uczę ich głównie planowania zakupów.",
+          "gap": 0.45
+        },
+        {
+          "who": "W3",
+          "text": "Dziękuję za rozmowę.",
+          "gap": 0.45
+        },
+        {
+          "who": "M3",
+          "text": "Dziękuję bardzo.",
+          "gap": 0.45
+        },
+        {
+          "who": "NAR",
+          "text": "Koniec trzeciej części Rozumienia ze słuchu.",
+          "gap": 1.5
+        }
+      ]
+    },
+    "pl-telc-probny-10/telc-sluchanie-4.mp3": {
+      "lines": [
+        {
+          "who": "NAR",
+          "text": "Rozumienie ze słuchu, część czwarta. Usłyszysz audycję, w której ludzie wyrażają opinie na dany temat. Które zdanie, od a do f, najlepiej pasuje do opinii dwadzieścia jeden, dwadzieścia dwa i dwadzieścia trzy? Masz pół minuty na przeczytanie zdań."
+        },
+        {
+          "who": "NAR",
+          "text": "Teraz posłuchaj audycji.",
+          "gap": 30
+        },
+        {
+          "who": "M4",
+          "text": "Dzień dobry. W programie „Głos słuchaczy” pytamy dziś: czy prezent powinien być niespodzianką?",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Przykład.",
+          "gap": 1.5
+        },
+        {
+          "who": "W2",
+          "text": "Syn i synowa urządzają mieszkanie. Nie wiem, czy brakuje im lampy, czy dywanu, więc wkładam do koperty kilka banknotów. Kupią, co zechcą, i nikt nie musi udawać zachwytu.",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Numer dwadzieścia jeden.",
+          "gap": 1.5
+        },
+        {
+          "who": "M3",
+          "text": "Od kilku lat nie kupujemy z żoną żadnych paczek. Na urodziny zabieram ją na koncert albo na weekend w góry. Rzeczy się psują, a te wyjazdy pamiętamy do dziś.",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Numer dwadzieścia dwa.",
+          "gap": 1.5
+        },
+        {
+          "who": "W4",
+          "text": "Dostałam kiedyś trzy takie same wazony. Od tamtej pory w naszej rodzinie każdy pisze listę, a my wybieramy z niej jedną rzecz. Nikt się nie dziwi, ale wszyscy są zadowoleni.",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Numer dwadzieścia trzy.",
+          "gap": 1.5
+        },
+        {
+          "who": "M2",
+          "text": "Robię na drutach, tak, ja, emerytowany kolejarz! Wnuki dostają ode mnie czapki i szaliki. W sklepie byłyby może ładniejsze, ale takich samych nie ma nikt w ich klasie.",
+          "gap": 0.7
+        },
+        {
+          "who": "M4",
+          "text": "Dziękujemy za wszystkie telefony. Do usłyszenia za tydzień!",
+          "gap": 1.5
+        },
+        {
+          "who": "NAR",
+          "text": "Koniec Rozumienia ze słuchu. Dziękujemy za uwagę.",
+          "gap": 1.5
+        }
+      ]
+    }
+  }
+}
