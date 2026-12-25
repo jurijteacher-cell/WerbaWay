@@ -13,7 +13,7 @@ import os
 import re
 import subprocess
 import sys
-import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 SITE = "https://werba-way.vercel.app"
 MODEL_URL = "https://huggingface.co/Systran/faster-whisper-small/resolve/main/"
@@ -24,6 +24,12 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 def words(text):
     text = re.sub(r"\[[^\]]*\]|<[^>]*>", " ", text.lower())
     return re.sub(r"[^\w]+", " ", text).strip()
+
+
+def download(name):
+    """mp3 або None. Через curl: Python-urllib захист Vercel інколи відбиває з 403."""
+    r = subprocess.run(["curl", "-sSL", "-f", "--retry", "2", "-m", "60", f"{SITE}/audio/{name}"], capture_output=True)
+    return r.stdout if r.returncode == 0 else None
 
 
 def main():
@@ -45,12 +51,12 @@ def main():
     part = sys.argv[2] if len(sys.argv) > 2 else ""
     files = {k: v for k, v in script["files"].items() if part in k}
     differs = missing = 0
-    for name, spec in files.items():
-        try:
-            mp3 = urllib.request.urlopen(f"{SITE}/audio/{name}", timeout=60).read()
-        except OSError as e:
+    with ThreadPoolExecutor(6) as pool:
+        audios = list(pool.map(download, files))
+    for (name, spec), mp3 in zip(files.items(), audios):
+        if not mp3:
             missing += 1
-            print(f"НЕМАЄ  {name}: {e}")
+            print(f"НЕМАЄ  {name}")
             continue
         raw = subprocess.run(["ffmpeg", "-v", "error", "-i", "-", "-f", "s16le", "-ac", "1", "-ar", "16000", "-"], input=mp3, capture_output=True, check=True).stdout
         audio = np.frombuffer(raw, np.int16).astype(np.float32) / 32768
