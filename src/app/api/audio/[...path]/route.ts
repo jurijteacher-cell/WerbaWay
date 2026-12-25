@@ -1,5 +1,5 @@
 import { NextResponse, type NextRequest } from 'next/server';
-import { checkAudio, ensureAudio, exists, pool, publicUrl, storage } from '@/lib/audio/generate';
+import { DAILY_LIMIT, checkAudio, ensureAudio, exists, pool, publicUrl, storage } from '@/lib/audio/generate';
 import { MAX_CHARS_PER_FILE, findFile, loadScripts, resolveFile } from '@/lib/audio/scripts';
 
 /**
@@ -57,21 +57,24 @@ export async function GET(req: NextRequest, { params }: { params: { path: string
     }
     const t0 = Date.now();
     const made: string[] = [];
+    let limited = false;
     const failed: { file: string; error: string }[] = [];
     const worker = async () => {
-      while (todo.length && Date.now() - t0 < 240_000) {
+      while (!limited && todo.length && Date.now() - t0 < 240_000) {
         const f = todo.shift()!;
         try {
           await ensureAudio(f);
           made.push(f.name);
         } catch (e) {
-          failed.push({ file: f.name, error: String((e as Error).message).slice(0, 200) });
+          const error = String((e as Error).message);
+          failed.push({ file: f.name, error: error.slice(0, 300) });
+          if (DAILY_LIMIT.test(error)) limited = true;
         }
       }
     };
     await Promise.all([worker(), worker(), worker()]);
     return NextResponse.json(
-      { lesson, ready_before: ready, generated: made.length, failed, remaining: todo.length },
+      { lesson, ready_before: ready, generated: made.length, daily_limit: limited, failed, remaining: todo.length + failed.length },
       { headers: { 'Cache-Control': 'no-store' } }
     );
   }

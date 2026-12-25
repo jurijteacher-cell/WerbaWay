@@ -78,4 +78,4 @@ teacherOf: pl-a1-07-codziennie
 
 ## 🔊 Озвучка
 
-Усе озвучує сайт через ElevenLabs (сценарій <code>src/content/audio/pl-a1-07-codziennie.json</code>, 43 файли; голоси: Олена — W1, Кася — «Kasia», Тарас — M1): 7 днів тренажера, репліки двох діалогів, 6 карток читання, 16 рядків «Wyzwania». Текст «Tydzień Oleny» не озвучуємо — у лекціях аудіювання немає.
+Усе озвучує сайт (Gemini TTS, до 25.12.2026 — ElevenLabs; сценарій <code>src/content/audio/pl-a1-07-codziennie.json</code>, 43 файли; голоси: Олена — W1, Кася — «Kasia», Тарас — M1): 7 днів тренажера, репліки двох діалогів, 6 карток читання, 16 рядків «Wyzwania». Текст «Tydzień Oleny» не озвучуємо — у лекціях аудіювання немає.

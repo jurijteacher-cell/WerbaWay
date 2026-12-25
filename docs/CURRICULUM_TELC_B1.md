@@ -75,7 +75,7 @@
 | — | `pl-telc-probny-03`, `-04` | 6, 7 | Notion + сайт |
 | 3 | `pl-telc-b1-03-wspomnienia` | 8 | лише сайт (19.11) |
 | 4 | `pl-telc-b1-04-zakupy` | 9 | лише сайт (19.11) |
-| — | `pl-telc-probny-05`, `-06` | 10, 11 | лише сайт (19.11); аудіо — ElevenLabs через сайт (сценарій у `src/content/audio/`) |
+| — | `pl-telc-probny-05`, `-06` | 10, 11 | лише сайт (19.11); аудіо — через сайт (сценарій у `src/content/audio/`) |
 | — | `pl-telc-b1-korekta-02-kalki-i-kolokacje` | — (без номера) | лише сайт (24.11); корекція текстів Андрея: кальки, колокації, слова, що плутаються |
 | — | `pl-telc-probny-07` | 7 у модулі `pl-telc-probny` | лише сайт (27.11); `TELC_PLAYBOOK.md` |
 | — | `pl-telc-probny-08` | 8 у модулі `pl-telc-probny` | лише сайт (27.11); `TELC_PLAYBOOK.md` |

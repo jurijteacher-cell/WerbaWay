@@ -1,34 +1,58 @@
-# AUDIO_SITE — озвучення лекцій через сайт (21.11.2026)
+# AUDIO_SITE — озвучення через сайт: Gemini TTS (25.12.2026)
 
-Замінює ручний маршрут «згенерувати mp3 → завантажити в Notion». Усе аудіо будується сайтом.
+**Рішення Юри 25.12.2026: озвучуємо лише через Gemini API (Google AI Studio). ElevenLabs не використовуємо.** Записи, зроблені раніше, лишаються на сайті.
 
 ## Потік
-сценарій `src/content/audio/{lesson_id}.json` → `GET /audio/{file}.mp3` (rewrite у `/api/audio/…`, якщо файлу немає в `public/audio`) → ElevenLabs TTS (`eleven_v3`, ≤3 паралельно) → склейка MP3-кадрів із паузами (без ffmpeg) → Supabase Storage, бакет `audio` (public), ключ `tts/<name>-<hash>.mp3` → 302.
-Хеш залежить від тексту: змінив репліку — новий файл при наступному запиті.
+сценарій `src/content/audio/{lesson_id}.json` → `GET /audio/{file}.mp3` (rewrite у `/api/audio/…`, якщо файлу немає в `public/audio`) → Supabase Edge Function `tts` → Gemini `gemini-3.8-flash-tts` (WAV 24 кГц, одна репліка = один запит, ≤ 3 паралельно на файл) → сайт обрізає тишу, вирівнює гучність, вставляє паузи й кодує mp3 64 кбіт/с → Supabase Storage, бакет `audio` (public), ключ `tts/<name>-<hash>.mp3` → 302.
+Хеш залежить від тексту, голосу, манери й пауз: змінив репліку — новий файл при наступному запиті.
+
+**Ключ** — секрет Edge Functions у Supabase (проєкт WerbaWay; `GEMINI_API_KEY` або `Gemini`). На Vercel його немає й не треба. Функція `tts` приймає лише запити сервера сайту. Код — `supabase/functions/tts/index.ts`; після правки задеплоїти (`deploy_edge_function`, `verify_jwt: false`, доступ перевіряє сама функція). Код сайту — `src/lib/audio/`.
+
+## ⚠️ Ліміт
+Безкоштовний рівень Gemini — **10 запитів на добу** на `gemini-3.8-flash-tts` (виміряно 25.12.2026). Один екзамен = 40–70 реплік, урок A0–A1 = 35–65 файлів, тому потрібен платний рівень: AI Studio → API keys → «Set up billing». Ліміт вичерпано → `_warm` повертає `daily_limit: true`, кнопка 🔊 мовчить, готові файли грають. Екзамен без озвучки — слухання не публікуємо.
 
 ## Формат сценарію
 ```json
-{"lesson_id":"…","model":"eleven_v3","voices":{"W1":"<voiceId>","W2":"<voiceId>"},
- "files":{"<lesson_id>-czytanie.mp3":{"gap":0.8,"lines":[{"who":"W1","text":"…","say":"опційно: що озвучити замість text","gap":0.4}]}}}
+{"lesson_id":"…","model":"gemini-3.8-flash-tts","language":"pl","voices":{"W1":"Erinome","M1":"Iapetus"},
+ "files":{"<lesson_id>/audio/<слаг>.mp3":{"gap":0.8,"lines":[{"who":"W1","text":"…","say":"опційно: що озвучити замість text","style":"опційно: warm, slow","gap":0.4}]}}}
 ```
-Голоси бери з ElevenLabs (`creative_list_voices`), не вигадуй id. Польський текст: цифри й скорочення — словами в `say`.
+- `language` — обов'язково: з нього сайт робить підказку «native Polish speaker…»; без неї окреме слово може звучати з акцентом.
+- Числа, години, скорочення — словами в `say` (або прямо в `text` екзамену).
+- Манера: `style` англійською, коротко; або тег на початку репліки `[angry] …` — вголос не читається. Миттєві звуки — у тексті: `<laugh>`, `<sigh>`, `<short pause>`.
+- `pad: [0.3, 0.6]` — тиша до й після (типово 0,25 і 0,4 с). `take: 2` — переозвучити невдалий файл без зміни тексту.
+
+## Голоси (єдиний каст, лише ці імена)
+
+| Код | Роль | Голос Gemini |
+|---|---|---|
+| NAR | диктор екзамену | Charon |
+| W1 | жінка ~30, слова в тренажерах, Olena | Erinome |
+| W2 | жінка ~45, pani Agnieszka | Gacrux |
+| W3 | жвава жінка ~25–30 | Laomedeia |
+| W4 | експертка ~35–40 | Despina |
+| W5 | молода жінка | Leda |
+| M1 | чоловік ~30, Taras | Iapetus |
+| M2 | чоловік ~50, pan Piotr | Algenib |
+| M3 | чоловік ~35–40, Tomek | Umbriel |
+| M4 | радіоведучий, оголошення | Sadaltager |
+| EWA | pani Halina, pani Ewa | Vindemiatrix |
+| KASIA | Kasia | Aoede |
+
+Грузинська (`ka-a0`) — Iapetus, `"language": "ka"`. Голоси обрано за описом Google, на слух Юра їх ще не затверджував.
 
 ## Робота після push
-1. Дочекатися деплою (`/embed/{id}/grammar?blocks=g1` = 200).
-2. У Chrome-вкладці на `werba-way.vercel.app` (shell без мережі) відкрити кожен `/audio/*.mp3` — це запускає генерацію (≈1 кредит/символ).
-3. `/api/audio/_status?lesson={id}` → усі `ready: true`.
-4. У маніфесті `audio[]` — шляхи `/audio/*.mp3`; у TEACHER — транскрипти й ключі, посилання на сайт замість файлу.
+1. Дочекатися деплою (`https://werba-way.vercel.app/api/health` → `commit`).
+2. `curl "https://werba-way.vercel.app/api/audio/_warm?lesson={id}"` — озвучує все, чого бракує (до 240 с; `remaining > 0` без `daily_limit` — викликати ще раз). Екзамен: 4–5 довгих файлів, ті самі команди.
+3. `curl "…/api/audio/_status?lesson={id}"` → усі `ready: true`.
+4. `curl "…/api/audio/_check?lesson={id}"` — Gemini розпізнає кожен новий запис і показує `differs`: де чути не те, що в сценарії. Кілька хвилин на урок; не встигло — викликати ще раз, перевірене зберігається. Омофони (`cebule` / `cebulę`, `morze` / `może`) і числа цифрами — не помилка. Справжня помилка → `take: 2` або правка `say`, push, з кроку 1.
+5. У маніфесті `audio[]` — шляхи `/audio/*.mp3`; у TEACHER — транскрипти й ключі.
 
-## Правило: аудіювання — лише в пробних екзаменах (25.11.2026)
-У лекціях аудіо немає (ні вправ слухання, ні плеєрів до тексту чи діалогу; сценарії `src/content/audio/` для лекцій видалено). Сайт озвучує через цей маршрут лише пробні екзамени (`pl-telc-probny-05/06`, `pl-b1-probny-06`, `pl-b1-probny-08`, `pl-telc-probny-07`: сценарій у `src/content/audio/{id}.json`); решта екзаменів — готові mp3 у `public/audio/{id}/`. Не озвучено → слухання в екзамені не публікуємо.
+## Старі записи
+`src/content/audio-ready.json` — файли, озвучені до 25.12.2026: ключ у бакеті + хеш реплік. Репліки не змінились — грає старий запис; змінились — сайт озвучить заново через Gemini. Файл не правити руками. Переозвучити весь урок новим голосом — прибрати його рядки з цього файлу.
 
-**Виняток — тренажери A0–A1 (10.12.2026):** озвучка одиниць у тренажерах (`sluchaj-wybierz`, `czytaj-glosno`, `liczby`, `dialogi`, `czytanie` — слово, число, коротка репліка-зразок; CLAUDE.md п. 6) теж іде цим маршрутом: сценарій `src/content/audio/{id}.json` з файлами `{id}/audio/{слаг}.mp3`, у JSON тренажера `audio_base: "/audio/{id}"`. Це не аудіювання: вправ на слух до тексту немає. Так озвучені `pl-a0-02-glosk`, `pl-a0-03-pan-czy-ty`, `pl-a0-04-liczby-kontakt`, `pl-a1-05-kim-jestes`. Після деплою — `/api/audio/_warm?lesson={id}` (генерує всі ще не готові файли, по 3 паралельно, до 240 с; `remaining > 0` — викликати ще раз), потім `_status`.
+## Де озвучуємо
+Аудіювання — лише в пробних екзаменах (Юра, 25.11.2026): `src/content/audio/{id}.json` або готові mp3 у `public/audio/{id}/`. У лекціях вправ слухання й плеєрів немає.
+**Виняток — тренажери A0–A1:** озвучка одиниць (`alfabet`, `sluchaj-wybierz`, `czytaj-glosno`, `liczby`, `dialogi`, `czytanie`, `karty`): файли `{id}/audio/{слаг}.mp3`, у JSON тренажера `audio_base: "/audio/{id}"`.
 
-## Пастка
-Кілька `/audio/*.mp3` одночасно → 503 (ліміт паралельності ElevenLabs). Запускати **по одному**, з повтором після паузи ~4 с; перший запит після деплою може дати 404, поки не доїде нова збірка — чекати `_status` (`files` не порожній).
-
-## Історія
-До 25.11.2026 сайт озвучував і лекції (A2 73–80, nier, remont, ksieg); усе це прибрано разом з усім аудіюванням у лекціях.
-
-## Env у Vercel
-`Eleven_Labs` (ключ ElevenLabs), `Unsplash` (Access Key). Пошук ключів — `elevenKey()` у `src/lib/audio/generate.ts`. Станом на 21.11.2026 `api.unsplash.com` повертав 401 для ключа Unsplash — фото обираються через unsplash.com.
+## Картинки карток
+`/media/<lesson>/<file>` віддає картинки, які вже лежать у Supabase (`src/content/media/<lesson>.json` — перелік). Нові — Noto-анімації або файли в `public/media/`.

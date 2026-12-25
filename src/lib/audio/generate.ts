@@ -15,6 +15,8 @@ export function envKey(names: string[], pattern: RegExp): string | null {
   return k ? process.env[k]!.trim() : null;
 }
 
+export const DAILY_LIMIT = /requests per day|daily limit/i;
+
 /**
  * Edge Function `tts` у Supabase (supabase/functions/tts): ключ Gemini лежить у секретах Supabase,
  * на Vercel його немає. 429 і збої Gemini — повтор із паузою.
@@ -32,6 +34,8 @@ async function callTts(body: Record<string, unknown>): Promise<Response> {
     });
     if (r.ok) return r;
     const text = (await r.text()).slice(0, 300);
+    // денний ліміт за хвилину не минеться: одразу помилка, щоб учень не чекав на кнопку 🔊
+    if (DAILY_LIMIT.test(text)) throw new Error(`Gemini TTS: daily limit reached. ${text}`);
     if ((r.status !== 429 && r.status < 500) || attempt === 3) throw new Error(`Gemini TTS ${r.status}: ${text}`);
     await new Promise((res) => setTimeout(res, (r.status === 429 ? 8000 : 1500) * (attempt + 1)));
   }

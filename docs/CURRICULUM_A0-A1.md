@@ -183,7 +183,7 @@ lessons:
     comm: ["Przedstaw się: imię, kraj, miasto.", "Zapytaj kolegę, skąd jest i gdzie mieszka."]
     write: "Trzy zdania o sobie: Jestem… Jestem z… Mieszkam w…"
     traps: ["✗ Ja Olena → ✓ Jestem Olena", "✗ w Wrocławiu → ✓ we Wrocławiu"]
-    note: "03.12.2026 перероблено за запитом Юри: повторення читання (ś ć ź ń ł) + повна парадигма być і mieszkać (шість осіб) + w/we + місто як закритий зразок (місцевий відмінок — пізніше). 03.12 (дошка Юри) додано: są ≈ «соу», oni / one, panowie / panie / państwo, Czy jest / są, Porcja 3 — спільний зразок -m / -sz (czytać, umieć, rozumieć, nazywać się) і mieć. Формат A0: sluchaj-wybierz, dialogi, czytanie, grammar (t1–t2, g1–g11, gz), vocab, czytaj-glosno, hw. Озвучка нових реплік (d1m1…d2k3, r1–r4, s1–s6) — mp3 не згенеровано, кнопка мовчить (озвучка лише ElevenLabs). Уроки 03 (być, pan/pani), 05 і 07 більше не вводять парадигму з нуля: 03 бере pan/pani, miło mi, jak się masz; 05 — pytajniki й kim jesteś; 07 — коли дієвідміна -am/-asz стає темою (парадигма mieszkać уже відома)."
+    note: "03.12.2026 перероблено за запитом Юри: повторення читання (ś ć ź ń ł) + повна парадигма być і mieszkać (шість осіб) + w/we + місто як закритий зразок (місцевий відмінок — пізніше). 03.12 (дошка Юри) додано: są ≈ «соу», oni / one, panowie / panie / państwo, Czy jest / są, Porcja 3 — спільний зразок -m / -sz (czytać, umieć, rozumieć, nazywać się) і mieć. Формат A0: sluchaj-wybierz, dialogi, czytanie, grammar (t1–t2, g1–g11, gz), vocab, czytaj-glosno, hw. Озвучка нових реплік (d1m1…d2k3, r1–r4, s1–s6) — mp3 не згенеровано, кнопка мовчить (озвучка — через сайт, `AUDIO_SITE.md`). Уроки 03 (być, pan/pani), 05 і 07 більше не вводять парадигму з нуля: 03 бере pan/pani, miło mi, jak się masz; 05 — pytajniki й kim jesteś; 07 — коли дієвідміна -am/-asz стає темою (парадигма mieszkać уже відома)."
   - n: 3
     cid: "0.3"
     slug: pan-czy-ty
@@ -198,7 +198,7 @@ lessons:
     comm: ["Przywitaj się z właścicielką mieszkania.", "Poznaj sąsiada na klatce schodowej."]
     write: "SMS: «Dzień dobry, tu Olena…»"
     traps: ["«ви» → ✗ wy → ✓ Pan / Pani", "«як справи?» → ✓ Jak się masz?", "«дякую, добре» → ✓ Dziękuję, dobrze."]
-    note: "03.12.2026 зроблено: повторення читання (ą ę ó ż rz ch h) + ty / Pan / Pani + дві версії розмови. Формат A0: sluchaj-wybierz, dialogi, czytanie, grammar (t1–t2, g1–g6, gz), vocab, czytaj-glosno, hw. Озвучка нових реплік — лише ElevenLabs, файлів ще немає."
+    note: "03.12.2026 зроблено: повторення читання (ą ę ó ż rz ch h) + ty / Pan / Pani + дві версії розмови. Формат A0: sluchaj-wybierz, dialogi, czytanie, grammar (t1–t2, g1–g6, gz), vocab, czytaj-glosno, hw. Озвучка нових реплік — через сайт (`AUDIO_SITE.md`)."
   - n: 4
     cid: "0.4"
     slug: liczby-kontakt
@@ -275,7 +275,7 @@ lessons:
     write: "Opis przyjaciela, 40 słów."
     traps: ["miły = приємний, не «милий»", "uroda = краса", "✗ ona jest miły → ✓ miła", "✗ moja sąsiad → ✓ mój sąsiad"]
     status: done
-    note: "18.12.2026 зроблено (`pl-a1-08-jaki-jaka`), без озвучки (Юра: «без аудіювання», кредити ElevenLabs вичерпано): прикметник у називному однини — 4 групи (-y; k, g → -i; -a; -e / -ie) + mój / twój у 3 родах, jego / jej; tata / kolega — чоловічий рід. Лише однина. Сюжет: e-mail Олени мамі в Івано-Франківськ. Канон: Кася висока, приємна, весела; пан Адам (szef) молодий, спокійний; пес Марека Рекс великий, слухняний; пані Ева — власниця квартири, енергійна, її кіт старий і лінивий; квартира Олени мала, гарна, світла. uroda не вводили."
+    note: "18.12.2026 зроблено (`pl-a1-08-jaki-jaka`), без озвучки (Юра: «без аудіювання»): прикметник у називному однини — 4 групи (-y; k, g → -i; -a; -e / -ie) + mój / twój у 3 родах, jego / jej; tata / kolega — чоловічий рід. Лише однина. Сюжет: e-mail Олени мамі в Івано-Франківськ. Канон: Кася висока, приємна, весела; пан Адам (szef) молодий, спокійний; пес Марека Рекс великий, слухняний; пані Ева — власниця квартири, енергійна, її кіт старий і лінивий; квартира Олени мала, гарна, світла. uroda не вводили."
   - n: 9
     cid: "1.5"
     slug: ty-czy-pan

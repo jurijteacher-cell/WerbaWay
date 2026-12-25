@@ -76,4 +76,4 @@ teacherOf: pl-a1-05-kim-jestes
 
 ## 🔊 Озвучка
 
-Усе озвучує сайт через ElevenLabs (сценарій <code>src/content/audio/pl-a1-05-kim-jestes.json</code>; голоси: Олена — W1, пан Адам — M2, Кася — «Kasia»): 8 питань тренажера, репліки діалогів, 5 карток читання, 16 фраз «Wyzwania». Текст «Pierwszy dzień Oleny» не озвучуємо — у лекціях аудіювання немає.
+Усе озвучує сайт (Gemini TTS, до 25.12.2026 — ElevenLabs; сценарій <code>src/content/audio/pl-a1-05-kim-jestes.json</code>; голоси: Олена — W1, пан Адам — M2, Кася — «Kasia»): 8 питань тренажера, репліки діалогів, 5 карток читання, 16 фраз «Wyzwania». Текст «Pierwszy dzień Oleny» не озвучуємо — у лекціях аудіювання немає.

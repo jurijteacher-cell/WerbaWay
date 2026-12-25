@@ -7,19 +7,23 @@ const API = "https://generativelanguage.googleapis.com/v1beta";
 const json = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json" } });
 
-function allowed(req: Request): boolean {
-  const token = (req.headers.get("authorization") ?? "").replace(/^Bearer\s+/i, "").trim() || req.headers.get("apikey")?.trim();
+/** Ключ сервера може бути старим (JWT) або новим (sb_secret_…), тож питаємо сам Supabase: адмінський запит проходить лише з ним. */
+let knownKey = "";
+async function allowed(req: Request): Promise<boolean> {
+  const token = (req.headers.get("authorization") ?? "").replace(/^Bearer\s+/i, "").trim();
   if (!token) return false;
-  const keys = [Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")];
-  try {
-    keys.push(...(Object.values(JSON.parse(Deno.env.get("SUPABASE_SECRET_KEYS") ?? "{}")) as string[]));
-  } catch { /* лише старий ключ */ }
-  return keys.some((k) => Boolean(k) && k === token);
+  if (token === knownKey) return true;
+  const r = await fetch(`${Deno.env.get("SUPABASE_URL")}/auth/v1/admin/users?page=1&per_page=1`, {
+    headers: { apikey: token, Authorization: `Bearer ${token}` },
+  });
+  await r.body?.cancel();
+  if (r.ok) knownKey = token;
+  return r.ok;
 }
 
 Deno.serve(async (req: Request) => {
   if (req.method !== "POST") return json({ error: "POST only" }, 405);
-  if (!allowed(req)) return json({ error: "Server only" }, 403);
+  if (!(await allowed(req))) return json({ error: "Server only" }, 403);
   const key = (Deno.env.get("GEMINI_API_KEY") ?? Deno.env.get("Gemini"))?.trim();
   if (!key) return json({ error: "Gemini key is not set" }, 500);
   // deno-lint-ignore no-explicit-any
@@ -41,7 +45,7 @@ Deno.serve(async (req: Request) => {
       }),
     });
     const out = await r.json().catch(() => null);
-    if (!r.ok) return json({ error: "Gemini error", status: r.status, message: out?.error?.message ?? null }, r.status === 429 ? 429 : 502);
+    if (!r.ok) return json({ error: "Gemini error", status: r.status, message: out?.error?.message ?? null }, r.status < 500 ? r.status : 502);
     // deno-lint-ignore no-explicit-any
     return json({ text: (out?.candidates?.[0]?.content?.parts ?? []).map((p: any) => p.text ?? "").join("").trim() });
   }
@@ -59,14 +63,14 @@ Deno.serve(async (req: Request) => {
       input: [{ type: "user_input", content: [{
         type: "text",
         text: b.text,
-        annotations: [{ type: "speech_metadata", speaker: "A", ...(b.style ? { style: String(b.style) } : {}) }],
+        ...(b.style ? { annotations: [{ type: "speech_metadata", style: String(b.style) }] } : {}),
       }] }],
       response_format: { type: "audio" },
-      generation_config: { speech_config: { speakers: [{ speaker: "A", voice: b.voice }] } },
+      generation_config: { speech_config: [{ voice: b.voice }] },
     }),
   });
   const out = await r.json().catch(() => null);
-  if (!r.ok) return json({ error: "Gemini error", status: r.status, message: out?.error?.message ?? null }, r.status === 429 ? 429 : 502);
+  if (!r.ok) return json({ error: "Gemini error", status: r.status, message: out?.error?.message ?? null }, r.status < 500 ? r.status : 502);
   // deno-lint-ignore no-explicit-any
   const audio = (out?.steps ?? []).filter((s: any) => s.type === "model_output").flatMap((s: any) => s.content ?? [])
     // deno-lint-ignore no-explicit-any
