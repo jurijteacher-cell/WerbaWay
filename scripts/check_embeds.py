@@ -53,6 +53,12 @@ def load(path, remote):
     return json.load(open(full, encoding="utf-8")) if os.path.exists(full) else None
 
 
+def is_personal(lid):
+    """Особиста міні-лекція (`personal: true`): лише сторінка й grammar.json (SITE_PUBLISHING §4)."""
+    p = os.path.join(ROOT, "src/content/pages", lid + ".md")
+    return os.path.exists(p) and bool(re.search(r"^personal: true$", open(p, encoding="utf-8").read(), re.M))
+
+
 def main(argv):
     remote = "--remote" in argv
     argv = [a for a in argv if a != "--remote"]
@@ -82,7 +88,7 @@ def main(argv):
     for lid, kinds in sorted(wanted.items()):
         problems = []
         standalone = any(load(f"{QP}/{lid}-{s}.json", remote) is not None for s in ("test", "mock"))
-        for k in (set() if standalone else set(REQUIRED)) | set(kinds):
+        for k in ({"grammar"} if is_personal(lid) else set() if standalone else set(REQUIRED)) | set(kinds):
             path = f"{QP}/{lid}-{FILE_OF.get(k, k)}.json"
             if remote and path not in files:
                 problems.append(f"немає {k}.json")
