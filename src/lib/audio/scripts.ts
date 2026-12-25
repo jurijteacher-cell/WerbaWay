@@ -2,6 +2,7 @@ import 'server-only';
 import { createHash } from 'crypto';
 import { existsSync, readdirSync, readFileSync } from 'fs';
 import path from 'path';
+import cutsAudio from '@/content/audio-cuts.json';
 import readyAudio from '@/content/audio-ready.json';
 
 /**
@@ -45,7 +46,9 @@ export type AudioScript = {
   files: Record<string, AudioFileSpec>;
 };
 
-export type ResolvedClip = { voice: string; text: string; style?: string; gapBefore: number };
+/** Де в записі пакета лежить репліка: секунди від і до. */
+export type Cut = { batch: string; from: number; to: number };
+export type ResolvedClip = { voice: string; text: string; style?: string; gapBefore: number; take?: number; cut?: Cut };
 export type ResolvedFile = {
   name: string;
   lessonId: string;
@@ -90,6 +93,15 @@ const sha = (v: unknown) => createHash('sha1').update(JSON.stringify(v)).digest(
  */
 const READY = readyAudio as Record<string, { key: string; lines: string }>;
 
+/**
+ * Точні розрізи пакетів, знайдені розпізнаванням мовлення (scripts/cut_audio.py): репліка → місце в записі.
+ * Є розріз — беремо його й не питаємо Gemini; ключ файлу змінюється разом із розрізом.
+ */
+const CUTS = cutsAudio as Record<string, Cut>;
+
+export const clipHash = (model: string, c: Pick<ResolvedClip, 'voice' | 'style' | 'text' | 'take'>) =>
+  sha([model, c.voice, c.style ?? '', c.text, c.take ?? 1]);
+
 export function resolveFile(script: AudioScript, name: string): ResolvedFile {
   const spec = script.files[name];
   const model = spec.model ?? script.model ?? DEFAULT_MODEL;
@@ -99,7 +111,8 @@ export function resolveFile(script: AudioScript, name: string): ResolvedFile {
     if (!/^[A-Z][a-z]{2,15}$/.test(voice)) throw new Error(`${name}: no voice for "${l.who}"`);
     const [, tag, text] = /^(?:\[([^\]]+)\]\s*)?([\s\S]*)$/.exec((l.say ?? l.text).trim())!;
     const style = [LANGUAGE_STYLE[language ?? ''], l.style ?? tag].filter(Boolean).join('; ') || undefined;
-    return { voice, text, style, gapBefore: i === 0 ? 0 : (l.gap ?? spec.gap ?? DEFAULT_GAP) };
+    const cut = CUTS[clipHash(model, { voice, text, style, take: spec.take })];
+    return { voice, text, style, gapBefore: i === 0 ? 0 : (l.gap ?? spec.gap ?? DEFAULT_GAP), take: spec.take, cut };
   });
   const chars = clips.reduce((s, c) => s + c.text.length, 0);
   const pad = script.pad ?? DEFAULT_PAD;
