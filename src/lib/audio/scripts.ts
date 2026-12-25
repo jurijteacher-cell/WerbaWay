@@ -60,7 +60,7 @@ export type ResolvedFile = {
   pad: [number, number];
 };
 
-export const DEFAULT_MODEL = 'gemini-3.8-flash-tts';
+export const DEFAULT_MODEL = 'gemini-3.8-flash-lite-tts';
 const DEFAULT_GAP = 0.45;
 const DEFAULT_PAD: [number, number] = [0.25, 0.4];
 export const MAX_CHARS_PER_FILE = 8000;

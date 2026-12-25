@@ -1,7 +1,7 @@
-// Озвучення сайту: пакет реплік -> один WAV (Gemini TTS); op=transcribe -> тексти із записів (перевірка якості).
+// Озвучення сайту: пакет реплік -> один WAV (Gemini TTS).
 // Доступ: лише сервер сайту (service role / secret key Supabase). Ключ Gemini живе тут, у секретах Edge Functions.
 // Копія в репо: supabase/functions/tts/index.ts (docs/AUDIO_SITE.md).
-const MODELS = ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"];
+const MODELS = ["gemini-3.8-flash-lite-tts", "gemini-3.8-flash-tts"];
 const API = "https://generativelanguage.googleapis.com/v1beta";
 
 const json = (body: unknown, status = 200) =>
@@ -31,30 +31,9 @@ Deno.serve(async (req: Request) => {
   if (!key) return json({ error: "Gemini key is not set" }, 400);
   const headers = { "x-goog-api-key": key, "Content-Type": "application/json" };
 
-  if (b?.op === "transcribe") {
-    // кілька записів одним запитом: безкоштовний рівень рахує запити, а не слова
-    if (!Array.isArray(b.audios) || !b.audios.length || b.audios.length > 40) return json({ error: "Need audios (base64[], 1-40)" }, 400);
-    const r = await fetch(`${API}/models/gemini-flash-latest:generateContent`, {
-      method: "POST",
-      headers,
-      body: JSON.stringify({
-        contents: [{ parts: [
-          // deno-lint-ignore no-explicit-any
-          ...b.audios.flatMap((data: any, i: number) => [{ text: `Recording ${i + 1}:` }, { inlineData: { mimeType: "audio/mpeg", data } }]),
-          { text: `Transcribe each of the ${b.audios.length} recordings verbatim (language: ${b.language ?? "pl"}). Write exactly what is heard, even if it is wrong, cut off or not a word. Return a JSON array of ${b.audios.length} strings, in order.` },
-        ] }],
-        generationConfig: { temperature: 0, responseMimeType: "application/json", responseSchema: { type: "ARRAY", items: { type: "STRING" } } },
-      }),
-    });
-    const out = await r.json().catch(() => null);
-    if (!r.ok) return json({ error: "Gemini error", status: r.status, message: out?.error?.message ?? null }, r.status < 500 ? r.status : 502);
-    // deno-lint-ignore no-explicit-any
-    const text = (out?.candidates?.[0]?.content?.parts ?? []).filter((p: any) => !p.thought).map((p: any) => p.text ?? "").join("");
-    try { return json({ texts: JSON.parse(text) }); } catch { return json({ error: "Bad transcript", text: text.slice(0, 300) }, 502); }
-  }
-
-  // turns: [{ text, voice, style? }] — усі репліки одним записом, між ними довга пауза (сайт за нею ріже)
+  // turns: [{ text, voice, style? }] — усі репліки одним записом; pause — що вставити між ними (сайт за цими паузами ріже)
   const model = b?.model ?? MODELS[0];
+  const pause = typeof b?.pause === "string" ? b.pause.slice(0, 100) : "<long pause>";
   if (!MODELS.includes(model)) return json({ error: "Unknown model" }, 400);
   // deno-lint-ignore no-explicit-any
   const turns: any[] = Array.isArray(b?.turns) ? b.turns : [];
@@ -73,7 +52,7 @@ Deno.serve(async (req: Request) => {
         const meta = { ...(voices.length > 1 ? { speaker: t.voice } : {}), ...(t.style ? { style: String(t.style) } : {}) };
         return {
           type: "text",
-          text: i < turns.length - 1 ? `${t.text} <long pause>` : t.text,
+          text: i < turns.length - 1 ? `${t.text} ${pause}` : t.text,
           ...(Object.keys(meta).length ? { annotations: [{ type: "speech_metadata", ...meta }] } : {}),
         };
       }) }],

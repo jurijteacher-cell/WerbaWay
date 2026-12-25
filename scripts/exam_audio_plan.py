@@ -14,7 +14,7 @@ A new segment starts at every block that begins with "Lektor:" (after the first 
 import re
 import sys
 
-MODEL = "gemini-3.8-flash-tts"
+MODEL = "gemini-3.8-flash-lite-tts"
 LINE_GAP = 0.45
 AFTER_LEKTOR = 0.7
 

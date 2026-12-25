@@ -43,9 +43,11 @@ async function callTts(body: Record<string, unknown>): Promise<Response> {
 }
 
 /** Пакет реплік одним запитом: безкоштовний рівень Gemini рахує запити (10 на добу), а не слова. */
-const BATCH_CLIPS = 20;
-const BATCH_CHARS = 1800;
+const BATCH_CLIPS = 30;
+const BATCH_CHARS = 2500;
 const BATCH_VOICES = 10;
+/** Велика пауза між репліками: розріз припадає на її середину, тож слово не обрізається. */
+const PAUSE = '<long pause> <long pause> <long pause>';
 
 const clipId = (c: ResolvedClip) => `${c.voice}|${c.style ?? ''}|${c.text}`;
 
@@ -70,12 +72,12 @@ function toBatches(clips: ResolvedClip[]): ResolvedClip[][] {
 /** Запис пакета (з бакета, якщо вже є: поправити нарізку можна без нового запиту до Gemini) → окремі репліки. */
 async function speakBatch(clips: ResolvedClip[], model: string): Promise<Int16Array[]> {
   const turns = clips.map(({ text, voice, style }) => ({ text, voice, style }));
-  const key = `batches/${createHash('sha1').update(JSON.stringify({ model, turns })).digest('hex').slice(0, 16)}.wav`;
+  const key = `batches/${createHash('sha1').update(JSON.stringify({ model, turns, pause: PAUSE })).digest('hex').slice(0, 16)}.wav`;
   const saved = await fetch(publicUrl(key)!, { cache: 'no-store' });
   let wav: Buffer;
   if (saved.ok) wav = Buffer.from(await saved.arrayBuffer());
   else {
-    wav = Buffer.from(await (await callTts({ model, turns })).arrayBuffer());
+    wav = Buffer.from(await (await callTts({ model, turns, pause: PAUSE })).arrayBuffer());
     const { error } = await storage()!.from(AUDIO_BUCKET).upload(key, wav, { contentType: 'audio/wav', upsert: true });
     if (error) throw error;
   }

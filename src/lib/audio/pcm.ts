@@ -6,9 +6,10 @@ import { Mp3Encoder } from '@breezystack/lamejs';
  */
 export const SAMPLE_RATE = 24000;
 const KBPS = 64;
-/** Вікно аналізу 10 мс і поріг тиші (≈ −46 dBFS). */
+/** Вікно аналізу 10 мс; поріг тиші для пошуку пауз (≈ −46 dBFS) і тихіший для обрізання країв, щоб не зрізати кінцеве ś, ć, f. */
 const WIN = SAMPLE_RATE / 100;
 const SILENCE = 160;
+const EDGE_SILENCE = 50;
 /** Цільова гучність мовлення (RMS, ≈ −20 dBFS) і стеля піків. */
 const TARGET_RMS = 3300;
 const PEAK = 30000;
@@ -69,7 +70,7 @@ export function splitTurns(pcm: Int16Array, texts: string[]): Int16Array[] {
     let dur = 0;
     for (let i = a; i < b; i++) dur += speech[i];
     const off = Math.log(dur / (BASE + letters[turn] * rate));
-    const pause = a ? Math.min(segs[a].from - segs[a - 1].to, 100) / 100 : 0;
+    const pause = a ? Math.min(segs[a].from - segs[a - 1].to, 250) / 100 : 0;
     return off * off * 4 + Math.max(0, b - a - phrases[turn]) * 0.5 - pause;
   };
   // best[e] — найкращий поділ перших t реплік на перші e фрагментів
@@ -92,7 +93,7 @@ export function splitTurns(pcm: Int16Array, texts: string[]): Int16Array[] {
   return texts.map((_, k) => pcm.subarray(k ? at[k - 1] : 0, k < at.length ? at[k] : pcm.length));
 }
 
-/** Без тиші на краях (лишаємо 60 мс до й 150 мс після мовлення), з однаковою гучністю. */
+/** Без тиші на краях (лишаємо 80 мс до й 200 мс після мовлення), з однаковою гучністю. */
 export function level(pcm: Int16Array): Int16Array {
   const rms: number[] = [];
   for (let i = 0; i + WIN <= pcm.length; i += WIN) {
@@ -100,11 +101,11 @@ export function level(pcm: Int16Array): Int16Array {
     for (let j = i; j < i + WIN; j++) sum += pcm[j] * pcm[j];
     rms.push(Math.sqrt(sum / WIN));
   }
-  const first = rms.findIndex((v) => v > SILENCE);
+  const first = rms.findIndex((v) => v > EDGE_SILENCE);
   if (first < 0) throw new Error('Gemini TTS: silent audio');
   let last = rms.length - 1;
-  while (rms[last] <= SILENCE) last--;
-  const cut = pcm.subarray(Math.max(0, (first - 6) * WIN), Math.min(pcm.length, (last + 16) * WIN));
+  while (rms[last] <= EDGE_SILENCE) last--;
+  const cut = pcm.subarray(Math.max(0, (first - 8) * WIN), Math.min(pcm.length, (last + 21) * WIN));
   const voiced = rms.filter((v) => v > SILENCE * 2);
   const loud = voiced.length ? Math.sqrt(voiced.reduce((s, v) => s + v * v, 0) / voiced.length) : TARGET_RMS;
   let peak = 1;
