@@ -1,6 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useRef, useState, type RefObject } from 'react';
+import { pinnedInsets } from './pinned';
 
 /**
  * Сторінка-господар iframe-вправи: слухає `ww:embed-height` (див. FrameSync), віддає висоту
@@ -15,10 +16,13 @@ export function useAutoFrame(frameRef: RefObject<HTMLIFrameElement>, enabled: bo
     const el = frameRef.current;
     if (!el?.contentWindow) return;
     const r = el.getBoundingClientRect();
-    const vh = window.innerHeight;
-    const top = Math.min(Math.max(-r.top, 0), r.height);
-    const visible = Math.max(0, Math.min(r.bottom, vh) - Math.max(r.top, 0));
-    el.contentWindow.postMessage({ type: 'ww:viewport', top, height: visible || vh }, '*');
+    // видиме — те, що між закріпленою шапкою і панеллю «Назад / Далі»
+    const pin = pinnedInsets();
+    const y0 = pin.top;
+    const y1 = window.innerHeight - pin.bottom;
+    const top = Math.min(Math.max(y0 - r.top, 0), r.height);
+    const visible = Math.max(0, Math.min(r.bottom, y1) - Math.max(r.top, y0));
+    el.contentWindow.postMessage({ type: 'ww:viewport', top, height: visible || y1 - y0 }, '*');
   }, [frameRef]);
 
   useEffect(() => {

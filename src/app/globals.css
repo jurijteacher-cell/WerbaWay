@@ -1142,3 +1142,23 @@
     body:has(.ww-deckbar) .ww-board-chip, body:has(.ww-deckbar) .ww-board-invite { bottom: calc(env(safe-area-inset-bottom) + 200px); }
   }
 }
+
+/* ═══ Закріплені панелі: шапка вгорі (ПК) і «Назад / Далі» лекції внизу ═══
+   --ww-top / --ww-turn — їхня висота: від неї рахуються липкі блоки, прокрутка до якорів і плаваючі кнопки. */
+@media (min-width: 1024px) {
+  body > .ww-topbar { position: sticky; top: 0; }
+  html:has(.ww-topbar) { --ww-top: 78px; scroll-padding-top: 78px; }
+}
+/* у рамці «Дивитися» липкі блоки рахуються від неї самої, а не від шапки сайту */
+.ww-live-own { --ww-top: 0px; }
+html:has(.lp-turn) { --ww-turn: 61px; scroll-padding-bottom: 61px; }
+body:has(.lp-turn) { padding-bottom: calc(61px + env(safe-area-inset-bottom)); }
+body:has(.lp-turn) .ww-report-btn { bottom: calc(env(safe-area-inset-bottom) + 73px); }
+body:has(.lp-turn) :is(.ww-live-sticker, .ww-live-badge) { bottom: calc(env(safe-area-inset-bottom) + 73px); }
+body:has(.lp-turn) :is(.ww-board-chip, .ww-board-invite) { bottom: calc(env(safe-area-inset-bottom) + 75px); }
+@media (max-width: 1023px) {
+  body:has(.lp-turn):has(.ww-tabbar) { padding-bottom: calc(129px + env(safe-area-inset-bottom)); }
+  body:has(.lp-turn):has(.ww-tabbar) :is(.ww-live-sticker, .ww-live-badge) { bottom: calc(env(safe-area-inset-bottom) + 134px); }
+  body:has(.lp-turn):has(.ww-tabbar) :is(.ww-dock-launch, .ww-board-chip, .ww-board-invite) { bottom: calc(env(safe-area-inset-bottom) + 139px); }
+}
+@media print { .ww-topbar { position: static; } }

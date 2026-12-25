@@ -7,6 +7,7 @@ import { useRouter } from 'next/navigation';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { BookPage } from '@/lib/pages/pages';
 import { createClient } from '@/lib/supabase/client';
+import { pinnedInsets } from './pinned';
 import { Blocks, SheetBody } from './LessonBlocks';
 import { PageList } from './PageList';
 import { WrittenAnswer, WrittenAnswerWatch, leadWriting, needsWriting } from './WrittenAnswer';
@@ -46,6 +47,18 @@ function WatchHw({ page }: { page: BookPage }) {
 }
 
 type Dir = 'next' | 'prev';
+
+/** Початок аркуша — під закріплені панелі. Лекція гортається вікном, «Дивитися» — власною рамкою (.ww-live-own). */
+function scrollToSheetTop(book: HTMLElement | null) {
+  if (!book) return;
+  const box = book.closest<HTMLElement>('.ww-live-own');
+  // на вузьких екранах над аркушем прилипає панель гортання — лишаємо під неї місце
+  const bar = book.parentElement?.querySelector<HTMLElement>('.lp-pagebar');
+  const gap = bar && bar.offsetParent ? bar.offsetHeight + 24 : 16;
+  const edge = (box ? box.getBoundingClientRect().top : pinnedInsets().top) + gap;
+  const top = book.getBoundingClientRect().top;
+  if (top < edge) (box ?? window).scrollBy({ top: top - edge, behavior: 'auto' });
+}
 
 /**
  * Лекція як блокнот: одна сторінка на екрані, навігація збоку, «Далі» внизу.
@@ -124,6 +137,7 @@ export function LessonPager({
       return n;
     });
     setListOpen(false);
+    if (n !== idx) scrollToSheetTop(bookRef.current);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [goto?.seq]);
 
@@ -160,6 +174,8 @@ export function LessonPager({
       setDir(n > idx ? 'next' : 'prev');
       setIdx(n);
       setListOpen(false);
+      // на початок нової сторінки — миттєво: плавна прокрутка разом зі зміною аркуша смикає екран
+      scrollToSheetTop(bookRef.current);
       onPage?.(n);
       if (watch) return;
       setVisited((v) => {
@@ -177,15 +193,6 @@ export function LessonPager({
         window.history.replaceState(null, '', url);
       } catch {
         /* ignore */
-      }
-      // на початок нової сторінки — миттєво: плавна прокрутка разом зі зміною аркуша смикає екран
-      const book = bookRef.current;
-      if (book) {
-        const top = book.getBoundingClientRect().top;
-        // на вузьких екранах над аркушем прилипає панель гортання — лишаємо під неї місце
-        const bar = book.parentElement?.querySelector<HTMLElement>('.lp-pagebar');
-        const sticky = bar && bar.offsetParent ? bar.offsetHeight + 24 : 16;
-        if (top < sticky) window.scrollTo({ top: window.scrollY + top - sticky, behavior: 'auto' });
       }
     },
     [idx, pages.length, storeKey, watch, onPage]
@@ -436,7 +443,9 @@ export function LessonPager({
           </div>
         )}
 
+        {/* закріплена внизу екрана: «Назад / Далі» видно завжди, хоч яка довга сторінка */}
         <nav className="lp-turn" aria-label={t("Гортання")}>
+          <div className="lp-turn-in">
           <button type="button" className="lp-turn-prev" onClick={() => go(idx - 1)} disabled={!prev}>
             <span className="lp-turn-k">{t("Назад")}</span>
             <span className="lp-turn-t">{prev ? (prev.kind === 'text' || prev.kind === 'goal' ? prev.section : prev.label) : t("Початок")}</span>
@@ -462,6 +471,7 @@ export function LessonPager({
               <span className="lp-turn-t">{t("Dziękuję! Дякуємо!")}</span>
             </span>
           )}
+          </div>
         </nav>
       </div>
 
