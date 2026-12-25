@@ -5315,6 +5315,44 @@
       "audio": "немає (рішення Юри 18.12: без аудіювання)",
       "status": "published",
       "notes": "24.12.2026: розмовний урок 2 із 3 (знахідний); далі 9.3 — орудний + знахідний."
+    },
+    {
+      "lesson_id": "pl-telc-probny-09",
+      "module": "pl-telc-probny",
+      "course_order": 9,
+      "level": "B1",
+      "title": "Egzamin próbny telc B1·B2 — 9",
+      "published_at": "2026-12-25T22:02:13Z",
+      "template": "mock-exam telc B1·B2",
+      "embeds": {
+        "mock_exam": "https://werba-way.vercel.app/embed/pl-telc-probny-09/mock-exam"
+      },
+      "audio": {
+        "status": "generuje strona: src/content/audio/pl-telc-probny-09.json",
+        "max_plays": 1
+      },
+      "status": "published",
+      "published_by": "claude",
+      "site_url": "https://werbaway.com/learn/pl-telc-probny-09"
+    },
+    {
+      "lesson_id": "pl-telc-probny-10",
+      "module": "pl-telc-probny",
+      "course_order": 10,
+      "level": "B1",
+      "title": "Egzamin próbny telc B1·B2 — 10",
+      "published_at": "2026-12-25T22:02:13Z",
+      "template": "mock-exam telc B1·B2",
+      "embeds": {
+        "mock_exam": "https://werba-way.vercel.app/embed/pl-telc-probny-10/mock-exam"
+      },
+      "audio": {
+        "status": "generuje strona: src/content/audio/pl-telc-probny-10.json",
+        "max_plays": 1
+      },
+      "status": "published",
+      "published_by": "claude",
+      "site_url": "https://werbaway.com/learn/pl-telc-probny-10"
     }
   ]
 }
