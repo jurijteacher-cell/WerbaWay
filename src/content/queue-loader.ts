@@ -364,6 +364,12 @@ export function getQueueBundle(lessonId: string, locale: Locale = DEFAULT_LOCALE
   };
 }
 
+/** Лише граматика: особиста міні-лекція (`personal: true`) не має ні слів, ні карток, ні ДЗ */
+export function getQueueGrammar(lessonId: string, locale: Locale = DEFAULT_LOCALE): GrammarPyramidExercise | null {
+  const raw = readJson<unknown>(`${lessonId}-grammar.json`, locale);
+  return raw ? normalizeGrammar(raw) : null;
+}
+
 export function listPublishedLessonIds(): string[] {
   if (!existsSync(ROOT)) return [];
   const files = readdirSync(ROOT);

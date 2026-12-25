@@ -74,6 +74,8 @@ pages = []
 for f in glob.glob(os.path.join(PAGES, "*.md")):
     text = open(f, encoding="utf-8").read()
     meta = front(text)
+    if meta.get("personal") == "true":  # особиста лекція одного учня — не курс
+        continue
     slug = os.path.basename(f)[:-3]
     try:
         num = float(meta.get("number", "999"))

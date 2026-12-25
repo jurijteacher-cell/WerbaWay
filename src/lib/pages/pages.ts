@@ -27,6 +27,8 @@ export type PageMeta = {
   notion?: string;
   /** сторінка викладача: slug учнівської лекції, до якої вона належить */
   teacherOf?: string;
+  /** особиста лекція (`personal: true`): немає в категоріях «Курсу», учень з доступом бачить її в «Для тебе» */
+  personal?: boolean;
 };
 
 export type EmbedKind =
@@ -249,6 +251,7 @@ function metaFromData(slug: string, data: Record<string, string>): PageMeta {
     cover: data.cover,
     notion: data.notion,
     teacherOf: data.teacherOf,
+    personal: data.personal === 'true' || undefined,
   };
 }
 

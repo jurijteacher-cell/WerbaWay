@@ -6,6 +6,7 @@ import { applyCourseOverrides } from '@/lib/pages/course';
 import { getLocale, t } from '@/i18n/server';
 import { canSee, getAccess } from '@/lib/pages/access';
 import { LearnCategories, type LearnCategory } from '@/components/lesson/LearnCategories';
+import { CourseGroup } from '@/components/lesson/CourseGroup';
 import { CATEGORIES, categoryOf, type CategoryId } from '@/lib/pages/categories';
 
 export const dynamic = 'force-dynamic';
@@ -19,9 +20,12 @@ export default async function LearnIndex({ searchParams }: { searchParams?: { ca
 
   const access = await getAccess(supabase, user.id);
   // номери уроків — після перенесень і кошика, до фільтра доступу: в учня ті самі номери, що й у викладача
-  const pages = numberCourses(
+  const visible = numberCourses(
     applyCourseOverrides(listPages(getLocale()), access.courses).filter((p) => !access.trashed.has(p.slug))
   ).filter((p) => canSee(p, access));
+  // особисті лекції (`personal: true`) — поза категоріями: учень бачить їх окремо, викладач — у картці учня й пошуку
+  const pages = visible.filter((p) => !p.personal);
+  const personal = access.isTeacher ? [] : visible.filter((p) => p.personal);
   // по курсах: де більше лекцій — вище
   const groups = groupByCourse(pages);
   // усі категорії — для кнопки «Перенести» (лише викладач; кошик не рахуємо)
@@ -50,8 +54,15 @@ export default async function LearnIndex({ searchParams }: { searchParams?: { ca
         )}
       </div>
       <p className="mb-8 text-paper-muted">{t("Лекції з текстами, вправами й домашкою.")}</p>
-      {pages.length === 0 && (
+      {visible.length === 0 && (
         <p className="text-paper-muted">{t("Тут з’являться лекції, щойно викладач відкриє тобі курс.")}</p>
+      )}
+      {personal.length > 0 && (
+        <CourseGroup
+          id="personal"
+          title={t('Для тебе')}
+          pages={personal.map((p) => ({ slug: p.slug, title: p.title, icon: p.icon, cover: p.cover, level: p.level }))}
+        />
       )}
       <LearnCategories
         categories={categories}

@@ -133,6 +133,8 @@ def check_traps(body, errs):
 def check_files(lid, errs, warns):
     if rd(os.path.join(PAGES, lid + ".md")) is None:
         errs.append("немає src/content/pages/%s.md" % lid)
+    if re.search(r"^personal: true$", rd(os.path.join(PAGES, lid + ".md")) or "", re.M):
+        return  # особиста міні-лекція: лише пояснення й вправи (SITE_PUBLISHING §4)
     t = rd(os.path.join(TEACHER, lid + ".md"))
     if t is None:
         errs.append("немає src/content/teacher-pages/%s.md" % lid)

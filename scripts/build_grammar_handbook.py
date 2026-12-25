@@ -111,6 +111,8 @@ for f in sorted(glob.glob(os.path.join(PAGES, "*.md"))):
     slug = os.path.basename(f)[:-3]
     raw = open(f, encoding="utf-8").read()
     meta, body = front(raw)
+    if meta.get("personal") == "true":  # особиста лекція одного учня — не довідник
+        continue
     level = meta.get("level", "")
     try:
         num = float(meta.get("number") or 9999)
