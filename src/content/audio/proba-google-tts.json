@@ -1,0 +1,44 @@
+{
+  "lesson_id": "proba-google-tts",
+  "model": "chirp3-hd",
+  "language": "pl",
+  "voices": {
+    "W1": "Erinome",
+    "M1": "Iapetus"
+  },
+  "files": {
+    "proba-google-tts/dialog.mp3": {
+      "gap": 0.5,
+      "lines": [
+        {
+          "who": "M1",
+          "text": "Cześć, Olena! Co słychać?"
+        },
+        {
+          "who": "W1",
+          "text": "Cześć, Taras! Wszystko dobrze. Pracuję, czytam, odpoczywam."
+        },
+        {
+          "who": "M1",
+          "text": "Codziennie jesteś w biurze?"
+        },
+        {
+          "who": "W1",
+          "text": "Tak, od poniedziałku do piątku. A ty? Masz zajęcia codziennie?"
+        },
+        {
+          "who": "M1",
+          "text": "Tak. Rano mam zajęcia, a wieczorem czytam i czytam."
+        },
+        {
+          "who": "W1",
+          "text": "A kiedy odpoczywasz?"
+        },
+        {
+          "who": "M1",
+          "text": "Rzadko. Ale w niedzielę zawsze gram w piłkę."
+        }
+      ]
+    }
+  }
+}

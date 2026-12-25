@@ -36,13 +36,13 @@ async function callTts(body: Record<string, unknown>): Promise<Response> {
     const text = (await r.text()).slice(0, 300);
     // денний ліміт за хвилину не минеться: одразу помилка, щоб учень не чекав на кнопку 🔊
     if (DAILY_LIMIT.test(text)) throw new Error(`Gemini TTS: daily limit reached. ${text}`);
-    if ((r.status !== 429 && r.status < 500) || attempt === 3) throw new Error(`Gemini TTS ${r.status}: ${text}`);
+    if ((r.status !== 429 && r.status < 500) || attempt === 3) throw new Error(`TTS ${r.status}: ${text}`);
     await new Promise((res) => setTimeout(res, (r.status === 429 ? 8000 : 1500) * (attempt + 1)));
   }
 }
 
-async function speak(c: ResolvedClip, model: string): Promise<Int16Array> {
-  const r = await callTts({ model, voice: c.voice, text: c.text, style: c.style });
+async function speak(c: ResolvedClip, model: string, language?: string): Promise<Int16Array> {
+  const r = await callTts({ model, voice: c.voice, text: c.text, style: c.style, language });
   return decodeWav(Buffer.from(await r.arrayBuffer()));
 }
 
@@ -102,7 +102,7 @@ export function ensureAudio(f: ResolvedFile): Promise<string> {
     // однакова репліка (діалог, який на іспиті звучить двічі) озвучується один раз — звучить ідентично й коштує вдвічі менше
     const id = (c: ResolvedClip) => `${c.voice}|${c.style ?? ''}|${c.text}`;
     const uniq = [...new Map(f.clips.map((c) => [id(c), c] as const)).values()];
-    const done = await pool(uniq, 3, (c) => speak(c, f.model));
+    const done = await pool(uniq, 3, (c) => speak(c, f.model, f.language));
     const byKey = new Map(uniq.map((c, i) => [id(c), done[i]] as const));
     const mp3 = joinToMp3(
       f.clips.map((c) => byKey.get(id(c))!),
