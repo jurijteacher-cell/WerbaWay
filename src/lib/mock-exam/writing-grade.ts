@@ -102,7 +102,7 @@ export async function gradePart(opts: {
   text: string;
   target?: number;
   locale: string;
-}): Promise<{ criteria: CriterionGrade[]; comment: string; corrections: Correction[]; improved?: string } | null> {
+}): Promise<{ off_topic?: boolean; criteria: CriterionGrade[]; comment: string; corrections: Correction[]; improved?: string } | null> {
   const client = getOpenAIClient();
   if (!client) return null;
   const lang = LANG[opts.locale] ?? 'Ukrainian';
@@ -118,12 +118,12 @@ export async function gradePart(opts: {
   const sys = `You are an examiner for the ${exam}. Grade one candidate text strictly but fairly, as on the real exam.
 Criteria (integers or .5):
 ${rubric}
-Rules: a text that ignores the topic gets 0 in every criterion; a misunderstood task gets 0 for the content criterion but the language is still graded. Do not reward length itself. Very short text (under half of the expected length) cannot get more than half of the content points.
-Write every comment and every "why" in ${lang}, short and concrete, addressed to the student ("ти"/"you" form). Quote the student's own words in Polish in "wrong".
+Rules: set "off_topic": true only when the text is about something else entirely and does not address the task at all (then every criterion is 0); a misunderstood task gets 0 for the content criterion but the language is still graded. Do not reward length itself. Very short text (under half of the expected length) cannot get more than half of the content points.
+Write every comment and every "why" in ${lang} (never in another language, even though the text and the criteria names are Polish), short and concrete, addressed to the student ("ти"/"you" form). Quote the student's own words in Polish in "wrong".
 "corrections": up to 12 most important mistakes, each {"wrong": exact fragment from the text, "right": corrected Polish, "why": one short reason}.
 "improved": the same text rewritten in correct, natural Polish at ${opts.examKind === 'state' && opts.level ? opts.level : 'B1/B2'}, keeping the student's ideas and length.
-Reply ONLY with JSON: {"criteria": {"<id>": {"points": number, "comment": string}}, "comment": "2-3 sentences overall", "corrections": [...], "improved": string}`;
-  const user = JSON.stringify({ task: opts.prompt, expected_words: opts.target ?? null, words: wordCount(opts.text), text: opts.text });
+Reply ONLY with JSON: {"off_topic": boolean, "criteria": {"<id>": {"points": number, "comment": string}}, "comment": "2-3 sentences overall", "corrections": [...], "improved": string}`;
+  const user = JSON.stringify({ task: opts.prompt, expected_words: opts.target ?? null, words: wordCount(opts.text), text: opts.text, comment_language: lang });
   try {
     const r = await client.chat.completions.create(
       {
@@ -140,17 +140,19 @@ Reply ONLY with JSON: {"criteria": {"<id>": {"points": number, "comment": string
     const raw = r.choices[0]?.message?.content;
     if (!raw) return null;
     const j = JSON.parse(raw) as {
+      off_topic?: boolean;
       criteria?: Record<string, { points?: number; comment?: string }>;
       comment?: string;
       corrections?: Array<Partial<Correction>>;
       improved?: string;
     };
     return {
+      off_topic: j.off_topic === true,
       criteria: opts.criteria.map((c) => ({
         id: c.id,
         name: c.name,
         max: c.max,
-        points: clamp(j.criteria?.[c.id]?.points, c.max),
+        points: j.off_topic === true ? 0 : clamp(j.criteria?.[c.id]?.points, c.max),
         comment: String(j.criteria?.[c.id]?.comment ?? '').slice(0, 600),
       })),
       comment: String(j.comment ?? '').slice(0, 1200),
@@ -204,7 +206,7 @@ export async function gradeExamWriting(
       partsIn.map(({ p, text, criteria }) =>
         text
           ? gradePart({ examKind: telc ? 'telc' : 'state', level: exam.level, criteria, prompt: p.prompt, text, target: p.words, locale })
-          : Promise.resolve({ criteria: criteria.map((c) => ({ id: c.id, name: c.name, max: c.max, points: 0, comment: '' })), comment: '', corrections: [] as Correction[], improved: undefined as string | undefined })
+          : Promise.resolve({ off_topic: false, criteria: criteria.map((c) => ({ id: c.id, name: c.name, max: c.max, points: 0, comment: '' })), comment: '', corrections: [] as Correction[], improved: undefined as string | undefined })
       )
     );
     if (graded.some((g, i) => partsIn[i].text && g)) anyOk = true;
@@ -218,7 +220,7 @@ export async function gradeExamWriting(
         // довжина: лише в межах ±10% ліміту — 1 бал
         const lo = Math.floor(p.words * 0.9);
         const hi = Math.ceil(p.words * 1.1);
-        crit.push({ id: 'dlugosc', name: 'Długość', max: 1, points: words >= lo && words <= hi ? 1 : 0, comment: `${words} / ${lo}–${hi}` });
+        crit.push({ id: 'dlugosc', name: 'Długość', max: 1, points: !g.off_topic && words >= lo && words <= hi ? 1 : 0, comment: `${words} / ${lo}–${hi}` });
       }
       const pts = crit.reduce((a, c) => a + c.points, 0);
       const max = crit.reduce((a, c) => a + c.max, 0);
