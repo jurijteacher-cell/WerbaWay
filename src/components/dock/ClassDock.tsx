@@ -35,6 +35,8 @@ type Props = {
   /** лекція, у якій зараз учень (для прив'язки повідомлень і фільтра) */
   lesson: { slug: string; pg: number | null } | null;
   defaultOpen?: boolean;
+  /** відновлювати збережене «відкрито» (false — у класі викладача: чат сам не відкривається) */
+  restoreOpen?: boolean;
   /** відкрити одразу з фільтром «ця лекція» (посилання з профілю учня) */
   initialFilterLesson?: string;
   studentOnline?: boolean;
@@ -120,7 +122,7 @@ function beep() {
   }
 }
 
-export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, initialFilterLesson, studentOnline, onBack }: Props) {
+export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, restoreOpen = true, initialFilterLesson, studentOnline, onBack }: Props) {
   const t = useT();
   const locale = useLocale();
   const lang = HTML_LANG[locale];
@@ -173,7 +175,7 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, i
     const saved = readLS<DockSaved>(LS_KEY, {});
     if (typeof saved.w === 'number') setWidth(Math.min(W_MAX, Math.max(W_MIN, saved.w)));
     // панель закриває лише людина: «відкрито» і вкладка переживають перехід між сторінками (на телефоні — 6 год)
-    if (saved.open && (mq.matches || (saved.at ?? 0) > Date.now() - SHEET_KEEP_MS)) {
+    if (restoreOpen && saved.open && (mq.matches || (saved.at ?? 0) > Date.now() - SHEET_KEEP_MS)) {
       setOpen(true);
       if (saved.tab === 'words' || saved.tab === 'chat') setTab(saved.tab);
     }
@@ -181,6 +183,11 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, i
     return () => mq.removeEventListener('change', onMq);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  // посилання ?dock=1 натиснули, коли док цього учня вже на сторінці
+  useEffect(() => {
+    if (defaultOpen) setOpen(true);
+  }, [defaultOpen]);
 
   const persist = (nextOpen: boolean, w = width) => {
     writeLS(LS_KEY, { ...readLS<DockSaved>(LS_KEY, {}), open: nextOpen, w, at: Date.now() });
