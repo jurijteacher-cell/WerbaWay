@@ -10,20 +10,29 @@ cover: https://images.unsplash.com/photo-1598981457915-aea220950616?ixlib=rb-4.1
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">🎯</span><div class="lp-callout-body">
 
-<b>Egzamin próbny B2</b> w formacie egzaminu państwowego: czytanie, gramatyka i pisanie. Zaloguj się na konto Werba Way — wynik zapisze się na Twoim koncie. Wynik testu i poprawne odpowiedzi zobaczysz od razu, teksty dostaną orientacyjną ocenę AI.
+<b>Egzamin próbny B2</b> w formacie egzaminu państwowego: słuchanie, czytanie, gramatyka i pisanie. Zaloguj się na konto Werba Way — wynik zapisze się na Twoim koncie. Wynik testu i poprawne odpowiedzi zobaczysz od razu, teksty dostaną orientacyjną ocenę AI.
 
 </div></aside>
 
+- <b>Rozumienie ze słuchu</b> — 5 zadań, 40 p., 40 minut, każde nagranie dwa razy
 - <b>Rozumienie tekstów pisanych</b> — 5 zadań, 40 p., 60 minut
 - <b>Poprawność gramatyczna</b> — 8 zadań, 40 p., 60 minut
 - <b>Pisanie</b> — 2 teksty z jednego zestawu (razem 300 słów), 40 p., 90 minut
 - Próg: co najmniej <b>60% w każdej części</b>
-- Ciche miejsce, bez słownika i tłumacza
+- Słuchawki, ciche miejsce, bez słownika i tłumacza
 
 ---
 
 <embed source="https://werba-way.vercel.app/embed/pl-b2-probny-02/mock-exam?part=start">
 	Zasady i start
+</embed>
+
+---
+
+## 🎧 Słuchanie
+
+<embed source="https://werba-way.vercel.app/embed/pl-b2-probny-02/mock-exam?part=rs">
+	Rozumienie ze słuchu
 </embed>
 
 ---
