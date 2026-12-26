@@ -1,0 +1,347 @@
+{
+  "lesson_id": "pl-telc-mow-04-to-mi-przypomina",
+  "exercise_type": "fill-in-blank",
+  "title": "Praca domowa: moje doświadczenie",
+  "instruction": "6 zadań. Potem napisz tekst (zadanie pod ćwiczeniami).",
+  "estimated_minutes": 30,
+  "blocks": [
+    {
+      "block_id": "h1",
+      "exercise_type": "ordering",
+      "title": "E-mail Radka: ułóż w kolejności",
+      "instruction": "To e-mail Radka do koleżanki. Ułóż części po kolei.",
+      "items": [
+        {
+          "id": "h1-1",
+          "prompt": "Cześć Nadia!",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "h1-2",
+          "prompt": "Pytasz, jak mi się mieszka w nowym miejscu. Zacznę od początku.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "h1-3",
+          "prompt": "Przez pięć lat mieszkałem w centrum Gdańska, w starej kamienicy. Było pięknie, ale głośno.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "h1-4",
+          "prompt": "W zeszłym roku mój sąsiad kupił perkusję i grał codziennie do północy. Wtedy zacząłem szukać domu za miastem.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "h1-5",
+          "prompt": "W marcu w końcu się przeprowadziłem. Teraz mam ogród i słyszę tylko ptaki.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "h1-6",
+          "prompt": "Przyjedź do mnie w maju! Zrobimy grilla.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "h1-7",
+          "prompt": "Pozdrawiam,\nRadek",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "h2",
+      "exercise_type": "cloze-text",
+      "title": "Moja pierwsza praca: wybierz czasownik",
+      "instruction": "Wybierz formę, która pasuje.",
+      "items": [
+        {
+          "id": "h2-1",
+          "answer": "miałam",
+          "options": [
+            "byłam",
+            "mi było",
+            "miałam"
+          ],
+          "explanation": "wiek → miałam",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "h2-2",
+          "answer": "wstawałam",
+          "options": [
+            "wstawałam",
+            "wstałam"
+          ],
+          "explanation": "codziennie → regularnie",
+          "grammar_point": "aspekt-przeszly"
+        },
+        {
+          "id": "h2-3",
+          "answer": "przychodzili",
+          "options": [
+            "przyszli",
+            "przychodzili"
+          ],
+          "explanation": "zwykle → regularnie",
+          "grammar_point": "aspekt-przeszly"
+        },
+        {
+          "id": "h2-4",
+          "answer": "zostawił",
+          "options": [
+            "zostawił",
+            "zostawiał"
+          ],
+          "explanation": "pewnego dnia → raz",
+          "grammar_point": "aspekt-przeszly"
+        },
+        {
+          "id": "h2-5",
+          "answer": "zadzwoniłam",
+          "options": [
+            "dzwoniłam",
+            "zadzwoniłam"
+          ],
+          "explanation": "od razu → raz",
+          "grammar_point": "aspekt-przeszly"
+        },
+        {
+          "id": "h2-6",
+          "answer": "wrócił",
+          "options": [
+            "wracał",
+            "wrócił"
+          ],
+          "explanation": "jeden raz, tego wieczoru",
+          "grammar_point": "aspekt-przeszly"
+        }
+      ],
+      "text": "Kiedy {h2-1} dziewiętnaście lat, pracowałam w kawiarni. Codziennie {h2-2} o piątej i otwierałam kawiarnię. Zwykle {h2-3} do nas ci sami klienci. Pewnego dnia jeden pan {h2-4} na stoliku portfel. Od razu {h2-5} do niego, bo w środku był numer telefonu. Pan bardzo się ucieszył i wieczorem {h2-6} z kwiatami."
+    },
+    {
+      "block_id": "h3",
+      "exercise_type": "cloze-text",
+      "title": "Wakacje Olka: wpisz formę",
+      "instruction": "Wybierz czasownik z pary i wpisz go w czasie przeszłym.",
+      "items": [
+        {
+          "id": "h3-1",
+          "answer": "jeździłem",
+          "accept": [
+            "jeździliśmy"
+          ],
+          "hint": "jeździć / pojechać",
+          "explanation": "co roku; Olek → jeździłem",
+          "grammar_point": "aspekt-przeszly"
+        },
+        {
+          "id": "h3-2",
+          "answer": "mieszkaliśmy",
+          "accept": [],
+          "hint": "mieszkać",
+          "explanation": "my → -liśmy",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "h3-3",
+          "answer": "chodziliśmy",
+          "accept": [],
+          "hint": "chodzić / pójść",
+          "explanation": "codziennie → chodziliśmy",
+          "grammar_point": "aspekt-przeszly"
+        },
+        {
+          "id": "h3-4",
+          "answer": "poszliśmy",
+          "accept": [],
+          "hint": "chodzić / pójść",
+          "explanation": "raz → poszliśmy",
+          "grammar_point": "czas-przeszly-nieregularny"
+        },
+        {
+          "id": "h3-5",
+          "answer": "zaczął",
+          "accept": [],
+          "hint": "zaczynać / zacząć",
+          "explanation": "nagle → zaczął (deszcz: on)",
+          "grammar_point": "czas-przeszly-nieregularny"
+        },
+        {
+          "id": "h3-6",
+          "answer": "dał",
+          "accept": [],
+          "hint": "dawać / dać",
+          "explanation": "raz → dał",
+          "grammar_point": "aspekt-przeszly"
+        },
+        {
+          "id": "h3-7",
+          "answer": "powiedział",
+          "accept": [],
+          "hint": "mówić / powiedzieć",
+          "explanation": "raz → powiedział",
+          "grammar_point": "aspekt-przeszly"
+        }
+      ],
+      "text": "Olek: W dzieciństwie co roku {h3-1} z rodzicami nad morze. Zwykle {h3-2} w małym pensjonacie. Codziennie rano ja i tata {h3-3} na plażę. Raz ja i brat {h3-4} sami do portu. Nagle {h3-5} padać deszcz. Stary rybak {h3-6} nam kurtki. Wieczorem brat {h3-7} mamie o wszystkim."
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "fill-in-blank",
+      "title": "Gdzie czy dokąd? Wybierz",
+      "instruction": "Wybierz formę, która pasuje.",
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "Moja teściowa hoduje pszczoły ___.",
+          "answer": "na wsi",
+          "options": [
+            "na wsi",
+            "na wieś",
+            "w wieś"
+          ],
+          "explanation": "gdzie? → na wsi",
+          "grammar_point": "przyimki-kierunku"
+        },
+        {
+          "id": "h4-2",
+          "text": "Po studiach wróciłam ___ do rodziców.",
+          "answer": "na wieś",
+          "options": [
+            "na wsi",
+            "w wieś",
+            "na wieś"
+          ],
+          "explanation": "dokąd? → na wieś",
+          "grammar_point": "przyimki-kierunku"
+        },
+        {
+          "id": "h4-3",
+          "text": "Mój brat dojeżdża ___ pociągiem.",
+          "answer": "do miasta",
+          "options": [
+            "w mieście",
+            "do miasta",
+            "miasto"
+          ],
+          "explanation": "dokąd? → do miasta",
+          "grammar_point": "przyimki-kierunku"
+        },
+        {
+          "id": "h4-4",
+          "text": "Zostaw rower ___, mam duży garaż.",
+          "answer": "u mnie",
+          "options": [
+            "u mnie",
+            "mnie",
+            "do mnie"
+          ],
+          "explanation": "gdzie? → u mnie",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "h4-5",
+          "text": "Ta zupa przypomina mi ___.",
+          "answer": "kuchnię mojej babci",
+          "options": [
+            "kuchnią mojej babci",
+            "kuchnię mojej babci",
+            "kuchnia mojej babci"
+          ],
+          "explanation": "przypomina mi + biernik",
+          "grammar_point": "biernik-przymiotnik"
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "sentence-building",
+      "title": "Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Kliknij błędne słowo i popraw je.",
+      "items": [
+        {
+          "id": "h5-1",
+          "prompt": "Kiedy mi było trzy lata, urodził się mój brat.",
+          "answer": "Kiedy miałam trzy lata, urodził się mój brat.",
+          "accept": [
+            "Kiedy miałem trzy lata, urodził się mój brat."
+          ],
+          "explanation": "wiek: mieć + lat",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "h5-2",
+          "prompt": "Ja pracowała w przedszkolu.",
+          "answer": "Ja pracowałam w przedszkolu.",
+          "accept": [
+            "Pracowałam w przedszkolu."
+          ],
+          "explanation": "ja → -łam",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "h5-3",
+          "prompt": "Codziennie zadzwoniłam do mamy.",
+          "answer": "Codziennie dzwoniłam do mamy.",
+          "accept": [],
+          "explanation": "codziennie → dzwoniłam",
+          "grammar_point": "aspekt-przeszly"
+        },
+        {
+          "id": "h5-4",
+          "prompt": "Latem dzieci wyjechały w wieś.",
+          "answer": "Latem dzieci wyjechały na wieś.",
+          "accept": [],
+          "explanation": "dokąd? → na wieś",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "h5-5",
+          "prompt": "W końcu znajdowałam dobrą pracę.",
+          "answer": "W końcu znalazłam dobrą pracę.",
+          "accept": [],
+          "explanation": "w końcu → rezultat",
+          "grammar_point": "aspekt-przeszly"
+        }
+      ]
+    },
+    {
+      "block_id": "h6",
+      "exercise_type": "matching",
+      "title": "Pytanie egzaminatora i odpowiedź",
+      "instruction": "Połącz pytanie z odpowiedzią.",
+      "items": [
+        {
+          "id": "h6-1",
+          "left": "Gdzie pan mieszkał jako dziecko?",
+          "right": "W małym miasteczku, w domu z ogrodem.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h6-2",
+          "left": "Co przypomina panu to zdjęcie?",
+          "right": "Przypomina mi dom moich dziadków.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h6-3",
+          "left": "Jak często jeździ pan na wieś?",
+          "right": "Dwa razy w roku, zwykle na święta.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h6-4",
+          "left": "Woli pan miasto czy wieś?",
+          "right": "Miasto, bo wszędzie jest blisko.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h6-5",
+          "left": "Jak mieszkają ludzie w pana kraju?",
+          "right": "U nas wiele osób mieszka w blokach.",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    }
+  ]
+}

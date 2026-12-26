@@ -1,7 +1,7 @@
 # Карта граматики: тема → конкретні вправи на сайті
 
 Згенеровано `python3 scripts/grammar_map.py` (не правити вручну, перегенерувати після нових лекцій).
-Сторінок лекцій: 221 · вікон вправ (grammar / grammar-board / hw / exam): 1702 · тем: 136.
+Сторінок лекцій: 222 · вікон вправ (grammar / grammar-board / hw / exam): 1718 · тем: 136.
 Теги канонізовані через `docs/grammar-registry.json`. Розділ 1: лекція → блоки (gN — вікно grammar, hw:/exam:/grammar-board: — інші вікна). Розділ 2: кожне вікно embed з назвами блоків.
 Службові теги (slownictwo, kalki-*, czytanie…) не показано.
 
@@ -74,13 +74,14 @@
 ### `wymowa-glosek` — звуки й диграфи · A0 — 1 блоків у 1 лекціях
 - pl-a0-04-liczby-kontakt: k1
 
-### `biernik-przymiotnik` — знахідний прикметників · A1 — 32 блоків у 6 лекціях
+### `biernik-przymiotnik` — знахідний прикметників · A1 — 37 блоків у 7 лекціях
 - pl-a1-en-03-biernik: g5, g6, g8, g9, gz, hw:h1, hw:h2, hw:h3, hw:h4
 - pl-a2-64a-kogo-z-kim: g1, g2, g9, gz, hw:h1
 - pl-nier-05-biernik: g7, g10, gz, hw:h4, hw:h5
 - pl-telc-mow-01-co-widzisz: g9
 - pl-telc-mow-02-jak-wyglada: t3, g4, g5, gz, hw:h3
 - pl-telc-mow-03-wyglada-na: g1, g2, gz, el2, hw:h2, hw:h3, hw:h5
+- pl-telc-mow-04-to-mi-przypomina: g7, g8, g9, gz, hw:h4
 
 ### `biernik-rzeczownik` — знахідний іменників · A1 — 84 блоків у 18 лекціях
 - pl-a0-en-03-kawiarnia: g6, g7, g8, hw:h1, hw:h2
@@ -107,7 +108,7 @@
 - pl-nier-06-dopelniacz: t2, g6, el2
 - pl-nier-07-liczebniki-i-ceny: t2, g2, g3, gz, el1, el2, hw:h1
 
-### `czas-przeszly` — минулий час · A1 — 89 блоків у 20 лекціях
+### `czas-przeszly` — минулий час · A1 — 95 блоків у 21 лекціях
 - pl-a1-01-wczoraj: g1, g2, g3, g4, g5, hw:h2, hw:h3
 - pl-a2-mow-07-praca: hw:h2
 - pl-a2-53b-co-robilas-w-weekend: t2, g1, g2, g3, g4, g5, g6, g7, g8, g9, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
@@ -128,8 +129,9 @@
 - pl-kp-03-o-sobie-korzenie: g4, g6, hw:h1, hw:h2, hw:h3
 - pl-ksieg-01-moja-droga-zawodowa: g2, hw:h3
 - pl-telc-b1-03-wspomnienia: g2, g4, g7, hw:h2, hw:h3
+- pl-telc-mow-04-to-mi-przypomina: g1, g2, g8, gz, hw:h2, hw:h3
 
-### `czas-przeszly-nieregularny` — минулий: неправильні · A1 — 41 блоків у 10 лекціях
+### `czas-przeszly-nieregularny` — минулий: неправильні · A1 — 43 блоків у 11 лекціях
 - pl-a1-01-wczoraj: g8
 - pl-a2-53d-zjadl-poszedl-zaczal: t2, g1, g2, g3, g4, g5, g6, g7, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-a2-54-powtorka-praca: g1
@@ -140,6 +142,7 @@
 - pl-b1-group-02-szkola: g7, gz
 - pl-czasy-02-czas-przeszly: t2, g5, g6, g7, g8, g9, gz, hw:h1, hw:h2, hw:h3, hw:h4
 - pl-telc-b1-03-wspomnienia: g5, g7, hw:h2, hw:h3
+- pl-telc-mow-04-to-mi-przypomina: g5, hw:h3
 
 ### `czas-przyszly-bede` — майбутній час · A1 — 29 блоків у 4 лекціях
 - pl-a2-58-jutro-to-zrobie: t2, g2, g4, gz, el2, hw:h1
@@ -284,7 +287,7 @@
 - pl-b1-group-12-jedzenie: g5, gz, hw:h3
 - pl-b1-group-r4-powtorka: exam:e3
 
-### `miejscownik-miejsce` — місцевий: де · A1 — 63 блоків у 16 лекціях
+### `miejscownik-miejsce` — місцевий: де · A1 — 69 блоків у 17 лекціях
 - pl-a0-02-glosk: g5, gz, hw:h3
 - pl-a0-04-liczby-kontakt: k1
 - pl-a1-29-moje-mieszkanie: g2, gz, hw:h2, hw:h3, hw:h5
@@ -300,6 +303,7 @@
 - pl-preg-r3-powtorka: g3, hw:h2
 - pl-preg-r4-powtorka: g4, hw:h2
 - pl-telc-b1-02-mieszkanie: g2, g3, g5, g8, hw:h2
+- pl-telc-mow-04-to-mi-przypomina: g7, g8, g9, gz, el2, hw:h4
 - ru-a0-05-gde-vse: g1, g2, g3, g4, g5, g6, hw:h1, hw:h2, hw:h3
 
 ### `modalne-bezokolicznik` — модальні + інфінітив · A1 — 20 блоків у 7 лекціях
@@ -409,7 +413,7 @@
 - pl-telc-b1-04-zakupy: g2
 - pl-trener-01-zawod-trenera: g5
 
-### `aspekt-przeszly` — вид у минулому · A2 — 73 блоків у 17 лекціях
+### `aspekt-przeszly` — вид у минулому · A2 — 83 блоків у 18 лекціях
 - pl-a2-57-robilam-czy-zrobilam: t2, g1, g2, g3, g4, g5, gz, el2, hw:h1, hw:h2, hw:h3
 - pl-a2-58-jutro-to-zrobie: g4
 - pl-a2-60-wspomnienia: g5, hw:h3
@@ -426,6 +430,7 @@
 - pl-preg-02-kolejne-badania: g4, g6, hw:h2, hw:h3
 - pl-preg-r5-powtorka: g1, g4, hw:h2, hw:h3
 - pl-telc-b1-04-zakupy: g3, g5, g7, hw:h2, hw:h3
+- pl-telc-mow-04-to-mi-przypomina: g4, g5, g6, g8, g9, gz, el2, hw:h2, hw:h3, hw:h5
 - pl-trener-01-zawod-trenera: g5, hw:h2
 
 ### `biernik-osobowy` — знахідний для істот · A2 — 53 блоків у 9 лекціях
@@ -601,7 +606,7 @@
 - pl-a2-83-kontrolna-ludzie-i-opinie: g1, hw:h1, hw:h2
 - pl-a2-87-powtorka-generalna: t2, g3, el2
 
-### `narzednik-pelny` — орудний з прикметником · A2 — 116 блоків у 24 лекціях
+### `narzednik-pelny` — орудний з прикметником · A2 — 118 блоків у 25 лекціях
 - pl-a0-en-03-kawiarnia: g3, g8, hw:h2
 - pl-a1-09a-z-kim-czym: g10, g11, g12, g13, gz, hw:h6
 - pl-a2-53-z-kim-pracuje: t2, g2, g3, g6, g7, g5, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
@@ -625,6 +630,7 @@
 - pl-telc-b1-02-mieszkanie: g7
 - pl-telc-mow-01-co-widzisz: g4, g5, g6, g7, gz, hw:h3
 - pl-telc-mow-03-wyglada-na: g7, g8, g9, gz, el2, hw:h3, hw:h5
+- pl-telc-mow-04-to-mi-przypomina: g7, g9
 - pl-trener-04-nogi-i-posladki: g2, g3, g4, g7, g8, hw:h1, hw:h2
 
 ### `porownania` — порівняння · A2 — 47 блоків у 12 лекціях
@@ -646,7 +652,7 @@
 - pl-a2-87-powtorka-generalna: g5
 - pl-a2-88-egzamin-a2: g1, hw:h1, hw:h2
 
-### `przyimki-czasu` — прийменники часу · A2 — 70 блоків у 23 лекціях
+### `przyimki-czasu` — прийменники часу · A2 — 71 блоків у 24 лекціях
 - pl-a2-mow-07-praca: t2, g3, g5, hw:h3
 - pl-a2-51-umowa-i-urlop: g4, g5, hw:h2, hw:h5
 - pl-a2-52b-od-dziewiatej-do-piatej: g1, g3, g4, g5, g6, hw:h3, hw:h4, hw:h5
@@ -670,8 +676,9 @@
 - pl-remont-04-sciany-i-sufity: gz, el2
 - pl-telc-b1-03-wspomnienia: g7, hw:h3
 - pl-telc-b1-04-zakupy: g7
+- pl-telc-mow-04-to-mi-przypomina: el2
 
-### `przyimki-kierunku` — де, куди, звідки · A2 — 71 блоків у 18 лекціях
+### `przyimki-kierunku` — де, куди, звідки · A2 — 75 блоків у 19 лекціях
 - pl-a2-mow-03-wolny-czas: t2, g2, hw:h2, hw:h3
 - pl-a2-mow-07-praca: hw:h1
 - pl-a2-mow-05-mieszkanie: g4, hw:h5
@@ -688,6 +695,7 @@
 - pl-b1-group-r1-powtorka: g1, g2, hw:h2
 - pl-ksieg-04-vat-i-jpk: g3, hw:h2
 - pl-telc-b1-02-mieszkanie: g6, hw:h3
+- pl-telc-mow-04-to-mi-przypomina: g7, g8, gz, hw:h4
 - pl-trener-04-nogi-i-posladki: g5, g6, g7, g8, hw:h1, hw:h2, hw:h3
 - ru-a0-06-na-granitse: g1, g2, g5, gz, hw:h1, hw:h2, hw:h4
 
@@ -709,7 +717,7 @@
 - pl-a2-80b-przyslowki: g1, g2, g3, g4, g5, g6, g7, g8, gz, el2, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-a2-87-powtorka-generalna: g6
 
-### `rejestr-formalny` — офіційний лист · A2 — 127 блоків у 105 лекціях
+### `rejestr-formalny` — офіційний лист · A2 — 128 блоків у 106 лекціях
 - pl-a2-mow-03-wolny-czas: el2
 - pl-exam-01-pasje: el2
 - pl-a2-mow-04-jedzenie: el2
@@ -813,6 +821,7 @@
 - pl-telc-mow-01-co-widzisz: el2, hw:h2
 - pl-telc-mow-02-jak-wyglada: el2, hw:h2
 - pl-telc-mow-03-wyglada-na: el2, hw:h2
+- pl-telc-mow-04-to-mi-przypomina: el2
 - pl-trener-06-klatka-i-barki: el2
 - pl-trener-07-ramiona-i-przedramiona: el2
 
@@ -2973,6 +2982,16 @@
 - `pl-telc-mow-03-wyglada-na/grammar?blocks=gz` (§🧩 4. Gramatyka: wrażenia i przypuszczenia): gz «Ćwiczenia zbiorcze: wygląda na…» → `biernik-przymiotnik`, `narzednik-zawod-z`, `zdania-zlozone-ze`, `narzednik-pelny`, `przymiotnik-mianownik`
 - `pl-telc-mow-03-wyglada-na/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne: emocje i przypuszczeni): el2 «Elementy języka 2 — e-mail o nowej pracy» → `biernik-przymiotnik`, `zdania-zlozone-ze`, `narzednik-pelny`, `przymiotnik-mianownik`, `rejestr-formalny`
 - `pl-telc-mow-03-wyglada-na/hw` (§🏠 7. Praca domowa): h2 «E-mail po imprezie: wybierz formę» → `biernik-przymiotnik`, `przymiotnik-mianownik`, `narzednik-zawod-z`, `rejestr-formalny` · h3 «Mój sąsiad: wpisz formę» → `narzednik-pelny`, `narzednik-zawod-z`, `biernik-przymiotnik` · h5 «Popraw błąd» → `narzednik-pelny`, `narzednik-zawod-z`, `przymiotnik-mianownik`, `biernik-przymiotnik` · h6 «Widzę… więc przypuszczam…» → `zdania-zlozone-ze`
+
+### pl-telc-mow-04-to-mi-przypomina — To mi przypomina… Moje doświadczenie (A2, №4)
+- `pl-telc-mow-04-to-mi-przypomina/grammar?blocks=g1,g2` (§🧩 4. Gramatyka: jak opowiadać o swoim doświadczeni): g1 «Kto to mówi? Wybierz formę» → `czas-przeszly` · g2 «Marek wspomina dzieciństwo: wpisz czas przesz» → `czas-przeszly`
+- `pl-telc-mow-04-to-mi-przypomina/grammar?blocks=g4,g5` (§🧩 4. Gramatyka: jak opowiadać o swoim doświadczeni): g4 «Regularnie czy raz? Wybierz czasownik» → `aspekt-przeszly` · g5 «Przygoda w parku: wpisz formę» → `aspekt-przeszly`, `czas-przeszly-nieregularny`
+- `pl-telc-mow-04-to-mi-przypomina/grammar?blocks=g6` (§🧩 4. Gramatyka: jak opowiadać o swoim doświadczeni): g6 «Popraw czasownik: raz czy regularnie?» → `aspekt-przeszly`
+- `pl-telc-mow-04-to-mi-przypomina/grammar?blocks=g7,g8` (§🧩 4. Gramatyka: jak opowiadać o swoim doświadczeni): g7 «Przypomina mi…, u mnie, na wsi: wybierz formę» → `przyimki-kierunku`, `biernik-przymiotnik`, `miejscownik-miejsce`, `narzednik-pelny` · g8 «Jak na egzaminie: odpowiedź o domu» → `miejscownik-miejsce`, `aspekt-przeszly`, `przyimki-kierunku`, `biernik-przymiotnik`, `czas-przeszly`
+- `pl-telc-mow-04-to-mi-przypomina/grammar?blocks=g9` (§🧩 4. Gramatyka: jak opowiadać o swoim doświadczeni): g9 «Ułóż odpowiedź o swoim życiu» → `aspekt-przeszly`, `biernik-przymiotnik`, `miejscownik-miejsce`, `narzednik-pelny`
+- `pl-telc-mow-04-to-mi-przypomina/grammar?blocks=gz` (§🧩 4. Gramatyka: jak opowiadać o swoim doświadczeni): gz «Ćwiczenia zbiorcze: moje doświadczenie» → `czas-przeszly`, `aspekt-przeszly`, `miejscownik-miejsce`, `biernik-przymiotnik`, `przyimki-kierunku`
+- `pl-telc-mow-04-to-mi-przypomina/grammar?blocks=el1-el2` (§🎭 5. Zadania komunikacyjne: cała część 1): el2 «Elementy języka 2 — e-mail w sprawie mieszkan» → `aspekt-przeszly`, `rejestr-formalny`, `miejscownik-miejsce`, `przyimki-czasu`
+- `pl-telc-mow-04-to-mi-przypomina/hw` (§🏠 7. Praca domowa): h2 «Moja pierwsza praca: wybierz czasownik» → `aspekt-przeszly`, `czas-przeszly` · h3 «Wakacje Olka: wpisz formę» → `aspekt-przeszly`, `czas-przeszly-nieregularny`, `czas-przeszly` · h4 «Gdzie czy dokąd? Wybierz» → `przyimki-kierunku`, `miejscownik-miejsce`, `biernik-przymiotnik` · h5 «Popraw błąd» → `aspekt-przeszly`
 
 ### pl-trener-01-zawod-trenera — 01 · Zawód trenera i siłownia (B1, №1)
 - `pl-trener-01-zawod-trenera/grammar?blocks=g2-g4` (§🧩 4. Gramatyka: grzeczne prośby — część 1): g2 «2. Chciałbym, chciałabym, chcielibyśmy» → `grzecznosc-chcialbym` · g3 «3. Czy mógłby pan…? Czy mogłaby pani…?» → `warunkowy-prosby` · g4 «4. Proszę + bezokolicznik» → `rozkaznik-pelny`
