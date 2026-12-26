@@ -158,6 +158,14 @@ export async function generateFiles(files: ResolvedFile[], deadline: number): Pr
       }
     }
     const lessons = [...new Set(group.map((f) => f.lessonId))];
+    // репліки, вже записані попереднім _warm (він міг зупинитись на ліміті чи часі), — без нового запиту
+    for (const info of (await Promise.all(lessons.map(lessonBatches))).flat().reverse()) {
+      if (info.model !== model || !uniq.some((c) => !pcm.has(clipId(c)) && info.turns.some((t) => t.hash === clipId(c)))) continue;
+      const wav = await savedWav(info.batch);
+      if (!wav) continue;
+      const parts = splitTurns(decodeWav(wav), info.turns.map((t) => t.text));
+      info.turns.forEach((t, i) => pcm.has(t.hash) || pcm.set(t.hash, parts[i]));
+    }
     const errors = new Map<string, string>();
     for (const batch of toBatches(uniq.filter((c) => !pcm.has(clipId(c))))) {
       if (Date.now() > deadline) break;
