@@ -74,14 +74,25 @@ Tekst 2. Prawda czy fałsz
 
 ### Najpierw czasowniki
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">pić (пити)</div><div class="lp-conj-line">piję · pijesz · pije</div><div class="lp-conj-line">pijemy · pijecie · piją</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">jeść (їсти)</div><div class="lp-conj-line">jem · jesz · je</div><div class="lp-conj-line">jemy · jecie · jedzą</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">lubić (любити)</div><div class="lp-conj-line">lubię · lubisz · lubi</div><div class="lp-conj-line">lubimy · lubicie · lubią</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">widzieć (бачити)</div><div class="lp-conj-line">widzę · widzisz · widzi</div><div class="lp-conj-line">widzimy · widzicie · widzą</div></div>
-</div>
+| Osoba | pić (пити) | jeść (їсти) |
+| --- | --- | --- |
+| ja | piję | jem |
+| ty | pijesz | jesz |
+| on, ona, ono | pije | je |
+| my | pijemy | jemy |
+| wy | pijecie | jecie |
+| oni, one | piją | jedzą |
 
-📌 Порядок на картках: ja · ty · on, ona, ono, потім my · wy · oni, one. <b>Znać</b> (знати) — як <i>czytać</i>: <i>znam, znasz, zna, znamy, znacie, znają</i>.
+| Osoba | lubić (любити) | widzieć (бачити) |
+| --- | --- | --- |
+| ja | lubię | widzę |
+| ty | lubisz | widzisz |
+| on, ona, ono | lubi | widzi |
+| my | lubimy | widzimy |
+| wy | lubicie | widzicie |
+| oni, one | lubią | widzą |
+
+📌 Порядок у таблиці: ja · ty · on, ona, ono, потім my · wy · oni, one. <b>Znać</b> (знати) — як <i>czytać</i>: <i>znam, znasz, zna, znamy, znacie, znają</i>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-a1-09b-kogo-co/grammar?blocks=v1">
 Piję, jesz, lubi
@@ -97,12 +108,37 @@ Piję, jesz, lubi
 
 </div></aside>
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">1️⃣ На кінці -a → міняємо на -ę</div><div class="lp-conj-line">kaw<b>a</b> – kaw<b>ę</b></div><div class="lp-conj-line">siostr<b>a</b> – siostr<b>ę</b></div><div class="lp-conj-line">Kasi<b>a</b> – Kasi<b>ę</b></div><div class="lp-conj-line">kolega (він!) – koleg<b>ę</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">2️⃣ Він, людина або тварина → додаємо -a</div><div class="lp-conj-line">brat – brat<b>a</b></div><div class="lp-conj-line">kot – kot<b>a</b></div><div class="lp-conj-line">Taras – Taras<b>a</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">3️⃣ Решта: нічого не міняємо</div><div class="lp-conj-line">він, річ: <b>sok, ser, film</b></div><div class="lp-conj-line">воно: <b>mleko, jabłko</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">4️⃣ Слово міняється інакше</div><div class="lp-conj-line">pies – <b>psa</b></div><div class="lp-conj-line">Marek – <b>Marka</b></div><div class="lp-conj-line">mąż – m<b>ę</b>ża</div><div class="lp-conj-line">ojciec – <b>ojca</b></div><div class="lp-conj-line">pani – pani<b>ą</b> ⚠️</div></div>
-</div>
+#### 1️⃣ На кінці -a → міняємо на -ę
+
+| Słowo | Forma |
+| --- | --- |
+| kaw<b>a</b> | kaw<b>ę</b> |
+| siostr<b>a</b> | siostr<b>ę</b> |
+| Kasi<b>a</b> | Kasi<b>ę</b> |
+| kolega (він!) | koleg<b>ę</b> |
+
+#### 2️⃣ Він, людина або тварина → додаємо -a
+
+| Słowo | Forma |
+| --- | --- |
+| brat | brat<b>a</b> |
+| kot | kot<b>a</b> |
+| Taras | Taras<b>a</b> |
+
+#### 3️⃣ Решта: нічого не міняємо
+
+- він, річ: <b>sok, ser, film</b>
+- воно: <b>mleko, jabłko</b>
+
+#### 4️⃣ Слово міняється інакше
+
+| Słowo | Forma |
+| --- | --- |
+| pies | <b>psa</b> |
+| Marek | <b>Marka</b> |
+| mąż | m<b>ę</b>ża |
+| ojciec | <b>ojca</b> |
+| pani | pani<b>ą</b> ⚠️ |
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -124,12 +160,12 @@ Piję, jesz, lubi
 
 <b>Звідки дивитися:</b> на дієслово. Після <i>to jest</i> слово таке, як у словнику. Після <i>mam, lubię, piję, jem, znam, widzę, czytam, oglądam</i> — знахідний.
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">👉 To jest… → bez zmiany</div><div class="lp-conj-line">To jest <b>kawa</b>.</div><div class="lp-conj-line">To jest mój <b>brat</b>.</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">❤️ Co? Kogo? → biernik</div><div class="lp-conj-line">Piję <b>kawę</b>.</div><div class="lp-conj-line">Mam <b>brata</b>.</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">⏳ Czekam na…</div><div class="lp-conj-line">Na kogo? Czekam <b>na Kasię</b>.</div><div class="lp-conj-line">Na co? Czekam <b>na tramwaj</b>.</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">🙋 Gotowe formy</div><div class="lp-conj-line">ja – <b>mnie</b> · ty – <b>cię</b></div><div class="lp-conj-line">on – <b>go</b> · ona – <b>ją</b> · ono – <b>je</b></div><div class="lp-conj-line">my – <b>nas</b> · wy – <b>was</b></div><div class="lp-conj-line">oni – <b>ich</b> · one – <b>je</b></div></div>
-</div>
+| Reguła | Przykłady |
+| --- | --- |
+| <b>👉 To jest… → bez zmiany</b> | To jest <b>kawa</b>.<br>To jest mój <b>brat</b>. |
+| <b>❤️ Co? Kogo? → biernik</b> | Piję <b>kawę</b>.<br>Mam <b>brata</b>. |
+| <b>⏳ Czekam na…</b> | Na kogo? Czekam <b>na Kasię</b>.<br>Na co? Czekam <b>na tramwaj</b>. |
+| <b>🙋 Gotowe formy</b> | ja – <b>mnie</b> · ty – <b>cię</b><br>on – <b>go</b> · ona – <b>ją</b> · ono – <b>je</b><br>my – <b>nas</b> · wy – <b>was</b><br>oni – <b>ich</b> · one – <b>je</b> |
 
 📌 <b>Go</b> і <b>ją</b> кажемо і про речі: <i>To nowy film. Znasz <b>go</b>?</i> · <i>To dobra kawa. Lubię <b>ją</b>.</i>
 
@@ -141,10 +177,10 @@ Piję, jesz, lubi
 
 ### 📌 Ściąga
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">Końcówki</div><div class="lp-conj-line">-a → <b>-ę</b>: kawę</div><div class="lp-conj-line">on, żywy → <b>+ a</b>: brata, kota</div><div class="lp-conj-line">reszta → bez zmiany: sok, mleko</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Kiedy?</div><div class="lp-conj-line">to jest → <b>kawa</b></div><div class="lp-conj-line">mam, lubię, piję → <b>kawę</b></div><div class="lp-conj-line">czekam <b>na</b> → Kasię</div></div>
-</div>
+| Reguła | Przykłady |
+| --- | --- |
+| <b>Końcówki</b> | -a → <b>-ę</b>: kawę<br>on, żywy → <b>+ a</b>: brata, kota<br>reszta → bez zmiany: sok, mleko |
+| <b>Kiedy?</b> | to jest → <b>kawa</b><br>mam, lubię, piję → <b>kawę</b><br>czekam <b>na</b> → Kasię |
 
 <embed source="https://werba-way.vercel.app/embed/pl-a1-09b-kogo-co/grammar?blocks=g5,g6,g7">
 5–7. To jest czy mam? · Jakie pytanie? · Go czy ją?

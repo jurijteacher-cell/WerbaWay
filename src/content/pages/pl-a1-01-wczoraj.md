@@ -110,17 +110,186 @@ Zadania komunikacyjne
 
 ## 7. Gramatyka: czas przeszły i godziny
 
-Czternaście kart. Pod każdą kartą są dwa albo trzy małe zadania — zrób je, zanim przejdziesz do następnej karty.
+### Dziś robię, wczoraj robiłem
 
-<embed source="https://werba-way.vercel.app/embed/pl-a1-01-wczoraj/grammar-board">
-Tablica gramatyczna
+Dziś <b>pracuję</b>. Wczoraj <b>pracowałem</b>. Sygnały czasu przeszłego: <i>wczoraj, rano, tydzień temu</i>.
+
+📌 W polskim jest jeden czas przeszły. Nie trzy, jak w angielskim.
+
+<b>Jak to zrobić:</b> weź bezokolicznik, odetnij <i>-ć</i> i dodaj <b>ł</b>.
+
+| Bezokolicznik | Bez -ć | Czas przeszły |
+| --- | --- | --- |
+| robić | robi- | robi<b>ł</b> |
+| czytać | czyta- | czyta<b>ł</b> |
+| mówić | mówi- | mówi<b>ł</b> |
+
+📌 Potem dodajemy końcówkę, która mówi, kto to robił: robił, robiła, robiłem.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a1-01-wczoraj/grammar?blocks=b01t1,b01t2,b02t1,b02t2">
+Dziś czy wczoraj? Bezokolicznik bez -ć
+</embed>
+
+### Robić: wszystkie osoby
+
+| Osoba | mężczyzna | kobieta |
+| --- | --- | --- |
+| ja | robi<b>łem</b> | robi<b>łam</b> |
+| ty | robi<b>łeś</b> | robi<b>łaś</b> |
+| on / ona | robi<b>ł</b> | robi<b>ła</b> |
+
+<b>ono</b> (dziecko) – robi<b>ło</b>
+
+| Osoba | grupa z mężczyzną | kobiety, dzieci, rzeczy |
+| --- | --- | --- |
+| my | robi<b>liśmy</b> | robi<b>łyśmy</b> |
+| wy | robi<b>liście</b> | robi<b>łyście</b> |
+| oni / one | robi<b>li</b> | robi<b>ły</b> |
+
+- Rodzaj widać w czasowniku: Ola pisała, Adam pisał.
+- Słowo „ja” nie jest potrzebne. Końcówka -łem już mówi, kto to robił.
+- Jest w grupie mężczyzna? Wtedy -li. Same kobiety, dzieci albo rzeczy? Wtedy -ły.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a1-01-wczoraj/grammar?blocks=b03t1,b03t2,b04t1,b04t2">
+On, ona, ono, ja, ty
+</embed>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a1-01-wczoraj/grammar?blocks=b05t1,b05t2">
+My, wy, oni, one
+</embed>
+
+### Być
+
+| Osoba | mężczyzna | kobieta |
+| --- | --- | --- |
+| ja | by<b>łem</b> | by<b>łam</b> |
+| ty | by<b>łeś</b> | by<b>łaś</b> |
+| on / ona | by<b>ł</b> | by<b>ła</b> |
+
+<b>ono</b> – by<b>ło</b>
+
+| Osoba | grupa z mężczyzną | kobiety, dzieci, rzeczy |
+| --- | --- | --- |
+| my | by<b>liśmy</b> | by<b>łyśmy</b> |
+| wy | by<b>liście</b> | by<b>łyście</b> |
+| oni / one | by<b>li</b> | by<b>ły</b> |
+
+📌 Wczoraj <b>byłem</b> w domu. Nigdy: ✗ <i>wczoraj jestem</i>.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a1-01-wczoraj/grammar?blocks=b06t1,b06t2">
+Byłem, byłam, byliśmy
+</embed>
+
+### Czasowniki na -eć i nieregularne
+
+W czasownikach na <b>-eć</b> litera <b>e</b> zmienia się w <b>a</b>. E wraca tylko w formie -li: oni mieli, chcieli, musieli.
+
+| Bezokolicznik | ja (mężczyzna), ona | oni |
+| --- | --- | --- |
+| mieć | mi<b>a</b>łem, mi<b>a</b>ła | mi<b>e</b>li |
+| chcieć | chci<b>a</b>łem, chci<b>a</b>ła | chci<b>e</b>li |
+| musieć | musi<b>a</b>łem, musi<b>a</b>ła | musi<b>e</b>li |
+
+📌 <i>my</i> i <i>wy</i> tak samo: <i>mi<b>e</b>liśmy, mi<b>e</b>liście</i>, ale kobiety: <i>mi<b>a</b>łyśmy, mi<b>a</b>łyście</i>.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a1-01-wczoraj/grammar?blocks=b07t1,b07t2">
+Miałem, chciałam, musieli
+</embed>
+
+Tych trzech uczymy się na pamięć:
+
+| Bezokolicznik | Formy |
+| --- | --- |
+| iść | szedłem, szła, szli |
+| jeść | jadłem, jadła, jedli |
+| móc | mogłem, mógł, mogła |
+
+📌 Pójść = po + iść: poszedłem, poszła, poszli.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a1-01-wczoraj/grammar?blocks=b08t1,b08t2">
+Szedłem, jadłam, mogli
+</embed>
+
+### Pytania i „nie”
+
+Tak samo jak w czasie teraźniejszym:
+
+- Nie byłem w pracy.
+- Czy byłaś w kinie?
+- Co robiłeś wczoraj?
+- O której wróciłeś?
+
+📌 Krótka odpowiedź: Tak, byłam. / Nie, nie byłam.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a1-01-wczoraj/grammar?blocks=b09t1,b09t2">
+Pytania i odpowiedzi
+</embed>
+
+### Która godzina? O której?
+
+Godzina: <i>piąta</i>. Minuty: <i>pięć</i>.
+
+| Zegar | Która godzina? |
+| --- | --- |
+| 7:00 | Jest siódma. |
+| 15:30 | Jest piętnasta trzydzieści. |
+| 9:05 | Jest dziewiąta pięć. |
+
+📌 W przeszłości: była siódma. Ale: było wpół do ósmej.
+
+Na pytanie <b>o której?</b> odpowiadamy: <b>o</b> + forma na <b>-ej</b>: <i>piąta → o piąt<b>ej</b></i>, <i>o siódm<b>ej</b> trzydzieści</i>, <i>o dwudziest<b>ej</b></i>.
+
+📌 Minuty się nie zmieniają: o ósmej piętnaście.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a1-01-wczoraj/grammar?blocks=b10t1,b10t2,b10t3,b11t1,b11t2">
+Która godzina? O której?
+</embed>
+
+### Godziny potocznie i oficjalnie
+
+W rozmowie używamy zegara do 12 i trzech słów: <b>po</b>, <b>wpół do</b>, <b>za</b>.
+
+| Zegar | Potocznie |
+| --- | --- |
+| 5:15 | kwadrans po piątej |
+| 5:30 | wpół do szóstej |
+| 5:45 | za kwadrans szósta |
+| 5:10 | dziesięć po piątej |
+
+📌 Wpół do szóstej = 5:30. Liczymy do następnej godziny.
+
+Dworzec i urząd mówią oficjalnie, znajomi potocznie:
+
+- Pociąg odjechał o siedemnastej czterdzieści.
+- Wróciłem za dwadzieścia szósta.
+- Sklep był otwarty od ósmej do dwudziestej.
+
+📌 Od ósmej, do dwudziestej — po „od” i „do” ta sama forma: -ej.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a1-01-wczoraj/grammar?blocks=b12t1,b12t2,b13t1,b13t2">
+Potocznie czy oficjalnie?
+</embed>
+
+### Pułapki z ukraińskiego
+
+| Po ukraińsku | Po polsku |
+| --- | --- |
+| я був | <b>byłem (bez „ja”)</b> |
+| ми були | <b>byliśmy</b> |
+| на роботі | <b>w pracy</b> |
+| йти в кіно | <b>iść do kina</b> |
+
+📌 ł вимовляй як «в» у слові «вовк». Nie tak: my byli · na pracy · w kino.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a1-01-wczoraj/grammar?blocks=b14t1,b14t2">
+Pułapki
 </embed>
 
 ## 8. Ćwiczenia gramatyczne
 
 Osiem bloków: od rozpoznawania formy do pułapek. Tu wszystko łączy się razem — czas przeszły i godziny.
 
-<embed source="https://werba-way.vercel.app/embed/pl-a1-01-wczoraj/grammar">
+<embed source="https://werba-way.vercel.app/embed/pl-a1-01-wczoraj/grammar?blocks=g1,g2,g3,g4,g5,g6,g7,g8">
 Ćwiczenia gramatyczne
 </embed>
 

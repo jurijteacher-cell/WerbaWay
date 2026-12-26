@@ -48,66 +48,118 @@ Tekst: kto co robił? Znajdź formę
 
 Odetnij <i>-ć</i>, dodaj <b>ł</b> i końcówkę osoby. Forma zależy od <b>osoby</b> i <b>rodzaju</b>: mężczyzna mówi <i>robiłem</i>, kobieta — <i>robiłam</i>.
 
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">robić − ć</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – robi<b>łem</b></div><div class="lp-conj-line">ty(łeś) – robi<b>łeś</b></div><div class="lp-conj-line">on(ł) – robi<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – robi<b>łam</b></div><div class="lp-conj-line">ty(łaś) – robi<b>łaś</b></div><div class="lp-conj-line">ona(ła) – robi<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – robi<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – robi<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – robi<b>liście</b></div><div class="lp-conj-line">oni(li) – robi<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – robi<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – robi<b>łyście</b></div><div class="lp-conj-line">one(ły) – robi<b>ły</b></div></div>
-</div>
+<b>robić − ć</b>
 
-<b>Tak samo</b> — otwórz kartę czasownika:
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | robi<b>łem</b> | robi<b>łam</b> |
+| ty | robi<b>łeś</b> | robi<b>łaś</b> |
+| on / ona | robi<b>ł</b> | robi<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – robi<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | robi<b>liśmy</b> | robi<b>łyśmy</b> |
+| wy | robi<b>liście</b> | robi<b>łyście</b> |
+| oni / one | robi<b>li</b> | robi<b>ły</b> |
+
+<b>Tak samo</b> — otwórz czasownik:
 
 <details class="lp-toggle"><summary>czytać</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">czytać − ć</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – czyta<b>łem</b></div><div class="lp-conj-line">ty(łeś) – czyta<b>łeś</b></div><div class="lp-conj-line">on(ł) – czyta<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – czyta<b>łam</b></div><div class="lp-conj-line">ty(łaś) – czyta<b>łaś</b></div><div class="lp-conj-line">ona(ła) – czyta<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – czyta<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – czyta<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – czyta<b>liście</b></div><div class="lp-conj-line">oni(li) – czyta<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – czyta<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – czyta<b>łyście</b></div><div class="lp-conj-line">one(ły) – czyta<b>ły</b></div></div>
-</div>
+
+<b>czytać − ć</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | czyta<b>łem</b> | czyta<b>łam</b> |
+| ty | czyta<b>łeś</b> | czyta<b>łaś</b> |
+| on / ona | czyta<b>ł</b> | czyta<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – czyta<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | czyta<b>liśmy</b> | czyta<b>łyśmy</b> |
+| wy | czyta<b>liście</b> | czyta<b>łyście</b> |
+| oni / one | czyta<b>li</b> | czyta<b>ły</b> |
+
 </details>
 <details class="lp-toggle"><summary>pisać</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">pisać − ć</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – pisa<b>łem</b></div><div class="lp-conj-line">ty(łeś) – pisa<b>łeś</b></div><div class="lp-conj-line">on(ł) – pisa<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – pisa<b>łam</b></div><div class="lp-conj-line">ty(łaś) – pisa<b>łaś</b></div><div class="lp-conj-line">ona(ła) – pisa<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – pisa<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – pisa<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – pisa<b>liście</b></div><div class="lp-conj-line">oni(li) – pisa<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – pisa<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – pisa<b>łyście</b></div><div class="lp-conj-line">one(ły) – pisa<b>ły</b></div></div>
-</div>
+
+<b>pisać − ć</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | pisa<b>łem</b> | pisa<b>łam</b> |
+| ty | pisa<b>łeś</b> | pisa<b>łaś</b> |
+| on / ona | pisa<b>ł</b> | pisa<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – pisa<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | pisa<b>liśmy</b> | pisa<b>łyśmy</b> |
+| wy | pisa<b>liście</b> | pisa<b>łyście</b> |
+| oni / one | pisa<b>li</b> | pisa<b>ły</b> |
+
 </details>
 <details class="lp-toggle"><summary>pracować</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">pracować − ć</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – pracowa<b>łem</b></div><div class="lp-conj-line">ty(łeś) – pracowa<b>łeś</b></div><div class="lp-conj-line">on(ł) – pracowa<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – pracowa<b>łam</b></div><div class="lp-conj-line">ty(łaś) – pracowa<b>łaś</b></div><div class="lp-conj-line">ona(ła) – pracowa<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – pracowa<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – pracowa<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – pracowa<b>liście</b></div><div class="lp-conj-line">oni(li) – pracowa<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – pracowa<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – pracowa<b>łyście</b></div><div class="lp-conj-line">one(ły) – pracowa<b>ły</b></div></div>
-</div>
+
+<b>pracować − ć</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | pracowa<b>łem</b> | pracowa<b>łam</b> |
+| ty | pracowa<b>łeś</b> | pracowa<b>łaś</b> |
+| on / ona | pracowa<b>ł</b> | pracowa<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – pracowa<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | pracowa<b>liśmy</b> | pracowa<b>łyśmy</b> |
+| wy | pracowa<b>liście</b> | pracowa<b>łyście</b> |
+| oni / one | pracowa<b>li</b> | pracowa<b>ły</b> |
+
 </details>
 <details class="lp-toggle"><summary>pić</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">pić − ć</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – pi<b>łem</b></div><div class="lp-conj-line">ty(łeś) – pi<b>łeś</b></div><div class="lp-conj-line">on(ł) – pi<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – pi<b>łam</b></div><div class="lp-conj-line">ty(łaś) – pi<b>łaś</b></div><div class="lp-conj-line">ona(ła) – pi<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – pi<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – pi<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – pi<b>liście</b></div><div class="lp-conj-line">oni(li) – pi<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – pi<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – pi<b>łyście</b></div><div class="lp-conj-line">one(ły) – pi<b>ły</b></div></div>
-</div>
+
+<b>pić − ć</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | pi<b>łem</b> | pi<b>łam</b> |
+| ty | pi<b>łeś</b> | pi<b>łaś</b> |
+| on / ona | pi<b>ł</b> | pi<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – pi<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | pi<b>liśmy</b> | pi<b>łyśmy</b> |
+| wy | pi<b>liście</b> | pi<b>łyście</b> |
+| oni / one | pi<b>li</b> | pi<b>ły</b> |
+
 </details>
 <details class="lp-toggle"><summary>być</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">być − ć</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – by<b>łem</b></div><div class="lp-conj-line">ty(łeś) – by<b>łeś</b></div><div class="lp-conj-line">on(ł) – by<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – by<b>łam</b></div><div class="lp-conj-line">ty(łaś) – by<b>łaś</b></div><div class="lp-conj-line">ona(ła) – by<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – by<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – by<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – by<b>liście</b></div><div class="lp-conj-line">oni(li) – by<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – by<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – by<b>łyście</b></div><div class="lp-conj-line">one(ły) – by<b>ły</b></div></div>
-</div>
+
+<b>być − ć</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | by<b>łem</b> | by<b>łam</b> |
+| ty | by<b>łeś</b> | by<b>łaś</b> |
+| on / ona | by<b>ł</b> | by<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – by<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | by<b>liśmy</b> | by<b>łyśmy</b> |
+| wy | by<b>liście</b> | by<b>łyście</b> |
+| oni / one | by<b>li</b> | by<b>ły</b> |
+
 </details>
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
@@ -126,12 +178,12 @@ Odetnij <i>-ć</i>, dodaj <b>ł</b> i końcówkę osoby. Forma zależy od <b>oso
 
 W liczbie mnogiej liczy się jedno: <b>czy w grupie jest mężczyzna</b>.
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">oni: -li (jest choć jeden mężczyzna)</div><div class="lp-conj-line">Paweł i Kasia <b>byli</b> w górach.</div><div class="lp-conj-line">Koledzy <b>rozmawiali</b>.</div><div class="lp-conj-line">my: <b>byliśmy</b> · wy: <b>byliście</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">one: -ły (kobiety, dzieci, zwierzęta, rzeczy)</div><div class="lp-conj-line">Kasia i Marta <b>śpiewały</b>.</div><div class="lp-conj-line">Dzieci <b>bawiły</b> się. Psy <b>biegały</b>.</div><div class="lp-conj-line">my: <b>byłyśmy</b> · wy: <b>byłyście</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">ł → l przed i</div><div class="lp-conj-line">był → <b>byli</b> · robił → <b>robili</b></div><div class="lp-conj-line">pisał → <b>pisali</b> · pił → <b>pili</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Pan, Pani, Państwo</div><div class="lp-conj-line">Pan <b>był</b>? · Pani <b>była</b>?</div><div class="lp-conj-line">Państwo <b>byli</b>? (para albo grupa)</div></div>
-</div>
+| Reguła | Przykłady |
+| --- | --- |
+| <b>oni: -li (jest choć jeden mężczyzna)</b> | Paweł i Kasia <b>byli</b> w górach.<br>Koledzy <b>rozmawiali</b>.<br>my: <b>byliśmy</b> · wy: <b>byliście</b> |
+| <b>one: -ły (kobiety, dzieci, zwierzęta, rzeczy)</b> | Kasia i Marta <b>śpiewały</b>.<br>Dzieci <b>bawiły</b> się. Psy <b>biegały</b>.<br>my: <b>byłyśmy</b> · wy: <b>byłyście</b> |
+| <b>ł → l przed i</b> | był → <b>byli</b> · robił → <b>robili</b><br>pisał → <b>pisali</b> · pił → <b>pili</b> |
+| <b>Pan, Pani, Państwo</b> | Pan <b>był</b>? · Pani <b>była</b>?<br>Państwo <b>byli</b>? (para albo grupa) |
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -145,10 +197,10 @@ W liczbie mnogiej liczy się jedno: <b>czy w grupie jest mężczyzna</b>.
 
 ### 📌 Ściąga: porcja 1
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja: -łem / -łam · ty: -łeś / -łaś</div><div class="lp-conj-line">on: -ł · ona: -ła · ono: -ło</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">oni: -li · my -liśmy · wy -liście</div><div class="lp-conj-line">one: -ły · my -łyśmy · wy -łyście</div></div>
-</div>
+| Liczba | Końcówki |
+| --- | --- |
+| <b>liczba pojedyncza</b> | ja: -łem / -łam · ty: -łeś / -łaś<br>on: -ł · ona: -ła · ono: -ło |
+| <b>liczba mnoga</b> | oni: -li · my -liśmy · wy -liście<br>one: -ły · my -łyśmy · wy -łyście |
 
 ---
 
@@ -158,116 +210,213 @@ W liczbie mnogiej liczy się jedno: <b>czy w grupie jest mężczyzna</b>.
 
 <i>mi<b>e</b>ć → mi<b>a</b>ł, mi<b>a</b>ła, mi<b>a</b>ły</i>, ale <i>mi<b>e</b>li</i>. Jedno proste prawo dla wszystkich czasowników na <i>-eć</i>.
 
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">chcieć − ć</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – chcia<b>łem</b></div><div class="lp-conj-line">ty(łeś) – chcia<b>łeś</b></div><div class="lp-conj-line">on(ł) – chcia<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – chcia<b>łam</b></div><div class="lp-conj-line">ty(łaś) – chcia<b>łaś</b></div><div class="lp-conj-line">ona(ła) – chcia<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – chcia<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – chcie<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – chcie<b>liście</b></div><div class="lp-conj-line">oni(li) – chcie<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – chcia<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – chcia<b>łyście</b></div><div class="lp-conj-line">one(ły) – chcia<b>ły</b></div></div>
-</div>
+<b>chcieć − ć</b>
 
-<b>Tak samo</b> — otwórz kartę czasownika:
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | chcia<b>łem</b> | chcia<b>łam</b> |
+| ty | chcia<b>łeś</b> | chcia<b>łaś</b> |
+| on / ona | chcia<b>ł</b> | chcia<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – chcia<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | chcie<b>liśmy</b> | chcia<b>łyśmy</b> |
+| wy | chcie<b>liście</b> | chcia<b>łyście</b> |
+| oni / one | chcie<b>li</b> | chcia<b>ły</b> |
+
+<b>Tak samo</b> — otwórz czasownik:
 
 <details class="lp-toggle"><summary>mieć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">mieć − ć</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – mia<b>łem</b></div><div class="lp-conj-line">ty(łeś) – mia<b>łeś</b></div><div class="lp-conj-line">on(ł) – mia<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – mia<b>łam</b></div><div class="lp-conj-line">ty(łaś) – mia<b>łaś</b></div><div class="lp-conj-line">ona(ła) – mia<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – mia<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – mie<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – mie<b>liście</b></div><div class="lp-conj-line">oni(li) – mie<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – mia<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – mia<b>łyście</b></div><div class="lp-conj-line">one(ły) – mia<b>ły</b></div></div>
-</div>
+
+<b>mieć − ć</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | mia<b>łem</b> | mia<b>łam</b> |
+| ty | mia<b>łeś</b> | mia<b>łaś</b> |
+| on / ona | mia<b>ł</b> | mia<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – mia<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | mie<b>liśmy</b> | mia<b>łyśmy</b> |
+| wy | mie<b>liście</b> | mia<b>łyście</b> |
+| oni / one | mie<b>li</b> | mia<b>ły</b> |
+
 </details>
 <details class="lp-toggle"><summary>widzieć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">widzieć − ć</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – widzia<b>łem</b></div><div class="lp-conj-line">ty(łeś) – widzia<b>łeś</b></div><div class="lp-conj-line">on(ł) – widzia<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – widzia<b>łam</b></div><div class="lp-conj-line">ty(łaś) – widzia<b>łaś</b></div><div class="lp-conj-line">ona(ła) – widzia<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – widzia<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – widzie<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – widzie<b>liście</b></div><div class="lp-conj-line">oni(li) – widzie<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – widzia<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – widzia<b>łyście</b></div><div class="lp-conj-line">one(ły) – widzia<b>ły</b></div></div>
-</div>
+
+<b>widzieć − ć</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | widzia<b>łem</b> | widzia<b>łam</b> |
+| ty | widzia<b>łeś</b> | widzia<b>łaś</b> |
+| on / ona | widzia<b>ł</b> | widzia<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – widzia<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | widzie<b>liśmy</b> | widzia<b>łyśmy</b> |
+| wy | widzie<b>liście</b> | widzia<b>łyście</b> |
+| oni / one | widzie<b>li</b> | widzia<b>ły</b> |
+
 </details>
 <details class="lp-toggle"><summary>wiedzieć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">wiedzieć − ć</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – wiedzia<b>łem</b></div><div class="lp-conj-line">ty(łeś) – wiedzia<b>łeś</b></div><div class="lp-conj-line">on(ł) – wiedzia<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – wiedzia<b>łam</b></div><div class="lp-conj-line">ty(łaś) – wiedzia<b>łaś</b></div><div class="lp-conj-line">ona(ła) – wiedzia<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – wiedzia<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – wiedzie<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – wiedzie<b>liście</b></div><div class="lp-conj-line">oni(li) – wiedzie<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – wiedzia<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – wiedzia<b>łyście</b></div><div class="lp-conj-line">one(ły) – wiedzia<b>ły</b></div></div>
-</div>
+
+<b>wiedzieć − ć</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | wiedzia<b>łem</b> | wiedzia<b>łam</b> |
+| ty | wiedzia<b>łeś</b> | wiedzia<b>łaś</b> |
+| on / ona | wiedzia<b>ł</b> | wiedzia<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – wiedzia<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | wiedzie<b>liśmy</b> | wiedzia<b>łyśmy</b> |
+| wy | wiedzie<b>liście</b> | wiedzia<b>łyście</b> |
+| oni / one | wiedzie<b>li</b> | wiedzia<b>ły</b> |
+
 </details>
 <details class="lp-toggle"><summary>musieć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">musieć − ć</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – musia<b>łem</b></div><div class="lp-conj-line">ty(łeś) – musia<b>łeś</b></div><div class="lp-conj-line">on(ł) – musia<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – musia<b>łam</b></div><div class="lp-conj-line">ty(łaś) – musia<b>łaś</b></div><div class="lp-conj-line">ona(ła) – musia<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – musia<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – musie<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – musie<b>liście</b></div><div class="lp-conj-line">oni(li) – musie<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – musia<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – musia<b>łyście</b></div><div class="lp-conj-line">one(ły) – musia<b>ły</b></div></div>
-</div>
+
+<b>musieć − ć</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | musia<b>łem</b> | musia<b>łam</b> |
+| ty | musia<b>łeś</b> | musia<b>łaś</b> |
+| on / ona | musia<b>ł</b> | musia<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – musia<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | musie<b>liśmy</b> | musia<b>łyśmy</b> |
+| wy | musie<b>liście</b> | musia<b>łyście</b> |
+| oni / one | musie<b>li</b> | musia<b>ły</b> |
+
 </details>
 <details class="lp-toggle"><summary>rozumieć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">rozumieć − ć</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – rozumia<b>łem</b></div><div class="lp-conj-line">ty(łeś) – rozumia<b>łeś</b></div><div class="lp-conj-line">on(ł) – rozumia<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – rozumia<b>łam</b></div><div class="lp-conj-line">ty(łaś) – rozumia<b>łaś</b></div><div class="lp-conj-line">ona(ła) – rozumia<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – rozumia<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – rozumie<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – rozumie<b>liście</b></div><div class="lp-conj-line">oni(li) – rozumie<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – rozumia<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – rozumia<b>łyście</b></div><div class="lp-conj-line">one(ły) – rozumia<b>ły</b></div></div>
-</div>
+
+<b>rozumieć − ć</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | rozumia<b>łem</b> | rozumia<b>łam</b> |
+| ty | rozumia<b>łeś</b> | rozumia<b>łaś</b> |
+| on / ona | rozumia<b>ł</b> | rozumia<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – rozumia<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | rozumie<b>liśmy</b> | rozumia<b>łyśmy</b> |
+| wy | rozumie<b>liście</b> | rozumia<b>łyście</b> |
+| oni / one | rozumie<b>li</b> | rozumia<b>ły</b> |
+
 </details>
 <details class="lp-toggle"><summary>umieć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">umieć − ć</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – umia<b>łem</b></div><div class="lp-conj-line">ty(łeś) – umia<b>łeś</b></div><div class="lp-conj-line">on(ł) – umia<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – umia<b>łam</b></div><div class="lp-conj-line">ty(łaś) – umia<b>łaś</b></div><div class="lp-conj-line">ona(ła) – umia<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – umia<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – umie<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – umie<b>liście</b></div><div class="lp-conj-line">oni(li) – umie<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – umia<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – umia<b>łyście</b></div><div class="lp-conj-line">one(ły) – umia<b>ły</b></div></div>
-</div>
+
+<b>umieć − ć</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | umia<b>łem</b> | umia<b>łam</b> |
+| ty | umia<b>łeś</b> | umia<b>łaś</b> |
+| on / ona | umia<b>ł</b> | umia<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – umia<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | umie<b>liśmy</b> | umia<b>łyśmy</b> |
+| wy | umie<b>liście</b> | umia<b>łyście</b> |
+| oni / one | umie<b>li</b> | umia<b>ły</b> |
+
 </details>
 <details class="lp-toggle"><summary>myśleć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">myśleć − ć</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – myśla<b>łem</b></div><div class="lp-conj-line">ty(łeś) – myśla<b>łeś</b></div><div class="lp-conj-line">on(ł) – myśla<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – myśla<b>łam</b></div><div class="lp-conj-line">ty(łaś) – myśla<b>łaś</b></div><div class="lp-conj-line">ona(ła) – myśla<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – myśla<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – myśle<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – myśle<b>liście</b></div><div class="lp-conj-line">oni(li) – myśle<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – myśla<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – myśla<b>łyście</b></div><div class="lp-conj-line">one(ły) – myśla<b>ły</b></div></div>
-</div>
+
+<b>myśleć − ć</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | myśla<b>łem</b> | myśla<b>łam</b> |
+| ty | myśla<b>łeś</b> | myśla<b>łaś</b> |
+| on / ona | myśla<b>ł</b> | myśla<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – myśla<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | myśle<b>liśmy</b> | myśla<b>łyśmy</b> |
+| wy | myśle<b>liście</b> | myśla<b>łyście</b> |
+| oni / one | myśle<b>li</b> | myśla<b>ły</b> |
+
 </details>
 <details class="lp-toggle"><summary>słyszeć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">słyszeć − ć</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – słysza<b>łem</b></div><div class="lp-conj-line">ty(łeś) – słysza<b>łeś</b></div><div class="lp-conj-line">on(ł) – słysza<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – słysza<b>łam</b></div><div class="lp-conj-line">ty(łaś) – słysza<b>łaś</b></div><div class="lp-conj-line">ona(ła) – słysza<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – słysza<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – słysze<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – słysze<b>liście</b></div><div class="lp-conj-line">oni(li) – słysze<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – słysza<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – słysza<b>łyście</b></div><div class="lp-conj-line">one(ły) – słysza<b>ły</b></div></div>
-</div>
+
+<b>słyszeć − ć</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | słysza<b>łem</b> | słysza<b>łam</b> |
+| ty | słysza<b>łeś</b> | słysza<b>łaś</b> |
+| on / ona | słysza<b>ł</b> | słysza<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – słysza<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | słysze<b>liśmy</b> | słysza<b>łyśmy</b> |
+| wy | słysze<b>liście</b> | słysza<b>łyście</b> |
+| oni / one | słysze<b>li</b> | słysza<b>ły</b> |
+
 </details>
 <details class="lp-toggle"><summary>siedzieć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">siedzieć − ć</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – siedzia<b>łem</b></div><div class="lp-conj-line">ty(łeś) – siedzia<b>łeś</b></div><div class="lp-conj-line">on(ł) – siedzia<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – siedzia<b>łam</b></div><div class="lp-conj-line">ty(łaś) – siedzia<b>łaś</b></div><div class="lp-conj-line">ona(ła) – siedzia<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – siedzia<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – siedzie<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – siedzie<b>liście</b></div><div class="lp-conj-line">oni(li) – siedzie<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – siedzia<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – siedzia<b>łyście</b></div><div class="lp-conj-line">one(ły) – siedzia<b>ły</b></div></div>
-</div>
+
+<b>siedzieć − ć</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | siedzia<b>łem</b> | siedzia<b>łam</b> |
+| ty | siedzia<b>łeś</b> | siedzia<b>łaś</b> |
+| on / ona | siedzia<b>ł</b> | siedzia<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – siedzia<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | siedzie<b>liśmy</b> | siedzia<b>łyśmy</b> |
+| wy | siedzie<b>liście</b> | siedzia<b>łyście</b> |
+| oni / one | siedzie<b>li</b> | siedzia<b>ły</b> |
+
 </details>
 <details class="lp-toggle"><summary>leżeć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">leżeć − ć</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – leża<b>łem</b></div><div class="lp-conj-line">ty(łeś) – leża<b>łeś</b></div><div class="lp-conj-line">on(ł) – leża<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – leża<b>łam</b></div><div class="lp-conj-line">ty(łaś) – leża<b>łaś</b></div><div class="lp-conj-line">ona(ła) – leża<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – leża<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – leże<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – leże<b>liście</b></div><div class="lp-conj-line">oni(li) – leże<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – leża<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – leża<b>łyście</b></div><div class="lp-conj-line">one(ły) – leża<b>ły</b></div></div>
-</div>
+
+<b>leżeć − ć</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | leża<b>łem</b> | leża<b>łam</b> |
+| ty | leża<b>łeś</b> | leża<b>łaś</b> |
+| on / ona | leża<b>ł</b> | leża<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – leża<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | leże<b>liśmy</b> | leża<b>łyśmy</b> |
+| wy | leże<b>liście</b> | leża<b>łyście</b> |
+| oni / one | leże<b>li</b> | leża<b>ły</b> |
+
 </details>
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
@@ -302,56 +451,99 @@ W liczbie mnogiej liczy się jedno: <b>czy w grupie jest mężczyzna</b>.
 
 W czasownikach na <b>-ąć / -nąć</b> nosowe <b>ą</b> jest tylko przed samym <b>ł</b> w rodzaju męskim (<i>zaczął, zacząłem, zacząłeś</i>). Wszędzie indziej — <b>ę</b>: <i>zaczęła, zaczęło, zaczęli, zaczęły</i>.
 
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">zacząć → zaczął · zaczęła · zaczęli</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – zaczą<b>łem</b></div><div class="lp-conj-line">ty(łeś) – zaczą<b>łeś</b></div><div class="lp-conj-line">on(ł) – zaczą<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – zaczę<b>łam</b></div><div class="lp-conj-line">ty(łaś) – zaczę<b>łaś</b></div><div class="lp-conj-line">ona(ła) – zaczę<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – zaczę<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – zaczę<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – zaczę<b>liście</b></div><div class="lp-conj-line">oni(li) – zaczę<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – zaczę<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – zaczę<b>łyście</b></div><div class="lp-conj-line">one(ły) – zaczę<b>ły</b></div></div>
-</div>
+<b>zacząć → zaczął · zaczęła · zaczęli</b>
 
-<b>Tak samo</b> — otwórz kartę czasownika:
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | zaczą<b>łem</b> | zaczę<b>łam</b> |
+| ty | zaczą<b>łeś</b> | zaczę<b>łaś</b> |
+| on / ona | zaczą<b>ł</b> | zaczę<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – zaczę<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | zaczę<b>liśmy</b> | zaczę<b>łyśmy</b> |
+| wy | zaczę<b>liście</b> | zaczę<b>łyście</b> |
+| oni / one | zaczę<b>li</b> | zaczę<b>ły</b> |
+
+<b>Tak samo</b> — otwórz czasownik:
 
 <details class="lp-toggle"><summary>wziąć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">wziąć → wziął · wzięła · wzięli</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – wzią<b>łem</b></div><div class="lp-conj-line">ty(łeś) – wzią<b>łeś</b></div><div class="lp-conj-line">on(ł) – wzią<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – wzię<b>łam</b></div><div class="lp-conj-line">ty(łaś) – wzię<b>łaś</b></div><div class="lp-conj-line">ona(ła) – wzię<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – wzię<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – wzię<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – wzię<b>liście</b></div><div class="lp-conj-line">oni(li) – wzię<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – wzię<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – wzię<b>łyście</b></div><div class="lp-conj-line">one(ły) – wzię<b>ły</b></div></div>
-</div>
+
+<b>wziąć → wziął · wzięła · wzięli</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | wzią<b>łem</b> | wzię<b>łam</b> |
+| ty | wzią<b>łeś</b> | wzię<b>łaś</b> |
+| on / ona | wzią<b>ł</b> | wzię<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – wzię<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | wzię<b>liśmy</b> | wzię<b>łyśmy</b> |
+| wy | wzię<b>liście</b> | wzię<b>łyście</b> |
+| oni / one | wzię<b>li</b> | wzię<b>ły</b> |
+
 </details>
 <details class="lp-toggle"><summary>zamknąć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">zamknąć → zamknął · zamknęła · zamknęli</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – zamkną<b>łem</b></div><div class="lp-conj-line">ty(łeś) – zamkną<b>łeś</b></div><div class="lp-conj-line">on(ł) – zamkną<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – zamknę<b>łam</b></div><div class="lp-conj-line">ty(łaś) – zamknę<b>łaś</b></div><div class="lp-conj-line">ona(ła) – zamknę<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – zamknę<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – zamknę<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – zamknę<b>liście</b></div><div class="lp-conj-line">oni(li) – zamknę<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – zamknę<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – zamknę<b>łyście</b></div><div class="lp-conj-line">one(ły) – zamknę<b>ły</b></div></div>
-</div>
+
+<b>zamknąć → zamknął · zamknęła · zamknęli</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | zamkną<b>łem</b> | zamknę<b>łam</b> |
+| ty | zamkną<b>łeś</b> | zamknę<b>łaś</b> |
+| on / ona | zamkną<b>ł</b> | zamknę<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – zamknę<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | zamknę<b>liśmy</b> | zamknę<b>łyśmy</b> |
+| wy | zamknę<b>liście</b> | zamknę<b>łyście</b> |
+| oni / one | zamknę<b>li</b> | zamknę<b>ły</b> |
+
 </details>
 <details class="lp-toggle"><summary>odpocząć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">odpocząć → odpoczął · odpoczęła · odpoczęli</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – odpoczą<b>łem</b></div><div class="lp-conj-line">ty(łeś) – odpoczą<b>łeś</b></div><div class="lp-conj-line">on(ł) – odpoczą<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – odpoczę<b>łam</b></div><div class="lp-conj-line">ty(łaś) – odpoczę<b>łaś</b></div><div class="lp-conj-line">ona(ła) – odpoczę<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – odpoczę<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – odpoczę<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – odpoczę<b>liście</b></div><div class="lp-conj-line">oni(li) – odpoczę<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – odpoczę<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – odpoczę<b>łyście</b></div><div class="lp-conj-line">one(ły) – odpoczę<b>ły</b></div></div>
-</div>
+
+<b>odpocząć → odpoczął · odpoczęła · odpoczęli</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | odpoczą<b>łem</b> | odpoczę<b>łam</b> |
+| ty | odpoczą<b>łeś</b> | odpoczę<b>łaś</b> |
+| on / ona | odpoczą<b>ł</b> | odpoczę<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – odpoczę<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | odpoczę<b>liśmy</b> | odpoczę<b>łyśmy</b> |
+| wy | odpoczę<b>liście</b> | odpoczę<b>łyście</b> |
+| oni / one | odpoczę<b>li</b> | odpoczę<b>ły</b> |
+
 </details>
 <details class="lp-toggle"><summary>zasnąć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">zasnąć → zasnął · zasnęła · zasnęli</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – zasną<b>łem</b></div><div class="lp-conj-line">ty(łeś) – zasną<b>łeś</b></div><div class="lp-conj-line">on(ł) – zasną<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – zasnę<b>łam</b></div><div class="lp-conj-line">ty(łaś) – zasnę<b>łaś</b></div><div class="lp-conj-line">ona(ła) – zasnę<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – zasnę<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – zasnę<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – zasnę<b>liście</b></div><div class="lp-conj-line">oni(li) – zasnę<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – zasnę<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – zasnę<b>łyście</b></div><div class="lp-conj-line">one(ły) – zasnę<b>ły</b></div></div>
-</div>
+
+<b>zasnąć → zasnął · zasnęła · zasnęli</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | zasną<b>łem</b> | zasnę<b>łam</b> |
+| ty | zasną<b>łeś</b> | zasnę<b>łaś</b> |
+| on / ona | zasną<b>ł</b> | zasnę<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – zasnę<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | zasnę<b>liśmy</b> | zasnę<b>łyśmy</b> |
+| wy | zasnę<b>liście</b> | zasnę<b>łyście</b> |
+| oni / one | zasnę<b>li</b> | zasnę<b>ły</b> |
+
 </details>
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
@@ -374,56 +566,99 @@ W czasownikach na <b>-ąć / -nąć</b> nosowe <b>ą</b> jest tylko przed samym 
 
 <i>Iść</i> ma w czasie przeszłym zupełnie inny temat: <b>szed-</b> tylko w rodzaju męskim liczby pojedynczej, <b>sz-</b> wszędzie indziej. Tak samo czasowniki z przedrostkiem: <i>pójść, przyjść, wyjść, wejść</i>.
 
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">iść → szedł · szła · szli</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – szed<b>łem</b></div><div class="lp-conj-line">ty(łeś) – szed<b>łeś</b></div><div class="lp-conj-line">on(ł) – szed<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – sz<b>łam</b></div><div class="lp-conj-line">ty(łaś) – sz<b>łaś</b></div><div class="lp-conj-line">ona(ła) – sz<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – sz<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – sz<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – sz<b>liście</b></div><div class="lp-conj-line">oni(li) – sz<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – sz<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – sz<b>łyście</b></div><div class="lp-conj-line">one(ły) – sz<b>ły</b></div></div>
-</div>
+<b>iść → szedł · szła · szli</b>
 
-<b>Tak samo</b> — otwórz kartę czasownika:
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | szed<b>łem</b> | sz<b>łam</b> |
+| ty | szed<b>łeś</b> | sz<b>łaś</b> |
+| on / ona | szed<b>ł</b> | sz<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – sz<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | sz<b>liśmy</b> | sz<b>łyśmy</b> |
+| wy | sz<b>liście</b> | sz<b>łyście</b> |
+| oni / one | sz<b>li</b> | sz<b>ły</b> |
+
+<b>Tak samo</b> — otwórz czasownik:
 
 <details class="lp-toggle"><summary>pójść</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">pójść → poszedł · poszła · poszli</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – poszed<b>łem</b></div><div class="lp-conj-line">ty(łeś) – poszed<b>łeś</b></div><div class="lp-conj-line">on(ł) – poszed<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – posz<b>łam</b></div><div class="lp-conj-line">ty(łaś) – posz<b>łaś</b></div><div class="lp-conj-line">ona(ła) – posz<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – posz<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – posz<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – posz<b>liście</b></div><div class="lp-conj-line">oni(li) – posz<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – posz<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – posz<b>łyście</b></div><div class="lp-conj-line">one(ły) – posz<b>ły</b></div></div>
-</div>
+
+<b>pójść → poszedł · poszła · poszli</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | poszed<b>łem</b> | posz<b>łam</b> |
+| ty | poszed<b>łeś</b> | posz<b>łaś</b> |
+| on / ona | poszed<b>ł</b> | posz<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – posz<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | posz<b>liśmy</b> | posz<b>łyśmy</b> |
+| wy | posz<b>liście</b> | posz<b>łyście</b> |
+| oni / one | posz<b>li</b> | posz<b>ły</b> |
+
 </details>
 <details class="lp-toggle"><summary>przyjść</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">przyjść → przyszedł · przyszła · przyszli</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – przyszed<b>łem</b></div><div class="lp-conj-line">ty(łeś) – przyszed<b>łeś</b></div><div class="lp-conj-line">on(ł) – przyszed<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – przysz<b>łam</b></div><div class="lp-conj-line">ty(łaś) – przysz<b>łaś</b></div><div class="lp-conj-line">ona(ła) – przysz<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – przysz<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – przysz<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – przysz<b>liście</b></div><div class="lp-conj-line">oni(li) – przysz<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – przysz<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – przysz<b>łyście</b></div><div class="lp-conj-line">one(ły) – przysz<b>ły</b></div></div>
-</div>
+
+<b>przyjść → przyszedł · przyszła · przyszli</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | przyszed<b>łem</b> | przysz<b>łam</b> |
+| ty | przyszed<b>łeś</b> | przysz<b>łaś</b> |
+| on / ona | przyszed<b>ł</b> | przysz<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – przysz<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | przysz<b>liśmy</b> | przysz<b>łyśmy</b> |
+| wy | przysz<b>liście</b> | przysz<b>łyście</b> |
+| oni / one | przysz<b>li</b> | przysz<b>ły</b> |
+
 </details>
 <details class="lp-toggle"><summary>wyjść</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">wyjść → wyszedł · wyszła · wyszli</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – wyszed<b>łem</b></div><div class="lp-conj-line">ty(łeś) – wyszed<b>łeś</b></div><div class="lp-conj-line">on(ł) – wyszed<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – wysz<b>łam</b></div><div class="lp-conj-line">ty(łaś) – wysz<b>łaś</b></div><div class="lp-conj-line">ona(ła) – wysz<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – wysz<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – wysz<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – wysz<b>liście</b></div><div class="lp-conj-line">oni(li) – wysz<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – wysz<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – wysz<b>łyście</b></div><div class="lp-conj-line">one(ły) – wysz<b>ły</b></div></div>
-</div>
+
+<b>wyjść → wyszedł · wyszła · wyszli</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | wyszed<b>łem</b> | wysz<b>łam</b> |
+| ty | wyszed<b>łeś</b> | wysz<b>łaś</b> |
+| on / ona | wyszed<b>ł</b> | wysz<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – wysz<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | wysz<b>liśmy</b> | wysz<b>łyśmy</b> |
+| wy | wysz<b>liście</b> | wysz<b>łyście</b> |
+| oni / one | wysz<b>li</b> | wysz<b>ły</b> |
+
 </details>
 <details class="lp-toggle"><summary>wejść</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">wejść → wszedł · weszła · weszli</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – wszed<b>łem</b></div><div class="lp-conj-line">ty(łeś) – wszed<b>łeś</b></div><div class="lp-conj-line">on(ł) – wszed<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – wesz<b>łam</b></div><div class="lp-conj-line">ty(łaś) – wesz<b>łaś</b></div><div class="lp-conj-line">ona(ła) – wesz<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – wesz<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – wesz<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – wesz<b>liście</b></div><div class="lp-conj-line">oni(li) – wesz<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – wesz<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – wesz<b>łyście</b></div><div class="lp-conj-line">one(ły) – wesz<b>ły</b></div></div>
-</div>
+
+<b>wejść → wszedł · weszła · weszli</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | wszed<b>łem</b> | wesz<b>łam</b> |
+| ty | wszed<b>łeś</b> | wesz<b>łaś</b> |
+| on / ona | wszed<b>ł</b> | wesz<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – wesz<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | wesz<b>liśmy</b> | wesz<b>łyśmy</b> |
+| wy | wesz<b>liście</b> | wesz<b>łyście</b> |
+| oni / one | wesz<b>li</b> | wesz<b>ły</b> |
+
 </details>
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
@@ -440,71 +675,123 @@ W czasownikach na <b>-ąć / -nąć</b> nosowe <b>ą</b> jest tylko przed samym 
 
 Dwie reguły dla tych czasowników:
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">ó tylko w formie on</div><div class="lp-conj-line">móc → m<b>ó</b>gł, ale m<b>o</b>głem, m<b>o</b>gła, m<b>o</b>gli</div><div class="lp-conj-line">nieść → ni<b>ó</b>sł, ale ni<b>o</b>sła · pomóc → pom<b>ó</b>gł</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">a → e w formie oni (jak -eć)</div><div class="lp-conj-line">jeść → j<b>a</b>dł, j<b>a</b>dła, ale j<b>e</b>dli</div><div class="lp-conj-line">usiąść → usi<b>a</b>dł — usi<b>e</b>dli · znaleźć → znal<b>a</b>zł — znal<b>e</b>źli</div></div>
-</div>
+| Reguła | Przykłady |
+| --- | --- |
+| <b>ó tylko w formie on</b> | móc → m<b>ó</b>gł, ale m<b>o</b>głem, m<b>o</b>gła, m<b>o</b>gli<br>nieść → ni<b>ó</b>sł, ale ni<b>o</b>sła · pomóc → pom<b>ó</b>gł |
+| <b>a → e w formie oni (jak -eć)</b> | jeść → j<b>a</b>dł, j<b>a</b>dła, ale j<b>e</b>dli<br>usiąść → usi<b>a</b>dł — usi<b>e</b>dli · znaleźć → znal<b>a</b>zł — znal<b>e</b>źli |
 
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">móc → mógł · mogła · mogli</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – mog<b>łem</b></div><div class="lp-conj-line">ty(łeś) – mog<b>łeś</b></div><div class="lp-conj-line">on(ł) – móg<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – mog<b>łam</b></div><div class="lp-conj-line">ty(łaś) – mog<b>łaś</b></div><div class="lp-conj-line">ona(ła) – mog<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – mog<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – mog<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – mog<b>liście</b></div><div class="lp-conj-line">oni(li) – mog<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – mog<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – mog<b>łyście</b></div><div class="lp-conj-line">one(ły) – mog<b>ły</b></div></div>
-</div>
+<b>móc → mógł · mogła · mogli</b>
 
-<b>Tak samo</b> — otwórz kartę czasownika:
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | mog<b>łem</b> | mog<b>łam</b> |
+| ty | mog<b>łeś</b> | mog<b>łaś</b> |
+| on / ona | móg<b>ł</b> | mog<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – mog<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | mog<b>liśmy</b> | mog<b>łyśmy</b> |
+| wy | mog<b>liście</b> | mog<b>łyście</b> |
+| oni / one | mog<b>li</b> | mog<b>ły</b> |
+
+<b>Tak samo</b> — otwórz czasownik:
 
 <details class="lp-toggle"><summary>pomóc</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">pomóc → pomógł · pomogła · pomogli</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – pomog<b>łem</b></div><div class="lp-conj-line">ty(łeś) – pomog<b>łeś</b></div><div class="lp-conj-line">on(ł) – pomóg<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – pomog<b>łam</b></div><div class="lp-conj-line">ty(łaś) – pomog<b>łaś</b></div><div class="lp-conj-line">ona(ła) – pomog<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – pomog<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – pomog<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – pomog<b>liście</b></div><div class="lp-conj-line">oni(li) – pomog<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – pomog<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – pomog<b>łyście</b></div><div class="lp-conj-line">one(ły) – pomog<b>ły</b></div></div>
-</div>
+
+<b>pomóc → pomógł · pomogła · pomogli</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | pomog<b>łem</b> | pomog<b>łam</b> |
+| ty | pomog<b>łeś</b> | pomog<b>łaś</b> |
+| on / ona | pomóg<b>ł</b> | pomog<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – pomog<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | pomog<b>liśmy</b> | pomog<b>łyśmy</b> |
+| wy | pomog<b>liście</b> | pomog<b>łyście</b> |
+| oni / one | pomog<b>li</b> | pomog<b>ły</b> |
+
 </details>
 <details class="lp-toggle"><summary>nieść</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">nieść → niósł · niosła · nieśli</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – nios<b>łem</b></div><div class="lp-conj-line">ty(łeś) – nios<b>łeś</b></div><div class="lp-conj-line">on(ł) – niós<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – nios<b>łam</b></div><div class="lp-conj-line">ty(łaś) – nios<b>łaś</b></div><div class="lp-conj-line">ona(ła) – nios<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – nios<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – nieś<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – nieś<b>liście</b></div><div class="lp-conj-line">oni(li) – nieś<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – nios<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – nios<b>łyście</b></div><div class="lp-conj-line">one(ły) – nios<b>ły</b></div></div>
-</div>
+
+<b>nieść → niósł · niosła · nieśli</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | nios<b>łem</b> | nios<b>łam</b> |
+| ty | nios<b>łeś</b> | nios<b>łaś</b> |
+| on / ona | niós<b>ł</b> | nios<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – nios<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | nieś<b>liśmy</b> | nios<b>łyśmy</b> |
+| wy | nieś<b>liście</b> | nios<b>łyście</b> |
+| oni / one | nieś<b>li</b> | nios<b>ły</b> |
+
 </details>
 <details class="lp-toggle"><summary>jeść</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">jeść → jadł · jadła · jedli</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – jad<b>łem</b></div><div class="lp-conj-line">ty(łeś) – jad<b>łeś</b></div><div class="lp-conj-line">on(ł) – jad<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – jad<b>łam</b></div><div class="lp-conj-line">ty(łaś) – jad<b>łaś</b></div><div class="lp-conj-line">ona(ła) – jad<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – jad<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – jed<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – jed<b>liście</b></div><div class="lp-conj-line">oni(li) – jed<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – jad<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – jad<b>łyście</b></div><div class="lp-conj-line">one(ły) – jad<b>ły</b></div></div>
-</div>
+
+<b>jeść → jadł · jadła · jedli</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | jad<b>łem</b> | jad<b>łam</b> |
+| ty | jad<b>łeś</b> | jad<b>łaś</b> |
+| on / ona | jad<b>ł</b> | jad<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – jad<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | jed<b>liśmy</b> | jad<b>łyśmy</b> |
+| wy | jed<b>liście</b> | jad<b>łyście</b> |
+| oni / one | jed<b>li</b> | jad<b>ły</b> |
+
 </details>
 <details class="lp-toggle"><summary>usiąść</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">usiąść → usiadł · usiadła · usiedli</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – usiad<b>łem</b></div><div class="lp-conj-line">ty(łeś) – usiad<b>łeś</b></div><div class="lp-conj-line">on(ł) – usiad<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – usiad<b>łam</b></div><div class="lp-conj-line">ty(łaś) – usiad<b>łaś</b></div><div class="lp-conj-line">ona(ła) – usiad<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – usiad<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – usied<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – usied<b>liście</b></div><div class="lp-conj-line">oni(li) – usied<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – usiad<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – usiad<b>łyście</b></div><div class="lp-conj-line">one(ły) – usiad<b>ły</b></div></div>
-</div>
+
+<b>usiąść → usiadł · usiadła · usiedli</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | usiad<b>łem</b> | usiad<b>łam</b> |
+| ty | usiad<b>łeś</b> | usiad<b>łaś</b> |
+| on / ona | usiad<b>ł</b> | usiad<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – usiad<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | usied<b>liśmy</b> | usiad<b>łyśmy</b> |
+| wy | usied<b>liście</b> | usiad<b>łyście</b> |
+| oni / one | usied<b>li</b> | usiad<b>ły</b> |
+
 </details>
 <details class="lp-toggle"><summary>znaleźć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">znaleźć → znalazł · znalazła · znaleźli</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja(łem) – znalaz<b>łem</b></div><div class="lp-conj-line">ty(łeś) – znalaz<b>łeś</b></div><div class="lp-conj-line">on(ł) – znalaz<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja(łam) – znalaz<b>łam</b></div><div class="lp-conj-line">ty(łaś) – znalaz<b>łaś</b></div><div class="lp-conj-line">ona(ła) – znalaz<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono(ło) – znalaz<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my(liśmy) – znaleź<b>liśmy</b></div><div class="lp-conj-line">wy(liście) – znaleź<b>liście</b></div><div class="lp-conj-line">oni(li) – znaleź<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my(łyśmy) – znalaz<b>łyśmy</b></div><div class="lp-conj-line">wy(łyście) – znalaz<b>łyście</b></div><div class="lp-conj-line">one(ły) – znalaz<b>ły</b></div></div>
-</div>
+
+<b>znaleźć → znalazł · znalazła · znaleźli</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | znalaz<b>łem</b> | znalaz<b>łam</b> |
+| ty | znalaz<b>łeś</b> | znalaz<b>łaś</b> |
+| on / ona | znalaz<b>ł</b> | znalaz<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – znalaz<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | znaleź<b>liśmy</b> | znalaz<b>łyśmy</b> |
+| wy | znaleź<b>liście</b> | znalaz<b>łyście</b> |
+| oni / one | znaleź<b>li</b> | znalaz<b>ły</b> |
+
 </details>
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
@@ -521,10 +808,14 @@ Dwie reguły dla tych czasowników:
 
 ### 📌 Ściąga: nieregularne
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">on · ona · oni</div><div class="lp-conj-line">iść: szedł · szła · szli</div><div class="lp-conj-line">móc: mógł · mogła · mogli</div><div class="lp-conj-line">nieść: niósł · niosła · nieśli</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">on · ona · oni</div><div class="lp-conj-line">jeść: jadł · jadła · jedli</div><div class="lp-conj-line">usiąść: usiadł · usiadła · usiedli</div><div class="lp-conj-line">znaleźć: znalazł · znalazła · znaleźli</div></div>
-</div>
+| Czasownik | on · ona · oni |
+| --- | --- |
+| <b>iść</b> | szedł · szła · szli |
+| <b>móc</b> | mógł · mogła · mogli |
+| <b>nieść</b> | niósł · niosła · nieśli |
+| <b>jeść</b> | jadł · jadła · jedli |
+| <b>usiąść</b> | usiadł · usiadła · usiedli |
+| <b>znaleźć</b> | znalazł · znalazła · znaleźli |
 
 ---
 
@@ -532,12 +823,12 @@ Dwie reguły dla tych czasowników:
 
 ### 1️⃣ Proces czy wynik? Nie, się, Pan, Pani
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">proces, tło, powtarzanie (niedokonany)</div><div class="lp-conj-line">Cały wieczór <b>pisałem</b> list.</div><div class="lp-conj-line">W dzieciństwie często <b>jeździłem</b> do babci.</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">wynik, jedno zdarzenie (dokonany)</div><div class="lp-conj-line"><b>Napisałem</b> list i wysłałem go.</div><div class="lp-conj-line">Wczoraj <b>pojechałem</b> do babci.</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">nie i się</div><div class="lp-conj-line"><b>Nie byłam</b> w pracy. · <b>Nie mogłem</b> spać.</div><div class="lp-conj-line"><b>Uczyłam się</b>. · Jak <b>się</b> czułeś?</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">w rozmowie (tylko rozpoznawać)</div><div class="lp-conj-line"><b>Gdzieś</b> był? = Gdzie byłeś?</div><div class="lp-conj-line"><b>Coście</b> robili? = Co robiliście?</div></div>
-</div>
+| Reguła | Przykłady |
+| --- | --- |
+| <b>proces, tło, powtarzanie (niedokonany)</b> | Cały wieczór <b>pisałem</b> list.<br>W dzieciństwie często <b>jeździłem</b> do babci. |
+| <b>wynik, jedno zdarzenie (dokonany)</b> | <b>Napisałem</b> list i wysłałem go.<br>Wczoraj <b>pojechałem</b> do babci. |
+| <b>nie i się</b> | <b>Nie byłam</b> w pracy. · <b>Nie mogłem</b> spać.<br><b>Uczyłam się</b>. · Jak <b>się</b> czułeś? |
+| <b>w rozmowie (tylko rozpoznawać)</b> | <b>Gdzieś</b> był? = Gdzie byłeś?<br><b>Coście</b> robili? = Co robiliście? |
 
 <aside class="lp-callout" data-tone="blue"><span class="lp-callout-icon" aria-hidden="true">ℹ️</span><div class="lp-callout-body">
 

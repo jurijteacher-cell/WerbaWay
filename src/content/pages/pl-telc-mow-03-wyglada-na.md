@@ -139,19 +139,47 @@ Odpowiedz pełnymi zdaniami i powiedz, dlaczego tak myślisz.
 
 Йди крок за кроком: хто це? → яке закінчення.
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">Про чоловіка (on) → -ego</div><div class="lp-conj-line">прикметник на -y міняє його на <b>-ego</b>:</div><div class="lp-conj-line">zmęczony – wygląda na zmęczon<b>ego</b></div><div class="lp-conj-line">wesoły – wygląda na wesoł<b>ego</b></div><div class="lp-conj-line">після k, g — <b>-iego</b>:</div><div class="lp-conj-line">wysoki – wygląda na wysok<b>iego</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Про жінку (ona) → -ą</div><div class="lp-conj-line">прикметник на -a міняє його на <b>-ą</b>:</div><div class="lp-conj-line">zmęczona – wygląda na zmęczon<b>ą</b></div><div class="lp-conj-line">szczęśliwa – wygląda na szczęśliw<b>ą</b></div><div class="lp-conj-line">wysoka – wygląda na wysok<b>ą</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Кілька людей, серед них є чоловік (oni) → -ych</div><div class="lp-conj-line"><b>-ych</b>, після k, g — <b>-ich</b>:</div><div class="lp-conj-line">zmęczeni – wyglądają na zmęczon<b>ych</b></div><div class="lp-conj-line">zadowoleni – wyglądają na zadowolon<b>ych</b></div><div class="lp-conj-line">wysocy – wyglądają na wysok<b>ich</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Дитина (ono) і групи без чоловіків (one) → -e</div><div class="lp-conj-line">форма не змінюється — <b>-e</b> (після k, g — <b>-ie</b>):</div><div class="lp-conj-line">dziecko wygląda na zmęczon<b>e</b></div><div class="lp-conj-line">dziewczyny wyglądają na szczęśliw<b>e</b></div><div class="lp-conj-line">dzieci wyglądają na wysok<b>ie</b></div></div>
-</div>
+#### Про чоловіка (on) → -ego
+
+Прикметник на -y міняє його на <b>-ego</b>:
+
+- zmęczony – wygląda na zmęczon<b>ego</b>
+- wesoły – wygląda na wesoł<b>ego</b>
+
+Після k, g — <b>-iego</b>:
+
+- wysoki – wygląda na wysok<b>iego</b>
+
+#### Про жінку (ona) → -ą
+
+Прикметник на -a міняє його на <b>-ą</b>:
+
+- zmęczona – wygląda na zmęczon<b>ą</b>
+- szczęśliwa – wygląda na szczęśliw<b>ą</b>
+- wysoka – wygląda na wysok<b>ą</b>
+
+#### Кілька людей, серед них є чоловік (oni) → -ych
+
+<b>-ych</b>, після k, g — <b>-ich</b>:
+
+- zmęczeni – wyglądają na zmęczon<b>ych</b>
+- zadowoleni – wyglądają na zadowolon<b>ych</b>
+- wysocy – wyglądają na wysok<b>ich</b>
+
+#### Дитина (ono) і групи без чоловіків (one) → -e
+
+Форма не змінюється — <b>-e</b> (після k, g — <b>-ie</b>):
+
+- dziecko wygląda na zmęczon<b>e</b>
+- dziewczyny wyglądają na szczęśliw<b>e</b>
+- dzieci wyglądają na wysok<b>ie</b>
 
 <b>Wydaje się</b> — без <i>na</i>, тому форма така сама, як після <i>jest / są</i>:
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">Wydaje się + форма як після jest</div><div class="lp-conj-line">On jest zmęczony → On wydaje się zmęczony.</div><div class="lp-conj-line">Ona jest spokojna → Ona wydaje się spokojna.</div><div class="lp-conj-line">Oni są zadowoleni → Oni wydają się zadowoleni.</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Ціле речення → …, że …</div><div class="lp-conj-line">Wydaje mi się, że on jest zmęczony.</div><div class="lp-conj-line">Wygląda na to, że pada deszcz.</div><div class="lp-conj-line">після <i>że</i> — звичайне речення, без змін</div></div>
-</div>
+| Reguła | Przykłady |
+| --- | --- |
+| <b>Wydaje się + форма як після jest</b> | On jest zmęczony → On wydaje się zmęczony.<br>Ona jest spokojna → Ona wydaje się spokojna.<br>Oni są zadowoleni → Oni wydają się zadowoleni. |
+| <b>Ціле речення → …, że …</b> | Wydaje mi się, że on jest zmęczony.<br>Wygląda na to, że pada deszcz.<br>після <i>że</i> — звичайне речення, без змін |
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -185,19 +213,19 @@ Opis fotografii (B1) — 10 typowych błędów · Drewniak i Monika
 
 </div></aside>
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">Знаю точно, бачу на фото → na pewno</div><div class="lp-conj-line">To <b>na pewno</b> rower, nie motocykl.</div><div class="lp-conj-line">Wszędzie śnieg, więc to <b>na pewno</b> zima.</div><div class="lp-conj-line"><b>na pewno nie</b> — точно ні</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Дуже ймовірно, логічний висновок → pewnie, prawdopodobnie</div><div class="lp-conj-line">Mają kaski, więc <b>pewnie</b> jeździli na rowerze.</div><div class="lp-conj-line"><b>Prawdopodobnie</b> są przyjaciółmi.</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Не впевнений, але так думаю → chyba</div><div class="lp-conj-line">Ona <b>chyba</b> jest zmęczona.</div><div class="lp-conj-line"><b>Chyba</b> jest jesień.</div><div class="lp-conj-line"><b>raczej nie</b> — скоріше ні</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">50 на 50, лише гадаю → może</div><div class="lp-conj-line"><b>Może</b> to jego żona?</div><div class="lp-conj-line"><b>Może</b> z piwem, a <b>może</b> z lemoniadą.</div></div>
-</div>
+| Reguła | Przykłady |
+| --- | --- |
+| <b>Знаю точно, бачу на фото → na pewno</b> | To <b>na pewno</b> rower, nie motocykl.<br>Wszędzie śnieg, więc to <b>na pewno</b> zima.<br><b>na pewno nie</b> — точно ні |
+| <b>Дуже ймовірно, логічний висновок → pewnie, prawdopodobnie</b> | Mają kaski, więc <b>pewnie</b> jeździli na rowerze.<br><b>Prawdopodobnie</b> są przyjaciółmi. |
+| <b>Не впевнений, але так думаю → chyba</b> | Ona <b>chyba</b> jest zmęczona.<br><b>Chyba</b> jest jesień.<br><b>raczej nie</b> — скоріше ні |
+| <b>50 на 50, лише гадаю → może</b> | <b>Może</b> to jego żona?<br><b>Może</b> z piwem, a <b>może</b> z lemoniadą. |
 
 Ціле речення з думкою — так само, як у порції 1: <b>…, że</b> + звичайне речення.
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">Моя думка</div><div class="lp-conj-line"><b>Myślę, że</b> to rodzina.</div><div class="lp-conj-line"><b>Wydaje mi się, że</b> są zmęczeni.</div><div class="lp-conj-line"><b>Mam wrażenie, że</b> on jest zdenerwowany.</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Мій висновок</div><div class="lp-conj-line"><b>Przypuszczam, że</b> to urodziny.</div><div class="lp-conj-line"><b>Wygląda na to, że</b> pada deszcz.</div><div class="lp-conj-line">слова <i>chyba, pewnie</i> зазвичай стоять перед дієсловом</div></div>
-</div>
+| Reguła | Przykłady |
+| --- | --- |
+| <b>Моя думка</b> | <b>Myślę, że</b> to rodzina.<br><b>Wydaje mi się, że</b> są zmęczeni.<br><b>Mam wrażenie, że</b> on jest zdenerwowany. |
+| <b>Мій висновок</b> | <b>Przypuszczam, że</b> to urodziny.<br><b>Wygląda na to, że</b> pada deszcz.<br>слова <i>chyba, pewnie</i> зазвичай стоять перед дієсловом |
 
 <embed source="https://werba-way.vercel.app/embed/pl-telc-mow-03-wyglada-na/grammar?blocks=g4,g5">
 Na pewno, pewnie, chyba, może · Ułóż przypuszczenie
@@ -225,19 +253,46 @@ Opis fotografii na egzaminie B1 z języka polskiego · Polski Plus
 
 </div></aside>
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">Однина: чоловічий і середній → -em</div><div class="lp-conj-line">додаємо <b>-em</b>:</div><div class="lp-conj-line">mąż – jest jej męż<b>em</b> · syn – jest ich syn<b>em</b></div><div class="lp-conj-line">małżeństwo – są małżeństw<b>em</b> · rodzeństwo – są rodzeństw<b>em</b></div><div class="lp-conj-line">після k, g — <b>-iem</b>:</div><div class="lp-conj-line">dziadek – jest moim dziadk<b>iem</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Однина: слова на -a (жіночі й чоловічі) → -ą</div><div class="lp-conj-line"><b>-a</b> міняємо на <b>-ą</b>:</div><div class="lp-conj-line">żona – jest jego żon<b>ą</b> · para – są par<b>ą</b></div><div class="lp-conj-line">rodzina – są rodzin<b>ą</b></div><div class="lp-conj-line">kolega – jest moim koleg<b>ą</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Множина → -ami</div><div class="lp-conj-line">для всіх родів <b>-ami</b>:</div><div class="lp-conj-line">koledzy – są koleg<b>ami</b></div><div class="lp-conj-line">siostry – są siostr<b>ami</b> · sąsiedzi – są sąsiad<b>ami</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Множина: винятки → -mi</div><div class="lp-conj-line">кілька частих слів мають <b>-mi</b>:</div><div class="lp-conj-line">przyjaciele – są przyjaciół<b>mi</b></div><div class="lp-conj-line">ludzie – są ludź<b>mi</b> · dzieci – są dzieć<b>mi</b></div><div class="lp-conj-line">bracia – są brać<b>mi</b></div></div>
-</div>
+#### Однина: чоловічий і середній → -em
+
+Додаємо <b>-em</b>:
+
+- mąż – jest jej męż<b>em</b> · syn – jest ich syn<b>em</b>
+- małżeństwo – są małżeństw<b>em</b> · rodzeństwo – są rodzeństw<b>em</b>
+
+Після k, g — <b>-iem</b>:
+
+- dziadek – jest moim dziadk<b>iem</b>
+
+#### Однина: слова на -a (жіночі й чоловічі) → -ą
+
+<b>-a</b> міняємо на <b>-ą</b>:
+
+- żona – jest jego żon<b>ą</b> · para – są par<b>ą</b>
+- rodzina – są rodzin<b>ą</b>
+- kolega – jest moim koleg<b>ą</b>
+
+#### Множина → -ami
+
+Для всіх родів <b>-ami</b>:
+
+- koledzy – są koleg<b>ami</b>
+- siostry – są siostr<b>ami</b> · sąsiedzi – są sąsiad<b>ami</b>
+
+#### Множина: винятки → -mi
+
+Кілька частих слів мають <b>-mi</b>:
+
+- przyjaciele – są przyjaciół<b>mi</b>
+- ludzie – są ludź<b>mi</b> · dzieci – są dzieć<b>mi</b>
+- bracia – są brać<b>mi</b>
 
 А прикметник поруч з іменником — теж в орудному: <b>-ym / -im</b> (він), <b>-ą</b> (вона), <b>-ymi / -imi</b> (вони).
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">Прикметник + іменник → narzędnik</div><div class="lp-conj-line">On jest dobr<b>ym</b> koleg<b>ą</b>.</div><div class="lp-conj-line">Ona jest dobr<b>ą</b> koleżank<b>ą</b>.</div><div class="lp-conj-line">Oni są dobr<b>ymi</b> przyjaciół<b>mi</b>.</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Сам прикметник → як у словнику</div><div class="lp-conj-line">On jest mił<b>y</b>.</div><div class="lp-conj-line">Ona jest spokojn<b>a</b>.</div><div class="lp-conj-line">Oni są wesoł<b>i</b>.</div><div class="lp-conj-line">без іменника — орудного немає</div></div>
-</div>
+| Reguła | Przykłady |
+| --- | --- |
+| <b>Прикметник + іменник → narzędnik</b> | On jest dobr<b>ym</b> koleg<b>ą</b>.<br>Ona jest dobr<b>ą</b> koleżank<b>ą</b>.<br>Oni są dobr<b>ymi</b> przyjaciół<b>mi</b>. |
+| <b>Сам прикметник → як у словнику</b> | On jest mił<b>y</b>.<br>Ona jest spokojn<b>a</b>.<br>Oni są wesoł<b>i</b>.<br>без іменника — орудного немає |
 
 <embed source="https://werba-way.vercel.app/embed/pl-telc-mow-03-wyglada-na/grammar?blocks=g7,g8">
 Kim są dla siebie? · Rodzina przy stole
@@ -253,12 +308,12 @@ Instrumental case (singular & plural) — Narzędnik · KLUB DIALOGU Polish Lang
 
 ### 📌 Ściąga
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">Wygląda na + biernik</div><div class="lp-conj-line">on → -ego · ona → -ą</div><div class="lp-conj-line">oni → -ych · ono, one → -e</div><div class="lp-conj-line">wydaje się + forma jak po <i>jest</i></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Jak bardzo jestem pewny?</div><div class="lp-conj-line">na pewno → pewnie / prawdopodobnie → chyba → może</div><div class="lp-conj-line">myślę / wydaje mi się / przypuszczam, że…</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Jest / są + kim? → narzędnik</div><div class="lp-conj-line">-em (mężem) · -ą (żoną, parą)</div><div class="lp-conj-line">lm. -ami (kolegami) · -mi (przyjaciółmi)</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Kolejność w opisie</div><div class="lp-conj-line">widzę (fakt) → wygląda na… (wrażenie)</div><div class="lp-conj-line">→ chyba / pewnie… (przypuszczenie) → atmosfera</div></div>
-</div>
+| Reguła | Przykłady |
+| --- | --- |
+| <b>Wygląda na + biernik</b> | on → -ego · ona → -ą<br>oni → -ych · ono, one → -e<br>wydaje się + forma jak po <i>jest</i> |
+| <b>Jak bardzo jestem pewny?</b> | na pewno → pewnie / prawdopodobnie → chyba → może<br>myślę / wydaje mi się / przypuszczam, że… |
+| <b>Jest / są + kim? → narzędnik</b> | -em (mężem) · -ą (żoną, parą)<br>lm. -ami (kolegami) · -mi (przyjaciółmi) |
+| <b>Kolejność w opisie</b> | widzę (fakt) → wygląda na… (wrażenie)<br>→ chyba / pewnie… (przypuszczenie) → atmosfera |
 
 ### 🔁 Ćwiczenia zbiorcze
 

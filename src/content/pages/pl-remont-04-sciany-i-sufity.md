@@ -154,12 +154,40 @@ Mówisz do kolegi na „ty”: co ma zrobić? To jest <b>tryb rozkazujący</b>.
 
 Іди згори вниз і зупинись на картці, яка підходить.
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">1️⃣ on … -a → додаємо -j</div><div class="lp-conj-line">on wyrówn<b>a</b> → wyrówna<b>j</b></div><div class="lp-conj-line">on wymiesz<b>a</b> → wymiesza<b>j</b></div><div class="lp-conj-line">on poczek<b>a</b> → poczeka<b>j</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">2️⃣ важко вимовити → -ij, після rz → -yj</div><div class="lp-conj-line">on zdejmi<b>e</b> → zdejm<b>ij</b></div><div class="lp-conj-line">on zamkni<b>e</b> → zamkn<b>ij</b></div><div class="lp-conj-line">on zaczni<b>e</b> → zaczn<b>ij</b></div><div class="lp-conj-line">on wytrz<b>e</b> → wytrz<b>yj</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">3️⃣ -sie, -zie, -ci, -dzi → ś, ź, ć, dź</div><div class="lp-conj-line">on wynie<b>sie</b> → wynie<b>ś</b></div><div class="lp-conj-line">on przywie<b>zie</b> → przywie<b>ź</b></div><div class="lp-conj-line">on wyczy<b>ści</b> → wyczy<b>ść</b></div><div class="lp-conj-line">on spraw<b>dzi</b> → spraw<b>dź</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">4️⃣ решта: забираємо останню голосну</div><div class="lp-conj-line">on pomaluj<b>e</b> → pomaluj</div><div class="lp-conj-line">on zagruntuj<b>e</b> → zagruntuj</div><div class="lp-conj-line">on skuj<b>e</b> → skuj</div><div class="lp-conj-line">on odkurz<b>y</b> → odkurz</div></div>
-</div>
+#### 1️⃣ on … -a → додаємо -j
+
+| Forma „on” | Rozkaz (ty) |
+| --- | --- |
+| wyrówn<b>a</b> | wyrówna<b>j</b> |
+| wymiesz<b>a</b> | wymiesza<b>j</b> |
+| poczek<b>a</b> | poczeka<b>j</b> |
+
+#### 2️⃣ важко вимовити → -ij, після rz → -yj
+
+| Forma „on” | Rozkaz (ty) |
+| --- | --- |
+| zdejmi<b>e</b> | zdejm<b>ij</b> |
+| zamkni<b>e</b> | zamkn<b>ij</b> |
+| zaczni<b>e</b> | zaczn<b>ij</b> |
+| wytrz<b>e</b> | wytrz<b>yj</b> |
+
+#### 3️⃣ -sie, -zie, -ci, -dzi → ś, ź, ć, dź
+
+| Forma „on” | Rozkaz (ty) |
+| --- | --- |
+| wynie<b>sie</b> | wynie<b>ś</b> |
+| przywie<b>zie</b> | przywie<b>ź</b> |
+| wyczy<b>ści</b> | wyczy<b>ść</b> |
+| spraw<b>dzi</b> | spraw<b>dź</b> |
+
+#### 4️⃣ решта: забираємо останню голосну
+
+| Forma „on” | Rozkaz (ty) |
+| --- | --- |
+| pomaluj<b>e</b> | pomaluj |
+| zagruntuj<b>e</b> | zagruntuj |
+| skuj<b>e</b> | skuj |
+| odkurz<b>y</b> | odkurz |
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -185,10 +213,10 @@ Mówisz do kolegi na „ty”: co ma zrobić? To jest <b>tryb rozkazujący</b>.
 
 Тут форма <b>on</b> не допоможе. Ці слова на будові звучать щодня.
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">wziąć · powiedzieć</div><div class="lp-conj-line">on weźmie → <b>weź</b></div><div class="lp-conj-line">on powie → <b>powiedz</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">być · mieć · jeść, zjeść</div><div class="lp-conj-line">być → <b>bądź</b></div><div class="lp-conj-line">on ma → <b>miej</b></div><div class="lp-conj-line">on je, zje → <b>jedz, zjedz</b></div></div>
-</div>
+| Reguła | Przykłady |
+| --- | --- |
+| <b>wziąć · powiedzieć</b> | on weźmie → <b>weź</b><br>on powie → <b>powiedz</b> |
+| <b>być · mieć · jeść, zjeść</b> | być → <b>bądź</b><br>on ma → <b>miej</b><br>on je, zje → <b>jedz, zjedz</b> |
 
 ✍️ <b>Ćwiczenie 4</b> — tylko wyjątki.
 
@@ -210,22 +238,27 @@ Forma „ty” już jest. Do ekipy dodaj <b>-cie</b>, do „my razem” dodaj <b
 
 ### 🗂️ Pomalować — wszystkie osoby
 
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">pomaluj + my, cie</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ty – pomaluj</div><div class="lp-conj-line">on, ona, ono – <b>niech</b> pomaluje</div><div class="lp-conj-line">pan, pani – <b>niech pan / pani</b> pomaluje</div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my – pomaluj<b>my</b></div><div class="lp-conj-line">wy – pomaluj<b>cie</b></div><div class="lp-conj-line">oni, one, państwo – <b>niech</b> pomalują</div></div>
-</div>
+<b>pomaluj + my, cie</b>
+
+| Osoba | Forma |
+| --- | --- |
+| ty | pomaluj |
+| on, ona, ono | <b>niech</b> pomaluje |
+| pan, pani | <b>niech pan / pani</b> pomaluje |
+| my | pomaluj<b>my</b> |
+| wy | pomaluj<b>cie</b> |
+| oni, one, państwo | <b>niech</b> pomalują |
 
 📌 Po <b>niech</b> stoi zwykła forma: <i>on pomaluje → niech pan pomaluje</i>, <i>ona zamknie → niech pani zamknie</i>.
 
 ### 👷 Do kogo mówisz?
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">Do kolegi (ty)</div><div class="lp-conj-line"><b>Zdejmij</b> folię.</div><div class="lp-conj-line"><b>Podaj</b> mi szpachelkę.</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Do ekipy (wy)</div><div class="lp-conj-line"><b>Zdejmijcie</b> folię.</div><div class="lp-conj-line"><b>Załóżcie</b> maski.</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Razem (my)</div><div class="lp-conj-line"><b>Zacznijmy</b> od sufitu.</div><div class="lp-conj-line"><b>Zróbmy</b> przerwę.</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Do klienta (pan, pani)</div><div class="lp-conj-line"><b>Niech pani</b> poczeka.</div><div class="lp-conj-line"><b>Proszę</b> poczekać.</div></div>
-</div>
+| Do kogo? | Przykłady |
+| --- | --- |
+| <b>Do kolegi (ty)</b> | <b>Zdejmij</b> folię.<br><b>Podaj</b> mi szpachelkę. |
+| <b>Do ekipy (wy)</b> | <b>Zdejmijcie</b> folię.<br><b>Załóżcie</b> maski. |
+| <b>Razem (my)</b> | <b>Zacznijmy</b> od sufitu.<br><b>Zróbmy</b> przerwę. |
+| <b>Do klienta (pan, pani)</b> | <b>Niech pani</b> poczeka.<br><b>Proszę</b> poczekać. |
 
 📌 <b>Proszę + bezokolicznik:</b> <i>proszę poczekać, proszę nie dotykać</i>. Ta forma pasuje do każdego klienta i brzmi grzecznie.
 
@@ -266,12 +299,12 @@ Forma na <b>-cie</b> do jednego klienta brzmi obco, a czasem niegrzecznie. Zamia
 
 ### ⚖️ Pary na budowie
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">malować ściany</div><div class="lp-conj-line"><b>pomaluj</b> → <b>nie maluj</b></div><div class="lp-conj-line"><b>wyszlifuj</b> → <b>nie szlifuj</b></div><div class="lp-conj-line"><b>zagruntuj</b> → <b>nie gruntuj</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">nakładać, zdejmować</div><div class="lp-conj-line"><b>nałóż</b> → <b>nie nakładaj</b></div><div class="lp-conj-line"><b>zdejmij</b> → <b>nie zdejmuj</b></div><div class="lp-conj-line"><b>dotknij</b> → <b>nie dotykaj</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">otwierać, zamykać</div><div class="lp-conj-line"><b>otwórz</b> → <b>nie otwieraj</b></div><div class="lp-conj-line"><b>zamknij</b> → <b>nie zamykaj</b></div><div class="lp-conj-line"><b>włącz</b> → <b>nie włączaj</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">nosić, zaczynać</div><div class="lp-conj-line"><b>wynieś</b> → <b>nie wynoś</b></div><div class="lp-conj-line"><b>wnieś</b> → <b>nie wnoś</b></div><div class="lp-conj-line"><b>weź</b> → <b>nie bierz</b></div><div class="lp-conj-line"><b>zacznij</b> → <b>nie zaczynaj</b></div></div>
-</div>
+| Sytuacja | Jak mówimy |
+| --- | --- |
+| <b>malować ściany</b> | <b>pomaluj</b> → <b>nie maluj</b><br><b>wyszlifuj</b> → <b>nie szlifuj</b><br><b>zagruntuj</b> → <b>nie gruntuj</b> |
+| <b>nakładać, zdejmować</b> | <b>nałóż</b> → <b>nie nakładaj</b><br><b>zdejmij</b> → <b>nie zdejmuj</b><br><b>dotknij</b> → <b>nie dotykaj</b> |
+| <b>otwierać, zamykać</b> | <b>otwórz</b> → <b>nie otwieraj</b><br><b>zamknij</b> → <b>nie zamykaj</b><br><b>włącz</b> → <b>nie włączaj</b> |
+| <b>nosić, zaczynać</b> | <b>wynieś</b> → <b>nie wynoś</b><br><b>wnieś</b> → <b>nie wnoś</b><br><b>weź</b> → <b>nie bierz</b><br><b>zacznij</b> → <b>nie zaczynaj</b> |
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -291,10 +324,10 @@ Forma na <b>-cie</b> do jednego klienta brzmi obco, a czasem niegrzecznie. Zamia
 
 Коли попереджаєш про випадкову біду, після <b>nie</b> стоїть <b>доконане</b> дієслово. Людина не хоче цього робити, але це може статися.
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">Uwaga, niebezpiecznie!</div><div class="lp-conj-line"><b>Nie spadnij</b> z drabiny!</div><div class="lp-conj-line"><b>Nie przewróć się!</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Uwaga na rzeczy!</div><div class="lp-conj-line"><b>Nie rozlej</b> farby!</div><div class="lp-conj-line"><b>Nie porysuj</b> podłogi!</div><div class="lp-conj-line"><b>Nie zapomnij</b> taśmy!</div></div>
-</div>
+| Reguła | Przykłady |
+| --- | --- |
+| <b>Uwaga, niebezpiecznie!</b> | <b>Nie spadnij</b> z drabiny!<br><b>Nie przewróć się!</b> |
+| <b>Uwaga na rzeczy!</b> | <b>Nie rozlej</b> farby!<br><b>Nie porysuj</b> podłogi!<br><b>Nie zapomnij</b> taśmy! |
 
 ✍️ <b>Ćwiczenie 8</b> — ostrzeż kolegę.
 
@@ -325,12 +358,12 @@ Dobra instrukcja ma <b>kolejność</b>. Pomocnik musi wiedzieć, co jest pierwsz
 
 ### 🪜 Kroki instrukcji
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">Kroki</div><div class="lp-conj-line"><b>najpierw</b> — спочатку</div><div class="lp-conj-line"><b>potem</b>, <b>następnie</b> — потім, далі</div><div class="lp-conj-line"><b>na końcu</b> — наприкінці</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Nie wcześniej</div><div class="lp-conj-line"><b>dopiero wtedy</b> — лише тоді</div><div class="lp-conj-line"><b>dopiero jutro</b> — аж завтра</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Czekamy</div><div class="lp-conj-line"><b>aż</b> — поки не, доки не</div><div class="lp-conj-line">Poczekaj, <b>aż</b> grunt wyschnie.</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Dwie rzeczy</div><div class="lp-conj-line"><b>zanim</b> — перш ніж</div><div class="lp-conj-line"><b>Zanim</b> zaczniesz, załóż maskę.</div><div class="lp-conj-line"><b>kiedy</b> — коли</div><div class="lp-conj-line">Maluj, <b>kiedy</b> będzie sucho.</div></div>
-</div>
+| Sytuacja | Jak mówimy |
+| --- | --- |
+| <b>Kroki</b> | <b>najpierw</b> — спочатку<br><b>potem</b>, <b>następnie</b> — потім, далі<br><b>na końcu</b> — наприкінці |
+| <b>Nie wcześniej</b> | <b>dopiero wtedy</b> — лише тоді<br><b>dopiero jutro</b> — аж завтра |
+| <b>Czekamy</b> | <b>aż</b> — поки не, доки не<br>Poczekaj, <b>aż</b> grunt wyschnie. |
+| <b>Dwie rzeczy</b> | <b>zanim</b> — перш ніж<br><b>Zanim</b> zaczniesz, załóż maskę.<br><b>kiedy</b> — коли<br>Maluj, <b>kiedy</b> będzie sucho. |
 
 📌 Po <b>aż</b> tutaj nie ma <i>nie</i>: <i>poczekaj, <b>aż wyschnie</b></i>.
 

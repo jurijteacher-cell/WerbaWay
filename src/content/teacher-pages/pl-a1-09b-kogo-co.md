@@ -27,8 +27,8 @@ teacherOf: pl-a1-09b-kogo-co
 | --- | --- | --- |
 | 0–4 | 1. Start | <i>Lubię</i> у чат. «Що ти пив зранку?» Учень сам помічає: <i>sok</i> не змінився. |
 | 4–16 | 2. Poniedziałek Oleny | <code>dialogi</code> по ролях, текст уголос, <code>t1, t2</code>, таблиця «Olena i ty». |
-| 16–19 | 3. Czasowniki | Картки <i>pić, jeść, lubić, widzieć</i>, <code>v1</code>. |
-| 19–27 | 3. Porcja 1 | Картки 1️⃣–4️⃣, 2 хв. <code>g1, g2</code>, далі <code>g3, g4</code>. |
+| 16–19 | 3. Czasowniki | Таблиці <i>pić, jeść, lubić, widzieć</i>, <code>v1</code>. |
+| 19–27 | 3. Porcja 1 | Кроки 1️⃣–4️⃣, 2 хв. <code>g1, g2</code>, далі <code>g3, g4</code>. |
 | 27–34 | 3. Porcja 2 | <i>To jest</i> чи <i>mam</i>, <i>czekam na</i>, <i>go / ją</i>. <code>g5, g6, g7</code>. |
 | 34–39 | 5. Skojarzenia | 3–4 дієслова ти, 2 учень. |
 | 39–50 | 6. Rozmowa | 7 питань, після кожного <i>A ty?</i>. Потім <i>Jak często?</i> |

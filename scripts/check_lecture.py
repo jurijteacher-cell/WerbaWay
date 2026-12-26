@@ -233,6 +233,12 @@ def check_paradigms(body, warns):
             i += 1
 
 
+def check_no_tiles(body, errs):
+    """Граматика — без карток і плиток (Юра, 26.12.2026; GRAMMAR_FORMAT_A0-A2 §6)."""
+    if re.search(r'class="lp-conj|display:\s*grid', body):
+        errs.append("граматика картками / плитками (lp-conj, grid) — заборонено: звичайні таблиці й текст (scripts/conj_tables.py)")
+
+
 def check_speaking(page, body, errs):
     """A2: перед Zadania komunikacyjne — розділ Praktyka mówienia з ≥ 4 питаннями (CURRICULUM_A2 §2)."""
     if not re.search(r"^module:\s*pl-a2\s*$", page, re.M):
@@ -264,6 +270,7 @@ def check_one(lid, strict_gz=True):
         stats["run"] = max(stats["run"], r)
     stats["traps"] = check_traps(body, errs)
     check_paradigms(body, warns)
+    check_no_tiles(body, errs)
     check_speaking(page, body, errs)
     if secs and strict_gz:
         before = len(errs)

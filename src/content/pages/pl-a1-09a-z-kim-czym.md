@@ -81,12 +81,42 @@ Tekst 2. Prawda czy fałsz
 
 </div></aside>
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">1️⃣ На кінці -a → міняємо на -ą</div><div class="lp-conj-line">mam<b>a</b> – mam<b>ą</b></div><div class="lp-conj-line">Kasi<b>a</b> – Kasi<b>ą</b></div><div class="lp-conj-line">cytryn<b>a</b> – cytryn<b>ą</b></div><div class="lp-conj-line">kolega (він!) – koleg<b>ą</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">2️⃣ Після k, g додаємо -iem</div><div class="lp-conj-line">pocią<b>g</b> – pociąg<b>iem</b></div><div class="lp-conj-line">so<b>k</b> – sok<b>iem</b></div><div class="lp-conj-line">mle<b>k</b>|o – mlek<b>iem</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">3️⃣ Решта слів → -em</div><div class="lp-conj-line">bra<b>t</b> – brat<b>em</b></div><div class="lp-conj-line">tramwa<b>j</b> – tramwaj<b>em</b></div><div class="lp-conj-line">se<b>r</b> – ser<b>em</b></div><div class="lp-conj-line">au<b>t</b>|o – aut<b>em</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">4️⃣ Слово міняється всередині</div><div class="lp-conj-line">pies – <b>psem</b></div><div class="lp-conj-line">cukier – <b>cukrem</b></div><div class="lp-conj-line">Marek – <b>Markiem</b></div><div class="lp-conj-line">samochód – samoch<b>o</b>dem</div><div class="lp-conj-line">mąż – m<b>ę</b>żem</div><div class="lp-conj-line">pani – pani<b>ą</b></div></div>
-</div>
+#### 1️⃣ На кінці -a → міняємо на -ą
+
+| Słowo | Forma |
+| --- | --- |
+| mam<b>a</b> | mam<b>ą</b> |
+| Kasi<b>a</b> | Kasi<b>ą</b> |
+| cytryn<b>a</b> | cytryn<b>ą</b> |
+| kolega (він!) | koleg<b>ą</b> |
+
+#### 2️⃣ Після k, g додаємо -iem
+
+| Słowo | Forma |
+| --- | --- |
+| pocią<b>g</b> | pociąg<b>iem</b> |
+| so<b>k</b> | sok<b>iem</b> |
+| mle<b>k</b>&#124;o | mlek<b>iem</b> |
+
+#### 3️⃣ Решта слів → -em
+
+| Słowo | Forma |
+| --- | --- |
+| bra<b>t</b> | brat<b>em</b> |
+| tramwa<b>j</b> | tramwaj<b>em</b> |
+| se<b>r</b> | ser<b>em</b> |
+| au<b>t</b>&#124;o | aut<b>em</b> |
+
+#### 4️⃣ Слово міняється всередині
+
+| Słowo | Forma |
+| --- | --- |
+| pies | <b>psem</b> |
+| cukier | <b>cukrem</b> |
+| Marek | <b>Markiem</b> |
+| samochód | samoch<b>o</b>dem |
+| mąż | m<b>ę</b>żem |
+| pani | pani<b>ą</b> |
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -108,12 +138,12 @@ Tekst 2. Prawda czy fałsz
 
 <b>Звідки дивитися:</b> на питання. Разом із кимось чи чимось? Тоді є <b>z</b>. Чим їдеш, чим пишеш, ким працюєш? Тоді <b>z</b> немає.
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">👥 Razem → z</div><div class="lp-conj-line"><b>Z kim?</b> Rozmawiam <b>z</b> mamą.</div><div class="lp-conj-line"><b>Z czym?</b> Kawa <b>z</b> mlekiem.</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">🚋 Czym? → bez „z”</div><div class="lp-conj-line">Jadę tramwajem.</div><div class="lp-conj-line">Wracam pociągiem.</div><div class="lp-conj-line">Piszę długopisem.</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">👩‍🍳 Kim? → bez „z”</div><div class="lp-conj-line">Jestem kucharzem.</div><div class="lp-conj-line">Kasia jest graficzką.</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">🙋 Gotowe formy</div><div class="lp-conj-line">ja – <b>ze mną</b> · ty – <b>z tobą</b></div><div class="lp-conj-line">on – <b>z nim</b> · ona – <b>z nią</b></div><div class="lp-conj-line">my – <b>z nami</b> · wy – <b>z wami</b></div><div class="lp-conj-line">oni, one – <b>z nimi</b></div></div>
-</div>
+| Reguła | Przykłady |
+| --- | --- |
+| <b>👥 Razem → z</b> | <b>Z kim?</b> Rozmawiam <b>z</b> mamą.<br><b>Z czym?</b> Kawa <b>z</b> mlekiem. |
+| <b>🚋 Czym? → bez „z”</b> | Jadę tramwajem.<br>Wracam pociągiem.<br>Piszę długopisem. |
+| <b>👩‍🍳 Kim? → bez „z”</b> | Jestem kucharzem.<br>Kasia jest graficzką. |
+| <b>🙋 Gotowe formy</b> | ja – <b>ze mną</b> · ty – <b>z tobą</b><br>on – <b>z nim</b> · ona – <b>z nią</b><br>my – <b>z nami</b> · wy – <b>z wami</b><br>oni, one – <b>z nimi</b> |
 
 📌 Готова фраза «їхати»: <b>jadę</b> (я), <b>jedziesz</b> (ти), <b>jedzie</b> (він, вона).
 
@@ -125,10 +155,10 @@ Tekst 2. Prawda czy fałsz
 
 ### 📌 Ściąga
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">Końcówki</div><div class="lp-conj-line">-a → <b>-ą</b>: mamą</div><div class="lp-conj-line">k, g → <b>-iem</b>: mlekiem</div><div class="lp-conj-line">reszta → <b>-em</b>: bratem</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Z czy bez „z”?</div><div class="lp-conj-line">razem → <b>z</b> bratem</div><div class="lp-conj-line">transport → tramwajem</div><div class="lp-conj-line">zawód → kucharzem</div></div>
-</div>
+| Reguła | Przykłady |
+| --- | --- |
+| <b>Końcówki</b> | -a → <b>-ą</b>: mamą<br>k, g → <b>-iem</b>: mlekiem<br>reszta → <b>-em</b>: bratem |
+| <b>Z czy bez „z”?</b> | razem → <b>z</b> bratem<br>transport → tramwajem<br>zawód → kucharzem |
 
 <embed source="https://werba-way.vercel.app/embed/pl-a1-09a-z-kim-czym/grammar?blocks=g5,g6,g7">
 5–7. Z czy bez „z”? · Jakie pytanie? · Ze mną, z tobą
@@ -142,14 +172,53 @@ Tekst 2. Prawda czy fałsz
 
 Тепер додаємо прикметник: <b>який? яка?</b> → <b>z jakim? z jaką?</b> <b>Звідки дивитися:</b> спершу на іменник (він, вона чи воно), потім на кінець прикметника.
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">1️⃣ Він, прикметник на -y → додаємо -m</div><div class="lp-conj-line">now<b>y</b> – now<b>ym</b> tramwajem</div><div class="lp-conj-line">mił<b>y</b> – z mił<b>ym</b> bratem</div><div class="lp-conj-line">duż<b>y</b> – z duż<b>ym</b> psem</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">2️⃣ Він, прикметник на -i → теж додаємо -m</div><div class="lp-conj-line">wysok<b>i</b> – z wysok<b>im</b> sąsiadem</div><div class="lp-conj-line">drog<b>i</b> – drog<b>im</b> samochodem</div><div class="lp-conj-line">tan<b>i</b> – tan<b>im</b> autobusem</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">3️⃣ Воно → так само, як він</div><div class="lp-conj-line">now<b>e</b> auto – now<b>ym</b> autem</div><div class="lp-conj-line">zimn<b>e</b> mleko – z zimn<b>ym</b> mlekiem</div><div class="lp-conj-line">wysok<b>ie</b> okno – z wysok<b>im</b> oknem</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">4️⃣ Вона → міняємо -a на -ą</div><div class="lp-conj-line">mił<b>a</b> – z mił<b>ą</b> siostrą</div><div class="lp-conj-line">now<b>a</b> – z now<b>ą</b> koleżanką</div><div class="lp-conj-line">wysok<b>a</b> – z wysok<b>ą</b> Kasią</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">5️⃣ Мій, твій</div><div class="lp-conj-line">mój, moje – z mo<b>im</b> bratem</div><div class="lp-conj-line">twój, twoje – z two<b>im</b> psem</div><div class="lp-conj-line">moja – z moj<b>ą</b> mamą</div><div class="lp-conj-line">twoja – z twoj<b>ą</b> siostrą</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">6️⃣ Його, її → без змін</div><div class="lp-conj-line"><b>jego</b> brat – z <b>jego</b> bratem</div><div class="lp-conj-line"><b>jej</b> mama – z <b>jej</b> mamą</div></div>
-</div>
+#### 1️⃣ Він, прикметник на -y → додаємо -m
+
+| Słowo | Forma |
+| --- | --- |
+| now<b>y</b> | now<b>ym</b> tramwajem |
+| mił<b>y</b> | z mił<b>ym</b> bratem |
+| duż<b>y</b> | z duż<b>ym</b> psem |
+
+#### 2️⃣ Він, прикметник на -i → теж додаємо -m
+
+| Słowo | Forma |
+| --- | --- |
+| wysok<b>i</b> | z wysok<b>im</b> sąsiadem |
+| drog<b>i</b> | drog<b>im</b> samochodem |
+| tan<b>i</b> | tan<b>im</b> autobusem |
+
+#### 3️⃣ Воно → так само, як він
+
+| Słowo | Forma |
+| --- | --- |
+| now<b>e</b> auto | now<b>ym</b> autem |
+| zimn<b>e</b> mleko | z zimn<b>ym</b> mlekiem |
+| wysok<b>ie</b> okno | z wysok<b>im</b> oknem |
+
+#### 4️⃣ Вона → міняємо -a на -ą
+
+| Słowo | Forma |
+| --- | --- |
+| mił<b>a</b> | z mił<b>ą</b> siostrą |
+| now<b>a</b> | z now<b>ą</b> koleżanką |
+| wysok<b>a</b> | z wysok<b>ą</b> Kasią |
+
+#### 5️⃣ Мій, твій
+
+| Słowo | Forma |
+| --- | --- |
+| mój, moje | z mo<b>im</b> bratem |
+| twój, twoje | z two<b>im</b> psem |
+| moja | z moj<b>ą</b> mamą |
+| twoja | z twoj<b>ą</b> siostrą |
+
+#### 6️⃣ Його, її → без змін
+
+| Słowo | Forma |
+| --- | --- |
+| <b>jego</b> brat | z <b>jego</b> bratem |
+| <b>jej</b> mama | z <b>jej</b> mamą |
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -165,10 +234,10 @@ Tekst 2. Prawda czy fałsz
 
 ### 📌 Ściąga: przymiotnik
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">Він, воно</div><div class="lp-conj-line">-y → <b>-ym</b>: nowym</div><div class="lp-conj-line">-i → <b>-im</b>: wysokim</div><div class="lp-conj-line">mój → <b>moim</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Вона</div><div class="lp-conj-line">-a → <b>-ą</b>: nową</div><div class="lp-conj-line">moja → <b>moją</b></div></div>
-</div>
+| Reguła | Przykłady |
+| --- | --- |
+| <b>Він, воно</b> | -y → <b>-ym</b>: nowym<br>-i → <b>-im</b>: wysokim<br>mój → <b>moim</b> |
+| <b>Вона</b> | -a → <b>-ą</b>: nową<br>moja → <b>moją</b> |
 
 <embed source="https://werba-way.vercel.app/embed/pl-a1-09a-z-kim-czym/grammar?blocks=g10,g11">
 10–11. Jaka końcówka? · Z jakim? Z jaką?

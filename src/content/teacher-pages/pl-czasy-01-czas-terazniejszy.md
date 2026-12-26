@@ -10,7 +10,7 @@ teacherOf: pl-czasy-01-czas-terazniejszy
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-<b>Курс «Часи й види дієслів», лекція 1 з 4</b> (теперішній → минулий → майбутній → вид; замовлення Юри 21.12.2026: вичерпно, поступово, картками, відео в кожному граматичному розділі). Теги: `koniugacja-e-esz`, `koniugacja-e-isz`, `koniugacja-am-asz`, `czasowniki-nieregularne`. Довідник: `docs/ref/czas-terazniejszy.md`. Сторінка учня: <a href="/learn/pl-czasy-01-czas-terazniejszy">Czas teraźniejszy: wszystkie koniugacje</a><br>Обкладинка: Aga Silva / Unsplash (photo-1783633308173, Rynek Główny і Sukiennice, літо) — текст «Sobota na Rynku» описує саме це фото.
+<b>Курс «Часи й види дієслів», лекція 1 з 4</b> (теперішній → минулий → майбутній → вид; замовлення Юри 21.12.2026: вичерпно, поступово, відео в кожному граматичному розділі). Теги: `koniugacja-e-esz`, `koniugacja-e-isz`, `koniugacja-am-asz`, `czasowniki-nieregularne`. Довідник: `docs/ref/czas-terazniejszy.md`. Сторінка учня: <a href="/learn/pl-czasy-01-czas-terazniejszy">Czas teraźniejszy: wszystkie koniugacje</a><br>Обкладинка: Aga Silva / Unsplash (photo-1783633308173, Rynek Główny і Sukiennice, літо) — текст «Sobota na Rynku» описує саме це фото.
 
 </div></aside>
 
@@ -42,7 +42,7 @@ teacherOf: pl-czasy-01-czas-terazniejszy
 | Użycie | зараз, звичка, правда, od + D., план | g12 (6), g13 (12) | — |
 | Zbiorcze | | gz (12) | |
 
-Озвучуй лише рамку правила й «чому»; списки в картках учень відкриває сам. Скорочуй, якщо бракує часу: згорнуті картки (Tak samo) — не читати вголос.
+Озвучуй лише рамку правила й «чому»; списки дієслів учень відкриває сам. Скорочуй, якщо бракує часу: згорнуті дієслова (Tak samo) — не читати вголос.
 
 ## 🇺🇦 Чому помилиться учень
 

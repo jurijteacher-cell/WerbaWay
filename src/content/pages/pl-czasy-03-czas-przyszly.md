@@ -54,25 +54,30 @@ Tekst: kiedy co? Znajdź formę
 
 Polski ma <b>dwa</b> czasy przyszłe. Który wybrać — zależy od <b>aspektu</b> czasownika:
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">niedokonany (proces) → będę + …</div><div class="lp-conj-line">robić → <b>będę robić</b> / <b>będę robił(a)</b></div><div class="lp-conj-line">pisać → <b>będę pisać</b> / <b>będę pisał(a)</b></div><div class="lp-conj-line">= буду робити, робитиму</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">dokonany (wynik) → formy jak w teraźniejszym</div><div class="lp-conj-line">zrobić → <b>zrobię</b></div><div class="lp-conj-line">napisać → <b>napiszę</b></div><div class="lp-conj-line">= зроблю, напишу</div></div>
-</div>
+| Reguła | Przykłady |
+| --- | --- |
+| <b>niedokonany (proces) → będę + …</b> | robić → <b>będę robić</b> / <b>będę robił(a)</b><br>pisać → <b>będę pisać</b> / <b>będę pisał(a)</b><br>= буду робити, робитиму |
+| <b>dokonany (wynik) → formy jak w teraźniejszym</b> | zrobić → <b>zrobię</b><br>napisać → <b>napiszę</b><br>= зроблю, напишу |
 
 ### 1️⃣ Być: będę, będziesz, będzie
 
 Najpierw <i>być</i> — bez niego nie ma czasu złożonego. Końcówki jak w koniugacji I: <i>ja</i> i <i>oni</i> — <b>będ-</b>, reszta — <b>będzi-</b>.
 
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">być → będ- / będzi-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – będ<b>ę</b></div><div class="lp-conj-line">ty(esz) – będzi<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – będzi<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – będzi<b>emy</b></div><div class="lp-conj-line">wy(ecie) – będzi<b>ecie</b></div><div class="lp-conj-line">oni, one(ą) – będ<b>ą</b></div></div>
-</div>
+<b>być → będ- / będzi-</b>
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">być + miejsce, czas</div><div class="lp-conj-line">Jutro <b>będę</b> w domu.</div><div class="lp-conj-line">Kiedy <b>będzie</b> egzamin?</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">pogoda, stan (bez podmiotu)</div><div class="lp-conj-line">Jutro <b>będzie</b> zimno.</div><div class="lp-conj-line"><b>Będzie</b> padać.</div></div>
-</div>
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | będ<b>ę</b> |
+| ty | <b>-esz</b> | będzi<b>esz</b> |
+| on, ona, ono | <b>-e</b> | będzi<b>e</b> |
+| my | <b>-emy</b> | będzi<b>emy</b> |
+| wy | <b>-ecie</b> | będzi<b>ecie</b> |
+| oni, one | <b>-ą</b> | będ<b>ą</b> |
+
+| Reguła | Przykłady |
+| --- | --- |
+| <b>być + miejsce, czas</b> | Jutro <b>będę</b> w domu.<br>Kiedy <b>będzie</b> egzamin? |
+| <b>pogoda, stan (bez podmiotu)</b> | Jutro <b>będzie</b> zimno.<br><b>Będzie</b> padać. |
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -96,51 +101,88 @@ Z czasownikami <b>niedokonanymi</b> są dwie równorzędne formy. Znaczą to sam
 
 <b>Forma 1: będę + bezokolicznik</b> — prosta, bez rodzaju:
 
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">będę + pracować</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja – <b>będę</b> pracować</div><div class="lp-conj-line">ty – <b>będziesz</b> pracować</div><div class="lp-conj-line">on, ona, ono – <b>będzie</b> pracować</div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my – <b>będziemy</b> pracować</div><div class="lp-conj-line">wy – <b>będziecie</b> pracować</div><div class="lp-conj-line">oni, one – <b>będą</b> pracować</div></div>
-</div>
+<b>będę + pracować</b>
+
+| Osoba | Forma |
+| --- | --- |
+| ja | <b>będę</b> pracować |
+| ty | <b>będziesz</b> pracować |
+| on, ona, ono | <b>będzie</b> pracować |
+| my | <b>będziemy</b> pracować |
+| wy | <b>będziecie</b> pracować |
+| oni, one | <b>będą</b> pracować |
 
 <b>Forma 2: będę + forma na -ł</b> — jak czas przeszły z poprzedniej lekcji, z rodzajem. W mowie częstsza:
 
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">będę + pracował · pracowała · pracowali</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja – będę pracowa<b>ł</b></div><div class="lp-conj-line">ty – będziesz pracowa<b>ł</b></div><div class="lp-conj-line">on – będzie pracowa<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja – będę pracowa<b>ła</b></div><div class="lp-conj-line">ty – będziesz pracowa<b>ła</b></div><div class="lp-conj-line">ona – będzie pracowa<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono – będzie pracowa<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my – będziemy pracowa<b>li</b></div><div class="lp-conj-line">wy – będziecie pracowa<b>li</b></div><div class="lp-conj-line">oni – będą pracowa<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my – będziemy pracowa<b>ły</b></div><div class="lp-conj-line">wy – będziecie pracowa<b>ły</b></div><div class="lp-conj-line">one – będą pracowa<b>ły</b></div></div>
-</div>
+<b>będę + pracował · pracowała · pracowali</b>
 
-<b>Tak samo</b> — otwórz kartę czasownika:
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | będę pracowa<b>ł</b> | będę pracowa<b>ła</b> |
+| ty | będziesz pracowa<b>ł</b> | będziesz pracowa<b>ła</b> |
+| on / ona | będzie pracowa<b>ł</b> | będzie pracowa<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – będzie pracowa<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | będziemy pracowa<b>li</b> | będziemy pracowa<b>ły</b> |
+| wy | będziecie pracowa<b>li</b> | będziecie pracowa<b>ły</b> |
+| oni / one | będą pracowa<b>li</b> | będą pracowa<b>ły</b> |
+
+<b>Tak samo</b> — otwórz czasownik:
 
 <details class="lp-toggle"><summary>chodzić (będę chodził / chodziła)</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">będę + chodził · chodziła · chodzili</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja – będę chodzi<b>ł</b></div><div class="lp-conj-line">ty – będziesz chodzi<b>ł</b></div><div class="lp-conj-line">on – będzie chodzi<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja – będę chodzi<b>ła</b></div><div class="lp-conj-line">ty – będziesz chodzi<b>ła</b></div><div class="lp-conj-line">ona – będzie chodzi<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono – będzie chodzi<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my – będziemy chodzi<b>li</b></div><div class="lp-conj-line">wy – będziecie chodzi<b>li</b></div><div class="lp-conj-line">oni – będą chodzi<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my – będziemy chodzi<b>ły</b></div><div class="lp-conj-line">wy – będziecie chodzi<b>ły</b></div><div class="lp-conj-line">one – będą chodzi<b>ły</b></div></div>
-</div>
+
+<b>będę + chodził · chodziła · chodzili</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | będę chodzi<b>ł</b> | będę chodzi<b>ła</b> |
+| ty | będziesz chodzi<b>ł</b> | będziesz chodzi<b>ła</b> |
+| on / ona | będzie chodzi<b>ł</b> | będzie chodzi<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – będzie chodzi<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | będziemy chodzi<b>li</b> | będziemy chodzi<b>ły</b> |
+| wy | będziecie chodzi<b>li</b> | będziecie chodzi<b>ły</b> |
+| oni / one | będą chodzi<b>li</b> | będą chodzi<b>ły</b> |
+
 </details>
 <details class="lp-toggle"><summary>mieć (będę miał / miała — oni: mieli)</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">będę + miał · miała · mieli</span></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/m</div><div class="lp-conj-line">ja – będę mia<b>ł</b></div><div class="lp-conj-line">ty – będziesz mia<b>ł</b></div><div class="lp-conj-line">on – będzie mia<b>ł</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/ż</div><div class="lp-conj-line">ja – będę mia<b>ła</b></div><div class="lp-conj-line">ty – będziesz mia<b>ła</b></div><div class="lp-conj-line">ona – będzie mia<b>ła</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">r/n</div><div class="lp-conj-line">ono – będzie mia<b>ło</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/m/os (oni)</div><div class="lp-conj-line">my – będziemy mie<b>li</b></div><div class="lp-conj-line">wy – będziecie mie<b>li</b></div><div class="lp-conj-line">oni – będą mie<b>li</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">r/n/m/os (one)</div><div class="lp-conj-line">my – będziemy mia<b>ły</b></div><div class="lp-conj-line">wy – będziecie mia<b>ły</b></div><div class="lp-conj-line">one – będą mia<b>ły</b></div></div>
-</div>
+
+<b>będę + miał · miała · mieli</b>
+
+| Osoba | męski (r/m) | żeński (r/ż) |
+| --- | --- | --- |
+| ja | będę mia<b>ł</b> | będę mia<b>ła</b> |
+| ty | będziesz mia<b>ł</b> | będziesz mia<b>ła</b> |
+| on / ona | będzie mia<b>ł</b> | będzie mia<b>ła</b> |
+
+<b>ono</b> (nijaki, r/n) – będzie mia<b>ło</b>
+
+| Osoba | oni (r/m/os) | one (r/n/m/os) |
+| --- | --- | --- |
+| my | będziemy mie<b>li</b> | będziemy mia<b>ły</b> |
+| wy | będziecie mie<b>li</b> | będziecie mia<b>ły</b> |
+| oni / one | będą mie<b>li</b> | będą mia<b>ły</b> |
+
 </details>
 <details class="lp-toggle"><summary>uczyć się (będę uczyć się)</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">będę + uczyć się</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja – <b>będę</b> uczyć się</div><div class="lp-conj-line">ty – <b>będziesz</b> uczyć się</div><div class="lp-conj-line">on, ona, ono – <b>będzie</b> uczyć się</div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my – <b>będziemy</b> uczyć się</div><div class="lp-conj-line">wy – <b>będziecie</b> uczyć się</div><div class="lp-conj-line">oni, one – <b>będą</b> uczyć się</div></div>
-</div>
+
+<b>będę + uczyć się</b>
+
+| Osoba | Forma |
+| --- | --- |
+| ja | <b>będę</b> uczyć się |
+| ty | <b>będziesz</b> uczyć się |
+| on, ona, ono | <b>będzie</b> uczyć się |
+| my | <b>będziemy</b> uczyć się |
+| wy | <b>będziecie</b> uczyć się |
+| oni, one | <b>będą</b> uczyć się |
+
 </details>
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
@@ -159,12 +201,12 @@ Z czasownikami <b>niedokonanymi</b> są dwie równorzędne formy. Znaczą to sam
 
 Z czasownikami <b>musieć, móc, chcieć, umieć</b> + bezokolicznik używamy <b>tylko formy na -ł</b>: dwa bezokoliczniki obok siebie brzmią źle.
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">musieć</div><div class="lp-conj-line">ja: będę <b>musiał</b> / <b>musiała</b> wstać</div><div class="lp-conj-line">oni: będą <b>musieli</b> · one: będą <b>musiały</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">móc</div><div class="lp-conj-line">ja: będę <b>mógł</b> / <b>mogła</b> przyjść</div><div class="lp-conj-line">oni: będą <b>mogli</b> · one: będą <b>mogły</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">chcieć</div><div class="lp-conj-line">ja: będę <b>chciał</b> / <b>chciała</b> jechać</div><div class="lp-conj-line">oni: będą <b>chcieli</b> · one: będą <b>chciały</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">umieć</div><div class="lp-conj-line">ja: będę <b>umiał</b> / <b>umiała</b> pływać</div><div class="lp-conj-line">oni: będą <b>umieli</b> · one: będą <b>umiały</b></div></div>
-</div>
+| Czasownik | Formy |
+| --- | --- |
+| <b>musieć</b> | ja: będę <b>musiał</b> / <b>musiała</b> wstać<br>oni: będą <b>musieli</b> · one: będą <b>musiały</b> |
+| <b>móc</b> | ja: będę <b>mógł</b> / <b>mogła</b> przyjść<br>oni: będą <b>mogli</b> · one: będą <b>mogły</b> |
+| <b>chcieć</b> | ja: będę <b>chciał</b> / <b>chciała</b> jechać<br>oni: będą <b>chcieli</b> · one: będą <b>chciały</b> |
+| <b>umieć</b> | ja: będę <b>umiał</b> / <b>umiała</b> pływać<br>oni: będą <b>umieli</b> · one: będą <b>umiały</b> |
 
 <embed source="https://werba-way.vercel.app/embed/pl-czasy-03-czas-przyszly/grammar?blocks=g3">
 3. Będę musiał, będę mogła
@@ -172,10 +214,10 @@ Z czasownikami <b>musieć, móc, chcieć, umieć</b> + bezokolicznik używamy <b
 
 ### 📌 Ściąga: czas złożony
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">będę + bezokolicznik</div><div class="lp-conj-line">będę / będziesz / będzie pracować</div><div class="lp-conj-line">będziemy / będziecie / będą pracować</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">będę + forma na -ł</div><div class="lp-conj-line">będę pracował / pracowała</div><div class="lp-conj-line">będziemy pracowali / pracowały · będę musiał(a) + bezokolicznik</div></div>
-</div>
+| Reguła | Przykłady |
+| --- | --- |
+| <b>będę + bezokolicznik</b> | będę / będziesz / będzie pracować<br>będziemy / będziecie / będą pracować |
+| <b>będę + forma na -ł</b> | będę pracował / pracowała<br>będziemy pracowali / pracowały · będę musiał(a) + bezokolicznik |
 
 ---
 
@@ -185,55 +227,102 @@ Z czasownikami <b>musieć, móc, chcieć, umieć</b> + bezokolicznik używamy <b
 
 Czasownik <b>dokonany</b> nie ma czasu teraźniejszego. Jego formy z końcówkami <i>-ę, -esz…</i> (z lekcji 1) to już <b>przyszłość</b>. Żadnego <i>będę</i>!
 
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">zrobić → zrobi- / zrob-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – zrobi<b>ę</b></div><div class="lp-conj-line">ty(isz) – zrob<b>isz</b></div><div class="lp-conj-line">on, ona, ono(i) – zrob<b>i</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(imy) – zrob<b>imy</b></div><div class="lp-conj-line">wy(icie) – zrob<b>icie</b></div><div class="lp-conj-line">oni, one(ą) – zrobi<b>ą</b></div></div>
-</div>
+<b>zrobić → zrobi- / zrob-</b>
 
-<b>Tak samo</b> — otwórz kartę czasownika:
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | zrobi<b>ę</b> |
+| ty | <b>-isz</b> | zrob<b>isz</b> |
+| on, ona, ono | <b>-i</b> | zrob<b>i</b> |
+| my | <b>-imy</b> | zrob<b>imy</b> |
+| wy | <b>-icie</b> | zrob<b>icie</b> |
+| oni, one | <b>-ą</b> | zrobi<b>ą</b> |
+
+<b>Tak samo</b> — otwórz czasownik:
 
 <details class="lp-toggle"><summary>napisać</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">napisać → napisz-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – napisz<b>ę</b></div><div class="lp-conj-line">ty(esz) – napisz<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – napisz<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – napisz<b>emy</b></div><div class="lp-conj-line">wy(ecie) – napisz<b>ecie</b></div><div class="lp-conj-line">oni, one(ą) – napisz<b>ą</b></div></div>
-</div>
+
+<b>napisać → napisz-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | napisz<b>ę</b> |
+| ty | <b>-esz</b> | napisz<b>esz</b> |
+| on, ona, ono | <b>-e</b> | napisz<b>e</b> |
+| my | <b>-emy</b> | napisz<b>emy</b> |
+| wy | <b>-ecie</b> | napisz<b>ecie</b> |
+| oni, one | <b>-ą</b> | napisz<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>przeczytać</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">przeczytać → przeczyt-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(am) – przeczyt<b>am</b></div><div class="lp-conj-line">ty(asz) – przeczyt<b>asz</b></div><div class="lp-conj-line">on, ona, ono(a) – przeczyt<b>a</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(amy) – przeczyt<b>amy</b></div><div class="lp-conj-line">wy(acie) – przeczyt<b>acie</b></div><div class="lp-conj-line">oni, one(ają) – przeczyt<b>ają</b></div></div>
-</div>
+
+<b>przeczytać → przeczyt-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-am</b> | przeczyt<b>am</b> |
+| ty | <b>-asz</b> | przeczyt<b>asz</b> |
+| on, ona, ono | <b>-a</b> | przeczyt<b>a</b> |
+| my | <b>-amy</b> | przeczyt<b>amy</b> |
+| wy | <b>-acie</b> | przeczyt<b>acie</b> |
+| oni, one | <b>-ają</b> | przeczyt<b>ają</b> |
+
 </details>
 <details class="lp-toggle"><summary>kupić</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">kupić → kupi- / kup-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – kupi<b>ę</b></div><div class="lp-conj-line">ty(isz) – kup<b>isz</b></div><div class="lp-conj-line">on, ona, ono(i) – kup<b>i</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(imy) – kup<b>imy</b></div><div class="lp-conj-line">wy(icie) – kup<b>icie</b></div><div class="lp-conj-line">oni, one(ą) – kupi<b>ą</b></div></div>
-</div>
+
+<b>kupić → kupi- / kup-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | kupi<b>ę</b> |
+| ty | <b>-isz</b> | kup<b>isz</b> |
+| on, ona, ono | <b>-i</b> | kup<b>i</b> |
+| my | <b>-imy</b> | kup<b>imy</b> |
+| wy | <b>-icie</b> | kup<b>icie</b> |
+| oni, one | <b>-ą</b> | kupi<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>pokazać</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">pokazać → pokaż-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – pokaż<b>ę</b></div><div class="lp-conj-line">ty(esz) – pokaż<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – pokaż<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – pokaż<b>emy</b></div><div class="lp-conj-line">wy(ecie) – pokaż<b>ecie</b></div><div class="lp-conj-line">oni, one(ą) – pokaż<b>ą</b></div></div>
-</div>
+
+<b>pokazać → pokaż-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | pokaż<b>ę</b> |
+| ty | <b>-esz</b> | pokaż<b>esz</b> |
+| on, ona, ono | <b>-e</b> | pokaż<b>e</b> |
+| my | <b>-emy</b> | pokaż<b>emy</b> |
+| wy | <b>-ecie</b> | pokaż<b>ecie</b> |
+| oni, one | <b>-ą</b> | pokaż<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>zapytać</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">zapytać → zapyt-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(am) – zapyt<b>am</b></div><div class="lp-conj-line">ty(asz) – zapyt<b>asz</b></div><div class="lp-conj-line">on, ona, ono(a) – zapyt<b>a</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(amy) – zapyt<b>amy</b></div><div class="lp-conj-line">wy(acie) – zapyt<b>acie</b></div><div class="lp-conj-line">oni, one(ają) – zapyt<b>ają</b></div></div>
-</div>
+
+<b>zapytać → zapyt-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-am</b> | zapyt<b>am</b> |
+| ty | <b>-asz</b> | zapyt<b>asz</b> |
+| on, ona, ono | <b>-a</b> | zapyt<b>a</b> |
+| my | <b>-amy</b> | zapyt<b>amy</b> |
+| wy | <b>-acie</b> | zapyt<b>acie</b> |
+| oni, one | <b>-ają</b> | zapyt<b>ają</b> |
+
 </details>
 <details class="lp-toggle"><summary>zadzwonić</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">zadzwonić → zadzwoni- / zadzwon-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – zadzwoni<b>ę</b></div><div class="lp-conj-line">ty(isz) – zadzwon<b>isz</b></div><div class="lp-conj-line">on, ona, ono(i) – zadzwon<b>i</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(imy) – zadzwon<b>imy</b></div><div class="lp-conj-line">wy(icie) – zadzwon<b>icie</b></div><div class="lp-conj-line">oni, one(ą) – zadzwoni<b>ą</b></div></div>
-</div>
+
+<b>zadzwonić → zadzwoni- / zadzwon-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | zadzwoni<b>ę</b> |
+| ty | <b>-isz</b> | zadzwon<b>isz</b> |
+| on, ona, ono | <b>-i</b> | zadzwon<b>i</b> |
+| my | <b>-imy</b> | zadzwon<b>imy</b> |
+| wy | <b>-icie</b> | zadzwon<b>icie</b> |
+| oni, one | <b>-ą</b> | zadzwoni<b>ą</b> |
+
 </details>
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
@@ -252,55 +341,102 @@ Czasownik <b>dokonany</b> nie ma czasu teraźniejszego. Jego formy z końcówkam
 
 Najczęstsze dokonane mają nieregularne formy — te same wymiany co w lekcji 1 (<i>idę → pójdę, jadę → przyjadę</i>).
 
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">pójść → pójd- / pójdzi-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – pójd<b>ę</b></div><div class="lp-conj-line">ty(esz) – pójdzi<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – pójdzi<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – pójdzi<b>emy</b></div><div class="lp-conj-line">wy(ecie) – pójdzi<b>ecie</b></div><div class="lp-conj-line">oni, one(ą) – pójd<b>ą</b></div></div>
-</div>
+<b>pójść → pójd- / pójdzi-</b>
 
-<b>Tak samo</b> — otwórz kartę czasownika:
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | pójd<b>ę</b> |
+| ty | <b>-esz</b> | pójdzi<b>esz</b> |
+| on, ona, ono | <b>-e</b> | pójdzi<b>e</b> |
+| my | <b>-emy</b> | pójdzi<b>emy</b> |
+| wy | <b>-ecie</b> | pójdzi<b>ecie</b> |
+| oni, one | <b>-ą</b> | pójd<b>ą</b> |
+
+<b>Tak samo</b> — otwórz czasownik:
 
 <details class="lp-toggle"><summary>przyjechać</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">przyjechać → przyjad- / przyjedzi-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – przyjad<b>ę</b></div><div class="lp-conj-line">ty(esz) – przyjedzi<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – przyjedzi<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – przyjedzi<b>emy</b></div><div class="lp-conj-line">wy(ecie) – przyjedzi<b>ecie</b></div><div class="lp-conj-line">oni, one(ą) – przyjad<b>ą</b></div></div>
-</div>
+
+<b>przyjechać → przyjad- / przyjedzi-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | przyjad<b>ę</b> |
+| ty | <b>-esz</b> | przyjedzi<b>esz</b> |
+| on, ona, ono | <b>-e</b> | przyjedzi<b>e</b> |
+| my | <b>-emy</b> | przyjedzi<b>emy</b> |
+| wy | <b>-ecie</b> | przyjedzi<b>ecie</b> |
+| oni, one | <b>-ą</b> | przyjad<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>wziąć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">wziąć → wezm- / weźmi-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – wezm<b>ę</b></div><div class="lp-conj-line">ty(esz) – weźmi<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – weźmi<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – weźmi<b>emy</b></div><div class="lp-conj-line">wy(ecie) – weźmi<b>ecie</b></div><div class="lp-conj-line">oni, one(ą) – wezm<b>ą</b></div></div>
-</div>
+
+<b>wziąć → wezm- / weźmi-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | wezm<b>ę</b> |
+| ty | <b>-esz</b> | weźmi<b>esz</b> |
+| on, ona, ono | <b>-e</b> | weźmi<b>e</b> |
+| my | <b>-emy</b> | weźmi<b>emy</b> |
+| wy | <b>-ecie</b> | weźmi<b>ecie</b> |
+| oni, one | <b>-ą</b> | wezm<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>zacząć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">zacząć → zaczn- / zaczni-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – zaczn<b>ę</b></div><div class="lp-conj-line">ty(esz) – zaczni<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – zaczni<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – zaczni<b>emy</b></div><div class="lp-conj-line">wy(ecie) – zaczni<b>ecie</b></div><div class="lp-conj-line">oni, one(ą) – zaczn<b>ą</b></div></div>
-</div>
+
+<b>zacząć → zaczn- / zaczni-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | zaczn<b>ę</b> |
+| ty | <b>-esz</b> | zaczni<b>esz</b> |
+| on, ona, ono | <b>-e</b> | zaczni<b>e</b> |
+| my | <b>-emy</b> | zaczni<b>emy</b> |
+| wy | <b>-ecie</b> | zaczni<b>ecie</b> |
+| oni, one | <b>-ą</b> | zaczn<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>zjeść</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">zjeść → zj- / zjedz-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja – zj<b>em</b></div><div class="lp-conj-line">ty – zj<b>esz</b></div><div class="lp-conj-line">on, ona, ono – zj<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my – zj<b>emy</b></div><div class="lp-conj-line">wy – zj<b>ecie</b></div><div class="lp-conj-line">oni, one – zjedz<b>ą</b></div></div>
-</div>
+
+<b>zjeść → zj- / zjedz-</b>
+
+| Osoba | Forma |
+| --- | --- |
+| ja | zj<b>em</b> |
+| ty | zj<b>esz</b> |
+| on, ona, ono | zj<b>e</b> |
+| my | zj<b>emy</b> |
+| wy | zj<b>ecie</b> |
+| oni, one | zjedz<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>powiedzieć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">powiedzieć → powi- / powiedz-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja – powi<b>em</b></div><div class="lp-conj-line">ty – powi<b>esz</b></div><div class="lp-conj-line">on, ona, ono – powi<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my – powi<b>emy</b></div><div class="lp-conj-line">wy – powi<b>ecie</b></div><div class="lp-conj-line">oni, one – powiedz<b>ą</b></div></div>
-</div>
+
+<b>powiedzieć → powi- / powiedz-</b>
+
+| Osoba | Forma |
+| --- | --- |
+| ja | powi<b>em</b> |
+| ty | powi<b>esz</b> |
+| on, ona, ono | powi<b>e</b> |
+| my | powi<b>emy</b> |
+| wy | powi<b>ecie</b> |
+| oni, one | powiedz<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>dać</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">dać → d- / dadz-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja – d<b>am</b></div><div class="lp-conj-line">ty – d<b>asz</b></div><div class="lp-conj-line">on, ona, ono – d<b>a</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my – d<b>amy</b></div><div class="lp-conj-line">wy – d<b>acie</b></div><div class="lp-conj-line">oni, one – dadz<b>ą</b></div></div>
-</div>
+
+<b>dać → d- / dadz-</b>
+
+| Osoba | Forma |
+| --- | --- |
+| ja | d<b>am</b> |
+| ty | d<b>asz</b> |
+| on, ona, ono | d<b>a</b> |
+| my | d<b>amy</b> |
+| wy | d<b>acie</b> |
+| oni, one | dadz<b>ą</b> |
+
 </details>
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
@@ -319,12 +455,12 @@ Najczęstsze dokonane mają nieregularne formy — te same wymiany co w lekcji 1
 
 ### 1️⃣ Wynik czy proces? Sygnały w zdaniu
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">zrobię (dokonany): wynik, jeden raz</div><div class="lp-conj-line"><b>Skończę</b> raport do piątku.</div><div class="lp-conj-line">Za godzinę <b>zadzwonię</b>.</div><div class="lp-conj-line">sygnały: do + kiedy, za + ile, już, od razu</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">będę robić (niedokonany): proces, często</div><div class="lp-conj-line">Cały dzień <b>będę sprzątać</b>.</div><div class="lp-conj-line">Co tydzień <b>będę dzwonić</b> do babci.</div><div class="lp-conj-line">sygnały: przez, cały dzień, codziennie, co tydzień, od … do</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">kiedy? — za, w, od</div><div class="lp-conj-line"><b>za</b> tydzień, <b>za</b> rok (= через)</div><div class="lp-conj-line"><b>w</b> przyszłym tygodniu, <b>w</b> sobotę</div><div class="lp-conj-line"><b>od</b> września, jutro, pojutrze</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">plan w czasie teraźniejszym</div><div class="lp-conj-line">Jutro <b>jadę</b> do Gdańska.</div><div class="lp-conj-line">W sobotę <b>idziemy</b> do kina.</div><div class="lp-conj-line">(lekcja 1: plan na niedaleką przyszłość)</div></div>
-</div>
+| Reguła | Przykłady |
+| --- | --- |
+| <b>zrobię (dokonany): wynik, jeden raz</b> | <b>Skończę</b> raport do piątku.<br>Za godzinę <b>zadzwonię</b>.<br>sygnały: do + kiedy, za + ile, już, od razu |
+| <b>będę robić (niedokonany): proces, często</b> | Cały dzień <b>będę sprzątać</b>.<br>Co tydzień <b>będę dzwonić</b> do babci.<br>sygnały: przez, cały dzień, codziennie, co tydzień, od … do |
+| <b>kiedy? — za, w, od</b> | <b>za</b> tydzień, <b>za</b> rok (= через)<br><b>w</b> przyszłym tygodniu, <b>w</b> sobotę<br><b>od</b> września, jutro, pojutrze |
+| <b>plan w czasie teraźniejszym</b> | Jutro <b>jadę</b> do Gdańska.<br>W sobotę <b>idziemy</b> do kina.<br>(lekcja 1: plan na niedaleką przyszłość) |
 
 <video source="https://www.youtube.com/watch?v=wTZeKCqaGCo">Stop saying „będę” all the time! — Polish with Dorota (po angielsku)</video>
 

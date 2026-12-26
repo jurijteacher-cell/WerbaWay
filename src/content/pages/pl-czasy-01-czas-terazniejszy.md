@@ -50,12 +50,12 @@ Tekst: kto co robi? Znajdź formę
 
 Czas teraźniejszy ma <b>cztery grupy</b> (koniugacje). Grupę widać w formach <b>ja</b> i <b>ty</b>, nie w bezokoliczniku: <i>pisać → piszę, piszesz</i> (I), ale <i>czytać → czytam, czytasz</i> (III).
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">Koniugacja I: -ę, -esz</div><div class="lp-conj-line">ja pisz<b>ę</b> · ty pisz<b>esz</b></div><div class="lp-conj-line">pracować, pić, dawać, iść, brać</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Koniugacja II: -ę, -isz / -ysz</div><div class="lp-conj-line">ja rob<b>ię</b> · ty rob<b>isz</b></div><div class="lp-conj-line">mówić, uczyć się, widzieć, spać</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Koniugacja III: -am, -asz</div><div class="lp-conj-line">ja czyt<b>am</b> · ty czyt<b>asz</b></div><div class="lp-conj-line">mieszkać, grać, mieć, odpoczywać</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Koniugacja IV: -em, -esz</div><div class="lp-conj-line">ja umi<b>em</b> · ty umi<b>esz</b></div><div class="lp-conj-line">rozumieć; nieregularne: wiem, jem</div></div>
-</div>
+| Koniugacja | Wzór i czasowniki |
+| --- | --- |
+| <b>Koniugacja I: -ę, -esz</b> | ja pisz<b>ę</b> · ty pisz<b>esz</b><br>pracować, pić, dawać, iść, brać |
+| <b>Koniugacja II: -ę, -isz / -ysz</b> | ja rob<b>ię</b> · ty rob<b>isz</b><br>mówić, uczyć się, widzieć, spać |
+| <b>Koniugacja III: -am, -asz</b> | ja czyt<b>am</b> · ty czyt<b>asz</b><br>mieszkać, grać, mieć, odpoczywać |
+| <b>Koniugacja IV: -em, -esz</b> | ja umi<b>em</b> · ty umi<b>esz</b><br>rozumieć; nieregularne: wiem, jem |
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -83,41 +83,74 @@ Czas teraźniejszy ma <b>cztery grupy</b> (koniugacje). Grupę widać w formach 
 
 Odetnij <i>-ać / -ić / -ować</i>, weź temat z formy <i>ja</i> i dodaj końcówkę. Ten sam temat we wszystkich osobach.
 
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">pisać → pisz-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – pisz<b>ę</b></div><div class="lp-conj-line">ty(esz) – pisz<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – pisz<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – pisz<b>emy</b></div><div class="lp-conj-line">wy(ecie) – pisz<b>ecie</b></div><div class="lp-conj-line">oni, one(ą) – pisz<b>ą</b></div></div>
-</div>
+<b>pisać → pisz-</b>
 
-<b>Tak samo</b> — otwórz kartę czasownika:
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | pisz<b>ę</b> |
+| ty | <b>-esz</b> | pisz<b>esz</b> |
+| on, ona, ono | <b>-e</b> | pisz<b>e</b> |
+| my | <b>-emy</b> | pisz<b>emy</b> |
+| wy | <b>-ecie</b> | pisz<b>ecie</b> |
+| oni, one | <b>-ą</b> | pisz<b>ą</b> |
+
+<b>Tak samo</b> — otwórz czasownik:
 
 <details class="lp-toggle"><summary>pić</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">pić → pij-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – pij<b>ę</b></div><div class="lp-conj-line">ty(esz) – pij<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – pij<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – pij<b>emy</b></div><div class="lp-conj-line">wy(ecie) – pij<b>ecie</b></div><div class="lp-conj-line">oni, one(ą) – pij<b>ą</b></div></div>
-</div>
+
+<b>pić → pij-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | pij<b>ę</b> |
+| ty | <b>-esz</b> | pij<b>esz</b> |
+| on, ona, ono | <b>-e</b> | pij<b>e</b> |
+| my | <b>-emy</b> | pij<b>emy</b> |
+| wy | <b>-ecie</b> | pij<b>ecie</b> |
+| oni, one | <b>-ą</b> | pij<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>pracować</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">pracować → pracuj-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – pracuj<b>ę</b></div><div class="lp-conj-line">ty(esz) – pracuj<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – pracuj<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – pracuj<b>emy</b></div><div class="lp-conj-line">wy(ecie) – pracuj<b>ecie</b></div><div class="lp-conj-line">oni, one(ą) – pracuj<b>ą</b></div></div>
-</div>
+
+<b>pracować → pracuj-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | pracuj<b>ę</b> |
+| ty | <b>-esz</b> | pracuj<b>esz</b> |
+| on, ona, ono | <b>-e</b> | pracuj<b>e</b> |
+| my | <b>-emy</b> | pracuj<b>emy</b> |
+| wy | <b>-ecie</b> | pracuj<b>ecie</b> |
+| oni, one | <b>-ą</b> | pracuj<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>kupować</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">kupować → kupuj-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – kupuj<b>ę</b></div><div class="lp-conj-line">ty(esz) – kupuj<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – kupuj<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – kupuj<b>emy</b></div><div class="lp-conj-line">wy(ecie) – kupuj<b>ecie</b></div><div class="lp-conj-line">oni, one(ą) – kupuj<b>ą</b></div></div>
-</div>
+
+<b>kupować → kupuj-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | kupuj<b>ę</b> |
+| ty | <b>-esz</b> | kupuj<b>esz</b> |
+| on, ona, ono | <b>-e</b> | kupuj<b>e</b> |
+| my | <b>-emy</b> | kupuj<b>emy</b> |
+| wy | <b>-ecie</b> | kupuj<b>ecie</b> |
+| oni, one | <b>-ą</b> | kupuj<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>studiować</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">studiować → studiuj-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – studiuj<b>ę</b></div><div class="lp-conj-line">ty(esz) – studiuj<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – studiuj<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – studiuj<b>emy</b></div><div class="lp-conj-line">wy(ecie) – studiuj<b>ecie</b></div><div class="lp-conj-line">oni, one(ą) – studiuj<b>ą</b></div></div>
-</div>
+
+<b>studiować → studiuj-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | studiuj<b>ę</b> |
+| ty | <b>-esz</b> | studiuj<b>esz</b> |
+| on, ona, ono | <b>-e</b> | studiuj<b>e</b> |
+| my | <b>-emy</b> | studiuj<b>emy</b> |
+| wy | <b>-ecie</b> | studiuj<b>ecie</b> |
+| oni, one | <b>-ą</b> | studiuj<b>ą</b> |
+
 </details>
 
 <video source="https://www.youtube.com/watch?v=dZF1sfmgNvA">Polski z Beatą, lekcja 5 — Czasowniki: koniugacja I (po polsku)</video>
@@ -130,43 +163,71 @@ Odetnij <i>-ać / -ić / -ować</i>, weź temat z formy <i>ja</i> i dodaj końc�
 
 Koniugacja I ma kilka typów tematu. Końcówki są te same, zmienia się tylko temat.
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">-ować, -ywać → -uję</div><div class="lp-conj-line">prac<b>ować</b> → prac<b>uję</b>, prac<b>ujesz</b></div><div class="lp-conj-line">kupować, studiować, rysować, gotować</div><div class="lp-conj-line">malować, budować, podróżować, dziękować</div><div class="lp-conj-line">pokazywać → pokaz<b>uję</b>, zapisywać → zapis<b>uję</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">-awać → -aję</div><div class="lp-conj-line">d<b>awać</b> → d<b>aję</b>, d<b>ajesz</b></div><div class="lp-conj-line">wstawać → wst<b>aję</b></div><div class="lp-conj-line">sprzedawać, poznawać, zostawać</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">-ić, -yć, -uć (krótki temat) → -ję</div><div class="lp-conj-line">pić → pi<b>ję</b>, pi<b>jesz</b></div><div class="lp-conj-line">myć → my<b>ję</b> · żyć → ży<b>ję</b></div><div class="lp-conj-line">czuć się → czu<b>ję</b> się · szyć → szy<b>ję</b></div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">-ać z wymianą we wszystkich formach</div><div class="lp-conj-line">pi<b>s</b>ać → pi<b>sz</b>ę, pi<b>sz</b>esz</div><div class="lp-conj-line">ka<b>z</b>ać → ka<b>ż</b>ę · pła<b>k</b>ać → pła<b>cz</b>ę</div><div class="lp-conj-line">ska<b>k</b>ać → ska<b>cz</b>ę</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">-nąć → -nę, -niesz</div><div class="lp-conj-line">płynąć → płyn<b>ę</b>, płyni<b>esz</b></div><div class="lp-conj-line">ciągnąć, rosnąć, marznąć, chudnąć</div><div class="lp-conj-line">zamknąć → zamknę = <i>закрию</i> (dokonany!)</div></div>
-</div>
+| Reguła | Przykłady |
+| --- | --- |
+| <b>-ować, -ywać → -uję</b> | prac<b>ować</b> → prac<b>uję</b>, prac<b>ujesz</b><br>kupować, studiować, rysować, gotować<br>malować, budować, podróżować, dziękować<br>pokazywać → pokaz<b>uję</b>, zapisywać → zapis<b>uję</b> |
+| <b>-awać → -aję</b> | d<b>awać</b> → d<b>aję</b>, d<b>ajesz</b><br>wstawać → wst<b>aję</b><br>sprzedawać, poznawać, zostawać |
+| <b>-ić, -yć, -uć (krótki temat) → -ję</b> | pić → pi<b>ję</b>, pi<b>jesz</b><br>myć → my<b>ję</b> · żyć → ży<b>ję</b><br>czuć się → czu<b>ję</b> się · szyć → szy<b>ję</b> |
+| <b>-ać z wymianą we wszystkich formach</b> | pi<b>s</b>ać → pi<b>sz</b>ę, pi<b>sz</b>esz<br>ka<b>z</b>ać → ka<b>ż</b>ę · pła<b>k</b>ać → pła<b>cz</b>ę<br>ska<b>k</b>ać → ska<b>cz</b>ę |
+| <b>-nąć → -nę, -niesz</b> | płynąć → płyn<b>ę</b>, płyni<b>esz</b><br>ciągnąć, rosnąć, marznąć, chudnąć<br>zamknąć → zamknę = <i>закрию</i> (dokonany!) |
 
-<b>Tak samo</b> — otwórz kartę czasownika:
+<b>Tak samo</b> — otwórz czasownik:
 
 <details class="lp-toggle"><summary>dawać</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">dawać → daj-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – daj<b>ę</b></div><div class="lp-conj-line">ty(esz) – daj<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – daj<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – daj<b>emy</b></div><div class="lp-conj-line">wy(ecie) – daj<b>ecie</b></div><div class="lp-conj-line">oni, one(ą) – daj<b>ą</b></div></div>
-</div>
+
+<b>dawać → daj-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | daj<b>ę</b> |
+| ty | <b>-esz</b> | daj<b>esz</b> |
+| on, ona, ono | <b>-e</b> | daj<b>e</b> |
+| my | <b>-emy</b> | daj<b>emy</b> |
+| wy | <b>-ecie</b> | daj<b>ecie</b> |
+| oni, one | <b>-ą</b> | daj<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>myć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">myć → myj-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – myj<b>ę</b></div><div class="lp-conj-line">ty(esz) – myj<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – myj<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – myj<b>emy</b></div><div class="lp-conj-line">wy(ecie) – myj<b>ecie</b></div><div class="lp-conj-line">oni, one(ą) – myj<b>ą</b></div></div>
-</div>
+
+<b>myć → myj-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | myj<b>ę</b> |
+| ty | <b>-esz</b> | myj<b>esz</b> |
+| on, ona, ono | <b>-e</b> | myj<b>e</b> |
+| my | <b>-emy</b> | myj<b>emy</b> |
+| wy | <b>-ecie</b> | myj<b>ecie</b> |
+| oni, one | <b>-ą</b> | myj<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>czuć się</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">czuć się → czuj-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – czuj<b>ę</b></div><div class="lp-conj-line">ty(esz) – czuj<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – czuj<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – czuj<b>emy</b></div><div class="lp-conj-line">wy(ecie) – czuj<b>ecie</b></div><div class="lp-conj-line">oni, one(ą) – czuj<b>ą</b></div></div>
-</div>
+
+<b>czuć się → czuj-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | czuj<b>ę</b> |
+| ty | <b>-esz</b> | czuj<b>esz</b> |
+| on, ona, ono | <b>-e</b> | czuj<b>e</b> |
+| my | <b>-emy</b> | czuj<b>emy</b> |
+| wy | <b>-ecie</b> | czuj<b>ecie</b> |
+| oni, one | <b>-ą</b> | czuj<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>płynąć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">płynąć → płyn- / płyni-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – płyn<b>ę</b></div><div class="lp-conj-line">ty(esz) – płyni<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – płyni<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – płyni<b>emy</b></div><div class="lp-conj-line">wy(ecie) – płyni<b>ecie</b></div><div class="lp-conj-line">oni, one(ą) – płyn<b>ą</b></div></div>
-</div>
+
+<b>płynąć → płyn- / płyni-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | płyn<b>ę</b> |
+| ty | <b>-esz</b> | płyni<b>esz</b> |
+| on, ona, ono | <b>-e</b> | płyni<b>e</b> |
+| my | <b>-emy</b> | płyni<b>emy</b> |
+| wy | <b>-ecie</b> | płyni<b>ecie</b> |
+| oni, one | <b>-ą</b> | płyn<b>ą</b> |
+
 </details>
 
 <video source="https://www.youtube.com/watch?v=bK5U3v0rgKg">Verbs in Polish ending with -OWAĆ in the present tense — Polish with Blondes (po angielsku)</video>
@@ -179,41 +240,74 @@ Koniugacja I ma kilka typów tematu. Końcówki są te same, zmienia się tylko 
 
 W czasownikach na <i>-ść, -źć, -c</i> i w <i>iść</i> temat <b>ja</b> i <b>oni</b> jest inny niż w pozostałych formach: <i>i<b>d</b>ę, i<b>d</b>ą</i>, ale <i>i<b>dzi</b>esz, i<b>dzi</b>e</i>.
 
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">iść → id- / idzi-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – id<b>ę</b></div><div class="lp-conj-line">ty(esz) – idzi<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – idzi<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – idzi<b>emy</b></div><div class="lp-conj-line">wy(ecie) – idzi<b>ecie</b></div><div class="lp-conj-line">oni, one(ą) – id<b>ą</b></div></div>
-</div>
+<b>iść → id- / idzi-</b>
 
-<b>Tak samo</b> — otwórz kartę czasownika:
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | id<b>ę</b> |
+| ty | <b>-esz</b> | idzi<b>esz</b> |
+| on, ona, ono | <b>-e</b> | idzi<b>e</b> |
+| my | <b>-emy</b> | idzi<b>emy</b> |
+| wy | <b>-ecie</b> | idzi<b>ecie</b> |
+| oni, one | <b>-ą</b> | id<b>ą</b> |
+
+<b>Tak samo</b> — otwórz czasownik:
 
 <details class="lp-toggle"><summary>móc</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">móc → mog- / moż-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – mog<b>ę</b></div><div class="lp-conj-line">ty(esz) – moż<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – moż<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – moż<b>emy</b></div><div class="lp-conj-line">wy(ecie) – moż<b>ecie</b></div><div class="lp-conj-line">oni, one(ą) – mog<b>ą</b></div></div>
-</div>
+
+<b>móc → mog- / moż-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | mog<b>ę</b> |
+| ty | <b>-esz</b> | moż<b>esz</b> |
+| on, ona, ono | <b>-e</b> | moż<b>e</b> |
+| my | <b>-emy</b> | moż<b>emy</b> |
+| wy | <b>-ecie</b> | moż<b>ecie</b> |
+| oni, one | <b>-ą</b> | mog<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>nieść</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">nieść → nios- / niesi-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – nios<b>ę</b></div><div class="lp-conj-line">ty(esz) – niesi<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – niesi<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – niesi<b>emy</b></div><div class="lp-conj-line">wy(ecie) – niesi<b>ecie</b></div><div class="lp-conj-line">oni, one(ą) – nios<b>ą</b></div></div>
-</div>
+
+<b>nieść → nios- / niesi-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | nios<b>ę</b> |
+| ty | <b>-esz</b> | niesi<b>esz</b> |
+| on, ona, ono | <b>-e</b> | niesi<b>e</b> |
+| my | <b>-emy</b> | niesi<b>emy</b> |
+| wy | <b>-ecie</b> | niesi<b>ecie</b> |
+| oni, one | <b>-ą</b> | nios<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>piec</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">piec → piek- / piecz-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – piek<b>ę</b></div><div class="lp-conj-line">ty(esz) – piecz<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – piecz<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – piecz<b>emy</b></div><div class="lp-conj-line">wy(ecie) – piecz<b>ecie</b></div><div class="lp-conj-line">oni, one(ą) – piek<b>ą</b></div></div>
-</div>
+
+<b>piec → piek- / piecz-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | piek<b>ę</b> |
+| ty | <b>-esz</b> | piecz<b>esz</b> |
+| on, ona, ono | <b>-e</b> | piecz<b>e</b> |
+| my | <b>-emy</b> | piecz<b>emy</b> |
+| wy | <b>-ecie</b> | piecz<b>ecie</b> |
+| oni, one | <b>-ą</b> | piek<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>kłaść</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">kłaść → kład- / kładzi-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – kład<b>ę</b></div><div class="lp-conj-line">ty(esz) – kładzi<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – kładzi<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – kładzi<b>emy</b></div><div class="lp-conj-line">wy(ecie) – kładzi<b>ecie</b></div><div class="lp-conj-line">oni, one(ą) – kład<b>ą</b></div></div>
-</div>
+
+<b>kłaść → kład- / kładzi-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | kład<b>ę</b> |
+| ty | <b>-esz</b> | kładzi<b>esz</b> |
+| on, ona, ono | <b>-e</b> | kładzi<b>e</b> |
+| my | <b>-emy</b> | kładzi<b>emy</b> |
+| wy | <b>-ecie</b> | kładzi<b>ecie</b> |
+| oni, one | <b>-ą</b> | kład<b>ą</b> |
+
 </details>
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
@@ -230,41 +324,74 @@ W czasownikach na <i>-ść, -źć, -c</i> i w <i>iść</i> temat <b>ja</b> i <b>
 
 Te czasowniki trzeba zapamiętać: zmieniają samogłoskę w temacie albo „udają” inną grupę.
 
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">brać → bior- / bierz-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – bior<b>ę</b></div><div class="lp-conj-line">ty(esz) – bierz<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – bierz<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – bierz<b>emy</b></div><div class="lp-conj-line">wy(ecie) – bierz<b>ecie</b></div><div class="lp-conj-line">oni, one(ą) – bior<b>ą</b></div></div>
-</div>
+<b>brać → bior- / bierz-</b>
 
-<b>Tak samo</b> — otwórz kartę czasownika:
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | bior<b>ę</b> |
+| ty | <b>-esz</b> | bierz<b>esz</b> |
+| on, ona, ono | <b>-e</b> | bierz<b>e</b> |
+| my | <b>-emy</b> | bierz<b>emy</b> |
+| wy | <b>-ecie</b> | bierz<b>ecie</b> |
+| oni, one | <b>-ą</b> | bior<b>ą</b> |
+
+<b>Tak samo</b> — otwórz czasownik:
 
 <details class="lp-toggle"><summary>prać</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">prać → pior- / pierz-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – pior<b>ę</b></div><div class="lp-conj-line">ty(esz) – pierz<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – pierz<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – pierz<b>emy</b></div><div class="lp-conj-line">wy(ecie) – pierz<b>ecie</b></div><div class="lp-conj-line">oni, one(ą) – pior<b>ą</b></div></div>
-</div>
+
+<b>prać → pior- / pierz-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | pior<b>ę</b> |
+| ty | <b>-esz</b> | pierz<b>esz</b> |
+| on, ona, ono | <b>-e</b> | pierz<b>e</b> |
+| my | <b>-emy</b> | pierz<b>emy</b> |
+| wy | <b>-ecie</b> | pierz<b>ecie</b> |
+| oni, one | <b>-ą</b> | pior<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>jechać</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">jechać → jad- / jedzi-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – jad<b>ę</b></div><div class="lp-conj-line">ty(esz) – jedzi<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – jedzi<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – jedzi<b>emy</b></div><div class="lp-conj-line">wy(ecie) – jedzi<b>ecie</b></div><div class="lp-conj-line">oni, one(ą) – jad<b>ą</b></div></div>
-</div>
+
+<b>jechać → jad- / jedzi-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | jad<b>ę</b> |
+| ty | <b>-esz</b> | jedzi<b>esz</b> |
+| on, ona, ono | <b>-e</b> | jedzi<b>e</b> |
+| my | <b>-emy</b> | jedzi<b>emy</b> |
+| wy | <b>-ecie</b> | jedzi<b>ecie</b> |
+| oni, one | <b>-ą</b> | jad<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>chcieć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">chcieć → chc-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – chc<b>ę</b></div><div class="lp-conj-line">ty(esz) – chc<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – chc<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – chc<b>emy</b></div><div class="lp-conj-line">wy(ecie) – chc<b>ecie</b></div><div class="lp-conj-line">oni, one(ą) – chc<b>ą</b></div></div>
-</div>
+
+<b>chcieć → chc-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | chc<b>ę</b> |
+| ty | <b>-esz</b> | chc<b>esz</b> |
+| on, ona, ono | <b>-e</b> | chc<b>e</b> |
+| my | <b>-emy</b> | chc<b>emy</b> |
+| wy | <b>-ecie</b> | chc<b>ecie</b> |
+| oni, one | <b>-ą</b> | chc<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>śmiać się</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">śmiać się → śmiej-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – śmiej<b>ę</b></div><div class="lp-conj-line">ty(esz) – śmiej<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – śmiej<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – śmiej<b>emy</b></div><div class="lp-conj-line">wy(ecie) – śmiej<b>ecie</b></div><div class="lp-conj-line">oni, one(ą) – śmiej<b>ą</b></div></div>
-</div>
+
+<b>śmiać się → śmiej-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | śmiej<b>ę</b> |
+| ty | <b>-esz</b> | śmiej<b>esz</b> |
+| on, ona, ono | <b>-e</b> | śmiej<b>e</b> |
+| my | <b>-emy</b> | śmiej<b>emy</b> |
+| wy | <b>-ecie</b> | śmiej<b>ecie</b> |
+| oni, one | <b>-ą</b> | śmiej<b>ą</b> |
+
 </details>
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
@@ -279,10 +406,10 @@ Te czasowniki trzeba zapamiętać: zmieniają samogłoskę w temacie albo „uda
 
 ### 📌 Ściąga: koniugacja I
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">końcówki</div><div class="lp-conj-line">-ę · -esz · -e</div><div class="lp-conj-line">-emy · -ecie · -ą</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">tematy</div><div class="lp-conj-line">-uję (pracować) · -aję (dawać) · -ję (pić)</div><div class="lp-conj-line">piszę (s → sz) · idę / idziesz</div><div class="lp-conj-line">biorę / bierzesz · jadę / jedziesz · chcę</div></div>
-</div>
+| Reguła | Przykłady |
+| --- | --- |
+| <b>końcówki</b> | -ę · -esz · -e<br>-emy · -ecie · -ą |
+| <b>tematy</b> | -uję (pracować) · -aję (dawać) · -ję (pić)<br>piszę (s → sz) · idę / idziesz<br>biorę / bierzesz · jadę / jedziesz · chcę |
 
 ---
 
@@ -292,86 +419,161 @@ Te czasowniki trzeba zapamiętać: zmieniają samogłoskę w temacie albo „uda
 
 Końcówki: <b>-ę, -isz, -i, -imy, -icie, -ą</b>. Po <b>cz, sz, ż, rz</b> piszemy <b>y</b>: <b>-ysz, -y, -ymy, -ycie</b>.
 
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">robić → robi- / rob-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – robi<b>ę</b></div><div class="lp-conj-line">ty(isz) – rob<b>isz</b></div><div class="lp-conj-line">on, ona, ono(i) – rob<b>i</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(imy) – rob<b>imy</b></div><div class="lp-conj-line">wy(icie) – rob<b>icie</b></div><div class="lp-conj-line">oni, one(ą) – robi<b>ą</b></div></div>
-</div>
+<b>robić → robi- / rob-</b>
 
-<b>Tak samo</b> — otwórz kartę czasownika:
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | robi<b>ę</b> |
+| ty | <b>-isz</b> | rob<b>isz</b> |
+| on, ona, ono | <b>-i</b> | rob<b>i</b> |
+| my | <b>-imy</b> | rob<b>imy</b> |
+| wy | <b>-icie</b> | rob<b>icie</b> |
+| oni, one | <b>-ą</b> | robi<b>ą</b> |
+
+<b>Tak samo</b> — otwórz czasownik:
 
 <details class="lp-toggle"><summary>mówić</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">mówić → mówi- / mów-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – mówi<b>ę</b></div><div class="lp-conj-line">ty(isz) – mów<b>isz</b></div><div class="lp-conj-line">on, ona, ono(i) – mów<b>i</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(imy) – mów<b>imy</b></div><div class="lp-conj-line">wy(icie) – mów<b>icie</b></div><div class="lp-conj-line">oni, one(ą) – mówi<b>ą</b></div></div>
-</div>
+
+<b>mówić → mówi- / mów-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | mówi<b>ę</b> |
+| ty | <b>-isz</b> | mów<b>isz</b> |
+| on, ona, ono | <b>-i</b> | mów<b>i</b> |
+| my | <b>-imy</b> | mów<b>imy</b> |
+| wy | <b>-icie</b> | mów<b>icie</b> |
+| oni, one | <b>-ą</b> | mówi<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>lubić</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">lubić → lubi- / lub-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – lubi<b>ę</b></div><div class="lp-conj-line">ty(isz) – lub<b>isz</b></div><div class="lp-conj-line">on, ona, ono(i) – lub<b>i</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(imy) – lub<b>imy</b></div><div class="lp-conj-line">wy(icie) – lub<b>icie</b></div><div class="lp-conj-line">oni, one(ą) – lubi<b>ą</b></div></div>
-</div>
+
+<b>lubić → lubi- / lub-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | lubi<b>ę</b> |
+| ty | <b>-isz</b> | lub<b>isz</b> |
+| on, ona, ono | <b>-i</b> | lub<b>i</b> |
+| my | <b>-imy</b> | lub<b>imy</b> |
+| wy | <b>-icie</b> | lub<b>icie</b> |
+| oni, one | <b>-ą</b> | lubi<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>dzwonić</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">dzwonić → dzwoni- / dzwon-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – dzwoni<b>ę</b></div><div class="lp-conj-line">ty(isz) – dzwon<b>isz</b></div><div class="lp-conj-line">on, ona, ono(i) – dzwon<b>i</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(imy) – dzwon<b>imy</b></div><div class="lp-conj-line">wy(icie) – dzwon<b>icie</b></div><div class="lp-conj-line">oni, one(ą) – dzwoni<b>ą</b></div></div>
-</div>
+
+<b>dzwonić → dzwoni- / dzwon-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | dzwoni<b>ę</b> |
+| ty | <b>-isz</b> | dzwon<b>isz</b> |
+| on, ona, ono | <b>-i</b> | dzwon<b>i</b> |
+| my | <b>-imy</b> | dzwon<b>imy</b> |
+| wy | <b>-icie</b> | dzwon<b>icie</b> |
+| oni, one | <b>-ą</b> | dzwoni<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>myśleć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">myśleć → myśl-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – myśl<b>ę</b></div><div class="lp-conj-line">ty(isz) – myśl<b>isz</b></div><div class="lp-conj-line">on, ona, ono(i) – myśl<b>i</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(imy) – myśl<b>imy</b></div><div class="lp-conj-line">wy(icie) – myśl<b>icie</b></div><div class="lp-conj-line">oni, one(ą) – myśl<b>ą</b></div></div>
-</div>
+
+<b>myśleć → myśl-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | myśl<b>ę</b> |
+| ty | <b>-isz</b> | myśl<b>isz</b> |
+| on, ona, ono | <b>-i</b> | myśl<b>i</b> |
+| my | <b>-imy</b> | myśl<b>imy</b> |
+| wy | <b>-icie</b> | myśl<b>icie</b> |
+| oni, one | <b>-ą</b> | myśl<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>woleć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">woleć → wol-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – wol<b>ę</b></div><div class="lp-conj-line">ty(isz) – wol<b>isz</b></div><div class="lp-conj-line">on, ona, ono(i) – wol<b>i</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(imy) – wol<b>imy</b></div><div class="lp-conj-line">wy(icie) – wol<b>icie</b></div><div class="lp-conj-line">oni, one(ą) – wol<b>ą</b></div></div>
-</div>
+
+<b>woleć → wol-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | wol<b>ę</b> |
+| ty | <b>-isz</b> | wol<b>isz</b> |
+| on, ona, ono | <b>-i</b> | wol<b>i</b> |
+| my | <b>-imy</b> | wol<b>imy</b> |
+| wy | <b>-icie</b> | wol<b>icie</b> |
+| oni, one | <b>-ą</b> | wol<b>ą</b> |
+
 </details>
 
 <b>Po cz, sz, ż, rz — y:</b>
 
 <details class="lp-toggle"><summary>uczyć się</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">uczyć się → ucz-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – ucz<b>ę</b></div><div class="lp-conj-line">ty(ysz) – ucz<b>ysz</b></div><div class="lp-conj-line">on, ona, ono(y) – ucz<b>y</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(ymy) – ucz<b>ymy</b></div><div class="lp-conj-line">wy(ycie) – ucz<b>ycie</b></div><div class="lp-conj-line">oni, one(ą) – ucz<b>ą</b></div></div>
-</div>
+
+<b>uczyć się → ucz-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | ucz<b>ę</b> |
+| ty | <b>-ysz</b> | ucz<b>ysz</b> |
+| on, ona, ono | <b>-y</b> | ucz<b>y</b> |
+| my | <b>-ymy</b> | ucz<b>ymy</b> |
+| wy | <b>-ycie</b> | ucz<b>ycie</b> |
+| oni, one | <b>-ą</b> | ucz<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>słyszeć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">słyszeć → słysz-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – słysz<b>ę</b></div><div class="lp-conj-line">ty(ysz) – słysz<b>ysz</b></div><div class="lp-conj-line">on, ona, ono(y) – słysz<b>y</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(ymy) – słysz<b>ymy</b></div><div class="lp-conj-line">wy(ycie) – słysz<b>ycie</b></div><div class="lp-conj-line">oni, one(ą) – słysz<b>ą</b></div></div>
-</div>
+
+<b>słyszeć → słysz-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | słysz<b>ę</b> |
+| ty | <b>-ysz</b> | słysz<b>ysz</b> |
+| on, ona, ono | <b>-y</b> | słysz<b>y</b> |
+| my | <b>-ymy</b> | słysz<b>ymy</b> |
+| wy | <b>-ycie</b> | słysz<b>ycie</b> |
+| oni, one | <b>-ą</b> | słysz<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>leżeć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">leżeć → leż-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – leż<b>ę</b></div><div class="lp-conj-line">ty(ysz) – leż<b>ysz</b></div><div class="lp-conj-line">on, ona, ono(y) – leż<b>y</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(ymy) – leż<b>ymy</b></div><div class="lp-conj-line">wy(ycie) – leż<b>ycie</b></div><div class="lp-conj-line">oni, one(ą) – leż<b>ą</b></div></div>
-</div>
+
+<b>leżeć → leż-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | leż<b>ę</b> |
+| ty | <b>-ysz</b> | leż<b>ysz</b> |
+| on, ona, ono | <b>-y</b> | leż<b>y</b> |
+| my | <b>-ymy</b> | leż<b>ymy</b> |
+| wy | <b>-ycie</b> | leż<b>ycie</b> |
+| oni, one | <b>-ą</b> | leż<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>patrzeć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">patrzeć → patrz-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – patrz<b>ę</b></div><div class="lp-conj-line">ty(ysz) – patrz<b>ysz</b></div><div class="lp-conj-line">on, ona, ono(y) – patrz<b>y</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(ymy) – patrz<b>ymy</b></div><div class="lp-conj-line">wy(ycie) – patrz<b>ycie</b></div><div class="lp-conj-line">oni, one(ą) – patrz<b>ą</b></div></div>
-</div>
+
+<b>patrzeć → patrz-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | patrz<b>ę</b> |
+| ty | <b>-ysz</b> | patrz<b>ysz</b> |
+| on, ona, ono | <b>-y</b> | patrz<b>y</b> |
+| my | <b>-ymy</b> | patrz<b>ymy</b> |
+| wy | <b>-ycie</b> | patrz<b>ycie</b> |
+| oni, one | <b>-ą</b> | patrz<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>kończyć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">kończyć → kończ-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – kończ<b>ę</b></div><div class="lp-conj-line">ty(ysz) – kończ<b>ysz</b></div><div class="lp-conj-line">on, ona, ono(y) – kończ<b>y</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(ymy) – kończ<b>ymy</b></div><div class="lp-conj-line">wy(ycie) – kończ<b>ycie</b></div><div class="lp-conj-line">oni, one(ą) – kończ<b>ą</b></div></div>
-</div>
+
+<b>kończyć → kończ-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | kończ<b>ę</b> |
+| ty | <b>-ysz</b> | kończ<b>ysz</b> |
+| on, ona, ono | <b>-y</b> | kończ<b>y</b> |
+| my | <b>-ymy</b> | kończ<b>ymy</b> |
+| wy | <b>-ycie</b> | kończ<b>ycie</b> |
+| oni, one | <b>-ą</b> | kończ<b>ą</b> |
+
 </details>
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
@@ -390,71 +592,125 @@ Końcówki: <b>-ę, -isz, -i, -imy, -icie, -ą</b>. Po <b>cz, sz, ż, rz</b> pis
 
 W formach <b>ja</b> i <b>oni</b> spółgłoska się zmienia, a <i>i</i> znika: <i>pro<b>s</b>ić → pro<b>sz</b>ę, pro<b>sz</b>ą</i>, ale <i>pro<b>s</b>isz</i>.
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">s → sz</div><div class="lp-conj-line">pro<b>s</b>ić → pro<b>sz</b>ę, pro<b>s</b>isz, pro<b>sz</b>ą</div><div class="lp-conj-line">nosić → no<b>sz</b>ę · musieć → mu<b>sz</b>ę</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">z → ż</div><div class="lp-conj-line">wo<b>z</b>ić → wo<b>ż</b>ę, wo<b>z</b>isz, wo<b>ż</b>ą</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">c → c (bez i)</div><div class="lp-conj-line">pła<b>c</b>ić → pła<b>c</b>ę, pła<b>c</b>isz, pła<b>c</b>ą</div><div class="lp-conj-line">lecieć → le<b>c</b>ę</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">dz → dz (bez i)</div><div class="lp-conj-line">cho<b>dz</b>ić → cho<b>dz</b>ę, cho<b>dz</b>isz, cho<b>dz</b>ą</div><div class="lp-conj-line">widzieć → wi<b>dz</b>ę · siedzieć → sie<b>dz</b>ę</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">ździ → żdż</div><div class="lp-conj-line">je<b>źdz</b>ić → je<b>żdż</b>ę, je<b>źdz</b>isz, je<b>żdż</b>ą</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">ści → szcz</div><div class="lp-conj-line">czy<b>ści</b>ć → czy<b>szcz</b>ę, czy<b>śc</b>isz</div><div class="lp-conj-line">gościć → go<b>szcz</b>ę</div></div>
-</div>
+| Reguła | Przykłady |
+| --- | --- |
+| <b>s → sz</b> | pro<b>s</b>ić → pro<b>sz</b>ę, pro<b>s</b>isz, pro<b>sz</b>ą<br>nosić → no<b>sz</b>ę · musieć → mu<b>sz</b>ę |
+| <b>z → ż</b> | wo<b>z</b>ić → wo<b>ż</b>ę, wo<b>z</b>isz, wo<b>ż</b>ą |
+| <b>c → c (bez i)</b> | pła<b>c</b>ić → pła<b>c</b>ę, pła<b>c</b>isz, pła<b>c</b>ą<br>lecieć → le<b>c</b>ę |
+| <b>dz → dz (bez i)</b> | cho<b>dz</b>ić → cho<b>dz</b>ę, cho<b>dz</b>isz, cho<b>dz</b>ą<br>widzieć → wi<b>dz</b>ę · siedzieć → sie<b>dz</b>ę |
+| <b>ździ → żdż</b> | je<b>źdz</b>ić → je<b>żdż</b>ę, je<b>źdz</b>isz, je<b>żdż</b>ą |
+| <b>ści → szcz</b> | czy<b>ści</b>ć → czy<b>szcz</b>ę, czy<b>śc</b>isz<br>gościć → go<b>szcz</b>ę |
 
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">prosić → prosz- / pros-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – prosz<b>ę</b></div><div class="lp-conj-line">ty(isz) – pros<b>isz</b></div><div class="lp-conj-line">on, ona, ono(i) – pros<b>i</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(imy) – pros<b>imy</b></div><div class="lp-conj-line">wy(icie) – pros<b>icie</b></div><div class="lp-conj-line">oni, one(ą) – prosz<b>ą</b></div></div>
-</div>
+<b>prosić → prosz- / pros-</b>
 
-<b>Tak samo</b> — otwórz kartę czasownika:
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | prosz<b>ę</b> |
+| ty | <b>-isz</b> | pros<b>isz</b> |
+| on, ona, ono | <b>-i</b> | pros<b>i</b> |
+| my | <b>-imy</b> | pros<b>imy</b> |
+| wy | <b>-icie</b> | pros<b>icie</b> |
+| oni, one | <b>-ą</b> | prosz<b>ą</b> |
+
+<b>Tak samo</b> — otwórz czasownik:
 
 <details class="lp-toggle"><summary>chodzić</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">chodzić → chodz-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – chodz<b>ę</b></div><div class="lp-conj-line">ty(isz) – chodz<b>isz</b></div><div class="lp-conj-line">on, ona, ono(i) – chodz<b>i</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(imy) – chodz<b>imy</b></div><div class="lp-conj-line">wy(icie) – chodz<b>icie</b></div><div class="lp-conj-line">oni, one(ą) – chodz<b>ą</b></div></div>
-</div>
+
+<b>chodzić → chodz-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | chodz<b>ę</b> |
+| ty | <b>-isz</b> | chodz<b>isz</b> |
+| on, ona, ono | <b>-i</b> | chodz<b>i</b> |
+| my | <b>-imy</b> | chodz<b>imy</b> |
+| wy | <b>-icie</b> | chodz<b>icie</b> |
+| oni, one | <b>-ą</b> | chodz<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>jeździć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">jeździć → jeżdż- / jeźdz-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – jeżdż<b>ę</b></div><div class="lp-conj-line">ty(isz) – jeźdz<b>isz</b></div><div class="lp-conj-line">on, ona, ono(i) – jeźdz<b>i</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(imy) – jeźdz<b>imy</b></div><div class="lp-conj-line">wy(icie) – jeźdz<b>icie</b></div><div class="lp-conj-line">oni, one(ą) – jeżdż<b>ą</b></div></div>
-</div>
+
+<b>jeździć → jeżdż- / jeźdz-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | jeżdż<b>ę</b> |
+| ty | <b>-isz</b> | jeźdz<b>isz</b> |
+| on, ona, ono | <b>-i</b> | jeźdz<b>i</b> |
+| my | <b>-imy</b> | jeźdz<b>imy</b> |
+| wy | <b>-icie</b> | jeźdz<b>icie</b> |
+| oni, one | <b>-ą</b> | jeżdż<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>płacić</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">płacić → płac-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – płac<b>ę</b></div><div class="lp-conj-line">ty(isz) – płac<b>isz</b></div><div class="lp-conj-line">on, ona, ono(i) – płac<b>i</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(imy) – płac<b>imy</b></div><div class="lp-conj-line">wy(icie) – płac<b>icie</b></div><div class="lp-conj-line">oni, one(ą) – płac<b>ą</b></div></div>
-</div>
+
+<b>płacić → płac-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | płac<b>ę</b> |
+| ty | <b>-isz</b> | płac<b>isz</b> |
+| on, ona, ono | <b>-i</b> | płac<b>i</b> |
+| my | <b>-imy</b> | płac<b>imy</b> |
+| wy | <b>-icie</b> | płac<b>icie</b> |
+| oni, one | <b>-ą</b> | płac<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>widzieć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">widzieć → widz-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – widz<b>ę</b></div><div class="lp-conj-line">ty(isz) – widz<b>isz</b></div><div class="lp-conj-line">on, ona, ono(i) – widz<b>i</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(imy) – widz<b>imy</b></div><div class="lp-conj-line">wy(icie) – widz<b>icie</b></div><div class="lp-conj-line">oni, one(ą) – widz<b>ą</b></div></div>
-</div>
+
+<b>widzieć → widz-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | widz<b>ę</b> |
+| ty | <b>-isz</b> | widz<b>isz</b> |
+| on, ona, ono | <b>-i</b> | widz<b>i</b> |
+| my | <b>-imy</b> | widz<b>imy</b> |
+| wy | <b>-icie</b> | widz<b>icie</b> |
+| oni, one | <b>-ą</b> | widz<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>siedzieć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">siedzieć → siedz-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – siedz<b>ę</b></div><div class="lp-conj-line">ty(isz) – siedz<b>isz</b></div><div class="lp-conj-line">on, ona, ono(i) – siedz<b>i</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(imy) – siedz<b>imy</b></div><div class="lp-conj-line">wy(icie) – siedz<b>icie</b></div><div class="lp-conj-line">oni, one(ą) – siedz<b>ą</b></div></div>
-</div>
+
+<b>siedzieć → siedz-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | siedz<b>ę</b> |
+| ty | <b>-isz</b> | siedz<b>isz</b> |
+| on, ona, ono | <b>-i</b> | siedz<b>i</b> |
+| my | <b>-imy</b> | siedz<b>imy</b> |
+| wy | <b>-icie</b> | siedz<b>icie</b> |
+| oni, one | <b>-ą</b> | siedz<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>musieć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">musieć → musz- / mus-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – musz<b>ę</b></div><div class="lp-conj-line">ty(isz) – mus<b>isz</b></div><div class="lp-conj-line">on, ona, ono(i) – mus<b>i</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(imy) – mus<b>imy</b></div><div class="lp-conj-line">wy(icie) – mus<b>icie</b></div><div class="lp-conj-line">oni, one(ą) – musz<b>ą</b></div></div>
-</div>
+
+<b>musieć → musz- / mus-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | musz<b>ę</b> |
+| ty | <b>-isz</b> | mus<b>isz</b> |
+| on, ona, ono | <b>-i</b> | mus<b>i</b> |
+| my | <b>-imy</b> | mus<b>imy</b> |
+| wy | <b>-icie</b> | mus<b>icie</b> |
+| oni, one | <b>-ą</b> | musz<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>nosić</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">nosić → nosz- / nos-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – nosz<b>ę</b></div><div class="lp-conj-line">ty(isz) – nos<b>isz</b></div><div class="lp-conj-line">on, ona, ono(i) – nos<b>i</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(imy) – nos<b>imy</b></div><div class="lp-conj-line">wy(icie) – nos<b>icie</b></div><div class="lp-conj-line">oni, one(ą) – nosz<b>ą</b></div></div>
-</div>
+
+<b>nosić → nosz- / nos-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | nosz<b>ę</b> |
+| ty | <b>-isz</b> | nos<b>isz</b> |
+| on, ona, ono | <b>-i</b> | nos<b>i</b> |
+| my | <b>-imy</b> | nos<b>imy</b> |
+| wy | <b>-icie</b> | nos<b>icie</b> |
+| oni, one | <b>-ą</b> | nosz<b>ą</b> |
+
 </details>
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
@@ -471,33 +727,52 @@ W formach <b>ja</b> i <b>oni</b> spółgłoska się zmienia, a <i>i</i> znika: <
 
 Trzy czasowniki na <i>-ać</i> należą do koniugacji II: <b>spać, stać, bać się</b>.
 
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">spać → śpi- / śp-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – śpi<b>ę</b></div><div class="lp-conj-line">ty(isz) – śp<b>isz</b></div><div class="lp-conj-line">on, ona, ono(i) – śp<b>i</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(imy) – śp<b>imy</b></div><div class="lp-conj-line">wy(icie) – śp<b>icie</b></div><div class="lp-conj-line">oni, one(ą) – śpi<b>ą</b></div></div>
-</div>
+<b>spać → śpi- / śp-</b>
 
-<b>Tak samo</b> — otwórz kartę czasownika:
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | śpi<b>ę</b> |
+| ty | <b>-isz</b> | śp<b>isz</b> |
+| on, ona, ono | <b>-i</b> | śp<b>i</b> |
+| my | <b>-imy</b> | śp<b>imy</b> |
+| wy | <b>-icie</b> | śp<b>icie</b> |
+| oni, one | <b>-ą</b> | śpi<b>ą</b> |
+
+<b>Tak samo</b> — otwórz czasownik:
 
 <details class="lp-toggle"><summary>stać</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">stać → stoj- / sto-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – stoj<b>ę</b></div><div class="lp-conj-line">ty(isz) – sto<b>isz</b></div><div class="lp-conj-line">on, ona, ono(i) – sto<b>i</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(imy) – sto<b>imy</b></div><div class="lp-conj-line">wy(icie) – sto<b>icie</b></div><div class="lp-conj-line">oni, one(ą) – stoj<b>ą</b></div></div>
-</div>
+
+<b>stać → stoj- / sto-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | stoj<b>ę</b> |
+| ty | <b>-isz</b> | sto<b>isz</b> |
+| on, ona, ono | <b>-i</b> | sto<b>i</b> |
+| my | <b>-imy</b> | sto<b>imy</b> |
+| wy | <b>-icie</b> | sto<b>icie</b> |
+| oni, one | <b>-ą</b> | stoj<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>bać się</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">bać się → boj- / bo-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(ę) – boj<b>ę</b></div><div class="lp-conj-line">ty(isz) – bo<b>isz</b></div><div class="lp-conj-line">on, ona, ono(i) – bo<b>i</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(imy) – bo<b>imy</b></div><div class="lp-conj-line">wy(icie) – bo<b>icie</b></div><div class="lp-conj-line">oni, one(ą) – boj<b>ą</b></div></div>
-</div>
+
+<b>bać się → boj- / bo-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | boj<b>ę</b> |
+| ty | <b>-isz</b> | bo<b>isz</b> |
+| on, ona, ono | <b>-i</b> | bo<b>i</b> |
+| my | <b>-imy</b> | bo<b>imy</b> |
+| wy | <b>-icie</b> | bo<b>icie</b> |
+| oni, one | <b>-ą</b> | boj<b>ą</b> |
+
 </details>
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">-eć, ale NIE koniugacja II</div><div class="lp-conj-line">chcieć → chcę, chcesz (I)</div><div class="lp-conj-line">mieć → mam, masz (III)</div><div class="lp-conj-line">umieć, rozumieć → umiem, rozumiem (IV)</div><div class="lp-conj-line">wiedzieć → wiem, wiesz (nieregularny)</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">-ać, ale koniugacja II</div><div class="lp-conj-line">spać → śpię, śpisz, śpią</div><div class="lp-conj-line">stać → stoję, stoisz, stoją</div><div class="lp-conj-line">bać się → boję się, boisz się</div></div>
-</div>
+| Reguła | Przykłady |
+| --- | --- |
+| <b>-eć, ale NIE koniugacja II</b> | chcieć → chcę, chcesz (I)<br>mieć → mam, masz (III)<br>umieć, rozumieć → umiem, rozumiem (IV)<br>wiedzieć → wiem, wiesz (nieregularny) |
+| <b>-ać, ale koniugacja II</b> | spać → śpię, śpisz, śpią<br>stać → stoję, stoisz, stoją<br>bać się → boję się, boisz się |
 
 <embed source="https://werba-way.vercel.app/embed/pl-czasy-01-czas-terazniejszy/grammar?blocks=g8">
 8. Wyjątki koniugacji II
@@ -505,10 +780,10 @@ Trzy czasowniki na <i>-ać</i> należą do koniugacji II: <b>spać, stać, bać 
 
 ### 📌 Ściąga: koniugacja II
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">końcówki</div><div class="lp-conj-line">-ę · -isz / -ysz · -i / -y</div><div class="lp-conj-line">-imy / -ymy · -icie / -ycie · -ą</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">ja i oni</div><div class="lp-conj-line">proszę · chodzę · płacę · jeżdżę</div><div class="lp-conj-line">śpię · stoję · boję się</div></div>
-</div>
+| Reguła | Przykłady |
+| --- | --- |
+| <b>końcówki</b> | -ę · -isz / -ysz · -i / -y<br>-imy / -ymy · -icie / -ycie · -ą |
+| <b>ja i oni</b> | proszę · chodzę · płacę · jeżdżę<br>śpię · stoję · boję się |
 
 ---
 
@@ -518,62 +793,116 @@ Trzy czasowniki na <i>-ać</i> należą do koniugacji II: <b>spać, stać, bać 
 
 Najłatwiejsza grupa: większość czasowników na <i>-ać</i>, bez żadnych wymian.
 
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">czytać → czyt-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(am) – czyt<b>am</b></div><div class="lp-conj-line">ty(asz) – czyt<b>asz</b></div><div class="lp-conj-line">on, ona, ono(a) – czyt<b>a</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(amy) – czyt<b>amy</b></div><div class="lp-conj-line">wy(acie) – czyt<b>acie</b></div><div class="lp-conj-line">oni, one(ają) – czyt<b>ają</b></div></div>
-</div>
+<b>czytać → czyt-</b>
 
-<b>Tak samo</b> — otwórz kartę czasownika:
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-am</b> | czyt<b>am</b> |
+| ty | <b>-asz</b> | czyt<b>asz</b> |
+| on, ona, ono | <b>-a</b> | czyt<b>a</b> |
+| my | <b>-amy</b> | czyt<b>amy</b> |
+| wy | <b>-acie</b> | czyt<b>acie</b> |
+| oni, one | <b>-ają</b> | czyt<b>ają</b> |
+
+<b>Tak samo</b> — otwórz czasownik:
 
 <details class="lp-toggle"><summary>mieszkać</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">mieszkać → mieszk-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(am) – mieszk<b>am</b></div><div class="lp-conj-line">ty(asz) – mieszk<b>asz</b></div><div class="lp-conj-line">on, ona, ono(a) – mieszk<b>a</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(amy) – mieszk<b>amy</b></div><div class="lp-conj-line">wy(acie) – mieszk<b>acie</b></div><div class="lp-conj-line">oni, one(ają) – mieszk<b>ają</b></div></div>
-</div>
+
+<b>mieszkać → mieszk-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-am</b> | mieszk<b>am</b> |
+| ty | <b>-asz</b> | mieszk<b>asz</b> |
+| on, ona, ono | <b>-a</b> | mieszk<b>a</b> |
+| my | <b>-amy</b> | mieszk<b>amy</b> |
+| wy | <b>-acie</b> | mieszk<b>acie</b> |
+| oni, one | <b>-ają</b> | mieszk<b>ają</b> |
+
 </details>
 <details class="lp-toggle"><summary>pytać</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">pytać → pyt-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(am) – pyt<b>am</b></div><div class="lp-conj-line">ty(asz) – pyt<b>asz</b></div><div class="lp-conj-line">on, ona, ono(a) – pyt<b>a</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(amy) – pyt<b>amy</b></div><div class="lp-conj-line">wy(acie) – pyt<b>acie</b></div><div class="lp-conj-line">oni, one(ają) – pyt<b>ają</b></div></div>
-</div>
+
+<b>pytać → pyt-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-am</b> | pyt<b>am</b> |
+| ty | <b>-asz</b> | pyt<b>asz</b> |
+| on, ona, ono | <b>-a</b> | pyt<b>a</b> |
+| my | <b>-amy</b> | pyt<b>amy</b> |
+| wy | <b>-acie</b> | pyt<b>acie</b> |
+| oni, one | <b>-ają</b> | pyt<b>ają</b> |
+
 </details>
 <details class="lp-toggle"><summary>grać</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">grać → gr-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(am) – gr<b>am</b></div><div class="lp-conj-line">ty(asz) – gr<b>asz</b></div><div class="lp-conj-line">on, ona, ono(a) – gr<b>a</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(amy) – gr<b>amy</b></div><div class="lp-conj-line">wy(acie) – gr<b>acie</b></div><div class="lp-conj-line">oni, one(ają) – gr<b>ają</b></div></div>
-</div>
+
+<b>grać → gr-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-am</b> | gr<b>am</b> |
+| ty | <b>-asz</b> | gr<b>asz</b> |
+| on, ona, ono | <b>-a</b> | gr<b>a</b> |
+| my | <b>-amy</b> | gr<b>amy</b> |
+| wy | <b>-acie</b> | gr<b>acie</b> |
+| oni, one | <b>-ają</b> | gr<b>ają</b> |
+
 </details>
 <details class="lp-toggle"><summary>słuchać</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">słuchać → słuch-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(am) – słuch<b>am</b></div><div class="lp-conj-line">ty(asz) – słuch<b>asz</b></div><div class="lp-conj-line">on, ona, ono(a) – słuch<b>a</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(amy) – słuch<b>amy</b></div><div class="lp-conj-line">wy(acie) – słuch<b>acie</b></div><div class="lp-conj-line">oni, one(ają) – słuch<b>ają</b></div></div>
-</div>
+
+<b>słuchać → słuch-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-am</b> | słuch<b>am</b> |
+| ty | <b>-asz</b> | słuch<b>asz</b> |
+| on, ona, ono | <b>-a</b> | słuch<b>a</b> |
+| my | <b>-amy</b> | słuch<b>amy</b> |
+| wy | <b>-acie</b> | słuch<b>acie</b> |
+| oni, one | <b>-ają</b> | słuch<b>ają</b> |
+
 </details>
 <details class="lp-toggle"><summary>czekać</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">czekać → czek-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(am) – czek<b>am</b></div><div class="lp-conj-line">ty(asz) – czek<b>asz</b></div><div class="lp-conj-line">on, ona, ono(a) – czek<b>a</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(amy) – czek<b>amy</b></div><div class="lp-conj-line">wy(acie) – czek<b>acie</b></div><div class="lp-conj-line">oni, one(ają) – czek<b>ają</b></div></div>
-</div>
+
+<b>czekać → czek-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-am</b> | czek<b>am</b> |
+| ty | <b>-asz</b> | czek<b>asz</b> |
+| on, ona, ono | <b>-a</b> | czek<b>a</b> |
+| my | <b>-amy</b> | czek<b>amy</b> |
+| wy | <b>-acie</b> | czek<b>acie</b> |
+| oni, one | <b>-ają</b> | czek<b>ają</b> |
+
 </details>
 <details class="lp-toggle"><summary>mieć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">mieć → m-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(am) – m<b>am</b></div><div class="lp-conj-line">ty(asz) – m<b>asz</b></div><div class="lp-conj-line">on, ona, ono(a) – m<b>a</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(amy) – m<b>amy</b></div><div class="lp-conj-line">wy(acie) – m<b>acie</b></div><div class="lp-conj-line">oni, one(ają) – m<b>ają</b></div></div>
-</div>
+
+<b>mieć → m-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-am</b> | m<b>am</b> |
+| ty | <b>-asz</b> | m<b>asz</b> |
+| on, ona, ono | <b>-a</b> | m<b>a</b> |
+| my | <b>-amy</b> | m<b>amy</b> |
+| wy | <b>-acie</b> | m<b>acie</b> |
+| oni, one | <b>-ają</b> | m<b>ają</b> |
+
 </details>
 <details class="lp-toggle"><summary>nazywać się</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">nazywać się → nazyw-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(am) – nazyw<b>am</b></div><div class="lp-conj-line">ty(asz) – nazyw<b>asz</b></div><div class="lp-conj-line">on, ona, ono(a) – nazyw<b>a</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(amy) – nazyw<b>amy</b></div><div class="lp-conj-line">wy(acie) – nazyw<b>acie</b></div><div class="lp-conj-line">oni, one(ają) – nazyw<b>ają</b></div></div>
-</div>
+
+<b>nazywać się → nazyw-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-am</b> | nazyw<b>am</b> |
+| ty | <b>-asz</b> | nazyw<b>asz</b> |
+| on, ona, ono | <b>-a</b> | nazyw<b>a</b> |
+| my | <b>-amy</b> | nazyw<b>amy</b> |
+| wy | <b>-acie</b> | nazyw<b>acie</b> |
+| oni, one | <b>-ają</b> | nazyw<b>ają</b> |
+
 </details>
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
@@ -592,10 +921,22 @@ Najłatwiejsza grupa: większość czasowników na <i>-ać</i>, bez żadnych wym
 
 Czasowniki na <i>-ywać</i> są w dwóch grupach. Reguły bez wyjątków nie ma — sprawdź formę <i>ty</i> w słowniku. Pomaga dokonany „brat” czasownika:
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">-ywam (III)</div><div class="lp-conj-line">od dokonanego na -yć, -ąć, -wać:</div><div class="lp-conj-line">odkryć → odkryw<b>am</b> · zmyć → zmyw<b>am</b></div><div class="lp-conj-line">użyć → używ<b>am</b> · zdobyć → zdobyw<b>am</b></div><div class="lp-conj-line">odpocząć → odpoczyw<b>am</b> · nazwać → nazyw<b>am</b> się</div><div class="lp-conj-line">wygrać → wygryw<b>am</b> (wyjątek)</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">-uję (I)</div><div class="lp-conj-line">od dokonanego na spółgłoskę + -ać / -ować:</div><div class="lp-conj-line">pokazać → pokaz<b>uję</b> · zapisać → zapis<b>uję</b></div><div class="lp-conj-line">obiecać → obiec<b>uję</b> · wykonać → wykon<b>uję</b></div><div class="lp-conj-line">przygotować → przygotow<b>uję</b></div></div>
-</div>
+#### -ywam (III)
+
+Od dokonanego na -yć, -ąć, -wać:
+
+- odkryć → odkryw<b>am</b> · zmyć → zmyw<b>am</b>
+- użyć → używ<b>am</b> · zdobyć → zdobyw<b>am</b>
+- odpocząć → odpoczyw<b>am</b> · nazwać → nazyw<b>am</b> się
+- wygrać → wygryw<b>am</b> (wyjątek)
+
+#### -uję (I)
+
+Od dokonanego na spółgłoskę + -ać / -ować:
+
+- pokazać → pokaz<b>uję</b> · zapisać → zapis<b>uję</b>
+- obiecać → obiec<b>uję</b> · wykonać → wykon<b>uję</b>
+- przygotować → przygotow<b>uję</b>
 
 <embed source="https://werba-way.vercel.app/embed/pl-czasy-01-czas-terazniejszy/grammar?blocks=g10">
 10. -ywam czy -uję?
@@ -609,20 +950,32 @@ Czasowniki na <i>-ywać</i> są w dwóch grupach. Reguły bez wyjątków nie ma 
 
 Tylko dwa czasowniki (i ich pochodne): <b>umieć</b> i <b>rozumieć</b>. Uwaga na formę <b>oni: -eją</b>.
 
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">umieć → umi-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(em) – umi<b>em</b></div><div class="lp-conj-line">ty(esz) – umi<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – umi<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – umi<b>emy</b></div><div class="lp-conj-line">wy(ecie) – umi<b>ecie</b></div><div class="lp-conj-line">oni, one(eją) – umi<b>eją</b></div></div>
-</div>
+<b>umieć → umi-</b>
 
-<b>Tak samo</b> — otwórz kartę czasownika:
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-em</b> | umi<b>em</b> |
+| ty | <b>-esz</b> | umi<b>esz</b> |
+| on, ona, ono | <b>-e</b> | umi<b>e</b> |
+| my | <b>-emy</b> | umi<b>emy</b> |
+| wy | <b>-ecie</b> | umi<b>ecie</b> |
+| oni, one | <b>-eją</b> | umi<b>eją</b> |
+
+<b>Tak samo</b> — otwórz czasownik:
 
 <details class="lp-toggle"><summary>rozumieć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">rozumieć → rozumi-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(em) – rozumi<b>em</b></div><div class="lp-conj-line">ty(esz) – rozumi<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – rozumi<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – rozumi<b>emy</b></div><div class="lp-conj-line">wy(ecie) – rozumi<b>ecie</b></div><div class="lp-conj-line">oni, one(eją) – rozumi<b>eją</b></div></div>
-</div>
+
+<b>rozumieć → rozumi-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-em</b> | rozumi<b>em</b> |
+| ty | <b>-esz</b> | rozumi<b>esz</b> |
+| on, ona, ono | <b>-e</b> | rozumi<b>e</b> |
+| my | <b>-emy</b> | rozumi<b>emy</b> |
+| wy | <b>-ecie</b> | rozumi<b>ecie</b> |
+| oni, one | <b>-eją</b> | rozumi<b>eją</b> |
+
 </details>
 
 <video source="https://www.youtube.com/watch?v=dhT7JkPE37s">Урок 9. 4 koniugacja — Polish for Belarus (po rosyjsku)</video>
@@ -631,27 +984,46 @@ Tylko dwa czasowniki (i ich pochodne): <b>umieć</b> i <b>rozumieć</b>. Uwaga n
 
 Najczęstsze czasowniki mają własne formy. Wiedzieć i jeść mają końcówki IV (<i>wiem, jem</i>), ale w formie <b>oni</b> — <i>wiedzą, jedzą</i>.
 
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">być</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(em) – jest<b>em</b></div><div class="lp-conj-line">ty(eś) – jest<b>eś</b></div><div class="lp-conj-line">on, ona, ono – <b>jest</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(eśmy) – jest<b>eśmy</b></div><div class="lp-conj-line">wy(eście) – jest<b>eście</b></div><div class="lp-conj-line">oni, one – <b>są</b></div></div>
-</div>
+<b>być</b>
 
-<b>Tak samo</b> — otwórz kartę czasownika:
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-em</b> | jest<b>em</b> |
+| ty | <b>-eś</b> | jest<b>eś</b> |
+| on, ona, ono | — | <b>jest</b> |
+| my | <b>-eśmy</b> | jest<b>eśmy</b> |
+| wy | <b>-eście</b> | jest<b>eście</b> |
+| oni, one | — | <b>są</b> |
+
+<b>Tak samo</b> — otwórz czasownik:
 
 <details class="lp-toggle"><summary>wiedzieć</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">wiedzieć → wi- / wiedz-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(em) – wi<b>em</b></div><div class="lp-conj-line">ty(esz) – wi<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – wi<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – wi<b>emy</b></div><div class="lp-conj-line">wy(ecie) – wi<b>ecie</b></div><div class="lp-conj-line">oni, one(ą) – wiedz<b>ą</b></div></div>
-</div>
+
+<b>wiedzieć → wi- / wiedz-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-em</b> | wi<b>em</b> |
+| ty | <b>-esz</b> | wi<b>esz</b> |
+| on, ona, ono | <b>-e</b> | wi<b>e</b> |
+| my | <b>-emy</b> | wi<b>emy</b> |
+| wy | <b>-ecie</b> | wi<b>ecie</b> |
+| oni, one | <b>-ą</b> | wiedz<b>ą</b> |
+
 </details>
 <details class="lp-toggle"><summary>jeść</summary>
-<div class="lp-conj">
-<div class="lp-conj-head"><span class="lp-conj-inf">jeść → j- / jedz-</span></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba pojedyncza</div><div class="lp-conj-line">ja(em) – j<b>em</b></div><div class="lp-conj-line">ty(esz) – j<b>esz</b></div><div class="lp-conj-line">on, ona, ono(e) – j<b>e</b></div></div>
-<div class="lp-conj-card lp-conj-pl"><div class="lp-conj-label">liczba mnoga</div><div class="lp-conj-line">my(emy) – j<b>emy</b></div><div class="lp-conj-line">wy(ecie) – j<b>ecie</b></div><div class="lp-conj-line">oni, one(ą) – jedz<b>ą</b></div></div>
-</div>
+
+<b>jeść → j- / jedz-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-em</b> | j<b>em</b> |
+| ty | <b>-esz</b> | j<b>esz</b> |
+| on, ona, ono | <b>-e</b> | j<b>e</b> |
+| my | <b>-emy</b> | j<b>emy</b> |
+| wy | <b>-ecie</b> | j<b>ecie</b> |
+| oni, one | <b>-ą</b> | jedz<b>ą</b> |
+
 </details>
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
@@ -668,12 +1040,12 @@ Najczęstsze czasowniki mają własne formy. Wiedzieć i jeść mają końcówki
 
 ### 📌 Ściąga: wszystkie koniugacje
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">Koniugacja I: -ę, -esz</div><div class="lp-conj-line">ja pisz<b>ę</b> · ty pisz<b>esz</b></div><div class="lp-conj-line">pracować, pić, dawać, iść, brać</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Koniugacja II: -ę, -isz / -ysz</div><div class="lp-conj-line">ja rob<b>ię</b> · ty rob<b>isz</b></div><div class="lp-conj-line">mówić, uczyć się, widzieć, spać</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Koniugacja III: -am, -asz</div><div class="lp-conj-line">ja czyt<b>am</b> · ty czyt<b>asz</b></div><div class="lp-conj-line">mieszkać, grać, mieć, odpoczywać</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">Koniugacja IV: -em, -esz</div><div class="lp-conj-line">ja umi<b>em</b> · ty umi<b>esz</b></div><div class="lp-conj-line">rozumieć; nieregularne: wiem, jem</div></div>
-</div>
+| Koniugacja | Wzór i czasowniki |
+| --- | --- |
+| <b>Koniugacja I: -ę, -esz</b> | ja pisz<b>ę</b> · ty pisz<b>esz</b><br>pracować, pić, dawać, iść, brać |
+| <b>Koniugacja II: -ę, -isz / -ysz</b> | ja rob<b>ię</b> · ty rob<b>isz</b><br>mówić, uczyć się, widzieć, spać |
+| <b>Koniugacja III: -am, -asz</b> | ja czyt<b>am</b> · ty czyt<b>asz</b><br>mieszkać, grać, mieć, odpoczywać |
+| <b>Koniugacja IV: -em, -esz</b> | ja umi<b>em</b> · ty umi<b>esz</b><br>rozumieć; nieregularne: wiem, jem |
 
 ---
 
@@ -681,14 +1053,14 @@ Najczęstsze czasowniki mają własne formy. Wiedzieć i jeść mają końcówki
 
 ### 1️⃣ Teraz, codziennie, od roku, jutro
 
-<div class="lp-conj lp-conj-2">
-<div class="lp-conj-card"><div class="lp-conj-label">teraz, w tej chwili</div><div class="lp-conj-line"><b>Teraz piszę</b> maila.</div><div class="lp-conj-line">Co <b>robisz</b>? — <b>Gotuję</b> obiad.</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">zwykle, codziennie, często</div><div class="lp-conj-line">Codziennie <b>wstaję</b> o siódmej.</div><div class="lp-conj-line">W soboty <b>chodzę</b> na basen.</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">zawsze prawda</div><div class="lp-conj-line">Woda <b>wrze</b> w temperaturze stu stopni.</div><div class="lp-conj-line">Kraków <b>leży</b> nad Wisłą.</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">od + kiedy (dopełniacz)</div><div class="lp-conj-line"><b>Mieszkam</b> w Polsce <b>od roku</b>.</div><div class="lp-conj-line"><b>Uczę się</b> polskiego <b>od września</b>.</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">plan na niedaleką przyszłość</div><div class="lp-conj-line">Jutro <b>jadę</b> do Gdańska.</div><div class="lp-conj-line">W piątek <b>idziemy</b> do kina.</div></div>
-<div class="lp-conj-card"><div class="lp-conj-label">nie · czy · się</div><div class="lp-conj-line"><b>Nie rozumiem</b>. · <b>Czy mówisz</b> po polsku?</div><div class="lp-conj-line"><b>Uczę się</b>. · Jak <b>się nazywasz</b>?</div></div>
-</div>
+| Kiedy? | Przykłady |
+| --- | --- |
+| <b>teraz, w tej chwili</b> | <b>Teraz piszę</b> maila.<br>Co <b>robisz</b>? — <b>Gotuję</b> obiad. |
+| <b>zwykle, codziennie, często</b> | Codziennie <b>wstaję</b> o siódmej.<br>W soboty <b>chodzę</b> na basen. |
+| <b>zawsze prawda</b> | Woda <b>wrze</b> w temperaturze stu stopni.<br>Kraków <b>leży</b> nad Wisłą. |
+| <b>od + kiedy (dopełniacz)</b> | <b>Mieszkam</b> w Polsce <b>od roku</b>.<br><b>Uczę się</b> polskiego <b>od września</b>. |
+| <b>plan na niedaleką przyszłość</b> | Jutro <b>jadę</b> do Gdańska.<br>W piątek <b>idziemy</b> do kina. |
+| <b>nie · czy · się</b> | <b>Nie rozumiem</b>. · <b>Czy mówisz</b> po polsku?<br><b>Uczę się</b>. · Jak <b>się nazywasz</b>? |
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 

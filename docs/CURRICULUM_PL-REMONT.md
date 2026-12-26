@@ -46,4 +46,4 @@ JSON: vocab (22 слова), grammar (t1–t3, w1, g1–g7, gz, el1–el2), comm
 
 ## Урок 04: що вже є
 
-JSON: vocab (22 слова), grammar (t1–t3, w1, g1–g12, gz, el1–el2), comm-tasks (c1 read-then-play, c2–c3), exam (e1), hw (h1–h5). Довідник `docs/ref/tryb-rozkazujacy.md`. Граматика картками (GRAMMAR_FORMAT §6–7), Praktyka mówienia — після граматики. Сюжет: спальня пані Йоанни після ванної; нові персонажі — помічники Kuba і Olek. Відео ДЗ: Remonty & WTOPY `TLbT888rpP8` (не переглянуто).
+JSON: vocab (22 слова), grammar (t1–t3, w1, g1–g12, gz, el1–el2), comm-tasks (c1 read-then-play, c2–c3), exam (e1), hw (h1–h5). Довідник `docs/ref/tryb-rozkazujacy.md`. Граматика за GRAMMAR_FORMAT §6–7, Praktyka mówienia — після граматики. Сюжет: спальня пані Йоанни після ванної; нові персонажі — помічники Kuba і Olek. Відео ДЗ: Remonty & WTOPY `TLbT888rpP8` (не переглянуто).

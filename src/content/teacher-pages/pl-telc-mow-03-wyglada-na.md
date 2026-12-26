@@ -13,7 +13,7 @@ teacherOf: pl-telc-mow-03-wyglada-na
 <b>Курс:</b> telc B1 — говоріння і письмо (`pl-telc-mow`), урок 3 з 12 · карта `docs/CURRICULUM_TELC_MOWIENIE.md`.
 <b>Частина telc:</b> 1A — емоції, характер, стосунки, припущення, атмосфера.
 <b>Граматика:</b> порція 1 — wygląda na + biernik / wydaje się + mianownik · порція 2 — шкала впевненості na pewno → pewnie / prawdopodobnie → chyba → może, «…, że» · порція 3 — jest / są + narzędnik (są parą, są przyjaciółmi), прикметник + іменник → narzędnik.
-<b>Подача граматики:</b> правило словами, картками «умова → дія» (стандарт Юри 21.12, `GRAMMAR_FORMAT_A0-A2.md` §7), до кожної порції — відео.
+<b>Подача граматики:</b> правило словами «умова → дія» (стандарт Юри 21.12, `GRAMMAR_FORMAT_A0-A2.md` §7), до кожної порції — відео.
 <b>Нове:</b> 32 слова (4 групи). <b>Повторення з уроків 1–2:</b> na pierwszym planie, w tle, widać, ma na sobie + biernik, uśmiecha się (gz, el1).
 <b>Формат:</b> 90 хв. Письмо в ДЗ: GPT, критерії telc, мова як A2+ (`writing_level: A2`); сходинка — лише план із 3 пунктів, 80–90 слів.
 <b>Учень:</b> [/learn/pl-telc-mow-03-wyglada-na](https://werba-way.vercel.app/learn/pl-telc-mow-03-wyglada-na)
