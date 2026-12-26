@@ -397,10 +397,10 @@ export function LiveWatch({ topic, name, studentId, card }: { topic: string; nam
         </div>
       )}
 
-      <div className="ww-live-stage">
+      <div>
         {status && <p className="ww-live-status">{status}</p>}
         {own && inLesson && (
-          <div ref={stageRef} className="ww-live-own" style={{ height: '78vh' }}>
+          <div ref={stageRef} className="ww-live-own">
             <div className="lp-root">
               <LessonPager
                 key={`${gen}-${lecturePath}`}

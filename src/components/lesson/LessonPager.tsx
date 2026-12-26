@@ -42,16 +42,15 @@ function hwBody(page: BookPage, slug: string, watch: boolean): React.ReactNode {
 
 type Dir = 'next' | 'prev';
 
-/** Початок аркуша — під закріплені панелі. Лекція гортається вікном, «Дивитися» — власною рамкою (.ww-live-own). */
+/** Початок аркуша — під закріплені панелі. І лекція, і «Дивитися» гортаються вікном браузера. */
 function scrollToSheetTop(book: HTMLElement | null) {
   if (!book) return;
-  const box = book.closest<HTMLElement>('.ww-live-own');
   // на вузьких екранах над аркушем прилипає панель гортання — лишаємо під неї місце
   const bar = book.parentElement?.querySelector<HTMLElement>('.lp-pagebar');
   const gap = bar && bar.offsetParent ? bar.offsetHeight + 24 : 16;
-  const edge = (box ? box.getBoundingClientRect().top : pinnedInsets().top) + gap;
+  const edge = pinnedInsets().top + gap;
   const top = book.getBoundingClientRect().top;
-  if (top < edge) (box ?? window).scrollBy({ top: top - edge, behavior: 'auto' });
+  if (top < edge) window.scrollBy({ top: top - edge, behavior: 'auto' });
 }
 
 /**

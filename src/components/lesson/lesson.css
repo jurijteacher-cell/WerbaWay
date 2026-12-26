@@ -447,8 +447,7 @@
   font-family: var(--font-onest), sans-serif;
 }
 .lp-turn-in { display: grid; grid-template-columns: 1fr 1.6fr; gap: .8rem; max-width: 76rem; margin: 0 auto; padding: 0 1.25rem; }
-.ww-live-own .lp-turn-in { max-width: 60rem; }
-@media (min-width: 1240px) { .lp-root:not(.ww-live-own *) .lp-turn-in { padding-left: 19.75rem; } }
+@media (min-width: 1240px) { .lp-root .lp-turn-in { padding-left: 19.75rem; } }
 .lp-turn-in > * {
   display: flex; align-items: center; gap: .6rem; min-width: 0; height: 2.75rem; padding: 0 1rem; border-radius: .9rem; cursor: pointer; text-decoration: none;
   border: 1px solid var(--lp-line); background: var(--lp-paper); color: var(--lp-ink); font: inherit;

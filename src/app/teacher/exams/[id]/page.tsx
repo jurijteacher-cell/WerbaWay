@@ -160,7 +160,7 @@ export default async function ExamDetailPage({ params }: { params: { id: string 
         <AutoFrame
           src={`/embed/${row.lesson_id}/mock-exam?review=${row.id}`}
           title={tr("Розв'язання учня")}
-          className="w-full rounded-xl border border-ink-line bg-white"
+          className="w-full"
         />
       </section>
 

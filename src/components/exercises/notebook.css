@@ -4273,3 +4273,6 @@ html.ww-inpage .nb-wrap:has(.nb-authwall) { min-height: 620px; }
 html.ww-inpage .nb-brand { display: none !important; }
 html.ww-inpage .nb-sheet { background: none; border: 0; border-radius: 0; box-shadow: none; min-height: 0; padding: 4px 4px 12px; }
 html.ww-inpage .nb-sheet::before { display: none; }
+/* картка навколо цілої вправи — теж «вікно у вікні»: рамка лишається лише в окремих пунктів (.nb-item) */
+html.ww-inpage .nb-panel:not(.nb-item):not([style*='background']),
+html.ww-inpage .ww-tr .panel { background: none !important; border: 0 !important; box-shadow: none !important; padding: 0 !important; }

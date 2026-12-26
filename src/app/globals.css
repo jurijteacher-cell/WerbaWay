@@ -330,10 +330,6 @@
   /* позначка «Викладач бачить твої відповіді» — той самий стікер, закріплений унизу */
   .ww-live-sticker { position: fixed; left: 50%; bottom: calc(env(safe-area-inset-bottom) + .75rem); z-index: 70; transform: translateX(-50%); }
   @media (max-width: 1023px) { body:has(.ww-tabbar) .ww-live-sticker { bottom: calc(env(safe-area-inset-bottom) + 4.5rem); } }
-  .ww-live-stage {
-    position: relative; min-height: 60vh; overflow: auto; border-radius: var(--ww-r-xl);
-    border: 1px solid var(--ww-line); background: var(--ww-paper);
-  }
   .ww-live-status { margin: 0; padding: 3rem 1.5rem; text-align: center; color: var(--ww-muted); }
   .ww-live-nav { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
   .ww-live-select {
@@ -341,8 +337,9 @@
     border: 1px solid var(--ww-line); border-radius: .6rem; background: var(--ww-paper); color: var(--ww-ink); font-size: 14px;
   }
   .ww-live-hint { flex: 1 1 16rem; color: var(--ww-muted); font-size: 13px; }
-  .ww-live-own { overflow: auto; padding: 1.25rem; background: #f6f7fc; }
-  .ww-live-own .lp-root { padding-bottom: 0; max-width: 60rem; margin: 0 auto; }
+  /* «Дивитися» і збережені відповіді: блокнот лежить просто на сторінці, без рамки й власного скролу (Юра, 26.12.2026) */
+  .ww-live-own .lp-root { padding-bottom: 1rem; }
+  .ww-live-own .lp-pager { padding: 0; }
 
   /* ── спливне меню ── */
   .ww-menu {
@@ -1151,8 +1148,6 @@
   body > .ww-topbar { position: sticky; top: 0; }
   html:has(.ww-topbar) { --ww-top: 78px; scroll-padding-top: 78px; }
 }
-/* у рамці «Дивитися» липкі блоки рахуються від неї самої, а не від шапки сайту */
-.ww-live-own { --ww-top: 0px; }
 html:has(.lp-turn) { --ww-turn: 61px; scroll-padding-bottom: 61px; }
 body:has(.lp-turn) { padding-bottom: calc(61px + env(safe-area-inset-bottom)); }
 body:has(.lp-turn) .ww-report-btn { bottom: calc(env(safe-area-inset-bottom) + 73px); }

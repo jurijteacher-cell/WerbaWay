@@ -57,11 +57,9 @@ export function SavedAnswers({
 
   if (!pages.length) return <p className="ww-live-status">—</p>;
   return (
-    <div className="ww-live-stage">
-      <div ref={stageRef} className="ww-live-own" style={{ height: '80vh' }}>
-        <div className="lp-root">
-          <LessonPager slug={slug} pages={pages} initial={0} hasHomework={false} doneHref={null} watch onPage={() => undefined} />
-        </div>
+    <div ref={stageRef} className="ww-live-own">
+      <div className="lp-root">
+        <LessonPager slug={slug} pages={pages} initial={0} hasHomework={false} doneHref={null} watch onPage={() => undefined} />
       </div>
     </div>
   );
