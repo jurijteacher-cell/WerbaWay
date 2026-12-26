@@ -195,12 +195,6 @@ export function burst(from?: Element | null) {
 export function TrainerShell({ data, children, credits = true }: { data: TrainerBase; children: ReactNode; credits?: boolean }) {
   return (
     <div className="ww-tr" data-block-id={data.exercise_type}>
-      <div className="tr-head">
-        <div className="label">Werba Way · A0</div>
-        <h2>{data.title}</h2>
-        {data.instruction && <p className="pl">{data.instruction}</p>}
-        {data.instruction_uk && <p className="gl">{data.instruction_uk}</p>}
-      </div>
       <div className="panel">{children}</div>
       {credits && data.credits && <p className="credits">{data.credits}</p>}
     </div>

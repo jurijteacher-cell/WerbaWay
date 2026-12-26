@@ -102,18 +102,12 @@ export function ExamTasks({ data, blockIds }: Props) {
 
   return (
     <div>
-      <header className="nb-head">
-        <p className="nb-eyebrow">jak na egzaminie</p>
-        <h1>{data.title}</h1>
-        {data.instruction ? <p>{data.instruction}</p> : null}
-      </header>
-
       <RestoredNote show={prog.restored} onDismiss={prog.dismissRestored} />
 
       {blocks.map((block) => (
         <section key={block.block_id} style={{ marginBottom: 28 }}>
-          <div className="nb-tape">{stripExNum(block.title)}</div>
-          {block.instruction ? <p className="nb-note">{block.instruction}</p> : null}
+          {/* назва — лише щоб розрізнити кілька вправ в одному вікні (стара адреса без ?blocks=) */}
+          {blocks.length > 1 ? <div className="nb-tape">{stripExNum(block.title)}</div> : null}
 
           {block.exercise_type === 'multiple-choice' && (block.audio_url || block.transcript?.length) ? (
             <div className="nb-panel" style={{ marginBottom: 14, background: 'var(--nb-paper-2)' }}>

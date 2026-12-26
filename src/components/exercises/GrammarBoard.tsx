@@ -99,12 +99,6 @@ export function GrammarBoard({ data }: Props) {
 
   return (
     <div>
-      <header className="nb-head">
-        <p className="nb-eyebrow">tablica gramatyczna</p>
-        <h1>{data.title}</h1>
-        {data.instructions ? <p>{data.instructions}</p> : null}
-      </header>
-
       <RestoredNote show={restored} onDismiss={() => setRestored(false)} />
 
       <div className="nb-idx" role="tablist" style={{ scrollMarginTop: 12 }}>

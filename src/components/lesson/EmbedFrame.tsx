@@ -35,29 +35,6 @@ const HEIGHT: Record<EmbedKind, number> = {
   other: 760,
 };
 
-const LABEL: Record<EmbedKind, string> = {
-  exam: 'Jak na egzaminie',
-  'comm-tasks': 'Zadania',
-  slides: 'Prezentacja',
-  grammar: 'Ćwiczenia',
-  hw: 'Praca domowa',
-  vocab: 'Słownictwo',
-  'grammar-board': 'Gramatyka',
-  notes: 'Notatki',
-  pictures: 'Obrazki',
-  'mock-exam': 'Egzamin próbny',
-  placement: 'Test',
-  alfabet: 'Trenażer',
-  'sluchaj-wybierz': 'Gra',
-  'czytaj-glosno': 'Wyzwanie',
-  liczby: 'Trenażer',
-  dialogi: 'Rozmowy',
-  czytanie: 'Czytanie',
-  karty: 'Karty',
-  quizlet: 'Fiszki',
-  other: 'Ćwiczenie',
-};
-
 /** `watch` — вікно викладача в «Дивитися»: вправа відкривається в режимі спостерігача (?ww_watch=1) */
 export function EmbedFrame({ src: rawSrc, title, kind, watch }: { src: string; title: string; kind: EmbedKind; watch?: boolean }) {
   const [loaded, setLoaded] = useState(false);
@@ -74,14 +51,16 @@ export function EmbedFrame({ src: rawSrc, title, kind, watch }: { src: string; t
 
   const frameStyle = auto ? { height: h ?? Math.min(base, 520) } : { height: `min(${base}px, 88vh)` };
   return (
-    <figure className="lp-embed" data-kind={kind}>
-      <figcaption>
-        <span className="lp-embed-tag">{LABEL[kind]}</span>
-        <span className="lp-embed-title">{title}</span>
-        <a href={src} target="_blank" rel="noopener noreferrer" className="lp-embed-open">
-          {t('відкрити окремо')} ↗
-        </a>
-      </figcaption>
+    // наша вправа — частина сторінки, а не «вікно у вікні»: без рамки, назви й «відкрити окремо» (Юра, 26.12.2026)
+    <figure className={auto ? 'lp-embed is-plain' : 'lp-embed'} data-kind={kind}>
+      {!auto && (
+        <figcaption>
+          <span className="lp-embed-title">{title}</span>
+          <a href={src} target="_blank" rel="noopener noreferrer" className="lp-embed-open">
+            {t('відкрити окремо')} ↗
+          </a>
+        </figcaption>
+      )}
       <div className="lp-embed-frame" data-auto={auto ? '' : undefined} style={frameStyle}>
         {!loaded && <div className="lp-embed-skel">{t('Завантаження…')}</div>}
         <iframe

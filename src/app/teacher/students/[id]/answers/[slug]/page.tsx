@@ -66,14 +66,11 @@ export default async function StudentAnswersPage({ params, searchParams }: { par
   return (
     <main className="mx-auto max-w-[1400px] px-4 py-5">
       <div className="mb-3 flex flex-wrap items-center gap-x-3 gap-y-1">
-        <Link href={`/teacher/students/${params.id}#topic-${params.slug}`} className="text-sm text-paper-muted hover:text-gold">
-          {t('← Картка учня')}
-        </Link>
-        <span className="text-paper-muted" aria-hidden="true">
-          ·
-        </span>
         <h1 className="font-display text-lg text-paper">
-          {name}: {page.meta.title}
+          <Link href={`/teacher/students/${params.id}#topic-${params.slug}`} className="hover:text-gold hover:underline">
+            {name}
+          </Link>
+          : {page.meta.title}
         </h1>
       </div>
       <div className="mb-3 flex flex-wrap items-center gap-2 text-sm">

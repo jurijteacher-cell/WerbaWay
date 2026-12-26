@@ -5,6 +5,9 @@ import { Marked } from 'marked';
 import { applyMarkdown } from '@/i18n/segment.mjs';
 import { DEFAULT_LOCALE, type Locale } from '@/i18n/config';
 import { applyUkMap } from '@/i18n/explicit';
+import { isWriteTask, leadWriteTask, plainText } from '@/lib/write-task';
+import { splitHomeworkHtml } from '@/lib/pages/homework';
+import { exerciseBlocks } from '@/lib/pages/exercise-blocks';
 
 /**
  * Сторінки-лекції, перенесені з Notion: src/content/pages/<slug>.md
@@ -337,11 +340,114 @@ export type BookPage = {
   /** що відкривати в iframe класу: текст — /learn/…?step=, вправа — сам embed (так його видно викладачеві) */
   url: string;
   blocks: PageBlock[];
+  /** ключ сторінки, з якої цю виділено («одна вправа = одна сторінка», 26.12.2026): старе «Пройдено» й чернетки письма */
+  from?: string;
+  /** текст перед вправою, винесений на окрему сторінку */
+  lead?: boolean;
+  /** домашка: id розділу і скільки письмових завдань уже було в розділі до цієї сторінки (ключі відповідей) */
+  hw?: { secId: string; written: number };
 };
+
+/** Коли сторінки поділили: «Пройдено» до цієї миті на старій спільній сторінці діє на всі її частини */
+const SPLIT_AT = Date.parse('2026-12-26T12:10:00Z');
+
+/** Ключі сторінок, які учень позначив «Пройдено», з урахуванням поділу старих сторінок → час */
+export function donePages(pages: BookPage[], rows: { page_key: string; done_at: string }[]): Map<string, string> {
+  const at = new Map(rows.map((r) => [r.page_key, r.done_at]));
+  for (const p of pages) {
+    const old = p.from ? at.get(p.from) : undefined;
+    if (!at.has(p.key) && old && Date.parse(old) < SPLIT_AT) at.set(p.key, old);
+  }
+  return at;
+}
 
 const isLocalEmbed = (b: PageBlock) => b.k === 'embed' && !/^https?:/.test(b.src);
 const hasContent = (bs: PageBlock[]) =>
   bs.some((b) => b.k !== 'html' || b.html.replace(/<[^>]+>/g, '').trim().length > 0);
+
+/** Скільки тексту перед вправою робить його окремою сторінкою (менше — це підпис до вправи) */
+const LEAD_MIN_CHARS = 200;
+const RICH_RE = /<(img|table|ul|ol|a|details)\b/i;
+/** правило, пастка, цікавинка, приклад із перекладом — це зміст уроку, його не прибираємо */
+const CONTENT_RE = /[💡📌⚠✓✗→]|Ciekawostka|Пастка|Na koniec:|\.\)/u;
+/** пояснення «як робити» перед тренажером, картками чи розмовою бувають довшими, але це той самий підпис */
+const CAPTION_KINDS: EmbedKind[] = ['vocab', 'comm-tasks', 'pictures', 'dialogi', 'czytaj-glosno', 'sluchaj-wybierz', 'liczby', 'czytanie', 'karty', 'alfabet'];
+const CAPTION_MAX = 420;
+/** корисні фрази до розмови («Przydatne zwroty», «Warto użyć») — це матеріал, а не пояснення, як робити вправу */
+const PHRASES_RE = /zwroty|warto użyć|phrases|używaj|🧰|💬/iu;
+
+/**
+ * Текст над вправою без «фонового шуму» (Юра, 26.12.2026): підписи «✍️ Ćwiczenie 1 — połącz…»,
+ * «20 słów w trzech grupach. Odwróć kartę…» і заголовки, що лишились без тексту, прибираємо —
+ * назва вправи є в списку сторінок збоку.
+ */
+function trimLead(blocks: PageBlock[], kind: EmbedKind): PageBlock[] {
+  const max = CAPTION_KINDS.includes(kind) ? CAPTION_MAX : LEAD_MIN_CHARS;
+  const out = blocks.map((b) => (b.k === 'html' ? { ...b } : b));
+  const last = out[out.length - 1];
+  if (last?.k === 'html') {
+    for (;;) {
+      const m = last.html.match(/<(p|h[3-6])\b[^>]*>(?:(?!<\/\1>)[\s\S])*<\/\1>\s*$/i);
+      if (!m || m.index == null) break;
+      const text = plainText(m[0]);
+      const heading = /^h/i.test(m[1]);
+      const caption = /^(?:✍️?|👇|🗂️?|⚡|🎓)/u.test(text) && text.length < LEAD_MIN_CHARS && !CONTENT_RE.test(text);
+      if (!(heading || caption) || /<(img|a|br)\b/i.test(m[0]) || leadWriteTask(m[0])) break;
+      last.html = last.html.slice(0, m.index);
+    }
+  }
+  const kept = out.filter((b) => b.k !== 'html' || b.html.trim());
+  if (kept.some((b) => b.k !== 'html')) return kept;
+  const html = kept.map((b) => (b.k === 'html' ? b.html : '')).join('');
+  const caption = plainText(html).length < max && !RICH_RE.test(html) && !PHRASES_RE.test(html) && !CONTENT_RE.test(html) && !leadWriteTask(html);
+  return caption ? [] : kept;
+}
+
+/** Вправа, яку не зробити без тексту над нею (читання): текст стоїть на тій самій сторінці */
+function needsText(b: Extract<PageBlock, { k: 'embed' }>, section: string): boolean {
+  if (b.kind === 'exam') return true;
+  return b.kind === 'grammar' && (/czyta|tekst|читан|read/i.test(section) || /[?&]blocks=t\d/.test(b.src));
+}
+
+/** Вікно з кількома вправами → по одній: та сама адреса (на ній тримаються збережені відповіді) + `only=` */
+function splitWindow(b: Extract<PageBlock, { k: 'embed' }>): { id: string | null; label: string; block: Extract<PageBlock, { k: 'embed' }> }[] {
+  const shown = exerciseBlocks(b.src);
+  if (!shown.length) return [{ id: null, label: cleanLabel(b.title), block: b }];
+  if (shown.length === 1) return [{ id: null, label: cleanLabel(shown[0].title || b.title), block: b }];
+  return shown.map((x) => ({
+    id: x.id,
+    label: cleanLabel(x.title || b.title),
+    block: { ...b, src: `${b.src}${b.src.includes('?') ? '&' : '?'}only=${encodeURIComponent(x.id)}`, title: x.title || b.title },
+  }));
+}
+
+/** Текст + вікно вправ → сторінки: (текст) і кожна вправа окремо */
+function exercisePages(o: { key: string; section: string; num: string | null; lead: PageBlock[]; embed: Extract<PageBlock, { k: 'embed' }>; textUrl: (key: string) => string }): BookPage[] {
+  const { key, section, num, embed } = o;
+  const lead = trimLead(o.lead, embed.kind);
+  const plain = plainText(lead.map((b) => (b.k === 'html' ? b.html : '')).join(' '));
+  const big = lead.some((b) => b.k !== 'html' || /<(img|table)\b/i.test(b.html)) || plain.length >= LEAD_MIN_CHARS;
+  const own = big && !needsText(embed, section);
+  const out: BookPage[] = [];
+  if (own) {
+    const k = `${key}~text`;
+    out.push({ key: k, section, num, label: lead.some((b) => b.k === 'video') ? 'Текст і відео' : 'Текст', kind: 'text', url: o.textUrl(k), blocks: lead, from: key, lead: true });
+  }
+  splitWindow(embed).forEach((x, i) => {
+    out.push({
+      // перша вправа лишає ключ старої сторінки
+      key: i ? `${key}~${x.id}` : key,
+      section,
+      num,
+      label: x.label,
+      kind: x.block.kind,
+      url: x.block.src,
+      blocks: own ? [x.block] : [...lead, x.block],
+      from: i ? key : undefined,
+    });
+  });
+  return out;
+}
 
 export function buildPages(page: ParsedPage): BookPage[] {
   const base = `/learn/${page.meta.slug}`;
@@ -380,7 +486,7 @@ export function buildPages(page: ParsedPage): BookPage[] {
     for (const b of blocks) {
       if (isLocalEmbed(b) && b.k === 'embed') {
         const key = `${sec.id}~${i++}`;
-        out.push({ key, section: title, num, label: cleanLabel(b.title), kind: b.kind, url: b.src, blocks: [...buf, b] });
+        out.push(...exercisePages({ key, section: title, num, lead: buf, embed: b, textUrl: (k) => `${base}?step=${encodeURIComponent(k)}` }));
         buf = [];
       } else buf.push(b);
     }
@@ -412,7 +518,7 @@ export function stripEmoji(s: string): string {
  * теж прибираємо: у навігації сторінки нумеруються за розділом — 3.1, 3.2…
  */
 function cleanLabel(s: string): string {
-  const out = stripExNum(s)
+  const out = stripExNum(s.replace(/^[a-z]+\d+\s*·\s*/i, ''))
     .replace(/\s*(?:[—–-]\s*)?\bg\d+(?:\s*[-–]\s*g\d+)?\s*$/i, '')
     .replace(/\s*[—–-]\s*$/, '')
     .trim();
@@ -437,10 +543,6 @@ function numberRepeats(pages: BookPage[]) {
     start = i;
   }
 }
-
-/** Кроки заняття в класі = сторінки лекції */
-/** Скільки тексту перед вправою робить його окремим кроком класу (менше — це просто підпис до вправи) */
-const LEAD_MIN_CHARS = 200;
 
 /** Текст перед вправою вартий окремої сторінки: читання, теорія, таблиця, фото чи відео */
 function hasLead(blocks: PageBlock[]): boolean {
@@ -595,27 +697,54 @@ export function groupByCourse<T extends PageMeta>(pages: T[]): { code: string; t
 }
 
 /**
- * Сторінки домашки (/hw): розділи kind 'homework' — для «Дивитися», коли учень у домашці.
- * Окремої «книжки» в домашки нема, тож кожен розділ — одна сторінка зі своїми вправами.
+ * Сторінки домашки (/hw): так само, як у лекції, — кожна вправа на своїй сторінці, текст (відео, письмо)
+ * окремо. Ті самі сторінки гортає учень і бачить викладач у «Дивитися» та «Відповідях».
  */
 export function buildHomeworkPages(page: ParsedPage): BookPage[] {
-  return page.sections
+  const url = `/learn/${page.meta.slug}/hw`;
+  const out: BookPage[] = [];
+  page.sections
     .filter((sec) => sec.kind === 'homework')
-    .map((sec, i) => {
+    .forEach((sec, i) => {
       const sp = sec.label ? splitNumbered(sec.label) : { num: null, title: page.meta.title };
+      const section = stripEmoji(sp.title);
       const blocks = sec.blocks
         .map((b) => (b.k === 'html' ? { ...b, html: b.html.replace(/<h2\b[^>]*>[\s\S]*?<\/h2>\s*/g, '') } : b))
         .filter((b) => b.k !== 'html' || b.html.trim());
-      return {
-        key: `${sec.id}~hw${i}`,
-        section: stripEmoji(sp.title),
-        num: sp.num,
-        label: 'Praca domowa',
-        kind: 'text' as const,
-        url: `/learn/${page.meta.slug}/hw`,
-        blocks,
+      let written = 0;
+      let n = 0;
+      let buf: PageBlock[] = [];
+      const push = (p: BookPage) => {
+        out.push({ ...p, hw: { secId: sec.id, written } });
+        // ключі полів відповіді рахуються по розділу — див. HomeworkBlocks
+        for (const b of p.blocks) if (b.k === 'html') written += splitHomeworkHtml(b.html).filter((x) => isWriteTask(plainText(x))).length;
       };
+      const text = () => {
+        if (hasContent(buf)) push({ key: `${sec.id}~hw${i}~${n++}`, section, num: sp.num, label: textLabel(buf), kind: 'text', url, blocks: buf });
+        buf = [];
+      };
+      for (const b of blocks) {
+        if (isLocalEmbed(b) && b.k === 'embed') {
+          // письмове завдання над вправою не чіпаємо: під ним поле відповіді
+          const write = buf.some((x) => x.k === 'html' && isWriteTask(plainText(x.html)));
+          if (write) text();
+          exercisePages({ key: `${sec.id}~hw${i}~${n++}`, section, num: sp.num, lead: buf, embed: b, textUrl: () => url }).forEach(push);
+          buf = [];
+        } else buf.push(b);
+      }
+      text();
     });
+  numberRepeats(out);
+  return out;
+}
+
+/** Підпис текстової сторінки домашки — її перший підзаголовок («✍️ Pisanie» → «Pisanie») */
+function textLabel(blocks: PageBlock[]): string {
+  for (const b of blocks) {
+    const h = b.k === 'html' ? b.html.match(/<h3\b[^>]*>([\s\S]*?)<\/h3>/i) : null;
+    if (h) return stripEmoji(plainText(h[1]));
+  }
+  return blocks.some((b) => b.k === 'video') ? 'Текст і відео' : 'Текст';
 }
 
 /**

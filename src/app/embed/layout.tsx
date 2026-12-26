@@ -6,6 +6,7 @@ import { AccountBar } from '@/components/exercises/AccountBar';
 import { FocusKeeper } from '@/components/exercises/FocusKeeper';
 import { StyleFlag } from '@/components/exercises/StyleFlag';
 import { FrameSync } from '@/components/exercises/FrameSync';
+import { INPAGE_SCRIPT } from '@/components/exercises/inpage';
 import { LiveSpectator } from '@/components/exercises/LiveSpectator';
 import { ServerStateGate } from '@/components/exercises/ServerStateGate';
 import '@/components/exercises/notebook.css';
@@ -39,6 +40,7 @@ export default function EmbedLayout({ children }: { children: ReactNode }) {
         backgroundSize: '22px 22px',
       }}
     >
+      <script dangerouslySetInnerHTML={{ __html: INPAGE_SCRIPT }} />
       <style dangerouslySetInnerHTML={{ __html: EMBED_CSS }} />
       <I18nProvider locale={locale} dict={getDictionary(locale)}>
         <NotebookShell levelHint="lekcja · ćwiczenia" aside={<AccountBar />}>

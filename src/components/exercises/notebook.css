@@ -1198,65 +1198,6 @@ span.nb-chip.nb-fix-tile.active:hover {
   margin-left: auto;
 }
 
-/* level complete */
-.nb-done {
-  position: relative;
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 12px 16px;
-  margin: 18px 0 4px;
-  padding: 18px 20px;
-  border-radius: var(--nb-r-lg);
-  background: linear-gradient(135deg, #e8f7ef, #fdf6dc);
-  border: 1px solid var(--nb-ok-line);
-  animation: nb-rise var(--nb-slow) var(--nb-spring) both;
-  overflow: hidden;
-}
-.nb-done-icon {
-  display: grid;
-  place-items: center;
-  width: 46px;
-  height: 46px;
-  border-radius: 50%;
-  background: var(--nb-ok);
-  color: #fff;
-  animation: nb-pop 600ms var(--nb-spring) 120ms both;
-}
-.nb-done-icon svg {
-  width: 24px;
-  height: 24px;
-}
-.nb-done b {
-  display: block;
-  font-family: var(--nb-display);
-  font-size: 18px;
-  font-weight: 700;
-}
-.nb-done span {
-  font-size: 14px;
-  color: var(--nb-ink-soft);
-}
-.nb-done .nb-btn {
-  margin-left: auto;
-}
-.nb-confetti {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-}
-.nb-confetti i {
-  position: absolute;
-  top: 50%;
-  left: 30px;
-  width: 7px;
-  height: 7px;
-  border-radius: 2px;
-  opacity: 0;
-  animation: nb-burst 900ms var(--nb-ease) forwards;
-  animation-delay: calc(var(--k) * 18ms);
-}
-
 /* navigation */
 .nb-nav {
   display: flex;
@@ -2032,26 +1973,6 @@ span.nb-chip.nb-fix-tile.active:hover {
 
 
 /* ── hints (UI v2.1) ──────────────────────────────────────────────────────── */
-.nb-tip {
-  display: flex;
-  align-items: flex-start;
-  gap: 8px;
-  margin: 10px 0 0;
-  padding: 8px 12px;
-  border-radius: var(--nb-r);
-  background: var(--nb-paper-2);
-  color: var(--nb-ink-2);
-  font-size: 13.5px;
-  line-height: 1.55;
-  animation: nb-rise var(--nb-mid) var(--nb-ease) both;
-}
-.nb-tip > svg {
-  flex: none;
-  width: 16px;
-  height: 16px;
-  margin-top: 2px;
-  color: var(--nb-gold);
-}
 .nb-key {
   display: inline-flex;
   align-items: center;
@@ -2224,16 +2145,7 @@ span.nb-chip.nb-fix-tile.active:hover {
     transform: scaleY(1);
   }
 }
-@keyframes nb-burst {
-  0% {
-    opacity: 1;
-    transform: translate(0, 0) rotate(0) scale(1);
-  }
-  100% {
-    opacity: 0;
-    transform: translate(var(--x), var(--y)) rotate(var(--r)) scale(0.6);
-  }
-}
+
 
 /* ── responsive ───────────────────────────────────────────────────────────── */
 @media (max-width: 820px) {
@@ -2308,7 +2220,6 @@ span.nb-chip.nb-fix-tile.active:hover {
     width: 100%;
     border-radius: var(--nb-r);
   }
-  .nb-done .nb-btn,
   .nb-deck-bar .nb-btn {
     margin-left: 0;
   }
@@ -4352,3 +4263,13 @@ span.nb-chip.nb-fix-tile.active:hover {
 .mx-bank button:not(:disabled):hover {
   background: var(--nb-card);
 }
+
+/* вправа на сторінці сайту (лекція, довідник, «Дивитися»): частина аркуша, без другої «сторінки» навколо */
+html.ww-inpage, html.ww-inpage body, html.ww-inpage .embed-shell { background: transparent !important; }
+html.ww-inpage .nb-wrap { max-width: none; padding: 0 !important; }
+html.ww-inpage .nb-brandbar { margin: 0; }
+/* вікно входу перекриває вміст: місце під нього, інакше картку обрізає */
+html.ww-inpage .nb-wrap:has(.nb-authwall) { min-height: 620px; }
+html.ww-inpage .nb-brand { display: none !important; }
+html.ww-inpage .nb-sheet { background: none; border: 0; border-radius: 0; box-shadow: none; min-height: 0; padding: 4px 4px 12px; }
+html.ww-inpage .nb-sheet::before { display: none; }

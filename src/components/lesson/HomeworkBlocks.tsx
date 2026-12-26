@@ -1,6 +1,7 @@
 import type { PageBlock } from '@/lib/pages/pages';
 import { Blocks } from './LessonBlocks';
 import { isWriteTask, plainText } from '@/lib/write-task';
+import { splitHomeworkHtml } from '@/lib/pages/homework';
 import { WrittenAnswer, WrittenAnswerWatch } from './WrittenAnswer';
 
 /**
@@ -8,18 +9,20 @@ import { WrittenAnswer, WrittenAnswerWatch } from './WrittenAnswer';
  * «усі письмові завдання перевіряються через GPT API»). Текст ріжеться на підрозділи «### »
  * (і на «---»), і під кожним шматком, де учня просять щось написати, стоїть WrittenAnswer —
  * той самий, що в лекції: чернетка, фото зошита, «Надіслати викладачеві», «Перевірити як на іспиті».
+ * `written` — скільки письмових завдань розділу вже було на попередніх сторінках: ключ поля рахується
+ * по всьому розділу, тож збережені раніше відповіді лишаються на місці.
  * `watch` — «Дивитися учня»: на тих самих місцях (ті самі ключі) викладач бачить відповідь учня наживо.
  */
-export function HomeworkBlocks({ slug, secId, blocks, watch }: { slug: string; secId: string; blocks: PageBlock[]; watch?: boolean }) {
+export function HomeworkBlocks({ slug, secId, blocks, written = 0, watch }: { slug: string; secId: string; blocks: PageBlock[]; written?: number; watch?: boolean }) {
   const out: PageBlock[] = [];
   for (const b of blocks) {
     if (b.k !== 'html') {
       out.push(b);
       continue;
     }
-    for (const piece of b.html.split(/(?=<h3\b)|<hr\s*\/?>/i)) if (piece.trim()) out.push({ k: 'html', html: piece });
+    for (const piece of splitHomeworkHtml(b.html)) out.push({ k: 'html', html: piece });
   }
-  let n = 0;
+  let n = written;
   let heading = 'Praca domowa';
   return (
     <>

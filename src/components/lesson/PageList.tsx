@@ -164,6 +164,7 @@ export function PageList({
                     <span className="lp-outline-label lp-rail-text">
                       {sub && <span className="lp-outline-sub">{sub}</span>}
                       {single ? g.title : label(p)}
+                      {single && ['grammar', 'exam', 'hw'].includes(p.kind) && p.label !== g.title ? ` · ${p.label}` : null}
                     </span>
                     {i === student && (
                       <span className="lp-stu-eye" title={t('тут учень')} aria-label={t('тут учень')}>

@@ -73,66 +73,6 @@ export function Progress({ done, total, label = 'poprawnie' }: { done: number; t
   );
 }
 
-/* ── «level complete» banner with a small confetti burst ──────────────────── */
-const CONFETTI = ['#e4d9ff', '#4cc49a', '#2f9fe0', '#e88aa2', '#8f6ce8', '#0f7a55'];
-
-export function LevelDone({
-  title = 'Poziom zaliczony!',
-  text,
-  onNext,
-  nextLabel = 'Następny poziom',
-}: {
-  title?: string;
-  text?: string;
-  onNext?: () => void;
-  nextLabel?: string;
-}) {
-  // fixed pseudo-random spread so server/client markup match
-  const bits = Array.from({ length: 18 }, (_, k) => {
-    const a = (k / 18) * Math.PI * 2;
-    const d = 60 + ((k * 37) % 70);
-    return {
-      k,
-      x: `${Math.round(Math.cos(a) * d + 40)}px`,
-      y: `${Math.round(Math.sin(a) * d * 0.7)}px`,
-      r: `${(k * 53) % 360}deg`,
-      c: CONFETTI[k % CONFETTI.length],
-    };
-  });
-  return (
-    <div className="nb-done" role="status">
-      <div className="nb-confetti" aria-hidden>
-        {bits.map((b) => (
-          <i
-            key={b.k}
-            style={
-              {
-                background: b.c,
-                '--x': b.x,
-                '--y': b.y,
-                '--r': b.r,
-                '--k': b.k,
-              } as CSSProperties
-            }
-          />
-        ))}
-      </div>
-      <div className="nb-done-icon">
-        <PartyPopper aria-hidden />
-      </div>
-      <div>
-        <b>{title}</b>
-        {text ? <span>{text}</span> : null}
-      </div>
-      {onNext ? (
-        <button type="button" className="nb-btn success" onClick={onNext}>
-          {nextLabel} <ArrowRight aria-hidden />
-        </button>
-      ) : null}
-    </div>
-  );
-}
-
 /* ── «you're back where you stopped» ─────────────────────────────────────── */
 export function RestoredNote({ show, onDismiss }: { show: boolean; onDismiss: () => void }) {
   useEffect(() => {
@@ -212,8 +152,6 @@ export function Key({ children = 'Enter' }: { children?: ReactNode }) {
   );
 }
 
-/* ── «how it works» line under a level heading ────────────────────────────── */
-export type TipKind = 'type' | 'type-long' | 'pick' | 'true-false' | 'match' | 'build' | 'write' | 'order' | 'fix' | 'edit' | 'complete' | 'complete-commas';
 
 /** «✅ Prawda / ❌ Fałsz», the same mark in lessons and exams (Yura, 24.12.2026) */
 export function TfLabel({ v }: { v: string }) {
@@ -227,82 +165,6 @@ export function TfLabel({ v }: { v: string }) {
   );
 }
 
-export function TaskTip({ kind }: { kind: TipKind }) {
-  const kb = (() => {
-    switch (kind) {
-      case 'type':
-        return (
-          <>
-            Wpisz odpowiedź i naciśnij <Key />. Dobrze? Kursor sam przejdzie do następnego zdania.
-          </>
-        );
-      case 'type-long':
-        return (
-          <>
-            Napisz zdanie i naciśnij <Key />. Nowa linia: <Key>Shift + Enter</Key>.
-          </>
-        );
-      case 'fix':
-        return (
-          <>
-            Kliknij błędne słowo, popraw je i naciśnij <Key />. Zbędne słowo usuń krzyżykiem ×, a strzałka ↩ je przywróci. Brakuje słowa? Dodaj je plusem +.
-          </>
-        );
-      case 'edit':
-        return (
-          <>
-            Kliknij słowo i zmień je. Nowe słowo przeciągnij do zdania albo kliknij plus +. Krzyżyk × usuwa, strzałka ↩ przywraca. Gotowe? Naciśnij <Key />.
-          </>
-        );
-      case 'pick':
-        return <>Kliknij właściwą odpowiedź. Sprawdzamy od razu.</>;
-      case 'true-false':
-        return <>Wybierz „Prawda” albo „Fałsz”. Sprawdzamy od razu.</>;
-      case 'match':
-        return <>Kliknij element po lewej, potem jego parę po prawej.</>;
-      case 'complete':
-        return (
-          <>
-            Dokończ zdanie: wpisz w luki to, czego brakuje, i naciśnij <Key />. W jednej luce może być kilka słów.
-          </>
-        );
-      case 'complete-commas':
-        return (
-          <>
-            Dokończ zdanie: wpisz w lukę słowo razem z przecinkiem, jeśli jest potrzebny, i naciśnij <Key />.
-          </>
-        );
-      case 'build':
-        return <>Klikaj słowa po kolei albo przeciągaj je. Gotowe zdanie też możesz poprawić: złap słowo i przesuń.</>;
-      case 'write':
-        return <>Napisz odpowiedź i wyślij ją nauczycielowi.</>;
-      case 'order':
-        return <>Kliknij zdanie, które było pierwsze, potem następne: numer sam wskoczy. Możesz też przeciągnąć numer na zdanie.</>;
-    }
-  })();
-  const touch =
-    kind === 'type'
-      ? 'Wpisz odpowiedź i dotknij „Sprawdź” albo „Dalej” na klawiaturze.'
-      : kind === 'type-long'
-        ? 'Napisz zdanie i dotknij „Sprawdź”.'
-        : kind === 'fix'
-          ? 'Dotknij błędnego słowa, popraw je i dotknij „Sprawdź”. Brakuje słowa? Dodaj je plusem +.'
-          : kind === 'complete'
-            ? 'Dokończ zdanie: wpisz w luki to, czego brakuje. W jednej luce może być kilka słów.'
-          : kind === 'complete-commas'
-            ? 'Dokończ zdanie: wpisz w lukę słowo razem z przecinkiem, jeśli jest potrzebny.'
-          : kind === 'edit'
-            ? 'Dotknij słowa i zmień je. Nowe słowo dodaje plus +, krzyżyk × usuwa, strzałka ↩ przywraca. Gotowe? Dotknij „Sprawdź”.'
-          : null;
-  const Icon = kind === 'type' || kind.startsWith('complete') || kind === 'type-long' || kind === 'write' ? CornerDownLeft : MousePointerClick;
-  return (
-    <p className="nb-tip">
-      <Icon aria-hidden />
-      <span className={touch ? 'nb-only-kb' : undefined}>{kb}</span>
-      {touch ? <span className="nb-only-touch">{touch}</span> : null}
-    </p>
-  );
-}
 
 /* ── several correct answers ───────────────────────────────────────────────── */
 /** Other accepted answers worth showing after a correct one (no case/punctuation/diacritics-only twins). */

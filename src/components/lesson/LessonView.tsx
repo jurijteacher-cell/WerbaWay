@@ -1,10 +1,7 @@
 import Link from 'next/link';
-import { buildPages, type ParsedPage } from '@/lib/pages/pages';
+import { buildHomeworkPages, buildPages, type ParsedPage } from '@/lib/pages/pages';
 import { HomeworkDone } from './HomeworkDone';
-import { HwPageBeacon } from './HwPageBeacon';
-import { HomeworkBlocks } from './HomeworkBlocks';
 import { LessonPager } from './LessonPager';
-import { PageList } from './PageList';
 import { ShareButton } from './ShareButton';
 import { TrashButton, TrashRowActions } from './TrashButton';
 import './lesson.css';
@@ -13,7 +10,7 @@ import { t } from '@/i18n/server';
 type Props = {
   page: ParsedPage;
   mode: 'lecture' | 'homework';
-  /** lecture mode: номер сторінки (з 0) */
+  /** номер сторінки (з 0) */
   pageIndex?: number;
   /** показати викладачеві посилання на його нотатки */
   teacherNotes?: boolean;
@@ -33,12 +30,9 @@ type Props = {
 
 export function LessonView({ page, mode, hw, pageIndex = 0, teacherNotes, publicBase, canShare, inTrash, progressDone }: Props) {
   const base = publicBase ?? `/learn/${page.meta.slug}`;
-  const { meta, sections } = page;
-  const book = buildPages(page);
-  const lecture = sections.filter((s) => s.kind === 'lecture');
-  const homework = sections.filter((s) => s.kind === 'homework');
-
-  const exercises = lecture.reduce((n, s) => n + s.blocks.filter((b) => b.k === 'embed').length, 0);
+  const { meta } = page;
+  const book = mode === 'homework' ? buildHomeworkPages(page) : buildPages(page);
+  const exercises = book.filter((p) => p.kind !== 'text' && p.kind !== 'goal').length;
 
   return (
     <main className="lp-root">
@@ -83,10 +77,10 @@ export function LessonView({ page, mode, hw, pageIndex = 0, teacherNotes, public
               </dd>
             </div>
           )}
-          {mode === 'lecture' && exercises > 0 && (
+          {exercises > 0 && (
             <div>
               <dt>{t("Вправи")}</dt>
-              <dd>{exercises} інтерактивних вікон</dd>
+              <dd>{exercises}</dd>
             </div>
           )}
           {teacherNotes && (
@@ -126,19 +120,18 @@ export function LessonView({ page, mode, hw, pageIndex = 0, teacherNotes, public
       )}
 
       {mode === 'homework' && (
-        <div className="lp-layout">
-          <div className="lp-col">
-            <article className="lp-prose">
-              {homework.map((s, i) => (
-                <section key={s.id} data-hw-idx={i}>
-                  <HomeworkBlocks slug={meta.slug} secId={s.id} blocks={s.blocks} />
-                </section>
-              ))}
-              <HwPageBeacon />
-            </article>
-            {hw && <HomeworkDone slug={meta.slug} assigned={hw.assigned} done={hw.done} />}
-          </div>
-        </div>
+        <>
+          <LessonPager
+            writing
+            slug={meta.slug}
+            pages={book}
+            initial={pageIndex}
+            hasHomework={false}
+            base={base}
+            doneHref={publicBase ? null : '/learn'}
+          />
+          {hw && <HomeworkDone slug={meta.slug} assigned={hw.assigned} done={hw.done} />}
+        </>
       )}
     </main>
   );

@@ -11,8 +11,6 @@ import {
   completeSentence,
   canEditByWord,
   canFixByWord,
-  editInstruction,
-  fixInstruction,
   fixTokens,
   isEditBlock,
   joinGaps,
@@ -34,15 +32,12 @@ import {
   AlsoCorrect,
   Feedback,
   Key,
-  LevelDone,
   PeekButton,
   PolishKeys,
   Progress,
-  TaskTip,
   gapWidth,
   otherAnswers,
   splitGap,
-  type TipKind,
   ResetControl,
   RestoredNote,
   TfLabel,
@@ -56,7 +51,9 @@ type Props = {
   data: GrammarPyramidExercise;
   /** Optional filter by original block_id stored on level.block_id, or by 1-based level index ids like g1 */
   blockIds?: string[];
-  /** Embedded inside another exercise (grammar board card): no header, no tabs, no «level done» banner. */
+  /** ?only=g2 — показати одну вправу з вікна; збережений стан спільний з рештою вправ вікна */
+  only?: string;
+  /** Embedded inside another exercise (grammar board card): no tabs, no reset. */
   bare?: boolean;
   /** Keep legacy result ids (grammar board) — defaults to `${block_id}:${item.id}`. */
   track?: { blockId: string; itemId: (item: GrammarPyramidItem) => string };
@@ -77,14 +74,6 @@ function shuffle<T>(arr: T[], seed: string): T[] {
 }
 
 const bareName = (name: string) => name.replace(/^\d+[\.\)]\s*/, '');
-/** розділ уроку за id блока: t1 — до тексту, s1 — словник, el1 — elementy języka; інакше null */
-const eyebrowOf = (l: Level): string | null => {
-  const id = (l as { block_id?: string }).block_id ?? '';
-  if (/^t\d/.test(id)) return 'czytanie';
-  if (/^s\d/.test(id)) return 'słownictwo';
-  if (/^el\d/.test(id)) return 'elementy języka';
-  return null;
-};
 const hasKey = (l: Level, item: GrammarPyramidItem) =>
   l.task_type === 'open-answer' || l.task_type === 'text-transform'
     ? Boolean(item.answer_hint ?? item.answer)
@@ -111,28 +100,6 @@ const isFixItem = (it: GrammarPyramidItem) => {
   return canFixByWord(splitNote(it.prompt, expected).sentence, expected);
 };
 
-function tipFor(l: Level): TipKind {
-  if (isFixLevel(l)) return 'fix';
-  if (isEditLevel(l)) return 'edit';
-  if (l.items.some((it) => gapsOf(l, it))) return trainsCommas(l) ? 'complete-commas' : 'complete';
-  switch (l.task_type) {
-    case 'matching':
-      return 'match';
-    case 'sentence-building':
-      return 'build';
-    case 'true-false':
-      return 'true-false';
-    case 'fill-in-blank':
-      return l.items.some((it) => it.options?.length) ? 'pick' : 'type';
-    case 'cloze-text':
-      return l.items.every((it) => it.options?.length) ? 'pick' : 'type';
-    case 'ordering':
-      return 'order';
-    default:
-      return l.items.some((it) => it.answer_hint ?? it.answer) ? 'type-long' : 'write';
-  }
-}
-
 function ItemPhoto({ item }: { item: { image_url?: string; image_alt?: string; image_credit?: string } }) {
   if (!item.image_url) return null;
   return (
@@ -155,15 +122,16 @@ const MAX_TRIES = 3;
 /** what the teacher sees as the student's answer when they peeked */
 const PEEKED = '👁 podejrzane';
 
-export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
+export function GrammarPyramid({ data, blockIds, only, bare, track }: Props) {
   const levels = useMemo(() => {
-    if (!blockIds?.length) return data.levels;
-    const set = new Set(blockIds);
+    const want = only ? [only] : blockIds;
+    if (!want?.length) return data.levels;
+    const set = new Set(want);
     return data.levels.filter((l, i) => {
       const bid = (l as { block_id?: string }).block_id ?? `g${i + 1}`;
       return set.has(bid) || set.has(String(l.level));
     });
-  }, [data.levels, blockIds]);
+  }, [data.levels, blockIds, only]);
 
   const [levelIdx, setLevelIdx] = useState(0);
   const tabsRef = useRef<HTMLDivElement>(null);
@@ -237,7 +205,10 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
       Object.entries(snap.feedback ?? {}).forEach(([k, v]) => v === true && (done[k] = true));
       doneRef.current = done;
       if (!bare && typeof snap.levelIdx === 'number' && snap.levelIdx < levels.length) setLevelIdx(snap.levelIdx);
-      if (!bare && hasAny(snap.fill, snap.open, snap.pairs, snap.sbOk)) setRestored(true);
+      // лише відповіді вправ, які зараз на екрані: у стані вікна є й решта
+      const shown = (r?: Record<string, unknown>) =>
+        Object.fromEntries(Object.entries(r ?? {}).filter(([k]) => levels.some((l) => k === String(l.level) || k.startsWith(`${l.level}-`))));
+      if (!bare && hasAny(shown(snap.fill), shown(snap.open), shown(snap.pairs), shown(snap.sbOk))) setRestored(true);
     }
     setReady(true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -339,8 +310,6 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
   const blockId = level.block_id ?? `g${level.level}`;
   const fixLevel = isFixLevel(level);
   const editLevel = isEditLevel(level);
-  const shownInstruction = (s: string) =>
-    fixLevel ? fixInstruction(s) : editLevel || level.items.some((it) => gapsOf(level, it)) ? editInstruction(s) : s;
 
   const record = (item: GrammarPyramidItem, given: string, expected: string, ok: boolean | null) =>
     trackAttempt({
@@ -423,7 +392,7 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
           )
         : undefined;
       const target =
-        next ?? later ?? document.querySelector<HTMLElement>('.nb-done .nb-btn, .nb-nav .nb-btn.success');
+        next ?? later ?? document.querySelector<HTMLElement>('.nb-nav .nb-btn.success');
       if (!target) return;
       target.focus({ preventScroll: true });
       target.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -431,7 +400,6 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
   };
 
   const single = levels.length <= 1;
-  const oneBlock = blockIds?.length && levels.length === 1 ? levels[0] : null;
   const cur = stats(level);
   const levelDone = cur.total > 0 && cur.done === cur.total;
   const isLast = levelIdx === levels.length - 1;
@@ -518,16 +486,7 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
 
   return (
     <div>
-      {bare ? null : (
-      <header className="nb-head">
-        <p className="nb-eyebrow">{oneBlock ? eyebrowOf(oneBlock) ?? data.eyebrow ?? 'gramatyka' : data.eyebrow ?? 'gramatyka'}</p>
-        {/* embed з одним блоком (?blocks=t2): заголовок — назва самої вправи, а не всього файла (Юра, 15.12) */}
-        <h1>{oneBlock ? bareName(oneBlock.name) : data.title}</h1>
-        {!oneBlock && data.instructions ? <p>{data.instructions}</p> : null}
-        {!oneBlock && data.instructions_uk ? <p className="nb-instruction-uk">{data.instructions_uk}</p> : null}
-      </header>
-      )}
-
+      {/* Без назви вправи, інструкцій і плашки «Wszystko zrobione»: назва є в списку сторінок збоку (Юра, 26.12.2026) */}
       {!bare ? <RestoredNote show={restored} onDismiss={() => setRestored(false)} /> : null}
 
       {!single ? (
@@ -560,29 +519,6 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
           <Progress done={cur.done} total={cur.total} />
         </>
       ) : null}
-
-      <div style={{ margin: '0 0 14px' }}>
-          {!single ? (
-            <p className="nb-tape" style={{ margin: '0 0 6px' }}>
-              {bareName(level.name)}
-            </p>
-          ) : null}
-          {level.instruction ? (
-            <p
-              style={
-                bare
-                  ? { margin: 0, fontWeight: 600, fontSize: 15.5 }
-                  : { margin: 0, color: 'var(--nb-ink-soft)', fontSize: 15 }
-              }
-            >
-              {shownInstruction(level.instruction)}
-            </p>
-          ) : null}
-          {level.instruction_uk ? <p className="nb-instruction-uk" style={{ margin: '4px 0 0' }}>{shownInstruction(level.instruction_uk)}</p> : null}
-          {!levelDone && (!level.instruction || ['type', 'type-long', 'build', 'order', 'fix', 'edit', 'complete', 'complete-commas'].includes(tipFor(level))) ? (
-            <TaskTip kind={tipFor(level)} />
-          ) : null}
-        </div>
 
       <div
         className="nb-list"
@@ -1507,26 +1443,6 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
           })}
       </div>
 
-      {levelDone && !bare ? (
-        isLast || single ? (
-          allDone ? (
-            levels.some((l) => stats(l).missed > 0) ? (
-              <LevelDone title="Wszystko zrobione!" text="Zadania zamknięte. Do błędnych wrócimy w powtórce." />
-            ) : (
-              <LevelDone title="Wszystko zrobione!" text="Każde zadanie jest poprawne. Brawo!" />
-            )
-          ) : (
-            <LevelDone
-              text="Ten poziom jest gotowy. Zostały jeszcze inne."
-              onNext={() => goTo(levels.findIndex((l) => { const s = stats(l); return s.total > 0 && s.done < s.total; }))}
-              nextLabel="Do zaległych"
-            />
-          )
-        ) : (
-          <LevelDone text={`${cur.total - cur.missed} z ${cur.total} poprawnie.`} onNext={() => goTo(levelIdx + 1)} />
-        )
-      ) : null}
-
       {!bare ? (
         <div className="nb-nav">
           {!single && levelIdx > 0 ? (
@@ -1539,7 +1455,7 @@ export function GrammarPyramid({ data, blockIds, bare, track }: Props) {
           <div className="nb-nav-mid">
             <ResetControl
               onResetLevel={single ? undefined : () => resetProgress(level)}
-              onResetAll={() => resetProgress(null)}
+              onResetAll={() => resetProgress(only ? level : null)}
             />
           </div>
           {!single && !isLast ? (

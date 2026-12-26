@@ -29,7 +29,8 @@ const FOLLOW_SETTLE_MS = 1_200;
 /** поточна вкладка учня зникла з присутності — стільки чекаємо, поки вона повернеться, нічого не чіпаючи */
 const LOST_GRACE_MS = 20_000;
 
-export function LiveWatch({ topic, name, studentId }: { topic: string; name: string; studentId?: string }) {
+/** `card` — куди веде ім'я учня (його картка) */
+export function LiveWatch({ topic, name, studentId, card }: { topic: string; name: string; studentId?: string; card: string }) {
   const t = useT();
   const [student, setStudent] = useState<Presence | null>(null);
   const [lesson, setLesson] = useState<{ path: string; slug?: string; title: string; pages: BookPage[] } | null>(null);
@@ -321,7 +322,9 @@ export function LiveWatch({ topic, name, studentId }: { topic: string; name: str
             <i />
           </span>
           <div className="min-w-0">
-            <p className="ww-watch-name">{name}</p>
+            <h1 className="ww-watch-name">
+              <Link href={card}>{name}</Link>
+            </h1>
             <p className="ww-watch-state">
               {link !== 'online'
                 ? t('підключаюсь…')

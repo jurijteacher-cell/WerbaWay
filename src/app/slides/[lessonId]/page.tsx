@@ -2,6 +2,8 @@ import { notFound } from 'next/navigation';
 import { existsSync, readFileSync } from 'fs';
 import path from 'path';
 import { GrammarSlides, type GrammarSlide } from '@/components/exercises/GrammarSlides';
+import { FrameSync } from '@/components/exercises/FrameSync';
+import { INPAGE_SCRIPT } from '@/components/exercises/inpage';
 import { NotebookShell } from '@/components/exercises/NotebookShell';
 import '@/components/exercises/notebook.css';
 
@@ -46,11 +48,12 @@ export default function SlidesPage({ params, searchParams }: Props) {
   }
 
   return (
-    <main style={{ background: '#f3f5fc', minHeight: '100vh' }}>
+    <main className="embed-shell" style={{ background: '#f3f5fc' }}>
+      <script dangerouslySetInnerHTML={{ __html: INPAGE_SCRIPT }} />
       {/* презентацію відкривають у Notion і в класі — меню сайту туди лізти не має */}
       <style
         dangerouslySetInnerHTML={{
-          __html: 'body > header{display:none!important}.ww-tabbar{display:none!important}body{padding-bottom:0!important}',
+          __html: 'body > header{display:none!important}.ww-tabbar{display:none!important}body{padding-bottom:0!important;background:#f3f5fc}html.ww-framed,html.ww-framed body{height:auto!important;overflow:hidden!important}',
         }}
       />
       <NotebookShell levelHint="gramatyka · prezentacja">
@@ -60,6 +63,7 @@ export default function SlidesPage({ params, searchParams }: Props) {
           part={Number.isFinite(part) ? part : undefined}
           teacherMode={teacher}
         />
+        <FrameSync />
       </NotebookShell>
     </main>
   );

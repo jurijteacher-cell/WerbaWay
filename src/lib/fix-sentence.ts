@@ -15,28 +15,6 @@ const FIX_RE = /błąd|błęd|popraw|pułapk|ошибк/i;
 /** Error-correction levels only; «przepisz w czasie przeszłym» and the like stay a text field. */
 export const isFixText = (...texts: (string | undefined)[]) => texts.some((t) => FIX_RE.test(t ?? ''));
 
-/** «Napisz całe zdanie poprawnie» would contradict the click-a-word task. */
-export function fixInstruction(s: string): string {
-  const out = s
-    .replace(/Напиши (?:все |ціле )?речення правильно\.?/gu, 'Натисни на слово з помилкою і виправ його.')
-    .replace(
-    /(?:Napisz|Popraw)\s+(?:(?:poprawnie|dobrze|całe|poprawne|zdanie|pytanie|nagłówek|je)[\s.]*)+(?=$|[A-ZĄĆĘŁŃÓŚŹŻ])|Напиши предложение правильно\.?/gu,
-    (m) => (m.startsWith('Напиши') ? 'Нажми на слово с ошибкой и исправь его. ' : 'Kliknij błędne słowo i popraw je. ')
-  );
-  return out.trim();
-}
-
-/** Same for «zmień / dodaj»: the sentence is already there, so «Napisz całe zdanie» goes away. */
-export function editInstruction(s: string): string {
-  const out = s
-    .replace(/(^|[.!?)]\s+)(?:Napisz|Zapisz) (?:całe|nowe|pełne) zdanie\.\s*/gu, '$1')
-    .replace(/(^|[.!?)]\s+)Напиши (?:все|ціле|повне|всё|целое|полное) (?:речення|предложение)\.\s*/gu, '$1')
-    .replace(/\s+[йі]\s+напиши (?:все|ціле) речення/gu, '')
-    .replace(/(^|[.!?)]\s+)Napisz całe zdanie i pamiętaj/gu, '$1Pamiętaj')
-    .trim();
-  return out || s;
-}
-
 export function fixTokens(sentence: string): FixToken[] {
   return sentence
     .trim()

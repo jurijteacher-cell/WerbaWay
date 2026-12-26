@@ -59,18 +59,11 @@ function DialogueScript({ lines }: { lines: (DialogueLine | string)[] }) {
 }
 
 /** Communication tasks: situation cards that flip (scenario + checklist on the back). Embed-only. */
-export function FlipTask({ title, instructions, instructionsUk, items, underCardAudio }: Props) {
+export function FlipTask({ items, underCardAudio }: Props) {
   const [flipped, setFlipped] = useState<Record<string, boolean>>({});
 
   return (
     <div data-block-id="comm-tasks">
-      <header className="nb-head">
-        <p className="nb-eyebrow">zadania komunikacyjne</p>
-        <h1>{title}</h1>
-        {instructions ? <p>{instructions}</p> : null}
-        {instructionsUk ? <p className="nb-instruction-uk">{instructionsUk}</p> : null}
-      </header>
-
       <div className="nb-grid" style={{ gridTemplateColumns: 'repeat(auto-fill, minmax(240px, 1fr))' }}>
         {items.map((item, i) => {
           const key = String(item.id);

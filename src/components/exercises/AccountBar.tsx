@@ -2,7 +2,7 @@
 
 
 import { useT } from '@/i18n/client';
-import { useState, useSyncExternalStore } from 'react';
+import { useEffect, useState, useSyncExternalStore } from 'react';
 import { usePathname } from 'next/navigation';
 import {
   clearMessages,
@@ -37,12 +37,16 @@ export function AccountBar() {
   const a = useSyncExternalStore(subscribe, getState, getServerState);
   const t = useSyncExternalStore(trackerSubscribe, trackerState, trackerServer);
   const [open, setOpen] = useState(false);
+  // на сторінці сайту учень уже ввійшов і бачить себе в меню — другого рядка «хто я» не треба (Юра, 26.12.2026)
+  const [inPage, setInPage] = useState(false);
+  useEffect(() => setInPage(document.documentElement.classList.contains('ww-inpage')), []);
 
   if (!EMBED_RESULTS_ENABLED || !TRACKED.test(pathname)) return null;
   if (!a.ready) return null;
 
   if (!a.userId) {
     if (REQUIRED.test(pathname)) return <LoginWall />;
+    if (inPage) return null;
     return (
       <>
         <div className="nb-codebar nb-codebar-ask">
@@ -59,6 +63,8 @@ export function AccountBar() {
       </>
     );
   }
+
+  if (inPage) return t.error ? <span className="nb-codebar-err">{t.error}</span> : null;
 
   return (
     <div className="nb-codebar" title="Twoje odpowiedzi widzi nauczyciel">

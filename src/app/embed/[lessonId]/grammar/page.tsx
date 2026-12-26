@@ -6,12 +6,12 @@ import { parseBlockIds } from '@/lib/block-ids';
 
 type Props = {
   params: { lessonId: string };
-  searchParams?: { blocks?: string };
+  searchParams?: { blocks?: string; only?: string };
 };
 
 export default function EmbedGrammarPage({ params, searchParams }: Props) {
   const grammar = getQueueGrammar(params.lessonId, getLocale());
   if (!grammar) notFound();
   const blockIds = parseBlockIds(searchParams?.blocks);
-  return <GrammarPyramid data={grammar} blockIds={blockIds} />;
+  return <GrammarPyramid data={grammar} blockIds={blockIds} only={searchParams?.only} />;
 }

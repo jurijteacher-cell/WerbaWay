@@ -8,13 +8,13 @@ import { trackAttempt } from '@/lib/embed-tracker';
 import { Feedback, PeekButton, PolishKeys, ResetControl, RestoredNote } from './nb-ui';
 import { usePersistentState } from '@/lib/embed-progress';
 
-type Props = { data: HomeworkExercise };
+type Props = { data: HomeworkExercise; blockIds?: string[]; only?: string };
 
 function normalize(s: string) {
   return s.trim().replace(/\s+/g, ' ').toLowerCase();
 }
 
-export function HomeworkEmbed({ data }: Props) {
+export function HomeworkEmbed({ data, blockIds, only }: Props) {
   type HwSnap = {
     fills: Record<number, string>;
     feedback: Record<number, boolean | null>;
@@ -36,6 +36,8 @@ export function HomeworkEmbed({ data }: Props) {
   if (data.levels?.length) {
     return (
       <GrammarPyramid
+        blockIds={blockIds}
+        only={only}
         data={{
           lesson_id: data.lesson_id,
           exercise_type: data.exercise_type,
@@ -52,10 +54,6 @@ export function HomeworkEmbed({ data }: Props) {
   // Embed-only (light notebook theme): nb-* classes only, never dark site tokens.
   return (
     <div>
-      <header className="nb-head">
-        <p className="nb-eyebrow">{data.eyebrow ?? 'praca domowa'}</p>
-        <h1>{data.title}</h1>
-      </header>
       <RestoredNote show={prog.restored} onDismiss={prog.dismissRestored} />
 
       {data.vocab_review && (

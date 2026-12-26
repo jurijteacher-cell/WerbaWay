@@ -27,7 +27,7 @@ const COLORS = ['c-y', 'c-m', 'c-s', 'c-c'] as const;
 type Mark = 'known' | 'again';
 
 /** Vocabulary flashcards: 3D flip, self-rating «znam / powtórzę». Embed-only: nb-* classes. */
-export function VocabCards({ title, instructions, items, groups }: Props) {
+export function VocabCards({ items, groups }: Props) {
   const groupList = useMemo(() => {
     if (groups?.length) return groups;
     const seen = new Set<string>();
@@ -75,12 +75,6 @@ export function VocabCards({ title, instructions, items, groups }: Props) {
 
   return (
     <div data-block-id="vocab">
-      <header className="nb-head">
-        <p className="nb-eyebrow">słownictwo</p>
-        <h1>{title}</h1>
-        {instructions ? <p>{instructions}</p> : null}
-      </header>
-
       <RestoredNote show={prog.restored} onDismiss={prog.dismissRestored} />
 
       {groupList.length > 0 && (

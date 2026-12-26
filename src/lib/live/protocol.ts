@@ -30,8 +30,8 @@ export type ClassMsg =
   | { k: 'st'; key: string; s: Record<string, unknown>; full?: boolean }
   | { k: 'need-st'; key: string; to?: string };
 
-/** Ідентичність вікна вправи, однакова в учня й викладача: pathname + відсортовані параметри без службових. */
-const LIVE_SKIP_PARAMS = new Set(['s', 'lang', 'ww_watch']);
+/** Ідентичність вікна вправи, однакова в учня й викладача: pathname + відсортовані параметри без службових (`only` — одна вправа зі спільного вікна: стан у них один). */
+const LIVE_SKIP_PARAMS = new Set(['s', 'lang', 'ww_watch', 'only']);
 export function liveKey(href: string): string {
   try {
     const u = new URL(href, 'http://x');

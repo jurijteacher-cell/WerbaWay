@@ -7,7 +7,8 @@ import { LessonView } from '@/components/lesson/LessonView';
 
 export const dynamic = 'force-dynamic';
 
-export default async function HomeworkPage({ params }: { params: { slug: string } }) {
+export default async function HomeworkPage({ params, searchParams }: { params: { slug: string }; searchParams?: { p?: string } }) {
+  const p = Number(searchParams?.p);
   const supabase = createClient();
   const {
     data: { user },
@@ -29,5 +30,5 @@ export default async function HomeworkPage({ params }: { params: { slug: string 
   if (!canSee(page.meta, access) && !row && !access.isTeacher) notFound();
   // Викладач бачить сторінку без кнопки «виконано»
   const hw = access.isTeacher ? null : { assigned: !!row?.homework_assigned_at, done: !!row?.homework_done_at };
-  return <LessonView page={page} mode="homework" hw={hw} writing />;
+  return <LessonView page={page} mode="homework" pageIndex={Number.isFinite(p) && p > 0 ? p - 1 : 0} hw={hw} writing />;
 }

@@ -1,11 +1,9 @@
-import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { requireTeacher } from '@/app/teacher/results/requireTeacher';
 import { LiveWatch } from '@/components/live/LiveWatch';
 import { guestTopic } from '@/lib/live/protocol';
 import { guestLabel } from '@/lib/guest';
 import { t } from '@/i18n/server';
-import { InfoSticker } from '@/components/ui/InfoSticker';
 
 export const dynamic = 'force-dynamic';
 
@@ -28,24 +26,7 @@ export default async function WatchGuestPage({ params }: { params: { vid: string
 
   return (
     <main className="mx-auto max-w-[1400px] px-4 py-6">
-      <div className="mb-4 flex flex-wrap items-center gap-x-4 gap-y-2">
-        <Link href="/teacher/students" className="text-sm text-paper-muted hover:text-gold">
-          {t("← Учні")}
-        </Link>
-        <h1 className="font-display text-2xl text-paper">{t('Відповіді гостя: {name}', { name })}</h1>
-        <InfoSticker
-          icon="eye"
-          label={t('Що бачить гість і що бачиш ти')}
-          title={t('Як працює «Дивитися»')}
-          items={[
-            ...(guest.ua ? [String(guest.ua)] : []),
-            t('Гість бачить стікер «Викладач бачить твої відповіді».'),
-            t('Ти бачиш, що він обирає й вписує у вправах.'),
-            t('Лекцією гортаєш сам — у гостя нічого не змінюється.'),
-          ]}
-        />
-      </div>
-      <LiveWatch topic={guestTopic(params.vid)} name={name} />
+      <LiveWatch topic={guestTopic(params.vid)} name={name} card="/teacher/students" />
     </main>
   );
 }

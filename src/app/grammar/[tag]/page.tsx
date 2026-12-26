@@ -17,7 +17,7 @@ import {
 } from '@/lib/grammar';
 import { Blocks } from '@/components/lesson/LessonBlocks';
 import { EmbedFrame } from '@/components/lesson/EmbedFrame';
-import { LazyExercise } from '@/components/grammar/LazyExercise';
+import { ExerciseList } from '@/components/grammar/ExerciseList';
 import '@/components/lesson/lesson.css';
 
 export const dynamic = 'force-dynamic';
@@ -109,16 +109,17 @@ export default async function GrammarTopic({ params }: { params: { tag: string }
         <h2>
           ✍️ {t('Вправи')} <small className="text-paper-muted">({total})</small>
         </h2>
-        {topic.exercises.map((e, i) => (
-          <LazyExercise
-            key={`${e.page}-${e.lesson}-${e.kind}`}
-            src={exerciseSrc(e)}
-            kind={e.kind}
-            lesson={pageTitle(e.page, metas)}
-            titles={e.titles}
-            open={i === 0}
-          />
-        ))}
+        {/* один рядок = одна вправа; `only` тримає збережені відповіді під старою адресою вікна */}
+        <ExerciseList
+          items={topic.exercises.flatMap((e) =>
+            e.blocks.map((b, n) => ({
+              src: e.blocks.length > 1 ? `${exerciseSrc(e)}&only=${b}` : exerciseSrc(e),
+              kind: e.kind,
+              lesson: pageTitle(e.page, metas),
+              title: e.titles[n] ?? '',
+            }))
+          )}
+        />
       </section>
 
       <nav className="ww-gr-pager">

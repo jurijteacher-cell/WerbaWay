@@ -4,7 +4,7 @@ import { useRef, useState, type CSSProperties } from 'react';
 import { Plus } from 'lucide-react';
 import { SendToTeacher } from './SendToTeacher';
 import { usePersistentState } from '@/lib/embed-progress';
-import { PolishKeys, ResetControl, RestoredNote, TaskTip } from './nb-ui';
+import { PolishKeys, ResetControl, RestoredNote } from './nb-ui';
 
 type Item = {
   id: number | string;
@@ -25,7 +25,7 @@ type Props = {
 };
 
 /** Photo description (UI v2): photo card + question + answer sent to the teacher. Embed-only: nb-* classes. */
-export function PictureSet({ title, instructions, phrase_bank, items }: Props) {
+export function PictureSet({ phrase_bank, items }: Props) {
   const prog = usePersistentState<{ answers: Record<string, string> }>('pictures', { answers: {} });
   const answers = prog.value.answers;
   const setAnswers = (fn: (a: Record<string, string>) => Record<string, string>) =>
@@ -57,13 +57,6 @@ export function PictureSet({ title, instructions, phrase_bank, items }: Props) {
 
   return (
     <div data-block-id="pictures">
-      <header className="nb-head">
-        <p className="nb-eyebrow">opis zdjęć</p>
-        <h1>{title}</h1>
-        {instructions ? <p>{instructions}</p> : null}
-        <TaskTip kind="write" />
-      </header>
-
       <RestoredNote show={prog.restored} onDismiss={prog.dismissRestored} />
 
       {phrase_bank && phrase_bank.length > 0 && (

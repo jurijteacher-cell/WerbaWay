@@ -1,10 +1,8 @@
-import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { requireTeacher } from '@/app/teacher/results/requireTeacher';
 import { LiveWatch } from '@/components/live/LiveWatch';
 import { classTopic } from '@/lib/live/protocol';
 import { t } from '@/i18n/server';
-import { InfoSticker } from '@/components/ui/InfoSticker';
 
 export const dynamic = 'force-dynamic';
 
@@ -20,26 +18,7 @@ export default async function WatchStudentPage({ params, searchParams }: { param
 
   return (
     <main className="mx-auto max-w-[1400px] px-4 py-5">
-      <div className="mb-3 flex flex-wrap items-center gap-x-3 gap-y-1">
-        <Link href={`/teacher/students/${params.id}`} className="text-sm text-paper-muted hover:text-gold">
-          {t('← Картка учня')}
-        </Link>
-        <span className="text-paper-muted" aria-hidden="true">
-          ·
-        </span>
-        <h1 className="font-display text-lg text-paper">{t('Урок наживо')}</h1>
-        <InfoSticker
-          icon="eye"
-          label={t('Що бачить учень і що бачиш ти')}
-          title={t('Як працює «Дивитися»')}
-          items={[
-            t('Учень бачить стікер «Викладач бачить твої відповіді».'),
-            t('Ти бачиш, що він обирає й вписує у вправах.'),
-            t('Гортання сторінок у тебе не змінює нічого в учня.'),
-          ]}
-        />
-      </div>
-      <LiveWatch topic={classTopic(params.id)} studentId={params.id} name={name} />
+      <LiveWatch topic={classTopic(params.id)} studentId={params.id} name={name} card={`/teacher/students/${params.id}`} />
     </main>
   );
 }

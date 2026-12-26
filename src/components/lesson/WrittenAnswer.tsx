@@ -11,9 +11,12 @@ import { AiWritingCheck, GradeCard, type AiResult } from '@/components/exercises
 import { isWriteTask, leadWriteTask, plainText } from '@/lib/write-task';
 import { WA_EVENT, WA_HELLO_EVENT, WA_PREFIX, WA_STATE_EVENT, waLiveKey } from '@/lib/written-live';
 
-/** сторінка з вправою, над якою розминка-запис («Zanim przeczytasz: zapisz jedno słowo»): де вона й її текст */
+/** текст над вправою (на її сторінці або на своїй), де є розминка-запис («Zanim przeczytasz: zapisz jedno słowo»): де вона й її текст */
+/** ключ чернетки: текст над вправою, винесений на свою сторінку, лишає ключ старої спільної сторінки */
+export const writingKey = (page: BookPage) => (page.lead && page.from ? page.from : page.key);
+
 export function leadWriting(page: BookPage): { i: number; prompt: string } | null {
-  if (page.kind === 'text' || page.kind === 'goal') return null;
+  if ((page.kind === 'text' && !page.lead) || page.kind === 'goal') return null;
   for (let i = 0; i < page.blocks.length; i++) {
     const b = page.blocks[i];
     const prompt = b.k === 'html' ? leadWriteTask(b.html) : null;
@@ -23,7 +26,7 @@ export function leadWriting(page: BookPage): { i: number; prompt: string } | nul
 }
 
 export function needsWriting(page: BookPage): boolean {
-  if (page.kind !== 'text') return false;
+  if (page.kind !== 'text' || page.lead) return false;
   return page.blocks.some((b) => b.k === 'html' && isWriteTask(plainText(b.html)));
 }
 

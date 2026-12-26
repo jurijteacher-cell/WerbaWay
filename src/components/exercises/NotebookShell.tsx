@@ -51,8 +51,10 @@ export function NotebookShell({
     <div className={`nb-wrap ${onest.variable} ${literata.variable} ${nunito.variable}`}>
       <div className="nb-brandbar">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <Mark size={38} />
-        <div>
+        <span className="nb-brand">
+          <Mark size={38} />
+        </span>
+        <div className="nb-brand">
           <b>{brandLabel}</b>
           {levelHint ? <span>{levelHint}</span> : null}
         </div>

@@ -51,9 +51,12 @@ export function SheetBody({
   /** свій вміст замість блоків сторінки (домашка в «Дивитися учня» — з полями відповідей учня) */
   children?: React.ReactNode;
 }) {
-  const isExercise = page.kind !== 'text' && page.kind !== 'goal';
+  // вправа — без назви й підпису вгорі: вони є в списку сторінок збоку (Юра, 26.12.2026).
+  // Заголовок лишається текстам, презентації та частинам екзамену.
+  const bare = !['text', 'goal', 'slides', 'mock-exam', 'placement'].includes(page.kind);
   return (
     <>
+      {!bare && (
       <header className="lp-sheet-head">
         {page.num ? (
           <span className="lp-num" aria-hidden="true">
@@ -66,12 +69,13 @@ export function SheetBody({
         )}
         <div className="lp-sheet-titles">
           <h2>{page.section}</h2>
-          {isExercise && page.label !== page.section && <p className="lp-sheet-sub">{page.label}</p>}
+          {page.kind !== 'text' && page.kind !== 'goal' && page.label !== page.section && <p className="lp-sheet-sub">{page.label}</p>}
         </div>
         <span className="lp-sheet-folio">
           {index + 1} / {total}
         </span>
       </header>
+      )}
       <div className={page.kind === 'goal' ? 'lp-prose lp-goal-page' : 'lp-prose'}>
         {children ?? <Blocks blocks={page.blocks} embeds={embeds} watch={watch} />}
       </div>

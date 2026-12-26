@@ -1,6 +1,6 @@
 import { notFound, redirect } from 'next/navigation';
 import { createClient } from '@/lib/supabase/server';
-import { loadPage, loadTeacherPage } from '@/lib/pages/pages';
+import { buildPages, donePages, loadPage, loadTeacherPage } from '@/lib/pages/pages';
 import { canSee, getAccess } from '@/lib/pages/access';
 import { withCourse } from '@/lib/pages/course';
 import { LessonView } from '@/components/lesson/LessonView';
@@ -39,11 +39,11 @@ export default async function LearnPage({
   if (!access.isTeacher && !inTrash) {
     const { data: rows } = await supabase
       .from('page_progress')
-      .select('page_key')
+      .select('page_key, done_at')
       .eq('student_id', user.id)
       .eq('lesson_slug', params.slug)
       .eq('via', 'done');
-    progressDone = (rows ?? []).map((r) => r.page_key as string);
+    progressDone = [...donePages(buildPages(page), (rows ?? []) as { page_key: string; done_at: string }[]).keys()];
   }
   const p = Number(searchParams?.p);
   return (
