@@ -1,0 +1,57 @@
+{
+ "cast": {
+  "NAR": "Charon",
+  "W2": "Gacrux",
+  "W3": "Laomedeia",
+  "M1": "Iapetus",
+  "M2": "Algenib",
+  "M4": "Sadaltager"
+ },
+ "tasks": {
+  "rs1": {
+   "block_gap": 3,
+   "voices": {
+    "Lektor": "NAR",
+    "Zapowiadacz": "M4",
+    "Mama": "W2",
+    "Igor": "M1",
+    "Spikerka": "W3",
+    "Dziennikarka": "W3",
+    "Pisarz": "M2",
+    "Reporter": "M1"
+   }
+  },
+  "rs2": {
+   "block_gap": 2,
+   "voices": {
+    "Lektor": "NAR",
+    "Prezenter": "M4"
+   }
+  },
+  "rs3": {
+   "block_gap": 2,
+   "voices": {
+    "Lektor": "NAR",
+    "Przyrodniczka": "W2"
+   }
+  },
+  "rs4": {
+   "block_gap": 2,
+   "voices": {
+    "Lektor": "NAR",
+    "Reporter": "M1",
+    "Dyrektorka": "W2",
+    "Uczeń": "W3"
+   }
+  },
+  "rs5": {
+   "block_gap": 2,
+   "voices": {
+    "Lektor": "NAR",
+    "Reporterka": "W3",
+    "Energetyk": "M2",
+    "Mieszkanka": "W2"
+   }
+  }
+ }
+}

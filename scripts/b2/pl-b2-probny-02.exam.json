@@ -1,0 +1,2135 @@
+{
+ "lesson_id": "pl-b2-probny-02",
+ "exercise_type": "mock-exam",
+ "level": "B2",
+ "exam_label": "Egzamin 2",
+ "title": "Egzamin próbny B2 · 2",
+ "subtitle": "Pełna część pisemna: słuchanie, czytanie, gramatyka, pisanie",
+ "eyebrow": "egzamin próbny · B2 państwowy",
+ "source": "Materiały własne Werba Way w formacie egzaminu państwowego B2. Nagrania: głosy syntetyczne.",
+ "pass_ratio": 0.6,
+ "rules": [
+  "Słuchanie: każde nagranie możesz włączyć dwa razy, tak jak na egzaminie.",
+  "Bez słownika i tłumacza. Możesz przechodzić między częściami.",
+  "Na egzaminie B2 trzeba mieć co najmniej 60% w każdej części."
+ ],
+ "sections": [
+  {
+   "id": "rs",
+   "tab": "Słuchanie",
+   "title": "Rozumienie ze słuchu",
+   "minutes": 40,
+   "tasks": [
+    {
+     "id": "rs1",
+     "title": "Zadanie 1",
+     "audio": {
+      "src": "/audio/pl-b2-probny-02/b2-sluchanie-1.mp3",
+      "max_plays": 2
+     },
+     "points_per_item": 1,
+     "instruction": "Proszę wysłuchać czterech krótkich nagrań i zaznaczyć prawidłowe odpowiedzi. Do każdego nagrania są dwa pytania. Nagranie usłyszysz dwa razy.",
+     "transcript": "Lektor: Egzamin próbny, poziom B2. Rozumienie ze słuchu. Zadanie pierwsze. Usłyszysz cztery krótkie nagrania. Do każdego nagrania są dwa pytania. Przykład.\nZapowiadacz: Uwaga, pasażerowie. Pociąg do Kielc odjedzie dziś z toru piątego, a nie, jak podano w rozkładzie, z drugiego. Za utrudnienia przepraszamy.\n\nLektor: Nagranie pierwsze.\nMama: Igor, spotkałam mamę Wojtka z twojego roku. Podobno od miesiąca nie ma cię na zajęciach.\nIgor: Miałem ci powiedzieć. Zrezygnowałem z prawa, mamo. Od października zaczynam kurs stolarski.\nMama: Stolarski? Dziadek będzie zachwycony, ojciec mniej. Nie chodzi mi o to, że zmieniasz plany, tylko że dowiaduję się od obcych.\nIgor: Masz rację, stchórzyłem. Tacie powiem sam, dziś przy kolacji. Tylko proszę, nie uprzedzaj go.\n\nLektor: Nagranie drugie.\nSpikerka: Twój rower od jesieni stoi w piwnicy i czeka na lepsze czasy? Serwis Dwa Koła przyjedzie po niego sam. Odbierzemy go spod domu, wyczyścimy, wyregulujemy i odwieziemy w ciągu trzech dni. Do końca lutego przegląd kosztuje dziewięćdziesiąt złotych, od marca sto czterdzieści. Nie naprawiamy rowerów elektrycznych, ale podpowiemy, kto zrobi to dobrze. Zgłoszenia przyjmujemy wyłącznie przez stronę internetową.\n\nLektor: Nagranie trzecie.\nDziennikarka: Napisał pan osiem kryminałów, a teraz książkę kucharską. Skąd taki zwrot?\nPisarz: Żona twierdzi, że moi bohaterowie ciągle jedzą. I rzeczywiście, czytelnicy częściej pytali mnie o przepis na rosół komisarza niż o mordercę.\nDziennikarka: Czyli z kryminałami koniec?\nPisarz: Skądże. Dziewiąty jest prawie gotowy. Po prostu gotowanie mnie uspokaja, a pisanie, szczerze mówiąc, coraz mniej.\n\nLektor: Nagranie czwarte.\nReporter: W gminie Olszyna ruszył pierwszy w województwie autobus bez rozkładu jazdy. Pasażer zamawia kurs w aplikacji lub telefonicznie, a komputer układa trasę tak, by po drodze zabrać inne osoby. Rozwiązanie miało pomóc seniorom z okolicznych wsi, tymczasem w pierwszym miesiącu najczęściej korzystali z niego uczniowie. Przejazd jest na razie bezpłatny. Jeżeli projekt się sprawdzi, od stycznia bilet będzie kosztował tyle, co w zwykłym autobusie.",
+     "layout": "mc-passages",
+     "example": {
+      "stem": "Pasażerowie jadący do Kielc powinni",
+      "options": [
+       "kupić nowy bilet.",
+       "przejść na inny tor.",
+       "poczekać na następny pociąg."
+      ],
+      "answer": "b"
+     },
+     "items": [
+      {
+       "id": "rs1-1",
+       "stem": "Nagranie 1. Matka ma synowi za złe, że",
+       "options": [
+        "przerwał studia prawnicze.",
+        "chce pracować jako stolarz.",
+        "ukrył przed nią swoją decyzję."
+       ],
+       "answer": "c",
+       "explain": "Mówi, że nie chodzi jej o zmianę planów, tylko o to, że dowiaduje się od obcych."
+      },
+      {
+       "id": "rs1-2",
+       "stem": "Nagranie 1. Igor prosi matkę, żeby",
+       "options": [
+        "porozmawiała z ojcem.",
+        "zaprosiła dziadka na kolację.",
+        "nic nie mówiła ojcu."
+       ],
+       "answer": "c",
+       "explain": "Chce powiedzieć ojcu sam: „nie uprzedzaj go”."
+      },
+      {
+       "id": "rs1-3",
+       "stem": "Nagranie 2. Serwis „Dwa Koła”",
+       "options": [
+        "sam zabiera rower od klienta.",
+        "naprawia rowery elektryczne.",
+        "oddaje rower w dniu zgłoszenia."
+       ],
+       "answer": "a",
+       "explain": "Serwis odbiera rower spod domu. Elektrycznych nie naprawia, a całość trwa do trzech dni."
+      },
+      {
+       "id": "rs1-4",
+       "stem": "Nagranie 2. Z reklamy wynika, że warto się pospieszyć, ponieważ",
+       "options": [
+        "wkrótce cena wzrośnie.",
+        "od marca serwis będzie nieczynny.",
+        "liczba miejsc jest ograniczona."
+       ],
+       "answer": "a",
+       "explain": "Do końca lutego przegląd kosztuje dziewięćdziesiąt złotych, od marca sto czterdzieści."
+      },
+      {
+       "id": "rs1-5",
+       "stem": "Nagranie 3. Pisarz wydał książkę kucharską, bo",
+       "options": [
+        "jego kryminały przestały się sprzedawać.",
+        "czytelników interesowały potrawy z jego powieści.",
+        "poprosiła go o to żona."
+       ],
+       "answer": "b",
+       "explain": "Czytelnicy pytali o przepis na rosół komisarza. Żona zauważyła tylko, że bohaterowie ciągle jedzą."
+      },
+      {
+       "id": "rs1-6",
+       "stem": "Nagranie 3. Pisarz",
+       "options": [
+        "odpoczywa, pisząc.",
+        "kończy kolejną powieść.",
+        "nie zamierza już pisać kryminałów."
+       ],
+       "answer": "b",
+       "explain": "Dziewiąty kryminał „jest prawie gotowy”. Uspokaja go gotowanie, nie pisanie."
+      },
+      {
+       "id": "rs1-7",
+       "stem": "Nagranie 4. Nowy autobus",
+       "options": [
+        "kursuje według stałego rozkładu.",
+        "jest przeznaczony wyłącznie dla seniorów.",
+        "jeździ tam, gdzie zamówią go pasażerowie."
+       ],
+       "answer": "c",
+       "explain": "Kurs się zamawia, a trasę układa komputer. Najczęściej jeżdżą nim uczniowie."
+      },
+      {
+       "id": "rs1-8",
+       "stem": "Nagranie 4. Od stycznia przejazd może być",
+       "options": [
+        "dostępny w całym województwie.",
+        "płatny.",
+        "droższy niż w zwykłym autobusie."
+       ],
+       "answer": "b",
+       "explain": "Dziś przejazd jest bezpłatny, a później może kosztować tyle, co zwykły bilet."
+      }
+     ]
+    },
+    {
+     "id": "rs2",
+     "title": "Zadanie 2",
+     "audio": {
+      "src": "/audio/pl-b2-probny-02/b2-sluchanie-2.mp3",
+      "max_plays": 2
+     },
+     "points_per_item": 1,
+     "instruction": "Proszę wysłuchać audycji o kucharzu ze stacji polarnej i zaznaczyć: TAK – gdy zdanie jest zgodne z nagraniem, NIE – gdy nie jest zgodne. Nagranie usłyszysz dwa razy.",
+     "transcript": "Lektor: Zadanie drugie. Usłyszysz audycję o kucharzu ze stacji polarnej.\n\nPrezenter: Roman Halicki przez większość życia gotował dla ludzi, którzy zawsze mogli wyjść i zjeść gdzie indziej. Był szefem kuchni w eleganckiej restauracji we Wrocławiu i, jak sam przyznaje, miał już dość klientów fotografujących zimny obiad. Kiedy zobaczył ogłoszenie, że stacja polarna na Antarktydzie szuka kucharza, wysłał życiorys, nie mówiąc nikomu ani słowa. Był pewien, że nie ma szans.\nPrezenter: Zaproszono go na rozmowę, podczas której prawie nie pytano o gotowanie. Komisję interesowało, czy umie naprawić kran, jak reaguje na konflikty i czy potrafi milczeć. Wyjechał w październiku, na rok, razem z jedenastoma innymi osobami.\nPrezenter: Największym wyzwaniem okazały się nie mrozy, lecz zaopatrzenie. Statek z jedzeniem przypływał raz na kilka miesięcy. Świeże warzywa kończyły się po trzech tygodniach, potem zostawały mrożonki i puszki. Halicki założył więc w magazynie małą hodowlę szczypiorku. Kiedy w środku polarnej zimy posypał zieleniną jajecznicę, jeden z naukowców podobno się popłakał.\nPrezenter: Kucharz szybko zrozumiał, że kuchnia to najważniejsze pomieszczenie w stacji. Wprowadził zasadę, że przy kolacji nie rozmawia się o pracy i nikt nie używa telefonu. W niedziele gotował zawsze ktoś inny. Jego zdaniem najlepsze pierogi zrobił meteorolog, który wcześniej potrafił przygotować tylko herbatę.\nPrezenter: Po powrocie do Polski Halicki nie wrócił do restauracji. Otworzył stołówkę, w której jest jeden długi stół i jedno danie dziennie. Krytycy kulinarni wzruszali ramionami, ale na miejsce trzeba czekać około tygodnia. Pytany, czy pojechałby jeszcze raz, odpowiada bez namysłu, że tak, tyle że teraz zabrałby więcej czosnku.",
+     "layout": "true-false",
+     "example": {
+      "text": "Halicki pracował wcześniej w restauracji we Wrocławiu.",
+      "answer": "TAK"
+     },
+     "items": [
+      {
+       "id": "rs2-1",
+       "text": "Od razu opowiedział bliskim, że stara się o tę pracę.",
+       "answer": "NIE",
+       "explain": "NIE: wysłał życiorys, nie mówiąc nikomu ani słowa."
+      },
+      {
+       "id": "rs2-2",
+       "text": "Podczas rozmowy sprawdzano przede wszystkim jego umiejętności kulinarne.",
+       "answer": "NIE",
+       "explain": "NIE: prawie nie pytano o gotowanie, liczyły się inne cechy."
+      },
+      {
+       "id": "rs2-3",
+       "text": "Rzadkie dostawy były dla niego trudniejsze niż zimno.",
+       "answer": "TAK",
+       "explain": "TAK: największym wyzwaniem okazały się „nie mrozy, lecz zaopatrzenie”."
+      },
+      {
+       "id": "rs2-4",
+       "text": "Halicki uprawiał na stacji rośliny jadalne.",
+       "answer": "TAK",
+       "explain": "TAK: w magazynie hodował szczypiorek."
+      },
+      {
+       "id": "rs2-5",
+       "text": "Kolacja była okazją do omawiania spraw zawodowych.",
+       "answer": "NIE",
+       "explain": "NIE: przy kolacji nie wolno było rozmawiać o pracy."
+      },
+      {
+       "id": "rs2-6",
+       "text": "Inni mieszkańcy stacji też czasami gotowali.",
+       "answer": "TAK",
+       "explain": "TAK: w niedziele gotował zawsze ktoś inny, na przykład meteorolog."
+      },
+      {
+       "id": "rs2-7",
+       "text": "W stołówce Halickiego można wybierać spośród wielu dań.",
+       "answer": "NIE",
+       "explain": "NIE: podaje się tam jedno danie dziennie."
+      },
+      {
+       "id": "rs2-8",
+       "text": "Halicki chętnie pojechałby na stację jeszcze raz.",
+       "answer": "TAK",
+       "explain": "TAK: odpowiada na to pytanie „tak” bez namysłu."
+      }
+     ]
+    },
+    {
+     "id": "rs3",
+     "title": "Zadanie 3",
+     "audio": {
+      "src": "/audio/pl-b2-probny-02/b2-sluchanie-3.mp3",
+      "max_plays": 2
+     },
+     "points_per_item": 1,
+     "instruction": "Proszę wysłuchać tekstu o tym, jak odpoczywają zwierzęta, i zdecydować, któremu z nich (A–D) odpowiadają podane opisy. Jedno zwierzę pasuje do kilku opisów. Nagranie usłyszysz dwa razy.",
+     "transcript": "Lektor: Zadanie trzecie. Usłyszysz tekst o tym, jak odpoczywają zwierzęta.\n\nPrzyrodniczka: Człowiek przesypia około jednej trzeciej życia. Inne zwierzęta radzą sobie z odpoczynkiem zupełnie inaczej.\nPrzyrodniczka: Delfin nie może zasnąć tak jak my, bo by utonął. Musi regularnie wypływać, żeby zaczerpnąć powietrza. Dlatego śpi tylko połowa jego mózgu, a druga w tym czasie czuwa i pilnuje oddechu. Drzemiący delfin płynie powoli, z jednym okiem otwartym. Po pewnym czasie obie połowy mózgu zamieniają się rolami.\nPrzyrodniczka: Jerzyk to mały ptak, często mylony z jaskółką. Potrafi spędzić w powietrzu nawet dziesięć miesięcy bez lądowania. Je, pije i najprawdopodobniej śpi w locie. Na ziemi jest niezgrabny, bo ma bardzo krótkie nogi. Zatrzymuje się właściwie tylko po to, by wychować młode.\nPrzyrodniczka: Żyrafa na wolności śpi bardzo mało, często zaledwie po kilka minut, i rzadko się kładzie. Nic dziwnego, zanim podniesie się z ziemi, lew zdąży do niej podbiec. Zwykle drzemie na stojąco. Gdy czuje się bezpieczna, na przykład w zoo, odpoczywa znacznie dłużej i zabawnie opiera głowę na własnym grzbiecie.\nPrzyrodniczka: Niedźwiedź brunatny jesienią je bez umiaru, a potem znika w jaskini lub w norze na kilka miesięcy. Nie jest to jednak tak głęboki sen, jak się powszechnie sądzi. Zwierzę może się obudzić, gdy coś je zaniepokoi, a samica właśnie zimą rodzi młode. Wiosną niedźwiedź waży nawet o jedną trzecią mniej niż jesienią.",
+     "left_label": "Opisy",
+     "right_label": "Zwierzęta",
+     "layout": "matching",
+     "reuse_keys": true,
+     "right": [
+      {
+       "key": "A",
+       "text": "delfin"
+      },
+      {
+       "key": "B",
+       "text": "jerzyk"
+      },
+      {
+       "key": "C",
+       "text": "żyrafa"
+      },
+      {
+       "key": "D",
+       "text": "niedźwiedź brunatny"
+      }
+     ],
+     "example": {
+      "text": "Odpoczywa z jednym otwartym okiem.",
+      "answer": "A"
+     },
+     "items": [
+      {
+       "id": "rs3-1",
+       "text": "Nawet we śnie musi kontrolować oddychanie.",
+       "answer": "A",
+       "explain": "Połowa mózgu delfina czuwa i pilnuje oddechu."
+      },
+      {
+       "id": "rs3-2",
+       "text": "Bywa brany za zwierzę innego gatunku.",
+       "answer": "B",
+       "explain": "Jerzyka często myli się z jaskółką."
+      },
+      {
+       "id": "rs3-3",
+       "text": "W niewoli śpi dłużej niż w naturze.",
+       "answer": "C",
+       "explain": "W zoo żyrafa czuje się bezpieczna i odpoczywa znacznie dłużej."
+      },
+      {
+       "id": "rs3-4",
+       "text": "Przed odpoczynkiem gromadzi zapasy energii.",
+       "answer": "D",
+       "explain": "Niedźwiedź jesienią je bez umiaru."
+      },
+      {
+       "id": "rs3-5",
+       "text": "Słabo radzi sobie na ziemi.",
+       "answer": "B",
+       "explain": "Jerzyk ma bardzo krótkie nogi i na ziemi jest niezgrabny."
+      },
+      {
+       "id": "rs3-6",
+       "text": "Ludzie mają błędne wyobrażenie o jego śnie.",
+       "answer": "D",
+       "explain": "Sen niedźwiedzia nie jest tak głęboki, „jak się powszechnie sądzi”."
+      },
+      {
+       "id": "rs3-7",
+       "text": "Rzadko się kładzie ze strachu przed drapieżnikami.",
+       "answer": "C",
+       "explain": "Zanim żyrafa wstanie, lew zdąży do niej podbiec."
+      },
+      {
+       "id": "rs3-8",
+       "text": "Części jego mózgu odpoczywają na zmianę.",
+       "answer": "A",
+       "explain": "Obie połowy mózgu delfina zamieniają się rolami."
+      }
+     ]
+    },
+    {
+     "id": "rs4",
+     "title": "Zadanie 4",
+     "audio": {
+      "src": "/audio/pl-b2-probny-02/b2-sluchanie-4.mp3",
+      "max_plays": 2
+     },
+     "points_per_item": 1,
+     "instruction": "Proszę wysłuchać reportażu o szkole bez dzwonków i zaznaczyć właściwe odpowiedzi. Nagranie usłyszysz dwa razy.",
+     "transcript": "Lektor: Zadanie czwarte. Usłyszysz reportaż o szkole bez dzwonków.\n\nReporter: Jest dziesięć po dziewiątej. W szkole podstawowej w Bielinie nikt nie biegnie na lekcję, bo nikt nie wie dokładnie, kiedy powinna się zacząć. Dwa lata temu wyłączono tu dzwonki.\nDyrektorka: Zaczęło się od awarii. Dzwonek zepsuł się w poniedziałek, a elektryk mógł przyjść dopiero w piątek. Po tych czterech dniach nauczyciele poprosili mnie, żebym odwołała wizytę.\nReporter: Dziś o przerwie decyduje nauczyciel. Jeśli klasa jest w środku doświadczenia z chemii, kończy je spokojnie. Jeśli wszyscy ziewają, wychodzi na podwórko wcześniej. Jedyne, czego trzeba przestrzegać, to pora obiadu.\nUczeń: Na początku baliśmy się, że pani zapomni o przerwie. I raz naprawdę zapomniała. Teraz mamy w klasie dyżurnego, który pilnuje zegara. Najlepsze jest to, że na korytarzu nie ma już takiego tłoku.\nReporter: Właśnie hałas najbardziej niepokoił lekarzy. Przed zmianą w czasie przerw było tu tak głośno jak przy ruchliwej ulicy. Teraz klasy wychodzą o różnych porach i jest wyraźnie ciszej. Spadła też liczba drobnych wypadków na schodach.\nDyrektorka: Rodzice byli podzieleni. Część uważała, że dzieci nie nauczą się punktualności. Zaprosiłam więc wszystkich na tydzień otwarty. Po nim sprzeciw wycofały prawie wszystkie rodziny. Dwie przeniosły dzieci do innej szkoły i szanuję to.\nReporter: Do Bielina przyjeżdżają dziś dyrektorzy z całej Polski. Gospodyni ostrzega jednak, że to nie jest przepis dla każdego. W dużym liceum, gdzie nauczyciele przechodzą z klasy do klasy, taki system mógłby skończyć się chaosem. A stary dzwonek? Stoi w gablocie obok sportowych pucharów. Uczniowie włączają go raz w roku, na zakończenie zajęć.",
+     "layout": "mc-passages",
+     "example": {
+      "stem": "Dzwonków nie używa się w tej szkole od",
+      "options": [
+       "roku.",
+       "dwóch lat.",
+       "czterech dni."
+      ],
+      "answer": "b"
+     },
+     "items": [
+      {
+       "id": "rs4-1",
+       "stem": "Z dzwonków zrezygnowano",
+       "options": [
+        "na polecenie lekarzy.",
+        "na wniosek rodziców.",
+        "po przypadkowej awarii."
+       ],
+       "answer": "c",
+       "explain": "Dzwonek się zepsuł, a po czterech dniach nauczyciele nie chcieli go już naprawiać."
+      },
+      {
+       "id": "rs4-2",
+       "stem": "O długości lekcji decyduje",
+       "options": [
+        "dyrektorka.",
+        "dyżurny uczeń.",
+        "nauczyciel."
+       ],
+       "answer": "c",
+       "explain": "„Dziś o przerwie decyduje nauczyciel”. Dyżurny tylko pilnuje zegara."
+      },
+      {
+       "id": "rs4-3",
+       "stem": "Stała pozostaje",
+       "options": [
+        "pora obiadu.",
+        "liczba przerw.",
+        "godzina pierwszej lekcji."
+       ],
+       "answer": "a",
+       "explain": "To jedyne, czego trzeba przestrzegać."
+      },
+      {
+       "id": "rs4-4",
+       "stem": "Zdaniem ucznia największą zaletą zmiany jest to, że",
+       "options": [
+        "przerwy są dłuższe.",
+        "lekcje są krótsze.",
+        "na korytarzu jest luźniej."
+       ],
+       "answer": "c",
+       "explain": "Uczeń cieszy się, że „nie ma już takiego tłoku”. O długości przerw nie mówi."
+      },
+      {
+       "id": "rs4-5",
+       "stem": "Zmiana wpłynęła korzystnie na",
+       "options": [
+        "punktualność dzieci.",
+        "bezpieczeństwo uczniów.",
+        "wyniki w nauce."
+       ],
+       "answer": "b",
+       "explain": "Spadła liczba wypadków na schodach. O punktualność rodzice się obawiali."
+      },
+      {
+       "id": "rs4-6",
+       "stem": "Po tygodniu otwartym",
+       "options": [
+        "wielu uczniów zmieniło szkołę.",
+        "niemal wszyscy rodzice zaakceptowali pomysł.",
+        "rodzice nadal byli podzieleni."
+       ],
+       "answer": "b",
+       "explain": "Sprzeciw wycofały prawie wszystkie rodziny, szkołę zmieniły dzieci tylko z dwóch."
+      },
+      {
+       "id": "rs4-7",
+       "stem": "Według dyrektorki ten system",
+       "options": [
+        "nie sprawdzi się wszędzie.",
+        "wymaga większej liczby nauczycieli.",
+        "powinny wprowadzić wszystkie licea."
+       ],
+       "answer": "a",
+       "explain": "„To nie jest przepis dla każdego”: w dużym liceum mógłby powstać chaos."
+      },
+      {
+       "id": "rs4-8",
+       "stem": "Stary dzwonek",
+       "options": [
+        "trafił na śmietnik.",
+        "jest używany przy wyjątkowej okazji.",
+        "rozpoczyna zawody sportowe."
+       ],
+       "answer": "b",
+       "explain": "Uczniowie włączają go raz w roku. Stoi obok pucharów, ale z zawodami nie ma związku."
+      }
+     ]
+    },
+    {
+     "id": "rs5",
+     "title": "Zadanie 5",
+     "audio": {
+      "src": "/audio/pl-b2-probny-02/b2-sluchanie-5.mp3",
+      "max_plays": 2
+     },
+     "points_per_item": 1,
+     "instruction": "Proszę wysłuchać relacji o nietypowej awarii i krótko odpowiedzieć na pytania. Wystarczy kilka słów. Nagranie usłyszysz dwa razy.",
+     "transcript": "Lektor: Zadanie piąte. Usłyszysz relację o nietypowej awarii.\n\nReporterka: Przez pięć godzin mieszkańcy Wierzbówki nie mieli wczoraj prądu. Przyczyna była dość niezwykła. Bocian zbudował gniazdo na słupie energetycznym, a mokra gałąź spowodowała zwarcie.\nEnergetyk: Dostaliśmy zgłoszenie o szóstej rano, od piekarza, któremu zgasł piec. Na miejscu zobaczyliśmy gniazdo, które waży pewnie z ćwierć tony. Nie mogliśmy go po prostu zrzucić, bo bocian jest pod ochroną, a w środku były jaja.\nReporterka: Na pomoc wezwano ornitologa z uniwersytetu w Białymstoku. Pod jego nadzorem strażacy przenieśli gniazdo na specjalną platformę, trzydzieści metrów dalej. Cała wieś obserwowała to z ulicy.\nMieszkanka: Dzieci nie poszły do szkoły, sąsiad przyniósł kiełbasę i zrobiliśmy ognisko, bo przecież nie było na czym ugotować obiadu. Wszyscy bali się tylko, czy ptaki wrócą.\nReporterka: Wróciły jeszcze przed zachodem słońca. Zakład energetyczny obiecał, że do wiosny zamontuje w okolicy dwanaście takich platform. Piekarz stracił wprawdzie trzysta bochenków chleba, ale nie żąda odszkodowania. Poprosił tylko, żeby nazwać bociana jego imieniem. Od wczoraj ptak nazywa się więc Zenon.",
+     "layout": "transform",
+     "example": {
+      "sentence": "Jak długo mieszkańcy nie mieli prądu?",
+      "answer": "Pięć godzin."
+     },
+     "items": [
+      {
+       "id": "rs5-1",
+       "sentence": "Gdzie bocian zbudował gniazdo?",
+       "model": "na słupie (energetycznym)",
+       "accept": [
+        "na słupie (energetycznym)"
+       ],
+       "keys": [
+        [
+         "slup"
+        ]
+       ],
+       "explain": "Gniazdo powstało na słupie energetycznym."
+      },
+      {
+       "id": "rs5-2",
+       "sentence": "Kto zgłosił awarię?",
+       "model": "piekarz",
+       "accept": [
+        "piekarz"
+       ],
+       "keys": [
+        [
+         "piekarz",
+         "piekarni"
+        ]
+       ],
+       "explain": "Zadzwonił piekarz, któremu zgasł piec."
+      },
+      {
+       "id": "rs5-3",
+       "sentence": "Dlaczego nie można było po prostu usunąć gniazda? (Proszę podać jeden powód).",
+       "model": "bocian jest pod ochroną / w gnieździe były jaja",
+       "accept": [
+        "bocian jest pod ochroną / w gnieździe były jaja"
+       ],
+       "keys": [
+        [
+         "ochron",
+         "chronion",
+         "jaj"
+        ]
+       ],
+       "explain": "Są dwa powody: bocian jest pod ochroną, a w środku były jaja. Wystarczy jeden."
+      },
+      {
+       "id": "rs5-4",
+       "sentence": "Na co przeniesiono gniazdo?",
+       "model": "na (specjalną) platformę",
+       "accept": [
+        "na (specjalną) platformę"
+       ],
+       "keys": [
+        [
+         "platform"
+        ]
+       ],
+       "explain": "Strażacy przenieśli je na platformę trzydzieści metrów dalej."
+      },
+      {
+       "id": "rs5-5",
+       "sentence": "Co mieszkańcy zorganizowali zamiast obiadu?",
+       "model": "ognisko",
+       "accept": [
+        "ognisko"
+       ],
+       "keys": [
+        [
+         "ognisk"
+        ]
+       ],
+       "explain": "Nie było na czym gotować, więc zrobili ognisko."
+      },
+      {
+       "id": "rs5-6",
+       "sentence": "Kiedy ptaki wróciły do gniazda?",
+       "model": "przed zachodem słońca (tego samego dnia)",
+       "accept": [
+        "przed zachodem słońca (tego samego dnia)"
+       ],
+       "keys": [
+        [
+         "zachod",
+         "samego",
+         "wieczor"
+        ]
+       ],
+       "explain": "„Wróciły jeszcze przed zachodem słońca”."
+      },
+      {
+       "id": "rs5-7",
+       "sentence": "Ile platform zamontuje zakład energetyczny?",
+       "model": "dwanaście",
+       "accept": [
+        "dwanaście"
+       ],
+       "keys": [
+        [
+         "dwanasc",
+         "12"
+        ]
+       ],
+       "explain": "Zakład obiecał dwanaście platform do wiosny."
+      },
+      {
+       "id": "rs5-8",
+       "sentence": "O co poprosił piekarz?",
+       "model": "żeby nazwać bociana jego imieniem",
+       "accept": [
+        "żeby nazwać bociana jego imieniem"
+       ],
+       "keys": [
+        [
+         "imi",
+         "zenon"
+        ]
+       ],
+       "explain": "Piekarz nie chciał odszkodowania, tylko imienia dla bociana."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rt",
+   "tab": "Czytanie",
+   "title": "Rozumienie tekstów pisanych",
+   "minutes": 60,
+   "tasks": [
+    {
+     "id": "rt1",
+     "title": "Zadanie 1",
+     "points_per_item": 1,
+     "instruction": "Proszę przeczytać fragmenty tekstów i zaznaczyć właściwą odpowiedź.",
+     "layout": "mc-passages",
+     "example": {
+      "passage": "Kto zapomniał hasła do konta bibliotecznego, nie musi już przychodzić osobiście. Wystarczy odpowiedzieć na pytanie ustalone przy rejestracji, a nowe hasło przyjdzie e-mailem w ciągu kilku minut.",
+      "stem": "Z tekstu dowiadujemy się, że nowe hasło",
+      "options": [
+       "trzeba odebrać osobiście.",
+       "ustala się podczas rejestracji.",
+       "można otrzymać bez wychodzenia z domu."
+      ],
+      "answer": "c"
+     },
+     "items": [
+      {
+       "id": "rt1-1",
+       "passage": "Coraz więcej firm skraca spotkania z godziny do czterdziestu pięciu minut. Zyskany kwadrans miał służyć odpoczynkowi, jednak z ankiet wynika, że pracownicy odpisują wtedy na zaległe wiadomości. Mimo to chwalą zmianę: dyskusje stały się konkretniejsze, a uczestnicy rzadziej odbiegają od tematu.",
+       "stem": "Z tekstu dowiadujemy się, że krótsze spotkania",
+       "options": [
+        "sprawiły, że rozmowy są bardziej rzeczowe.",
+        "nie spodobały się pracownikom.",
+        "pozwoliły pracownikom więcej odpoczywać."
+       ],
+       "answer": "a",
+       "explain": "Dyskusje stały się konkretniejsze. W zyskanym czasie pracownicy odpisują na wiadomości, a zmianę chwalą."
+      },
+      {
+       "id": "rt1-2",
+       "passage": "Muzeum w Tarninie zatrudniło niewidomych przewodników. Raz w tygodniu prowadzą oni grupy przez salę, w której zgaszono światło, a rzeźb wolno dotykać. Zwiedzający przyznają, że po takiej wizycie pamiętają mniej eksponatów, ale za to ze szczegółami. Bilety na najbliższy kwartał rozeszły się w dwa dni.",
+       "stem": "Z tekstu dowiadujemy się, że podczas nietypowego zwiedzania goście muzeum",
+       "options": [
+        "poznają dzieła za pomocą dotyku.",
+        "zapamiętują więcej dzieł niż zwykle.",
+        "sami oprowadzają osoby niewidome."
+       ],
+       "answer": "a",
+       "explain": "Światło jest zgaszone, a rzeźb wolno dotykać. Zwiedzający pamiętają mniej eksponatów, ale dokładniej."
+      },
+      {
+       "id": "rt1-3",
+       "passage": "Grzybiarzu, zanim zniszczysz nieznany okaz, pamiętaj: grzyby, których nie jemy, są potrzebne zwierzętom i drzewom. Nie ufaj też aplikacjom rozpoznającym gatunki na podstawie zdjęcia, bo mylą się częściej, niż obiecują twórcy. W razie wątpliwości poproś o pomoc w stacji sanitarnej, gdzie porady są bezpłatne.",
+       "stem": "Z tekstu dowiadujemy się, że autor ostrzega przed",
+       "options": [
+        "jedzeniem grzybów leśnych.",
+        "płatnymi poradami.",
+        "zbytnim zaufaniem do aplikacji."
+       ],
+       "answer": "c",
+       "explain": "Aplikacje rozpoznające grzyby często się mylą. Porady są bezpłatne, a jedzenia grzybów autor nie odradza."
+      },
+      {
+       "id": "rt1-4",
+       "passage": "Producent gry „Karawana” przyznał, że pierwsza wersja była zbyt trudna: planszę rozkładało się dwadzieścia minut, a instrukcja liczyła ponad sześćdziesiąt stron. W nowym wydaniu zasady mieszczą się na jednej kartce. Doświadczeni gracze kręcą nosem, sprzedaż wzrosła jednak trzykrotnie, głównie dzięki rodzinom z dziećmi.",
+       "stem": "Z tekstu dowiadujemy się, że nowe wydanie gry",
+       "options": [
+        "zachwyciło doświadczonych graczy.",
+        "trafiło do szerszego grona odbiorców.",
+        "ma obszerniejszą instrukcję."
+       ],
+       "answer": "b",
+       "explain": "Sprzedaż wzrosła dzięki rodzinom z dziećmi. Doświadczeni gracze „kręcą nosem”, a zasady mieszczą się na jednej kartce."
+      },
+      {
+       "id": "rt1-5",
+       "passage": "Zgubiony portfel częściej wraca do właściciela, jeśli są w nim pieniądze – tak wynika z dużego eksperymentu przeprowadzonego w kilkudziesięciu krajach. Wielu ekspertów spodziewało się czegoś odwrotnego. Badacze tłumaczą, że gdy zatrzymujemy większą sumę, zaczynamy czuć się jak złodzieje, a takiego obrazu siebie nikt nie lubi.",
+       "stem": "Z tekstu dowiadujemy się, że zdaniem badaczy ludzie oddają portfele z pieniędzmi, bo",
+       "options": [
+        "boją się kary.",
+        "liczą na nagrodę.",
+        "nie chcą czuć się nieuczciwi."
+       ],
+       "answer": "c",
+       "explain": "Zatrzymanie większej sumy sprawia, że czujemy się jak złodzieje. O nagrodzie i karze tekst nie wspomina."
+      }
+     ]
+    },
+    {
+     "id": "rt2",
+     "title": "Zadanie 2",
+     "points_per_item": 1,
+     "instruction": "Proszę przeczytać tekst i dopasować usunięte z niego fragmenty (A–K).",
+     "passage_title": "Zapach deszczu",
+     "layout": "cloze",
+     "bank": [
+      {
+       "key": "A",
+       "text": "czyli substancję o zapachu świeżo skopanego ogrodu"
+      },
+      {
+       "key": "B",
+       "text": "która pochodzi z greki"
+      },
+      {
+       "key": "C",
+       "text": "gdy w powietrzu jest jej naprawdę niewiele"
+      },
+      {
+       "key": "D",
+       "text": "jak pachnie deszcz"
+      },
+      {
+       "key": "E",
+       "text": "które osiadają na kamieniach i ziemi"
+      },
+      {
+       "key": "F",
+       "text": "natomiast po gwałtownej burzy czujemy mniej"
+      },
+      {
+       "key": "G",
+       "text": "w których zamknięto aromat mokrej ziemi"
+      },
+      {
+       "key": "H",
+       "text": "bo powietrze wydaje się wtedy wyjątkowo świeże"
+      },
+      {
+       "key": "I",
+       "text": "że ta umiejętność pomagała naszym przodkom znaleźć wodę"
+      },
+      {
+       "key": "J",
+       "text": "a te pękają i wyrzucają aromat w górę"
+      },
+      {
+       "key": "K",
+       "text": "a cały proces wymaga dużej cierpliwości"
+      }
+     ],
+     "example": {
+      "answer": "D"
+     },
+     "text": "Czy da się opisać, {{ex}}? Sama woda nie ma przecież żadnej woni. A jednak po letniej ulewie wychodzimy na balkon i oddychamy głęboko, {{1}}. W 1964 roku dwoje australijskich naukowców nadało temu zjawisku nazwę „petrichor”, {{2}}.\n\nSkąd się bierze ten zapach? Podczas suszy rośliny wydzielają olejki, {{3}}. Swój udział mają również bakterie żyjące w glebie: produkują one geosminę, {{4}}. Kiedy krople uderzają o suchy grunt, powstają maleńkie pęcherzyki powietrza, {{5}}. Dlatego najmocniej pachnie lekki deszcz, {{6}}.\n\nLudzki nos jest na geosminę niezwykle wrażliwy. Wyczuwamy ją nawet wtedy, {{7}}. Niektórzy badacze przypuszczają, {{8}}. Inni są ostrożniejsi i przypominają, że trudno to udowodnić.\n\nZapach deszczu zainteresował także producentów kosmetyków. W indyjskim mieście Kannauj od dawna wytwarza się perfumy, {{9}}. Używa się do tego wypalonej gliny, {{10}}. Kto jednak nie chce płacić za flakonik, może po prostu otworzyć okno i poczekać na pierwsze krople.",
+     "gaps": [
+      {
+       "id": "rt2-1",
+       "n": 1,
+       "kind": "bank",
+       "answer": "H",
+       "explain": "Fragment podaje powód, dla którego głęboko oddychamy."
+      },
+      {
+       "id": "rt2-2",
+       "n": 2,
+       "kind": "bank",
+       "answer": "B",
+       "explain": "„Która” odnosi się do nazwy, stąd informacja o języku."
+      },
+      {
+       "id": "rt2-3",
+       "n": 3,
+       "kind": "bank",
+       "answer": "E",
+       "explain": "„Które osiadają” odnosi się do olejków."
+      },
+      {
+       "id": "rt2-4",
+       "n": 4,
+       "kind": "bank",
+       "answer": "A",
+       "explain": "„Czyli” wprowadza wyjaśnienie słowa „geosmina”."
+      },
+      {
+       "id": "rt2-5",
+       "n": 5,
+       "kind": "bank",
+       "answer": "J",
+       "explain": "„A te” odnosi się do pęcherzyków, które pękają."
+      },
+      {
+       "id": "rt2-6",
+       "n": 6,
+       "kind": "bank",
+       "answer": "F",
+       "explain": "Lekki deszcz zostaje przeciwstawiony gwałtownej burzy."
+      },
+      {
+       "id": "rt2-7",
+       "n": 7,
+       "kind": "bank",
+       "answer": "C",
+       "explain": "„Nawet wtedy, gdy…”, „jej” to geosmina."
+      },
+      {
+       "id": "rt2-8",
+       "n": 8,
+       "kind": "bank",
+       "answer": "I",
+       "explain": "„Przypuszczają, że…” – hipoteza, którą trudno udowodnić."
+      },
+      {
+       "id": "rt2-9",
+       "n": 9,
+       "kind": "bank",
+       "answer": "G",
+       "explain": "„W których” odnosi się do perfum."
+      },
+      {
+       "id": "rt2-10",
+       "n": 10,
+       "kind": "bank",
+       "answer": "K",
+       "explain": "„Cały proces” to wyrób perfum z gliny."
+      }
+     ]
+    },
+    {
+     "id": "rt3",
+     "title": "Zadanie 3",
+     "points_per_item": 1,
+     "instruction": "Proszę połączyć pytania dziennikarza z kolumny I z odpowiedziami kontrolerki ruchu lotniczego z kolumny II.",
+     "passage_title": "Policjantka na niebie – wywiad z kontrolerką ruchu lotniczego",
+     "left_label": "Kolumna I",
+     "right_label": "Kolumna II",
+     "layout": "matching",
+     "right": [
+      {
+       "key": "A",
+       "text": "Przez przypadek. Studiowałam geografię i odprowadzałam koleżankę na lotnisko. Na tablicy wisiało ogłoszenie o naborze. Ona poleciała na wakacje, a ja wysłałam dokumenty."
+      },
+      {
+       "key": "B",
+       "text": "Ludzie myślą, że mgła. Tymczasem gorsze są burze, bo samoloty muszą je omijać i nagle wszyscy chcą lecieć tą samą drogą."
+      },
+      {
+       "key": "C",
+       "text": "Uwielbiam, zawsze proszę o miejsce przy oknie. Mąż twierdzi, że jestem nieznośna, bo komentuję każdy manewr."
+      },
+      {
+       "key": "D",
+       "text": "Od pierwszego dnia kursu do samodzielnej pracy mijają mniej więcej dwa lata. Większość tego czasu spędza się przy symulatorze, a potem obok doświadczonego kolegi."
+      },
+      {
+       "key": "E",
+       "text": "Niech spróbuje. Rekrutacja nic nie kosztuje, a nawet nieudane testy mówią o nas coś ciekawego. Ja też byłam przekonana, że odpadnę w pierwszym etapie."
+      },
+      {
+       "key": "F",
+       "text": "Już dziś komputer podpowiada mi wiele rozwiązań i jestem mu za to wdzięczna. Ale decyzję w nietypowej sytuacji ktoś musi wziąć na siebie. Nie sądzę, żeby to się szybko zmieniło."
+      },
+      {
+       "key": "G",
+       "text": "Każdy się myli. Ważne, żeby powiedzieć o tym od razu. U nas za przyznanie się nikt nie karze, bo z takich zgłoszeń uczy się cały zespół."
+      },
+      {
+       "key": "H",
+       "text": "Przede wszystkim umiejętność wyobrażenia sobie przestrzeni i odporność na hałas. Matematyka na poziomie szkolnym wystarczy. Odpadają często świetni studenci, bo zbyt długo się zastanawiają."
+      },
+      {
+       "key": "I",
+       "text": "Biegam i śpiewam w chórze. Kiedy skupiam się na oddechu i nutach, nie ma już miejsca na samoloty."
+      },
+      {
+       "key": "J",
+       "text": "Między sobą oczywiście po polsku. Z pilotami porozumiewamy się głównie po angielsku, według ustalonych formułek. Chodzi o to, żeby każdy w powietrzu rozumiał, co robią inni."
+      },
+      {
+       "key": "K",
+       "text": "Nie siedzimy przed ekranem osiem godzin bez przerwy. Po niecałych dwóch godzinach ktoś mnie zastępuje, a ja wychodzę, jem, czasem ucinam sobie drzemkę. Potem wracam na stanowisko."
+      }
+     ],
+     "example": {
+      "text": "Jak trafiła pani do tego zawodu?",
+      "answer": "A"
+     },
+     "items": [
+      {
+       "id": "rt3-1",
+       "text": "Jakie cechy sprawdza się u kandydatów?",
+       "answer": "H",
+       "explain": "Odpowiedź wymienia cechy i umiejętności potrzebne do pracy."
+      },
+      {
+       "id": "rt3-2",
+       "text": "Ile trwa nauka?",
+       "answer": "D",
+       "explain": "Mowa o dwóch latach kursu."
+      },
+      {
+       "id": "rt3-3",
+       "text": "Jak wygląda typowa zmiana?",
+       "answer": "K",
+       "explain": "Opisano rytm dnia pracy."
+      },
+      {
+       "id": "rt3-4",
+       "text": "W jakim języku pracujecie?",
+       "answer": "J",
+       "explain": "Mowa o polskim i angielskim."
+      },
+      {
+       "id": "rt3-5",
+       "text": "Jaka pogoda sprawia najwięcej kłopotów?",
+       "answer": "B",
+       "explain": "Porównano mgłę i burze."
+      },
+      {
+       "id": "rt3-6",
+       "text": "Czy popełniła pani kiedyś błąd?",
+       "answer": "G",
+       "explain": "„Każdy się myli” to odpowiedź na pytanie o błąd."
+      },
+      {
+       "id": "rt3-7",
+       "text": "Jak radzi sobie pani z napięciem?",
+       "answer": "I",
+       "explain": "Bieganie i chór to sposoby na stres."
+      },
+      {
+       "id": "rt3-8",
+       "text": "Czy maszyny zastąpią kiedyś ludzi?",
+       "answer": "F",
+       "explain": "Mowa o roli komputera i człowieka."
+      },
+      {
+       "id": "rt3-9",
+       "text": "Czy sama lubi pani latać?",
+       "answer": "C",
+       "explain": "„Uwielbiam” i miejsce przy oknie – mowa o niej jako pasażerce."
+      },
+      {
+       "id": "rt3-10",
+       "text": "Co powiedziałaby pani komuś, kto się waha?",
+       "answer": "E",
+       "explain": "To rada dla niezdecydowanych."
+      }
+     ]
+    },
+    {
+     "id": "rt4",
+     "title": "Zadanie 4",
+     "points_per_item": 1,
+     "instruction": "Proszę przeczytać tekst, a następnie zaznaczyć: TAK – gdy zdanie jest zgodne z tekstem, NIE – gdy nie jest zgodne, BI – gdy w tekście brakuje informacji na dany temat.",
+     "passage_title": "Pożycz sobie wiertarkę",
+     "passage": "Wiertarka w przeciętnym domu pracuje przez całe swoje życie zaledwie kilkanaście minut. Resztę czasu spędza w szafie. Z tej prostej obserwacji narodziła się w Lipnicy biblioteka rzeczy, czyli miejsce, gdzie zamiast książek wypożycza się przedmioty.\n\nZałożyły ją trzy lata temu dwie sąsiadki, Marta Wrona i Iga Sobel. Najpierw chciały otworzyć zwykły sklep z używanymi narzędziami, ale nie dostały kredytu. Dziś mówią, że to było największe szczęście w ich życiu. Pierwsze sto przedmiotów przynieśli mieszkańcy, a lokal, dawną pralnię, miasto wynajęło im za symboliczną złotówkę.\n\nNa półkach stoją dziś namioty, maszyny do szycia, projektor, a nawet strój Świętego Mikołaja, na który zapisy prowadzi się już od września. Najrzadziej wypożyczana jest, o dziwo, wiertarka: okazało się, że mieszkańcy wolą poprosić o pomoc kogoś, kto umie się nią posługiwać. Dlatego od niedawna razem z narzędziem można zamówić człowieka. Zapisało się już dwudziestu ochotników.\n\nRoczny abonament kosztuje osiemdziesiąt złotych, emeryci płacą połowę. Rzecz wolno zatrzymać przez tydzień. Kto się spóźni, nie płaci kary, lecz musi przepracować w bibliotece godzinę za każdy dzień zwłoki. Założycielki przyznają, że kilka osób spóźnia się celowo, bo lubi tu przebywać.\n\nZniszczenia zdarzają się rzadko. Przez trzy lata nie wrócił tylko jeden przedmiot: rower trójkołowy, który wyjechał z czytelnikiem do Norwegii. Wrona i Sobel dostały stamtąd pocztówkę z przeprosinami. Teraz mają nowy plan: chcą kupić stary autobus i dojeżdżać do wsi, w których nie ma nawet zwykłej biblioteki.",
+     "tf_labels": [
+      "TAK",
+      "NIE",
+      "BI"
+     ],
+     "layout": "true-false",
+     "example": {
+      "text": "W Lipnicy można wypożyczyć sprzęt turystyczny.",
+      "answer": "TAK"
+     },
+     "items": [
+      {
+       "id": "rt4-1",
+       "text": "Założycielki od początku chciały stworzyć bibliotekę rzeczy.",
+       "answer": "NIE",
+       "explain": "NIE: najpierw planowały sklep z używanymi narzędziami."
+      },
+      {
+       "id": "rt4-2",
+       "text": "Bank odmówił im pożyczki.",
+       "answer": "TAK",
+       "explain": "TAK: nie dostały kredytu."
+      },
+      {
+       "id": "rt4-3",
+       "text": "Lokal wyremontowano za pieniądze miasta.",
+       "answer": "BI",
+       "explain": "BI: miasto wynajęło lokal za złotówkę, ale o remoncie tekst nie mówi."
+      },
+      {
+       "id": "rt4-4",
+       "text": "Strój Świętego Mikołaja cieszy się dużym zainteresowaniem.",
+       "answer": "TAK",
+       "explain": "TAK: zapisy prowadzi się już od września."
+      },
+      {
+       "id": "rt4-5",
+       "text": "Wiertarka należy do najpopularniejszych przedmiotów.",
+       "answer": "NIE",
+       "explain": "NIE: wypożycza się ją najrzadziej."
+      },
+      {
+       "id": "rt4-6",
+       "text": "Ochotnicy dostają za swoją pomoc wynagrodzenie.",
+       "answer": "BI",
+       "explain": "BI: wiemy tylko, że zapisało się dwudziestu ochotników."
+      },
+      {
+       "id": "rt4-7",
+       "text": "Emeryci korzystają z biblioteki bezpłatnie.",
+       "answer": "NIE",
+       "explain": "NIE: płacą połowę ceny abonamentu."
+      },
+      {
+       "id": "rt4-8",
+       "text": "Za spóźnienie trzeba zapłacić karę.",
+       "answer": "NIE",
+       "explain": "NIE: spóźnialscy pracują w bibliotece godzinę za każdy dzień."
+      },
+      {
+       "id": "rt4-9",
+       "text": "Miasto obiecało pomóc w zakupie autobusu.",
+       "answer": "BI",
+       "explain": "BI: autobus to na razie plan założycielek, o pomocy miasta nie ma mowy."
+      },
+      {
+       "id": "rt4-10",
+       "text": "Założycielki chcą dotrzeć do mieszkańców wsi.",
+       "answer": "TAK",
+       "explain": "TAK: planują dojeżdżać tam autobusem."
+      }
+     ]
+    },
+    {
+     "id": "rt5",
+     "title": "Zadanie 5",
+     "points_per_item": 0.5,
+     "instruction": "Proszę uzupełnić tekst, wybierając najlepszą spośród podanych możliwości.",
+     "passage_title": "Język nadziei",
+     "layout": "cloze",
+     "example": {
+      "options": [
+       "zaszedł",
+       "przyszedł",
+       "wyszedł",
+       "dojechał"
+      ],
+      "answer": "przyszedł"
+     },
+     "text": "Ludwik Zamenhof {{ex}} na świat w 1859 roku w Białymstoku, gdzie na co dzień {{1}} kilka języków. Mały Ludwik szybko zauważył, że sąsiedzi często się kłócą, bo nie mogą się {{2}}. {{3}} więc na pomysł, żeby stworzyć język wspólny dla wszystkich. Pracował nad nim przez wiele lat, choć na życie {{4}} jako okulista. W 1887 roku {{5}} się pierwszy podręcznik, podpisany pseudonimem „Doktor Esperanto”, czyli „ten, który ma nadzieję”.\n\nGramatyka nowego języka {{6}} się na szesnastu regułach, bez żadnych {{7}}. Dzięki temu można go {{8}} znacznie szybciej niż inne języki. Esperanto nigdy nie {{9}} takiego sukcesu, o jakim marzył jego twórca, ale do dziś {{10}} się sympatią ludzi na całym świecie.",
+     "gaps": [
+      {
+       "id": "rt5-1",
+       "n": 1,
+       "kind": "options",
+       "options": [
+        "krzyczało",
+        "wołało",
+        "rozbrzmiewało",
+        "szumiało"
+       ],
+       "answer": "rozbrzmiewało",
+       "explain": "Języki, tak jak dźwięki, „rozbrzmiewają”."
+      },
+      {
+       "id": "rt5-2",
+       "n": 2,
+       "kind": "options",
+       "options": [
+        "zapowiedzieć",
+        "dowiedzieć",
+        "zorientować",
+        "porozumieć"
+       ],
+       "answer": "porozumieć",
+       "explain": "„Porozumieć się” = zrozumieć się nawzajem."
+      },
+      {
+       "id": "rt5-3",
+       "n": 3,
+       "kind": "options",
+       "options": [
+        "Upadł",
+        "Wpadł",
+        "Wszedł",
+        "Wyszedł"
+       ],
+       "answer": "Wpadł",
+       "explain": "Stały związek: wpaść na pomysł."
+      },
+      {
+       "id": "rt5-4",
+       "n": 4,
+       "kind": "options",
+       "options": [
+        "zarabiał",
+        "opłacał",
+        "wydawał",
+        "kupował"
+       ],
+       "answer": "zarabiał",
+       "explain": "Stały związek: zarabiać na życie."
+      },
+      {
+       "id": "rt5-5",
+       "n": 5,
+       "kind": "options",
+       "options": [
+        "przekazał",
+        "okazał",
+        "ukazał",
+        "wykazał"
+       ],
+       "answer": "ukazał",
+       "explain": "O książce mówimy, że się ukazała."
+      },
+      {
+       "id": "rt5-6",
+       "n": 6,
+       "kind": "options",
+       "options": [
+        "stawiała",
+        "polegała",
+        "opierała",
+        "składała"
+       ],
+       "answer": "opierała",
+       "explain": "„Opierać się na” + miejscownik; „polegać na” nie ma „się”."
+      },
+      {
+       "id": "rt5-7",
+       "n": 7,
+       "kind": "options",
+       "options": [
+        "wykładów",
+        "wyjątków",
+        "wypadków",
+        "wyników"
+       ],
+       "answer": "wyjątków",
+       "explain": "Reguły mogą mieć wyjątki."
+      },
+      {
+       "id": "rt5-8",
+       "n": 8,
+       "kind": "options",
+       "options": [
+        "pokonać",
+        "opanować",
+        "zapanować",
+        "wychować"
+       ],
+       "answer": "opanować",
+       "explain": "„Opanować język” = dobrze się go nauczyć; „zapanować” wymaga „nad”."
+      },
+      {
+       "id": "rt5-9",
+       "n": 9,
+       "kind": "options",
+       "options": [
+        "uniosło",
+        "wniosło",
+        "doniosło",
+        "odniosło"
+       ],
+       "answer": "odniosło",
+       "explain": "Stały związek: odnieść sukces."
+      },
+      {
+       "id": "rt5-10",
+       "n": 10,
+       "kind": "options",
+       "options": [
+        "cieszy",
+        "bawi",
+        "zachwyca",
+        "raduje"
+       ],
+       "answer": "cieszy",
+       "explain": "Stały związek: cieszyć się sympatią."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pg",
+   "tab": "Gramatyka",
+   "title": "Poprawność gramatyczna",
+   "minutes": 60,
+   "tasks": [
+    {
+     "id": "pg1",
+     "title": "Zadanie 1",
+     "points_per_item": 0.5,
+     "instruction": "Proszę wybrać poprawne formy imiesłowów.",
+     "topic": "imiesłowy",
+     "passage_title": "Zaginiony w Bieszczadach",
+     "layout": "cloze",
+     "example": {
+      "options": [
+       "Wędrującego",
+       "Wędrując",
+       "Wędrującym"
+      ],
+      "answer": "Wędrując"
+     },
+     "text": "{{ex}} samotnie po Bieszczadach, pan Edward zgubił szlak. Mapa, {{1}} dzień wcześniej, została w samochodzie. {{2}}, że robi się ciemno, turysta usiadł pod skałą {{3}} go przed wiatrem. Telefon, od rana bezskutecznie {{4}} zasięgu, rozładował się po południu. Na szczęście żona, {{5}} jego milczeniem, zawiadomiła ratowników.\n\nRatownicy, {{6}} las z psami, po trzech godzinach usłyszeli głos {{7}} z wąwozu. To pan Edward śpiewał piosenki {{8}} z dzieciństwa. „{{9}}, nie myślałem o strachu” – tłumaczył później. {{10}} przez lekarza, jeszcze tej samej nocy wrócił do domu.",
+     "gaps": [
+      {
+       "id": "pg1-1",
+       "n": 1,
+       "kind": "options",
+       "options": [
+        "kupująca",
+        "kupując",
+        "kupiona"
+       ],
+       "answer": "kupiona",
+       "explain": "Mapa, którą kupiono: imiesłów bierny, rodzaj żeński."
+      },
+      {
+       "id": "pg1-2",
+       "n": 2,
+       "kind": "options",
+       "options": [
+        "Zauważająca",
+        "Zauważywszy",
+        "Zauważony"
+       ],
+       "answer": "Zauważywszy",
+       "explain": "Najpierw zauważył, potem usiadł: imiesłów uprzedni na -wszy."
+      },
+      {
+       "id": "pg1-3",
+       "n": 3,
+       "kind": "options",
+       "options": [
+        "chroniącą",
+        "chronioną",
+        "chroniąc"
+       ],
+       "answer": "chroniącą",
+       "explain": "Pod jaką skałą? Tą, która chroni: imiesłów czynny w narzędniku."
+      },
+      {
+       "id": "pg1-4",
+       "n": 4,
+       "kind": "options",
+       "options": [
+        "szukany",
+        "szukającego",
+        "szukający"
+       ],
+       "answer": "szukający",
+       "explain": "Telefon, który szukał zasięgu: imiesłów czynny, mianownik."
+      },
+      {
+       "id": "pg1-5",
+       "n": 5,
+       "kind": "options",
+       "options": [
+        "niepokojąca",
+        "zaniepokojona",
+        "niepokojąc"
+       ],
+       "answer": "zaniepokojona",
+       "explain": "Żonę coś zaniepokoiło: imiesłów bierny."
+      },
+      {
+       "id": "pg1-6",
+       "n": 6,
+       "kind": "options",
+       "options": [
+        "przeszukiwani",
+        "przeszukująca",
+        "przeszukujący"
+       ],
+       "answer": "przeszukujący",
+       "explain": "Ratownicy, którzy przeszukiwali: imiesłów czynny, rodzaj męskoosobowy."
+      },
+      {
+       "id": "pg1-7",
+       "n": 7,
+       "kind": "options",
+       "options": [
+        "dobiegającego",
+        "dobiegająca",
+        "dobiegający"
+       ],
+       "answer": "dobiegający",
+       "explain": "Usłyszeli (jaki?) głos dobiegający z wąwozu: biernik nieżywotny."
+      },
+      {
+       "id": "pg1-8",
+       "n": 8,
+       "kind": "options",
+       "options": [
+        "zapamiętane",
+        "zapamiętawszy",
+        "zapamiętujące"
+       ],
+       "answer": "zapamiętane",
+       "explain": "Piosenki, które zapamiętał: imiesłów bierny, liczba mnoga."
+      },
+      {
+       "id": "pg1-9",
+       "n": 9,
+       "kind": "options",
+       "options": [
+        "Śpiewany",
+        "Śpiewając",
+        "Śpiewająca"
+       ],
+       "answer": "Śpiewając",
+       "explain": "Dwie czynności jednocześnie: śpiewając, nie myślałem."
+      },
+      {
+       "id": "pg1-10",
+       "n": 10,
+       "kind": "options",
+       "options": [
+        "Przebadawszy",
+        "Przebadany",
+        "Badający"
+       ],
+       "answer": "Przebadany",
+       "explain": "Lekarz go przebadał, stąd „przez lekarza”: imiesłów bierny."
+      }
+     ]
+    },
+    {
+     "id": "pg2",
+     "title": "Zadanie 2",
+     "points_per_item": 0.5,
+     "instruction": "Proszę uzupełnić tekst wyrazami z ramki. Każdego wyrazu można użyć tylko raz, a dwa wyrazy są zbędne.",
+     "topic": "spójniki i partykuły",
+     "passage_title": "Miesiąc bez telefonu",
+     "layout": "cloze",
+     "bank_words": [
+      "że",
+      "zanim",
+      "albo",
+      "ponieważ",
+      "chociaż",
+      "więc",
+      "ani",
+      "gdy",
+      "ale",
+      "zarówno",
+      "czy",
+      "żeby",
+      "gdyby"
+     ],
+     "example": {
+      "answer": "że"
+     },
+     "text": "Moja siostra postanowiła, {{ex}} przez miesiąc nie będzie używać telefonu. {{1}} wszyscy pukali się w czoło, nie zmieniła zdania. Nie miała {{2}} internetu, ani nawigacji, {{3}} kupiła papierową mapę i zwykły budzik. Znajomych poprosiła, {{4}} dzwonili do niej do pracy. {{5}} minął pierwszy tydzień, przeczytała trzy książki.\n\nPytano ją często, {{6}} się nie nudzi. „Nudzę się, {{7}} to całkiem przyjemne” – odpowiadała. Najtrudniej było w autobusie, {{8}} wszyscy wokół patrzyli w ekrany. {{9}} nie spóźniła się przez brak telefonu na wesele kuzynki, uznałaby eksperyment za pełny sukces. Dziś włącza telefon dopiero wtedy, {{10}} wróci z pracy.",
+     "gaps": [
+      {
+       "id": "pg2-1",
+       "n": 1,
+       "kind": "bank",
+       "answer": "chociaż",
+       "explain": "Przeszkoda, która nie zmieniła decyzji: chociaż."
+      },
+      {
+       "id": "pg2-2",
+       "n": 2,
+       "kind": "bank",
+       "answer": "ani",
+       "explain": "„Ani…, ani…” po przeczeniu."
+      },
+      {
+       "id": "pg2-3",
+       "n": 3,
+       "kind": "bank",
+       "answer": "więc",
+       "explain": "Skutek: więc."
+      },
+      {
+       "id": "pg2-4",
+       "n": 4,
+       "kind": "bank",
+       "answer": "żeby",
+       "explain": "Poprosić, żeby ktoś coś zrobił."
+      },
+      {
+       "id": "pg2-5",
+       "n": 5,
+       "kind": "bank",
+       "answer": "zanim",
+       "explain": "Książki przeczytała przed końcem tygodnia: zanim."
+      },
+      {
+       "id": "pg2-6",
+       "n": 6,
+       "kind": "bank",
+       "answer": "czy",
+       "explain": "Pytanie zależne z odpowiedzią tak/nie: czy."
+      },
+      {
+       "id": "pg2-7",
+       "n": 7,
+       "kind": "bank",
+       "answer": "ale",
+       "explain": "Przeciwstawienie: ale."
+      },
+      {
+       "id": "pg2-8",
+       "n": 8,
+       "kind": "bank",
+       "answer": "ponieważ",
+       "explain": "Przyczyna: ponieważ."
+      },
+      {
+       "id": "pg2-9",
+       "n": 9,
+       "kind": "bank",
+       "answer": "gdyby",
+       "explain": "Warunek nierealny (uznałaby): gdyby."
+      },
+      {
+       "id": "pg2-10",
+       "n": 10,
+       "kind": "bank",
+       "answer": "gdy",
+       "explain": "„Dopiero wtedy, gdy…”."
+      }
+     ]
+    },
+    {
+     "id": "pg3",
+     "title": "Zadanie 3",
+     "points_per_item": 0.5,
+     "instruction": "Proszę wybrać poprawną formę czasownika (formy nieosobowe i strona bierna).",
+     "topic": "formy nieosobowe i strona bierna",
+     "passage_title": "Most w Dobrzynie Górnym",
+     "layout": "cloze",
+     "example": {
+      "options": [
+       "ogłoszono",
+       "ogłosiło się",
+       "została ogłoszona"
+      ],
+      "answer": "została ogłoszona"
+     },
+     "text": "Decyzja o budowie mostu w Dobrzynie Górnym {{ex}} w 1903 roku. Wcześniej przez rzekę {{1}} łodziami. Części do budowy {{2}} z Krakowa. Konstrukcja {{3}} przez dwa lata, a w dniu otwarcia {{4}} na moście do rana.\n\nW 1939 roku przeprawa {{5}} w powietrze. Dopiero po dziesięciu latach komunikację między brzegami {{6}}. Potem przez całe lata {{7}} o budowie nowego mostu. Ostatecznie w ubiegłym roku starą konstrukcję {{8}}.\n\nDziś most {{9}} każdego wieczoru, a samochodów już się na niego nie {{10}}.",
+     "gaps": [
+      {
+       "id": "pg3-1",
+       "n": 1,
+       "kind": "options",
+       "options": [
+        "przeprawiano się",
+        "była przeprawiana",
+        "został przeprawiony"
+       ],
+       "answer": "przeprawiano się",
+       "explain": "„Przeprawiać się” nie ma strony biernej: przeprawiano się."
+      },
+      {
+       "id": "pg3-2",
+       "n": 2,
+       "kind": "options",
+       "options": [
+        "sprowadziło się",
+        "była sprowadzona",
+        "sprowadzono"
+       ],
+       "answer": "sprowadzono",
+       "explain": "„Części sprowadzono”; inne formy nie zgadzają się z liczbą mnogą."
+      },
+      {
+       "id": "pg3-3",
+       "n": 3,
+       "kind": "options",
+       "options": [
+        "składano",
+        "była składana",
+        "składało się"
+       ],
+       "answer": "była składana",
+       "explain": "Podmiot „konstrukcja” + długi proces: była składana."
+      },
+      {
+       "id": "pg3-4",
+       "n": 4,
+       "kind": "options",
+       "options": [
+        "zostały tańczone",
+        "był tańczony",
+        "tańczono"
+       ],
+       "answer": "tańczono",
+       "explain": "Forma bezosobowa: ludzie tańczyli, czyli tańczono."
+      },
+      {
+       "id": "pg3-5",
+       "n": 5,
+       "kind": "options",
+       "options": [
+        "wysadzono",
+        "została wysadzona",
+        "wysadziło się"
+       ],
+       "answer": "została wysadzona",
+       "explain": "Podmiot „przeprawa”: została wysadzona."
+      },
+      {
+       "id": "pg3-6",
+       "n": 6,
+       "kind": "options",
+       "options": [
+        "przywrócono",
+        "była przywracana",
+        "została przywrócona"
+       ],
+       "answer": "przywrócono",
+       "explain": "„Komunikację” to biernik: przywrócono."
+      },
+      {
+       "id": "pg3-7",
+       "n": 7,
+       "kind": "options",
+       "options": [
+        "mówiło się",
+        "zostało mówione",
+        "był mówiony"
+       ],
+       "answer": "mówiło się",
+       "explain": "„Mówić o czymś” – forma bezosobowa: mówiło się."
+      },
+      {
+       "id": "pg3-8",
+       "n": 8,
+       "kind": "options",
+       "options": [
+        "była odnawiana",
+        "została odnowiona",
+        "odnowiono"
+       ],
+       "answer": "odnowiono",
+       "explain": "„Starą konstrukcję” to biernik: odnowiono."
+      },
+      {
+       "id": "pg3-9",
+       "n": 9,
+       "kind": "options",
+       "options": [
+        "został podświetlony",
+        "jest podświetlany",
+        "podświetlono"
+       ],
+       "answer": "jest podświetlany",
+       "explain": "„Dziś… każdego wieczoru” – powtarza się teraz: jest podświetlany."
+      },
+      {
+       "id": "pg3-10",
+       "n": 10,
+       "kind": "options",
+       "options": [
+        "są wpuszczane",
+        "wpuszczono",
+        "wpuszcza"
+       ],
+       "answer": "wpuszcza",
+       "explain": "Z „się” w teraźniejszości: nie wpuszcza się samochodów."
+      }
+     ]
+    },
+    {
+     "id": "pg4",
+     "title": "Zadanie 4",
+     "points_per_item": 0.5,
+     "instruction": "Proszę wybrać poprawną formę liczebnika, czasownika lub rzeczownika.",
+     "topic": "liczebniki i składnia liczebników",
+     "passage_title": "Zawody balonowe",
+     "layout": "cloze",
+     "example": {
+      "options": [
+       "dwudziestoma czterema",
+       "dwudziestu czterech",
+       "dwadzieścia cztery"
+      ],
+      "answer": "dwadzieścia cztery"
+     },
+     "text": "Do Leszczyn przyjechały {{ex}} załogi balonowe. {{1}} z nich przyleciały aż z Japonii. Zawody {{2}} dziewięć tysięcy widzów. Pierwszego dnia balony wzniosły się na wysokość {{3}} metrów. Niestety wiatr zepchnął {{4}} pilotów nad las. Nikomu nic się nie stało, choć w koszach leciało też {{5}} dzieci.\n\nZwyciężyła załoga z {{6}} zawodniczkami. Nagrodę, czyli {{7}} tysiąca euro, przekazała szpitalowi. Najmłodszy pilot miał {{8}} lat. Impreza skończyła się o {{9}} pokazem świateł. W przyszłym roku organizatorzy spodziewają się około {{10}} balonów.",
+     "gaps": [
+      {
+       "id": "pg4-1",
+       "n": 1,
+       "kind": "options",
+       "options": [
+        "Dwie",
+        "Dwa",
+        "Dwoje"
+       ],
+       "answer": "Dwie",
+       "explain": "„Załoga” jest rodzaju żeńskiego: dwie z nich."
+      },
+      {
+       "id": "pg4-2",
+       "n": 2,
+       "kind": "options",
+       "options": [
+        "obserwowały",
+        "obserwowali",
+        "obserwowało"
+       ],
+       "answer": "obserwowało",
+       "explain": "Przy „dziewięć tysięcy widzów” orzeczenie ma rodzaj nijaki."
+      },
+      {
+       "id": "pg4-3",
+       "n": 3,
+       "kind": "options",
+       "options": [
+        "osiemset",
+        "ośmiuset",
+        "ośmioma"
+       ],
+       "answer": "ośmiuset",
+       "explain": "Na wysokość + dopełniacz: ośmiuset metrów."
+      },
+      {
+       "id": "pg4-4",
+       "n": 4,
+       "kind": "options",
+       "options": [
+        "trzy",
+        "trzej",
+        "trzech"
+       ],
+       "answer": "trzech",
+       "explain": "Kogo? Rzeczownik męskoosobowy w bierniku: trzech pilotów."
+      },
+      {
+       "id": "pg4-5",
+       "n": 5,
+       "kind": "options",
+       "options": [
+        "czworo",
+        "cztery",
+        "czterech"
+       ],
+       "answer": "czworo",
+       "explain": "Dzieci liczymy liczebnikiem zbiorowym: czworo."
+      },
+      {
+       "id": "pg4-6",
+       "n": 6,
+       "kind": "options",
+       "options": [
+        "pięć",
+        "piątką",
+        "pięcioma"
+       ],
+       "answer": "pięcioma",
+       "explain": "Z + narzędnik: z pięcioma zawodniczkami."
+      },
+      {
+       "id": "pg4-7",
+       "n": 7,
+       "kind": "options",
+       "options": [
+        "półtora",
+        "półtorą",
+        "półtorej"
+       ],
+       "answer": "półtora",
+       "explain": "„Tysiąc” jest rodzaju męskiego: półtora tysiąca."
+      },
+      {
+       "id": "pg4-8",
+       "n": 8,
+       "kind": "options",
+       "options": [
+        "dwudziestu jeden",
+        "dwadzieścia jedno",
+        "dwadzieścia jeden"
+       ],
+       "answer": "dwadzieścia jeden",
+       "explain": "„Jeden” w liczebniku złożonym jest nieodmienne: dwadzieścia jeden lat."
+      },
+      {
+       "id": "pg4-9",
+       "n": 9,
+       "kind": "options",
+       "options": [
+        "dwadzieścia dwa",
+        "dwudziestej drugiej",
+        "dwudziestą drugą"
+       ],
+       "answer": "dwudziestej drugiej",
+       "explain": "O której? – miejscownik: o dwudziestej drugiej."
+      },
+      {
+       "id": "pg4-10",
+       "n": 10,
+       "kind": "options",
+       "options": [
+        "czterdziestu",
+        "czterdzieści",
+        "czterdziestoma"
+       ],
+       "answer": "czterdziestu",
+       "explain": "Około + dopełniacz: czterdziestu balonów."
+      }
+     ]
+    },
+    {
+     "id": "pg5",
+     "title": "Zadanie 5",
+     "points_per_item": 0.5,
+     "instruction": "Proszę wpisać wyrazy podane w nawiasach w poprawnej formie (rzeczowniki, przymiotniki, zaimki).",
+     "topic": "odmiana rzeczowników, przymiotników i zaimków",
+     "passage_title": "Legenda o flisaku i żabach",
+     "layout": "cloze",
+     "example": {
+      "answer": "żab"
+     },
+     "text": "Przed wiekami na Toruń spadła plaga {{ex}} (żaba). Siedziały na ulicach, w studniach, a nawet w {{1}} (łóżko) mieszczan. Zrozpaczony burmistrz obiecał {{2}} (ręka) swojej córki i worek złota {{3}} (ten), kto uwolni miasto od nieproszonych gości. Próbowało wielu {{4}} (śmiałek), ale bez skutku.\n\nWreszcie zgłosił się młody flisak, który pływał po {{5}} (Wisła). Usiadł na rynku i zaczął grać na {{6}} (stary) skrzypcach. Żaby, zachwycone {{7}} (piękny) melodią, wyszły ze wszystkich kątów i ruszyły za {{8}} (on). Chłopak wyprowadził je daleko poza {{9}} (miejski) mury, a potem wrócił po nagrodę. Na pamiątkę tego zdarzenia postawiono {{10}} (flisak) pomnik, który do dziś fotografują turyści.",
+     "gaps": [
+      {
+       "id": "pg5-1",
+       "n": 1,
+       "kind": "input",
+       "answer": "łóżkach",
+       "accept": [
+        "łóżkach"
+       ],
+       "explain": "W czym? – miejscownik liczby mnogiej: w łóżkach."
+      },
+      {
+       "id": "pg5-2",
+       "n": 2,
+       "kind": "input",
+       "answer": "rękę",
+       "accept": [
+        "rękę"
+       ],
+       "explain": "Obiecał co? – biernik: rękę."
+      },
+      {
+       "id": "pg5-3",
+       "n": 3,
+       "kind": "input",
+       "answer": "temu",
+       "accept": [
+        "temu"
+       ],
+       "explain": "Obiecał komu? – celownik: temu, kto…"
+      },
+      {
+       "id": "pg5-4",
+       "n": 4,
+       "kind": "input",
+       "answer": "śmiałków",
+       "accept": [
+        "śmiałków"
+       ],
+       "explain": "Wielu + dopełniacz: śmiałków (e ruchome znika)."
+      },
+      {
+       "id": "pg5-5",
+       "n": 5,
+       "kind": "input",
+       "answer": "Wiśle",
+       "accept": [
+        "Wiśle"
+       ],
+       "explain": "Po czym? – miejscownik: po Wiśle."
+      },
+      {
+       "id": "pg5-6",
+       "n": 6,
+       "kind": "input",
+       "answer": "starych",
+       "accept": [
+        "starych"
+       ],
+       "explain": "Na czym? „Skrzypce” mają tylko liczbę mnogą: starych."
+      },
+      {
+       "id": "pg5-7",
+       "n": 7,
+       "kind": "input",
+       "answer": "piękną",
+       "accept": [
+        "piękną"
+       ],
+       "explain": "Zachwycone czym? – narzędnik: piękną melodią."
+      },
+      {
+       "id": "pg5-8",
+       "n": 8,
+       "kind": "input",
+       "answer": "nim",
+       "accept": [
+        "nim"
+       ],
+       "explain": "Ruszyły za kim? – narzędnik: za nim."
+      },
+      {
+       "id": "pg5-9",
+       "n": 9,
+       "kind": "input",
+       "answer": "miejskie",
+       "accept": [
+        "miejskie"
+       ],
+       "explain": "Poza co? – biernik liczby mnogiej: miejskie mury."
+      },
+      {
+       "id": "pg5-10",
+       "n": 10,
+       "kind": "input",
+       "answer": "flisakowi",
+       "accept": [
+        "flisakowi"
+       ],
+       "explain": "Postawiono komu? – celownik: flisakowi."
+      }
+     ]
+    },
+    {
+     "id": "pg6",
+     "title": "Zadanie 6",
+     "points_per_item": 0.5,
+     "instruction": "Proszę wybrać jeden z dwóch czasowników podanych w nawiasie i wpisać go w poprawnej formie czasu przeszłego lub przyszłego.",
+     "topic": "aspekt i czasy",
+     "passage_title": "Pierwszy dzień w pracy",
+     "layout": "cloze",
+     "example": {
+      "answer": "spał"
+     },
+     "text": "Marek całą noc źle {{ex}} (spać / pospać), bo rano miał zacząć nową pracę. Punktualnie o szóstej {{1}} (dzwonić / zadzwonić) budzik, ale Marek go nie usłyszał. {{2}} (budzić / obudzić) się dopiero pół godziny później. Podczas gdy on w pośpiechu {{3}} (szukać / poszukać) skarpetek, kot spokojnie {{4}} (pić / wypić) jego kawę. Na przystanku Marek bardzo długo {{5}} (czekać / poczekać) na autobus, aż w końcu {{6}} (zamawiać / zamówić) taksówkę.\n\nKierowca przez całą drogę {{7}} (opowiadać / opowiedzieć) dowcipy. W biurze czekała niespodzianka: kierownik też {{8}} (spóźniać / spóźnić) się tego dnia. „Od jutra codziennie {{9}} (wstawać / wstać) o piątej” – obiecał sobie Marek. „I jeszcze dziś wieczorem {{10}} (kupować / kupić) drugi budzik”.",
+     "gaps": [
+      {
+       "id": "pg6-1",
+       "n": 1,
+       "kind": "input",
+       "answer": "zadzwonił",
+       "accept": [
+        "zadzwonił"
+       ],
+       "explain": "Jednorazowe zdarzenie o konkretnej porze: zadzwonił."
+      },
+      {
+       "id": "pg6-2",
+       "n": 2,
+       "kind": "input",
+       "answer": "Obudził",
+       "accept": [
+        "Obudził"
+       ],
+       "explain": "Jednorazowa zmiana stanu: obudził się."
+      },
+      {
+       "id": "pg6-3",
+       "n": 3,
+       "kind": "input",
+       "answer": "szukał",
+       "accept": [
+        "szukał"
+       ],
+       "explain": "Czynność w toku po „podczas gdy”: szukał."
+      },
+      {
+       "id": "pg6-4",
+       "n": 4,
+       "kind": "input",
+       "answer": "pił",
+       "accept": [
+        "pił"
+       ],
+       "explain": "Druga czynność w toku, w tym samym czasie: pił."
+      },
+      {
+       "id": "pg6-5",
+       "n": 5,
+       "kind": "input",
+       "answer": "czekał",
+       "accept": [
+        "czekał"
+       ],
+       "explain": "„Bardzo długo” – trwanie: czekał."
+      },
+      {
+       "id": "pg6-6",
+       "n": 6,
+       "kind": "input",
+       "answer": "zamówił",
+       "accept": [
+        "zamówił"
+       ],
+       "explain": "„Aż w końcu” – jednorazowa, zakończona czynność: zamówił."
+      },
+      {
+       "id": "pg6-7",
+       "n": 7,
+       "kind": "input",
+       "answer": "opowiadał",
+       "accept": [
+        "opowiadał"
+       ],
+       "explain": "„Przez całą drogę” – trwanie: opowiadał."
+      },
+      {
+       "id": "pg6-8",
+       "n": 8,
+       "kind": "input",
+       "answer": "spóźnił",
+       "accept": [
+        "spóźnił"
+       ],
+       "explain": "Jednorazowe zdarzenie „tego dnia”: spóźnił się."
+      },
+      {
+       "id": "pg6-9",
+       "n": 9,
+       "kind": "input",
+       "answer": "będę wstawał",
+       "accept": [
+        "będę wstawał",
+        "będę wstawać"
+       ],
+       "explain": "„Codziennie” w przyszłości: będę wstawał / wstawać."
+      },
+      {
+       "id": "pg6-10",
+       "n": 10,
+       "kind": "input",
+       "answer": "kupię",
+       "accept": [
+        "kupię"
+       ],
+       "explain": "Jednorazowa czynność w przyszłości: kupię."
+      }
+     ]
+    },
+    {
+     "id": "pg7",
+     "title": "Zadanie 7",
+     "points_per_item": 0.5,
+     "instruction": "Proszę wpisać przymiotniki i przysłówki z nawiasów w stopniu wyższym lub najwyższym.",
+     "topic": "stopniowanie przymiotników i przysłówków",
+     "passage_title": "Kot czy pies?",
+     "layout": "cloze",
+     "example": {
+      "answer": "lepsze"
+     },
+     "text": "Które zwierzę jest {{ex}} (dobry): kot czy pies? Kot jest zwykle {{1}} (mały) i {{2}} (cichy) od psa, więc sąsiedzi patrzą na niego {{3}} (życzliwie) niż na szczekającego owczarka. Można go też {{4}} (długo) niż psa zostawić samego. Pies wymaga {{5}} (dużo) czasu niż kot, ale za to {{6}} (głośno) niż on cieszy się z naszego powrotu.\n\nBadania pokazują, że właściciele psów są {{7}} (zdrowy) niż osoby bez zwierząt, bo {{8}} (często) niż inni spacerują. {{9}} (zły) możliwym rozwiązaniem jest jednak kupowanie zwierzęcia pod wpływem chwili. Weterynarze powtarzają, że {{10}} (ważny) ze wszystkiego jest odpowiedzialność.",
+     "gaps": [
+      {
+       "id": "pg7-1",
+       "n": 1,
+       "kind": "input",
+       "answer": "mniejszy",
+       "accept": [
+        "mniejszy"
+       ],
+       "explain": "Mały – mniejszy."
+      },
+      {
+       "id": "pg7-2",
+       "n": 2,
+       "kind": "input",
+       "answer": "cichszy",
+       "accept": [
+        "cichszy"
+       ],
+       "explain": "Cichy – cichszy."
+      },
+      {
+       "id": "pg7-3",
+       "n": 3,
+       "kind": "input",
+       "answer": "życzliwiej",
+       "accept": [
+        "życzliwiej"
+       ],
+       "explain": "Życzliwie – życzliwiej."
+      },
+      {
+       "id": "pg7-4",
+       "n": 4,
+       "kind": "input",
+       "answer": "dłużej",
+       "accept": [
+        "dłużej"
+       ],
+       "explain": "Długo – dłużej."
+      },
+      {
+       "id": "pg7-5",
+       "n": 5,
+       "kind": "input",
+       "answer": "więcej",
+       "accept": [
+        "więcej"
+       ],
+       "explain": "Dużo – więcej."
+      },
+      {
+       "id": "pg7-6",
+       "n": 6,
+       "kind": "input",
+       "answer": "głośniej",
+       "accept": [
+        "głośniej"
+       ],
+       "explain": "Głośno – głośniej."
+      },
+      {
+       "id": "pg7-7",
+       "n": 7,
+       "kind": "input",
+       "answer": "zdrowsi",
+       "accept": [
+        "zdrowsi"
+       ],
+       "explain": "Zdrowy – zdrowszy; właściciele: zdrowsi."
+      },
+      {
+       "id": "pg7-8",
+       "n": 8,
+       "kind": "input",
+       "answer": "częściej",
+       "accept": [
+        "częściej"
+       ],
+       "explain": "Często – częściej."
+      },
+      {
+       "id": "pg7-9",
+       "n": 9,
+       "kind": "input",
+       "answer": "Najgorszym",
+       "accept": [
+        "Najgorszym"
+       ],
+       "explain": "Zły – gorszy – najgorszy; narzędnik: najgorszym rozwiązaniem."
+      },
+      {
+       "id": "pg7-10",
+       "n": 10,
+       "kind": "input",
+       "answer": "najważniejsza",
+       "accept": [
+        "najważniejsza"
+       ],
+       "explain": "„Ze wszystkiego” – stopień najwyższy: najważniejsza."
+      }
+     ]
+    },
+    {
+     "id": "pg8",
+     "title": "Zadanie 8",
+     "points_per_item": 1,
+     "instruction": "Proszę przekształcić zdania złożone w zdania pojedyncze. Proszę użyć wyrazu z nawiasu i nie zmieniać sensu.",
+     "topic": "przekształcenia zdań",
+     "layout": "transform",
+     "example": {
+      "sentence": "Spóźniłem się, bo były korki.",
+      "keyword": "przez",
+      "answer": "Spóźniłem się przez korki."
+     },
+     "items": [
+      {
+       "id": "pg8-1",
+       "sentence": "Gdy wróciła z urlopu, od razu wzięła się do pracy.",
+       "keyword": "po",
+       "model": "Po powrocie z urlopu od razu wzięła się do pracy.",
+       "accept": [
+        "Po powrocie z urlopu od razu wzięła się do pracy.",
+        "Od razu po powrocie z urlopu wzięła się do pracy.",
+        "Wzięła się do pracy od razu po powrocie z urlopu.",
+        "Po urlopie od razu wzięła się do pracy."
+       ],
+       "explain": "Po + miejscownik: po powrocie z urlopu."
+      },
+      {
+       "id": "pg8-2",
+       "sentence": "Odwołano koncert, ponieważ wokalista zachorował.",
+       "keyword": "z powodu",
+       "model": "Odwołano koncert z powodu choroby wokalisty.",
+       "accept": [
+        "Odwołano koncert z powodu choroby wokalisty.",
+        "Koncert odwołano z powodu choroby wokalisty.",
+        "Z powodu choroby wokalisty odwołano koncert.",
+        "Z powodu choroby wokalisty koncert odwołano.",
+        "Koncert został odwołany z powodu choroby wokalisty."
+       ],
+       "explain": "Z powodu + dopełniacz: z powodu choroby wokalisty."
+      },
+      {
+       "id": "pg8-3",
+       "sentence": "Wyszedł z domu, chociaż rodzice mu tego zabronili.",
+       "keyword": "wbrew",
+       "model": "Wyszedł z domu wbrew zakazowi rodziców.",
+       "accept": [
+        "Wyszedł z domu wbrew zakazowi rodziców.",
+        "Wbrew zakazowi rodziców wyszedł z domu.",
+        "Wyszedł z domu wbrew woli rodziców.",
+        "Wbrew woli rodziców wyszedł z domu."
+       ],
+       "explain": "Wbrew + celownik: wbrew zakazowi rodziców."
+      },
+      {
+       "id": "pg8-4",
+       "sentence": "Kiedy trwał egzamin, nikt nie rozmawiał.",
+       "keyword": "podczas",
+       "model": "Podczas egzaminu nikt nie rozmawiał.",
+       "accept": [
+        "Podczas egzaminu nikt nie rozmawiał.",
+        "Nikt nie rozmawiał podczas egzaminu.",
+        "Podczas trwania egzaminu nikt nie rozmawiał."
+       ],
+       "explain": "Podczas + dopełniacz: podczas egzaminu."
+      },
+      {
+       "id": "pg8-5",
+       "sentence": "Zbieramy pieniądze, żeby wyremontować szkołę.",
+       "keyword": "na",
+       "model": "Zbieramy pieniądze na remont szkoły.",
+       "accept": [
+        "Zbieramy pieniądze na remont szkoły.",
+        "Zbieramy pieniądze na wyremontowanie szkoły."
+       ],
+       "explain": "Zbierać na + biernik: na remont szkoły."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pi",
+   "tab": "Pisanie",
+   "title": "Wypowiedź pisemna",
+   "minutes": 90,
+   "manual": true,
+   "manual_points": 40,
+   "tasks": [
+    {
+     "id": "pi1",
+     "title": "Wypowiedź pisemna",
+     "layout": "writing",
+     "points_per_item": 0,
+     "instruction": "Proszę wybrać jeden zestaw i wykonać oba zadania (a i b). Liczba słów może się różnić od podanej najwyżej o 10%. Czas: 90 minut.",
+     "choices": [
+      {
+       "id": "z1",
+       "label": "Zestaw I",
+       "intro": "życzenia · rozprawka",
+       "parts": [
+        {
+         "id": "z1a",
+         "label": "Zadanie a) – 30 słów",
+         "words": 30,
+         "prompt": "Pana/Pani polska koleżanka z pracy przechodzi na emeryturę. Proszę napisać dla niej życzenia, które dołączą Państwo do wspólnego prezentu."
+        },
+        {
+         "id": "z1b",
+         "label": "Zadanie b) – 270 słów",
+         "words": 270,
+         "prompt": "„Technologia zbliża ludzi czy ich od siebie oddala?” Proszę napisać rozprawkę: przedstawić swoje stanowisko, poprzeć je argumentami i przykładami oraz sformułować wniosek."
+        }
+       ]
+      },
+      {
+       "id": "z2",
+       "label": "Zestaw II",
+       "intro": "list motywacyjny · sprawozdanie",
+       "parts": [
+        {
+         "id": "z2a",
+         "label": "Zadanie a) – 140 słów",
+         "words": 140,
+         "prompt": "Muzeum miejskie szuka osoby, która w wakacje będzie oprowadzać zagranicznych turystów. Proszę napisać list motywacyjny: przedstawić się, opisać doświadczenie i umiejętności oraz uzasadnić, dlaczego to Pan/Pani jest najlepszym kandydatem."
+        },
+        {
+         "id": "z2b",
+         "label": "Zadanie b) – 160 słów",
+         "words": 160,
+         "prompt": "Wziął Pan / Wzięła Pani udział w festiwalu smaków w swoim mieście. Proszę napisać sprawozdanie na portal miejski: kiedy i gdzie odbyło się wydarzenie, co przygotowano, kto przyszedł i jak ocenili je uczestnicy."
+        }
+       ]
+      },
+      {
+       "id": "z3",
+       "label": "Zestaw III",
+       "intro": "ogłoszenie · charakterystyka",
+       "parts": [
+        {
+         "id": "z3a",
+         "label": "Zadanie a) – 60 słów",
+         "words": 60,
+         "prompt": "Szuka Pan/Pani współlokatora do mieszkania w centrum miasta. Proszę napisać ogłoszenie do internetu: opisać pokój i warunki oraz wyjaśnić, jakiej osoby Pan/Pani szuka."
+        },
+        {
+         "id": "z3b",
+         "label": "Zadanie b) – 240 słów",
+         "words": 240,
+         "prompt": "Czasem jedno spotkanie potrafi zmienić całe nasze życie. Proszę napisać charakterystykę osoby, która miała na Pana/Panią duży wpływ: opisać jej wygląd, charakter i zachowanie oraz wyjaśnić, czego Pana/Panią nauczyła."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

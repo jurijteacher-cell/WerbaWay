@@ -1,0 +1,240 @@
+{
+  "lesson_id": "pl-b2-probny-02",
+  "model": "gemini-3.8-flash-lite-tts",
+  "language": "pl",
+  "voices": {
+    "NAR": "Charon",
+    "M4": "Sadaltager",
+    "W2": "Gacrux",
+    "M1": "Iapetus",
+    "W3": "Laomedeia",
+    "M2": "Algenib"
+  },
+  "files": {
+    "pl-b2-probny-02/b2-sluchanie-1.mp3": {
+      "lines": [
+        {
+          "who": "NAR",
+          "text": "Egzamin próbny, poziom B2. Rozumienie ze słuchu. Zadanie pierwsze. Usłyszysz cztery krótkie nagrania. Do każdego nagrania są dwa pytania. Przykład."
+        },
+        {
+          "who": "M4",
+          "text": "Uwaga, pasażerowie. Pociąg do Kielc odjedzie dziś z toru piątego, a nie, jak podano w rozkładzie, z drugiego. Za utrudnienia przepraszamy.",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Nagranie pierwsze.",
+          "gap": 3
+        },
+        {
+          "who": "W2",
+          "text": "Igor, spotkałam mamę Wojtka z twojego roku. Podobno od miesiąca nie ma cię na zajęciach.",
+          "gap": 0.7
+        },
+        {
+          "who": "M1",
+          "text": "Miałem ci powiedzieć. Zrezygnowałem z prawa, mamo. Od października zaczynam kurs stolarski.",
+          "gap": 0.45
+        },
+        {
+          "who": "W2",
+          "text": "Stolarski? Dziadek będzie zachwycony, ojciec mniej. Nie chodzi mi o to, że zmieniasz plany, tylko że dowiaduję się od obcych.",
+          "gap": 0.45
+        },
+        {
+          "who": "M1",
+          "text": "Masz rację, stchórzyłem. Tacie powiem sam, dziś przy kolacji. Tylko proszę, nie uprzedzaj go.",
+          "gap": 0.45
+        },
+        {
+          "who": "NAR",
+          "text": "Nagranie drugie.",
+          "gap": 3
+        },
+        {
+          "who": "W3",
+          "text": "Twój rower od jesieni stoi w piwnicy i czeka na lepsze czasy? Serwis Dwa Koła przyjedzie po niego sam. Odbierzemy go spod domu, wyczyścimy, wyregulujemy i odwieziemy w ciągu trzech dni. Do końca lutego przegląd kosztuje dziewięćdziesiąt złotych, od marca sto czterdzieści. Nie naprawiamy rowerów elektrycznych, ale podpowiemy, kto zrobi to dobrze. Zgłoszenia przyjmujemy wyłącznie przez stronę internetową.",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Nagranie trzecie.",
+          "gap": 3
+        },
+        {
+          "who": "W3",
+          "text": "Napisał pan osiem kryminałów, a teraz książkę kucharską. Skąd taki zwrot?",
+          "gap": 0.7
+        },
+        {
+          "who": "M2",
+          "text": "Żona twierdzi, że moi bohaterowie ciągle jedzą. I rzeczywiście, czytelnicy częściej pytali mnie o przepis na rosół komisarza niż o mordercę.",
+          "gap": 0.45
+        },
+        {
+          "who": "W3",
+          "text": "Czyli z kryminałami koniec?",
+          "gap": 0.45
+        },
+        {
+          "who": "M2",
+          "text": "Skądże. Dziewiąty jest prawie gotowy. Po prostu gotowanie mnie uspokaja, a pisanie, szczerze mówiąc, coraz mniej.",
+          "gap": 0.45
+        },
+        {
+          "who": "NAR",
+          "text": "Nagranie czwarte.",
+          "gap": 3
+        },
+        {
+          "who": "M1",
+          "text": "W gminie Olszyna ruszył pierwszy w województwie autobus bez rozkładu jazdy. Pasażer zamawia kurs w aplikacji lub telefonicznie, a komputer układa trasę tak, by po drodze zabrać inne osoby. Rozwiązanie miało pomóc seniorom z okolicznych wsi, tymczasem w pierwszym miesiącu najczęściej korzystali z niego uczniowie. Przejazd jest na razie bezpłatny. Jeżeli projekt się sprawdzi, od stycznia bilet będzie kosztował tyle, co w zwykłym autobusie.",
+          "gap": 0.7
+        }
+      ]
+    },
+    "pl-b2-probny-02/b2-sluchanie-2.mp3": {
+      "lines": [
+        {
+          "who": "NAR",
+          "text": "Zadanie drugie. Usłyszysz audycję o kucharzu ze stacji polarnej."
+        },
+        {
+          "who": "M4",
+          "text": "Roman Halicki przez większość życia gotował dla ludzi, którzy zawsze mogli wyjść i zjeść gdzie indziej. Był szefem kuchni w eleganckiej restauracji we Wrocławiu i, jak sam przyznaje, miał już dość klientów fotografujących zimny obiad. Kiedy zobaczył ogłoszenie, że stacja polarna na Antarktydzie szuka kucharza, wysłał życiorys, nie mówiąc nikomu ani słowa. Był pewien, że nie ma szans.",
+          "gap": 2
+        },
+        {
+          "who": "M4",
+          "text": "Zaproszono go na rozmowę, podczas której prawie nie pytano o gotowanie. Komisję interesowało, czy umie naprawić kran, jak reaguje na konflikty i czy potrafi milczeć. Wyjechał w październiku, na rok, razem z jedenastoma innymi osobami.",
+          "gap": 0.45
+        },
+        {
+          "who": "M4",
+          "text": "Największym wyzwaniem okazały się nie mrozy, lecz zaopatrzenie. Statek z jedzeniem przypływał raz na kilka miesięcy. Świeże warzywa kończyły się po trzech tygodniach, potem zostawały mrożonki i puszki. Halicki założył więc w magazynie małą hodowlę szczypiorku. Kiedy w środku polarnej zimy posypał zieleniną jajecznicę, jeden z naukowców podobno się popłakał.",
+          "gap": 0.45
+        },
+        {
+          "who": "M4",
+          "text": "Kucharz szybko zrozumiał, że kuchnia to najważniejsze pomieszczenie w stacji. Wprowadził zasadę, że przy kolacji nie rozmawia się o pracy i nikt nie używa telefonu. W niedziele gotował zawsze ktoś inny. Jego zdaniem najlepsze pierogi zrobił meteorolog, który wcześniej potrafił przygotować tylko herbatę.",
+          "gap": 0.45
+        },
+        {
+          "who": "M4",
+          "text": "Po powrocie do Polski Halicki nie wrócił do restauracji. Otworzył stołówkę, w której jest jeden długi stół i jedno danie dziennie. Krytycy kulinarni wzruszali ramionami, ale na miejsce trzeba czekać około tygodnia. Pytany, czy pojechałby jeszcze raz, odpowiada bez namysłu, że tak, tyle że teraz zabrałby więcej czosnku.",
+          "gap": 0.45
+        }
+      ]
+    },
+    "pl-b2-probny-02/b2-sluchanie-3.mp3": {
+      "lines": [
+        {
+          "who": "NAR",
+          "text": "Zadanie trzecie. Usłyszysz tekst o tym, jak odpoczywają zwierzęta."
+        },
+        {
+          "who": "W2",
+          "text": "Człowiek przesypia około jednej trzeciej życia. Inne zwierzęta radzą sobie z odpoczynkiem zupełnie inaczej.",
+          "gap": 2
+        },
+        {
+          "who": "W2",
+          "text": "Delfin nie może zasnąć tak jak my, bo by utonął. Musi regularnie wypływać, żeby zaczerpnąć powietrza. Dlatego śpi tylko połowa jego mózgu, a druga w tym czasie czuwa i pilnuje oddechu. Drzemiący delfin płynie powoli, z jednym okiem otwartym. Po pewnym czasie obie połowy mózgu zamieniają się rolami.",
+          "gap": 0.45
+        },
+        {
+          "who": "W2",
+          "text": "Jerzyk to mały ptak, często mylony z jaskółką. Potrafi spędzić w powietrzu nawet dziesięć miesięcy bez lądowania. Je, pije i najprawdopodobniej śpi w locie. Na ziemi jest niezgrabny, bo ma bardzo krótkie nogi. Zatrzymuje się właściwie tylko po to, by wychować młode.",
+          "gap": 0.45
+        },
+        {
+          "who": "W2",
+          "text": "Żyrafa na wolności śpi bardzo mało, często zaledwie po kilka minut, i rzadko się kładzie. Nic dziwnego, zanim podniesie się z ziemi, lew zdąży do niej podbiec. Zwykle drzemie na stojąco. Gdy czuje się bezpieczna, na przykład w zoo, odpoczywa znacznie dłużej i zabawnie opiera głowę na własnym grzbiecie.",
+          "gap": 0.45
+        },
+        {
+          "who": "W2",
+          "text": "Niedźwiedź brunatny jesienią je bez umiaru, a potem znika w jaskini lub w norze na kilka miesięcy. Nie jest to jednak tak głęboki sen, jak się powszechnie sądzi. Zwierzę może się obudzić, gdy coś je zaniepokoi, a samica właśnie zimą rodzi młode. Wiosną niedźwiedź waży nawet o jedną trzecią mniej niż jesienią.",
+          "gap": 0.45
+        }
+      ]
+    },
+    "pl-b2-probny-02/b2-sluchanie-4.mp3": {
+      "lines": [
+        {
+          "who": "NAR",
+          "text": "Zadanie czwarte. Usłyszysz reportaż o szkole bez dzwonków."
+        },
+        {
+          "who": "M1",
+          "text": "Jest dziesięć po dziewiątej. W szkole podstawowej w Bielinie nikt nie biegnie na lekcję, bo nikt nie wie dokładnie, kiedy powinna się zacząć. Dwa lata temu wyłączono tu dzwonki.",
+          "gap": 2
+        },
+        {
+          "who": "W2",
+          "text": "Zaczęło się od awarii. Dzwonek zepsuł się w poniedziałek, a elektryk mógł przyjść dopiero w piątek. Po tych czterech dniach nauczyciele poprosili mnie, żebym odwołała wizytę.",
+          "gap": 0.45
+        },
+        {
+          "who": "M1",
+          "text": "Dziś o przerwie decyduje nauczyciel. Jeśli klasa jest w środku doświadczenia z chemii, kończy je spokojnie. Jeśli wszyscy ziewają, wychodzi na podwórko wcześniej. Jedyne, czego trzeba przestrzegać, to pora obiadu.",
+          "gap": 0.45
+        },
+        {
+          "who": "W3",
+          "text": "Na początku baliśmy się, że pani zapomni o przerwie. I raz naprawdę zapomniała. Teraz mamy w klasie dyżurnego, który pilnuje zegara. Najlepsze jest to, że na korytarzu nie ma już takiego tłoku.",
+          "gap": 0.45
+        },
+        {
+          "who": "M1",
+          "text": "Właśnie hałas najbardziej niepokoił lekarzy. Przed zmianą w czasie przerw było tu tak głośno jak przy ruchliwej ulicy. Teraz klasy wychodzą o różnych porach i jest wyraźnie ciszej. Spadła też liczba drobnych wypadków na schodach.",
+          "gap": 0.45
+        },
+        {
+          "who": "W2",
+          "text": "Rodzice byli podzieleni. Część uważała, że dzieci nie nauczą się punktualności. Zaprosiłam więc wszystkich na tydzień otwarty. Po nim sprzeciw wycofały prawie wszystkie rodziny. Dwie przeniosły dzieci do innej szkoły i szanuję to.",
+          "gap": 0.45
+        },
+        {
+          "who": "M1",
+          "text": "Do Bielina przyjeżdżają dziś dyrektorzy z całej Polski. Gospodyni ostrzega jednak, że to nie jest przepis dla każdego. W dużym liceum, gdzie nauczyciele przechodzą z klasy do klasy, taki system mógłby skończyć się chaosem. A stary dzwonek? Stoi w gablocie obok sportowych pucharów. Uczniowie włączają go raz w roku, na zakończenie zajęć.",
+          "gap": 0.45
+        }
+      ]
+    },
+    "pl-b2-probny-02/b2-sluchanie-5.mp3": {
+      "lines": [
+        {
+          "who": "NAR",
+          "text": "Zadanie piąte. Usłyszysz relację o nietypowej awarii."
+        },
+        {
+          "who": "W3",
+          "text": "Przez pięć godzin mieszkańcy Wierzbówki nie mieli wczoraj prądu. Przyczyna była dość niezwykła. Bocian zbudował gniazdo na słupie energetycznym, a mokra gałąź spowodowała zwarcie.",
+          "gap": 2
+        },
+        {
+          "who": "M2",
+          "text": "Dostaliśmy zgłoszenie o szóstej rano, od piekarza, któremu zgasł piec. Na miejscu zobaczyliśmy gniazdo, które waży pewnie z ćwierć tony. Nie mogliśmy go po prostu zrzucić, bo bocian jest pod ochroną, a w środku były jaja.",
+          "gap": 0.45
+        },
+        {
+          "who": "W3",
+          "text": "Na pomoc wezwano ornitologa z uniwersytetu w Białymstoku. Pod jego nadzorem strażacy przenieśli gniazdo na specjalną platformę, trzydzieści metrów dalej. Cała wieś obserwowała to z ulicy.",
+          "gap": 0.45
+        },
+        {
+          "who": "W2",
+          "text": "Dzieci nie poszły do szkoły, sąsiad przyniósł kiełbasę i zrobiliśmy ognisko, bo przecież nie było na czym ugotować obiadu. Wszyscy bali się tylko, czy ptaki wrócą.",
+          "gap": 0.45
+        },
+        {
+          "who": "W3",
+          "text": "Wróciły jeszcze przed zachodem słońca. Zakład energetyczny obiecał, że do wiosny zamontuje w okolicy dwanaście takich platform. Piekarz stracił wprawdzie trzysta bochenków chleba, ale nie żąda odszkodowania. Poprosił tylko, żeby nazwać bociana jego imieniem. Od wczoraj ptak nazywa się więc Zenon.",
+          "gap": 0.45
+        }
+      ]
+    }
+  }
+}

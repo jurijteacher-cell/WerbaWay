@@ -1,0 +1,245 @@
+{
+  "lesson_id": "pl-b2-probny-01",
+  "model": "gemini-3.8-flash-lite-tts",
+  "language": "pl",
+  "voices": {
+    "NAR": "Charon",
+    "W2": "Gacrux",
+    "M2": "Algenib",
+    "M4": "Sadaltager",
+    "W3": "Laomedeia",
+    "M1": "Iapetus"
+  },
+  "files": {
+    "pl-b2-probny-01/b2-sluchanie-1.mp3": {
+      "lines": [
+        {
+          "who": "NAR",
+          "text": "Egzamin próbny, poziom B2. Rozumienie ze słuchu. Zadanie pierwsze. Usłyszysz cztery krótkie nagrania. Do każdego nagrania są dwa pytania. Przykład."
+        },
+        {
+          "who": "W2",
+          "text": "Od marca nasza biblioteka działa też w niedziele. A książki oddadzą państwo bez kolejki, o każdej porze dnia i nocy, w automacie przy wejściu.",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Nagranie pierwsze.",
+          "gap": 3
+        },
+        {
+          "who": "W2",
+          "text": "Panie Adamie, słyszałam, że chce pan zrezygnować z działki. Po tylu latach?",
+          "gap": 0.7
+        },
+        {
+          "who": "M2",
+          "text": "Chcieć to za dużo powiedziane. Syn namawia mnie na sprzedaż, bo kręgosłup odmawia mi posłuszeństwa. A ja bez tych pomidorów chyba bym zwariował.",
+          "gap": 0.45
+        },
+        {
+          "who": "W2",
+          "text": "A gdyby tak podzielić się pracą? Moja córka od dawna marzy o kawałku ziemi. Ona by kopała, a pan by doradzał.",
+          "gap": 0.45
+        },
+        {
+          "who": "M2",
+          "text": "Wie pani co? To pierwsza rozsądna propozycja, jaką w tej sprawie słyszę. Niech córka wpadnie w sobotę, tylko nie z samego rana, bo mam rehabilitację.",
+          "gap": 0.45
+        },
+        {
+          "who": "NAR",
+          "text": "Nagranie drugie.",
+          "gap": 3
+        },
+        {
+          "who": "M4",
+          "text": "Drzemka w ciągu dnia ma złą opinię, kojarzy się z lenistwem. Tymczasem kilkanaście minut snu po obiedzie naprawdę poprawia koncentrację, pod warunkiem że nie przesadzimy. Kto śpi godzinę, budzi się rozbity, bo organizm zdążył już wejść w fazę snu głębokiego. I jeszcze jedno. Jeżeli ktoś codziennie nie jest w stanie bez drzemki funkcjonować, powinien raczej zapytać lekarza o przyczynę, niż kupować wygodniejszą kanapę.",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Nagranie trzecie.",
+          "gap": 3
+        },
+        {
+          "who": "M2",
+          "text": "Pani Magdo, czytałem pani raport. Dane są świetne, tylko że zarząd nie przebrnie przez czterdzieści stron.",
+          "gap": 0.7
+        },
+        {
+          "who": "W3",
+          "text": "Prosił pan o szczegóły, więc niczego nie pominęłam.",
+          "gap": 0.45
+        },
+        {
+          "who": "M2",
+          "text": "I słusznie, szczegóły zostawimy w załączniku. Potrzebuję dwóch stron z wnioskami, najlepiej na jutro.",
+          "gap": 0.45
+        },
+        {
+          "who": "W3",
+          "text": "Jutro mam cały dzień szkolenie. Mogę usiąść do tego dziś wieczorem, ale w takim razie w piątek wyszłabym o dwunastej.",
+          "gap": 0.45
+        },
+        {
+          "who": "M2",
+          "text": "Umowa stoi. Tylko proszę, bez żadnych tabel.",
+          "gap": 0.45
+        },
+        {
+          "who": "NAR",
+          "text": "Nagranie czwarte.",
+          "gap": 3
+        },
+        {
+          "who": "M1",
+          "text": "Mieszkańcy osiedla Słonecznego nie doczekają się w tym roku nowego parkingu. Miasto miało już projekt i pieniądze, ale w budżecie obywatelskim wygrał pomysł uczniów pobliskiej podstawówki. Zamiast asfaltu powstanie łąka kwietna z ławkami. Kierowcy zapowiadają protest, urzędnicy tłumaczą jednak, że wynik głosowania jest wiążący. Obiecują za to częstsze kursy autobusu, którym do centrum jedzie się kwadrans.",
+          "gap": 0.7
+        }
+      ]
+    },
+    "pl-b2-probny-01/b2-sluchanie-2.mp3": {
+      "lines": [
+        {
+          "who": "NAR",
+          "text": "Zadanie drugie. Usłyszysz audycję o założycielce firmy z zabawkami."
+        },
+        {
+          "who": "M4",
+          "text": "Kiedy pod koniec lat dziewięćdziesiątych Helena Brzozowska straciła posadę księgowej w upadającej fabryce mebli, miała czterdzieści sześć lat, kredyt i dwoje dzieci na studiach. Zamiast odprawy poprosiła dyrektora o coś, co wszyscy uznali za żart, o trzy ciężarówki drewnianych odpadów. Z tych resztek w garażu szwagra zaczęła wycinać klocki.",
+          "gap": 2
+        },
+        {
+          "who": "M4",
+          "text": "Początki nie były łatwe. Na targach w Poznaniu nie sprzedała ani jednego zestawu, bo klienci woleli kolorowy plastik. Przełom przyniósł przypadek. Właścicielka prywatnego przedszkola w Krakowie kupiła klocki, ponieważ szukała zabawek, które nie grają i nie świecą. Po miesiącu zamówiła czterdzieści następnych zestawów, a potem opowiedziała o nich na konferencji dla nauczycieli.",
+          "gap": 0.45
+        },
+        {
+          "who": "M4",
+          "text": "Dziś firma pani Heleny zatrudnia blisko sześćdziesiąt osób i wysyła zabawki do jedenastu krajów. Co ciekawe, nigdy nie zapłaciła za reklamę w telewizji. Szefowa uważa, że najlepszą reklamą jest dziecko, które nie chce wyjść z cudzego pokoju. Trzykrotnie odrzuciła też propozycję zagranicznego koncernu, który chciał przejąć markę i przenieść produkcję do Azji.",
+          "gap": 0.45
+        },
+        {
+          "who": "M4",
+          "text": "Nie znaczy to, że obyło się bez błędów. Kilka lat temu firma wprowadziła do sprzedaży drewniane roboty sterowane telefonem. Kosztowały fortunę i prawie nikt ich nie kupił. Magazyn opróżniono dopiero wtedy, gdy elektronikę usunięto, a roboty trafiły do sklepów jako zwykłe lalki. Pani Helena trzyma jednego na biurku, żeby, jak mówi, pamiętać o pokorze.",
+          "gap": 0.45
+        },
+        {
+          "who": "M4",
+          "text": "Od dwóch lat firmą formalnie kieruje córka, z wykształcenia architektka. Syn wybrał medycynę i do interesu się nie miesza. Założycielka miała odpocząć, ale codziennie o siódmej rano pojawia się w warsztacie. Twierdzi, że na emeryturze najbardziej brakowałoby jej zapachu drewna.",
+          "gap": 0.45
+        }
+      ]
+    },
+    "pl-b2-probny-01/b2-sluchanie-3.mp3": {
+      "lines": [
+        {
+          "who": "NAR",
+          "text": "Zadanie trzecie. Usłyszysz tekst o niezwykłych miejscach noclegowych."
+        },
+        {
+          "who": "W2",
+          "text": "Szukają państwo noclegu, o którym będzie można opowiadać latami? Oto cztery adresy.",
+          "gap": 2
+        },
+        {
+          "who": "W2",
+          "text": "Pierwszy to latarnia Bryza nad samym morzem. Światło zgasło w niej trzydzieści lat temu, a dziś na szczycie czeka jeden jedyny pokój z widokiem na trzy strony świata. Trzeba do niego pokonać sto osiemdziesiąt schodów. Windy nie ma i nie będzie, bo budynek jest zabytkiem. Rezerwacji najlepiej dokonać rok wcześniej.",
+          "gap": 0.45
+        },
+        {
+          "who": "W2",
+          "text": "Młyn Nad Strugą leży na skraju puszczy. Właściciele sami mielą mąkę i pieką chleb, a chętnych gości uczą, jak to robić. Pokoi jest dwanaście, wszystkie bez telewizorów. Zasięgu telefonicznego też tu nie ma, co gospodarze uważają za największą zaletę tego miejsca. Zwierząt niestety nie przyjmują, bo po podwórku chodzą kury i gęsi.",
+          "gap": 0.45
+        },
+        {
+          "who": "W2",
+          "text": "W wagonie Pod Semaforem spał podobno sam minister kolei. Skład z lat trzydziestych stoi na bocznicy, piętnaście minut spacerem od centrum miasta. Przedziały są ciasne, łazienka wspólna, ale za to ceny najniższe w całym zestawieniu. Uwaga, kto ma lekki sen, powinien zabrać zatyczki do uszu, bo obok wciąż przejeżdżają pociągi towarowe.",
+          "gap": 0.45
+        },
+        {
+          "who": "W2",
+          "text": "I wreszcie Sowa, domek na drzewie dla rodziny z dziećmi. Wchodzi się po krótkiej drabinie, śniadanie wjeżdża na linie w koszyku, a pies może spać razem z państwem. Domek działa tylko od maja do września, ponieważ nie da się go ogrzać. Przed deszczem chroni solidny dach, lecz w razie burzy gospodarz zaprasza wszystkich do swojego domu na dole.",
+          "gap": 0.45
+        }
+      ]
+    },
+    "pl-b2-probny-01/b2-sluchanie-4.mp3": {
+      "lines": [
+        {
+          "who": "NAR",
+          "text": "Zadanie czwarte. Usłyszysz reportaż o kawiarni naprawczej."
+        },
+        {
+          "who": "W3",
+          "text": "Stary toster, kulawe krzesło, lalka bez ręki. W każdą pierwszą sobotę miesiąca do dawnej piekarni na Podgórzu mieszkańcy przynoszą rzeczy, które powinny trafić na śmietnik. Tu dostają one drugą szansę.",
+          "gap": 2
+        },
+        {
+          "who": "M2",
+          "text": "Nie jesteśmy warsztatem i bardzo tego pilnujemy. U nas nikt nie zostawia sprzętu i nie wraca po niego za tydzień. Właściciel siada obok naszego wolontariusza, bierze do ręki śrubokręt i naprawia razem z nim.",
+          "gap": 0.45
+        },
+        {
+          "who": "W3",
+          "text": "Za pomoc się nie płaci. Można wrzucić kilka złotych do skarbonki albo przynieść ciasto. Pan Olgierd, emerytowany inżynier, wpadł na ten pomysł, gdy sąsiadka wyrzuciła odkurzacz, w którym wystarczyło wymienić bezpiecznik.",
+          "gap": 0.45
+        },
+        {
+          "who": "M2",
+          "text": "Byłem pewien, że przyjdą sami starsi ludzie. Tymczasem większość to studenci. Oni po prostu nigdy nie widzieli, co taki odkurzacz ma w środku.",
+          "gap": 0.45
+        },
+        {
+          "who": "W3",
+          "text": "Nie wszystko udaje się uratować. Według statystyk organizatorów do domu wraca sprawnych mniej więcej siedem przedmiotów na dziesięć. Najgorzej jest z tanią elektroniką, którą sklejono tak, że nie da się jej otworzyć.",
+          "gap": 0.45
+        },
+        {
+          "who": "W2",
+          "text": "Przyszłam z radiem po dziadku. Grało może pięć minut i znowu zamilkło, trzeba szukać części. Ale poznałam dwie osoby z mojej ulicy, z którymi od lat mijałam się bez słowa. Dla mnie to było ważniejsze niż radio.",
+          "gap": 0.45
+        },
+        {
+          "who": "W3",
+          "text": "Miasto zaproponowało kawiarni większy lokal w centrum handlowym. Organizatorzy podziękowali. Boją się, że wśród sklepów ludzie znowu przyjdą głównie kupować. Zależy im za to na czymś innym. Od września chcą prowadzić zajęcia w szkołach, więc szukają kolejnych wolontariuszy. Nie trzeba być fachowcem. Wystarczy cierpliwość.",
+          "gap": 0.45
+        }
+      ]
+    },
+    "pl-b2-probny-01/b2-sluchanie-5.mp3": {
+      "lines": [
+        {
+          "who": "NAR",
+          "text": "Zadanie piąte. Usłyszysz relację o odkryciu w Zalesinie."
+        },
+        {
+          "who": "M1",
+          "text": "Miał być nowy chodnik, a jest sensacja. Podczas remontu rynku w Zalesinie operator koparki zauważył pod ziemią grube, ciemne belki. Zatrzymał maszynę i zadzwonił do muzeum. Okazało się, że to studnia z czternastego wieku.",
+          "gap": 2
+        },
+        {
+          "who": "W3",
+          "text": "Drewno przetrwało tak długo, bo przez cały czas leżało w wodzie. Na dnie znaleźliśmy dziecięcy but ze skóry, gliniany dzbanek i klucz. Klucz jest duży, prawdopodobnie otwierał bramę miejską.",
+          "gap": 0.45
+        },
+        {
+          "who": "M1",
+          "text": "Odkrycie cieszy naukowców, ale nie właścicieli okolicznych restauracji. Rynek miał być gotowy w maju, przed sezonem. Teraz wiadomo, że prace potrwają do października. Burmistrz zapowiada, że w tym roku przedsiębiorcy nie będą płacić za ogródki kawiarniane.",
+          "gap": 0.45
+        },
+        {
+          "who": "W2",
+          "text": "Klientów jest o połowę mniej, to prawda. Ale wpadliśmy na pomysł, żeby na tej studni zarobić. Podajemy zupę według średniowiecznego przepisu i ludzie przyjeżdżają specjalnie z Torunia.",
+          "gap": 0.45
+        },
+        {
+          "who": "M1",
+          "text": "Co stanie się ze studnią? Belki pojadą do pracowni w Łodzi, gdzie będą suszone przez dwa lata. Potem wrócą na rynek i zostaną przykryte szklaną podłogą. Mieszkańcy już teraz mogą zgłaszać propozycje nazwy tego miejsca. Zwycięzca konkursu dostanie bezpłatny wstęp do muzeum do końca życia.",
+          "gap": 0.45
+        }
+      ]
+    }
+  }
+}

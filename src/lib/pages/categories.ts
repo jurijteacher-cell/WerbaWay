@@ -22,7 +22,7 @@ export const CATEGORIES: CategoryDef[] = [
   { id: 'a2', label: 'A2', hint: 'Розправляю крила', img: '/brand/levels/a2.webp', kind: 'level' },
   { id: 'b1', label: 'B1', hint: 'Впевнено', img: '/brand/levels/b1.webp', kind: 'level' },
   { id: 'b2', label: 'B2', hint: 'Вільно', img: '/brand/levels/b2.webp', kind: 'level' },
-  { id: 'exam', label: 'Іспити', hint: 'telc · державний B1', img: '/brand/levels/exam.webp', kind: 'special' },
+  { id: 'exam', label: 'Іспити', hint: 'telc · державний B1 і B2', img: '/brand/levels/exam.webp', kind: 'special' },
   { id: 'work', label: 'Робота', hint: 'Польська для професії', img: '/brand/levels/work.webp', kind: 'special' },
   { id: 'life', label: 'Життя', hint: 'Побут і документи', img: '/brand/levels/life.webp', kind: 'special' },
 ];
@@ -34,7 +34,7 @@ const MODULE_CATEGORY: Record<string, CategoryId> = {
   'pl-a2': 'a2', 'pl-czasy': 'a2',
   'pl-b1-group': 'b1', 'pl-gram-ru': 'b1', 'pl-bledy': 'b1',
   'pl-gram-b2': 'b2',
-  'pl-telc-mow': 'exam', 'pl-telc-b1': 'exam', 'pl-telc-probny': 'exam', 'pl-b1-cert': 'exam',
+  'pl-telc-mow': 'exam', 'pl-telc-b1': 'exam', 'pl-telc-probny': 'exam', 'pl-b1-cert': 'exam', 'pl-b2-cert': 'exam',
   'pl-ksieg': 'work', 'pl-nier': 'work', 'pl-trener': 'work', 'pl-remont': 'work', 'pl-arch': 'work', 'pl-b1-auto': 'work',
   'pl-preg': 'life', 'pl-prawko': 'life', 'pl-kp': 'life',
 };

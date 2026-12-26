@@ -2,7 +2,7 @@ import { readFileSync, existsSync } from 'fs';
 import path from 'path';
 
 /**
- * Mock exam: a full or partial exam set (state B1 or telc B1·B2) — listening with limited plays,
+ * Mock exam: a full or partial exam set (state B1 / B2 or telc B1·B2) — listening with limited plays,
  * reading, grammar / language elements, and writing that the teacher marks by hand.
  * Content: src/content/queue-published/{lessonId}-mock.json
  * Answers never leave the server before the student submits (toPublicMockExam strips them).
@@ -35,6 +35,11 @@ export type MockItem = {
   keyword?: string;
   answer?: string;
   accept?: string[];
+  /**
+   * Відкрите питання (layout 'transform' без keyword): відповідь зараховано, якщо для кожної групи
+   * якесь слово учня починається з одного з коренів (малими літерами, без польських знаків).
+   */
+  keys?: string[][];
   model?: string;
   /** item rendered as a two-button true/false row inside an mc-passages task */
   kind?: 'tf';
@@ -69,8 +74,8 @@ export type MockTask = {
   audio?: TaskAudio;
   /** shown to the student only after sending */
   transcript?: string;
-  /** button labels for true/false rows; default TAK / NIE (telc: prawda / fałsz) */
-  tf_labels?: [string, string];
+  /** button labels for true/false rows; default TAK / NIE (telc: prawda / fałsz; B2: TAK / NIE / BI) */
+  tf_labels?: string[];
   left_label?: string;
   right_label?: string;
   choices?: WritingChoice[];
@@ -95,6 +100,8 @@ export type MockExam = {
   lesson_id: string;
   exercise_type: 'mock-exam';
   exam_label: string;
+  /** рівень державного іспиту: 'B2' вмикає критерії письма B2; без поля — B1 */
+  level?: string;
   title: string;
   subtitle?: string;
   source?: string;
@@ -215,6 +222,13 @@ export function norm(raw: string): string {
 }
 export function stripPl(s: string): string {
   return s.replace(/[ąćęłńóśźż]/g, (c) => PL[c] ?? c);
+}
+
+/** Відкрита відповідь за коренями ключових слів (див. MockItem.keys). */
+export function matchKeys(given: string, keys: string[][] | undefined): boolean {
+  if (!keys?.length) return false;
+  const words = stripPl(norm(given)).split(' ');
+  return keys.every((stems) => stems.some((s) => words.some((w) => w.startsWith(s))));
 }
 
 export type ItemStatus = 'ok' | 'no' | 'empty' | 'check';
@@ -403,14 +417,15 @@ export function scoreMockExam(exam: MockExam, answers: Record<string, string>): 
           });
         } else if (t.layout === 'transform') {
           const m = matchText(given, it.accept ?? []);
+          const ok = m.ok || matchKeys(given, it.keys);
           push({
             id: it.id,
             explain: it.explain,
             n,
-            label: `${it.sentence} (${it.keyword})`,
+            label: it.keyword ? `${it.sentence} (${it.keyword})` : String(it.sentence ?? ''),
             given,
             expected: it.model ?? (it.accept ?? [])[0] ?? '',
-            status: !given ? 'empty' : m.ok ? 'ok' : 'check',
+            status: !given ? 'empty' : ok ? 'ok' : 'check',
             note: m.ok ? m.note : undefined,
           });
         }

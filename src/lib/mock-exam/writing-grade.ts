@@ -8,6 +8,7 @@ import { wordCount, type MockExam, type MockTask } from './core';
  * telc B1·B2: 1 e-mail, 4 критерії по 0–5 (Treść, Kompozycja, Poprawność, Słownictwo) = 20 сирих балів,
  *   переводяться в шкалу секції (`manual_points`, у наших JSON — 45). Рівень за сирими: 15–20 B2 · 7–14 B1 · 0–6 нижче B1.
  * Державний B1: 2 тексти з набору. Коротка форма (≤60 слів у ліміті) — 10 б., довга — 20 б. (разом 30 = `manual_points`).
+ * Державний B2: 2 тексти з набору, кожен 20 б. (wykonanie 5 = 4 + довжина 1, środki językowe 8, poprawność 7), разом 40.
  *   Довжину рахує код (±10% від ліміту), решту критеріїв — модель.
  *
  * Результат лежить у `mock_results.score.writing_ai` і показується учневі під його текстом.
@@ -74,6 +75,13 @@ export const STATE_LONG: Criterion[] = [
   { id: 'ortografia', name: 'Ortografia i interpunkcja', max: 2, hint: 'Polish letters, spelling, punctuation' },
 ];
 
+/** B2: wykonanie zadania 5 p. (4 тут + 1 за довжину рахує код), środki językowe 8, poprawność 7 */
+export const STATE_B2: Criterion[] = [
+  { id: 'tresc', name: 'Wykonanie zadania (treść i forma)', max: 4, hint: 'topic and all elements of the prompt developed; genre conventions (rozprawka: thesis, arguments, conclusion; list, recenzja, sprawozdanie, ogłoszenie…); composition and paragraphs' },
+  { id: 'srodki', name: 'Środki językowe', max: 8, hint: 'range and precision of vocabulary, idiomatic phrases, varied complex syntax (participles, impersonal forms, subordinate clauses), cohesion, style and register expected at B2; no calques' },
+  { id: 'poprawnosc', name: 'Poprawność językowa', max: 7, hint: 'inflection, agreement, aspect, syntax, spelling and punctuation; errors that block understanding weigh most' },
+];
+
 const LANG: Record<string, string> = { uk: 'Ukrainian', ru: 'Russian', pl: 'Polish', en: 'English' };
 
 function telcLevel(raw: number) {
@@ -87,7 +95,7 @@ const clamp = (n: unknown, max: number) => {
 
 export async function gradePart(opts: {
   examKind: 'telc' | 'state' | 'lesson';
-  /** для 'lesson': рівень уроку (A1, A2, B1…) */
+  /** для 'lesson': рівень уроку (A1, A2, B1…); для 'state': рівень іспиту (B1, B2) */
   level?: string;
   criteria: Criterion[];
   prompt: string;
@@ -105,7 +113,7 @@ export async function gradePart(opts: {
         : 'telc Polski B1·B2 (written expression: semi-formal e-mail)'
       : opts.examKind === 'lesson'
         ? `Polish state certificate exam, level ${opts.level || 'B1'} (pisanie), applied to a homework writing task. Judge the language against what is expected at ${opts.level || 'B1'}: do not demand structures above that level, but mark real errors`
-        : 'Polish state certificate exam B1 (egzamin państwowy z języka polskiego jako obcego, pisanie)';
+        : `Polish state certificate exam ${opts.level || 'B1'} (egzamin państwowy z języka polskiego jako obcego, pisanie)`;
   const rubric = opts.criteria.map((c) => `- "${c.id}" (${c.name}), 0–${c.max}: ${c.hint}`).join('\n');
   const sys = `You are an examiner for the ${exam}. Grade one candidate text strictly but fairly, as on the real exam.
 Criteria (integers or .5):
@@ -113,7 +121,7 @@ ${rubric}
 Rules: a text that ignores the topic gets 0 in every criterion; a misunderstood task gets 0 for the content criterion but the language is still graded. Do not reward length itself. Very short text (under half of the expected length) cannot get more than half of the content points.
 Write every comment and every "why" in ${lang}, short and concrete, addressed to the student ("ти"/"you" form). Quote the student's own words in Polish in "wrong".
 "corrections": up to 12 most important mistakes, each {"wrong": exact fragment from the text, "right": corrected Polish, "why": one short reason}.
-"improved": the same text rewritten in correct, natural Polish at B1/B2, keeping the student's ideas and length.
+"improved": the same text rewritten in correct, natural Polish at ${opts.examKind === 'state' && opts.level ? opts.level : 'B1/B2'}, keeping the student's ideas and length.
 Reply ONLY with JSON: {"criteria": {"<id>": {"points": number, "comment": string}}, "comment": "2-3 sentences overall", "corrections": [...], "improved": string}`;
   const user = JSON.stringify({ task: opts.prompt, expected_words: opts.target ?? null, words: wordCount(opts.text), text: opts.text });
   try {
@@ -179,6 +187,7 @@ export async function gradeExamWriting(
 ): Promise<WritingGrade[] | null> {
   if (!getOpenAIClient()) return null;
   const telc = exam.scoring === 'telc';
+  const b2 = !telc && exam.level === 'B2';
   const out: WritingGrade[] = [];
   let anyOk = false;
   for (const { task, manualPoints } of writingTasks(exam)) {
@@ -188,13 +197,13 @@ export async function gradeExamWriting(
     const partsIn = choice.parts.map((p) => {
       const text = (answers[`${task.id}:${p.id}`] ?? '').trim();
       const short = Boolean(p.words && p.words <= 60);
-      const criteria = telc ? TELC : short ? STATE_SHORT : STATE_LONG;
+      const criteria = telc ? TELC : b2 ? STATE_B2 : short ? STATE_SHORT : STATE_LONG;
       return { p, text, criteria, short };
     });
     const graded = await Promise.all(
       partsIn.map(({ p, text, criteria }) =>
         text
-          ? gradePart({ examKind: telc ? 'telc' : 'state', criteria, prompt: p.prompt, text, target: p.words, locale })
+          ? gradePart({ examKind: telc ? 'telc' : 'state', level: exam.level, criteria, prompt: p.prompt, text, target: p.words, locale })
           : Promise.resolve({ criteria: criteria.map((c) => ({ id: c.id, name: c.name, max: c.max, points: 0, comment: '' })), comment: '', corrections: [] as Correction[], improved: undefined as string | undefined })
       )
     );

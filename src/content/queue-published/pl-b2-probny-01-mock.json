@@ -1,0 +1,1618 @@
+{
+  "lesson_id": "pl-b2-probny-01",
+  "exercise_type": "mock-exam",
+  "level": "B2",
+  "exam_label": "Egzamin 1",
+  "title": "Egzamin próbny B2 · 1",
+  "subtitle": "Czytanie, gramatyka, pisanie",
+  "eyebrow": "egzamin próbny · B2 państwowy",
+  "source": "Materiały własne Werba Way w formacie egzaminu państwowego B2. Nagrania: głosy syntetyczne.",
+  "pass_ratio": 0.6,
+  "rules": [
+    "Bez słownika i tłumacza. Możesz przechodzić między częściami.",
+    "Na egzaminie B2 trzeba mieć co najmniej 60% w każdej części."
+  ],
+  "sections": [
+    {
+      "id": "rt",
+      "tab": "Czytanie",
+      "title": "Rozumienie tekstów pisanych",
+      "minutes": 60,
+      "tasks": [
+        {
+          "id": "rt1",
+          "title": "Zadanie 1",
+          "points_per_item": 1,
+          "instruction": "Proszę przeczytać fragmenty tekstów i zaznaczyć właściwą odpowiedź.",
+          "layout": "mc-passages",
+          "example": {
+            "passage": "Przychodnia przy ulicy Lipowej przypomina, że recepty na stale przyjmowane leki można zamawiać przez telefon lub internet. Wizyta jest konieczna tylko wtedy, gdy pacjent zauważy niepokojące objawy albo gdy od ostatniego badania minął rok.",
+            "stem": "Z tekstu dowiadujemy się, że pacjent, który stale bierze leki,",
+            "options": [
+              "może dostać receptę tylko w przychodni.",
+              "nie zawsze musi iść do lekarza po receptę.",
+              "powinien badać się co miesiąc."
+            ],
+            "answer": "b"
+          },
+          "items": [
+            {
+              "id": "rt1-1",
+              "passage": "Właściciele małych księgarń od lat skarżą się na konkurencję internetu. Księgarnia „Zakładka” znalazła na nią sposób: wypożycza książki na tydzień za symboliczną opłatą, a kto zdecyduje się na zakup, płaci cenę pomniejszoną o tę kwotę. Po roku okazało się, że co trzeci wypożyczony tom zostaje u czytelnika na stałe.",
+              "stem": "Z tekstu dowiadujemy się, że klienci „Zakładki”",
+              "options": [
+                "płacą mniej, gdy zamawiają przez internet.",
+                "muszą kupić co trzecią wypożyczoną książkę.",
+                "mogą poznać książkę, zanim ją kupią."
+              ],
+              "answer": "c",
+              "explain": "Książkę można wypożyczyć na tydzień i dopiero potem zdecydować się na zakup. „Co trzeci tom” to statystyka, nie obowiązek."
+            },
+            {
+              "id": "rt1-2",
+              "passage": "Dwustu ochotników przez miesiąc robiło zakupy wyłącznie z listą. Wydali średnio o jedną piątą mniej niż zwykle, choć nie kupowali tańszych produktów. Badacze podejrzewali, że uczestnicy będą narzekać na brak swobody. Stało się odwrotnie: większość chwaliła oszczędność czasu i nie zamierza rezygnować z nowego nawyku.",
+              "stem": "Z tekstu dowiadujemy się, że robienie zakupów z listą",
+              "options": [
+                "spodobało się większości badanych.",
+                "skłoniło badanych do wybierania tańszych produktów.",
+                "przeszkadzało badanym, bo ograniczało swobodę."
+              ],
+              "answer": "a",
+              "explain": "Większość chwali oszczędność czasu i chce zachować nawyk. Na brak swobody mieli narzekać, ale tego nie zrobili."
+            },
+            {
+              "id": "rt1-3",
+              "passage": "Regulamin parku narodowego zmienia się od wiosny. Rowerzyści pojadą tylko dwiema szerokimi drogami leśnymi, a nie, jak dotąd, wszystkimi szlakami. Powodem nie są skargi pieszych, lecz to, że po deszczach trasy zamieniają się w głębokie koleiny. Dyrekcja zapowiada, że po odbudowie części szlaków ograniczenia mogą zostać złagodzone.",
+              "stem": "Z tekstu dowiadujemy się, że ograniczenia dla rowerzystów",
+              "options": [
+                "wynikają ze złego stanu ścieżek.",
+                "na pewno zostaną na stałe.",
+                "wprowadzono na prośbę pieszych turystów."
+              ],
+              "answer": "a",
+              "explain": "Powodem jest stan ścieżek po deszczach. Skargi pieszych tekst wyklucza, a ograniczenia mogą zostać złagodzone."
+            },
+            {
+              "id": "rt1-4",
+              "passage": "Zanim zamówisz mebel z internetowej wyprzedaży, sprawdź, kto odpowiada za transport. W wielu ofertach atrakcyjna cena dotyczy wyłącznie odbioru osobistego, a informacja o tym kryje się na końcu opisu. Zdarza się, że dowóz szafy kosztuje więcej niż ona sama. Prawo do zwrotu wprawdzie przysługuje, ale za odesłanie towaru płaci zwykle klient.",
+              "stem": "Z tekstu dowiadujemy się, że kupując mebel przez internet, warto",
+              "options": [
+                "zawsze odebrać go osobiście.",
+                "unikać sklepów, które nie przyjmują zwrotów.",
+                "zawczasu poznać wszystkie koszty."
+              ],
+              "answer": "c",
+              "explain": "Autor radzi sprawdzić, kto płaci za transport, bo dowóz bywa droższy niż mebel."
+            },
+            {
+              "id": "rt1-5",
+              "passage": "„Drugi akt” łatwo przegapić, bo dystrybutor niemal go nie reklamował. Szkoda. Historia aktora wracającego na scenę po dwudziestu latach mogła być łzawa, a jest zaskakująco zabawna. Nie wszystko się udało: zakończenie wydaje się doklejone, a muzyka bywa natrętna. Dla głównej roli warto jednak wybrać się do kina jeszcze w tym tygodniu.",
+              "stem": "Z tekstu dowiadujemy się, że zdaniem recenzenta film „Drugi akt”",
+              "options": [
+                "jest zbyt smutny.",
+                "warto obejrzeć mimo pewnych wad.",
+                "ma znakomite zakończenie."
+              ],
+              "answer": "b",
+              "explain": "Recenzent krytykuje zakończenie i muzykę, ale poleca film dla głównej roli. Historia jest „zaskakująco zabawna”."
+            }
+          ]
+        },
+        {
+          "id": "rt2",
+          "title": "Zadanie 2",
+          "points_per_item": 1,
+          "instruction": "Proszę przeczytać tekst i dopasować usunięte z niego fragmenty (A–K).",
+          "passage_title": "Jutro, czyli nigdy",
+          "layout": "cloze",
+          "bank": [
+            {
+              "key": "A",
+              "text": "że po tym czasie wolno nam przerwać"
+            },
+            {
+              "key": "B",
+              "text": "dlatego szukamy zajęcia, które szybko poprawi nam nastrój"
+            },
+            {
+              "key": "C",
+              "text": "chociaż wiemy, że nam to zaszkodzi"
+            },
+            {
+              "key": "D",
+              "text": "którzy potrafili sobie wybaczyć"
+            },
+            {
+              "key": "E",
+              "text": "że masz w domu brudne okna"
+            },
+            {
+              "key": "F",
+              "text": "o której codziennie siadamy do pracy"
+            },
+            {
+              "key": "G",
+              "text": "lecz przed emocjami, które w nas budzi"
+            },
+            {
+              "key": "H",
+              "text": "natomiast ten, kto zwleka, ma wyrzuty sumienia"
+            },
+            {
+              "key": "I",
+              "text": "że winne jest zwykłe lenistwo"
+            },
+            {
+              "key": "J",
+              "text": "żeby żaden z nich nas nie przerażał"
+            },
+            {
+              "key": "K",
+              "text": "podczas gdy na efekt raportu trzeba poczekać"
+            }
+          ],
+          "example": {
+            "answer": "E"
+          },
+          "text": "Znasz to uczucie: raport trzeba oddać w piątek, a ty we wtorek nagle odkrywasz, {{ex}}. Naukowcy mówią wtedy o prokrastynacji, czyli o odkładaniu spraw na później, {{1}}. Przez długi czas uważano, {{2}}. Dziś psychologowie patrzą na to inaczej. Leniwy człowiek nie robi nic i dobrze się z tym czuje, {{3}}.\n\nSkąd więc bierze się ten mechanizm? Najczęściej uciekamy nie przed samą pracą, {{4}}. Boimy się krytyki, nudy albo porażki, {{5}}. Sprzątanie szuflady daje natychmiastową przyjemność, {{6}}.\n\nCo można z tym zrobić? Przede wszystkim warto podzielić duże zadanie na kroki tak małe, {{7}}. Zamiast „napisać raport” wpiszmy do kalendarza „otworzyć plik i wymyślić tytuł”. Pomaga też zasada pięciu minut: umawiamy się ze sobą, {{8}}. Zwykle nie przerywamy, bo najtrudniej jest zacząć. Dobrze działa również wyznaczenie konkretnej godziny, {{9}}.\n\nEksperci odradzają natomiast surowe karanie się za zwłokę. Studenci, {{10}}, do następnego egzaminu przygotowywali się wcześniej niż ci, którzy długo się obwiniali.",
+          "gaps": [
+            {
+              "id": "rt2-1",
+              "n": 1,
+              "kind": "bank",
+              "answer": "C",
+              "explain": "Odkładamy sprawy mimo świadomości skutków – stąd „chociaż”."
+            },
+            {
+              "id": "rt2-2",
+              "n": 2,
+              "kind": "bank",
+              "answer": "I",
+              "explain": "„Uważano, że…”: chodzi o dawną opinię, której dziś psychologowie nie podzielają."
+            },
+            {
+              "id": "rt2-3",
+              "n": 3,
+              "kind": "bank",
+              "answer": "H",
+              "explain": "Zdanie przeciwstawia leniwego człowieka temu, kto zwleka."
+            },
+            {
+              "id": "rt2-4",
+              "n": 4,
+              "kind": "bank",
+              "answer": "G",
+              "explain": "Konstrukcja „nie przed…, lecz przed…”."
+            },
+            {
+              "id": "rt2-5",
+              "n": 5,
+              "kind": "bank",
+              "answer": "B",
+              "explain": "Lęk jest przyczyną, a szukanie przyjemniejszego zajęcia – skutkiem."
+            },
+            {
+              "id": "rt2-6",
+              "n": 6,
+              "kind": "bank",
+              "answer": "K",
+              "explain": "Natychmiastowa przyjemność kontrastuje z odległym efektem raportu."
+            },
+            {
+              "id": "rt2-7",
+              "n": 7,
+              "kind": "bank",
+              "answer": "J",
+              "explain": "„Tak małe, żeby…” – wyrażenie wymaga dalszego ciągu z „żeby”."
+            },
+            {
+              "id": "rt2-8",
+              "n": 8,
+              "kind": "bank",
+              "answer": "A",
+              "explain": "„Umawiamy się, że…”, a „ten czas” to pięć minut."
+            },
+            {
+              "id": "rt2-9",
+              "n": 9,
+              "kind": "bank",
+              "answer": "F",
+              "explain": "„Która” odnosi się do godziny."
+            },
+            {
+              "id": "rt2-10",
+              "n": 10,
+              "kind": "bank",
+              "answer": "D",
+              "explain": "„Którzy” odnosi się do studentów; dalej mowa o tych, którzy się obwiniali."
+            }
+          ]
+        },
+        {
+          "id": "rt3",
+          "title": "Zadanie 3",
+          "points_per_item": 1,
+          "instruction": "Proszę połączyć rady z kolumny I z fragmentami tekstu z kolumny II.",
+          "passage_title": "Zanim wyjdziesz na scenę, czyli jak dobrze przemawiać",
+          "left_label": "Kolumna I",
+          "right_label": "Kolumna II",
+          "layout": "matching",
+          "right": [
+            {
+              "key": "A",
+              "text": "Nawet znakomite wystąpienie traci urok, gdy opóźnia obiad. Jeśli dostałeś dwadzieścia minut, zaplanuj osiemnaście."
+            },
+            {
+              "key": "B",
+              "text": "Inaczej mówi się do studentów, inaczej do lekarzy z dwudziestoletnim stażem. Zapytaj organizatora, kto będzie na sali i czego ci ludzie oczekują."
+            },
+            {
+              "key": "C",
+              "text": "Szybsze bicie serca nie oznacza, że coś jest nie tak. Organizm zbiera siły, tak jak przed biegiem. Doświadczeni aktorzy też to czują, tylko przestali z tym walczyć."
+            },
+            {
+              "key": "D",
+              "text": "Mówcy chwila milczenia wydaje się wiecznością, lecz dla odbiorców to czas na zrozumienie. Po ważnej informacji policz w duchu do trzech."
+            },
+            {
+              "key": "E",
+              "text": "Po wykładzie może paść pytanie, które cię zaskoczy. Nie zmyślaj. Zapisz je, poproś o kontakt i obiecaj, że sprawdzisz."
+            },
+            {
+              "key": "F",
+              "text": "Nie mów do sufitu ani do własnych butów. Wybierz kilka życzliwych twarzy w różnych częściach sali i zwracaj się po kolei do każdej z nich."
+            },
+            {
+              "key": "G",
+              "text": "Powtarzanie w myślach nie wystarczy. Dopiero gdy usłyszysz własne słowa, zauważysz, które zdania są za długie i gdzie brakuje ci tchu."
+            },
+            {
+              "key": "H",
+              "text": "Przyjdź pół godziny wcześniej. Podłącz komputer, włącz mikrofon i upewnij się, że ostatni rząd cię słyszy. Awaria wykryta w porę to drobiazg, a nie katastrofa."
+            },
+            {
+              "key": "I",
+              "text": "Pierwsze zdanie decyduje o tym, czy sala odłoży telefony. Zamiast dziękować za zaproszenie, opowiedz historię albo zadaj zaskakujące pytanie."
+            },
+            {
+              "key": "J",
+              "text": "Ekran ma pokazywać to, czego nie da się powiedzieć: zdjęcie, wykres, mapę. Jeśli wyświetlisz całe zdania, publiczność poradzi sobie bez ciebie."
+            },
+            {
+              "key": "K",
+              "text": "Nikt nie zapamięta piętnastu punktów. Wybierz trzy najważniejsze myśli, a resztę zostaw na rozmowy po wykładzie."
+            }
+          ],
+          "example": {
+            "text": "Sprawdź sprzęt zawczasu",
+            "answer": "H"
+          },
+          "items": [
+            {
+              "id": "rt3-1",
+              "text": "Poznaj swoich słuchaczy",
+              "answer": "B",
+              "explain": "Fragment każe się dowiedzieć, kto przyjdzie na wystąpienie."
+            },
+            {
+              "id": "rt3-2",
+              "text": "Zacznij od mocnego akcentu",
+              "answer": "I",
+              "explain": "Mowa o pierwszym zdaniu."
+            },
+            {
+              "id": "rt3-3",
+              "text": "Mniej znaczy więcej",
+              "answer": "K",
+              "explain": "Autor radzi ograniczyć liczbę myśli do trzech."
+            },
+            {
+              "id": "rt3-4",
+              "text": "Nie czytaj ze slajdów",
+              "answer": "J",
+              "explain": "Chodzi o to, co wyświetlać na ekranie."
+            },
+            {
+              "id": "rt3-5",
+              "text": "Ćwicz na głos",
+              "answer": "G",
+              "explain": "Trzeba usłyszeć własne słowa, a nie powtarzać w myślach."
+            },
+            {
+              "id": "rt3-6",
+              "text": "Pozwól wybrzmieć ciszy",
+              "answer": "D",
+              "explain": "Fragment zachęca do robienia przerw."
+            },
+            {
+              "id": "rt3-7",
+              "text": "Polub swoją tremę",
+              "answer": "C",
+              "explain": "Opisano objawy tremy i to, jak je zaakceptować."
+            },
+            {
+              "id": "rt3-8",
+              "text": "Nawiąż kontakt wzrokowy",
+              "answer": "F",
+              "explain": "Mowa o tym, gdzie patrzeć."
+            },
+            {
+              "id": "rt3-9",
+              "text": "Pilnuj zegarka",
+              "answer": "A",
+              "explain": "Chodzi o nieprzekraczanie czasu."
+            },
+            {
+              "id": "rt3-10",
+              "text": "Przyznaj się do niewiedzy",
+              "answer": "E",
+              "explain": "Autor radzi nie zmyślać, gdy nie znamy odpowiedzi."
+            }
+          ]
+        },
+        {
+          "id": "rt4",
+          "title": "Zadanie 4",
+          "points_per_item": 1,
+          "instruction": "Proszę przeczytać tekst, a następnie zaznaczyć: TAK – gdy zdanie jest zgodne z tekstem, NIE – gdy nie jest zgodne, BI – gdy w tekście brakuje informacji na dany temat.",
+          "passage_title": "Kolejka, która nie chciała umrzeć",
+          "passage": "Kolejka wąskotorowa w Brzozowie Leśnym powstała w 1912 roku, żeby wozić drewno z lasu do tartaku. Dopiero po wojnie pojawiły się w niej wagony dla pasażerów. Dla mieszkańców okolicznych wsi była oknem na świat: jeździło się nią do szkoły, do lekarza, a w niedzielę na lody. W 1991 roku przewozy zawieszono, ponieważ ruch przejęły autobusy, a tory zarosły trawą.\n\nKilka lat później gmina postanowiła sprzedać szyny na złom. Wtedy do akcji wkroczył Tadeusz Rokita, miejscowy nauczyciel fizyki. Z grupą uczniów przez całe wakacje wycinał krzaki i wymieniał zardzewiałe śruby, a jesienią zaprosił radnych na przejażdżkę ręczną drezyną. Podobno wójt wysiadł z niej brudny, ale przekonany. Decyzję o sprzedaży cofnięto.\n\nDziś towarzystwo miłośników kolejki liczy ponad stu członków, z których tylko kilkoro mieszka w Brzozowie. W sezonie pociąg kursuje w każdy weekend i pokonuje dwanaście kilometrów w niecałą godzinę. Obsługują go wolontariusze; zatrudniony na stałe jest jedynie mechanik, bo części do stuletniej lokomotywy trzeba robić ręcznie. Za pieniądze z biletów kupuje się węgiel i maluje wagony. Dotacji z Unii Europejskiej towarzystwo nie dostało, mimo że składało wniosek dwukrotnie.\n\nNajwiększym zmartwieniem pozostaje most nad rzeką. Inżynierowie ostrzegają, że bez remontu trzeba będzie go zamknąć za dwa, trzy lata, a wtedy trasa skróci się o połowę. Rokita, dziś już na emeryturze, jest spokojny. „Kiedyś też słyszałem, że to koniec” – mówi i idzie rozpalać pod kotłem.",
+          "tf_labels": [
+            "TAK",
+            "NIE",
+            "BI"
+          ],
+          "layout": "true-false",
+          "example": {
+            "text": "Kolejkę zbudowano z myślą o transporcie drewna.",
+            "answer": "TAK"
+          },
+          "items": [
+            {
+              "id": "rt4-1",
+              "text": "Od początku istnienia kolejka woziła także pasażerów.",
+              "answer": "NIE",
+              "explain": "NIE: wagony pasażerskie pojawiły się dopiero po wojnie."
+            },
+            {
+              "id": "rt4-2",
+              "text": "Przewozy zawieszono z powodu wypadku.",
+              "answer": "NIE",
+              "explain": "NIE: powodem było to, że ruch przejęły autobusy."
+            },
+            {
+              "id": "rt4-3",
+              "text": "Bilety na kolejkę były tańsze niż na autobus.",
+              "answer": "BI",
+              "explain": "BI: tekst nie porównuje cen biletów."
+            },
+            {
+              "id": "rt4-4",
+              "text": "Uczniowie pomagali nauczycielowi oczyścić tory.",
+              "answer": "TAK",
+              "explain": "TAK: Rokita przez całe wakacje pracował z grupą uczniów."
+            },
+            {
+              "id": "rt4-5",
+              "text": "Po przejażdżce drezyną władze gminy zmieniły zdanie.",
+              "answer": "TAK",
+              "explain": "TAK: wójt dał się przekonać i cofnięto decyzję o sprzedaży szyn."
+            },
+            {
+              "id": "rt4-6",
+              "text": "Większość członków towarzystwa to mieszkańcy Brzozowa.",
+              "answer": "NIE",
+              "explain": "NIE: mieszka tam tylko kilkoro z ponad stu członków."
+            },
+            {
+              "id": "rt4-7",
+              "text": "Lokomotywę sprowadzono z zagranicy.",
+              "answer": "BI",
+              "explain": "BI: wiemy tylko, że ma sto lat i że części robi się ręcznie."
+            },
+            {
+              "id": "rt4-8",
+              "text": "Mechanik pracuje przy kolejce jako wolontariusz.",
+              "answer": "NIE",
+              "explain": "NIE: to jedyna osoba zatrudniona na stałe."
+            },
+            {
+              "id": "rt4-9",
+              "text": "Towarzystwo starało się o unijne pieniądze.",
+              "answer": "TAK",
+              "explain": "TAK: wniosek składało dwa razy, choć bez powodzenia."
+            },
+            {
+              "id": "rt4-10",
+              "text": "Remont mostu sfinansuje gmina.",
+              "answer": "BI",
+              "explain": "BI: tekst nie mówi, kto zapłaci za remont."
+            }
+          ]
+        },
+        {
+          "id": "rt5",
+          "title": "Zadanie 5",
+          "points_per_item": 0.5,
+          "instruction": "Proszę uzupełnić tekst, wybierając najlepszą spośród podanych możliwości.",
+          "passage_title": "Drzewa w mieście",
+          "layout": "cloze",
+          "example": {
+            "options": [
+              "uważano",
+              "traktowano",
+              "sądzono",
+              "myślano"
+            ],
+            "answer": "traktowano"
+          },
+          "text": "Jeszcze niedawno drzewa w centrach miast {{ex}} jak ozdobę. Dziś urbaniści widzą w nich {{1}} w walce z upałem. W lipcowe popołudnie pod rozłożystym klonem bywa o kilka {{2}} chłodniej niż na sąsiednim parkingu. Liście zatrzymują też kurz, a korzenie {{3}} wodę po gwałtownych ulewach.\n\nNiestety życie ulicznego drzewa nie jest {{4}} różami. Zimą szkodzi mu sól, którą {{5}} się chodniki, latem brakuje mu wody. Dlatego samo sadzenie nie {{6}}: młode rośliny wymagają troskliwej {{7}} przynajmniej przez trzy lata. Coraz częściej {{8}} w tym udział mieszkańcy, którzy podlewają drzewo rosnące przed ich domem. W zamian {{9}} cień, ciszę i temat do rozmów z sąsiadami. A rachunek jest prosty: aby {{10}} jeden stary dąb, trzeba posadzić kilkadziesiąt młodych.",
+          "gaps": [
+            {
+              "id": "rt5-1",
+              "n": 1,
+              "kind": "options",
+              "options": [
+                "przeciwników",
+                "widzów",
+                "spadkobierców",
+                "sprzymierzeńców"
+              ],
+              "answer": "sprzymierzeńców",
+              "explain": "Drzewa pomagają w walce z upałem, więc są sprzymierzeńcami."
+            },
+            {
+              "id": "rt5-2",
+              "n": 2,
+              "kind": "options",
+              "options": [
+                "stopni",
+                "poziomów",
+                "punktów",
+                "metrów"
+              ],
+              "answer": "stopni",
+              "explain": "Temperaturę mierzymy w stopniach."
+            },
+            {
+              "id": "rt5-3",
+              "n": 3,
+              "kind": "options",
+              "options": [
+                "pożerają",
+                "wylewają",
+                "wyciskają",
+                "pochłaniają"
+              ],
+              "answer": "pochłaniają",
+              "explain": "Korzenie „pochłaniają” (wchłaniają) wodę."
+            },
+            {
+              "id": "rt5-4",
+              "n": 4,
+              "kind": "options",
+              "options": [
+                "usłane",
+                "położone",
+                "obsadzone",
+                "ubrane"
+              ],
+              "answer": "usłane",
+              "explain": "Stały związek: życie (nie) jest usłane różami."
+            },
+            {
+              "id": "rt5-5",
+              "n": 5,
+              "kind": "options",
+              "options": [
+                "nalewa",
+                "polewa",
+                "rozrzuca",
+                "posypuje"
+              ],
+              "answer": "posypuje",
+              "explain": "„Posypywać chodnik solą”; „rozrzucać” można sól, ale nie chodnik."
+            },
+            {
+              "id": "rt5-6",
+              "n": 6,
+              "kind": "options",
+              "options": [
+                "dostarczy",
+                "zdąży",
+                "wystarczy",
+                "wytrzyma"
+              ],
+              "answer": "wystarczy",
+              "explain": "„Samo sadzenie nie wystarczy” = potrzeba czegoś więcej."
+            },
+            {
+              "id": "rt5-7",
+              "n": 7,
+              "kind": "options",
+              "options": [
+                "przysługi",
+                "opieki",
+                "ostrożności",
+                "obsługi"
+              ],
+              "answer": "opieki",
+              "explain": "Stały związek: troskliwa opieka."
+            },
+            {
+              "id": "rt5-8",
+              "n": 8,
+              "kind": "options",
+              "options": [
+                "dają",
+                "robią",
+                "biorą",
+                "mają"
+              ],
+              "answer": "biorą",
+              "explain": "Stały związek: brać w czymś udział."
+            },
+            {
+              "id": "rt5-9",
+              "n": 9,
+              "kind": "options",
+              "options": [
+                "pożyczają",
+                "zyskują",
+                "wygrywają",
+                "zarabiają"
+              ],
+              "answer": "zyskują",
+              "explain": "„Zyskać” = otrzymać korzyść; cienia się nie zarabia ani nie wygrywa."
+            },
+            {
+              "id": "rt5-10",
+              "n": 10,
+              "kind": "options",
+              "options": [
+                "zastawić",
+                "podstawić",
+                "zastąpić",
+                "przestawić"
+              ],
+              "answer": "zastąpić",
+              "explain": "„Zastąpić” = zająć czyjeś miejsce, tu: starego dębu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pg",
+      "tab": "Gramatyka",
+      "title": "Poprawność gramatyczna",
+      "minutes": 60,
+      "tasks": [
+        {
+          "id": "pg1",
+          "title": "Zadanie 1",
+          "points_per_item": 0.5,
+          "instruction": "Proszę wybrać poprawne formy imiesłowów.",
+          "topic": "imiesłowy",
+          "passage_title": "Autostopem przez Bałkany",
+          "layout": "cloze",
+          "example": {
+            "options": [
+              "Mając",
+              "Mająca",
+              "Mającymi"
+            ],
+            "answer": "Mając"
+          },
+          "text": "{{ex}} dziewiętnaście lat, Lena i Kuba ruszyli autostopem na południe Europy. Plecaki, {{1}} w ostatniej chwili, ważyły tyle co oni sami. {{2}} przy drodze pod Cieszynem, przez trzy godziny machali tekturową tablicą. Wreszcie zatrzymał się kierowca {{3}} arbuzy. {{4}} z nim na migi, dowiedzieli się, że jedzie aż do Belgradu. Kubę, od dziecka {{5}} ciężarówkami, ta podróż wprawiła w zachwyt.\n\nNocowali w namiocie {{6}} od kuzyna, a gotowali na kuchence {{7}} tylko wtedy, gdy nie padało. Ludzie {{8}} po drodze częstowali ich kawą i opowiadali o swoich rodzinach. {{9}} do domu, Lena od razu zaczęła pisać blog. Teksty {{10}} tę wyprawę czyta dziś kilka tysięcy osób.",
+          "gaps": [
+            {
+              "id": "pg1-1",
+              "n": 1,
+              "kind": "options",
+              "options": [
+                "spakowane",
+                "spakowawszy",
+                "pakujące"
+              ],
+              "answer": "spakowane",
+              "explain": "Ktoś plecaki spakował: imiesłów bierny, liczba mnoga."
+            },
+            {
+              "id": "pg1-2",
+              "n": 2,
+              "kind": "options",
+              "options": [
+                "Stojącego",
+                "Stojąc",
+                "Stojąca"
+              ],
+              "answer": "Stojąc",
+              "explain": "Dwie czynności tych samych osób naraz: stojąc, machali."
+            },
+            {
+              "id": "pg1-3",
+              "n": 3,
+              "kind": "options",
+              "options": [
+                "przewożony",
+                "przewożący",
+                "przewożąc"
+              ],
+              "answer": "przewożący",
+              "explain": "Jaki kierowca? Ten, który przewozi: imiesłów czynny."
+            },
+            {
+              "id": "pg1-4",
+              "n": 4,
+              "kind": "options",
+              "options": [
+                "Rozmawiającym",
+                "Rozmawiająca",
+                "Rozmawiając"
+              ],
+              "answer": "Rozmawiając",
+              "explain": "Rozmawiali i jednocześnie się dowiedzieli: imiesłów współczesny na -ąc."
+            },
+            {
+              "id": "pg1-5",
+              "n": 5,
+              "kind": "options",
+              "options": [
+                "fascynującego",
+                "zafascynowawszy",
+                "zafascynowanego"
+              ],
+              "answer": "zafascynowanego",
+              "explain": "Kogo? Kubę zafascynowanego (biernik); to on był zachwycony, więc imiesłów bierny."
+            },
+            {
+              "id": "pg1-6",
+              "n": 6,
+              "kind": "options",
+              "options": [
+                "pożyczonym",
+                "pożyczającym",
+                "pożyczywszy"
+              ],
+              "answer": "pożyczonym",
+              "explain": "W jakim namiocie? Pożyczonym (miejscownik, strona bierna)."
+            },
+            {
+              "id": "pg1-7",
+              "n": 7,
+              "kind": "options",
+              "options": [
+                "działającej",
+                "działając",
+                "działającą"
+              ],
+              "answer": "działającej",
+              "explain": "Na jakiej kuchence? Działającej (miejscownik)."
+            },
+            {
+              "id": "pg1-8",
+              "n": 8,
+              "kind": "options",
+              "options": [
+                "spotykający",
+                "spotykając",
+                "spotykani"
+              ],
+              "answer": "spotykani",
+              "explain": "Ludzie, których spotykano: strona bierna, rodzaj męskoosobowy."
+            },
+            {
+              "id": "pg1-9",
+              "n": 9,
+              "kind": "options",
+              "options": [
+                "Wracający",
+                "Wróciwszy",
+                "Wrócona"
+              ],
+              "answer": "Wróciwszy",
+              "explain": "Najpierw wróciła, potem zaczęła pisać: imiesłów uprzedni na -wszy."
+            },
+            {
+              "id": "pg1-10",
+              "n": 10,
+              "kind": "options",
+              "options": [
+                "opisując",
+                "opisane",
+                "opisujące"
+              ],
+              "answer": "opisujące",
+              "explain": "Teksty, które opisują wyprawę: imiesłów czynny."
+            }
+          ]
+        },
+        {
+          "id": "pg2",
+          "title": "Zadanie 2",
+          "points_per_item": 0.5,
+          "instruction": "Proszę uzupełnić tekst wyrazami z ramki. Każdego wyrazu można użyć tylko raz, a dwa wyrazy są zbędne.",
+          "topic": "przyimki",
+          "passage_title": "Kawiarnia babci",
+          "layout": "cloze",
+          "bank_words": [
+            "dzięki",
+            "podczas",
+            "między",
+            "wobec",
+            "spod",
+            "przez",
+            "z",
+            "mimo",
+            "przed",
+            "poza",
+            "oprócz",
+            "według",
+            "nad"
+          ],
+          "example": {
+            "answer": "przez"
+          },
+          "text": "Moja babcia prowadziła małą kawiarnię {{ex}} czterdzieści lat. Lokal mieścił się na pierwszym piętrze, tuż {{1}} apteką. {{2}} tej niewygody zawsze brakowało wolnych stolików. Babcia piekła ciasta {{3}} przepisów swojej matki i nikomu ich nie zdradzała. {{4}} sernika i szarlotki podawała też gorącą czekoladę. Kawę robiła tak mocną, że lekarz ostrzegał {{5}} nią wszystkich pacjentów. {{6}} ostrych zim, gdy trudno było o cukier, piekła ciasteczka {{7}} miodem. Stali klienci przywozili go jej {{8}} Lublina.\n\nDziś kawiarnię prowadzi moja siostra. {{9}} niej lokal ma nowe meble, ale stary ekspres wciąż stoi {{10}} oknem a ladą.",
+          "gaps": [
+            {
+              "id": "pg2-1",
+              "n": 1,
+              "kind": "bank",
+              "answer": "nad",
+              "explain": "Pierwsze piętro jest wyżej niż apteka: nad + narzędnik."
+            },
+            {
+              "id": "pg2-2",
+              "n": 2,
+              "kind": "bank",
+              "answer": "mimo",
+              "explain": "Przeszkoda, która nie zaszkodziła: mimo + dopełniacz."
+            },
+            {
+              "id": "pg2-3",
+              "n": 3,
+              "kind": "bank",
+              "answer": "według",
+              "explain": "Zgodnie z czymś: według + dopełniacz."
+            },
+            {
+              "id": "pg2-4",
+              "n": 4,
+              "kind": "bank",
+              "answer": "oprócz",
+              "explain": "„Oprócz” + dopełniacz (sernika); „poza” wymagałoby narzędnika."
+            },
+            {
+              "id": "pg2-5",
+              "n": 5,
+              "kind": "bank",
+              "answer": "przed",
+              "explain": "Ostrzegać przed kimś lub czymś."
+            },
+            {
+              "id": "pg2-6",
+              "n": 6,
+              "kind": "bank",
+              "answer": "podczas",
+              "explain": "W czasie: podczas + dopełniacz."
+            },
+            {
+              "id": "pg2-7",
+              "n": 7,
+              "kind": "bank",
+              "answer": "z",
+              "explain": "Ciasteczka z miodem (z czym?)."
+            },
+            {
+              "id": "pg2-8",
+              "n": 8,
+              "kind": "bank",
+              "answer": "spod",
+              "explain": "Skąd? Z okolic Lublina: spod Lublina."
+            },
+            {
+              "id": "pg2-9",
+              "n": 9,
+              "kind": "bank",
+              "answer": "dzięki",
+              "explain": "Pozytywna przyczyna: dzięki + celownik."
+            },
+            {
+              "id": "pg2-10",
+              "n": 10,
+              "kind": "bank",
+              "answer": "między",
+              "explain": "Między oknem a ladą: między + narzędnik."
+            }
+          ]
+        },
+        {
+          "id": "pg3",
+          "title": "Zadanie 3",
+          "points_per_item": 0.5,
+          "instruction": "Proszę wybrać poprawną formę czasownika (formy nieosobowe i strona bierna).",
+          "topic": "formy nieosobowe i strona bierna",
+          "passage_title": "Scena w Rogowie",
+          "layout": "cloze",
+          "example": {
+            "options": [
+              "wzniosło się",
+              "wzniesiono",
+              "została wzniesiona"
+            ],
+            "answer": "została wzniesiona"
+          },
+          "text": "Siedziba teatru w Rogowie {{ex}} w 1896 roku dzięki składkom mieszkańców. Cegłę {{1}} barkami z pobliskiej wsi. Na początku scena {{2}} lampami naftowymi, a przed każdym przedstawieniem {{3}} trzy razy.\n\nW czasie wojny widownia {{4}} w magazyn, a wszystkie fotele {{5}} w piecach. Po 1945 roku długo {{6}} o tym, czy warto odbudowywać gmach. W końcu decyzja {{7}} przez samych mieszkańców.\n\nObecnie co roku {{8}} tu około dwudziestu sztuk. Bilety {{9}} tylko w kasie. W przyszłym roku scena {{10}}, bo jest za mała dla orkiestry.",
+          "gaps": [
+            {
+              "id": "pg3-1",
+              "n": 1,
+              "kind": "options",
+              "options": [
+                "przywożono",
+                "była przywożona",
+                "została przywieziona"
+              ],
+              "answer": "przywożono",
+              "explain": "„Cegłę” to biernik, więc potrzebna forma bezosobowa: przywożono."
+            },
+            {
+              "id": "pg3-2",
+              "n": 2,
+              "kind": "options",
+              "options": [
+                "była oświetlana",
+                "oświetlano",
+                "oświetlało się"
+              ],
+              "answer": "była oświetlana",
+              "explain": "„Scena” to mianownik, więc strona bierna: scena była oświetlana."
+            },
+            {
+              "id": "pg3-3",
+              "n": 3,
+              "kind": "options",
+              "options": [
+                "był dzwoniony",
+                "zostało dzwonione",
+                "dzwoniono"
+              ],
+              "answer": "dzwoniono",
+              "explain": "Czasownik „dzwonić” nie tworzy strony biernej: dzwoniono."
+            },
+            {
+              "id": "pg3-4",
+              "n": 4,
+              "kind": "options",
+              "options": [
+                "zamieniło się",
+                "została zamieniona",
+                "zamieniono"
+              ],
+              "answer": "została zamieniona",
+              "explain": "„Widownia” to podmiot: została zamieniona."
+            },
+            {
+              "id": "pg3-5",
+              "n": 5,
+              "kind": "options",
+              "options": [
+                "spaliło się",
+                "spalono",
+                "był spalony"
+              ],
+              "answer": "spalono",
+              "explain": "„Fotele spalono”; pozostałe formy nie zgadzają się z liczbą mnogą."
+            },
+            {
+              "id": "pg3-6",
+              "n": 6,
+              "kind": "options",
+              "options": [
+                "zostały dyskutowane",
+                "była dyskutowana",
+                "dyskutowano"
+              ],
+              "answer": "dyskutowano",
+              "explain": "„Dyskutować o czymś” nie ma strony biernej: dyskutowano."
+            },
+            {
+              "id": "pg3-7",
+              "n": 7,
+              "kind": "options",
+              "options": [
+                "podjęło się",
+                "podjęto",
+                "została podjęta"
+              ],
+              "answer": "została podjęta",
+              "explain": "„Decyzja” w mianowniku i „przez mieszkańców” wymagają strony biernej."
+            },
+            {
+              "id": "pg3-8",
+              "n": 8,
+              "kind": "options",
+              "options": [
+                "wystawia się",
+                "jest wystawiana",
+                "wystawiono"
+              ],
+              "answer": "wystawia się",
+              "explain": "„Obecnie co roku” – czas teraźniejszy: wystawia się."
+            },
+            {
+              "id": "pg3-9",
+              "n": 9,
+              "kind": "options",
+              "options": [
+                "są sprzedawane",
+                "jest sprzedawany",
+                "sprzedało się"
+              ],
+              "answer": "są sprzedawane",
+              "explain": "„Bilety” – liczba mnoga, stała praktyka: są sprzedawane."
+            },
+            {
+              "id": "pg3-10",
+              "n": 10,
+              "kind": "options",
+              "options": [
+                "została przebudowana",
+                "zostanie przebudowana",
+                "przebudowano"
+              ],
+              "answer": "zostanie przebudowana",
+              "explain": "„W przyszłym roku” + podmiot „scena”: zostanie przebudowana."
+            }
+          ]
+        },
+        {
+          "id": "pg4",
+          "title": "Zadanie 4",
+          "points_per_item": 0.5,
+          "instruction": "Proszę wybrać poprawną formę liczebnika, czasownika lub rzeczownika.",
+          "topic": "liczebniki i składnia liczebników",
+          "passage_title": "Maraton w Gliwinach",
+          "layout": "cloze",
+          "example": {
+            "options": [
+              "Dwadzieścia",
+              "Dwudziesta",
+              "Dwudziestą"
+            ],
+            "answer": "Dwudziesta"
+          },
+          "text": "{{ex}} edycja maratonu w Gliwinach przejdzie do historii. Na starcie {{1}} osiemset osób, w tym {{2}} obcokrajowców. Trasa prowadziła przez {{3}} mostów i liczyła ponad {{4}} kilometry. Zawodnikom pomagało {{5}} wolontariuszy.\n\nZwyciężył Kenijczyk, który wyprzedził rywala o {{6}} minuty. Na metę dobiegło też {{7}} rodzeństwa: brat i dwie siostry. Najstarszy uczestnik urodził się w tysiąc dziewięćset {{8}} roku. Organizatorzy rozdali ponad dziesięć tysięcy {{9}} wody. Kolejny bieg odbędzie się {{10}} września.",
+          "gaps": [
+            {
+              "id": "pg4-1",
+              "n": 1,
+              "kind": "options",
+              "options": [
+                "stanęły",
+                "stanęli",
+                "stanęło"
+              ],
+              "answer": "stanęło",
+              "explain": "Przy „osiemset osób” orzeczenie stoi w liczbie pojedynczej rodzaju nijakiego."
+            },
+            {
+              "id": "pg4-2",
+              "n": 2,
+              "kind": "options",
+              "options": [
+                "trzydziestu dwóch",
+                "trzydzieści dwa",
+                "trzydziestoma dwoma"
+              ],
+              "answer": "trzydziestu dwóch",
+              "explain": "Rzeczownik męskoosobowy: trzydziestu dwóch obcokrajowców."
+            },
+            {
+              "id": "pg4-3",
+              "n": 3,
+              "kind": "options",
+              "options": [
+                "pięciu",
+                "pięcioma",
+                "pięć"
+              ],
+              "answer": "pięć",
+              "explain": "Prowadzić przez + biernik: pięć mostów."
+            },
+            {
+              "id": "pg4-4",
+              "n": 4,
+              "kind": "options",
+              "options": [
+                "czterdzieści dwie",
+                "czterdzieści dwa",
+                "czterdziestu dwóch"
+              ],
+              "answer": "czterdzieści dwa",
+              "explain": "„Ponad” + biernik: czterdzieści dwa kilometry (rodzaj męski nieosobowy)."
+            },
+            {
+              "id": "pg4-5",
+              "n": 5,
+              "kind": "options",
+              "options": [
+                "dwieście",
+                "dwustu",
+                "dwustoma"
+              ],
+              "answer": "dwustu",
+              "explain": "Liczebnik przy rzeczowniku męskoosobowym: dwustu wolontariuszy."
+            },
+            {
+              "id": "pg4-6",
+              "n": 6,
+              "kind": "options",
+              "options": [
+                "półtorą",
+                "półtora",
+                "półtorej"
+              ],
+              "answer": "półtorej",
+              "explain": "„Minuta” jest rodzaju żeńskiego: półtorej minuty."
+            },
+            {
+              "id": "pg4-7",
+              "n": 7,
+              "kind": "options",
+              "options": [
+                "troje",
+                "trzy",
+                "trzech"
+              ],
+              "answer": "troje",
+              "explain": "Przy słowie „rodzeństwo” używamy liczebnika zbiorowego: troje."
+            },
+            {
+              "id": "pg4-8",
+              "n": 8,
+              "kind": "options",
+              "options": [
+                "czterdzieści sześć",
+                "czterdziestego szóstego",
+                "czterdziestym szóstym"
+              ],
+              "answer": "czterdziestym szóstym",
+              "explain": "W którym roku? Odmieniają się dwa ostatnie człony: czterdziestym szóstym."
+            },
+            {
+              "id": "pg4-9",
+              "n": 9,
+              "kind": "options",
+              "options": [
+                "butelek",
+                "butelki",
+                "butelkami"
+              ],
+              "answer": "butelek",
+              "explain": "Po „tysięcy” – dopełniacz liczby mnogiej: butelek."
+            },
+            {
+              "id": "pg4-10",
+              "n": 10,
+              "kind": "options",
+              "options": [
+                "dwunastego",
+                "dwunasty",
+                "dwunastym"
+              ],
+              "answer": "dwunastego",
+              "explain": "Kiedy? Data w dopełniaczu: dwunastego września."
+            }
+          ]
+        },
+        {
+          "id": "pg5",
+          "title": "Zadanie 5",
+          "points_per_item": 0.5,
+          "instruction": "Proszę wpisać wyrazy podane w nawiasach w poprawnej formie (rzeczowniki, przymiotniki, zaimki).",
+          "topic": "odmiana rzeczowników, przymiotników i zaimków",
+          "passage_title": "Legenda o Złotej Kaczce",
+          "layout": "cloze",
+          "example": {
+            "answer": "warszawskiego"
+          },
+          "text": "Dawno temu w podziemiach {{ex}} (warszawski) zamku mieszkała księżniczka zaklęta w kaczkę. Strzegła ona {{1}} (ogromny) skarbów. Pewnego dnia dowiedział się o {{2}} (ona) biedny szewczyk Lutek. Zszedł do {{3}} (ciemny) piwnicy i zobaczył jezioro, a na nim ptaka ze {{4}} (złoty) piórami. Kaczka dała {{5}} (on) sakiewkę i powiedziała: „Wydaj w jeden dzień sto {{6}} (dukat), ale z {{7}} (nikt) się nie dziel”.\n\nLutek kupował i jadł, co chciał, aż wieczorem spotkał {{8}} (stary) żołnierza, który prosił o jałmużnę. Bez wahania oddał żołnierzowi ostatnią {{9}} (moneta). Skarb przepadł, ale chłopak wcale nie żałował. Zrozumiał, że szczęście nie zależy od {{10}} (pieniądze).",
+          "gaps": [
+            {
+              "id": "pg5-1",
+              "n": 1,
+              "kind": "input",
+              "answer": "ogromnych",
+              "accept": [
+                "ogromnych"
+              ],
+              "explain": "Strzec + dopełniacz liczby mnogiej: ogromnych skarbów."
+            },
+            {
+              "id": "pg5-2",
+              "n": 2,
+              "kind": "input",
+              "answer": "niej",
+              "accept": [
+                "niej"
+              ],
+              "explain": "Dowiedzieć się o kim? – miejscownik: o niej."
+            },
+            {
+              "id": "pg5-3",
+              "n": 3,
+              "kind": "input",
+              "answer": "ciemnej",
+              "accept": [
+                "ciemnej"
+              ],
+              "explain": "Do + dopełniacz: do ciemnej piwnicy."
+            },
+            {
+              "id": "pg5-4",
+              "n": 4,
+              "kind": "input",
+              "answer": "złotymi",
+              "accept": [
+                "złotymi"
+              ],
+              "explain": "Ze + narzędnik liczby mnogiej: ze złotymi piórami."
+            },
+            {
+              "id": "pg5-5",
+              "n": 5,
+              "kind": "input",
+              "answer": "mu",
+              "accept": [
+                "mu"
+              ],
+              "explain": "Dać komu? – celownik: mu."
+            },
+            {
+              "id": "pg5-6",
+              "n": 6,
+              "kind": "input",
+              "answer": "dukatów",
+              "accept": [
+                "dukatów"
+              ],
+              "explain": "Sto + dopełniacz liczby mnogiej: dukatów."
+            },
+            {
+              "id": "pg5-7",
+              "n": 7,
+              "kind": "input",
+              "answer": "nikim",
+              "accept": [
+                "nikim"
+              ],
+              "explain": "Dzielić się z kim? – narzędnik: z nikim."
+            },
+            {
+              "id": "pg5-8",
+              "n": 8,
+              "kind": "input",
+              "answer": "starego",
+              "accept": [
+                "starego"
+              ],
+              "explain": "Spotkać kogo? – biernik osobowy: starego żołnierza."
+            },
+            {
+              "id": "pg5-9",
+              "n": 9,
+              "kind": "input",
+              "answer": "monetę",
+              "accept": [
+                "monetę"
+              ],
+              "explain": "Oddać co? – biernik: monetę."
+            },
+            {
+              "id": "pg5-10",
+              "n": 10,
+              "kind": "input",
+              "answer": "pieniędzy",
+              "accept": [
+                "pieniędzy"
+              ],
+              "explain": "Zależeć od + dopełniacz: od pieniędzy."
+            }
+          ]
+        },
+        {
+          "id": "pg6",
+          "title": "Zadanie 6",
+          "points_per_item": 0.5,
+          "instruction": "Proszę wybrać jeden z dwóch czasowników podanych w nawiasie i wpisać go w poprawnej formie czasu przeszłego lub przyszłego.",
+          "topic": "aspekt i czasy",
+          "passage_title": "Nocny gość",
+          "layout": "cloze",
+          "example": {
+            "answer": "oglądali"
+          },
+          "text": "Wczoraj wieczorem państwo Kowalczykowie spokojnie {{ex}} (oglądać / obejrzeć) film, gdy nagle coś {{1}} (spadać / spaść) w kuchni. Pan Kowalczyk wziął parasol i jednym ruchem {{2}} (otwierać / otworzyć) drzwi. Na stole siedziała kuna i spokojnie {{3}} (jeść / zjeść) szarlotkę. Kiedy zapalił światło, zwierzę natychmiast {{4}} (uciekać / uciec) przez okno.\n\nOkazało się, że kuna od kilku tygodni regularnie {{5}} (odwiedzać / odwiedzić) strych. Sąsiedzi często {{6}} (mówić / powiedzieć) o dziwnych hałasach, ale nikt im nie wierzył. Jutro rano gospodarze {{7}} (dzwonić / zadzwonić) do specjalisty, który raz na zawsze {{8}} (rozwiązywać / rozwiązać) problem. Od dziś co wieczór {{9}} (zamykać / zamknąć) wszystkie okna. A nową szarlotkę pani Kowalczyk {{10}} (piec / upiec) w przyszłą sobotę.",
+          "gaps": [
+            {
+              "id": "pg6-1",
+              "n": 1,
+              "kind": "input",
+              "answer": "spadło",
+              "accept": [
+                "spadło"
+              ],
+              "explain": "Jednorazowe zdarzenie („nagle”): forma dokonana."
+            },
+            {
+              "id": "pg6-2",
+              "n": 2,
+              "kind": "input",
+              "answer": "otworzył",
+              "accept": [
+                "otworzył"
+              ],
+              "explain": "„Jednym ruchem” – czynność zakończona: otworzył."
+            },
+            {
+              "id": "pg6-3",
+              "n": 3,
+              "kind": "input",
+              "answer": "jadła",
+              "accept": [
+                "jadła"
+              ],
+              "explain": "Czynność w toku („spokojnie jadła”): forma niedokonana."
+            },
+            {
+              "id": "pg6-4",
+              "n": 4,
+              "kind": "input",
+              "answer": "uciekło",
+              "accept": [
+                "uciekło"
+              ],
+              "explain": "„Natychmiast” – jednorazowy skutek; zwierzę: uciekło."
+            },
+            {
+              "id": "pg6-5",
+              "n": 5,
+              "kind": "input",
+              "answer": "odwiedzała",
+              "accept": [
+                "odwiedzała"
+              ],
+              "explain": "„Regularnie” – powtarzanie: forma niedokonana."
+            },
+            {
+              "id": "pg6-6",
+              "n": 6,
+              "kind": "input",
+              "answer": "mówili",
+              "accept": [
+                "mówili"
+              ],
+              "explain": "„Często” – powtarzanie: mówili."
+            },
+            {
+              "id": "pg6-7",
+              "n": 7,
+              "kind": "input",
+              "answer": "zadzwonią",
+              "accept": [
+                "zadzwonią"
+              ],
+              "explain": "Jednorazowa czynność w przyszłości: zadzwonią."
+            },
+            {
+              "id": "pg6-8",
+              "n": 8,
+              "kind": "input",
+              "answer": "rozwiąże",
+              "accept": [
+                "rozwiąże"
+              ],
+              "explain": "„Raz na zawsze” – rezultat: rozwiąże."
+            },
+            {
+              "id": "pg6-9",
+              "n": 9,
+              "kind": "input",
+              "answer": "będą zamykać",
+              "accept": [
+                "będą zamykać",
+                "będą zamykali"
+              ],
+              "explain": "„Co wieczór” w przyszłości – powtarzanie: będą zamykać / zamykali."
+            },
+            {
+              "id": "pg6-10",
+              "n": 10,
+              "kind": "input",
+              "answer": "upiecze",
+              "accept": [
+                "upiecze"
+              ],
+              "explain": "Jednorazowa czynność z rezultatem w przyszłości: upiecze."
+            }
+          ]
+        },
+        {
+          "id": "pg7",
+          "title": "Zadanie 7",
+          "points_per_item": 0.5,
+          "instruction": "Proszę wpisać przymiotniki i przysłówki z nawiasów w stopniu wyższym lub najwyższym.",
+          "topic": "stopniowanie przymiotników i przysłówków",
+          "passage_title": "Miasto czy miasteczko?",
+          "layout": "cloze",
+          "example": {
+            "answer": "spokojniejszego"
+          },
+          "text": "Coraz więcej rodzin szuka {{ex}} (spokojny) miejsca do życia niż wielka metropolia. W małym miasteczku mieszkania są o połowę {{1}} (tani), a do pracy idzie się znacznie {{2}} (krótko) niż w stolicy. Powietrze jest tam {{3}} (czysty), a dzieci {{4}} (bezpiecznie) niż w mieście bawią się na podwórku.\n\nMinusy? {{5}} (trudno) ze wszystkiego jest znaleźć lekarza specjalistę. Oferta kulturalna jest {{6}} (ubogi) niż w dużym mieście, a autobusy jeżdżą {{7}} (rzadko). Zdaniem ankietowanych {{8}} (duży) zaletą miasteczka są jednak ludzie: znają się {{9}} (dobrze) i {{10}} (chętnie) sobie pomagają niż sąsiedzi z wieżowca.",
+          "gaps": [
+            {
+              "id": "pg7-1",
+              "n": 1,
+              "kind": "input",
+              "answer": "tańsze",
+              "accept": [
+                "tańsze"
+              ],
+              "explain": "Tani – tańszy; mieszkania: tańsze."
+            },
+            {
+              "id": "pg7-2",
+              "n": 2,
+              "kind": "input",
+              "answer": "krócej",
+              "accept": [
+                "krócej"
+              ],
+              "explain": "Krótko – krócej."
+            },
+            {
+              "id": "pg7-3",
+              "n": 3,
+              "kind": "input",
+              "answer": "czystsze",
+              "accept": [
+                "czystsze",
+                "czyściejsze"
+              ],
+              "explain": "Czysty – czystszy; powietrze: czystsze."
+            },
+            {
+              "id": "pg7-4",
+              "n": 4,
+              "kind": "input",
+              "answer": "bezpieczniej",
+              "accept": [
+                "bezpieczniej",
+                "bardziej bezpiecznie"
+              ],
+              "explain": "Bezpiecznie – bezpieczniej."
+            },
+            {
+              "id": "pg7-5",
+              "n": 5,
+              "kind": "input",
+              "answer": "Najtrudniej",
+              "accept": [
+                "Najtrudniej"
+              ],
+              "explain": "„Ze wszystkiego” – stopień najwyższy: najtrudniej."
+            },
+            {
+              "id": "pg7-6",
+              "n": 6,
+              "kind": "input",
+              "answer": "uboższa",
+              "accept": [
+                "uboższa"
+              ],
+              "explain": "Ubogi – uboższy (g wymienia się na ż)."
+            },
+            {
+              "id": "pg7-7",
+              "n": 7,
+              "kind": "input",
+              "answer": "rzadziej",
+              "accept": [
+                "rzadziej"
+              ],
+              "explain": "Rzadko – rzadziej."
+            },
+            {
+              "id": "pg7-8",
+              "n": 8,
+              "kind": "input",
+              "answer": "największą",
+              "accept": [
+                "największą"
+              ],
+              "explain": "Najważniejsza zaleta: największą (narzędnik)."
+            },
+            {
+              "id": "pg7-9",
+              "n": 9,
+              "kind": "input",
+              "answer": "lepiej",
+              "accept": [
+                "lepiej"
+              ],
+              "explain": "Dobrze – lepiej."
+            },
+            {
+              "id": "pg7-10",
+              "n": 10,
+              "kind": "input",
+              "answer": "chętniej",
+              "accept": [
+                "chętniej"
+              ],
+              "explain": "Chętnie – chętniej."
+            }
+          ]
+        },
+        {
+          "id": "pg8",
+          "title": "Zadanie 8",
+          "points_per_item": 1,
+          "instruction": "Proszę przekształcić zdania złożone w zdania pojedyncze. Proszę użyć wyrazu z nawiasu i nie zmieniać sensu.",
+          "topic": "przekształcenia zdań",
+          "layout": "transform",
+          "example": {
+            "sentence": "Nie poszliśmy na spacer, ponieważ padał deszcz.",
+            "keyword": "z powodu",
+            "answer": "Nie poszliśmy na spacer z powodu deszczu."
+          },
+          "items": [
+            {
+              "id": "pg8-1",
+              "sentence": "Zanim wyjedziesz, wyłącz wszystkie światła.",
+              "keyword": "przed",
+              "model": "Przed wyjazdem wyłącz wszystkie światła.",
+              "accept": [
+                "Przed wyjazdem wyłącz wszystkie światła.",
+                "Wyłącz wszystkie światła przed wyjazdem.",
+                "Przed wyjazdem wyłącz światła."
+              ],
+              "explain": "Przed + narzędnik rzeczownika: przed wyjazdem."
+            },
+            {
+              "id": "pg8-2",
+              "sentence": "Kiedy skończył studia, wrócił do rodzinnego miasta.",
+              "keyword": "po",
+              "model": "Po skończeniu studiów wrócił do rodzinnego miasta.",
+              "accept": [
+                "Po skończeniu studiów wrócił do rodzinnego miasta.",
+                "Po ukończeniu studiów wrócił do rodzinnego miasta.",
+                "Po zakończeniu studiów wrócił do rodzinnego miasta.",
+                "Po studiach wrócił do rodzinnego miasta.",
+                "Wrócił do rodzinnego miasta po skończeniu studiów.",
+                "Wrócił do rodzinnego miasta po ukończeniu studiów.",
+                "Wrócił do rodzinnego miasta po studiach."
+              ],
+              "explain": "Po + miejscownik: po skończeniu studiów."
+            },
+            {
+              "id": "pg8-3",
+              "sentence": "Zdała egzamin, ponieważ pomógł jej brat.",
+              "keyword": "dzięki",
+              "model": "Zdała egzamin dzięki pomocy brata.",
+              "accept": [
+                "Zdała egzamin dzięki pomocy brata.",
+                "Dzięki pomocy brata zdała egzamin.",
+                "Zdała egzamin dzięki bratu.",
+                "Dzięki bratu zdała egzamin."
+              ],
+              "explain": "Dzięki + celownik: dzięki pomocy brata."
+            },
+            {
+              "id": "pg8-4",
+              "sentence": "Chociaż był zmęczony, pracował do północy.",
+              "keyword": "mimo",
+              "model": "Mimo zmęczenia pracował do północy.",
+              "accept": [
+                "Mimo zmęczenia pracował do północy.",
+                "Pracował do północy mimo zmęczenia.",
+                "Pomimo zmęczenia pracował do północy."
+              ],
+              "explain": "Mimo + dopełniacz: mimo zmęczenia."
+            },
+            {
+              "id": "pg8-5",
+              "sentence": "Pojechaliśmy do Krakowa, żeby zwiedzić Wawel.",
+              "keyword": "w celu",
+              "model": "Pojechaliśmy do Krakowa w celu zwiedzenia Wawelu.",
+              "accept": [
+                "Pojechaliśmy do Krakowa w celu zwiedzenia Wawelu.",
+                "W celu zwiedzenia Wawelu pojechaliśmy do Krakowa.",
+                "Pojechaliśmy do Krakowa w celu zwiedzania Wawelu."
+              ],
+              "explain": "W celu + rzeczownik odczasownikowy w dopełniaczu: w celu zwiedzenia Wawelu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pi",
+      "tab": "Pisanie",
+      "title": "Wypowiedź pisemna",
+      "minutes": 90,
+      "manual": true,
+      "manual_points": 40,
+      "tasks": [
+        {
+          "id": "pi1",
+          "title": "Wypowiedź pisemna",
+          "layout": "writing",
+          "points_per_item": 0,
+          "instruction": "Proszę wybrać jeden zestaw i wykonać oba zadania (a i b). Liczba słów może się różnić od podanej najwyżej o 10%. Czas: 90 minut.",
+          "choices": [
+            {
+              "id": "z1",
+              "label": "Zestaw I",
+              "intro": "zaproszenie · rozprawka",
+              "parts": [
+                {
+                  "id": "z1a",
+                  "label": "Zadanie a) – 40 słów",
+                  "words": 40,
+                  "prompt": "Niedawno przeprowadził się Pan / przeprowadziła się Pani do nowego mieszkania. Proszę napisać e-mail do polskich znajomych z zaproszeniem na parapetówkę."
+                },
+                {
+                  "id": "z1b",
+                  "label": "Zadanie b) – 260 słów",
+                  "words": 260,
+                  "prompt": "„Podróże kształcą” – mówi znane powiedzenie. Czy naprawdę tak jest? Proszę napisać rozprawkę: przedstawić swoje stanowisko, poprzeć je argumentami i przykładami oraz sformułować wniosek."
+                }
+              ]
+            },
+            {
+              "id": "z2",
+              "label": "Zestaw II",
+              "intro": "reklamacja · recenzja",
+              "parts": [
+                {
+                  "id": "z2a",
+                  "label": "Zadanie a) – 130 słów",
+                  "words": 130,
+                  "prompt": "Spędził Pan / Spędziła Pani weekend w hotelu, który nie spełnił obietnic z reklamy. Proszę napisać e-mail z reklamacją do dyrekcji hotelu: opisać pobyt, wymienić zastrzeżenia i sformułować swoje oczekiwania."
+                },
+                {
+                  "id": "z2b",
+                  "label": "Zadanie b) – 170 słów",
+                  "words": 170,
+                  "prompt": "Proszę napisać recenzję książki lub filmu do polskiego portalu kulturalnego. Proszę przedstawić temat, ocenić mocne i słabe strony oraz polecić dzieło konkretnej grupie odbiorców albo je odradzić."
+                }
+              ]
+            },
+            {
+              "id": "z3",
+              "label": "Zestaw III",
+              "intro": "ogłoszenie · opowiadanie",
+              "parts": [
+                {
+                  "id": "z3a",
+                  "label": "Zadanie a) – 50 słów",
+                  "words": 50,
+                  "prompt": "Chce Pan/Pani poprowadzić w Polsce kurs swojego ojczystego języka albo kurs gotowania potraw ze swojego kraju. Proszę napisać ogłoszenie zachęcające do zapisów."
+                },
+                {
+                  "id": "z3b",
+                  "label": "Zadanie b) – 250 słów",
+                  "words": 250,
+                  "prompt": "Proszę napisać opowiadanie, które zaczyna się od zdania: „Dopiero w pokoju hotelowym zrozumiałem/zrozumiałam, że to nie moja walizka”. Proszę nadać mu tytuł."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

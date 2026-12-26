@@ -1414,7 +1414,7 @@ function Transform({ task, ctx }: { task: Task; ctx: Ctx }) {
         <div className="mx-tr mx-example">
           <p>
             <span className="mx-exlabel">Przykład: </span>
-            {String(ex.sentence)} <span className="mx-kw">{String(ex.keyword)}</span>
+            {String(ex.sentence)} {ex.keyword ? <span className="mx-kw">{String(ex.keyword)}</span> : null}
           </p>
           <p className="mx-tr-ans">→ {String(ex.answer)}</p>
         </div>
@@ -1426,7 +1426,7 @@ function Transform({ task, ctx }: { task: Task; ctx: Ctx }) {
           <div key={it.id} className="mx-tr">
             <p>
               <span className="mx-num">{itemNum(task, i)}. </span>
-              {it.sentence} <span className="mx-kw">{it.keyword}</span>
+              {it.sentence} {it.keyword ? <span className="mx-kw">{it.keyword}</span> : null}
             </p>
             <textarea
               className={`mx-area${state}`}
@@ -1437,7 +1437,7 @@ function Transform({ task, ctx }: { task: Task; ctx: Ctx }) {
               onChange={(e) => ctx.set(it.id, e.target.value)}
               onFocus={(e) => ctx.focus(e.currentTarget)}
               spellCheck={false}
-              aria-label={`Przekształcenie ${i + 1}`}
+              aria-label={`${it.keyword ? 'Przekształcenie' : 'Odpowiedź'} ${i + 1}`}
             />
             {r ? <Verdict r={r} /> : null}
           </div>

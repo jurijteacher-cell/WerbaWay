@@ -5353,6 +5353,44 @@
       "status": "published",
       "published_by": "claude",
       "site_url": "https://werbaway.com/learn/pl-telc-probny-10"
+    },
+    {
+      "lesson_id": "pl-b2-probny-01",
+      "module": "pl-b2-cert",
+      "course_order": 1,
+      "level": "B2",
+      "title": "Egzamin próbny B2 — 1",
+      "published_at": "2026-12-26T10:23:48Z",
+      "template": "mock-exam B2 państwowy",
+      "embeds": {
+        "mock_exam": "https://werba-way.vercel.app/embed/pl-b2-probny-01/mock-exam"
+      },
+      "audio": {
+        "status": "generuje strona: src/content/audio/pl-b2-probny-01.json",
+        "max_plays": 2
+      },
+      "status": "published",
+      "published_by": "claude",
+      "site_url": "https://werbaway.com/learn/pl-b2-probny-01"
+    },
+    {
+      "lesson_id": "pl-b2-probny-02",
+      "module": "pl-b2-cert",
+      "course_order": 2,
+      "level": "B2",
+      "title": "Egzamin próbny B2 — 2",
+      "published_at": "2026-12-26T10:23:48Z",
+      "template": "mock-exam B2 państwowy",
+      "embeds": {
+        "mock_exam": "https://werba-way.vercel.app/embed/pl-b2-probny-02/mock-exam"
+      },
+      "audio": {
+        "status": "generuje strona: src/content/audio/pl-b2-probny-02.json",
+        "max_plays": 2
+      },
+      "status": "published",
+      "published_by": "claude",
+      "site_url": "https://werbaway.com/learn/pl-b2-probny-02"
     }
   ]
 }
