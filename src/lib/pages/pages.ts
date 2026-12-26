@@ -128,7 +128,7 @@ function pageTranslations(slug: string, locale: Locale): Record<string, string> 
 
 /** Текст лекції мовою пояснень: польський матеріал не змінюється ніколи. */
 function localized(slug: string, raw: string, locale: Locale): string {
-  if (!applyUkMap(locale)) return raw;
+  if (!applyUkMap(locale, slug)) return raw;
   const map = pageTranslations(slug, locale);
   return map ? applyMarkdown(raw, map) : raw;
 }
@@ -496,7 +496,7 @@ const listCache = new Map<string, PageMeta[]>();
 
 export function listPages(locale: Locale = DEFAULT_LOCALE): PageMeta[] {
   if (!existsSync(DIR)) return [];
-  const key = `${locale}:${applyUkMap(locale) ? 1 : 0}`;
+  const key = `${locale}:${applyUkMap(locale) ? 1 : 0}${applyUkMap(locale, 'x-ru') ? 1 : 0}`;
   const cached = process.env.NODE_ENV === 'production' ? listCache.get(key) : undefined;
   if (cached) return [...cached];
   const list = readdirSync(DIR)
@@ -654,5 +654,5 @@ export function loadPageChunk(slug: string, h2: number, h3: number | null, local
  */
 export function pageSpeaks(slug: string, gloss: string, locale: Locale): boolean {
   if (gloss === locale) return true;
-  return applyUkMap(locale) && !!pageTranslations(slug, locale);
+  return applyUkMap(locale, slug) && !!pageTranslations(slug, locale);
 }

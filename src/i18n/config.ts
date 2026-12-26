@@ -25,6 +25,8 @@ export const LOCALE_PARAM = 'lang';
 export const LOCALE_HEADER = 'x-ww-lang';
 /** '1', якщо мову обрано явно (?lang= або кука), '0' — якщо спрацювала типова. */
 export const LOCALE_EXPLICIT_HEADER = 'x-ww-lang-explicit';
+/** '1' на сторінках самого сайту, '0' — у вбудованих вікнах (/embed, /slides), які відкривають і з Notion. */
+export const LOCALE_SITE_HEADER = 'x-ww-site';
 
 export function isLocale(x: unknown): x is Locale {
   return typeof x === 'string' && (LOCALES as readonly string[]).includes(x);

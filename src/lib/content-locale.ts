@@ -36,7 +36,7 @@ function translations(fileName: string, locale: Locale): Record<string, string> 
 
 /** Підставляє переклади в уже прочитаний JSON вправи. */
 export function localizeExercise<T>(fileName: string, raw: T, locale: Locale = DEFAULT_LOCALE): T {
-  if (!applyUkMap(locale)) return raw;
+  if (!applyUkMap(locale, fileName)) return raw;
   const map = translations(fileName, locale);
   return map ? (applyJson(raw, map) as T) : raw;
 }

@@ -58,9 +58,9 @@ const EX_SUFFIX = /-(vocab|grammar|hw|comm-tasks|exam|slides|pictures|test|mock)
 const isRu = (r) =>
   ruLessons.some((id) => r.name === id || (r.kind === 'json' && r.name.replace(EX_SUFFIX, '') === id)) ||
   existsSync(path.join(ROOT, 'src/content/i18n', r.dir, `${r.name}.uk.json`));
-/** uk вимагаємо лише там, де справді російська (ы э ъ ё) або підпис «z rosyjskiego»; «## …» не чіпаємо — з них ключі кроків. */
+/** uk вимагаємо лише там, де справді російська (ы э ъ ё) або підпис «z rosyjskiego». Заголовки «## …» теж: інакше учень бачить їх російською. */
 const needsUk = (u) =>
-  !/^##\s/.test(u.text) && !/[іїєґІЇЄҐ]/.test(u.text) && (/[ыэъёЫЭЪЁ]/.test(u.text) || /rosyjsk/.test(u.text));
+  !/[іїєґІЇЄҐ]/.test(u.text) && (/[ыэъёЫЭЪЁ]/.test(u.text) || /rosyjsk/.test(u.text));
 
 let bad = 0;
 let missingUnits = 0;

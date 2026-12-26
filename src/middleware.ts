@@ -1,6 +1,6 @@
 import { createServerClient, type CookieOptions } from '@supabase/ssr';
 import { NextResponse, type NextRequest } from 'next/server';
-import { DEFAULT_LOCALE, LOCALE_COOKIE, LOCALE_EXPLICIT_HEADER, LOCALE_HEADER, LOCALE_PARAM, LOCALES } from '@/i18n/config';
+import { DEFAULT_LOCALE, LOCALE_COOKIE, LOCALE_EXPLICIT_HEADER, LOCALE_HEADER, LOCALE_PARAM, LOCALE_SITE_HEADER, LOCALES } from '@/i18n/config';
 import { VID_COOKIE, VID_MAX_AGE } from '@/lib/guest';
 
 /**
@@ -16,6 +16,7 @@ function localeHeaders(request: NextRequest) {
   const headers = new Headers(request.headers);
   headers.set(LOCALE_HEADER, locale);
   headers.set(LOCALE_EXPLICIT_HEADER, chosen ? '1' : '0');
+  headers.set(LOCALE_SITE_HEADER, /^\/(embed|slides|api\/embed)(\/|$)/.test(request.nextUrl.pathname) ? '0' : '1');
   return headers;
 }
 

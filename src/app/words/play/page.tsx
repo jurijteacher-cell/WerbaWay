@@ -2,7 +2,7 @@ import { redirect } from 'next/navigation';
 import { createClient } from '@/lib/supabase/server';
 import { listPages } from '@/lib/pages/pages';
 import { getLocale } from '@/i18n/server';
-import { applyUkMap } from '@/i18n/explicit';
+import { localeChosen } from '@/i18n/explicit';
 import { isEnglishDeck, loadDeck, type Word, type WordStat } from '@/lib/words';
 import { MY_SLUG } from '@/lib/my-words';
 import { loadMyDecks } from '@/lib/word-i18n';
@@ -32,7 +32,7 @@ export default async function PlayPage({ searchParams }: { searchParams?: { deck
   const titles = new Map(listPages(getLocale()).map((p) => [p.slug, p.title]));
   // Англомовний учень, який мови сайту не обирав (типова — укр.), бачить англійський переклад, як у своїх лекціях
   const keepSource =
-    profile?.role !== 'teacher' && getLocale() === 'uk' && !applyUkMap('uk') && allowed.size > 0 && [...allowed].every(isEnglishDeck);
+    profile?.role !== 'teacher' && getLocale() === 'uk' && !localeChosen() && allowed.size > 0 && [...allowed].every(isEnglishDeck);
   const words: Word[] = [];
   const names: string[] = [];
   for (const s of slugs) {
