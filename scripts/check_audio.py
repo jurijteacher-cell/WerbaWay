@@ -32,10 +32,7 @@ def download(name):
     return r.stdout if r.returncode == 0 else None
 
 
-def main():
-    if len(sys.argv) < 2:
-        sys.exit(__doc__)
-    import numpy as np
+def load_model():
     from faster_whisper import WhisperModel
 
     os.makedirs(MODEL_DIR, exist_ok=True)
@@ -44,8 +41,15 @@ def main():
         if not os.path.exists(path):
             subprocess.run(["curl", "-sSL", "-f", "--retry", "4", "--retry-delay", "20", "-o", path + ".part", MODEL_URL + name], check=True)
             os.rename(path + ".part", path)
-    model = WhisperModel(MODEL_DIR, device="cpu", compute_type="int8")
+    return WhisperModel(MODEL_DIR, device="cpu", compute_type="int8")
 
+
+def main():
+    if len(sys.argv) < 2:
+        sys.exit(__doc__)
+    import numpy as np
+
+    model = load_model()
     with open(os.path.join(ROOT, "src", "content", "audio", f"{sys.argv[1]}.json"), encoding="utf-8") as f:
         script = json.load(f)
     part = sys.argv[2] if len(sys.argv) > 2 else ""

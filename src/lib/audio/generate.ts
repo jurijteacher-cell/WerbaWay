@@ -1,8 +1,8 @@
 import 'server-only';
 import { createHash } from 'crypto';
 import { createAdminClient } from '@/lib/supabase/admin';
-import { decodeWav, joinToMp3, splitTurns } from './pcm';
-import type { ResolvedClip, ResolvedFile } from './scripts';
+import { decodeWav, joinToMp3, SAMPLE_RATE, splitTurns } from './pcm';
+import { clipHash, type ResolvedClip, type ResolvedFile } from './scripts';
 
 export const AUDIO_BUCKET = 'audio';
 
@@ -45,43 +45,66 @@ async function callTts(body: Record<string, unknown>): Promise<Response> {
 /** Пакет реплік одним запитом: безкоштовний рівень Gemini рахує запити (10 на добу), а не слова. */
 const BATCH_CLIPS = 30;
 const BATCH_CHARS = 2500;
-const BATCH_VOICES = 10;
 /** Велика пауза між репліками: розріз припадає на її середину, тож слово не обрізається. */
 const PAUSE = '<long pause> <long pause> <long pause>';
 
-const clipId = (c: ResolvedClip) => `${c.voice}|${c.style ?? ''}|${c.text}`;
-
+/** У пакеті лише один голос: коли їх кілька, Flash-Lite плутає, хто говорить (чоловік звучить жінкою й навпаки). */
 function toBatches(clips: ResolvedClip[]): ResolvedClip[][] {
   const out: ResolvedClip[][] = [];
-  let cur: ResolvedClip[] = [];
-  for (const c of clips) {
-    const next = [...cur, c];
-    const full =
-      next.length > BATCH_CLIPS ||
-      next.reduce((n, x) => n + x.text.length, 0) > BATCH_CHARS ||
-      new Set(next.map((x) => x.voice)).size > BATCH_VOICES;
-    if (cur.length && full) {
-      out.push(cur);
-      cur = [c];
-    } else cur = next;
+  for (const voice of new Set(clips.map((c) => c.voice))) {
+    let cur: ResolvedClip[] = [];
+    let chars = 0;
+    for (const c of clips.filter((x) => x.voice === voice)) {
+      if (cur.length && (cur.length === BATCH_CLIPS || chars + c.text.length > BATCH_CHARS)) {
+        out.push(cur);
+        cur = [];
+        chars = 0;
+      }
+      cur.push(c);
+      chars += c.text.length;
+    }
+    out.push(cur);
   }
-  if (cur.length) out.push(cur);
   return out;
 }
 
+async function savedWav(batch: string): Promise<Buffer | null> {
+  const r = await fetch(publicUrl(`batches/${batch}.wav`)!, { cache: 'no-store' });
+  return r.ok ? Buffer.from(await r.arrayBuffer()) : null;
+}
+
+export type BatchInfo = { batch: string; model: string; turns: { hash: string; text: string }[] };
+
 /** Запис пакета (з бакета, якщо вже є: поправити нарізку можна без нового запиту до Gemini) → окремі репліки. */
-async function speakBatch(clips: ResolvedClip[], model: string): Promise<Int16Array[]> {
+async function speakBatch(clips: ResolvedClip[], model: string, lessons: string[]): Promise<Int16Array[]> {
   const turns = clips.map(({ text, voice, style }) => ({ text, voice, style }));
-  const key = `batches/${createHash('sha1').update(JSON.stringify({ model, turns, pause: PAUSE })).digest('hex').slice(0, 16)}.wav`;
-  const saved = await fetch(publicUrl(key)!, { cache: 'no-store' });
-  let wav: Buffer;
-  if (saved.ok) wav = Buffer.from(await saved.arrayBuffer());
-  else {
+  const takes = clips.map((c) => c.take);
+  const batch = createHash('sha1').update(JSON.stringify({ model, turns, takes, pause: PAUSE })).digest('hex').slice(0, 16);
+  let wav = await savedWav(batch);
+  if (!wav) {
     wav = Buffer.from(await (await callTts({ model, turns, pause: PAUSE })).arrayBuffer());
-    const { error } = await storage()!.from(AUDIO_BUCKET).upload(key, wav, { contentType: 'audio/wav', upsert: true });
+    const { error } = await storage()!.from(AUDIO_BUCKET).upload(`batches/${batch}.wav`, wav, { contentType: 'audio/wav', upsert: true });
+    if (error) throw error;
+  }
+  // опис пакета для scripts/cut_audio.py: які репліки й у якому порядку в записі
+  const info: BatchInfo = { batch, model, turns: clips.map((c) => ({ hash: clipHash(model, c), text: c.text })) };
+  for (const lesson of lessons) {
+    const { error } = await storage()!
+      .from(AUDIO_BUCKET)
+      .upload(`batches/${lesson}/${batch}.json`, JSON.stringify(info), { contentType: 'application/json', upsert: true });
     if (error) throw error;
   }
   return splitTurns(decodeWav(wav), clips.map((c) => c.text));
+}
+
+/** Описи всіх пакетів уроку, від найстарішого. */
+export async function lessonBatches(lesson: string): Promise<BatchInfo[]> {
+  const bucket = storage()!.from(AUDIO_BUCKET);
+  const { data, error } = await bucket.list(`batches/${lesson}`, { limit: 1000, sortBy: { column: 'created_at', order: 'asc' } });
+  if (error) throw error;
+  return Promise.all(
+    data.map(async (o) => (await fetch(publicUrl(`batches/${lesson}/${o.name}`)!, { cache: 'no-store' })).json() as Promise<BatchInfo>)
+  );
 }
 
 export function storage() {
@@ -122,13 +145,24 @@ export async function generateFiles(files: ResolvedFile[], deadline: number): Pr
   for (const model of new Set(files.map((f) => f.model))) {
     const group = files.filter((f) => f.model === model);
     // однакова репліка (діалог, який на іспиті звучить двічі) озвучується один раз
+    const clipId = (c: ResolvedClip) => clipHash(model, c);
     const uniq = [...new Map(group.flatMap((f) => f.clips).map((c) => [clipId(c), c] as const)).values()];
     const pcm = new Map<string, Int16Array>();
+    // репліки з точним розрізом беремо з готових записів
+    for (const batch of new Set(uniq.flatMap((c) => c.cut?.batch ?? []))) {
+      const wav = await savedWav(batch);
+      if (!wav) continue;
+      const all = decodeWav(wav);
+      for (const c of uniq) {
+        if (c.cut?.batch === batch) pcm.set(clipId(c), all.subarray(Math.round(c.cut.from * SAMPLE_RATE), Math.round(c.cut.to * SAMPLE_RATE)));
+      }
+    }
+    const lessons = [...new Set(group.map((f) => f.lessonId))];
     const errors = new Map<string, string>();
-    for (const batch of toBatches(uniq)) {
+    for (const batch of toBatches(uniq.filter((c) => !pcm.has(clipId(c))))) {
       if (Date.now() > deadline) break;
       try {
-        const parts = await speakBatch(batch, model);
+        const parts = await speakBatch(batch, model, lessons);
         batch.forEach((c, i) => pcm.set(clipId(c), parts[i]));
       } catch (e) {
         const error = String((e as Error).message).slice(0, 300);
