@@ -4,15 +4,536 @@
   "level": "B2",
   "exam_label": "Egzamin 2",
   "title": "Egzamin próbny B2 · 2",
-  "subtitle": "Czytanie, gramatyka, pisanie",
+  "subtitle": "Pełna część pisemna: słuchanie, czytanie, gramatyka, pisanie",
   "eyebrow": "egzamin próbny · B2 państwowy",
   "source": "Materiały własne Werba Way w formacie egzaminu państwowego B2. Nagrania: głosy syntetyczne.",
   "pass_ratio": 0.6,
   "rules": [
+    "Słuchanie: każde nagranie możesz włączyć dwa razy, tak jak na egzaminie.",
     "Bez słownika i tłumacza. Możesz przechodzić między częściami.",
     "Na egzaminie B2 trzeba mieć co najmniej 60% w każdej części."
   ],
   "sections": [
+    {
+      "id": "rs",
+      "tab": "Słuchanie",
+      "title": "Rozumienie ze słuchu",
+      "minutes": 40,
+      "tasks": [
+        {
+          "id": "rs1",
+          "title": "Zadanie 1",
+          "audio": {
+            "src": "/audio/pl-b2-probny-02/b2-sluchanie-1.mp3",
+            "max_plays": 2
+          },
+          "points_per_item": 1,
+          "instruction": "Proszę wysłuchać czterech krótkich nagrań i zaznaczyć prawidłowe odpowiedzi. Do każdego nagrania są dwa pytania. Nagranie usłyszysz dwa razy.",
+          "transcript": "Lektor: Egzamin próbny, poziom B2. Rozumienie ze słuchu. Zadanie pierwsze. Usłyszysz cztery krótkie nagrania. Do każdego nagrania są dwa pytania. Przykład.\nZapowiadacz: Uwaga, pasażerowie. Pociąg do Kielc odjedzie dziś z toru piątego, a nie, jak podano w rozkładzie, z drugiego. Za utrudnienia przepraszamy.\n\nLektor: Nagranie pierwsze.\nMama: Igor, spotkałam mamę Wojtka z twojego roku. Podobno od miesiąca nie ma cię na zajęciach.\nIgor: Miałem ci powiedzieć. Zrezygnowałem z prawa, mamo. Od października zaczynam kurs stolarski.\nMama: Stolarski? Dziadek będzie zachwycony, ojciec mniej. Nie chodzi mi o to, że zmieniasz plany, tylko że dowiaduję się od obcych.\nIgor: Masz rację, stchórzyłem. Tacie powiem sam, dziś przy kolacji. Tylko proszę, nie uprzedzaj go.\n\nLektor: Nagranie drugie.\nSpikerka: Twój rower od jesieni stoi w piwnicy i czeka na lepsze czasy? Serwis Dwa Koła przyjedzie po niego sam. Odbierzemy go spod domu, wyczyścimy, wyregulujemy i odwieziemy w ciągu trzech dni. Do końca lutego przegląd kosztuje dziewięćdziesiąt złotych, od marca sto czterdzieści. Nie naprawiamy rowerów elektrycznych, ale podpowiemy, kto zrobi to dobrze. Zgłoszenia przyjmujemy wyłącznie przez stronę internetową.\n\nLektor: Nagranie trzecie.\nDziennikarka: Napisał pan osiem kryminałów, a teraz książkę kucharską. Skąd taki zwrot?\nPisarz: Żona twierdzi, że moi bohaterowie ciągle jedzą. I rzeczywiście, czytelnicy częściej pytali mnie o przepis na rosół komisarza niż o mordercę.\nDziennikarka: Czyli z kryminałami koniec?\nPisarz: Skądże. Dziewiąty jest prawie gotowy. Po prostu gotowanie mnie uspokaja, a pisanie, szczerze mówiąc, coraz mniej.\n\nLektor: Nagranie czwarte.\nReporter: W gminie Olszyna ruszył pierwszy w województwie autobus bez rozkładu jazdy. Pasażer zamawia kurs w aplikacji lub telefonicznie, a komputer układa trasę tak, by po drodze zabrać inne osoby. Rozwiązanie miało pomóc seniorom z okolicznych wsi, tymczasem w pierwszym miesiącu najczęściej korzystali z niego uczniowie. Przejazd jest na razie bezpłatny. Jeżeli projekt się sprawdzi, od stycznia bilet będzie kosztował tyle, co w zwykłym autobusie.",
+          "layout": "mc-passages",
+          "example": {
+            "stem": "Pasażerowie jadący do Kielc powinni",
+            "options": [
+              "kupić nowy bilet.",
+              "przejść na inny tor.",
+              "poczekać na następny pociąg."
+            ],
+            "answer": "b"
+          },
+          "items": [
+            {
+              "id": "rs1-1",
+              "stem": "Nagranie 1. Matka ma synowi za złe, że",
+              "options": [
+                "przerwał studia prawnicze.",
+                "chce pracować jako stolarz.",
+                "ukrył przed nią swoją decyzję."
+              ],
+              "answer": "c",
+              "explain": "Mówi, że nie chodzi jej o zmianę planów, tylko o to, że dowiaduje się od obcych."
+            },
+            {
+              "id": "rs1-2",
+              "stem": "Nagranie 1. Igor prosi matkę, żeby",
+              "options": [
+                "porozmawiała z ojcem.",
+                "zaprosiła dziadka na kolację.",
+                "nic nie mówiła ojcu."
+              ],
+              "answer": "c",
+              "explain": "Chce powiedzieć ojcu sam: „nie uprzedzaj go”."
+            },
+            {
+              "id": "rs1-3",
+              "stem": "Nagranie 2. Serwis „Dwa Koła”",
+              "options": [
+                "sam zabiera rower od klienta.",
+                "naprawia rowery elektryczne.",
+                "oddaje rower w dniu zgłoszenia."
+              ],
+              "answer": "a",
+              "explain": "Serwis odbiera rower spod domu. Elektrycznych nie naprawia, a całość trwa do trzech dni."
+            },
+            {
+              "id": "rs1-4",
+              "stem": "Nagranie 2. Z reklamy wynika, że warto się pospieszyć, ponieważ",
+              "options": [
+                "wkrótce cena wzrośnie.",
+                "od marca serwis będzie nieczynny.",
+                "liczba miejsc jest ograniczona."
+              ],
+              "answer": "a",
+              "explain": "Do końca lutego przegląd kosztuje dziewięćdziesiąt złotych, od marca sto czterdzieści."
+            },
+            {
+              "id": "rs1-5",
+              "stem": "Nagranie 3. Pisarz wydał książkę kucharską, bo",
+              "options": [
+                "jego kryminały przestały się sprzedawać.",
+                "czytelników interesowały potrawy z jego powieści.",
+                "poprosiła go o to żona."
+              ],
+              "answer": "b",
+              "explain": "Czytelnicy pytali o przepis na rosół komisarza. Żona zauważyła tylko, że bohaterowie ciągle jedzą."
+            },
+            {
+              "id": "rs1-6",
+              "stem": "Nagranie 3. Pisarz",
+              "options": [
+                "odpoczywa, pisząc.",
+                "kończy kolejną powieść.",
+                "nie zamierza już pisać kryminałów."
+              ],
+              "answer": "b",
+              "explain": "Dziewiąty kryminał „jest prawie gotowy”. Uspokaja go gotowanie, nie pisanie."
+            },
+            {
+              "id": "rs1-7",
+              "stem": "Nagranie 4. Nowy autobus",
+              "options": [
+                "kursuje według stałego rozkładu.",
+                "jest przeznaczony wyłącznie dla seniorów.",
+                "jeździ tam, gdzie zamówią go pasażerowie."
+              ],
+              "answer": "c",
+              "explain": "Kurs się zamawia, a trasę układa komputer. Najczęściej jeżdżą nim uczniowie."
+            },
+            {
+              "id": "rs1-8",
+              "stem": "Nagranie 4. Od stycznia przejazd może być",
+              "options": [
+                "dostępny w całym województwie.",
+                "płatny.",
+                "droższy niż w zwykłym autobusie."
+              ],
+              "answer": "b",
+              "explain": "Dziś przejazd jest bezpłatny, a później może kosztować tyle, co zwykły bilet."
+            }
+          ]
+        },
+        {
+          "id": "rs2",
+          "title": "Zadanie 2",
+          "audio": {
+            "src": "/audio/pl-b2-probny-02/b2-sluchanie-2.mp3",
+            "max_plays": 2
+          },
+          "points_per_item": 1,
+          "instruction": "Proszę wysłuchać audycji o kucharzu ze stacji polarnej i zaznaczyć: TAK – gdy zdanie jest zgodne z nagraniem, NIE – gdy nie jest zgodne. Nagranie usłyszysz dwa razy.",
+          "transcript": "Lektor: Zadanie drugie. Usłyszysz audycję o kucharzu ze stacji polarnej.\n\nPrezenter: Roman Halicki przez większość życia gotował dla ludzi, którzy zawsze mogli wyjść i zjeść gdzie indziej. Był szefem kuchni w eleganckiej restauracji we Wrocławiu i, jak sam przyznaje, miał już dość klientów fotografujących zimny obiad. Kiedy zobaczył ogłoszenie, że stacja polarna na Antarktydzie szuka kucharza, wysłał życiorys, nie mówiąc nikomu ani słowa. Był pewien, że nie ma szans.\nPrezenter: Zaproszono go na rozmowę, podczas której prawie nie pytano o gotowanie. Komisję interesowało, czy umie naprawić kran, jak reaguje na konflikty i czy potrafi milczeć. Wyjechał w październiku, na rok, razem z jedenastoma innymi osobami.\nPrezenter: Największym wyzwaniem okazały się nie mrozy, lecz zaopatrzenie. Statek z jedzeniem przypływał raz na kilka miesięcy. Świeże warzywa kończyły się po trzech tygodniach, potem zostawały mrożonki i puszki. Halicki założył więc w magazynie małą hodowlę szczypiorku. Kiedy w środku polarnej zimy posypał zieleniną jajecznicę, jeden z naukowców podobno się popłakał.\nPrezenter: Kucharz szybko zrozumiał, że kuchnia to najważniejsze pomieszczenie w stacji. Wprowadził zasadę, że przy kolacji nie rozmawia się o pracy i nikt nie używa telefonu. W niedziele gotował zawsze ktoś inny. Jego zdaniem najlepsze pierogi zrobił meteorolog, który wcześniej potrafił przygotować tylko herbatę.\nPrezenter: Po powrocie do Polski Halicki nie wrócił do restauracji. Otworzył stołówkę, w której jest jeden długi stół i jedno danie dziennie. Krytycy kulinarni wzruszali ramionami, ale na miejsce trzeba czekać około tygodnia. Pytany, czy pojechałby jeszcze raz, odpowiada bez namysłu, że tak, tyle że teraz zabrałby więcej czosnku.",
+          "layout": "true-false",
+          "example": {
+            "text": "Halicki pracował wcześniej w restauracji we Wrocławiu.",
+            "answer": "TAK"
+          },
+          "items": [
+            {
+              "id": "rs2-1",
+              "text": "Od razu opowiedział bliskim, że stara się o tę pracę.",
+              "answer": "NIE",
+              "explain": "NIE: wysłał życiorys, nie mówiąc nikomu ani słowa."
+            },
+            {
+              "id": "rs2-2",
+              "text": "Podczas rozmowy sprawdzano przede wszystkim jego umiejętności kulinarne.",
+              "answer": "NIE",
+              "explain": "NIE: prawie nie pytano o gotowanie, liczyły się inne cechy."
+            },
+            {
+              "id": "rs2-3",
+              "text": "Rzadkie dostawy były dla niego trudniejsze niż zimno.",
+              "answer": "TAK",
+              "explain": "TAK: największym wyzwaniem okazały się „nie mrozy, lecz zaopatrzenie”."
+            },
+            {
+              "id": "rs2-4",
+              "text": "Halicki uprawiał na stacji rośliny jadalne.",
+              "answer": "TAK",
+              "explain": "TAK: w magazynie hodował szczypiorek."
+            },
+            {
+              "id": "rs2-5",
+              "text": "Kolacja była okazją do omawiania spraw zawodowych.",
+              "answer": "NIE",
+              "explain": "NIE: przy kolacji nie wolno było rozmawiać o pracy."
+            },
+            {
+              "id": "rs2-6",
+              "text": "Inni mieszkańcy stacji też czasami gotowali.",
+              "answer": "TAK",
+              "explain": "TAK: w niedziele gotował zawsze ktoś inny, na przykład meteorolog."
+            },
+            {
+              "id": "rs2-7",
+              "text": "W stołówce Halickiego można wybierać spośród wielu dań.",
+              "answer": "NIE",
+              "explain": "NIE: podaje się tam jedno danie dziennie."
+            },
+            {
+              "id": "rs2-8",
+              "text": "Halicki chętnie pojechałby na stację jeszcze raz.",
+              "answer": "TAK",
+              "explain": "TAK: odpowiada na to pytanie „tak” bez namysłu."
+            }
+          ]
+        },
+        {
+          "id": "rs3",
+          "title": "Zadanie 3",
+          "audio": {
+            "src": "/audio/pl-b2-probny-02/b2-sluchanie-3.mp3",
+            "max_plays": 2
+          },
+          "points_per_item": 1,
+          "instruction": "Proszę wysłuchać tekstu o tym, jak odpoczywają zwierzęta, i zdecydować, któremu z nich (A–D) odpowiadają podane opisy. Jedno zwierzę pasuje do kilku opisów. Nagranie usłyszysz dwa razy.",
+          "transcript": "Lektor: Zadanie trzecie. Usłyszysz tekst o tym, jak odpoczywają zwierzęta.\n\nPrzyrodniczka: Człowiek przesypia około jednej trzeciej życia. Inne zwierzęta radzą sobie z odpoczynkiem zupełnie inaczej.\nPrzyrodniczka: Delfin nie może zasnąć tak jak my, bo by utonął. Musi regularnie wypływać, żeby zaczerpnąć powietrza. Dlatego śpi tylko połowa jego mózgu, a druga w tym czasie czuwa i pilnuje oddechu. Drzemiący delfin płynie powoli, z jednym okiem otwartym. Po pewnym czasie obie połowy mózgu zamieniają się rolami.\nPrzyrodniczka: Jerzyk to mały ptak, często mylony z jaskółką. Potrafi spędzić w powietrzu nawet dziesięć miesięcy bez lądowania. Je, pije i najprawdopodobniej śpi w locie. Na ziemi jest niezgrabny, bo ma bardzo krótkie nogi. Zatrzymuje się właściwie tylko po to, by wychować młode.\nPrzyrodniczka: Żyrafa na wolności śpi bardzo mało, często zaledwie po kilka minut, i rzadko się kładzie. Nic dziwnego, zanim podniesie się z ziemi, lew zdąży do niej podbiec. Zwykle drzemie na stojąco. Gdy czuje się bezpieczna, na przykład w zoo, odpoczywa znacznie dłużej i zabawnie opiera głowę na własnym grzbiecie.\nPrzyrodniczka: Niedźwiedź brunatny jesienią je bez umiaru, a potem znika w jaskini lub w norze na kilka miesięcy. Nie jest to jednak tak głęboki sen, jak się powszechnie sądzi. Zwierzę może się obudzić, gdy coś je zaniepokoi, a samica właśnie zimą rodzi młode. Wiosną niedźwiedź waży nawet o jedną trzecią mniej niż jesienią.",
+          "left_label": "Opisy",
+          "right_label": "Zwierzęta",
+          "layout": "matching",
+          "reuse_keys": true,
+          "right": [
+            {
+              "key": "A",
+              "text": "delfin"
+            },
+            {
+              "key": "B",
+              "text": "jerzyk"
+            },
+            {
+              "key": "C",
+              "text": "żyrafa"
+            },
+            {
+              "key": "D",
+              "text": "niedźwiedź brunatny"
+            }
+          ],
+          "example": {
+            "text": "Odpoczywa z jednym otwartym okiem.",
+            "answer": "A"
+          },
+          "items": [
+            {
+              "id": "rs3-1",
+              "text": "Nawet we śnie musi kontrolować oddychanie.",
+              "answer": "A",
+              "explain": "Połowa mózgu delfina czuwa i pilnuje oddechu."
+            },
+            {
+              "id": "rs3-2",
+              "text": "Bywa brany za zwierzę innego gatunku.",
+              "answer": "B",
+              "explain": "Jerzyka często myli się z jaskółką."
+            },
+            {
+              "id": "rs3-3",
+              "text": "W niewoli śpi dłużej niż w naturze.",
+              "answer": "C",
+              "explain": "W zoo żyrafa czuje się bezpieczna i odpoczywa znacznie dłużej."
+            },
+            {
+              "id": "rs3-4",
+              "text": "Przed odpoczynkiem gromadzi zapasy energii.",
+              "answer": "D",
+              "explain": "Niedźwiedź jesienią je bez umiaru."
+            },
+            {
+              "id": "rs3-5",
+              "text": "Słabo radzi sobie na ziemi.",
+              "answer": "B",
+              "explain": "Jerzyk ma bardzo krótkie nogi i na ziemi jest niezgrabny."
+            },
+            {
+              "id": "rs3-6",
+              "text": "Ludzie mają błędne wyobrażenie o jego śnie.",
+              "answer": "D",
+              "explain": "Sen niedźwiedzia nie jest tak głęboki, „jak się powszechnie sądzi”."
+            },
+            {
+              "id": "rs3-7",
+              "text": "Rzadko się kładzie ze strachu przed drapieżnikami.",
+              "answer": "C",
+              "explain": "Zanim żyrafa wstanie, lew zdąży do niej podbiec."
+            },
+            {
+              "id": "rs3-8",
+              "text": "Części jego mózgu odpoczywają na zmianę.",
+              "answer": "A",
+              "explain": "Obie połowy mózgu delfina zamieniają się rolami."
+            }
+          ]
+        },
+        {
+          "id": "rs4",
+          "title": "Zadanie 4",
+          "audio": {
+            "src": "/audio/pl-b2-probny-02/b2-sluchanie-4.mp3",
+            "max_plays": 2
+          },
+          "points_per_item": 1,
+          "instruction": "Proszę wysłuchać reportażu o szkole bez dzwonków i zaznaczyć właściwe odpowiedzi. Nagranie usłyszysz dwa razy.",
+          "transcript": "Lektor: Zadanie czwarte. Usłyszysz reportaż o szkole bez dzwonków.\n\nReporter: Jest dziesięć po dziewiątej. W szkole podstawowej w Bielinie nikt nie biegnie na lekcję, bo nikt nie wie dokładnie, kiedy powinna się zacząć. Dwa lata temu wyłączono tu dzwonki.\nDyrektorka: Zaczęło się od awarii. Dzwonek zepsuł się w poniedziałek, a elektryk mógł przyjść dopiero w piątek. Po tych czterech dniach nauczyciele poprosili mnie, żebym odwołała wizytę.\nReporter: Dziś o przerwie decyduje nauczyciel. Jeśli klasa jest w środku doświadczenia z chemii, kończy je spokojnie. Jeśli wszyscy ziewają, wychodzi na podwórko wcześniej. Jedyne, czego trzeba przestrzegać, to pora obiadu.\nUczeń: Na początku baliśmy się, że pani zapomni o przerwie. I raz naprawdę zapomniała. Teraz mamy w klasie dyżurnego, który pilnuje zegara. Najlepsze jest to, że na korytarzu nie ma już takiego tłoku.\nReporter: Właśnie hałas najbardziej niepokoił lekarzy. Przed zmianą w czasie przerw było tu tak głośno jak przy ruchliwej ulicy. Teraz klasy wychodzą o różnych porach i jest wyraźnie ciszej. Spadła też liczba drobnych wypadków na schodach.\nDyrektorka: Rodzice byli podzieleni. Część uważała, że dzieci nie nauczą się punktualności. Zaprosiłam więc wszystkich na tydzień otwarty. Po nim sprzeciw wycofały prawie wszystkie rodziny. Dwie przeniosły dzieci do innej szkoły i szanuję to.\nReporter: Do Bielina przyjeżdżają dziś dyrektorzy z całej Polski. Gospodyni ostrzega jednak, że to nie jest przepis dla każdego. W dużym liceum, gdzie nauczyciele przechodzą z klasy do klasy, taki system mógłby skończyć się chaosem. A stary dzwonek? Stoi w gablocie obok sportowych pucharów. Uczniowie włączają go raz w roku, na zakończenie zajęć.",
+          "layout": "mc-passages",
+          "example": {
+            "stem": "Dzwonków nie używa się w tej szkole od",
+            "options": [
+              "roku.",
+              "dwóch lat.",
+              "czterech dni."
+            ],
+            "answer": "b"
+          },
+          "items": [
+            {
+              "id": "rs4-1",
+              "stem": "Z dzwonków zrezygnowano",
+              "options": [
+                "na polecenie lekarzy.",
+                "na wniosek rodziców.",
+                "po przypadkowej awarii."
+              ],
+              "answer": "c",
+              "explain": "Dzwonek się zepsuł, a po czterech dniach nauczyciele nie chcieli go już naprawiać."
+            },
+            {
+              "id": "rs4-2",
+              "stem": "O długości lekcji decyduje",
+              "options": [
+                "dyrektorka.",
+                "dyżurny uczeń.",
+                "nauczyciel."
+              ],
+              "answer": "c",
+              "explain": "„Dziś o przerwie decyduje nauczyciel”. Dyżurny tylko pilnuje zegara."
+            },
+            {
+              "id": "rs4-3",
+              "stem": "Stała pozostaje",
+              "options": [
+                "pora obiadu.",
+                "liczba przerw.",
+                "godzina pierwszej lekcji."
+              ],
+              "answer": "a",
+              "explain": "To jedyne, czego trzeba przestrzegać."
+            },
+            {
+              "id": "rs4-4",
+              "stem": "Zdaniem ucznia największą zaletą zmiany jest to, że",
+              "options": [
+                "przerwy są dłuższe.",
+                "lekcje są krótsze.",
+                "na korytarzu jest luźniej."
+              ],
+              "answer": "c",
+              "explain": "Uczeń cieszy się, że „nie ma już takiego tłoku”. O długości przerw nie mówi."
+            },
+            {
+              "id": "rs4-5",
+              "stem": "Zmiana wpłynęła korzystnie na",
+              "options": [
+                "punktualność dzieci.",
+                "bezpieczeństwo uczniów.",
+                "wyniki w nauce."
+              ],
+              "answer": "b",
+              "explain": "Spadła liczba wypadków na schodach. O punktualność rodzice się obawiali."
+            },
+            {
+              "id": "rs4-6",
+              "stem": "Po tygodniu otwartym",
+              "options": [
+                "wielu uczniów zmieniło szkołę.",
+                "niemal wszyscy rodzice zaakceptowali pomysł.",
+                "rodzice nadal byli podzieleni."
+              ],
+              "answer": "b",
+              "explain": "Sprzeciw wycofały prawie wszystkie rodziny, szkołę zmieniły dzieci tylko z dwóch."
+            },
+            {
+              "id": "rs4-7",
+              "stem": "Według dyrektorki ten system",
+              "options": [
+                "nie sprawdzi się wszędzie.",
+                "wymaga większej liczby nauczycieli.",
+                "powinny wprowadzić wszystkie licea."
+              ],
+              "answer": "a",
+              "explain": "„To nie jest przepis dla każdego”: w dużym liceum mógłby powstać chaos."
+            },
+            {
+              "id": "rs4-8",
+              "stem": "Stary dzwonek",
+              "options": [
+                "trafił na śmietnik.",
+                "jest używany przy wyjątkowej okazji.",
+                "rozpoczyna zawody sportowe."
+              ],
+              "answer": "b",
+              "explain": "Uczniowie włączają go raz w roku. Stoi obok pucharów, ale z zawodami nie ma związku."
+            }
+          ]
+        },
+        {
+          "id": "rs5",
+          "title": "Zadanie 5",
+          "audio": {
+            "src": "/audio/pl-b2-probny-02/b2-sluchanie-5.mp3",
+            "max_plays": 2
+          },
+          "points_per_item": 1,
+          "instruction": "Proszę wysłuchać relacji o nietypowej awarii i krótko odpowiedzieć na pytania. Wystarczy kilka słów. Nagranie usłyszysz dwa razy.",
+          "transcript": "Lektor: Zadanie piąte. Usłyszysz relację o nietypowej awarii.\n\nReporterka: Przez pięć godzin mieszkańcy Wierzbówki nie mieli wczoraj prądu. Przyczyna była dość niezwykła. Bocian zbudował gniazdo na słupie energetycznym, a mokra gałąź spowodowała zwarcie.\nEnergetyk: Dostaliśmy zgłoszenie o szóstej rano, od piekarza, któremu zgasł piec. Na miejscu zobaczyliśmy gniazdo, które waży pewnie z ćwierć tony. Nie mogliśmy go po prostu zrzucić, bo bocian jest pod ochroną, a w środku były jaja.\nReporterka: Na pomoc wezwano ornitologa z uniwersytetu w Białymstoku. Pod jego nadzorem strażacy przenieśli gniazdo na specjalną platformę, trzydzieści metrów dalej. Cała wieś obserwowała to z ulicy.\nMieszkanka: Dzieci nie poszły do szkoły, sąsiad przyniósł kiełbasę i zrobiliśmy ognisko, bo przecież nie było na czym ugotować obiadu. Wszyscy bali się tylko, czy ptaki wrócą.\nReporterka: Wróciły jeszcze przed zachodem słońca. Zakład energetyczny obiecał, że do wiosny zamontuje w okolicy dwanaście takich platform. Piekarz stracił wprawdzie trzysta bochenków chleba, ale nie żąda odszkodowania. Poprosił tylko, żeby nazwać bociana jego imieniem. Od wczoraj ptak nazywa się więc Zenon.",
+          "layout": "transform",
+          "example": {
+            "sentence": "Jak długo mieszkańcy nie mieli prądu?",
+            "answer": "Pięć godzin."
+          },
+          "items": [
+            {
+              "id": "rs5-1",
+              "sentence": "Gdzie bocian zbudował gniazdo?",
+              "model": "na słupie (energetycznym)",
+              "accept": [
+                "na słupie (energetycznym)"
+              ],
+              "keys": [
+                [
+                  "slup"
+                ]
+              ],
+              "explain": "Gniazdo powstało na słupie energetycznym."
+            },
+            {
+              "id": "rs5-2",
+              "sentence": "Kto zgłosił awarię?",
+              "model": "piekarz",
+              "accept": [
+                "piekarz"
+              ],
+              "keys": [
+                [
+                  "piekarz",
+                  "piekarni"
+                ]
+              ],
+              "explain": "Zadzwonił piekarz, któremu zgasł piec."
+            },
+            {
+              "id": "rs5-3",
+              "sentence": "Dlaczego nie można było po prostu usunąć gniazda? (Proszę podać jeden powód).",
+              "model": "bocian jest pod ochroną / w gnieździe były jaja",
+              "accept": [
+                "bocian jest pod ochroną / w gnieździe były jaja"
+              ],
+              "keys": [
+                [
+                  "ochron",
+                  "chronion",
+                  "jaj"
+                ]
+              ],
+              "explain": "Są dwa powody: bocian jest pod ochroną, a w środku były jaja. Wystarczy jeden."
+            },
+            {
+              "id": "rs5-4",
+              "sentence": "Na co przeniesiono gniazdo?",
+              "model": "na (specjalną) platformę",
+              "accept": [
+                "na (specjalną) platformę"
+              ],
+              "keys": [
+                [
+                  "platform"
+                ]
+              ],
+              "explain": "Strażacy przenieśli je na platformę trzydzieści metrów dalej."
+            },
+            {
+              "id": "rs5-5",
+              "sentence": "Co mieszkańcy zorganizowali zamiast obiadu?",
+              "model": "ognisko",
+              "accept": [
+                "ognisko"
+              ],
+              "keys": [
+                [
+                  "ognisk"
+                ]
+              ],
+              "explain": "Nie było na czym gotować, więc zrobili ognisko."
+            },
+            {
+              "id": "rs5-6",
+              "sentence": "Kiedy ptaki wróciły do gniazda?",
+              "model": "przed zachodem słońca (tego samego dnia)",
+              "accept": [
+                "przed zachodem słońca (tego samego dnia)"
+              ],
+              "keys": [
+                [
+                  "zachod",
+                  "samego",
+                  "wieczor"
+                ]
+              ],
+              "explain": "„Wróciły jeszcze przed zachodem słońca”."
+            },
+            {
+              "id": "rs5-7",
+              "sentence": "Ile platform zamontuje zakład energetyczny?",
+              "model": "dwanaście",
+              "accept": [
+                "dwanaście"
+              ],
+              "keys": [
+                [
+                  "dwanasc",
+                  "12"
+                ]
+              ],
+              "explain": "Zakład obiecał dwanaście platform do wiosny."
+            },
+            {
+              "id": "rs5-8",
+              "sentence": "O co poprosił piekarz?",
+              "model": "żeby nazwać bociana jego imieniem",
+              "accept": [
+                "żeby nazwać bociana jego imieniem"
+              ],
+              "keys": [
+                [
+                  "imi",
+                  "zenon"
+                ]
+              ],
+              "explain": "Piekarz nie chciał odszkodowania, tylko imienia dla bociana."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "rt",
       "tab": "Czytanie",

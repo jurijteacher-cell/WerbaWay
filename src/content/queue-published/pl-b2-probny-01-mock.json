@@ -4,15 +4,534 @@
   "level": "B2",
   "exam_label": "Egzamin 1",
   "title": "Egzamin próbny B2 · 1",
-  "subtitle": "Czytanie, gramatyka, pisanie",
+  "subtitle": "Pełna część pisemna: słuchanie, czytanie, gramatyka, pisanie",
   "eyebrow": "egzamin próbny · B2 państwowy",
   "source": "Materiały własne Werba Way w formacie egzaminu państwowego B2. Nagrania: głosy syntetyczne.",
   "pass_ratio": 0.6,
   "rules": [
+    "Słuchanie: każde nagranie możesz włączyć dwa razy, tak jak na egzaminie.",
     "Bez słownika i tłumacza. Możesz przechodzić między częściami.",
     "Na egzaminie B2 trzeba mieć co najmniej 60% w każdej części."
   ],
   "sections": [
+    {
+      "id": "rs",
+      "tab": "Słuchanie",
+      "title": "Rozumienie ze słuchu",
+      "minutes": 40,
+      "tasks": [
+        {
+          "id": "rs1",
+          "title": "Zadanie 1",
+          "audio": {
+            "src": "/audio/pl-b2-probny-01/b2-sluchanie-1.mp3",
+            "max_plays": 2
+          },
+          "points_per_item": 1,
+          "instruction": "Proszę wysłuchać czterech krótkich nagrań i zaznaczyć prawidłowe odpowiedzi. Do każdego nagrania są dwa pytania. Nagranie usłyszysz dwa razy.",
+          "transcript": "Lektor: Egzamin próbny, poziom B2. Rozumienie ze słuchu. Zadanie pierwsze. Usłyszysz cztery krótkie nagrania. Do każdego nagrania są dwa pytania. Przykład.\nBibliotekarka: Od marca nasza biblioteka działa też w niedziele. A książki oddadzą państwo bez kolejki, o każdej porze dnia i nocy, w automacie przy wejściu.\n\nLektor: Nagranie pierwsze.\nSąsiadka: Panie Adamie, słyszałam, że chce pan zrezygnować z działki. Po tylu latach?\nPan Adam: Chcieć to za dużo powiedziane. Syn namawia mnie na sprzedaż, bo kręgosłup odmawia mi posłuszeństwa. A ja bez tych pomidorów chyba bym zwariował.\nSąsiadka: A gdyby tak podzielić się pracą? Moja córka od dawna marzy o kawałku ziemi. Ona by kopała, a pan by doradzał.\nPan Adam: Wie pani co? To pierwsza rozsądna propozycja, jaką w tej sprawie słyszę. Niech córka wpadnie w sobotę, tylko nie z samego rana, bo mam rehabilitację.\n\nLektor: Nagranie drugie.\nEkspert: Drzemka w ciągu dnia ma złą opinię, kojarzy się z lenistwem. Tymczasem kilkanaście minut snu po obiedzie naprawdę poprawia koncentrację, pod warunkiem że nie przesadzimy. Kto śpi godzinę, budzi się rozbity, bo organizm zdążył już wejść w fazę snu głębokiego. I jeszcze jedno. Jeżeli ktoś codziennie nie jest w stanie bez drzemki funkcjonować, powinien raczej zapytać lekarza o przyczynę, niż kupować wygodniejszą kanapę.\n\nLektor: Nagranie trzecie.\nSzef: Pani Magdo, czytałem pani raport. Dane są świetne, tylko że zarząd nie przebrnie przez czterdzieści stron.\nMagda: Prosił pan o szczegóły, więc niczego nie pominęłam.\nSzef: I słusznie, szczegóły zostawimy w załączniku. Potrzebuję dwóch stron z wnioskami, najlepiej na jutro.\nMagda: Jutro mam cały dzień szkolenie. Mogę usiąść do tego dziś wieczorem, ale w takim razie w piątek wyszłabym o dwunastej.\nSzef: Umowa stoi. Tylko proszę, bez żadnych tabel.\n\nLektor: Nagranie czwarte.\nReporter: Mieszkańcy osiedla Słonecznego nie doczekają się w tym roku nowego parkingu. Miasto miało już projekt i pieniądze, ale w budżecie obywatelskim wygrał pomysł uczniów pobliskiej podstawówki. Zamiast asfaltu powstanie łąka kwietna z ławkami. Kierowcy zapowiadają protest, urzędnicy tłumaczą jednak, że wynik głosowania jest wiążący. Obiecują za to częstsze kursy autobusu, którym do centrum jedzie się kwadrans.",
+          "layout": "mc-passages",
+          "example": {
+            "stem": "Dzięki automatowi można",
+            "options": [
+              "zwracać książki o każdej porze.",
+              "zamawiać książki z domu.",
+              "zapisać się do biblioteki."
+            ],
+            "answer": "a"
+          },
+          "items": [
+            {
+              "id": "rs1-1",
+              "stem": "Nagranie 1. Pan Adam",
+              "options": [
+                "stracił ochotę na uprawę pomidorów.",
+                "ma kłopoty ze zdrowiem.",
+                "sam zdecydował o sprzedaży działki."
+              ],
+              "answer": "b",
+              "explain": "Mówi, że kręgosłup odmawia mu posłuszeństwa. Do sprzedaży namawia go syn, a bez pomidorów by „zwariował”."
+            },
+            {
+              "id": "rs1-2",
+              "stem": "Nagranie 1. Sąsiadka proponuje, żeby",
+              "options": [
+                "jej córka i pan Adam wspólnie zajęli się działką.",
+                "jej córka kupiła działkę pana Adama.",
+                "działką zajął się syn pana Adama."
+              ],
+              "answer": "a",
+              "explain": "Córka „by kopała, a pan by doradzał” – chodzi o podział pracy, nie o kupno."
+            },
+            {
+              "id": "rs1-3",
+              "stem": "Nagranie 2. Zdaniem eksperta drzemka",
+              "options": [
+                "daje najlepszy efekt po godzinie.",
+                "jest oznaką lenistwa.",
+                "powinna być krótka."
+              ],
+              "answer": "c",
+              "explain": "Pomaga kilkanaście minut snu. Po godzinie człowiek budzi się rozbity, a lenistwo to tylko powszechna opinia."
+            },
+            {
+              "id": "rs1-4",
+              "stem": "Nagranie 2. Osoba, która codziennie musi się zdrzemnąć, powinna",
+              "options": [
+                "wcześniej kłaść się wieczorem.",
+                "kupić wygodniejszą kanapę.",
+                "sprawdzić, skąd bierze się jej zmęczenie."
+              ],
+              "answer": "c",
+              "explain": "Ekspert radzi zapytać lekarza o przyczynę. Kanapę wymienia ironicznie, o porze snu nie mówi."
+            },
+            {
+              "id": "rs1-5",
+              "stem": "Nagranie 3. Według szefa raport",
+              "options": [
+                "zawiera błędne dane.",
+                "jest zbyt obszerny.",
+                "pomija ważne informacje."
+              ],
+              "answer": "b",
+              "explain": "Zarząd „nie przebrnie przez czterdzieści stron”. Dane szef nazywa świetnymi."
+            },
+            {
+              "id": "rs1-6",
+              "stem": "Nagranie 3. Magda zgadza się",
+              "options": [
+                "przygotować skrót w zamian za krótszy dzień pracy.",
+                "zrezygnować ze szkolenia.",
+                "oddać poprawiony raport w piątek."
+              ],
+              "answer": "a",
+              "explain": "Napisze dwie strony wieczorem, ale w piątek chce wyjść o dwunastej. Na szkolenie idzie."
+            },
+            {
+              "id": "rs1-7",
+              "stem": "Nagranie 4. Parking nie powstanie, ponieważ",
+              "options": [
+                "w głosowaniu zwyciężył inny projekt.",
+                "w budżecie zabrakło pieniędzy.",
+                "sprzeciwili się temu kierowcy."
+              ],
+              "answer": "a",
+              "explain": "W budżecie obywatelskim wygrała łąka kwietna. Pieniądze były, a kierowcy właśnie chcieli parkingu."
+            },
+            {
+              "id": "rs1-8",
+              "stem": "Nagranie 4. Urząd obiecuje",
+              "options": [
+                "znaleźć inne miejsce na parking.",
+                "powtórzyć głosowanie.",
+                "poprawić komunikację miejską."
+              ],
+              "answer": "c",
+              "explain": "Urzędnicy zapowiadają częstsze kursy autobusu. Wynik głosowania jest wiążący."
+            }
+          ]
+        },
+        {
+          "id": "rs2",
+          "title": "Zadanie 2",
+          "audio": {
+            "src": "/audio/pl-b2-probny-01/b2-sluchanie-2.mp3",
+            "max_plays": 2
+          },
+          "points_per_item": 1,
+          "instruction": "Proszę wysłuchać audycji o założycielce firmy z zabawkami i zaznaczyć: TAK – gdy zdanie jest zgodne z nagraniem, NIE – gdy nie jest zgodne. Nagranie usłyszysz dwa razy.",
+          "transcript": "Lektor: Zadanie drugie. Usłyszysz audycję o założycielce firmy z zabawkami.\n\nPrezenter: Kiedy pod koniec lat dziewięćdziesiątych Helena Brzozowska straciła posadę księgowej w upadającej fabryce mebli, miała czterdzieści sześć lat, kredyt i dwoje dzieci na studiach. Zamiast odprawy poprosiła dyrektora o coś, co wszyscy uznali za żart, o trzy ciężarówki drewnianych odpadów. Z tych resztek w garażu szwagra zaczęła wycinać klocki.\nPrezenter: Początki nie były łatwe. Na targach w Poznaniu nie sprzedała ani jednego zestawu, bo klienci woleli kolorowy plastik. Przełom przyniósł przypadek. Właścicielka prywatnego przedszkola w Krakowie kupiła klocki, ponieważ szukała zabawek, które nie grają i nie świecą. Po miesiącu zamówiła czterdzieści następnych zestawów, a potem opowiedziała o nich na konferencji dla nauczycieli.\nPrezenter: Dziś firma pani Heleny zatrudnia blisko sześćdziesiąt osób i wysyła zabawki do jedenastu krajów. Co ciekawe, nigdy nie zapłaciła za reklamę w telewizji. Szefowa uważa, że najlepszą reklamą jest dziecko, które nie chce wyjść z cudzego pokoju. Trzykrotnie odrzuciła też propozycję zagranicznego koncernu, który chciał przejąć markę i przenieść produkcję do Azji.\nPrezenter: Nie znaczy to, że obyło się bez błędów. Kilka lat temu firma wprowadziła do sprzedaży drewniane roboty sterowane telefonem. Kosztowały fortunę i prawie nikt ich nie kupił. Magazyn opróżniono dopiero wtedy, gdy elektronikę usunięto, a roboty trafiły do sklepów jako zwykłe lalki. Pani Helena trzyma jednego na biurku, żeby, jak mówi, pamiętać o pokorze.\nPrezenter: Od dwóch lat firmą formalnie kieruje córka, z wykształcenia architektka. Syn wybrał medycynę i do interesu się nie miesza. Założycielka miała odpocząć, ale codziennie o siódmej rano pojawia się w warsztacie. Twierdzi, że na emeryturze najbardziej brakowałoby jej zapachu drewna.",
+          "layout": "true-false",
+          "example": {
+            "text": "Helena Brzozowska pracowała wcześniej jako księgowa.",
+            "answer": "TAK"
+          },
+          "items": [
+            {
+              "id": "rs2-1",
+              "text": "Drewniane odpady otrzymała od dawnego pracodawcy.",
+              "answer": "TAK",
+              "explain": "TAK: poprosiła o nie dyrektora fabryki zamiast odprawy."
+            },
+            {
+              "id": "rs2-2",
+              "text": "Pierwsze targi zakończyły się dla niej sukcesem.",
+              "answer": "NIE",
+              "explain": "NIE: w Poznaniu nie sprzedała ani jednego zestawu."
+            },
+            {
+              "id": "rs2-3",
+              "text": "O klockach opowiedziała innym nauczycielom właścicielka przedszkola.",
+              "answer": "TAK",
+              "explain": "TAK: zrobiła to na konferencji dla nauczycieli."
+            },
+            {
+              "id": "rs2-4",
+              "text": "Firma zdobyła popularność dzięki reklamom telewizyjnym.",
+              "answer": "NIE",
+              "explain": "NIE: nigdy za taką reklamę nie zapłaciła."
+            },
+            {
+              "id": "rs2-5",
+              "text": "Pani Helena sprzedała markę zagranicznej firmie.",
+              "answer": "NIE",
+              "explain": "NIE: trzy razy odrzuciła taką propozycję."
+            },
+            {
+              "id": "rs2-6",
+              "text": "Roboty w pierwotnej wersji okazały się porażką.",
+              "answer": "TAK",
+              "explain": "TAK: prawie nikt ich nie kupił, dopóki miały elektronikę."
+            },
+            {
+              "id": "rs2-7",
+              "text": "Oboje dzieci pracuje w rodzinnej firmie.",
+              "answer": "NIE",
+              "explain": "NIE: firmą kieruje córka, a syn wybrał medycynę."
+            },
+            {
+              "id": "rs2-8",
+              "text": "Mimo zmiany szefa założycielka nadal codziennie bywa w firmie.",
+              "answer": "TAK",
+              "explain": "TAK: o siódmej rano pojawia się w warsztacie."
+            }
+          ]
+        },
+        {
+          "id": "rs3",
+          "title": "Zadanie 3",
+          "audio": {
+            "src": "/audio/pl-b2-probny-01/b2-sluchanie-3.mp3",
+            "max_plays": 2
+          },
+          "points_per_item": 1,
+          "instruction": "Proszę wysłuchać tekstu o niezwykłych miejscach noclegowych i zdecydować, które z nich (A–D) odpowiada podanym opisom. Jedno miejsce pasuje do kilku opisów. Nagranie usłyszysz dwa razy.",
+          "transcript": "Lektor: Zadanie trzecie. Usłyszysz tekst o niezwykłych miejscach noclegowych.\n\nPrzewodniczka: Szukają państwo noclegu, o którym będzie można opowiadać latami? Oto cztery adresy.\nPrzewodniczka: Pierwszy to latarnia Bryza nad samym morzem. Światło zgasło w niej trzydzieści lat temu, a dziś na szczycie czeka jeden jedyny pokój z widokiem na trzy strony świata. Trzeba do niego pokonać sto osiemdziesiąt schodów. Windy nie ma i nie będzie, bo budynek jest zabytkiem. Rezerwacji najlepiej dokonać rok wcześniej.\nPrzewodniczka: Młyn Nad Strugą leży na skraju puszczy. Właściciele sami mielą mąkę i pieką chleb, a chętnych gości uczą, jak to robić. Pokoi jest dwanaście, wszystkie bez telewizorów. Zasięgu telefonicznego też tu nie ma, co gospodarze uważają za największą zaletę tego miejsca. Zwierząt niestety nie przyjmują, bo po podwórku chodzą kury i gęsi.\nPrzewodniczka: W wagonie Pod Semaforem spał podobno sam minister kolei. Skład z lat trzydziestych stoi na bocznicy, piętnaście minut spacerem od centrum miasta. Przedziały są ciasne, łazienka wspólna, ale za to ceny najniższe w całym zestawieniu. Uwaga, kto ma lekki sen, powinien zabrać zatyczki do uszu, bo obok wciąż przejeżdżają pociągi towarowe.\nPrzewodniczka: I wreszcie Sowa, domek na drzewie dla rodziny z dziećmi. Wchodzi się po krótkiej drabinie, śniadanie wjeżdża na linie w koszyku, a pies może spać razem z państwem. Domek działa tylko od maja do września, ponieważ nie da się go ogrzać. Przed deszczem chroni solidny dach, lecz w razie burzy gospodarz zaprasza wszystkich do swojego domu na dole.",
+          "left_label": "Opisy",
+          "right_label": "Miejsca",
+          "layout": "matching",
+          "reuse_keys": true,
+          "right": [
+            {
+              "key": "A",
+              "text": "Latarnia „Bryza”"
+            },
+            {
+              "key": "B",
+              "text": "Młyn „Nad Strugą”"
+            },
+            {
+              "key": "C",
+              "text": "Wagon „Pod Semaforem”"
+            },
+            {
+              "key": "D",
+              "text": "Domek na drzewie „Sowa”"
+            }
+          ],
+          "example": {
+            "text": "Od trzydziestu lat nie pełni swojej dawnej funkcji.",
+            "answer": "A"
+          },
+          "items": [
+            {
+              "id": "rs3-1",
+              "text": "Nie przyjmuje gości przez cały rok.",
+              "answer": "D",
+              "explain": "Domek działa od maja do września, bo nie da się go ogrzać."
+            },
+            {
+              "id": "rs3-2",
+              "text": "Daje okazję do nauki tradycyjnych umiejętności.",
+              "answer": "B",
+              "explain": "Właściciele młyna uczą gości mielenia mąki i pieczenia chleba."
+            },
+            {
+              "id": "rs3-3",
+              "text": "Nie jest dobrym wyborem dla osób wrażliwych na hałas.",
+              "answer": "C",
+              "explain": "Obok wagonu przejeżdżają pociągi towarowe."
+            },
+            {
+              "id": "rs3-4",
+              "text": "Dotarcie do pokoju wymaga dobrej kondycji.",
+              "answer": "A",
+              "explain": "Do pokoju w latarni prowadzi sto osiemdziesiąt schodów, a windy nie ma."
+            },
+            {
+              "id": "rs3-5",
+              "text": "Można tam nocować ze swoim zwierzęciem.",
+              "answer": "D",
+              "explain": "W domku pies może spać z gośćmi. Młyn zwierząt nie przyjmuje."
+            },
+            {
+              "id": "rs3-6",
+              "text": "Pozwala odciąć się od telefonu i telewizji.",
+              "answer": "B",
+              "explain": "W młynie nie ma ani telewizorów, ani zasięgu."
+            },
+            {
+              "id": "rs3-7",
+              "text": "Jest najtańszą z opisanych propozycji.",
+              "answer": "C",
+              "explain": "Ceny w wagonie są najniższe w całym zestawieniu."
+            },
+            {
+              "id": "rs3-8",
+              "text": "Pobyt trzeba zaplanować z dużym wyprzedzeniem.",
+              "answer": "A",
+              "explain": "W latarni jest jeden pokój i najlepiej zarezerwować go rok wcześniej."
+            }
+          ]
+        },
+        {
+          "id": "rs4",
+          "title": "Zadanie 4",
+          "audio": {
+            "src": "/audio/pl-b2-probny-01/b2-sluchanie-4.mp3",
+            "max_plays": 2
+          },
+          "points_per_item": 1,
+          "instruction": "Proszę wysłuchać reportażu o kawiarni naprawczej i zaznaczyć właściwe odpowiedzi. Nagranie usłyszysz dwa razy.",
+          "transcript": "Lektor: Zadanie czwarte. Usłyszysz reportaż o kawiarni naprawczej.\n\nReporterka: Stary toster, kulawe krzesło, lalka bez ręki. W każdą pierwszą sobotę miesiąca do dawnej piekarni na Podgórzu mieszkańcy przynoszą rzeczy, które powinny trafić na śmietnik. Tu dostają one drugą szansę.\nPan Olgierd: Nie jesteśmy warsztatem i bardzo tego pilnujemy. U nas nikt nie zostawia sprzętu i nie wraca po niego za tydzień. Właściciel siada obok naszego wolontariusza, bierze do ręki śrubokręt i naprawia razem z nim.\nReporterka: Za pomoc się nie płaci. Można wrzucić kilka złotych do skarbonki albo przynieść ciasto. Pan Olgierd, emerytowany inżynier, wpadł na ten pomysł, gdy sąsiadka wyrzuciła odkurzacz, w którym wystarczyło wymienić bezpiecznik.\nPan Olgierd: Byłem pewien, że przyjdą sami starsi ludzie. Tymczasem większość to studenci. Oni po prostu nigdy nie widzieli, co taki odkurzacz ma w środku.\nReporterka: Nie wszystko udaje się uratować. Według statystyk organizatorów do domu wraca sprawnych mniej więcej siedem przedmiotów na dziesięć. Najgorzej jest z tanią elektroniką, którą sklejono tak, że nie da się jej otworzyć.\nUczestniczka: Przyszłam z radiem po dziadku. Grało może pięć minut i znowu zamilkło, trzeba szukać części. Ale poznałam dwie osoby z mojej ulicy, z którymi od lat mijałam się bez słowa. Dla mnie to było ważniejsze niż radio.\nReporterka: Miasto zaproponowało kawiarni większy lokal w centrum handlowym. Organizatorzy podziękowali. Boją się, że wśród sklepów ludzie znowu przyjdą głównie kupować. Zależy im za to na czymś innym. Od września chcą prowadzić zajęcia w szkołach, więc szukają kolejnych wolontariuszy. Nie trzeba być fachowcem. Wystarczy cierpliwość.",
+          "layout": "mc-passages",
+          "example": {
+            "stem": "Spotkania odbywają się",
+            "options": [
+              "dwa razy w miesiącu.",
+              "raz w miesiącu.",
+              "co tydzień."
+            ],
+            "answer": "b"
+          },
+          "items": [
+            {
+              "id": "rs4-1",
+              "stem": "Osoba, która przynosi zepsuty przedmiot,",
+              "options": [
+                "odbiera go po tygodniu.",
+                "naprawia go bez niczyjej pomocy.",
+                "bierze udział w naprawie."
+              ],
+              "answer": "c",
+              "explain": "Właściciel siada obok wolontariusza i naprawia razem z nim. Sprzętu się nie zostawia."
+            },
+            {
+              "id": "rs4-2",
+              "stem": "Za naprawę",
+              "options": [
+                "trzeba zapłacić kilka złotych.",
+                "płaci urząd miasta.",
+                "można się symbolicznie odwdzięczyć."
+              ],
+              "answer": "c",
+              "explain": "Pomoc jest bezpłatna, ale można wrzucić coś do skarbonki albo przynieść ciasto."
+            },
+            {
+              "id": "rs4-3",
+              "stem": "Pomysł narodził się, gdy",
+              "options": [
+                "pan Olgierd przeszedł na emeryturę.",
+                "ktoś niepotrzebnie pozbył się urządzenia.",
+                "na Podgórzu zamknięto piekarnię."
+              ],
+              "answer": "b",
+              "explain": "Sąsiadka wyrzuciła odkurzacz, w którym wystarczyło wymienić bezpiecznik."
+            },
+            {
+              "id": "rs4-4",
+              "stem": "Pana Olgierda zaskoczyło, że",
+              "options": [
+                "studenci znają się na sprzęcie.",
+                "przychodzi tak wielu młodych ludzi.",
+                "przychodzą głównie seniorzy."
+              ],
+              "answer": "b",
+              "explain": "Spodziewał się samych starszych osób, a większość to studenci."
+            },
+            {
+              "id": "rs4-5",
+              "stem": "Naprawić udaje się",
+              "options": [
+                "większość przedmiotów.",
+                "mniej niż połowę przedmiotów.",
+                "prawie wyłącznie elektronikę."
+              ],
+              "answer": "a",
+              "explain": "Sprawnych wraca do domu około siedmiu przedmiotów na dziesięć. Z elektroniką jest najgorzej."
+            },
+            {
+              "id": "rs4-6",
+              "stem": "Dla uczestniczki najcenniejsze było to, że",
+              "options": [
+                "nauczyła się naprawiać radia.",
+                "nawiązała znajomości.",
+                "odzyskała sprawne radio dziadka."
+              ],
+              "answer": "b",
+              "explain": "Poznała dwie osoby ze swojej ulicy. Radio po pięciu minutach znowu zamilkło."
+            },
+            {
+              "id": "rs4-7",
+              "stem": "Propozycję miasta organizatorzy",
+              "options": [
+                "odrzucili, by nie zmienić charakteru spotkań.",
+                "przyjęli, bo potrzebują miejsca.",
+                "rozważą po wakacjach."
+              ],
+              "answer": "a",
+              "explain": "Podziękowali za lokal, bo boją się, że w centrum handlowym ludzie przyjdą kupować."
+            },
+            {
+              "id": "rs4-8",
+              "stem": "Nowi wolontariusze powinni",
+              "options": [
+                "być cierpliwi.",
+                "pracować w szkole.",
+                "mieć wykształcenie techniczne."
+              ],
+              "answer": "a",
+              "explain": "„Nie trzeba być fachowcem. Wystarczy cierpliwość”."
+            }
+          ]
+        },
+        {
+          "id": "rs5",
+          "title": "Zadanie 5",
+          "audio": {
+            "src": "/audio/pl-b2-probny-01/b2-sluchanie-5.mp3",
+            "max_plays": 2
+          },
+          "points_per_item": 1,
+          "instruction": "Proszę wysłuchać relacji o odkryciu w Zalesinie i krótko odpowiedzieć na pytania. Wystarczy kilka słów. Nagranie usłyszysz dwa razy.",
+          "transcript": "Lektor: Zadanie piąte. Usłyszysz relację o odkryciu w Zalesinie.\n\nReporter: Miał być nowy chodnik, a jest sensacja. Podczas remontu rynku w Zalesinie operator koparki zauważył pod ziemią grube, ciemne belki. Zatrzymał maszynę i zadzwonił do muzeum. Okazało się, że to studnia z czternastego wieku.\nArcheolożka: Drewno przetrwało tak długo, bo przez cały czas leżało w wodzie. Na dnie znaleźliśmy dziecięcy but ze skóry, gliniany dzbanek i klucz. Klucz jest duży, prawdopodobnie otwierał bramę miejską.\nReporter: Odkrycie cieszy naukowców, ale nie właścicieli okolicznych restauracji. Rynek miał być gotowy w maju, przed sezonem. Teraz wiadomo, że prace potrwają do października. Burmistrz zapowiada, że w tym roku przedsiębiorcy nie będą płacić za ogródki kawiarniane.\nRestauratorka: Klientów jest o połowę mniej, to prawda. Ale wpadliśmy na pomysł, żeby na tej studni zarobić. Podajemy zupę według średniowiecznego przepisu i ludzie przyjeżdżają specjalnie z Torunia.\nReporter: Co stanie się ze studnią? Belki pojadą do pracowni w Łodzi, gdzie będą suszone przez dwa lata. Potem wrócą na rynek i zostaną przykryte szklaną podłogą. Mieszkańcy już teraz mogą zgłaszać propozycje nazwy tego miejsca. Zwycięzca konkursu dostanie bezpłatny wstęp do muzeum do końca życia.",
+          "layout": "transform",
+          "example": {
+            "sentence": "Co miało powstać na rynku w Zalesinie?",
+            "answer": "Nowy chodnik."
+          },
+          "items": [
+            {
+              "id": "rs5-1",
+              "sentence": "Kto pierwszy zauważył belki pod ziemią?",
+              "model": "operator koparki",
+              "accept": [
+                "operator koparki"
+              ],
+              "keys": [
+                [
+                  "operator",
+                  "koparki",
+                  "koparkowy"
+                ]
+              ],
+              "explain": "Belki zauważył operator koparki, który zatrzymał maszynę."
+            },
+            {
+              "id": "rs5-2",
+              "sentence": "Z którego wieku pochodzi studnia?",
+              "model": "z czternastego (XIV) wieku",
+              "accept": [
+                "z czternastego (XIV) wieku"
+              ],
+              "keys": [
+                [
+                  "czternast",
+                  "xiv",
+                  "14"
+                ]
+              ],
+              "explain": "„To studnia z czternastego wieku”."
+            },
+            {
+              "id": "rs5-3",
+              "sentence": "Dlaczego drewno zachowało się do dziś?",
+              "model": "ponieważ cały czas leżało w wodzie",
+              "accept": [
+                "ponieważ cały czas leżało w wodzie"
+              ],
+              "keys": [
+                [
+                  "wod",
+                  "mokr"
+                ]
+              ],
+              "explain": "Archeolożka mówi, że drewno przez cały czas leżało w wodzie."
+            },
+            {
+              "id": "rs5-4",
+              "sentence": "Do czego prawdopodobnie służył znaleziony klucz?",
+              "model": "do otwierania bramy miejskiej",
+              "accept": [
+                "do otwierania bramy miejskiej"
+              ],
+              "keys": [
+                [
+                  "bram"
+                ]
+              ],
+              "explain": "Klucz „prawdopodobnie otwierał bramę miejską”."
+            },
+            {
+              "id": "rs5-5",
+              "sentence": "Do kiedy potrwają prace na rynku?",
+              "model": "do października",
+              "accept": [
+                "do października"
+              ],
+              "keys": [
+                [
+                  "pazdziernik"
+                ]
+              ],
+              "explain": "Pierwotny termin to maj, nowy – październik."
+            },
+            {
+              "id": "rs5-6",
+              "sentence": "Za co przedsiębiorcy nie będą w tym roku płacić?",
+              "model": "za ogródki kawiarniane",
+              "accept": [
+                "za ogródki kawiarniane"
+              ],
+              "keys": [
+                [
+                  "ogrod"
+                ]
+              ],
+              "explain": "Burmistrz zwalnia ich z opłat za ogródki kawiarniane."
+            },
+            {
+              "id": "rs5-7",
+              "sentence": "Czym restauratorka przyciąga gości?",
+              "model": "zupą według średniowiecznego przepisu",
+              "accept": [
+                "zupą według średniowiecznego przepisu"
+              ],
+              "keys": [
+                [
+                  "zup"
+                ]
+              ],
+              "explain": "Restauracja podaje zupę według średniowiecznego przepisu."
+            },
+            {
+              "id": "rs5-8",
+              "sentence": "Jaką nagrodę dostanie zwycięzca konkursu?",
+              "model": "bezpłatny wstęp do muzeum (do końca życia)",
+              "accept": [
+                "bezpłatny wstęp do muzeum (do końca życia)"
+              ],
+              "keys": [
+                [
+                  "muze"
+                ]
+              ],
+              "explain": "Nagrodą jest dożywotni bezpłatny wstęp do muzeum."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "rt",
       "tab": "Czytanie",
