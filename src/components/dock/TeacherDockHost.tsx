@@ -1,7 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { usePathname } from 'next/navigation';
+import { usePathname, useSearchParams } from 'next/navigation';
 import { LayoutDashboard, MessageSquare, X } from 'lucide-react';
 import { useLocale, useT } from '@/i18n/client';
 import { HTML_LANG } from '@/i18n/config';
@@ -32,7 +32,7 @@ function readSaved(): { open?: boolean; w?: number; at?: number } {
 /**
  * Чат і дошка викладача на КОЖНІЙ сторінці (а не лише в «класі» учня).
  *  — поза класом: список усіх розмов; вибрав учня — відкрилась розмова;
- *  — у класі (/teacher/students/<id> і /watch): одразу чат із цим учнем, стрілка «←» веде до списку всіх чатів;
+ *  — у класі (/teacher/students/<id> і /watch): чат із цим учнем; сам не відкривається (лише кнопкою або з ?dock=1), стрілка «←» веде до списку всіх чатів;
  *  — кнопка «Дошка» є завжди: з класу вона відразу запрошує цього учня, зі списку — просто відкриває дошку.
  */
 export function TeacherDockHost() {
@@ -60,7 +60,20 @@ function Host({ pathname }: { pathname: string }) {
   const [picked, setPicked] = useState<string | null>(null);
   const [listMode, setListMode] = useState(false);
   const [wantOpen, setWantOpen] = useState(false);
-  const [qs, setQs] = useState<{ dock: boolean; lesson?: string }>({ dock: false });
+  // ?dock=1 і ?lesson= — з посилань (дзвіночок, «Чат цієї лекції»)
+  const params = useSearchParams();
+  const qsDock = params?.get('dock') === '1';
+  const lessonParam = params?.get('lesson') ?? '';
+  const qsLesson = /^[a-z0-9][a-z0-9-]*$/.test(lessonParam) ? lessonParam : undefined;
+
+  // зайшли в інший клас / вийшли з класу — починаємо з чистого аркуша, ще до першого показу дока
+  const [prevClass, setPrevClass] = useState(classId);
+  if (prevClass !== classId) {
+    setPrevClass(classId);
+    setPicked(null);
+    setListMode(false);
+    setWantOpen(false);
+  }
 
   const load = useCallback(async () => {
     try {
@@ -72,15 +85,6 @@ function Host({ pathname }: { pathname: string }) {
       /* мережа впала — наступного разу */
     }
   }, []);
-
-  // зайшли в інший клас / вийшли з класу — починаємо з чистого аркуша; ?dock=1 і ?lesson= — з посилань («Чат цієї лекції»)
-  useEffect(() => {
-    setPicked(null);
-    setListMode(false);
-    const p = new URLSearchParams(window.location.search);
-    const lesson = p.get('lesson') ?? '';
-    setQs({ dock: p.get('dock') === '1', lesson: /^[a-z0-9][a-z0-9-]*$/.test(lesson) ? lesson : undefined });
-  }, [classId]);
 
   useEffect(() => {
     void load();
@@ -103,12 +107,14 @@ function Host({ pathname }: { pathname: string }) {
     const inClass = target === classId;
     return (
       <TeacherDock
-        key={target}
+        // розмова, відкрита поза класом, не «переїжджає» відкритою в клас цього ж учня
+        key={`${inClass ? 'class' : 'chat'}:${target}`}
         studentId={target}
         name={name}
-        // «Урок наживо» (/watch): чат з учнем одразу відкритий — бачиш відповіді й пишеш в одному вікні
-        defaultOpen={wantOpen || (inClass && (qs.dock || /\/watch\/?$/.test(pathname)))}
-        initialFilterLesson={inClass ? qs.lesson : undefined}
+        // у класі (зокрема на /watch) чат сам не відкривається (Юра, 26.12.2026): лише кнопкою або з посилання ?dock=1
+        defaultOpen={wantOpen || (inClass && qsDock)}
+        restoreOpen={!inClass}
+        initialFilterLesson={inClass ? qsLesson : undefined}
         onBack={() => {
           setPicked(null);
           setListMode(true);

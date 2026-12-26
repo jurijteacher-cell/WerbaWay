@@ -11,25 +11,27 @@ export function TeacherDock({
   studentId,
   name,
   defaultOpen,
+  restoreOpen,
   initialFilterLesson,
   onBack,
 }: {
   studentId: string;
   name: string;
   defaultOpen?: boolean;
+  restoreOpen?: boolean;
   initialFilterLesson?: string;
   onBack?: () => void;
 }) {
   return (
     <DockBoundary>
       <DockChannelProvider topic={dockTopic(studentId)} presence={null}>
-        <Inner studentId={studentId} name={name} defaultOpen={defaultOpen} initialFilterLesson={initialFilterLesson} onBack={onBack} />
+        <Inner studentId={studentId} name={name} defaultOpen={defaultOpen} restoreOpen={restoreOpen} initialFilterLesson={initialFilterLesson} onBack={onBack} />
       </DockChannelProvider>
     </DockBoundary>
   );
 }
 
-function Inner({ studentId, name, defaultOpen, initialFilterLesson, onBack }: { studentId: string; name: string; defaultOpen?: boolean; initialFilterLesson?: string; onBack?: () => void }) {
+function Inner({ studentId, name, defaultOpen, restoreOpen, initialFilterLesson, onBack }: { studentId: string; name: string; defaultOpen?: boolean; restoreOpen?: boolean; initialFilterLesson?: string; onBack?: () => void }) {
   const { peers } = useDock();
   // лекція, у якій зараз учень: беремо вкладку, що в лекції, найсвіжішу
   const lesson = useMemo(() => {
@@ -45,6 +47,7 @@ function Inner({ studentId, name, defaultOpen, initialFilterLesson, onBack }: { 
       studentName={name}
       lesson={lesson}
       defaultOpen={defaultOpen}
+      restoreOpen={restoreOpen}
       initialFilterLesson={initialFilterLesson}
       studentOnline={peers.some((p) => p.role === 'student')}
       onBack={onBack}
