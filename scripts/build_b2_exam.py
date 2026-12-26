@@ -105,7 +105,7 @@ def audio_script(lid, exam, voices):
                 used[code] = cast[code]
                 lines.append(line)
         files[f"{lid}/b2-sluchanie-{n}.mp3"] = {"lines": lines}
-    return {"lesson_id": lid, "model": MODEL, "language": "pl", "voices": used, "files": files}
+    return {"lesson_id": lid, "model": voices.get("model", MODEL), "language": "pl", "voices": used, "files": files}
 
 
 def published(exam, audio):
