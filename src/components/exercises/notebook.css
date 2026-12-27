@@ -24,6 +24,7 @@
   --nb-yellow-soft: #f2ecff;
   --nb-mint: #9adcc3;
   --nb-sky: #d3e9fb;
+  --nb-sky-line: #a9d6f4;
   --nb-coral: #f4b7c5;
   --nb-lilac: #ded1ff;
   /* feedback */
@@ -698,7 +699,7 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 10px 2px;
+  gap: 18px 2px; /* room for the round buttons on the tile corners */
 }
 .nb-fix-add {
   display: inline-flex;
@@ -760,8 +761,9 @@
 }
 .nb-chip.nb-fix-tile {
   font-size: 18px;
-  border-color: var(--nb-edge-strong);
-  box-shadow: 0 2px 0 var(--nb-edge-strong);
+  background: var(--nb-sky); /* the sheet is white, so the tile is not (Юра, 27.12.2026) */
+  border-color: var(--nb-sky-line);
+  box-shadow: 0 2px 0 var(--nb-sky-line);
   display: inline-flex;
   align-items: stretch;
   min-height: 44px;
@@ -772,38 +774,50 @@
   display: inline-flex;
   align-items: center;
   min-width: 0;
-  padding: 8px 4px 8px 13px;
+  padding: 8px 14px;
   border: 0;
   background: none;
   font: inherit;
   color: inherit;
   cursor: inherit;
 }
+/* round button on the top right corner: red × removes, green ↩ (.back) restores */
 .nb-fix-tool {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex: none;
-  width: 34px;
+  position: absolute;
+  z-index: 1;
+  top: -10px;
+  right: -9px;
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
   padding: 0;
   border: 0;
-  border-radius: 10px;
-  background: none;
-  color: var(--nb-ink-faint);
+  border-radius: 50%;
+  background: var(--nb-no);
+  color: #fff;
   cursor: pointer;
 }
-.nb-fix-tool:hover {
-  color: var(--nb-no);
+/* a finger needs more than the 22 px circle */
+.nb-fix-tool::before {
+  content: '';
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
 }
-.nb-fix-tile.sel .nb-fix-tool,
-.nb-fix-tile.no .nb-fix-tool {
-  color: var(--nb-ink);
+.nb-fix-tool.back {
+  background: var(--nb-ok);
+}
+.nb-fix-tool:hover {
+  filter: brightness(0.88);
 }
 .nb-fix-word:focus-visible,
 .nb-fix-tool:focus-visible {
   outline: none;
-  border-radius: 10px;
   box-shadow: var(--nb-ring);
+}
+.nb-fix-word:focus-visible {
+  border-radius: 10px;
 }
 .nb-chip.nb-fix-tile.sel {
   border-color: var(--nb-gold);
