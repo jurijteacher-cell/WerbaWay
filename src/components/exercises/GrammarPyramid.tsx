@@ -704,7 +704,7 @@ export function GrammarPyramid({ data, blockIds, only, bare, track }: Props) {
                       {gap.after}
                     </p>
                   ) : (
-                    <p className="nb-q">{sentence}</p>
+                    <p className={`nb-q${isTF ? ' nb-tf-q' : ''}`}>{sentence}</p>
                   )}
 
                   {isTF ? (

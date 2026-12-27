@@ -1006,7 +1006,7 @@ function TfRow({
       <div>
         {heading ? <p className="mx-mc-pass">{heading}</p> : null}
         {exm ? <p className="mx-exlabel">Przykład</p> : null}
-        <p className="nb-q">{text}</p>
+        <p className="nb-q nb-tf-q">{text}</p>
         <div className="nb-tf-row" role="group" aria-label={labels.join(' / ')}>
           {labels.map((v) => {
             const on = value === v;

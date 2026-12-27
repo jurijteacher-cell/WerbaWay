@@ -355,7 +355,7 @@ export function ExerciseBlocks({
                     {isSB ? (
                       <p className="nb-sb-source">{prompt}</p>
                     ) : (
-                      <p style={{ margin: '0 0 8px' }}>{prompt}</p>
+                      <p className={isTF ? 'nb-q nb-tf-q' : undefined} style={{ margin: '0 0 8px' }}>{prompt}</p>
                     )}
 
                     {isTF ? (
