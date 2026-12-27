@@ -1,4 +1,4 @@
-import { readFileSync, existsSync, readdirSync } from 'fs';
+import { contentExists, listContent, readContent } from '@/lib/pages/store';
 import path from 'path';
 import { localizeExercise } from '@/lib/content-locale';
 import { DEFAULT_LOCALE, type Locale } from '@/i18n/config';
@@ -16,8 +16,8 @@ import type {
 const ROOT = path.join(process.cwd(), 'src/content/queue-published');
 function readJson<T>(file: string, locale: Locale = DEFAULT_LOCALE): T | null {
   const full = path.join(ROOT, file);
-  if (!existsSync(full)) return null;
-  return localizeExercise(file, JSON.parse(readFileSync(full, 'utf8')) as T, locale);
+  if (!contentExists(full)) return null;
+  return localizeExercise(file, JSON.parse(readContent(full)) as T, locale);
 }
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -345,22 +345,21 @@ function normalizeHw(raw: any): HomeworkExercise {
   };
 }
 
-export function getQueueBundle(lessonId: string, locale: Locale = DEFAULT_LOCALE): QueueExerciseBundle | null {
+export function getQueueBundle(lessonId: string, locale: Locale = DEFAULT_LOCALE): QueueExerciseBundle {
   const vocabRaw = readJson<unknown>(`${lessonId}-vocab.json`, locale);
   const picturesRaw = readJson<unknown>(`${lessonId}-pictures.json`, locale);
   const commRaw = readJson<unknown>(`${lessonId}-comm-tasks.json`, locale);
   const grammarBoardRaw = readJson<unknown>(`${lessonId}-grammar-board.json`, locale);
   const grammarRaw = readJson<unknown>(`${lessonId}-grammar.json`, locale);
   const hwRaw = readJson<unknown>(`${lessonId}-hw.json`, locale);
-  // pictures + grammar(+board) optional (e.g. RU copies without tryb rozkazujący)
-  if (!vocabRaw || !commRaw || !hwRaw) return null;
+  // лекція з редактора може мати лише частину вправ — кожне вікно перевіряє свою
   return {
-    vocab: normalizeVocab(vocabRaw),
+    vocab: vocabRaw ? normalizeVocab(vocabRaw) : undefined,
     pictures: picturesRaw ? normalizePictures(picturesRaw) : undefined,
-    commTasks: normalizeFlip(commRaw),
+    commTasks: commRaw ? normalizeFlip(commRaw) : undefined,
     grammarBoard: grammarBoardRaw ? normalizeGrammarBoard(grammarBoardRaw) : undefined,
     grammar: grammarRaw ? normalizeGrammar(grammarRaw) : undefined,
-    hw: normalizeHw(hwRaw),
+    hw: hwRaw ? normalizeHw(hwRaw) : undefined,
   };
 }
 
@@ -371,8 +370,7 @@ export function getQueueGrammar(lessonId: string, locale: Locale = DEFAULT_LOCAL
 }
 
 export function listPublishedLessonIds(): string[] {
-  if (!existsSync(ROOT)) return [];
-  const files = readdirSync(ROOT);
+  const files = listContent(ROOT);
   const ids = new Set<string>();
   for (const f of files) {
     const m = f.match(/^(.+)-vocab\.json$/);
@@ -386,13 +384,13 @@ export function listPublishedLessonIds(): string[] {
  * Без цього клас пропонував «Слайди» кожному уроку, і учень бачив 404.
  */
 export function classEmbedsFor(lessonId: string): string[] {
-  const has = (f: string) => existsSync(path.join(ROOT, f));
+  const has = (f: string) => contentExists(path.join(ROOT, f));
   const out: string[] = [];
   const slides =
     has(`${lessonId}-slides.json`) ||
-    existsSync(path.join(process.cwd(), 'public/slides', `${lessonId}.json`)) ||
+    contentExists(path.join(process.cwd(), 'public/slides', `${lessonId}.json`)) ||
     ['pending', 'published'].some((d) =>
-      existsSync(path.join(process.cwd(), 'content-queue/lectures', d, lessonId, `${lessonId}-slides.json`))
+      contentExists(path.join(process.cwd(), 'content-queue/lectures', d, lessonId, `${lessonId}-slides.json`))
     );
   if (slides) out.push('slides');
   for (const t of ['grammar', 'vocab', 'comm-tasks', 'hw', 'exam']) if (has(`${lessonId}-${t}.json`)) out.push(t);

@@ -4,10 +4,12 @@ import { loadPage } from '@/lib/pages/pages';
 import { getLocale } from '@/i18n/server';
 import { canSee, getAccess } from '@/lib/pages/access';
 import { LessonView } from '@/components/lesson/LessonView';
+import { syncContent } from '@/lib/pages/store';
 
 export const dynamic = 'force-dynamic';
 
 export default async function HomeworkPage({ params, searchParams }: { params: { slug: string }; searchParams?: { p?: string } }) {
+  await syncContent();
   const p = Number(searchParams?.p);
   const supabase = createClient();
   const {

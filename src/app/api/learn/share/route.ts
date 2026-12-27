@@ -4,6 +4,7 @@ import { loadPage } from '@/lib/pages/pages';
 import { fetchCourseOverrides, withCourse } from '@/lib/pages/course';
 import { randomBytes } from 'crypto';
 import { t as tr } from '@/i18n/server';
+import { syncContent } from '@/lib/pages/store';
 
 export const dynamic = 'force-dynamic';
 
@@ -70,6 +71,7 @@ async function guestsOf(supabase: ReturnType<typeof createClient>, slug: string)
 
 /** GET ?slug= — публічне посилання, гості за ним + учні з акаунтом і чи відкрита їм ця лекція */
 export async function GET(req: Request) {
+  await syncContent();
   const t = await teacher();
   if (!t) return NextResponse.json({ error: 'forbidden' }, { status: 403 });
   const slug = new URL(req.url).searchParams.get('slug') ?? '';
@@ -111,6 +113,7 @@ export async function GET(req: Request) {
  * POST { slug, link: 'create' | 'revoke' } — створити публічне посилання / вимкнути чинне
  */
 export async function POST(req: Request) {
+  await syncContent();
   const t = await teacher();
   if (!t) return NextResponse.json({ error: 'forbidden' }, { status: 403 });
   const { slug, studentId, on, link } = (await req.json().catch(() => ({}))) as {

@@ -1,23 +1,25 @@
 import { notFound } from 'next/navigation';
-import { existsSync, readFileSync } from 'fs';
+import { contentExists, readContent } from '@/lib/pages/store';
 import path from 'path';
 import { GrammarSlides } from '@/components/exercises/GrammarSlides';
 import { localizeExercise } from '@/lib/content-locale';
 import { getLocale } from '@/i18n/server';
+import { contentFor } from '@/lib/editor/draft';
 
 type Props = {
   params: { lessonId: string };
-  searchParams?: { part?: string };
+  searchParams?: { draft?: string; part?: string };
 };
 
-export default function EmbedSlidesPage({ params, searchParams }: Props) {
+export default async function EmbedSlidesPage({ params, searchParams }: Props) {
+  const read = await contentFor(searchParams?.draft);
   const file = path.join(
     process.cwd(),
     'src/content/queue-published',
     `${params.lessonId}-slides.json`
   );
-  if (!existsSync(file)) notFound();
-  const raw = localizeExercise(`${params.lessonId}-slides.json`, JSON.parse(readFileSync(file, 'utf8')), getLocale());
+  if (!read(() => contentExists(file))) notFound();
+  const raw = localizeExercise(`${params.lessonId}-slides.json`, JSON.parse(read(() => readContent(file))), getLocale());
   const partRaw = searchParams?.part;
   const part = partRaw != null && partRaw !== '' ? Number(partRaw) : undefined;
   return (

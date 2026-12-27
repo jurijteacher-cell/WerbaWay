@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import { loadPage } from '@/lib/pages/pages';
+import { syncContent } from '@/lib/pages/store';
 
 export const dynamic = 'force-dynamic';
 
@@ -10,6 +11,7 @@ export const dynamic = 'force-dynamic';
  * Повертає рядок чату — клієнт розсилає його в живий канал учня.
  */
 export async function POST(req: Request) {
+  await syncContent();
   const supabase = createClient();
   const {
     data: { user },

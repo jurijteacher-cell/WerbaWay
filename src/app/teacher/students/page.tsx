@@ -6,6 +6,7 @@ import { GuestsPanel } from '@/components/teacher/GuestsPanel';
 import { getLocale, t } from '@/i18n/server';
 import { InviteStudent } from '@/components/teacher/InviteStudent';
 import { listPages } from '@/lib/pages/pages';
+import { syncContent } from '@/lib/pages/store';
 
 export const dynamic = 'force-dynamic';
 
@@ -20,6 +21,7 @@ function Tile({ value, label, hint }: { value: string | number; label: string; h
 }
 
 export default async function StudentsPage() {
+  await syncContent();
   const supabase = await requireTeacher('/teacher/students');
   const [{ rows }, guests] = await Promise.all([loadStudents(supabase), loadGuests(supabase, getLocale())]);
 

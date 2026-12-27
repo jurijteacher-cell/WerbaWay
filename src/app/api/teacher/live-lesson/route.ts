@@ -4,6 +4,7 @@ import { buildHomeworkPages, buildPages, loadPage } from '@/lib/pages/pages';
 import { lessonSlugOf } from '@/lib/live/protocol';
 import { sharedSlug } from '@/lib/share';
 import { getLocale } from '@/i18n/server';
+import { syncContent } from '@/lib/pages/store';
 
 export const dynamic = 'force-dynamic';
 
@@ -13,6 +14,7 @@ export const dynamic = 'force-dynamic';
  * /learn/<slug>[/hw] або /s/<токен>[/hw] (гість за посиланням).
  */
 export async function GET(req: Request) {
+  await syncContent();
   const supabase = createClient();
   const {
     data: { user },

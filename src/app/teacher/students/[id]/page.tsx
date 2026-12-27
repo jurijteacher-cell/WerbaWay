@@ -17,6 +17,7 @@ import { AccessEditor, type ModuleInfo } from '@/components/teacher/AccessEditor
 import { EmailStudent } from '@/components/teacher/EmailStudent';
 import { LiveBadgeFor } from '@/components/live/LiveBadge';
 import { t } from '@/i18n/server';
+import { syncContent } from '@/lib/pages/store';
 
 export const dynamic = 'force-dynamic';
 
@@ -33,6 +34,7 @@ function Tile({ value, label, tone }: { value: string | number; label: string; t
 
 /** Профіль учня: прогрес, лекції, пройдені разом, слова, пробні іспити, доступ. id = акаунт або embed-учень (лише Notion). */
 export default async function StudentProfilePage({ params, searchParams }: { params: { id: string }; searchParams: { dock?: string; lesson?: string } }) {
+  await syncContent();
   const supabase = await requireTeacher(`/teacher/students/${params.id}`);
   if (!UUID.test(params.id)) notFound();
 

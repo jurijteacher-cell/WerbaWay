@@ -5,10 +5,12 @@ import { canSee, getAccess } from '@/lib/pages/access';
 import { withCourse } from '@/lib/pages/course';
 import { LessonView } from '@/components/lesson/LessonView';
 import { getLocale } from '@/i18n/server';
+import { syncContent } from '@/lib/pages/store';
 
 export const dynamic = 'force-dynamic';
 
 export async function generateMetadata({ params }: { params: { slug: string } }) {
+  await syncContent();
   const page = loadPage(params.slug, getLocale());
   return { title: page ? `${page.meta.title} — Werba Way` : 'Werba Way' };
 }
@@ -20,6 +22,7 @@ export default async function LearnPage({
   params: { slug: string };
   searchParams?: { p?: string };
 }) {
+  await syncContent();
   const supabase = createClient();
   const {
     data: { user },

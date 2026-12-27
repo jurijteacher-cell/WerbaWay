@@ -12,10 +12,12 @@ import { LectureCard } from '@/components/dashboard/LectureCard';
 import { RefreshOnShow } from '@/components/ui/RefreshOnShow';
 import { InfoSticker } from '@/components/ui/InfoSticker';
 import { Activity, EmbedBreakdown, Kpi, Section, TopicMastery, WeakList } from '@/components/dashboard/parts';
+import { syncContent } from '@/lib/pages/store';
 
 export const dynamic = 'force-dynamic';
 
 export default async function DashboardPage() {
+  await syncContent();
   const supabase = createClient();
   const {
     data: { user },

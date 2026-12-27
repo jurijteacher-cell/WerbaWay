@@ -1,8 +1,10 @@
 import { loadTrainer } from '@/lib/trainers';
 import { CzytajGlosno, type CzytajData } from '@/components/trainers/SmallTrainers';
+import { contentFor } from '@/lib/editor/draft';
 
-type Props = { params: { lessonId: string } };
+type Props = { params: { lessonId: string }; searchParams?: { draft?: string } };
 
-export default function EmbedCzytajGlosnoPage({ params }: Props) {
-  return <CzytajGlosno data={loadTrainer<CzytajData>(params.lessonId, 'czytaj-glosno')} />;
+export default async function EmbedCzytajGlosnoPage({ params, searchParams }: Props) {
+  const read = await contentFor(searchParams?.draft);
+  return <CzytajGlosno data={read(() => loadTrainer<CzytajData>(params.lessonId, 'czytaj-glosno'))} />;
 }

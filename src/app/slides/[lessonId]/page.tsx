@@ -1,15 +1,16 @@
 import { notFound } from 'next/navigation';
-import { existsSync, readFileSync } from 'fs';
+import { contentExists, readContent } from '@/lib/pages/store';
 import path from 'path';
 import { GrammarSlides, type GrammarSlide } from '@/components/exercises/GrammarSlides';
 import { FrameSync } from '@/components/exercises/FrameSync';
 import { INPAGE_SCRIPT } from '@/components/exercises/inpage';
 import { NotebookShell } from '@/components/exercises/NotebookShell';
 import '@/components/exercises/notebook.css';
+import { contentFor } from '@/lib/editor/draft';
 
 type Props = {
   params: { lessonId: string };
-  searchParams?: { part?: string; teacher?: string };
+  searchParams?: { draft?: string; part?: string; teacher?: string };
 };
 
 function loadSlides(lessonId: string, teacher: boolean) {
@@ -21,22 +22,23 @@ function loadSlides(lessonId: string, teacher: boolean) {
     path.join(process.cwd(), 'src/content/queue-published'),
   ];
 
-  if (teacher && existsSync(publicTeacher)) {
-    return JSON.parse(readFileSync(publicTeacher, 'utf8'));
+  if (teacher && contentExists(publicTeacher)) {
+    return JSON.parse(readContent(publicTeacher));
   }
-  if (existsSync(publicStudent)) {
-    return JSON.parse(readFileSync(publicStudent, 'utf8'));
+  if (contentExists(publicStudent)) {
+    return JSON.parse(readContent(publicStudent));
   }
   for (const dir of queueDirs) {
     const p = path.join(dir, dir.endsWith('queue-published') ? `${lessonId}-slides.json` : `${lessonId}-slides.json`);
-    if (existsSync(p)) return JSON.parse(readFileSync(p, 'utf8'));
+    if (contentExists(p)) return JSON.parse(readContent(p));
   }
   return null;
 }
 
-export default function SlidesPage({ params, searchParams }: Props) {
+export default async function SlidesPage({ params, searchParams }: Props) {
+  const read = await contentFor(searchParams?.draft);
   const teacher = searchParams?.teacher === '1';
-  const raw = loadSlides(params.lessonId, teacher);
+  const raw = read(() => loadSlides(params.lessonId, teacher));
   if (!raw) notFound();
 
   const partRaw = searchParams?.part;

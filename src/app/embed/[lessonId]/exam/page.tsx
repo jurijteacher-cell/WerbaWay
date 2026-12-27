@@ -1,14 +1,15 @@
 import { notFound } from 'next/navigation';
-import { existsSync, readFileSync } from 'fs';
+import { contentExists, readContent } from '@/lib/pages/store';
 import path from 'path';
 import { ExamTasks, type ExamExercise, type ExamBlock } from '@/components/exercises/ExamTasks';
 import { parseBlockIds } from '@/lib/block-ids';
 import { localizeExercise } from '@/lib/content-locale';
 import { getLocale } from '@/i18n/server';
+import { contentFor } from '@/lib/editor/draft';
 
 type Props = {
   params: { lessonId: string };
-  searchParams?: { blocks?: string };
+  searchParams?: { draft?: string; blocks?: string };
 };
 
 type DialogueLine = { speaker?: string; line?: string };
@@ -18,9 +19,9 @@ function loadTranscript(lessonId: string, source?: string): ExamBlock['transcrip
   const [fileHint, frag] = source.split('#');
   const file = fileHint.endsWith('.json') ? fileHint : `${lessonId}-comm-tasks.json`;
   const full = path.join(process.cwd(), 'src/content/queue-published', path.basename(file));
-  if (!existsSync(full)) return undefined;
+  if (!contentExists(full)) return undefined;
   try {
-    const raw = localizeExercise(file, JSON.parse(readFileSync(full, 'utf8')), getLocale());
+    const raw = localizeExercise(file, JSON.parse(readContent(full)), getLocale());
     const [itemId, field] = frag.split('.');
     const item = (raw.items ?? []).find(
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -35,15 +36,16 @@ function loadTranscript(lessonId: string, source?: string): ExamBlock['transcrip
   }
 }
 
-export default function EmbedExamPage({ params, searchParams }: Props) {
+export default async function EmbedExamPage({ params, searchParams }: Props) {
+  const read = await contentFor(searchParams?.draft);
   const file = path.join(
     process.cwd(),
     'src/content/queue-published',
     `${params.lessonId}-exam.json`
   );
-  if (!existsSync(file)) notFound();
+  if (!read(() => contentExists(file))) notFound();
 
-  const raw = localizeExercise(`${params.lessonId}-exam.json`, JSON.parse(readFileSync(file, 'utf8')), getLocale());
+  const raw = localizeExercise(`${params.lessonId}-exam.json`, JSON.parse(read(() => readContent(file))), getLocale());
   const blocks: ExamBlock[] = (raw.blocks ?? []).map(
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     (b: any) => ({
@@ -57,7 +59,7 @@ export default function EmbedExamPage({ params, searchParams }: Props) {
       audio_url: b.audio_url,
       transcript:
         b.exercise_type === 'multiple-choice'
-          ? loadTranscript(params.lessonId, b.source)
+          ? read(() => loadTranscript(params.lessonId, b.source))
           : undefined,
     })
   );

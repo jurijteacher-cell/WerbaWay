@@ -1,4 +1,4 @@
-import { existsSync, readFileSync } from 'fs';
+import { contentExists, readContent } from '@/lib/pages/store';
 import path from 'path';
 import type { AttemptRow } from '@/lib/analytics';
 
@@ -13,9 +13,9 @@ const HOMEWORK_EMBEDS = ['hw'] as const;
 
 function countItems(lessonId: string, embed: string): number {
   const f = path.join(DIR, `${lessonId}-${embed}.json`);
-  if (!existsSync(f)) return 0;
+  if (!contentExists(f)) return 0;
   try {
-    const d = JSON.parse(readFileSync(f, 'utf8')) as { blocks?: { items?: unknown[] }[]; items?: unknown[] };
+    const d = JSON.parse(readContent(f)) as { blocks?: { items?: unknown[] }[]; items?: unknown[] };
     if (Array.isArray(d.blocks)) return d.blocks.reduce((n, b) => n + (b.items?.length ?? 0), 0);
     return d.items?.length ?? 0;
   } catch {

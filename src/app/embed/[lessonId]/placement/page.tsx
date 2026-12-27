@@ -1,16 +1,18 @@
 import { notFound } from 'next/navigation';
-import { existsSync } from 'fs';
+import { contentExists } from '@/lib/pages/store';
 import path from 'path';
 import { PlacementTest } from '@/components/exercises/PlacementTest';
+import { contentFor } from '@/lib/editor/draft';
 
-type Props = { params: { lessonId: string } };
+type Props = { params: { lessonId: string }; searchParams?: { draft?: string } };
 
-export default function EmbedPlacementPage({ params }: Props) {
+export default async function EmbedPlacementPage({ params, searchParams }: Props) {
+  const read = await contentFor(searchParams?.draft);
   const file = path.join(
     process.cwd(),
     'src/content/queue-published',
     `${params.lessonId}-test.json`
   );
-  if (!existsSync(file)) notFound();
+  if (!read(() => contentExists(file))) notFound();
   return <PlacementTest lessonId={params.lessonId} />;
 }

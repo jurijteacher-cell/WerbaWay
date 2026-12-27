@@ -19,15 +19,18 @@ import { Blocks } from '@/components/lesson/LessonBlocks';
 import { EmbedFrame } from '@/components/lesson/EmbedFrame';
 import { ExerciseList } from '@/components/grammar/ExerciseList';
 import '@/components/lesson/lesson.css';
+import { syncContent } from '@/lib/pages/store';
 
 export const dynamic = 'force-dynamic';
 
 export async function generateMetadata({ params }: { params: { tag: string } }) {
+  await syncContent();
   const tp = findTopic(params.tag);
   return { title: tp ? `${tp.pl} — Gramatyka — Werba Way` : 'Gramatyka — Werba Way' };
 }
 
 export default async function GrammarTopic({ params }: { params: { tag: string } }) {
+  await syncContent();
   const supabase = createClient();
   const {
     data: { user },

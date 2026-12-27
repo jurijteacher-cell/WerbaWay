@@ -1,4 +1,4 @@
-import { readFileSync, existsSync } from 'fs';
+import { contentExists, readContent } from '@/lib/pages/store';
 import path from 'path';
 
 /**
@@ -123,9 +123,9 @@ const ROOT = path.join(process.cwd(), 'src/content/queue-published');
 export function loadMockExam(lessonId: string, locale: Locale = DEFAULT_LOCALE): MockExam | null {
   const file = `${path.basename(lessonId)}-mock.json`;
   const full = path.join(ROOT, file);
-  if (!existsSync(full)) return null;
+  if (!contentExists(full)) return null;
   // польські завдання лишаються польськими — мовою йдуть лише інструкції й підказки
-  return localizeExercise(file, JSON.parse(readFileSync(full, 'utf8')) as MockExam, locale);
+  return localizeExercise(file, JSON.parse(readContent(full)) as MockExam, locale);
 }
 
 /** Client-safe copy: no answer / accept / model on scored items (examples keep theirs). */

@@ -2,6 +2,7 @@ import type { SupabaseClient } from '@supabase/supabase-js';
 import { fetchAttempts, type AttemptRow } from '@/lib/analytics';
 import { windowBlockIds } from '@/lib/pages/exercise-blocks';
 import { buildPages, loadPage, type BookPage } from '@/lib/pages/pages';
+import { canCache, onContentChange } from '@/lib/pages/store';
 import { loadDeck } from '@/lib/words';
 
 /**
@@ -37,9 +38,10 @@ const sectionId = (key: string) => key.split('~')[0];
 const sectionName = (key: string) => sectionId(key).replace(/^\d+-?/, '');
 
 const cache = new Map<string, VocabSection | null>();
+onContentChange(() => cache.clear());
 
 function vocabSection(slug: string): VocabSection | null {
-  const hit = process.env.NODE_ENV === 'production' ? cache.get(slug) : undefined;
+  const hit = canCache() ? cache.get(slug) : undefined;
   if (hit !== undefined) return hit;
   let out: VocabSection | null = null;
   const page = loadDeck(slug)?.words.length ? loadPage(slug) : null;

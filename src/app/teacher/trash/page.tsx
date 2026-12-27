@@ -4,6 +4,7 @@ import { loadPage } from '@/lib/pages/pages';
 import { isMissingTable, isPendingPurge, type TrashRow } from '@/lib/pages/trash';
 import { TrashRowActions } from '@/components/lesson/TrashButton';
 import { getLocale, t } from '@/i18n/server';
+import { syncContent } from '@/lib/pages/store';
 
 export const dynamic = 'force-dynamic';
 
@@ -15,6 +16,7 @@ const when = (iso: string) => new Date(iso).toLocaleString('uk-UA', { dateStyle:
  * purge-lectures (кожні ~15 хв), після чого сайт сам перезбирається.
  */
 export default async function TrashPage() {
+  await syncContent();
   const supabase = await requireTeacher('/teacher/trash');
   const locale = getLocale();
   const { data, error } = await supabase

@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { createUserClient } from '@/lib/supabase/user-token';
 import { checkWriting } from '@/lib/writing-check';
+import { syncContent } from '@/lib/pages/store';
 
 export const dynamic = 'force-dynamic';
 export const maxDuration = 60;
@@ -14,6 +15,7 @@ const mem = new Map<string, number[]>();
  * AI-оцінка письмового завдання за критеріями іспиту. Лише для увійденого учня (токен Supabase).
  */
 export async function POST(req: NextRequest) {
+  await syncContent();
   let b: { token?: string; lessonId?: string; itemKey?: string; prompt?: string; text?: string; locale?: string };
   try {
     b = await req.json();

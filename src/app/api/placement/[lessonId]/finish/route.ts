@@ -7,6 +7,7 @@ import {
 } from '@/lib/placement/core';
 import { writePlacementResult } from '@/lib/placement/notion';
 import { verifyPlacementPayload } from '@/lib/placement/session';
+import { syncContent } from '@/lib/pages/store';
 
 type Ctx = { params: { lessonId: string } };
 
@@ -17,6 +18,7 @@ type LevelTokenPayload = {
 };
 
 export async function POST(req: NextRequest, { params }: Ctx) {
+  await syncContent();
   const test = loadPlacementTest(params.lessonId);
   if (!test) {
     return NextResponse.json({ error: 'not found' }, { status: 404 });

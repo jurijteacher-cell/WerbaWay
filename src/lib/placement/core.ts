@@ -1,4 +1,4 @@
-import { readFileSync, existsSync } from 'fs';
+import { contentExists, readContent } from '@/lib/pages/store';
 import path from 'path';
 
 export type PlacementLevel = 'A1' | 'A2' | 'B1' | 'B2';
@@ -67,8 +67,8 @@ const ROOT = path.join(process.cwd(), 'src/content/queue-published');
 export function loadPlacementTest(lessonId: string, locale: Locale = DEFAULT_LOCALE): PlacementTest | null {
   const file = `${path.basename(lessonId)}-test.json`;
   const full = path.join(ROOT, file);
-  if (!existsSync(full)) return null;
-  return localizeExercise(file, JSON.parse(readFileSync(full, 'utf8')) as PlacementTest, locale);
+  if (!contentExists(full)) return null;
+  return localizeExercise(file, JSON.parse(readContent(full)) as PlacementTest, locale);
 }
 
 /** Client-safe copy: no answer / accept / trap / explanation. */
