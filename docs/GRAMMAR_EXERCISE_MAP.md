@@ -1,7 +1,7 @@
 # Карта граматики: тема → конкретні вправи на сайті
 
 Згенеровано `python3 scripts/grammar_map.py` (не правити вручну, перегенерувати після нових лекцій).
-Сторінок лекцій: 222 · вікон вправ (grammar / grammar-board / hw / exam): 1730 · тем: 136.
+Сторінок лекцій: 222 · вікон вправ (grammar / grammar-board / hw / exam): 1739 · тем: 136.
 Теги канонізовані через `docs/grammar-registry.json`. Розділ 1: лекція → блоки (gN — вікно grammar, hw:/exam:/grammar-board: — інші вікна). Розділ 2: кожне вікно embed з назвами блоків.
 Службові теги (slownictwo, kalki-*, czytanie…) не показано.
 
@@ -10,7 +10,7 @@
 ### `akcent` — наголос · A0 — 1 блоків у 1 лекціях
 - pl-a0-04-liczby-kontakt: k1
 
-### `byc` — być · A0 — 33 блоків у 12 лекціях
+### `byc` — być · A0 — 32 блоків у 11 лекціях
 - pl-a0-02-glosk: g1, g2, g3, g6, g7, gz, hw:h1, hw:h4
 - pl-a0-04-liczby-kontakt: k1
 - pl-a1-05-kim-jestes: g5, g6, g7, g8, g9, gz, hw:h3, hw:h4, hw:h5
@@ -20,7 +20,6 @@
 - pl-a1-09-ty-czy-pan: gz, hw:h2
 - pl-a1-en-02-rodzaj-przymiotniki: g4, g5, g6, hw:h3
 - pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje: g14
-- pl-kp-03-o-sobie-korzenie: g3
 - pl-nier-03-czas-terazniejszy: g7, hw:h3
 - pl-nier-04-rodzaj-i-przymiotnik: gz
 
@@ -34,15 +33,16 @@
 - pl-preg-r4-powtorka: g3, hw:h2, hw:h3
 - ru-a0-04-my-vy-oni: g8, g9
 
-### `miec` — mieć · A0 — 15 блоків у 6 лекціях
+### `miec` — mieć · A0 — 17 блоків у 7 лекціях
 - pl-a0-02-glosk: g10, gz
 - pl-a0-04-liczby-kontakt: g5, g6, g7, g8, gz, k1, hw:h3, hw:h4
 - pl-a1-en-03-biernik: hw:h5
+- pl-kp-03-o-sobie-korzenie: g2, g3
 - pl-nier-03-czas-terazniejszy: g4, hw:h3
 - pl-nier-04-rodzaj-i-przymiotnik: gz
 - ru-a0-04-my-vy-oni: g7
 
-### `pan-pani` — ввічливі форми · A0 — 64 блоків у 15 лекціях
+### `pan-pani` — ввічливі форми · A0 — 65 блоків у 16 лекціях
 - pl-a0-03-pan-czy-ty: g1, g2, g3, g4, g5, g6, gz, hw:h1, hw:h2, hw:h3, hw:h4
 - pl-a0-04-liczby-kontakt: k1
 - pl-a1-05-kim-jestes: gz, hw:h4
@@ -55,6 +55,7 @@
 - pl-a2-53-z-kim-pracuje: g3, g4
 - pl-a2-84-formalny-e-mail: t2, g1, g2, g3, gz, hw:h2, hw:h5
 - pl-a2-87-powtorka-generalna: t2, el2, hw:h3
+- pl-kp-03-o-sobie-korzenie: g13
 - pl-nier-01-pierwszy-kontakt: g2, g6, hw:h4
 - pl-nier-03-czas-terazniejszy: g5, hw:h5
 - ru-a0-04-my-vy-oni: g4, g7, hw:h2
@@ -109,7 +110,7 @@
 - pl-nier-06-dopelniacz: t2, g6, el2
 - pl-nier-07-liczebniki-i-ceny: t2, g2, g3, gz, el1, el2, hw:h1
 
-### `czas-przeszly` — минулий час · A1 — 95 блоків у 21 лекціях
+### `czas-przeszly` — минулий час · A1 — 100 блоків у 21 лекціях
 - pl-a1-01-wczoraj: g1, g2, g3, g4, g5, hw:h2, hw:h3
 - pl-a2-mow-07-praca: hw:h2
 - pl-a2-53b-co-robilas-w-weekend: t2, g1, g2, g3, g4, g5, g6, g7, g8, g9, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
@@ -127,7 +128,7 @@
 - pl-b1-group-r4-powtorka: exam:e3
 - pl-telc-b1-korekta-02-kalki-i-kolokacje: g8, gz
 - pl-czasy-02-czas-przeszly: t2, g1, g2, g3, g4, g8, g9, gz, hw:h1, hw:h2, hw:h3, hw:h4
-- pl-kp-03-o-sobie-korzenie: g4, g6, hw:h1, hw:h2, hw:h3
+- pl-kp-03-o-sobie-korzenie: g10, g11, g12, g13, g17, gz, hw:h1, hw:h2, hw:h3, hw:h5
 - pl-ksieg-01-moja-droga-zawodowa: g2, hw:h3
 - pl-telc-b1-03-wspomnienia: g2, g4, g7, hw:h2, hw:h3
 - pl-telc-mow-04-to-mi-przypomina: g1, g2, g8, gz, hw:h2, hw:h3
@@ -266,7 +267,7 @@
 - pl-a2-87-powtorka-generalna: g1
 - pl-nier-04-rodzaj-i-przymiotnik: g5, g6, g8, gz, hw:h3
 
-### `liczebnik-rzeczownik` — числівник + іменник · A1 — 69 блоків у 19 лекціях
+### `liczebnik-rzeczownik` — числівник + іменник · A1 — 74 блоків у 19 лекціях
 - pl-a0-en-03-kawiarnia: g2, hw:h3
 - pl-a2-72-rezerwacja-ile-osob-ile-nocy: t2, g2, g7, g5, hw:h2, hw:h3, hw:h5
 - pl-a2-72a-dwoch-kolegow-dwoje-dzieci: el2
@@ -274,7 +275,7 @@
 - pl-a2-87-powtorka-generalna: hw:h3
 - pl-arch-01-figury-wymiary: g1, hw:h2
 - pl-b1-group-02-wydarzenia: g2, g4, gz, hw:h2, hw:h3
-- pl-kp-03-o-sobie-korzenie: g2, hw:h1, hw:h3
+- pl-kp-03-o-sobie-korzenie: g1, g2, g3, gz, hw:h1, hw:h2, hw:h3, hw:h4
 - pl-kpk1-r02-powtorka: g6, g9, hw:h2, hw:h3
 - pl-ksieg-03-faktura-i-korekta: g3, hw:h1
 - pl-ksieg-04-vat-i-jpk: g2, g4, hw:h1, hw:h3
@@ -294,7 +295,7 @@
 - pl-b1-group-12-jedzenie: g5, gz, hw:h3
 - pl-b1-group-r4-powtorka: exam:e3
 
-### `miejscownik-miejsce` — місцевий: де · A1 — 69 блоків у 17 лекціях
+### `miejscownik-miejsce` — місцевий: де · A1 — 75 блоків у 17 лекціях
 - pl-a0-02-glosk: g5, gz, hw:h3
 - pl-a0-04-liczby-kontakt: k1
 - pl-a1-29-moje-mieszkanie: g2, gz, hw:h2, hw:h3, hw:h5
@@ -304,7 +305,7 @@
 - pl-a2-mow-05-mieszkanie-ru: t2, g2, g6, g7, g5, gz, hw:h1, hw:h3, hw:h4
 - pl-b1-group-01-mieszkanie: g5, g7, gz, hw:h1, hw:h2, hw:h3
 - pl-b1-group-20-pieniadze: g3
-- pl-kp-03-o-sobie-korzenie: g3
+- pl-kp-03-o-sobie-korzenie: g7, g8, g9, gz, hw:h1, hw:h3, hw:h5
 - pl-ksieg-03-faktura-i-korekta: g4
 - pl-preg-05-pierwsze-wyjscia: g1, g2, g4, g6, hw:h2, hw:h3
 - pl-preg-r3-powtorka: g3, hw:h2
@@ -322,7 +323,7 @@
 - pl-trener-01-zawod-trenera: g6, hw:h2
 - ru-a0-07-v-kafe: g1, g2, gz, hw:h1, hw:h4
 
-### `narzednik-zawod-z` — орудний: професія, з ким, чим · A1 — 87 блоків у 16 лекціях
+### `narzednik-zawod-z` — орудний: професія, з ким, чим · A1 — 89 блоків у 16 лекціях
 - pl-a1-06-co-robisz: g4, g5, g6, g7, g8, g9, gz, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-a1-07-codziennie: gz
 - pl-a1-08-jaki-jaka: g7, gz
@@ -335,7 +336,7 @@
 - pl-a2-88-egzamin-a2: g1, hw:h2
 - pl-a2-64a-kogo-z-kim: g5, g6, g7, g8, g9, g10, gz, hw:h2, hw:h4
 - pl-b1-group-01-mieszkanie: g3, g4, gz, hw:h1
-- pl-kp-03-o-sobie-korzenie: g3, g4, g5, g6, hw:h1, hw:h2, hw:h3
+- pl-kp-03-o-sobie-korzenie: g14, g15, g16, g17, gz, hw:h1, hw:h2, hw:h3, hw:h6
 - pl-preg-06-wizyta-po-pologu: g1, g4, hw:h2, hw:h3
 - pl-telc-b1-01-praca: g3, g4, g3, g4, hw:h3
 - pl-telc-mow-03-wyglada-na: g7, gz, hw:h2, hw:h3, hw:h5
@@ -506,19 +507,18 @@
 - pl-remont-03-harmonogram-prac: t3, g1, g2, gz, el2, hw:h1
 - pl-remont-04-sciany-i-sufity: gz
 
-### `data-pelna` — повна дата · A2 — 34 блоків у 10 лекціях
+### `data-pelna` — повна дата · A2 — 33 блоків у 9 лекціях
 - pl-a2-51-umowa-i-urlop: t2, g3, g5, hw:h1, hw:h2, hw:h3, hw:h5
 - pl-a2-54-powtorka-praca: g1, g2, g3, g4, hw:h1, hw:h2, hw:h3
 - pl-a2-55-kontrolna-praca: g1, hw:h1, hw:h2
 - pl-a2-57-robilam-czy-zrobilam: g3
 - pl-b1-group-02-wydarzenia: g1, g2, g4, g7, g8, gz, hw:h2, hw:h3
 - pl-b1-group-r1-powtorka: g2
-- pl-kp-03-o-sobie-korzenie: g3
 - pl-ksieg-03-faktura-i-korekta: g4
 - pl-nier-07-liczebniki-i-ceny: g8, el1, el2, hw:h3
 - pl-remont-03-harmonogram-prac: el2
 
-### `dopelniacz-przyimki` — родовий після прийменників · A2 — 82 блоків у 20 лекціях
+### `dopelniacz-przyimki` — родовий після прийменників · A2 — 89 блоків у 20 лекціях
 - pl-a0-en-04-sklep: g9, gz, hw:h2, hw:h4
 - pl-a0-en-05-co-robisz: g1
 - pl-a2-mow-04-jedzenie: g3, hw:h2
@@ -532,7 +532,7 @@
 - pl-b1-group-02-u-lekarza: g2, g3, g5, g6, g7, gz, hw:h1, hw:h2, hw:h3
 - pl-b1-group-03-wolontariat: g6, g7, gz, hw:h2
 - pl-b1-group-20-pieniadze: g3, g5, g6, g7, gz, hw:h1, hw:h2, hw:h3
-- pl-kp-03-o-sobie-korzenie: g3, hw:h2
+- pl-kp-03-o-sobie-korzenie: g4, g5, g6, gz, hw:h1, hw:h2, hw:h3, hw:h5, hw:h6
 - pl-ksieg-03-faktura-i-korekta: g2, hw:h1, hw:h2
 - pl-ksieg-06-umowy-zus-lista-plac: hw:h3
 - pl-nier-06-dopelniacz: t2, g8, g10, gz, el2, hw:h3
@@ -1065,12 +1065,11 @@
 - pl-b1-group-18-ekologia: g2, g3, g4, gz, hw:h2
 - pl-b1-group-r4-powtorka: g1, hw:h3
 
-### `przyczyna-skutek` — причина й наслідок · B1 — 16 блоків у 6 лекціях
+### `przyczyna-skutek` — причина й наслідок · B1 — 14 блоків у 5 лекціях
 - pl-b1-group-17-migracje: g2, g3, g4, gz, hw:h2, hw:h3
 - pl-b1-group-18-ekologia: hw:h3
 - pl-b1-group-19-swieta: hw:h3
 - pl-b1-group-r4-powtorka: g1, g5, hw:h3
-- pl-kp-03-o-sobie-korzenie: g6, hw:h2
 - pl-trener-03-miesnie-i-ich-praca: g6, g8, hw:h3
 
 ### `przyimki-przyczyny` — прийменники причини · B1 — 23 блоків у 5 лекціях
@@ -1085,10 +1084,9 @@
 - pl-b1-group-r5-powtorka: g1
 - pl-nier-06-dopelniacz: g9, g10
 
-### `przypadki-funkcje` — функції відмінків · B1 — 20 блоків у 6 лекціях
+### `przypadki-funkcje` — функції відмінків · B1 — 19 блоків у 5 лекціях
 - pl-b1-group-25-podroze: t2, g3
 - pl-gram-b2-01-przypadki: g0, g1, g2, g9, g10, hw:h2, hw:h3
-- pl-kp-03-o-sobie-korzenie: hw:h3
 - pl-nier-06-dopelniacz: t2, g10, gz, el2
 - pl-trener-03-miesnie-i-ich-praca: g2, g4, g7, hw:h1, hw:h2
 - pl-trener-04-nogi-i-posladki: g7
@@ -2681,10 +2679,14 @@
 - `pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje/grammar?blocks=gz` (§🧩 4. Gramatyka: kiedy to jest i co robimy): gz «Ćwiczenia zbiorcze: kiedy i co robimy» → `przyimki-czasu`, `data-podstawowa`, `koniugacja-am-asz`, `jesc-pic`, `pogoda-pory-roku`, `isc-jechac`
 - `pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje/hw` (§🏠 8. Praca domowa): h2 «Tłusty Czwartek w biurze: uzupełnij tekst» → `przyimki-czasu`, `jesc-pic`, `koniugacja-am-asz` · h3 «Kalendarz Zosi: wpisz daty» → `data-podstawowa` · h4 «Wpisz formę „my”» → `koniugacja-am-asz`, `koniugacja-e-isz`, `koniugacja-e-esz`, `isc-jechac`, `jesc-pic` · h5 «Kiedy? Wybierz formę» → `przyimki-czasu`, `pogoda-pory-roku` · h6 «Popraw błąd» → `przyimki-czasu`, `koniugacja-e-esz`
 
-### pl-kp-03-o-sobie-korzenie — 03 · Nazywam się… Ja i moje polskie korzenie (A1, №3)
-- `pl-kp-03-o-sobie-korzenie/grammar?blocks=g2-g3` (§🧩 3. Gramatyka: kim jestem i kim byli moi przodkow): g2 «2. Ile masz lat?» → `liczebnik-rzeczownik` · g3 «3. Kim jestem i skąd jestem?» → `narzednik-zawod-z`, `dopelniacz-przyimki`, `miejscownik-miejsce`, `data-pelna`, `byc`
-- `pl-kp-03-o-sobie-korzenie/grammar?blocks=g4-g6` (§🧩 3. Gramatyka: kim jestem i kim byli moi przodkow): g4 «4. Kim był? Gdzie mieszkał?» → `czas-przeszly`, `narzednik-zawod-z` · g5 «5. Popraw błąd» → `narzednik-zawod-z` · g6 «6. Ułóż odpowiedź dla konsula» → `narzednik-zawod-z`, `przyczyna-skutek`, `czas-przeszly`
-- `pl-kp-03-o-sobie-korzenie/hw` (§🏠 8. Praca domowa): h1 «1. Rodzina pana Igora» → `czas-przeszly`, `liczebnik-rzeczownik`, `narzednik-zawod-z` · h2 «2. Ułóż zdania» → `dopelniacz-przyimki`, `narzednik-zawod-z`, `czas-przeszly`, `przyczyna-skutek` · h3 «3. Szukam rodziny w Polsce» → `czas-przeszly`, `liczebnik-rzeczownik`, `narzednik-zawod-z`, `przypadki-funkcje`
+### pl-kp-03-o-sobie-korzenie — Nazywam się… Ja i moje polskie korzenie (A1, №3)
+- `pl-kp-03-o-sobie-korzenie/grammar?blocks=g1,g2,g3` (§🧩 4. Gramatyka: kim jestem i skąd jest moja rodzin): g1 «Rok, lata czy lat? Popatrz na ostatnie słowo» → `liczebnik-rzeczownik` · g2 «Ile lat ma rodzina? Wybierz odpowiedź» → `liczebnik-rzeczownik`, `miec` · g3 «Popraw błąd: wiek» → `liczebnik-rzeczownik`, `miec`
+- `pl-kp-03-o-sobie-korzenie/grammar?blocks=g4,g5,g6` (§🧩 4. Gramatyka: kim jestem i skąd jest moja rodzin): g4 «Połącz opis z osobą» → `dopelniacz-przyimki` · g5 «Skąd? Czyj? Wybierz formę» → `dopelniacz-przyimki` · g6 «Wpisz formę: skąd i czyj» → `dopelniacz-przyimki`
+- `pl-kp-03-o-sobie-korzenie/grammar?blocks=g7,g8,g9` (§🧩 4. Gramatyka: kim jestem i skąd jest moja rodzin): g7 «Jaka to grupa? Wybierz końcówkę» → `miejscownik-miejsce` · g8 «Gdzie mieszkasz? Wybierz formę» → `miejscownik-miejsce` · g9 «Rodzina Olega: gdzie kto mieszka?» → `miejscownik-miejsce`
+- `pl-kp-03-o-sobie-korzenie/grammar?blocks=g10,g11,g12,g13` (§🧩 4. Gramatyka: kim jestem i skąd jest moja rodzin): g10 «On, ona, oni czy one? Popatrz na końcówkę» → `czas-przeszly` · g11 «Co robili przodkowie? Wpisz formę» → `czas-przeszly` · g12 «Zmień osobę» → `czas-przeszly` · g13 «Ja o sobie: wybierz formę» → `czas-przeszly`, `pan-pani`
+- `pl-kp-03-o-sobie-korzenie/grammar?blocks=g14,g15,g16,g17` (§🧩 4. Gramatyka: kim jestem i skąd jest moja rodzin): g14 «Kim? Wybierz końcówkę» → `narzednik-zawod-z` · g15 «Kim oni są, kim byli? Wpisz formę» → `narzednik-zawod-z` · g16 «Jestem czy pracuję jako? Wybierz zawód» → `narzednik-zawod-z` · g17 «Popraw błąd: kim jestem i kim byłem» → `narzednik-zawod-z`, `czas-przeszly`
+- `pl-kp-03-o-sobie-korzenie/grammar?blocks=gz` (§🧩 4. Gramatyka: kim jestem i skąd jest moja rodzin): gz «Ćwiczenia zbiorcze: ja i moja rodzina» → `narzednik-zawod-z`, `dopelniacz-przyimki`, `liczebnik-rzeczownik`, `czas-przeszly`, `miejscownik-miejsce`
+- `pl-kp-03-o-sobie-korzenie/hw` (§🏠 8. Praca domowa): h1 «Rodzina pana Igora: wpisz formę» → `liczebnik-rzeczownik`, `narzednik-zawod-z`, `czas-przeszly`, `dopelniacz-przyimki`, `miejscownik-miejsce` · h2 «Szukam rodziny w Polsce: uzupełnij ogłoszenie» → `dopelniacz-przyimki`, `narzednik-zawod-z`, `liczebnik-rzeczownik`, `czas-przeszly` · h3 «Praca Zoriany: wpisz słowa» → `narzednik-zawod-z`, `czas-przeszly`, `miejscownik-miejsce`, `dopelniacz-przyimki`, `liczebnik-rzeczownik` · h4 «Lata czy lat? Muzeum rodzinne» → `liczebnik-rzeczownik` · h5 «Mieszkam, pochodzę, urodziłem się: wybierz fo» → `dopelniacz-przyimki`, `miejscownik-miejsce`, `czas-przeszly` · h6 «Popraw błąd» → `narzednik-zawod-z`, `dopelniacz-przyimki`
 
 ### pl-kpk1-r02-powtorka — Kim jesteś? Jaki jesteś? Powtórka: lekcje 1–5 (A1, №5)
 - `pl-kpk1-r02-powtorka/grammar?blocks=g1-g2` (§📚 2. Słownictwo): g1 «1. Jaki on jest? Przeciwieństwa» → `przymiotnik-mianownik` · g2 «2. Pan i pani: zawody» → `rodzaj-rzeczownika`

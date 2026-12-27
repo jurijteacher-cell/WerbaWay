@@ -2,197 +2,437 @@
   "lesson_id": "pl-kp-03-o-sobie-korzenie",
   "exercise_type": "fill-in-blank",
   "title": "Praca domowa: inne rodziny, inne historie",
-  "instruction": "Trzy ćwiczenia: formy, zdania i jedno ogłoszenie.",
-  "estimated_minutes": 20,
+  "instruction": "Sześć ćwiczeń: nowe osoby i nowe miejsca.",
+  "estimated_minutes": 25,
   "blocks": [
     {
       "block_id": "h1",
+      "part": 1,
       "exercise_type": "fill-in-blank",
-      "title": "1. Rodzina pana Igora",
-      "instruction": "Wpisz formę słowa z nawiasu.",
+      "title": "Rodzina pana Igora: wpisz formę",
+      "instruction": "Wpisz słowo z nawiasu w dobrej formie.",
       "items": [
         {
           "id": "h1-1",
-          "text": "Pan Igor ma czterdzieści dwa ___ (rok).",
+          "text": "Pan Igor ma pięćdziesiąt trzy ___. (rok)",
           "answer": "lata",
-          "grammar_point": "wiek-lat-lata",
-          "explanation": "42 kończy się na 2 → lata."
+          "explanation": "trzy → lata",
+          "grammar_point": "liczebnik-rzeczownik"
         },
         {
           "id": "h1-2",
-          "text": "Z zawodu jest ___ (mechanik).",
+          "text": "Z zawodu jest ___. (mechanik)",
           "answer": "mechanikiem",
-          "grammar_point": "jestem-narzednik",
-          "explanation": "Jest kim? → mechanikiem."
+          "explanation": "po k → -iem",
+          "grammar_point": "narzednik-zawod-z"
         },
         {
           "id": "h1-3",
-          "text": "Jego żona jest ___ (fryzjerka).",
-          "answer": "fryzjerką",
-          "grammar_point": "jestem-narzednik",
-          "explanation": "Jest kim? → fryzjerką."
+          "text": "Jego żona jest ___. (sekretarka)",
+          "answer": "sekretarką",
+          "explanation": "-a → -ą",
+          "grammar_point": "narzednik-zawod-z"
         },
         {
           "id": "h1-4",
-          "text": "Ich syn ma trzynaście ___ (rok).",
+          "text": "Ich córka ma dwadzieścia jeden ___. (rok)",
           "answer": "lat",
-          "grammar_point": "wiek-lat-lata",
-          "explanation": "12, 13, 14 → lat."
+          "explanation": "21 → lat",
+          "grammar_point": "liczebnik-rzeczownik"
         },
         {
           "id": "h1-5",
-          "text": "Ojciec Igora ___ (urodzić się) w Odessie.",
-          "answer": "urodził się",
-          "grammar_point": "przeszly-3-osoba",
-          "accept": [
-            "się urodził"
-          ]
+          "text": "Teść pana Igora pochodzi z ___. (Gruzja)",
+          "answer": "Gruzji",
+          "explanation": "-ja → -ji",
+          "grammar_point": "dopelniacz-przyimki"
         },
         {
           "id": "h1-6",
-          "text": "Jego babcia ___ (pochodzić) z Tarnowa.",
-          "answer": "pochodziła",
-          "grammar_point": "przeszly-3-osoba"
+          "text": "Kiedyś teściowie ___ w Batumi. (mieszkać)",
+          "answer": "mieszkali",
+          "explanation": "oni → -li",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "h1-7",
-          "text": "Babcia i jej siostry ___ (być) Polkami.",
-          "answer": "były",
-          "grammar_point": "przeszly-3-osoba",
-          "explanation": "Same kobiety → były."
+          "text": "Teściowa ___ tam w hotelu. (pracować)",
+          "answer": "pracowała",
+          "explanation": "ona → -ła",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "h1-8",
-          "text": "Na święta dziadkowie zawsze ___ (śpiewać) kolędy.",
-          "answer": "śpiewali",
-          "grammar_point": "przeszly-3-osoba"
+          "text": "Teraz wszyscy mieszkają w ___. (Tarnopol)",
+          "answer": "Tarnopolu",
+          "explanation": "l → -u",
+          "grammar_point": "miejscownik-miejsce"
         }
       ]
     },
     {
       "block_id": "h2",
-      "exercise_type": "sentence-building",
-      "title": "2. Ułóż zdania",
-      "instruction": "Ułóż zdanie z kafelków. Czasem dobry jest więcej niż jeden porządek.",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Szukam rodziny w Polsce: uzupełnij ogłoszenie",
+      "instruction": "Wybierz formę, która pasuje.",
+      "text": "Dzień dobry! Nazywam się Wiktor Szymański i mam pięćdziesiąt jeden {h2-1}. Piszę z {h2-2}. Szukam rodziny mojego {h2-3}. Dziadek Stanisław {h2-4} się w Przemyślu w 1931 roku. Jego rodzice byli {h2-5} i mieli małą piekarnię. Po wojnie dziadek był {h2-6} w Tarnopolu. Mam jego zdjęcia i listy. Czy ktoś zna tę rodzinę?",
       "items": [
         {
           "id": "h2-1",
-          "words": [
-            "ale mieszkam",
-            "jestem",
-            "we Lwowie",
-            "z Charkowa,"
+          "answer": "lat",
+          "accept": [],
+          "options": [
+            "rok",
+            "lat",
+            "lata"
           ],
-          "answer": "Jestem z Charkowa, ale mieszkam we Lwowie.",
-          "grammar_point": "z-dopelniacz",
-          "accept": [
-            "Jestem z Charkowa ale mieszkam we Lwowie."
-          ]
+          "explanation": "51 → lat",
+          "grammar_point": "liczebnik-rzeczownik"
         },
         {
           "id": "h2-2",
-          "words": [
-            "był",
-            "mój dziadek",
-            "żołnierzem"
+          "answer": "Ukrainy",
+          "accept": [],
+          "options": [
+            "Ukraina",
+            "Ukrainie",
+            "Ukrainy"
           ],
-          "answer": "Mój dziadek był żołnierzem.",
-          "grammar_point": "byc-narodowosc-narzednik"
+          "explanation": "skąd? → -y",
+          "grammar_point": "dopelniacz-przyimki"
         },
         {
           "id": "h2-3",
-          "words": [
-            "w polskiej szkole",
-            "prababcia",
-            "uczyła dzieci"
+          "answer": "dziadka",
+          "accept": [],
+          "options": [
+            "dziadek",
+            "dziadkiem",
+            "dziadka"
           ],
-          "answer": "Prababcia uczyła dzieci w polskiej szkole.",
-          "grammar_point": "przeszly-3-osoba",
-          "accept": [
-            "W polskiej szkole prababcia uczyła dzieci."
-          ]
+          "explanation": "czyjej rodziny? → dziadka",
+          "grammar_point": "dopelniacz-przyimki"
         },
         {
           "id": "h2-4",
-          "words": [
-            "polską rodzinę",
-            "chcę",
-            "poznać",
-            "mojej mamy"
+          "answer": "urodził",
+          "accept": [],
+          "options": [
+            "urodził",
+            "urodzili",
+            "urodziła"
           ],
-          "answer": "Chcę poznać polską rodzinę mojej mamy.",
-          "grammar_point": "chce-bo"
+          "explanation": "on → -ł",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "h2-5",
-          "words": [
-            "chodzę",
-            "od pół roku",
-            "na kurs polskiego"
+          "answer": "Polakami",
+          "accept": [],
+          "options": [
+            "Polacy",
+            "Polakiem",
+            "Polakami"
           ],
-          "answer": "Od pół roku chodzę na kurs polskiego.",
-          "grammar_point": "kalki-uk",
-          "accept": [
-            "Chodzę na kurs polskiego od pół roku."
-          ]
+          "explanation": "byli kim? → -ami",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "h2-6",
+          "answer": "piekarzem",
+          "accept": [],
+          "options": [
+            "piekarza",
+            "piekarzem",
+            "piekarz"
+          ],
+          "explanation": "był kim? → -em",
+          "grammar_point": "narzednik-zawod-z"
         }
       ]
     },
     {
       "block_id": "h3",
-      "exercise_type": "drag-and-drop",
-      "title": "3. Szukam rodziny w Polsce",
-      "instruction": "Pan Wiktor pisze ogłoszenie na forum. Wstaw słowa w luki. Sześć słów jest niepotrzebnych.",
-      "bank": [
-        "mieszkał",
-        "lat",
-        "Polakami",
-        "mojego",
-        "urodził",
-        "metrykę",
-        "metryka",
-        "mojej",
-        "lata",
-        "urodziła",
-        "mieszkali",
-        "Polacy"
-      ],
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Praca Zoriany: wpisz słowa",
+      "instruction": "Wpisz słowo w dobrej formie.",
+      "text": "Mam na imię Zoriana i jestem {h3-1}. Pracuję w {h3-2}, w centrum miasta. Mój szef pochodzi z {h3-3} i mówi po litewsku. Kiedyś {h3-4} w Wilnie, w dużej kawiarni. Nasza koleżanka Nadia ma dopiero dziewiętnaście {h3-5}. Pracuje jako {h3-6} i lubi rozmawiać z klientami. Wczoraj wszyscy {h3-7} do ósmej, bo mieliśmy dużo gości.",
       "items": [
         {
           "id": "h3-1",
-          "text": "Dzień dobry! Nazywam się Wiktor Szymański i mam pięćdziesiąt jeden ___.",
-          "answer": "lat",
-          "grammar_point": "wiek-lat-lata"
+          "answer": "kucharką",
+          "accept": [],
+          "hint": "kucharka",
+          "explanation": "-a → -ą",
+          "grammar_point": "narzednik-zawod-z"
         },
         {
           "id": "h3-2",
-          "text": "Mój dziadek Stanisław ___ się w Przemyślu w 1931 roku.",
-          "answer": "urodził",
-          "grammar_point": "przeszly-3-osoba"
+          "answer": "restauracji",
+          "accept": [],
+          "hint": "restauracja",
+          "explanation": "-ja → -ji",
+          "grammar_point": "miejscownik-miejsce"
         },
         {
           "id": "h3-3",
-          "text": "Jego rodzice byli ___.",
-          "answer": "Polakami",
-          "grammar_point": "byc-narodowosc-narzednik"
+          "answer": "Litwy",
+          "accept": [],
+          "hint": "Litwa",
+          "explanation": "-a → -y",
+          "grammar_point": "dopelniacz-przyimki"
         },
         {
           "id": "h3-4",
-          "text": "Po wojnie dziadek sam ___ w Tarnopolu.",
-          "answer": "mieszkał",
-          "grammar_point": "przeszly-3-osoba"
+          "answer": "pracował",
+          "accept": [],
+          "hint": "pracować",
+          "explanation": "on → -ł",
+          "grammar_point": "czas-przeszly"
         },
         {
           "id": "h3-5",
-          "text": "Szukam krewnych ze strony ___ taty.",
-          "answer": "mojego",
-          "grammar_point": "rodzina-dopelniacz"
+          "answer": "lat",
+          "accept": [],
+          "hint": "rok",
+          "explanation": "dziewiętnaście → lat",
+          "grammar_point": "liczebnik-rzeczownik"
         },
         {
           "id": "h3-6",
-          "text": "Mam ___ chrztu dziadka i jego stare zdjęcia.",
-          "answer": "metrykę",
-          "grammar_point": "slownictwo-dokumenty"
+          "answer": "kelnerka",
+          "accept": [],
+          "hint": "kelnerka",
+          "explanation": "jako + bez zmiany",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "h3-7",
+          "answer": "pracowali",
+          "accept": [],
+          "hint": "pracować",
+          "explanation": "wszyscy → -li",
+          "grammar_point": "czas-przeszly"
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Lata czy lat? Muzeum rodzinne",
+      "instruction": "Wybierz dobrą formę.",
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "Ten zegar ma sto dwa ___.",
+          "answer": "lata",
+          "options": [
+            "lat",
+            "lata"
+          ],
+          "explanation": "dwa → lata",
+          "grammar_point": "liczebnik-rzeczownik"
+        },
+        {
+          "id": "h4-2",
+          "text": "Radio ma sześćdziesiąt jeden ___.",
+          "answer": "lat",
+          "options": [
+            "rok",
+            "lat",
+            "lata"
+          ],
+          "explanation": "61 → lat",
+          "grammar_point": "liczebnik-rzeczownik"
+        },
+        {
+          "id": "h4-3",
+          "text": "Stół dziadka ma osiemdziesiąt ___.",
+          "answer": "lat",
+          "options": [
+            "lat",
+            "lata"
+          ],
+          "explanation": "osiemdziesiąt → lat",
+          "grammar_point": "liczebnik-rzeczownik"
+        },
+        {
+          "id": "h4-4",
+          "text": "Ta lampa ma dziewięćdziesiąt trzy ___.",
+          "answer": "lata",
+          "options": [
+            "lata",
+            "rok",
+            "lat"
+          ],
+          "explanation": "trzy → lata",
+          "grammar_point": "liczebnik-rzeczownik"
+        },
+        {
+          "id": "h4-5",
+          "text": "Nasz rower ma czternaście ___.",
+          "answer": "lat",
+          "options": [
+            "lata",
+            "lat"
+          ],
+          "explanation": "czternaście → lat",
+          "grammar_point": "liczebnik-rzeczownik"
+        },
+        {
+          "id": "h4-6",
+          "text": "A mój telefon ma dopiero ___!",
+          "answer": "rok",
+          "options": [
+            "rok",
+            "lata",
+            "lat"
+          ],
+          "explanation": "1 → rok",
+          "grammar_point": "liczebnik-rzeczownik"
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Mieszkam, pochodzę, urodziłem się: wybierz formę",
+      "instruction": "Wybierz dobrą formę.",
+      "items": [
+        {
+          "id": "h5-1",
+          "text": "Mój trener pochodzi z ___.",
+          "answer": "Gdańska",
+          "options": [
+            "Gdańsk",
+            "Gdańsku",
+            "Gdańska"
+          ],
+          "explanation": "skąd? → -a",
+          "grammar_point": "dopelniacz-przyimki"
+        },
+        {
+          "id": "h5-2",
+          "text": "Nasza lekarka mieszka w ___.",
+          "answer": "Gdańsku",
+          "options": [
+            "Gdańskie",
+            "Gdańsku",
+            "Gdańska"
+          ],
+          "explanation": "gdzie? k → -u",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "h5-3",
+          "text": "Zespół pochodzi ze ___.",
+          "answer": "Szwecji",
+          "options": [
+            "Szwecji",
+            "Szwecję",
+            "Szwecja"
+          ],
+          "explanation": "-ja → -ji",
+          "grammar_point": "dopelniacz-przyimki"
+        },
+        {
+          "id": "h5-4",
+          "text": "Aktorka urodziła się w ___.",
+          "answer": "Pradze",
+          "options": [
+            "Pragie",
+            "Pragi",
+            "Pradze"
+          ],
+          "explanation": "g → dze",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "h5-5",
+          "text": "Pisarz ___ tam trzydzieści lat.",
+          "answer": "mieszkał",
+          "options": [
+            "mieszkali",
+            "mieszkała",
+            "mieszkał"
+          ],
+          "explanation": "on → -ł",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "h5-6",
+          "text": "Bracia ___ znani w całym mieście.",
+          "answer": "byli",
+          "options": [
+            "byli",
+            "były",
+            "był"
+          ],
+          "explanation": "oni → byli",
+          "grammar_point": "czas-przeszly"
+        }
+      ]
+    },
+    {
+      "block_id": "h6",
+      "part": 1,
+      "exercise_type": "sentence-building",
+      "title": "Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Kliknij błędne słowo i popraw je.",
+      "items": [
+        {
+          "id": "h6-1",
+          "prompt": "Moja sąsiadka jest dentystka.",
+          "answer": "Moja sąsiadka jest dentystką.",
+          "accept": [],
+          "explanation": "jest kim? → -ą",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "h6-2",
+          "prompt": "Nasz trener ma trzydzieści jeden rok.",
+          "answer": "Nasz trener ma trzydzieści jeden lat.",
+          "accept": [],
+          "explanation": "31 → lat",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "h6-3",
+          "prompt": "Teść dobrze mówi angielskim.",
+          "answer": "Teść dobrze mówi po angielsku.",
+          "accept": [
+            "Teść mówi dobrze po angielsku."
+          ],
+          "explanation": "mówić po angielsku",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "h6-4",
+          "prompt": "Wujek pracuje jako kucharzem.",
+          "answer": "Wujek pracuje jako kucharz.",
+          "accept": [],
+          "explanation": "jako + bez zmiany",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "h6-5",
+          "prompt": "Ta piosenkarka jest żonata.",
+          "answer": "Ta piosenkarka jest zamężna.",
+          "accept": [],
+          "explanation": "kobieta → zamężna",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "h6-6",
+          "prompt": "Dzieci mojej siostrze chodzą do szkoły.",
+          "answer": "Dzieci mojej siostry chodzą do szkoły.",
+          "accept": [],
+          "explanation": "czyje dzieci? → siostry",
+          "grammar_point": "dopelniacz-przyimki"
         }
       ]
     }

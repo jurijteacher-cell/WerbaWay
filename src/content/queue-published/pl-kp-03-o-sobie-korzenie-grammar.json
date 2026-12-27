@@ -1,461 +1,2040 @@
 {
   "lesson_id": "pl-kp-03-o-sobie-korzenie",
   "exercise_type": "fill-in-blank",
-  "title": "Ćwiczenia: o sobie i o rodzinie",
-  "instruction": "Rób ćwiczenia po kolei. Po każdej odpowiedzi kliknij „Sprawdź”.",
-  "estimated_minutes": 25,
+  "title": "Ja i moje polskie korzenie: tekst, słowa i gramatyka",
+  "instruction": "Ćwiczenia do tekstu, słów i pięciu porcji gramatyki.",
+  "estimated_minutes": 50,
   "blocks": [
     {
-      "block_id": "g1",
+      "block_id": "t1",
+      "part": 1,
       "exercise_type": "matching",
-      "title": "1. Kto to jest? Co to jest?",
-      "instruction": "Kliknij słowo po lewej, a potem jego opis po prawej.",
+      "title": "Połącz pytanie konsula z odpowiedzią Marty",
+      "instruction": "Połącz pytanie z odpowiedzią.",
+      "items": [
+        {
+          "id": "t1-1",
+          "left": "Jak się pani nazywa?",
+          "right": "Marta Hnatiuk.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "left": "Ile ma pani lat?",
+          "right": "Trzydzieści dwa.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "left": "Gdzie się pani urodziła?",
+          "right": "W Żytomierzu.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "left": "Gdzie pani teraz mieszka?",
+          "right": "W Kijowie.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "left": "Kim pani jest z zawodu?",
+          "right": "Pielęgniarką.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "left": "Od kiedy uczy się pani polskiego?",
+          "right": "Od roku.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "part": 1,
+      "exercise_type": "matching",
+      "title": "Zgadnij, kto to jest",
+      "instruction": "Połącz opis z osobą z tekstu.",
+      "items": [
+        {
+          "id": "t2-1",
+          "left": "Pochodził z Lublina. Na zdjęciu ma wąsy.",
+          "right": "pradziadek Józef",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-2",
+          "left": "Szyła ubrania.",
+          "right": "prababcia Anna",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-3",
+          "left": "Uczyła dzieci. Miała drewniane pudełko.",
+          "right": "babcia Helena",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-4",
+          "left": "Pracuje w szpitalu.",
+          "right": "Marta",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-5",
+          "left": "Umie powiedzieć po polsku „dziękuję”.",
+          "right": "Ostap",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-6",
+          "left": "Jest kierowcą.",
+          "right": "Andrij",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t3",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Andrij opowiada koledze: uzupełnij tekst",
+      "instruction": "Wybierz słowo, które pasuje do historii Marty.",
+      "text": "Moja żona szuka swoich polskich {t3-1}. Mamy w domu stare {t3-2} po jej babci. Są w nim zdjęcia i trzy {t3-3}. Babcia mojej żony była {t3-4}. Jej tata był {t3-5}: robił stoły i krzesła. Mamy też jego {t3-6} z kościoła. Marta idzie niedługo na rozmowę do {t3-7}. Będzie mówić po polsku!",
+      "items": [
+        {
+          "id": "t3-1",
+          "answer": "korzeni",
+          "accept": [],
+          "options": [
+            "korzeni",
+            "zawodów",
+            "kolęd"
+          ],
+          "explanation": "Polskie korzenie to rodzina, która była z Polski.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t3-2",
+          "answer": "pudełko",
+          "accept": [],
+          "options": [
+            "łóżko",
+            "pudełko",
+            "mieszkanie"
+          ],
+          "explanation": "Marta ma drewniane pudełko po babci.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t3-3",
+          "answer": "dokumenty",
+          "accept": [],
+          "options": [
+            "paszporty",
+            "dokumenty",
+            "prezenty"
+          ],
+          "explanation": "To akt urodzenia, metryka chrztu i jeden paszport.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t3-4",
+          "answer": "Polką",
+          "accept": [],
+          "options": [
+            "Polką",
+            "krawcową",
+            "pielęgniarką"
+          ],
+          "explanation": "Krawcową była prababcia, a pielęgniarką jest Marta.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t3-5",
+          "answer": "stolarzem",
+          "accept": [],
+          "options": [
+            "kierowcą",
+            "nauczycielem",
+            "stolarzem"
+          ],
+          "explanation": "Stolarz robi stoły i krzesła.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t3-6",
+          "answer": "metrykę chrztu",
+          "accept": [],
+          "options": [
+            "legitymację",
+            "wizę",
+            "metrykę chrztu"
+          ],
+          "explanation": "Metryka chrztu to dokument z kościoła.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t3-7",
+          "answer": "konsula",
+          "accept": [],
+          "options": [
+            "konsula",
+            "lekarza",
+            "dyrektora"
+          ],
+          "explanation": "O Kartę Polaka pyta konsul.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t4",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Prawda czy fałsz?",
+      "instruction": "Przeczytaj zdanie i wybierz: prawda czy fałsz.",
+      "items": [
+        {
+          "id": "t4-1",
+          "text": "Marta urodziła się w Kijowie.",
+          "answer": "fałsz",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "explanation": "Marta urodziła się w Żytomierzu, a w Kijowie mieszka.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t4-2",
+          "text": "Polskie korzenie Marty są ze strony mamy.",
+          "answer": "prawda",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "explanation": "Babcia Helena to mama jej mamy.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t4-3",
+          "text": "Babcia Helena urodziła się na wsi.",
+          "answer": "prawda",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "explanation": "W małej wsi pod Żytomierzem.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t4-4",
+          "text": "Pradziadek Józef był nauczycielem.",
+          "answer": "fałsz",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "explanation": "Józef był stolarzem. Nauczycielką była babcia Helena.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t4-5",
+          "text": "W domu pradziadków wszyscy mówili po polsku.",
+          "answer": "prawda",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "explanation": "Tak jest w tekście.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t4-6",
+          "text": "Metryka chrztu to dokument babci.",
+          "answer": "fałsz",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "explanation": "To metryka pradziadka. Babci jest akt urodzenia i paszport.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t4-7",
+          "text": "W paszporcie babci jest narodowość.",
+          "answer": "prawda",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "explanation": "Jest wpis: narodowość polska.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t4-8",
+          "text": "Ostap mówi już dobrze po polsku.",
+          "answer": "fałsz",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "explanation": "Ostap zna dopiero dwa słowa.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "s1",
+      "part": 1,
+      "exercise_type": "matching",
+      "title": "Połącz słowo z opisem",
+      "instruction": "Połącz słowo z opisem.",
+      "items": [
+        {
+          "id": "s1-1",
+          "left": "prababcia",
+          "right": "mama mojego dziadka albo mojej babci",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s1-2",
+          "left": "wnuczka",
+          "right": "córka mojego syna albo mojej córki",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s1-3",
+          "left": "pradziadkowie",
+          "right": "rodzice moich dziadków",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s1-4",
+          "left": "przodek",
+          "right": "ktoś z rodziny, kto żył dawno temu",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s1-5",
+          "left": "akt urodzenia",
+          "right": "dokument z urzędu: kiedy i gdzie ktoś się urodził",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s1-6",
+          "left": "wniosek",
+          "right": "oficjalna prośba na piśmie",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s1-7",
+          "left": "zawód",
+          "right": "na przykład lekarz, fryzjer, mechanik",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s1-8",
+          "left": "nazwisko",
+          "right": "na przykład Nowak, Kowalski, Szewczenko",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "s2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Co powie Polak?",
+      "instruction": "Wybierz polskie słowo.",
+      "items": [
+        {
+          "id": "s2-1",
+          "text": "Moje ___ to Bondarenko.",
+          "answer": "nazwisko",
+          "options": [
+            "nazwisko",
+            "przezwisko"
+          ],
+          "explanation": "Przezwisko dają koledzy, np. „Ruda”. W paszporcie jest nazwisko.",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "s2-2",
+          "text": "Siostra ma męża. Jest ___.",
+          "answer": "zamężna",
+          "options": [
+            "żonata",
+            "zamężna"
+          ],
+          "explanation": "Kobieta ma męża → zamężna.",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "s2-3",
+          "text": "Mój kolega ma żonę. Jest ___.",
+          "answer": "żonaty",
+          "options": [
+            "żonaty",
+            "zamężny"
+          ],
+          "explanation": "Mężczyzna ma żonę → żonaty.",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "s2-4",
+          "text": "Sąsiadka świetnie mówi ___.",
+          "answer": "po polsku",
+          "options": [
+            "polską",
+            "polskim",
+            "po polsku"
+          ],
+          "explanation": "mówić po polsku, po ukraińsku",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "s2-5",
+          "text": "Dopiero od miesiąca ___ polskiego i robię dużo błędów.",
+          "answer": "uczę się",
+          "options": [
+            "uczę się",
+            "uczę"
+          ],
+          "explanation": "Nauczyciel uczy, a uczeń się uczy.",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "s2-6",
+          "text": "Uczę się ___ od września.",
+          "answer": "polskiego",
+          "options": [
+            "polską",
+            "polskiego",
+            "polski"
+          ],
+          "explanation": "uczę się czego? → polskiego",
+          "grammar_point": "kalki-uk"
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Rok, lata czy lat? Popatrz na ostatnie słowo",
+      "instruction": "Wybierz: rok, lata czy lat.",
       "items": [
         {
           "id": "g1-1",
-          "left": "prababcia",
-          "right": "mama mojego dziadka albo mojej babci",
-          "grammar_point": "slownictwo-rodzina"
+          "text": "jeden ___",
+          "answer": "rok",
+          "options": [
+            "rok",
+            "lata",
+            "lat"
+          ],
+          "explanation": "Tylko jeden → rok.",
+          "grammar_point": "liczebnik-rzeczownik"
         },
         {
           "id": "g1-2",
-          "left": "wnuczka",
-          "right": "córka mojego syna albo mojej córki",
-          "grammar_point": "slownictwo-rodzina"
+          "text": "trzy ___",
+          "answer": "lata",
+          "options": [
+            "rok",
+            "lata",
+            "lat"
+          ],
+          "explanation": "trzy → lata",
+          "grammar_point": "liczebnik-rzeczownik"
         },
         {
           "id": "g1-3",
-          "left": "pradziadkowie",
-          "right": "rodzice moich dziadków",
-          "grammar_point": "slownictwo-rodzina"
+          "text": "pięć ___",
+          "answer": "lat",
+          "options": [
+            "rok",
+            "lata",
+            "lat"
+          ],
+          "explanation": "pięć → lat",
+          "grammar_point": "liczebnik-rzeczownik"
         },
         {
           "id": "g1-4",
-          "left": "przodek",
-          "right": "ktoś z rodziny, kto żył dawno temu",
-          "grammar_point": "slownictwo-rodzina"
+          "text": "dwanaście ___",
+          "answer": "lat",
+          "options": [
+            "rok",
+            "lata",
+            "lat"
+          ],
+          "explanation": "Ostatnie słowo to dwanaście, nie dwa → lat.",
+          "grammar_point": "liczebnik-rzeczownik"
         },
         {
           "id": "g1-5",
-          "left": "metryka chrztu",
-          "right": "dokument z kościoła",
-          "grammar_point": "slownictwo-dokumenty"
+          "text": "dwadzieścia dwa ___",
+          "answer": "lata",
+          "options": [
+            "rok",
+            "lata",
+            "lat"
+          ],
+          "explanation": "Ostatnie słowo: dwa → lata.",
+          "grammar_point": "liczebnik-rzeczownik"
         },
         {
           "id": "g1-6",
-          "left": "akt urodzenia",
-          "right": "dokument z urzędu: kiedy i gdzie ktoś przyszedł na świat",
-          "grammar_point": "slownictwo-dokumenty"
+          "text": "czterdzieści ___",
+          "answer": "lat",
+          "options": [
+            "rok",
+            "lata",
+            "lat"
+          ],
+          "explanation": "czterdzieści → lat",
+          "grammar_point": "liczebnik-rzeczownik"
+        },
+        {
+          "id": "g1-7",
+          "text": "trzydzieści cztery ___",
+          "answer": "lata",
+          "options": [
+            "rok",
+            "lata",
+            "lat"
+          ],
+          "explanation": "Ostatnie słowo: cztery → lata.",
+          "grammar_point": "liczebnik-rzeczownik"
+        },
+        {
+          "id": "g1-8",
+          "text": "czternaście ___",
+          "answer": "lat",
+          "options": [
+            "rok",
+            "lata",
+            "lat"
+          ],
+          "explanation": "czternaście → lat",
+          "grammar_point": "liczebnik-rzeczownik"
+        },
+        {
+          "id": "g1-9",
+          "text": "dwadzieścia jeden ___",
+          "answer": "lat",
+          "options": [
+            "rok",
+            "lata",
+            "lat"
+          ],
+          "explanation": "Rok jest tylko po samym „jeden”.",
+          "grammar_point": "liczebnik-rzeczownik"
+        },
+        {
+          "id": "g1-10",
+          "text": "sto trzy ___",
+          "answer": "lata",
+          "options": [
+            "rok",
+            "lata",
+            "lat"
+          ],
+          "explanation": "Ostatnie słowo: trzy → lata.",
+          "grammar_point": "liczebnik-rzeczownik"
         }
       ]
     },
     {
       "block_id": "g2",
+      "part": 1,
       "exercise_type": "fill-in-blank",
-      "title": "2. Ile masz lat?",
+      "title": "Ile lat ma rodzina? Wybierz odpowiedź",
       "instruction": "Wybierz dobrą formę.",
       "items": [
         {
           "id": "g2-1",
           "text": "Mój mąż ma ___.",
           "answer": "dwadzieścia trzy lata",
-          "grammar_point": "wiek-lat-lata",
           "options": [
             "dwadzieścia trzy lat",
             "dwadzieścia trzy lata"
           ],
-          "explanation": "23 kończy się na 3 → lata."
+          "explanation": "trzy → lata",
+          "grammar_point": "liczebnik-rzeczownik"
         },
         {
           "id": "g2-2",
           "text": "Moja córka ma ___.",
-          "answer": "dwanaście lat",
-          "grammar_point": "wiek-lat-lata",
+          "answer": "trzynaście lat",
           "options": [
-            "dwanaście lata",
-            "dwanaście lat"
+            "trzynaście lat",
+            "trzynaście lata"
           ],
-          "explanation": "12, 13, 14 → lat, chociaż kończą się na 2, 3, 4."
+          "explanation": "trzynaście → lat",
+          "grammar_point": "liczebnik-rzeczownik"
         },
         {
           "id": "g2-3",
-          "text": "Brat ma ___.",
+          "text": "Mój brat ma ___.",
           "answer": "trzydzieści jeden lat",
-          "grammar_point": "wiek-lat-lata",
           "options": [
+            "trzydzieści jeden lata",
             "trzydzieści jeden lat",
             "trzydzieści jeden rok"
           ],
-          "explanation": "Rok — tylko przy 1. Ale 21, 31, 41 → lat."
+          "explanation": "31 → lat",
+          "grammar_point": "liczebnik-rzeczownik"
         },
         {
           "id": "g2-4",
-          "text": "Wnuczek ma ___ i już chodzi.",
+          "text": "Bratanek ma ___ i już chodzi.",
           "answer": "rok",
-          "grammar_point": "wiek-lat-lata",
           "options": [
+            "roku",
             "rok",
-            "jeden lata"
+            "lat"
           ],
-          "explanation": "1 → rok: Ma rok. Ma roczek."
+          "explanation": "1 → rok",
+          "grammar_point": "liczebnik-rzeczownik"
         },
         {
           "id": "g2-5",
-          "text": "Dziadek ma ___.",
+          "text": "Nasz dziadek ma ___.",
           "answer": "osiemdziesiąt cztery lata",
-          "grammar_point": "wiek-lat-lata",
           "options": [
-            "osiemdziesiąt cztery lat",
-            "osiemdziesiąt cztery lata"
+            "osiemdziesiąt cztery lata",
+            "osiemdziesiąt cztery lat"
           ],
-          "explanation": "84 kończy się na 4 → lata."
+          "explanation": "cztery → lata",
+          "grammar_point": "liczebnik-rzeczownik"
         },
         {
           "id": "g2-6",
-          "text": "Siostra ma ___.",
+          "text": "Ciocia ma ___.",
           "answer": "czterdzieści pięć lat",
-          "grammar_point": "wiek-lat-lata",
           "options": [
-            "czterdzieści pięć lat",
-            "czterdzieści pięć lata"
+            "czterdzieści pięć lata",
+            "czterdzieści pięć lat"
           ],
-          "explanation": "5, 6, 7, 8, 9, 0 na końcu → lat."
+          "explanation": "pięć → lat",
+          "grammar_point": "liczebnik-rzeczownik"
         },
         {
           "id": "g2-7",
-          "text": "Przepraszam, ___?",
-          "answer": "ile ma Pani lat",
-          "grammar_point": "wiek-lat-lata",
+          "text": "Przepraszam, ile ma pani ___?",
+          "answer": "lat",
           "options": [
-            "ile ma Pani lat",
-            "ile Pani jest lat"
+            "lat",
+            "rok",
+            "lata"
           ],
-          "explanation": "Wiek się „ma”: Ile ma Pan / Pani lat? Ile masz lat?"
+          "explanation": "W pytaniu „ile” zawsze jest lat.",
+          "grammar_point": "liczebnik-rzeczownik"
         },
         {
           "id": "g2-8",
-          "text": "Metryka chrztu pradziadka ma ___.",
-          "answer": "sto dwa lata",
-          "grammar_point": "wiek-lat-lata",
+          "text": "Szwagier ___ pięćdziesiąt lat.",
+          "answer": "ma",
           "options": [
-            "sto dwa lat",
-            "sto dwa lata"
+            "ma",
+            "jest"
           ],
-          "explanation": "102 kończy się na 2, ale to nie 12 → lata. 112 → lat."
+          "explanation": "Wiek się „ma”.",
+          "grammar_point": "miec"
         }
       ]
     },
     {
       "block_id": "g3",
-      "exercise_type": "fill-in-blank",
-      "title": "3. Kim jestem i skąd jestem?",
-      "instruction": "Wybierz dobrą formę.",
+      "part": 1,
+      "exercise_type": "sentence-building",
+      "title": "Popraw błąd: wiek",
+      "instruction": "W każdym zdaniu jest jeden błąd. Kliknij błędne słowo i popraw je.",
       "items": [
         {
           "id": "g3-1",
-          "text": "Z zawodu jestem ___.",
-          "answer": "informatykiem",
-          "grammar_point": "jestem-narzednik",
-          "options": [
-            "informatyk",
-            "informatykiem"
+          "prompt": "Mi jest czterdzieści lat.",
+          "answer": "Mam czterdzieści lat.",
+          "accept": [
+            "Ja mam czterdzieści lat."
           ],
-          "explanation": "Jestem + narzędnik: kim? → informatykiem."
+          "explanation": "Wiek się „ma”.",
+          "grammar_point": "kalki-uk"
         },
         {
           "id": "g3-2",
-          "text": "Pracuję jako ___ w szkole.",
-          "answer": "nauczyciel",
-          "grammar_point": "jako-mianownik",
-          "options": [
-            "nauczycielem",
-            "nauczyciel"
-          ],
-          "explanation": "Jako + mianownik: pracuję jako nauczyciel. Ale: jestem nauczycielem."
+          "prompt": "Moja siostra ma dwadzieścia jeden rok.",
+          "answer": "Moja siostra ma dwadzieścia jeden lat.",
+          "accept": [],
+          "explanation": "21 → lat",
+          "grammar_point": "kalki-uk"
         },
         {
           "id": "g3-3",
-          "text": "Mój mąż jest ___.",
-          "answer": "kierowcą",
-          "grammar_point": "jestem-narzednik",
-          "options": [
-            "kierowcą",
-            "kierowcem"
-          ],
-          "explanation": "Kierowca kończy się na -a, więc -ą, chociaż to mężczyzna: kierowcą."
+          "prompt": "Syn ma piętnaście lata.",
+          "answer": "Syn ma piętnaście lat.",
+          "accept": [],
+          "explanation": "piętnaście → lat",
+          "grammar_point": "liczebnik-rzeczownik"
         },
         {
           "id": "g3-4",
-          "text": "Jestem z ___.",
-          "answer": "Ukrainy",
-          "grammar_point": "z-dopelniacz",
-          "options": [
-            "Ukrainy",
-            "Ukrainą"
-          ],
-          "explanation": "Z + dopełniacz: z Ukrainy, z Polski, z Kijowa."
+          "prompt": "Mama ma sześćdziesiąt dwa lat.",
+          "answer": "Mama ma sześćdziesiąt dwa lata.",
+          "accept": [],
+          "explanation": "dwa → lata",
+          "grammar_point": "liczebnik-rzeczownik"
         },
         {
           "id": "g3-5",
-          "text": "Od roku mieszkam w ___.",
-          "answer": "Łucku",
-          "grammar_point": "w-miejscownik",
-          "options": [
-            "Łuck",
-            "Łucku"
+          "prompt": "Ile pan jest lat?",
+          "answer": "Ile pan ma lat?",
+          "accept": [
+            "Ile ma pan lat?"
           ],
-          "explanation": "Gdzie? w + miejscownik: w Łucku, w Kijowie, w Lublinie."
+          "explanation": "Ile pan ma lat?",
+          "grammar_point": "miec"
         },
         {
           "id": "g3-6",
-          "text": "Urodziłam się ___ marca.",
-          "answer": "piątego",
-          "grammar_point": "data-dopelniacz",
-          "options": [
-            "piąty",
-            "piątego"
-          ],
-          "explanation": "Data w dopełniaczu: piątego marca, dwunastego maja."
-        },
-        {
-          "id": "g3-7",
-          "text": "___ Ołena, a moje nazwisko to Hnatiuk.",
-          "answer": "Mam na imię",
-          "grammar_point": "przedstawianie",
-          "options": [
-            "Mam na imię",
-            "Nazywam"
-          ],
-          "explanation": "Mam na imię Ołena albo Nazywam się Ołena. Bez „się” nie można."
-        },
-        {
-          "id": "g3-8",
-          "text": "Jestem ___, ale mam polskie korzenie.",
-          "answer": "Ukraińcem",
-          "grammar_point": "jestem-narzednik",
-          "options": [
-            "Ukraińcem",
-            "Ukrainiec"
-          ],
-          "explanation": "Jestem + narzędnik: Ukrainiec → jestem Ukraińcem."
+          "prompt": "Kuzyn ma czterdzieści jeden rok.",
+          "answer": "Kuzyn ma czterdzieści jeden lat.",
+          "accept": [],
+          "explanation": "41 → lat",
+          "grammar_point": "kalki-uk"
         }
       ]
     },
     {
       "block_id": "g4",
-      "exercise_type": "fill-in-blank",
-      "title": "4. Kim był? Gdzie mieszkał?",
-      "instruction": "Wpisz formę słowa z nawiasu.",
+      "part": 1,
+      "exercise_type": "matching",
+      "title": "Połącz opis z osobą",
+      "instruction": "Połącz opis z osobą.",
       "items": [
         {
           "id": "g4-1",
-          "text": "Mój pradziadek ___ (być) Polakiem.",
-          "answer": "był",
-          "grammar_point": "przeszly-3-osoba",
-          "explanation": "On → był."
+          "left": "mama mojej mamy",
+          "right": "babcia ze strony mamy",
+          "grammar_point": "dopelniacz-przyimki"
         },
         {
           "id": "g4-2",
-          "text": "Prababcia ___ (pochodzić) z Krakowa.",
-          "answer": "pochodziła",
-          "grammar_point": "przeszly-3-osoba",
-          "explanation": "Ona → -ła: pochodziła."
+          "left": "tata mojego taty",
+          "right": "dziadek ze strony taty",
+          "grammar_point": "dopelniacz-przyimki"
         },
         {
           "id": "g4-3",
-          "text": "Moi dziadkowie ___ (mieszkać) pod Winnicą.",
-          "answer": "mieszkali",
-          "grammar_point": "przeszly-3-osoba",
-          "explanation": "Oni (babcia i dziadek) → -li: mieszkali."
+          "left": "mama mojej babci",
+          "right": "prababcia",
+          "grammar_point": "dopelniacz-przyimki"
         },
         {
           "id": "g4-4",
-          "text": "Babcia ze strony taty była ___ (Polka).",
-          "answer": "Polką",
-          "grammar_point": "byc-narodowosc-narzednik",
-          "explanation": "Była kim? → narzędnik: Polką."
+          "left": "tata mojego dziadka",
+          "right": "pradziadek",
+          "grammar_point": "dopelniacz-przyimki"
         },
         {
           "id": "g4-5",
-          "text": "Jej bracia też byli ___ (Polak).",
-          "answer": "Polakami",
-          "grammar_point": "byc-narodowosc-narzednik",
-          "explanation": "Byli kim? → narzędnik, liczba mnoga: Polakami."
+          "left": "siostra mojej mamy",
+          "right": "ciocia",
+          "grammar_point": "dopelniacz-przyimki"
         },
         {
           "id": "g4-6",
-          "text": "W domu wszyscy ___ (mówić) po polsku.",
-          "answer": "mówili",
-          "grammar_point": "przeszly-3-osoba",
-          "explanation": "Wszyscy (mężczyźni i kobiety) → -li: mówili."
+          "left": "syn mojego brata",
+          "right": "bratanek",
+          "grammar_point": "dopelniacz-przyimki"
         },
         {
           "id": "g4-7",
-          "text": "Dziadek ___ (urodzić się) w małej wsi.",
-          "answer": "urodził się",
-          "grammar_point": "przeszly-3-osoba",
-          "accept": [
-            "się urodził"
-          ],
-          "explanation": "On → urodził się. „Się” zostaje."
-        },
-        {
-          "id": "g4-8",
-          "text": "Jego siostry ___ (być) nauczycielkami.",
-          "answer": "były",
-          "grammar_point": "przeszly-3-osoba",
-          "explanation": "Same kobiety → były. Jeśli jest choć jeden mężczyzna → byli."
+          "left": "rodzice moich rodziców",
+          "right": "dziadkowie",
+          "grammar_point": "dopelniacz-przyimki"
         }
       ]
     },
     {
       "block_id": "g5",
-      "exercise_type": "sentence-building",
-      "title": "5. Popraw błąd",
-      "instruction": "W każdym zdaniu jest jeden błąd. Napisz całe zdanie poprawnie.",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Skąd? Czyj? Wybierz formę",
+      "instruction": "Wybierz dobrą formę.",
       "items": [
         {
           "id": "g5-1",
-          "prompt": "Mi jest czterdzieści lat.",
-          "answer": "Mam czterdzieści lat.",
-          "grammar_point": "kalki-uk",
-          "accept": [],
-          "explanation": "Po polsku wiek się „ma”: Mam czterdzieści lat."
+          "text": "Jestem z ___.",
+          "answer": "Ukrainy",
+          "options": [
+            "Ukrainą",
+            "Ukrainy",
+            "Ukraina"
+          ],
+          "explanation": "-a → -y",
+          "grammar_point": "dopelniacz-przyimki"
         },
         {
           "id": "g5-2",
-          "prompt": "Moja prababcia była Polka.",
-          "answer": "Moja prababcia była Polką.",
-          "grammar_point": "byc-narodowosc-narzednik",
-          "accept": [],
-          "explanation": "Była kim? → narzędnik: Polką."
+          "text": "Rodzina mojej ___ jest duża.",
+          "answer": "mamy",
+          "options": [
+            "mama",
+            "mamę",
+            "mamy"
+          ],
+          "explanation": "-a → -y",
+          "grammar_point": "dopelniacz-przyimki"
         },
         {
           "id": "g5-3",
-          "prompt": "Pracuję jako lekarzem.",
-          "answer": "Pracuję jako lekarz.",
-          "grammar_point": "jako-mianownik",
-          "accept": [
-            "Jestem lekarzem."
+          "text": "Oni są z ___.",
+          "answer": "Polski",
+          "options": [
+            "Polski",
+            "Polska",
+            "Polsky"
           ],
-          "explanation": "Jako + mianownik: jako lekarz. Albo: Jestem lekarzem."
+          "explanation": "po k → -i",
+          "grammar_point": "dopelniacz-przyimki"
         },
         {
           "id": "g5-4",
-          "prompt": "Dziadek dobrze mówił polskim.",
-          "answer": "Dziadek dobrze mówił po polsku.",
-          "grammar_point": "kalki-uk",
-          "accept": [
-            "Dziadek mówił dobrze po polsku."
+          "text": "Dom mojej ___ jest na wsi.",
+          "answer": "babci",
+          "options": [
+            "babcy",
+            "babci",
+            "babcia"
           ],
-          "explanation": "Mówić po polsku, po ukraińsku — z „po”."
+          "explanation": "-cia → -ci",
+          "grammar_point": "dopelniacz-przyimki"
         },
         {
           "id": "g5-5",
-          "prompt": "Uczę polski od dwóch lat.",
-          "answer": "Uczę się polskiego od dwóch lat.",
-          "grammar_point": "kalki-uk",
-          "accept": [
-            "Od dwóch lat uczę się polskiego.",
-            "Uczę się języka polskiego od dwóch lat.",
-            "Od dwóch lat uczę się języka polskiego."
+          "text": "Nasza koleżanka jest z ___.",
+          "answer": "Winnicy",
+          "options": [
+            "Winnici",
+            "Winnica",
+            "Winnicy"
           ],
-          "explanation": "Sam / sama się uczę → uczę się + dopełniacz: polskiego."
+          "explanation": "po c → -y",
+          "grammar_point": "dopelniacz-przyimki"
         },
         {
           "id": "g5-6",
-          "prompt": "Chcę dostać Polską Kartę.",
-          "answer": "Chcę dostać Kartę Polaka.",
-          "grammar_point": "kalki-uk",
-          "accept": [],
-          "explanation": "Dokument nazywa się Karta Polaka: chcę dostać Kartę Polaka."
+          "text": "Mój kolega jest z ___.",
+          "answer": "Krakowa",
+          "options": [
+            "Krakowa",
+            "Krakowie",
+            "Kraków"
+          ],
+          "explanation": "ó → o, + -a",
+          "grammar_point": "dopelniacz-przyimki"
+        },
+        {
+          "id": "g5-7",
+          "text": "To jest zdjęcie mojego ___.",
+          "answer": "dziadka",
+          "options": [
+            "dziadeka",
+            "dziadka",
+            "dziadek"
+          ],
+          "explanation": "e znika: dziadek → dziadka",
+          "grammar_point": "dopelniacz-przyimki"
+        },
+        {
+          "id": "g5-8",
+          "text": "Rodzice przyjechali ze ___.",
+          "answer": "Lwowa",
+          "options": [
+            "Lwowa",
+            "Lwowu",
+            "Lwów"
+          ],
+          "explanation": "ó → o, + -a",
+          "grammar_point": "dopelniacz-przyimki"
+        },
+        {
+          "id": "g5-9",
+          "text": "Znam adres ___ dziadków.",
+          "answer": "moich",
+          "options": [
+            "moje",
+            "moi",
+            "moich"
+          ],
+          "explanation": "moi dziadkowie → moich dziadków",
+          "grammar_point": "dopelniacz-przyimki"
         }
       ]
     },
     {
       "block_id": "g6",
-      "exercise_type": "sentence-building",
-      "title": "6. Ułóż odpowiedź dla konsula",
-      "instruction": "Ułóż zdanie z kafelków. Czasem dobry jest więcej niż jeden porządek.",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Wpisz formę: skąd i czyj",
+      "instruction": "Wpisz słowo z nawiasu w dobrej formie.",
       "items": [
         {
           "id": "g6-1",
-          "words": [
-            "ze strony taty",
-            "moja babcia",
-            "była Polką"
-          ],
-          "answer": "Moja babcia ze strony taty była Polką.",
-          "grammar_point": "byc-narodowosc-narzednik",
-          "accept": [
-            "Ze strony taty moja babcia była Polką."
-          ]
+          "text": "Żona jest z ___. (Odessa)",
+          "answer": "Odessy",
+          "explanation": "-a → -y",
+          "grammar_point": "dopelniacz-przyimki"
         },
         {
           "id": "g6-2",
-          "words": [
-            "bo moja rodzina",
-            "chcę dostać",
-            "ma polskie korzenie",
-            "Kartę Polaka,"
-          ],
-          "answer": "Chcę dostać Kartę Polaka, bo moja rodzina ma polskie korzenie.",
-          "grammar_point": "chce-bo",
-          "accept": [
-            "Chcę dostać Kartę Polaka bo moja rodzina ma polskie korzenie."
-          ]
+          "text": "Tata mojej ___ był Polakiem. (mama)",
+          "answer": "mamy",
+          "explanation": "-a → -y",
+          "grammar_point": "dopelniacz-przyimki"
         },
         {
           "id": "g6-3",
-          "words": [
-            "z Lublina",
-            "pochodzili",
-            "pradziadkowie"
-          ],
-          "answer": "Pradziadkowie pochodzili z Lublina.",
-          "grammar_point": "przeszly-3-osoba",
-          "accept": [
-            "Z Lublina pochodzili pradziadkowie."
-          ]
+          "text": "Mąż pochodzi z ___. (Charków)",
+          "answer": "Charkowa",
+          "explanation": "ó → o, + -a",
+          "grammar_point": "dopelniacz-przyimki"
         },
         {
           "id": "g6-4",
-          "words": [
-            "od roku",
-            "polskiego",
-            "uczę się"
-          ],
-          "answer": "Uczę się polskiego od roku.",
-          "grammar_point": "kalki-uk",
-          "accept": [
-            "Od roku uczę się polskiego.",
-            "Polskiego uczę się od roku."
-          ]
+          "text": "To jest paszport mojego ___. (brat)",
+          "answer": "brata",
+          "explanation": "+ -a",
+          "grammar_point": "dopelniacz-przyimki"
         },
         {
           "id": "g6-5",
-          "words": [
-            "mojego pradziadka",
-            "mam",
-            "metrykę chrztu"
-          ],
-          "answer": "Mam metrykę chrztu mojego pradziadka.",
-          "grammar_point": "slownictwo-dokumenty"
+          "text": "Wracamy z ___. (Ryga)",
+          "answer": "Rygi",
+          "explanation": "po g → -i",
+          "grammar_point": "dopelniacz-przyimki"
         },
         {
           "id": "g6-6",
-          "words": [
-            "dzielimy się opłatkiem",
-            "w Wigilię",
-            "w mojej rodzinie"
+          "text": "Mój sąsiad jest z ___. (Tarnopol)",
+          "answer": "Tarnopola",
+          "explanation": "+ -a",
+          "grammar_point": "dopelniacz-przyimki"
+        },
+        {
+          "id": "g6-7",
+          "text": "Zdjęcia mojej ___ są w albumie. (ciocia)",
+          "answer": "cioci",
+          "explanation": "-cia → -ci",
+          "grammar_point": "dopelniacz-przyimki"
+        },
+        {
+          "id": "g6-8",
+          "text": "Mieszkanie moich ___ jest małe. (rodzice)",
+          "answer": "rodziców",
+          "explanation": "liczba mnoga: -ów",
+          "grammar_point": "dopelniacz-przyimki"
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Jaka to grupa? Wybierz końcówkę",
+      "instruction": "Popatrz na literę przed końcówką. Wybierz grupę.",
+      "items": [
+        {
+          "id": "g7-1",
+          "text": "Łuck → w ___",
+          "answer": "-u",
+          "options": [
+            "-i / -y",
+            "-u",
+            "-ie ze zmianą"
           ],
-          "answer": "W mojej rodzinie w Wigilię dzielimy się opłatkiem.",
-          "grammar_point": "powtorka-swieta",
+          "explanation": "męskie, k → -u: w Łucku",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "g7-2",
+          "text": "Lublin → w ___",
+          "answer": "-ie ze zmianą",
+          "options": [
+            "-i / -y",
+            "-u",
+            "-ie ze zmianą"
+          ],
+          "explanation": "n → w Lublinie",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "g7-3",
+          "text": "szpital → w ___",
+          "answer": "-u",
+          "options": [
+            "-i / -y",
+            "-u",
+            "-ie ze zmianą"
+          ],
+          "explanation": "męskie, l → -u: w szpitalu",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "g7-4",
+          "text": "Winnica → w ___",
+          "answer": "-i / -y",
+          "options": [
+            "-i / -y",
+            "-u",
+            "-ie ze zmianą"
+          ],
+          "explanation": "żeńskie, c → -y: w Winnicy",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "g7-5",
+          "text": "Warszawa → w ___",
+          "answer": "-ie ze zmianą",
+          "options": [
+            "-i / -y",
+            "-u",
+            "-ie ze zmianą"
+          ],
+          "explanation": "w → w Warszawie",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "g7-6",
+          "text": "Żytomierz → w ___",
+          "answer": "-u",
+          "options": [
+            "-i / -y",
+            "-u",
+            "-ie ze zmianą"
+          ],
+          "explanation": "męskie, rz → -u: w Żytomierzu",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "g7-7",
+          "text": "Anglia → w ___",
+          "answer": "-i / -y",
+          "options": [
+            "-i / -y",
+            "-u",
+            "-ie ze zmianą"
+          ],
+          "explanation": "-ia → -ii: w Anglii",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "g7-8",
+          "text": "Gdańsk → w ___",
+          "answer": "-u",
+          "options": [
+            "-i / -y",
+            "-u",
+            "-ie ze zmianą"
+          ],
+          "explanation": "męskie, k → -u: w Gdańsku",
+          "grammar_point": "miejscownik-miejsce"
+        }
+      ]
+    },
+    {
+      "block_id": "g8",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Gdzie mieszkasz? Wybierz formę",
+      "instruction": "Wybierz dobrą formę.",
+      "items": [
+        {
+          "id": "g8-1",
+          "text": "Od roku mieszkam w ___.",
+          "answer": "Kijowie",
+          "options": [
+            "Kijowie",
+            "Kijowu",
+            "Kijów"
+          ],
+          "explanation": "w → -ie, ó → o",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "g8-2",
+          "text": "Urodziłam się w ___.",
+          "answer": "Łucku",
+          "options": [
+            "Łuckie",
+            "Łuck",
+            "Łucku"
+          ],
+          "explanation": "k → -u",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "g8-3",
+          "text": "Mój syn urodził się w ___.",
+          "answer": "Odessie",
+          "options": [
+            "Odessę",
+            "Odessie",
+            "Odessy"
+          ],
+          "explanation": "s → -ie",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "g8-4",
+          "text": "Pracuję w ___.",
+          "answer": "szkole",
+          "options": [
+            "szkoły",
+            "szkołe",
+            "szkole"
+          ],
+          "explanation": "ł → le",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "g8-5",
+          "text": "Wieczorem jestem w ___.",
+          "answer": "domu",
+          "options": [
+            "domie",
+            "domu",
+            "dom"
+          ],
+          "explanation": "wyjątek: w domu",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "g8-6",
+          "text": "Moja kuzynka studiuje w ___.",
+          "answer": "Polsce",
+          "options": [
+            "Polsce",
+            "Polski",
+            "Polsku"
+          ],
+          "explanation": "żeńskie, k → ce",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "g8-7",
+          "text": "Dziadkowie mieszkają na ___.",
+          "answer": "wsi",
+          "options": [
+            "wiesi",
+            "wieś",
+            "wsi"
+          ],
+          "explanation": "wieś → na wsi",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "g8-8",
+          "text": "Teraz ___ w Tarnopolu.",
+          "answer": "mieszkam",
+          "options": [
+            "żyję",
+            "mieszkam"
+          ],
+          "explanation": "adres → mieszkać",
+          "grammar_point": "kalki-uk"
+        }
+      ]
+    },
+    {
+      "block_id": "g9",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Rodzina Olega: gdzie kto mieszka?",
+      "instruction": "Wpisz miejsce w dobrej formie.",
+      "text": "Mam na imię Oleg i mam dużą rodzinę. Ja mieszkam w {g9-1}, ale urodziłem się w {g9-2}. Moi rodzice mają dom w {g9-3}. Siostra pracuje w {g9-4}, w dużym biurze. Brat studiuje w {g9-5}. A nasz kot mieszka ze mną, w {g9-6}!",
+      "items": [
+        {
+          "id": "g9-1",
+          "answer": "Żytomierzu",
+          "accept": [],
+          "hint": "Żytomierz",
+          "explanation": "rz → -u",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "g9-2",
+          "answer": "Winnicy",
+          "accept": [],
+          "hint": "Winnica",
+          "explanation": "c → -y",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "g9-3",
+          "answer": "Połtawie",
+          "accept": [],
+          "hint": "Połtawa",
+          "explanation": "w → -ie",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "g9-4",
+          "answer": "Warszawie",
+          "accept": [],
+          "hint": "Warszawa",
+          "explanation": "w → -ie",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "g9-5",
+          "answer": "Krakowie",
+          "accept": [],
+          "hint": "Kraków",
+          "explanation": "ó → o, + -ie",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "g9-6",
+          "answer": "domu",
+          "accept": [],
+          "hint": "dom",
+          "explanation": "wyjątek",
+          "grammar_point": "miejscownik-miejsce"
+        }
+      ]
+    },
+    {
+      "block_id": "g10",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "On, ona, oni czy one? Popatrz na końcówkę",
+      "instruction": "Kto to robił? Wybierz osobę.",
+      "items": [
+        {
+          "id": "g10-1",
+          "text": "mieszkała w Lublinie",
+          "answer": "ona",
+          "options": [
+            "ona",
+            "one",
+            "oni",
+            "on"
+          ],
+          "explanation": "-ła → ona",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g10-2",
+          "text": "był w domu",
+          "answer": "on",
+          "options": [
+            "ona",
+            "one",
+            "oni",
+            "on"
+          ],
+          "explanation": "-ł → on",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g10-3",
+          "text": "mówili po polsku",
+          "answer": "oni",
+          "options": [
+            "ona",
+            "one",
+            "oni",
+            "on"
+          ],
+          "explanation": "-li → oni",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g10-4",
+          "text": "pracowały w szkole",
+          "answer": "one",
+          "options": [
+            "ona",
+            "one",
+            "oni",
+            "on"
+          ],
+          "explanation": "-ły → one",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g10-5",
+          "text": "urodził się na wsi",
+          "answer": "on",
+          "options": [
+            "ona",
+            "one",
+            "oni",
+            "on"
+          ],
+          "explanation": "-ł → on",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g10-6",
+          "text": "pochodziła z Krakowa",
+          "answer": "ona",
+          "options": [
+            "ona",
+            "one",
+            "oni",
+            "on"
+          ],
+          "explanation": "-ła → ona",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g10-7",
+          "text": "były w kościele",
+          "answer": "one",
+          "options": [
+            "ona",
+            "one",
+            "oni",
+            "on"
+          ],
+          "explanation": "-ły → one",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g10-8",
+          "text": "pracowali razem",
+          "answer": "oni",
+          "options": [
+            "ona",
+            "one",
+            "oni",
+            "on"
+          ],
+          "explanation": "-li → oni",
+          "grammar_point": "czas-przeszly"
+        }
+      ]
+    },
+    {
+      "block_id": "g11",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Co robili przodkowie? Wpisz formę",
+      "instruction": "Wpisz czasownik w czasie przeszłym.",
+      "items": [
+        {
+          "id": "g11-1",
+          "text": "Pradziadek ___ w fabryce. (pracować)",
+          "answer": "pracował",
+          "explanation": "on → -ł",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g11-2",
+          "text": "Prababcia ___ z Tarnowa. (pochodzić)",
+          "answer": "pochodziła",
+          "explanation": "ona → -ła",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g11-3",
+          "text": "Dziadkowie ___ pod Winnicą. (mieszkać)",
+          "answer": "mieszkali",
+          "explanation": "oni → -li",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g11-4",
+          "text": "W domu wszyscy ___ po ukraińsku. (mówić)",
+          "answer": "mówili",
+          "explanation": "wszyscy = oni → -li",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g11-5",
+          "text": "Ciocia ___ się w Rydze. (urodzić się)",
+          "answer": "urodziła",
+          "explanation": "ona → -ła",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g11-6",
+          "text": "Jego siostry ___ w Odessie. (mieszkać)",
+          "answer": "mieszkały",
+          "explanation": "same kobiety → -ły",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g11-7",
+          "text": "Mój wujek ___ na Syberii. (być)",
+          "answer": "był",
+          "explanation": "on → -ł",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g11-8",
+          "text": "Babcia i dziadek ___ zawsze razem. (być)",
+          "answer": "byli",
+          "explanation": "kobieta i mężczyzna → byli",
+          "grammar_point": "czas-przeszly"
+        }
+      ]
+    },
+    {
+      "block_id": "g12",
+      "part": 1,
+      "exercise_type": "sentence-building",
+      "title": "Zmień osobę",
+      "instruction": "Powiedz to samo o innej osobie.",
+      "items": [
+        {
+          "id": "g12-1",
+          "prompt": "Dziadek pracował w szkole. (babcia)",
+          "answer": "Babcia pracowała w szkole.",
           "accept": [
-            "W Wigilię w mojej rodzinie dzielimy się opłatkiem.",
-            "W mojej rodzinie dzielimy się opłatkiem w Wigilię.",
-            "W Wigilię dzielimy się opłatkiem w mojej rodzinie."
-          ]
+            "W szkole pracowała babcia."
+          ],
+          "explanation": "ona → -ła",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g12-2",
+          "prompt": "Prababcia mówiła po polsku. (pradziadkowie)",
+          "answer": "Pradziadkowie mówili po polsku.",
+          "accept": [],
+          "explanation": "oni → -li",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g12-3",
+          "prompt": "Mój brat był w Polsce. (siostra)",
+          "answer": "Moja siostra była w Polsce.",
+          "accept": [],
+          "explanation": "ona → była; mój → moja",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g12-4",
+          "prompt": "Oni mieszkali w Łucku. (one)",
+          "answer": "One mieszkały w Łucku.",
+          "accept": [],
+          "explanation": "one → -ły",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g12-5",
+          "prompt": "Mama urodziła się w maju. (tata)",
+          "answer": "Tata urodził się w maju.",
+          "accept": [],
+          "explanation": "on → -ł",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g12-6",
+          "prompt": "On pochodził ze Lwowa. (oni)",
+          "answer": "Oni pochodzili ze Lwowa.",
+          "accept": [],
+          "explanation": "oni → -li",
+          "grammar_point": "czas-przeszly"
+        }
+      ]
+    },
+    {
+      "block_id": "g13",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Ja o sobie: wybierz formę",
+      "instruction": "Wybierz dobrą formę.",
+      "items": [
+        {
+          "id": "g13-1",
+          "text": "Nazywam się Olena. ___ się w Łucku.",
+          "answer": "Urodziłam",
+          "options": [
+            "Urodziłem",
+            "Urodziłam",
+            "Urodziła"
+          ],
+          "explanation": "kobieta o sobie → -łam",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g13-2",
+          "text": "Jestem Petro. ___ się w Odessie.",
+          "answer": "Urodziłem",
+          "options": [
+            "Urodziłem",
+            "Urodziłam",
+            "Urodził"
+          ],
+          "explanation": "mężczyzna o sobie → -łem",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g13-3",
+          "text": "Mam na imię Iryna. Dwa lata ___ w Krakowie.",
+          "answer": "mieszkałam",
+          "options": [
+            "mieszkała",
+            "mieszkałem",
+            "mieszkałam"
+          ],
+          "explanation": "kobieta o sobie → -łam",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g13-4",
+          "text": "Nazywam się Taras. Raz ___ w Polsce.",
+          "answer": "byłem",
+          "options": [
+            "byłem",
+            "byłam",
+            "był"
+          ],
+          "explanation": "mężczyzna o sobie → -łem",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g13-5",
+          "text": "Pani Anno, gdzie się pani ___?",
+          "answer": "urodziła",
+          "options": [
+            "urodziłam",
+            "urodziłaś",
+            "urodziła"
+          ],
+          "explanation": "pani → jak ona",
+          "grammar_point": "pan-pani"
+        },
+        {
+          "id": "g13-6",
+          "text": "Czy pan ___ kiedyś w Lublinie?",
+          "answer": "był",
+          "options": [
+            "był",
+            "byłeś",
+            "byłem"
+          ],
+          "explanation": "pan → jak on",
+          "grammar_point": "pan-pani"
+        }
+      ]
+    },
+    {
+      "block_id": "g14",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "Kim? Wybierz końcówkę",
+      "instruction": "Popatrz na koniec słowa. Jaka będzie końcówka?",
+      "items": [
+        {
+          "id": "g14-1",
+          "text": "Polka → była ___",
+          "answer": "-ą",
+          "options": [
+            "-em",
+            "-ą",
+            "-iem",
+            "-ami"
+          ],
+          "explanation": "-a → -ą: Polką",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g14-2",
+          "text": "lekarz → jest ___",
+          "answer": "-em",
+          "options": [
+            "-em",
+            "-ą",
+            "-iem",
+            "-ami"
+          ],
+          "explanation": "lekarzem",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g14-3",
+          "text": "Polak → był ___",
+          "answer": "-iem",
+          "options": [
+            "-em",
+            "-ą",
+            "-iem",
+            "-ami"
+          ],
+          "explanation": "po k → -iem: Polakiem",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g14-4",
+          "text": "Polacy → byli ___",
+          "answer": "-ami",
+          "options": [
+            "-em",
+            "-ą",
+            "-iem",
+            "-ami"
+          ],
+          "explanation": "liczba mnoga: Polakami",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g14-5",
+          "text": "kierowca → jest ___",
+          "answer": "-ą",
+          "options": [
+            "-em",
+            "-ą",
+            "-iem",
+            "-ami"
+          ],
+          "explanation": "-a → -ą, też o mężczyźnie: kierowcą",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g14-6",
+          "text": "elektryk → jest ___",
+          "answer": "-iem",
+          "options": [
+            "-em",
+            "-ą",
+            "-iem",
+            "-ami"
+          ],
+          "explanation": "po k → -iem: elektrykiem",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g14-7",
+          "text": "nauczyciel → był ___",
+          "answer": "-em",
+          "options": [
+            "-em",
+            "-ą",
+            "-iem",
+            "-ami"
+          ],
+          "explanation": "nauczycielem",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g14-8",
+          "text": "nauczycielki → były ___",
+          "answer": "-ami",
+          "options": [
+            "-em",
+            "-ą",
+            "-iem",
+            "-ami"
+          ],
+          "explanation": "liczba mnoga: nauczycielkami",
+          "grammar_point": "narzednik-zawod-z"
+        }
+      ]
+    },
+    {
+      "block_id": "g15",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "Kim oni są, kim byli? Wpisz formę",
+      "instruction": "Wpisz słowo z nawiasu w dobrej formie.",
+      "items": [
+        {
+          "id": "g15-1",
+          "text": "Mój tata jest ___. (inżynier)",
+          "answer": "inżynierem",
+          "explanation": "+ -em",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g15-2",
+          "text": "Moja siostra jest ___. (kucharka)",
+          "answer": "kucharką",
+          "explanation": "-a → -ą",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g15-3",
+          "text": "Pradziadek był ___. (Polak)",
+          "answer": "Polakiem",
+          "explanation": "po k → -iem",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g15-4",
+          "text": "Moja prababcia była ___. (Polka)",
+          "answer": "Polką",
+          "explanation": "-a → -ą",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g15-5",
+          "text": "Szwagier jest ___. (dentysta)",
+          "answer": "dentystą",
+          "explanation": "-a → -ą",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g15-6",
+          "text": "Mój dziadek był ___. (Ukrainiec)",
+          "answer": "Ukraińcem",
+          "explanation": "e znika: Ukraińcem",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g15-7",
+          "text": "Ich rodzice byli ___. (Polacy)",
+          "answer": "Polakami",
+          "explanation": "liczba mnoga: -ami",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g15-8",
+          "text": "Jej siostry były ___. (lekarki)",
+          "answer": "lekarkami",
+          "explanation": "liczba mnoga: -ami",
+          "grammar_point": "narzednik-zawod-z"
+        }
+      ]
+    },
+    {
+      "block_id": "g16",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "Jestem czy pracuję jako? Wybierz zawód",
+      "instruction": "Wybierz dobrą formę.",
+      "items": [
+        {
+          "id": "g16-1",
+          "text": "Pracuję jako ___ w małej firmie.",
+          "answer": "informatyk",
+          "options": [
+            "informatykiem",
+            "informatyk"
+          ],
+          "explanation": "jako + bez zmiany",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g16-2",
+          "text": "Z zawodu jestem ___.",
+          "answer": "informatykiem",
+          "options": [
+            "informatykiem",
+            "informatyk"
+          ],
+          "explanation": "jestem kim? → -iem",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g16-3",
+          "text": "Żona pracuje jako ___.",
+          "answer": "fryzjerka",
+          "options": [
+            "fryzjerka",
+            "fryzjerką"
+          ],
+          "explanation": "jako + bez zmiany",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g16-4",
+          "text": "Moja teściowa była ___.",
+          "answer": "fryzjerką",
+          "options": [
+            "fryzjerka",
+            "fryzjerką"
+          ],
+          "explanation": "była kim? → -ą",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g16-5",
+          "text": "Mój wujek jest ___ autobusu.",
+          "answer": "kierowcą",
+          "options": [
+            "kierowcą",
+            "kierowca",
+            "kierowcem"
+          ],
+          "explanation": "kierowca → kierowcą",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g16-6",
+          "text": "Kuzyn pracuje jako ___ autobusu.",
+          "answer": "kierowca",
+          "options": [
+            "kierowcą",
+            "kierowca"
+          ],
+          "explanation": "jako + bez zmiany",
+          "grammar_point": "narzednik-zawod-z"
+        }
+      ]
+    },
+    {
+      "block_id": "g17",
+      "part": 2,
+      "exercise_type": "sentence-building",
+      "title": "Popraw błąd: kim jestem i kim byłem",
+      "instruction": "W każdym zdaniu jest jeden błąd. Kliknij błędne słowo i popraw je.",
+      "items": [
+        {
+          "id": "g17-1",
+          "prompt": "Jestem lekarz.",
+          "answer": "Jestem lekarzem.",
+          "accept": [],
+          "explanation": "jestem kim? → -em",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "g17-2",
+          "prompt": "Mój tata pracuje jako mechanikiem.",
+          "answer": "Mój tata pracuje jako mechanik.",
+          "accept": [
+            "Mój tata jest mechanikiem."
+          ],
+          "explanation": "jako + bez zmiany",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "g17-3",
+          "prompt": "Moja babcia była Polka.",
+          "answer": "Moja babcia była Polką.",
+          "accept": [],
+          "explanation": "była kim? → -ą",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g17-4",
+          "prompt": "Nazywam się Wira i urodziłem się w Równem.",
+          "answer": "Nazywam się Wira i urodziłam się w Równem.",
+          "accept": [],
+          "explanation": "kobieta o sobie → -łam",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "g17-5",
+          "prompt": "Pradziadkowie byli Polacy.",
+          "answer": "Pradziadkowie byli Polakami.",
+          "accept": [],
+          "explanation": "byli kim? → -ami",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g17-6",
+          "prompt": "Teraz żyję w Kijowie, przy parku.",
+          "answer": "Teraz mieszkam w Kijowie, przy parku.",
+          "accept": [],
+          "explanation": "adres → mieszkać",
+          "grammar_point": "kalki-uk"
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze: ja i moja rodzina",
+      "instruction": "Wybierz formę. Powiedz, z której porcji jest reguła.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Mój pradziadek był ___.",
+          "answer": "Polakiem",
+          "options": [
+            "Polak",
+            "Polakiem",
+            "Polakem"
+          ],
+          "explanation": "Porcja 5: po k → -iem.",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "gz-2",
+          "text": "Mam trzydzieści trzy ___.",
+          "answer": "lata",
+          "options": [
+            "rok",
+            "lat",
+            "lata"
+          ],
+          "explanation": "Porcja 1: trzy → lata.",
+          "grammar_point": "liczebnik-rzeczownik"
+        },
+        {
+          "id": "gz-3",
+          "text": "Mama mojego ___ jest z Połtawy.",
+          "answer": "taty",
+          "options": [
+            "taty",
+            "tatę",
+            "tata"
+          ],
+          "explanation": "Porcja 2: -a → -y.",
+          "grammar_point": "dopelniacz-przyimki"
+        },
+        {
+          "id": "gz-4",
+          "text": "Dziadkowie ___ w Lublinie.",
+          "answer": "mieszkali",
+          "options": [
+            "mieszkał",
+            "mieszkały",
+            "mieszkali"
+          ],
+          "explanation": "Porcja 4: oni → -li.",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "gz-5",
+          "text": "Urodziłam się we ___.",
+          "answer": "Lwowie",
+          "options": [
+            "Lwowie",
+            "Lwów",
+            "Lwowa"
+          ],
+          "explanation": "Porcja 3: gdzie? → Lwowie.",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "gz-6",
+          "text": "Pracuję jako ___ w szkole.",
+          "answer": "nauczycielka",
+          "options": [
+            "nauczycielką",
+            "nauczycielka"
+          ],
+          "explanation": "Porcja 5: jako + bez zmiany.",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "gz-7",
+          "text": "Rodzina żony pochodzi z ___.",
+          "answer": "Krakowa",
+          "options": [
+            "Kraków",
+            "Krakowie",
+            "Krakowa"
+          ],
+          "explanation": "Porcja 2: skąd? → Krakowa.",
+          "grammar_point": "dopelniacz-przyimki"
+        },
+        {
+          "id": "gz-8",
+          "text": "Moja prababcia ___ po polsku.",
+          "answer": "mówiła",
+          "options": [
+            "mówiły",
+            "mówił",
+            "mówiła"
+          ],
+          "explanation": "Porcja 4: ona → -ła.",
+          "grammar_point": "czas-przeszly"
+        },
+        {
+          "id": "gz-9",
+          "text": "Najstarszy syn ma dwadzieścia jeden ___.",
+          "answer": "lat",
+          "options": [
+            "rok",
+            "lat",
+            "lata"
+          ],
+          "explanation": "Porcja 1: 21 → lat.",
+          "grammar_point": "liczebnik-rzeczownik"
+        },
+        {
+          "id": "gz-10",
+          "text": "Teraz mieszkamy w ___.",
+          "answer": "Winnicy",
+          "options": [
+            "Winnicy",
+            "Winnicę",
+            "Winnicie"
+          ],
+          "explanation": "Porcja 3: c → -y.",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "gz-11",
+          "text": "Jej siostry były ___.",
+          "answer": "Polkami",
+          "options": [
+            "Polkami",
+            "Polką",
+            "Polki"
+          ],
+          "explanation": "Porcja 5: liczba mnoga → -ami.",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "gz-12",
+          "text": "To jest dom moich ___.",
+          "answer": "pradziadków",
+          "options": [
+            "pradziadka",
+            "pradziadków",
+            "pradziadkowie"
+          ],
+          "explanation": "Porcja 2: moich → -ów.",
+          "grammar_point": "dopelniacz-przyimki"
+        }
+      ]
+    },
+    {
+      "block_id": "k1",
+      "part": 2,
+      "exercise_type": "matching",
+      "title": "Połącz pytanie konsula z odpowiedzią",
+      "instruction": "Połącz pytanie z odpowiedzią.",
+      "items": [
+        {
+          "id": "k1-1",
+          "left": "Kto w pana rodzinie był Polakiem?",
+          "right": "Mój dziadek ze strony taty.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "k1-2",
+          "left": "Skąd pochodził pana dziadek?",
+          "right": "Z małej wsi pod Krakowem.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "k1-3",
+          "left": "Kim był z zawodu?",
+          "right": "Był kolejarzem.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "k1-4",
+          "left": "Jakie dokumenty pan przyniósł?",
+          "right": "Mam jego akt urodzenia i metrykę chrztu.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "k1-5",
+          "left": "Kto w domu mówi po polsku?",
+          "right": "Ja i moja ciocia.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "k1-6",
+          "left": "Dlaczego chce pan dostać Kartę Polaka?",
+          "right": "Bo to historia mojej rodziny.",
+          "grammar_point": "slownictwo"
         }
       ]
     }

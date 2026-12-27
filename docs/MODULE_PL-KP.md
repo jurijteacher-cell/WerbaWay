@@ -7,7 +7,7 @@
 |---|---|---|---|
 | 1 | (B1-група) Wydarzenia | Дати й історія Польщі | пройдено |
 | 2 | pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje | Wesołych Świąt! Polskie święta i tradycje | готово 2026-10-22, перероблено за стандартом 2026-12-27 |
-| 3 | pl-kp-03-o-sobie-korzenie | Nazywam się… Ja i moje polskie korzenie | готово 2026-10-27 |
+| 3 | pl-kp-03-o-sobie-korzenie | Nazywam się… Ja i moje polskie korzenie | готово 2026-10-27, перероблено за стандартом 2026-12-27 |
 | 4 | — | Symbole narodowe: flaga, godło, hymn | план |
 | 5 | — | Geografia: stolica, rzeki, góry, morze, sąsiedzi | план |
 | 6 | — | Znani Polacy | план |
@@ -21,9 +21,9 @@
 - Теги: data-podstawowa, przyimki-czasu, pogoda-pory-roku, koniugacja-am-asz / -e-esz / -e-isz, isc-jechac, jesc-pic, kalki-uk.
 - Довідник форм — `ref/daty.md`.
 
-## Як зібрано pl-kp-03 (LESSON_PROTOCOL v3.11)
-- Вправи — LMS JSON у `src/content/queue-published/pl-kp-03-o-sobie-korzenie-{vocab,grammar,comm-tasks,hw}.json`; embed `werba-way.vercel.app/embed/pl-kp-03-o-sobie-korzenie/…` (grammar: g1 · g2-g3 · g4-g6).
-- Граматика — рідні блоки Notion (8 блоків + wyjątki + 6 пасток), без toggle.
-- Учень: https://app.notion.com/p/40696e03c7c881a8ae0de296c9a5249d · TEACHER: https://app.notion.com/p/40696e03c7c88141ab38d83861b9be94
-- Граматичні теги: wiek-lat-lata, jestem-narzednik, jako-mianownik, z-dopelniacz, w-miejscownik, data-dopelniacz, przedstawianie, przeszly-3-osoba, byc-narodowosc-narzednik, rodzina-dopelniacz, chce-bo, kalki-uk, slownictwo-rodzina, slownictwo-dokumenty, powtorka-swieta.
-- Повторення: дати в dopełniaczu (урок 1), Wigilia/opłatek/kolędy і форма «my» (урок 2).
+## Урок 03 (перероблено 27.12.2026 за LESSON_PROTOCOL v4)
+- Вправи — LMS JSON `pl-kp-03-o-sobie-korzenie-{vocab,grammar,comm-tasks,hw}.json`; до переробки спроб учнів не було, тому id блоків нові.
+- Граматика — 5 порцій: rok / lata / lat (g1–g3) · dopełniacz: skąd, czyja mama (g4–g6) · miejscownik: gdzie (g7–g9) · минулий час (g10–g13) · narzędnik: kim, jako (g14–g17) · збірні gz.
+- Теги: liczebnik-rzeczownik, miec, dopelniacz-przyimki, miejscownik-miejsce, czas-przeszly, narzednik-zawod-z, pan-pani, kalki-uk.
+- Довідник форм — `ref/wiek-i-miasta.md`. Повторення: дати (урок 1), Wigilia й kolędy (урок 2).
+- Сюжет: Marta Hnatiuk (32, Żytomierz → Kijów, pielęgniarka), чоловік Andrij, син Ostap, бабуся Helena, прадіди Józef і Anna.

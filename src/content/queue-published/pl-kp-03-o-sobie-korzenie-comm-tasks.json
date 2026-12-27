@@ -2,34 +2,104 @@
   "lesson_id": "pl-kp-03-o-sobie-korzenie",
   "exercise_type": "flip-task",
   "title": "Zadania komunikacyjne: w konsulacie",
-  "instruction": "Odwróć kartę, przeczytaj sytuację i odpowiadaj konsulowi. Potem zamieńcie się rolami.",
+  "instruction": "Nauczyciel jest konsulem. Przeczytaj sytuację i rozmawiaj.",
   "estimated_minutes": 20,
   "items": [
     {
       "id": "c1",
-      "mode": "play",
+      "mode": "read-then-play",
       "front_title": "Dzień dobry, proszę usiąść",
-      "back_scenario": "Jesteś w konsulacie na rozmowie w sprawie Karty Polaka. Nauczyciel jest konsulem. Konsul pyta Ciebie: kim jesteś i skąd jesteś.",
+      "back_scenario": "Rozmowa w konsulacie. Najpierw przeczytaj przykładową rozmowę. Potem rozmawiaj jeszcze raz: teraz konsul pyta Ciebie.",
       "back_checklist": [
-        "Przywitaj się i przedstaw się: imię i nazwisko.",
-        "Powiedz, ile masz lat i kiedy się urodziłeś / urodziłaś.",
-        "Powiedz, skąd jesteś i gdzie teraz mieszkasz.",
-        "Powiedz, kim jesteś z zawodu albo gdzie pracujesz.",
-        "Powiedz, od kiedy uczysz się polskiego.",
-        "Jeśli nie rozumiesz, poproś: „Przepraszam, może Pan powtórzyć?”"
+        "Przywitaj się i powiedz, jak się nazywasz.",
+        "Powiedz, ile masz lat i gdzie się urodziłeś / urodziłaś.",
+        "Powiedz, gdzie teraz mieszkasz.",
+        "Powiedz, kim jesteś z zawodu.",
+        "Powiedz, kto w rodzinie był Polakiem albo Polką."
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Konsul",
+          "line": "Dzień dobry. Proszę usiąść. Jak się pan nazywa?"
+        },
+        {
+          "speaker": "Oleh",
+          "line": "Dzień dobry. Nazywam się Oleh Sawczuk."
+        },
+        {
+          "speaker": "Konsul",
+          "line": "Ile ma pan lat?"
+        },
+        {
+          "speaker": "Oleh",
+          "line": "Mam czterdzieści jeden lat."
+        },
+        {
+          "speaker": "Konsul",
+          "line": "Gdzie się pan urodził?"
+        },
+        {
+          "speaker": "Oleh",
+          "line": "Urodziłem się w Łucku, a teraz mieszkam w Równem."
+        },
+        {
+          "speaker": "Konsul",
+          "line": "Kim pan jest z zawodu?"
+        },
+        {
+          "speaker": "Oleh",
+          "line": "Jestem elektrykiem. Pracuję w dużej firmie."
+        },
+        {
+          "speaker": "Konsul",
+          "line": "Kto w pana rodzinie był Polakiem?"
+        },
+        {
+          "speaker": "Oleh",
+          "line": "Mama mojego taty, babcia Zofia. Pochodziła z Zamościa."
+        },
+        {
+          "speaker": "Konsul",
+          "line": "Jakie dokumenty ma pan po babci?"
+        },
+        {
+          "speaker": "Oleh",
+          "line": "Przepraszam, czy może pan powtórzyć?"
+        },
+        {
+          "speaker": "Konsul",
+          "line": "Jakie ma pan dokumenty babci?"
+        },
+        {
+          "speaker": "Oleh",
+          "line": "Mam jej akt urodzenia i metrykę chrztu."
+        }
       ]
     },
     {
       "id": "c2",
       "mode": "play",
       "front_title": "Kto w rodzinie był Polakiem?",
-      "back_scenario": "Konsul pyta o Twoje polskie korzenie i dokumenty. Odpowiada krótko, ale często dopytuje: „A dlaczego?”, „A gdzie?”, „A Pan / Pani?”. Mów o swojej prawdziwej rodzinie albo o rodzinie Marty z tekstu.",
+      "back_scenario": "Konsul pyta o Twoje korzenie i dokumenty. Często dopytuje: „A gdzie?”, „A dlaczego?”. Mów o swojej rodzinie albo o rodzinie Marty z tekstu.",
       "back_checklist": [
-        "Powiedz, kto był Polakiem / Polką i z której strony: mamy czy taty.",
-        "Powiedz, skąd pochodził(a) i gdzie mieszkał(a).",
-        "Powiedz, jakie dokumenty masz.",
-        "Opowiedz o jednej polskiej tradycji w Twojej rodzinie.",
-        "Powiedz w dwóch zdaniach, dlaczego chcesz dostać Kartę Polaka. Użyj „bo”."
+        "Powiedz, z której strony są korzenie: mamy czy taty.",
+        "Powiedz, skąd ta osoba pochodziła i gdzie mieszkała.",
+        "Powiedz, kim była z zawodu.",
+        "Powiedz, jakie masz dokumenty.",
+        "Opowiedz o jednej polskiej tradycji w Twojej rodzinie."
+      ]
+    },
+    {
+      "id": "c3",
+      "mode": "play",
+      "front_title": "A dlaczego?",
+      "back_scenario": "Konsul pyta: „Dlaczego chce pan / pani dostać Kartę Polaka?”. Po każdej odpowiedzi pyta jeszcze raz: „A dlaczego?”. Odpowiedz trzy razy.",
+      "back_checklist": [
+        "Zacznij: Chcę dostać Kartę Polaka, bo…",
+        "Powiedz jedno zdanie o rodzinie.",
+        "Powiedz jedno zdanie o planach.",
+        "Powiedz, od kiedy i jak uczysz się polskiego.",
+        "Nie rozumiesz? Powiedz: Proszę mówić trochę wolniej."
       ]
     }
   ]
