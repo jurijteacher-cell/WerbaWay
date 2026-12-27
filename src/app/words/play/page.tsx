@@ -5,6 +5,7 @@ import { getLocale } from '@/i18n/server';
 import { localeChosen } from '@/i18n/explicit';
 import { isEnglishDeck, loadDeck, type Word, type WordStat } from '@/lib/words';
 import { MY_SLUG } from '@/lib/my-words';
+import { loadPassedVocab } from '@/lib/vocab-passed';
 import { loadMyDecks } from '@/lib/word-i18n';
 import { t } from '@/i18n/server';
 import { WordGame } from '@/components/words/WordGame';
@@ -19,12 +20,13 @@ export default async function PlayPage({ searchParams }: { searchParams?: { deck
   if (!user) redirect(`/login?next=${encodeURIComponent('/words')}`);
 
   const asked = (searchParams?.decks ?? '').split(',').filter(Boolean).slice(0, 20);
-  // Учневі — лише колоди пройдених лекцій (як у папці «Слова»); викладач бачить усі
+  // Учневі — лише колоди лекцій, де пройдено слова (як у папці «Слова»); викладач бачить усі
   const [{ data: profile }, { data: done }] = await Promise.all([
     supabase.from('profiles').select('role').eq('id', user.id).maybeSingle(),
     supabase.from('lesson_progress').select('lesson_slug').eq('student_id', user.id),
   ]);
-  const allowed = new Set((done ?? []).map((r) => r.lesson_slug as string));
+  const vocabAt = profile?.role === 'teacher' ? new Map<string, string>() : await loadPassedVocab(supabase, user.id);
+  const allowed = new Set([...(done ?? []).map((r) => r.lesson_slug as string), ...vocabAt.keys()]);
   const mineAsked = asked.filter((s) => MY_SLUG.test(s));
   const lectureAsked = asked.filter((s) => !MY_SLUG.test(s));
   const slugs = [...(profile?.role === 'teacher' ? lectureAsked : lectureAsked.filter((s) => allowed.has(s))), ...mineAsked];

@@ -4,6 +4,7 @@ import { listPages } from '@/lib/pages/pages';
 import { fetchHidden } from '@/lib/pages/trash';
 import { getLocale, t } from '@/i18n/server';
 import { loadDeck } from '@/lib/words';
+import { loadPassedVocab } from '@/lib/vocab-passed';
 import { loadMyDecks } from '@/lib/word-i18n';
 import { DeckPicker, type DeckInfo } from '@/components/words/DeckPicker';
 import { RefreshOnShow } from '@/components/ui/RefreshOnShow';
@@ -24,7 +25,8 @@ export default async function WordsPage() {
   ]);
   const isTeacher = profile?.role === 'teacher';
 
-  // Колода з'являється в папці учня, коли викладач завершив лекцію (викладач бачить усі — щоб перевіряти)
+  // Колода з'являється в папці учня, коли пройдено лекцію або хоча б її слова (викладач бачить усі — щоб перевіряти)
+  const vocabAt = isTeacher ? new Map<string, string>() : await loadPassedVocab(supabase, user.id);
   const hidden = await fetchHidden(supabase);
   const pages = listPages(getLocale()).filter((p) => !hidden.has(p.slug));
   const doneAt = new Map((done ?? []).map((r) => [r.lesson_slug as string, r.completed_at as string]));
@@ -33,7 +35,7 @@ export default async function WordsPage() {
 
   const decks: DeckInfo[] = [];
   for (const p of pages) {
-    if (!isTeacher && !doneAt.has(p.slug)) continue;
+    if (!isTeacher && !doneAt.has(p.slug) && !vocabAt.has(p.slug)) continue;
     const d = loadDeck(p.slug, p.title);
     if (!d || !d.words.length) continue;
     decks.push({
@@ -45,7 +47,7 @@ export default async function WordsPage() {
       total: d.words.length,
       known: Math.min(known.get(p.slug) ?? 0, d.words.length),
       groups: d.groups,
-      addedAt: doneAt.get(p.slug) ?? null,
+      addedAt: doneAt.get(p.slug) ?? vocabAt.get(p.slug) ?? null,
     });
   }
   decks.sort((a, b) => (b.addedAt ?? '').localeCompare(a.addedAt ?? ''));

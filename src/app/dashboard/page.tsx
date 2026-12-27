@@ -6,6 +6,7 @@ import { listPages } from '@/lib/pages/pages';
 import { fetchHidden } from '@/lib/pages/trash';
 import { getLocale, t } from '@/i18n/server';
 import { loadDeck } from '@/lib/words';
+import { loadPassedVocab } from '@/lib/vocab-passed';
 import { lectureStats } from '@/lib/lecture-stats';
 import { LectureCard } from '@/components/dashboard/LectureCard';
 import { RefreshOnShow } from '@/components/ui/RefreshOnShow';
@@ -45,10 +46,12 @@ export default async function DashboardPage() {
     ...r,
     title: allPages.find((p) => p.slug === r.lesson_slug)?.title ?? (r.lesson_slug as string),
   }));
-  // Слова: колоди з пройдених лекцій і скільки вже запам'ятано
+  // Слова: колоди лекцій, де пройдено слова (навіть якщо не всю лекцію), і скільки вже запам'ятано
+  const vocabAt = profile?.role === 'teacher' ? new Map<string, string>() : await loadPassedVocab(supabase, user.id, attempts);
   const { data: vpRows } = await supabase.from('vocab_progress').select('lesson_slug, known').eq('student_id', user.id);
-  const wordDecks = (progressRows ?? [])
-    .map((r) => loadDeck(r.lesson_slug as string))
+  const wordDecks = [...new Set([...(progressRows ?? []).map((r) => r.lesson_slug as string), ...vocabAt.keys()])]
+    .filter((slug) => !hidden.has(slug))
+    .map((slug) => loadDeck(slug))
     .filter((d): d is NonNullable<typeof d> => !!d && d.words.length > 0);
   const wordsTotal = wordDecks.reduce((n, d) => n + d.words.length, 0);
   const wordsKnown = (vpRows ?? []).filter((r) => r.known && wordDecks.some((d) => d.slug === r.lesson_slug)).length;
