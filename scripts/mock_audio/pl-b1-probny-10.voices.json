@@ -1,0 +1,131 @@
+{
+  "model": "gemini-3.8-flash-lite-tts",
+  "cast": {
+    "NAR": "Charon",
+    "W1": "Erinome",
+    "W2": "Gacrux",
+    "W3": "Laomedeia",
+    "M1": "Iapetus",
+    "M2": "Algenib",
+    "M3": "Umbriel"
+  },
+  "tasks": {
+    "rs1": {
+      "block_gap": 3.5,
+      "voices": {
+        "Lektor": "NAR"
+      },
+      "segments": [
+        {
+          "Nagranie": "M3"
+        },
+        {
+          "Nagranie": "W3"
+        },
+        {
+          "Nagranie": "M3"
+        },
+        {
+          "Nagranie": "W1"
+        },
+        {
+          "Nagranie": "M1"
+        },
+        {
+          "Nagranie": "W2"
+        },
+        {
+          "Nagranie": "M3"
+        },
+        {
+          "Nagranie": "W3"
+        },
+        {
+          "Nagranie": "M3"
+        },
+        {
+          "Nagranie": "W2"
+        },
+        {
+          "Nagranie": "M1"
+        },
+        {
+          "Nagranie": "W1"
+        },
+        {
+          "Nagranie": "M3"
+        },
+        {
+          "Nagranie": "W2"
+        },
+        {
+          "Nagranie": "M1"
+        }
+      ],
+      "tags": {
+        "7": "[surprised]"
+      }
+    },
+    "rs2": {
+      "block_gap": 2.5,
+      "voices": {
+        "Lektor": "NAR"
+      },
+      "segments": [
+        {
+          "Kobieta": "W2",
+          "Mężczyzna": "M3"
+        },
+        {
+          "Kobieta": "W3",
+          "Mężczyzna": "M1"
+        },
+        {
+          "Uczeń": "M3",
+          "Nauczycielka": "W2"
+        },
+        {
+          "Kobieta": "W1",
+          "Mężczyzna": "M2"
+        },
+        {
+          "Turystka": "W3",
+          "Mieszkaniec": "M1"
+        },
+        {
+          "Kobieta": "W2",
+          "Mężczyzna": "M2"
+        },
+        {
+          "Kobieta": "W1",
+          "Mężczyzna": "M3"
+        }
+      ]
+    },
+    "rs3": {
+      "block_gap": 3.0,
+      "voices": {
+        "Lektor": "NAR",
+        "Dziennikarka": "W3",
+        "Stefan Morski": "M2"
+      }
+    },
+    "rs4": {
+      "block_gap": 3.0,
+      "voices": {
+        "Lektor": "NAR",
+        "Nagranie": "W1"
+      }
+    },
+    "rs5": {
+      "block_gap": 2.0,
+      "voices": {
+        "Lektor": "NAR",
+        "Osoba pierwsza": "W2",
+        "Osoba druga": "M3",
+        "Osoba trzecia": "W3",
+        "Osoba czwarta": "M1"
+      }
+    }
+  }
+}

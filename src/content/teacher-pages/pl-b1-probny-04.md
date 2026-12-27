@@ -20,14 +20,14 @@ notion: https://app.notion.com/p/TEACHER-Egzamin-pr-bny-B1-4-41496e03c7c88143877
 
 | Zadanie | Odpowiedzi |
 | --- | --- |
-| Słuchanie 1 (0,5 p.) | 1 b · 2 a · 3 c · 4 a · 5 b · 6 c · 7 a · 8 b · 9 c · 10 b · 11 a · 12 c · 13 a · 14 b |
-| Słuchanie 2 | 1 b · 2 c · 3 a · 4 b · 5 c · 6 a · 7 b |
+| Słuchanie 1 (0,5 p.) | 1 a · 2 b · 3 b · 4 a · 5 b · 6 a · 7 c · 8 a · 9 c · 10 b · 11 b · 12 c · 13 a · 14 c |
+| Słuchanie 2 | 1 a · 2 b · 3 c · 4 c · 5 a · 6 b · 7 b |
 | Słuchanie 3 | 1 NIE · 2 TAK · 3 NIE · 4 TAK · 5 NIE |
 | Słuchanie 4 | 1 A · 2 B · 3 C · 4 A · 5 D · 6 B (przykład: D) |
 | Słuchanie 5 (0,5 p.) | 1 E · 2 C · 3 G · 4 B · 5 I · 6 K · 7 L · 8 F · 9 J · 10 D (przykład: A, zbędny: H) |
-| Czytanie 1 | 1 a · 2 c · 3 b · 4 a · 5 b |
+| Czytanie 1 | 1 a · 2 c · 3 b · 4 b · 5 a |
 | Czytanie 2 | 1 NIE · 2 TAK · 3 TAK · 4 NIE · 5 NIE · 6 TAK · 7 NIE |
-| Czytanie 3 | 1 G · 2 B · 3 H · 4 I · 5 C · 6 E · 7 F (zbędny: D) |
+| Czytanie 3 | 1 C · 2 A · 3 B · 4 D · 5 H · 6 E · 7 G (przykład: F, zbędny: I) |
 | Czytanie 4 | 1 A · 2 C · 3 D · 4 E · 5 F · 6 G · 7 H (zbędny: I) |
 | Czytanie 5 (0,5 p.) | prezentują · łączą · głosują · nakarmił · zrobić · popularnością · stać · płaci |
 | Gramatyka 1 | nauczycielką · synów · ogródkiem · koty · wszystkimi · językiem · jej · niej · nasz · dawnych |

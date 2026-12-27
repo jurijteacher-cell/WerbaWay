@@ -20,14 +20,14 @@ notion: https://app.notion.com/p/TEACHER-Egzamin-pr-bny-B1-5-41496e03c7c8813a9ab
 
 | Zadanie | Odpowiedzi |
 | --- | --- |
-| Słuchanie 1 (0,5 p.) | 1 a · 2 b · 3 c · 4 b · 5 a · 6 c · 7 b · 8 a · 9 c · 10 b · 11 c · 12 a · 13 b · 14 c |
-| Słuchanie 2 | 1 c · 2 a · 3 b · 4 c · 5 a · 6 b · 7 c |
+| Słuchanie 1 (0,5 p.) | 1 c · 2 c · 3 a · 4 a · 5 b · 6 c · 7 b · 8 b · 9 a · 10 a · 11 b · 12 c · 13 c · 14 a |
+| Słuchanie 2 | 1 b · 2 a · 3 a · 4 c · 5 c · 6 b · 7 b |
 | Słuchanie 3 | 1 NIE · 2 TAK · 3 TAK · 4 NIE · 5 NIE |
 | Słuchanie 4 | 1 A · 2 B · 3 D · 4 C · 5 B · 6 A (przykład: D) |
 | Słuchanie 5 (0,5 p.) | 1 G · 2 C · 3 H · 4 E · 5 J · 6 L · 7 I · 8 B · 9 K · 10 D (przykład: A, zbędny: F) |
-| Czytanie 1 | 1 a · 2 c · 3 b · 4 a · 5 c |
+| Czytanie 1 | 1 b · 2 b · 3 c · 4 a · 5 a |
 | Czytanie 2 | 1 NIE · 2 TAK · 3 NIE · 4 TAK · 5 NIE · 6 TAK · 7 NIE |
-| Czytanie 3 | 1 D · 2 G · 3 I · 4 F · 5 B · 6 H · 7 C (zbędny: E) |
+| Czytanie 3 | 1 H · 2 E · 3 A · 4 I · 5 F · 6 G · 7 D (przykład: B, zbędny: C) |
 | Czytanie 4 | 1 F · 2 C · 3 I · 4 G · 5 A · 6 H · 7 D (zbędny: E) |
 | Czytanie 5 (0,5 p.) | porządkuje · sadzi · płoną · spotkać · ruch · uruchamia · ustawiają · wolnym |
 | Gramatyka 1 | pielęgniarz · mężem · dużego · burzy · morze · historią · książek · niego · naszych · którą |

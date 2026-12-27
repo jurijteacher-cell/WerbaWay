@@ -1,0 +1,491 @@
+{
+  "lesson_id": "pl-b1-probny-09",
+  "model": "gemini-3.8-flash-lite-tts",
+  "language": "pl",
+  "voices": {
+    "NAR": "Charon",
+    "W1": "Erinome",
+    "M1": "Iapetus",
+    "W2": "Gacrux",
+    "M2": "Algenib",
+    "W3": "Laomedeia",
+    "M3": "Umbriel"
+  },
+  "files": {
+    "pl-b1-probny-09/b1-sluchanie-1.mp3": {
+      "lines": [
+        {
+          "who": "NAR",
+          "text": "Rozumienie ze słuchu. Zadanie pierwsze. Usłyszysz piętnaście krótkich wypowiedzi. Do każdej wybierz właściwą odpowiedź. Każdą wypowiedź usłyszysz jeden raz. Przykład."
+        },
+        {
+          "who": "W1",
+          "text": "Dzień dobry, poproszę dwa bilety ulgowe do Torunia na dzisiaj.",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Numer jeden.",
+          "gap": 3.5
+        },
+        {
+          "who": "M1",
+          "text": "Niestety, w sobotę nie dam rady. Pracuję do samego wieczora.",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Numer dwa.",
+          "gap": 3.5
+        },
+        {
+          "who": "W2",
+          "text": "Proszę usiąść prosto i spojrzeć w lustro. Skracamy tylko końcówki, tak?",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Numer trzy.",
+          "gap": 3.5
+        },
+        {
+          "who": "M2",
+          "text": "W nocy temperatura spadnie do minus pięciu stopni, a nad ranem możliwe są opady śniegu.",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Numer cztery.",
+          "gap": 3.5
+        },
+        {
+          "who": "W3",
+          "text": "Przepraszam, jak długo jedzie się stąd do centrum?",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Numer pięć.",
+          "gap": 3.5
+        },
+        {
+          "who": "M3",
+          "text": "Pociąg z Poznania, planowy przyjazd o trzynastej dziesięć, przyjedzie z opóźnieniem około czterdziestu minut.",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Numer sześć.",
+          "gap": 3.5
+        },
+        {
+          "who": "W1",
+          "text": "[delighted] Co za piękny prezent! Skąd wiedziałeś, że właśnie o takim marzyłam?",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Numer siedem.",
+          "gap": 3.5
+        },
+        {
+          "who": "M1",
+          "text": "Na twoim miejscu porozmawiałbym najpierw z szefem, a dopiero potem szukał nowej pracy.",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Numer osiem.",
+          "gap": 3.5
+        },
+        {
+          "who": "W2",
+          "text": "Przepraszam, ta zupa jest zupełnie zimna. Czy można ją podgrzać?",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Numer dziewięć.",
+          "gap": 3.5
+        },
+        {
+          "who": "M2",
+          "text": "Wchodzi pan po schodach na drugie piętro, potem w lewo, ostatnie drzwi na końcu korytarza.",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Numer dziesięć.",
+          "gap": 3.5
+        },
+        {
+          "who": "W3",
+          "text": "Szukam na obiad czegoś bez mięsa i bez ryby. Co by pan polecił?",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Numer jedenaście.",
+          "gap": 3.5
+        },
+        {
+          "who": "M3",
+          "text": "Zapraszamy na kurs obsługi komputera wszystkich, którzy skończyli sześćdziesiąt lat.",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Numer dwanaście.",
+          "gap": 3.5
+        },
+        {
+          "who": "W1",
+          "text": "[angry] Ile razy mam ci powtarzać, żebyś zamykał drzwi na klucz?!",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Numer trzynaście.",
+          "gap": 3.5
+        },
+        {
+          "who": "M1",
+          "text": "[warmly] Życzę wam dużo miłości, cierpliwości i wszystkiego dobrego na nowej drodze życia!",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Numer czternaście.",
+          "gap": 3.5
+        },
+        {
+          "who": "M2",
+          "text": "Nie wiem jeszcze, czy pojadę. Muszę sprawdzić, ile mi zostało dni urlopu.",
+          "gap": 0.7
+        }
+      ]
+    },
+    "pl-b1-probny-09/b1-sluchanie-2.mp3": {
+      "lines": [
+        {
+          "who": "NAR",
+          "text": "Zadanie drugie. Usłyszysz sześć dialogów. Do każdego dialogu wybierz właściwą odpowiedź. Każdy dialog usłyszysz dwa razy. Przykład."
+        },
+        {
+          "who": "W1",
+          "text": "Zostało jeszcze mleko?",
+          "gap": 0.7
+        },
+        {
+          "who": "M1",
+          "text": "Nie, ale idę do sklepu, więc kupię.",
+          "gap": 0.45
+        },
+        {
+          "who": "W1",
+          "text": "Zostało jeszcze mleko?",
+          "gap": 2.5
+        },
+        {
+          "who": "M1",
+          "text": "Nie, ale idę do sklepu, więc kupię.",
+          "gap": 0.45
+        },
+        {
+          "who": "NAR",
+          "text": "Dialog jeden.",
+          "gap": 2.5
+        },
+        {
+          "who": "W2",
+          "text": "Masz ochotę na kino w piątek?",
+          "gap": 0.7
+        },
+        {
+          "who": "M3",
+          "text": "W piątek mam trening, ale w niedzielę chętnie bym poszedł.",
+          "gap": 0.45
+        },
+        {
+          "who": "W2",
+          "text": "Masz ochotę na kino w piątek?",
+          "gap": 2.5
+        },
+        {
+          "who": "M3",
+          "text": "W piątek mam trening, ale w niedzielę chętnie bym poszedł.",
+          "gap": 0.45
+        },
+        {
+          "who": "NAR",
+          "text": "Dialog dwa.",
+          "gap": 2.5
+        },
+        {
+          "who": "M2",
+          "text": "Chciałbym oddać tę kurtkę. Jest na mnie za mała.",
+          "gap": 0.7
+        },
+        {
+          "who": "W3",
+          "text": "Pieniędzy nie zwracamy, ale może pan wybrać większy rozmiar.",
+          "gap": 0.45
+        },
+        {
+          "who": "M2",
+          "text": "Chciałbym oddać tę kurtkę. Jest na mnie za mała.",
+          "gap": 2.5
+        },
+        {
+          "who": "W3",
+          "text": "Pieniędzy nie zwracamy, ale może pan wybrać większy rozmiar.",
+          "gap": 0.45
+        },
+        {
+          "who": "NAR",
+          "text": "Dialog trzy.",
+          "gap": 2.5
+        },
+        {
+          "who": "W1",
+          "text": "Dlaczego nie odbierałeś? Dzwoniłam trzy razy!",
+          "gap": 0.7
+        },
+        {
+          "who": "M3",
+          "text": "Przepraszam, byłem u dentysty i wyciszyłem telefon.",
+          "gap": 0.45
+        },
+        {
+          "who": "W1",
+          "text": "Dlaczego nie odbierałeś? Dzwoniłam trzy razy!",
+          "gap": 2.5
+        },
+        {
+          "who": "M3",
+          "text": "Przepraszam, byłem u dentysty i wyciszyłem telefon.",
+          "gap": 0.45
+        },
+        {
+          "who": "NAR",
+          "text": "Dialog cztery.",
+          "gap": 2.5
+        },
+        {
+          "who": "M1",
+          "text": "Przepraszam, czy to miejsce jest wolne?",
+          "gap": 0.7
+        },
+        {
+          "who": "W2",
+          "text": "Tak, proszę. Ja zaraz wysiadam, więc może pan usiąść nawet przy oknie.",
+          "gap": 0.45
+        },
+        {
+          "who": "M1",
+          "text": "Przepraszam, czy to miejsce jest wolne?",
+          "gap": 2.5
+        },
+        {
+          "who": "W2",
+          "text": "Tak, proszę. Ja zaraz wysiadam, więc może pan usiąść nawet przy oknie.",
+          "gap": 0.45
+        },
+        {
+          "who": "NAR",
+          "text": "Dialog pięć.",
+          "gap": 2.5
+        },
+        {
+          "who": "W3",
+          "text": "I jak ci się mieszka za miastem?",
+          "gap": 0.7
+        },
+        {
+          "who": "M2",
+          "text": "Cisza jest wspaniała, tylko do pracy jadę teraz półtorej godziny.",
+          "gap": 0.45
+        },
+        {
+          "who": "W3",
+          "text": "I jak ci się mieszka za miastem?",
+          "gap": 2.5
+        },
+        {
+          "who": "M2",
+          "text": "Cisza jest wspaniała, tylko do pracy jadę teraz półtorej godziny.",
+          "gap": 0.45
+        },
+        {
+          "who": "NAR",
+          "text": "Dialog sześć.",
+          "gap": 2.5
+        },
+        {
+          "who": "M3",
+          "text": "Pani doktor, czy mogę już wrócić na siłownię?",
+          "gap": 0.7
+        },
+        {
+          "who": "W1",
+          "text": "Jeszcze nie. Przez dwa tygodnie tylko spacery, potem zobaczymy.",
+          "gap": 0.45
+        },
+        {
+          "who": "M3",
+          "text": "Pani doktor, czy mogę już wrócić na siłownię?",
+          "gap": 2.5
+        },
+        {
+          "who": "W1",
+          "text": "Jeszcze nie. Przez dwa tygodnie tylko spacery, potem zobaczymy.",
+          "gap": 0.45
+        }
+      ]
+    },
+    "pl-b1-probny-09/b1-sluchanie-3.mp3": {
+      "lines": [
+        {
+          "who": "NAR",
+          "text": "Zadanie trzecie. Wysłuchaj wywiadu z motorniczą i wybierz właściwe odpowiedzi."
+        },
+        {
+          "who": "M3",
+          "text": "Pani Joanno, od jak dawna prowadzi pani tramwaj?",
+          "gap": 3.0
+        },
+        {
+          "who": "W2",
+          "text": "Od sześciu lat. Wcześniej przez dziesięć lat pracowałam w banku. Miałam dobrą pensję, ale czułam, że życie ucieka mi za oknem.",
+          "gap": 0.45
+        },
+        {
+          "who": "M3",
+          "text": "Skąd pomysł na taką zmianę?",
+          "gap": 0.45
+        },
+        {
+          "who": "W2",
+          "text": "Jechałam do pracy i zobaczyłam w tramwaju plakat: „Zostań motorniczą”. Mąż się śmiał, a ja jeszcze tego samego dnia zadzwoniłam.",
+          "gap": 0.45
+        },
+        {
+          "who": "M3",
+          "text": "Czy kurs był trudny?",
+          "gap": 0.45
+        },
+        {
+          "who": "W2",
+          "text": "Trwał cztery miesiące. Przepisów nauczyłam się szybko. Najwięcej kłopotu miałam z hamowaniem, bo tramwaj waży czterdzieści ton i nie zatrzyma się tak szybko jak samochód.",
+          "gap": 0.45
+        },
+        {
+          "who": "M3",
+          "text": "Co jest w tej pracy najprzyjemniejsze?",
+          "gap": 0.45
+        },
+        {
+          "who": "W2",
+          "text": "Pierwszy kurs, o czwartej rano. Miasto śpi, ulice są puste i widzę, jak wschodzi słońce. Wstawać wcześnie nie lubię, ale dla tego widoku warto.",
+          "gap": 0.45
+        },
+        {
+          "who": "M3",
+          "text": "A co pani przeszkadza?",
+          "gap": 0.45
+        },
+        {
+          "who": "W2",
+          "text": "Korki mnie nie denerwują, a pasażerowie są na ogół mili. Najgorsi są piesi, którzy patrzą w telefon i wchodzą prosto na tory.",
+          "gap": 0.45
+        }
+      ]
+    },
+    "pl-b1-probny-09/b1-sluchanie-4.mp3": {
+      "lines": [
+        {
+          "who": "NAR",
+          "text": "Zadanie czwarte. Wysłuchaj informacji o niezwykłej lodówce i zdecyduj, które zdania są zgodne z nagraniem."
+        },
+        {
+          "who": "M1",
+          "text": "W Lipnicy przy rynku stoi od roku niezwykła lodówka. Każdy może włożyć do niej jedzenie, którego nie zdąży zjeść, i każdy może wziąć to, czego potrzebuje. Nie trzeba pokazywać żadnych dokumentów ani tłumaczyć, dlaczego się przychodzi.",
+          "gap": 3.0
+        },
+        {
+          "who": "M1",
+          "text": "Pomysł miała Marta Sikora, nauczycielka biologii. Po świętach zauważyła w śmietnikach mnóstwo chleba i ciast. Starą lodówkę dostała od sąsiada, a za prąd płaci właściciel pobliskiej kwiaciarni.",
+          "gap": 0.45
+        },
+        {
+          "who": "M1",
+          "text": "Na początku lodówka często stała pusta, bo mieszkańcy się wstydzili. Dziś jest pełna kilka razy dziennie. Jedzenie przynoszą osoby prywatne, dwie piekarnie i restauracja.",
+          "gap": 0.45
+        },
+        {
+          "who": "M1",
+          "text": "Są też zasady. Do lodówki nie wolno wkładać surowego mięsa ani alkoholu. Na domowych potrawach trzeba napisać, kiedy zostały ugotowane. Wolontariusze sprzątają lodówkę codziennie rano.",
+          "gap": 0.45
+        },
+        {
+          "who": "M1",
+          "text": "Jesienią podobna lodówka stanie przy dworcu, a obok niej półka na książki i ubrania dla dzieci.",
+          "gap": 0.45
+        }
+      ]
+    },
+    "pl-b1-probny-09/b1-sluchanie-5.mp3": {
+      "lines": [
+        {
+          "who": "NAR",
+          "text": "Zadanie piąte. Usłyszysz cztery osoby, które mówią o kupowaniu prezentów. Dopasuj osoby do opinii. Jedna osoba może pasować do kilku opinii."
+        },
+        {
+          "who": "NAR",
+          "text": "Osoba pierwsza.",
+          "gap": 2.0
+        },
+        {
+          "who": "W3",
+          "text": "Nie znoszę biegania po sklepach w grudniu, dlatego prezenty kupuję już od wakacji. Kiedy ktoś powie, że coś mu się podoba, od razu zapisuję to w telefonie. Potem wystarczy zajrzeć do notatek.",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Osoba druga.",
+          "gap": 2.0
+        },
+        {
+          "who": "M3",
+          "text": "W naszej rodzinie dorośli nie dają sobie prezentów. Dostają je tylko dzieci. My wolimy pojechać razem na weekend w góry, bo wspomnienia są ważniejsze niż kolejny szalik.",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Osoba trzecia.",
+          "gap": 2.0
+        },
+        {
+          "who": "W1",
+          "text": "Najchętniej robię prezenty sama. Szyję torby, piekę pierniki, robię dżemy. Nie kosztuje to dużo, a wszyscy się cieszą. Trzeba tylko wcześnie zacząć, ja zaczynam na początku jesieni.",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Osoba czwarta.",
+          "gap": 2.0
+        },
+        {
+          "who": "M1",
+          "text": "Nigdy nie wiem, co komu kupić, więc daję pieniądze. Żona mówi, że to mało romantyczne. Ale ja też wolę dostać pieniądze, niż oddawać do sklepu piąty krawat.",
+          "gap": 0.7
+        },
+        {
+          "who": "NAR",
+          "text": "Koniec rozumienia ze słuchu.",
+          "gap": 2.0
+        }
+      ]
+    }
+  }
+}

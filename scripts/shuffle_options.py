@@ -253,6 +253,9 @@ def process_mock_task(t, rng_seed):
         for g in gaps:
             if g.get("answer") in keys:
                 g["answer"] = newkey[keys.index(g["answer"])]
+        ex = t.get("example")
+        if isinstance(ex, dict) and ex.get("answer") in keys:  # літера прикладу переїжджає разом із текстом
+            ex["answer"] = newkey[keys.index(ex["answer"])]
         return before, idxs, sizes, True
     return None
 

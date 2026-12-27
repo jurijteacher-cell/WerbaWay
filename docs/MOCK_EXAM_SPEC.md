@@ -41,6 +41,7 @@
 | `pl-telc-probny-02…10` | telc B1·B2 — 2–10, той самий формат (як робити новий — `TELC_PLAYBOOK.md`) | 59 + письмо (AI) | B1 від 27, B2 від 43 |
 | `pl-b1-group-egzamin` | Пробний іспит **курсу** B1 (модуль `pl-b1-group`, матеріал лекцій 1–30), формат як у `pl-b1-probny-*` | 30 + 30 + 30 + письмо (AI, 30) | 50% у кожній частині |
 | `pl-b1-probny-04…08` | Державний B1 — 4–8, повна письмова частина (як робити новий — `B1_PLAYBOOK.md`) | 30 + 30 + 30 + письмо (AI, 30) | 50% у кожній частині |
+| `pl-b1-probny-09…11` | Державний B1 — 9–11, **усі 5 частин за офіційним форматом** (`exam_format: "certyfikat-2024"`), усна зі зразками відповідей на сторінці | 30 + 30 + 30 + письмо (AI, 30) + усна (викладач, 40) | 50% у кожній частині |
 | `pl-b2-probny-01…02` | Державний B2 — 1–2 (як робити новий — `B2_PLAYBOOK.md`) | 40 + 40 + 40 + письмо (AI, 40) | 60% у кожній частині |
 
 Контент: `src/content/queue-published/{id}-mock.json`. Учень: `https://werba-way.vercel.app/embed/{id}/mock-exam`, **лише з логіном** (результат іде в акаунт).
@@ -91,7 +92,7 @@ manual_points?       — скільки балів вона варта на сп
 - `mc-passages` — `items[{passage?, stem, options[], answer: a|b|c}]`. Елемент із `kind: "tf"` малюється як два кнопки замість варіантів (`answer` — текст мітки).
 - `true-false` — `passage`, `items[{text, answer}]`
 - `cloze` — `text` з `{{ex}}`, `{{1}}`…; `gaps[{n, kind: options|bank|input, options?, answer?, accept?, display?}]`; банк `bank[{key,text}]` або `bank_words[]`
-- `matching` — `right[{key,text}]`, `items[{text, answer: key, emoji?}]`
+- `matching` — `right[{key,text}]`, `items[{text, answer: key, emoji?}]` `group` в `items` — пункти з однаковим `group` приймають відповіді в будь-якому порядку (одна думка, дві особи).
 - `questions` — `items[{sentence (__підкреслення__), after, reply, accept[]}]`
 - `transform` — `items[{sentence, keyword, model, accept[]}]`; не збіг з `accept` → «Do sprawdzenia» (0 p., перевіряє викладач)
 - `writing` — `choices[{id, label, intro?, parts[{id, label, prompt, words?}]}]`; учень вибирає один варіант, лічильник слів показує межі ±10%. Відповіді лежать у ключах `{task}:choice` і `{task}:{part}`.

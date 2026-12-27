@@ -26,14 +26,14 @@ notion: https://app.notion.com/p/TEACHER-Egzamin-pr-bny-B1-7-41596e03c7c8819c87c
 
 | Zadanie | Odpowiedzi |
 | --- | --- |
-| Słuchanie 1 (0,5 p.) | 1 c · 2 a · 3 b · 4 b · 5 c · 6 a · 7 c · 8 b · 9 a · 10 c · 11 b · 12 a · 13 c · 14 b (przykład: na przystanku) |
-| Słuchanie 2 | 1 c · 2 b · 3 a · 4 b · 5 c · 6 a · 7 b (przykład: b) |
+| Słuchanie 1 (0,5 p.) | 1 c · 2 c · 3 a · 4 b · 5 c · 6 b · 7 c · 8 b · 9 c · 10 a · 11 a · 12 c · 13 a · 14 b (przykład: na przystanku) |
+| Słuchanie 2 | 1 b · 2 c · 3 a · 4 c · 5 a · 6 a · 7 b (przykład: b) |
 | Słuchanie 3 | 1 NIE · 2 TAK · 3 TAK · 4 NIE · 5 NIE (przykład: TAK) |
 | Słuchanie 4 | 1 A · 2 D · 3 C · 4 B · 5 A · 6 D (przykład: B) |
 | Słuchanie 5 (0,5 p.) | 1 F · 2 A · 3 I · 4 D · 5 H · 6 K · 7 G · 8 E · 9 B · 10 J (przykład: C, zbędny: L) |
-| Czytanie 1 | 1 a · 2 b · 3 c · 4 b · 5 a |
+| Czytanie 1 | 1 b · 2 a · 3 c · 4 c · 5 b |
 | Czytanie 2 | 1 NIE · 2 TAK · 3 NIE · 4 TAK · 5 NIE · 6 TAK · 7 NIE (przykład: TAK) |
-| Czytanie 3 | 1 D · 2 H · 3 F · 4 A · 5 I · 6 G · 7 C (przykład: B, zbędny: E) |
+| Czytanie 3 | 1 H · 2 I · 3 B · 4 G · 5 C · 6 D · 7 A (przykład: E, zbędny: F) |
 | Czytanie 4 | 1 D · 2 B · 3 H · 4 E · 5 F · 6 G · 7 I (przykład: C, zbędny: A) |
 | Czytanie 5 (0,5 p.) | ubrać · pojawi się · dzielą · życzenia · pływa · śpiewają · tęskni · życzyć (przykład: posprzątać) |
 | Gramatyka 1 | Niemiec · krajach · ciekawe · szkole · synem · spokojnej · domku · studia · miły · opowieści (przykład: rodziny) |

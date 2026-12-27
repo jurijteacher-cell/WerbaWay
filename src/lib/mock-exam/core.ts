@@ -43,6 +43,8 @@ export type MockItem = {
   model?: string;
   /** item rendered as a two-button true/false row inside an mc-passages task */
   kind?: 'tf';
+  /** matching: пункти однієї думки, яка пасує кільком особам, — порядок відповідей не важить */
+  group?: string;
   /** large picture (emoji) instead of text on the left of a matching task */
   emoji?: string;
   /** розбір для учня: де в тексті / записі відповідь і чому дистрактори хибні (лише після відправлення) */
@@ -100,6 +102,8 @@ export type MockExam = {
   lesson_id: string;
   exercise_type: 'mock-exam';
   exam_label: string;
+  /** формат державного B1 за аркушами 2023–2024 (без поля — старий, екзамени 01–08) */
+  exam_format?: string;
   /** рівень державного іспиту: 'B2' вмикає критерії письма B2; без поля — B1 */
   level?: string;
   title: string;
@@ -340,6 +344,28 @@ function short(s: string, max = 70) {
   return t.length > max ? `${t.slice(0, max - 1)}…` : t;
 }
 
+/**
+ * Правильний ключ кожного пункту з `group`: учень міг вписати осіб у будь-якому порядку,
+ * тому вгадані лишаємо на своїх місцях, а решту ключів групи роздаємо пунктам, що лишилися.
+ */
+function groupedKeys(t: MockTask, answers: Record<string, string>): Map<string, string> {
+  const out = new Map<string, string>();
+  for (const group of new Set((t.items ?? []).flatMap((it) => it.group ?? []))) {
+    const items = (t.items ?? []).filter((it) => it.group === group);
+    const left = items.map((it) => it.answer ?? '');
+    const take = (id: string, key: string) => {
+      out.set(id, key);
+      left.splice(left.indexOf(key), 1);
+    };
+    for (const it of items) {
+      const given = String(answers[it.id] ?? '').trim();
+      if (left.includes(given)) take(it.id, given);
+    }
+    for (const it of items) if (!out.has(it.id)) take(it.id, left.includes(it.answer ?? '') ? it.answer! : left[0]);
+  }
+  return out;
+}
+
 export function scoreMockExam(exam: MockExam, answers: Record<string, string>): MockScore {
   const tasks: TaskResult[] = [];
   const sections: SectionResult[] = [];
@@ -355,6 +381,7 @@ export function scoreMockExam(exam: MockExam, answers: Record<string, string>): 
         items.push({ ...r, section: s.id, task: t.id, points });
       };
 
+      const matchKey = groupedKeys(t, answers);
       (t.items ?? []).forEach((it, idx) => {
         const n = (t.start_n ?? 1) + idx;
         const given = String(answers[it.id] ?? '').trim();
@@ -392,7 +419,8 @@ export function scoreMockExam(exam: MockExam, answers: Record<string, string>): 
             status: !given ? 'empty' : given === it.answer ? 'ok' : 'no',
           });
         } else if (t.layout === 'matching') {
-          const right = t.right?.find((r) => r.key === it.answer);
+          const key = matchKey.get(it.id) ?? it.answer;
+          const right = t.right?.find((r) => r.key === key);
           const gRight = t.right?.find((r) => r.key === given);
           push({
             id: it.id,
@@ -400,8 +428,8 @@ export function scoreMockExam(exam: MockExam, answers: Record<string, string>): 
             n,
             label: it.emoji ?? short(it.text ?? '', 90),
             given: given ? `${given} · ${short(gRight?.text ?? '', 50)}` : '',
-            expected: `${it.answer} · ${short(right?.text ?? '', 50)}`,
-            status: !given ? 'empty' : given === it.answer ? 'ok' : 'no',
+            expected: `${key} · ${short(right?.text ?? '', 50)}`,
+            status: !given ? 'empty' : given === key ? 'ok' : 'no',
           });
         } else if (t.layout === 'questions') {
           const m = matchText(given, it.accept ?? [], it.after);

@@ -1,0 +1,133 @@
+{
+  "model": "gemini-3.8-flash-lite-tts",
+  "cast": {
+    "NAR": "Charon",
+    "W1": "Erinome",
+    "W2": "Gacrux",
+    "W3": "Laomedeia",
+    "M1": "Iapetus",
+    "M2": "Algenib",
+    "M3": "Umbriel"
+  },
+  "tasks": {
+    "rs1": {
+      "block_gap": 3.5,
+      "voices": {
+        "Lektor": "NAR"
+      },
+      "segments": [
+        {
+          "Nagranie": "W1"
+        },
+        {
+          "Nagranie": "M1"
+        },
+        {
+          "Nagranie": "W2"
+        },
+        {
+          "Nagranie": "M2"
+        },
+        {
+          "Nagranie": "W3"
+        },
+        {
+          "Nagranie": "M3"
+        },
+        {
+          "Nagranie": "W1"
+        },
+        {
+          "Nagranie": "M1"
+        },
+        {
+          "Nagranie": "W2"
+        },
+        {
+          "Nagranie": "M2"
+        },
+        {
+          "Nagranie": "W3"
+        },
+        {
+          "Nagranie": "M3"
+        },
+        {
+          "Nagranie": "W1"
+        },
+        {
+          "Nagranie": "M1"
+        },
+        {
+          "Nagranie": "M2"
+        }
+      ],
+      "tags": {
+        "6": "[delighted]",
+        "12": "[angry]",
+        "13": "[warmly]"
+      }
+    },
+    "rs2": {
+      "block_gap": 2.5,
+      "voices": {
+        "Lektor": "NAR"
+      },
+      "segments": [
+        {
+          "Kobieta": "W1",
+          "Mężczyzna": "M1"
+        },
+        {
+          "Kobieta": "W2",
+          "Mężczyzna": "M3"
+        },
+        {
+          "Klient": "M2",
+          "Sprzedawczyni": "W3"
+        },
+        {
+          "Kobieta": "W1",
+          "Mężczyzna": "M3"
+        },
+        {
+          "Kobieta": "W2",
+          "Mężczyzna": "M1"
+        },
+        {
+          "Kobieta": "W3",
+          "Mężczyzna": "M2"
+        },
+        {
+          "Pacjent": "M3",
+          "Lekarka": "W1"
+        }
+      ]
+    },
+    "rs3": {
+      "block_gap": 3.0,
+      "voices": {
+        "Lektor": "NAR",
+        "Dziennikarz": "M3",
+        "Joanna Wilk": "W2"
+      }
+    },
+    "rs4": {
+      "block_gap": 3.0,
+      "voices": {
+        "Lektor": "NAR",
+        "Nagranie": "M1"
+      }
+    },
+    "rs5": {
+      "block_gap": 2.0,
+      "voices": {
+        "Lektor": "NAR",
+        "Osoba pierwsza": "W3",
+        "Osoba druga": "M3",
+        "Osoba trzecia": "W1",
+        "Osoba czwarta": "M1"
+      }
+    }
+  }
+}

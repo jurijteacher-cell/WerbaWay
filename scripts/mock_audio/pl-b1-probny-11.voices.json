@@ -1,0 +1,133 @@
+{
+  "model": "gemini-3.8-flash-lite-tts",
+  "cast": {
+    "NAR": "Charon",
+    "W1": "Erinome",
+    "W2": "Gacrux",
+    "W3": "Laomedeia",
+    "M1": "Iapetus",
+    "M2": "Algenib",
+    "M3": "Umbriel"
+  },
+  "tasks": {
+    "rs1": {
+      "block_gap": 3.5,
+      "voices": {
+        "Lektor": "NAR"
+      },
+      "segments": [
+        {
+          "Nagranie": "W2"
+        },
+        {
+          "Nagranie": "M1"
+        },
+        {
+          "Nagranie": "W3"
+        },
+        {
+          "Nagranie": "M3"
+        },
+        {
+          "Nagranie": "W1"
+        },
+        {
+          "Nagranie": "M3"
+        },
+        {
+          "Nagranie": "W2"
+        },
+        {
+          "Nagranie": "M1"
+        },
+        {
+          "Nagranie": "W3"
+        },
+        {
+          "Nagranie": "M3"
+        },
+        {
+          "Nagranie": "W1"
+        },
+        {
+          "Nagranie": "M3"
+        },
+        {
+          "Nagranie": "W2"
+        },
+        {
+          "Nagranie": "M1"
+        },
+        {
+          "Nagranie": "M3"
+        }
+      ],
+      "tags": {
+        "1": "[warmly]",
+        "7": "[hesitant]",
+        "12": "[sad]"
+      }
+    },
+    "rs2": {
+      "block_gap": 2.5,
+      "voices": {
+        "Lektor": "NAR"
+      },
+      "segments": [
+        {
+          "Kobieta": "W3",
+          "Mężczyzna": "M1"
+        },
+        {
+          "Pasażerka": "W1",
+          "Kierowca": "M2"
+        },
+        {
+          "Kobieta": "W2",
+          "Mężczyzna": "M3"
+        },
+        {
+          "Klientka": "W3",
+          "Sprzedawca": "M1"
+        },
+        {
+          "Kobieta": "W1",
+          "Mężczyzna": "M2"
+        },
+        {
+          "Kobieta": "W2",
+          "Mężczyzna": "M3"
+        },
+        {
+          "Gość": "M1",
+          "Recepcjonistka": "W3"
+        }
+      ]
+    },
+    "rs3": {
+      "block_gap": 3.0,
+      "voices": {
+        "Lektor": "NAR",
+        "Dziennikarz": "M3",
+        "Alicja Zając": "W3"
+      }
+    },
+    "rs4": {
+      "block_gap": 3.0,
+      "voices": {
+        "Lektor": "NAR",
+        "Nagranie": "M2"
+      }
+    },
+    "rs5": {
+      "block_gap": 2.0,
+      "voices": {
+        "Lektor": "NAR",
+        "Osoba pierwsza": "M3",
+        "Osoba druga": "W2",
+        "Osoba trzecia": "M1",
+        "Osoba czwarta": "W1"
+      }
+    }
+  }
+}
