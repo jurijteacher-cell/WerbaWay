@@ -9,6 +9,7 @@ import { LessonPager } from '@/components/lesson/LessonPager';
 import { isLessonPath, lessonSlugOf, pickStudent, type ClassMsg, type Presence } from '@/lib/live/protocol';
 import { useLiveChannel } from './useLiveChannel';
 import { WA_HELLO_EVENT, WA_LIVE, WA_STATE_EVENT } from '@/lib/written-live';
+import { TeacherVideoButton } from '@/components/video/TeacherVideo';
 import { InfoSticker } from '@/components/ui/InfoSticker';
 
 /**
@@ -355,6 +356,7 @@ export function LiveWatch({ topic, name, studentId, card }: { topic: string; nam
           )}
         </div>
         <div className="ww-watch-actions">
+          {studentId && <TeacherVideoButton studentId={studentId} name={name} />}
           <label className="ww-watch-follow" title={t('Учень перегорнув сторінку — тебе переносить туди ж')}>
             <input type="checkbox" checked={follow} onChange={(e) => setFollowSaved(e.target.checked)} />
             <span className="ww-watch-switch" aria-hidden="true" />

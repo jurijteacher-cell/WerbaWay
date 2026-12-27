@@ -1159,3 +1159,80 @@ body:has(.lp-turn) :is(.ww-board-chip, .ww-board-invite) { bottom: calc(env(safe
   body:has(.lp-turn):has(.ww-tabbar) :is(.ww-dock-launch, .ww-board-chip, .ww-board-invite) { bottom: calc(env(safe-area-inset-bottom) + 139px); }
 }
 @media print { .ww-topbar { position: static; } }
+
+/* ═══ Відео з дзвінка в уроці — docs/LESSON_VIDEO.md ═══ */
+@layer components {
+  .ww-video-slot:empty { display: none; }
+  .ww-video-slot.is-rail { position: sticky; top: 0; z-index: 3; margin-bottom: 1rem; padding-bottom: .25rem; background: var(--ww-desk); }
+  .ww-video-slot.is-strip { position: sticky; top: calc(var(--ww-top, 0px) + .5rem); z-index: 7; margin-bottom: .6rem; }
+  @media (min-width: 1240px) { .ww-video-slot.is-strip { display: none; } }
+
+  .ww-video {
+    padding: 6px; border: 1px solid var(--ww-line); border-radius: var(--ww-r-lg); background: var(--ww-paper);
+    box-shadow: var(--ww-shadow-card); font-family: var(--font-onest), system-ui, sans-serif;
+  }
+  .ww-video.is-float { position: fixed; left: 14px; bottom: calc(env(safe-area-inset-bottom) + 14px); z-index: 61; width: 236px; }
+  .ww-video.is-float.is-small { width: 276px; }
+  .ww-video.is-float.is-hidden { width: auto; }
+  @media (max-width: 1023px) { body:has(.ww-tabbar) .ww-video.is-float { bottom: calc(env(safe-area-inset-bottom) + 78px); } }
+
+  .ww-video-tiles { display: grid; gap: 6px; }
+  .ww-video.is-small .ww-video-tiles, .ww-video.is-strip .ww-video-tiles { grid-template-columns: 1fr 1fr; }
+  .ww-video-tile { position: relative; margin: 0; aspect-ratio: 4 / 3; overflow: hidden; border-radius: var(--ww-r); background: var(--ww-soft); }
+  /* в одному кадрі обидва віконця поруч: показуємо ліву (викладач) або праву (учень) половину */
+  .ww-video-tile > :is(video, img) { position: absolute; top: 0; left: 0; width: 200%; max-width: none; height: 100%; object-fit: fill; }
+  .ww-video-tile.is-student > :is(video, img) { left: -100%; }
+  .ww-video-tile figcaption {
+    position: absolute; left: 6px; bottom: 6px; max-width: calc(100% - 12px); padding: 3px 8px; border-radius: 99px; overflow: hidden;
+    background: rgba(28, 35, 72, .72); color: var(--ww-paper); font-size: 11.5px; font-weight: 600; line-height: 1.3; text-overflow: ellipsis; white-space: nowrap;
+  }
+  .ww-video-bar { display: flex; align-items: center; gap: 6px; min-height: 28px; padding: 5px 2px 0; }
+  .ww-video.is-hidden .ww-video-bar { padding-top: 0; }
+  .ww-video-tools { display: inline-flex; gap: 2px; margin-left: auto; }
+  .ww-video-btn { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 8px; color: var(--ww-muted); }
+  .ww-video-btn:hover { background: var(--ww-soft); color: var(--ww-violet); }
+  .ww-video-state { display: inline-flex; align-items: center; gap: 6px; min-width: 0; color: var(--ww-muted); font-size: 12px; line-height: 1.25; }
+  .ww-video-state::before { content: ''; flex: none; width: 8px; height: 8px; border-radius: 99px; background: var(--ww-edge); }
+  .ww-video-state.is-on::before { background: var(--ww-ok); }
+  .ww-video-moved { color: var(--ww-pink); font-size: 12px; font-weight: 600; line-height: 1.25; text-align: left; text-decoration: underline; text-underline-offset: 2px; }
+
+  /* смужка над аркушем: два віконця поруч, кнопки збоку — щоб не з'їдати висоту */
+  .ww-video.is-strip { display: flex; align-items: flex-end; gap: 6px; width: fit-content; max-width: 100%; margin: 0 auto; }
+  .ww-video.is-strip .ww-video-tiles { grid-template-columns: repeat(2, clamp(116px, 38vw, 200px)); }
+  .ww-video.is-strip.is-small .ww-video-tiles { grid-template-columns: repeat(2, 104px); }
+  .ww-video.is-strip .ww-video-bar { flex-direction: column; align-items: flex-end; min-height: 0; padding: 0; }
+  .ww-video.is-strip.is-hidden .ww-video-bar { flex-direction: row; align-items: center; }
+  .ww-video.is-strip .ww-video-tools { flex-direction: column; }
+  .ww-video.is-strip.is-hidden .ww-video-tools { flex-direction: row; }
+  .ww-video.is-strip .ww-video-state { max-width: 5.5rem; }
+  @media (pointer: coarse) { .ww-video-btn { width: 40px; height: 40px; } }
+
+  .ww-video-start { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .ww-video-error { color: var(--ww-no); font-size: 13px; }
+
+  .ww-vpick-back { position: fixed; inset: 0; z-index: 95; display: grid; place-items: center; padding: 16px; background: rgba(28, 35, 72, .45); }
+  .ww-vpick {
+    display: flex; flex-direction: column; gap: 14px; width: min(72rem, 100%); max-height: 100%; padding: 18px 20px; overflow-y: auto;
+    border: 1px solid var(--ww-line); border-radius: var(--ww-r-xl); background: var(--ww-paper); color: var(--ww-ink);
+    box-shadow: var(--ww-shadow-card); font-family: var(--font-onest), system-ui, sans-serif;
+  }
+  .ww-vpick h2 { margin: 0; font-size: 19px; font-weight: 700; }
+  .ww-vpick header p { margin: 4px 0 0; color: var(--ww-muted); font-size: 14px; }
+  .ww-vpick-stage { position: relative; width: 100%; margin: 0 auto; overflow: hidden; border-radius: var(--ww-r); background: var(--ww-ink); touch-action: none; }
+  .ww-vpick-stage > video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; }
+  .ww-vpick-frame { position: absolute; border: 3px solid var(--ww-violet-solid); border-radius: 8px; box-shadow: 0 0 0 1px var(--ww-paper), inset 0 0 0 1px var(--ww-paper); cursor: move; user-select: none; }
+  .ww-vpick-frame.is-student { border-color: var(--ww-sky); }
+  .ww-vpick-frame > span { position: absolute; left: 6px; top: 6px; max-width: calc(100% - 12px); padding: 3px 9px; overflow: hidden; border-radius: 99px; background: var(--ww-paper); color: var(--ww-ink); font-size: 13px; font-weight: 700; text-overflow: ellipsis; white-space: nowrap; }
+  .ww-vpick-frame > i { position: absolute; right: -9px; bottom: -9px; width: 22px; height: 22px; border: 3px solid var(--ww-paper); border-radius: 99px; background: var(--ww-violet-solid); box-shadow: var(--ww-shadow-card); cursor: nwse-resize; }
+  .ww-vpick-frame.is-student > i { background: var(--ww-sky); }
+  .ww-vpick footer { display: flex; justify-content: flex-end; gap: 10px; }
+}
+/* картка в кутку — над панелями «Назад / Далі» і вкладок */
+body:has(.lp-turn) .ww-video.is-float { bottom: calc(env(safe-area-inset-bottom) + 75px); }
+@media (max-width: 1023px) {
+  body:has(.lp-turn):has(.ww-tabbar) .ww-video.is-float { bottom: calc(env(safe-area-inset-bottom) + 139px); }
+  .ww-video.is-float, .ww-video.is-float.is-small { width: min(276px, calc(100vw - 100px)); }
+  .ww-video.is-float .ww-video-tiles { grid-template-columns: 1fr 1fr; }
+}
+/* на вузькому екрані панель гортання не ховається під смужку відео */
+@media (max-width: 1239px) { .lp-pager:has(.ww-video-slot.is-strip > *) .lp-pagebar { position: static; } }

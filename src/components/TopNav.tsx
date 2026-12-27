@@ -8,6 +8,8 @@ import { MenuDrawer, MobileNav, type Tab } from './MobileNav';
 import { LiveBeacon } from './live/LiveBeacon';
 import { StudentDock } from './dock/StudentDock';
 import { TeacherDockHost } from './dock/TeacherDockHost';
+import { TeacherVideoHost } from './video/TeacherVideo';
+import { StudentVideo } from './video/StudentVideo';
 import { GuestClaim } from '@/components/guest/GuestClaim';
 import { VID_COOKIE } from '@/lib/guest';
 import { Mark } from '@/components/Mark';
@@ -70,6 +72,8 @@ export async function TopNav() {
     {/* викладач: чат (усі розмови або розмова з учнем у класі) і дошка — на кожній сторінці */}
     {isTeacher && <TeacherDockHost />}
     {!isTeacher && <StudentDock studentId={user.id} name={(profile?.full_name as string | null) ?? undefined} />}
+    {/* відео з дзвінка (Preply, Meet, Zoom, Discord) двома віконцями просто в уроці (docs/LESSON_VIDEO.md) */}
+    {isTeacher ? <TeacherVideoHost /> : <StudentVideo studentId={user.id} />}
     {/* до цього браузера вже заходив гість за посиланням — переносимо його лекції на цей акаунт */}
     {!isTeacher && !!cookies().get(VID_COOKIE)?.value && <GuestClaim />}
     {/* relative z-40: backdrop-blur робить шапку окремим шаром, без z-index її меню (мова, пошук)

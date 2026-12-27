@@ -9,6 +9,7 @@ import type { BookPage } from '@/lib/pages/pages';
 import { createClient } from '@/lib/supabase/client';
 import { pinnedInsets } from './pinned';
 import { Blocks, SheetBody } from './LessonBlocks';
+import { LessonVideoSlot } from '@/components/video/slot';
 import { PageList } from './PageList';
 import { WrittenAnswer, WrittenAnswerWatch, leadWriting, needsWriting as lectureWriting, writingKey } from './WrittenAnswer';
 import { HomeworkBlocks } from './HomeworkBlocks';
@@ -332,10 +333,12 @@ export function LessonPager({
   return (
     <div className="lp-pager">
       <aside className="lp-pager-rail" aria-label={t("Сторінки лекції")}>
+        <LessonVideoSlot place="rail" />
         <PageList pages={pages} idx={idx} visited={marks} go={go} strict={tracked} student={student} />
       </aside>
 
       <div className="lp-pager-main">
+        <LessonVideoSlot place="strip" />
         {/* телефон: компактна панель гортання */}
         <div className="lp-pagebar">
           <button type="button" onClick={() => go(idx - 1)} disabled={!prev} aria-label={t("Попередня сторінка")}>
