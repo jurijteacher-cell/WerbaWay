@@ -12,37 +12,24 @@ const nextConfig = {
     // Лекції, вправи й карти перекладів читаються з диска (fs) — без цього Vercel
     // не покладе ці файли у серверну функцію
     outputFileTracingIncludes: {
-      '/learn': ['./src/content/pages/**/*', './src/content/i18n/**/*'],
-      '/api/learn/share': ['./src/content/pages/**/*', './src/content/i18n/**/*'],
-      '/s/[token]': ['./src/content/pages/**/*', './src/content/i18n/**/*'],
-      '/s/[token]/hw': ['./src/content/pages/**/*', './src/content/i18n/**/*'],
-      '/api/search': ['./src/content/pages/**/*', './src/content/i18n/**/*', './src/content/teacher-pages/**/*', './src/content/queue-published/**/*'],
-      '/teacher/students/[id]': ['./src/content/pages/**/*', './src/content/i18n/**/*', './src/content/queue-published/**/*'],
-      '/teacher/lesson/[slug]': ['./src/content/pages/**/*', './src/content/i18n/**/*', './src/content/teacher-pages/**/*'],
-      '/api/learn/teacher-notes': ['./src/content/teacher-pages/**/*'],
-      '/words': ['./src/content/pages/**/*', './src/content/i18n/**/*', './src/content/queue-published/**/*'],
-      '/words/play': ['./src/content/pages/**/*', './src/content/i18n/**/*', './src/content/queue-published/**/*'],
-      '/dashboard': ['./src/content/pages/**/*', './src/content/i18n/**/*', './src/content/queue-published/**/*'],
-      '/learn/[slug]': ['./src/content/pages/**/*', './src/content/i18n/**/*', './src/content/teacher-pages/**/*'],
-      '/learn/[slug]/hw': ['./src/content/pages/**/*', './src/content/i18n/**/*'],
-      '/api/learn/steps': ['./src/content/pages/**/*', './src/content/i18n/**/*'],
-      '/api/teacher/live-lesson': ['./src/content/pages/**/*', './src/content/i18n/**/*'],
-      '/embed/[lessonId]/comm-tasks': ['./src/content/queue-published/**/*', './src/content/i18n/**/*'],
-      '/embed/[lessonId]/exam': ['./src/content/queue-published/**/*', './src/content/i18n/**/*'],
-      '/embed/[lessonId]/grammar': ['./src/content/queue-published/**/*', './src/content/i18n/**/*'],
-      '/embed/[lessonId]/grammar-board': ['./src/content/queue-published/**/*', './src/content/i18n/**/*'],
-      '/embed/[lessonId]/hw': ['./src/content/queue-published/**/*', './src/content/i18n/**/*'],
-      '/embed/[lessonId]/mock-exam': ['./src/content/queue-published/**/*', './src/content/i18n/**/*'],
-      '/embed/[lessonId]/notes': ['./src/content/queue-published/**/*', './src/content/i18n/**/*'],
-      '/embed/[lessonId]/pictures': ['./src/content/queue-published/**/*', './src/content/i18n/**/*'],
-      '/embed/[lessonId]/placement': ['./src/content/queue-published/**/*', './src/content/i18n/**/*'],
-      '/embed/[lessonId]/slides': ['./src/content/queue-published/**/*', './src/content/i18n/**/*'],
-      '/embed/[lessonId]/vocab': ['./src/content/queue-published/**/*', './src/content/i18n/**/*'],
-      '/api/mock-exam/[lessonId]': ['./src/content/queue-published/**/*', './src/content/i18n/**/*'],
-      '/api/mock-exam/[lessonId]/finish': ['./src/content/queue-published/**/*', './src/content/i18n/**/*'],
-      '/api/placement/[lessonId]': ['./src/content/queue-published/**/*', './src/content/i18n/**/*'],
-      '/api/placement/[lessonId]/finish': ['./src/content/queue-published/**/*', './src/content/i18n/**/*'],
-      '/api/placement/[lessonId]/level': ['./src/content/queue-published/**/*', './src/content/i18n/**/*'],
+      // сторінки й маршрути, що читають лекції (src/lib/pages): тексти, переклади, вправи
+      ...Object.fromEntries(
+        [
+          '/dashboard', '/grammar', '/grammar/[tag]', '/learn', '/learn/[slug]', '/learn/[slug]/hw', '/s/[token]', '/s/[token]/hw', '/words', '/words/play',
+          '/teacher/editor/new', '/teacher/editor/[slug]', '/teacher/editor/[slug]/preview', '/teacher/lesson/[slug]', '/teacher/students', '/teacher/students/[id]', '/teacher/students/[id]/answers/[slug]', '/teacher/trash',
+          '/api/learn/course', '/api/learn/editor', '/api/learn/share', '/api/learn/steps', '/api/learn/teacher-notes', '/api/learn/trash', '/api/lectures/edited', '/api/lectures/purged',
+          '/api/search', '/api/teacher/assign-lesson', '/api/teacher/live-lesson', '/api/writing/check',
+        ].map((r) => [r, ['./src/content/pages/**/*', './src/content/i18n/**/*', './src/content/teacher-pages/**/*', './src/content/queue-published/**/*']])
+      ),
+      // вікна вправ
+      ...Object.fromEntries(
+        [
+          '/slides/[lessonId]',
+          ...['alfabet', 'comm-tasks', 'czytaj-glosno', 'czytanie', 'dialogi', 'exam', 'grammar', 'grammar-board', 'hw', 'karty', 'liczby', 'mock-exam', 'notes', 'pictures', 'placement', 'slides', 'sluchaj-wybierz', 'vocab'].map((k) => `/embed/[lessonId]/${k}`),
+          '/api/mock-exam/[lessonId]', '/api/mock-exam/[lessonId]/finish', '/api/mock-exam/[lessonId]/review',
+          '/api/placement/[lessonId]', '/api/placement/[lessonId]/finish', '/api/placement/[lessonId]/level',
+        ].map((r) => [r, ['./src/content/queue-published/**/*', './src/content/i18n/**/*']])
+      ),
       // сценарії озвучення: /audio/<file>.mp3 генерується з них (docs/AUDIO_SITE.md)
       '/api/audio/[...path]': ['./src/content/audio/**/*'],
       // картинки / відео карток із Supabase Storage: /media/<lesson>/<file> (src/app/api/media)

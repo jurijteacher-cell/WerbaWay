@@ -1,6 +1,4 @@
-import { createHash } from 'crypto';
-import { existsSync, readFileSync } from 'fs';
-import path from 'path';
+import { pagePath, repoHash } from '@/lib/pages/store';
 import type { SupabaseClient } from '@supabase/supabase-js';
 
 /**
@@ -19,15 +17,12 @@ export type TrashRow = {
   file_hash: string | null;
 };
 
-const PAGES_DIR = path.join(process.cwd(), 'src/content/pages');
 const SLUG_RE = /^[a-z0-9][a-z0-9-]*$/;
 
-/** sha256 файлу лекції — щоб нова лекція з тим самим slug не лишилась прихованою */
+/** sha256 файлу лекції в репо (без правок редактора) — щоб нова лекція з тим самим slug не лишилась прихованою */
 export function pageHash(slug: string): string | null {
   if (!SLUG_RE.test(slug)) return null;
-  const file = path.join(PAGES_DIR, `${slug}.md`);
-  if (!existsSync(file)) return null;
-  return createHash('sha256').update(readFileSync(file)).digest('hex');
+  return repoHash(pagePath(slug));
 }
 
 /** Таблиці немає: Postgres 42P01 або PostgREST PGRST205 */

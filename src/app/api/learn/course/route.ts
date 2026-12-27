@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import { loadPage } from '@/lib/pages/pages';
 import { isMissingCourseTable } from '@/lib/pages/course';
+import { syncContent } from '@/lib/pages/store';
 
 export const dynamic = 'force-dynamic';
 
@@ -16,6 +17,7 @@ const MODULE_RE = /^[a-z0-9][a-z0-9-]{0,60}$/;
  * Заодно змінює, кому відкрито лекцію через курс: доступ учня до категорії діє на її лекції.
  */
 export async function POST(req: Request) {
+  await syncContent();
   const supabase = createClient();
   const {
     data: { user },

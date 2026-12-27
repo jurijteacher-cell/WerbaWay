@@ -1,4 +1,5 @@
 import { listPages, listTeacherPages, loadPage, groupByCourse, type PageMeta } from '@/lib/pages/pages';
+import { onContentChange } from '@/lib/pages/store';
 import { loadDeck, type Word } from '@/lib/words';
 
 /** текст без розмітки: теги й сутності → пробіли, пробіли стиснуті */
@@ -28,6 +29,10 @@ type DeckDoc = { slug: string; words: (Word & { n: string })[] };
 // індекс будується раз на інстанс сервера: контент лежить у репо й змінюється лише з деплоєм
 let lectureIndex: LectureDoc[] | null = null;
 let deckIndex: DeckDoc[] | null = null;
+onContentChange(() => {
+  lectureIndex = null;
+  deckIndex = null;
+});
 
 export function lectures(): LectureDoc[] {
   if (!lectureIndex) {

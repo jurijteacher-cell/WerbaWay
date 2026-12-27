@@ -5,6 +5,7 @@ import { buildHomeworkPages, buildPages, loadPage } from '@/lib/pages/pages';
 import { getLocale, t } from '@/i18n/server';
 import { SavedAnswers, type SavedWritten } from '@/components/live/SavedAnswers';
 import { splitAnswer } from '@/lib/answer-photos';
+import { syncContent } from '@/lib/pages/store';
 
 export const dynamic = 'force-dynamic';
 
@@ -17,6 +18,7 @@ const SLUG = /^[a-z0-9][a-z0-9-]*$/;
  * (те, що учень вписав, на будь-якому пристрої). Письмові відповіді — надіслані (embed_attempts, embed=lecture).
  */
 export default async function StudentAnswersPage({ params, searchParams }: { params: { id: string; slug: string }; searchParams: { hw?: string } }) {
+  await syncContent();
   const hw = searchParams.hw === '1';
   const supabase = await requireTeacher(`/teacher/students/${params.id}/answers/${params.slug}${hw ? '?hw=1' : ''}`);
   if (!UUID.test(params.id) || !SLUG.test(params.slug)) notFound();

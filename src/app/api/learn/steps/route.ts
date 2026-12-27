@@ -3,11 +3,13 @@ import { createClient } from '@/lib/supabase/server';
 import { buildSteps, loadPage } from '@/lib/pages/pages';
 import { getLocale } from '@/i18n/server';
 import { getAccess } from '@/lib/pages/access';
+import { syncContent } from '@/lib/pages/store';
 
 export const dynamic = 'force-dynamic';
 
 /** Кроки лекції для бокової навігації в класі */
 export async function GET(req: Request) {
+  await syncContent();
   const supabase = createClient();
   const {
     data: { user },

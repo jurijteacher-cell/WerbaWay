@@ -1,0 +1,41 @@
+# Лекції, опубліковані в редакторі на сайті, одразу видно учням із бази (lecture_published).
+# Цей запуск переносить їх у файли репо, щоб git лишався повною копією курсу (docs/LECTURE_EDITOR.md).
+name: Sync edited lectures
+
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: purge-lectures
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Fetch lectures edited on the site
+        shell: bash
+        run: |
+          set -o pipefail
+          node scripts/sync-lectures.mjs | tee /tmp/sync.log
+      - name: Commit and push
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then echo "Нічого переносити"; exit 0; fi
+          # автор — як в останньому коміті: такі коміти Vercel уже деплоїть
+          git config user.name "$(git log -1 --format=%an)"
+          git config user.email "$(git log -1 --format=%ae)"
+          git add src/content
+          git commit -m "Редактор: правки лекцій із сайту" -m "$(cat /tmp/sync.log)" -m "Автоматично: .github/workflows/sync-lectures.yml"
+          git pull --rebase origin main
+          git push origin HEAD:main

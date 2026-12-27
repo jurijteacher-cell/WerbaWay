@@ -25,6 +25,7 @@
 | Новий тег граматики | `GRAMMAR_REGISTRY.md` |
 | Граматичний довідник `/grammar` (теми, теорія, вправи) | `GRAMMAR_HANDBOOK.md` · карта «тема → вправи»: `GRAMMAR_EXERCISE_MAP.md` (генерується) |
 | Публікація не пройшла / новий агент | `SITE_PUBLISHING.md` (~3k) |
+| Редактор лекцій на сайті, правки Юри → репо | `LECTURE_EDITOR.md` |
 | Багатомовність сайту й лекцій | `I18N.md` |
 | Переклад (для субагента) | `I18N_TRANSLATION_BRIEF.md` |
 | Вигляд UI, код компонентів | `DESIGN_SYSTEM.md` |

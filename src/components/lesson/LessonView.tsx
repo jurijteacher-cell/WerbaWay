@@ -1,5 +1,6 @@
 import Link from 'next/link';
-import { buildHomeworkPages, buildPages, type ParsedPage } from '@/lib/pages/pages';
+import { PencilLine } from 'lucide-react';
+import { buildHomeworkPages, buildPages, type BookPage, type ParsedPage } from '@/lib/pages/pages';
 import { HomeworkDone } from './HomeworkDone';
 import { LessonPager } from './LessonPager';
 import { ShareButton } from './ShareButton';
@@ -20,6 +21,10 @@ type Props = {
   publicBase?: string;
   /** викладач: кнопки «Поділитися» і «У кошик» */
   canShare?: boolean;
+  /** перегляд чернетки в редакторі: сторінки вже зібрано з неї */
+  book?: BookPage[];
+  /** перегляд чернетки: домашка перемикається в банері, а не за адресою /hw */
+  hideHomeworkLink?: boolean;
   /** викладач переглядає лекцію з кошика */
   inTrash?: boolean;
   /** учень з акаунтом: сторінки, які він уже позначив «Пройдено» (null — прогрес не ведеться) */
@@ -28,10 +33,10 @@ type Props = {
   writing?: boolean;
 };
 
-export function LessonView({ page, mode, hw, pageIndex = 0, teacherNotes, publicBase, canShare, inTrash, progressDone }: Props) {
+export function LessonView({ page, mode, hw, pageIndex = 0, teacherNotes, publicBase, canShare, inTrash, progressDone, book: ready, hideHomeworkLink }: Props) {
   const base = publicBase ?? `/learn/${page.meta.slug}`;
   const { meta } = page;
-  const book = mode === 'homework' ? buildHomeworkPages(page) : buildPages(page);
+  const book = ready ?? (mode === 'homework' ? buildHomeworkPages(page) : buildPages(page));
   const exercises = book.filter((p) => p.kind !== 'text' && p.kind !== 'goal').length;
 
   return (
@@ -47,6 +52,11 @@ export function LessonView({ page, mode, hw, pageIndex = 0, teacherNotes, public
         )}
         {canShare && (
           <div className="mb-4 flex flex-wrap gap-2">
+            {mode === 'lecture' && !publicBase && (
+              <Link href={`/teacher/editor/${meta.slug}`} prefetch={false} className="ww-btn ww-btn-accent ww-btn-sm">
+                <PencilLine size={15} aria-hidden /> {t('Редагувати')}
+              </Link>
+            )}
             <ShareButton slug={meta.slug} title={meta.title} />
             {mode === 'lecture' && !publicBase && <TrashButton slug={meta.slug} title={meta.title} after="/learn" />}
           </div>
@@ -91,7 +101,7 @@ export function LessonView({ page, mode, hw, pageIndex = 0, teacherNotes, public
               </dd>
             </div>
           )}
-          {page.hasHomework && (
+          {page.hasHomework && !hideHomeworkLink && (
             <div>
               <dt>{mode === 'homework' ? t("Лекція") : t("Домашка")}</dt>
               <dd>
@@ -112,7 +122,7 @@ export function LessonView({ page, mode, hw, pageIndex = 0, teacherNotes, public
           slug={meta.slug}
           pages={book}
           initial={pageIndex}
-          hasHomework={page.hasHomework}
+          hasHomework={page.hasHomework && !hideHomeworkLink}
           base={base}
           doneHref={publicBase ? null : '/learn'}
           progress={progressDone ? { done: progressDone } : undefined}

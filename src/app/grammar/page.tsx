@@ -4,6 +4,7 @@ import { createClient } from '@/lib/supabase/server';
 import { getAccess } from '@/lib/pages/access';
 import { getLocale, t } from '@/i18n/server';
 import { GRAMMAR_LEVELS, allTopics, grammarGroups, pageMetas, topicNote, visibleTopic, type Topic } from '@/lib/grammar';
+import { syncContent } from '@/lib/pages/store';
 
 export const dynamic = 'force-dynamic';
 
@@ -18,6 +19,7 @@ const LEVEL_HINT: Record<string, string> = {
 };
 
 export default async function GrammarIndex() {
+  await syncContent();
   const supabase = createClient();
   const {
     data: { user },

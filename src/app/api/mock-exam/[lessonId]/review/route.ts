@@ -5,6 +5,7 @@ import { gradeExamWriting, hasWritingText } from '@/lib/mock-exam/writing-grade'
 import { createUserClient } from '@/lib/supabase/user-token';
 import { createAdminClient } from '@/lib/supabase/admin';
 import { getLocale } from '@/i18n/server';
+import { syncContent } from '@/lib/pages/store';
 
 export const dynamic = 'force-dynamic';
 export const maxDuration = 60;
@@ -21,6 +22,7 @@ const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
  *   Якщо письмо ще не оцінене AI (старі спроби), оцінює зараз і дописує в рядок.
  */
 export async function POST(req: NextRequest, { params }: Ctx) {
+  await syncContent();
   const body = await req
     .text()
     .then((t) => JSON.parse(t))

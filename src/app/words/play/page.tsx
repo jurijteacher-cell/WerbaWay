@@ -9,10 +9,12 @@ import { loadPassedVocab } from '@/lib/vocab-passed';
 import { loadMyDecks } from '@/lib/word-i18n';
 import { t } from '@/i18n/server';
 import { WordGame } from '@/components/words/WordGame';
+import { syncContent } from '@/lib/pages/store';
 
 export const dynamic = 'force-dynamic';
 
 export default async function PlayPage({ searchParams }: { searchParams?: { decks?: string; mode?: string } }) {
+  await syncContent();
   const supabase = createClient();
   const {
     data: { user },

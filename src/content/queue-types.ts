@@ -187,13 +187,13 @@ export type GrammarBoardExercise = {
 };
 
 export type QueueExerciseBundle = {
-  vocab: VocabCardsExercise;
+  vocab?: VocabCardsExercise;
   /** Optional — some lessons ship without a picture-set. */
   pictures?: PictureSetExercise;
-  commTasks: FlipTaskExercise;
+  commTasks?: FlipTaskExercise;
   /** Optional interactive grammar board (cards + mini-tasks). */
   grammarBoard?: GrammarBoardExercise;
   /** Optional — RU / light copies may omit grammar embeds. */
   grammar?: GrammarPyramidExercise;
-  hw: HomeworkExercise;
+  hw?: HomeworkExercise;
 };

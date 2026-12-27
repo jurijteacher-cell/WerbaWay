@@ -1,4 +1,4 @@
-import { existsSync, readFileSync } from 'fs';
+import { canCache, contentExists, onContentChange, readContent } from '@/lib/pages/store';
 import path from 'path';
 import type { AttemptRow } from '@/lib/analytics';
 import { buildHomeworkPages, buildPages, donePages, loadPage, type BookPage, type PageBlock } from '@/lib/pages/pages';
@@ -15,14 +15,15 @@ import { windowBlockIds } from '@/lib/pages/exercise-blocks';
 const DIR = path.join(process.cwd(), 'src/content/queue-published');
 type Block = { block_id?: string; title?: string; items?: { id?: string | number }[] };
 const cache = new Map<string, Block[]>();
+onContentChange(() => cache.clear());
 function blocksOf(lessonId: string, embed: string): Block[] {
   const k = `${lessonId}-${embed}`;
-  if (cache.has(k)) return cache.get(k)!;
+  if (canCache() && cache.has(k)) return cache.get(k)!;
   const f = path.join(DIR, `${k}.json`);
   let out: Block[] = [];
-  if (existsSync(f)) {
+  if (contentExists(f)) {
     try {
-      const d = JSON.parse(readFileSync(f, 'utf8')) as { blocks?: Block[]; items?: Block['items'] };
+      const d = JSON.parse(readContent(f)) as { blocks?: Block[]; items?: Block['items'] };
       out = Array.isArray(d.blocks) ? d.blocks : d.items ? [{ block_id: '', items: d.items }] : [];
     } catch {
       out = [];

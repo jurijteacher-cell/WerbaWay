@@ -3,6 +3,7 @@
 
 import { useT } from '@/i18n/client';
 import Link from 'next/link';
+import { PencilLine } from 'lucide-react';
 import { useState } from 'react';
 import { ShareButton } from './ShareButton';
 import { TrashButton } from './TrashButton';
@@ -42,6 +43,9 @@ function Card({ p, canShare, courseOptions, currentCode }: { p: CourseCard; canS
     </Link>
       {canShare && (
         <div className="absolute right-3 top-3 flex gap-2">
+          <Link href={`/teacher/editor/${p.slug}`} prefetch={false} className="ww-share-fab" aria-label={t('Редагувати лекцію «{title}»', { title: p.title })} title={t('Редагувати')}>
+            <PencilLine size={17} aria-hidden />
+          </Link>
           {courseOptions && <MoveButton slug={p.slug} title={p.title} options={courseOptions} currentCode={currentCode ?? ''} />}
           <TrashButton slug={p.slug} title={p.title} compact />
           <ShareButton slug={p.slug} title={p.title} compact />

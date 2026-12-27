@@ -4,6 +4,7 @@ import { writeMockResult, weakTopics } from '@/lib/mock-exam/notion';
 import { createUserClient } from '@/lib/supabase/user-token';
 import { gradeExamWriting, hasWritingText } from '@/lib/mock-exam/writing-grade';
 import { getLocale } from '@/i18n/server';
+import { syncContent } from '@/lib/pages/store';
 
 // письмо оцінює OpenAI (до ~50 с), решта — миттєво
 export const maxDuration = 60;
@@ -16,6 +17,7 @@ export function OPTIONS() {
 }
 
 export async function POST(req: NextRequest, { params }: Ctx) {
+  await syncContent();
   const exam = loadMockExam(params.lessonId);
   if (!exam) return NextResponse.json({ error: 'not found' }, { status: 404 });
 

@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import { loadPage } from '@/lib/pages/pages';
 import { isMissingTable, isPendingPurge, pageHash, type TrashRow } from '@/lib/pages/trash';
+import { syncContent } from '@/lib/pages/store';
 
 export const dynamic = 'force-dynamic';
 
@@ -32,6 +33,7 @@ type Action = 'trash' | 'restore' | 'purge';
  *              Відповіді учнів у вправах не чіпає.
  */
 export async function POST(req: Request) {
+  await syncContent();
   const t = await teacher();
   if (!t) return NextResponse.json({ error: 'forbidden' }, { status: 403 });
   const { slug, action } = (await req.json().catch(() => ({}))) as { slug?: string; action?: Action };
@@ -74,6 +76,10 @@ export async function POST(req: Request) {
 
   // purge
   if (row.purged_at) return NextResponse.json({ ok: true, pending: isPendingPurge(row) });
+  // правки з редактора: без цього опублікована копія й далі перекривала б файл (або жила б без нього)
+  await t.supabase.from('lecture_published').delete().eq('slug', slug);
+  await t.supabase.from('lecture_drafts').delete().eq('slug', slug);
+  await syncContent(true);
   const hash = pageHash(slug);
   const { error } = await t.supabase
     .from('lecture_trash')

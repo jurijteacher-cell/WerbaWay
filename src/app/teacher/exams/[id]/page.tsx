@@ -5,6 +5,7 @@ import { requireTeacher } from '../../results/requireTeacher';
 import { fmt, pctClass } from '../../results/format';
 import type { ItemResult, SectionResult, TaskResult, WritingResult } from '@/lib/mock-exam/core';
 import { t as tr } from '@/i18n/server';
+import { syncContent } from '@/lib/pages/store';
 
 export const dynamic = 'force-dynamic';
 
@@ -70,6 +71,7 @@ function ItemRow({ r }: { r: ItemResult }) {
 }
 
 export default async function ExamDetailPage({ params }: { params: { id: string } }) {
+  await syncContent();
   const supabase = await requireTeacher(`/teacher/exams/${params.id}`);
   if (!UUID.test(params.id)) notFound();
 

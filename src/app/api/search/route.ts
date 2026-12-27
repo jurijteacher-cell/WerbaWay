@@ -3,6 +3,7 @@ import { createClient } from '@/lib/supabase/server';
 import { canSee, getAccess } from '@/lib/pages/access';
 import { courses, decks, lectures, norm, snippet, teacherNotes } from '@/lib/search';
 import { t } from '@/i18n/server';
+import { syncContent } from '@/lib/pages/store';
 
 export const dynamic = 'force-dynamic';
 
@@ -29,6 +30,7 @@ const PEOPLE_TTL_MS = 60_000;
 
 /** GET /api/search?q= — лекції, курси, учні (викладач), нотатки (викладач), слова, розділи */
 export async function GET(req: Request) {
+  await syncContent();
   const supabase = createClient();
   const {
     data: { user },

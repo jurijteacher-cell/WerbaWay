@@ -8,10 +8,12 @@ import { loadPassedVocab } from '@/lib/vocab-passed';
 import { loadMyDecks } from '@/lib/word-i18n';
 import { DeckPicker, type DeckInfo } from '@/components/words/DeckPicker';
 import { RefreshOnShow } from '@/components/ui/RefreshOnShow';
+import { syncContent } from '@/lib/pages/store';
 
 export const dynamic = 'force-dynamic';
 
 export default async function WordsPage() {
+  await syncContent();
   const supabase = createClient();
   const {
     data: { user },

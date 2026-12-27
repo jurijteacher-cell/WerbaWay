@@ -1,4 +1,4 @@
-import { existsSync, readFileSync } from 'fs';
+import { canCache, contentExists, onContentChange, readContent } from '@/lib/pages/store';
 import path from 'path';
 import { parseBlockIds } from '@/lib/block-ids';
 
@@ -11,25 +11,26 @@ export type ExerciseBlock = { id: string; title: string; items: number };
 const DIR = path.join(process.cwd(), 'src/content/queue-published');
 const EMBED_RE = /^(?:https?:\/\/[^/]+)?\/embed\/([a-z0-9][a-z0-9-]*)\/([a-z-]+)(?:\?(.*))?$/;
 const cache = new Map<string, ExerciseBlock[]>();
+onContentChange(() => cache.clear());
 
 type Raw = { block_id?: string; title?: string; name?: string; items?: unknown[] };
 
 function fileBlocks(lesson: string, kind: string): ExerciseBlock[] {
   const k = `${lesson}-${kind}`;
   const hit = cache.get(k);
-  if (hit && process.env.NODE_ENV === 'production') return hit;
+  if (hit && canCache()) return hit;
   let out: ExerciseBlock[] = [];
   const f = path.join(DIR, `${k}.json`);
-  if (existsSync(f)) {
+  if (contentExists(f)) {
     try {
-      const d = JSON.parse(readFileSync(f, 'utf8')) as { blocks?: Raw[]; levels?: Raw[] };
+      const d = JSON.parse(readContent(f)) as { blocks?: Raw[]; levels?: Raw[] };
       // без block_id — той самий запасний id, що в GrammarPyramid
       out = (d.levels ?? d.blocks ?? []).map((b, i) => ({ id: b.block_id ?? `g${i + 1}`, title: b.title ?? b.name ?? '', items: b.items?.length ?? 0 }));
     } catch {
       out = [];
     }
   }
-  cache.set(k, out);
+  if (canCache()) cache.set(k, out);
   return out;
 }
 

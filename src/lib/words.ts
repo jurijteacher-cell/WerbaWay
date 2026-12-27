@@ -1,4 +1,4 @@
-import { existsSync, readFileSync } from 'fs';
+import { contentExists, readContent } from '@/lib/pages/store';
 import path from 'path';
 import { localizeExercise } from '@/lib/content-locale';
 import type { Locale } from '@/i18n/config';
@@ -44,9 +44,9 @@ export const isEnglishDeck = (slug: string) => /^(pl|ru)-(a\d-|start-)?en-|^ru-a
 export function loadDeck(slug: string, title?: string, locale?: Locale, keepSource = false): Deck | null {
   if (!SLUG_RE.test(slug)) return null;
   const f = path.join(DIR, `${slug}-vocab.json`);
-  if (!existsSync(f)) return null;
+  if (!contentExists(f)) return null;
   try {
-    const raw = JSON.parse(readFileSync(f, 'utf8'));
+    const raw = JSON.parse(readContent(f));
     const d = (locale ? localizeExercise(`${slug}-vocab.json`, raw, locale) : raw) as {
       title?: string;
       groups?: string[];

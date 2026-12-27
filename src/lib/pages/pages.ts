@@ -1,4 +1,4 @@
-import { existsSync, readdirSync, readFileSync } from 'fs';
+import { canCache, contentExists, listContent, onContentChange, readContent } from '@/lib/pages/store';
 import { stripExNum } from '@/lib/exnum';
 import path from 'path';
 import { Marked } from 'marked';
@@ -8,6 +8,7 @@ import { applyUkMap } from '@/i18n/explicit';
 import { isWriteTask, leadWriteTask, plainText } from '@/lib/write-task';
 import { splitHomeworkHtml } from '@/lib/pages/homework';
 import { exerciseBlocks } from '@/lib/pages/exercise-blocks';
+import { CONTENT_RE, LEAD_MIN_CHARS, isCaption } from '@/lib/pages/lead';
 
 /**
  * Сторінки-лекції, перенесені з Notion: src/content/pages/<slug>.md
@@ -59,7 +60,8 @@ export type EmbedKind =
 export type PageBlock =
   | { k: 'html'; html: string }
   | { k: 'embed'; src: string; title: string; kind: EmbedKind }
-  | { k: 'video'; id: string; title: string };
+  /** id — ролик YouTube; src — відеофайл, завантажений у редакторі (тоді id порожній) */
+  | { k: 'video'; id: string; title: string; src?: string };
 
 export type PageSection = {
   id: string;
@@ -118,9 +120,9 @@ function pageTranslations(slug: string, locale: Locale): Record<string, string> 
   if (i18nCache.has(cacheKey)) return i18nCache.get(cacheKey) ?? null;
   const file = path.join(I18N_DIR, `${slug}.${locale}.json`);
   let map: Record<string, string> | null = null;
-  if (existsSync(file)) {
+  if (contentExists(file)) {
     try {
-      map = JSON.parse(readFileSync(file, 'utf8')) as Record<string, string>;
+      map = JSON.parse(readContent(file)) as Record<string, string>;
     } catch {
       map = null;
     }
@@ -175,6 +177,9 @@ function youtubeId(url: string): string | null {
   const m = url.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/)([\w-]{11})/);
   return m ? m[1] : null;
 }
+
+/** Відеофайл, який браузер грає сам */
+const VIDEO_FILE_RE = /^https:\/\/[^\s"]+\.(mp4|webm|mov|m4v)(\?[^\s"]*)?$/i;
 
 const marked = new Marked({ gfm: true });
 marked.use({
@@ -317,6 +322,7 @@ function parseBlocks(md: string): PageBlock[] {
     else {
       const id = youtubeId(m[3]);
       if (id) blocks.push({ k: 'video', id, title: m[4] });
+      else if (VIDEO_FILE_RE.test(m[3])) blocks.push({ k: 'video', id: '', title: m[4], src: m[3] });
     }
     last = m.index + m[0].length;
   }
@@ -365,24 +371,12 @@ const isLocalEmbed = (b: PageBlock) => b.k === 'embed' && !/^https?:/.test(b.src
 const hasContent = (bs: PageBlock[]) =>
   bs.some((b) => b.k !== 'html' || b.html.replace(/<[^>]+>/g, '').trim().length > 0);
 
-/** Скільки тексту перед вправою робить його окремою сторінкою (менше — це підпис до вправи) */
-const LEAD_MIN_CHARS = 200;
-const RICH_RE = /<(img|table|ul|ol|a|details)\b/i;
-/** правило, пастка, цікавинка, приклад із перекладом — це зміст уроку, його не прибираємо */
-const CONTENT_RE = /[💡📌⚠✓✗→]|Ciekawostka|Пастка|Na koniec:|\.\)/u;
-/** пояснення «як робити» перед тренажером, картками чи розмовою бувають довшими, але це той самий підпис */
-const CAPTION_KINDS: EmbedKind[] = ['vocab', 'comm-tasks', 'pictures', 'dialogi', 'czytaj-glosno', 'sluchaj-wybierz', 'liczby', 'czytanie', 'karty', 'alfabet'];
-const CAPTION_MAX = 420;
-/** корисні фрази до розмови («Przydatne zwroty», «Warto użyć») — це матеріал, а не пояснення, як робити вправу */
-const PHRASES_RE = /zwroty|warto użyć|phrases|używaj|🧰|💬/iu;
-
 /**
  * Текст над вправою без «фонового шуму» (Юра, 26.12.2026): підписи «✍️ Ćwiczenie 1 — połącz…»,
  * «20 słów w trzech grupach. Odwróć kartę…» і заголовки, що лишились без тексту, прибираємо —
  * назва вправи є в списку сторінок збоку.
  */
 function trimLead(blocks: PageBlock[], kind: EmbedKind): PageBlock[] {
-  const max = CAPTION_KINDS.includes(kind) ? CAPTION_MAX : LEAD_MIN_CHARS;
   const out = blocks.map((b) => (b.k === 'html' ? { ...b } : b));
   const last = out[out.length - 1];
   if (last?.k === 'html') {
@@ -399,8 +393,7 @@ function trimLead(blocks: PageBlock[], kind: EmbedKind): PageBlock[] {
   const kept = out.filter((b) => b.k !== 'html' || b.html.trim());
   if (kept.some((b) => b.k !== 'html')) return kept;
   const html = kept.map((b) => (b.k === 'html' ? b.html : '')).join('');
-  const caption = plainText(html).length < max && !RICH_RE.test(html) && !PHRASES_RE.test(html) && !CONTENT_RE.test(html) && !leadWriteTask(html);
-  return caption ? [] : kept;
+  return isCaption(html, kind) ? [] : kept;
 }
 
 /** Вправа, яку не зробити без тексту над нею (читання): текст стоїть на тій самій сторінці */
@@ -595,17 +588,17 @@ export function buildSteps(page: ParsedPage): ClassStep[] {
  * незмінні в межах деплою. Ключ кешу — мова й те, чи діє `.uk.json` (applyUkMap залежить від запиту).
  */
 const listCache = new Map<string, PageMeta[]>();
+onContentChange(() => listCache.clear());
 
 export function listPages(locale: Locale = DEFAULT_LOCALE): PageMeta[] {
-  if (!existsSync(DIR)) return [];
   const key = `${locale}:${applyUkMap(locale) ? 1 : 0}${applyUkMap(locale, 'x-ru') ? 1 : 0}`;
-  const cached = process.env.NODE_ENV === 'production' ? listCache.get(key) : undefined;
+  const cached = canCache() ? listCache.get(key) : undefined;
   if (cached) return [...cached];
-  const list = readdirSync(DIR)
+  const list = listContent(DIR)
     .filter((f) => f.endsWith('.md'))
     .map((f) => {
       const slug = f.replace(/\.md$/, '');
-      const raw = localized(slug, readFileSync(path.join(DIR, f), 'utf8'), locale);
+      const raw = localized(slug, readContent(path.join(DIR, f)), locale);
       return metaFromData(slug, parseFrontmatter(raw).data);
     })
     .sort((a, b) => (a.number ?? 1e9) - (b.number ?? 1e9) || a.title.localeCompare(b.title, 'pl'));
@@ -613,7 +606,7 @@ export function listPages(locale: Locale = DEFAULT_LOCALE): PageMeta[] {
   const numbered = numberCourses(list).sort(
     (a, b) => (a.number ?? 1e9) - (b.number ?? 1e9) || a.title.localeCompare(b.title, 'pl')
   );
-  listCache.set(key, numbered);
+  if (canCache()) listCache.set(key, numbered);
   return [...numbered];
 }
 
@@ -625,8 +618,8 @@ export function courseNumber(slug: string, locale: Locale = DEFAULT_LOCALE): num
 export function loadPage(slug: string, locale: Locale = DEFAULT_LOCALE): ParsedPage | null {
   if (!SLUG_RE.test(slug)) return null;
   const file = path.join(DIR, `${slug}.md`);
-  if (!existsSync(file)) return null;
-  const src = readFileSync(file, 'utf8');
+  if (!contentExists(file)) return null;
+  const src = readContent(file);
   const loc = localized(slug, src, locale);
   let page: ParsedPage;
   if (loc === src) page = parsePage(slug, src);
@@ -657,15 +650,15 @@ function keepSourceIds(page: ParsedPage, source: ParsedPage) {
 export function loadTeacherPage(slug: string): ParsedPage | null {
   if (!SLUG_RE.test(slug)) return null;
   const file = path.join(TEACHER_DIR, `${slug}.md`);
-  if (!existsSync(file)) return null;
-  return parsePage(slug, readFileSync(file, 'utf8'));
+  if (!contentExists(file)) return null;
+  return parsePage(slug, readContent(file));
 }
 
 export function listTeacherPages(): PageMeta[] {
-  if (!existsSync(TEACHER_DIR)) return [];
-  return readdirSync(TEACHER_DIR)
+  if (!contentExists(TEACHER_DIR)) return [];
+  return listContent(TEACHER_DIR)
     .filter((f) => f.endsWith('.md'))
-    .map((f) => parsePage(f.replace(/\.md$/, ''), readFileSync(path.join(TEACHER_DIR, f), 'utf8')).meta);
+    .map((f) => parsePage(f.replace(/\.md$/, ''), readContent(path.join(TEACHER_DIR, f))).meta);
 }
 
 /** Лекції по курсах: курси з більшою кількістю лекцій — вище, «Без курсу» — завжди внизу; всередині — порядок курсу */
@@ -756,8 +749,8 @@ function textLabel(blocks: PageBlock[]): string {
 export function loadPageChunk(slug: string, h2: number, h3: number | null, locale: Locale = DEFAULT_LOCALE): PageBlock[] | null {
   if (!SLUG_RE.test(slug)) return null;
   const file = path.join(DIR, `${slug}.md`);
-  if (!existsSync(file)) return null;
-  const { body } = parseFrontmatter(localized(slug, readFileSync(file, 'utf8'), locale));
+  if (!contentExists(file)) return null;
+  const { body } = parseFrontmatter(localized(slug, readContent(file), locale));
   const lines = body.split('\n');
   let n2 = -1;
   let n3 = -1;

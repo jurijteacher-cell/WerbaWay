@@ -19,13 +19,17 @@ export function Blocks({ blocks, embeds = 'all', watch }: { blocks: PageBlock[];
               <span className="lp-embed-title">{b.title}</span>
             </figcaption>
             <div className="lp-video">
-              <iframe
-                src={`https://www.youtube-nocookie.com/embed/${b.id}`}
-                title={b.title}
-                loading="lazy"
-                allow="accelerometer; encrypted-media; picture-in-picture; fullscreen"
-                allowFullScreen
-              />
+              {b.src ? (
+                <video src={b.src} controls preload="metadata" playsInline aria-label={b.title} />
+              ) : (
+                <iframe
+                  src={`https://www.youtube-nocookie.com/embed/${b.id}`}
+                  title={b.title}
+                  loading="lazy"
+                  allow="accelerometer; encrypted-media; picture-in-picture; fullscreen"
+                  allowFullScreen
+                />
+              )}
             </div>
           </figure>
         );

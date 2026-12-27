@@ -1,11 +1,13 @@
 import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import { loadTeacherPage } from '@/lib/pages/pages';
+import { syncContent } from '@/lib/pages/store';
 
 export const dynamic = 'force-dynamic';
 
 /** Нотатки викладача до лекції — для бічної панелі в класі. Лише для викладача. */
 export async function GET(req: Request) {
+  await syncContent();
   const supabase = createClient();
   const {
     data: { user },
