@@ -29,7 +29,6 @@
 | Багатомовність сайту й лекцій | `I18N.md` |
 | Переклад (для субагента) | `I18N_TRANSLATION_BRIEF.md` |
 | Вигляд UI, код компонентів | `DESIGN_SYSTEM.md` |
-| Відео з дзвінка (Preply, Meet, Zoom, Discord) в уроці | `LESSON_VIDEO.md` |
 | Клас, чат, дошка | `CLASS_TOOLS_SPEC.md` · `CLASS_TOOLS_CHANGELOG.md` |
 | Результати вправ, акаунти | `EMBED_RESULTS.md` · `AUTH_SETUP.md` · `PROGRESS_SPEC.md` |
 | Пробні іспити, placement | `MOCK_EXAM_SPEC.md` · `PLACEMENT_SPEC.md` · `EXAMS_TELC_vs_PANSTWOWY_B1.md` |
