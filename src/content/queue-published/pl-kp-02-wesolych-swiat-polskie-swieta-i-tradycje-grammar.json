@@ -1,0 +1,1721 @@
+{
+  "lesson_id": "pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje",
+  "exercise_type": "fill-in-blank",
+  "title": "Polskie święta: tekst, słowa i gramatyka",
+  "instruction": "Ćwiczenia do tekstu, słów i czterech porcji gramatyki.",
+  "estimated_minutes": 45,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "Wigilia u babci: ułóż w kolejności",
+      "instruction": "Co rodzina robi najpierw, a co potem?",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Rodzina ubiera choinkę.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Wszyscy razem gotują.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Na niebie jest pierwsza gwiazdka.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "Rodzina dzieli się opłatkiem i składa sobie życzenia.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "Wszyscy jedzą kolację.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "prompt": "Rodzina śpiewa kolędy i otwiera prezenty.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-7",
+          "prompt": "O północy jest pasterka.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Ira opowiada mamie: uzupełnij tekst",
+      "instruction": "Wybierz słowo, które pasuje do listu babci.",
+      "text": "Mamo, mam list od babci! W Wielką Sobotę babcia niesie do kościoła {t2-1}. W środku są kolorowe {t2-2}, chleb i sól. W niedzielę rano cała rodzina je {t2-3}. A w poniedziałek trzeba uważać: jest śmigus-dyngus i wszędzie jest {t2-4}! W listopadzie rodzina jedzie na {t2-5}. Babcia zapala tam {t2-6}. Jedenastego listopada na domu babci wisi biało-czerwona {t2-7}.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "koszyczek",
+          "accept": [],
+          "options": [
+            "koszyczek",
+            "makowiec",
+            "opłatek"
+          ],
+          "explanation": "W Wielką Sobotę babcia idzie ze święconką, czyli z koszyczkiem.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-2",
+          "answer": "pisanki",
+          "accept": [],
+          "options": [
+            "pisanki",
+            "bombki",
+            "kolędy"
+          ],
+          "explanation": "Pisanka to kolorowe jajko.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-3",
+          "answer": "śniadanie",
+          "accept": [],
+          "options": [
+            "kolację",
+            "śniadanie",
+            "obiad"
+          ],
+          "explanation": "Uroczyste śniadanie jest w niedzielę rano.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-4",
+          "answer": "woda",
+          "accept": [],
+          "options": [
+            "prezent",
+            "woda",
+            "barszcz"
+          ],
+          "explanation": "W śmigus-dyngus ludzie oblewają się wodą.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-5",
+          "answer": "cmentarz",
+          "accept": [],
+          "options": [
+            "pasterkę",
+            "święconkę",
+            "cmentarz"
+          ],
+          "explanation": "Pierwszego listopada ludzie jadą na cmentarze.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-6",
+          "answer": "znicze",
+          "accept": [],
+          "options": [
+            "choinki",
+            "gwiazdki",
+            "znicze"
+          ],
+          "explanation": "Znicz to lampka na grób.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t2-7",
+          "answer": "flaga",
+          "accept": [],
+          "options": [
+            "flaga",
+            "kolęda",
+            "pisanka"
+          ],
+          "explanation": "Jedenastego listopada jest święto państwowe.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t3",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Prawda czy fałsz?",
+      "instruction": "Przeczytaj zdanie i wybierz: prawda czy fałsz.",
+      "items": [
+        {
+          "id": "t3-1",
+          "text": "Wigilia jest dwudziestego piątego grudnia.",
+          "answer": "fałsz",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "explanation": "Wigilia jest dwudziestego czwartego grudnia.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t3-2",
+          "text": "W Wigilię na stole jest dwanaście potraw.",
+          "answer": "prawda",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "explanation": "Babcia pisze: „Na stole jest dwanaście potraw”.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t3-3",
+          "text": "Kolacja wigilijna zaczyna się o północy.",
+          "answer": "fałsz",
+          "options": [
+            "fałsz",
+            "prawda"
+          ],
+          "explanation": "Kolacja zaczyna się, kiedy jest pierwsza gwiazdka. O północy jest pasterka.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t3-4",
+          "text": "Wigilia jest dniem wolnym od pracy.",
+          "answer": "prawda",
+          "options": [
+            "fałsz",
+            "prawda"
+          ],
+          "explanation": "Tak jest od 2025 roku.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t3-5",
+          "text": "Wielkanoc jest zawsze w kwietniu.",
+          "answer": "fałsz",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "explanation": "Wielkanoc jest w marcu albo w kwietniu.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t3-6",
+          "text": "W koszyczku jest baranek z cukru.",
+          "answer": "prawda",
+          "options": [
+            "prawda",
+            "fałsz"
+          ],
+          "explanation": "W koszyczku są pisanki, chleb, sól, kiełbasa i baranek.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t3-7",
+          "text": "Śmigus-dyngus jest w niedzielę.",
+          "answer": "fałsz",
+          "options": [
+            "fałsz",
+            "prawda"
+          ],
+          "explanation": "Śmigus-dyngus jest w poniedziałek.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t3-8",
+          "text": "Pierwszego listopada babcia Halina jest na cmentarzu.",
+          "answer": "prawda",
+          "options": [
+            "fałsz",
+            "prawda"
+          ],
+          "explanation": "Rodzina odwiedza groby i zapala znicze.",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "s1",
+      "part": 1,
+      "exercise_type": "matching",
+      "title": "Połącz słowo z opisem",
+      "instruction": "Połącz słowo z opisem.",
+      "items": [
+        {
+          "id": "s1-1",
+          "left": "opłatek",
+          "right": "cienki, biały wafel",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s1-2",
+          "left": "makowiec",
+          "right": "ciasto z makiem",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s1-3",
+          "left": "kolęda",
+          "right": "piosenka na Boże Narodzenie",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s1-4",
+          "left": "pasterka",
+          "right": "msza o północy",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s1-5",
+          "left": "święconka",
+          "right": "jedzenie, które niesiemy do kościoła",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s1-6",
+          "left": "pisanka",
+          "right": "kolorowe jajko",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "s1-7",
+          "left": "znicz",
+          "right": "lampka na grobie",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "s2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Co powie Polak?",
+      "instruction": "Wybierz polskie słowo.",
+      "items": [
+        {
+          "id": "s2-1",
+          "text": "Dwudziestego czwartego grudnia jest ___.",
+          "answer": "Wigilia",
+          "options": [
+            "Święty Wieczór",
+            "Wigilia"
+          ],
+          "explanation": "Święto 24 grudnia to po polsku Wigilia.",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "s2-2",
+          "text": "Babcia piecze na Wielkanoc ___.",
+          "answer": "babkę",
+          "options": [
+            "babkę",
+            "kutię",
+            "paskę"
+          ],
+          "explanation": "Wielkanocne ciasto to babka. Pascha to deser z twarogu.",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "s2-3",
+          "text": "W marcu albo w kwietniu jest ___.",
+          "answer": "Wielkanoc",
+          "options": [
+            "Wielkanoc",
+            "Wielki Dzień"
+          ],
+          "explanation": "Nazwa święta to Wielkanoc — jedno słowo.",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "s2-4",
+          "text": "Babciu, ___!",
+          "answer": "Wesołych Świąt",
+          "options": [
+            "witam ze świętem",
+            "Wesołych Świąt"
+          ],
+          "explanation": "Tak składamy życzenia. „Witam” mówimy na powitanie.",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "s2-5",
+          "text": "Na grobach zapalamy ___.",
+          "answer": "znicze",
+          "options": [
+            "pisanki",
+            "znicze",
+            "choinki"
+          ],
+          "explanation": "Znicz to lampka na grób.",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Kiedy? Czy: który dziś jest?",
+      "instruction": "Do jakiego pytania pasuje data?",
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "trzeciego maja",
+          "answer": "kiedy?",
+          "options": [
+            "kiedy?",
+            "który dziś jest?"
+          ],
+          "explanation": "-ego → kiedy?",
+          "grammar_point": "data-podstawowa"
+        },
+        {
+          "id": "g1-2",
+          "text": "dwudziesty czwarty grudnia",
+          "answer": "który dziś jest?",
+          "options": [
+            "kiedy?",
+            "który dziś jest?"
+          ],
+          "explanation": "-y → który dziś jest?",
+          "grammar_point": "data-podstawowa"
+        },
+        {
+          "id": "g1-3",
+          "text": "jedenastego listopada",
+          "answer": "kiedy?",
+          "options": [
+            "kiedy?",
+            "który dziś jest?"
+          ],
+          "explanation": "-ego → kiedy?",
+          "grammar_point": "data-podstawowa"
+        },
+        {
+          "id": "g1-4",
+          "text": "pierwszego stycznia",
+          "answer": "kiedy?",
+          "options": [
+            "który dziś jest?",
+            "kiedy?"
+          ],
+          "explanation": "-ego → kiedy?",
+          "grammar_point": "data-podstawowa"
+        },
+        {
+          "id": "g1-5",
+          "text": "piąty kwietnia",
+          "answer": "który dziś jest?",
+          "options": [
+            "kiedy?",
+            "który dziś jest?"
+          ],
+          "explanation": "-y → który dziś jest?",
+          "grammar_point": "data-podstawowa"
+        },
+        {
+          "id": "g1-6",
+          "text": "trzydziestego pierwszego grudnia",
+          "answer": "kiedy?",
+          "options": [
+            "kiedy?",
+            "który dziś jest?"
+          ],
+          "explanation": "-ego → kiedy?",
+          "grammar_point": "data-podstawowa"
+        },
+        {
+          "id": "g1-7",
+          "text": "drugi listopada",
+          "answer": "który dziś jest?",
+          "options": [
+            "który dziś jest?",
+            "kiedy?"
+          ],
+          "explanation": "-i → który dziś jest?",
+          "grammar_point": "data-podstawowa"
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Kiedy jest święto? Wybierz datę",
+      "instruction": "Wybierz dobrą formę daty.",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "Wszystkich Świętych jest ___ listopada.",
+          "answer": "pierwszego",
+          "options": [
+            "pierwszym",
+            "pierwszego",
+            "pierwszy"
+          ],
+          "explanation": "Kiedy? → pierwszego.",
+          "grammar_point": "data-podstawowa"
+        },
+        {
+          "id": "g2-2",
+          "text": "Święto Konstytucji jest ___ maja.",
+          "answer": "trzeciego",
+          "options": [
+            "trzeciego",
+            "trzy",
+            "trzeci"
+          ],
+          "explanation": "trzeci → trzeciego",
+          "grammar_point": "data-podstawowa"
+        },
+        {
+          "id": "g2-3",
+          "text": "Święto Niepodległości jest ___ listopada.",
+          "answer": "jedenastego",
+          "options": [
+            "jedenasty",
+            "jedenaście",
+            "jedenastego"
+          ],
+          "explanation": "jedenasty → jedenastego",
+          "grammar_point": "data-podstawowa"
+        },
+        {
+          "id": "g2-4",
+          "text": "Wigilia jest ___ grudnia.",
+          "answer": "dwudziestego czwartego",
+          "options": [
+            "dwudziestego czwartego",
+            "dwudziesty czwarty",
+            "dwadzieścia czwartego"
+          ],
+          "explanation": "Zmieniają się oba słowa.",
+          "grammar_point": "data-podstawowa"
+        },
+        {
+          "id": "g2-5",
+          "text": "Drugi dzień świąt jest ___ grudnia.",
+          "answer": "dwudziestego szóstego",
+          "options": [
+            "dwudziestego szóstego",
+            "dwadzieścia szóstego",
+            "dwudziesty szóstego"
+          ],
+          "explanation": "Zmieniają się oba słowa.",
+          "grammar_point": "data-podstawowa"
+        },
+        {
+          "id": "g2-6",
+          "text": "Wesołych Świąt! Dziś jest ___ grudnia.",
+          "answer": "dwudziesty piąty",
+          "options": [
+            "dwadzieścia piąty",
+            "dwudziestego piątego",
+            "dwudziesty piąty"
+          ],
+          "explanation": "Który dziś jest? → dwudziesty piąty.",
+          "grammar_point": "data-podstawowa"
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Zapisz datę słowami",
+      "instruction": "Wpisz liczbę słowem.",
+      "items": [
+        {
+          "id": "g3-1",
+          "text": "Dzień Kobiet jest ___ marca. (8)",
+          "answer": "ósmego",
+          "explanation": "ósmy → ósmego",
+          "grammar_point": "data-podstawowa"
+        },
+        {
+          "id": "g3-2",
+          "text": "Walentynki są ___ lutego. (14)",
+          "answer": "czternastego",
+          "explanation": "czternasty → czternastego",
+          "grammar_point": "data-podstawowa"
+        },
+        {
+          "id": "g3-3",
+          "text": "Wiosna zaczyna się ___ marca. (21)",
+          "answer": "dwudziestego pierwszego",
+          "explanation": "dwudziesty pierwszy → dwudziestego pierwszego",
+          "grammar_point": "data-podstawowa"
+        },
+        {
+          "id": "g3-4",
+          "text": "Mama ma urodziny ___ lipca. (2)",
+          "answer": "drugiego",
+          "explanation": "drugi → drugiego",
+          "grammar_point": "data-podstawowa"
+        },
+        {
+          "id": "g3-5",
+          "text": "Szkoła zaczyna się ___ września. (1)",
+          "answer": "pierwszego",
+          "explanation": "pierwszy → pierwszego",
+          "grammar_point": "data-podstawowa"
+        },
+        {
+          "id": "g3-6",
+          "text": "Mój brat ma imieniny ___ czerwca. (29)",
+          "answer": "dwudziestego dziewiątego",
+          "explanation": "Zmieniają się oba słowa.",
+          "grammar_point": "data-podstawowa"
+        },
+        {
+          "id": "g3-7",
+          "text": "Jadę do Lublina ___ sierpnia. (30)",
+          "answer": "trzydziestego",
+          "explanation": "trzydziesty → trzydziestego",
+          "grammar_point": "data-podstawowa"
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Jaka to grupa?",
+      "instruction": "Wybierz grupę.",
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "w środę",
+          "answer": "dzień",
+          "options": [
+            "pora roku",
+            "dzień",
+            "miesiąc",
+            "plan, cel (na co?)"
+          ],
+          "explanation": "w + dzień: środa → w środę",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g4-2",
+          "text": "w październiku",
+          "answer": "miesiąc",
+          "options": [
+            "dzień",
+            "miesiąc",
+            "pora roku",
+            "plan, cel (na co?)"
+          ],
+          "explanation": "w + miesiąc: -u",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g4-3",
+          "text": "jesienią",
+          "answer": "pora roku",
+          "options": [
+            "dzień",
+            "miesiąc",
+            "plan, cel (na co?)",
+            "pora roku"
+          ],
+          "explanation": "pora roku bez „w”",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g4-4",
+          "text": "zaproszenie na Wigilię",
+          "answer": "plan, cel (na co?)",
+          "options": [
+            "dzień",
+            "miesiąc",
+            "plan, cel (na co?)",
+            "pora roku"
+          ],
+          "explanation": "na co? → na Wigilię",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g4-5",
+          "text": "w lutym",
+          "answer": "miesiąc",
+          "options": [
+            "dzień",
+            "pora roku",
+            "miesiąc",
+            "plan, cel (na co?)"
+          ],
+          "explanation": "luty → w lutym",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g4-6",
+          "text": "w Wielki Piątek",
+          "answer": "dzień",
+          "options": [
+            "miesiąc",
+            "pora roku",
+            "plan, cel (na co?)",
+            "dzień"
+          ],
+          "explanation": "w + dzień",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g4-7",
+          "text": "jedzenie na święta",
+          "answer": "plan, cel (na co?)",
+          "options": [
+            "plan, cel (na co?)",
+            "miesiąc",
+            "dzień",
+            "pora roku"
+          ],
+          "explanation": "na co? → na święta",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g4-8",
+          "text": "latem",
+          "answer": "pora roku",
+          "options": [
+            "dzień",
+            "miesiąc",
+            "pora roku",
+            "plan, cel (na co?)"
+          ],
+          "explanation": "pora roku bez „w”",
+          "grammar_point": "przyimki-czasu"
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "W, na czy nic?",
+      "instruction": "Wybierz dobrą formę.",
+      "items": [
+        {
+          "id": "g5-1",
+          "text": "___ Wielką Sobotę idziemy ze święconką.",
+          "answer": "W",
+          "options": [
+            "O",
+            "W",
+            "Na"
+          ],
+          "explanation": "w + dzień",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g5-2",
+          "text": "Zapraszam cię ___ kolację wigilijną.",
+          "answer": "na",
+          "options": [
+            "do",
+            "w",
+            "na"
+          ],
+          "explanation": "zapraszam na co? → na kolację",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g5-3",
+          "text": "___ grudniu dni są bardzo krótkie.",
+          "answer": "W",
+          "options": [
+            "Na",
+            "O",
+            "W"
+          ],
+          "explanation": "w + miesiąc",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g5-4",
+          "text": "Wielkanoc jest zawsze ___.",
+          "answer": "wiosną",
+          "options": [
+            "wiosną",
+            "w wiosnę",
+            "na wiośnie"
+          ],
+          "explanation": "Pora roku bez „w”.",
+          "grammar_point": "pogoda-pory-roku"
+        },
+        {
+          "id": "g5-5",
+          "text": "Święto Niepodległości jest w ___.",
+          "answer": "listopadzie",
+          "options": [
+            "listopad",
+            "listopadzie",
+            "listopadu"
+          ],
+          "explanation": "Listopad ma -zie: w listopadzie.",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g5-6",
+          "text": "Msza jest ___ niedzielę o dziesiątej.",
+          "answer": "w",
+          "options": [
+            "na",
+            "o",
+            "w"
+          ],
+          "explanation": "w + dzień",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g5-7",
+          "text": "Choinka stoi w domu ___.",
+          "answer": "zimą",
+          "options": [
+            "zimą",
+            "w zima",
+            "na zimie"
+          ],
+          "explanation": "Pora roku bez „w”.",
+          "grammar_point": "pogoda-pory-roku"
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Dzień i miesiąc: wpisz formę",
+      "instruction": "Wpisz słowo z nawiasu w dobrej formie.",
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "Lubię spacery w ___. (maj)",
+          "answer": "maju",
+          "explanation": "miesiąc: -u",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g6-2",
+          "text": "Tata nie pracuje w ___. (sobota)",
+          "answer": "sobotę",
+          "explanation": "dzień na -a → -ę",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g6-3",
+          "text": "Ira ma egzamin w ___. (czerwiec)",
+          "answer": "czerwcu",
+          "explanation": "czerwiec → w czerwcu",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g6-4",
+          "text": "Narty? Najlepiej w ___. (styczeń)",
+          "answer": "styczniu",
+          "explanation": "styczeń → w styczniu",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g6-5",
+          "text": "W ___ cała rodzina jest razem. (Wigilia)",
+          "answer": "Wigilię",
+          "explanation": "na -a → -ę",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g6-6",
+          "text": "W ___ jest tylko 28 albo 29 dni. (luty)",
+          "answer": "lutym",
+          "explanation": "luty → w lutym",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g6-7",
+          "text": "Wracamy do szkoły we ___. (wrzesień)",
+          "answer": "wrześniu",
+          "explanation": "wrzesień → we wrześniu",
+          "grammar_point": "przyimki-czasu"
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Wiadomość od Iry: uzupełnij",
+      "instruction": "Wybierz formę, która pasuje.",
+      "text": "Cześć, babciu! {g7-1} jadę do Lublina, bo mam wolne. Będę u Ciebie {g7-2}, wieczorem. Kupiłam już prezenty {g7-3}. U nas {g7-4} jest zimno i pada śnieg. A {g7-5} zapraszam Cię do Lwowa! Lwów jest piękny {g7-6}, kiedy jest ciepło. Najlepiej przyjedź {g7-7}.",
+      "items": [
+        {
+          "id": "g7-1",
+          "answer": "W grudniu",
+          "accept": [],
+          "options": [
+            "Na grudzień",
+            "W grudzień",
+            "W grudniu"
+          ],
+          "explanation": "miesiąc: w + -u",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g7-2",
+          "answer": "w piątek",
+          "accept": [],
+          "options": [
+            "w piątek",
+            "w piątku",
+            "na piątku"
+          ],
+          "explanation": "dzień: w piątek",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g7-3",
+          "answer": "na święta",
+          "accept": [],
+          "options": [
+            "o święta",
+            "na święta",
+            "w świętach"
+          ],
+          "explanation": "prezenty na co? → na święta",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g7-4",
+          "answer": "zimą",
+          "accept": [],
+          "options": [
+            "na zimie",
+            "w zimę",
+            "zimą"
+          ],
+          "explanation": "pora roku bez „w”",
+          "grammar_point": "pogoda-pory-roku"
+        },
+        {
+          "id": "g7-5",
+          "answer": "na Wielkanoc",
+          "accept": [],
+          "options": [
+            "na Wielki Dzień",
+            "w Wielkanocy",
+            "na Wielkanoc"
+          ],
+          "explanation": "zapraszam na co? → na Wielkanoc",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g7-6",
+          "answer": "wiosną",
+          "accept": [],
+          "options": [
+            "wiosną",
+            "na wiośnie",
+            "w wiosnę"
+          ],
+          "explanation": "pora roku bez „w”",
+          "grammar_point": "pogoda-pory-roku"
+        },
+        {
+          "id": "g7-7",
+          "answer": "w kwietniu",
+          "accept": [],
+          "options": [
+            "w kwiecień",
+            "w kwietniu",
+            "na kwietniu"
+          ],
+          "explanation": "miesiąc: w + -u",
+          "grammar_point": "przyimki-czasu"
+        }
+      ]
+    },
+    {
+      "block_id": "g8",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Przed czy po?",
+      "instruction": "Popatrz na końcówkę i wybierz.",
+      "items": [
+        {
+          "id": "g8-1",
+          "text": "___ świętami jest dużo pracy.",
+          "answer": "Przed",
+          "options": [
+            "Po",
+            "Przed"
+          ],
+          "explanation": "-ami → przed",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g8-2",
+          "text": "___ świętach wszyscy odpoczywają.",
+          "answer": "Po",
+          "options": [
+            "Po",
+            "Przed"
+          ],
+          "explanation": "-ach → po",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g8-3",
+          "text": "___ kolacji śpiewamy.",
+          "answer": "Po",
+          "options": [
+            "Przed",
+            "Po"
+          ],
+          "explanation": "kolacji → po",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g8-4",
+          "text": "___ obiadem myjemy ręce.",
+          "answer": "Przed",
+          "options": [
+            "Przed",
+            "Po"
+          ],
+          "explanation": "-em → przed",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g8-5",
+          "text": "___ Wielkanocą malujemy pisanki.",
+          "answer": "Przed",
+          "options": [
+            "Przed",
+            "Po"
+          ],
+          "explanation": "-ą → przed",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g8-6",
+          "text": "___ Bożym Narodzeniu wracam do domu.",
+          "answer": "Po",
+          "options": [
+            "Przed",
+            "Po"
+          ],
+          "explanation": "-u → po",
+          "grammar_point": "przyimki-czasu"
+        }
+      ]
+    },
+    {
+      "block_id": "g9",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Przed Wigilią, po Wigilii: wybierz formę",
+      "instruction": "Wybierz dobrą formę.",
+      "items": [
+        {
+          "id": "g9-1",
+          "text": "Przed ___ ubieramy choinkę.",
+          "answer": "Wigilią",
+          "options": [
+            "Wigilią",
+            "Wigilię",
+            "Wigilii"
+          ],
+          "explanation": "przed + -ą",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g9-2",
+          "text": "Tydzień przed ___ w sklepach jest dużo ludzi.",
+          "answer": "Bożym Narodzeniem",
+          "options": [
+            "Boże Narodzenie",
+            "Bożym Narodzeniem",
+            "Bożym Narodzeniu"
+          ],
+          "explanation": "przed + -em",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g9-3",
+          "text": "Po ___ idziemy na spacer.",
+          "answer": "śniadaniu",
+          "options": [
+            "śniadaniem",
+            "śniadania",
+            "śniadaniu"
+          ],
+          "explanation": "po + -u",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g9-4",
+          "text": "Przed ___ kupujemy jajka.",
+          "answer": "Wielkanocą",
+          "options": [
+            "Wielkanocy",
+            "Wielkanoc",
+            "Wielkanocą"
+          ],
+          "explanation": "przed + -ą",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g9-5",
+          "text": "Po ___ choinka stoi jeszcze tydzień.",
+          "answer": "świętach",
+          "options": [
+            "świąt",
+            "świętach",
+            "świętami"
+          ],
+          "explanation": "po + -ach",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g9-6",
+          "text": "Po ___ idziemy spać.",
+          "answer": "pasterce",
+          "options": [
+            "pasterce",
+            "pasterką",
+            "pasterki"
+          ],
+          "explanation": "pasterka → po pasterce",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g9-7",
+          "text": "Przed ___ piszemy kartki.",
+          "answer": "świętami",
+          "options": [
+            "świąt",
+            "świętami",
+            "świętach"
+          ],
+          "explanation": "przed + -ami",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g9-8",
+          "text": "Po ___ jest cicho i spokojnie.",
+          "answer": "Wielkanocy",
+          "options": [
+            "Wielkanocy",
+            "Wielkanoc",
+            "Wielkanocą"
+          ],
+          "explanation": "po Wielkanocy",
+          "grammar_point": "przyimki-czasu"
+        }
+      ]
+    },
+    {
+      "block_id": "g10",
+      "part": 1,
+      "exercise_type": "sentence-building",
+      "title": "Popraw błąd w dacie albo po „przed” i „po”",
+      "instruction": "W każdym zdaniu jest jeden błąd. Kliknij błędne słowo i popraw je.",
+      "items": [
+        {
+          "id": "g10-1",
+          "prompt": "Wigilia jest dwadzieścia czwartego grudnia.",
+          "answer": "Wigilia jest dwudziestego czwartego grudnia.",
+          "accept": [],
+          "explanation": "Zmieniają się oba słowa.",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "g10-2",
+          "prompt": "Po świąt idę do pracy.",
+          "answer": "Po świętach idę do pracy.",
+          "accept": [],
+          "explanation": "po + -ach",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "g10-3",
+          "prompt": "Tata ma urodziny trzydzieści pierwszego maja.",
+          "answer": "Tata ma urodziny trzydziestego pierwszego maja.",
+          "accept": [],
+          "explanation": "Zmieniają się oba słowa.",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "g10-4",
+          "prompt": "Po kolację śpiewamy kolędy.",
+          "answer": "Po kolacji śpiewamy kolędy.",
+          "accept": [],
+          "explanation": "po kolacji",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g10-5",
+          "prompt": "Przed Wielkanocy sprzątamy dom.",
+          "answer": "Przed Wielkanocą sprzątamy dom.",
+          "accept": [],
+          "explanation": "przed + -ą",
+          "grammar_point": "przyimki-czasu"
+        }
+      ]
+    },
+    {
+      "block_id": "g11",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "My, wy czy oni?",
+      "instruction": "Popatrz na końcówkę. Kto to robi?",
+      "items": [
+        {
+          "id": "g11-1",
+          "text": "dzielimy się opłatkiem",
+          "answer": "my",
+          "options": [
+            "my",
+            "wy",
+            "oni"
+          ],
+          "explanation": "-my → my",
+          "grammar_point": "koniugacja-e-isz"
+        },
+        {
+          "id": "g11-2",
+          "text": "obchodzicie święta",
+          "answer": "wy",
+          "options": [
+            "my",
+            "oni",
+            "wy"
+          ],
+          "explanation": "-cie → wy",
+          "grammar_point": "koniugacja-e-isz"
+        },
+        {
+          "id": "g11-3",
+          "text": "śpiewają kolędy",
+          "answer": "oni",
+          "options": [
+            "wy",
+            "oni",
+            "my"
+          ],
+          "explanation": "-ją → oni",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g11-4",
+          "text": "idziemy na pasterkę",
+          "answer": "my",
+          "options": [
+            "wy",
+            "my",
+            "oni"
+          ],
+          "explanation": "-my → my",
+          "grammar_point": "isc-jechac"
+        },
+        {
+          "id": "g11-5",
+          "text": "jecie karpia",
+          "answer": "wy",
+          "options": [
+            "oni",
+            "my",
+            "wy"
+          ],
+          "explanation": "-cie → wy",
+          "grammar_point": "jesc-pic"
+        },
+        {
+          "id": "g11-6",
+          "text": "gotujecie barszcz",
+          "answer": "wy",
+          "options": [
+            "oni",
+            "my",
+            "wy"
+          ],
+          "explanation": "-cie → wy",
+          "grammar_point": "koniugacja-e-esz"
+        },
+        {
+          "id": "g11-7",
+          "text": "zapalamy znicze",
+          "answer": "my",
+          "options": [
+            "my",
+            "oni",
+            "wy"
+          ],
+          "explanation": "-my → my",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g11-8",
+          "text": "jedzą makowiec",
+          "answer": "oni",
+          "options": [
+            "wy",
+            "oni",
+            "my"
+          ],
+          "explanation": "jeść → oni jedzą",
+          "grammar_point": "jesc-pic"
+        }
+      ]
+    },
+    {
+      "block_id": "g12",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "Co robimy? Wpisz formę",
+      "instruction": "Wpisz czasownik w dobrej formie.",
+      "items": [
+        {
+          "id": "g12-1",
+          "text": "Po kolacji ___ kolędy. (my, śpiewać)",
+          "answer": "śpiewamy",
+          "explanation": "-am → -amy",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g12-2",
+          "text": "Rano ___ choinkę. (my, ubierać)",
+          "answer": "ubieramy",
+          "explanation": "jak śpiewać",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g12-3",
+          "text": "W Wigilię ___ dwanaście potraw. (my, gotować)",
+          "answer": "gotujemy",
+          "explanation": "-ować → -ujemy",
+          "grammar_point": "koniugacja-e-esz"
+        },
+        {
+          "id": "g12-4",
+          "text": "Przed kolacją ___ się opłatkiem. (my, dzielić)",
+          "answer": "dzielimy",
+          "explanation": "-ić → -imy",
+          "grammar_point": "koniugacja-e-isz"
+        },
+        {
+          "id": "g12-5",
+          "text": "O północy ___ na pasterkę. (my, iść)",
+          "answer": "idziemy",
+          "explanation": "idę, ale idziemy",
+          "grammar_point": "isc-jechac"
+        },
+        {
+          "id": "g12-6",
+          "text": "W Wigilię nie ___ mięsa. (my, jeść)",
+          "answer": "jemy",
+          "explanation": "jeść → jemy",
+          "grammar_point": "jesc-pic"
+        },
+        {
+          "id": "g12-7",
+          "text": "Jak ___ Wielkanoc? (wy, obchodzić)",
+          "answer": "obchodzicie",
+          "explanation": "-ić → -icie",
+          "grammar_point": "koniugacja-e-isz"
+        },
+        {
+          "id": "g12-8",
+          "text": "Co ___ na śniadanie? (wy, jeść)",
+          "answer": "jecie",
+          "explanation": "jeść → jecie",
+          "grammar_point": "jesc-pic"
+        },
+        {
+          "id": "g12-9",
+          "text": "O której ___ do kościoła? (wy, iść)",
+          "answer": "idziecie",
+          "explanation": "iść → idziecie",
+          "grammar_point": "isc-jechac"
+        }
+      ]
+    },
+    {
+      "block_id": "g13",
+      "part": 2,
+      "exercise_type": "sentence-building",
+      "title": "Zmień „ja” na „my”",
+      "instruction": "Powiedz to samo o całej rodzinie.",
+      "items": [
+        {
+          "id": "g13-1",
+          "prompt": "Śpiewam kolędy. (my)",
+          "answer": "Śpiewamy kolędy.",
+          "accept": [
+            "My śpiewamy kolędy."
+          ],
+          "explanation": "-am → -amy",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g13-2",
+          "prompt": "Gotuję barszcz. (my)",
+          "answer": "Gotujemy barszcz.",
+          "accept": [
+            "My gotujemy barszcz."
+          ],
+          "explanation": "-uję → -ujemy",
+          "grammar_point": "koniugacja-e-esz"
+        },
+        {
+          "id": "g13-3",
+          "prompt": "Odwiedzam groby. (my)",
+          "answer": "Odwiedzamy groby.",
+          "accept": [
+            "My odwiedzamy groby."
+          ],
+          "explanation": "-am → -amy",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "g13-4",
+          "prompt": "Idę do kościoła. (my)",
+          "answer": "Idziemy do kościoła.",
+          "accept": [
+            "My idziemy do kościoła."
+          ],
+          "explanation": "idę → idziemy",
+          "grammar_point": "isc-jechac"
+        },
+        {
+          "id": "g13-5",
+          "prompt": "Obchodzę dwa święta. (my)",
+          "answer": "Obchodzimy dwa święta.",
+          "accept": [
+            "My obchodzimy dwa święta."
+          ],
+          "explanation": "-ę → -imy",
+          "grammar_point": "koniugacja-e-isz"
+        },
+        {
+          "id": "g13-6",
+          "prompt": "Jem karpia. (my)",
+          "answer": "Jemy karpia.",
+          "accept": [
+            "My jemy karpia."
+          ],
+          "explanation": "jem → jemy",
+          "grammar_point": "jesc-pic"
+        }
+      ]
+    },
+    {
+      "block_id": "g14",
+      "part": 2,
+      "exercise_type": "sentence-building",
+      "title": "Ułóż zdanie dla konsula",
+      "instruction": "Ułóż zdanie ze słów.",
+      "items": [
+        {
+          "id": "g14-1",
+          "words": [
+            "Zawsze",
+            "dzielimy",
+            "się",
+            "opłatkiem",
+            "z",
+            "rodziną."
+          ],
+          "answer": "Zawsze dzielimy się opłatkiem z rodziną.",
+          "accept": [
+            "Zawsze się dzielimy opłatkiem z rodziną.",
+            "Zawsze dzielimy się z rodziną opłatkiem.",
+            "Dzielimy się zawsze opłatkiem z rodziną.",
+            "Opłatkiem zawsze dzielimy się z rodziną."
+          ],
+          "grammar_point": "koniugacja-e-isz"
+        },
+        {
+          "id": "g14-2",
+          "words": [
+            "W",
+            "Wielką",
+            "Sobotę",
+            "idziemy",
+            "do",
+            "kościoła."
+          ],
+          "answer": "W Wielką Sobotę idziemy do kościoła.",
+          "accept": [
+            "Idziemy do kościoła w Wielką Sobotę.",
+            "Do kościoła idziemy w Wielką Sobotę.",
+            "Idziemy w Wielką Sobotę do kościoła."
+          ],
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g14-3",
+          "words": [
+            "Pierwszego",
+            "listopada",
+            "odwiedzamy",
+            "groby",
+            "rodziny."
+          ],
+          "answer": "Pierwszego listopada odwiedzamy groby rodziny.",
+          "accept": [
+            "Odwiedzamy groby rodziny pierwszego listopada.",
+            "Groby rodziny odwiedzamy pierwszego listopada.",
+            "Odwiedzamy pierwszego listopada groby rodziny."
+          ],
+          "grammar_point": "data-podstawowa"
+        },
+        {
+          "id": "g14-4",
+          "words": [
+            "Po",
+            "kolacji",
+            "śpiewamy",
+            "razem",
+            "kolędy."
+          ],
+          "answer": "Po kolacji śpiewamy razem kolędy.",
+          "accept": [
+            "Po kolacji razem śpiewamy kolędy.",
+            "Śpiewamy razem kolędy po kolacji.",
+            "Po kolacji śpiewamy kolędy razem.",
+            "Razem śpiewamy kolędy po kolacji.",
+            "Razem po kolacji śpiewamy kolędy."
+          ],
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "g14-5",
+          "words": [
+            "U",
+            "nas",
+            "w",
+            "rodzinie",
+            "Wigilia",
+            "jest",
+            "bardzo",
+            "ważna."
+          ],
+          "answer": "U nas w rodzinie Wigilia jest bardzo ważna.",
+          "accept": [
+            "Wigilia jest u nas w rodzinie bardzo ważna.",
+            "Wigilia jest bardzo ważna u nas w rodzinie.",
+            "Wigilia u nas w rodzinie jest bardzo ważna.",
+            "U nas Wigilia jest w rodzinie bardzo ważna.",
+            "W rodzinie u nas Wigilia jest bardzo ważna."
+          ],
+          "grammar_point": "byc"
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze: kiedy i co robimy",
+      "instruction": "Wybierz formę. Powiedz, z której porcji jest reguła.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Boże Narodzenie jest ___ grudnia.",
+          "answer": "dwudziestego piątego",
+          "options": [
+            "dwudziestego piątego",
+            "dwudziesty piąty",
+            "dwadzieścia piątego"
+          ],
+          "explanation": "Porcja 1: kiedy? → -ego, -ego.",
+          "grammar_point": "data-podstawowa"
+        },
+        {
+          "id": "gz-2",
+          "text": "Zapraszamy państwa ___ Wielkanoc!",
+          "answer": "na",
+          "options": [
+            "w",
+            "na",
+            "przed"
+          ],
+          "explanation": "Porcja 2: zapraszamy na co?",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "gz-3",
+          "text": "Po ___ sprzątamy kuchnię.",
+          "answer": "kolacji",
+          "options": [
+            "kolacji",
+            "kolację",
+            "kolacją"
+          ],
+          "explanation": "Porcja 3: po kolacji.",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "gz-4",
+          "text": "A wy? Kiedy ___ choinkę?",
+          "answer": "ubieracie",
+          "options": [
+            "ubierają",
+            "ubieracie",
+            "ubieramy"
+          ],
+          "explanation": "Porcja 4: wy → -cie.",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "gz-5",
+          "text": "Pisanki malujemy w ___.",
+          "answer": "marcu",
+          "options": [
+            "marca",
+            "marzec",
+            "marcu"
+          ],
+          "explanation": "Porcja 2: miesiąc → -u.",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "gz-6",
+          "text": "Dziś jest ___ maja, święto państwowe.",
+          "answer": "trzeci",
+          "options": [
+            "trzeciego",
+            "trzy",
+            "trzeci"
+          ],
+          "explanation": "Porcja 1: który dziś jest?",
+          "grammar_point": "data-podstawowa"
+        },
+        {
+          "id": "gz-7",
+          "text": "Przed ___ babcia piecze makowiec.",
+          "answer": "świętami",
+          "options": [
+            "świętach",
+            "świętami",
+            "święta"
+          ],
+          "explanation": "Porcja 3: przed + -ami.",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "gz-8",
+          "text": "My też ___ karpia.",
+          "answer": "jemy",
+          "options": [
+            "jemy",
+            "jecie",
+            "jedzą"
+          ],
+          "explanation": "Porcja 4: my → -my.",
+          "grammar_point": "jesc-pic"
+        },
+        {
+          "id": "gz-9",
+          "text": "___ dni są długie i ciepłe.",
+          "answer": "Latem",
+          "options": [
+            "W lato",
+            "Latem",
+            "Na lecie"
+          ],
+          "explanation": "Porcja 2: pora roku bez „w”.",
+          "grammar_point": "pogoda-pory-roku"
+        },
+        {
+          "id": "gz-10",
+          "text": "Po ___ zaczyna się nowy rok w pracy.",
+          "answer": "świętach",
+          "options": [
+            "świętami",
+            "świąt",
+            "świętach"
+          ],
+          "explanation": "Porcja 3: po + -ach.",
+          "grammar_point": "przyimki-czasu"
+        },
+        {
+          "id": "gz-11",
+          "text": "Zaduszki są ___ listopada.",
+          "answer": "drugiego",
+          "options": [
+            "drugi",
+            "drugiego",
+            "dwa"
+          ],
+          "explanation": "Porcja 1: kiedy? → -ego.",
+          "grammar_point": "data-podstawowa"
+        },
+        {
+          "id": "gz-12",
+          "text": "Dziadku, babciu, o której ___ na pasterkę?",
+          "answer": "idziecie",
+          "options": [
+            "idziemy",
+            "idą",
+            "idziecie"
+          ],
+          "explanation": "Porcja 4: wy → -cie.",
+          "grammar_point": "isc-jechac"
+        }
+      ]
+    },
+    {
+      "block_id": "k1",
+      "part": 2,
+      "exercise_type": "matching",
+      "title": "Połącz pytanie konsula z odpowiedzią",
+      "instruction": "Połącz pytanie z odpowiedzią.",
+      "items": [
+        {
+          "id": "k1-1",
+          "left": "Kiedy jest Wigilia?",
+          "right": "Dwudziestego czwartego grudnia.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "k1-2",
+          "left": "Co to jest opłatek?",
+          "right": "To cienki, biały wafel. Dzielimy się nim przed kolacją.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "k1-3",
+          "left": "Po co jest puste miejsce przy stole?",
+          "right": "Dla gościa, który może przyjść.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "k1-4",
+          "left": "Co jest w koszyczku?",
+          "right": "Pisanki, chleb, sól i kiełbasa.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "k1-5",
+          "left": "Co Polacy robią pierwszego listopada?",
+          "right": "Odwiedzają groby i zapalają znicze.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "k1-6",
+          "left": "Kiedy na domach wiszą flagi?",
+          "right": "Trzeciego maja i jedenastego listopada.",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    }
+  ]
+}

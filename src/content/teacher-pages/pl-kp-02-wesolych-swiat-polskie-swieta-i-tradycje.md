@@ -1,63 +1,85 @@
 ---
 teacherOf: pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje
-title: 02 · Polskie święta i tradycje
+title: TEACHER · Wesołych Świąt! Polskie święta i tradycje
 icon: 🧑‍🏫
+level: A1
+number: 2
 module: pl-kp
 moduleTitle: Карта поляка
-notion: https://app.notion.com/p/Teacher-02-Polskie-wi-ta-i-tradycje-40196e03c7c881e7ba9be628cb658f64
 ---
 
-Рівень A1+ · 90 хв · індивідуально · модуль pl-kp (розмова з консулом). Повторення з попереднього уроку: дати в родовому, przed / po, 3 мая і 11 листопада.
+<aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📋</span><div class="lp-callout-body">
 
-## ⏱️ План за хвилинами
+<b>Курс «Карта поляка», урок 2 (перероблено за стандартом 27.12.2026).</b> Рівень A1+ · 90 хв · індивідуально. Мета — розмова з консулом про свята.<br><b>Граматика:</b> дата (Kiedy?), w / na / пора року, przed і po, форми my / wy.<br><b>Повторення з уроку 1:</b> дати в dopełniaczu, 3 травня й 11 листопада.<br>Сторінка учня: <a href="/learn/pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje">Wesołych Świąt!</a><br>Обкладинка: Karolina Kołodziejczak / Unsplash.
 
-| Хв | Блок | Що робимо |
+</div></aside>
+
+## ⏱️ План (90 хв)
+
+| Хв | Розділ | Що робимо |
 | --- | --- | --- |
-| 0–5 | Розминка | Улюблене свято, одне речення. Записати дослівно — в кінці порівняння з п'ятьма реченнями |
-| 5–25 | Czytanie | Читає учень вголос (8 хв), «Najpierw zgadnij» (3 хв), 6 питань (5 хв), prawda / fałsz (4 хв) |
-| 25–33 | Słownictwo | Картки: групи 2 і 3 обов'язково, до кожного слова — речення про свою родину |
-| 33–45 | Gramatyka 1 | Ściąga 1 на екрані (4 хв), g1–g3 (8 хв) |
-| 45–57 | Gramatyka 2 | Ściąga 2 + пастки (4 хв), g4–g7 (8 хв) |
-| 57–65 | Praktyka | A швидкі питання (3 хв), B Польща і Україна (5 хв) |
-| 65–80 | Zadania | c1 з діалогом (6 хв), c2 (4 хв), c3 (3 хв), c4 (2 хв) |
-| 80–87 | Симуляція | Хвилина без перерви + 3–4 питання консула в довільному порядку |
-| 87–90 | Podsumowanie | Чекбокси, повернення до улюбленого свята, пояснення ДЗ |
+| 0–4 | Розминка | Улюблене свято, одне речення. Запишіть дослівно: наприкінці порівняєте з п'ятьма реченнями |
+| 4–18 | 1. Czytanie | Перша частина листа вголос → t1 (порядок). Друга частина → t2 (лунки). Чотири питання усно → t3 (prawda / fałsz) |
+| 18–26 | 2. Słownictwo | Картки: групи «Wigilijny stół» і «Zwyczaje» обов'язково, s1, пастки + s2 |
+| 26–32 | 3. Praktyka mówienia | 3–4 питання на вибір. «Zgadnij święto» — якщо є час |
+| 32–42 | 4. Porcja 1. Data | Теорія 3 хв → g1, g2, g3 |
+| 42–52 | Porcja 2. W, na, пора року | Теорія 3 хв → g4, g5, g6; g7 — якщо встигаєте |
+| 52–60 | Porcja 3. Przed, po | Теорія 3 хв → g8, g9, g10 |
+| 60–70 | Porcja 4. My, wy | Теорія 2 хв → g11, g12, g13; g14 — якщо встигаєте. Потім gz (6–12 пунктів) |
+| 70–80 | 5. Zadania | c1 з діалогом (5 хв), c3 (3 хв), c2 (2 хв) |
+| 80–87 | 6. Rozmowa z konsulem | k1, хвилина без перерви, 2–3 питання консула врозкид |
+| 87–90 | 7. Podsumowanie | Чекбокси, улюблене свято п'ятьма реченнями, пояснити ДЗ |
 
-## 🔀 Швидкий / повільний варіант
+## 🎙️ Що озвучити, що пропустити
 
-- <b>Повільно:</b> читання ділимо на абзаци з питанням після кожного; Praktyka B і C пропускаємо; g5 і g6 — на домашку; з комунікативних — тільки c1 і c3.
-- <b>Швидко:</b> Praktyka C з трьома раундами; у симуляції всі 8 питань, перебивати і допитувати («A dlaczego?», «A co to jest…?»); додати питання про Andrzejki та Tłusty Czwartek як прев'ю ДЗ.
+- <b>Porcja 1:</b> озвучити -y → -ego і «міняються обидва слова». Таблиця чисел 1–30 і місяців — довідник, вголос лише дати свят і день народження учня.
+- <b>Porcja 2:</b> чотири кроки, по одному прикладу. Перелік місяців — довідник; окремо назвати <i>w listopadzie, w lutym</i>.
+- <b>Porcja 3:</b> <i>przed</i> → -ą / -em / -ami; <i>po</i> → -ach у множині. Решту форм після <i>po</i> вчимо готовими парами.
+- <b>Porcja 4:</b> лише «my → -my, wy → -cie» і діалог питання–відповідь. Повні таблиці дієслів згорнуті, відкривайте за потреби.
 
-## ⚠️ Типові помилки
+## 🔀 Повільніше / швидше
 
-- <i>dwudziesty czwarty grudnia</i> замість родового → питання «Kiedy?» завжди веде до <i>dwudziestego czwartego</i>.
-- <i>w Wigilia</i>, <i>w Wielka Sobota</i> → знахідний: <i>w Wigilię, w Wielką Sobotę</i>.
-- <i>dzielę się z opłatkiem</i> → <i>opłatkiem</i>; «z» лише перед особою.
-- <i>jemy karp</i> → <i>karpia</i> (тварина, чоловічий рід).
-- <i>Wielki Dzień, Święty Wieczór, paska, świeca</i> на могилі — кальки, див. пастки.
-- На питання «Jak obchodzicie…?» учень відповідає формою «wy» (<i>obchodzicie</i>) або «ja» → тренувати перехід wy → my.
-- Мовчання після незрозумілого питання — найбільший ризик на співбесіді. c3 не пропускати.
+- <b>Повільно (або 2 × 60 хв):</b> перше заняття — розділи 1–3 і порції 1–2, друге — порції 3–4, gz, задачі й розмова. На 90 хв: g7, g10, g14 і c2 — на домашнє.
+- <b>Швидко:</b> у розмові з консулом перебивайте й допитуйте («A dlaczego?», «A co to jest…?»); додайте питання про Andrzejki й Tłusty Czwartek як вступ до ДЗ.
+
+## ⚠️ Чому помилиться учень
+
+- <b>dwadzieścia czwartego:</b> українською змінюється лише останнє слово («двадцять четвертого»), учень переносить це буквально.
+- <b>po świąt:</b> «після» вимагає родового («після свят»), тому учень ставить родовий і після <i>po</i>.
+- <b>Święty Wieczór, Wielki Dzień:</b> дослівний переклад «Святвечір» і «Великдень».
+- <b>paska:</b> слово звучить однаково, але польська <i>pascha</i> — десерт із сиру.
+- <b>Witam ze świętem:</b> «вітаю» українською означає і «вітаюся», і «поздоровляю», а <i>witam</i> — лише перше.
+
+Ще типове, не пастка: на питання «Jak obchodzicie…?» учень повторює <i>obchodzicie</i> замість <i>obchodzimy</i>. Мовчання після незрозумілого питання — найбільший ризик на співбесіді, тому c3 не пропускайте.
 
 ## 🔑 Ключі
 
-Усі вправи перевіряються автоматично. Prawda / fałsz: 1 F · 2 P · 3 F · 4 P · 5 P · 6 F · 7 P · 8 P.
+Вправи перевіряються автоматично.
+
+- <b>t2:</b> koszyczek · pisanki · śniadanie · woda · cmentarz · znicze · flaga
+- <b>t3:</b> fałsz · prawda · fałsz · prawda · fałsz · prawda · fałsz · prawda
+- <b>g7:</b> W grudniu · w piątek · na święta · zimą · na Wielkanoc · wiosną · w kwietniu
+- <b>gz:</b> dwudziestego piątego · na · kolacji · ubieracie · marcu · trzeci · świętami · jemy · Latem · świętach · drugiego · idziecie
+- <b>ДЗ h2:</b> w lutym · na całe biuro · Przed przerwą · jemy · macie · Po pracy
+- <b>ДЗ h3:</b> dwudziestego pierwszego · dwudziestego drugiego · dwudziestego szóstego · dwudziestego trzeciego · pierwszego · dziesiątego
+
+<b>Питання до тексту:</b> 1) rano ubierają choinkę i gotują, wieczorem jedzą kolację, śpiewają kolędy, otwierają prezenty; 2) dla gościa, który może przyjść; 3) pisanki, chleb, sól, kiełbasa, baranek z cukru; 4) odwiedzają groby i zapalają znicze.
 
 ## ✍️ Письмо: рубрика 0–10
 
-Кожен критерій 0–2: <b>zadanie</b> (усі 4 пункти) · <b>gramatyka</b> (форми my, дата, w / na) · <b>słownictwo</b> (≥6 слів уроку) · <b>pisownia</b> (ą/ę, ś/ź/ć, Великі літери свят) · <b>forma</b> (звертання, закінчення, 60–80 слів). Поріг — 6.
+Кожен критерій 0–2: <b>zadanie</b> (усі 5 пунктів) · <b>gramatyka</b> (дата, w / na, przed / po) · <b>słownictwo</b> (≥ 5 слів уроку) · <b>pisownia</b> (ą / ę, ś / ź / ć, великі літери у назвах свят) · <b>forma</b> (звертання, закінчення, 50–70 слів). Поріг — 6.
 
-> <b>Зразок (≈ 70 слів)</b>
+> <b>Зразок</b>
 >
 > Droga Kasiu!
-> 
-> Dziękuję za zaproszenie! Bardzo chętnie przyjadę. Będę u Was dwudziestego czwartego grudnia po południu. Co mam przywieźć? Mogę zrobić pierogi albo makowiec.
-> 
-> U nas w rodzinie Boże Narodzenie też jest bardzo ważne. Wieczorem jemy uroczystą kolację, dzielimy się opłatkiem i śpiewamy kolędy. Na stole zawsze jest kutia.
-> 
-> Do zobaczenia!<br>Olena
+>
+> Bardzo dziękuję za zaproszenie na Wielkanoc. Chętnie przyjadę! Będę u Was dwudziestego siódmego marca, w Wielką Sobotę, przed kolacją. Co mam przywieźć? Mogę zrobić babkę albo sałatkę. A co robicie w poniedziałek? Czy mam zabrać parasol? Życzę Tobie i całej rodzinie zdrowia i radości. Wesołych Świąt!
+>
+> Do zobaczenia<br>Olena
 
-## 📌 Нотатки для викладача
+## 📌 Нотатки
 
-- Від 2025 року 24 грудня в Польщі вихідний (перевірено жовтень 2026). 6 січня (Trzech Króli) — вихідний з 2011 року.
-- Аудіо до діалогу c1 немає — читаєте з учнем у ролях самі (викладач — консул).
-- У ДЗ — інші свята (Mikołajki, Andrzejki, Tłusty Czwartek, Trzech Króli, Dzień Matki, Sylwester): це теж часті питання консула, на наступному уроці — 2–3 хв питань про них.
+- <b>Відео:</b> Easy Polish, Super Easy Polish 94 «Conversation about Polish Easter Traditions (In Slow Polish)» · 12:54 · ≈ 14,9 тис. переглядів · ≈ рік тому (перевірено 27.12.2026).
+- Від 2025 року 24 грудня в Польщі вихідний. 6 січня (Trzech Króli) — вихідний із 2011 року.
+- <i>W Wielkanoc</i> і <i>na Wielkanoc</i> — обидва варіанти правильні, не виправляйте.
+- У ДЗ — інші свята: Mikołajki, Andrzejki, Tłusty Czwartek, Trzech Króli, Dzień Matki, Sylwester. Консул питає й про них: на наступному уроці 2–3 хв запитань.

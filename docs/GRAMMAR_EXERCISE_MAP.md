@@ -1,7 +1,7 @@
 # Карта граматики: тема → конкретні вправи на сайті
 
 Згенеровано `python3 scripts/grammar_map.py` (не правити вручну, перегенерувати після нових лекцій).
-Сторінок лекцій: 222 · вікон вправ (grammar / grammar-board / hw / exam): 1718 · тем: 136.
+Сторінок лекцій: 222 · вікон вправ (grammar / grammar-board / hw / exam): 1730 · тем: 136.
 Теги канонізовані через `docs/grammar-registry.json`. Розділ 1: лекція → блоки (gN — вікно grammar, hw:/exam:/grammar-board: — інші вікна). Розділ 2: кожне вікно embed з назвами блоків.
 Службові теги (slownictwo, kalki-*, czytanie…) не показано.
 
@@ -10,7 +10,7 @@
 ### `akcent` — наголос · A0 — 1 блоків у 1 лекціях
 - pl-a0-04-liczby-kontakt: k1
 
-### `byc` — być · A0 — 32 блоків у 11 лекціях
+### `byc` — być · A0 — 33 блоків у 12 лекціях
 - pl-a0-02-glosk: g1, g2, g3, g6, g7, gz, hw:h1, hw:h4
 - pl-a0-04-liczby-kontakt: k1
 - pl-a1-05-kim-jestes: g5, g6, g7, g8, g9, gz, hw:h3, hw:h4, hw:h5
@@ -19,6 +19,7 @@
 - pl-a1-08-jaki-jaka: gz
 - pl-a1-09-ty-czy-pan: gz, hw:h2
 - pl-a1-en-02-rodzaj-przymiotniki: g4, g5, g6, hw:h3
+- pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje: g14
 - pl-kp-03-o-sobie-korzenie: g3
 - pl-nier-03-czas-terazniejszy: g7, hw:h3
 - pl-nier-04-rodzaj-i-przymiotnik: gz
@@ -157,8 +158,9 @@
 - pl-telc-b1-03-wspomnienia: g4
 - pl-trener-03-miesnie-i-ich-praca: g5, g7, g8, hw:h2, hw:h3
 
-### `data-podstawowa` — дата · A1 — 5 блоків у 2 лекціях
+### `data-podstawowa` — дата · A1 — 11 блоків у 3 лекціях
 - pl-b1-group-02-wydarzenia: g3, gz
+- pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje: g1, g2, g3, g14, gz, hw:h3
 - pl-ksieg-03-faktura-i-korekta: g4, hw:h1, hw:h2
 
 ### `dopelniacz-ilosc` — родовий: без, кількість · A1 — 29 блоків у 12 лекціях
@@ -206,16 +208,18 @@
 - pl-trener-01-zawod-trenera: g2, hw:h1, hw:h3
 - ru-a0-07-v-kafe: g8, gz
 
-### `isc-jechac` — iść / jechać · A1 — 7 блоків у 2 лекціях
+### `isc-jechac` — iść / jechać · A1 — 12 блоків у 3 лекціях
 - pl-a0-en-05-co-robisz: g8, gz, hw:h3
 - pl-b1-group-07-dojazd: g1, g7, gz, hw:hw3
+- pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje: g11, g12, g13, gz, hw:h4
 
-### `jesc-pic` — jeść / pić · A1 — 9 блоків у 3 лекціях
+### `jesc-pic` — jeść / pić · A1 — 15 блоків у 4 лекціях
 - pl-a0-en-05-co-robisz: g6, g8, g9, g10, gz, hw:h2, hw:h3
 - pl-a0-en-06-gdzie-jest: g1
 - pl-a1-09b-kogo-co: v1
+- pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje: g11, g12, g13, gz, hw:h2, hw:h4
 
-### `koniugacja-am-asz` — дієвідміна -am/-asz · A1 — 70 блоків у 14 лекціях
+### `koniugacja-am-asz` — дієвідміна -am/-asz · A1 — 76 блоків у 15 лекціях
 - pl-a0-en-05-co-robisz: g3, g4, g5, g6, g7, g9, g10, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-a0-en-06-gdzie-jest: g1
 - pl-a0-02-glosk: g4, g9, gz, hw:h2, hw:h6
@@ -226,27 +230,30 @@
 - pl-a1-en-01-czas-terazniejszy: g4, hw:h1
 - pl-exam-01-pasje: g1, g3, g5, g6, hw:h2, hw:h3
 - pl-czasy-01-czas-terazniejszy: t2, g1, g9, g10, g12, g13, gz, hw:h1, hw:h2
+- pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje: g11, g12, g13, gz, hw:h2, hw:h4
 - pl-kpk1-r02-powtorka: g3, hw:h3
 - pl-nier-03-czas-terazniejszy: g2, hw:h2
 - pl-telc-mow-02-jak-wyglada: g9, gz, hw:h6
 - ru-a0-04-my-vy-oni: g1, g2, g5, g6, hw:h1, hw:h3
 
-### `koniugacja-e-esz` — дієвідміна -ę/-esz · A1 — 40 блоків у 7 лекціях
+### `koniugacja-e-esz` — дієвідміна -ę/-esz · A1 — 45 блоків у 8 лекціях
 - pl-a0-en-05-co-robisz: g3, g4, g5, g6, g7, g9, g10, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-a0-en-06-gdzie-jest: g1
 - pl-a1-en-01-czas-terazniejszy: g4, hw:h1
 - pl-exam-01-pasje: g2, g3, g5, g6, g7, hw:h2
 - pl-czasy-01-czas-terazniejszy: t2, g1, g2, g3, g4, g5, g10, g12, g13, gz, hw:h1, hw:h2, hw:h3, hw:h4
+- pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje: g11, g12, g13, hw:h4, hw:h6
 - pl-nier-03-czas-terazniejszy: g2, g3, hw:h2
 - pl-telc-mow-02-jak-wyglada: g9
 
-### `koniugacja-e-isz` — дієвідміна -ę/-isz · A1 — 51 блоків у 11 лекціях
+### `koniugacja-e-isz` — дієвідміна -ę/-isz · A1 — 56 блоків у 12 лекціях
 - pl-a0-en-05-co-robisz: g3, g4, g5, g6, g7, g9, g10, gz, hw:h1, hw:h3, hw:h4, hw:h5
 - pl-a0-en-06-gdzie-jest: g1
 - pl-a1-09b-kogo-co: v1
 - pl-a1-en-01-czas-terazniejszy: g4, hw:h1
 - pl-exam-01-pasje: g3, g5, g6, g7, hw:h2
 - pl-czasy-01-czas-terazniejszy: t2, g1, g6, g7, g8, g12, g13, gz, hw:h1, hw:h2, hw:h3, hw:h4
+- pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje: g11, g12, g13, g14, hw:h4
 - pl-kpk1-r02-powtorka: g3, g9, hw:h2, hw:h3
 - pl-nier-03-czas-terazniejszy: g3
 - pl-telc-mow-01-co-widzisz: g8, g10, gz, hw:h4
@@ -333,9 +340,10 @@
 - pl-telc-b1-01-praca: g3, g4, g3, g4, hw:h3
 - pl-telc-mow-03-wyglada-na: g7, gz, hw:h2, hw:h3, hw:h5
 
-### `pogoda-pory-roku` — погода й пори року · A1 — 8 блоків у 2 лекціях
+### `pogoda-pory-roku` — погода й пори року · A1 — 12 блоків у 3 лекціях
 - pl-b1-group-28-pogoda: t2, g2, g7, gz, hw:h1, hw:h4
 - pl-b1-group-r5-powtorka: g3, g6
+- pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje: g5, g7, gz, hw:h5
 
 ### `potrzebowac-dopelniacz` — potrzebować + родовий · A1 — 7 блоків у 3 лекціях
 - pl-nier-05-biernik: g11
@@ -652,7 +660,7 @@
 - pl-a2-87-powtorka-generalna: g5
 - pl-a2-88-egzamin-a2: g1, hw:h1, hw:h2
 
-### `przyimki-czasu` — прийменники часу · A2 — 71 блоків у 24 лекціях
+### `przyimki-czasu` — прийменники часу · A2 — 83 блоків у 25 лекціях
 - pl-a2-mow-07-praca: t2, g3, g5, hw:h3
 - pl-a2-51-umowa-i-urlop: g4, g5, hw:h2, hw:h5
 - pl-a2-52b-od-dziewiatej-do-piatej: g1, g3, g4, g5, g6, hw:h3, hw:h4, hw:h5
@@ -670,6 +678,7 @@
 - pl-b1-group-r1-powtorka: g1, g3, g4
 - pl-b1-group-r4-powtorka: exam:e3
 - pl-czasy-03-czas-przyszly: g7, hw:h1, hw:h4
+- pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje: g4, g5, g6, g7, g8, g9, g10, g14, gz, hw:h2, hw:h5, hw:h6
 - pl-nier-05-biernik: g12, gz
 - pl-nier-07-liczebniki-i-ceny: g8, el2, hw:h3
 - pl-remont-03-harmonogram-prac: g5, g6, g7, gz, el2, hw:h2, hw:h5
@@ -2663,6 +2672,14 @@
 - `pl-gram-rekcja/grammar?blocks=g1-g3` (§🧩 2. Gramatyka, część 1: za kim? na kogo? o co?): g1 «1. Za kim? Na kogo? Z kim?» → `rekcja` · g2 «2. O kim? czy o kogo?» → `rekcja` · g3 «3. Za nim, do niej, jej, ją» → `rekcja`, `negacja-podwojna`
 - `pl-gram-rekcja/grammar?blocks=g4-g6` (§🧩 3. Gramatyka, część 2: szukam czego? zależy mi n): g4 «4. Szukam czego?» → `rekcja` · g5 «5. Z rosyjskiego na polski» → `rekcja`, `negacja-podwojna` · g6 «6. Popraw kalkę z rosyjskiego» → `mn-mianownik-mos`
 - `pl-gram-rekcja/hw` (§🏠 6. Praca domowa): h1 «1. Za kim? Na kogo? Do kogo?» → `rekcja` · h2 «2. O co? O czym? Komu?» → `rekcja` · h3 «3. Dopełniacz czy biernik?» → `rekcja` · h5 «5. Z rosyjskiego na polski» → `rekcja`
+
+### pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje — Wesołych Świąt! Polskie święta i tradycje (A1, №2)
+- `pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje/grammar?blocks=g1,g2,g3` (§🧩 4. Gramatyka: kiedy to jest i co robimy): g1 «Kiedy? Czy: który dziś jest?» → `data-podstawowa` · g2 «Kiedy jest święto? Wybierz datę» → `data-podstawowa` · g3 «Zapisz datę słowami» → `data-podstawowa`
+- `pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje/grammar?blocks=g4,g5,g6,g7` (§🧩 4. Gramatyka: kiedy to jest i co robimy): g4 «Jaka to grupa?» → `przyimki-czasu` · g5 «W, na czy nic?» → `przyimki-czasu`, `pogoda-pory-roku` · g6 «Dzień i miesiąc: wpisz formę» → `przyimki-czasu` · g7 «Wiadomość od Iry: uzupełnij» → `przyimki-czasu`, `pogoda-pory-roku`
+- `pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje/grammar?blocks=g8,g9,g10` (§🧩 4. Gramatyka: kiedy to jest i co robimy): g8 «Przed czy po?» → `przyimki-czasu` · g9 «Przed Wigilią, po Wigilii: wybierz formę» → `przyimki-czasu` · g10 «Popraw błąd w dacie albo po „przed” i „po”» → `przyimki-czasu`
+- `pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje/grammar?blocks=g11,g12,g13,g14` (§🧩 4. Gramatyka: kiedy to jest i co robimy): g11 «My, wy czy oni?» → `koniugacja-e-isz`, `koniugacja-am-asz`, `jesc-pic`, `isc-jechac`, `koniugacja-e-esz` · g12 «Co robimy? Wpisz formę» → `koniugacja-am-asz`, `koniugacja-e-isz`, `isc-jechac`, `jesc-pic`, `koniugacja-e-esz` · g13 «Zmień „ja” na „my”» → `koniugacja-am-asz`, `koniugacja-e-esz`, `isc-jechac`, `koniugacja-e-isz`, `jesc-pic` · g14 «Ułóż zdanie dla konsula» → `przyimki-czasu`, `koniugacja-e-isz`, `data-podstawowa`, `byc`
+- `pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje/grammar?blocks=gz` (§🧩 4. Gramatyka: kiedy to jest i co robimy): gz «Ćwiczenia zbiorcze: kiedy i co robimy» → `przyimki-czasu`, `data-podstawowa`, `koniugacja-am-asz`, `jesc-pic`, `pogoda-pory-roku`, `isc-jechac`
+- `pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje/hw` (§🏠 8. Praca domowa): h2 «Tłusty Czwartek w biurze: uzupełnij tekst» → `przyimki-czasu`, `jesc-pic`, `koniugacja-am-asz` · h3 «Kalendarz Zosi: wpisz daty» → `data-podstawowa` · h4 «Wpisz formę „my”» → `koniugacja-am-asz`, `koniugacja-e-isz`, `koniugacja-e-esz`, `isc-jechac`, `jesc-pic` · h5 «Kiedy? Wybierz formę» → `przyimki-czasu`, `pogoda-pory-roku` · h6 «Popraw błąd» → `przyimki-czasu`, `koniugacja-e-esz`
 
 ### pl-kp-03-o-sobie-korzenie — 03 · Nazywam się… Ja i moje polskie korzenie (A1, №3)
 - `pl-kp-03-o-sobie-korzenie/grammar?blocks=g2-g3` (§🧩 3. Gramatyka: kim jestem i kim byli moi przodkow): g2 «2. Ile masz lat?» → `liczebnik-rzeczownik` · g3 «3. Kim jestem i skąd jestem?» → `narzednik-zawod-z`, `dopelniacz-przyimki`, `miejscownik-miejsce`, `data-pelna`, `byc`

@@ -6,7 +6,7 @@
 | n | id | Тема | Статус |
 |---|---|---|---|
 | 1 | (B1-група) Wydarzenia | Дати й історія Польщі | пройдено |
-| 2 | pl-kp-02-swieta | Wesołych Świąt! Polskie święta i tradycje | готово 2026-10-22 |
+| 2 | pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje | Wesołych Świąt! Polskie święta i tradycje | готово 2026-10-22, перероблено за стандартом 2026-12-27 |
 | 3 | pl-kp-03-o-sobie-korzenie | Nazywam się… Ja i moje polskie korzenie | готово 2026-10-27 |
 | 4 | — | Symbole narodowe: flaga, godło, hymn | план |
 | 5 | — | Geografia: stolica, rzeki, góry, morze, sąsiedzi | план |
@@ -15,12 +15,11 @@
 
 Блок «o sobie i polskich korzeniach» не проходили до 2026-10-27 — закрито уроком 03.
 
-## Як зібрано pl-kp-02 (без Cursor)
-- Вправи: standalone HTML на рендерері pl-kpk1 (`public/standalone/pl-kp-02-swieta-{czytanie,slownictwo,gramatyka-1,gramatyka-2,zadania,praca-domowa}.html`), коміт `cbb5b96` у main; у Notion — embed через htmlpreview.github.io з хешем коміту.
-- Граматика замість слайдів — таблиці «Ściąga» у toggle на сторінці Notion.
-- Аудіо немає: діалог c1 викладач читає з учнем у ролях.
-- Teacher-сторінка поруч у модулі (план хвилин, типові помилки, рубрика, зразок листа).
-- Граматичні теги: data-swieta, w-na-swieto, przed-po-swieta, forma-my-wy, szyk, dialog, kalki-uk.
+## Урок 02 (перероблено 27.12.2026 за LESSON_PROTOCOL v4)
+- Вправи — LMS JSON `pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje-{vocab,grammar,comm-tasks,hw}.json`. Старі `public/standalone/pl-kp-02-swieta-*.html` сторінка більше не використовує.
+- Граматика — 4 порції: дата (g1–g3) · w / na / пора року (g4–g7) · przed / po (g8–g10) · форми my / wy (g11–g14) · збірні gz.
+- Теги: data-podstawowa, przyimki-czasu, pogoda-pory-roku, koniugacja-am-asz / -e-esz / -e-isz, isc-jechac, jesc-pic, kalki-uk.
+- Довідник форм — `ref/daty.md`.
 
 ## Як зібрано pl-kp-03 (LESSON_PROTOCOL v3.11)
 - Вправи — LMS JSON у `src/content/queue-published/pl-kp-03-o-sobie-korzenie-{vocab,grammar,comm-tasks,hw}.json`; embed `werba-way.vercel.app/embed/pl-kp-03-o-sobie-korzenie/…` (grammar: g1 · g2-g3 · g4-g6).
