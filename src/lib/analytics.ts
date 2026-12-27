@@ -33,7 +33,7 @@ const PAGE = 1000;
 /** PostgREST returns at most 1000 rows per request — page until done (capped). */
 export async function fetchAttempts(
   supabase: SupabaseClient,
-  opts: { sinceIso?: string; studentId?: string; cap?: number } = {}
+  opts: { sinceIso?: string; studentId?: string; point?: string; cap?: number } = {}
 ): Promise<AttemptRow[]> {
   const cap = opts.cap ?? 20000;
   const out: AttemptRow[] = [];
@@ -41,6 +41,7 @@ export async function fetchAttempts(
     let q = supabase.from('embed_attempts').select(COLS).order('created_at', { ascending: true }).range(from, from + PAGE - 1);
     if (opts.sinceIso) q = q.gte('created_at', opts.sinceIso);
     if (opts.studentId) q = q.eq('student_id', opts.studentId);
+    if (opts.point) q = q.eq('grammar_point', opts.point);
     const { data, error } = await q;
     if (error || !data) break;
     out.push(...(data as AttemptRow[]));

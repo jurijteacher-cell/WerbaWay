@@ -6,6 +6,7 @@ import { groupByCourse, listPages, numberCourses } from '@/lib/pages/pages';
 import { applyCourseOverrides, fetchCourseOverrides } from '@/lib/pages/course';
 import { fetchHidden } from '@/lib/pages/trash';
 import { loadDeck } from '@/lib/words';
+import { loadPassedVocab } from '@/lib/vocab-passed';
 import { avatarColor, initials, relDay } from '@/lib/students';
 import { LessonTimeline } from '@/components/teacher/LessonTimeline';
 import { buildTimeline, nextLesson } from '@/lib/lesson-timeline';
@@ -97,7 +98,10 @@ export default async function StudentProfilePage({ params, searchParams }: { par
     titles: new Map(pages.map((p) => [p.slug, { title: p.title, level: p.level, icon: p.icon }])),
   });
 
-  const decks = done.map((r) => loadDeck(r.lesson_slug as string)).filter((d): d is NonNullable<typeof d> => !!d && d.words.length > 0);
+  const vocabAt = userId ? await loadPassedVocab(supabase, userId, attempts) : new Map<string, string>();
+  const decks = [...new Set([...done.map((r) => r.lesson_slug as string), ...vocabAt.keys()])]
+    .filter((slug) => !hidden.has(slug))
+    .map((slug) => loadDeck(slug)).filter((d): d is NonNullable<typeof d> => !!d && d.words.length > 0);
   const wordsTotal = decks.reduce((n, d) => n + d.words.length, 0);
   const wordsKnown = (vocab ?? []).filter((v) => v.known && decks.some((d) => d.slug === v.lesson_slug)).length;
   const hwTodo = done.filter((r) => r.homework_assigned_at && !r.homework_done_at).length;
