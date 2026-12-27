@@ -6,8 +6,8 @@ import { changedWords, type FixEdits, type FixToken } from '@/lib/fix-sentence';
 
 /**
  * «Popraw zdanie»: every word is a separate tile; a click turns the tile into a field in place.
- * Several words may be typed in one field. Every tile has one small button: × removes the word,
- * and once the word is removed or changed the same button (↩) brings it back. «+» between the tiles adds a word. Esc does the same as ↩.
+ * Several words may be typed in one field. Every tile has one round button on its corner: red × removes the word,
+ * and once the word is removed or changed the same button (green ↩) brings it back. «+» between the tiles adds a word. Esc does the same as ↩.
  */
 export function FixSentence({
   k,
@@ -96,7 +96,7 @@ export function FixSentence({
   const tool = (id: string, label: string, back: boolean, next: string | null) => (
     <button
       type="button"
-      className="nb-fix-tool"
+      className={`nb-fix-tool${back ? ' back' : ''}`}
       aria-label={label}
       title={back ? 'Przywróć' : 'Usuń'}
       // the open field must not collapse and move the button under the cursor
@@ -208,7 +208,7 @@ export function FixSentence({
 }
 
 const Glyph = ({ d }: { d: string }) => (
-  <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+  <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
     <path d={d} />
   </svg>
 );
