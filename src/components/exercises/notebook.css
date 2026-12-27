@@ -22,6 +22,10 @@
   --nb-gold-soft: #e7dcff;
   --nb-yellow: #e4d9ff;
   --nb-yellow-soft: #f2ecff;
+  /* letter keys ą ć ę…: a light highlighter yellow (Юра, 27.12.2026) */
+  --nb-marker: #fff5c7;
+  --nb-marker-hover: #ffeb99;
+  --nb-marker-line: #efdc93;
   --nb-mint: #9adcc3;
   --nb-sky: #d3e9fb;
   --nb-sky-line: #a9d6f4;
@@ -904,8 +908,8 @@ span.nb-chip.nb-fix-tile.active:hover {
   height: 32px;
   padding: 0 6px;
   border-radius: 8px;
-  border: 1px solid var(--nb-edge);
-  background: var(--nb-paper);
+  border: 1px solid var(--nb-marker-line);
+  background: var(--nb-marker);
   color: var(--nb-ink);
   font-family: var(--nb-text);
   font-size: 16px;
@@ -913,7 +917,7 @@ span.nb-chip.nb-fix-tile.active:hover {
   transition: background var(--nb-fast) var(--nb-ease), transform var(--nb-fast) var(--nb-ease);
 }
 .nb-keys button:hover {
-  background: var(--nb-yellow-soft);
+  background: var(--nb-marker-hover);
   border-color: var(--nb-gold);
 }
 .nb-keys button:active {
@@ -2885,7 +2889,8 @@ span.nb-chip.nb-fix-tile.active:hover {
 .mx-error { color: var(--nb-no); font-size: 14.5px; }
 
 .mx-keys { position: sticky; bottom: max(8px, env(safe-area-inset-bottom, 0px)); z-index: 5; display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; margin-top: 12px; padding: 6px; width: fit-content; max-width: 100%; margin-left: auto; margin-right: auto; background: var(--nb-paper); border: 1px solid var(--nb-edge); border-radius: 12px; box-shadow: 0 4px 12px rgba(28,35,72,.14); }
-.mx-keys button { min-width: 34px; height: 34px; border: 1px solid var(--nb-edge); background: var(--nb-paper-2); border-radius: 8px; font-family: var(--nb-body); font-size: 16px; font-weight: 700; color: var(--nb-ink); cursor: pointer; }
+.mx-keys button { min-width: 34px; height: 34px; border: 1px solid var(--nb-marker-line); background: var(--nb-marker); border-radius: 8px; font-family: var(--nb-body); font-size: 16px; font-weight: 700; color: var(--nb-ink); cursor: pointer; }
+.mx-keys button:hover { background: var(--nb-marker-hover); }
 
 .mx-result { text-align: center; }
 .mx-stamp { display: inline-block; font-family: var(--nb-display); font-weight: 600; font-size: 52px; line-height: 1; color: var(--nb-ink); transform: rotate(-5deg); margin: 8px 0 12px; border: 3px solid var(--nb-ink); border-radius: 8px; padding: 10px 20px; font-variant-numeric: tabular-nums; }
@@ -3112,15 +3117,15 @@ span.nb-chip.nb-fix-tile.active:hover {
   min-width: 32px;
   height: 32px;
   border-radius: 8px;
-  border: 1px solid var(--nb-edge);
-  background: var(--nb-paper);
+  border: 1px solid var(--nb-marker-line);
+  background: var(--nb-marker);
   font-family: var(--nb-text);
   font-size: 16px;
   color: var(--nb-ink);
   cursor: pointer;
 }
 .placement-diacritics button:hover {
-  background: var(--nb-yellow-soft);
+  background: var(--nb-marker-hover);
   border-color: var(--nb-gold);
 }
 .placement-h2 {
