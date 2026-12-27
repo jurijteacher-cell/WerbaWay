@@ -1043,43 +1043,59 @@ span.nb-chip.nb-fix-tile.active:hover {
   margin: 0 0 2px;
 }
 
-/* true / false */
-.nb-tf-row {
-  display: inline-flex;
-  gap: 6px;
-  padding: 4px;
-  border-radius: 999px;
+/* true / false: the statement and each answer sit in their own frame (Юра, 27.12.2026) */
+.nb-q.nb-tf-q {
+  margin: 0 0 10px;
+  padding: 10px 18px;
+  border: 1.5px solid var(--nb-edge);
+  border-radius: 22px;
   background: var(--nb-paper-2);
+  line-height: 1.5;
+}
+.nb-item:has(> div > .nb-tf-q:first-child) > .nb-item-num {
+  margin-top: 10px;
+}
+.nb-tf-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 .nb-tf {
-  min-width: 92px;
-  height: 38px;
-  padding: 0 14px;
+  min-width: 112px;
+  min-height: 44px;
+  padding: 0 18px;
   border-radius: 999px;
-  border: 0;
-  background: transparent;
+  border: 1.5px solid var(--nb-edge);
+  background: var(--nb-paper-2);
   color: var(--nb-ink-soft);
   font-family: var(--nb-body);
   font-weight: 600;
   font-size: 14px;
   cursor: pointer;
   transition: background var(--nb-mid) var(--nb-ease), color var(--nb-mid) var(--nb-ease),
-    transform var(--nb-fast) var(--nb-ease);
+    border-color var(--nb-mid) var(--nb-ease), transform var(--nb-fast) var(--nb-ease);
 }
-.nb-tf:hover {
-  color: var(--nb-ink);
+/* TAK / NIE / BI fit one row on a phone */
+.mx-tf .nb-tf {
+  min-width: 80px;
+  padding: 0 14px;
+}
+.nb-tf:hover:not(:disabled) {
+  border-color: var(--nb-edge-strong);
 }
 .nb-tf.sel {
-  background: #fff;
+  background: var(--nb-yellow-soft);
+  border-color: var(--nb-ink);
   color: var(--nb-ink);
-  box-shadow: var(--nb-shadow-sm);
 }
 .nb-tf.ok {
+  border-color: var(--nb-ok);
   background: var(--nb-ok);
   color: #fff;
   animation: nb-pop var(--nb-slow) var(--nb-spring);
 }
 .nb-tf.no {
+  border-color: var(--nb-no);
   background: var(--nb-no);
   color: #fff;
   animation: nb-shake 380ms var(--nb-ease);
@@ -2815,8 +2831,8 @@ span.nb-chip.nb-fix-tile.active:hover {
 .mx-tf-row p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--nb-ink); }
 .mx-tf-row > span { grid-column: 1 / -1; }
 .mx-tf-btns { display: flex; gap: 6px; }
-.nb-tf.good { background: #e3f6ee; color: var(--nb-ok); box-shadow: 0 0 0 2px var(--nb-ok); }
-.nb-tf.bad { background: #ffe8ed; color: var(--nb-no); box-shadow: 0 0 0 2px var(--nb-no); }
+.nb-tf.good { border-color: transparent; background: #e3f6ee; color: var(--nb-ok); box-shadow: 0 0 0 2px var(--nb-ok); }
+.nb-tf.bad { border-color: transparent; background: #ffe8ed; color: var(--nb-no); box-shadow: 0 0 0 2px var(--nb-no); }
 .nb-tf:disabled { cursor: default; }
 
 .mx-bank { list-style: none; margin: 0 0 12px; padding: 12px 14px; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 6px 16px; background: var(--nb-paper-2); border: 1px solid var(--nb-edge); border-radius: 4px; font-size: 14px; color: var(--nb-ink); }
@@ -4244,9 +4260,6 @@ span.nb-chip.nb-fix-tile.active:hover {
 }
 
 /* ── пробні іспити: рядок «prawda / fałsz» і луки як у вправах ───────────── */
-.nb-item.mx-tf .nb-q {
-  margin: 0 0 10px;
-}
 .mx-tf .mx-exlabel {
   margin: 0;
 }

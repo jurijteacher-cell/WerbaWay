@@ -216,7 +216,7 @@ export function ExamTasks({ data, blockIds }: Props) {
                   {idx + 1}
                 </span>
                 <div>
-                  <p className="nb-q" style={{ marginBottom: 12 }}>
+                  <p className={`nb-q${isTF ? ' nb-tf-q' : ''}`} style={{ marginBottom: 12 }}>
                     {isTF ? item.statement : item.question}
                   </p>
 
