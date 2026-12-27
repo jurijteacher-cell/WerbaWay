@@ -17,12 +17,19 @@ const OK = /^src\/content\/(pages\/[a-z0-9][a-z0-9-]*\.md|queue-published\/[a-z0
 const dry = process.argv.includes('--dry-run');
 const sha = (s) => createHash('sha256').update(s).digest('hex');
 
-const r = await fetch(`${SITE}/api/lectures/edited`, { headers: { 'cache-control': 'no-cache' } });
-if (!r.ok) {
-  console.error(`✗ ${SITE}/api/lectures/edited → HTTP ${r.status}`);
+// Захист Vercel від ботів зрідка віддає замість JSON сторінку перевірки: пробуємо ще
+async function edited() {
+  let why = '';
+  for (let i = 0; i < 4; i++) {
+    if (i) await new Promise((r) => setTimeout(r, i * 5000));
+    const r = await fetch(`${SITE}/api/lectures/edited`, { headers: { 'cache-control': 'no-cache' } }).catch((e) => ({ ok: false, status: e.message }));
+    if (r.ok && r.headers.get('content-type')?.includes('json')) return (await r.json()).lessons ?? [];
+    why = r.ok ? 'не JSON (перевірка на бота)' : `HTTP ${r.status}`;
+  }
+  console.error(`✗ ${SITE}/api/lectures/edited → ${why}`);
   process.exit(1);
 }
-const { lessons = [] } = await r.json();
+const lessons = await edited();
 let n = 0;
 const done = [];
 for (const l of lessons) {
