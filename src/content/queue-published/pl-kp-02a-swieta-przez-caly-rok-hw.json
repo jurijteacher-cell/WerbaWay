@@ -1,0 +1,395 @@
+{
+  "lesson_id": "pl-kp-02a-swieta-przez-caly-rok",
+  "exercise_type": "fill-in-blank",
+  "title": "Praca domowa: małe święta i rodzinne dni",
+  "instruction": "Sześć krótkich ćwiczeń o innych ważnych dniach w roku.",
+  "estimated_minutes": 30,
+  "blocks": [
+    {
+      "block_id": "h1",
+      "part": 1,
+      "exercise_type": "matching",
+      "title": "Co mówimy albo robimy tego dnia?",
+      "instruction": "Połącz pary.",
+      "items": [
+        {
+          "id": "h1-1",
+          "left": "Dzień Babci (21 stycznia)",
+          "right": "Wnuki dzwonią do babci i dają jej laurkę.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h1-2",
+          "left": "Dzień Kobiet (8 marca)",
+          "right": "Mężczyźni dają kobietom kwiaty.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h1-3",
+          "left": "prima aprilis (1 kwietnia)",
+          "right": "Ludzie robią żarty. Nie wierz we wszystko!",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h1-4",
+          "left": "Dzień Ojca (23 czerwca)",
+          "right": "Dzieci składają życzenia tacie.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h1-5",
+          "left": "Dzień Nauczyciela (14 października)",
+          "right": "Uczniowie dziękują nauczycielom.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h1-6",
+          "left": "imieniny",
+          "right": "Świętujemy dzień swojego imienia, na przykład Anny.",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "h2",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Dzień Babci: uzupełnij tekst",
+      "instruction": "Wybierz słowo, które pasuje.",
+      "text": "Dwudziestego pierwszego stycznia Bartek i Maja {h2-1} do babci. Bartek ma dla niej laurkę, a Maja — mały {h2-2}. Babcia bardzo się cieszy. Wnuki {h2-3} jej piosenkę „Sto lat” i {h2-4} życzenia: „Dużo {h2-5}, babciu!”. Potem wszyscy {h2-6} razem ciasto i piją herbatę.",
+      "items": [
+        {
+          "id": "h2-1",
+          "answer": "jadą",
+          "accept": [],
+          "options": [
+            "jadają",
+            "jadą",
+            "jedzą"
+          ],
+          "explanation": "jechać → oni jadą",
+          "grammar_point": "isc-jechac"
+        },
+        {
+          "id": "h2-2",
+          "answer": "prezent",
+          "accept": [],
+          "options": [
+            "znicz",
+            "prezent",
+            "cmentarz"
+          ],
+          "explanation": "Babcia dostaje prezent.",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h2-3",
+          "answer": "śpiewają",
+          "accept": [],
+          "options": [
+            "śpiewamy",
+            "śpiewą",
+            "śpiewają"
+          ],
+          "explanation": "-amy → -ają",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h2-4",
+          "answer": "składają",
+          "accept": [],
+          "options": [
+            "składą",
+            "składamy",
+            "składają"
+          ],
+          "explanation": "-amy → -ają",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h2-5",
+          "answer": "zdrowia",
+          "accept": [],
+          "options": [
+            "zdrowia",
+            "zdrowie",
+            "zdrowiem"
+          ],
+          "explanation": "dużo (czego?) zdrowia",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h2-6",
+          "answer": "jedzą",
+          "accept": [],
+          "options": [
+            "jadą",
+            "jedzą",
+            "jemy"
+          ],
+          "explanation": "jeść → oni jedzą",
+          "grammar_point": "jesc-pic"
+        }
+      ]
+    },
+    {
+      "block_id": "h3",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Prima aprilis w szkole: uzupełnij tekst",
+      "instruction": "Wybierz słowo, które pasuje.",
+      "text": "Pierwszego kwietnia uczniowie {h3-1} żarty. Dwaj chłopcy {h3-2} do klasy i mówią: „Dziś nie ma lekcji!”. Inni {h3-3} kartkę na drzwiach. Nauczyciele też {h3-4} dobry humor: {h3-5} trudny test na tablicy, a potem mówią: „Prima aprilis!”. Po lekcjach dzieci {h3-6} do domu i szukają nowych żartów dla rodziców.",
+      "items": [
+        {
+          "id": "h3-1",
+          "answer": "robią",
+          "accept": [],
+          "options": [
+            "robiają",
+            "robią",
+            "robimy"
+          ],
+          "explanation": "b → -ią",
+          "grammar_point": "koniugacja-e-isz"
+        },
+        {
+          "id": "h3-2",
+          "answer": "wchodzą",
+          "accept": [],
+          "options": [
+            "wchodzają",
+            "wchodzimy",
+            "wchodzą"
+          ],
+          "explanation": "-imy, przed końcówką dz → -ą",
+          "grammar_point": "koniugacja-e-isz"
+        },
+        {
+          "id": "h3-3",
+          "answer": "czytają",
+          "accept": [],
+          "options": [
+            "czytą",
+            "czytają",
+            "czyta"
+          ],
+          "explanation": "-amy → -ają",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h3-4",
+          "answer": "mają",
+          "accept": [],
+          "options": [
+            "mają",
+            "mą",
+            "mamy"
+          ],
+          "explanation": "mamy → mają",
+          "grammar_point": "miec"
+        },
+        {
+          "id": "h3-5",
+          "answer": "piszą",
+          "accept": [],
+          "options": [
+            "piszą",
+            "pisają",
+            "piszemy"
+          ],
+          "explanation": "-emy → -ą",
+          "grammar_point": "koniugacja-e-esz"
+        },
+        {
+          "id": "h3-6",
+          "answer": "wracają",
+          "accept": [],
+          "options": [
+            "wracą",
+            "wracamy",
+            "wracają"
+          ],
+          "explanation": "-amy → -ają",
+          "grammar_point": "koniugacja-am-asz"
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Co oni robią? Wpisz formę",
+      "instruction": "Wpisz czasownik w formie „oni”.",
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "W Dzień Kobiet panowie ___ róże. (kupujemy)",
+          "answer": "kupują",
+          "explanation": "-emy → -ą",
+          "grammar_point": "koniugacja-e-esz"
+        },
+        {
+          "id": "h4-2",
+          "text": "Goście ___ na torcie dwadzieścia świeczek. (liczymy)",
+          "answer": "liczą",
+          "explanation": "-ymy → -ą",
+          "grammar_point": "koniugacja-e-ysz"
+        },
+        {
+          "id": "h4-3",
+          "text": "Na imieninach goście ___ kawę. (pijemy)",
+          "answer": "piją",
+          "explanation": "-emy → -ą",
+          "grammar_point": "jesc-pic"
+        },
+        {
+          "id": "h4-4",
+          "text": "Wnuki ___ dziadkowi książkę. (dajemy)",
+          "answer": "dają",
+          "explanation": "dajemy → dają",
+          "grammar_point": "koniugacja-e-esz"
+        },
+        {
+          "id": "h4-5",
+          "text": "Rodzice ___ w kuchni. (rozmawiamy)",
+          "answer": "rozmawiają",
+          "explanation": "-amy → -ają",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h4-6",
+          "text": "Dzieci ___ tatę na rowerze. (gonimy)",
+          "answer": "gonią",
+          "explanation": "n → -ią",
+          "grammar_point": "koniugacja-e-isz"
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "part": 1,
+      "exercise_type": "sentence-building",
+      "title": "Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Kliknij błędne słowo i popraw je.",
+      "items": [
+        {
+          "id": "h5-1",
+          "prompt": "Uczniowie śpiewą piosenkę dla nauczycielki.",
+          "answer": "Uczniowie śpiewają piosenkę dla nauczycielki.",
+          "accept": [],
+          "explanation": "śpiewamy → śpiewają",
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h5-2",
+          "prompt": "Moi rodzice jemy tort.",
+          "answer": "Moi rodzice jedzą tort.",
+          "accept": [],
+          "explanation": "oni jedzą",
+          "grammar_point": "jesc-pic"
+        },
+        {
+          "id": "h5-3",
+          "prompt": "Dzieci dzwonimy do dziadka.",
+          "answer": "Dzieci dzwonią do dziadka.",
+          "accept": [],
+          "explanation": "oni dzwonią",
+          "grammar_point": "koniugacja-e-isz"
+        },
+        {
+          "id": "h5-4",
+          "prompt": "W sobotę goście idzą na imieniny Anny.",
+          "answer": "W sobotę goście idą na imieniny Anny.",
+          "accept": [],
+          "explanation": "idziemy → idą",
+          "grammar_point": "isc-jechac"
+        },
+        {
+          "id": "h5-5",
+          "prompt": "Koleżanki szuką prezentu dla taty.",
+          "answer": "Koleżanki szukają prezentu dla taty.",
+          "accept": [],
+          "explanation": "szukamy → szukają",
+          "grammar_point": "koniugacja-am-asz"
+        }
+      ]
+    },
+    {
+      "block_id": "h6",
+      "part": 1,
+      "exercise_type": "sentence-building",
+      "title": "Ułóż zdanie",
+      "instruction": "Ułóż zdanie ze słów.",
+      "items": [
+        {
+          "id": "h6-1",
+          "words": [
+            "W",
+            "marcu",
+            "mężczyźni",
+            "kupują",
+            "kobietom",
+            "kwiaty."
+          ],
+          "answer": "W marcu mężczyźni kupują kobietom kwiaty.",
+          "accept": [
+            "Mężczyźni kupują kobietom kwiaty w marcu.",
+            "W marcu mężczyźni kupują kwiaty kobietom.",
+            "Mężczyźni w marcu kupują kobietom kwiaty.",
+            "W marcu kobietom mężczyźni kupują kwiaty.",
+            "Kwiaty kobietom mężczyźni kupują w marcu."
+          ],
+          "grammar_point": "koniugacja-e-esz"
+        },
+        {
+          "id": "h6-2",
+          "words": [
+            "Goście",
+            "śpiewają",
+            "„Sto",
+            "lat”."
+          ],
+          "answer": "Goście śpiewają „Sto lat”.",
+          "accept": [
+            "„Sto lat” śpiewają Goście."
+          ],
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h6-3",
+          "words": [
+            "Dziadek",
+            "i",
+            "babcia",
+            "czekają",
+            "na",
+            "wnuki."
+          ],
+          "answer": "Dziadek i babcia czekają na wnuki.",
+          "accept": [
+            "Babcia i Dziadek czekają na wnuki.",
+            "Na wnuki czekają Dziadek i babcia."
+          ],
+          "grammar_point": "koniugacja-am-asz"
+        },
+        {
+          "id": "h6-4",
+          "words": [
+            "Uczniowie",
+            "dziękują",
+            "nauczycielom",
+            "za",
+            "pracę."
+          ],
+          "answer": "Uczniowie dziękują nauczycielom za pracę.",
+          "accept": [
+            "Uczniowie dziękują za pracę nauczycielom.",
+            "Nauczycielom dziękują Uczniowie za pracę.",
+            "Za pracę Uczniowie dziękują nauczycielom."
+          ],
+          "grammar_point": "koniugacja-e-esz"
+        }
+      ]
+    }
+  ]
+}

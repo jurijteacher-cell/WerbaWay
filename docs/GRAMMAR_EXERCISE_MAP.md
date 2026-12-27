@@ -1,7 +1,7 @@
 # Карта граматики: тема → конкретні вправи на сайті
 
 Згенеровано `python3 scripts/grammar_map.py` (не правити вручну, перегенерувати після нових лекцій).
-Сторінок лекцій: 222 · вікон вправ (grammar / grammar-board / hw / exam): 1739 · тем: 136.
+Сторінок лекцій: 226 · вікон вправ (grammar / grammar-board / hw / exam): 1765 · тем: 136.
 Теги канонізовані через `docs/grammar-registry.json`. Розділ 1: лекція → блоки (gN — вікно grammar, hw:/exam:/grammar-board: — інші вікна). Розділ 2: кожне вікно embed з назвами блоків.
 Службові теги (slownictwo, kalki-*, czytanie…) не показано.
 
@@ -10,7 +10,7 @@
 ### `akcent` — наголос · A0 — 1 блоків у 1 лекціях
 - pl-a0-04-liczby-kontakt: k1
 
-### `byc` — być · A0 — 32 блоків у 11 лекціях
+### `byc` — być · A0 — 34 блоків у 12 лекціях
 - pl-a0-02-glosk: g1, g2, g3, g6, g7, gz, hw:h1, hw:h4
 - pl-a0-04-liczby-kontakt: k1
 - pl-a1-05-kim-jestes: g5, g6, g7, g8, g9, gz, hw:h3, hw:h4, hw:h5
@@ -20,6 +20,7 @@
 - pl-a1-09-ty-czy-pan: gz, hw:h2
 - pl-a1-en-02-rodzaj-przymiotniki: g4, g5, g6, hw:h3
 - pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje: g14
+- pl-kp-02a-swieta-przez-caly-rok: g5, gz
 - pl-nier-03-czas-terazniejszy: g7, hw:h3
 - pl-nier-04-rodzaj-i-przymiotnik: gz
 
@@ -33,10 +34,11 @@
 - pl-preg-r4-powtorka: g3, hw:h2, hw:h3
 - ru-a0-04-my-vy-oni: g8, g9
 
-### `miec` — mieć · A0 — 17 блоків у 7 лекціях
+### `miec` — mieć · A0 — 18 блоків у 8 лекціях
 - pl-a0-02-glosk: g10, gz
 - pl-a0-04-liczby-kontakt: g5, g6, g7, g8, gz, k1, hw:h3, hw:h4
 - pl-a1-en-03-biernik: hw:h5
+- pl-kp-02a-swieta-przez-caly-rok: hw:h3
 - pl-kp-03-o-sobie-korzenie: g2, g3
 - pl-nier-03-czas-terazniejszy: g4, hw:h3
 - pl-nier-04-rodzaj-i-przymiotnik: gz
@@ -209,18 +211,20 @@
 - pl-trener-01-zawod-trenera: g2, hw:h1, hw:h3
 - ru-a0-07-v-kafe: g8, gz
 
-### `isc-jechac` — iść / jechać · A1 — 12 блоків у 3 лекціях
+### `isc-jechac` — iść / jechać · A1 — 17 блоків у 4 лекціях
 - pl-a0-en-05-co-robisz: g8, gz, hw:h3
 - pl-b1-group-07-dojazd: g1, g7, gz, hw:hw3
 - pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje: g11, g12, g13, gz, hw:h4
+- pl-kp-02a-swieta-przez-caly-rok: g5, g6, gz, hw:h2, hw:h5
 
-### `jesc-pic` — jeść / pić · A1 — 15 блоків у 4 лекціях
+### `jesc-pic` — jeść / pić · A1 — 22 блоків у 5 лекціях
 - pl-a0-en-05-co-robisz: g6, g8, g9, g10, gz, hw:h2, hw:h3
 - pl-a0-en-06-gdzie-jest: g1
 - pl-a1-09b-kogo-co: v1
 - pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje: g11, g12, g13, gz, hw:h2, hw:h4
+- pl-kp-02a-swieta-przez-caly-rok: g3, g5, g6, gz, hw:h2, hw:h4, hw:h5
 
-### `koniugacja-am-asz` — дієвідміна -am/-asz · A1 — 76 блоків у 15 лекціях
+### `koniugacja-am-asz` — дієвідміна -am/-asz · A1 — 87 блоків у 16 лекціях
 - pl-a0-en-05-co-robisz: g3, g4, g5, g6, g7, g9, g10, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-a0-en-06-gdzie-jest: g1
 - pl-a0-02-glosk: g4, g9, gz, hw:h2, hw:h6
@@ -232,22 +236,24 @@
 - pl-exam-01-pasje: g1, g3, g5, g6, hw:h2, hw:h3
 - pl-czasy-01-czas-terazniejszy: t2, g1, g9, g10, g12, g13, gz, hw:h1, hw:h2
 - pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje: g11, g12, g13, gz, hw:h2, hw:h4
+- pl-kp-02a-swieta-przez-caly-rok: g1, g2, g3, g4, g6, gz, hw:h2, hw:h3, hw:h4, hw:h5, hw:h6
 - pl-kpk1-r02-powtorka: g3, hw:h3
 - pl-nier-03-czas-terazniejszy: g2, hw:h2
 - pl-telc-mow-02-jak-wyglada: g9, gz, hw:h6
 - ru-a0-04-my-vy-oni: g1, g2, g5, g6, hw:h1, hw:h3
 
-### `koniugacja-e-esz` — дієвідміна -ę/-esz · A1 — 45 блоків у 8 лекціях
+### `koniugacja-e-esz` — дієвідміна -ę/-esz · A1 — 53 блоків у 9 лекціях
 - pl-a0-en-05-co-robisz: g3, g4, g5, g6, g7, g9, g10, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-a0-en-06-gdzie-jest: g1
 - pl-a1-en-01-czas-terazniejszy: g4, hw:h1
 - pl-exam-01-pasje: g2, g3, g5, g6, g7, hw:h2
 - pl-czasy-01-czas-terazniejszy: t2, g1, g2, g3, g4, g5, g10, g12, g13, gz, hw:h1, hw:h2, hw:h3, hw:h4
 - pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje: g11, g12, g13, hw:h4, hw:h6
+- pl-kp-02a-swieta-przez-caly-rok: g3, g4, g5, g6, gz, hw:h3, hw:h4, hw:h6
 - pl-nier-03-czas-terazniejszy: g2, g3, hw:h2
 - pl-telc-mow-02-jak-wyglada: g9
 
-### `koniugacja-e-isz` — дієвідміна -ę/-isz · A1 — 56 блоків у 12 лекціях
+### `koniugacja-e-isz` — дієвідміна -ę/-isz · A1 — 64 блоків у 13 лекціях
 - pl-a0-en-05-co-robisz: g3, g4, g5, g6, g7, g9, g10, gz, hw:h1, hw:h3, hw:h4, hw:h5
 - pl-a0-en-06-gdzie-jest: g1
 - pl-a1-09b-kogo-co: v1
@@ -255,6 +261,7 @@
 - pl-exam-01-pasje: g3, g5, g6, g7, hw:h2
 - pl-czasy-01-czas-terazniejszy: t2, g1, g6, g7, g8, g12, g13, gz, hw:h1, hw:h2, hw:h3, hw:h4
 - pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje: g11, g12, g13, g14, hw:h4
+- pl-kp-02a-swieta-przez-caly-rok: g3, g4, g5, g6, gz, hw:h3, hw:h4, hw:h5
 - pl-kpk1-r02-powtorka: g3, g9, hw:h2, hw:h3
 - pl-nier-03-czas-terazniejszy: g3
 - pl-telc-mow-01-co-widzisz: g8, g10, gz, hw:h4
@@ -2678,6 +2685,13 @@
 - `pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje/grammar?blocks=g11,g12,g13,g14` (§🧩 4. Gramatyka: kiedy to jest i co robimy): g11 «My, wy czy oni?» → `koniugacja-e-isz`, `koniugacja-am-asz`, `jesc-pic`, `isc-jechac`, `koniugacja-e-esz` · g12 «Co robimy? Wpisz formę» → `koniugacja-am-asz`, `koniugacja-e-isz`, `isc-jechac`, `jesc-pic`, `koniugacja-e-esz` · g13 «Zmień „ja” na „my”» → `koniugacja-am-asz`, `koniugacja-e-esz`, `isc-jechac`, `koniugacja-e-isz`, `jesc-pic` · g14 «Ułóż zdanie dla konsula» → `przyimki-czasu`, `koniugacja-e-isz`, `data-podstawowa`, `byc`
 - `pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje/grammar?blocks=gz` (§🧩 4. Gramatyka: kiedy to jest i co robimy): gz «Ćwiczenia zbiorcze: kiedy i co robimy» → `przyimki-czasu`, `data-podstawowa`, `koniugacja-am-asz`, `jesc-pic`, `pogoda-pory-roku`, `isc-jechac`
 - `pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje/hw` (§🏠 8. Praca domowa): h2 «Tłusty Czwartek w biurze: uzupełnij tekst» → `przyimki-czasu`, `jesc-pic`, `koniugacja-am-asz` · h3 «Kalendarz Zosi: wpisz daty» → `data-podstawowa` · h4 «Wpisz formę „my”» → `koniugacja-am-asz`, `koniugacja-e-isz`, `koniugacja-e-esz`, `isc-jechac`, `jesc-pic` · h5 «Kiedy? Wybierz formę» → `przyimki-czasu`, `pogoda-pory-roku` · h6 «Popraw błąd» → `przyimki-czasu`, `koniugacja-e-esz`
+
+### pl-kp-02a-swieta-przez-caly-rok — Polskie święta przez cały rok — 15 ludzi, 15 historii (A1, №2.5)
+- `pl-kp-02a-swieta-przez-caly-rok/grammar?blocks=g1,g2` (§🧩 8. Gramatyka: co robią Polacy?): g1 «My czy oni?» → `koniugacja-am-asz` · g2 «Polacy śpiewają: wybierz formę» → `koniugacja-am-asz`
+- `pl-kp-02a-swieta-przez-caly-rok/grammar?blocks=g3,g4` (§🧩 8. Gramatyka: co robią Polacy?): g3 «Jaka końcówka: -ają czy -ą?» → `koniugacja-e-isz`, `koniugacja-e-esz`, `koniugacja-am-asz`, `jesc-pic` · g4 «Co robią Polacy? Wpisz formę» → `koniugacja-e-isz`, `koniugacja-e-esz`, `koniugacja-am-asz`
+- `pl-kp-02a-swieta-przez-caly-rok/grammar?blocks=g5,g6` (§🧩 8. Gramatyka: co robią Polacy?): g5 «Jedzą, idą, są: trudne formy» → `koniugacja-e-esz`, `jesc-pic`, `isc-jechac`, `byc`, `koniugacja-e-isz` · g6 «Zmień „my” na „Polacy”» → `koniugacja-am-asz`, `koniugacja-e-esz`, `jesc-pic`, `isc-jechac`, `koniugacja-e-isz`
+- `pl-kp-02a-swieta-przez-caly-rok/grammar?blocks=gz` (§🧩 8. Gramatyka: co robią Polacy?): gz «Ćwiczenia zbiorcze: co robią Polacy?» → `koniugacja-am-asz`, `koniugacja-e-isz`, `koniugacja-e-esz`, `jesc-pic`, `byc`, `isc-jechac`
+- `pl-kp-02a-swieta-przez-caly-rok/hw` (§🏠 12. Praca domowa): h2 «Dzień Babci: uzupełnij tekst» → `koniugacja-am-asz`, `isc-jechac`, `jesc-pic` · h3 «Prima aprilis w szkole: uzupełnij tekst» → `koniugacja-e-isz`, `koniugacja-am-asz`, `miec`, `koniugacja-e-esz` · h4 «Co oni robią? Wpisz formę» → `koniugacja-e-esz`, `koniugacja-e-isz`, `jesc-pic`, `koniugacja-am-asz` · h5 «Popraw błąd» → `koniugacja-am-asz`, `jesc-pic`, `koniugacja-e-isz`, `isc-jechac` · h6 «Ułóż zdanie» → `koniugacja-e-esz`, `koniugacja-am-asz`
 
 ### pl-kp-03-o-sobie-korzenie — Nazywam się… Ja i moje polskie korzenie (A1, №3)
 - `pl-kp-03-o-sobie-korzenie/grammar?blocks=g1,g2,g3` (§🧩 4. Gramatyka: kim jestem i skąd jest moja rodzin): g1 «Rok, lata czy lat? Popatrz na ostatnie słowo» → `liczebnik-rzeczownik` · g2 «Ile lat ma rodzina? Wybierz odpowiedź» → `liczebnik-rzeczownik`, `miec` · g3 «Popraw błąd: wiek» → `liczebnik-rzeczownik`, `miec`
