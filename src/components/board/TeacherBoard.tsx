@@ -2,7 +2,8 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
-import { Paperclip, User, UserMinus, X } from 'lucide-react';
+import { useRouter } from 'next/navigation';
+import { Minus, Paperclip, User, UserMinus, X } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
 import { useT } from '@/i18n/client';
 import { Switch } from '@/components/ui/Switch';
@@ -53,6 +54,7 @@ export function TeacherBoard({
   addId?: string;
 }) {
   const t = useT();
+  const router = useRouter();
   const supabase = useMemo(() => createClient(), []);
   const [els, setEls] = useState<BoardEl[]>(initial.els);
   const [vp, setVpState] = useState<Viewport>(initial.vp ?? { x: 40, y: 40, zoom: 1 });
@@ -577,6 +579,13 @@ export function TeacherBoard({
   const stale = viewers.filter((v) => Date.now() - new Date(v.addedAt).getTime() > 12 * 3600 * 1000);
   const candidates = students.filter((s) => !viewers.some((v) => v.id === s.id) && s.name.toLowerCase().includes(q.trim().toLowerCase())).slice(0, 30);
 
+  // дошка відкривається окремою вкладкою, тож «Закрити» закриває вкладку (незбережене дописує pagehide);
+  // якщо браузер не дозволив — повертаємось у кабінет
+  const closeBoard = () => {
+    window.close();
+    setTimeout(() => router.push('/teacher/students'), 300);
+  };
+
   const hasSel = sel.size > 0;
   const picked = selEls();
   const fmtB = editing ? fmt.b : picked.length > 0 && picked.every((e) => isAll(e.text, 'b'));
@@ -681,7 +690,6 @@ export function TeacherBoard({
       ),
     },
     { id: 'clear', label: t('Очистити'), node: <button type="button" className="ww-btn ww-btn-danger ww-btn-sm" onClick={clearAll}>{t('Очистити')}</button> },
-    { id: 'close', label: t('Закрити'), node: <Link href="/teacher/students" className="ww-btn ww-btn-ghost ww-btn-sm">{t('Закрити')}</Link> },
   ];
 
   return (
@@ -689,6 +697,17 @@ export function TeacherBoard({
       <div className="ww-boardscreen-bar">
         <div className="ww-bar">
           <Toolbar items={items} />
+          {/* поза Toolbar: ці дві кнопки ніколи не ховаються в «Ще» */}
+          <div className="ww-board-exit">
+            <Link href="/teacher/students" className="ww-btn ww-btn-secondary ww-btn-sm" aria-label={t('Згорнути')} title={t('Згорнути дошку й повернутись у кабінет')} data-testid="board-minimize">
+              <Minus size={16} aria-hidden="true" />
+              <span>{t('Згорнути')}</span>
+            </Link>
+            <button type="button" className="ww-btn ww-btn-secondary ww-btn-sm" onClick={closeBoard} aria-label={t('Закрити')} title={t('Закрити вкладку з дошкою')} data-testid="board-close">
+              <X size={16} aria-hidden="true" />
+              <span>{t('Закрити')}</span>
+            </button>
+          </div>
         </div>
       </div>
       <div className="ww-boardscreen-main">
