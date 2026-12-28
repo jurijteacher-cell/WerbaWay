@@ -1,0 +1,323 @@
+{
+  "lesson_id": "pl-pisanie-a1-01-moj-dzien",
+  "exercise_type": "pisanie",
+  "title": "Dyktanda: Mój dzień",
+  "blocks": [
+    {
+      "block_id": "p1",
+      "title": "Słowa",
+      "mode": "slowo",
+      "items": [
+        {
+          "id": "1",
+          "a": "slowo-01",
+          "text": "dzień"
+        },
+        {
+          "id": "2",
+          "a": "slowo-02",
+          "text": "kawa"
+        },
+        {
+          "id": "3",
+          "a": "slowo-03",
+          "text": "śniadanie"
+        },
+        {
+          "id": "4",
+          "a": "slowo-04",
+          "text": "praca"
+        },
+        {
+          "id": "5",
+          "a": "slowo-05",
+          "text": "szkoła"
+        },
+        {
+          "id": "6",
+          "a": "slowo-06",
+          "text": "wieczór"
+        },
+        {
+          "id": "7",
+          "a": "slowo-07",
+          "text": "zawsze"
+        },
+        {
+          "id": "8",
+          "a": "slowo-08",
+          "text": "późno"
+        }
+      ]
+    },
+    {
+      "block_id": "p2",
+      "title": "Trudne miejsca",
+      "mode": "pulapki",
+      "items": [
+        {
+          "id": "1",
+          "a": "trudne-01",
+          "text": "wieczór",
+          "hole": "wiecz_r",
+          "options": [
+            "u",
+            "ó"
+          ],
+          "answer": "ó"
+        },
+        {
+          "id": "2",
+          "a": "trudne-02",
+          "text": "szkoła",
+          "hole": "szko_a",
+          "options": [
+            "ł",
+            "l"
+          ],
+          "answer": "ł"
+        },
+        {
+          "id": "3",
+          "a": "trudne-03",
+          "text": "śniadanie",
+          "hole": "_niadanie",
+          "options": [
+            "sz",
+            "ś"
+          ],
+          "answer": "ś"
+        },
+        {
+          "id": "4",
+          "a": "trudne-04",
+          "text": "żyję",
+          "hole": "_yję",
+          "options": [
+            "ż",
+            "rz"
+          ],
+          "answer": "ż"
+        },
+        {
+          "id": "5",
+          "a": "trudne-05",
+          "text": "chleb",
+          "hole": "_leb",
+          "options": [
+            "h",
+            "ch"
+          ],
+          "answer": "ch"
+        },
+        {
+          "id": "6",
+          "a": "trudne-06",
+          "text": "książka",
+          "hole": "k_ążka",
+          "options": [
+            "ś",
+            "si"
+          ],
+          "answer": "si"
+        },
+        {
+          "id": "7",
+          "a": "trudne-07",
+          "text": "mąż",
+          "hole": "m_ż",
+          "options": [
+            "ą",
+            "on"
+          ],
+          "answer": "ą"
+        },
+        {
+          "id": "8",
+          "a": "trudne-08",
+          "text": "godzina",
+          "hole": "g_dzina",
+          "options": [
+            "a",
+            "o"
+          ],
+          "answer": "o"
+        }
+      ]
+    },
+    {
+      "block_id": "p3",
+      "title": "Brakujące słowa",
+      "mode": "czesc",
+      "items": [
+        {
+          "id": "1",
+          "a": "czesc-01",
+          "text": "Rano piję [kawę] i jem [śniadanie]."
+        },
+        {
+          "id": "2",
+          "a": "czesc-02",
+          "text": "[Pracuję] od poniedziałku do [piątku]."
+        },
+        {
+          "id": "3",
+          "a": "czesc-03",
+          "text": "O ósmej [jadę] do [pracy]."
+        },
+        {
+          "id": "4",
+          "a": "czesc-04",
+          "text": "[Wieczorem] czytam [książkę]."
+        },
+        {
+          "id": "5",
+          "a": "czesc-05",
+          "text": "Mój [mąż] gotuje [obiad]."
+        },
+        {
+          "id": "6",
+          "a": "czesc-06",
+          "text": "W [sobotę] długo [śpię]."
+        }
+      ]
+    },
+    {
+      "block_id": "p4",
+      "title": "Całe zdania",
+      "mode": "zdanie",
+      "items": [
+        {
+          "id": "1",
+          "a": "zdanie-01",
+          "text": "Dzień dobry, mam na imię Marta."
+        },
+        {
+          "id": "2",
+          "a": "zdanie-02",
+          "text": "Mieszkam w Krakowie."
+        },
+        {
+          "id": "3",
+          "a": "zdanie-03",
+          "text": "Mam męża i małą córkę."
+        },
+        {
+          "id": "4",
+          "a": "zdanie-04",
+          "text": "Codziennie wstaję o siódmej."
+        },
+        {
+          "id": "5",
+          "a": "zdanie-05",
+          "text": "Moja praca jest bardzo ciekawa."
+        }
+      ]
+    },
+    {
+      "block_id": "p5",
+      "title": "Z pamięci",
+      "mode": "pamiec",
+      "seconds": 5,
+      "items": [
+        {
+          "id": "1",
+          "text": "Rano jest zimno."
+        },
+        {
+          "id": "2",
+          "text": "Nasza szkoła jest blisko domu."
+        },
+        {
+          "id": "3",
+          "text": "Lubię herbatę, ale nie lubię kawy."
+        },
+        {
+          "id": "4",
+          "text": "Po pracy robię zakupy."
+        }
+      ]
+    },
+    {
+      "block_id": "p6",
+      "title": "Liczby i dane",
+      "mode": "dane",
+      "items": [
+        {
+          "id": "1",
+          "a": "dane-01",
+          "label": "Numer telefonu",
+          "text": "[601] [345] [278]",
+          "say": "sześćset jeden, trzysta czterdzieści pięć, dwieście siedemdziesiąt osiem"
+        },
+        {
+          "id": "2",
+          "a": "dane-02",
+          "label": "Godzina spotkania",
+          "text": "[7:45]",
+          "say": "siódma czterdzieści pięć"
+        },
+        {
+          "id": "3",
+          "a": "dane-03",
+          "label": "Cena chleba",
+          "text": "[6,50] zł",
+          "say": "sześć złotych pięćdziesiąt groszy"
+        },
+        {
+          "id": "4",
+          "a": "dane-04",
+          "label": "Adres",
+          "text": "ulica Długa [14], mieszkanie [9]",
+          "say": "ulica Długa czternaście, mieszkanie dziewięć"
+        },
+        {
+          "id": "5",
+          "a": "dane-05",
+          "label": "Nazwisko",
+          "text": "[Kowalczyk]",
+          "say": "Kowalczyk. Ka, o, wu, a, el, ce, zet, igrek, ka."
+        }
+      ]
+    },
+    {
+      "block_id": "p7",
+      "title": "Historia",
+      "mode": "historia",
+      "story": "Sobota Marty",
+      "items": [
+        {
+          "id": "1",
+          "a": "historia-01",
+          "text": "W sobotę nie pracuję."
+        },
+        {
+          "id": "2",
+          "a": "historia-02",
+          "text": "Śpię do dziewiątej."
+        },
+        {
+          "id": "3",
+          "a": "historia-03",
+          "text": "Potem jem śniadanie z rodziną."
+        },
+        {
+          "id": "4",
+          "a": "historia-04",
+          "text": "Po południu idziemy do parku."
+        },
+        {
+          "id": "5",
+          "a": "historia-05",
+          "text": "Wieczorem oglądamy film i pijemy herbatę."
+        }
+      ]
+    },
+    {
+      "block_id": "p8",
+      "title": "Moje błędy",
+      "mode": "bledy",
+      "items": []
+    }
+  ]
+}

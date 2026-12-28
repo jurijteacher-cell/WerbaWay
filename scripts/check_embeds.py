@@ -88,7 +88,7 @@ def main(argv):
     for lid, kinds in sorted(wanted.items()):
         problems = []
         standalone = any(load(f"{QP}/{lid}-{s}.json", remote) is not None for s in ("test", "mock"))
-        for k in ({"grammar"} if is_personal(lid) else set() if standalone else set(REQUIRED)) | set(kinds):
+        for k in ({"grammar"} if is_personal(lid) else set() if standalone else {"pisanie"} if lid.startswith("pl-pisanie-") else set(REQUIRED)) | set(kinds):
             path = f"{QP}/{lid}-{FILE_OF.get(k, k)}.json"
             if remote and path not in files:
                 problems.append(f"немає {k}.json")
@@ -102,7 +102,7 @@ def main(argv):
             if miss:
                 problems.append(f"{k}.json без блоків {','.join(miss)}")
         if kinds:  # --page: exercises that exist in JSON but have no window on the page
-            for k in ("vocab", "grammar", "comm-tasks", "hw", "exam"):
+            for k in ("vocab", "grammar", "comm-tasks", "hw", "exam", "pisanie"):
                 d = load(f"{QP}/{lid}-{k}.json", remote)
                 if d is None:
                     continue

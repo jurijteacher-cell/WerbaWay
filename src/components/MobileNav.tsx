@@ -10,7 +10,7 @@ import { createClient } from '@/lib/supabase/client';
 import { Mark } from '@/components/Mark';
 import { openReport } from '@/components/ReportBug';
 
-export type TabIcon = 'book' | 'class' | 'users' | 'cards' | 'grammar' | 'chart' | 'desk' | 'key';
+export type TabIcon = 'book' | 'class' | 'users' | 'cards' | 'grammar' | 'chart' | 'desk' | 'pen' | 'key';
 export type Tab = { href: string; label: string; icon: TabIcon };
 
 /**
@@ -250,6 +250,7 @@ const PATHS: Record<TabIcon | 'more', JSX.Element> = {
       <path d="M8.5 7V5.5A2 2 0 0 1 10.5 3.5h3a2 2 0 0 1 2 2V7M3 12.5h18" />
     </>
   ),
+  pen: <path d="M4 20l1-4.5L16.2 4.3a2 2 0 0 1 2.8 0l.7.7a2 2 0 0 1 0 2.8L8.5 19zM14 6.5l3.5 3.5" />,
   key: (
     <>
       <circle cx="8" cy="15" r="4.5" />

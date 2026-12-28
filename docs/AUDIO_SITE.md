@@ -58,5 +58,7 @@
 Аудіювання — лише в пробних екзаменах (Юра, 25.11.2026): `src/content/audio/{id}.json` або готові mp3 у `public/audio/{id}/`. У лекціях вправ слухання й плеєрів немає.
 **Виняток — тренажери A0–A1:** озвучка одиниць (`alfabet`, `sluchaj-wybierz`, `czytaj-glosno`, `liczby`, `dialogi`, `czytanie`, `karty`): файли `{id}/audio/{слаг}.mp3`, у JSON тренажера `audio_base: "/audio/{id}"`.
 
+**Виняток — диктанти** (`pl-pisanie-*`, Юра, 28.12.2026): див. `WRITING.md`.
+
 ## Картинки карток
 `/media/<lesson>/<file>` віддає картинки, які вже лежать у Supabase (`src/content/media/<lesson>.json` — перелік). Нові — Noto-анімації або файли в `public/media/`.

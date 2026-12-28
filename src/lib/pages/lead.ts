@@ -6,7 +6,7 @@ const RICH_RE = /<(img|table|ul|ol|a|details)\b/i;
 /** правило, пастка, цікавинка, приклад із перекладом — це зміст уроку, його не прибираємо */
 export const CONTENT_RE = /[💡📌⚠✓✗→]|Ciekawostka|Пастка|Na koniec:|\.\)/u;
 /** пояснення «як робити» перед тренажером, картками чи розмовою бувають довшими, але це той самий підпис */
-const CAPTION_KINDS: string[] = ['vocab', 'comm-tasks', 'pictures', 'dialogi', 'czytaj-glosno', 'sluchaj-wybierz', 'liczby', 'czytanie', 'karty', 'alfabet'];
+const CAPTION_KINDS: string[] = ['vocab', 'comm-tasks', 'pictures', 'dialogi', 'czytaj-glosno', 'sluchaj-wybierz', 'liczby', 'czytanie', 'karty', 'alfabet', 'pisanie'];
 const CAPTION_MAX = 420;
 /** корисні фрази до розмови («Przydatne zwroty», «Warto użyć») — це матеріал, а не пояснення, як робити вправу */
 const PHRASES_RE = /zwroty|warto użyć|phrases|używaj|🧰|💬/iu;

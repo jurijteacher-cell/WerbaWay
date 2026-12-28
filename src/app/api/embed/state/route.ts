@@ -8,6 +8,7 @@ export const dynamic = 'force-dynamic';
  * не жило лише в localStorage одного браузера (lib/embed-server-state.ts).
  *
  * GET  ?key=<liveKey>  (Authorization: Bearer <token>)  → { rows: [{ scope, d, t }] } — свої рядки
+ * GET  ?writing=1 → стан усіх диктантів учня (/embed/pl-pisanie-…/pisanie): «Moje błędy» збирає з них слова з помилками
  * POST { token, key, s: { scope: { t, d } | null } }     → { ok } — upsert / видалити (null = скинуто)
  * POST шле text/plain (keepalive з pagehide), тому токен у тілі. RLS: учень пише й читає лише своє,
  * акаунт викладача нічого не пише.
@@ -25,16 +26,15 @@ function bearer(req: NextRequest) {
 export async function GET(req: NextRequest) {
   const token = bearer(req);
   const key = req.nextUrl.searchParams.get('key') ?? '';
-  if (!token || !KEY_RE.test(key) || key.length > 400) return NextResponse.json({ error: 'bad request' }, { status: 400 });
+  const writing = req.nextUrl.searchParams.get('writing') === '1';
+  if (!token || (!writing && (!KEY_RE.test(key) || key.length > 400))) return NextResponse.json({ error: 'bad request' }, { status: 400 });
   const supabase = createUserClient(token);
   const { data: u } = await supabase.auth.getUser(token);
   if (!u?.user) return NextResponse.json({ error: 'unauthorized' }, { status: 401 });
-  const { data, error } = await supabase
-    .from('embed_state')
-    .select('scope, data, t')
-    .eq('student_id', u.user.id)
-    .eq('embed_key', key)
-    .limit(MAX_SCOPES * 2);
+  const own = supabase.from('embed_state').select('scope, data, t').eq('student_id', u.user.id);
+  const { data, error } = writing
+    ? await own.like('embed_key', '/embed/pl-pisanie-%/pisanie%').order('t', { ascending: false }).limit(300)
+    : await own.eq('embed_key', key).limit(MAX_SCOPES * 2);
   if (error) return NextResponse.json({ error: 'db' }, { status: 503 });
   return NextResponse.json(
     { rows: (data ?? []).map((r) => ({ scope: r.scope as string, d: r.data, t: Number(r.t) })) },

@@ -3,6 +3,7 @@ import { createClient } from '@/lib/supabase/server';
 import { canSee, getAccess } from '@/lib/pages/access';
 import { courses, decks, lectures, norm, snippet, teacherNotes } from '@/lib/search';
 import { t } from '@/i18n/server';
+import { isWritingModule } from '@/lib/dictation';
 import { syncContent } from '@/lib/pages/store';
 
 export const dynamic = 'force-dynamic';
@@ -13,6 +14,7 @@ type Group = { label: string; items: Item[] };
 const SECTIONS = (teacher: boolean): Item[] => [
   { title: t("Курс"), sub: t("усі лекції"), href: '/learn', icon: '📚' },
   { title: t("Слова"), sub: t("колоди й тренування"), href: '/words', icon: '🔤' },
+  { title: t("Письмо"), sub: t("диктанти"), href: '/writing', icon: '✍️' },
   { title: t("Прогрес"), sub: teacher ? t("мій дашборд") : t("мої результати"), href: '/dashboard', icon: '📈' },
   ...(teacher
     ? [
@@ -71,7 +73,7 @@ export async function GET(req: Request) {
   const courseItems = courses()
     .filter((c) => c.code && all(norm(c.title)) && c.pages.some((p) => canSee(p, access)))
     .slice(0, 5)
-    .map((c) => ({ title: c.title, sub: `${c.pages.length} лекцій`, href: `/learn#course-${c.code}`, icon: '🗂️' }));
+    .map((c) => ({ title: c.title, sub: `${c.pages.length} лекцій`, href: `${isWritingModule(c.code) ? '/writing' : '/learn'}#course-${c.code}`, icon: '🗂️' }));
   if (courseItems.length) groups.push({ label: t("Курси"), items: courseItems });
 
   if (teacher) {

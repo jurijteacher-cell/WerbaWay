@@ -54,6 +54,7 @@ export type EmbedKind =
   | 'dialogi'
   | 'czytanie'
   | 'karty'
+  | 'pisanie'
   | 'quizlet'
   | 'other';
 
@@ -164,7 +165,7 @@ function embedKind(src: string): EmbedKind {
   const m = src.match(/\/embed\/[^/]+\/([a-z-]+)/) || src.match(/\/slides\//);
   if (src.includes('/slides/')) return 'slides';
   const k = m?.[1];
-  const known: EmbedKind[] = ['slides', 'exam', 'comm-tasks', 'grammar', 'grammar-board', 'hw', 'vocab', 'notes', 'pictures', 'mock-exam', 'placement', 'alfabet', 'sluchaj-wybierz', 'czytaj-glosno', 'liczby', 'dialogi', 'czytanie', 'karty'];
+  const known: EmbedKind[] = ['slides', 'exam', 'comm-tasks', 'grammar', 'grammar-board', 'hw', 'vocab', 'notes', 'pictures', 'mock-exam', 'placement', 'alfabet', 'sluchaj-wybierz', 'czytaj-glosno', 'liczby', 'dialogi', 'czytanie', 'karty', 'pisanie'];
   return known.includes(k as EmbedKind) ? (k as EmbedKind) : 'other';
 }
 
@@ -669,6 +670,7 @@ export function listTeacherPages(): PageMeta[] {
  */
 const COURSE_RANK: Record<string, number> = {
   'pl-a1': 10, 'pl-a0-en': 11, 'ru-a0': 12, 'ka-a0': 16, 'pl-a1-en': 13, 'pl-start-en': 12.5, 'pl-kpk1': 14, 'pl-kp': 15,
+  'pl-pisanie-a1': 60, 'pl-pisanie-a2': 61, 'pl-pisanie-b1': 62,
   'pl-a2': 20, 'pl-czasy': 21,
   'pl-b1-group': 30, 'pl-gram-ru': 31, 'pl-gram-b2': 32, 'pl-bledy': 33,
   'pl-ksieg': 40, 'pl-nier': 41, 'pl-trener': 42, 'pl-preg': 43, 'pl-remont': 44, 'pl-arch': 45, 'pl-b1-auto': 46, 'pl-prawko': 47,

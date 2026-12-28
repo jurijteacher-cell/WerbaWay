@@ -22,6 +22,7 @@
 | **Нова лекція** | `LESSON_PROTOCOL.md` (~8k) · `GRAMMAR_METHOD.md` (~3k) · для A0–A2 ще `GRAMMAR_FORMAT_A0-A2.md` (обов'язково) · карта модуля · `ref/<тема>.md` |
 | Схеми JSON вправ | `CONTENT_SPEC.md` (~4k; лише потрібні типи) |
 | Слухання, озвучення | `AUDIO_SITE.md` · формати іспитів: `AUDIO_EXAM_SPEC.md` |
+| **Письмо: диктанти** (курси `pl-pisanie-*`, розділ `/writing`) | `WRITING.md` |
 | Новий тег граматики | `GRAMMAR_REGISTRY.md` |
 | Граматичний довідник `/grammar` (теми, теорія, вправи) | `GRAMMAR_HANDBOOK.md` · карта «тема → вправи»: `GRAMMAR_EXERCISE_MAP.md` (генерується) |
 | Публікація не пройшла / новий агент | `SITE_PUBLISHING.md` (~3k) |

@@ -140,7 +140,7 @@ def check_files(lid, errs, warns):
         errs.append("немає src/content/teacher-pages/%s.md" % lid)
     elif "teacherOf" not in t[:600]:
         errs.append("TEACHER без teacherOf")
-    for k in ("vocab", "comm-tasks", "hw"):
+    for k in ("pisanie",) if lid.startswith("pl-pisanie-") else ("vocab", "comm-tasks", "hw"):
         if not os.path.exists(os.path.join(QP, f"{lid}-{k}.json")):
             errs.append(f"немає {lid}-{k}.json — вікна уроку не відкриються")
     man = jload(MANIFEST) or {}
@@ -258,6 +258,23 @@ def check_speaking(page, body, errs):
         errs.append(f"A2: у Praktyce mówienia {n} питань, треба ≥ 4")
 
 
+def check_dictation(lid, body, errs):
+    """Диктант (docs/WRITING.md): пропуски сходяться зі словом, кожен блок має вікно, слова-пропуски є."""
+    if not lid.startswith("pl-pisanie-"):
+        return
+    d = jload(os.path.join(QP, lid + "-pisanie.json")) or {}
+    shown = set(re.findall(r"/pisanie\?blocks=(\w+)", body))
+    for b in d.get("blocks", []):
+        bid = b.get("block_id")
+        if bid not in shown:
+            errs.append(f"pisanie {bid}: немає вікна на сторінці")
+        for it in b.get("items", []):
+            if b["mode"] == "pulapki" and (it["answer"] not in it["options"] or it["hole"].replace("_", it["answer"]) != it["text"]):
+                errs.append(f"pisanie {bid}:{it['id']}: пропуск не сходиться зі словом {it['text']}")
+            if b["mode"] in ("czesc", "dane") and not re.search(r"\[[^\]\s]+\]", it["text"]):
+                errs.append(f"pisanie {bid}:{it['id']}: немає слова в [дужках] (кожне слово — у своїх)")
+
+
 def check_one(lid, strict_gz=True):
     errs, warns = [], []
     check_files(lid, errs, warns)
@@ -269,6 +286,7 @@ def check_one(lid, strict_gz=True):
         r, _, _ = check_cycle(lines, title.strip("# ").strip(), errs, warns)
         stats["run"] = max(stats["run"], r)
     stats["traps"] = check_traps(body, errs)
+    check_dictation(lid, body, errs)
     check_paradigms(body, warns)
     check_no_tiles(body, errs)
     check_speaking(page, body, errs)
@@ -297,7 +315,7 @@ def lessons_changed():
     ids = set()
     for ln in out.splitlines():
         m = re.search(r"src/content/(?:pages|teacher-pages)/([a-z0-9-]+)\.md", ln) or \
-            re.search(r"src/content/queue-published/([a-z0-9-]+?)-(?:vocab|grammar|hw|comm-tasks|exam)\.json", ln)
+            re.search(r"src/content/queue-published/([a-z0-9-]+?)-(?:vocab|grammar|hw|comm-tasks|exam|pisanie)\.json", ln)
         if m:
             ids.add(m.group(1))
     return sorted(ids)

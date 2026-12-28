@@ -43,7 +43,7 @@ export function windowBlockIds(src: string): string[] | null {
 
 export function exerciseBlocks(src: string): ExerciseBlock[] {
   const m = EMBED_RE.exec(src);
-  if (!m || !['grammar', 'hw', 'exam'].includes(m[2])) return [];
+  if (!m || !['grammar', 'hw', 'exam', 'pisanie'].includes(m[2])) return [];
   const ids = windowBlockIds(src);
   return fileBlocks(m[1], m[2]).filter((b) => !ids || ids.includes(b.id));
 }

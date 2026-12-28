@@ -1,0 +1,324 @@
+{
+  "lesson_id": "pl-pisanie-a2-01-przeprowadzka",
+  "exercise_type": "pisanie",
+  "title": "Dyktanda: Przeprowadzka",
+  "blocks": [
+    {
+      "block_id": "p1",
+      "title": "Słowa",
+      "mode": "slowo",
+      "items": [
+        {
+          "id": "1",
+          "a": "slowo-01",
+          "text": "przeprowadzka"
+        },
+        {
+          "id": "2",
+          "a": "slowo-02",
+          "text": "piętro"
+        },
+        {
+          "id": "3",
+          "a": "slowo-03",
+          "text": "sąsiadka"
+        },
+        {
+          "id": "4",
+          "a": "slowo-04",
+          "text": "pudełko"
+        },
+        {
+          "id": "5",
+          "a": "slowo-05",
+          "text": "łóżko"
+        },
+        {
+          "id": "6",
+          "a": "slowo-06",
+          "text": "kuchnia"
+        },
+        {
+          "id": "7",
+          "a": "slowo-07",
+          "text": "umowa"
+        },
+        {
+          "id": "8",
+          "a": "slowo-08",
+          "text": "krzesło"
+        }
+      ]
+    },
+    {
+      "block_id": "p2",
+      "title": "Trudne miejsca",
+      "mode": "pulapki",
+      "items": [
+        {
+          "id": "1",
+          "a": "trudne-01",
+          "text": "krzesło",
+          "hole": "k_esło",
+          "options": [
+            "sz",
+            "rz",
+            "ż"
+          ],
+          "answer": "rz"
+        },
+        {
+          "id": "2",
+          "a": "trudne-02",
+          "text": "łóżko",
+          "hole": "ł_żko",
+          "options": [
+            "u",
+            "ó"
+          ],
+          "answer": "ó"
+        },
+        {
+          "id": "3",
+          "a": "trudne-03",
+          "text": "kuchnia",
+          "hole": "ku_nia",
+          "options": [
+            "ch",
+            "h"
+          ],
+          "answer": "ch"
+        },
+        {
+          "id": "4",
+          "a": "trudne-04",
+          "text": "sąsiad",
+          "hole": "s_siad",
+          "options": [
+            "on",
+            "ą"
+          ],
+          "answer": "ą"
+        },
+        {
+          "id": "5",
+          "a": "trudne-05",
+          "text": "szafa",
+          "hole": "_afa",
+          "options": [
+            "sz",
+            "ś"
+          ],
+          "answer": "sz"
+        },
+        {
+          "id": "6",
+          "a": "trudne-06",
+          "text": "piętro",
+          "hole": "pi_tro",
+          "options": [
+            "ę",
+            "en"
+          ],
+          "answer": "ę"
+        },
+        {
+          "id": "7",
+          "a": "trudne-07",
+          "text": "półka",
+          "hole": "p_łka",
+          "options": [
+            "u",
+            "ó"
+          ],
+          "answer": "ó"
+        },
+        {
+          "id": "8",
+          "a": "trudne-08",
+          "text": "mieszkanie",
+          "hole": "mie_kanie",
+          "options": [
+            "sz",
+            "ś"
+          ],
+          "answer": "sz"
+        }
+      ]
+    },
+    {
+      "block_id": "p3",
+      "title": "Brakujące słowa",
+      "mode": "czesc",
+      "items": [
+        {
+          "id": "1",
+          "a": "czesc-01",
+          "text": "W zeszłym [tygodniu] zmieniliśmy [mieszkanie]."
+        },
+        {
+          "id": "2",
+          "a": "czesc-02",
+          "text": "Nowy dom stoi [blisko] [przystanku]."
+        },
+        {
+          "id": "3",
+          "a": "czesc-03",
+          "text": "Mąż [niósł] najcięższe [pudełka]."
+        },
+        {
+          "id": "4",
+          "a": "czesc-04",
+          "text": "Nasza [sąsiadka] przyniosła nam [ciasto]."
+        },
+        {
+          "id": "5",
+          "a": "czesc-05",
+          "text": "Musimy jeszcze [kupić] cztery [krzesła]."
+        },
+        {
+          "id": "6",
+          "a": "czesc-06",
+          "text": "Łóżko nie [zmieściło] się w [windzie]."
+        }
+      ]
+    },
+    {
+      "block_id": "p4",
+      "title": "Całe zdania",
+      "mode": "zdanie",
+      "items": [
+        {
+          "id": "1",
+          "a": "zdanie-01",
+          "text": "Nasze mieszkanie jest na trzecim piętrze."
+        },
+        {
+          "id": "2",
+          "a": "zdanie-02",
+          "text": "W kuchni stoi duży stół."
+        },
+        {
+          "id": "3",
+          "a": "zdanie-03",
+          "text": "Przeprowadzka trwała cały dzień."
+        },
+        {
+          "id": "4",
+          "a": "zdanie-04",
+          "text": "Wieczorem wszyscy byliśmy bardzo zmęczeni."
+        },
+        {
+          "id": "5",
+          "a": "zdanie-05",
+          "text": "Jutro przyjdą do nas pierwsi goście."
+        }
+      ]
+    },
+    {
+      "block_id": "p5",
+      "title": "Z pamięci",
+      "mode": "pamiec",
+      "seconds": 6,
+      "items": [
+        {
+          "id": "1",
+          "text": "Zgubiłam klucze do nowego mieszkania."
+        },
+        {
+          "id": "2",
+          "text": "Czy możesz mi pomóc przenieść szafę?"
+        },
+        {
+          "id": "3",
+          "text": "Obok naszego domu jest mały sklep."
+        },
+        {
+          "id": "4",
+          "text": "Książki włożyliśmy do dużych pudeł."
+        }
+      ]
+    },
+    {
+      "block_id": "p6",
+      "title": "Liczby i dane",
+      "mode": "dane",
+      "items": [
+        {
+          "id": "1",
+          "a": "dane-01",
+          "label": "Telefon do firmy przeprowadzkowej",
+          "text": "[512] [730] [946]",
+          "say": "pięćset dwanaście, siedemset trzydzieści, dziewięćset czterdzieści sześć"
+        },
+        {
+          "id": "2",
+          "a": "dane-02",
+          "label": "Data przeprowadzki",
+          "text": "[23] [października]",
+          "say": "dwudziesty trzeci października"
+        },
+        {
+          "id": "3",
+          "a": "dane-03",
+          "label": "Czynsz",
+          "text": "[2450] zł",
+          "say": "dwa tysiące czterysta pięćdziesiąt złotych"
+        },
+        {
+          "id": "4",
+          "a": "dane-04",
+          "label": "Adres",
+          "text": "ulica [Ogrodowa] [18], mieszkanie [7]",
+          "say": "ulica Ogrodowa osiemnaście, mieszkanie siedem"
+        },
+        {
+          "id": "5",
+          "a": "dane-05",
+          "label": "Nazwisko właściciela",
+          "text": "[Wróblewski]",
+          "say": "Wróblewski. Wu, er, o z kreską, be, el, e, wu, es, ka, i."
+        }
+      ]
+    },
+    {
+      "block_id": "p7",
+      "title": "Historia",
+      "mode": "historia",
+      "story": "Nowi sąsiedzi",
+      "items": [
+        {
+          "id": "1",
+          "a": "historia-01",
+          "text": "W piątek wprowadziliśmy się do nowego mieszkania."
+        },
+        {
+          "id": "2",
+          "a": "historia-02",
+          "text": "Już pierwszego dnia ktoś zapukał do drzwi."
+        },
+        {
+          "id": "3",
+          "a": "historia-03",
+          "text": "To była pani Zofia z drugiego piętra."
+        },
+        {
+          "id": "4",
+          "a": "historia-04",
+          "text": "Przyniosła ciepłą szarlotkę i opowiedziała nam o okolicy."
+        },
+        {
+          "id": "5",
+          "a": "historia-05",
+          "text": "Teraz w każdą niedzielę pijemy razem herbatę."
+        }
+      ]
+    },
+    {
+      "block_id": "p8",
+      "title": "Moje błędy",
+      "mode": "bledy",
+      "items": []
+    }
+  ]
+}

@@ -24,7 +24,7 @@ const LEVELS = ['A0', 'A1', 'A2', 'B1', 'B2'];
 const TONES = ['yellow', 'purple', 'blue', 'green', 'red', 'orange', 'gray'];
 const EMOJI = '📘 📖 📚 🧩 🎯 🏁 🏠 💡 📌 ⚠️ ✏️ ✍️ 💬 🗣️ 🧰 🗂️ 🔑 🎬 🖼️ 🎧 🎓 📝 ✅ ❓ ⏱️ 📧 📞 🗓️ 🧠 🔢 🔁 🔗 👋 👨‍👩‍👧 🧑‍💼 👶 🩺 💊 🏥 🏦 💶 🛒 🛍️ 👗 ☕ 🍽️ 🥐 🍎 🚆 🚌 🚗 ✈️ 🏖️ 🗺️ 🏔️ 🌳 🌧️ ❄️ 🐶 🐱 🎉 🎁 🎵 ⚽ 💻 🔧 🏗️ 🇵🇱'.split(' ');
 const KIND_NAME: Record<string, [string, string]> = {
-  vocab: ['📚', 'Картки слів'], 'comm-tasks': ['💬', 'Розмовні картки'], pictures: ['🖼️', 'Опис фото'], slides: ['🎬', 'Презентація'], 'mock-exam': ['🎓', 'Пробний іспит'], dialogi: ['💬', 'Діалоги'], notes: ['📒', 'Нотатки'],
+  vocab: ['📚', 'Картки слів'], 'comm-tasks': ['💬', 'Розмовні картки'], pictures: ['🖼️', 'Опис фото'], slides: ['🎬', 'Презентація'], 'mock-exam': ['🎓', 'Пробний іспит'], dialogi: ['💬', 'Діалоги'], pisanie: ['✍️', 'Диктант'], notes: ['📒', 'Нотатки'],
 };
 
 type Save = 'idle' | 'dirty' | 'saving' | 'saved' | 'error' | 'conflict' | 'auth';

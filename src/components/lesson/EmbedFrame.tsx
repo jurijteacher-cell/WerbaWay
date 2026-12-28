@@ -31,6 +31,7 @@ const HEIGHT: Record<EmbedKind, number> = {
   dialogi: 860,
   czytanie: 560,
   karty: 1000,
+  pisanie: 900,
   quizlet: 520,
   other: 760,
 };

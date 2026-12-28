@@ -197,6 +197,7 @@ export const EMBED_LABEL: Record<string, string> = {
   grammar: 'Граматика',
   'grammar-board': 'Дошка',
   hw: 'Домашка',
+  pisanie: 'Письмо',
   exam: 'Egzamin',
   'mock-exam': 'Пробний іспит',
 };

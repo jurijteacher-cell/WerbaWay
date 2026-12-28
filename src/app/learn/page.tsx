@@ -9,6 +9,7 @@ import { canSee, getAccess } from '@/lib/pages/access';
 import { LearnCategories, type LearnCategory } from '@/components/lesson/LearnCategories';
 import { CourseGroup } from '@/components/lesson/CourseGroup';
 import { CATEGORIES, categoryOf, type CategoryId } from '@/lib/pages/categories';
+import { isWritingModule } from '@/lib/dictation';
 import { syncContent } from '@/lib/pages/store';
 
 export const dynamic = 'force-dynamic';
@@ -31,7 +32,8 @@ export default async function LearnIndex({ searchParams }: { searchParams?: { ca
     applyCourseOverrides(listPages(getLocale()), access.courses).filter((p) => !access.trashed.has(p.slug))
   ).filter((p) => canSee(p, access));
   // особисті лекції (`personal: true`) — поза категоріями: учень бачить їх окремо, викладач — у картці учня й пошуку
-  const pages = visible.filter((p) => !p.personal);
+  // диктанти — окремий розділ «Письмо» (/writing)
+  const pages = visible.filter((p) => !p.personal && !isWritingModule(p.module));
   const personal = access.isTeacher ? [] : visible.filter((p) => p.personal);
   // по курсах: де більше лекцій — вище
   const groups = groupByCourse(pages);

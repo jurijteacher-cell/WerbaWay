@@ -33,6 +33,7 @@ export async function TopNav() {
     { href: '/learn', label: t('Курс') },
     ...(isTeacher ? [{ href: '/teacher/students', label: t('Учні') }] : []),
     { href: '/words', label: t('Слова') },
+    { href: '/writing', label: t('Письмо') },
     { href: '/grammar', label: t('Граматика') },
     { href: '/dashboard', label: t('Прогрес') },
     ...(isTeacher ? [{ href: '/teacher', label: t('Кабінет викладача') }] : []),
@@ -54,14 +55,16 @@ export async function TopNav() {
         { href: '/grammar', label: t('Граматика'), icon: 'grammar' },
         { href: '/dashboard', label: t('Прогрес'), icon: 'chart' },
       ];
+  const writing: Tab = { href: '/writing', label: t('Письмо'), icon: 'pen' };
   const more: Tab[] = isTeacher
     ? [
+        writing,
         { href: '/grammar', label: t('Граматика'), icon: 'grammar' },
         { href: '/teacher', label: t('Кабінет викладача'), icon: 'desk' },
         { href: '/teacher/board', label: t('Дошка'), icon: 'desk' },
         { href: '/forgot-password', label: t('Змінити пароль'), icon: 'key' },
       ]
-    : [{ href: '/forgot-password', label: t('Змінити пароль'), icon: 'key' }];
+    : [writing, { href: '/forgot-password', label: t('Змінити пароль'), icon: 'key' }];
 
   return (
     <>

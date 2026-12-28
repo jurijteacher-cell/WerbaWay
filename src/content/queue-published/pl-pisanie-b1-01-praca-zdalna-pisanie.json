@@ -1,0 +1,324 @@
+{
+  "lesson_id": "pl-pisanie-b1-01-praca-zdalna",
+  "exercise_type": "pisanie",
+  "title": "Dyktanda: Praca zdalna",
+  "blocks": [
+    {
+      "block_id": "p1",
+      "title": "Słowa",
+      "mode": "slowo",
+      "items": [
+        {
+          "id": "1",
+          "a": "slowo-01",
+          "text": "doświadczenie"
+        },
+        {
+          "id": "2",
+          "a": "slowo-02",
+          "text": "przedsiębiorstwo"
+        },
+        {
+          "id": "3",
+          "a": "slowo-03",
+          "text": "współpracownik"
+        },
+        {
+          "id": "4",
+          "a": "slowo-04",
+          "text": "wynagrodzenie"
+        },
+        {
+          "id": "5",
+          "a": "slowo-05",
+          "text": "obowiązek"
+        },
+        {
+          "id": "6",
+          "a": "slowo-06",
+          "text": "urządzenie"
+        },
+        {
+          "id": "7",
+          "a": "slowo-07",
+          "text": "zebranie"
+        },
+        {
+          "id": "8",
+          "a": "slowo-08",
+          "text": "przerwa"
+        }
+      ]
+    },
+    {
+      "block_id": "p2",
+      "title": "Trudne miejsca",
+      "mode": "pulapki",
+      "items": [
+        {
+          "id": "1",
+          "a": "trudne-01",
+          "text": "współpraca",
+          "hole": "wsp_łpraca",
+          "options": [
+            "ó",
+            "u"
+          ],
+          "answer": "ó"
+        },
+        {
+          "id": "2",
+          "a": "trudne-02",
+          "text": "obowiązek",
+          "hole": "obowi_zek",
+          "options": [
+            "on",
+            "ą"
+          ],
+          "answer": "ą"
+        },
+        {
+          "id": "3",
+          "a": "trudne-03",
+          "text": "urządzenie",
+          "hole": "urz_dzenie",
+          "options": [
+            "on",
+            "ą"
+          ],
+          "answer": "ą"
+        },
+        {
+          "id": "4",
+          "a": "trudne-04",
+          "text": "przerwa",
+          "hole": "p_erwa",
+          "options": [
+            "rz",
+            "sz",
+            "ż"
+          ],
+          "answer": "rz"
+        },
+        {
+          "id": "5",
+          "a": "trudne-05",
+          "text": "wziąć",
+          "hole": "wzi_ć",
+          "options": [
+            "ę",
+            "ą"
+          ],
+          "answer": "ą"
+        },
+        {
+          "id": "6",
+          "a": "trudne-06",
+          "text": "również",
+          "hole": "r_wnież",
+          "options": [
+            "ó",
+            "u"
+          ],
+          "answer": "ó"
+        },
+        {
+          "id": "7",
+          "a": "trudne-07",
+          "text": "charakter",
+          "hole": "_arakter",
+          "options": [
+            "ch",
+            "h"
+          ],
+          "answer": "ch"
+        },
+        {
+          "id": "8",
+          "a": "trudne-08",
+          "text": "podróż",
+          "hole": "podr_ż",
+          "options": [
+            "u",
+            "ó"
+          ],
+          "answer": "ó"
+        }
+      ]
+    },
+    {
+      "block_id": "p3",
+      "title": "Brakujące słowa",
+      "mode": "czesc",
+      "items": [
+        {
+          "id": "1",
+          "a": "czesc-01",
+          "text": "Od dwóch lat [pracuję] [zdalnie]."
+        },
+        {
+          "id": "2",
+          "a": "czesc-02",
+          "text": "Gdybym [mogła], [zostałabym] w domu."
+        },
+        {
+          "id": "3",
+          "a": "czesc-03",
+          "text": "Najtrudniej jest [oddzielić] pracę od [odpoczynku]."
+        },
+        {
+          "id": "4",
+          "a": "czesc-04",
+          "text": "Szef [poprosił], żebyśmy [włączyli] kamery."
+        },
+        {
+          "id": "5",
+          "a": "czesc-05",
+          "text": "Dzięki temu [oszczędzam] prawie dwie godziny [dziennie]."
+        },
+        {
+          "id": "6",
+          "a": "czesc-06",
+          "text": "Brakuje mi [rozmów] ze [współpracownikami]."
+        }
+      ]
+    },
+    {
+      "block_id": "p4",
+      "title": "Całe zdania",
+      "mode": "zdanie",
+      "items": [
+        {
+          "id": "1",
+          "a": "zdanie-01",
+          "text": "Praca zdalna ma zarówno zalety, jak i wady."
+        },
+        {
+          "id": "2",
+          "a": "zdanie-02",
+          "text": "Zebranie zostało przełożone na przyszły tydzień."
+        },
+        {
+          "id": "3",
+          "a": "zdanie-03",
+          "text": "Nie wszyscy potrafią skupić się w domu."
+        },
+        {
+          "id": "4",
+          "a": "zdanie-04",
+          "text": "Warto robić krótkie przerwy co godzinę."
+        },
+        {
+          "id": "5",
+          "a": "zdanie-05",
+          "text": "Moja koleżanka wolałaby wrócić do biura."
+        }
+      ]
+    },
+    {
+      "block_id": "p5",
+      "title": "Z pamięci",
+      "mode": "pamiec",
+      "seconds": 7,
+      "items": [
+        {
+          "id": "1",
+          "text": "Zanim zacznę pracę, zawsze wietrzę pokój."
+        },
+        {
+          "id": "2",
+          "text": "Wiadomość, którą wysłałeś, nie doszła."
+        },
+        {
+          "id": "3",
+          "text": "Im więcej mam zadań, tym szybciej mija dzień."
+        },
+        {
+          "id": "4",
+          "text": "Zapomniałam wyłączyć mikrofon podczas rozmowy."
+        }
+      ]
+    },
+    {
+      "block_id": "p6",
+      "title": "Liczby i dane",
+      "mode": "dane",
+      "items": [
+        {
+          "id": "1",
+          "a": "dane-01",
+          "label": "Kod do spotkania",
+          "text": "[842] [159] [637]",
+          "say": "osiemset czterdzieści dwa, sto pięćdziesiąt dziewięć, sześćset trzydzieści siedem"
+        },
+        {
+          "id": "2",
+          "a": "dane-02",
+          "label": "Termin projektu",
+          "text": "[16] [września]",
+          "say": "szesnasty września"
+        },
+        {
+          "id": "3",
+          "a": "dane-03",
+          "label": "Stawka za godzinę",
+          "text": "[48,50] zł",
+          "say": "czterdzieści osiem złotych pięćdziesiąt groszy"
+        },
+        {
+          "id": "4",
+          "a": "dane-04",
+          "label": "Godziny pracy",
+          "text": "od [8:30] do [16:15]",
+          "say": "od ósmej trzydzieści do szesnastej piętnaście"
+        },
+        {
+          "id": "5",
+          "a": "dane-05",
+          "label": "Nazwisko nowej kierowniczki",
+          "text": "[Szczepańska]",
+          "say": "Szczepańska. Es, zet, ce, zet, e, pe, a, en z kreską, es, ka, a."
+        }
+      ]
+    },
+    {
+      "block_id": "p7",
+      "title": "Historia",
+      "mode": "historia",
+      "story": "Pierwszy dzień w domowym biurze",
+      "items": [
+        {
+          "id": "1",
+          "a": "historia-01",
+          "text": "Kiedy firma zamknęła biuro, ucieszyłam się."
+        },
+        {
+          "id": "2",
+          "a": "historia-02",
+          "text": "Myślałam, że będę pracować w piżamie i pić kawę na balkonie."
+        },
+        {
+          "id": "3",
+          "a": "historia-03",
+          "text": "Już pierwszego dnia zrozumiałam, że to nie takie proste."
+        },
+        {
+          "id": "4",
+          "a": "historia-04",
+          "text": "Pies szczekał, sąsiad wiercił, a internet co chwilę się zrywał."
+        },
+        {
+          "id": "5",
+          "a": "historia-05",
+          "text": "Następnego ranka ubrałam się i usiadłam przy prawdziwym biurku."
+        }
+      ]
+    },
+    {
+      "block_id": "p8",
+      "title": "Moje błędy",
+      "mode": "bledy",
+      "items": []
+    }
+  ]
+}

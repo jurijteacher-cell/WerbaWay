@@ -1,0 +1,180 @@
+/* Диктанти: кожне слово — окремий блок, як у «Popraw zdanie», але поле відкрите одразу */
+.nb-dt-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 8px;
+  margin: 14px 0 0;
+  font-family: var(--nb-text);
+  font-size: 18px;
+  line-height: 1.5;
+  color: var(--nb-ink);
+}
+.nb-dt-word {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+}
+.nb-wrap input.nb-dt,
+.nb-dt {
+  box-sizing: border-box;
+  min-height: 44px;
+  max-width: 100%;
+  padding: 8px 12px;
+  border: 1.5px solid var(--nb-sky-line);
+  border-radius: var(--nb-r);
+  background: var(--nb-sky);
+  box-shadow: 0 2px 0 var(--nb-sky-line);
+  font-family: var(--nb-text);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: center;
+  color: var(--nb-ink);
+}
+.nb-wrap input.nb-dt:focus {
+  outline: none;
+  background: #fff;
+  border-color: var(--nb-gold);
+  box-shadow: var(--nb-ring);
+}
+.nb-wrap input.nb-dt.no {
+  background: var(--nb-no-bg);
+  border-color: var(--nb-no);
+  color: var(--nb-no);
+  box-shadow: 0 2px 0 var(--nb-no-line);
+}
+.nb-dt.ok {
+  background: var(--nb-ok-bg);
+  border-color: var(--nb-ok);
+  color: var(--nb-ok);
+  box-shadow: 0 2px 0 var(--nb-ok-line);
+}
+/* слово, яке учень підглянув */
+.nb-dt.peek {
+  background: var(--nb-gold-soft);
+  border-color: var(--nb-gold);
+  border-style: dashed;
+  box-shadow: none;
+}
+.nb-dt-play {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.nb-dt-soon {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  font-size: 14px;
+  color: var(--nb-ink-faint);
+}
+.nb-dt-label {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--nb-ink-soft);
+}
+.nb-dt-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+.nb-dt-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 12px;
+}
+.nb-dt-grid .nb-panel {
+  margin: 0;
+}
+/* Trudne miejsca */
+.nb-dt-hole {
+  margin: 12px 0;
+  font-family: var(--nb-text);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--nb-ink);
+}
+.nb-dt-hole span {
+  display: inline-block;
+  min-width: 1.6em;
+  margin: 0 2px;
+  text-align: center;
+  border-bottom: 3px solid var(--nb-gold);
+}
+.nb-dt-hole span.ok {
+  min-width: 0;
+  color: var(--nb-ok);
+  border-color: var(--nb-ok);
+}
+.nb-dt-opts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.nb-dt-opts .nb-chip {
+  min-width: 56px;
+  min-height: 44px;
+  font-size: 18px;
+}
+/* Z pamięci */
+.nb-dt-flash {
+  margin: 0 0 12px;
+  font-family: var(--nb-text);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--nb-ink);
+  user-select: none;
+}
+.nb-dt-timer {
+  height: 6px;
+  overflow: hidden;
+  border-radius: 3px;
+  background: var(--nb-paper-2);
+}
+.nb-dt-timer i {
+  display: block;
+  height: 100%;
+  border-radius: 3px;
+  background: var(--nb-gold);
+  transform-origin: left;
+  animation: nb-dt-drain linear both;
+}
+@keyframes nb-dt-drain {
+  to {
+    transform: scaleX(0);
+  }
+}
+/* Historia */
+.nb-dt-story {
+  margin: 0 0 10px;
+  font-family: var(--nb-text);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--nb-ink);
+}
+.nb-dt-done {
+  margin: 0 0 16px;
+  font-family: var(--nb-text);
+  font-size: 18px;
+  line-height: 1.75;
+  color: var(--nb-ink);
+}
+.nb-dt-done mark {
+  padding: 1px 4px;
+  border-radius: 6px;
+  background: var(--nb-gold-soft);
+  color: inherit;
+}
+.nb-dt-empty {
+  margin: 0;
+  font-size: 16px;
+  color: var(--nb-ink-soft);
+}
