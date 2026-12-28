@@ -34,7 +34,7 @@ cover: https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=1600&q=80&
 
 <embed source="https://werba-way.vercel.app/embed/pl-pisanie-b1-01-praca-zdalna/pisanie?blocks=p4">Całe zdania</embed>
 
-<embed source="https://werba-way.vercel.app/embed/pl-pisanie-b1-01-praca-zdalna/pisanie?blocks=p5">Z pamięci</embed>
+<embed source="https://werba-way.vercel.app/embed/pl-pisanie-b1-01-praca-zdalna/pisanie?blocks=p5">Zapamiętaj i napisz</embed>
 
 ---
 

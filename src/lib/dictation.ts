@@ -12,6 +12,8 @@ export type DictItem = {
   say?: string;
   /** підпис: «Numer telefonu» */
   label?: string;
+  /** картинка до слова: {asset_base}/anim/{anim}.json (Noto) або «img:назва.svg» */
+  anim?: string;
   /** pulapki: слово з пропуском «_» і варіанти */
   hole?: string;
   options?: string[];
@@ -29,7 +31,7 @@ export type DictBlock = {
   items: DictItem[];
 };
 
-export type DictData = { lesson_id: string; title: string; audio_base?: string; blocks: DictBlock[] };
+export type DictData = { lesson_id: string; title: string; asset_base?: string; audio_base?: string; blocks: DictBlock[] };
 
 export type DictToken = { pre: string; core: string; post: string; gap: boolean };
 

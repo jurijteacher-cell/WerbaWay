@@ -1,6 +1,7 @@
 {
   "lesson_id": "pl-pisanie-a1-01-moj-dzien",
   "exercise_type": "pisanie",
+  "asset_base": "/content/pisanie",
   "title": "Dyktanda: Mój dzień",
   "blocks": [
     {
@@ -11,42 +12,50 @@
         {
           "id": "1",
           "a": "slowo-01",
-          "text": "dzień"
+          "text": "dzień",
+          "anim": "dzien"
         },
         {
           "id": "2",
           "a": "slowo-02",
-          "text": "kawa"
+          "text": "kawa",
+          "anim": "kawa"
         },
         {
           "id": "3",
           "a": "slowo-03",
-          "text": "śniadanie"
+          "text": "śniadanie",
+          "anim": "sniadanie"
         },
         {
           "id": "4",
           "a": "slowo-04",
-          "text": "praca"
+          "text": "praca",
+          "anim": "img:praca.svg"
         },
         {
           "id": "5",
           "a": "slowo-05",
-          "text": "szkoła"
+          "text": "szkoła",
+          "anim": "img:szkola.svg"
         },
         {
           "id": "6",
           "a": "slowo-06",
-          "text": "wieczór"
+          "text": "wieczór",
+          "anim": "wieczor"
         },
         {
           "id": "7",
           "a": "slowo-07",
-          "text": "zawsze"
+          "text": "zawsze",
+          "anim": "zawsze"
         },
         {
           "id": "8",
           "a": "slowo-08",
-          "text": "późno"
+          "text": "późno",
+          "anim": "pozno"
         }
       ]
     },
@@ -60,6 +69,7 @@
           "a": "trudne-01",
           "text": "wieczór",
           "hole": "wiecz_r",
+          "anim": "wieczor",
           "options": [
             "u",
             "ó"
@@ -71,6 +81,7 @@
           "a": "trudne-02",
           "text": "szkoła",
           "hole": "szko_a",
+          "anim": "img:szkola.svg",
           "options": [
             "ł",
             "l"
@@ -82,6 +93,7 @@
           "a": "trudne-03",
           "text": "śniadanie",
           "hole": "_niadanie",
+          "anim": "sniadanie",
           "options": [
             "sz",
             "ś"
@@ -93,6 +105,7 @@
           "a": "trudne-04",
           "text": "żyję",
           "hole": "_yję",
+          "anim": "zyje",
           "options": [
             "ż",
             "rz"
@@ -104,6 +117,7 @@
           "a": "trudne-05",
           "text": "chleb",
           "hole": "_leb",
+          "anim": "chleb",
           "options": [
             "h",
             "ch"
@@ -115,6 +129,7 @@
           "a": "trudne-06",
           "text": "książka",
           "hole": "k_ążka",
+          "anim": "img:ksiazka.svg",
           "options": [
             "ś",
             "si"
@@ -126,6 +141,7 @@
           "a": "trudne-07",
           "text": "mąż",
           "hole": "m_ż",
+          "anim": "img:maz.svg",
           "options": [
             "ą",
             "on"
@@ -137,6 +153,7 @@
           "a": "trudne-08",
           "text": "godzina",
           "hole": "g_dzina",
+          "anim": "godzina",
           "options": [
             "a",
             "o"
@@ -216,24 +233,28 @@
     },
     {
       "block_id": "p5",
-      "title": "Z pamięci",
+      "title": "Zapamiętaj i napisz",
       "mode": "pamiec",
       "seconds": 5,
       "items": [
         {
           "id": "1",
+          "a": "pamiec-01",
           "text": "Rano jest zimno."
         },
         {
           "id": "2",
+          "a": "pamiec-02",
           "text": "Nasza szkoła jest blisko domu."
         },
         {
           "id": "3",
+          "a": "pamiec-03",
           "text": "Lubię herbatę, ale nie lubię kawy."
         },
         {
           "id": "4",
+          "a": "pamiec-04",
           "text": "Po pracy robię zakupy."
         }
       ]

@@ -7,6 +7,7 @@ import { usePathname, useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { createClient } from '@/lib/supabase/client';
+import { navPath } from '@/components/NavLinks';
 import { Mark } from '@/components/Mark';
 import { openReport } from '@/components/ReportBug';
 
@@ -19,7 +20,7 @@ export type Tab = { href: string; label: string; icon: TabIcon };
  */
 export function MobileNav({ tabs, more }: { tabs: Tab[]; more: Tab[] }) {
   const t = useT();
-  const path = usePathname() ?? '/';
+  const path = navPath(usePathname());
   const [open, setOpen] = useState(false);
   const all = [...tabs, ...more];
   const active = all
@@ -110,7 +111,7 @@ function MoreSheet({ items, active, onClose }: { items: Tab[]; active?: string; 
  */
 export function MenuDrawer({ items }: { items: Tab[] }) {
   const t = useT();
-  const path = usePathname() ?? '/';
+  const path = navPath(usePathname());
   const [open, setOpen] = useState(false);
   const active = items
     .filter((t) => path === t.href || path.startsWith(`${t.href}/`))

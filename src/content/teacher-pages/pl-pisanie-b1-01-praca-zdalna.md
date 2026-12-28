@@ -10,7 +10,7 @@ moduleTitle: Письмо B1
 
 Курс «Письмо», рівень B1, урок 1. Учень пише кожне слово в окремий блок, кожне слово перевіряється окремо. Помилка в польській літері (<i>prace</i> замість <i>pracę</i>) рахується, великі літери й розділові знаки ні.
 
-Записів ще немає: на уроці тексти можна диктувати самому з цього ключа. «Trudne miejsca» і «Z pamięci» працюють без запису.
+Записів ще немає: на уроці тексти можна диктувати самому з цього ключа. «Trudne miejsca» і «Zapamiętaj i napisz» працюють без запису.
 
 ## 1. Słowa
 
@@ -44,7 +44,7 @@ moduleTitle: Письмо B1
 4. Warto robić krótkie przerwy co godzinę.
 5. Moja koleżanka wolałaby wrócić do biura.
 
-<b>Z pamięci</b> (речення видно 7 с)
+<b>Zapamiętaj i napisz</b> (речення видно 7 с)
 
 1. Zanim zacznę pracę, zawsze wietrzę pokój.
 2. Wiadomość, którą wysłałeś, nie doszła.

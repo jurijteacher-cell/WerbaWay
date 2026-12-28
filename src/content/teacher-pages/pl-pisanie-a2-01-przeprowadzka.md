@@ -10,7 +10,7 @@ moduleTitle: Письмо A2
 
 Курс «Письмо», рівень A2, урок 1. Учень пише кожне слово в окремий блок, кожне слово перевіряється окремо. Помилка в польській літері (<i>prace</i> замість <i>pracę</i>) рахується, великі літери й розділові знаки ні.
 
-Записів ще немає: на уроці тексти можна диктувати самому з цього ключа. «Trudne miejsca» і «Z pamięci» працюють без запису.
+Записів ще немає: на уроці тексти можна диктувати самому з цього ключа. «Trudne miejsca» і «Zapamiętaj i napisz» працюють без запису.
 
 ## 1. Słowa
 
@@ -44,7 +44,7 @@ moduleTitle: Письмо A2
 4. Wieczorem wszyscy byliśmy bardzo zmęczeni.
 5. Jutro przyjdą do nas pierwsi goście.
 
-<b>Z pamięci</b> (речення видно 6 с)
+<b>Zapamiętaj i napisz</b> (речення видно 6 с)
 
 1. Zgubiłam klucze do nowego mieszkania.
 2. Czy możesz mi pomóc przenieść szafę?

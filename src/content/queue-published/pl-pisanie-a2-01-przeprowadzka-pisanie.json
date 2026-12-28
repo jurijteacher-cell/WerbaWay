@@ -1,6 +1,7 @@
 {
   "lesson_id": "pl-pisanie-a2-01-przeprowadzka",
   "exercise_type": "pisanie",
+  "asset_base": "/content/pisanie",
   "title": "Dyktanda: Przeprowadzka",
   "blocks": [
     {
@@ -11,42 +12,50 @@
         {
           "id": "1",
           "a": "slowo-01",
-          "text": "przeprowadzka"
+          "text": "przeprowadzka",
+          "anim": "przeprowadzka"
         },
         {
           "id": "2",
           "a": "slowo-02",
-          "text": "piętro"
+          "text": "piętro",
+          "anim": "img:pietro.svg"
         },
         {
           "id": "3",
           "a": "slowo-03",
-          "text": "sąsiadka"
+          "text": "sąsiadka",
+          "anim": "sasiadka"
         },
         {
           "id": "4",
           "a": "slowo-04",
-          "text": "pudełko"
+          "text": "pudełko",
+          "anim": "pudelko"
         },
         {
           "id": "5",
           "a": "slowo-05",
-          "text": "łóżko"
+          "text": "łóżko",
+          "anim": "img:lozko.svg"
         },
         {
           "id": "6",
           "a": "slowo-06",
-          "text": "kuchnia"
+          "text": "kuchnia",
+          "anim": "img:kuchnia.svg"
         },
         {
           "id": "7",
           "a": "slowo-07",
-          "text": "umowa"
+          "text": "umowa",
+          "anim": "umowa"
         },
         {
           "id": "8",
           "a": "slowo-08",
-          "text": "krzesło"
+          "text": "krzesło",
+          "anim": "img:krzeslo.svg"
         }
       ]
     },
@@ -60,6 +69,7 @@
           "a": "trudne-01",
           "text": "krzesło",
           "hole": "k_esło",
+          "anim": "img:krzeslo.svg",
           "options": [
             "sz",
             "rz",
@@ -72,6 +82,7 @@
           "a": "trudne-02",
           "text": "łóżko",
           "hole": "ł_żko",
+          "anim": "img:lozko.svg",
           "options": [
             "u",
             "ó"
@@ -83,6 +94,7 @@
           "a": "trudne-03",
           "text": "kuchnia",
           "hole": "ku_nia",
+          "anim": "img:kuchnia.svg",
           "options": [
             "ch",
             "h"
@@ -94,6 +106,7 @@
           "a": "trudne-04",
           "text": "sąsiad",
           "hole": "s_siad",
+          "anim": "sasiadka",
           "options": [
             "on",
             "ą"
@@ -105,6 +118,7 @@
           "a": "trudne-05",
           "text": "szafa",
           "hole": "_afa",
+          "anim": "img:szafa.svg",
           "options": [
             "sz",
             "ś"
@@ -116,6 +130,7 @@
           "a": "trudne-06",
           "text": "piętro",
           "hole": "pi_tro",
+          "anim": "img:pietro.svg",
           "options": [
             "ę",
             "en"
@@ -127,6 +142,7 @@
           "a": "trudne-07",
           "text": "półka",
           "hole": "p_łka",
+          "anim": "img:ksiazka.svg",
           "options": [
             "u",
             "ó"
@@ -138,6 +154,7 @@
           "a": "trudne-08",
           "text": "mieszkanie",
           "hole": "mie_kanie",
+          "anim": "mieszkanie",
           "options": [
             "sz",
             "ś"
@@ -217,24 +234,28 @@
     },
     {
       "block_id": "p5",
-      "title": "Z pamięci",
+      "title": "Zapamiętaj i napisz",
       "mode": "pamiec",
       "seconds": 6,
       "items": [
         {
           "id": "1",
+          "a": "pamiec-01",
           "text": "Zgubiłam klucze do nowego mieszkania."
         },
         {
           "id": "2",
+          "a": "pamiec-02",
           "text": "Czy możesz mi pomóc przenieść szafę?"
         },
         {
           "id": "3",
+          "a": "pamiec-03",
           "text": "Obok naszego domu jest mały sklep."
         },
         {
           "id": "4",
+          "a": "pamiec-04",
           "text": "Książki włożyliśmy do dużych pudeł."
         }
       ]

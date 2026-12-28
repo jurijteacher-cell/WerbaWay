@@ -1,6 +1,7 @@
 {
   "lesson_id": "pl-pisanie-b1-01-praca-zdalna",
   "exercise_type": "pisanie",
+  "asset_base": "/content/pisanie",
   "title": "Dyktanda: Praca zdalna",
   "blocks": [
     {
@@ -11,42 +12,50 @@
         {
           "id": "1",
           "a": "slowo-01",
-          "text": "doświadczenie"
+          "text": "doświadczenie",
+          "anim": "doswiadczenie"
         },
         {
           "id": "2",
           "a": "slowo-02",
-          "text": "przedsiębiorstwo"
+          "text": "przedsiębiorstwo",
+          "anim": "img:firma.svg"
         },
         {
           "id": "3",
           "a": "slowo-03",
-          "text": "współpracownik"
+          "text": "współpracownik",
+          "anim": "wspolpraca"
         },
         {
           "id": "4",
           "a": "slowo-04",
-          "text": "wynagrodzenie"
+          "text": "wynagrodzenie",
+          "anim": "wynagrodzenie"
         },
         {
           "id": "5",
           "a": "slowo-05",
-          "text": "obowiązek"
+          "text": "obowiązek",
+          "anim": "obowiazek"
         },
         {
           "id": "6",
           "a": "slowo-06",
-          "text": "urządzenie"
+          "text": "urządzenie",
+          "anim": "urzadzenie"
         },
         {
           "id": "7",
           "a": "slowo-07",
-          "text": "zebranie"
+          "text": "zebranie",
+          "anim": "img:zebranie.svg"
         },
         {
           "id": "8",
           "a": "slowo-08",
-          "text": "przerwa"
+          "text": "przerwa",
+          "anim": "kawa"
         }
       ]
     },
@@ -60,6 +69,7 @@
           "a": "trudne-01",
           "text": "współpraca",
           "hole": "wsp_łpraca",
+          "anim": "wspolpraca",
           "options": [
             "ó",
             "u"
@@ -71,6 +81,7 @@
           "a": "trudne-02",
           "text": "obowiązek",
           "hole": "obowi_zek",
+          "anim": "obowiazek",
           "options": [
             "on",
             "ą"
@@ -82,6 +93,7 @@
           "a": "trudne-03",
           "text": "urządzenie",
           "hole": "urz_dzenie",
+          "anim": "urzadzenie",
           "options": [
             "on",
             "ą"
@@ -93,6 +105,7 @@
           "a": "trudne-04",
           "text": "przerwa",
           "hole": "p_erwa",
+          "anim": "kawa",
           "options": [
             "rz",
             "sz",
@@ -105,6 +118,7 @@
           "a": "trudne-05",
           "text": "wziąć",
           "hole": "wzi_ć",
+          "anim": "wziac",
           "options": [
             "ę",
             "ą"
@@ -116,6 +130,7 @@
           "a": "trudne-06",
           "text": "również",
           "hole": "r_wnież",
+          "anim": "rowniez",
           "options": [
             "ó",
             "u"
@@ -127,6 +142,7 @@
           "a": "trudne-07",
           "text": "charakter",
           "hole": "_arakter",
+          "anim": "charakter",
           "options": [
             "ch",
             "h"
@@ -138,6 +154,7 @@
           "a": "trudne-08",
           "text": "podróż",
           "hole": "podr_ż",
+          "anim": "img:podroz.svg",
           "options": [
             "u",
             "ó"
@@ -217,24 +234,28 @@
     },
     {
       "block_id": "p5",
-      "title": "Z pamięci",
+      "title": "Zapamiętaj i napisz",
       "mode": "pamiec",
       "seconds": 7,
       "items": [
         {
           "id": "1",
+          "a": "pamiec-01",
           "text": "Zanim zacznę pracę, zawsze wietrzę pokój."
         },
         {
           "id": "2",
+          "a": "pamiec-02",
           "text": "Wiadomość, którą wysłałeś, nie doszła."
         },
         {
           "id": "3",
+          "a": "pamiec-03",
           "text": "Im więcej mam zadań, tym szybciej mija dzień."
         },
         {
           "id": "4",
+          "a": "pamiec-04",
           "text": "Zapomniałam wyłączyć mikrofon podczas rozmowy."
         }
       ]

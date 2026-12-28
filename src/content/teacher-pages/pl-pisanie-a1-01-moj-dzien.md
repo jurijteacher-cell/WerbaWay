@@ -10,7 +10,7 @@ moduleTitle: Письмо A1
 
 Курс «Письмо», рівень A1, урок 1. Учень пише кожне слово в окремий блок, кожне слово перевіряється окремо. Помилка в польській літері (<i>prace</i> замість <i>pracę</i>) рахується, великі літери й розділові знаки ні.
 
-Записів ще немає: на уроці тексти можна диктувати самому з цього ключа. «Trudne miejsca» і «Z pamięci» працюють без запису.
+Записів ще немає: на уроці тексти можна диктувати самому з цього ключа. «Trudne miejsca» і «Zapamiętaj i napisz» працюють без запису.
 
 ## 1. Słowa
 
@@ -44,7 +44,7 @@ moduleTitle: Письмо A1
 4. Codziennie wstaję o siódmej.
 5. Moja praca jest bardzo ciekawa.
 
-<b>Z pamięci</b> (речення видно 5 с)
+<b>Zapamiętaj i napisz</b> (речення видно 5 с)
 
 1. Rano jest zimno.
 2. Nasza szkoła jest blisko domu.

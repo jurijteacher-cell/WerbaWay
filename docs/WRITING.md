@@ -14,7 +14,7 @@
 | p2 | `pulapki` | Trudne miejsca | обирає літери в пропуску: `hole` «k_esło», `options`, `answer` |
 | p3 | `czesc` | Brakujące słowa | чує речення, дописує слова в `[дужках]` (кожне слово — у своїх) |
 | p4 | `zdanie` | Całe zdania | пише речення повністю |
-| p5 | `pamiec` | Z pamięci | речення видно `seconds` секунд, потім пише; запису не треба |
+| p5 | `pamiec` | Zapamiętaj i napisz | «Pokaż na N sekund»: слова видно просто в блоках `seconds` секунд, зникають — пише; є й кнопка звуку (Юра, 28.12) |
 | p6 | `dane` | Liczby i dane | телефон, ціна, час, адреса, прізвище; `label` — підпис, `say` — що озвучити |
 | p7 | `historia` | Historia | зв'язний текст, речення за реченням |
 | p8 | `bledy` | Moje błędy | слова з помилками й підглянуті з усіх уроків письма; `items: []` |
@@ -25,5 +25,8 @@
 - У `pulapki` правильний варіант не завжди перший; слово з пропуском має бути однозначним і без запису.
 - `check_lecture.py` перевіряє пропуски й вікна.
 
+## Картинки до слів (Юра, 28.12: «щоб не було пусто»)
+У p1 і p2 кожне слово має `anim`: анімація Noto (як в алфавіті) у `public/content/pisanie/anim/<слаг>.json`, спільна для всіх уроків письма. Анімації немає — нерухома Noto SVG у `…/pisanie/img/`, `"anim": "img:<слаг>.svg"`. Джерела — `LESSON_PROTOCOL_A0-A1.md` §5.3 і `googlefonts/noto-emoji` (SVG зручно брати з npm `@iconify-json/noto`). Нову анімацію перевірити очима: частина (📚, 💬, ✈️) у `lottie_light` малюється порожньою чи з сірим тлом — тоді SVG. У JSON — `"asset_base": "/content/pisanie"`.
+
 ## Озвучення
-Поки в JSON немає `audio_base`, на місці кнопки — «Nagranie wkrótce». Щоб озвучити: сценарій `src/content/audio/<id>.json` з усіх пунктів, де є `a` (файл `<id>/audio/<a>.mp3`, текст — `say` або `text` без дужок), один голос на урок → `AUDIO_SITE.md`; коли все `ready` — додати `"audio_base": "/audio/<id>"`. Урок ≈ 35 коротких реплік = 2 запити. «Wolniej» — той самий файл на швидкості 0,75.
+Поки в JSON немає `audio_base`, на місці кнопки — «Nagranie wkrótce». Щоб озвучити: сценарій `src/content/audio/<id>.json` з усіх пунктів, де є `a` (файл `<id>/audio/<a>.mp3`, текст — `say` або `text` без дужок), один голос на урок → `AUDIO_SITE.md`; коли все `ready` — додати `"audio_base": "/audio/<id>"`. Урок ≈ 39 коротких реплік = 2 запити. «Wolniej» — той самий файл на швидкості 0,75.

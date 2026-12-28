@@ -6,6 +6,9 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 
+/** Уроки диктантів відкриваються за /learn/pl-pisanie-…, але належать розділу «Письмо» */
+export const navPath = (p: string | null) => (p?.startsWith('/learn/pl-pisanie') ? '/writing' : p ?? '/');
+
 export type NavItem = { href: string; label: string; exact?: boolean };
 
 // на сервері useLayoutEffect не працює — там достатньо звичайного
@@ -22,7 +25,7 @@ const MORE = 78; // місце під кнопку «Ще ▾»
  */
 export function NavLinks({ items }: { items: NavItem[] }) {
   const t = useT();
-  const path = usePathname() ?? '/';
+  const path = navPath(usePathname());
   const isOn = (it: NavItem) => (it.exact ? path === it.href : path === it.href || path.startsWith(`${it.href}/`));
   // якщо підходить кілька пунктів (/teacher і /teacher/students) — підсвічуємо найдовший
   const active = items.filter(isOn).sort((a, b) => b.href.length - a.href.length)[0]?.href;

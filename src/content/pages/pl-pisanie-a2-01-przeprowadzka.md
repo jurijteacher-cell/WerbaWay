@@ -34,7 +34,7 @@ cover: https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1600&q=80&
 
 <embed source="https://werba-way.vercel.app/embed/pl-pisanie-a2-01-przeprowadzka/pisanie?blocks=p4">Całe zdania</embed>
 
-<embed source="https://werba-way.vercel.app/embed/pl-pisanie-a2-01-przeprowadzka/pisanie?blocks=p5">Z pamięci</embed>
+<embed source="https://werba-way.vercel.app/embed/pl-pisanie-a2-01-przeprowadzka/pisanie?blocks=p5">Zapamiętaj i napisz</embed>
 
 ---
 

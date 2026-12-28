@@ -124,16 +124,14 @@
   font-size: 18px;
 }
 /* Z pamięci */
-.nb-dt-flash {
-  margin: 0 0 12px;
-  font-family: var(--nb-text);
-  font-size: 22px;
-  font-weight: 600;
-  line-height: 1.5;
-  color: var(--nb-ink);
+.nb-dt.show {
+  background: var(--nb-yellow);
+  border-color: var(--nb-gold);
+  box-shadow: none;
   user-select: none;
 }
 .nb-dt-timer {
+  margin-top: 16px;
   height: 6px;
   overflow: hidden;
   border-radius: 3px;
@@ -177,4 +175,22 @@
   margin: 0;
   font-size: 16px;
   color: var(--nb-ink-soft);
+}
+/* анімація Noto до слова; нерухома картинка Noto ледь погойдується, щоб не випадала з ряду */
+.nb-dt-pic {
+  width: 88px;
+  height: 88px;
+  margin: 0 0 10px;
+}
+.nb-dt-pic.still {
+  animation: nb-dt-sway 2.6s ease-in-out infinite;
+}
+@keyframes nb-dt-sway {
+  0%,
+  100% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: translateY(-4px) rotate(4deg);
+  }
 }

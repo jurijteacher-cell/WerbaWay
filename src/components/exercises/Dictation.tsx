@@ -11,6 +11,7 @@ import { isSpectator, readAllProgress, usePersistentState } from '@/lib/embed-pr
 import { getAccessToken } from '@/lib/embed-auth';
 import { trackAttempt } from '@/lib/embed-tracker';
 import { dictTokens, plainDict, sameDictWord, type DictBlock, type DictData, type DictItem, type DictToken } from '@/lib/dictation';
+import { Anim } from '@/components/trainers/core';
 import { Feedback, PeekButton, PolishKeys, ResetControl } from './nb-ui';
 import './dictation.css';
 
@@ -23,13 +24,11 @@ type State = {
   s: Record<string, 'ok' | 'no' | 'peek'>;
   /** помилки */
   m: Record<string, Miss>;
-  /** pamiec: речення вже показано */
-  p: Record<string, number>;
   /** bledy: пункти цього диктанту й коли слово написано правильно */
   l: Record<string, DictItem>;
   g: Record<string, number>;
 };
-const EMPTY: State = { w: {}, s: {}, m: {}, p: {}, l: {}, g: {} };
+const EMPTY: State = { w: {}, s: {}, m: {}, l: {}, g: {} };
 
 /* ── запис ───────────────────────────────────────────────────────────────── */
 
@@ -82,6 +81,7 @@ function Line({
   id,
   tokens,
   st,
+  reveal,
   onType,
   onCheck,
   onFocus,
@@ -89,6 +89,8 @@ function Line({
   id: string;
   tokens: DictToken[];
   st: State;
+  /** pamiec: слова на кілька секунд видно просто в блоках */
+  reveal?: boolean;
   onType: (changes: Record<string, string>) => void;
   onCheck: () => void;
   onFocus: (on: boolean, digits: boolean) => void;
@@ -153,6 +155,8 @@ function Line({
               t.core
             ) : s === 'ok' || s === 'peek' ? (
               <span className={`nb-dt ${s}`}>{t.core}</span>
+            ) : reveal ? (
+              <span className="nb-dt show" style={{ minWidth: width(t, '') }}>{t.core}</span>
             ) : (
               <input
                 className={`nb-dt${s === 'no' ? ' no' : ''}`}
@@ -319,7 +323,7 @@ export function Dictation({ data, block }: { data: DictData; block: DictBlock })
     });
 
   /** Рядок блоків із кнопками. `head` — те, що над ним (запис, підпис, «покажи ще раз») */
-  const writing = (it: DictItem, head: ReactNode) => {
+  const writing = (it: DictItem, head: ReactNode, timer?: ReactNode) => {
     const open = gaps(it).filter((x) => st.s[x.k] !== 'ok' && st.s[x.k] !== 'peek');
     const full = open.length > 0 && open.every((x) => (st.w[x.k] ?? '').trim());
     // після перевірки «Sprawdź» знову з'являється, щойно виправлено хоч один червоний блок
@@ -331,11 +335,13 @@ export function Dictation({ data, block }: { data: DictData; block: DictBlock })
           id={it.id}
           tokens={tokens.get(it.id)!}
           st={st}
+          reveal={!!timer}
           onType={type}
           onCheck={() => check(it)}
           onFocus={(on, digits) => setFocus((f) => (on ? { id: it.id, digits } : f?.id === it.id ? null : f))}
         />
-        {open.length ? (
+        {timer}
+        {open.length && !timer ? (
           <div className="nb-dt-actions">
             {full && touched ? (
               <button type="button" className="nb-btn sm nb-appear" data-role="check" onMouseDown={(e) => e.preventDefault()} onClick={() => check(it)}>
@@ -364,6 +370,8 @@ export function Dictation({ data, block }: { data: DictData; block: DictBlock })
   };
 
   const player = (it: DictItem) => <Player src={srcOf(it)} label={it.label} />;
+  const picture = (it: DictItem) =>
+    it.anim && data.asset_base ? <Anim base={data.asset_base} slug={it.anim} className={`nb-dt-pic${it.anim.startsWith('img:') ? ' still' : ''}`} /> : null;
   let body: ReactNode;
 
   if (mode === 'pulapki') {
@@ -376,6 +384,7 @@ export function Dictation({ data, block }: { data: DictData; block: DictBlock })
             it,
             n,
             <>
+              {picture(it)}
               {player(it)}
               <p className="nb-dt-hole">
                 {a}
@@ -440,34 +449,27 @@ export function Dictation({ data, block }: { data: DictData; block: DictBlock })
   } else if (mode === 'pamiec') {
     const sec = block.seconds ?? 5;
     body = items.map((it, n) => {
-      const show = (
-        <button
-          type="button"
-          className={`nb-btn sm${st.p[it.id] ? ' ghost' : ''}`}
-          data-role="show"
-          onClick={() => {
-            setFlash(it.id);
-            setValue((v) => ({ ...v, p: { ...v.p, [it.id]: (v.p[it.id] ?? 0) + 1 } }));
-          }}
-        >
-          <Eye aria-hidden /> {st.p[it.id] ? 'Pokaż jeszcze raz' : 'Pokaż zdanie'}
-        </button>
+      const on = flash === it.id;
+      const head = (
+        <div className="nb-dt-play">
+          {player(it)}
+          {!closed(it) ? (
+            <button type="button" className="nb-btn sm" data-role="show" disabled={on} onClick={() => setFlash(it.id)}>
+              <Eye aria-hidden /> Pokaż na {sec} {sec < 5 ? 'sekundy' : 'sekund'}
+            </button>
+          ) : null}
+        </div>
       );
-      if (flash === it.id)
-        return panel(
-          it,
-          n,
-          <Flash
-            text={plainDict(it.text)}
-            seconds={sec}
-            onEnd={() => {
-              setFlash(null);
-              requestAnimationFrame(() => root.current?.querySelector<HTMLInputElement>(`[data-item="${CSS.escape(it.id)}"] input`)?.focus());
-            }}
-          />
-        );
-      if (!st.p[it.id] && !closed(it)) return panel(it, n, show);
-      return panel(it, n, writing(it, closed(it) ? null : show));
+      const timer = on ? (
+        <Timer
+          seconds={sec}
+          onEnd={() => {
+            setFlash(null);
+            requestAnimationFrame(() => root.current?.querySelector<HTMLInputElement>(`[data-item="${CSS.escape(it.id)}"] input`)?.focus());
+          }}
+        />
+      ) : undefined;
+      return panel(it, n, writing(it, head, timer));
     });
   } else if (mode === 'bledy' && !items.length) {
     body = (
@@ -476,7 +478,7 @@ export function Dictation({ data, block }: { data: DictData; block: DictBlock })
       </div>
     );
   } else {
-    const list = items.map((it, n) => panel(it, n, writing(it, player(it))));
+    const list = items.map((it, n) => panel(it, n, writing(it, <>{picture(it)}{player(it)}</>)));
     body = mode === 'slowo' ? <div className="nb-dt-grid">{list}</div> : list;
   }
 
@@ -499,7 +501,7 @@ export function Dictation({ data, block }: { data: DictData; block: DictBlock })
   );
 }
 
-function Flash({ text, seconds, onEnd }: { text: string; seconds: number; onEnd: () => void }) {
+function Timer({ seconds, onEnd }: { seconds: number; onEnd: () => void }) {
   const end = useRef(onEnd);
   end.current = onEnd;
   useEffect(() => {
@@ -507,12 +509,9 @@ function Flash({ text, seconds, onEnd }: { text: string; seconds: number; onEnd:
     return () => window.clearTimeout(t);
   }, [seconds]);
   return (
-    <>
-      <p className="nb-dt-flash">{text}</p>
-      <div className="nb-dt-timer" aria-hidden>
-        <i style={{ animationDuration: `${seconds}s` }} />
-      </div>
-    </>
+    <div className="nb-dt-timer" aria-hidden>
+      <i style={{ animationDuration: `${seconds}s` }} />
+    </div>
   );
 }
 

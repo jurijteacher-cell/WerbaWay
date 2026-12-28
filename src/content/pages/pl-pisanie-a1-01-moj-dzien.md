@@ -34,7 +34,7 @@ cover: https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=1600&q=80&
 
 <embed source="https://werba-way.vercel.app/embed/pl-pisanie-a1-01-moj-dzien/pisanie?blocks=p4">Całe zdania</embed>
 
-<embed source="https://werba-way.vercel.app/embed/pl-pisanie-a1-01-moj-dzien/pisanie?blocks=p5">Z pamięci</embed>
+<embed source="https://werba-way.vercel.app/embed/pl-pisanie-a1-01-moj-dzien/pisanie?blocks=p5">Zapamiętaj i napisz</embed>
 
 ---
 
