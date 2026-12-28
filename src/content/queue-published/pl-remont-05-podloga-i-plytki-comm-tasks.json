@@ -1,9 +1,9 @@
 {
   "lesson_id": "pl-remont-05-podloga-i-plytki",
   "exercise_type": "flip-task",
-  "title": "Zadania komunikacyjne: wybieramy podłogę",
+  "title": "Dziesięć sytuacji z pracy",
   "instruction": "Odwróć kartę, przeczytaj sytuację i odegraj rozmowę z nauczycielem. Zamieńcie się rolami.",
-  "estimated_minutes": 18,
+  "estimated_minutes": 35,
   "items": [
     {
       "id": "c1",
@@ -35,7 +35,7 @@
         {
           "speaker": "Marek",
           "voice": "M1",
-          "line": "Są ładne, ale bardziej śliskie. I widać na nich każdą kroplę wody."
+          "line": "Są ładne, ale śliskie. I widać na nich każdą kroplę wody."
         },
         {
           "speaker": "Ewa",
@@ -45,7 +45,7 @@
         {
           "speaker": "Marek",
           "voice": "M1",
-          "line": "Tak, one są bezpieczniejsze. I pasują do białej umywalki."
+          "line": "Tak, one są lepsze na podłogę. I pasują do białej umywalki."
         },
         {
           "speaker": "Ewa",
@@ -55,7 +55,7 @@
         {
           "speaker": "Marek",
           "voice": "M1",
-          "line": "Osiemdziesiąt złotych za metr. Są o piętnaście złotych tańsze od czarnych."
+          "line": "Osiemdziesiąt złotych za metr. Są tańsze niż czarne."
         },
         {
           "speaker": "Ewa",
@@ -81,26 +81,172 @@
     },
     {
       "id": "c2",
-      "mode": "play",
-      "front_title": "Zły odcień",
-      "back_scenario": "Zabrakło dwóch paczek płytek. Nowe paczki przyjechały, ale płytki są trochę ciemniejsze. Zadzwoń do sklepu i wyjaśnij problem. Nauczyciel gra sprzedawcę.",
+      "mode": "read-then-play",
+      "front_title": "Telefon od nowego klienta",
+      "back_scenario": "Najpierw przeczytaj przykładową rozmowę. Potem dzwoni do Ciebie nowy klient (nauczyciel): chce nową podłogę w salonie. Zapytaj o wszystko, co musisz wiedzieć, i umów się na oględziny.",
       "back_checklist": [
-        "Powiedz, co i kiedy kupiłeś.",
-        "Porównaj nowe płytki ze starymi.",
-        "Powiedz, dlaczego to problem: nie pasują do…",
-        "Zaproponuj rozwiązanie: wymiana albo rabat."
+        "Zapytaj: ile metrów, jaka podłoga jest teraz, na kiedy.",
+        "Zaproponuj dwa materiały.",
+        "Umów dzień i godzinę.",
+        "Powtórz adres i pożegnaj się."
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Klient",
+          "voice": "M2",
+          "line": "Dzień dobry, czy pan układa podłogi?"
+        },
+        {
+          "speaker": "Artur",
+          "voice": "M1",
+          "line": "Dzień dobry. Tak, układam płytki i panele. Jaki to pokój?"
+        },
+        {
+          "speaker": "Klient",
+          "voice": "M2",
+          "line": "Salon. Ma dwadzieścia pięć metrów."
+        },
+        {
+          "speaker": "Artur",
+          "voice": "M1",
+          "line": "A co jest teraz na podłodze?"
+        },
+        {
+          "speaker": "Klient",
+          "voice": "M2",
+          "line": "Stare panele. Są bardzo zniszczone."
+        },
+        {
+          "speaker": "Artur",
+          "voice": "M1",
+          "line": "Dobrze. Chce pan nowe panele czy gres?"
+        },
+        {
+          "speaker": "Klient",
+          "voice": "M2",
+          "line": "Nie wiem. Mam dużego psa."
+        },
+        {
+          "speaker": "Artur",
+          "voice": "M1",
+          "line": "Przy psie gres jest lepszy. Panele szybko się rysują."
+        },
+        {
+          "speaker": "Klient",
+          "voice": "M2",
+          "line": "A kiedy może pan przyjechać?"
+        },
+        {
+          "speaker": "Artur",
+          "voice": "M1",
+          "line": "W środę o siedemnastej. Pasuje panu?"
+        },
+        {
+          "speaker": "Klient",
+          "voice": "M2",
+          "line": "Tak, świetnie. Ulica Lipowa cztery."
+        },
+        {
+          "speaker": "Artur",
+          "voice": "M1",
+          "line": "Lipowa cztery, środa, siedemnasta. Do zobaczenia!"
+        }
       ]
     },
     {
       "id": "c3",
       "mode": "play",
-      "front_title": "Najtańsza oferta",
-      "back_scenario": "Klient mówi: „Inny fachowiec jest tańszy”. Nauczyciel gra klienta. Pokaż, dlaczego Twoja oferta jest lepsza, ale bądź uprzejmy.",
+      "front_title": "Zakupy w sklepie",
+      "back_scenario": "Jesteś w sklepie budowlanym. Potrzebujesz kleju, fugi i listew do łazienki, 12 metrów. Nauczyciel gra sprzedawcę. Zacznij tak: „Dzień dobry, szukam…”.",
+      "back_checklist": [
+        "Powiedz, czego szukasz i ile.",
+        "Zapytaj o cenę i o tańszy produkt.",
+        "Zapytaj, co pasuje do szarego gresu.",
+        "Zapytaj o dostawę albo rabat."
+      ]
+    },
+    {
+      "id": "c4",
+      "mode": "play",
+      "front_title": "Zły odcień",
+      "back_scenario": "Zabrakło dwóch paczek płytek. Nowe paczki przyjechały, ale płytki są ciemniejsze. Zadzwoń do sklepu. Nauczyciel gra sprzedawcę. Zacznij tak: „Dzień dobry, mam problem z…”.",
+      "back_checklist": [
+        "Powiedz, co i kiedy kupiłeś.",
+        "Porównaj nowe płytki ze starymi.",
+        "Powiedz, dlaczego to problem.",
+        "Poproś o wymianę albo rabat."
+      ]
+    },
+    {
+      "id": "c5",
+      "mode": "play",
+      "front_title": "Inny fachowiec jest tańszy",
+      "back_scenario": "Klient mówi: „Pan Zbyszek zrobi to taniej”. Nauczyciel gra klienta. Pokaż, dlaczego Twoja oferta jest lepsza. Bądź uprzejmy. Zacznij tak: „Rozumiem, ale…”.",
       "back_checklist": [
         "Zapytaj, co jest w tamtej ofercie.",
-        "Porównaj materiały, termin i jakość.",
-        "Użyj co najmniej czterech porównań.",
-        "Zaproponuj tańszy wariant swojej pracy."
+        "Porównaj materiały i termin.",
+        "Powiedz, co robisz lepiej.",
+        "Zaproponuj tańszy wariant."
+      ]
+    },
+    {
+      "id": "c6",
+      "mode": "play",
+      "front_title": "Klient zmienia zdanie",
+      "back_scenario": "Płytki już leżą w mieszkaniu, a klientka dzwoni wieczorem: chce jednak panele. Nauczyciel gra klientkę. Zacznij tak: „Pani Ewo, płytki są już kupione…”.",
+      "back_checklist": [
+        "Zapytaj, dlaczego zmieniła zdanie.",
+        "Powiedz, co to znaczy: czas i pieniądze.",
+        "Podaj dwie możliwości.",
+        "Zapytaj, co wybiera."
+      ]
+    },
+    {
+      "id": "c7",
+      "mode": "play",
+      "front_title": "Krzywa wylewka",
+      "back_scenario": "Zdjąłeś starą podłogę. Wylewka jest krzywa i trzeba ją wyrównać. To dwa dni więcej i 900 złotych. Powiedz o tym klientowi (nauczyciel). Zacznij tak: „Mam niedobrą wiadomość”.",
+      "back_checklist": [
+        "Wyjaśnij problem prostymi słowami.",
+        "Powiedz, ile to kosztuje i ile trwa.",
+        "Powiedz, co będzie, jeśli tego nie zrobicie.",
+        "Zapytaj o zgodę."
+      ]
+    },
+    {
+      "id": "c8",
+      "mode": "play",
+      "front_title": "Sąsiadka puka do drzwi",
+      "back_scenario": "Docinasz płytki, jest głośno. Przychodzi sąsiadka (nauczyciel): jej dziecko śpi. Zacznij tak: „Dzień dobry, bardzo przepraszam…”.",
+      "back_checklist": [
+        "Przeproś.",
+        "Powiedz, co robisz i ile to potrwa.",
+        "Zapytaj, o której dziecko śpi.",
+        "Zaproponuj rozwiązanie."
+      ]
+    },
+    {
+      "id": "c9",
+      "mode": "play",
+      "front_title": "Pomocnik źle ułożył płytki",
+      "back_scenario": "Olek (nauczyciel) ułożył trzy rzędy płytek, ale są krzywe. Porozmawiaj z nim spokojnie. Zacznij tak: „Olek, zobacz, ten rząd…”.",
+      "back_checklist": [
+        "Powiedz, co jest źle.",
+        "Zapytaj, jak pracował.",
+        "Powiedz krok po kroku, co zrobić teraz.",
+        "Powiedz coś miłego na koniec."
+      ]
+    },
+    {
+      "id": "c10",
+      "mode": "play",
+      "front_title": "Odbiór podłogi",
+      "back_scenario": "Podłoga jest gotowa. Klientka (nauczyciel) ogląda ją i pyta o wszystko: rysa, fuga, próg, listwy. Zacznij tak: „Proszę zobaczyć, wszystko jest gotowe”.",
+      "back_checklist": [
+        "Pokaż, co zrobiłeś.",
+        "Odpowiedz na trzy pytania.",
+        "Powiedz, jak myć podłogę i czego nie robić.",
+        "Poproś o zapłatę i podziękuj."
       ]
     }
   ]

@@ -54,81 +54,46 @@
     {
       "block_id": "h2",
       "part": 1,
-      "exercise_type": "fill-in-blank",
-      "title": "Niż, od, jak czy o?",
-      "instruction": "Wybierz jedno słowo.",
+      "exercise_type": "cloze-text",
+      "title": "Dzień Artura: wpisz czasownik",
+      "instruction": "Wpisz czasownik z podpowiedzi w czasie teraźniejszym.",
+      "text": "Artur wstaje o szóstej i {h2-1} kawę. O siódmej {h2-2} samochodem do pracy. Kuba i Olek już {h2-3} przed domem klienta. — Co dziś {h2-4}? — pyta Kuba. — Najpierw {h2-5} narzędzia, a potem ty {h2-6} stary dywan — odpowiada Artur.",
       "items": [
         {
           "id": "h2-1",
-          "text": "Autobus jest wolniejszy ___ tramwaj.",
-          "answer": "niż",
-          "options": [
-            "za",
-            "od",
-            "niż"
-          ],
-          "grammar_point": "porownania",
-          "explanation": "tramwaj to mianownik → niż."
+          "answer": "pije",
+          "grammar_point": "koniugacja-e-esz",
+          "hint": "pić, on"
         },
         {
           "id": "h2-2",
-          "text": "Mój brat jest wyższy ___ ojca.",
-          "answer": "od",
-          "options": [
-            "od",
-            "jak",
-            "niż"
-          ],
-          "grammar_point": "porownania",
-          "explanation": "ojca to dopełniacz → od."
+          "answer": "jedzie",
+          "grammar_point": "koniugacja-e-esz",
+          "hint": "jechać, on"
         },
         {
           "id": "h2-3",
-          "text": "Kawa kosztuje tak samo dużo ___ herbata.",
-          "answer": "jak",
-          "options": [
-            "od",
-            "niż",
-            "jak"
-          ],
-          "grammar_point": "porownania",
-          "explanation": "tak samo … jak."
+          "answer": "czekają",
+          "grammar_point": "koniugacja-am-asz",
+          "hint": "czekać, oni"
         },
         {
           "id": "h2-4",
-          "text": "Lipiec był cieplejszy ___ czerwca.",
-          "answer": "od",
-          "options": [
-            "od",
-            "niż",
-            "za"
-          ],
-          "grammar_point": "porownania",
-          "explanation": "czerwca to dopełniacz → od."
+          "answer": "robimy",
+          "grammar_point": "koniugacja-e-isz",
+          "hint": "robić, my"
         },
         {
           "id": "h2-5",
-          "text": "Nasz blok jest ___ dwa piętra niższy od waszego.",
-          "answer": "o",
-          "options": [
-            "w",
-            "o",
-            "na"
-          ],
-          "grammar_point": "porownania",
-          "explanation": "O ile niższy? → o dwa piętra."
+          "answer": "wnosimy",
+          "grammar_point": "koniugacja-e-isz",
+          "hint": "wnosić, my"
         },
         {
           "id": "h2-6",
-          "text": "Pociąg jest szybszy ___ autobus.",
-          "answer": "niż",
-          "options": [
-            "za",
-            "od",
-            "niż"
-          ],
-          "grammar_point": "porownania",
-          "explanation": "autobus to mianownik → niż."
+          "answer": "zwijasz",
+          "grammar_point": "koniugacja-am-asz",
+          "hint": "zwijać, ty"
         }
       ]
     },
@@ -197,13 +162,13 @@
         },
         {
           "id": "h4-2",
-          "prompt": "Nowy telefon jest w dwa razy lżejszy.",
-          "answer": "Nowy telefon jest dwa razy lżejszy.",
+          "prompt": "Lato jest cieplejsze za wiosna.",
+          "answer": "Lato jest cieplejsze niż wiosna.",
           "accept": [
-            "Nowy telefon jest dwukrotnie lżejszy."
+            "Lato jest cieplejsze od wiosny."
           ],
           "grammar_point": "porownania",
-          "explanation": "dwa razy — bez „w”."
+          "explanation": "cieplejsze niż."
         },
         {
           "id": "h4-3",
@@ -240,15 +205,15 @@
       "items": [
         {
           "id": "h5-1",
-          "text": "Grudzień ma ___ dni w roku.",
-          "answer": "najkrótsze",
+          "text": "Sobota to dla mnie ___ dzień tygodnia.",
+          "answer": "najlepszy",
           "options": [
-            "najkrótkie",
-            "najkrótsze",
-            "krótsze niż"
+            "dobry niż",
+            "najlepszy",
+            "lepszy"
           ],
           "grammar_point": "stopniowanie",
-          "explanation": "krót|ki → krótszy → najkrótszy."
+          "explanation": "Z całego tygodnia → naj-."
         },
         {
           "id": "h5-2",
@@ -267,24 +232,24 @@
           "text": "Który miesiąc jest u was ___?",
           "answer": "najzimniejszy",
           "options": [
-            "zimniejszy od",
+            "zimniejszy niż",
             "najzimniejszy",
             "najzimny"
           ],
           "grammar_point": "stopniowanie",
-          "explanation": "mn: dwie spółgłoski → -ejszy."
+          "explanation": "zimny → zimniejszy → najzimniejszy."
         },
         {
           "id": "h5-4",
           "text": "Ten plecak jest ___ ze wszystkich.",
-          "answer": "najlżejszy",
+          "answer": "najtańszy",
           "options": [
-            "najlżejszy",
-            "lżejszy",
-            "najlekszy"
+            "najtańszy",
+            "tańszy",
+            "najtaniejszy"
           ],
           "grammar_point": "stopniowanie",
-          "explanation": "lekki → lżejszy → najlżejszy."
+          "explanation": "tani → tańszy → najtańszy."
         },
         {
           "id": "h5-5",
@@ -292,7 +257,7 @@
           "answer": "największego",
           "options": [
             "najdużego",
-            "większego od",
+            "większego niż",
             "największego"
           ],
           "grammar_point": "stopniowanie",

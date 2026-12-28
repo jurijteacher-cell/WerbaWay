@@ -1,7 +1,7 @@
 # Карта граматики: тема → конкретні вправи на сайті
 
 Згенеровано `python3 scripts/grammar_map.py` (не правити вручну, перегенерувати після нових лекцій).
-Сторінок лекцій: 227 · вікон вправ (grammar / grammar-board / hw / exam): 1779 · тем: 136.
+Сторінок лекцій: 230 · вікон вправ (grammar / grammar-board / hw / exam): 1780 · тем: 136.
 Теги канонізовані через `docs/grammar-registry.json`. Розділ 1: лекція → блоки (gN — вікно grammar, hw:/exam:/grammar-board: — інші вікна). Розділ 2: кожне вікно embed з назвами блоків.
 Службові теги (slownictwo, kalki-*, czytanie…) не показано.
 
@@ -224,7 +224,7 @@
 - pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje: g11, g12, g13, gz, hw:h2, hw:h4
 - pl-kp-02a-swieta-przez-caly-rok: g3, g5, g6, gz, hw:h2, hw:h4, hw:h5
 
-### `koniugacja-am-asz` — дієвідміна -am/-asz · A1 — 87 блоків у 16 лекціях
+### `koniugacja-am-asz` — дієвідміна -am/-asz · A1 — 89 блоків у 17 лекціях
 - pl-a0-en-05-co-robisz: g3, g4, g5, g6, g7, g9, g10, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-a0-en-06-gdzie-jest: g1
 - pl-a0-02-glosk: g4, g9, gz, hw:h2, hw:h6
@@ -239,10 +239,11 @@
 - pl-kp-02a-swieta-przez-caly-rok: g1, g2, g3, g4, g6, gz, hw:h2, hw:h3, hw:h4, hw:h5, hw:h6
 - pl-kpk1-r02-powtorka: g3, hw:h3
 - pl-nier-03-czas-terazniejszy: g2, hw:h2
+- pl-remont-05-podloga-i-plytki: r2, hw:h2
 - pl-telc-mow-02-jak-wyglada: g9, gz, hw:h6
 - ru-a0-04-my-vy-oni: g1, g2, g5, g6, hw:h1, hw:h3
 
-### `koniugacja-e-esz` — дієвідміна -ę/-esz · A1 — 53 блоків у 9 лекціях
+### `koniugacja-e-esz` — дієвідміна -ę/-esz · A1 — 56 блоків у 10 лекціях
 - pl-a0-en-05-co-robisz: g3, g4, g5, g6, g7, g9, g10, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-a0-en-06-gdzie-jest: g1
 - pl-a1-en-01-czas-terazniejszy: g4, hw:h1
@@ -251,9 +252,10 @@
 - pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje: g11, g12, g13, hw:h4, hw:h6
 - pl-kp-02a-swieta-przez-caly-rok: g3, g4, g5, g6, gz, hw:h3, hw:h4, hw:h6
 - pl-nier-03-czas-terazniejszy: g2, g3, hw:h2
+- pl-remont-05-podloga-i-plytki: r2, gz, hw:h2
 - pl-telc-mow-02-jak-wyglada: g9
 
-### `koniugacja-e-isz` — дієвідміна -ę/-isz · A1 — 64 блоків у 13 лекціях
+### `koniugacja-e-isz` — дієвідміна -ę/-isz · A1 — 66 блоків у 14 лекціях
 - pl-a0-en-05-co-robisz: g3, g4, g5, g6, g7, g9, g10, gz, hw:h1, hw:h3, hw:h4, hw:h5
 - pl-a0-en-06-gdzie-jest: g1
 - pl-a1-09b-kogo-co: v1
@@ -264,6 +266,7 @@
 - pl-kp-02a-swieta-przez-caly-rok: g3, g4, g5, g6, gz, hw:h3, hw:h4, hw:h5
 - pl-kpk1-r02-powtorka: g3, g9, hw:h2, hw:h3
 - pl-nier-03-czas-terazniejszy: g3
+- pl-remont-05-podloga-i-plytki: r2, hw:h2
 - pl-telc-mow-01-co-widzisz: g8, g10, gz, hw:h4
 - pl-telc-mow-02-jak-wyglada: g9, gz, hw:h6
 - ru-a0-04-my-vy-oni: g3, g5, g6, g7, hw:h1, hw:h3
@@ -274,7 +277,7 @@
 - pl-a2-87-powtorka-generalna: g1
 - pl-nier-04-rodzaj-i-przymiotnik: g5, g6, g8, gz, hw:h3
 
-### `liczebnik-rzeczownik` — числівник + іменник · A1 — 74 блоків у 19 лекціях
+### `liczebnik-rzeczownik` — числівник + іменник · A1 — 75 блоків у 20 лекціях
 - pl-a0-en-03-kawiarnia: g2, hw:h3
 - pl-a2-72-rezerwacja-ile-osob-ile-nocy: t2, g2, g7, g5, hw:h2, hw:h3, hw:h5
 - pl-a2-72a-dwoch-kolegow-dwoje-dzieci: el2
@@ -292,6 +295,7 @@
 - pl-remont-02-sklep-budowlany: t3, g1, g2, g3, g4, g5, gz, hw:h1, hw:h2, hw:h3
 - pl-remont-03-harmonogram-prac: gz
 - pl-remont-04-sciany-i-sufity: gz
+- pl-remont-05-podloga-i-plytki: gz
 - ru-a0-06-na-granitse: g3, g5, gz, hw:h3
 - ru-a0-07-v-kafe: g7, g8, gz, hw:h3, hw:h4
 
@@ -377,7 +381,7 @@
 - pl-preg-r4-powtorka: g3, g4, hw:h2, hw:h3
 - pl-telc-mow-02-jak-wyglada: hw:h3
 
-### `przymiotnik-mianownik` — прикметник у називному · A1 — 34 блоків у 10 лекціях
+### `przymiotnik-mianownik` — прикметник у називному · A1 — 36 блоків у 10 лекціях
 - pl-a1-08-jaki-jaka: g2, g3, g4, g6, g8, g9, gz, hw:h1, hw:h2, hw:h4, hw:h5
 - pl-a1-09-ty-czy-pan: gz
 - pl-a1-09a-z-kim-czym: gz
@@ -385,7 +389,7 @@
 - pl-a1-en-02-rodzaj-przymiotniki: g4, g5, g6, hw:h1, hw:h3
 - pl-kpk1-r02-powtorka: g1
 - pl-nier-04-rodzaj-i-przymiotnik: g7, gz
-- pl-remont-05-podloga-i-plytki: el2
+- pl-remont-05-podloga-i-plytki: r1, gz, el2
 - pl-telc-mow-02-jak-wyglada: g1, g2, gz, hw:h3
 - pl-telc-mow-03-wyglada-na: gz, el2, hw:h2, hw:h5
 
@@ -649,7 +653,7 @@
 - pl-telc-mow-04-to-mi-przypomina: g7, g9
 - pl-trener-04-nogi-i-posladki: g2, g3, g4, g7, g8, hw:h1, hw:h2
 
-### `porownania` — порівняння · A2 — 56 блоків у 13 лекціях
+### `porownania` — порівняння · A2 — 50 блоків у 13 лекціях
 - pl-a2-mow-03-wolny-czas: t2, g1, g4, gz, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-a2-81-kto-starszy-kto-lepszy: g4, g5, g6, gz, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-a2-82-powtorka-ludzie-i-opinie: g3, g4, hw:h2, hw:h3
@@ -661,7 +665,7 @@
 - pl-ksieg-02-mapa-systemu: g3, g4, g5, hw:h2
 - pl-ksieg-03-faktura-i-korekta: g5
 - pl-nier-02-opis-i-ogloszenie: g8, hw:h3
-- pl-remont-05-podloga-i-plytki: g5, g6, g7, g9, g12, gz, el2, hw:h2, hw:h4
+- pl-remont-05-podloga-i-plytki: g7, gz, hw:h4
 - pl-trener-05-plecy: g3, g4, g8, hw:h2, hw:h3
 
 ### `przeczenie-nikt-nic` — подвійне заперечення (основа) · A2 — 18 блоків у 3 лекціях
@@ -718,7 +722,7 @@
 - pl-trener-04-nogi-i-posladki: g5, g6, g7, g8, hw:h1, hw:h2, hw:h3
 - ru-a0-06-na-granitse: g1, g2, g5, gz, hw:h1, hw:h2, hw:h4
 
-### `przymiotnik-przypadki` — прикметник у відмінках · A2 — 49 блоків у 13 лекціях
+### `przymiotnik-przypadki` — прикметник у відмінках · A2 — 47 блоків у 13 лекціях
 - pl-a2-64-jak-wyglada: t2, g2, g6, g3, g4, g5, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-a2-68-powtorka-ludzie-i-zdrowie: g1, g4, hw:h1, hw:h2
 - pl-a2-69-kontrolna-ludzie-i-zdrowie: g1, hw:h1, hw:h2
@@ -730,7 +734,7 @@
 - pl-ksieg-03-faktura-i-korekta: g2, hw:h1
 - pl-preg-05-pierwsze-wyjscia: g3, hw:h2, hw:h3
 - pl-preg-07-zakupy-i-budzet: g3
-- pl-remont-05-podloga-i-plytki: g10, g11, g12, gz, el2, hw:h3, hw:h4
+- pl-remont-05-podloga-i-plytki: g10, gz, el2, hw:h3, hw:h4
 - pl-telc-b1-02-mieszkanie: g4, g8, hw:h2
 
 ### `przyslowki` — прислівники від прикметників · A2 — 16 блоків у 2 лекціях
@@ -861,15 +865,14 @@
 - pl-remont-05-podloga-i-plytki: gz
 - pl-trener-01-zawod-trenera: g4
 
-### `spojniki-narracyjne` — сполучні слова розповіді · A2 — 25 блоків у 6 лекціях
+### `spojniki-narracyjne` — сполучні слова розповіді · A2 — 24 блоків у 5 лекціях
 - pl-a2-85-najpierw-potem-w-koncu: t2, g1, g2, g3, g4, g5, g6, g7, gz, hw:h1, hw:h3, hw:h4, hw:h5
 - pl-a2-87-powtorka-generalna: g3, hw:h3
 - pl-b1-group-02-wydarzenia: g6, g7, hw:h3
 - pl-remont-04-sciany-i-sufity: g11, g12, gz, el2, hw:h3
-- pl-remont-05-podloga-i-plytki: gz
 - pl-telc-b1-03-wspomnienia: g7
 
-### `stopniowanie` — ступені порівняння · A2 — 71 блоків у 13 лекціях
+### `stopniowanie` — ступені порівняння · A2 — 67 блоків у 13 лекціях
 - pl-a2-81-kto-starszy-kto-lepszy: g1, g2, g7, g3, g6, gz, hw:h1, hw:h3, hw:h4, hw:h5
 - pl-a2-82-powtorka-ludzie-i-opinie: t2, g3, g4, hw:h1, hw:h3
 - pl-a2-83-kontrolna-ludzie-i-opinie: g1, hw:h1, hw:h2
@@ -881,7 +884,7 @@
 - pl-ksieg-03-faktura-i-korekta: g5
 - pl-ksieg-04-vat-i-jpk: g3, g5
 - pl-nier-02-opis-i-ogloszenie: g6, g7, g12, hw:h3
-- pl-remont-05-podloga-i-plytki: g1, g2, g3, g4, g8, g9, g12, gz, el2, hw:h1, hw:h4, hw:h5
+- pl-remont-05-podloga-i-plytki: g4, g2, g8, gz, el2, hw:h1, hw:h4, hw:h5
 - pl-trener-05-plecy: g2, g3, g4, g8, hw:h1, hw:h2, hw:h3
 
 ### `warunkowy-prosby` — ввічливі прохання · A2 — 66 блоків у 17 лекціях
@@ -2964,16 +2967,17 @@
 - `pl-remont-04-sciany-i-sufity/grammar?blocks=el1,el2` (§🎭 9. Zadania komunikacyjne): el2 «Elementy języka: e-mail po malowaniu» → `rozkaznik-pelny`, `rejestr-formalny`, `spojniki-narracyjne`, `przyimki-czasu`
 - `pl-remont-04-sciany-i-sufity/hw` (§🏠 11. Praca domowa): h1 «1. Garaż: instrukcja dla Olka» → `rozkaznik-pelny` · h2 «2. Nie rób tego!» → `rozkaznik-pelny` · h3 «3. Stare krzesła: co po czym?» → `spojniki-narracyjne` · h4 «4. Popraw błąd» → `rozkaznik-pelny` · h5 «5. Kolega czy klient?» → `rozkaznik-pelny`
 
-### pl-remont-05-podloga-i-plytki — "Podłoga i płytki: co wybrać i co do czego pasuje" (A2, №5)
-- `pl-remont-05-podloga-i-plytki/grammar?blocks=g1,g2,g3` (§🧩 3. Gramatyka: twardszy, ładniejszy, lepszy): g1 «Która to grupa: -szy, -ejszy czy bardziej?» → `stopniowanie` · g2 «Wybierz formę: droższy, cieplejszy» → `stopniowanie` · g3 «Nowe słowa: reguła działa» → `stopniowanie`
-- `pl-remont-05-podloga-i-plytki/grammar?blocks=g4` (§🧩 3. Gramatyka: twardszy, ładniejszy, lepszy): g4 «Wyjątki: lepszy, gorszy, większy, mniejszy» → `stopniowanie`
-- `pl-remont-05-podloga-i-plytki/grammar?blocks=g5,g6` (§🧩 4. Gramatyka: niż, od, o ile): g5 «Niż, od, jak: wybierz jedno słowo» → `porownania` · g6 «Zmień zdanie: niż na od» → `porownania`
-- `pl-remont-05-podloga-i-plytki/grammar?blocks=g7` (§🧩 4. Gramatyka: niż, od, o ile): g7 «Popraw błąd: za, w dwa razy, bardziej» → `porownania`
-- `pl-remont-05-podloga-i-plytki/grammar?blocks=g8,g9` (§🧩 5. Gramatyka: najlepszy, najtańszy): g8 «Dodaj naj- i wpisz formę» → `stopniowanie` · g9 «Dwa czy więcej? Wybierz stopień» → `stopniowanie`, `porownania`
-- `pl-remont-05-podloga-i-plytki/grammar?blocks=g10,g11,g12` (§🧩 6. Gramatyka: pasuje do jasnej ściany): g10 «Do jakiego? Wybierz końcówkę» → `przymiotnik-przypadki` · g11 «Do czego pasuje? Wpisz dwa słowa» → `przymiotnik-przypadki` · g12 «Rada dla klienta: wybierz formy» → `przymiotnik-przypadki`, `stopniowanie`, `porownania`
-- `pl-remont-05-podloga-i-plytki/grammar?blocks=gz` (§🧩 7. Gramatyka: zadania zbiorcze): gz «Zadania zbiorcze: wybierz formę» → `stopniowanie`, `porownania`, `przymiotnik-przypadki`, `rozkaznik-pelny`, `spojniki-narracyjne`, `przyimki-czasu`
-- `pl-remont-05-podloga-i-plytki/grammar?blocks=el1,el2` (§🎭 9. Zadania komunikacyjne): el2 «Elementy języka: e-mail ze sklepu» → `rejestr-formalny`, `przyimki-czasu`, `przymiotnik-mianownik`, `stopniowanie`, `przymiotnik-przypadki`, `porownania`
-- `pl-remont-05-podloga-i-plytki/hw` (§🏠 11. Praca domowa): h1 «Dwa samochody: wpisz stopień wyższy» → `stopniowanie` · h2 «Niż, od, jak czy o?» → `porownania` · h3 «Nowe biuro: do czego to pasuje?» → `przymiotnik-przypadki` · h4 «Popraw błąd» → `porownania`, `stopniowanie`, `przymiotnik-przypadki` · h5 «Rekordy: wybierz formę z naj-» → `stopniowanie`
+### pl-remont-05-podloga-i-plytki — Podłoga i płytki: co wybrać i co do czego pasuje (A2, №5)
+- `pl-remont-05-podloga-i-plytki/grammar?blocks=r1` (§🔁 4. Powtórka: nowa podłoga, układam płytki): r1 «Jaki, jaka, jakie? Wybierz formę» → `przymiotnik-mianownik`
+- `pl-remont-05-podloga-i-plytki/grammar?blocks=r2` (§🔁 4. Powtórka: nowa podłoga, układam płytki): r2 «Kto co robi? Wybierz czasownik» → `koniugacja-am-asz`, `koniugacja-e-esz`, `koniugacja-e-isz`
+- `pl-remont-05-podloga-i-plytki/grammar?blocks=g4` (§🧩 5. Gramatyka: tańszy, lepszy, najlepszy): g4 «Lepszy, gorszy, większy, mniejszy» → `stopniowanie`
+- `pl-remont-05-podloga-i-plytki/grammar?blocks=g2` (§🧩 5. Gramatyka: tańszy, lepszy, najlepszy): g2 «Wybierz formę: tańszy, droższy, ładniejszy» → `stopniowanie`
+- `pl-remont-05-podloga-i-plytki/grammar?blocks=g8` (§🧩 5. Gramatyka: tańszy, lepszy, najlepszy): g8 «Najlepszy ze wszystkich: wybierz formę» → `stopniowanie`
+- `pl-remont-05-podloga-i-plytki/grammar?blocks=g7` (§🧩 5. Gramatyka: tańszy, lepszy, najlepszy): g7 «Popraw błąd: za czy niż?» → `porownania`
+- `pl-remont-05-podloga-i-plytki/grammar?blocks=g10` (§🎨 7. Co do czego pasuje?): g10 «Do jakiego? Wybierz końcówkę» → `przymiotnik-przypadki`
+- `pl-remont-05-podloga-i-plytki/grammar?blocks=gz` (§🧩 8. Zadania zbiorcze): gz «Zadania zbiorcze: wybierz formę» → `stopniowanie`, `rozkaznik-pelny`, `przymiotnik-mianownik`, `koniugacja-e-esz`, `porownania`, `przymiotnik-przypadki`, `liczebnik-rzeczownik`, `przyimki-czasu`
+- `pl-remont-05-podloga-i-plytki/grammar?blocks=el1,el2` (§🎭 10. Zadania komunikacyjne): el2 «Elementy języka: e-mail ze sklepu» → `rejestr-formalny`, `przyimki-czasu`, `stopniowanie`, `przymiotnik-mianownik`, `przymiotnik-przypadki`
+- `pl-remont-05-podloga-i-plytki/hw` (§🏠 12. Praca domowa): h1 «Dwa samochody: wpisz stopień wyższy» → `stopniowanie` · h2 «Dzień Artura: wpisz czasownik» → `koniugacja-e-esz`, `koniugacja-am-asz`, `koniugacja-e-isz` · h3 «Nowe biuro: do czego to pasuje?» → `przymiotnik-przypadki` · h4 «Popraw błąd» → `porownania`, `stopniowanie`, `przymiotnik-przypadki` · h5 «Rekordy: wybierz formę z naj-» → `stopniowanie`
 
 ### pl-start-en-01-pierwsza-lekcja — Cześć! Your first Polish lesson (A1, №1)
 - `pl-start-en-01-pierwsza-lekcja/grammar?blocks=gz` (§🧩 7. Gramatyka: ja i ty): gz «5. Ja czy ty?» → `zaimki-osobowe-przypadki`

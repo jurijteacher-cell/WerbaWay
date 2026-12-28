@@ -15,7 +15,7 @@
 | 03 | `pl-remont-03-harmonogram-prac` | Kiedy skończymy? Terminy i harmonogram prac | майбутній dk (zrobię), będę + ndk і вибір виду, прийменники часу (w, o, za, przez, od … do, przed, po, temu) | на сайті |
 | **Блок B — робота** | | | | |
 | 04 | `pl-remont-04-sciany-i-sufity` | Ściany i sufity: szpachlowanie, szlifowanie, malowanie | наказовий (ty; wy, my, niech pan / pani, proszę), nie + ndk і застереження, послідовність (najpierw, potem, zanim, aż) | на сайті |
-| 05 | `pl-remont-05-podloga-i-plytki` | Podłoga i płytki: co wybrać i co do czego pasuje | вищий ступінь (-szy, -ejszy, bardziej), niż / od / o ile / dwa razy, naj-, pasować do + прикметник у родовому | на сайті |
+| 05 | `pl-remont-05-podloga-i-plytki` | Podłoga i płytki: co wybrać i co do czego pasuje | мало нового: lepszy / tańszy / -ejszy, niż, naj-; повторення: прикметник + іменник, теперішній час, pasować do + родовий | на сайті |
 | 06 | _(slug при створенні)_ | Łazienka i kuchnia: hydraulika i montaż | czas przeszły dokonany/niedokonany | план |
 | **Блок C — клієнт і здача** | | | | |
 | 07 | _(slug при створенні)_ | Rozmowa z klientem: zmiany, problemy, dodatkowe koszty | umowny спосіб (mógłbym, chciałbym), jeśli | план |
@@ -25,6 +25,7 @@
 
 ## Правила модуля
 
+- **Розмова важливіша за граматику** (Юра, 28.12.2026, після уроку 05): нової граматики мало й маленькими порціями, у кожному уроці — повторення базової (прикметник + іменник, теперішній час, родовий…); більше половини заняття учень говорить: розмовні блоки після тексту й після граматики, розділ Praktyka mówienia (≈ 8 питань), ≈ 10 ситуацій у comm-tasks. Зразок — урок 05. Діє для уроків 06–08; для цього модуля переважає над обсягами граматики в `GRAMMAR_FORMAT_A0-A2.md` §4.
 - Тексти — теж вправи: ordering, detektyw і cloze-text у кожному уроці (CLAUDE.md, 21.11.2026).
 - Аудіо немає (25.11.2026): діалог до c1 — `mode: read-then-play`, текстом.
 - Голоси: Narrator — `mQq2zdGT1zEfDbh8W95l`, чоловічий (Artur, Marek) — `bwhymd1UcFEihyvPSEoR`, жіночий (Joanna, Ewa) — `gHGjEjdr2LBds0XHTsvg`. Нові ролі — з тих самих трьох голосів, нові голоси — лише з `creative_list_voices`.
@@ -50,4 +51,4 @@ JSON: vocab (22 слова), grammar (t1–t3, w1, g1–g12, gz, el1–el2), com
 
 ## Урок 05: що вже є
 
-JSON: vocab (22 слова), grammar (t1–t3, w1, g1–g12, gz, el1–el2), comm-tasks (c1 read-then-play, c2–c3), exam (e1), hw (h1–h5). Довідник `docs/ref/stopniowanie.md`. Сюжет: підлога в кухні й передпокої пані Йоанни — беруть бежевий ґрес, 19 м² (18 + 5 %), прямо, не по діагоналі; вилевка в кухні крива, Артур її вирівнює. Прізвище Ілони — Maj (el2); новий клієнт — pan Tomasz. Відео ДЗ: `lyh4h49STeU` (не переглянуто). Прислівники у вищому ступені (*taniej, szybciej*) не давали — кандидат для 07.
+JSON: vocab (22 слова), grammar (t1–t3, w1, r1–r2, g2, g4, g7, g8, g10, gz, el1–el2), comm-tasks (10 ситуацій: c1–c2 read-then-play, c3–c10), exam (e1), hw (h1–h5). Перероблено 28.12 на розмовний. Прибрано до дальших уроків: od + родовий, o ile, dwa razy droższy, bardziej śliski, слова на -ki / -oki / -eki. Сюжет: підлога в кухні й передпокої пані Йоанни — беруть бежевий ґрес, 19 м² (18 + 5 %), прямо, не по діагоналі; вилевка в кухні крива, Артур її вирівнює. Прізвище Ілони — Maj (el2); новий клієнт — pan Tomasz. Відео ДЗ: `lyh4h49STeU` (не переглянуто). Прислівники у вищому ступені (*taniej, szybciej*) не давали — кандидат для 07.

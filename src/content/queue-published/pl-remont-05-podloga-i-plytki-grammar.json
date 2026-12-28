@@ -2,8 +2,8 @@
   "lesson_id": "pl-remont-05-podloga-i-plytki",
   "exercise_type": "fill-in-blank",
   "title": "Podłoga i płytki. Porównania — tekst i gramatyka",
-  "instruction": "Zadania do tekstu, słowa, cztery porcje gramatyki, zadania zbiorcze i elementy języka.",
-  "estimated_minutes": 45,
+  "instruction": "Zadania do tekstu, słowa, powtórka, trzy małe porcje gramatyki, zadania zbiorcze i elementy języka.",
+  "estimated_minutes": 30,
   "blocks": [
     {
       "block_id": "t1",
@@ -83,14 +83,14 @@
         {
           "id": "t2-3",
           "text": "Dlaczego biała płytka jest gorsza na podłogę?",
-          "answer": "Bo łatwiej się na niej przewrócić.",
+          "answer": "Bo łatwo się na niej przewrócić.",
           "options": [
-            "Bo łatwiej się na niej przewrócić.",
+            "Bo łatwo się na niej przewrócić.",
             "Bo jest najdroższa.",
             "Bo nie ma jej w sklepie."
           ],
           "grammar_point": "czytanie",
-          "explanation": "Biała jest błyszcząca i bardziej śliska."
+          "explanation": "Biała jest błyszcząca i śliska."
         },
         {
           "id": "t2-4",
@@ -152,7 +152,7 @@
           "id": "t3-3",
           "answer": "błyszcząca",
           "grammar_point": "slownictwo",
-          "explanation": "Błyszcząca płytka jest bardziej śliska.",
+          "explanation": "Biała płytka jest błyszcząca i śliska.",
           "options": [
             "matowa",
             "krzywa",
@@ -262,349 +262,325 @@
       ]
     },
     {
-      "block_id": "g1",
+      "block_id": "r1",
       "part": 2,
       "exercise_type": "fill-in-blank",
-      "title": "Która to grupa: -szy, -ejszy czy bardziej?",
-      "instruction": "Jak powstaje stopień wyższy?",
+      "title": "Jaki, jaka, jakie? Wybierz formę",
+      "instruction": "Patrz na rzeczownik: ten, ta, to czy te?",
       "items": [
         {
-          "id": "g1-1",
-          "text": "szeroki → ___",
-          "answer": "+ -szy",
+          "id": "r1-1",
+          "text": "To jest ___ podłoga.",
+          "answer": "nowa",
           "options": [
-            "+ -szy",
-            "bardziej + przymiotnik",
-            "+ -ejszy"
+            "nowa",
+            "nowy",
+            "nowe"
           ],
-          "grammar_point": "stopniowanie",
-          "explanation": "szer|oki → szerszy."
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "ta podłoga → nowa."
         },
         {
-          "id": "g1-2",
-          "text": "ładny → ___",
-          "answer": "+ -ejszy",
+          "id": "r1-2",
+          "text": "Mamy tylko ___ klej.",
+          "answer": "szary",
           "options": [
-            "+ -szy",
-            "bardziej + przymiotnik",
-            "+ -ejszy"
+            "szary",
+            "szare",
+            "szara"
           ],
-          "grammar_point": "stopniowanie",
-          "explanation": "dn: dwie spółgłoski → ładniejszy."
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "ten klej → szary."
         },
         {
-          "id": "g1-3",
-          "text": "nowy → ___",
-          "answer": "+ -szy",
+          "id": "r1-3",
+          "text": "Tu będzie ___ okno.",
+          "answer": "duże",
           "options": [
-            "+ -szy",
-            "bardziej + przymiotnik",
-            "+ -ejszy"
+            "duży",
+            "duże",
+            "duża"
           ],
-          "grammar_point": "stopniowanie",
-          "explanation": "w: jedna spółgłoska → nowszy."
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "to okno → duże."
         },
         {
-          "id": "g1-4",
-          "text": "śliski → ___",
-          "answer": "bardziej + przymiotnik",
+          "id": "r1-4",
+          "text": "Te płytki są ___.",
+          "answer": "śliskie",
           "options": [
-            "+ -szy",
-            "bardziej + przymiotnik",
-            "+ -ejszy"
+            "śliskie",
+            "śliska",
+            "śliski"
           ],
-          "grammar_point": "stopniowanie",
-          "explanation": "śliski → bardziej śliski."
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "te płytki → śliskie."
         },
         {
-          "id": "g1-5",
-          "text": "trudny → ___",
-          "answer": "+ -ejszy",
+          "id": "r1-5",
+          "text": "Wylewka jest ___.",
+          "answer": "krzywa",
           "options": [
-            "+ -szy",
-            "bardziej + przymiotnik",
-            "+ -ejszy"
+            "krzywy",
+            "krzywa",
+            "krzywe"
           ],
-          "grammar_point": "stopniowanie",
-          "explanation": "dn: dwie spółgłoski → trudniejszy."
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "ta wylewka → krzywa."
         },
         {
-          "id": "g1-6",
-          "text": "gruby → ___",
-          "answer": "+ -szy",
+          "id": "r1-6",
+          "text": "Gdzie są ___ listwy?",
+          "answer": "białe",
           "options": [
-            "+ -szy",
-            "bardziej + przymiotnik",
-            "+ -ejszy"
+            "biała",
+            "biały",
+            "białe"
           ],
-          "grammar_point": "stopniowanie",
-          "explanation": "b: jedna spółgłoska → grubszy."
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "te listwy → białe."
         },
         {
-          "id": "g1-7",
-          "text": "gładki → ___",
-          "answer": "+ -szy",
+          "id": "r1-7",
+          "text": "Ten próg jest za ___.",
+          "answer": "wysoki",
           "options": [
-            "+ -szy",
-            "bardziej + przymiotnik",
-            "+ -ejszy"
+            "wysokie",
+            "wysoka",
+            "wysoki"
           ],
-          "grammar_point": "stopniowanie",
-          "explanation": "gład|ki → gładszy."
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "ten próg → wysoki."
         },
         {
-          "id": "g1-8",
-          "text": "błyszczący → ___",
-          "answer": "bardziej + przymiotnik",
+          "id": "r1-8",
+          "text": "To drewno jest ___.",
+          "answer": "drogie",
           "options": [
-            "+ -szy",
-            "bardziej + przymiotnik",
-            "+ -ejszy"
+            "drogie",
+            "drogi",
+            "droga"
           ],
-          "grammar_point": "stopniowanie",
-          "explanation": "długie słowo na -ący → bardziej błyszczący."
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "to drewno → drogie."
+        }
+      ]
+    },
+    {
+      "block_id": "r2",
+      "part": 2,
+      "exercise_type": "fill-in-blank",
+      "title": "Kto co robi? Wybierz czasownik",
+      "instruction": "Kto to robi: ja, ty, on, my, wy czy oni?",
+      "items": [
+        {
+          "id": "r2-1",
+          "text": "Ja ___ płytki w kuchni.",
+          "answer": "układam",
+          "options": [
+            "układać",
+            "układa",
+            "układam"
+          ],
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "ja układam."
         },
         {
-          "id": "g1-9",
-          "text": "mocny → ___",
-          "answer": "+ -ejszy",
+          "id": "r2-2",
+          "text": "Kuba ___ ostatnią deskę.",
+          "answer": "docina",
           "options": [
-            "+ -szy",
-            "bardziej + przymiotnik",
-            "+ -ejszy"
+            "docina",
+            "docinają",
+            "docinam"
           ],
-          "grammar_point": "stopniowanie",
-          "explanation": "cn: dwie spółgłoski → mocniejszy."
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "Kuba = on docina."
         },
         {
-          "id": "g1-10",
-          "text": "stary → ___",
-          "answer": "+ -szy",
+          "id": "r2-3",
+          "text": "My ___ sufit, a potem ściany.",
+          "answer": "malujemy",
           "options": [
-            "+ -szy",
-            "bardziej + przymiotnik",
-            "+ -ejszy"
+            "malują",
+            "malujemy",
+            "maluję"
           ],
-          "grammar_point": "stopniowanie",
-          "explanation": "r: jedna spółgłoska → starszy."
+          "grammar_point": "koniugacja-e-esz",
+          "explanation": "my malujemy."
+        },
+        {
+          "id": "r2-4",
+          "text": "Co dzisiaj ___, Olek?",
+          "answer": "robisz",
+          "options": [
+            "robicie",
+            "robi",
+            "robisz"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "Olek = ty robisz."
+        },
+        {
+          "id": "r2-5",
+          "text": "Artur i Kuba ___ na schodach.",
+          "answer": "pracują",
+          "options": [
+            "pracuje",
+            "pracują",
+            "pracujemy"
+          ],
+          "grammar_point": "koniugacja-e-esz",
+          "explanation": "oni pracują."
+        },
+        {
+          "id": "r2-6",
+          "text": "Panowie, czy wy ___ też ogrody?",
+          "answer": "robicie",
+          "options": [
+            "robią",
+            "robisz",
+            "robicie"
+          ],
+          "grammar_point": "koniugacja-e-isz",
+          "explanation": "wy robicie."
+        },
+        {
+          "id": "r2-7",
+          "text": "Pani Joanna ___ kolor fugi.",
+          "answer": "wybiera",
+          "options": [
+            "wybiera",
+            "wybieram",
+            "wybierają"
+          ],
+          "grammar_point": "koniugacja-am-asz",
+          "explanation": "ona wybiera."
+        },
+        {
+          "id": "r2-8",
+          "text": "Ja nie ___ w niedzielę.",
+          "answer": "pracuję",
+          "options": [
+            "pracować",
+            "pracuje",
+            "pracuję"
+          ],
+          "grammar_point": "koniugacja-e-esz",
+          "explanation": "ja pracuję."
         }
       ]
     },
     {
       "block_id": "g2",
-      "part": 2,
+      "part": 3,
       "exercise_type": "fill-in-blank",
-      "title": "Wybierz formę: droższy, cieplejszy",
+      "title": "Wybierz formę: tańszy, droższy, ładniejszy",
       "instruction": "Wybierz poprawną formę.",
       "items": [
         {
           "id": "g2-1",
-          "text": "Ten klej jest drogi, a tamten jest jeszcze ___.",
-          "answer": "droższy",
+          "text": "Ten worek jest tani, a tamten jest jeszcze ___.",
+          "answer": "tańszy",
           "options": [
-            "drogszy",
-            "bardziej droższy",
-            "droższy"
+            "taniejszy",
+            "tani",
+            "tańszy"
           ],
           "grammar_point": "stopniowanie",
-          "explanation": "g → ż: drogi → droższy."
+          "explanation": "tani → tańszy."
         },
         {
           "id": "g2-2",
           "text": "Nowa wiertarka jest cicha. Stara była głośna. Nowa jest ___.",
           "answer": "cichsza",
           "options": [
-            "cichejsza",
             "ciszejsza",
+            "cichejsza",
             "cichsza"
           ],
           "grammar_point": "stopniowanie",
-          "explanation": "ch: jedna spółgłoska → cichsza."
+          "explanation": "cichy → cichszy."
         },
         {
           "id": "g2-3",
-          "text": "Wczoraj podłoga była zimna, a dziś jest dużo ___.",
-          "answer": "cieplejsza",
+          "text": "Ten klej jest drogi, a tamten jest jeszcze ___.",
+          "answer": "droższy",
           "options": [
-            "cieplejsza",
-            "ciepłsza",
-            "ciepłejsza"
+            "droższy",
+            "drogszy",
+            "drogiejszy"
           ],
           "grammar_point": "stopniowanie",
-          "explanation": "pł: dwie spółgłoski → cieplejsza."
+          "explanation": "g → ż: drogi → droższy."
         },
         {
           "id": "g2-4",
-          "text": "Ta deska jest za krótka. Szukam ___ deski.",
-          "answer": "dłuższej",
+          "text": "Mój samochód jest stary, ale twój jest ___.",
+          "answer": "starszy",
           "options": [
-            "długszej",
-            "dłuższej",
-            "dłużejszej"
+            "starejszy",
+            "starszy",
+            "stary"
           ],
           "grammar_point": "stopniowanie",
-          "explanation": "g → ż: długi → dłuższy, dłuższa."
+          "explanation": "stary → starszy."
         },
         {
           "id": "g2-5",
-          "text": "Potrzebuję ___ światła, nic nie widzę.",
-          "answer": "mocniejszego",
-          "options": [
-            "mocniejszego",
-            "mocszego",
-            "bardziej mocniejszego"
-          ],
-          "grammar_point": "stopniowanie",
-          "explanation": "cn: dwie spółgłoski → mocniejszy."
-        },
-        {
-          "id": "g2-6",
           "text": "Ta listwa jest ładna, ale tamta jest ___.",
           "answer": "ładniejsza",
           "options": [
-            "ładnejsza",
             "ładniejsza",
-            "ładsza"
+            "ładsza",
+            "ładnejsza"
           ],
           "grammar_point": "stopniowanie",
-          "explanation": "dn → dni: ładniejsza."
+          "explanation": "ładny → ładniejszy."
+        },
+        {
+          "id": "g2-6",
+          "text": "To zadanie jest trudne, a jutro będzie jeszcze ___.",
+          "answer": "trudniejsze",
+          "options": [
+            "trudnejsze",
+            "trudniejsze",
+            "trudsze"
+          ],
+          "grammar_point": "stopniowanie",
+          "explanation": "trudny → trudniejszy."
         },
         {
           "id": "g2-7",
-          "text": "Masz ___ płytki? Te są za drogie.",
-          "answer": "tańsze",
+          "text": "Potrzebuję ___ światła, nic nie widzę.",
+          "answer": "mocniejszego",
           "options": [
-            "taniejsze",
-            "tańsze",
-            "taniejszy"
+            "mocszego",
+            "mocniejszego",
+            "mocnejszego"
           ],
           "grammar_point": "stopniowanie",
-          "explanation": "n → ń: tani → tańszy, l. mn. tańsze."
+          "explanation": "mocny → mocniejszy."
         },
         {
           "id": "g2-8",
-          "text": "Mokry gres jest ___ i trzeba uważać.",
-          "answer": "bardziej śliski",
+          "text": "Masz ___ panele? Te są za ciemne.",
+          "answer": "jaśniejsze",
           "options": [
-            "bardziej śliski",
-            "śliskszy",
-            "śliskiejszy"
+            "jaśniejsze",
+            "jassze",
+            "jasnejsze"
           ],
           "grammar_point": "stopniowanie",
-          "explanation": "śliski → bardziej śliski."
-        }
-      ]
-    },
-    {
-      "block_id": "g3",
-      "part": 2,
-      "exercise_type": "fill-in-blank",
-      "title": "Nowe słowa: reguła działa",
-      "instruction": "Tych słów nie było w tekście. Reguła jest ta sama.",
-      "items": [
-        {
-          "id": "g3-1",
-          "text": "Ta piła jest wolna, a tamta jest ___.",
-          "answer": "szybsza",
-          "options": [
-            "szybkejsza",
-            "szybkisza",
-            "szybsza"
-          ],
-          "grammar_point": "stopniowanie",
-          "explanation": "szyb|ki → szybszy."
-        },
-        {
-          "id": "g3-2",
-          "text": "Bateria jest słaba, jutro będzie jeszcze ___.",
-          "answer": "słabsza",
-          "options": [
-            "słabiejsza",
-            "słabsza",
-            "bardziej słabsza"
-          ],
-          "grammar_point": "stopniowanie",
-          "explanation": "b: jedna spółgłoska → słabsza."
-        },
-        {
-          "id": "g3-3",
-          "text": "Szafa nie wchodzi, potrzebna jest ___.",
-          "answer": "węższa",
-          "options": [
-            "węższa",
-            "wąskszejsza",
-            "wąższa"
-          ],
-          "grammar_point": "stopniowanie",
-          "explanation": "wąs|ki → węższy, s → ż, ą → ę."
-        },
-        {
-          "id": "g3-4",
-          "text": "Po remoncie okna są ___.",
-          "answer": "czystsze",
-          "options": [
-            "czystrze",
-            "czyściejsze",
-            "czystsze"
-          ],
-          "grammar_point": "stopniowanie",
-          "explanation": "Po st zwykle -szy: czystszy."
-        },
-        {
-          "id": "g3-5",
-          "text": "To zadanie jest proste, a tamto jeszcze ___.",
-          "answer": "prostsze",
-          "options": [
-            "prostsze",
-            "prościejsze",
-            "prostejsze"
-          ],
-          "grammar_point": "stopniowanie",
-          "explanation": "Po st zwykle -szy: prostszy."
-        },
-        {
-          "id": "g3-6",
-          "text": "W rękawicach praca jest ___.",
-          "answer": "bezpieczniejsza",
-          "options": [
-            "bezpieczsza",
-            "bezpieczniejsza",
-            "bezpiecznsza"
-          ],
-          "grammar_point": "stopniowanie",
-          "explanation": "cz-n: dwie spółgłoski → -ejszy."
-        },
-        {
-          "id": "g3-7",
-          "text": "Te buty są ___, mogę w nich pracować cały dzień.",
-          "answer": "wygodniejsze",
-          "options": [
-            "wygodnejsze",
-            "wygodniejsze",
-            "wygodsze"
-          ],
-          "grammar_point": "stopniowanie",
-          "explanation": "dn → dni: wygodniejsze."
-        },
-        {
-          "id": "g3-8",
-          "text": "Ten worek jest lekki, a tamten jest ___.",
-          "answer": "cięższy",
-          "options": [
-            "cięższy",
-            "ciężejszy",
-            "ciężkszy"
-          ],
-          "grammar_point": "stopniowanie",
-          "explanation": "cięż|ki → cięższy."
+          "explanation": "jasny → jaśniejszy."
         }
       ]
     },
     {
       "block_id": "g4",
-      "part": 2,
+      "part": 3,
       "exercise_type": "fill-in-blank",
-      "title": "Wyjątki: lepszy, gorszy, większy, mniejszy",
+      "title": "Lepszy, gorszy, większy, mniejszy",
       "instruction": "Te formy trzeba zapamiętać.",
       "items": [
         {
@@ -660,7 +636,7 @@
           "text": "Potrzebujemy ___ wiadra, w tym nie ma miejsca.",
           "answer": "większego",
           "options": [
-            "dużego bardziej",
+            "dużejszego",
             "duższego",
             "większego"
           ],
@@ -669,177 +645,15 @@
         },
         {
           "id": "g4-6",
-          "text": "Drugi hydraulik był dobry, a pierwszy — dużo ___.",
-          "answer": "gorszy",
+          "text": "Stara ekipa była dobra, a nowa jest dużo ___.",
+          "answer": "gorsza",
           "options": [
-            "gorszy",
-            "złejszy",
+            "gorsza",
+            "złejsza",
             "gorzej"
           ],
           "grammar_point": "stopniowanie",
-          "explanation": "zły → gorszy. Jaki? → przymiotnik."
-        }
-      ]
-    },
-    {
-      "block_id": "g5",
-      "part": 3,
-      "exercise_type": "fill-in-blank",
-      "title": "Niż, od, jak: wybierz jedno słowo",
-      "instruction": "Patrz na słowo po luce.",
-      "items": [
-        {
-          "id": "g5-1",
-          "text": "Dąb jest twardszy ___ sosna.",
-          "answer": "niż",
-          "options": [
-            "niż",
-            "jak",
-            "od"
-          ],
-          "grammar_point": "porownania",
-          "explanation": "sosna to mianownik → niż."
-        },
-        {
-          "id": "g5-2",
-          "text": "Dąb jest twardszy ___ sosny.",
-          "answer": "od",
-          "options": [
-            "niż",
-            "od",
-            "za"
-          ],
-          "grammar_point": "porownania",
-          "explanation": "sosny to dopełniacz → od."
-        },
-        {
-          "id": "g5-3",
-          "text": "Salon jest większy ___ kuchni.",
-          "answer": "od",
-          "options": [
-            "jak",
-            "niż",
-            "od"
-          ],
-          "grammar_point": "porownania",
-          "explanation": "kuchni to dopełniacz → od."
-        },
-        {
-          "id": "g5-4",
-          "text": "Taras jest większy ___ balkon.",
-          "answer": "niż",
-          "options": [
-            "za",
-            "od",
-            "niż"
-          ],
-          "grammar_point": "porownania",
-          "explanation": "balkon to mianownik → niż."
-        },
-        {
-          "id": "g5-5",
-          "text": "Szara fuga jest tak samo droga ___ biała.",
-          "answer": "jak",
-          "options": [
-            "od",
-            "jak",
-            "niż"
-          ],
-          "grammar_point": "porownania",
-          "explanation": "tak samo … jak."
-        },
-        {
-          "id": "g5-6",
-          "text": "Nowy pomocnik jest młodszy ___ mnie.",
-          "answer": "od",
-          "options": [
-            "za",
-            "niż",
-            "od"
-          ],
-          "grammar_point": "porownania",
-          "explanation": "od mnie, ale: niż ja."
-        },
-        {
-          "id": "g5-7",
-          "text": "Ta deska jest ___ dziesięć centymetrów dłuższa od tamtej.",
-          "answer": "o",
-          "options": [
-            "w",
-            "na",
-            "o"
-          ],
-          "grammar_point": "porownania",
-          "explanation": "O ile dłuższa? O dziesięć centymetrów."
-        },
-        {
-          "id": "g5-8",
-          "text": "Winda jest ___ razy szybsza od schodów.",
-          "answer": "dwa",
-          "options": [
-            "dwa",
-            "na dwa",
-            "w dwa"
-          ],
-          "grammar_point": "porownania",
-          "explanation": "Ile razy? Dwa razy — bez „w”."
-        }
-      ]
-    },
-    {
-      "block_id": "g6",
-      "part": 3,
-      "exercise_type": "sentence-building",
-      "title": "Zmień zdanie: niż na od",
-      "instruction": "Zmień zdanie: użyj słowa w nawiasie.",
-      "items": [
-        {
-          "id": "g6-1",
-          "prompt": "Gres jest twardszy niż drewno. (od)",
-          "answer": "Gres jest twardszy od drewna.",
-          "accept": [],
-          "grammar_point": "porownania",
-          "explanation": "od + dopełniacz: drewno → drewna."
-        },
-        {
-          "id": "g6-2",
-          "prompt": "Farba jest tańsza niż tapeta. (od)",
-          "answer": "Farba jest tańsza od tapety.",
-          "accept": [],
-          "grammar_point": "porownania",
-          "explanation": "od + dopełniacz: tapeta → tapety."
-        },
-        {
-          "id": "g6-3",
-          "prompt": "Beton jest cięższy niż gips. (od)",
-          "answer": "Beton jest cięższy od gipsu.",
-          "accept": [],
-          "grammar_point": "porownania",
-          "explanation": "od + dopełniacz: gips → gipsu."
-        },
-        {
-          "id": "g6-4",
-          "prompt": "Łazienka jest mniejsza niż sypialnia. (od)",
-          "answer": "Łazienka jest mniejsza od sypialni.",
-          "accept": [],
-          "grammar_point": "porownania",
-          "explanation": "od + dopełniacz: sypialnia → sypialni."
-        },
-        {
-          "id": "g6-5",
-          "prompt": "Drzwi są szersze niż okno. (od)",
-          "answer": "Drzwi są szersze od okna.",
-          "accept": [],
-          "grammar_point": "porownania",
-          "explanation": "od + dopełniacz: okno → okna."
-        },
-        {
-          "id": "g6-6",
-          "prompt": "Płytki są cięższe niż panele. (od)",
-          "answer": "Płytki są cięższe od paneli.",
-          "accept": [],
-          "grammar_point": "porownania",
-          "explanation": "od + dopełniacz: panele → paneli."
+          "explanation": "zły → gorszy. Jaka? → gorsza."
         }
       ]
     },
@@ -847,7 +661,7 @@
       "block_id": "g7",
       "part": 3,
       "exercise_type": "sentence-building",
-      "title": "Popraw błąd: za, w dwa razy, bardziej",
+      "title": "Popraw błąd: za czy niż?",
       "instruction": "W każdym zdaniu jest jeden błąd. Kliknij błędne słowo i popraw je.",
       "items": [
         {
@@ -858,217 +672,122 @@
             "Gres jest droższy od winylu."
           ],
           "grammar_point": "porownania",
-          "explanation": "Po stopniu wyższym: niż albo od, nigdy „za”."
+          "explanation": "Po stopniu wyższym: niż, nigdy „za”."
         },
         {
           "id": "g7-2",
-          "prompt": "Ta płytka jest w dwa razy droższa.",
-          "answer": "Ta płytka jest dwa razy droższa.",
+          "prompt": "Salon jest większy za kuchnia.",
+          "answer": "Salon jest większy niż kuchnia.",
           "accept": [
-            "Ta płytka jest dwukrotnie droższa."
+            "Salon jest większy od kuchni."
           ],
           "grammar_point": "porownania",
-          "explanation": "dwa razy — bez „w”."
+          "explanation": "większy niż."
         },
         {
           "id": "g7-3",
-          "prompt": "Ten klej jest bardziej mocny.",
-          "answer": "Ten klej jest mocniejszy.",
+          "prompt": "Ten klej jest bardziej mocny niż tamten.",
+          "answer": "Ten klej jest mocniejszy niż tamten.",
           "accept": [],
           "grammar_point": "porownania",
-          "explanation": "mocny ma krótką formę: mocniejszy."
+          "explanation": "mocny → mocniejszy."
         },
         {
           "id": "g7-4",
-          "prompt": "Moja wiertarka jest lepsza za twoją.",
-          "answer": "Moja wiertarka jest lepsza niż twoja.",
+          "prompt": "Moja wiertarka jest nowsza za twoja.",
+          "answer": "Moja wiertarka jest nowsza niż twoja.",
           "accept": [
-            "Moja wiertarka jest lepsza od twojej."
+            "Moja wiertarka jest nowsza od twojej."
           ],
           "grammar_point": "porownania",
-          "explanation": "lepsza niż twoja, lepsza od twojej."
-        },
-        {
-          "id": "g7-5",
-          "prompt": "Ten pokój jest w trzy razy większy.",
-          "answer": "Ten pokój jest trzy razy większy.",
-          "accept": [
-            "Ten pokój jest trzykrotnie większy."
-          ],
-          "grammar_point": "porownania",
-          "explanation": "trzy razy — bez „w”."
-        },
-        {
-          "id": "g7-6",
-          "prompt": "Stara podłoga była bardziej ładna.",
-          "answer": "Stara podłoga była ładniejsza.",
-          "accept": [],
-          "grammar_point": "porownania",
-          "explanation": "ładny ma krótką formę: ładniejszy."
+          "explanation": "nowsza niż twoja."
         }
       ]
     },
     {
       "block_id": "g8",
-      "part": 4,
+      "part": 3,
       "exercise_type": "fill-in-blank",
-      "title": "Dodaj naj- i wpisz formę",
-      "instruction": "Zrób stopień najwyższy.",
+      "title": "Najlepszy ze wszystkich: wybierz formę",
+      "instruction": "Dwie rzeczy czy cała grupa?",
       "items": [
         {
           "id": "g8-1",
-          "text": "nowszy → ___",
-          "answer": "najnowszy",
-          "accept": [],
-          "grammar_point": "stopniowanie",
-          "explanation": "naj + nowszy."
-        },
-        {
-          "id": "g8-2",
-          "text": "tańsza → ___",
-          "answer": "najtańsza",
-          "accept": [],
-          "grammar_point": "stopniowanie",
-          "explanation": "naj + tańsza."
-        },
-        {
-          "id": "g8-3",
-          "text": "cięższe → ___",
-          "answer": "najcięższe",
-          "accept": [],
-          "grammar_point": "stopniowanie",
-          "explanation": "naj + cięższe."
-        },
-        {
-          "id": "g8-4",
-          "text": "Kupiłem ___ wiertarkę w sklepie. (lepsza)",
-          "answer": "najlepszą",
-          "accept": [],
-          "grammar_point": "stopniowanie",
-          "explanation": "naj + lepszą: kupiłem jaką? → -ą."
-        },
-        {
-          "id": "g8-5",
-          "text": "To jest ___ pokój w całym domu. (ciemniejszy)",
-          "answer": "najciemniejszy",
-          "accept": [],
-          "grammar_point": "stopniowanie",
-          "explanation": "naj + ciemniejszy."
-        },
-        {
-          "id": "g8-6",
-          "text": "Sufit w łazience był ___. (gorszy)",
-          "answer": "najgorszy",
-          "accept": [],
-          "grammar_point": "stopniowanie",
-          "explanation": "naj + gorszy."
-        },
-        {
-          "id": "g8-7",
-          "text": "Mokre płytki są ___. (bardziej śliskie)",
-          "answer": "najbardziej śliskie",
-          "accept": [],
-          "grammar_point": "stopniowanie",
-          "explanation": "naj + bardziej śliskie."
-        }
-      ]
-    },
-    {
-      "block_id": "g9",
-      "part": 4,
-      "exercise_type": "fill-in-blank",
-      "title": "Dwa czy więcej? Wybierz stopień",
-      "instruction": "Porównujesz dwie rzeczy czy całą grupę?",
-      "items": [
-        {
-          "id": "g9-1",
           "text": "Mam trzy młotki. Ten czerwony jest ___.",
-          "answer": "najcięższy",
+          "answer": "najlepszy",
           "options": [
-            "ciężki od",
-            "najcięższy",
-            "cięższy niż"
+            "najlepszy",
+            "lepszy niż",
+            "dobry niż"
           ],
           "grammar_point": "stopniowanie",
           "explanation": "Cała grupa → naj-."
         },
         {
-          "id": "g9-2",
-          "text": "Mamy dwie drabiny. Zielona jest ___ od żółtej.",
-          "answer": "wyższa",
+          "id": "g8-2",
+          "text": "Zielona farba jest ___ niż żółta.",
+          "answer": "ładniejsza",
           "options": [
-            "wyższa",
-            "najwyższa",
-            "wysoka"
+            "najładniejsza",
+            "ładniejsza",
+            "ładna"
           ],
           "grammar_point": "stopniowanie",
-          "explanation": "Dwie rzeczy, od → stopień wyższy."
+          "explanation": "niż → bez naj-."
         },
         {
-          "id": "g9-3",
-          "text": "To ___ sklep w całym mieście.",
+          "id": "g8-3",
+          "text": "To jest ___ sklep w całym mieście.",
           "answer": "największy",
           "options": [
-            "duży niż",
-            "większy",
+            "większy niż",
+            "najduży",
             "największy"
           ],
           "grammar_point": "stopniowanie",
           "explanation": "w całym mieście → naj-."
         },
         {
-          "id": "g9-4",
+          "id": "g8-4",
           "text": "Czwartek był ___ niż środa.",
-          "answer": "trudniejszy",
+          "answer": "gorszy",
           "options": [
-            "trudniejszy",
-            "najtrudniejszy",
-            "trudny"
+            "gorszy",
+            "najgorszy",
+            "zły"
           ],
           "grammar_point": "stopniowanie",
-          "explanation": "niż → stopień wyższy."
+          "explanation": "niż → bez naj-."
         },
         {
-          "id": "g9-5",
-          "text": "To najmocniejszy klej ___ wszystkich.",
-          "answer": "ze",
+          "id": "g8-5",
+          "text": "Która płytka w sklepie jest ___?",
+          "answer": "najtańsza",
           "options": [
-            "niż",
-            "jak",
-            "ze"
+            "tańsza niż",
+            "najtańsza",
+            "najtania"
           ],
-          "grammar_point": "porownania",
-          "explanation": "naj- + ze wszystkich."
+          "grammar_point": "stopniowanie",
+          "explanation": "Cały sklep → naj-."
         },
         {
-          "id": "g9-6",
+          "id": "g8-6",
           "text": "Kto w ekipie jest ___?",
-          "answer": "najszybszy",
+          "answer": "najstarszy",
           "options": [
-            "szybszy niż",
-            "szybszy od",
-            "najszybszy"
+            "najstary",
+            "najstarszy",
+            "starszy niż"
           ],
           "grammar_point": "stopniowanie",
           "explanation": "Cała ekipa → naj-."
-        },
-        {
-          "id": "g9-7",
-          "text": "Ta farba jest dobra, tamta lepsza, a ta trzecia ___.",
-          "answer": "najlepsza",
-          "options": [
-            "dobrze",
-            "najlepsza",
-            "lepsza"
-          ],
-          "grammar_point": "stopniowanie",
-          "explanation": "dobra → lepsza → najlepsza."
         }
       ]
     },
     {
       "block_id": "g10",
-      "part": 5,
+      "part": 4,
       "exercise_type": "fill-in-blank",
       "title": "Do jakiego? Wybierz końcówkę",
       "instruction": "Po „pasować do” stoi dopełniacz.",
@@ -1099,6 +818,18 @@
         },
         {
           "id": "g10-3",
+          "text": "Obraz pasuje do ___ lustra.",
+          "answer": "starego",
+          "options": [
+            "starego",
+            "stare",
+            "starej"
+          ],
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "to lustro → -ego."
+        },
+        {
+          "id": "g10-4",
           "text": "Klamki pasują do ___ drzwi.",
           "answer": "nowych",
           "options": [
@@ -1107,382 +838,190 @@
             "nowe"
           ],
           "grammar_point": "przymiotnik-przypadki",
-          "explanation": "te drzwi (l. mn.) → -ych."
-        },
-        {
-          "id": "g10-4",
-          "text": "Obraz pasuje do ___ lustra.",
-          "answer": "starego",
-          "options": [
-            "starego",
-            "starej",
-            "stare"
-          ],
-          "grammar_point": "przymiotnik-przypadki",
-          "explanation": "to lustro → -ego."
+          "explanation": "te drzwi → -ych."
         },
         {
           "id": "g10-5",
-          "text": "Krzesła pasują do ___ stołu.",
-          "answer": "okrągłego",
-          "options": [
-            "okrągły",
-            "okrągłych",
-            "okrągłego"
-          ],
-          "grammar_point": "przymiotnik-przypadki",
-          "explanation": "ten stół → -ego."
-        },
-        {
-          "id": "g10-6",
-          "text": "Kolor pasuje do ___ szafek.",
-          "answer": "niskich",
-          "options": [
-            "niskich",
-            "niskie",
-            "niskych"
-          ],
-          "grammar_point": "przymiotnik-przypadki",
-          "explanation": "Po k: -ich. Te szafki → niskich."
-        },
-        {
-          "id": "g10-7",
           "text": "Zasłony pasują do ___ podłogi.",
           "answer": "ciemnej",
           "options": [
-            "ciemną",
             "ciemnego",
+            "ciemną",
             "ciemnej"
           ],
           "grammar_point": "przymiotnik-przypadki",
           "explanation": "ta podłoga → -ej."
         },
         {
-          "id": "g10-8",
-          "text": "Taki blat pasuje do ___ kuchni.",
-          "answer": "długiej",
+          "id": "g10-6",
+          "text": "Listwa pasuje do jasnej ___.",
+          "answer": "ściany",
           "options": [
-            "długej",
-            "długiej",
-            "długiego"
+            "ściany",
+            "ściana",
+            "ścianę"
           ],
           "grammar_point": "przymiotnik-przypadki",
-          "explanation": "Po g: -iej. Ta kuchnia → długiej."
-        }
-      ]
-    },
-    {
-      "block_id": "g11",
-      "part": 5,
-      "exercise_type": "fill-in-blank",
-      "title": "Do czego pasuje? Wpisz dwa słowa",
-      "instruction": "Wpisz przymiotnik i rzeczownik w dopełniaczu.",
-      "items": [
-        {
-          "id": "g11-1",
-          "text": "Listwa pasuje do ___. (nowa podłoga)",
-          "answer": "nowej podłogi",
-          "accept": [],
-          "grammar_point": "przymiotnik-przypadki",
-          "explanation": "ta → -ej, podłogi."
+          "explanation": "do + ściana → do ściany."
         },
         {
-          "id": "g11-2",
-          "text": "Silikon pasuje do ___. (biała wanna)",
-          "answer": "białej wanny",
-          "accept": [],
-          "grammar_point": "przymiotnik-przypadki",
-          "explanation": "ta → -ej, wanny."
-        },
-        {
-          "id": "g11-3",
-          "text": "Próg pasuje do ___. (jasny gres)",
-          "answer": "jasnego gresu",
-          "accept": [],
-          "grammar_point": "przymiotnik-przypadki",
-          "explanation": "ten → -ego, gresu."
-        },
-        {
-          "id": "g11-4",
-          "text": "Szafka pasuje do ___. (małe okno)",
-          "answer": "małego okna",
-          "accept": [],
-          "grammar_point": "przymiotnik-przypadki",
-          "explanation": "to → -ego, okna."
-        },
-        {
-          "id": "g11-5",
-          "text": "Farba pasuje do ___. (ciemne meble)",
-          "answer": "ciemnych mebli",
-          "accept": [],
-          "grammar_point": "przymiotnik-przypadki",
-          "explanation": "te → -ych, mebli."
-        },
-        {
-          "id": "g11-6",
-          "text": "Wzór pasuje do ___. (wysokie ściany)",
-          "answer": "wysokich ścian",
-          "accept": [],
-          "grammar_point": "przymiotnik-przypadki",
-          "explanation": "Po k: -ich, ścian."
-        }
-      ]
-    },
-    {
-      "block_id": "g12",
-      "part": 5,
-      "exercise_type": "cloze-text",
-      "title": "Rada dla klienta: wybierz formy",
-      "instruction": "Wybierz formę, która pasuje do zdania.",
-      "text": "Dzień dobry, panie Tomaszu! Obejrzałem pana salon i mam propozycję.\n\nJasny dąb pasuje do {g12-1} ścian i do {g12-2} kanapy. Ciemny orzech jest {g12-3}, ale salon jest mały i będzie wyglądał na jeszcze {g12-4}. Dąb jest też tańszy {g12-5} orzecha. Listwy proponuję wysokie i białe, bo pasują do {g12-6} sufitu. Z trzech podkładów proszę wziąć ten {g12-7}, bo pod panem mieszka starsza pani.",
-      "items": [
-        {
-          "id": "g12-1",
-          "answer": "zielonych",
-          "grammar_point": "przymiotnik-przypadki",
-          "explanation": "te ściany → zielonych.",
+          "id": "g10-7",
+          "text": "Fuga pasuje do szarego ___.",
+          "answer": "gresu",
           "options": [
-            "zielonych",
-            "zielone",
-            "zielonej"
-          ]
-        },
-        {
-          "id": "g12-2",
-          "answer": "brązowej",
+            "gres",
+            "gresem",
+            "gresu"
+          ],
           "grammar_point": "przymiotnik-przypadki",
-          "explanation": "ta kanapa → brązowej.",
-          "options": [
-            "brązowego",
-            "brązowa",
-            "brązowej"
-          ]
+          "explanation": "do + gres → do gresu."
         },
         {
-          "id": "g12-3",
-          "answer": "modniejszy",
-          "grammar_point": "stopniowanie",
-          "explanation": "dn: dwie spółgłoski → modniejszy.",
+          "id": "g10-8",
+          "text": "Krzesła pasują do ___ stołu.",
+          "answer": "okrągłego",
           "options": [
-            "modszy",
-            "modniejszy",
-            "bardziej modniejszy"
-          ]
-        },
-        {
-          "id": "g12-4",
-          "answer": "mniejszy",
-          "grammar_point": "stopniowanie",
-          "explanation": "jeszcze + stopień wyższy: mniejszy.",
-          "options": [
-            "mniejszy",
-            "najmniejszy",
-            "małszy"
-          ]
-        },
-        {
-          "id": "g12-5",
-          "answer": "od",
-          "grammar_point": "porownania",
-          "explanation": "orzecha to dopełniacz → od.",
-          "options": [
-            "niż",
-            "od",
-            "za"
-          ]
-        },
-        {
-          "id": "g12-6",
-          "answer": "białego",
+            "okrągłych",
+            "okrągłego",
+            "okrągły"
+          ],
           "grammar_point": "przymiotnik-przypadki",
-          "explanation": "ten sufit → białego.",
-          "options": [
-            "białej",
-            "biały",
-            "białego"
-          ]
-        },
-        {
-          "id": "g12-7",
-          "answer": "najgrubszy",
-          "grammar_point": "stopniowanie",
-          "explanation": "Trzy podkłady → naj-.",
-          "options": [
-            "najgrubszy",
-            "grubszy niż",
-            "najgrubejszy"
-          ]
+          "explanation": "ten stół → -ego."
         }
       ]
     },
     {
       "block_id": "gz",
-      "part": 6,
+      "part": 5,
       "exercise_type": "fill-in-blank",
       "title": "Zadania zbiorcze: wybierz formę",
       "instruction": "Wybierz właściwą formę.",
       "items": [
         {
           "id": "gz-1",
-          "text": "Ten młotek jest ciężki. Daj mi ___.",
-          "answer": "lżejszy",
+          "text": "Ta szafa jest za ___.",
+          "answer": "wysoka",
           "options": [
-            "lekciejszy",
-            "lżejszy",
-            "lekszy"
+            "wysokie",
+            "wysoki",
+            "wysoka"
           ],
-          "grammar_point": "stopniowanie",
-          "explanation": "Część 1: lekki → lżejszy."
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "Powtórka: ta szafa → wysoka."
         },
         {
           "id": "gz-2",
-          "text": "Korytarz jest dłuższy ___ pokoju.",
-          "answer": "od",
+          "text": "Artur i Olek ___ dziś w Gdyni.",
+          "answer": "pracują",
           "options": [
-            "niż",
-            "za",
-            "od"
+            "pracują",
+            "pracujemy",
+            "pracuje"
           ],
-          "grammar_point": "porownania",
-          "explanation": "Część 2: pokoju to dopełniacz → od."
+          "grammar_point": "koniugacja-e-esz",
+          "explanation": "Powtórka: oni pracują."
         },
         {
           "id": "gz-3",
-          "text": "Kupiliśmy ___ zlew w całym sklepie.",
-          "answer": "najtańszy",
+          "text": "Pokój dziecka jest ___ niż sypialnia.",
+          "answer": "mniejszy",
           "options": [
-            "najtańszy",
-            "tańszy od",
-            "najtaniejszy"
+            "mniejszy",
+            "najmniejszy",
+            "małszy"
           ],
           "grammar_point": "stopniowanie",
-          "explanation": "Część 3: w całym sklepie → naj-."
+          "explanation": "mały → mniejszy."
         },
         {
           "id": "gz-4",
-          "text": "Uchwyty pasują do ___ szuflad.",
-          "answer": "białych",
+          "text": "Korytarz jest ciemniejszy ___ salon.",
+          "answer": "niż",
           "options": [
-            "białym",
-            "białe",
-            "białych"
+            "jak",
+            "niż",
+            "za"
           ],
-          "grammar_point": "przymiotnik-przypadki",
-          "explanation": "Część 4: te szuflady → białych."
+          "grammar_point": "porownania",
+          "explanation": "ciemniejszy niż."
         },
         {
           "id": "gz-5",
-          "text": "Ta droga jest ___, za to nie ma korków.",
-          "answer": "dłuższa",
+          "text": "Kupiliśmy ___ zlew w całym sklepie.",
+          "answer": "najtańszy",
           "options": [
-            "dłuższa",
-            "długsza",
-            "dłużej"
+            "najtaniejszy",
+            "najtańszy",
+            "tańszy niż"
           ],
           "grammar_point": "stopniowanie",
-          "explanation": "Część 1: g → ż."
+          "explanation": "w całym sklepie → naj-."
         },
         {
           "id": "gz-6",
-          "text": "Pan Marek jest starszy ode mnie ___ pięć lat.",
-          "answer": "o",
+          "text": "Uchwyty pasują do ___ szafki.",
+          "answer": "białej",
           "options": [
-            "w",
-            "na",
-            "o"
+            "białej",
+            "biała",
+            "białego"
           ],
-          "grammar_point": "porownania",
-          "explanation": "Część 2: o ile? → o pięć lat."
+          "grammar_point": "przymiotnik-przypadki",
+          "explanation": "ta szafka → białej."
         },
         {
           "id": "gz-7",
-          "text": "Źle widzę małe litery. Potrzebuję ___ okularów.",
-          "answer": "mocniejszych",
+          "text": "Potrzebujemy pięciu ___ kleju.",
+          "answer": "worków",
           "options": [
-            "bardziej mocniejszych",
-            "mocniejszych",
-            "mocszych"
+            "worki",
+            "worek",
+            "worków"
           ],
-          "grammar_point": "stopniowanie",
-          "explanation": "Część 1: mocny → mocniejszy."
+          "grammar_point": "liczebnik-rzeczownik",
+          "explanation": "Powtórka (lekcja 2): pięć → dopełniacz liczby mnogiej."
         },
         {
           "id": "gz-8",
-          "text": "To było ___ zlecenie w tym roku.",
-          "answer": "najtrudniejsze",
-          "options": [
-            "najtrudniejsze",
-            "najtrudsze",
-            "trudniejsze niż"
-          ],
-          "grammar_point": "stopniowanie",
-          "explanation": "Część 3: w tym roku → naj-."
-        },
-        {
-          "id": "gz-9",
-          "text": "Bojler jest teraz dwa razy ___.",
-          "answer": "droższy",
-          "options": [
-            "najdroższy",
-            "drogi",
-            "droższy"
-          ],
-          "grammar_point": "porownania",
-          "explanation": "Część 2: dwa razy + stopień wyższy."
-        },
-        {
-          "id": "gz-10",
-          "text": "Ręcznik pasuje do ___ łazienki.",
-          "answer": "niebieskiej",
-          "options": [
-            "niebieskiego",
-            "niebieskiej",
-            "niebieskej"
-          ],
-          "grammar_point": "przymiotnik-przypadki",
-          "explanation": "Część 4: ta łazienka, po k: -iej."
-        },
-        {
-          "id": "gz-11",
-          "text": "Uwaga, nie ___ tej szyby!",
-          "answer": "porysuj",
-          "options": [
-            "porysować",
-            "porysuj",
-            "porysujesz"
-          ],
-          "grammar_point": "rozkaznik-pelny",
-          "explanation": "Powtórka (lekcja 4): ostrzeżenie."
-        },
-        {
-          "id": "gz-12",
-          "text": "Najpierw wypoziomuj pralkę, a ___ podłącz wodę.",
-          "answer": "potem",
-          "options": [
-            "potem",
-            "aż",
-            "zanim"
-          ],
-          "grammar_point": "spojniki-narracyjne",
-          "explanation": "Powtórka (lekcja 4): drugi krok → potem."
-        },
-        {
-          "id": "gz-13",
           "text": "Skończymy schody ___ trzy dni.",
           "answer": "za",
           "options": [
-            "za",
             "temu",
+            "za",
             "od"
           ],
           "grammar_point": "przyimki-czasu",
           "explanation": "Powtórka (lekcja 3): po jakim czasie od teraz → za."
+        },
+        {
+          "id": "gz-9",
+          "text": "Kuba, ___ podłogę folią.",
+          "answer": "przykryj",
+          "options": [
+            "przykryj",
+            "przykrywa",
+            "przykryje"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Powtórka (lekcja 4): mówisz do kolegi → przykryj."
+        },
+        {
+          "id": "gz-10",
+          "text": "Nie ___ mokrej podłogi!",
+          "answer": "dotykaj",
+          "options": [
+            "dotyka",
+            "dotykaj",
+            "dotknij"
+          ],
+          "grammar_point": "rozkaznik-pelny",
+          "explanation": "Powtórka (lekcja 4): po „nie” → dotykaj."
         }
       ]
     },
     {
       "block_id": "el1",
-      "part": 7,
+      "part": 6,
       "exercise_type": "cloze-text",
       "title": "Elementy języka: telefon z hurtowni",
       "instruction": "Uzupełnij rozmowę. Dwie frazy z listy nie pasują nigdzie.",
@@ -1636,11 +1175,11 @@
     },
     {
       "block_id": "el2",
-      "part": 7,
+      "part": 6,
       "exercise_type": "cloze-text",
       "title": "Elementy języka: e-mail ze sklepu",
       "instruction": "Wybierz formę, która pasuje do zdania.",
-      "text": "{el2-1} Pani Joanno,\n\n{el2-2} za zamówienie. Niestety beżowy gres przyjedzie dopiero {el2-3} dwa tygodnie. Mamy jednak w magazynie bardzo {el2-4} płytki. Są trochę {el2-5} od tamtych, ale też pasują do {el2-6} mebli. Są też tańsze {el2-7} dwanaście złotych za metr. Jeśli chce Pani je zobaczyć, {el2-8} do sklepu od poniedziałku {el2-9} soboty.\n\n{el2-10}\nIlona Maj",
+      "text": "{el2-1} Pani Joanno,\n\n{el2-2} za zamówienie. Niestety beżowy gres przyjedzie dopiero {el2-3} dwa tygodnie. Mamy jednak w magazynie bardzo {el2-4} płytki. Są trochę {el2-5} niż tamte, ale też pasują do {el2-6} mebli. Są też {el2-7}: metr kosztuje dwanaście złotych mniej. Jeśli chce Pani je zobaczyć, {el2-8} do sklepu od poniedziałku {el2-9} soboty.\n\n{el2-10}\nIlona Maj",
       "items": [
         {
           "id": "el2-1",
@@ -1690,7 +1229,7 @@
           "id": "el2-5",
           "answer": "jaśniejsze",
           "grammar_point": "stopniowanie",
-          "explanation": "trochę … od → stopień wyższy.",
+          "explanation": "trochę … niż → jaśniejsze.",
           "options": [
             "jaśniejsze",
             "najjaśniejsze",
@@ -1710,13 +1249,13 @@
         },
         {
           "id": "el2-7",
-          "answer": "o",
-          "grammar_point": "porownania",
-          "explanation": "O ile tańsze? → o dwanaście złotych.",
+          "answer": "tańsze",
+          "grammar_point": "stopniowanie",
+          "explanation": "Dwanaście złotych mniej → tańsze.",
           "options": [
-            "za",
-            "o",
-            "na"
+            "najtaniejsze",
+            "tańsze",
+            "tanie"
           ]
         },
         {

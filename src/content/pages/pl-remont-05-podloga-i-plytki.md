@@ -12,10 +12,10 @@ cover: https://images.unsplash.com/photo-1697462247834-7d55761daea3?w=1600&q=80&
 
 <b>Po tej lekcji potrafisz:</b>
 
-- porównać dwa materiały: <i>gres jest twardszy niż panele, ale droższy</i>;
-- powiedzieć, o ile coś jest droższe albo większe: <i>droższy o dwadzieścia złotych</i>;
-- polecić klientowi najlepsze rozwiązanie: <i>najtrwalsza podłoga, najładniejszy kolor</i>;
-- dopasować kolory: <i>ta fuga pasuje do jasnej płytki</i>.
+- porozmawiać z klientem o podłodze: zapytać, doradzić, umówić się;
+- powiedzieć, co jest lepsze, tańsze, mocniejsze i dlaczego;
+- rozwiązać problem w rozmowie: zły odcień, krzywa wylewka, sąsiadka, konkurencja;
+- opisać swoją pracę prostymi zdaniami: <i>układam, docinam, maluję</i>.
 
 </div></aside>
 
@@ -31,7 +31,7 @@ cover: https://images.unsplash.com/photo-1697462247834-7d55761daea3?w=1600&q=80&
 
 ### 🪵 Gres czy winyl?
 
-<b>Pani Joanna i Artur są w sklepie z podłogami. Przeczytaj tekst. Zauważ, jak porównują: <i>twardszy niż, droższy od, najładniejsza</i>.</b>
+<b>Pani Joanna i Artur są w sklepie z podłogami. Przeczytaj tekst. Zauważ, jak porównują: <i>twardszy niż, droższy niż, najładniejsza</i>.</b>
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📔</span><div class="lp-callout-body">
 
@@ -43,7 +43,7 @@ Sypialnia pani Joanny jest już pomalowana. Została podłoga w kuchni i w przed
 
 — A cena?
 
-— Ten gres jest droższy od paneli o dwadzieścia złotych za metr — mówi pani Ilona.
+— Ten gres jest droższy niż panele. Metr kosztuje dwadzieścia złotych więcej — mówi pani Ilona.
 
 — Układanie gresu też jest droższe, bo praca jest trudniejsza i dłuższa — dodaje Artur. — Ale do przedpokoju radzę gres. Tam są mokre buty i piasek, więc podłoga musi być bardzo mocna.
 
@@ -51,7 +51,7 @@ Sypialnia pani Joanny jest już pomalowana. Została podłoga w kuchni i w przed
 
 Pani Ilona pokazuje trzy płytki.
 
-— Biała jest najtańsza, ale błyszcząca i bardziej śliska niż matowa. Szara jest trochę droższa. Beżowa jest najdroższa, ale moim zdaniem też najładniejsza. Proszę zobaczyć zdjęcie: duże jasne płytki pasują do drewnianych krzeseł i do jasnych ścian.
+— Biała jest najtańsza, ale błyszcząca i śliska. Szara jest trochę droższa. Beżowa jest najdroższa, ale moim zdaniem też najładniejsza. Proszę zobaczyć zdjęcie: duże jasne płytki pasują do drewnianych krzeseł i do jasnych ścian.
 
 — Piękna kuchnia! Biorę beżową. A może mniejsze płytki będą lepsze do małego przedpokoju?
 
@@ -130,86 +130,143 @@ Słowa z lekcji
 
 ---
 
-## 🧩 3. Gramatyka: twardszy, ładniejszy, lepszy
+## 🗣️ 3. Rozmowa: ty i podłogi
+
+<aside class="lp-callout" data-tone="blue"><span class="lp-callout-icon" aria-hidden="true">🗣️</span><div class="lp-callout-body">
+
+Wybierz odpowiedź, zmień ją albo powiedz swoją. Potem zapytaj nauczyciela: <b>A pan? / A pani? / A ty?</b>
+
+Jedno zdanie wystarczy. Potem dodaj: <b>bo…</b>
+
+</div></aside>
+
+### 1. Co najczęściej układasz?
+
+- <b>Najczęściej układam płytki</b>, bo…
+- <b>Prawie zawsze panele</b>, bo klienci…
+- <b>Nie układam podłóg.</b> Robię tylko ściany i sufity.
+
+### 2. Jaka podłoga jest u ciebie w domu?
+
+- <b>W kuchni mam…, a w pokoju…</b>
+- <b>Jest stara, ale…</b>
+- <b>Chcę zmienić podłogę</b>, bo…
+
+### 3. Co klienci wybierają: jasne czy ciemne?
+
+- <b>Częściej jasne</b>, bo mieszkania są małe.
+- <b>Ciemne</b>, bo mniej widać brud.
+- <b>To zależy od pokoju.</b> Do łazienki…
+
+### 4. Co jest najtrudniejsze w tej pracy?
+
+- <b>Krzywa wylewka.</b> Trzeba ją…
+- <b>Docinanie przy drzwiach</b>, bo…
+- <b>Rozmowa z klientem!</b> Czasem…
+
+### 🎲 Skojarzenia
+
+Nauczyciel mówi słowo. Ty mówisz trzy słowa albo jedno zdanie. Potem zmiana.
+
+| Słowo | Pomysły |
+| --- | --- |
+| 🧱 <b>gres</b> | twardy · zimny · do kuchni · drogi |
+| 🪵 <b>panele</b> | ciepłe · tanie · do sypialni · podkład |
+| 💧 <b>łazienka</b> | woda · śliska podłoga · silikon · małe płytki |
+| 🚪 <b>próg</b> | drzwi · wysoki · uwaga! · dociąć |
+| 🧔 <b>klient</b> | pytania · termin · cena · „a taniej?” |
+
+---
+
+## 🔁 4. Powtórka: nowa podłoga, układam płytki
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-Masz dwie rzeczy i mówisz, która jest „bardziej jakaś”. To jest <b>stopień wyższy</b>.
-
-Візьми прикметник і забери останню літеру: <i>now|y → now-</i>, <i>ładn|y → ładn-</i>. Дивись, <b>скільки приголосних</b> стоїть у кінці.
+Dwie proste rzeczy, które są w każdym zdaniu o pracy: <b>jaki?</b> i <b>co robię?</b>
 
 </div></aside>
 
-### 🔍 Крок за кроком: jaki → bardziej jaki
+### 🎨 Jaki? Jaka? Jakie?
 
-Іди згори вниз і зупинись на першому правилі, яке підходить.
-
-#### 1️⃣ Bardziej + przymiotnik
-
-Спершу перевір: не всі слова мають коротку форму. Слово <b>śliski</b>, слова на <b>-ący</b> і слова від дієслів: ставимо <b>bardziej</b>, а прикметник не міняємо.
-
-| Jaki? | Bardziej |
+| Rzecz | Jaka jest? |
 | --- | --- |
-| śliski | <b>bardziej</b> śliski |
-| błyszczący | <b>bardziej</b> błyszczący |
-| zniszczony | <b>bardziej</b> zniszczony |
+| <b>ten</b> klej, próg | now<b>y</b> klej, wysok<b>i</b> próg |
+| <b>ta</b> podłoga, fuga | now<b>a</b> podłoga, wysok<b>a</b> cena |
+| <b>to</b> okno, wiadro | now<b>e</b> okno, wysok<b>ie</b> okno |
+| <b>te</b> płytki, drzwi | now<b>e</b> płytki, wysok<b>ie</b> drzwi |
 
-#### 2️⃣ Słowa na -ki, -oki, -eki
-
-Відкидаємо <b>-ki, -oki, -eki</b> і додаємо <b>-szy</b>.
-
-| Jaki? | Bardziej |
-| --- | --- |
-| gład<b>ki</b> | gład<b>szy</b> |
-| krót<b>ki</b> | krót<b>szy</b> |
-| szer<b>oki</b> | szer<b>szy</b> |
-| cięż<b>ki</b> | cięż<b>szy</b> |
-
-📌 Інколи міняється літера перед <b>-szy</b>: wy<b>s</b>oki → wy<b>ż</b>szy, ni<b>s</b>ki → ni<b>ż</b>szy, w<b>ąs</b>ki → w<b>ęż</b>szy, cie<b>n</b>ki → cie<b>ń</b>szy, le<b>k</b>ki → l<b>żej</b>szy.
-
-#### 3️⃣ Dwie spółgłoski (дві приголосні)
-
-Додаємо <b>-ejszy</b>. Приголосна перед ним стає м'якою: <b>n → ni</b>, <b>ł → l</b>, <b>w → wi</b>.
-
-| Jaki? | Bardziej |
-| --- | --- |
-| ła<b>dn</b>y | ładni<b>ejszy</b> |
-| tru<b>dn</b>y | trudni<b>ejszy</b> |
-| ja<b>sn</b>y | jaśni<b>ejszy</b> |
-| cie<b>pł</b>y | ciepl<b>ejszy</b> |
-| ła<b>tw</b>y | łatwi<b>ejszy</b> |
-
-📌 Після <b>st</b> і <b>rd</b> зазвичай просто <b>-szy</b>: pro<b>st</b>y → prost<b>szy</b>, twa<b>rd</b>y → tward<b>szy</b>.
-
-#### 4️⃣ Reszta: jedna spółgłoska (решта: одна приголосна)
-
-Додаємо <b>-szy</b>. Пам'ятай: <b>ch, cz, sz, rz</b> — це один звук.
-
-| Jaki? | Bardziej |
-| --- | --- |
-| no<b>w</b>y | now<b>szy</b> |
-| gru<b>b</b>y | grub<b>szy</b> |
-| ci<b>ch</b>y | cich<b>szy</b> |
-| ta<b>n</b>i | tań<b>szy</b> |
-| trwa<b>ł</b>y | trwal<b>szy</b> |
-| dro<b>g</b>i | droż<b>szy</b> |
-| dłu<b>g</b>i | dłuż<b>szy</b> |
-
-📌 Перед <b>-szy</b>: <b>g → ż</b> (dro<b>ż</b>szy), <b>ł → l</b> (trwa<b>l</b>szy), <b>n → ń</b> (ta<b>ń</b>szy).
-
-<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
-
-<b>Nowa forma to zwykły przymiotnik.</b> Вона змінюється, як <i>nowy, nowa, nowe</i>: droższ<b>y</b> gres, droższ<b>a</b> płytka, droższ<b>e</b> panele, szukam droższ<b>ej</b> płytki.
-
-</div></aside>
-
-<embed source="https://werba-way.vercel.app/embed/pl-remont-05-podloga-i-plytki/grammar?blocks=g1,g2,g3">
-Porcja 1 — stopień wyższy
+<embed source="https://werba-way.vercel.app/embed/pl-remont-05-podloga-i-plytki/grammar?blocks=r1">
+Powtórka — jaki, jaka, jakie
 </embed>
 
-### ⭐ Wyjątki: zapamiętaj
+### 🔨 Co robię w pracy?
 
-Ці чотири слова не слухаються правила. На роботі вони звучать щодня.
+<b>układać → układ-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-am</b> | układ<b>am</b> |
+| ty | <b>-asz</b> | układ<b>asz</b> |
+| on, ona, ono | <b>-a</b> | układ<b>a</b> |
+| my | <b>-amy</b> | układ<b>amy</b> |
+| wy | <b>-acie</b> | układ<b>acie</b> |
+| oni, one | <b>-ają</b> | układ<b>ają</b> |
+
+<b>Tak samo</b> odmieniamy: docinać, wybierać, przyklejać.
+
+<details class="lp-toggle"><summary>malować</summary>
+
+<b>malować → maluj-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | maluj<b>ę</b> |
+| ty | <b>-esz</b> | maluj<b>esz</b> |
+| on, ona, ono | <b>-e</b> | maluj<b>e</b> |
+| my | <b>-emy</b> | maluj<b>emy</b> |
+| wy | <b>-ecie</b> | maluj<b>ecie</b> |
+| oni, one | <b>-ą</b> | maluj<b>ą</b> |
+
+</details>
+<details class="lp-toggle"><summary>robić</summary>
+
+<b>robić → robi- / rob-</b>
+
+| Osoba | Końcówka | Forma |
+| --- | --- | --- |
+| ja | <b>-ę</b> | robi<b>ę</b> |
+| ty | <b>-isz</b> | rob<b>isz</b> |
+| on, ona, ono | <b>-i</b> | rob<b>i</b> |
+| my | <b>-imy</b> | rob<b>imy</b> |
+| wy | <b>-icie</b> | rob<b>icie</b> |
+| oni, one | <b>-ą</b> | robi<b>ą</b> |
+
+</details>
+
+<embed source="https://werba-way.vercel.app/embed/pl-remont-05-podloga-i-plytki/grammar?blocks=r2">
+Powtórka — kto co robi
+</embed>
+
+### 🗣️ Powiedz: mój dzień w pracy
+
+Opowiedz o swoim <b>zwykłym</b> dniu pracy. Minimum sześć zdań. Nauczyciel po każdym zdaniu zadaje jedno pytanie.
+
+- <b>Rano</b> jadę do… i sprawdzam…
+- <b>Najpierw</b> przygotowuję…, <b>potem</b> układam…
+- <b>Po południu</b> docinam… i rozmawiam z…
+- <b>Na końcu</b> sprzątam, bo…
+
+---
+
+## 🧩 5. Gramatyka: tańszy, lepszy, najlepszy
+
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+Masz dwie rzeczy i mówisz, która jest „bardziej jakaś”. Na budowie wystarczy kilka słów. Ucz się ich <b>parami</b>.
+
+</div></aside>
+
+### ⭐ Cztery najważniejsze
 
 | Jaki? | Bardziej |
 | --- | --- |
@@ -219,156 +276,136 @@ Porcja 1 — stopień wyższy
 | mały | <b>mniejszy</b> |
 
 <embed source="https://werba-way.vercel.app/embed/pl-remont-05-podloga-i-plytki/grammar?blocks=g4">
-Porcja 1 — wyjątki
+Lepszy, gorszy, większy, mniejszy
 </embed>
 
----
+### 🔨 Słowa z pracy
 
-## 🧩 4. Gramatyka: niż, od, o ile
+Дивись на приголосні в кінці слова (без -y / -i): <b>одна → -szy</b>, <b>дві → -ejszy</b>.
 
-<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
-
-Teraz łączymy dwie rzeczy w jednym zdaniu. Są dwa słowa: <b>niż</b> i <b>od</b>. Znaczą to samo, ale słowo po nich ma inną formę.
-
-</div></aside>
-
-### ⚖️ Gres i panele: dwa sposoby
-
-| Jak? | Przykłady |
+| Jedna spółgłoska: -szy | Dwie spółgłoski: -ejszy |
 | --- | --- |
-| <b>niż</b> + mianownik (kto? co?) | twardszy <b>niż</b> winyl<br>droższy <b>niż</b> panele<br>starszy <b>niż</b> ja |
-| <b>od</b> + dopełniacz (kogo? czego?) | twardszy <b>od</b> winyl<b>u</b><br>droższy <b>od</b> panel<b>i</b><br>starszy <b>ode</b> mnie |
-| <b>tak samo … jak</b> (однаково) | <b>tak samo</b> twardy <b>jak</b> beton |
+| no<b>w</b>y → now<b>szy</b> | ła<b>dn</b>y → ładni<b>ejszy</b> |
+| sta<b>r</b>y → star<b>szy</b> | tru<b>dn</b>y → trudni<b>ejszy</b> |
+| ta<b>n</b>i → tań<b>szy</b> | mo<b>cn</b>y → mocni<b>ejszy</b> |
+| dro<b>g</b>i → droż<b>szy</b> | ja<b>sn</b>y → jaśni<b>ejszy</b> |
 
-### 📏 O ile? Ile razy?
+📌 Końcówki są zwykłe: tańsz<b>y</b> klej, tańsz<b>a</b> fuga, tańsz<b>e</b> panele. Wyjątek z tekstu: twardy → <b>twardszy</b>.
 
-| Pytanie | Przykłady |
+<embed source="https://werba-way.vercel.app/embed/pl-remont-05-podloga-i-plytki/grammar?blocks=g2">
+Tańszy, droższy, ładniejszy
+</embed>
+
+### ⚖️ Tańszy niż… i najtańszy
+
+| Kiedy? | Jak mówimy |
 | --- | --- |
-| <b>O ile?</b> → <b>o</b> + liczba + <b>od</b> | droższy <b>o</b> dziesięć złotych <b>od</b> tamtego<br>dłuższa <b>o</b> pięć centymetrów <b>od</b> tamtej |
-| <b>Ile razy?</b> → liczba + <b>razy</b> | <b>dwa razy</b> droższy<br><b>trzy razy</b> większy |
-| <b>Dużo czy mało?</b> | <b>trochę</b> ciemniejszy<br><b>dużo</b> ciemniejszy<br><b>jeszcze</b> ciemniejszy |
+| Dwie rzeczy | Winyl jest <b>tańszy niż</b> gres.<br>Gres jest <b>mocniejszy niż</b> panele. |
+| Cała grupa | To jest <b>naj</b>tańszy klej w sklepie.<br>Ta fuga jest <b>naj</b>lepsza. |
 
-<aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📌</span><div class="lp-callout-body">
-
-Kiedy mówisz <b>o ile</b>, wybierz <b>od</b>: <i>Ta deska jest <b>o</b> metr dłuższa <b>od</b> tamtej</i>.
-
-</div></aside>
-
-<embed source="https://werba-way.vercel.app/embed/pl-remont-05-podloga-i-plytki/grammar?blocks=g5,g6">
-Porcja 2 — niż, od, jak
+<embed source="https://werba-way.vercel.app/embed/pl-remont-05-podloga-i-plytki/grammar?blocks=g8">
+Lepszy czy najlepszy
 </embed>
 
 ### 🇺🇦 Pułapki z ukraińskiego
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
 
-Po ukraińsku porównujemy ze słowem «за». Po polsku <b>za</b> tu nie działa: tylko <b>niż</b> albo <b>od</b>.
+Po ukraińsku porównujemy ze słowem «за». Po polsku <b>za</b> tu nie działa. Mów <b>niż</b>.
 
 </div></aside>
 
 | Po ukraińsku | ✗ | ✓ | Dlaczego |
 | --- | --- | --- | --- |
-| Плитка дорожча за панелі. | <s>Płytki są droższe za panele.</s> | <b>Płytki są droższe niż panele / od paneli.</b> | Przyimek: ukraińskie «за» to tutaj polskie <i>niż</i> albo <i>od</i>. |
-| Вона в два рази дорожча. | <s>Ona jest w dwa razy droższa.</s> | <b>Ona jest dwa razy droższa.</b> | Przyimek: po polsku mówimy <i>dwa razy</i>, bez <i>w</i>. |
+| Плитка дорожча за панелі. | <s>Płytki są droższe za panele.</s> | <b>Płytki są droższe niż panele.</b> | Przyimek: ukraińskie «за» to tutaj polskie <i>niż</i>. |
 | Цей клей більш міцний. | <s>Ten klej jest bardziej mocny.</s> | <b>Ten klej jest mocniejszy.</b> | Forma: kiedy jest krótka forma na <i>-szy</i>, nie mówimy <i>bardziej</i>. |
 
 <embed source="https://werba-way.vercel.app/embed/pl-remont-05-podloga-i-plytki/grammar?blocks=g7">
-Porcja 2 — pułapki
+Pułapki — za czy niż
 </embed>
 
 ---
 
-## 🧩 5. Gramatyka: najlepszy, najtańszy
+## 🗣️ 6. Rozmowa: porównaj i wybierz
+
+### ⚔️ Co lepsze?
+
+Nauczyciel podaje parę. Ty wybierasz i dajesz <b>dwa powody</b>. Potem nauczyciel broni drugiej rzeczy, a ty się nie zgadzasz.
+
+| Para | Pomysły |
+| --- | --- |
+| gres czy panele do kuchni | mocniejszy · tańsze · cieplejsze · śliski |
+| małe czy duże płytki | mniej fug · ładniejsze · trudniejsza praca |
+| jasna czy ciemna fuga | brud · ładniejsza · nowsza |
+| tani czy drogi klej | mocniejszy · gorszy · bezpieczny |
+| praca bez pomocnika czy z pomocnikiem | nudna · łatwa · większy zarobek |
+| nowe mieszkanie czy stary dom | krzywe ściany · łatwiejsza praca · ciekawszy |
+| mały remont czy duży | dłuższy termin · większe pieniądze · stres |
+
+<aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
+
+<b>Zgadzam się / nie zgadzam się</b>
+
+- Moim zdaniem… jest lepszy, bo…
+- Zgadzam się, ale…
+- Nie zgadzam się. … jest tańszy, ale gorszy.
+- To zależy. Do łazienki…, a do salonu…
+
+</div></aside>
+
+### 🥇 Moje „naj”
+
+Dokończ i opowiedz krótką historię, trzy–cztery zdania.
+
+- <b>Mój najlepszy klient</b> to…
+- <b>Moja najtrudniejsza praca</b> to…
+- <b>Najgorszy materiał</b>, jaki znam, to…
+- <b>Największy problem</b> na budowie to…
+
+### 🤥 Dwie prawdy i kłamstwo
+
+Powiedz trzy zdania o swojej pracy: dwa prawdziwe i jedno fałszywe. Nauczyciel zadaje pytania i zgaduje. Potem zmiana.
+
+---
+
+## 🎨 7. Co do czego pasuje?
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-Porównujesz całą grupę i jedna rzecz wygrywa. To jest <b>stopień najwyższy</b>. Weź formę z części 3 i dodaj na początku <b>naj-</b>.
+Klient zawsze o to pyta. Po słowach <b>pasuje do</b> stoi <b>dopełniacz</b> — ta sama forma, którą znasz z <i>nie ma</i> i <i>do domu</i>.
 
 </div></aside>
 
-### 🏆 naj + stopień wyższy
-
-| Dwie rzeczy | Cała grupa |
+| Co? | Pasuje do… |
 | --- | --- |
-| tańszy | <b>naj</b>tańszy |
-| ładniejsza | <b>naj</b>ładniejsza |
-| lepsze | <b>naj</b>lepsze |
-| większy | <b>naj</b>większy |
-| bardziej śliski | <b>naj</b>bardziej śliski |
+| <b>ten</b> jasny blat, <b>to</b> jasne okno | do jasn<b>ego</b> blatu, do jasn<b>ego</b> okna |
+| <b>ta</b> jasna ściana | do jasn<b>ej</b> ściany |
+| <b>te</b> jasne drzwi | do jasn<b>ych</b> drzwi |
 
-### 👥 W jakiej grupie?
-
-| Jak? | Przykłady |
-| --- | --- |
-| <b>w</b> + miejsce | najtańszy <b>w</b> sklepie<br>największy <b>w</b> całym domu |
-| <b>ze wszystkich</b> + dopełniacz | najlepszy <b>ze wszystkich</b> kolorów<br>najtrwalsza <b>ze wszystkich</b> podłóg |
-
-<embed source="https://werba-way.vercel.app/embed/pl-remont-05-podloga-i-plytki/grammar?blocks=g8,g9">
-Porcja 3 — naj-
+<embed source="https://werba-way.vercel.app/embed/pl-remont-05-podloga-i-plytki/grammar?blocks=g10">
+Co do czego pasuje
 </embed>
+
+### 🗣️ Projektujemy pokój
+
+Klient (nauczyciel) chce urządzić kuchnię. Wybierz kolory i materiały i powiedz, co do czego pasuje. Klient mówi: „nie podoba mi się”, a ty proponujesz coś innego.
+
+| Rzecz | Do wyboru |
+| --- | --- |
+| <b>podłoga</b> | szary gres · jasne panele · ciemne drewno |
+| <b>ściany</b> | białe · zielone · beżowe |
+| <b>meble</b> | białe · drewniane · czarne |
+| <b>fuga i listwy</b> | jasne · ciemne · w kolorze podłogi |
+
+- <b>Proponuję…</b>, bo pasuje do…
+- <b>To nie pasuje do…</b> Lepszy będzie…
+- <b>A może…?</b> · <b>Co pan o tym myśli?</b>
 
 ---
 
-## 🧩 6. Gramatyka: pasuje do jasnej ściany
+## 🧩 8. Zadania zbiorcze
 
-<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
-
-Fuga, listwa, próg, kolor ściany: klient zawsze pyta, co do czego <b>pasuje</b>. Po <b>pasować do</b> stoi <b>dopełniacz</b> (do czego?). Zmienia się przymiotnik i rzeczownik.
-
-</div></aside>
-
-### 🎨 Do jakiego? Do jakiej? Do jakich?
-
-#### 1️⃣ ten, to → -ego
-
-| Co? | Pasuje do… |
-| --- | --- |
-| jasn<b>y</b> blat | do jasn<b>ego</b> blatu |
-| duż<b>e</b> lustro | do duż<b>ego</b> lustra |
-
-#### 2️⃣ ta → -ej
-
-| Co? | Pasuje do… |
-| --- | --- |
-| biał<b>a</b> ściana | do biał<b>ej</b> ściany |
-| now<b>a</b> szafka | do now<b>ej</b> szafki |
-
-#### 3️⃣ te, ci (l. mn.) → -ych
-
-| Co? | Pasuje do… |
-| --- | --- |
-| ciemn<b>e</b> drzwi | do ciemn<b>ych</b> drzwi |
-| drewnian<b>e</b> krzesła | do drewnian<b>ych</b> krzeseł |
-
-<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
-
-<b>Чому niskiego, а не niskego?</b> Після <b>k</b> і <b>g</b> перед <b>e</b> пишемо <b>i</b>: niski → nisk<b>iego</b>, nisk<b>iej</b>; drogi → drog<b>iego</b>, drog<b>iej</b>. У множині після k, g теж <b>-ich</b>: nisk<b>ich</b>, drog<b>ich</b>.
-
-</div></aside>
-
-📌 Dwie rzeczy razem: <i>Fuga i płytka <b>pasują do siebie</b></i>. Tak samo działa <b>podobny do</b>: <i>kolor podobny <b>do</b> jasn<b>ego</b> drewna</i>.
-
-<embed source="https://werba-way.vercel.app/embed/pl-remont-05-podloga-i-plytki/grammar?blocks=g10,g11,g12">
-Porcja 4 — pasować do
-</embed>
-
-<aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📌</span><div class="lp-callout-body">
-
-<b>Ściąga: wszystko razem</b>
-
-- <b>bez krótkiej formy:</b> bardziej śliski · <b>-ki, -oki, -eki:</b> gładki → gładszy · <b>dwie spółgłoski:</b> ładny → ładniejszy · <b>jedna:</b> nowy → nowszy
-- <b>wyjątki:</b> lepszy, gorszy, większy, mniejszy
-- <b>niż</b> winyl · <b>od</b> winylu · <b>o</b> dziesięć złotych droższy · <b>dwa razy</b> droższy
-- <b>naj</b> + tańszy → najtańszy w sklepie, ze wszystkich
-- <b>pasować do</b> jasn<b>ego</b> blatu, biał<b>ej</b> ściany, ciemn<b>ych</b> drzwi
-
-</div></aside>
-
----
-
-## 🧩 7. Gramatyka: zadania zbiorcze
-
-Wszystko razem: <b>droższy · niż, od · najdroższy · pasuje do</b>. Są też trzy zdania z lekcji 3 i 4.
+Wszystko razem: <b>nowa podłoga · układam · tańszy niż · najlepszy · pasuje do</b>. Są też zdania z lekcji 2, 3 i 4.
 
 <embed source="https://werba-way.vercel.app/embed/pl-remont-05-podloga-i-plytki/grammar?blocks=gz">
 Zadania zbiorcze
@@ -376,33 +413,38 @@ Zadania zbiorcze
 
 ---
 
-## 🗣️ 8. Praktyka mówienia
+## 🗣️ 9. Praktyka mówienia
 
-1. Klient ma psa i dwoje małych dzieci. Jaka podłoga będzie dla niego najlepsza? Dlaczego?
-2. Porównaj dwa narzędzia, których używasz. Które jest lepsze i do czego?
+Mów minimum minutę na każde pytanie. Nauczyciel pyta dalej: <i>dlaczego? a potem? na przykład?</i>
+
+1. Klient ma psa i dwoje małych dzieci. Jaką podłogę mu radzisz i dlaczego?
+2. Opowiedz krok po kroku, jak układasz płytki albo panele. Od czego zaczynasz?
 3. Klient chce najtańsze materiały. Co mu mówisz?
-4. Jakie płytki układasz najchętniej, a jakich nie lubisz? Dlaczego?
-5. Opisz swoją kuchnię albo łazienkę. Co do czego pasuje, a co nie?
+4. Porównaj dwa narzędzia, których używasz. Które jest lepsze i do czego?
+5. Opowiedz o kliencie, z którym było trudno. Co się stało?
+6. Czym różni się praca w Polsce i w Ukrainie? Co jest łatwiejsze, a co trudniejsze?
+7. Masz dużo pieniędzy na własną łazienkę. Jaka ona jest?
+8. Co robisz, kiedy klient nie chce zapłacić?
 
 ---
 
-## 🎭 9. Zadania komunikacyjne
+## 🎭 10. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
 <b>Warto użyć</b>
 
-- <b>Porównanie:</b> Ta płytka jest twardsza niż tamta. · Winyl jest tańszy od gresu.
-- <b>Różnica:</b> Jest droższa o trzydzieści złotych za metr. · Jest dwa razy trwalsza.
-- <b>Rada:</b> Moim zdaniem najlepsza będzie… · Do przedpokoju radzę…
-- <b>Dopasowanie:</b> Ten odcień pasuje do jasnych mebli. · One do siebie nie pasują.
+- <b>Pytania:</b> Ile metrów ma pokój? · Co jest teraz na podłodze? · Na kiedy?
+- <b>Rada:</b> Moim zdaniem lepszy będzie… · Do przedpokoju radzę…
+- <b>Problem:</b> Mam niedobrą wiadomość. · Trzeba to poprawić. · To dwa dni więcej.
+- <b>Zgoda:</b> Dobrze, umowa stoi. · Czy to panu pasuje? · Rozumiem, ale…
 
 </div></aside>
 
-👉 <b>Teraz Twoja kolej.</b> Trzy sytuacje: klient wybiera podłogę, w sklepie jest zły odcień, a konkurencja ma niższą cenę. Odwróć kartę i odegraj rozmowę.
+👉 <b>Teraz Twoja kolej.</b> Dziesięć sytuacji z pracy. Odegraj każdą dwa razy: najpierw jesteś fachowcem, potem klientem, sąsiadką albo sprzedawcą.
 
 <embed source="https://werba-way.vercel.app/embed/pl-remont-05-podloga-i-plytki/comm-tasks">
-Zadania komunikacyjne
+Dziesięć sytuacji z pracy
 </embed>
 
 ### 🧩 Elementy języka
@@ -415,29 +457,33 @@ Elementy języka — rozmowa i e-mail
 
 ---
 
-## ✅ 10. Podsumowanie
+## ✅ 11. Podsumowanie
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
 
 <b>Sprawdź, czy umiesz to, co obiecaliśmy na początku:</b>
 
 - ☐ Porównaj gres i panele w trzech zdaniach.
-- ☐ Powiedz, o ile jedna rzecz jest droższa od drugiej.
-- ☐ Powiedz, co jest najlepsze do łazienki, kuchni i salonu.
-- ☐ Popatrz na swój pokój i powiedz dwa razy: <i>… pasuje do …</i>
+- ☐ Doradź klientowi podłogę do łazienki, kuchni i salonu.
+- ☐ Opowiedz, jak wygląda twój dzień w pracy.
+- ☐ Powiedz klientowi o problemie i zaproponuj rozwiązanie.
 - ☐ Wróć do słowa z początku lekcji. Płytki czy panele? Podaj dwa powody.
 
 </div></aside>
 
 ---
 
-## 🏠 11. Praca domowa
+## 🏠 12. Praca domowa
 
-Trzy części: <b>ćwiczenia</b>, <b>film</b> i <b>pisanie</b>.
+Cztery części: <b>ćwiczenia</b>, <b>nagranie</b>, <b>film</b> i <b>pisanie</b>.
 
 <embed source="https://werba-way.vercel.app/embed/pl-remont-05-podloga-i-plytki/hw">
 Praca domowa
 </embed>
+
+### 🎙️ Nagranie
+
+Klientka pyta w wiadomości głosowej: „Co lepsze do sypialni: panele czy wykładzina?”. Nagraj odpowiedź (<b>około minuty</b>) i wyślij nauczycielowi. Przywitaj się, porównaj obie rzeczy, doradź jedną i zapytaj, kiedy możesz przyjechać.
 
 ### 🎬 Wideo
 
@@ -446,7 +492,7 @@ Praca domowa
 Film o tym, co położyć na podłodze w kuchni (ok. 11 minut).
 
 1. Wypisz dwie zalety płytek i dwie zalety paneli z filmu.
-2. Napisz trzy zdania z porównaniem: <i>… niż …, … od …</i>
+2. Napisz trzy zdania z porównaniem: <i>… jest … niż …</i>
 3. Czy zgadzasz się z autorem filmu? Napisz dwa zdania: <i>Moim zdaniem…</i>
 
 ### ✍️ Pisanie
@@ -462,7 +508,7 @@ Napisz do niego wiadomość (<b>80–100 słów</b>).
 <b>W wiadomości:</b>
 
 - porównaj obie płytki: cena, wygląd, bezpieczeństwo;
-- napisz, o ile jedna jest droższa od drugiej;
+- napisz, która jest droższa i czy warto dopłacić;
 - powiedz, która jest lepsza i dlaczego;
 - poradź kolor fugi: <i>pasuje do…</i>
 
@@ -522,4 +568,4 @@ Użyj <b>co najmniej czterech</b> słów z lekcji: <i>śliski, matowy, trwały, 
 - **Gres jest twardy i zimny w dotyku, winyl cieplejszy i tłumi dźwięki; gres jest trwalszy, a jego montaż trudniejszy i dłuższy:** [Cenauslug.pl — Podłogi winylowe, panele i gres](https://cenauslug.pl/poradniki/czy-warto-inwestowac-w-podlogi-winylowe-porownanie-z-panelami-i-gresem)
 - **Zapas płytek przy 10–50 m²: 5% prosto, 10% w karo (na skos):** [Murator — Jak obliczyć, ile płytek trzeba kupić](https://muratordom.pl/wnetrza/prace-wykonczeniowe/jak-obliczyc-ile-plytek-trzeba-kupic-aa-gnhj-nDPn-bHb8.html)
 - **Stopniowanie proste i opisowe, formy nieregularne:** [zpe.gov.pl — Stopniowanie przymiotników i przysłówków](https://zpe.gov.pl/a/opisywanie-i-okreslanie-rzeczy-i-czynnosci-stopniowanie-przymiotnikow-i-przyslowkow/D11I45WTt)
-- **Niż czy od; „o ile” tylko z „od”:** [Narodowe Centrum Kultury — Ojczysty, dodaj do ulubionych](https://nck.pl/projekty-kulturalne/projekty/ojczysty-dodaj-do-ulubionych/ciekawostki-jezykowe/lepszy-od-ciebie--lepszy-niz-ja--nie.ajax)
+- **Niż w porównaniu:** [Narodowe Centrum Kultury — Ojczysty, dodaj do ulubionych](https://nck.pl/projekty-kulturalne/projekty/ojczysty-dodaj-do-ulubionych/ciekawostki-jezykowe/lepszy-od-ciebie--lepszy-niz-ja--nie.ajax)
