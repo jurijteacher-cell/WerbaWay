@@ -17,7 +17,7 @@ const nextConfig = {
         [
           '/dashboard', '/grammar', '/grammar/[tag]', '/learn', '/learn/[slug]', '/learn/[slug]/hw', '/s/[token]', '/s/[token]/hw', '/words', '/words/play',
           '/teacher/editor/new', '/teacher/editor/[slug]', '/teacher/editor/[slug]/preview', '/teacher/lesson/[slug]', '/teacher/students', '/teacher/students/[id]', '/teacher/students/[id]/answers/[slug]', '/teacher/trash',
-          '/api/learn/course', '/api/learn/editor', '/api/learn/share', '/api/learn/steps', '/api/learn/teacher-notes', '/api/learn/trash', '/api/lectures/edited', '/api/lectures/purged',
+          '/api/learn/course', '/api/learn/editor', '/api/learn/share', '/api/learn/steps', '/api/learn/teacher-notes', '/api/learn/trash', '/api/learn/version', '/api/lectures/edited', '/api/lectures/purged',
           '/api/search', '/api/teacher/assign-lesson', '/api/teacher/live-lesson', '/api/writing/check',
         ].map((r) => [r, ['./src/content/pages/**/*', './src/content/i18n/**/*', './src/content/teacher-pages/**/*', './src/content/queue-published/**/*']])
       ),

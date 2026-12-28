@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import { loadPage } from '@/lib/pages/pages';
 import { getLocale } from '@/i18n/server';
 import { sharedSlug } from '@/lib/share';
+import type { PageQuery } from '@/lib/pages/book-ref';
 import { LessonView } from '@/components/lesson/LessonView';
 import { PublicBar } from './PublicBar';
 import { syncContent } from '@/lib/pages/store';
@@ -17,16 +18,15 @@ export async function generateMetadata({ params }: { params: { token: string } }
 }
 
 /** Лекція за публічним посиланням: без входу, без меню сайту */
-export default async function SharedLecture({ params, searchParams }: { params: { token: string }; searchParams?: { p?: string } }) {
+export default async function SharedLecture({ params, searchParams }: { params: { token: string }; searchParams?: PageQuery }) {
   await syncContent();
   const slug = await sharedSlug(params.token, true);
   const page = slug ? loadPage(slug, getLocale()) : null;
   if (!page) notFound();
-  const p = Number(searchParams?.p);
   return (
     <>
       <PublicBar token={params.token} />
-      <LessonView page={page} mode="lecture" pageIndex={Number.isFinite(p) && p > 0 ? p - 1 : 0} publicBase={`/s/${params.token}`} />
+      <LessonView page={page} mode="lecture" query={searchParams} publicBase={`/s/${params.token}`} />
     </>
   );
 }

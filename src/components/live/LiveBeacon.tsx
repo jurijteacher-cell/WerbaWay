@@ -19,6 +19,12 @@ function pageFromUrl(): number | undefined {
   }
 }
 
+/** ключ відкритої сторінки й версія лекції — з самого блокнота (LessonPager) */
+function bookRef(): { pk?: string; sig?: string } {
+  const el = typeof document === 'undefined' ? null : document.querySelector<HTMLElement>('.lp-pager');
+  return { pk: el?.dataset.page, sig: el?.dataset.sig };
+}
+
 /** зміни стану вправ пакуємо й шлемо не частіше, ніж раз на стільки */
 const BATCH_MS = 300;
 
@@ -81,6 +87,7 @@ function BeaconInner({ topic, name }: { topic: string; name?: string }) {
     path: pathRef.current ?? undefined,
     title: titleRef.current,
     pg: isLessonPath(pathRef.current) ? pgRef.current ?? pageFromUrl() : undefined,
+    ...(isLessonPath(pathRef.current) ? bookRef() : null),
     tab: tabRef.current,
     vis: visRef.current,
     lang: typeof document !== 'undefined' ? document.documentElement.lang || undefined : undefined,

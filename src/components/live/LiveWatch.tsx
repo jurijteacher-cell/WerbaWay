@@ -33,7 +33,7 @@ const LOST_GRACE_MS = 20_000;
 export function LiveWatch({ topic, name, studentId, card }: { topic: string; name: string; studentId?: string; card: string }) {
   const t = useT();
   const [student, setStudent] = useState<Presence | null>(null);
-  const [lesson, setLesson] = useState<{ path: string; slug?: string; title: string; pages: BookPage[] } | null>(null);
+  const [lesson, setLesson] = useState<{ path: string; slug?: string; title: string; sig?: string; pages: BookPage[] } | null>(null);
   /** сторінка, яку викладач відкрив сам; null — ще не гортав (тоді сторінка учня) */
   const [view, setView] = useState<number | null>(null);
   /** лічильник перемонтування вікон вправ: нова вкладка учня, «Оновити відповіді» */
@@ -242,27 +242,38 @@ export function LiveWatch({ topic, name, studentId, card }: { topic: string; nam
   const lecturePath = inLesson ? (student?.path ?? '').replace(/\/+$/, '') : null;
 
   // сторінки лекції (чи домашки) учня — викладач гортає їх сам
+  // учень оновив вкладку після зміни лекції — беремо нову версію й тут (раз на кожну версію)
+  const triedSig = useRef<string | undefined>(undefined);
+  const stuSig = inLesson ? student?.sig : undefined;
   useEffect(() => {
-    if (!lecturePath || lesson?.path === lecturePath) return;
+    if (!lecturePath) return;
+    if (lesson?.path === lecturePath) {
+      if (!stuSig || !lesson.sig || stuSig === lesson.sig || triedSig.current === stuSig) return;
+      triedSig.current = stuSig;
+    }
     let off = false;
     // сторінки мовою учня: переклад може сховати блок (@hide) — номери сторінок мають збігатися з його
     fetch(`/api/teacher/live-lesson?path=${encodeURIComponent(lecturePath)}${student?.lang ? `&lang=${encodeURIComponent(student.lang)}` : ''}`)
       .then((r) => (r.ok ? r.json() : null))
-      .then((d: { slug?: string; title?: string; pages?: BookPage[] } | null) => {
+      .then((d: { slug?: string; title?: string; sig?: string; pages?: BookPage[] } | null) => {
         if (off || !d?.pages?.length) return;
-        setLesson({ path: lecturePath, slug: d.slug, title: d.title ?? '', pages: d.pages });
+        setLesson({ path: lecturePath, slug: d.slug, title: d.title ?? '', sig: d.sig, pages: d.pages });
         setView(null);
       })
       .catch(() => undefined);
     return () => {
       off = true;
     };
-  }, [lecturePath, lesson?.path]);
+  }, [lecturePath, lesson?.path, lesson?.sig, stuSig]);
 
   const slug = inLesson ? lessonSlugOf(student?.path) : null;
   // сторінки чужої (попередньої) лекції не показуємо, поки вантажиться нова
   const pages = lesson && lesson.path === lecturePath ? lesson.pages : [];
-  const studentPg = typeof student?.pg === 'number' && student.pg >= 0 && student.pg < pages.length ? student.pg : null;
+  // місце учня — за ключем сторінки: номер у нього інший, якщо вкладка відкрита до зміни лекції.
+  // Ключа немає зовсім — вкладка зі старим кодом, її номеру вірити не можна
+  const oldTab = inLesson && typeof student?.pg === 'number' && !student.pk;
+  const byKey = student?.pk ? pages.findIndex((p) => p.key === student.pk) : -1;
+  const studentPg = byKey >= 0 ? byKey : null;
   const cur = pages.length ? Math.min(view ?? studentPg ?? 0, pages.length - 1) : -1;
   const own = cur >= 0 ? pages[cur] : undefined;
   const following = view === null;
@@ -346,7 +357,7 @@ export function LiveWatch({ topic, name, studentId, card }: { topic: string; nam
                     <span className="ww-watch-eye">👁</span> {t('учень на сторінці')} <b>{studentPg + 1}</b>/{pages.length} · {label(stuPage)}
                   </>
                 ) : (
-                  t('сторінка учня ще невідома')
+                  oldTab ? t('в учня відкрита стара версія лекції — хай оновить сторінку') : t('сторінка учня ще невідома')
                 )}
               </p>
             </>
@@ -403,7 +414,7 @@ export function LiveWatch({ topic, name, studentId, card }: { topic: string; nam
           <div ref={stageRef} className="ww-live-own">
             <div className="lp-root">
               <LessonPager
-                key={`${gen}-${lecturePath}`}
+                key={`${gen}-${lecturePath}-${lesson?.sig ?? ''}`}
                 slug={lesson?.slug ?? slug ?? ''}
                 pages={pages}
                 initial={cur}

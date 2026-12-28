@@ -61,6 +61,10 @@ export type Presence = {
   tab?: string;
   vis?: boolean;
   pg?: number;
+  /** ключ цієї сторінки (BookPage.key): номер зсувається, коли лекцію змінили; немає — у учня вкладка до 28.12.2026 */
+  pk?: string;
+  /** підпис версії лекції в учня (bookSig) */
+  sig?: string;
   /** мова сайту учня (uk/ru/pl/en): викладач будує сторінки лекції тією ж мовою, щоб номери збігались */
   lang?: string;
   watch?: string;

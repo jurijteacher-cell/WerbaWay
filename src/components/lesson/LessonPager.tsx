@@ -12,6 +12,7 @@ import { Blocks, SheetBody } from './LessonBlocks';
 import { PageList } from './PageList';
 import { WrittenAnswer, WrittenAnswerWatch, leadWriting, needsWriting as lectureWriting, writingKey } from './WrittenAnswer';
 import { HomeworkBlocks } from './HomeworkBlocks';
+import { useFreshLesson } from './useFreshLesson';
 
 /**
  * Сторінка з вправою, над якою розминка-запис: поле відповіді стоїть одразу під цим абзацом,
@@ -72,7 +73,10 @@ export function LessonPager({
   progress,
   writing = false,
   student,
+  sig,
 }: {
+  /** підпис версії лекції (bookSig): застаріла вкладка оновлюється сама; без нього не звіряємо */
+  sig?: string;
   /** «Дивитися»: сторінка учня — око в навігації */
   student?: number | null;
   /** зовнішнє гортання без перемонтування ("Дивитися": учень перейшов, смуга сторінок); seq — щоб той самий n теж спрацював */
@@ -184,12 +188,15 @@ export function LessonPager({
       try {
         const url = new URL(window.location.href);
         url.searchParams.set('p', String(n + 1));
+        // ключ, а не лише номер: після зміни лекції номер показував би іншу сторінку
+        url.searchParams.set('at', pages[n].key);
+        url.searchParams.delete('ex');
         window.history.replaceState(null, '', url);
       } catch {
         /* ignore */
       }
     },
-    [idx, pages.length, storeKey, watch, onPage]
+    [idx, pages, storeKey, watch, onPage]
   );
 
   // іспит-лекція: частина іспиту (iframe) просить перейти на іншу частину — `ww:mx-go` з id частини (?part=)
@@ -206,6 +213,7 @@ export function LessonPager({
   }, []);
 
   const curKey = pages[idx]?.key;
+  useFreshLesson(watch ? undefined : sig, curKey, idx, pages[idx]?.kind === 'mock-exam');
   const settled = !tracked || (curKey ? doneKeys.has(curKey) || skippedRef.current.has(curKey) : true);
 
   /** сторінка ще не позначена «Пройдено» — перед виходом питаємо */
@@ -330,7 +338,8 @@ export function LessonPager({
   }, [tracked, visited, pages, doneKeys]);
 
   return (
-    <div className="lp-pager">
+    // data-page / data-sig читають LiveBeacon (де учень) і stale-tab.ts (чи вкладка не застаріла)
+    <div className="lp-pager" data-page={page.key} data-sig={sig}>
       <aside className="lp-pager-rail" aria-label={t("Сторінки лекції")}>
         <PageList pages={pages} idx={idx} visited={marks} go={go} strict={tracked} student={student} />
       </aside>

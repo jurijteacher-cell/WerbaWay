@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { PencilLine } from 'lucide-react';
 import { buildHomeworkPages, buildPages, type BookPage, type ParsedPage } from '@/lib/pages/pages';
+import { bookSig, pageIndexFrom, type PageQuery } from '@/lib/pages/book-ref';
 import { HomeworkDone } from './HomeworkDone';
 import { LessonPager } from './LessonPager';
 import { ShareButton } from './ShareButton';
@@ -11,8 +12,8 @@ import { t } from '@/i18n/server';
 type Props = {
   page: ParsedPage;
   mode: 'lecture' | 'homework';
-  /** номер сторінки (з 0) */
-  pageIndex?: number;
+  /** яку сторінку відкрити: параметри адреси ?at= / ?p= */
+  query?: PageQuery;
   /** показати викладачеві посилання на його нотатки */
   teacherNotes?: boolean;
   /** homework mode: стан із lesson_progress */
@@ -33,10 +34,13 @@ type Props = {
   writing?: boolean;
 };
 
-export function LessonView({ page, mode, hw, pageIndex = 0, teacherNotes, publicBase, canShare, inTrash, progressDone, book: ready, hideHomeworkLink }: Props) {
+export function LessonView({ page, mode, hw, query, teacherNotes, publicBase, canShare, inTrash, progressDone, book: ready, hideHomeworkLink }: Props) {
   const base = publicBase ?? `/learn/${page.meta.slug}`;
   const { meta } = page;
   const book = ready ?? (mode === 'homework' ? buildHomeworkPages(page) : buildPages(page));
+  const pageIndex = pageIndexFrom(book, query);
+  // перегляд чернетки (ready) із чинною лекцією не звіряємо
+  const sig = ready ? undefined : bookSig(book);
   const exercises = book.filter((p) => p.kind !== 'text' && p.kind !== 'goal').length;
 
   return (
@@ -122,6 +126,7 @@ export function LessonView({ page, mode, hw, pageIndex = 0, teacherNotes, public
           slug={meta.slug}
           pages={book}
           initial={pageIndex}
+          sig={sig}
           hasHomework={page.hasHomework && !hideHomeworkLink}
           base={base}
           doneHref={publicBase ? null : '/learn'}
@@ -136,6 +141,7 @@ export function LessonView({ page, mode, hw, pageIndex = 0, teacherNotes, public
             slug={meta.slug}
             pages={book}
             initial={pageIndex}
+            sig={sig}
             hasHomework={false}
             base={base}
             doneHref={publicBase ? null : '/learn'}

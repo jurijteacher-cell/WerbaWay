@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import { buildHomeworkPages, buildPages, loadPage } from '@/lib/pages/pages';
+import { bookSig } from '@/lib/pages/book-ref';
 import { lessonSlugOf } from '@/lib/live/protocol';
 import { sharedSlug } from '@/lib/share';
 import { getLocale } from '@/i18n/server';
@@ -32,5 +33,6 @@ export async function GET(req: Request) {
   if (!page) return NextResponse.json({ error: 'not found' }, { status: 404 });
   // учень у домашці (/hw) — віддаємо її сторінки, а не лекції
   const hw = /\/hw\/?$/.test(path);
-  return NextResponse.json({ slug: page.meta.slug, title: page.meta.title, pages: hw ? buildHomeworkPages(page) : buildPages(page) });
+  const pages = hw ? buildHomeworkPages(page) : buildPages(page);
+  return NextResponse.json({ slug: page.meta.slug, title: page.meta.title, sig: bookSig(pages), pages });
 }

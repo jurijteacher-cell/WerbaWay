@@ -3,14 +3,14 @@ import { createClient } from '@/lib/supabase/server';
 import { loadPage } from '@/lib/pages/pages';
 import { getLocale } from '@/i18n/server';
 import { canSee, getAccess } from '@/lib/pages/access';
+import type { PageQuery } from '@/lib/pages/book-ref';
 import { LessonView } from '@/components/lesson/LessonView';
 import { syncContent } from '@/lib/pages/store';
 
 export const dynamic = 'force-dynamic';
 
-export default async function HomeworkPage({ params, searchParams }: { params: { slug: string }; searchParams?: { p?: string } }) {
+export default async function HomeworkPage({ params, searchParams }: { params: { slug: string }; searchParams?: PageQuery }) {
   await syncContent();
-  const p = Number(searchParams?.p);
   const supabase = createClient();
   const {
     data: { user },
@@ -32,5 +32,5 @@ export default async function HomeworkPage({ params, searchParams }: { params: {
   if (!canSee(page.meta, access) && !row && !access.isTeacher) notFound();
   // Викладач бачить сторінку без кнопки «виконано»
   const hw = access.isTeacher ? null : { assigned: !!row?.homework_assigned_at, done: !!row?.homework_done_at };
-  return <LessonView page={page} mode="homework" pageIndex={Number.isFinite(p) && p > 0 ? p - 1 : 0} hw={hw} writing />;
+  return <LessonView page={page} mode="homework" query={searchParams} hw={hw} writing />;
 }

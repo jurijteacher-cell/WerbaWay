@@ -3,6 +3,7 @@ import { createClient } from '@/lib/supabase/server';
 import { buildPages, donePages, loadPage, loadTeacherPage } from '@/lib/pages/pages';
 import { canSee, getAccess } from '@/lib/pages/access';
 import { withCourse } from '@/lib/pages/course';
+import type { PageQuery } from '@/lib/pages/book-ref';
 import { LessonView } from '@/components/lesson/LessonView';
 import { getLocale } from '@/i18n/server';
 import { syncContent } from '@/lib/pages/store';
@@ -20,7 +21,7 @@ export default async function LearnPage({
   searchParams,
 }: {
   params: { slug: string };
-  searchParams?: { p?: string };
+  searchParams?: PageQuery;
 }) {
   await syncContent();
   const supabase = createClient();
@@ -48,12 +49,11 @@ export default async function LearnPage({
       .eq('via', 'done');
     progressDone = [...donePages(buildPages(page), (rows ?? []) as { page_key: string; done_at: string }[]).keys()];
   }
-  const p = Number(searchParams?.p);
   return (
     <LessonView
       page={page}
       mode="lecture"
-      pageIndex={Number.isFinite(p) && p > 0 ? p - 1 : 0}
+      query={searchParams}
       teacherNotes={access.isTeacher && !!loadTeacherPage(params.slug)}
       canShare={access.isTeacher && !inTrash}
       inTrash={inTrash}
