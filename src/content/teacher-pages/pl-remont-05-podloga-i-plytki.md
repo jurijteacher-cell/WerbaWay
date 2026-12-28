@@ -1,6 +1,6 @@
 ---
 teacherOf: pl-remont-05-podloga-i-plytki
-title: "TEACHER · Podłoga i płytki: co wybrać i co do czego pasuje"
+title: TEACHER · Podłoga i płytki: co wybrać i co do czego pasuje
 icon: 🧑‍🏫
 level: A2
 number: 5

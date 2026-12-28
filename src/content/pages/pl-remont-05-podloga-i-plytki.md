@@ -1,5 +1,5 @@
 ---
-title: "Podłoga i płytki: co wybrać i co do czego pasuje"
+title: Podłoga i płytki: co wybrać i co do czego pasuje
 icon: 🪵
 level: A2
 number: 5
@@ -67,6 +67,8 @@ Na końcu wybierają fugę.
 
 </div></aside>
 
+![Zdjęcie z telefonu pani Ilony: słoneczna kuchnia z dużymi jasnymi płytkami i drewnianymi krzesłami. Fot. Barney Goodman / Unsplash](https://images.unsplash.com/photo-1784288195989-056788fdae4c?w=1200&q=80&fm=jpg&fit=max)
+
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🔑</span><div class="lp-callout-body">
 
 <b>Słowa do tekstu:</b> to zależy — залежить · piasek — пісок · moim zdaniem — на мою думку · na skos — по діагоналі · zapas — запас · brud — бруд
@@ -76,8 +78,6 @@ Na końcu wybierają fugę.
 <embed source="https://werba-way.vercel.app/embed/pl-remont-05-podloga-i-plytki/grammar?blocks=t1">
 Tekst — kolejność wydarzeń
 </embed>
-
-![Zdjęcie z telefonu pani Ilony: słoneczna kuchnia z dużymi jasnymi płytkami i drewnianymi krzesłami. Fot. Barney Goodman / Unsplash](https://images.unsplash.com/photo-1784288195989-056788fdae4c?w=1200&q=80&fm=jpg&fit=max)
 
 ### 🔎 Bądź detektywem
 
