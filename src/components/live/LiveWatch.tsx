@@ -357,7 +357,7 @@ export function LiveWatch({ topic, name, studentId, card }: { topic: string; nam
                     <span className="ww-watch-eye">👁</span> {t('учень на сторінці')} <b>{studentPg + 1}</b>/{pages.length} · {label(stuPage)}
                   </>
                 ) : (
-                  oldTab ? t('в учня відкрита стара версія лекції — хай оновить сторінку') : t('сторінка учня ще невідома')
+                  oldTab ? t('в учня ще стара версія лекції — оновиться сама на наступній вправі') : t('сторінка учня ще невідома')
                 )}
               </p>
             </>
