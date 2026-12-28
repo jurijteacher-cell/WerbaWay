@@ -32,7 +32,9 @@ cover: https://images.unsplash.com/photo-1711843250777-f48a9448d9c1?ixlib=rb-4.1
 
 ## 🎧 Słuchanie
 
-Nagrania pojawią się tutaj 28 grudnia.
+<embed source="https://werba-way.vercel.app/embed/pl-b1-probny-11/mock-exam?part=rs">
+	Rozumienie ze słuchu
+</embed>
 
 ---
 
