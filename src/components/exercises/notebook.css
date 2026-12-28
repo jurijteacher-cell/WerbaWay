@@ -716,12 +716,23 @@
   border: 0;
   border-radius: 10px;
   background: none;
-  color: var(--nb-ink-faint);
+  color: var(--nb-ok);
   cursor: pointer;
 }
-.nb-fix-add:hover {
-  color: var(--nb-ink);
-  background: var(--nb-paper-2);
+/* green + in a green ring (Юра, 28.12.2026); the button around it stays 44 px high for a finger */
+.nb-fix-add svg {
+  box-sizing: border-box;
+  width: 22px;
+  height: 22px;
+  padding: 2px;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+  background: var(--nb-ok-bg);
+}
+.nb-fix-add:hover svg {
+  color: #fff;
+  background: var(--nb-ok);
+  border-color: var(--nb-ok);
 }
 .nb-fix-add:focus-visible {
   outline: none;
@@ -758,10 +769,11 @@
   border-style: solid;
   box-shadow: var(--nb-ring);
 }
-.nb-fix-add.armed,
-.nb-fix-add.nb-drop-on {
-  color: var(--nb-gold);
-  background: var(--nb-gold-soft);
+.nb-fix-add.armed svg,
+.nb-fix-add.nb-drop-on svg {
+  color: #fff;
+  background: var(--nb-ok);
+  border-color: var(--nb-ok);
 }
 .nb-chip.nb-fix-tile {
   font-size: 18px;
