@@ -15,7 +15,7 @@
 | 03 | `pl-remont-03-harmonogram-prac` | Kiedy skończymy? Terminy i harmonogram prac | майбутній dk (zrobię), będę + ndk і вибір виду, прийменники часу (w, o, za, przez, od … do, przed, po, temu) | на сайті |
 | **Блок B — робота** | | | | |
 | 04 | `pl-remont-04-sciany-i-sufity` | Ściany i sufity: szpachlowanie, szlifowanie, malowanie | наказовий (ty; wy, my, niech pan / pani, proszę), nie + ndk і застереження, послідовність (najpierw, potem, zanim, aż) | на сайті |
-| 05 | _(slug при створенні)_ | Podłoga i płytki | порівняння, przymiotniki, dopasowanie | план |
+| 05 | `pl-remont-05-podloga-i-plytki` | Podłoga i płytki: co wybrać i co do czego pasuje | вищий ступінь (-szy, -ejszy, bardziej), niż / od / o ile / dwa razy, naj-, pasować do + прикметник у родовому | на сайті |
 | 06 | _(slug при створенні)_ | Łazienka i kuchnia: hydraulika i montaż | czas przeszły dokonany/niedokonany | план |
 | **Блок C — клієнт і здача** | | | | |
 | 07 | _(slug при створенні)_ | Rozmowa z klientem: zmiany, problemy, dodatkowe koszty | umowny спосіб (mógłbym, chciałbym), jeśli | план |
@@ -47,3 +47,7 @@ JSON: vocab (22 слова), grammar (t1–t3, w1, g1–g7, gz, el1–el2), comm
 ## Урок 04: що вже є
 
 JSON: vocab (22 слова), grammar (t1–t3, w1, g1–g12, gz, el1–el2), comm-tasks (c1 read-then-play, c2–c3), exam (e1), hw (h1–h5). Довідник `docs/ref/tryb-rozkazujacy.md`. Граматика за GRAMMAR_FORMAT §6–7, Praktyka mówienia — після граматики. Сюжет: спальня пані Йоанни після ванної; нові персонажі — помічники Kuba і Olek. Відео ДЗ: Remonty & WTOPY `TLbT888rpP8` (не переглянуто).
+
+## Урок 05: що вже є
+
+JSON: vocab (22 слова), grammar (t1–t3, w1, g1–g12, gz, el1–el2), comm-tasks (c1 read-then-play, c2–c3), exam (e1), hw (h1–h5). Довідник `docs/ref/stopniowanie.md`. Сюжет: підлога в кухні й передпокої пані Йоанни — беруть бежевий ґрес, 19 м² (18 + 5 %), прямо, не по діагоналі; вилевка в кухні крива, Артур її вирівнює. Прізвище Ілони — Maj (el2); новий клієнт — pan Tomasz. Відео ДЗ: `lyh4h49STeU` (не переглянуто). Прислівники у вищому ступені (*taniej, szybciej*) не давали — кандидат для 07.

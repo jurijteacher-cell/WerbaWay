@@ -25,3 +25,8 @@
 - звичайний: bardzo, zbyt, za, dość, tak samo … jak
 - вищий: niż, od, coraz, im … tym, dużo / o wiele / znacznie / trochę / jeszcze
 - найвищий: ze wszystkich, z całej…, w całym…, na świecie, w historii, w życiu; jak naj-
+
+## Порівняння: niż / od (NCK, 28.12.2026)
+- niż + mianownik (droższy niż panele); od + dopełniacz (droższy od paneli)
+- з мірою «o ile» — лише od: *o głowę wyższy od Eli*; кратність — *dwa razy droższy* (без «w»)
+- пастки з укр.: «дорожчий за» → niż / od; «в два рази» → dwa razy; «більш міцний» → mocniejszy (проста форма має перевагу, zpe.gov.pl)
