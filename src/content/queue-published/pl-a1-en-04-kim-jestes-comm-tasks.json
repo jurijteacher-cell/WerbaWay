@@ -1,0 +1,88 @@
+{
+  "lesson_id": "pl-a1-en-04-kim-jestes",
+  "exercise_type": "flip-task",
+  "title": "Gry: zawody i ludzie",
+  "instruction": "Odwróć kartę i rozmawiaj.",
+  "instruction_uk": "Flip the card and talk. Short sentences are fine.",
+  "estimated_minutes": 15,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "play",
+      "front_title": "Zgadnij zawód — guess my job",
+      "back_scenario": "Your teacher is thinking of a job. Ask questions, he answers only tak or nie. Then swap: you think of a job, he guesses.",
+      "back_checklist": [
+        "Zapytaj: Twoja praca jest ciekawa? — Is your job interesting?",
+        "Zapytaj: Pracujesz wieczorem? — Do you work in the evening?",
+        "Zapytaj: Dużo piszesz? Gotujesz? — Do you write a lot? Do you cook?",
+        "Zgadnij: Jesteś kucharzem? — Are you a cook? (a man → -em)"
+      ]
+    },
+    {
+      "id": "c2",
+      "mode": "read-then-play",
+      "front_title": "Na imprezie — at a party",
+      "back_scenario": "You are at a party in Kraków. First read the example with your teacher. Then play it again as yourself. Then choose a new name and a new job and play once more.",
+      "model_dialogue": [
+        {
+          "speaker": "Anna",
+          "line": "Cześć! Jestem Anna. A ty?"
+        },
+        {
+          "speaker": "Tom",
+          "line": "Cześć! Mam na imię Tom. Miło mi!"
+        },
+        {
+          "speaker": "Anna",
+          "line": "Kim jesteś, Tom?"
+        },
+        {
+          "speaker": "Tom",
+          "line": "Jestem nauczycielem. A ty?"
+        },
+        {
+          "speaker": "Anna",
+          "line": "Jestem lekarką."
+        },
+        {
+          "speaker": "Tom",
+          "line": "O, super! To jest trudna praca?"
+        },
+        {
+          "speaker": "Anna",
+          "line": "Trudna, ale ciekawa. A twoja praca jaka jest?"
+        },
+        {
+          "speaker": "Tom",
+          "line": "Bardzo fajna! A kto to jest?"
+        },
+        {
+          "speaker": "Anna",
+          "line": "To jest mój brat Adam. On jest kucharzem."
+        },
+        {
+          "speaker": "Tom",
+          "line": "Naprawdę? Chodźmy do kuchni!"
+        }
+      ],
+      "back_checklist": [
+        "Powiedz, kim jesteś: Jestem… — Say what you do (-ą).",
+        "Zapytaj: Kim jesteś? A ty? — Ask back.",
+        "Powiedz, jaka jest praca: ciekawa, trudna… — Describe the job.",
+        "Przedstaw kogoś: To jest… On jest… — Introduce someone."
+      ]
+    },
+    {
+      "id": "c3",
+      "mode": "play",
+      "front_title": "Moi ludzie — my people",
+      "back_scenario": "Tell your teacher about four people you know: family, friends, neighbours. For each person say who it is, what they do and what they are like. Your teacher asks one question about each person.",
+      "back_checklist": [
+        "Powiedz: To jest moja siostra. — This is my sister.",
+        "Powiedz: Ona jest prawniczką. — She is a lawyer.",
+        "Powiedz: Ona jest wysoka i miła. — She is tall and nice.",
+        "Zapytaj nauczyciela: A kim jest twój brat? — What does your brother do?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "lesson_id": "pl-a1-en-04-kim-jestes",
+  "exercise_type": "fill-in-blank",
+  "title": "Praca domowa: rodzaj, zawody, narzędnik",
+  "instruction": "Pięć ćwiczeń. 20 minut.",
+  "instruction_uk": "Five exercises, 20 minutes. New words, new situations.",
+  "estimated_minutes": 20,
+  "blocks": [
+    {
+      "block_id": "h1",
+      "exercise_type": "cloze-text",
+      "title": "Mój nowy dom: wpisz przymiotniki",
+      "instruction": "Wpisz słowa z nawiasu w dobrej formie.",
+      "instruction_uk": "Adjectives. Ask first: on, ona or ono?",
+      "text": "Mój dom jest {h1-1}. Brama jest {h1-2}, a drzewo w ogrodzie jest {h1-3}. Łazienka jest {h1-4}. Korytarz jest {h1-5}. Moje łóżko jest bardzo {h1-6}. Okolica jest {h1-7}, ale życie tutaj jest {h1-8}.",
+      "items": [
+        {
+          "id": "h1-1",
+          "answer": "stary",
+          "accept": [],
+          "hint": "stary",
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "dom → on"
+        },
+        {
+          "id": "h1-2",
+          "answer": "szeroka",
+          "accept": [],
+          "hint": "szeroki",
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "brama → ona"
+        },
+        {
+          "id": "h1-3",
+          "answer": "wysokie",
+          "accept": [],
+          "hint": "wysoki",
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "drzewo → ono, after k → -ie"
+        },
+        {
+          "id": "h1-4",
+          "answer": "nowa",
+          "accept": [],
+          "hint": "nowy",
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "łazienka → ona"
+        },
+        {
+          "id": "h1-5",
+          "answer": "długi",
+          "accept": [],
+          "hint": "długi",
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "korytarz → on"
+        },
+        {
+          "id": "h1-6",
+          "answer": "wygodne",
+          "accept": [],
+          "hint": "wygodny",
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "łóżko → ono"
+        },
+        {
+          "id": "h1-7",
+          "answer": "cicha",
+          "accept": [],
+          "hint": "cichy",
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "okolica → ona"
+        },
+        {
+          "id": "h1-8",
+          "answer": "drogie",
+          "accept": [],
+          "hint": "drogi",
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "życie → ono, after g → -ie"
+        }
+      ]
+    },
+    {
+      "block_id": "h2",
+      "exercise_type": "cloze-text",
+      "title": "Moja rodzina i praca: wpisz zawody",
+      "instruction": "Wpisz słowa z nawiasu w dobrej formie.",
+      "instruction_uk": "Jobs in the instrumental.",
+      "text": "Mam dużą rodzinę. Ciocia Ewa jest {h2-1}, a wujek Jacek jest {h2-2}. Kuzyn Paweł jest {h2-3}, a jego żona jest {h2-4}. Dziadek dużo podróżuje, on zawsze jest {h2-5}. Babcia mówi: „W domu ja jestem {h2-6}!”. A mój mąż jest {h2-7}.",
+      "items": [
+        {
+          "id": "h2-1",
+          "answer": "malarką",
+          "accept": [],
+          "hint": "malarka",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "-a → -ą"
+        },
+        {
+          "id": "h2-2",
+          "answer": "piłkarzem",
+          "accept": [],
+          "hint": "piłkarz",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "+ em"
+        },
+        {
+          "id": "h2-3",
+          "answer": "muzykiem",
+          "accept": [],
+          "hint": "muzyk",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "k + iem"
+        },
+        {
+          "id": "h2-4",
+          "answer": "tancerką",
+          "accept": [],
+          "hint": "tancerka",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "-a → -ą"
+        },
+        {
+          "id": "h2-5",
+          "answer": "turystą",
+          "accept": [],
+          "hint": "turysta",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "-a → -ą, also for a man"
+        },
+        {
+          "id": "h2-6",
+          "answer": "gospodynią",
+          "accept": [],
+          "hint": "gospodyni",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "-i + ą"
+        },
+        {
+          "id": "h2-7",
+          "answer": "inżynierem",
+          "accept": [],
+          "hint": "inżynier",
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "+ em"
+        }
+      ]
+    },
+    {
+      "block_id": "h3",
+      "exercise_type": "fill-in-blank",
+      "title": "On, ona czy ono? Nowe słowa",
+      "instruction": "Wybierz: on, ona czy ono.",
+      "instruction_uk": "New words and a few exceptions.",
+      "items": [
+        {
+          "id": "h3-1",
+          "text": "jabłko → ___",
+          "answer": "ono",
+          "options": [
+            "on",
+            "ono",
+            "ona"
+          ],
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "-o → ono"
+        },
+        {
+          "id": "h3-2",
+          "text": "poeta → ___",
+          "answer": "on",
+          "options": [
+            "on",
+            "ono",
+            "ona"
+          ],
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "a man → on"
+        },
+        {
+          "id": "h3-3",
+          "text": "radość → ___",
+          "answer": "ona",
+          "options": [
+            "on",
+            "ono",
+            "ona"
+          ],
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "-ość → ona"
+        },
+        {
+          "id": "h3-4",
+          "text": "pociąg → ___",
+          "answer": "on",
+          "options": [
+            "on",
+            "ono",
+            "ona"
+          ],
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "consonant → on"
+        },
+        {
+          "id": "h3-5",
+          "text": "akwarium → ___",
+          "answer": "ono",
+          "options": [
+            "on",
+            "ono",
+            "ona"
+          ],
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "-um → ono"
+        },
+        {
+          "id": "h3-6",
+          "text": "książka → ___",
+          "answer": "ona",
+          "options": [
+            "on",
+            "ono",
+            "ona"
+          ],
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "-a → ona"
+        },
+        {
+          "id": "h3-7",
+          "text": "zwierzę → ___",
+          "answer": "ono",
+          "options": [
+            "on",
+            "ono",
+            "ona"
+          ],
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "-ę → ono"
+        },
+        {
+          "id": "h3-8",
+          "text": "kierowca → ___",
+          "answer": "on",
+          "options": [
+            "on",
+            "ono",
+            "ona"
+          ],
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "the noun is on: ten kierowca"
+        },
+        {
+          "id": "h3-9",
+          "text": "mysz → ___",
+          "answer": "ona",
+          "options": [
+            "on",
+            "ono",
+            "ona"
+          ],
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "exception → ona"
+        },
+        {
+          "id": "h3-10",
+          "text": "śniadanie → ___",
+          "answer": "ono",
+          "options": [
+            "on",
+            "ono",
+            "ona"
+          ],
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "-e → ono"
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "exercise_type": "fill-in-blank",
+      "title": "On → ona: wpisz zawód",
+      "instruction": "Wpisz zawód: ona.",
+      "instruction_uk": "Write the job: she.",
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "on: pisarz — ona: ___",
+          "answer": "pisarka",
+          "accept": [],
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "rz → r + ka"
+        },
+        {
+          "id": "h4-2",
+          "text": "on: trener — ona: ___",
+          "answer": "trenerka",
+          "accept": [],
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "+ ka"
+        },
+        {
+          "id": "h4-3",
+          "text": "on: pianista — ona: ___",
+          "answer": "pianistka",
+          "accept": [],
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "-a goes away + ka"
+        },
+        {
+          "id": "h4-4",
+          "text": "on: bibliotekarz — ona: ___",
+          "answer": "bibliotekarka",
+          "accept": [],
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "rz → r + ka"
+        },
+        {
+          "id": "h4-5",
+          "text": "on: urzędnik — ona: ___",
+          "answer": "urzędniczka",
+          "accept": [],
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "k → cz + ka"
+        },
+        {
+          "id": "h4-6",
+          "text": "on: tłumacz — ona: ___",
+          "answer": "tłumaczka",
+          "accept": [],
+          "grammar_point": "rodzaj-rzeczownika",
+          "explanation": "+ ka"
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "exercise_type": "sentence-building",
+      "title": "Popraw błędy",
+      "instruction": "W każdym zdaniu jest jeden błąd. Kliknij błędne słowo i popraw je.",
+      "instruction_uk": "Each sentence has one mistake. Click the wrong word and correct it.",
+      "items": [
+        {
+          "id": "h5-1",
+          "prompt": "Mój sąsiad jest aktor.",
+          "answer": "Mój sąsiad jest aktorem.",
+          "accept": [
+            "Aktorem jest mój sąsiad."
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "jest + job → aktorem"
+        },
+        {
+          "id": "h5-2",
+          "prompt": "To zdjęcie jest ładna.",
+          "answer": "To zdjęcie jest ładne.",
+          "accept": [],
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "zdjęcie → ono → ładne"
+        },
+        {
+          "id": "h5-3",
+          "prompt": "To jest moja nauczycielką.",
+          "answer": "To jest moja nauczycielka.",
+          "accept": [],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "after „to jest” → dictionary form"
+        },
+        {
+          "id": "h5-4",
+          "prompt": "Mój tata jest niska.",
+          "answer": "Mój tata jest niski.",
+          "accept": [],
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "tata is a man → on"
+        },
+        {
+          "id": "h5-5",
+          "prompt": "Ona jest pisarka.",
+          "answer": "Ona jest pisarką.",
+          "accept": [],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "jest + job → pisarką"
+        },
+        {
+          "id": "h5-6",
+          "prompt": "Ten most jest wysoky.",
+          "answer": "Ten most jest wysoki.",
+          "accept": [],
+          "grammar_point": "przymiotnik-mianownik",
+          "explanation": "after k → -i"
+        }
+      ]
+    }
+  ]
+}
