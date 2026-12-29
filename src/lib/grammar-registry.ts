@@ -1,4 +1,5 @@
 import registry from '../../docs/grammar-registry.json';
+import { LEVELS, levelRank, type Level } from '@/lib/levels';
 
 export type GrammarPoint = { level: string | null; pl: string; uk: string };
 
@@ -6,8 +7,7 @@ const POINTS = registry.points as Record<string, GrammarPoint>;
 const ALIASES = registry.aliases as Record<string, string>;
 const SERVICE = new Set(registry.service as string[]);
 
-export const LEVELS = ['A0', 'A1', 'A2', 'B1', 'B2'] as const;
-export type Level = (typeof LEVELS)[number];
+export { LEVELS, levelRank, type Level };
 
 /** Сирий тег із вправи → канонічний тег реєстру. Невідомий тег повертається як є. */
 export function canonPoint(raw: string | null | undefined): string | null {
@@ -38,15 +38,17 @@ export function pointHint(id: string | null | undefined): string | null {
   return pointInfo(id)?.uk ?? null;
 }
 
-export function levelRank(level: string | null): number {
-  const i = (LEVELS as readonly string[]).indexOf(level ?? '');
-  return i === -1 ? LEVELS.length : i;
-}
-
 /** Правило mastery — те саме, що у в'юсі v_tag_mastery в Supabase. */
 export const MASTERY_ACCURACY = 80;
 export const MASTERY_MIN_LESSONS = 2;
 
 export function isMastered(pct: number | null, lessons: number): boolean {
   return pct != null && pct >= MASTERY_ACCURACY && lessons >= MASTERY_MIN_LESSONS;
+}
+
+/** Усі теми граматики реєстру (без службових), у порядку реєстру. */
+export function allPoints(): { point: string; level: Level; pl: string; uk: string }[] {
+  return Object.entries(POINTS)
+    .filter(([id, p]) => !SERVICE.has(id) && !ALIASES[id] && (LEVELS as readonly string[]).includes(p.level ?? ''))
+    .map(([point, p]) => ({ point, level: p.level as Level, pl: p.pl, uk: p.uk }));
 }

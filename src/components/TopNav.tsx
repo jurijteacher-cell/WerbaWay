@@ -14,6 +14,7 @@ import { Mark } from '@/components/Mark';
 import { TeacherBell } from '@/components/TeacherBell';
 import { LangSwitch } from '@/components/LangSwitch';
 import { getT } from '@/i18n/server';
+import { countHomework } from '@/lib/homework-count';
 
 export async function TopNav() {
   // Preview deployments without Supabase env: render no nav instead of crashing every page.
@@ -29,13 +30,17 @@ export async function TopNav() {
   const isTeacher = profile?.role === 'teacher';
   const t = getT();
 
+  // скільки домашок чекає — цифра на «Головній», щоб учень бачив її з будь-якої сторінки
+  const todo = isTeacher ? 0 : await countHomework(supabase, user.id);
+  const todoLabel = todo ? t('Незроблених домашок: {n}', { n: todo }) : undefined;
   const items: NavItem[] = [
+    ...(isTeacher ? [] : [{ href: '/dashboard', label: t('Головна'), badge: todo, badgeLabel: todoLabel }]),
     { href: '/learn', label: t('Курс') },
     ...(isTeacher ? [{ href: '/teacher/students', label: t('Учні') }] : []),
     { href: '/words', label: t('Слова') },
     { href: '/writing', label: t('Письмо') },
     { href: '/grammar', label: t('Граматика') },
-    { href: '/dashboard', label: t('Прогрес') },
+    ...(isTeacher ? [{ href: '/dashboard', label: t('Прогрес') }] : []),
     ...(isTeacher ? [{ href: '/teacher', label: t('Кабінет викладача') }] : []),
     ...(isTeacher ? [{ href: '/teacher/board', label: t('Дошка') }] : []),
     ...(isTeacher ? [{ href: '/teacher/reports', label: t('Повідомлення про помилки') }] : []),
@@ -50,10 +55,10 @@ export async function TopNav() {
         { href: '/dashboard', label: t('Прогрес'), icon: 'chart' },
       ]
     : [
+        { href: '/dashboard', label: t('Головна'), icon: 'home', badge: todo, badgeLabel: todoLabel },
         { href: '/learn', label: t('Курс'), icon: 'book' },
         { href: '/words', label: t('Слова'), icon: 'cards' },
         { href: '/grammar', label: t('Граматика'), icon: 'grammar' },
-        { href: '/dashboard', label: t('Прогрес'), icon: 'chart' },
       ];
   const writing: Tab = { href: '/writing', label: t('Письмо'), icon: 'pen' };
   const more: Tab[] = isTeacher
@@ -85,7 +90,7 @@ export async function TopNav() {
       />
       <div className="mx-auto flex max-w-6xl items-center gap-x-6 gap-y-3 px-4 py-2.5 lg:flex-wrap lg:py-3">
         <MenuDrawer items={[...tabs, ...more]} />
-        <Link href="/learn" className="group flex shrink-0 items-center gap-3" aria-label={t('Werba Way — на головну')}>
+        <Link href={isTeacher ? '/learn' : '/dashboard'} className="group flex shrink-0 items-center gap-3" aria-label={t('Werba Way — на головну')}>
           {/* знак з лого в кільці того ж градієнта, що й на лого */}
           <span
             className="grid h-10 w-10 place-items-center md:h-12 md:w-12 rounded-full p-[2px] shadow-sm transition-transform duration-300 group-hover:-rotate-6"

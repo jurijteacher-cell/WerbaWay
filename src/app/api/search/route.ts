@@ -15,7 +15,8 @@ const SECTIONS = (teacher: boolean): Item[] => [
   { title: t("Курс"), sub: t("усі лекції"), href: '/learn', icon: '📚' },
   { title: t("Слова"), sub: t("колоди й тренування"), href: '/words', icon: '🔤' },
   { title: t("Письмо"), sub: t("диктанти"), href: '/writing', icon: '✍️' },
-  { title: t("Прогрес"), sub: teacher ? t("мій дашборд") : t("мої результати"), href: '/dashboard', icon: '📈' },
+  ...(teacher ? [] : [{ title: t("Головна"), sub: t("мій дашборд"), href: '/dashboard', icon: '🪐' }]),
+  { title: t("Прогрес"), sub: teacher ? t("мій дашборд") : t("мої результати"), href: '/dashboard/details', icon: '📈' },
   ...(teacher
     ? [
         { title: t("Учні"), sub: t("дашборд і профілі"), href: '/teacher/students', icon: '👥' },

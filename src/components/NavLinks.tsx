@@ -9,7 +9,18 @@ import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react
 /** Уроки диктантів відкриваються за /learn/pl-pisanie-…, але належать розділу «Письмо» */
 export const navPath = (p: string | null) => (p?.startsWith('/learn/pl-pisanie') ? '/writing' : p ?? '/');
 
-export type NavItem = { href: string; label: string; exact?: boolean };
+export type NavItem = { href: string; label: string; exact?: boolean; badge?: number; badgeLabel?: string };
+
+/** Кругла цифра біля пункту меню (незроблені домашки) */
+export function NavBadge({ n, label }: { n?: number; label?: string }) {
+  if (!n) return null;
+  return (
+    <span className="ww-nav-badge" title={label}>
+      {n > 9 ? '9+' : n}
+      {label && <span className="sr-only"> {label}</span>}
+    </span>
+  );
+}
 
 // на сервері useLayoutEffect не працює — там достатньо звичайного
 const useIsoLayoutEffect = typeof window !== 'undefined' ? useLayoutEffect : useEffect;
@@ -90,6 +101,7 @@ export function NavLinks({ items }: { items: NavItem[] }) {
         {items.map((it) => (
           <span key={it.href} className="ww-nav-link">
             {it.label}
+            <NavBadge n={it.badge} />
           </span>
         ))}
       </div>
@@ -102,6 +114,7 @@ export function NavLinks({ items }: { items: NavItem[] }) {
           {shown.map((it) => (
             <Link key={it.href} href={it.href} className="ww-nav-link" aria-current={it.href === active ? 'page' : undefined}>
               {it.label}
+              <NavBadge n={it.badge} label={it.badgeLabel} />
             </Link>
           ))}
         </div>

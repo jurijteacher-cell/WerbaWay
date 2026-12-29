@@ -7,12 +7,12 @@ import { usePathname, useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { createClient } from '@/lib/supabase/client';
-import { navPath } from '@/components/NavLinks';
+import { NavBadge, navPath } from '@/components/NavLinks';
 import { Mark } from '@/components/Mark';
 import { openReport } from '@/components/ReportBug';
 
-export type TabIcon = 'book' | 'class' | 'users' | 'cards' | 'grammar' | 'chart' | 'desk' | 'pen' | 'key';
-export type Tab = { href: string; label: string; icon: TabIcon };
+export type TabIcon = 'book' | 'class' | 'users' | 'cards' | 'grammar' | 'chart' | 'desk' | 'pen' | 'key' | 'home';
+export type Tab = { href: string; label: string; icon: TabIcon; badge?: number; badgeLabel?: string };
 
 /**
  * Телефон: нижня панель вкладок (як у застосунку) + «Ще» з рештою пунктів і виходом.
@@ -37,6 +37,7 @@ export function MobileNav({ tabs, more }: { tabs: Tab[]; more: Tab[] }) {
           <Link key={t.href} href={t.href} className="ww-tab" aria-current={t.href === active ? 'page' : undefined}>
             <Icon name={t.icon} />
             <span>{t.label}</span>
+            <NavBadge n={t.badge} label={t.badgeLabel} />
           </Link>
         ))}
         <button
@@ -191,6 +192,7 @@ function Drawer({ items, active, onClose }: { items: Tab[]; active?: string; onC
                 <Link href={t.href} className="ww-sheet-link" aria-current={t.href === active ? 'page' : undefined} onClick={onClose}>
                   <Icon name={t.icon} />
                   {t.label}
+                  <NavBadge n={t.badge} label={t.badgeLabel} />
                 </Link>
               </li>
             ))}
@@ -205,6 +207,7 @@ function Drawer({ items, active, onClose }: { items: Tab[]; active?: string; onC
 }
 
 const PATHS: Record<TabIcon | 'more', JSX.Element> = {
+  home: <path d="M3.5 11 12 4l8.5 7M6 9.5V20h12V9.5M10 20v-5.5h4V20" />,
   book: (
     <>
       <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z" />

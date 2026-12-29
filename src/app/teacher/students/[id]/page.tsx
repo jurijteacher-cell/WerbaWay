@@ -163,6 +163,11 @@ export default async function StudentProfilePage({ params, searchParams }: { par
           )}
         </div>
         <div className="flex flex-wrap gap-2">
+          {userId && (
+            <Link href={`/teacher/students/${userId}/dashboard`} className="ww-btn ww-btn-secondary">
+              {t('Дашборд учня')}
+            </Link>
+          )}
           {userId && <EmailStudent studentId={userId} name={name} />}
           {userId && (
             <Link href={`/teacher/students/${userId}/watch`} className="ww-btn ww-btn-primary">

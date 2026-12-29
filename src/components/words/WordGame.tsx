@@ -24,16 +24,19 @@ export function WordGame({
   deckNames,
   initialStats,
   initialMode,
+  initialUnknown = false,
 }: {
   words: Word[];
   deckNames: string[];
   initialStats: Record<string, WordStat>;
   initialMode: Mode;
+  /** одразу лише невивчені (кнопка «Вчити» на дашборді) */
+  initialUnknown?: boolean;
 }) {
   const t = useT();
   const [mode, setMode] = useState<Mode>(initialMode);
   const [dir, setDir] = useState<Dir>('pl');
-  const [onlyUnknown, setOnlyUnknown] = useState(false);
+  const [onlyUnknown, setOnlyUnknown] = useState(initialUnknown);
   const [stats, setStats] = useState<Record<string, WordStat>>(initialStats);
   const [round, setRound] = useState(0); // збільшується, щоб перетасувати й почати спочатку
   const statsRef = useRef(stats);

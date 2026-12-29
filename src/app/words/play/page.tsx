@@ -13,7 +13,7 @@ import { syncContent } from '@/lib/pages/store';
 
 export const dynamic = 'force-dynamic';
 
-export default async function PlayPage({ searchParams }: { searchParams?: { decks?: string; mode?: string } }) {
+export default async function PlayPage({ searchParams }: { searchParams?: { decks?: string; mode?: string; unknown?: string } }) {
   await syncContent();
   const supabase = createClient();
   const {
@@ -58,5 +58,5 @@ export default async function PlayPage({ searchParams }: { searchParams?: { deck
     stats[`${r.lesson_slug}:${r.word_id}`] = { known: !!r.known, seen: Number(r.seen) || 0, correct: Number(r.correct) || 0 };
 
   const mode = searchParams?.mode === 'match' || searchParams?.mode === 'quiz' ? searchParams.mode : 'cards';
-  return <WordGame words={words} deckNames={names} initialStats={stats} initialMode={mode} />;
+  return <WordGame words={words} deckNames={names} initialStats={stats} initialMode={mode} initialUnknown={searchParams?.unknown === '1' && words.some((w) => !stats[w.key]?.known)} />;
 }

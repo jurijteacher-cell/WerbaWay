@@ -141,7 +141,13 @@ export async function middleware(request: NextRequest) {
   // а не «перенаправлення на /login» з текстом форми у видачі.
   if (path === '/') {
     const url = request.nextUrl.clone();
-    url.pathname = user ? '/learn' : '/login';
+    // учень — одразу на свій дашборд (Юра, 29.12.2026), викладач — на «Курс»
+    let home = '/dashboard';
+    if (user) {
+      const { data: me } = await supabase.from('profiles').select('role').eq('id', user.id).maybeSingle();
+      if (me?.role === 'teacher') home = '/learn';
+    }
+    url.pathname = user ? home : '/login';
     const next = user ? NextResponse.redirect(url) : NextResponse.rewrite(url, { request: { headers } });
     // оновлені куки сесії (refresh) мають дійти до браузера й тут
     response.cookies.getAll().forEach((c) => next.cookies.set(c));
