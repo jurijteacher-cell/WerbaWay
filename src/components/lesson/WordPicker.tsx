@@ -16,6 +16,10 @@ type Toast =
 const EVENTS = ['pointerdown', 'pointerup', 'pointercancel', 'mousedown', 'mouseup', 'click', 'dblclick', 'touchstart', 'touchend'] as const;
 /** після вибору слова ще мить глушимо click того самого дотику — інакше він «відповів» би у вправі */
 const SWALLOW_MS = 450;
+/** довгий дотик на кнопці вправи: довше за звичайну відповідь і за системне виділення (500 мс) */
+const HOLD_MS = 600;
+/** кнопки керування — не текст лекції: подвійний клік по «Sprawdź» нічого не пропонує */
+const CONTROLS = '.nb-btn, .ww-btn, .nb-idx, .nb-rate, .nb-num, .lp-turn, .lp-pagebar, .lp-donebar, a[href]';
 
 /** сторінка лекції і вікна її вправ (той самий домен); чужі вікна (YouTube, Quizlet) недоступні */
 function lessonDocs(): Document[] {
@@ -40,7 +44,7 @@ function rectOf(p: Picked) {
 
 /**
  * Будь-яке слово лекції → «Мої колоди», не перериваючи навчання (docs/CLASS_TOOLS_CHANGELOG.md, 29.12.2026):
- *  — виділив слово (подвійний клік, довгий дотик) → поруч маленька кнопка «У колоду»;
+ *  — виділив слово (подвійний клік, довгий дотик) → поруч маленька кнопка «У колоду»; на кнопках вправ так само;
  *  — кнопка «У колоду» внизу → один дотик до будь-якого слова, навіть на кнопці вправи: вправа його не отримує.
  * Збереження — у фоні, підтвердження — рядок унизу, що зникає сам. Без вікон і форм.
  * `showTr` — чи показувати переклад: у вправах і на іспиті ні, щоб кнопка не стала підказкою.
@@ -56,11 +60,16 @@ export function WordPicker({ slug, pageKey, showTr }: { slug: string; pageKey: s
   const seq = useRef(0);
   const inflight = useRef(new Set<string>());
   const pillRef = useRef<HTMLButtonElement>(null);
+  /** слово взято з кнопки (подвійний клік / довгий дотик), а не з виділення */
+  const tapped = useRef(false);
+  const modeRef = useRef(mode);
+  modeRef.current = mode;
 
   useEffect(() => setReady(true), []);
   // перегорнули сторінку — вибір і режим скидаються
   useEffect(() => {
     setMode(false);
+    tapped.current = false;
     setSel(null);
   }, [pageKey]);
   useEffect(() => setMiss(false), [mode]);
@@ -121,7 +130,10 @@ export function WordPicker({ slug, pageKey, showTr }: { slug: string; pageKey: s
         if (off.has(d)) continue;
         let timer: ReturnType<typeof setTimeout> | undefined;
         let down = false;
+        let tap: { x: number; y: number; at: number } | null = null; // де почався дотик
+        let prev: { x: number; y: number; at: number } | null = null; // попередній клік мишкою
         const read = () => {
+          if (tapped.current) return; // слово вибрано на кнопці вправи, виділення там немає
           const p = down ? null : wordFromSelection(d);
           // на сторінці — лише аркуш лекції, не меню сайту
           const inLesson = d !== document || !!p?.range.startContainer.parentElement?.closest('.lp-book, .lp-hero');
@@ -132,8 +144,39 @@ export function WordPicker({ slug, pageKey, showTr }: { slug: string; pageKey: s
         const onDown = (e: PointerEvent) => {
           if ((e.target as Element | null)?.closest?.('.ww-pick')) return;
           down = e.pointerType === 'mouse';
+          tap = { x: e.clientX, y: e.clientY, at: Date.now() };
+          if (tapped.current) {
+            tapped.current = false;
+            setSel(null);
+          }
         };
-        const onUp = () => {
+        const near = (a: { x: number; y: number }, e: PointerEvent) => Math.hypot(a.x - e.clientX, a.y - e.clientY) < 8;
+        /* текст кнопок (варіанти, картки, речення «Ułóż w kolejności») браузер не виділяє:
+           подвійний клік або довгий дотик по ньому — те саме, що виділити слово */
+        const onButton = (e: PointerEvent) => {
+          const start = tap;
+          tap = null;
+          if (!start || !near(start, e)) return void (prev = null);
+          const mouse = e.pointerType === 'mouse';
+          const twice = mouse && !!prev && Date.now() - prev.at < 450 && near(prev, e);
+          prev = mouse && !twice ? { x: e.clientX, y: e.clientY, at: Date.now() } : null;
+          if (!twice && (mouse || Date.now() - start.at < HOLD_MS)) return;
+          const el = d.elementFromPoint(e.clientX, e.clientY);
+          if (!el?.closest('button, [role="button"], label') || el.closest(CONTROLS)) return;
+          if (d === document && !el.closest('.lp-book')) return;
+          const p = wordAtPoint(d, e.clientX, e.clientY);
+          if (!p) return;
+          tapped.current = true;
+          setSel(p);
+          if (mouse) return;
+          // довгий дотик — вибір слова, а не відповідь
+          const eat = (c: Event) => (c.preventDefault(), c.stopImmediatePropagation());
+          d.defaultView?.addEventListener('click', eat, true);
+          setTimeout(() => d.defaultView?.removeEventListener('click', eat, true), SWALLOW_MS);
+        };
+        const onUp = (e: PointerEvent) => {
+          if (e.type === 'pointerup' && !modeRef.current && e.button === 0) onButton(e);
+          else tap = null;
           if (!down) return;
           down = false;
           later(30);
@@ -246,6 +289,7 @@ export function WordPicker({ slug, pageKey, showTr }: { slug: string; pageKey: s
     if (!sel) return;
     void add(sel);
     sel.range.startContainer.ownerDocument?.getSelection()?.removeAllRanges();
+    tapped.current = false;
     setSel(null);
   };
 
@@ -263,7 +307,7 @@ export function WordPicker({ slug, pageKey, showTr }: { slug: string; pageKey: s
           onMouseDown={(e) => e.preventDefault()}
           onClick={pickSel}
         >
-          <BookPlus size={16} aria-hidden="true" /> {t('У колоду')}
+          <BookPlus size={16} aria-hidden="true" /> {tapped.current ? <span className="ww-pick-word">{sel.text}</span> : null} {t('У колоду')}
         </button>
       )}
       <div className="ww-pick ww-pick-toast" role="status" aria-live="polite" data-show={mode || toast ? '' : undefined} data-hint={mode ? '' : undefined} data-testid="word-toast">
@@ -318,6 +362,7 @@ export function WordPicker({ slug, pageKey, showTr }: { slug: string; pageKey: s
         title={t('Додати слово в мою колоду')}
         data-testid="word-mode"
         onClick={() => {
+          tapped.current = false;
           setSel(null);
           setMode((m) => !m);
         }}

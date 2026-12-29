@@ -729,6 +729,9 @@
   .ww-comet { position: fixed; inset: 0; z-index: 63; pointer-events: none; }
   .ww-comet-hit { animation: ww-comet-hit .5s var(--ww-spring); }
   @keyframes ww-comet-hit { 30% { scale: 1.18; background: #fff1c2; border-color: #e9b93a; } }
+  /* режим вибору: вимкнена кнопка (розв'язана вправа) ковтає дотик не в усіх браузерах — пускаємо його до батька */
+  .ww-picking button:disabled, .ww-picking button:disabled * { pointer-events: none; }
+  .ww-pick-word { color: var(--ww-ink); }
   .ww-pick { font-family: var(--font-onest), system-ui, sans-serif; }
   .ww-pick-pill {
     position: fixed; z-index: 61; display: inline-flex; align-items: center; gap: 6px; height: 40px; padding: 0 14px; border-radius: 999px;

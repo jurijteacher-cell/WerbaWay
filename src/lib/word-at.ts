@@ -73,19 +73,21 @@ export function wordAtPoint(doc: Document, x: number, y: number): Picked | null 
   const f = flatten(block);
   // великий контейнер (торкнулися порожнього місця між блоками) — не перебираємо всю сторінку
   if (f.text.length > 20000) return null;
+  let close: Picked | null = null; // палець трохи схибив: беремо, лише якщо точно ні в що не влучив
   const pad = 4;
   for (const m of f.text.matchAll(WORD)) {
-    const r = rangeOf(f, m.index!, m.index! + m[0].length);
-    if (!r) continue;
-    // елемент міг не бути найвищим у цій точці (зворот картки) — рахуємо лише текст усередині нього
-    if (!el.contains(r.startContainer) && !r.startContainer.parentElement?.contains(el)) {
-      if (blockOf(r.startContainer) !== block) continue;
-    }
+    const to = m.index! + m[0].length;
+    const r = rangeOf(f, m.index!, to);
+    // слово з чужого шару (зворот картки, накладений блок) пропускаємо
+    if (!r || (!el.contains(r.startContainer) && blockOf(r.startContainer) !== block)) continue;
     for (const q of Array.from(r.getClientRects())) {
-      if (x >= q.left - pad && x <= q.right + pad && y >= q.top - pad && y <= q.bottom + pad) return picked(f, m.index!, m.index! + m[0].length);
+      if (x < q.left - pad || x > q.right + pad || y < q.top - pad || y > q.bottom + pad) continue;
+      const p = picked(f, m.index!, to);
+      if (x >= q.left && x <= q.right && y >= q.top && y <= q.bottom) return p;
+      close ??= p;
     }
   }
-  return null;
+  return close;
 }
 
 /** Виділене слово чи коротка фраза, вирівняні до меж слів; null — кнопку не показуємо. */
