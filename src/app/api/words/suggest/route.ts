@@ -55,10 +55,10 @@ export async function POST(req: Request) {
             role: 'system',
             content:
               `You build vocabulary cards for learners of Polish. The input may be Polish, Ukrainian, Russian or English; if it is not Polish, give the Polish equivalent. ` +
-              `term: base form in Polish (verb infinitive, noun in nominative singular, adjective masculine; a fixed phrase stays whole). ` +
+              `term: base form in Polish (verb infinitive, noun in nominative singular, adjective masculine; a phrase of several words stays whole, never shortened to one word). ` +
               `forms: part of speech in Polish (czasownik, rzeczownik…) plus 1–3 key forms (aspect pair, gender, conjugation); leave empty if unsure — never invent forms. ` +
-              `translation: translation into ${LANG[o.lang] ?? 'Ukrainian'}, short. ` +
-              `example: one natural Polish sentence of 6–12 words, everyday or work context, level A2–B1. example_tr: its translation into the same language.`,
+              `translation: translation into ${LANG[o.lang] ?? 'Ukrainian'}, short. If the word is genuinely ambiguous in everyday Polish and the meanings are translated with clearly different words, give up to 3 of them numbered in one string: "1) …; 2) …" (tłumaczyć = explain / translate; zamek = castle / lock); synonyms, nuances and rare uses do not count, most words have one meaning and no number. ` +
+              `example: one natural Polish sentence of 6–12 words, everyday or work context, level A2–B1. example_tr: its translation into the same language. For a numbered translation give one short example per meaning, numbered the same way: "1) … 2) …", in both fields.`,
           },
           { role: 'user', content: input },
         ],

@@ -143,6 +143,7 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, r
   const [text, setText] = useState('');
   const [filterSlug, setFilterSlug] = useState<string | null>(initialFilterLesson ?? null);
   const [sound, setSound] = useState(role === 'student');
+  const [added, setAdded] = useState<{ n: number; term: string; tr: string } | null>(null);
   const [menu, setMenu] = useState<string | null>(null);
   const [titles, setTitles] = useState<Record<string, string>>({});
   const [visible, setVisible] = useState(true);
@@ -308,6 +309,11 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, r
         if (!row || row.student_id !== studentId) return;
         setMsgs((p) => mergeRows(p, [row]));
         if (row.sender_role !== role && (!openRef.current || !visRef.current) && soundRef.current) beep();
+      } else if (m.k === 'word') {
+        if (role !== 'teacher') return;
+        setAdded((p) => ({ n: (p?.n ?? 0) + 1, term: String(m.term), tr: String(m.tr) }));
+        window.dispatchEvent(new CustomEvent('ww:words-changed'));
+        window.dispatchEvent(new CustomEvent('ww:bell'));
       } else if (m.k === 'chat-del') {
         setMsgs((p) => p.map((x) => (x.id === m.id ? { ...x, deleted_at: x.deleted_at ?? new Date().toISOString() } : x)));
       } else if (m.k === 'chat-read') {
@@ -494,6 +500,21 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, r
     setMsgs((p) => p.map((x) => (x.id === m.id ? { ...x, deleted_at: at } : x)));
     void send({ k: 'chat-del', id: m.id });
   }
+  // учень додав слово сам → викладач бачить це одразу
+  useEffect(() => {
+    if (role !== 'student') return;
+    const on = (e: Event) => {
+      const d = (e as CustomEvent<{ term: string; tr: string }>).detail;
+      if (d?.term) void send({ k: 'word', term: d.term, tr: d.tr });
+    };
+    window.addEventListener('ww:word-added', on);
+    return () => window.removeEventListener('ww:word-added', on);
+  }, [role, send]);
+  useEffect(() => {
+    if (!added) return;
+    const id = setTimeout(() => setAdded(null), 7000);
+    return () => clearTimeout(id);
+  }, [added]);
   // слово, яке викладач узяв просто з лекції («Дивитися учня», WordPicker): картка в чат; «Скасувати» — прибрати її
   const wordRef = useRef({ add: onWordChat, del: remove });
   wordRef.current = { add: onWordChat, del: remove };
@@ -651,6 +672,15 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, r
 
   return (
     <div data-testid="class-dock">
+      {role === 'teacher' && (
+        <div className="ww-pick ww-pick-toast ww-word-added" role="status" aria-live="polite" data-show={added ? '' : undefined} data-testid="word-added">
+          {added && (
+            <span>
+              <small>{t('{name} додає в колоду:', { name })}</small> <b>{added.term}</b> — {added.tr}
+            </span>
+          )}
+        </div>
+      )}
       {!open && (
         <div className="ww-dock-launch">
           <button type="button" className="ww-dock-toggle" onClick={() => { setTab('chat'); toggle(true); }} aria-label={unread ? t('Чат: непрочитаних {n}', { n: unread }) : t('Чат')} title={`${t('Чат')} (Alt+C)`} data-testid="dock-open">

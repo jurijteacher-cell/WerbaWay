@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import { getOpenAIClient } from '@/lib/openai';
 import { LOCALES, type Locale } from '@/i18n/config';
-import { nextDeckNo, wordTr, type MyWord, type WordI18n } from '@/lib/my-words';
+import { MAX_MEANINGS, joinMeanings, nextDeckNo, sameMeaning, splitMeanings, wordKey, wordTr, type MyWord, type WordI18n } from '@/lib/my-words';
 import { loadDeck } from '@/lib/words';
 import { syncContent } from '@/lib/pages/store';
 import { resolveOwner } from '../owner';
@@ -12,7 +12,6 @@ export const dynamic = 'force-dynamic';
 const DAILY_LIMIT_STUDENT = 60;
 const SLUG = /^[a-z0-9][a-z0-9-]{0,80}$/;
 const clip = (v: unknown, n: number) => (typeof v === 'string' ? v.replace(/\s+/g, ' ').trim().slice(0, n) : '');
-const norm = (s: string) => s.normalize('NFC').toLowerCase().replace(/\s+/g, ' ').trim();
 /** мова, якої вчить лекція, — за префіксом адреси */
 const taught = (slug: string) => (slug.startsWith('ru-') ? 'Russian' : slug.startsWith('ka-') ? 'Georgian' : 'Polish');
 
@@ -21,7 +20,7 @@ type Card = { term: string; forms: string; example: string; i18n: WordI18n; sour
 /** Слово є у словничку цієї ж лекції → беремо переклад, який написав викладач, без моделі. */
 function fromLesson(slug: string, text: string): Card | null {
   const base = slug ? loadDeck(slug) : null;
-  const hit = base?.words.find((w) => norm(w.term) === norm(text));
+  const hit = base?.words.find((w) => wordKey(w.term) === wordKey(text));
   if (!hit) return null;
   const i18n = {} as WordI18n;
   for (const l of LOCALES) {
@@ -48,8 +47,29 @@ async function makeCard(text: string, sentence: string, lang: string): Promise<C
   return whole && { ...whole, term: text };
 }
 
+type Meaning = { example: string } & WordI18n;
+const clean = (m: Meaning): Meaning => {
+  const out = { example: clip(m.example, 95) } as Meaning;
+  for (const l of LOCALES) out[l] = { t: clip(m[l]?.t, 60), ex: clip(m[l]?.ex, 95) };
+  return out;
+};
+/** кілька значень → одна картка з номерами; одне → як є */
+function toCard(list: Meaning[]): Pick<Card, 'example' | 'i18n'> {
+  const i18n = {} as WordI18n;
+  for (const l of LOCALES) i18n[l] = { t: joinMeanings(list.map((m) => m[l].t)), ex: list.some((m) => !m[l].ex) ? (list[0]?.[l].ex ?? '') : joinMeanings(list.map((m) => m[l].ex), ' ') };
+  return { example: list.some((m) => !m.example) ? (list[0]?.example ?? '') : joinMeanings(list.map((m) => m.example), ' '), i18n };
+}
+
 /** Картка одним запитом: словникова форма за контекстом речення + переклади на всі мови сайту. */
 async function fromModel(text: string, sentence: string, lang: string, verbatim = false): Promise<Card | null> {
+  const j = await ask(text, sentence, lang, verbatim);
+  const list = (j?.meanings ?? []).slice(0, MAX_MEANINGS).map(clean).filter((m) => LOCALES.every((l) => m[l].t));
+  const term = clip(j?.term, 120);
+  return j && term && list.length ? { term, forms: clip(j.forms, 200), ...toCard(list), source: 'ai' } : null;
+}
+
+/** `known` — переклад, який на картці вже є: тоді meanings — лише ті значення, яких на ній бракує (може бути порожньо). */
+async function ask(text: string, sentence: string, lang: string, verbatim: boolean, known = '') {
   const ai = getOpenAIClient();
   if (!ai) return null;
   const pair = obj({ t: str, ex: str });
@@ -59,7 +79,7 @@ async function fromModel(text: string, sentence: string, lang: string, verbatim 
       temperature: 0.2,
       response_format: {
         type: 'json_schema',
-        json_schema: { name: 'word_card', strict: true, schema: obj({ term: str, forms: str, example: str, uk: pair, ru: pair, en: pair, pl: pair }) },
+        json_schema: { name: 'word_card', strict: true, schema: obj({ term: str, forms: str, meanings: { type: 'array', items: obj({ example: str, uk: pair, ru: pair, en: pair, pl: pair }) } }) },
       },
       messages: [
         {
@@ -77,27 +97,27 @@ async function fromModel(text: string, sentence: string, lang: string, verbatim 
                   `Every t translates the whole phrase; forms is "" for a phrase; the example must contain the phrase. `
                 : '') +
             `forms: the part of speech written in ${lang}, never in English (for Polish: rzeczownik, czasownik, przymiotnik, przysłówek…), plus 1–3 key forms (aspect pair, gender, conjugation); "" if unsure — never invent forms. ` +
-            `example: the given sentence if it is a complete ${lang} sentence of at most 15 words without gaps; otherwise one natural ${lang} sentence of 6–12 words, level A2–B1, with the word in the same meaning. ` +
-            `uk, ru, en, pl — t: short translation of the term into Ukrainian / Russian / English / Polish in the meaning it has in the sentence; ex: translation of the example. ` +
+            `meanings: ` +
+            (known
+              ? `the card already exists with the meaning given as \`known\`. Return ONLY meanings of the term that a learner must translate with a clearly different word: the one it has in the sentence if it differs from \`known\`, and other everyday ones, at most 2. Return an empty array if there are none; synonyms, nuances, rare or figurative uses do not count. `
+              : `first the meaning the term has in the sentence; then, only if the term is genuinely ambiguous in everyday ${lang} and the other meaning is translated with a clearly different word, that meaning too (Polish: tłumaczyć = explain / translate; zamek = castle / lock; zawierać = contain / conclude a contract), at most ${MAX_MEANINGS} in total. Most words have exactly one; synonyms, nuances, rare or figurative uses do not count. `) +
+            `Each meaning has its own example and translations. ` +
+            `example, for the meaning of the sentence: the given sentence if it is a complete ${lang} sentence of at most 15 words without gaps; otherwise one natural ${lang} sentence of 6–12 words, level A2–B1, with the word in that meaning. ` +
+            `uk, ru, en, pl — t: short translation of the term into Ukrainian / Russian / English / Polish in this meaning; ex: translation of the example. ` +
             `For the language that is ${lang} itself, t is a short simple explanation or synonym (never the term itself) and ex is "".`,
         },
-        { role: 'user', content: JSON.stringify({ text, sentence }) },
+        { role: 'user', content: JSON.stringify(known ? { text, sentence, known } : { text, sentence }) },
       ],
     },
     { timeout: 20000, maxRetries: 1 }
   );
-  const j = JSON.parse(r.choices[0]?.message?.content ?? 'null') as ({ term: string; forms: string; example: string } & WordI18n) | null;
-  if (!j) return null;
-  const i18n = {} as WordI18n;
-  for (const l of LOCALES) i18n[l] = { t: clip(j[l]?.t, 200), ex: clip(j[l]?.ex, 300) };
-  const term = clip(j.term, 120);
-  return term ? { term, forms: clip(j.forms, 200), example: clip(j.example, 300), i18n, source: 'ai' } : null;
+  return JSON.parse(r.choices[0]?.message?.content ?? 'null') as { term: string; forms: string; meanings: Meaning[] } | null;
 }
 
 /**
  * Слово з лекції → одразу в «Мої колоди», без форми й підтвердження: учень торкнувся слова і вчиться далі.
  * `studentId` — лише від викладача: слово йде в колоду учня.
- * Відповідь: { word, tr, dup, chat } — dup: таке слово в колоді вже є, вдруге не додаємо.
+ * Відповідь: { word, tr, dup, chat } — dup: таке слово в колоді вже є, вдруге не додаємо; more: дописали ще одне значення.
  */
 export async function POST(req: Request) {
   const supabase = createClient();
@@ -118,20 +138,45 @@ export async function POST(req: Request) {
     .order('created_at', { ascending: false })
     .limit(2000);
   if (readErr) return NextResponse.json({ error: 'read' }, { status: 500 });
-  const own = (term: string) => ((mine ?? []) as MyWord[]).find((w) => norm(w.term) === norm(term));
-  const dup = (w: MyWord) => NextResponse.json({ word: w, tr: wordTr(w, lang).t, dup: true });
+  const own = (term: string) => ((mine ?? []) as MyWord[]).find((w) => wordKey(w.term) === wordKey(term));
+  /** учень — не більше DAILY_LIMIT_STUDENT звернень до моделі на добу */
+  const allowed = async () => {
+    if (o.role === 'student') {
+      const since = new Date(Date.now() - 24 * 3600 * 1000).toISOString();
+      const { count } = await supabase.from('word_suggest_log').select('id', { count: 'exact', head: true }).eq('user_id', o.userId).gte('at', since);
+      if ((count ?? 0) >= DAILY_LIMIT_STUDENT) return false;
+    }
+    await supabase.from('word_suggest_log').insert({ user_id: o.userId });
+    return true;
+  };
+  /** Слово вже в колоді: другої картки не робимо; у цьому реченні воно значить інше → дописуємо значення на ту саму. */
+  const dup = async (w: MyWord) => {
+    const same = () => NextResponse.json({ word: w, tr: wordTr(w, lang).t, dup: true });
+    if (!sentence || splitMeanings(w.translation).length > 1 || LOCALES.some((l) => !w.i18n?.[l]?.t) || !(await allowed())) return same();
+    const got = await ask(w.term, sentence, taught(slug), false, `${w.i18n!.en.t} / ${w.i18n!.uk.t}`).catch(() => null);
+    const more = (got?.meanings ?? [])
+      .slice(0, MAX_MEANINGS - 1)
+      .map(clean)
+      .filter((m) => LOCALES.every((l) => m[l].t) && !sameMeaning(m.uk.t, w.i18n!.uk.t) && !sameMeaning(m.en.t, w.i18n!.en.t));
+    if (!more.length) return same();
+    const { example, i18n } = toCard([{ example: w.example ?? '', ...w.i18n! }, ...more]);
+    const translation = i18n[w.tr_lang].t;
+    if (translation.length > 200 || example.length > 300) return same();
+    const { data } = await supabase
+      .from('student_words')
+      .update({ translation, example: example || null, example_tr: i18n[w.tr_lang].ex || null, i18n })
+      .eq('id', w.id)
+      .select()
+      .maybeSingle();
+    return data ? NextResponse.json({ word: data, tr: i18n[lang].t, dup: true, more: true }) : same();
+  };
   const had = own(text);
   if (had) return dup(had);
 
   await syncContent();
   let card = fromLesson(slug, text);
   if (!card) {
-    if (o.role === 'student') {
-      const since = new Date(Date.now() - 24 * 3600 * 1000).toISOString();
-      const { count } = await supabase.from('word_suggest_log').select('id', { count: 'exact', head: true }).eq('user_id', o.userId).gte('at', since);
-      if ((count ?? 0) >= DAILY_LIMIT_STUDENT) return NextResponse.json({ error: 'limit' }, { status: 429 });
-    }
-    await supabase.from('word_suggest_log').insert({ user_id: o.userId });
+    if (!(await allowed())) return NextResponse.json({ error: 'limit' }, { status: 429 });
     card = await makeCard(text, sentence, taught(slug)).catch((e) => {
       console.error('[words/quick]', e instanceof Error ? e.message : String(e));
       return null;

@@ -748,6 +748,7 @@
     border: 1px solid var(--ww-line); background: var(--ww-paper); color: var(--ww-ink); font-size: 14.5px; line-height: 1.35; box-shadow: var(--ww-shadow-card);
   }
   .ww-pick-toast[data-show] { display: flex; }
+  .ww-word-added { bottom: calc(var(--ww-turn, 0px) + env(safe-area-inset-bottom) + 68px); pointer-events: none; }
   /* підказка режиму не перехоплює дотик: слово може бути під нею */
   .ww-pick-toast[data-hint] { pointer-events: none; }
   .ww-pick-toast[data-hint] .ww-pick-x { pointer-events: auto; }

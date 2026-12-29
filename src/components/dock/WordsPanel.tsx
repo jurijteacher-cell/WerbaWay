@@ -113,13 +113,14 @@ export function WordsPanel({
         headers: { 'content-type': 'application/json' },
         body: JSON.stringify({ ...draft, studentId: forStudent ? ownerId : undefined, source }),
       });
-      const j = (await r.json().catch(() => null)) as { word?: MyWord; chat?: ChatRow | null; error?: string } | null;
+      const j = (await r.json().catch(() => null)) as { word?: MyWord; chat?: ChatRow | null; dup?: boolean; more?: boolean; error?: string } | null;
       if (!r.ok || !j?.word) throw new Error(j?.error ?? 'save');
-      setWords((p) => [...p, j.word!]);
+      setWords((p) => (p.some((w) => w.id === j.word!.id) ? p.map((w) => (w.id === j.word!.id ? j.word! : w)) : [...p, j.word!]));
+      if (!forStudent && !j.dup) window.dispatchEvent(new CustomEvent('ww:word-added', { detail: { term: j.word.term, tr: wordTr(j.word, locale).t } }));
       if (j.chat) onChat?.(j.chat);
       setDraft(null);
       setInput('');
-      setNote('');
+      setNote(j.more ? t('Це слово вже є: дописано ще одне значення.') : j.dup ? t('Це слово вже є в колоді.') : '');
       onChanged?.();
       inputRef.current?.focus();
     } catch {

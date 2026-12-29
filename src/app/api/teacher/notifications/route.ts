@@ -31,13 +31,47 @@ export async function GET(req: Request) {
     if (cur) cur.n += 1;
     else byStudent.set(m.student_id as string, { n: 1, body: m.body as string, at: m.created_at as string });
   }
+  // слова, які учні за останні 3 дні додали собі самі, — один рядок на учня за день
+  const { data: wordRows } = await supabase
+    .from('student_words')
+    .select('student_id, created_by, term, created_at')
+    .neq('student_id', user.id)
+    .is('deleted_at', null)
+    .gte('created_at', new Date(Date.now() - 3 * 24 * 3600 * 1000).toISOString())
+    .order('created_at', { ascending: false })
+    .limit(300);
+  const byDay = new Map<string, { student: string; terms: string[]; at: string }>();
+  for (const w of wordRows ?? []) {
+    if (w.created_by !== w.student_id) continue;
+    const key = `${w.student_id}:${new Date(w.created_at as string).toLocaleDateString('sv', { timeZone: 'Europe/Warsaw' })}`;
+    const cur = byDay.get(key);
+    if (cur) cur.terms.push(w.term as string);
+    else byDay.set(key, { student: w.student_id as string, terms: [w.term as string], at: w.created_at as string });
+  }
   const chatIds = [...byStudent.keys()];
-  const { data: chatProfiles } = chatIds.length
-    ? await supabase.from('profiles').select('id, full_name, first_name, last_name').in('id', chatIds)
+  const nameIds = [...new Set([...chatIds, ...[...byDay.values()].map((d) => d.student)])];
+  const { data: chatProfiles } = nameIds.length
+    ? await supabase.from('profiles').select('id, full_name, first_name, last_name').in('id', nameIds)
     : { data: [] as { id: string; full_name: string | null; first_name: string | null; last_name: string | null }[] };
-  const chatItems = chatIds.map((id) => {
+  const nameOf = (id: string) => {
     const p = (chatProfiles ?? []).find((x) => x.id === id);
-    const name = p?.full_name?.trim() || [p?.first_name, p?.last_name].filter(Boolean).join(' ').trim() || t("Учень");
+    return p?.full_name?.trim() || [p?.first_name, p?.last_name].filter(Boolean).join(' ').trim() || t("Учень");
+  };
+  const wordItems = [...byDay].map(([key, d]) => {
+    const list = d.terms.join(', ');
+    return {
+      kind: 'word' as const,
+      id: `word:${key}`,
+      studentId: d.student,
+      name: nameOf(d.student),
+      title: `${t('У колоду:')} ${list.length > 90 ? `${list.slice(0, 90)}…` : list}`,
+      at: d.at,
+      n: d.terms.length,
+      href: `/teacher/students/${d.student}#decks`,
+    };
+  });
+  const chatItems = chatIds.map((id) => {
+    const name = nameOf(id);
     const c = byStudent.get(id)!;
     return {
       kind: 'chat' as const,
@@ -50,7 +84,7 @@ export async function GET(req: Request) {
       href: `/teacher/students/${id}?dock=1`,
     };
   });
-  if (new URL(req.url).searchParams.get('only') === 'chat') return NextResponse.json({ items: chatItems });
+  if (new URL(req.url).searchParams.get('only') === 'chat') return NextResponse.json({ items: [...chatItems, ...wordItems] });
 
   const since = new Date(Date.now() - 30 * 24 * 3600 * 1000).toISOString();
   const { data, error } = await supabase
@@ -113,6 +147,6 @@ export async function GET(req: Request) {
     };
   });
 
-  const all = [...items, ...bugItems, ...chatItems].sort((a, b) => (a.at < b.at ? 1 : -1));
+  const all = [...items, ...bugItems, ...chatItems, ...wordItems].sort((a, b) => (a.at < b.at ? 1 : -1));
   return NextResponse.json({ items: all });
 }

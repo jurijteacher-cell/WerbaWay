@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
-import { nextDeckNo } from '@/lib/my-words';
+import { MAX_MEANINGS, joinMeanings, nextDeckNo, sameMeaning, splitMeanings, wordKey, wordTr, type MyWord } from '@/lib/my-words';
 import { resolveOwner } from './owner';
 import { translateWords } from '@/lib/word-i18n';
 
@@ -22,6 +22,29 @@ export async function POST(req: Request) {
   const forms = clip(b?.forms, 200) || null;
   const example = clip(b?.example, 300) || null;
   const example_tr = clip(b?.example_tr, 300) || null;
+  // таке слово вже є → другої картки не робимо; новий переклад — ще одне значення на тій самій
+  const { data: mine } = await supabase.from('student_words').select('*').eq('student_id', o.ownerId).is('deleted_at', null).limit(2000);
+  const had = ((mine ?? []) as MyWord[]).find((w) => wordKey(w.term) === wordKey(term));
+  if (had) {
+    const cur = wordTr(had, o.lang);
+    const old = splitMeanings(cur.t);
+    const exNew = splitMeanings(example);
+    const exNewTr = splitMeanings(example_tr);
+    const add = splitMeanings(translation)
+      .map((t, i) => ({ t, ex: exNew[i] ?? '', tr: exNewTr[i] ?? '' }))
+      .filter((m) => !old.some((x) => sameMeaning(x, m.t)))
+      .slice(0, MAX_MEANINGS - old.length);
+    const merged = {
+      translation: joinMeanings([...old, ...add.map((m) => m.t)]),
+      example: add.every((m) => m.ex) ? joinMeanings([...splitMeanings(had.example), ...add.map((m) => m.ex)], ' ') || null : had.example,
+      example_tr: add.every((m) => m.ex && m.tr) ? joinMeanings([...splitMeanings(cur.ex), ...add.map((m) => m.tr)], ' ') || null : cur.ex || null,
+    };
+    if (!add.length || merged.translation.length > 200 || (merged.example ?? '').length > 300 || (merged.example_tr ?? '').length > 300)
+      return NextResponse.json({ word: had, dup: true, chat: null });
+    const [i18n] = await translateWords([{ term: had.term, forms: had.forms, ...merged, tr_lang: o.lang }]);
+    const { data } = await supabase.from('student_words').update({ ...merged, tr_lang: o.lang, i18n }).eq('id', had.id).select().maybeSingle();
+    return NextResponse.json({ word: data ?? had, dup: true, more: !!data, chat: null });
+  }
   // переклад на всі мови сайту — паралельно з підрахунком колоди; не вийшло → null, доперекладеться при показі
   const [deck_no, [i18n]] = await Promise.all([
     nextDeckNo(supabase, o.ownerId),

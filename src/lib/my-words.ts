@@ -34,6 +34,25 @@ export function wordTr(w: Pick<MyWord, 'translation' | 'example_tr' | 'i18n'>, l
   return { t: w.translation, ex: w.example_tr ?? '' };
 }
 
+/** Одне слово, хоч як його вписали: регістр, пробіли й розділові знаки по краях не рахуються. */
+export const wordKey = (s: string) => s.normalize('NFC').toLowerCase().replace(/\s+/g, ' ').replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '');
+
+/** Кілька значень одного слова живуть в одній картці: «1) пояснювати; 2) перекладати» (Юра, 29.12.2026). */
+export const MAX_MEANINGS = 3;
+export const splitMeanings = (s: string | null | undefined): string[] => {
+  const v = (s ?? '').trim();
+  if (!v.startsWith('1) ')) return v ? [v] : [];
+  return v.split(/(?:^|[;\s]\s*)[1-9]\) /).map((x) => x.trim()).filter(Boolean);
+};
+/** sep: «; » для перекладів, « » для речень-прикладів */
+export const joinMeanings = (a: string[], sep = '; '): string => (a.length > 1 ? a.map((x, i) => `${i + 1}) ${x}`).join(sep) : a[0] ?? '');
+/** Те саме значення, якщо в перекладів є спільне слово-синонім («почати» і «почати, розпочати»). */
+export const sameMeaning = (a: string, b: string): boolean => {
+  const syn = (s: string) => s.toLowerCase().replace(/\([^)]*\)/g, '').split(/[,;/]/).map((x) => x.trim()).filter(Boolean);
+  const bb = new Set(syn(b));
+  return syn(a).some((x) => bb.has(x));
+};
+
 export const myDeckSlug = (n: number) => `my-${n}`;
 
 export const toWord = (w: MyWord, locale: Locale): Word => ({

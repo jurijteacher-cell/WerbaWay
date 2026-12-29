@@ -9,7 +9,7 @@ import { flyWord } from '@/lib/word-comet';
 
 type Toast =
   | { k: 'busy'; id: number; text: string }
-  | { k: 'ok'; id: number; text: string; tr: string; wordId: string; dup: boolean; chatId?: string }
+  | { k: 'ok'; id: number; text: string; tr: string; wordId: string; dup: boolean; more?: boolean; chatId?: string }
   | { k: 'gone'; id: number; text: string }
   | { k: 'err'; id: number; text: string; limit: boolean; retry?: Picked };
 
@@ -98,14 +98,16 @@ export function WordPicker({ slug, pageKey, showTr, studentId }: { slug: string;
           headers: { 'content-type': 'application/json' },
           body: JSON.stringify({ text: p.text, sentence: p.sentence, slug, studentId }),
         });
-        const j = (await r.json().catch(() => null)) as { word?: { id: string; term: string }; tr?: string; dup?: boolean; chat?: { id: string } | null } | null;
+        const j = (await r.json().catch(() => null)) as { word?: { id: string; term: string }; tr?: string; dup?: boolean; more?: boolean; chat?: { id: string } | null } | null;
         if (!r.ok || !j?.word) {
           show({ k: 'err', id, text: p.text, limit: r.status === 429, retry: p });
         } else {
-          show({ k: 'ok', id, text: j.word.term, tr: j.tr ?? '', wordId: j.word.id, dup: !!j.dup, chatId: j.chat?.id });
+          show({ k: 'ok', id, text: j.word.term, tr: j.tr ?? '', wordId: j.word.id, dup: !!j.dup, more: !!j.more, chatId: j.chat?.id });
           // док викладача покаже картку слова й розішле її учневі
           if (j.chat) window.dispatchEvent(new CustomEvent('ww:word-chat', { detail: j.chat }));
-          if (!j.dup) window.dispatchEvent(new CustomEvent('ww:words-changed'));
+          if (!j.dup || j.more) window.dispatchEvent(new CustomEvent('ww:words-changed'));
+          // учень додав сам → викладач бачить це в себе
+          if (!j.dup && !studentId) window.dispatchEvent(new CustomEvent('ww:word-added', { detail: { term: j.word.term, tr: j.tr ?? '' } }));
         }
       } catch {
         show({ k: 'err', id, text: p.text, limit: false, retry: p });
@@ -331,7 +333,7 @@ export function WordPicker({ slug, pageKey, showTr, studentId }: { slug: string;
           <>
             <span>
               ✓ <b>{toast.text}</b>
-              {showTr && toast.tr ? ` — ${toast.tr}` : ''} <small>{toast.dup ? t('вже є в колоді') : studentId ? t('у колоді учня') : t('у колоді')}</small>
+              {showTr && toast.tr ? ` — ${toast.tr}` : ''} <small>{toast.more ? t('вже є, дописано ще одне значення') : toast.dup ? t('вже є в колоді') : studentId ? t('у колоді учня') : t('у колоді')}</small>
             </span>
             {!toast.dup && (
               <button type="button" className="ww-pick-act" onClick={() => void undo(toast)}>

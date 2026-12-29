@@ -16,7 +16,9 @@ import { Activity, Section, TopicMastery, WeakList } from '@/components/dashboar
 import { AccessEditor, type ModuleInfo } from '@/components/teacher/AccessEditor';
 import { EmailStudent } from '@/components/teacher/EmailStudent';
 import { LiveBadgeFor } from '@/components/live/LiveBadge';
-import { t } from '@/i18n/server';
+import { getLocale, t } from '@/i18n/server';
+import { StudentDecks } from '@/components/teacher/StudentDecks';
+import type { MyWord } from '@/lib/my-words';
 import { syncContent } from '@/lib/pages/store';
 
 export const dynamic = 'force-dynamic';
@@ -52,12 +54,12 @@ export default async function StudentProfilePage({ params, searchParams }: { par
     await Promise.all(embedIds.map((id) => fetchAttempts(supabase, { studentId: id })))
   ).flat();
 
-  const [{ data: progress }, { data: grants }, { data: vocab }, { data: mocks }, { data: pageRows }, { data: wchecks }] = await Promise.all([
+  const [{ data: progress }, { data: grants }, { data: vocab }, { data: mocks }, { data: pageRows }, { data: wchecks }, { data: ownWords }] = await Promise.all([
     userId
       ? supabase.from('lesson_progress').select('lesson_slug, completed_at, completed_via, homework_assigned_at, homework_done_at').eq('student_id', userId).order('completed_at', { ascending: false })
       : Promise.resolve({ data: [] as never[] }),
     userId ? supabase.from('student_access').select('kind, ref').eq('student_id', userId) : Promise.resolve({ data: [] as never[] }),
-    userId ? supabase.from('vocab_progress').select('lesson_slug, known').eq('student_id', userId) : Promise.resolve({ data: [] as never[] }),
+    userId ? supabase.from('vocab_progress').select('lesson_slug, word_id, known').eq('student_id', userId) : Promise.resolve({ data: [] as never[] }),
     userId
       ? supabase.from('mock_results').select('*').eq('user_id', userId).order('created_at', { ascending: false }).limit(10)
       : Promise.resolve({ data: [] as never[] }),
@@ -66,6 +68,9 @@ export default async function StudentProfilePage({ params, searchParams }: { par
       : Promise.resolve({ data: [] as never[] }),
     userId
       ? supabase.from('writing_checks').select('id, lesson_id, answer, grade, created_at').eq('user_id', userId).order('created_at', { ascending: false }).limit(30)
+      : Promise.resolve({ data: [] as never[] }),
+    userId
+      ? supabase.from('student_words').select('*').eq('student_id', userId).is('deleted_at', null).order('deck_no', { ascending: false }).order('created_at', { ascending: false }).limit(2000)
       : Promise.resolve({ data: [] as never[] }),
   ]);
 
@@ -211,6 +216,20 @@ export default async function StudentProfilePage({ params, searchParams }: { par
       {userId && next && (
         <div className="mt-6">
           <NextLessonCard studentId={userId} next={next} granted={nextGranted} />
+        </div>
+      )}
+
+      {userId && (
+        <div className="mt-10 scroll-mt-24" id="decks">
+          <Section title={t('Колоди учня')}>
+            <StudentDecks
+              studentId={userId}
+              locale={getLocale()}
+              own={(ownWords ?? []) as MyWord[]}
+              lessons={decks.map((d) => ({ slug: d.slug, title: pageBySlug.get(d.slug)?.title ?? d.title, words: (loadDeck(d.slug, undefined, getLocale()) ?? d).words }))}
+              known={(vocab ?? []).filter((v) => v.known).map((v) => `${v.lesson_slug}:${v.word_id}`)}
+            />
+          </Section>
         </div>
       )}
 

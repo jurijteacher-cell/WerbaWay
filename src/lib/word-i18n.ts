@@ -55,6 +55,7 @@ export async function translateWords(items: Src[]): Promise<(WordI18n | null)[]>
                 'uk, ru, en — t: short translation of the Polish term into Ukrainian / Russian / English, matching the meaning of the given translation; ' +
                 'ex: translation of the Polish example into that language ("" if there is no example). ' +
                 'pl — t: a short, simple Polish explanation or synonym of the term (A2–B1 level), never the term itself; ex: "". ' +
+                'If the translation or the example is numbered ("1) …; 2) …"), the word has several meanings: number every t and every ex the same way, in the same order. ' +
                 'Keep it as short as the given translation. Never add comments.',
             },
             {
