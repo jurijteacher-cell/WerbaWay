@@ -5,7 +5,7 @@ import { useT } from '@/i18n/client';
 import Link from 'next/link';
 import { useCallback, useEffect, useRef, useState } from 'react';
 
-type Item = { kind: 'hw' | 'bug' | 'chat' | 'word'; n?: number; id: string; studentId: string; name: string; title: string; at: string; href: string };
+type Item = { kind: 'hw' | 'bug' | 'chat'; n?: number; id: string; studentId: string; name: string; title: string; at: string; href: string };
 
 const SEEN_KEY = 'ww.hwSeenAt';
 
@@ -68,19 +68,17 @@ export function TeacherBell() {
         const r = await fetch('/api/teacher/notifications?only=chat', { cache: 'no-store' });
         if (!r.ok) return;
         const j = (await r.json()) as { items?: Item[] };
-        setItems((prev) => [...prev.filter((i) => i.kind !== 'chat' && i.kind !== 'word'), ...(j.items ?? [])].sort((a, b) => (a.at < b.at ? 1 : -1)));
+        setItems((prev) => [...prev.filter((i) => i.kind !== 'chat'), ...(j.items ?? [])].sort((a, b) => (a.at < b.at ? 1 : -1)));
       } catch {
         /* мережа впала — наступного разу */
       }
     }, 30_000);
     const onFocus = () => load();
     window.addEventListener('focus', onFocus);
-    window.addEventListener('ww:bell', onFocus);
     return () => {
       clearInterval(t);
       clearInterval(chatPoll);
       window.removeEventListener('focus', onFocus);
-      window.removeEventListener('ww:bell', onFocus);
     };
   }, [load]);
 
@@ -133,9 +131,9 @@ export function TeacherBell() {
 
       {open && (
         <div className="ww-menu ww-bell-menu" role="menu">
-          <p className="ww-bell-head">{t('Домашки, нові слова учнів, повідомлення')}</p>
+          <p className="ww-bell-head">{t("Домашки й повідомлення про помилки")}</p>
           {items.length === 0 && <p className="ww-bell-empty">{t("Поки нічого. Тут з&apos;являтимуться здані домашки й повідомлення про помилки.")}</p>}
-          {items.slice(0, 20).map((i) => (
+          {items.slice(0, 12).map((i) => (
             <Link
               key={i.id}
               href={i.href}
@@ -143,8 +141,8 @@ export function TeacherBell() {
               className={`ww-bell-row${i.kind === 'chat' || i.at > seen ? ' is-new' : ''}`}
             >
               <span className="ww-bell-name">
-                {i.kind === 'bug' ? '⚑ ' : i.kind === 'chat' ? '💬 ' : i.kind === 'word' ? '＋ ' : '✅ '}
-                {i.name}{(i.kind === 'chat' || i.kind === 'word') && (i.n ?? 0) > 1 ? ` (${i.n})` : ''}
+                {i.kind === 'bug' ? '⚑ ' : i.kind === 'chat' ? '💬 ' : '✅ '}
+                {i.name}{i.kind === 'chat' && (i.n ?? 0) > 1 ? ` (${i.n})` : ''}
               </span>
               <span className="ww-bell-lesson">{i.title}</span>
               <span className="ww-bell-when">{when(i.at)}</span>

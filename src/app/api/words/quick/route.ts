@@ -5,6 +5,7 @@ import { LOCALES, type Locale } from '@/i18n/config';
 import { MAX_MEANINGS, joinMeanings, nextDeckNo, sameMeaning, splitMeanings, wordKey, wordTr, type MyWord, type WordI18n } from '@/lib/my-words';
 import { loadDeck } from '@/lib/words';
 import { syncContent } from '@/lib/pages/store';
+import { postWordChat } from '@/lib/word-chat';
 import { resolveOwner } from '../owner';
 
 export const dynamic = 'force-dynamic';
@@ -205,22 +206,6 @@ export async function POST(req: Request) {
     .select()
     .single();
   if (error || !word) return NextResponse.json({ error: 'insert' }, { status: 400 });
-  // викладач у «Дивитися учня» → картка слова в чат учня, як із дока (клієнт розішле її по каналу)
-  let chat = null;
-  if (o.role === 'teacher' && o.ownerId !== o.userId) {
-    const { data } = await supabase
-      .from('class_messages')
-      .insert({
-        student_id: o.ownerId,
-        sender_id: o.userId,
-        sender_role: 'teacher',
-        kind: 'word',
-        body: `${card.term} — ${translation}`,
-        meta: { word_id: word.id, term: card.term, example: word.example, example_tr: word.example_tr, forms: word.forms, i18n: card.i18n },
-      })
-      .select()
-      .single();
-    chat = data ?? null;
-  }
+  const chat = await postWordChat(supabase, o, word as MyWord, slug);
   return NextResponse.json({ word, tr: translation, dup: false, chat });
 }

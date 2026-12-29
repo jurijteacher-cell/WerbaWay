@@ -116,7 +116,6 @@ export function WordsPanel({
       const j = (await r.json().catch(() => null)) as { word?: MyWord; chat?: ChatRow | null; dup?: boolean; more?: boolean; error?: string } | null;
       if (!r.ok || !j?.word) throw new Error(j?.error ?? 'save');
       setWords((p) => (p.some((w) => w.id === j.word!.id) ? p.map((w) => (w.id === j.word!.id ? j.word! : w)) : [...p, j.word!]));
-      if (!forStudent && !j.dup) window.dispatchEvent(new CustomEvent('ww:word-added', { detail: { term: j.word.term, tr: wordTr(j.word, locale).t } }));
       if (j.chat) onChat?.(j.chat);
       setDraft(null);
       setInput('');

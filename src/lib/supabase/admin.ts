@@ -2,8 +2,8 @@ import 'server-only';
 import { createClient } from '@supabase/supabase-js';
 
 /**
- * Службовий клієнт (service role) — обходить RLS. Лише на сервері й лише після перевірки,
- * що запит робить викладач. Зараз потрібен для одного: email учня лежить у auth.users,
+ * Службовий клієнт (service role) — обходить RLS. Лише на сервері й лише після перевірки, хто робить запит
+ * (викладач; для картки слова в чаті — сам учень, src/lib/word-chat.ts). Email учня лежить у auth.users,
  * а не в profiles.
  */
 export function createAdminClient() {

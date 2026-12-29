@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import { MAX_MEANINGS, joinMeanings, nextDeckNo, sameMeaning, splitMeanings, wordKey, wordTr, type MyWord } from '@/lib/my-words';
+import { postWordChat } from '@/lib/word-chat';
 import { resolveOwner } from './owner';
 import { translateWords } from '@/lib/word-i18n';
 
@@ -69,22 +70,6 @@ export async function POST(req: Request) {
     .single();
   if (error || !word) return NextResponse.json({ error: error?.message ?? 'insert' }, { status: 400 });
 
-  // викладач додав слово учню → картка в чаті (клієнт ще розішле її по каналу dock)
-  let chat = null;
-  if (o.role === 'teacher' && o.ownerId !== o.userId) {
-    const { data } = await supabase
-      .from('class_messages')
-      .insert({
-        student_id: o.ownerId,
-        sender_id: o.userId,
-        sender_role: 'teacher',
-        kind: 'word',
-        body: `${term} — ${translation}`,
-        meta: { word_id: word.id, term, example: word.example, example_tr: word.example_tr, forms: word.forms, i18n: word.i18n ?? null },
-      })
-      .select()
-      .single();
-    chat = data ?? null;
-  }
+  const chat = await postWordChat(supabase, o, word as MyWord);
   return NextResponse.json({ word, chat });
 }

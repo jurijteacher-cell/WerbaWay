@@ -143,7 +143,6 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, r
   const [text, setText] = useState('');
   const [filterSlug, setFilterSlug] = useState<string | null>(initialFilterLesson ?? null);
   const [sound, setSound] = useState(role === 'student');
-  const [added, setAdded] = useState<{ n: number; term: string; tr: string } | null>(null);
   const [menu, setMenu] = useState<string | null>(null);
   const [titles, setTitles] = useState<Record<string, string>>({});
   const [visible, setVisible] = useState(true);
@@ -308,12 +307,9 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, r
         const row = m.m;
         if (!row || row.student_id !== studentId) return;
         setMsgs((p) => mergeRows(p, [row]));
-        if (row.sender_role !== role && (!openRef.current || !visRef.current) && soundRef.current) beep();
-      } else if (m.k === 'word') {
-        if (role !== 'teacher') return;
-        setAdded((p) => ({ n: (p?.n ?? 0) + 1, term: String(m.term), tr: String(m.tr) }));
-        window.dispatchEvent(new CustomEvent('ww:words-changed'));
-        window.dispatchEvent(new CustomEvent('ww:bell'));
+        // слово, яке учень додав собі, — без звуку: це запис у чаті, а не звертання
+        if (row.kind === 'word' && row.sender_role !== role) window.dispatchEvent(new CustomEvent('ww:words-changed'));
+        if (row.sender_role !== role && !(row.kind === 'word' && row.sender_role === 'student') && (!openRef.current || !visRef.current) && soundRef.current) beep();
       } else if (m.k === 'chat-del') {
         setMsgs((p) => p.map((x) => (x.id === m.id ? { ...x, deleted_at: x.deleted_at ?? new Date().toISOString() } : x)));
       } else if (m.k === 'chat-read') {
@@ -340,7 +336,9 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, r
 
   /* ── прокрутка вниз ── */
   const shown = useMemo(() => {
-    const base = filterSlug ? msgs.filter((m) => m.lesson_slug === filterSlug) : msgs;
+    // скасоване слово зникає без сліду
+    const live = msgs.filter((m) => !(m.deleted_at && m.kind === 'word' && m.sender_role === 'student'));
+    const base = filterSlug ? live.filter((m) => m.lesson_slug === filterSlug) : live;
     return base.slice(-CHAT_RENDER_MAX);
   }, [msgs, filterSlug]);
   useEffect(() => {
@@ -500,26 +498,16 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, r
     setMsgs((p) => p.map((x) => (x.id === m.id ? { ...x, deleted_at: at } : x)));
     void send({ k: 'chat-del', id: m.id });
   }
-  // учень додав слово сам → викладач бачить це одразу
+  // слово, взяте просто з лекції (WordPicker): картка в чат; «Скасувати» — прибрати її
+  // (картку учня в базі прибирає сервер разом зі словом)
+  const dropWord = (m: LocalChat) => {
+    if (role === 'teacher') return void remove(m);
+    setMsgs((p) => p.filter((x) => x.id !== m.id));
+    void send({ k: 'chat-del', id: m.id });
+  };
+  const wordRef = useRef({ add: onWordChat, del: dropWord });
+  wordRef.current = { add: onWordChat, del: dropWord };
   useEffect(() => {
-    if (role !== 'student') return;
-    const on = (e: Event) => {
-      const d = (e as CustomEvent<{ term: string; tr: string }>).detail;
-      if (d?.term) void send({ k: 'word', term: d.term, tr: d.tr });
-    };
-    window.addEventListener('ww:word-added', on);
-    return () => window.removeEventListener('ww:word-added', on);
-  }, [role, send]);
-  useEffect(() => {
-    if (!added) return;
-    const id = setTimeout(() => setAdded(null), 7000);
-    return () => clearTimeout(id);
-  }, [added]);
-  // слово, яке викладач узяв просто з лекції («Дивитися учня», WordPicker): картка в чат; «Скасувати» — прибрати її
-  const wordRef = useRef({ add: onWordChat, del: remove });
-  wordRef.current = { add: onWordChat, del: remove };
-  useEffect(() => {
-    if (role !== 'teacher') return;
     const add = (e: Event) => {
       const row = (e as CustomEvent<ChatRow>).detail;
       if (row?.student_id === studentId) wordRef.current.add(row);
@@ -531,7 +519,7 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, r
       window.removeEventListener('ww:word-chat', add);
       window.removeEventListener('ww:word-unchat', del);
     };
-  }, [role, studentId]);
+  }, [studentId]);
   async function more() {
     const first = msgs[0];
     if (!first || loadingMore) return;
@@ -631,7 +619,7 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, r
           {!del && fileOf(m.meta) ? (
             <FileBody f={fileOf(m.meta)!} local={!!m.local} t={t} />
           ) : (
-            <p className="ww-dock-body">{del ? t('повідомлення видалено') : m.kind === 'word' ? <><b>{t('Нове слово')}:</b> {wordBody(m, locale)}</> : <Linkified text={m.body} />}</p>
+            <p className="ww-dock-body">{del ? t('повідомлення видалено') : m.kind === 'word' ? <><b>{role === 'teacher' && !own ? t('Учень додав слово') : t('Нове слово')}:</b> {wordBody(m, locale)}</> : <Linkified text={m.body} />}</p>
           )}
           {!del && m.kind === 'word' && typeof m.meta?.example === 'string' && <span className="ww-dock-wordex">{m.meta.example}</span>}
           <p className="ww-dock-meta">
@@ -672,15 +660,6 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, r
 
   return (
     <div data-testid="class-dock">
-      {role === 'teacher' && (
-        <div className="ww-pick ww-pick-toast ww-word-added" role="status" aria-live="polite" data-show={added ? '' : undefined} data-testid="word-added">
-          {added && (
-            <span>
-              <small>{t('{name} додає в колоду:', { name })}</small> <b>{added.term}</b> — {added.tr}
-            </span>
-          )}
-        </div>
-      )}
       {!open && (
         <div className="ww-dock-launch">
           <button type="button" className="ww-dock-toggle" onClick={() => { setTab('chat'); toggle(true); }} aria-label={unread ? t('Чат: непрочитаних {n}', { n: unread }) : t('Чат')} title={`${t('Чат')} (Alt+C)`} data-testid="dock-open">

@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import { isLocale } from '@/i18n/config';
+import { dropWordChat } from '@/lib/word-chat';
 import { translateWords } from '@/lib/word-i18n';
 import type { MyWord } from '@/lib/my-words';
 
@@ -47,8 +48,9 @@ export async function DELETE(_req: Request, { params }: { params: { id: string }
     .update({ deleted_at: new Date().toISOString() })
     .eq('id', params.id)
     .is('deleted_at', null)
-    .select('id')
+    .select('id, student_id, created_by')
     .maybeSingle();
   if (error || !data) return NextResponse.json({ error: error?.message ?? 'not found' }, { status: error ? 400 : 404 });
+  if (data.created_by === data.student_id) await dropWordChat(data.student_id as string, params.id);
   return NextResponse.json({ ok: true });
 }

@@ -103,11 +103,9 @@ export function WordPicker({ slug, pageKey, showTr, studentId }: { slug: string;
           show({ k: 'err', id, text: p.text, limit: r.status === 429, retry: p });
         } else {
           show({ k: 'ok', id, text: j.word.term, tr: j.tr ?? '', wordId: j.word.id, dup: !!j.dup, more: !!j.more, chatId: j.chat?.id });
-          // док викладача покаже картку слова й розішле її учневі
+          // док покаже картку слова в чаті й розішле її іншій стороні
           if (j.chat) window.dispatchEvent(new CustomEvent('ww:word-chat', { detail: j.chat }));
           if (!j.dup || j.more) window.dispatchEvent(new CustomEvent('ww:words-changed'));
-          // учень додав сам → викладач бачить це в себе
-          if (!j.dup && !studentId) window.dispatchEvent(new CustomEvent('ww:word-added', { detail: { term: j.word.term, tr: j.tr ?? '' } }));
         }
       } catch {
         show({ k: 'err', id, text: p.text, limit: false, retry: p });
