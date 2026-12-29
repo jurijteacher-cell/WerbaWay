@@ -473,6 +473,16 @@
   .lp-turn-t { font-size: .88rem; }
 }
 @media print { .lp-turn { display: none; } }
+/* «У колоду» — між «Назад» і «Далі», непомітніше за них */
+.lp-turn-in[data-words] { grid-template-columns: 1fr auto 1.6fr; }
+.lp-turn-in > .lp-turn-word { gap: .45rem; padding: 0 .85rem; color: var(--lp-muted); font-weight: 650; font-size: .9rem; }
+.lp-turn-in > .lp-turn-word:hover, .lp-turn-in > .lp-turn-word[aria-pressed='true'] { color: #5433bd; }
+.lp-turn-in > .lp-turn-word[aria-pressed='true'] { background: var(--lp-marker); border-color: #c3aef5; }
+@media (max-width: 560px) {
+  .lp-turn-in[data-words] { grid-template-columns: auto auto minmax(0, 1fr); }
+  .lp-turn-in > .lp-turn-word { width: 2.75rem; padding: 0; justify-content: center; }
+  .lp-turn-in > .lp-turn-word span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
 
 /* крок у класі: аркуш без перегортання */
 .lp-sheet-class { margin-top: .25rem; }

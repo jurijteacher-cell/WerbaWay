@@ -123,6 +123,7 @@ export function LessonView({ page, mode, hw, query, teacherNotes, publicBase, ca
       {mode === 'lecture' && (
         <LessonPager
           writing
+          words={!publicBase && !ready}
           slug={meta.slug}
           pages={book}
           initial={pageIndex}
@@ -138,6 +139,7 @@ export function LessonView({ page, mode, hw, query, teacherNotes, publicBase, ca
         <>
           <LessonPager
             writing
+            words={!publicBase && !ready}
             slug={meta.slug}
             pages={book}
             initial={pageIndex}

@@ -704,7 +704,7 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, r
               {t('Чат')}
               {unread > 0 && tab !== 'chat' ? ` (${unread})` : ''}
             </button>
-            <button type="button" role="tab" aria-selected={tab === 'words'} onClick={() => setTab('words')}>
+            <button type="button" role="tab" data-comet="words" aria-selected={tab === 'words'} onClick={() => setTab('words')}>
               {t('Слова')}
             </button>
           </div>

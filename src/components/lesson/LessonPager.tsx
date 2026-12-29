@@ -13,6 +13,7 @@ import { PageList } from './PageList';
 import { WrittenAnswer, WrittenAnswerWatch, leadWriting, needsWriting as lectureWriting, writingKey } from './WrittenAnswer';
 import { HomeworkBlocks } from './HomeworkBlocks';
 import { useFreshLesson } from './useFreshLesson';
+import { WordPicker } from './WordPicker';
 
 /**
  * Сторінка з вправою, над якою розминка-запис: поле відповіді стоїть одразу під цим абзацом,
@@ -74,7 +75,10 @@ export function LessonPager({
   writing = false,
   student,
   sig,
+  words = false,
 }: {
+  /** учень з акаунтом (і викладач): будь-яке слово лекції — у «Мої колоди» */
+  words?: boolean;
   /** підпис версії лекції (bookSig): застаріла вкладка оновлюється сама; без нього не звіряємо */
   sig?: string;
   /** «Дивитися»: сторінка учня — око в навігації */
@@ -448,11 +452,12 @@ export function LessonPager({
 
         {/* закріплена внизу екрана: «Назад / Далі» видно завжди, хоч яка довга сторінка */}
         <nav className="lp-turn" aria-label={t("Гортання")}>
-          <div className="lp-turn-in">
+          <div className="lp-turn-in" data-words={words && !watch ? '' : undefined}>
           <button type="button" className="lp-turn-prev" onClick={() => go(idx - 1)} disabled={!prev}>
             <span className="lp-turn-k">{t("Назад")}</span>
             <span className="lp-turn-t">{prev ? (prev.kind === 'text' || prev.kind === 'goal' ? prev.section : prev.label) : t("Початок")}</span>
           </button>
+          {words && !watch && <WordPicker slug={slug} pageKey={page.key} showTr={!isExercise || page.kind === 'slides' || page.kind === 'vocab'} />}
           {next ? (
             <button type="button" className="lp-turn-next" onClick={() => go(idx + 1)}>
               <span className="lp-turn-k">{t("Далі")}</span>

@@ -66,6 +66,10 @@ export function WordsPanel({
   }, [supabase, ownerId, forStudent]);
   useEffect(() => {
     void load();
+    // слово додали просто з лекції (WordPicker)
+    const on = () => void load();
+    window.addEventListener('ww:words-changed', on);
+    return () => window.removeEventListener('ww:words-changed', on);
   }, [load]);
 
   async function suggest() {

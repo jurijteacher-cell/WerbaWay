@@ -724,6 +724,42 @@
   .ww-dock-msg .ww-dock-wordex { display: block; margin-top: 2px; color: var(--ww-muted); font-size: 13px; }
 }
 
+/* ═══ Слово з лекції → у колоду: кнопка біля виділення й рядок-підтвердження (WordPicker) ═══ */
+@layer components {
+  .ww-comet { position: fixed; inset: 0; z-index: 63; pointer-events: none; }
+  .ww-comet-hit { animation: ww-comet-hit .5s var(--ww-spring); }
+  @keyframes ww-comet-hit { 30% { scale: 1.18; background: #fff1c2; border-color: #e9b93a; } }
+  .ww-pick { font-family: var(--font-onest), system-ui, sans-serif; }
+  .ww-pick-pill {
+    position: fixed; z-index: 61; display: inline-flex; align-items: center; gap: 6px; height: 40px; padding: 0 14px; border-radius: 999px;
+    border: 1px solid var(--ww-violet); background: var(--ww-paper); color: var(--ww-violet-dark); font-weight: 700; font-size: 14px; line-height: 1;
+    box-shadow: var(--ww-shadow-card); white-space: nowrap; animation: ww-fade .14s ease-out;
+  }
+  .ww-pick-pill:hover { background: var(--ww-violet-fill); }
+  .ww-pick-toast {
+    position: fixed; z-index: 61; left: 50%; bottom: calc(var(--ww-turn, 0px) + env(safe-area-inset-bottom) + 12px); transform: translateX(-50%);
+    display: none; align-items: center; gap: 10px; width: max-content; max-width: min(34rem, calc(100vw - 24px)); padding: 9px 14px; border-radius: 14px;
+    border: 1px solid var(--ww-line); background: var(--ww-paper); color: var(--ww-ink); font-size: 14.5px; line-height: 1.35; box-shadow: var(--ww-shadow-card);
+  }
+  .ww-pick-toast[data-show] { display: flex; }
+  /* підказка режиму не перехоплює дотик: слово може бути під нею */
+  .ww-pick-toast[data-hint] { pointer-events: none; }
+  .ww-pick-toast[data-hint] .ww-pick-x { pointer-events: auto; }
+  .ww-pick-toast > span { min-width: 0; overflow-wrap: anywhere; }
+  .ww-pick-toast small { color: var(--ww-muted); font-size: 13px; }
+  .ww-pick-act { flex: none; padding: 4px 6px; border-radius: 8px; color: var(--ww-violet-dark); font-weight: 700; font-size: 13.5px; }
+  .ww-pick-act:hover { background: var(--ww-violet-fill); }
+  .ww-pick-x { flex: none; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 8px; color: var(--ww-muted); }
+  .ww-pick-x:hover { background: var(--ww-soft); color: var(--ww-ink); }
+  @media (min-width: 1024px) { body.ww-dock-open .ww-pick-toast { left: calc((100% - var(--ww-dock-w, 380px)) / 2); } }
+  @media (max-width: 1023px) {
+    /* праворуч унизу — круглі кнопки чату й дошки */
+    body:has(.ww-tabbar) .ww-pick-toast { bottom: calc(var(--ww-turn, 0px) + 56px + env(safe-area-inset-bottom) + 12px); }
+    body:has(.ww-dock-launch) .ww-pick-toast { left: 12px; right: 76px; transform: none; width: auto; max-width: none; }
+  }
+  @media (prefers-reduced-motion: reduce) { .ww-pick-pill { animation: none; } }
+}
+
 /* ═══ Дошка викладача (стікери й текст) ═══ */
 @layer components {
   .ww-board-stage {
