@@ -2,9 +2,9 @@
   "lesson_id": "pl-a1-en-04-kim-jestes",
   "exercise_type": "fill-in-blank",
   "title": "Praca domowa: rodzaj, zawody, narzędnik",
-  "instruction": "Pięć ćwiczeń. 20 minut.",
-  "instruction_uk": "Five exercises, 20 minutes. New words, new situations.",
-  "estimated_minutes": 20,
+  "instruction": "Siedem ćwiczeń. 30 minut.",
+  "instruction_uk": "Seven exercises, 30 minutes. New words, new situations.",
+  "estimated_minutes": 30,
   "blocks": [
     {
       "block_id": "h1",
@@ -159,8 +159,8 @@
           "answer": "ono",
           "options": [
             "on",
-            "ono",
-            "ona"
+            "ona",
+            "ono"
           ],
           "grammar_point": "rodzaj-rzeczownika",
           "explanation": "-o → ono"
@@ -171,8 +171,8 @@
           "answer": "on",
           "options": [
             "on",
-            "ono",
-            "ona"
+            "ona",
+            "ono"
           ],
           "grammar_point": "rodzaj-rzeczownika",
           "explanation": "a man → on"
@@ -183,8 +183,8 @@
           "answer": "ona",
           "options": [
             "on",
-            "ono",
-            "ona"
+            "ona",
+            "ono"
           ],
           "grammar_point": "rodzaj-rzeczownika",
           "explanation": "-ość → ona"
@@ -195,8 +195,8 @@
           "answer": "on",
           "options": [
             "on",
-            "ono",
-            "ona"
+            "ona",
+            "ono"
           ],
           "grammar_point": "rodzaj-rzeczownika",
           "explanation": "consonant → on"
@@ -207,8 +207,8 @@
           "answer": "ono",
           "options": [
             "on",
-            "ono",
-            "ona"
+            "ona",
+            "ono"
           ],
           "grammar_point": "rodzaj-rzeczownika",
           "explanation": "-um → ono"
@@ -219,8 +219,8 @@
           "answer": "ona",
           "options": [
             "on",
-            "ono",
-            "ona"
+            "ona",
+            "ono"
           ],
           "grammar_point": "rodzaj-rzeczownika",
           "explanation": "-a → ona"
@@ -231,8 +231,8 @@
           "answer": "ono",
           "options": [
             "on",
-            "ono",
-            "ona"
+            "ona",
+            "ono"
           ],
           "grammar_point": "rodzaj-rzeczownika",
           "explanation": "-ę → ono"
@@ -243,8 +243,8 @@
           "answer": "on",
           "options": [
             "on",
-            "ono",
-            "ona"
+            "ona",
+            "ono"
           ],
           "grammar_point": "rodzaj-rzeczownika",
           "explanation": "the noun is on: ten kierowca"
@@ -255,8 +255,8 @@
           "answer": "ona",
           "options": [
             "on",
-            "ono",
-            "ona"
+            "ona",
+            "ono"
           ],
           "grammar_point": "rodzaj-rzeczownika",
           "explanation": "exception → ona"
@@ -267,8 +267,8 @@
           "answer": "ono",
           "options": [
             "on",
-            "ono",
-            "ona"
+            "ona",
+            "ono"
           ],
           "grammar_point": "rodzaj-rzeczownika",
           "explanation": "-e → ono"
@@ -388,6 +388,139 @@
           "accept": [],
           "grammar_point": "przymiotnik-mianownik",
           "explanation": "after k → -i"
+        }
+      ]
+    },
+    {
+      "block_id": "h6",
+      "exercise_type": "cloze-text",
+      "title": "Mój weekend: przymiotnik i rzeczownik",
+      "instruction": "Wpisz słowa z nawiasu w dobrej formie.",
+      "instruction_uk": "Both words change.",
+      "text": "W sobotę jadę na wieś {h6-1}. Jadę z {h6-2}. Rano jemy naleśniki z {h6-3} i zupę ze {h6-4}. Potem rozmawiam z {h6-5}. Mój pokój jest mały, ale z {h6-6}.",
+      "items": [
+        {
+          "id": "h6-1",
+          "answer": "starym autobusem",
+          "accept": [],
+          "hint": "stary autobus",
+          "grammar_point": "narzednik-pelny",
+          "explanation": "-ym, -em"
+        },
+        {
+          "id": "h6-2",
+          "answer": "starszym bratem",
+          "accept": [],
+          "hint": "starszy brat",
+          "grammar_point": "narzednik-pelny",
+          "explanation": "-ym, -em"
+        },
+        {
+          "id": "h6-3",
+          "answer": "gorącą czekoladą",
+          "accept": [],
+          "hint": "gorąca czekolada",
+          "grammar_point": "narzednik-pelny",
+          "explanation": "-ą, -ą"
+        },
+        {
+          "id": "h6-4",
+          "answer": "świeżym chlebem",
+          "accept": [],
+          "hint": "świeży chleb",
+          "grammar_point": "narzednik-pelny",
+          "explanation": "-ym, -em"
+        },
+        {
+          "id": "h6-5",
+          "answer": "moją ciocią",
+          "accept": [],
+          "hint": "moja ciocia",
+          "grammar_point": "narzednik-pelny",
+          "explanation": "-ą, -ą"
+        },
+        {
+          "id": "h6-6",
+          "answer": "dużym oknem",
+          "accept": [],
+          "hint": "duże okno",
+          "grammar_point": "narzednik-pelny",
+          "explanation": "ono: -ym, -em"
+        }
+      ]
+    },
+    {
+      "block_id": "h7",
+      "exercise_type": "fill-in-blank",
+      "title": "Z czy nic? Nowe zdania",
+      "instruction": "Wybierz: z albo nic.",
+      "instruction_uk": "Together with → z. The thing you use → no word.",
+      "items": [
+        {
+          "id": "h7-1",
+          "text": "Kroję chleb ___ nożem.",
+          "answer": "nic (no word)",
+          "options": [
+            "nic (no word)",
+            "z"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "the thing you use"
+        },
+        {
+          "id": "h7-2",
+          "text": "Gram w tenisa ___ kuzynem.",
+          "answer": "z",
+          "options": [
+            "nic (no word)",
+            "z"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "together with"
+        },
+        {
+          "id": "h7-3",
+          "text": "Lubię lody ___ truskawką.",
+          "answer": "z",
+          "options": [
+            "nic (no word)",
+            "z"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "ice cream together with a strawberry"
+        },
+        {
+          "id": "h7-4",
+          "text": "Lecę do Polski ___ samolotem.",
+          "answer": "nic (no word)",
+          "options": [
+            "nic (no word)",
+            "z"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "the thing you use"
+        },
+        {
+          "id": "h7-5",
+          "text": "Mój dziadek jest ___ inżynierem.",
+          "answer": "nic (no word)",
+          "options": [
+            "nic (no word)",
+            "z"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "who you are"
+        },
+        {
+          "id": "h7-6",
+          "text": "Tańczę ___ mężem.",
+          "answer": "z",
+          "options": [
+            "nic (no word)",
+            "z"
+          ],
+          "grammar_point": "narzednik-zawod-z",
+          "explanation": "together with"
         }
       ]
     }

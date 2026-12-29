@@ -9,7 +9,7 @@ glossLang: en
 cover: https://images.unsplash.com/photo-1713947504838-2b0b92a65fd2?w=1600&q=80&fm=jpg&fit=max
 ---
 
-<b>Teacher:</b> Yurii · <b>Level:</b> A1 → A2 · <b>Time:</b> 90 minutes
+<b>Teacher:</b> Yurii · <b>Level:</b> A1 → A2 · <b>Time:</b> 2 × 60 minutes
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🎯</span><div class="lp-callout-body">
 
@@ -19,6 +19,7 @@ cover: https://images.unsplash.com/photo-1713947504838-2b0b92a65fd2?w=1600&q=80&
 - make the adjective match: <b>wysoki dom, wysoka kobieta, wysokie drzewo</b> (a tall house, woman, tree);
 - name a man’s job and a woman’s job: <b>lekarz, lekarka</b> (doctor);
 - say what you do: <b>Jestem nauczycielką.</b> (I’m a teacher.)
+- say who you are with and what you use: <b>z miłą koleżanką, nowym tramwajem</b> (with a nice friend, by a new tram);
 - talk about yourself and other people in short sentences.
 
 </div></aside>
@@ -282,23 +283,51 @@ Now say what you think: <b>Ta praca jest</b> … (This job is …) <b>ciekawa ·
 
 ---
 
-## 🧩 7. Gramatyka: narzędnik — when do we use it?
+## 🧭 7. Seven cases — siedem przypadków
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
 <b>What is a case?</b> English shows the role of a word with <b>word order</b> and <b>small words</b>: <i>with</i> Mum, <i>by</i> tram. Polish also changes <b>the end of the word</b>. That change is called a case.
 
-English still does this a little: <i>he</i> is here, but I talk with <i>him</i>. You never say „with he”. In Polish <b>every noun</b> does it: <b>mama</b> is here, but I talk <b>z mamą</b>.
+English still does this a little: <i>he</i> is here, but I talk with <i>him</i>. You never say „with he”. In Polish <b>every noun</b> does it.
 
 </div></aside>
 
-<aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🎉</span><div class="lp-callout-body">
+Polish has <b>seven cases</b>. Each one has its own job, and almost every one answers its own question. Look at one word, <b>mama</b>:
 
-<b>You already use this case!</b> You know <i>rozmawiam z mam<b>ą</b></i>, <i>jadę tramwaj<b>em</b></i>, <i>wieczor<b>em</b></i>. Today you learn why.
+| Case and question | Example |
+| --- | --- |
+| 1. <b>Mianownik</b><br>kto? co? (who? what?) | <b>Mama</b> jest w domu. (Mum is at home.) |
+| 2. <b>Dopełniacz</b><br>kogo? czego? (of whom? of what?) | Nie ma <b>mamy</b>. (Mum isn’t here.) |
+| 3. <b>Celownik</b><br>komu? czemu? (to whom? to what?) | Pomagam <b>mamie</b>. (I help Mum.) |
+| 4. <b>Biernik</b><br>kogo? co? (whom? what?) | Kocham <b>mamę</b>. (I love Mum.) |
+| 5. <b>Narzędnik</b> ⭐ today<br>kim? czym? (with whom? with what?) | Rozmawiam z <b>mamą</b>. (I’m talking with Mum.) |
+| 6. <b>Miejscownik</b><br>o kim? o czym? (about whom? about what?) | Mówię o <b>mamie</b>. (I’m talking about Mum.) |
+| 7. <b>Wołacz</b><br>no question: you call someone | <b>Mamo!</b> (Mum!) |
+
+<aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">😊</span><div class="lp-callout-body">
+
+<b>Don’t worry!</b> It is different from English, but it is not hard to understand.
+
+- The word is still the same word. Only the end changes.
+- The same endings come back again and again.
+- We learn <b>one case at a time</b>. You don’t need to remember this table today.
+- You already use cases: <i>rozmawiam z mam<b>ą</b></i>, <i>jadę tramwaj<b>em</b></i>.
+- If you use the wrong ending, people will usually still understand you.
 
 </div></aside>
 
-The Polish name is <b>narzędnik</b>, the instrumental. It answers <b>kim?</b> (who?) and <b>czym?</b> (what?). Use it in these situations.
+---
+
+## 🧩 8. Gramatyka: narzędnik — when do we use it?
+
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">⭐</span><div class="lp-callout-body">
+
+Today’s case is <b>narzędnik</b>, the instrumental. It answers <b>kim?</b> (who? with whom?) and <b>czym?</b> (what? by what?).
+
+The name comes from <b>narzędzie</b> (a tool, an instrument): <i>I write <b>with a pen</b></i>. But we use it in more situations. Here they are.
+
+</div></aside>
 
 #### 1️⃣ Who you are: jestem + a job
 
@@ -324,6 +353,15 @@ The Polish name is <b>narzędnik</b>, the instrumental. It answers <b>kim?</b> (
 
 📌 There is no word for „by” here. The ending says it.
 
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">⚠️</span><div class="lp-callout-body">
+
+<b>English „with” has two meanings.</b>
+
+- Together with someone or something → <b>z</b>: I’m <b>with</b> Mum. Jestem <b>z</b> mamą.
+- The thing you use → <b>no z</b>: I write <b>with</b> a pen. Piszę długopisem.
+
+</div></aside>
+
 #### 4️⃣ Where? Under, in front of, above, behind, between
 
 | Polish | English |
@@ -348,7 +386,7 @@ The Polish name is <b>narzędnik</b>, the instrumental. It answers <b>kim?</b> (
 
 <aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
-<b>Don’t learn the whole list today.</b> Just notice the endings <b>-em</b> and <b>-ą</b>. Today we practise only number 1️⃣: who you are.
+<b>How do I know?</b> Ask yourself: Is it a job? Is it <i>together with</i>? Is it the thing I use? If yes, you need this case. These three situations are the most common, so we practise them today.
 
 </div></aside>
 
@@ -358,7 +396,7 @@ Dlaczego narzędnik?
 
 ---
 
-## 🧩 8. Gramatyka: Jestem nauczycielką
+## 🧩 9. Gramatyka: Jestem nauczycielką
 
 <aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
 
@@ -431,7 +469,157 @@ Your teacher asks. Answer with a job from today.
 
 ---
 
-## 📖 9. Czytanie — W kawiarni
+## 🧩 10. Gramatyka: z kim? czym?
+
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+The endings are the same as for jobs. Now we use them for <b>all words</b>: people, food, transport. Look at the <b>last letter</b>.
+
+</div></aside>
+
+#### 1️⃣ The end is -a → change it to -ą
+
+| Word | With the ending |
+| --- | --- |
+| mam<b>a</b> (mum) | z mam<b>ą</b> |
+| koleg<b>a</b> (friend, a man) | z koleg<b>ą</b> |
+| kart<b>a</b> (card) | kart<b>ą</b> |
+
+#### 2️⃣ A consonant → add -em. After k and g → -iem
+
+| Word | With the ending |
+| --- | --- |
+| bra<b>t</b> (brother) | z brat<b>em</b> |
+| tramwa<b>j</b> (tram) | tramwaj<b>em</b> |
+| so<b>k</b> (juice) | z sok<b>iem</b> |
+| pocią<b>g</b> (train) | pociąg<b>iem</b> |
+
+#### 3️⃣ Ono: take -o or -e away, then do the same
+
+| Word | With the ending |
+| --- | --- |
+| masł<b>o</b> (butter) | z masł<b>em</b> |
+| mlek<b>o</b> (milk) | z mlek<b>iem</b> |
+| zdjęci<b>e</b> (photo) | ze zdjęci<b>em</b> |
+
+📌 The few „ona” words that end in a consonant also take <b>-ą</b>: noc → noc<b>ą</b>, sól → sol<b>ą</b>. Words in <b>-um</b> don’t change: muzeum → przed muzeum.
+
+#### 👥 Ready phrases with people
+
+| Polish | English |
+| --- | --- |
+| <b>ze mną</b> · <b>z tobą</b> | with me · with you |
+| <b>z nim</b> · <b>z nią</b> | with him · with her |
+| <b>z nami</b> · <b>z wami</b> · <b>z nimi</b> | with us · with you (all) · with them |
+
+📌 <b>Ze</b> is the same word as <b>z</b>. We use it when z is hard to say: <b>ze</b> mną, <b>ze</b> zdjęciem.
+
+<embed source="https://werba-way.vercel.app/embed/pl-a1-en-04-kim-jestes/grammar?blocks=g14,g15,g16">
+Z kim? Czym?
+</embed>
+
+### ⚠️ Wyjątki — the word also changes inside
+
+| Word | With the ending |
+| --- | --- |
+| pies (dog) | z <b>psem</b> |
+| cukier (sugar) | z <b>cukrem</b> |
+| ojciec (father) | z <b>ojcem</b> |
+| Marek | z <b>Markiem</b> |
+| samochód (car) | samoch<b>o</b>dem |
+| stół (table) | pod st<b>o</b>łem |
+| mąż (husband) | z m<b>ę</b>żem |
+
+<embed source="https://werba-way.vercel.app/embed/pl-a1-en-04-kim-jestes/grammar?blocks=g17">
+Słowo zmienia się w środku
+</embed>
+
+### 🗣️ Now talk: z kim? czym?
+
+Choose an answer or say your own. Then ask: <b>A ty?</b> (And you?)
+
+| Question | Choose |
+| --- | --- |
+| <b>Z kim mieszkasz?</b> (Who do you live with?) | z mężem · z rodziną · z psem · z kotem (husband · family · dog · cat)<br>Mieszkam sama. (I live alone.) |
+| <b>Z czym pijesz kawę?</b> (What do you have in your coffee?) | z mlekiem · z cukrem · z cynamonem (milk · sugar · cinnamon) |
+| <b>Czym jedziesz do pracy?</b> (How do you get to work?) | samochodem · autobusem · metrem · rowerem (car · bus · metro · bike) |
+| <b>Z kim często rozmawiasz?</b> (Who do you often talk to?) | z mamą · z siostrą · z koleżanką · z sąsiadem (mum · sister · friend · neighbour) |
+| <b>Czym płacisz?</b> (How do you pay?) | kartą · gotówką · telefonem (by card · in cash · by phone) |
+| <b>Czym się interesujesz?</b> (What are you interested in?) | muzyką · sportem · historią · kuchnią (music · sport · history · cooking) |
+
+---
+
+## 🧩 11. Gramatyka: narzędnik + przymiotnik
+
+<aside class="lp-callout" data-tone="purple"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+Now we add an adjective: with <b>a new</b> friend, by <b>a new</b> tram. In Polish <b>both words</b> change. First ask: <b>on, ona or ono?</b>
+
+</div></aside>
+
+#### 1️⃣ On and ono → -ym. After k and g → -im
+
+| Dictionary form | With the ending |
+| --- | --- |
+| now<b>y</b> tramwaj | now<b>ym</b> tramwajem (by a new tram) |
+| mił<b>y</b> kolega | z mił<b>ym</b> kolegą (with a nice friend) |
+| zimn<b>e</b> mleko | z zimn<b>ym</b> mlekiem (with cold milk) |
+| wyso<b>ki</b> sąsiad | z wyso<b>kim</b> sąsiadem (with a tall neighbour) |
+| dro<b>gi</b> samochód | dro<b>gim</b> samochodem (by an expensive car) |
+
+#### 2️⃣ Ona → -ą
+
+| Dictionary form | With the ending |
+| --- | --- |
+| now<b>a</b> koleżanka | z now<b>ą</b> koleżanką (with a new friend) |
+| dobr<b>a</b> lekarka | Ona jest dobr<b>ą</b> lekarką. (She’s a good doctor.) |
+| wysok<b>a</b> kobieta | z wysok<b>ą</b> kobietą (with a tall woman) |
+
+#### 3️⃣ My and your
+
+| Dictionary form | With the ending |
+| --- | --- |
+| <b>mój</b> brat · <b>moje</b> dziecko | z <b>moim</b> bratem · z <b>moim</b> dzieckiem |
+| <b>moja</b> mama | z <b>moją</b> mamą |
+| <b>twój</b> pies · <b>twoja</b> siostra | z <b>twoim</b> psem · z <b>twoją</b> siostrą |
+
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>Easy to remember.</b> Ona: two words, the same ending: z mił<b>ą</b> mam<b>ą</b>. On and ono: both words usually end in <b>-m</b>: z mił<b>ym</b> brat<b>em</b>.
+
+<b>Be careful with men in -a:</b> z mił<b>ym</b> koleg<b>ą</b>. The adjective knows he is a man.
+
+</div></aside>
+
+### 📌 Ściąga — cheat sheet: narzędnik
+
+|   | Adjective | Noun |
+| --- | --- | --- |
+| <b>on, ono</b> | <b>-ym</b>, after k, g <b>-im</b> | <b>-em</b>, after k, g <b>-iem</b> |
+| <b>ona</b> | <b>-ą</b> | <b>-ą</b> |
+| <b>men in -a</b> | <b>-ym</b>, after k, g <b>-im</b> | <b>-ą</b> |
+
+<embed source="https://werba-way.vercel.app/embed/pl-a1-en-04-kim-jestes/grammar?blocks=g18,g19,g20">
+Narzędnik + przymiotnik
+</embed>
+
+### 🗣️ Now talk: say more
+
+Make the answer longer. Add one adjective.
+
+| Short answer | Longer answer |
+| --- | --- |
+| Jestem nauczycielką. | Jestem <b>dobrą · cierpliwą · nową</b> nauczycielką. (a good · patient · new teacher) |
+| Rozmawiam z koleżanką. | Rozmawiam z <b>miłą · nową · moją</b> koleżanką. (a nice · new · my friend) |
+| Mieszkam z psem. | Mieszkam z <b>małym · dużym · wesołym</b> psem. (a small · big · cheerful dog) |
+| Piję kawę z mlekiem. | Piję kawę z <b>zimnym · gorącym</b> mlekiem. (cold · hot milk) |
+| Jadę samochodem. | Jadę <b>starym · nowym · małym</b> samochodem. (an old · new · small car) |
+
+Now you: <b>Z kim chcesz iść na kawę?</b> (Who do you want to go for a coffee with?) Say three people: <b>z moją</b> … · <b>z miłym</b> … · <b>ze znaną</b> … (with my … · with a nice … · with a famous …)
+
+---
+
+## 📖 12. Czytanie — W kawiarni
 
 ![Kelnerka rozmawia z klientem w kawiarni. Fot. Vitaly Gariev / Unsplash](https://images.unsplash.com/photo-1753351054144-825b2be318a7?w=1200&q=80&fm=jpg&fit=max)
 
@@ -461,6 +649,28 @@ And who is an artist? The cat! He doesn’t work, but he is always in the café 
 W kawiarni
 </embed>
 
+### 📖 Tekst 2. Po pracy
+
+Ola wraca do domu tramwajem. W domu jest jej siostra z małym psem. Siostra jest dobrą studentką i dużo czyta. Ola pije herbatę z cytryną i rozmawia z mamą przez telefon.
+
+Adam wraca do domu nowym rowerem. On jest świetnym kucharzem, ale w domu gotuje jego żona! Pan Marek jest jeszcze w kawiarni. On nie lubi komputera i pisze długopisem.
+
+A Emma? Ona jedzie do Krakowa pociągiem z miłym kolegą. To Tom!
+
+<details class="lp-toggle"><summary>🇬🇧 Translation — open after reading</summary>
+
+Ola goes home by tram. Her sister is at home with a small dog. Her sister is a good student and reads a lot. Ola drinks tea with lemon and talks with Mum on the phone.
+
+Adam goes home on his new bike. He is a great cook, but at home his wife cooks! Marek is still in the café. He doesn’t like the computer and writes with a pen.
+
+And Emma? She is going to Kraków by train with a nice colleague. It’s Tom!
+
+</details>
+
+<embed source="https://werba-way.vercel.app/embed/pl-a1-en-04-kim-jestes/grammar?blocks=t3">
+Po pracy
+</embed>
+
 ### ❓ Pytania do tekstu
 
 | Question | Start like this |
@@ -471,10 +681,13 @@ W kawiarni
 | Jaka jest praca pani Anny? (What is Anna’s job like?) | Jej praca jest … |
 | Kim są rodzice Oli? (What do Ola’s parents do?) | Mama jest …, a tata jest … |
 | Kto jest bardzo zadowolony? (Who is very happy?) | Bardzo zadowolony jest … |
+| Czym Ola wraca do domu? (How does Ola go home?) | Ola wraca … |
+| Z czym Ola pije herbatę? (What does Ola have in her tea?) | Pije herbatę z … |
+| Z kim Emma jedzie do Krakowa? (Who is Emma going to Kraków with?) | Jedzie z … |
 
 ---
 
-## 🗣️ 10. Rozmowa — let’s talk
+## 🗣️ 13. Rozmowa — let’s talk
 
 <aside class="lp-callout" data-tone="blue"><span class="lp-callout-icon" aria-hidden="true">🗣️</span><div class="lp-callout-body">
 
@@ -534,7 +747,7 @@ One word is OK. Mistakes are OK.
 
 ---
 
-## 🎭 11. Zadania komunikacyjne
+## 🎭 14. Zadania komunikacyjne
 
 <aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
 
@@ -553,7 +766,7 @@ Zadania komunikacyjne
 
 ---
 
-## ✅ 12. Podsumowanie
+## ✅ 15. Podsumowanie
 
 <embed source="https://werba-way.vercel.app/embed/pl-a1-en-04-kim-jestes/grammar?blocks=gz">
 Wszystko razem
@@ -566,7 +779,9 @@ Wszystko razem
 - ☐ I know: <b>dom → on, ulica → ona, okno → ono</b>, and <b>kolega, noc, imię</b>.
 - ☐ My adjectives match: <b>wysoki dom, wysoka kobieta, wysokie drzewo</b>.
 - ☐ I know the pairs: <b>kelner, kelnerka · lekarz, lekarka · artysta, artystka</b>.
+- ☐ I know when to use <b>narzędnik</b>: a job, <b>z</b> (together with), the thing I use.
 - ☐ I can say <b>Jestem nauczycielką</b> and <b>On jest lekarzem</b>.
+- ☐ I can add an adjective: <b>z miłą koleżanką, nowym tramwajem</b>.
 - ☐ I can talk about people and their jobs.
 
 </div></aside>
@@ -575,7 +790,7 @@ The word today was <b>praca</b>. Say <b>four sentences</b>: <b>Jestem</b> … ·
 
 ---
 
-## 🏠 13. Praca domowa — 30 minut
+## 🏠 16. Praca domowa — 45 minut
 
 <embed source="https://werba-way.vercel.app/embed/pl-a1-en-04-kim-jestes/hw">
 Praca domowa
@@ -606,6 +821,7 @@ Write about <b>your neighbours or people on your street</b>. <b>60–80 słów.<
 - Who are they? <b>Mój sąsiad jest</b> … · <b>Moja sąsiadka jest</b> …
 - What are their jobs? Write about <b>four people</b>.
 - What are they like? Use <b>six adjectives</b>.
+- Who do they live with? How do they go to work? <b>Mieszka z</b> … · <b>Jedzie do pracy</b> …
 
 </div></aside>
 

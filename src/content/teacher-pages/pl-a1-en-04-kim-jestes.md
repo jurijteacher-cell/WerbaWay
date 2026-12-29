@@ -9,38 +9,49 @@ moduleTitle: Polish grammar: back to basics
 cover: https://images.unsplash.com/photo-1713947504838-2b0b92a65fd2?w=1600&q=80&fm=jpg&fit=max
 ---
 
-<b>Урок курсу «Polish grammar: back to basics»</b> · 90 хв · пояснення на сторінці англійською
+<b>Урок курсу «Polish grammar: back to basics»</b> · 2 × 60 хв · пояснення на сторінці англійською
 
 <aside class="lp-callout" data-tone="blue"><span class="lp-callout-icon" aria-hidden="true">🧭</span><div class="lp-callout-body">
 
 <b>Як користуватися.</b> До кожного розділу є зелена рамка 💬: це готовий текст англійською. Читай його вголос просто з екрана, під ним сенс українською. Під рамкою написано, на що показати на сторінці і що питати.
 
-<b>Порядок:</b> роди → винятки → прикметники → професії → орудний → текст → розмова. Після кожної теми є коротка розмова, щоб учениця говорила, а не лише слухала.
+<b>Порядок:</b> роди → винятки → прикметники → професії → сім відмінків → орудний → текст → розмова. Після кожної теми є коротка розмова, щоб учениця говорила, а не лише слухала.
 
 </div></aside>
 
 ---
 
-## ⏱️ План на 90 хвилин
+## ⏱️ План: два заняття по 60 хвилин
+
+Після доповнення матеріалу більше, ніж на одне заняття. Зручна межа — після розділу 7.
+
+### Заняття 1
 
 | Хв | Розділ | Що робимо |
 | --- | --- | --- |
 | 0–4 | 1. Rozgrzewka | Praca в чат, два слова про свою роботу. |
-| 4–13 | 2. On, ona, ono | Пригадуємо швидко. g1, g2. Шість речей у кімнаті. |
-| 13–18 | 3. Wyjątki | Чотири групи, на винятки лише вказуємо. g3. |
-| 18–29 | 4. Przymiotniki | Три закінчення, після k, g. g4, g5, g6. Шість питань «Jaki? Jaka? Jakie?». |
-| 29–32 | 5. Słownictwo | Картки: швидко, лише незнайомі. |
-| 32–43 | 6. Zawody | Як з «він» зробити «вона». g7, g8, g9. Гра «Хто це робить?». |
-| 43–50 | 7. Narzędnik: коли | Що таке відмінок, шість ситуацій. g10. |
-| 50–62 | 8. Jestem nauczycielką | Закінчення для професій, пастки. g11, g12, g13. П'ять питань. |
-| 62–69 | 9. W kawiarni | Читає вголос, t1, t2, питання. |
-| 69–78 | 10. Rozmowa | Вісім питань із готовими відповідями. |
-| 78–85 | 11. Zadania | Одна-дві картки. |
-| 85–90 | 12–13. Кінець | gz, чотири речення, домашка. |
+| 4–14 | 2. On, ona, ono | Пригадуємо швидко. g1, g2. Шість речей у кімнаті. |
+| 14–20 | 3. Wyjątki | Чотири групи, лише вказуємо. g3. |
+| 20–34 | 4. Przymiotniki | Три закінчення, після k, g. g4, g5, g6. Шість питань. |
+| 34–38 | 5. Słownictwo | Картки, лише незнайомі. |
+| 38–52 | 6. Zawody | Він → вона. g7, g8, g9. Гра «Хто це робить?». |
+| 52–60 | 7. Siedem przypadków | Лише знайомство, без вправ. Заспокоїти. |
 
-<b>Якщо не встигаєш:</b> g6, g9, g13, t2 і gz лишаються на дім. <b>Не скорочуй:</b> розмови після тем і розділ 10.
+### Заняття 2
 
-<b>Якщо лишився час:</b> після кожної відповіді питай «Dlaczego?» (Чому?), і ще одна картка в розділі 11.
+| Хв | Розділ | Що робимо |
+| --- | --- | --- |
+| 0–8 | 8. Narzędnik: коли | Шість ситуацій, два значення «with». g10. |
+| 8–17 | 9. Jestem nauczycielką | Професії. g11, g12, g13. П'ять питань. |
+| 17–30 | 10. Z kim? Czym? | Закінчення для всіх слів. g14–g17. Шість питань. |
+| 30–41 | 11. Przymiotnik | -ym, -im, -ą. g18, g19, g20. Довші відповіді. |
+| 41–48 | 12. Czytanie | Два тексти, t1, t2, t3, питання. |
+| 48–57 | 13–14. Rozmowa, gry | 4–5 питань і одна картка. |
+| 57–60 | 15–16. Кінець | Чотири речення, домашка. |
+
+<b>Якщо не встигаєш:</b> g6, g9, g13, g16, g20, t2 і gz лишаються на дім. <b>Не скорочуй:</b> розмови після тем.
+
+<b>Якщо одне заняття на 90 хв:</b> розділи 1–9 і розмова, а 10–12 наступного разу.
 
 ---
 
@@ -164,25 +175,43 @@ Number four. These are different. Just remember them: prawnik, prawniczka. Sprze
 
 ---
 
-## 🧩 7. Орудний: що це і коли
+## 🧭 7. Сім відмінків
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">💬</span><div class="lp-callout-body">
 
 <b>Now something new. It is called a case. English has almost no cases, so let me explain.
 
-In English you say „he is here”, but „I talk with him”. Not „with he”. The word changes. Why? Because its role in the sentence is different.
+In English you say „he is here”, but „I talk with him”. Not „with he”. The word changes, because its role in the sentence is different.
 
-In Polish every noun does this. Mama is here: „mama”. I talk with mama: „z mamą”. The end of the word changes. That is a case.
+In Polish every noun does this. Mama is here: „mama”. I talk with mama: „z mamą”. The end of the word changes. That is a case.</b>
 
-This case is called „narzędnik”, the instrumental. And good news: you already use it! Rozmawiam z mamą. Jadę tramwajem. Wieczorem.</b>
-
-<i>(Тепер нове: відмінок. В англійській їх майже немає. Ви кажете «he is here», але «I talk with him», слово змінюється, бо змінилася його роль. У польській так робить кожен іменник: mama, але z mamą. Цей відмінок зветься narzędnik, і ти вже ним користуєшся.)</i>
+<i>(Тепер нове: відмінок. В англійській їх майже немає. Ви кажете «he is here», але «I talk with him»: слово змінюється, бо змінилася його роль. У польській так робить кожен іменник.)</i>
 
 </div></aside>
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">💬</span><div class="lp-callout-body">
 
-<b>When do we use it? Six situations.
+<b>Polish has seven cases. Each case has its own job, and almost every case answers its own question: who? of whom? to whom? with whom? about whom?
+
+Look at the table. It is one word, „mama”, in seven situations. Let's read the sentences together.
+
+Please don't worry. It is different from English, but it is not hard to understand. The word is the same, only the end changes. We learn one case at a time. And you already use some of them! Today we learn only one: number five.</b>
+
+<i>(У польській сім відмінків. У кожного своя робота, і майже кожен відповідає на своє питання. Подивись: одне слово mama у семи ситуаціях. Не хвилюйся: це інакше, ніж в англійській, але зрозуміти неважко. Змінюється лише кінець слова. Вчимо по одному відмінку. Сьогодні лише п'ятий.)</i>
+
+</div></aside>
+
+<b>Покажи:</b> таблицю з <i>mama</i>. Хай прочитає сім речень уголос. Закінчень не питай і не вчи.
+
+📌 Wołacz на питання не відповідає: ним кличемо людину. Тому на сторінці «almost every one».
+
+---
+
+## 🧩 8. Орудний: коли вживаємо
+
+<aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">💬</span><div class="lp-callout-body">
+
+<b>When do we use it? The name comes from „narzędzie”, a tool: I write with a pen. But there are six situations.
 
 One: who you are. Jestem nauczycielką. I'm a teacher.
 
@@ -196,9 +225,9 @@ Five: some time words. In the evening: wieczorem. In winter: zimą.
 
 Six: after some verbs. I'm interested in music: interesuję się muzyką.
 
-Don't learn the list. Today we practise only number one: who you are.</b>
+The first three are the most common. So ask yourself: Is it a job? Is it „together with”? Is it the thing I use? If yes, you need this case.</b>
 
-<i>(Шість ситуацій. Перша: ким ти є. Друга: разом із кимось або чимось. Третя: чим, тобто засіб. Четверта: де (під, перед, над, за, між). П'ята: деякі слова часу. Шоста: після деяких дієслів. Список не вчимо, сьогодні лише перша ситуація.)</i>
+<i>(Шість ситуацій. Перша: ким ти є. Друга: разом із кимось або чимось. Третя: чим, тобто засіб. Четверта: де (під, перед, над, за, між). П'ята: деякі слова часу. Шоста: після деяких дієслів. Найчастіші перші три. Питай себе: це професія? це разом із кимось? це те, чим я користуюсь? Якщо так, потрібен цей відмінок.)</i>
 
 </div></aside>
 
@@ -208,7 +237,7 @@ Don't learn the list. Today we practise only number one: who you are.</b>
 
 ---
 
-## 🧩 8. Jestem nauczycielką
+## 🧩 9. Jestem nauczycielką
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">💬</span><div class="lp-callout-body">
 
@@ -244,7 +273,63 @@ If it is I, add Ą: sprzedawczyni, sprzedawczynią.</b>
 
 ---
 
-## 📖 9. W kawiarni
+## 🧩 10. Z kim? Czym?
+
+<aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">💬</span><div class="lp-callout-body">
+
+<b>The endings are the same as for jobs. Now we use them for all words.
+
+The word ends in A: change it to Ą. Mama, z mamą. Karta, kartą.
+
+The word ends in a consonant: add EM. Brat, z bratem. After K and G add IEM: sok, z sokiem.
+
+„Ono” words: take O or E away, and do the same. Masło, z masłem. Mleko, z mlekiem.
+
+And remember: together with somebody, we say „z”. For the thing you use, there is no „z”. Jadę tramwajem.</b>
+
+<i>(Закінчення ті самі, що для професій, тепер для всіх слів. A міняємо на Ą. До приголосної додаємо EM, після K, G — IEM. У середньому роді забираємо O або E і робимо так само. Разом із кимось — із «z», засіб — без «z».)</i>
+
+</div></aside>
+
+<aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">💬</span><div class="lp-callout-body">
+
+<b>Some words also change inside. Pies, z psem. Cukier, z cukrem. Mąż, z mężem. There are not many. Just read them two times.</b>
+
+<i>(Деякі слова змінюються ще й усередині. Їх небагато, просто прочитай двічі.)</i>
+
+</div></aside>
+
+<b>Чому помилиться учениця:</b> англійське «with a pen» дає <i>piszę z długopisem</i>, а «by tram» — пошук прийменника.
+
+<b>Розмова:</b> шість питань. Після кожної відповіді вона питає «A ty?».
+
+---
+
+## 🧩 11. Орудний із прикметником
+
+<aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">💬</span><div class="lp-callout-body">
+
+<b>Now we add an adjective. Both words change.
+
+First ask: on, ona or ono?
+
+With „on” and „ono” the adjective ends in YM: nowym tramwajem, z zimnym mlekiem. After K and G it is IM: z wysokim sąsiadem, drogim samochodem.
+
+With „ona” it is easy. Both words end in Ą: z nową koleżanką, z moją mamą.
+
+One more thing. Kolega ends in A, but he is a man. So we say: z miłym kolegą.</b>
+
+<i>(Додаємо прикметник, змінюються обидва слова. Він і воно: -ym, після k, g: -im. Вона: обидва слова на -ą. Kolega закінчується на A, але це чоловік, тому z miłym kolegą.)</i>
+
+</div></aside>
+
+<b>Чому помилиться учениця:</b> змінить лише іменник (<i>z nowa koleżanką</i>) або піде за літерою -a (<i>z miłą kolegą</i>).
+
+<b>Гра на хвилину:</b> ти кажеш <i>nowy tramwaj, moja mama, mały pies, dobra koleżanka, zimne mleko, wysoki brat</i>, вона додає «z» і каже обидва слова в орудному.
+
+---
+
+## 📖 12. W kawiarni
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">💬</span><div class="lp-callout-body">
 
@@ -254,11 +339,11 @@ If it is I, add Ą: sprzedawczyni, sprzedawczynią.</b>
 
 </div></aside>
 
-<b>Професій у тексті — вісім:</b> kelnerka, kucharz, dziennikarz, lekarka, nauczyciel(ka), dentystka, kierowca, artysta (кіт). Ще є studentka, про неї Том лише питає.
+<b>Професій у першому тексті — вісім:</b> kelnerka, kucharz, dziennikarz, lekarka, nauczyciel(ka), dentystka, kierowca, artysta (кіт). Ще є studentka, про неї Том лише питає.
 
 ---
 
-## 🗣️ 10. Розмова
+## 🗣️ 13. Розмова
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">💬</span><div class="lp-callout-body">
 
@@ -274,7 +359,7 @@ If it is I, add Ą: sprzedawczyni, sprzedawczynią.</b>
 
 ---
 
-## 🎭 11. Картки
+## 🎭 14. Картки
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">💬</span><div class="lp-callout-body">
 
@@ -288,13 +373,13 @@ If it is I, add Ą: sprzedawczyni, sprzedawczynią.</b>
 
 ---
 
-## 🏁 12–13. Кінець
+## 🏁 15–16. Кінець
 
 <aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">💬</span><div class="lp-callout-body">
 
-<b>Great work today! You can say who you are and talk about other people. Your homework is on the page. It takes about 30 minutes. Next time we learn more about this case: with whom and by what.</b>
+<b>Great work today! You can say who you are and talk about other people. Your homework is on the page. It takes about 45 minutes. You know seven cases exist, and you can already use one of them!</b>
 
-<i>(Чудова робота! Ти вмієш сказати, хто ти, і розповісти про інших. Домашка на сторінці, хвилин на тридцять. Наступного разу буде більше про цей відмінок: з ким і чим.)</i>
+<i>(Чудова робота! Ти вмієш сказати, хто ти, і розповісти про інших. Домашка на сторінці, хвилин на сорок п’ять. Ти знаєш, що відмінків сім, і один уже вживаєш.)</i>
 
 </div></aside>
 
@@ -306,9 +391,13 @@ If it is I, add Ą: sprzedawczyni, sprzedawczynią.</b>
 
 <b>t2:</b> kelnerką · kucharzem · dziennikarzem · lekarką · nauczycielką · nauczycielem · kierowcą.
 
+<b>t3:</b> tramwajem · małym psem · dobrą studentką · cytryną · nowym rowerem · długopisem · miłym kolegą.
+
 <b>ДЗ h1:</b> stary · szeroka · wysokie · nowa · długi · wygodne · cicha · drogie.
 
 <b>ДЗ h2:</b> malarką · piłkarzem · muzykiem · tancerką · turystą · gospodynią · inżynierem.
+
+<b>ДЗ h6:</b> starym autobusem · starszym bratem · gorącą czekoladą · świeżym chlebem · moją ciocią · dużym oknem.
 
 <b>Письмо, 0–10:</b> чотири людини з професіями (4) · професії в орудному (3) · прикметники узгоджені (3).
 
@@ -318,9 +407,9 @@ If it is I, add Ą: sprzedawczyni, sprzedawczynią.</b>
 
 ## 📎 Довідка
 
-<b>Повторюємо:</b> рід і прикметники з уроку «Jakie jest Twoje mieszkanie?». <b>Нове:</b> жіночі назви професій, narzędnik (коли вживаємо; професії після <i>jestem / jest</i>, однина).
+<b>Повторюємо:</b> рід і прикметники з уроку «Jakie jest Twoje mieszkanie?». <b>Нове:</b> жіночі назви професій, огляд семи відмінків, narzędnik однини (коли вживаємо, професії, <i>z kim, czym</i>, прикметники, <i>mój / twój</i>).
 
-<b>Свідомо не входить:</b> <i>z kim, czym</i> із власними закінченнями, прикметник в орудному (<i>dobrą nauczycielką</i>), середній рід, множина. Для них місце одразу після розділу 8, окремою порцією.
+<b>Свідомо не входить:</b> множина в орудному (<i>z kolegami</i>). Вправ на <i>pod, przed, nad, za, między</i> майже немає, це окрема тема.
 
 <b>Відео:</b> Easy Polish, «The Polish Instrumental Case: A Beginner’s Guide» · 15:42 · 18 тис. переглядів · близько 3 років. Повністю не переглянуто.
 
