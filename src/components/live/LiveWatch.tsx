@@ -424,6 +424,7 @@ export function LiveWatch({ topic, name, studentId, card }: { topic: string; nam
                 onPage={(i) => setView(i)}
                 goto={goto}
                 student={studentPg}
+                wordsFor={studentId}
               />
             </div>
           </div>

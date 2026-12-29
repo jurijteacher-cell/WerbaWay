@@ -494,6 +494,23 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, r
     setMsgs((p) => p.map((x) => (x.id === m.id ? { ...x, deleted_at: at } : x)));
     void send({ k: 'chat-del', id: m.id });
   }
+  // слово, яке викладач узяв просто з лекції («Дивитися учня», WordPicker): картка в чат; «Скасувати» — прибрати її
+  const wordRef = useRef({ add: onWordChat, del: remove });
+  wordRef.current = { add: onWordChat, del: remove };
+  useEffect(() => {
+    if (role !== 'teacher') return;
+    const add = (e: Event) => {
+      const row = (e as CustomEvent<ChatRow>).detail;
+      if (row?.student_id === studentId) wordRef.current.add(row);
+    };
+    const del = (e: Event) => void wordRef.current.del({ id: (e as CustomEvent<string>).detail } as LocalChat);
+    window.addEventListener('ww:word-chat', add);
+    window.addEventListener('ww:word-unchat', del);
+    return () => {
+      window.removeEventListener('ww:word-chat', add);
+      window.removeEventListener('ww:word-unchat', del);
+    };
+  }, [role, studentId]);
   async function more() {
     const first = msgs[0];
     if (!first || loadingMore) return;

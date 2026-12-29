@@ -9,7 +9,7 @@ import { flyWord } from '@/lib/word-comet';
 
 type Toast =
   | { k: 'busy'; id: number; text: string }
-  | { k: 'ok'; id: number; text: string; tr: string; wordId: string; dup: boolean }
+  | { k: 'ok'; id: number; text: string; tr: string; wordId: string; dup: boolean; chatId?: string }
   | { k: 'gone'; id: number; text: string }
   | { k: 'err'; id: number; text: string; limit: boolean; retry?: Picked };
 
@@ -48,8 +48,9 @@ function rectOf(p: Picked) {
  *  — кнопка «У колоду» внизу → один дотик до будь-якого слова, навіть на кнопці вправи: вправа його не отримує.
  * Збереження — у фоні, підтвердження — рядок унизу, що зникає сам. Без вікон і форм.
  * `showTr` — чи показувати переклад: у вправах і на іспиті ні, щоб кнопка не стала підказкою.
+ * `studentId` — «Дивитися учня»: слово, яке вибрав викладач, іде в колоду цього учня й карткою в чат.
  */
-export function WordPicker({ slug, pageKey, showTr }: { slug: string; pageKey: string; showTr: boolean }) {
+export function WordPicker({ slug, pageKey, showTr, studentId }: { slug: string; pageKey: string; showTr: boolean; studentId?: string }) {
   const t = useT();
   const [mode, setMode] = useState(false);
   const [sel, setSel] = useState<Picked | null>(null);
@@ -95,13 +96,15 @@ export function WordPicker({ slug, pageKey, showTr }: { slug: string; pageKey: s
         const r = await fetch('/api/words/quick', {
           method: 'POST',
           headers: { 'content-type': 'application/json' },
-          body: JSON.stringify({ text: p.text, sentence: p.sentence, slug }),
+          body: JSON.stringify({ text: p.text, sentence: p.sentence, slug, studentId }),
         });
-        const j = (await r.json().catch(() => null)) as { word?: { id: string; term: string }; tr?: string; dup?: boolean } | null;
+        const j = (await r.json().catch(() => null)) as { word?: { id: string; term: string }; tr?: string; dup?: boolean; chat?: { id: string } | null } | null;
         if (!r.ok || !j?.word) {
           show({ k: 'err', id, text: p.text, limit: r.status === 429, retry: p });
         } else {
-          show({ k: 'ok', id, text: j.word.term, tr: j.tr ?? '', wordId: j.word.id, dup: !!j.dup });
+          show({ k: 'ok', id, text: j.word.term, tr: j.tr ?? '', wordId: j.word.id, dup: !!j.dup, chatId: j.chat?.id });
+          // док викладача покаже картку слова й розішле її учневі
+          if (j.chat) window.dispatchEvent(new CustomEvent('ww:word-chat', { detail: j.chat }));
           if (!j.dup) window.dispatchEvent(new CustomEvent('ww:words-changed'));
         }
       } catch {
@@ -110,12 +113,13 @@ export function WordPicker({ slug, pageKey, showTr }: { slug: string; pageKey: s
         inflight.current.delete(key);
       }
     },
-    [slug]
+    [slug, studentId]
   );
 
   async function undo(x: Extract<Toast, { k: 'ok' }>) {
     const r = await fetch(`/api/words/${x.wordId}`, { method: 'DELETE' }).catch(() => null);
     if (!r?.ok) return;
+    if (x.chatId) window.dispatchEvent(new CustomEvent('ww:word-unchat', { detail: x.chatId }));
     window.dispatchEvent(new CustomEvent('ww:words-changed'));
     setToast((cur) => (cur?.id === x.id ? { k: 'gone', id: x.id, text: x.text } : cur));
   }
@@ -285,6 +289,7 @@ export function WordPicker({ slug, pageKey, showTr }: { slug: string; pageKey: s
     };
   }, [mode]);
 
+  const addLabel = studentId ? t('Додати слово в колоду учня') : t('Додати слово в мою колоду');
   const pickSel = () => {
     if (!sel) return;
     void add(sel);
@@ -326,7 +331,7 @@ export function WordPicker({ slug, pageKey, showTr }: { slug: string; pageKey: s
           <>
             <span>
               ✓ <b>{toast.text}</b>
-              {showTr && toast.tr ? ` — ${toast.tr}` : ''} <small>{toast.dup ? t('вже є в колоді') : t('у колоді')}</small>
+              {showTr && toast.tr ? ` — ${toast.tr}` : ''} <small>{toast.dup ? t('вже є в колоді') : studentId ? t('у колоді учня') : t('у колоді')}</small>
             </span>
             {!toast.dup && (
               <button type="button" className="ww-pick-act" onClick={() => void undo(toast)}>
@@ -358,8 +363,8 @@ export function WordPicker({ slug, pageKey, showTr }: { slug: string; pageKey: s
         type="button"
         className="lp-turn-word"
         aria-pressed={mode}
-        aria-label={t('Додати слово в мою колоду')}
-        title={t('Додати слово в мою колоду')}
+        aria-label={addLabel}
+        title={addLabel}
         data-testid="word-mode"
         onClick={() => {
           tapped.current = false;

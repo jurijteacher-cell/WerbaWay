@@ -75,12 +75,13 @@ async function fromModel(text: string, sentence: string, lang: string): Promise<
 
 /**
  * Слово з лекції → одразу в «Мої колоди», без форми й підтвердження: учень торкнувся слова і вчиться далі.
- * Відповідь: { word, tr, dup } — dup: таке слово в колоді вже є, вдруге не додаємо.
+ * `studentId` — лише від викладача: слово йде в колоду учня.
+ * Відповідь: { word, tr, dup, chat } — dup: таке слово в колоді вже є, вдруге не додаємо.
  */
 export async function POST(req: Request) {
   const supabase = createClient();
   const b = (await req.json().catch(() => null)) as Record<string, unknown> | null;
-  const o = await resolveOwner(supabase);
+  const o = await resolveOwner(supabase, b?.studentId as string | undefined);
   if (!o.ok) return NextResponse.json({ error: o.error }, { status: o.status });
   const text = clip(b?.text, 120);
   if (!/\p{L}/u.test(text)) return NextResponse.json({ error: 'empty' }, { status: 400 });
@@ -138,5 +139,22 @@ export async function POST(req: Request) {
     .select()
     .single();
   if (error || !word) return NextResponse.json({ error: 'insert' }, { status: 400 });
-  return NextResponse.json({ word, tr: translation, dup: false });
+  // викладач у «Дивитися учня» → картка слова в чат учня, як із дока (клієнт розішле її по каналу)
+  let chat = null;
+  if (o.role === 'teacher' && o.ownerId !== o.userId) {
+    const { data } = await supabase
+      .from('class_messages')
+      .insert({
+        student_id: o.ownerId,
+        sender_id: o.userId,
+        sender_role: 'teacher',
+        kind: 'word',
+        body: `${card.term} — ${translation}`,
+        meta: { word_id: word.id, term: card.term, example: word.example, example_tr: word.example_tr, forms: word.forms, i18n: card.i18n },
+      })
+      .select()
+      .single();
+    chat = data ?? null;
+  }
+  return NextResponse.json({ word, tr: translation, dup: false, chat });
 }

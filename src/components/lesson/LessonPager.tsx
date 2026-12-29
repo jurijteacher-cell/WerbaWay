@@ -76,7 +76,10 @@ export function LessonPager({
   student,
   sig,
   words = false,
+  wordsFor,
 }: {
+  /** «Дивитися учня»: id учня, у колоду якого йдуть слова, вибрані викладачем */
+  wordsFor?: string;
   /** учень з акаунтом (і викладач): будь-яке слово лекції — у «Мої колоди» */
   words?: boolean;
   /** підпис версії лекції (bookSig): застаріла вкладка оновлюється сама; без нього не звіряємо */
@@ -329,6 +332,7 @@ export function LessonPager({
   }, [go, idx]);
 
   const page = pages[idx];
+  const pickWords = watch ? !!wordsFor : words;
   const next = pages[idx + 1];
   const prev = pages[idx - 1];
   const isExercise = page.kind !== 'text' && page.kind !== 'goal';
@@ -452,12 +456,12 @@ export function LessonPager({
 
         {/* закріплена внизу екрана: «Назад / Далі» видно завжди, хоч яка довга сторінка */}
         <nav className="lp-turn" aria-label={t("Гортання")}>
-          <div className="lp-turn-in" data-words={words && !watch ? '' : undefined}>
+          <div className="lp-turn-in" data-words={pickWords ? '' : undefined}>
           <button type="button" className="lp-turn-prev" onClick={() => go(idx - 1)} disabled={!prev}>
             <span className="lp-turn-k">{t("Назад")}</span>
             <span className="lp-turn-t">{prev ? (prev.kind === 'text' || prev.kind === 'goal' ? prev.section : prev.label) : t("Початок")}</span>
           </button>
-          {words && !watch && <WordPicker slug={slug} pageKey={page.key} showTr={!isExercise || page.kind === 'slides' || page.kind === 'vocab'} />}
+          {pickWords && <WordPicker slug={slug} pageKey={page.key} studentId={wordsFor} showTr={!!wordsFor || !isExercise || page.kind === 'slides' || page.kind === 'vocab'} />}
           {next ? (
             <button type="button" className="lp-turn-next" onClick={() => go(idx + 1)}>
               <span className="lp-turn-k">{t("Далі")}</span>

@@ -95,7 +95,7 @@ export default async function StudentAnswersPage({ params, searchParams }: { par
               : t('Учень ще нічого не вписав у вправи цієї лекції (або робив це до 16.12 на іншому пристрої).')}
         </span>
       </div>
-      <SavedAnswers slug={page.meta.slug} pages={pages} store={store} written={written} />
+      <SavedAnswers slug={page.meta.slug} pages={pages} store={store} written={written} studentId={params.id} />
     </main>
   );
 }

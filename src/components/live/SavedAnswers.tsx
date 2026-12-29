@@ -21,7 +21,9 @@ export function SavedAnswers({
   pages,
   store,
   written,
+  studentId,
 }: {
+  studentId: string;
   slug: string;
   pages: BookPage[];
   store: Record<string, Record<string, unknown>>;
@@ -59,7 +61,7 @@ export function SavedAnswers({
   return (
     <div ref={stageRef} className="ww-live-own">
       <div className="lp-root">
-        <LessonPager slug={slug} pages={pages} initial={0} hasHomework={false} doneHref={null} watch onPage={() => undefined} />
+        <LessonPager slug={slug} pages={pages} initial={0} hasHomework={false} doneHref={null} watch wordsFor={studentId} onPage={() => undefined} />
       </div>
     </div>
   );
