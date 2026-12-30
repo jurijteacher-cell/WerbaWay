@@ -413,7 +413,46 @@ Elementy języka: rozmowa i e-mail
 
 ## 🏠 7. Praca domowa
 
-Ta część pojawi się tu za kilka minut.
+### ✉️ Jak pisać do obcej osoby
+
+Na egzaminie telc piszesz e-mail półoficjalny: do szkoły, firmy, redakcji. Zamiast „ty” używasz form <b>Pan, Pani, Państwo</b> i piszesz je z wielkiej litery.
+
+| Część e-maila | Zwroty |
+| --- | --- |
+| <b>Powitanie</b> | Szanowny Panie, · Szanowna Pani, · Szanowni Państwo, |
+| <b>Dlaczego piszę?</b> | piszę w sprawie + dopełniacz (kursu, ogłoszenia) |
+| <b>Prośba i pytanie</b> | Proszę o informację, czy… / ile… · Chciałbym / Chciałabym zapytać, czy… |
+| <b>Zakończenie</b> | Z góry dziękuję za odpowiedź. |
+| <b>Pożegnanie</b> | Z poważaniem (bez kropki i przecinka), niżej imię i nazwisko |
+
+<embed source="https://werba-way.vercel.app/embed/pl-telc-mow-05-prezentacja/hw">
+Praca domowa: prezentacja i półoficjalny e-mail
+</embed>
+
+### 🎬 Wideo
+
+Obejrzyj film o tym, jak wygląda praca w Polsce.
+
+<video source="https://www.youtube.com/watch?v=t7_x9p-68x8">
+Jak naprawdę wygląda praca w Polsce? · Easy Polish
+</video>
+
+1. Napisz trzy informacje z filmu, które Cię zainteresowały.
+1. Jak jest w Twoim kraju? Napisz dwa zdania i użyj słów <i>ponieważ</i> i <i>więc</i>.
+
+### ✍️ Pisanie — e-mail do fundacji
+
+<aside class="lp-callout" data-tone="blue"><span class="lp-callout-icon" aria-hidden="true">✉️</span><div class="lp-callout-body">
+
+Fundacja „Razem Raźniej” szuka osób, które w weekendy będą pomagać seniorom: robić zakupy, spacerować, uczyć obsługi telefonu. Chcesz pomagać. Napisz półoficjalny e-mail do fundacji (90–110 słów). Napisz o trzech punktach:
+
+1. dlaczego chcesz pomagać i jakie masz doświadczenie: <i>Chciałbym / Chciałabym pomagać, ponieważ…</i>;
+2. zapytaj o obowiązki i godziny: <i>Mam dwa pytania. Po pierwsze, … Po drugie, …</i>;
+3. napisz, kiedy możesz zacząć, i zapytaj o szkolenie dla nowych osób: <i>Mogę zacząć… Proszę też o informację, czy…</i>
+
+Pamiętaj o powitaniu i pożegnaniu. Do każdego punktu napisz dwa lub trzy zdania.
+
+</div></aside>
 
 ---
 
