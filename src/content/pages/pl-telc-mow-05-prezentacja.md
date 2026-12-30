@@ -123,7 +123,212 @@ Odpowiedz pełnymi zdaniami i powiedz, dlaczego tak myślisz.
 
 ## 🧩 4. Gramatyka: jak zbudować prezentację
 
-Ta część pojawi się tu za kilka minut.
+### Porcja 1. Wstęp: chciałbym opowiedzieć o…
+
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>З чого почати.</b> Перші два речення презентації завжди однакові, їх можна вивчити напам'ять: <b>про що</b> я говорю і <b>чому</b> я вибрав чи вибрала цю тему. Після <b>o</b> («про») потрібен miejscownik.
+
+</div></aside>
+
+| Mówi mężczyzna | Mówi kobieta |
+| --- | --- |
+| Chciał<b>bym</b> opowiedzieć o… | Chciała<b>bym</b> opowiedzieć o… |
+| Wybrał<b>em</b> ten temat, ponieważ… | Wybrał<b>am</b> ten temat, ponieważ… |
+
+#### O czym? Правило за останньою літерою
+
+<b>Жіночий рід</b>
+
+| Koniec słowa | Forma | Przykłady |
+| --- | --- | --- |
+| твердий приголосний + a | змінюється приголосний + <b>-e</b> | nau<b>k</b>a → o nau<b>ce</b><br>szko<b>ł</b>a → o szko<b>le</b><br>ofer<b>t</b>a → o ofer<b>cie</b><br>fir<b>m</b>a → o fir<b>mie</b> |
+| c, cz, sz, ż, rz + a | <b>-y</b> | praca → o prac<b>y</b> |
+| l, i + a або м'який приголосний (-ść) | <b>-i</b> | technologia → o technologi<b>i</b><br>możliwość → o możliwośc<b>i</b> |
+
+<b>Чоловічий і середній рід</b>
+
+| Koniec słowa | Forma | Przykłady |
+| --- | --- | --- |
+| твердий приголосний | змінюється приголосний + <b>-e</b> | kurs → o kurs<b>ie</b><br>zawód → o zawo<b>dzie</b><br>egzamin → o egzamin<b>ie</b><br>biuro → o biu<b>rze</b> |
+| k, g, ch | <b>-u</b> | język → o język<b>u</b> |
+| c, cz, sz, ż, rz, l, j, м'який приголосний, -ie | <b>-u</b> | szkolenie → o szkoleni<b>u</b><br>doświadczenie → o doświadczeni<b>u</b> |
+
+<b>Множина</b> — завжди <b>-ach</b>: o kurs<b>ach</b>, o język<b>ach</b>, o plus<b>ach</b> i minus<b>ach</b>.
+
+<b>Прикметник і «мій»:</b> чоловічий і середній — <b>-ym / -im</b> (o mo<b>im</b> now<b>ym</b> kursie), жіночий — <b>-ej</b> (o moj<b>ej</b> now<b>ej</b> pracy), множина — <b>-ych / -ich</b> (o mo<b>ich</b> now<b>ych</b> obowiązkach).
+
+<embed source="https://werba-way.vercel.app/embed/pl-telc-mow-05-prezentacja/grammar?blocks=g1,g2">
+Opowiem o… · Artem zaczyna prezentację
+</embed>
+
+### ⚠️ Pułapka: про мою роботу
+
+| Po ukraińsku | ✗ | ✓ | Dlaczego |
+| --- | --- | --- | --- |
+| Я розповім про мою роботу. | Opowiem o moją pracę. | Opowiem o mojej pracy. | Керування: українське «про» — зі знахідним, а польське <i>o</i> («про») — з місцевим: o czym? |
+
+<embed source="https://werba-way.vercel.app/embed/pl-telc-mow-05-prezentacja/grammar?blocks=g3">
+Popraw błąd: opowiem o…
+</embed>
+
+<video source="https://www.youtube.com/watch?v=bjFotyP1xnY">
+Miejscownik · Polski z Anią
+</video>
+
+### Porcja 2. Po pierwsze… Poza tym… Na koniec…
+
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>З чого почати.</b> Екзаменатор має чути, де починається новий пункт. Одне коротке слово на початку речення показує порядок, а тобі дає секунду подумати.
+
+</div></aside>
+
+| Gdzie jestem? | Co mówię? |
+| --- | --- |
+| <b>Початок</b> | <b>Najpierw</b> powiem kilka słów o zdjęciu. |
+| <b>Перший пункт</b> | <b>Po pierwsze,</b> opowiem o swojej pracy. |
+| <b>Другий пункт</b> | <b>Po drugie,</b> powiem, jak jest w moim kraju. |
+| <b>Додаю ще щось</b> | <b>Poza tym</b> mam miłych współpracowników. |
+| <b>Даю приклад</b> | Mam dużo obowiązków, <b>na przykład</b> piszę raporty. |
+| <b>Останній пункт</b> | <b>Na koniec</b> powiem, co o tym myślę. |
+| <b>Висновок</b> | <b>Podsumowując,</b> lubię swoją pracę. |
+
+Останнє речення теж готове: <b>Dziękuję za uwagę. Chętnie odpowiem na pytania.</b>
+
+<embed source="https://werba-way.vercel.app/embed/pl-telc-mow-05-prezentacja/grammar?blocks=g4,g5">
+Połącz punkty · Prezentacja kelnera
+</embed>
+
+### ⚠️ Pułapki: w końcu, na moją myśl
+
+| Po ukraińsku | ✗ | ✓ | Dlaczego |
+| --- | --- | --- | --- |
+| У кінці скажу, що я про це думаю. | W końcu powiem, co o tym myślę. | Na koniec powiem, co o tym myślę. | Хибний друг: <i>w końcu</i> — це «нарешті», після довгого чекання. |
+| На мою думку, це добре. | Na moją myśl to dobrze. | Moim zdaniem to dobrze. | Готовий вираз: <i>moim zdaniem</i> або <i>według mnie</i>, без «на». |
+
+<embed source="https://werba-way.vercel.app/embed/pl-telc-mow-05-prezentacja/grammar?blocks=g6">
+Popraw błąd: ostatni punkt i moje zdanie
+</embed>
+
+<video source="https://www.youtube.com/watch?v=4VugmKYsCLs">
+Certyfikat B1: monolog — jak go zbudować · Pozdrowienia z Polski
+</video>
+
+### Porcja 3. Dlaczego? Ponieważ, bo, dlatego, więc
+
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>З чого почати.</b> Постав собі питання: після цього слова йде <b>причина</b> чи <b>результат</b>? Коли до кожного пункту презентації є «чому», ти говориш довше й отримуєш більше балів за зміст.
+
+</div></aside>
+
+#### Далі йде причина → ponieważ, bo
+
+- Uczę się polskiego, <b>ponieważ</b> chcę tu studiować.
+- Uczę się polskiego, <b>bo</b> chcę tu studiować.
+
+<b>Ponieważ</b> — офіційніше, добре звучить на іспиті, і з нього можна почати речення: <i>Ponieważ mam dzieci, pracuję zdalnie.</i> <b>Bo</b> — розмовне, на початок речення його зазвичай не ставимо. Так само, як <i>ponieważ</i>, працює <b>dlatego że</b>.
+
+#### Далі йде результат → dlatego, więc
+
+- Mam dzieci, <b>więc</b> pracuję zdalnie.
+- Mam dzieci. <b>Dlatego</b> pracuję zdalnie.
+
+<b>Dlatego</b> може починати нове речення. <b>Więc</b> зазвичай стоїть усередині.
+
+| Ta sama historia | Zdanie |
+| --- | --- |
+| результат, потім причина | Pracuję zdalnie, <b>bo</b> mam dzieci. |
+| причина, потім результат | Mam dzieci, <b>więc</b> pracuję zdalnie. |
+
+<aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">📌</span><div class="lp-callout-body">
+
+Перед <b>ponieważ, bo, więc, dlatego</b> всередині речення завжди є кома.
+
+</div></aside>
+
+<embed source="https://werba-way.vercel.app/embed/pl-telc-mow-05-prezentacja/grammar?blocks=g7,g8">
+Przyczyna czy skutek? · Połącz zdania
+</embed>
+
+### ⚠️ Pułapka: тому і тому що
+
+| Po ukraińsku | ✗ | ✓ | Dlaczego |
+| --- | --- | --- | --- |
+| Я вчуся, тому що хочу кращу роботу. | Uczę się, temu że chcę lepszą pracę. | Uczę się, ponieważ chcę lepszą pracę. | Хибний друг: <i>temu</i> не означає «тому». |
+| Кава холодна. Тому я її не п'ю. | Kawa jest zimna. Temu jej nie piję. | Kawa jest zimna. Dlatego jej nie piję. | Хибний друг: <i>temu</i> — це «тому» лише про час: <i>rok temu</i>. |
+
+<embed source="https://werba-way.vercel.app/embed/pl-telc-mow-05-prezentacja/grammar?blocks=g9">
+Popraw błąd: „temu” czy „dlatego”?
+</embed>
+
+<video source="https://www.youtube.com/watch?v=pC2xWhHzMU0">
+Spójniki · Płynnie po polsku
+</video>
+
+### Porcja 4. Mówię o pracy i nauce
+
+<aside class="lp-callout" data-tone="yellow"><span class="lp-callout-icon" aria-hidden="true">💡</span><div class="lp-callout-body">
+
+<b>З чого почати.</b> Вчи дієслово одразу з тим, що стоїть після нього. Цих моделей досить, щоб розповісти про роботу й навчання.
+
+</div></aside>
+
+<b>Praca</b>
+
+| Model | Przykład |
+| --- | --- |
+| <b>pracować jako</b> + mianownik | Pracuję jako kelner<b>ka</b>. |
+| <b>być</b> + narzędnik | Jestem kelner<b>ką</b>. Z zawodu jestem kucharz<b>em</b>. |
+| <b>pracować w</b> + miejscownik | Pracuję w hotel<b>u</b>, w małej firm<b>ie</b>. |
+| <b>pracować na</b> + miejscownik | Pracuję na budow<b>ie</b>, na poczc<b>ie</b>. |
+
+<b>Nauka</b>
+
+| Model | Przykład |
+| --- | --- |
+| <b>uczyć się</b> + dopełniacz | Uczę się polski<b>ego</b>, obsług<b>i</b> komputera. |
+| <b>kurs</b> + dopełniacz | To kurs gotowani<b>a</b>, kurs język<b>a</b> polskiego. |
+| <b>chodzić na / zapisać się na</b> + biernik | Chodzę na kurs. Zapisałam się na jog<b>ę</b>, na szkolenie. |
+| <b>studiować</b> + biernik | Studiuję praw<b>o</b> na uniwersytecie. |
+
+<embed source="https://werba-way.vercel.app/embed/pl-telc-mow-05-prezentacja/grammar?blocks=g10,g11">
+Mówię o pracy i nauce · Ułóż zdanie
+</embed>
+
+### ⚠️ Pułapki: працюю водієм, вчуся в університеті
+
+| Po ukraińsku | ✗ | ✓ | Dlaczego |
+| --- | --- | --- | --- |
+| Я працюю водієм. | Pracuję kierowcą. | Pracuję jako kierowca. | Керування: <i>pracować</i> — з <i>jako</i> + mianownik; орудний лишається після <i>być</i>: jestem kierowcą. |
+| Син вчиться в університеті. | Syn uczy się w uniwersytecie. | Syn studiuje na uniwersytecie. | Прийменник: <i>na uniwersytecie</i>; про вищу освіту — <i>studiować</i>. |
+
+<embed source="https://werba-way.vercel.app/embed/pl-telc-mow-05-prezentacja/grammar?blocks=g12">
+Popraw błąd: pracuję jako…, studiuję…
+</embed>
+
+<video source="https://www.youtube.com/watch?v=x5yPyrpeWjo">
+Czasownik „pracować” na siedem sposobów · Easy Polish
+</video>
+
+### 📌 Ściąga: prezentacja na dwie minuty
+
+| Część | Początek zdania |
+| --- | --- |
+| <b>1. Wstęp</b> | Dzień dobry. Chciałbym / Chciałabym opowiedzieć o…<br>Wybrałem / Wybrałam ten temat, ponieważ… |
+| <b>2. Zdjęcie</b> | Na zdjęciu widać… · To chyba… |
+| <b>3. Moje doświadczenie</b> | Po pierwsze, opowiem o… · Pracuję jako… · Uczę się… |
+| <b>4. Mój kraj</b> | Po drugie, powiem, jak jest w moim kraju. U nas… |
+| <b>5. Plusy i minusy</b> | Poza tym… ma plusy i minusy. Dzięki… możemy… · Niestety… |
+| <b>6. Moje zdanie</b> | Na koniec powiem, co o tym myślę. Moim zdaniem…, bo… |
+| <b>7. Zakończenie</b> | Podsumowując, … · Dziękuję za uwagę. Chętnie odpowiem na pytania. |
+
+### 🔁 Ćwiczenia zbiorcze
+
+<embed source="https://werba-way.vercel.app/embed/pl-telc-mow-05-prezentacja/grammar?blocks=gz">
+Ćwiczenia zbiorcze: moja prezentacja
+</embed>
 
 ---
 

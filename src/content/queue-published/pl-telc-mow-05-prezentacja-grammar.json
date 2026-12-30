@@ -332,6 +332,995 @@
           "grammar_point": "slownictwo"
         }
       ]
+    },
+    {
+      "block_id": "g1",
+      "exercise_type": "fill-in-blank",
+      "title": "Opowiem o… Wybierz formę",
+      "instruction": "O czym? Wybierz formę.",
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "Dziś opowiem o ___ w hotelu.",
+          "answer": "pracy",
+          "options": [
+            "pracę",
+            "pracy"
+          ],
+          "explanation": "praca → o pracy (po c: -y)",
+          "grammar_point": "miejscownik-pelny"
+        },
+        {
+          "id": "g1-2",
+          "text": "Chciałbym opowiedzieć o moim pierwszym ___.",
+          "answer": "kursie",
+          "options": [
+            "kursie",
+            "kursu"
+          ],
+          "explanation": "kurs → o kursie",
+          "grammar_point": "miejscownik-pelny"
+        },
+        {
+          "id": "g1-3",
+          "text": "To będzie prezentacja o ___ języków obcych.",
+          "answer": "nauce",
+          "options": [
+            "naukę",
+            "nauce"
+          ],
+          "explanation": "nauka → o nauce (k → c)",
+          "grammar_point": "miejscownik-pelny"
+        },
+        {
+          "id": "g1-4",
+          "text": "Najpierw powiem o swoim ___ zawodowym.",
+          "answer": "doświadczeniu",
+          "options": [
+            "doświadczenie",
+            "doświadczeniu"
+          ],
+          "explanation": "doświadczenie → o doświadczeniu",
+          "grammar_point": "miejscownik-pelny"
+        },
+        {
+          "id": "g1-5",
+          "text": "Moja prezentacja jest o nowych ___.",
+          "answer": "technologiach",
+          "options": [
+            "technologiach",
+            "technologie"
+          ],
+          "explanation": "liczba mnoga → -ach",
+          "grammar_point": "miejscownik-pelny"
+        },
+        {
+          "id": "g1-6",
+          "text": "Chcę dziś opowiedzieć o ___ kucharza.",
+          "answer": "zawodzie",
+          "options": [
+            "zawodu",
+            "zawodzie"
+          ],
+          "explanation": "zawód → o zawodzie (d → dzi, ó → o)",
+          "grammar_point": "miejscownik-pelny"
+        },
+        {
+          "id": "g1-7",
+          "text": "Chciałabym powiedzieć kilka słów o ___ pracy.",
+          "answer": "mojej nowej",
+          "options": [
+            "mojej nowej",
+            "moją nową"
+          ],
+          "explanation": "rodzaj żeński: -ej",
+          "grammar_point": "miejscownik-pelny"
+        },
+        {
+          "id": "g1-8",
+          "text": "Teraz powiem o moich ___ w firmie.",
+          "answer": "obowiązkach",
+          "options": [
+            "obowiązkach",
+            "obowiązki"
+          ],
+          "explanation": "liczba mnoga → -ach",
+          "grammar_point": "miejscownik-pelny"
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "exercise_type": "cloze-text",
+      "title": "Artem zaczyna prezentację: wpisz formę",
+      "instruction": "Wpisz słowo w dobrej formie.",
+      "items": [
+        {
+          "id": "g2-1",
+          "answer": "Chciałbym",
+          "hint": "chcieć, grzecznie",
+          "accept": [],
+          "explanation": "mówi mężczyzna: chciałbym",
+          "grammar_point": "grzecznosc-chcialbym"
+        },
+        {
+          "id": "g2-2",
+          "answer": "pracy",
+          "hint": "praca",
+          "accept": [],
+          "explanation": "praca → o pracy",
+          "grammar_point": "miejscownik-pelny"
+        },
+        {
+          "id": "g2-3",
+          "answer": "doświadczeniu",
+          "hint": "doświadczenie",
+          "accept": [],
+          "explanation": "doświadczenie → o doświadczeniu",
+          "grammar_point": "miejscownik-pelny"
+        },
+        {
+          "id": "g2-4",
+          "answer": "plusach",
+          "hint": "plusy",
+          "accept": [],
+          "explanation": "liczba mnoga → -ach",
+          "grammar_point": "miejscownik-pelny"
+        },
+        {
+          "id": "g2-5",
+          "answer": "minusach",
+          "hint": "minusy",
+          "accept": [],
+          "explanation": "liczba mnoga → -ach",
+          "grammar_point": "miejscownik-pelny"
+        },
+        {
+          "id": "g2-6",
+          "answer": "sytuacji",
+          "hint": "sytuacja",
+          "accept": [],
+          "explanation": "sytuacja → o sytuacji",
+          "grammar_point": "miejscownik-pelny"
+        }
+      ],
+      "text": "Dzień dobry. Nazywam się Artem. {g2-1} opowiedzieć o {g2-2} zdalnej. Wybrałem ten temat, ponieważ od roku pracuję z domu. Najpierw powiem o swoim {g2-3}. Potem opowiem o {g2-4} i {g2-5} takiej pracy. Na koniec powiem o {g2-6} w moim kraju."
+    },
+    {
+      "block_id": "g3",
+      "exercise_type": "sentence-building",
+      "title": "Popraw błąd: opowiem o…",
+      "instruction": "W każdym zdaniu forma po „o” jest zła. Popraw błąd.",
+      "items": [
+        {
+          "id": "g3-1",
+          "prompt": "Opowiem o moją pracę w szpitalu.",
+          "answer": "Opowiem o mojej pracy w szpitalu.",
+          "accept": [
+            "Opowiem o swojej pracy w szpitalu."
+          ],
+          "explanation": "opowiedzieć o + miejscownik",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "g3-2",
+          "prompt": "Teraz powiem o kursy online.",
+          "answer": "Teraz powiem o kursach online.",
+          "accept": [],
+          "explanation": "o + miejscownik: o kursach",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "g3-3",
+          "prompt": "To jest prezentacja o naukę w domu.",
+          "answer": "To jest prezentacja o nauce w domu.",
+          "accept": [],
+          "explanation": "o + miejscownik: o nauce",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "g3-4",
+          "prompt": "Chciałabym opowiedzieć o swój zawód.",
+          "answer": "Chciałabym opowiedzieć o swoim zawodzie.",
+          "accept": [
+            "Chciałabym opowiedzieć o moim zawodzie."
+          ],
+          "explanation": "o + miejscownik: o swoim zawodzie",
+          "grammar_point": "kalki-uk"
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "exercise_type": "fill-in-blank",
+      "title": "Połącz punkty: wybierz wyrażenie",
+      "instruction": "Co pasuje w tym miejscu prezentacji?",
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "Dzień dobry. ___ powiem kilka słów o zdjęciu, a potem o sobie.",
+          "answer": "Najpierw",
+          "options": [
+            "Na koniec",
+            "Najpierw"
+          ],
+          "explanation": "początek → najpierw",
+          "grammar_point": "spojniki-narracyjne"
+        },
+        {
+          "id": "g4-2",
+          "text": "Lubię swoją pracę z dwóch powodów. ___, pomagam ludziom. Po drugie, dobrze zarabiam.",
+          "answer": "Po pierwsze",
+          "options": [
+            "Po pierwsze",
+            "Podsumowując"
+          ],
+          "explanation": "pierwszy punkt → po pierwsze",
+          "grammar_point": "spojniki-narracyjne"
+        },
+        {
+          "id": "g4-3",
+          "text": "Ten kurs jest tani. ___ mam blisko do szkoły.",
+          "answer": "Poza tym",
+          "options": [
+            "Na koniec",
+            "Poza tym"
+          ],
+          "explanation": "dodaję nową informację → poza tym",
+          "grammar_point": "spojniki-narracyjne"
+        },
+        {
+          "id": "g4-4",
+          "text": "Mam różne obowiązki, ___ odpowiadam na e-maile.",
+          "answer": "na przykład",
+          "options": [
+            "na koniec",
+            "na przykład"
+          ],
+          "explanation": "podaję przykład",
+          "grammar_point": "spojniki-narracyjne"
+        },
+        {
+          "id": "g4-5",
+          "text": "To już ostatni punkt. ___ powiem, co o tym myślę.",
+          "answer": "Na koniec",
+          "options": [
+            "Na koniec",
+            "Po pierwsze"
+          ],
+          "explanation": "ostatni punkt → na koniec",
+          "grammar_point": "spojniki-narracyjne"
+        },
+        {
+          "id": "g4-6",
+          "text": "___, praca zdalna ma więcej plusów niż minusów. Dziękuję za uwagę.",
+          "answer": "Podsumowując",
+          "options": [
+            "Na przykład",
+            "Podsumowując"
+          ],
+          "explanation": "kończę i powtarzam najważniejsze",
+          "grammar_point": "spojniki-narracyjne"
+        },
+        {
+          "id": "g4-7",
+          "text": "Czekałem na odpowiedź z firmy trzy tygodnie i ___ zadzwonili!",
+          "answer": "w końcu",
+          "options": [
+            "w końcu",
+            "na koniec"
+          ],
+          "explanation": "po długim czekaniu → w końcu",
+          "grammar_point": "spojniki-narracyjne"
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "exercise_type": "cloze-text",
+      "title": "Prezentacja kelnera: wybierz wyrażenie",
+      "instruction": "Wybierz wyrażenie, które pasuje.",
+      "items": [
+        {
+          "id": "g5-1",
+          "answer": "Po pierwsze",
+          "options": [
+            "Podsumowując",
+            "Po pierwsze"
+          ],
+          "explanation": "pierwszy punkt",
+          "grammar_point": "spojniki-narracyjne"
+        },
+        {
+          "id": "g5-2",
+          "answer": "na przykład",
+          "options": [
+            "na przykład",
+            "na koniec"
+          ],
+          "explanation": "podaje przykłady obowiązków",
+          "grammar_point": "spojniki-narracyjne"
+        },
+        {
+          "id": "g5-3",
+          "answer": "Po drugie",
+          "options": [
+            "Po pierwsze",
+            "Po drugie"
+          ],
+          "explanation": "drugi punkt",
+          "grammar_point": "spojniki-narracyjne"
+        },
+        {
+          "id": "g5-4",
+          "answer": "Poza tym",
+          "options": [
+            "W końcu",
+            "Poza tym"
+          ],
+          "explanation": "dodaje jeszcze jeden plus",
+          "grammar_point": "spojniki-narracyjne"
+        },
+        {
+          "id": "g5-5",
+          "answer": "Na koniec",
+          "options": [
+            "Na koniec",
+            "W końcu"
+          ],
+          "explanation": "ostatni punkt → na koniec",
+          "grammar_point": "spojniki-narracyjne"
+        },
+        {
+          "id": "g5-6",
+          "answer": "Podsumowując",
+          "options": [
+            "Poza tym",
+            "Podsumowując"
+          ],
+          "explanation": "zakończenie",
+          "grammar_point": "spojniki-narracyjne"
+        },
+        {
+          "id": "g5-7",
+          "answer": "uwagę",
+          "options": [
+            "uwagę",
+            "uwaga"
+          ],
+          "explanation": "dziękować za + biernik",
+          "grammar_point": "biernik-rzeczownik"
+        }
+      ],
+      "text": "Dzień dobry. Tematem mojej prezentacji jest praca w restauracji. {g5-1}, opowiem, co robię. Od dwóch lat jestem kelnerem. Mam dużo obowiązków, {g5-2} przyjmuję zamówienia i rozmawiam z gośćmi.\n\n{g5-3}, powiem o plusach. Dostaję napiwki i jem obiady za darmo. {g5-4} mam miłych współpracowników. Są też minusy: pracuję w weekendy i wracam późno.\n\n{g5-5} powiem o swoim planie: za rok chcę otworzyć własny bar. {g5-6}, lubię tę pracę, ale nie chcę jej robić zawsze. Dziękuję za {g5-7}."
+    },
+    {
+      "block_id": "g6",
+      "exercise_type": "sentence-building",
+      "title": "Popraw błąd: ostatni punkt i moje zdanie",
+      "instruction": "W każdym zdaniu jest błąd. Popraw go.",
+      "items": [
+        {
+          "id": "g6-1",
+          "prompt": "W końcu powiem, co o tym myślę, i podziękuję państwu.",
+          "answer": "Na koniec powiem, co o tym myślę, i podziękuję państwu.",
+          "accept": [],
+          "explanation": "ostatni punkt prezentacji → na koniec",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "g6-2",
+          "prompt": "Na moją myśl praca zdalna jest wygodna.",
+          "answer": "Moim zdaniem praca zdalna jest wygodna.",
+          "accept": [
+            "Według mnie praca zdalna jest wygodna."
+          ],
+          "explanation": "moim zdaniem",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "g6-3",
+          "prompt": "To wszystko o plusach, a w końcu powiem o minusach.",
+          "answer": "To wszystko o plusach, a na koniec powiem o minusach.",
+          "accept": [],
+          "explanation": "ostatni punkt → na koniec",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "g6-4",
+          "prompt": "Na moją myśl dobry szef słucha ludzi.",
+          "answer": "Moim zdaniem dobry szef słucha ludzi.",
+          "accept": [
+            "Według mnie dobry szef słucha ludzi."
+          ],
+          "explanation": "moim zdaniem",
+          "grammar_point": "kalki-uk"
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "exercise_type": "fill-in-blank",
+      "title": "Dlaczego? I co z tego? Wybierz słowo",
+      "instruction": "Przyczyna czy skutek?",
+      "items": [
+        {
+          "id": "g7-1",
+          "text": "Szukam nowej pracy, ___ mało zarabiam.",
+          "answer": "bo",
+          "options": [
+            "bo",
+            "więc"
+          ],
+          "explanation": "mało zarabiam = przyczyna → bo",
+          "grammar_point": "zdania-zlozone-ze"
+        },
+        {
+          "id": "g7-2",
+          "text": "Mało zarabiam, ___ szukam nowej pracy.",
+          "answer": "więc",
+          "options": [
+            "więc",
+            "bo"
+          ],
+          "explanation": "szukam pracy = skutek → więc",
+          "grammar_point": "zdania-zlozone-ze"
+        },
+        {
+          "id": "g7-3",
+          "text": "Nie znam tego programu. ___ zapisałam się na szkolenie.",
+          "answer": "Dlatego",
+          "options": [
+            "Ponieważ",
+            "Dlatego"
+          ],
+          "explanation": "nowe zdanie ze skutkiem → dlatego",
+          "grammar_point": "zdania-zlozone-ze"
+        },
+        {
+          "id": "g7-4",
+          "text": "___ mieszkam daleko od biura, pracuję zdalnie.",
+          "answer": "Ponieważ",
+          "options": [
+            "Ponieważ",
+            "Dlatego"
+          ],
+          "explanation": "przyczyna na początku zdania → ponieważ",
+          "grammar_point": "zdania-zlozone-ze"
+        },
+        {
+          "id": "g7-5",
+          "text": "Zajęcia są wieczorem, ___ mogę pracować cały dzień.",
+          "answer": "więc",
+          "options": [
+            "ponieważ",
+            "więc"
+          ],
+          "explanation": "skutek → więc",
+          "grammar_point": "zdania-zlozone-ze"
+        },
+        {
+          "id": "g7-6",
+          "text": "Lubię ten kurs, ___ dużo na nim rozmawiamy.",
+          "answer": "ponieważ",
+          "options": [
+            "ponieważ",
+            "dlatego"
+          ],
+          "explanation": "przyczyna → ponieważ",
+          "grammar_point": "zdania-zlozone-ze"
+        },
+        {
+          "id": "g7-7",
+          "text": "Nie poszłam na egzamin, ___ byłam chora.",
+          "answer": "bo",
+          "options": [
+            "więc",
+            "bo"
+          ],
+          "explanation": "przyczyna → bo",
+          "grammar_point": "zdania-zlozone-ze"
+        },
+        {
+          "id": "g7-8",
+          "text": "Szefowa jest chora, ___ dziś nie ma spotkania.",
+          "answer": "dlatego",
+          "options": [
+            "dlatego",
+            "bo"
+          ],
+          "explanation": "skutek → dlatego",
+          "grammar_point": "zdania-zlozone-ze"
+        }
+      ]
+    },
+    {
+      "block_id": "g8",
+      "exercise_type": "sentence-building",
+      "title": "Połącz dwa zdania w jedno",
+      "instruction": "Połącz zdania. Użyj słowa w nawiasie.",
+      "items": [
+        {
+          "id": "g8-1",
+          "prompt": "Jestem zmęczona. Nie idę na zajęcia. (więc)",
+          "answer": "Jestem zmęczona, więc nie idę na zajęcia.",
+          "accept": [],
+          "explanation": "skutek → więc",
+          "grammar_point": "zdania-zlozone-ze"
+        },
+        {
+          "id": "g8-2",
+          "prompt": "Uczę się polskiego. Chcę tu studiować. (ponieważ)",
+          "answer": "Uczę się polskiego, ponieważ chcę tu studiować.",
+          "accept": [
+            "Ponieważ chcę tu studiować, uczę się polskiego."
+          ],
+          "explanation": "przyczyna → ponieważ",
+          "grammar_point": "zdania-zlozone-ze"
+        },
+        {
+          "id": "g8-3",
+          "prompt": "Lubię dzieci. Pracuję w przedszkolu. (dlatego)",
+          "answer": "Lubię dzieci, dlatego pracuję w przedszkolu.",
+          "accept": [
+            "Lubię dzieci. Dlatego pracuję w przedszkolu."
+          ],
+          "explanation": "skutek → dlatego",
+          "grammar_point": "zdania-zlozone-ze"
+        },
+        {
+          "id": "g8-4",
+          "prompt": "Nie kupię tego kursu. Jest za drogi. (bo)",
+          "answer": "Nie kupię tego kursu, bo jest za drogi.",
+          "accept": [],
+          "explanation": "przyczyna → bo",
+          "grammar_point": "zdania-zlozone-ze"
+        },
+        {
+          "id": "g8-5",
+          "prompt": "Firma jest daleko. Jeżdżę do pracy pociągiem. (więc)",
+          "answer": "Firma jest daleko, więc jeżdżę do pracy pociągiem.",
+          "accept": [],
+          "explanation": "skutek → więc",
+          "grammar_point": "zdania-zlozone-ze"
+        },
+        {
+          "id": "g8-6",
+          "prompt": "Zmieniłem zawód. Chciałem więcej zarabiać. (bo)",
+          "answer": "Zmieniłem zawód, bo chciałem więcej zarabiać.",
+          "accept": [],
+          "explanation": "przyczyna → bo",
+          "grammar_point": "zdania-zlozone-ze"
+        }
+      ]
+    },
+    {
+      "block_id": "g9",
+      "exercise_type": "sentence-building",
+      "title": "Popraw błąd: „temu” czy „dlatego”?",
+      "instruction": "W każdym zdaniu jest jeden błąd. Kliknij błędne słowo i popraw je.",
+      "items": [
+        {
+          "id": "g9-1",
+          "prompt": "Uczę się angielskiego, temu że chcę podróżować.",
+          "answer": "Uczę się angielskiego, ponieważ chcę podróżować.",
+          "accept": [
+            "Uczę się angielskiego, bo chcę podróżować.",
+            "Uczę się angielskiego, dlatego że chcę podróżować."
+          ],
+          "explanation": "przyczyna → ponieważ, bo, dlatego że",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "g9-2",
+          "prompt": "Nie mam samochodu. Temu jeżdżę autobusem.",
+          "answer": "Nie mam samochodu. Dlatego jeżdżę autobusem.",
+          "accept": [
+            "Nie mam samochodu. Więc jeżdżę autobusem."
+          ],
+          "explanation": "skutek → dlatego",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "g9-3",
+          "prompt": "Wybrałam ten temat, temu że lubię swoją pracę.",
+          "answer": "Wybrałam ten temat, ponieważ lubię swoją pracę.",
+          "accept": [
+            "Wybrałam ten temat, bo lubię swoją pracę.",
+            "Wybrałam ten temat, dlatego że lubię swoją pracę."
+          ],
+          "explanation": "przyczyna → ponieważ, bo",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "g9-4",
+          "prompt": "Szkolenie było drogie, temu go nie kupiłam.",
+          "answer": "Szkolenie było drogie, dlatego go nie kupiłam.",
+          "accept": [
+            "Szkolenie było drogie, więc go nie kupiłam."
+          ],
+          "explanation": "skutek → dlatego, więc",
+          "grammar_point": "kalki-uk"
+        }
+      ]
+    },
+    {
+      "block_id": "g10",
+      "exercise_type": "fill-in-blank",
+      "title": "Mówię o pracy i nauce: wybierz formę",
+      "instruction": "Wybierz formę, która pasuje.",
+      "items": [
+        {
+          "id": "g10-1",
+          "text": "Moja żona pracuje jako ___.",
+          "answer": "nauczycielka",
+          "options": [
+            "nauczycielką",
+            "nauczycielka"
+          ],
+          "explanation": "pracować jako + mianownik",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g10-2",
+          "text": "Jestem ___ z dużym doświadczeniem.",
+          "answer": "kucharzem",
+          "options": [
+            "kucharzem",
+            "kucharz"
+          ],
+          "explanation": "być + narzędnik",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g10-3",
+          "text": "Od roku uczę się ___.",
+          "answer": "polskiego",
+          "options": [
+            "polski",
+            "polskiego"
+          ],
+          "explanation": "uczyć się + dopełniacz",
+          "grammar_point": "dopelniacz-przyimki"
+        },
+        {
+          "id": "g10-4",
+          "text": "Zapisałem się na ___ komputerowy.",
+          "answer": "kurs",
+          "options": [
+            "kursie",
+            "kurs"
+          ],
+          "explanation": "zapisać się na + biernik",
+          "grammar_point": "biernik-rzeczownik"
+        },
+        {
+          "id": "g10-5",
+          "text": "W soboty chodzę na kurs ___.",
+          "answer": "gotowania",
+          "options": [
+            "gotowania",
+            "gotowanie"
+          ],
+          "explanation": "kurs + dopełniacz",
+          "grammar_point": "dopelniacz-przyimki"
+        },
+        {
+          "id": "g10-6",
+          "text": "Mój brat pracuje ___ budowie.",
+          "answer": "na",
+          "options": [
+            "w",
+            "na"
+          ],
+          "explanation": "na budowie",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "g10-7",
+          "text": "Siostra ___ medycynę na uniwersytecie.",
+          "answer": "studiuje",
+          "options": [
+            "uczy się",
+            "studiuje"
+          ],
+          "explanation": "na uniwersytecie: studiować + biernik",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "g10-8",
+          "text": "Od maja pracuję w małej ___.",
+          "answer": "firmie",
+          "options": [
+            "firmie",
+            "firmę"
+          ],
+          "explanation": "gdzie? → w firmie",
+          "grammar_point": "miejscownik-miejsce"
+        }
+      ]
+    },
+    {
+      "block_id": "g11",
+      "exercise_type": "sentence-building",
+      "title": "Ułóż zdanie o pracy albo nauce",
+      "instruction": "Ułóż zdanie z klocków.",
+      "items": [
+        {
+          "id": "g11-1",
+          "words": [
+            "Pracuję",
+            "jako",
+            "kelnerka",
+            "w małej kawiarni"
+          ],
+          "answer": "Pracuję jako kelnerka w małej kawiarni.",
+          "accept": [
+            "Pracuję w małej kawiarni jako kelnerka.",
+            "W małej kawiarni pracuję jako kelnerka."
+          ],
+          "explanation": "pracować jako + mianownik",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g11-2",
+          "words": [
+            "Od marca",
+            "chodzę",
+            "na kurs",
+            "języka polskiego"
+          ],
+          "answer": "Od marca chodzę na kurs języka polskiego.",
+          "accept": [
+            "Chodzę na kurs języka polskiego od marca.",
+            "Chodzę od marca na kurs języka polskiego.",
+            "Na kurs języka polskiego chodzę od marca."
+          ],
+          "explanation": "chodzić na kurs + dopełniacz",
+          "grammar_point": "biernik-rzeczownik"
+        },
+        {
+          "id": "g11-3",
+          "words": [
+            "Z zawodu",
+            "jestem",
+            "elektrykiem"
+          ],
+          "answer": "Z zawodu jestem elektrykiem.",
+          "accept": [
+            "Jestem z zawodu elektrykiem.",
+            "Jestem elektrykiem z zawodu."
+          ],
+          "explanation": "być + narzędnik",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "g11-4",
+          "words": [
+            "Uczę się",
+            "obsługi",
+            "nowego programu"
+          ],
+          "answer": "Uczę się obsługi nowego programu.",
+          "accept": [],
+          "explanation": "uczyć się + dopełniacz",
+          "grammar_point": "dopelniacz-przyimki"
+        },
+        {
+          "id": "g11-5",
+          "words": [
+            "Chciałbym",
+            "zapisać się",
+            "na szkolenie"
+          ],
+          "answer": "Chciałbym zapisać się na szkolenie.",
+          "accept": [
+            "Na szkolenie chciałbym zapisać się."
+          ],
+          "explanation": "zapisać się na + biernik",
+          "grammar_point": "biernik-rzeczownik"
+        },
+        {
+          "id": "g11-6",
+          "words": [
+            "Moja córka",
+            "studiuje",
+            "prawo",
+            "w Krakowie"
+          ],
+          "answer": "Moja córka studiuje prawo w Krakowie.",
+          "accept": [
+            "Moja córka studiuje w Krakowie prawo.",
+            "W Krakowie moja córka studiuje prawo.",
+            "W Krakowie studiuje prawo moja córka.",
+            "Prawo studiuje moja córka w Krakowie."
+          ],
+          "explanation": "studiować + biernik",
+          "grammar_point": "biernik-rzeczownik"
+        }
+      ]
+    },
+    {
+      "block_id": "g12",
+      "exercise_type": "sentence-building",
+      "title": "Popraw błąd: pracuję jako…, studiuję…",
+      "instruction": "W każdym zdaniu jest błąd. Popraw go.",
+      "items": [
+        {
+          "id": "g12-1",
+          "prompt": "Mój mąż pracuje kierowcą.",
+          "answer": "Mój mąż pracuje jako kierowca.",
+          "accept": [],
+          "explanation": "pracować jako + mianownik",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "g12-2",
+          "prompt": "W Kijowie pracowałam sprzedawczynią.",
+          "answer": "W Kijowie pracowałam jako sprzedawczyni.",
+          "accept": [],
+          "explanation": "pracować jako + mianownik",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "g12-3",
+          "prompt": "Mój syn uczy się w uniwersytecie.",
+          "answer": "Mój syn studiuje na uniwersytecie.",
+          "accept": [
+            "Mój syn uczy się na uniwersytecie."
+          ],
+          "explanation": "na uniwersytecie; najczęściej: studiuje",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "g12-4",
+          "prompt": "Dwa lata pracowałem listonoszem.",
+          "answer": "Dwa lata pracowałem jako listonosz.",
+          "accept": [],
+          "explanation": "pracować jako + mianownik",
+          "grammar_point": "kalki-uk"
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "exercise_type": "fill-in-blank",
+      "title": "Ćwiczenia zbiorcze: moja prezentacja",
+      "instruction": "Wszystko razem. Wybierz formę i powiedz, z której porcji jest reguła (1, 2, 3 czy 4).",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Chciałbym opowiedzieć o ___ sportowym.",
+          "answer": "szkoleniu",
+          "options": [
+            "szkoleniu",
+            "szkolenie"
+          ],
+          "explanation": "Porcja 1: o + miejscownik",
+          "grammar_point": "miejscownik-pelny"
+        },
+        {
+          "id": "gz-2",
+          "text": "Nie mam czasu, ___ uczę się tylko w weekendy.",
+          "answer": "więc",
+          "options": [
+            "ponieważ",
+            "więc"
+          ],
+          "explanation": "Porcja 3: skutek → więc",
+          "grammar_point": "zdania-zlozone-ze"
+        },
+        {
+          "id": "gz-3",
+          "text": "Pracuję jako ___ w przychodni.",
+          "answer": "recepcjonistka",
+          "options": [
+            "recepcjonistka",
+            "recepcjonistką"
+          ],
+          "explanation": "Porcja 4: jako + mianownik",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "gz-4",
+          "text": "Kurs był ciekawy. ___ poznałam tam przyjaciółkę.",
+          "answer": "Poza tym",
+          "options": [
+            "Poza tym",
+            "Podsumowując"
+          ],
+          "explanation": "Porcja 2: dodaję informację",
+          "grammar_point": "spojniki-narracyjne"
+        },
+        {
+          "id": "gz-5",
+          "text": "Zapisałam się na basen, ___ boli mnie kręgosłup.",
+          "answer": "bo",
+          "options": [
+            "dlatego",
+            "bo"
+          ],
+          "explanation": "Porcja 3: przyczyna → bo",
+          "grammar_point": "zdania-zlozone-ze"
+        },
+        {
+          "id": "gz-6",
+          "text": "Teraz powiem o ___ takiej pracy.",
+          "answer": "minusach",
+          "options": [
+            "minusach",
+            "minusy"
+          ],
+          "explanation": "Porcja 1: liczba mnoga → -ach",
+          "grammar_point": "miejscownik-pelny"
+        },
+        {
+          "id": "gz-7",
+          "text": "Mój kolega uczy się ___ na gitarze.",
+          "answer": "gry",
+          "options": [
+            "grę",
+            "gry"
+          ],
+          "explanation": "Porcja 4: uczyć się + dopełniacz",
+          "grammar_point": "dopelniacz-przyimki"
+        },
+        {
+          "id": "gz-8",
+          "text": "To już koniec. ___, warto uczyć się języków.",
+          "answer": "Podsumowując",
+          "options": [
+            "Po drugie",
+            "Podsumowując"
+          ],
+          "explanation": "Porcja 2: zakończenie",
+          "grammar_point": "spojniki-narracyjne"
+        },
+        {
+          "id": "gz-9",
+          "text": "Autobus nie przyjechał. ___ spóźniłem się na zajęcia.",
+          "answer": "Dlatego",
+          "options": [
+            "Dlatego",
+            "Ponieważ"
+          ],
+          "explanation": "Porcja 3: skutek w nowym zdaniu → dlatego",
+          "grammar_point": "zdania-zlozone-ze"
+        },
+        {
+          "id": "gz-10",
+          "text": "Kiedyś byłam ___ w teatrze.",
+          "answer": "aktorką",
+          "options": [
+            "aktorką",
+            "aktorka"
+          ],
+          "explanation": "Porcja 4: być + narzędnik",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "gz-11",
+          "text": "Chciałabym powiedzieć kilka słów o ___ firmie.",
+          "answer": "naszej",
+          "options": [
+            "naszą",
+            "naszej"
+          ],
+          "explanation": "Porcja 1: rodzaj żeński → -ej",
+          "grammar_point": "miejscownik-pelny"
+        },
+        {
+          "id": "gz-12",
+          "text": "Najpierw opowiem o sobie, a ___ odpowiem na pytania.",
+          "answer": "na koniec",
+          "options": [
+            "na koniec",
+            "w końcu"
+          ],
+          "explanation": "Porcja 2: ostatni punkt → na koniec",
+          "grammar_point": "spojniki-narracyjne"
+        }
+      ]
     }
   ]
 }
