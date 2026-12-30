@@ -1,7 +1,7 @@
 # Карта граматики: тема → конкретні вправи на сайті
 
 Згенеровано `python3 scripts/grammar_map.py` (не правити вручну, перегенерувати після нових лекцій).
-Сторінок лекцій: 232 · вікон вправ (grammar / grammar-board / hw / exam): 1810 · тем: 136.
+Сторінок лекцій: 234 · вікон вправ (grammar / grammar-board / hw / exam): 1839 · тем: 136.
 Теги канонізовані через `docs/grammar-registry.json`. Розділ 1: лекція → блоки (gN — вікно grammar, hw:/exam:/grammar-board: — інші вікна). Розділ 2: кожне вікно embed з назвами блоків.
 Службові теги (slownictwo, kalki-*, czytanie…) не показано.
 
@@ -78,16 +78,17 @@
 ### `wymowa-glosek` — звуки й диграфи · A0 — 1 блоків у 1 лекціях
 - pl-a0-04-liczby-kontakt: k1
 
-### `biernik-przymiotnik` — знахідний прикметників · A1 — 37 блоків у 7 лекціях
+### `biernik-przymiotnik` — знахідний прикметників · A1 — 39 блоків у 8 лекціях
 - pl-a1-en-03-biernik: g5, g6, g8, g9, gz, hw:h1, hw:h2, hw:h3, hw:h4
 - pl-a2-64a-kogo-z-kim: g1, g2, g9, gz, hw:h1
+- pl-kp-04-symbole-narodowe: g9, hw:h6
 - pl-nier-05-biernik: g7, g10, gz, hw:h4, hw:h5
 - pl-telc-mow-01-co-widzisz: g9
 - pl-telc-mow-02-jak-wyglada: t3, g4, g5, gz, hw:h3
 - pl-telc-mow-03-wyglada-na: g1, g2, gz, el2, hw:h2, hw:h3, hw:h5
 - pl-telc-mow-04-to-mi-przypomina: g7, g8, g9, gz, hw:h4
 
-### `biernik-rzeczownik` — знахідний іменників · A1 — 87 блоків у 19 лекціях
+### `biernik-rzeczownik` — знахідний іменників · A1 — 92 блоків у 20 лекціях
 - pl-a0-en-03-kawiarnia: g6, g7, g8, hw:h1, hw:h2
 - pl-a0-en-04-sklep: g1, g6, gz, hw:h1, hw:h3
 - pl-a1-09b-kogo-co: g1, g2, g3, g5, g6, g8, g9, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
@@ -100,6 +101,7 @@
 - pl-b1-group-17-migracje: g6, hw:h1
 - pl-b1-group-20-pieniadze: g3, hw:h1, hw:h2, hw:h3
 - pl-b1-group-01-wynalazki: g5, gz
+- pl-kp-04-symbole-narodowe: g8, g10, gz, hw:h2, hw:h3
 - pl-ksieg-04-vat-i-jpk: g4, hw:h1
 - pl-nier-05-biernik: g2, g3, g4, g5, gz, hw:h2, hw:h3
 - pl-nier-06-dopelniacz: el2
@@ -274,10 +276,11 @@
 - pl-telc-mow-02-jak-wyglada: g9, gz, hw:h6
 - ru-a0-04-my-vy-oni: g3, g5, g6, g7, hw:h1, hw:h3
 
-### `liczba-mnoga-mianownik` — множина в називному · A1 — 35 блоків у 4 лекціях
+### `liczba-mnoga-mianownik` — множина в називному · A1 — 38 блоків у 5 лекціях
 - pl-a1-29a-na-targu: g1, g2, g3, g4, g5, g6, g7, g8, g9, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-a1-29-moje-mieszkanie: g1, g3, g4, g5, g6, g7, g8, g9, g10, gz, hw:h1, hw:h2, hw:h3, hw:h4
 - pl-a2-87-powtorka-generalna: g1
+- pl-kp-04-symbole-narodowe: g4, gz, hw:h4
 - pl-nier-04-rodzaj-i-przymiotnik: g5, g6, g8, gz, hw:h3
 
 ### `liczebnik-rzeczownik` — числівник + іменник · A1 — 75 блоків у 20 лекціях
@@ -309,7 +312,7 @@
 - pl-b1-group-12-jedzenie: g5, gz, hw:h3
 - pl-b1-group-r4-powtorka: exam:e3
 
-### `miejscownik-miejsce` — місцевий: де · A1 — 77 блоків у 18 лекціях
+### `miejscownik-miejsce` — місцевий: де · A1 — 84 блоків у 19 лекціях
 - pl-a0-02-glosk: g5, gz, hw:h3
 - pl-a0-04-liczby-kontakt: k1
 - pl-a1-29-moje-mieszkanie: g2, gz, hw:h2, hw:h3, hw:h5
@@ -320,6 +323,7 @@
 - pl-b1-group-01-mieszkanie: g5, g7, gz, hw:h1, hw:h2, hw:h3
 - pl-b1-group-20-pieniadze: g3
 - pl-kp-03-o-sobie-korzenie: g7, g8, g9, gz, hw:h1, hw:h3, hw:h5
+- pl-kp-05-geografia-polski: g1, g5, g6, gz, hw:h2, hw:h3, hw:h5
 - pl-ksieg-03-faktura-i-korekta: g4
 - pl-preg-05-pierwsze-wyjscia: g1, g2, g4, g6, hw:h2, hw:h3
 - pl-preg-r3-powtorka: g3, hw:h2
@@ -338,7 +342,7 @@
 - pl-trener-01-zawod-trenera: g6, hw:h2
 - ru-a0-07-v-kafe: g1, g2, gz, hw:h1, hw:h4
 
-### `narzednik-zawod-z` — орудний: професія, з ким, чим · A1 — 105 блоків у 18 лекціях
+### `narzednik-zawod-z` — орудний: професія, з ким, чим · A1 — 111 блоків у 19 лекціях
 - pl-a1-06-co-robisz: g4, g5, g6, g7, g8, g9, gz, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-a1-07-codziennie: gz
 - pl-a1-08-jaki-jaka: g7, gz
@@ -353,6 +357,7 @@
 - pl-a2-64a-kogo-z-kim: g5, g6, g7, g8, g9, g10, gz, hw:h2, hw:h4
 - pl-b1-group-01-mieszkanie: g3, g4, gz, hw:h1
 - pl-kp-03-o-sobie-korzenie: g14, g15, g16, g17, gz, hw:h1, hw:h2, hw:h3, hw:h6
+- pl-kp-05-geografia-polski: g3, g4, gz, hw:h1, hw:h5, hw:h6
 - pl-preg-06-wizyta-po-pologu: g1, g4, hw:h2, hw:h3
 - pl-telc-b1-01-praca: g3, g4, g3, g4, hw:h3
 - pl-telc-mow-03-wyglada-na: g7, gz, hw:h2, hw:h3, hw:h5
@@ -368,7 +373,7 @@
 - pl-nier-06-dopelniacz: g9, gz, hw:h4
 - pl-remont-02-sklep-budowlany: g8, gz, hw:h3
 
-### `przeczenie-dopelniacz` — заперечення → родовий · A1 — 48 блоків у 17 лекціях
+### `przeczenie-dopelniacz` — заперечення → родовий · A1 — 49 блоків у 18 лекціях
 - pl-a0-en-04-sklep: g3, g4, g5, g6, g10, gz, hw:h1, hw:h3, hw:h4
 - pl-a0-en-05-co-robisz: g1
 - pl-a2-mow-04-jedzenie: t2, g2, g5, hw:h2, hw:h3, hw:h5
@@ -380,6 +385,7 @@
 - pl-b1-group-r1-powtorka: g1, g2, g3, g4, hw:h1
 - pl-b1-group-01-wynalazki: g6, g8
 - pl-b1-group-r4-powtorka: exam:e3
+- pl-kp-04-symbole-narodowe: gz
 - pl-ksieg-03-faktura-i-korekta: g2, hw:h1, hw:h2
 - pl-nier-06-dopelniacz: g1, gz, hw:h1
 - pl-prawko-02-znaki-i-pierwszenstwo: g2, hw:h2, hw:h3
@@ -387,13 +393,14 @@
 - pl-preg-r4-powtorka: g3, g4, hw:h2, hw:h3
 - pl-telc-mow-02-jak-wyglada: hw:h3
 
-### `przymiotnik-mianownik` — прикметник у називному · A1 — 43 блоків у 11 лекціях
+### `przymiotnik-mianownik` — прикметник у називному · A1 — 48 блоків у 12 лекціях
 - pl-a1-08-jaki-jaka: g2, g3, g4, g6, g8, g9, gz, hw:h1, hw:h2, hw:h4, hw:h5
 - pl-a1-09-ty-czy-pan: gz
 - pl-a1-09a-z-kim-czym: gz
 - pl-a1-29-moje-mieszkanie: g8, gz, hw:h1, hw:h4
 - pl-a1-en-02-rodzaj-przymiotniki: g4, g5, g6, hw:h1, hw:h3
 - pl-a1-en-04-kim-jestes: g4, g5, g6, g9, gz, hw:h1, hw:h5
+- pl-kp-04-symbole-narodowe: g2, gz, hw:h2, hw:h4, hw:h6
 - pl-kpk1-r02-powtorka: g1
 - pl-nier-04-rodzaj-i-przymiotnik: g7, gz
 - pl-remont-05-podloga-i-plytki: r1, gz, el2
@@ -409,12 +416,13 @@
 - pl-telc-mow-05-prezentacja: el2
 - pl-trener-01-zawod-trenera: g7
 
-### `rodzaj-rzeczownika` — рід іменника · A1 — 40 блоків у 7 лекціях
+### `rodzaj-rzeczownika` — рід іменника · A1 — 43 блоків у 8 лекціях
 - pl-a0-en-06-gdzie-jest: g3, g4, g5, g6, g7, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-a1-06-co-robisz: g1, g2, g3, gz, hw:h1
 - pl-a1-08-jaki-jaka: g1, gz, hw:h4
 - pl-a1-en-02-rodzaj-przymiotniki: g2, g3, g5, g6, hw:h1, hw:h2
 - pl-a1-en-04-kim-jestes: g1, g2, g3, g7, g8, gz, hw:h3, hw:h4
+- pl-kp-04-symbole-narodowe: g1, g3, gz
 - pl-kpk1-r02-powtorka: g2
 - pl-nier-04-rodzaj-i-przymiotnik: g2, g3, g6, gz, hw:h2, hw:h5
 
@@ -540,7 +548,7 @@
 - pl-nier-07-liczebniki-i-ceny: g8, el1, el2, hw:h3
 - pl-remont-03-harmonogram-prac: el2
 
-### `dopelniacz-przyimki` — родовий після прийменників · A2 — 92 блоків у 21 лекціях
+### `dopelniacz-przyimki` — родовий після прийменників · A2 — 99 блоків у 22 лекціях
 - pl-a0-en-04-sklep: g9, gz, hw:h2, hw:h4
 - pl-a0-en-05-co-robisz: g1
 - pl-a2-mow-04-jedzenie: g3, hw:h2
@@ -555,6 +563,7 @@
 - pl-b1-group-03-wolontariat: g6, g7, gz, hw:h2
 - pl-b1-group-20-pieniadze: g3, g5, g6, g7, gz, hw:h1, hw:h2, hw:h3
 - pl-kp-03-o-sobie-korzenie: g4, g5, g6, gz, hw:h1, hw:h2, hw:h3, hw:h5, hw:h6
+- pl-kp-04-symbole-narodowe: g5, g6, g7, gz, hw:h2, hw:h5, hw:h6
 - pl-ksieg-03-faktura-i-korekta: g2, hw:h1, hw:h2
 - pl-ksieg-06-umowy-zus-lista-plac: hw:h3
 - pl-nier-06-dopelniacz: t2, g8, g10, gz, el2, hw:h3
@@ -639,7 +648,7 @@
 - pl-a2-83-kontrolna-ludzie-i-opinie: g1, hw:h1, hw:h2
 - pl-a2-87-powtorka-generalna: t2, g3, el2
 
-### `narzednik-pelny` — орудний з прикметником · A2 — 124 блоків у 26 лекціях
+### `narzednik-pelny` — орудний з прикметником · A2 — 131 блоків у 27 лекціях
 - pl-a0-en-03-kawiarnia: g3, g8, hw:h2
 - pl-a1-09a-z-kim-czym: g10, g11, g12, g13, gz, hw:h6
 - pl-a1-en-04-kim-jestes: g18, g19, g20, t3, gz, hw:h6
@@ -656,6 +665,7 @@
 - pl-b1-group-20-pieniadze: g5, g6, gz, hw:h1
 - pl-b1-group-r4-powtorka: exam:e3
 - pl-telc-b1-korekta-02-kalki-i-kolokacje: g8
+- pl-kp-05-geografia-polski: g5, g6, gz, hw:h1, hw:h2, hw:h3, hw:h5
 - pl-kpk1-r02-powtorka: g4, g5, g9, hw:h2, hw:h3
 - pl-preg-06-wizyta-po-pologu: g1, g2, g3, g4, g5, hw:h2, hw:h3
 - pl-preg-r3-powtorka: g4, g6, hw:h2
@@ -715,7 +725,7 @@
 - pl-telc-b1-04-zakupy: g7
 - pl-telc-mow-04-to-mi-przypomina: el2
 
-### `przyimki-kierunku` — де, куди, звідки · A2 — 75 блоків у 19 лекціях
+### `przyimki-kierunku` — де, куди, звідки · A2 — 79 блоків у 20 лекціях
 - pl-a2-mow-03-wolny-czas: t2, g2, hw:h2, hw:h3
 - pl-a2-mow-07-praca: hw:h1
 - pl-a2-mow-05-mieszkanie: g4, hw:h5
@@ -730,6 +740,7 @@
 - pl-b1-group-01-mieszkanie: g6, g7, gz, hw:h2
 - pl-b1-group-07-dojazd: g1, g3, g7, gz, hw:hw2, hw:hw3
 - pl-b1-group-r1-powtorka: g1, g2, hw:h2
+- pl-kp-05-geografia-polski: g2, gz, hw:h2, hw:h5
 - pl-ksieg-04-vat-i-jpk: g3, hw:h2
 - pl-telc-b1-02-mieszkanie: g6, hw:h3
 - pl-telc-mow-04-to-mi-przypomina: g7, g8, gz, hw:h4
@@ -888,7 +899,7 @@
 - pl-telc-b1-03-wspomnienia: g7
 - pl-telc-mow-05-prezentacja: g4, g5, gz, el2, hw:h4
 
-### `stopniowanie` — ступені порівняння · A2 — 67 блоків у 13 лекціях
+### `stopniowanie` — ступені порівняння · A2 — 75 блоків у 14 лекціях
 - pl-a2-81-kto-starszy-kto-lepszy: g1, g2, g7, g3, g6, gz, hw:h1, hw:h3, hw:h4, hw:h5
 - pl-a2-82-powtorka-ludzie-i-opinie: t2, g3, g4, hw:h1, hw:h3
 - pl-a2-83-kontrolna-ludzie-i-opinie: g1, hw:h1, hw:h2
@@ -896,6 +907,7 @@
 - pl-a2-88-egzamin-a2: g1, hw:h2
 - pl-b1-group-04-filmy: g1, g2, g3, g4, g5, gz, hw:hw2, hw:hw3
 - pl-b1-group-r2-powtorka: g1, g2, g3, g4, g5, hw:h1, hw:h2, hw:h3
+- pl-kp-05-geografia-polski: g8, g9, g10, gz, hw:h2, hw:h4, hw:h5, hw:h6
 - pl-ksieg-02-mapa-systemu: g2, g3, g4, g5, hw:h1, hw:h2
 - pl-ksieg-03-faktura-i-korekta: g5
 - pl-ksieg-04-vat-i-jpk: g3, g5
@@ -2744,6 +2756,24 @@
 - `pl-kp-03-o-sobie-korzenie/grammar?blocks=g14,g15,g16,g17` (§🧩 4. Gramatyka: kim jestem i skąd jest moja rodzin): g14 «Kim? Wybierz końcówkę» → `narzednik-zawod-z` · g15 «Kim oni są, kim byli? Wpisz formę» → `narzednik-zawod-z` · g16 «Jestem czy pracuję jako? Wybierz zawód» → `narzednik-zawod-z` · g17 «Popraw błąd: kim jestem i kim byłem» → `narzednik-zawod-z`, `czas-przeszly`
 - `pl-kp-03-o-sobie-korzenie/grammar?blocks=gz` (§🧩 4. Gramatyka: kim jestem i skąd jest moja rodzin): gz «Ćwiczenia zbiorcze: ja i moja rodzina» → `narzednik-zawod-z`, `dopelniacz-przyimki`, `liczebnik-rzeczownik`, `czas-przeszly`, `miejscownik-miejsce`
 - `pl-kp-03-o-sobie-korzenie/hw` (§🏠 8. Praca domowa): h1 «Rodzina pana Igora: wpisz formę» → `liczebnik-rzeczownik`, `narzednik-zawod-z`, `czas-przeszly`, `dopelniacz-przyimki`, `miejscownik-miejsce` · h2 «Szukam rodziny w Polsce: uzupełnij ogłoszenie» → `dopelniacz-przyimki`, `narzednik-zawod-z`, `liczebnik-rzeczownik`, `czas-przeszly` · h3 «Praca Zoriany: wpisz słowa» → `narzednik-zawod-z`, `czas-przeszly`, `miejscownik-miejsce`, `dopelniacz-przyimki`, `liczebnik-rzeczownik` · h4 «Lata czy lat? Muzeum rodzinne» → `liczebnik-rzeczownik` · h5 «Mieszkam, pochodzę, urodziłem się: wybierz fo» → `dopelniacz-przyimki`, `miejscownik-miejsce`, `czas-przeszly` · h6 «Popraw błąd» → `narzednik-zawod-z`, `dopelniacz-przyimki`
+
+### pl-kp-04-symbole-narodowe — "Symbole narodowe: flaga, godło, hymn" (A1, №4)
+- `pl-kp-04-symbole-narodowe/grammar?blocks=g1,g2` (§🧩 4. Gramatyka: jaki orzeł, jaka flaga, jakie godł): g1 «Ten, ta czy to? Popatrz na koniec słowa» → `rodzaj-rzeczownika` · g2 «Jaki? Jaka? Jakie? Wybierz kolor» → `przymiotnik-mianownik`
+- `pl-kp-04-symbole-narodowe/grammar?blocks=g3` (§🧩 4. Gramatyka: jaki orzeł, jaka flaga, jakie godł): g3 «Inne słowa: pieśń, książę, poeta» → `rodzaj-rzeczownika`
+- `pl-kp-04-symbole-narodowe/grammar?blocks=g4` (§🧩 4. Gramatyka: jaki orzeł, jaka flaga, jakie godł): g4 «Jedna flaga, dużo flag: wpisz formę» → `liczba-mnoga-mianownik`
+- `pl-kp-04-symbole-narodowe/grammar?blocks=g5,g6` (§🧩 4. Gramatyka: jaki orzeł, jaka flaga, jakie godł): g5 «Flaga czego? Wybierz kraj» → `dopelniacz-przyimki` · g6 «Autor czego? Wpisz formę» → `dopelniacz-przyimki`
+- `pl-kp-04-symbole-narodowe/grammar?blocks=g7` (§🧩 4. Gramatyka: jaki orzeł, jaka flaga, jakie godł): g7 «Niemcy, Czechy, Włochy: wybierz formę» → `dopelniacz-przyimki`
+- `pl-kp-04-symbole-narodowe/grammar?blocks=g8,g9,g10` (§🧩 4. Gramatyka: jaki orzeł, jaka flaga, jakie godł): g8 «Co widzisz? Kogo znasz? Wybierz formę» → `biernik-rzeczownik` · g9 «Złota korona, biały orzeł: wybierz formę» → `biernik-przymiotnik` · g10 «Ostap rysuje godło: wpisz formy» → `biernik-rzeczownik`
+- `pl-kp-04-symbole-narodowe/grammar?blocks=gz` (§🧩 4. Gramatyka: jaki orzeł, jaka flaga, jakie godł): gz «Ćwiczenia zbiorcze: symbole Polski» → `dopelniacz-przyimki`, `biernik-rzeczownik`, `przymiotnik-mianownik`, `przeczenie-dopelniacz`, `rodzaj-rzeczownika`, `liczba-mnoga-mianownik`
+- `pl-kp-04-symbole-narodowe/hw` (§🏠 8. Praca domowa): h2 «Syrenka z Warszawy: uzupełnij tekst» → `przymiotnik-mianownik`, `biernik-rzeczownik`, `dopelniacz-przyimki` · h3 «Koszulka na mecz: wpisz formy» → `biernik-rzeczownik` · h4 «Jaki, jaka, jakie? W muzeum» → `przymiotnik-mianownik`, `liczba-mnoga-mianownik` · h5 «Stolica czego? Wpisz kraj» → `dopelniacz-przyimki` · h6 «Popraw błąd» → `biernik-przymiotnik`, `przymiotnik-mianownik`, `dopelniacz-przyimki`
+
+### pl-kp-05-geografia-polski — "Od morza do gór: geografia Polski" (A1, №5)
+- `pl-kp-05-geografia-polski/grammar?blocks=g1,g2` (§🧩 4. Gramatyka: gdzie leży i co jest naj-): g1 «Na północy czy na południu? Popatrz na mapę» → `miejscownik-miejsce` · g2 «Gdzie czy dokąd? Wybierz formę» → `przyimki-kierunku`
+- `pl-kp-05-geografia-polski/grammar?blocks=g3,g4` (§🧩 4. Gramatyka: gdzie leży i co jest naj-): g3 «Z kim graniczy Polska? Wybierz formę» → `narzednik-zawod-z` · g4 «Kto z kim graniczy? Wpisz kraj» → `narzednik-zawod-z`
+- `pl-kp-05-geografia-polski/grammar?blocks=g5,g6,g7` (§🧩 4. Gramatyka: gdzie leży i co jest naj-): g5 «Nad, w czy na? Wybierz słowo» → `narzednik-pelny`, `miejscownik-miejsce` · g6 «Nad czym? W czym? Wpisz formę» → `narzednik-pelny`, `miejscownik-miejsce`
+- `pl-kp-05-geografia-polski/grammar?blocks=g8,g9,g10` (§🧩 4. Gramatyka: gdzie leży i co jest naj-): g8 «Połącz słowo z formą naj-» → `stopniowanie` · g9 «Największy, największa, największe? Wybierz f» → `stopniowanie` · g10 «Naj-: wpisz formę» → `stopniowanie`
+- `pl-kp-05-geografia-polski/grammar?blocks=gz` (§🧩 4. Gramatyka: gdzie leży i co jest naj-): gz «Ćwiczenia zbiorcze: mapa Polski» → `miejscownik-miejsce`, `stopniowanie`, `narzednik-zawod-z`, `narzednik-pelny`, `przyimki-kierunku`
+- `pl-kp-05-geografia-polski/hw` (§🏠 8. Praca domowa): h1 «Mapa Ukrainy: uzupełnij tekst» → `narzednik-pelny`, `narzednik-zawod-z` · h2 «Tydzień pod żaglami: wpisz formy» → `miejscownik-miejsce`, `narzednik-pelny`, `przyimki-kierunku`, `stopniowanie` · h3 «Nad, w czy na?» → `narzednik-pelny`, `miejscownik-miejsce` · h4 «Rekordy świata: wpisz formę z naj-» → `stopniowanie` · h5 «Ułóż zdanie» → `narzednik-zawod-z`, `miejscownik-miejsce`, `przyimki-kierunku`, `narzednik-pelny`, `stopniowanie` · h6 «Popraw błąd» → `narzednik-zawod-z`, `stopniowanie`
 
 ### pl-kpk1-r02-powtorka — Kim jesteś? Jaki jesteś? Powtórka: lekcje 1–5 (A1, №5)
 - `pl-kpk1-r02-powtorka/grammar?blocks=g1-g2` (§📚 2. Słownictwo): g1 «1. Jaki on jest? Przeciwieństwa» → `przymiotnik-mianownik` · g2 «2. Pan i pani: zawody» → `rodzaj-rzeczownika`

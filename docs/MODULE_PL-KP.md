@@ -9,8 +9,8 @@
 | 2 | pl-kp-02-wesolych-swiat-polskie-swieta-i-tradycje | Wesołych Świąt! Polskie święta i tradycje | готово 2026-10-22, перероблено за стандартом 2026-12-27 |
 | 2.5 | pl-kp-02a-swieta-przez-caly-rok | Polskie święta przez cały rok — 15 ludzi, 15 historii | готово 2026-12-27 |
 | 3 | pl-kp-03-o-sobie-korzenie | Nazywam się… Ja i moje polskie korzenie | готово 2026-10-27, перероблено за стандартом 2026-12-27 |
-| 4 | — | Symbole narodowe: flaga, godło, hymn | план |
-| 5 | — | Geografia: stolica, rzeki, góry, morze, sąsiedzi | план |
+| 4 | pl-kp-04-symbole-narodowe | Symbole narodowe: flaga, godło, hymn | готово 2026-12-30 |
+| 5 | pl-kp-05-geografia-polski | Od morza do gór: geografia Polski | готово 2026-12-30 |
 | 6 | — | Znani Polacy | план |
 | 7 | — | Pełna symulacja rozmowy z konsulem (+ текст deklaracji) | план |
 
@@ -34,3 +34,15 @@
 - Подача: 15 людей із 15 міст, кожен про своє свято (Sylwester, Trzech Króli, Tłusty Czwartek, Marzanna, Wielkanoc, majówka, Dzień Matki / Dziecka, Boże Ciało, wianki, 15 sierpnia, 1 i 11 listopada, Andrzejki, Barbórka + Mikołajki, Wigilia). Ритм: фото → текст → слова → відео → «Konsul pyta» → вправа (t1–t15); далі r1–r2, s1–s2.
 - Граматика: my → oni («Polacy śpiewają»): -amy → -ają (g1–g2) · -emy / -imy / -ymy → -ą (g3–g4) · wyjątki jedzą, idą, są… (g5–g6) · gz. Консул: k1–k3, шаблон «чотири речення про свято».
 - ДЗ — малі свята: Dzień Babci, Dzień Kobiet, prima aprilis, Dzień Ojca, Dzień Nauczyciela, imieniny.
+
+## Урок 04 (30.12.2026)
+- Марта вчить три картки: прапор (t1), герб (t2, легенда про Леха t3), гімн (t4–t5), t6. Перша строфа й приспів гімну — з перекладом.
+- Граматика — 3 порції: jaki / jaka / jakie (g1–g4) · flaga czego? (g5–g7) · co ma orzeł? biernik (g8–g10) · gz. Консул: k1.
+- Теги: rodzaj-rzeczownika, przymiotnik-mianownik, liczba-mnoga-mianownik, dopelniacz-przyimki, biernik-rzeczownik, biernik-przymiotnik, przeczenie-dopelniacz, kalki-uk.
+- Новий закон про символи (інший малюнок орла) готується; ухвалять — оновити розділ «Godło».
+
+## Урок 05 (30.12.2026)
+- Paweł, далекий кузен Марти з Познані, їде від моря до гір: Sopot, Warszawa, Kraków, Tatry (t1–t3); нотатка «Polska w liczbach» і сусіди (t4), t5.
+- Граматика — 3 порції: na północy / na północ, graniczy z (g1–g4) · nad morzem, w górach, na Mazurach (g5–g7) · największy (g8–g10) · gz. Консул: k1.
+- Теги: miejscownik-miejsce, przyimki-kierunku, narzednik-zawod-z, narzednik-pelny, stopniowanie, kalki-uk.
+- ДЗ — карта України (h1), Мазури, рекорди світу.
