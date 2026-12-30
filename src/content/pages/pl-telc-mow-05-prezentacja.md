@@ -252,12 +252,11 @@ Certyfikat B1: monolog — jak go zbudować · Pozdrowienia z Polski
 Przyczyna czy skutek? · Połącz zdania
 </embed>
 
-### ⚠️ Pułapka: тому і тому що
+### ⚠️ Pułapka: тому що
 
 | Po ukraińsku | ✗ | ✓ | Dlaczego |
 | --- | --- | --- | --- |
-| Я вчуся, тому що хочу кращу роботу. | Uczę się, temu że chcę lepszą pracę. | Uczę się, ponieważ chcę lepszą pracę. | Хибний друг: <i>temu</i> не означає «тому». |
-| Кава холодна. Тому я її не п'ю. | Kawa jest zimna. Temu jej nie piję. | Kawa jest zimna. Dlatego jej nie piję. | Хибний друг: <i>temu</i> — це «тому» лише про час: <i>rok temu</i>. |
+| Я вчуся, тому що хочу кращу роботу. | Uczę się, temu że chcę lepszą pracę. | Uczę się, ponieważ chcę lepszą pracę. | Хибний друг: <i>temu</i> — це «тому» лише про час (<i>rok temu</i>). Причина — <i>ponieważ, bo</i>; результат — <i>dlatego</i>. |
 
 <embed source="https://werba-way.vercel.app/embed/pl-telc-mow-05-prezentacja/grammar?blocks=g9">
 Popraw błąd: „temu” czy „dlatego”?
@@ -334,13 +333,81 @@ Czasownik „pracować” na siedem sposobów · Easy Polish
 
 ## 🎭 5. Zadania komunikacyjne: część 2A
 
-Ta część pojawi się tu za kilka minut.
+<aside class="lp-callout" data-tone="gray"><span class="lp-callout-icon" aria-hidden="true">🧰</span><div class="lp-callout-body">
+
+<b>Warto użyć</b>
+
+- <b>Kiedy szukasz słowa:</b> Jak to powiedzieć… · Chodzi mi o…
+- <b>Kiedy zrobisz błąd:</b> Przepraszam, chciałem / chciałam powiedzieć…
+- <b>Kiedy nie wiesz, co dalej:</b> Teraz przejdę do następnego punktu.
+- <b>Kiedy kończysz:</b> Podsumowując… · Dziękuję za uwagę.
+
+</div></aside>
+
+#### Temat A: Moja praca (zdjęcie 1)
+
+- Co robisz i gdzie pracujesz?
+- Praca w Twoim kraju
+- Plusy i minusy Twojej pracy
+- Twoje plany
+
+![Kobieta w niebieskiej sukience pokazuje kolorowe karteczki na tablicy, trzy osoby siedzą przy stole. Fot. Walls.io / Unsplash](https://images.unsplash.com/photo-1690192053520-c44899a79fb3?w=1400&q=80&fm=jpg&fit=max)
+
+#### Temat B: Nauka online (zdjęcie 2)
+
+- Twoje doświadczenie
+- Jak jest w Twoim kraju?
+- Plusy i minusy
+- Online czy w grupie? Twoje zdanie
+
+![Mężczyzna w słuchawkach i koszuli w kratę siedzi przy laptopie, obok leży otwarty zeszyt. Fot. Vitaly Gariev / Unsplash](https://images.unsplash.com/photo-1758874573111-76d77f6ec690?w=1400&q=80&fm=jpg&fit=max)
+
+#### Temat C: Praca w zespole czy samemu? (zdjęcie 3)
+
+- Twoje doświadczenie
+- W jakich zawodach pracuje się w zespole?
+- Plusy i minusy
+- Twoje zdanie
+
+![Kobieta w kraciastej marynarce mówi do kilku osób przy stołach w jasnym biurze. Fot. Vitaly Gariev / Unsplash](https://images.unsplash.com/photo-1758691736722-cda1858056e0?w=1400&q=80&fm=jpg&fit=max)
+
+#### Temat D: Nauka języka obcego (zdjęcie 4)
+
+- Jakich języków się uczyłeś / uczyłaś?
+- Języki w szkołach w Twoim kraju
+- Co pomaga, a co przeszkadza?
+- Twoje zdanie: jak uczyć się najlepiej?
+
+![Dorośli ludzie siedzą w jasnej sali z drewnianymi ławkami i słuchają. Fot. Vitaly Gariev / Unsplash](https://images.unsplash.com/photo-1758270704113-9fb2ac81788f?w=1400&q=80&fm=jpg&fit=max)
+
+<embed source="https://werba-way.vercel.app/embed/pl-telc-mow-05-prezentacja/comm-tasks">
+Zadania komunikacyjne: prezentacja
+</embed>
+
+### 🧩 Elementy języka — jak na egzaminie telc
+
+<embed source="https://werba-way.vercel.app/embed/pl-telc-mow-05-prezentacja/grammar?blocks=el1,el2">
+Elementy języka: rozmowa i e-mail
+</embed>
 
 ---
 
 ## ✅ 6. Podsumowanie
 
-Ta część pojawi się tu za kilka minut.
+<aside class="lp-callout" data-tone="green"><span class="lp-callout-icon" aria-hidden="true">🏁</span><div class="lp-callout-body">
+
+<b>Co już potrafię?</b>
+
+- ☐ Układam prezentację na dwie minuty: wstęp, trzy punkty i zakończenie.
+- ☐ Łączę punkty: <i>po pierwsze, poza tym, na koniec</i>.
+- ☐ Wyjaśniam, dlaczego tak myślę: <i>ponieważ, bo, dlatego, więc</i>.
+- ☐ Mówię o pracy i nauce, a na kartce mam tylko słowa-klucze.
+
+</div></aside>
+
+🔙 Na początku lekcji mówiłeś / mówiłaś pół minuty o swojej nauce. Teraz ostatni temat: <b>Czego uczymy się od innych ludzi?</b> Spójrz na zdjęcie i mów minutę: wstęp, dwa punkty, podsumowanie. Co się zmieniło?
+
+![Cztery osoby gotują razem w kuchni: kobieta miesza warzywa na patelni, inni kroją i rozmawiają. Fot. Sweet Life / Unsplash](https://images.unsplash.com/photo-1683624328172-88fb24625ec1?w=1400&q=80&fm=jpg&fit=max)
 
 ---
 
