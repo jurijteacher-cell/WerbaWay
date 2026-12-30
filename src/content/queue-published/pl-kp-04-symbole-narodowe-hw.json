@@ -1,0 +1,377 @@
+{
+  "lesson_id": "pl-kp-04-symbole-narodowe",
+  "exercise_type": "fill-in-blank",
+  "title": "Praca domowa: inne flagi, inne symbole",
+  "instruction": "Sześć ćwiczeń: nowe kraje i nowe miasta.",
+  "estimated_minutes": 25,
+  "blocks": [
+    {
+      "block_id": "h1",
+      "part": 1,
+      "exercise_type": "matching",
+      "title": "Jaki to kraj? Połącz flagę z krajem",
+      "instruction": "Połącz w pary.",
+      "items": [
+        {
+          "id": "h1-1",
+          "left": "niebieski i żółty",
+          "right": "Ukraina",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h1-2",
+          "left": "żółty, zielony i czerwony, trzy poziome pasy",
+          "right": "Litwa",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h1-3",
+          "left": "czarny, czerwony i złoty",
+          "right": "Niemcy",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h1-4",
+          "left": "zielony, biały i czerwony, trzy pionowe pasy",
+          "right": "Włochy",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h1-5",
+          "left": "biały i czerwony pas, a z boku niebieski trójkąt",
+          "right": "Czechy",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "h2",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Syrenka z Warszawy: uzupełnij tekst",
+      "instruction": "Wybierz dobrą formę.",
+      "text": "Warszawa ma {h2-1} symbol: to syrenka. Syrenka jest w herbie {h2-2}. To pół kobieta, a pół ryba. W jednej ręce ma {h2-3}, a w drugiej tarczę. Stara {h2-4} mówi, że syrenka mieszkała w Wiśle i pięknie śpiewała. Dziś turyści robią {h2-5} przy pomniku. {h2-6} pomnik jest na Rynku Starego Miasta.",
+      "items": [
+        {
+          "id": "h2-1",
+          "answer": "swój",
+          "accept": [],
+          "options": [
+            "swoja",
+            "swój",
+            "swoje"
+          ],
+          "explanation": "ten symbol → swój",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "h2-2",
+          "answer": "miasta",
+          "accept": [],
+          "options": [
+            "miasta",
+            "miastu",
+            "miasto"
+          ],
+          "explanation": "-o → -a",
+          "grammar_point": "dopelniacz-przyimki"
+        },
+        {
+          "id": "h2-3",
+          "answer": "miecz",
+          "accept": [],
+          "options": [
+            "mieczu",
+            "miecza",
+            "miecz"
+          ],
+          "explanation": "rzecz, bez zmiany",
+          "grammar_point": "biernik-rzeczownik"
+        },
+        {
+          "id": "h2-4",
+          "answer": "legenda",
+          "accept": [],
+          "options": [
+            "legenda",
+            "legendę",
+            "legendy"
+          ],
+          "explanation": "kto? co? → legenda",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h2-5",
+          "answer": "zdjęcia",
+          "accept": [],
+          "options": [
+            "zdjęcia",
+            "zdjęć",
+            "zdjęciami"
+          ],
+          "explanation": "dużo rzeczy, bez zmiany",
+          "grammar_point": "biernik-rzeczownik"
+        },
+        {
+          "id": "h2-6",
+          "answer": "Znany",
+          "accept": [],
+          "options": [
+            "Znana",
+            "Znane",
+            "Znany"
+          ],
+          "explanation": "ten pomnik → -y",
+          "grammar_point": "przymiotnik-mianownik"
+        }
+      ]
+    },
+    {
+      "block_id": "h3",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Koszulka na mecz: wpisz formy",
+      "instruction": "Wpisz słowo w dobrej formie. Czasem forma się nie zmienia.",
+      "text": "Piszę do Ciebie ze sklepu sportowego. Szukam prezentu dla brata, bo brat kocha piłkę nożną. Widzę białą {h3-1} z orłem i czerwoną {h3-2} na głowę. Jest też duży {h3-3} z napisem „Polska”. Sprzedawca pokazuje mi małą {h3-4} na samochód. Kupię {h3-5}, bo jest ładny i ciepły. Na trybunach brat zawsze śpiewa {h3-6}!",
+      "items": [
+        {
+          "id": "h3-1",
+          "answer": "koszulkę",
+          "accept": [],
+          "hint": "koszulka",
+          "explanation": "-a → -ę",
+          "grammar_point": "biernik-rzeczownik"
+        },
+        {
+          "id": "h3-2",
+          "answer": "czapkę",
+          "accept": [],
+          "hint": "czapka",
+          "explanation": "-a → -ę",
+          "grammar_point": "biernik-rzeczownik"
+        },
+        {
+          "id": "h3-3",
+          "answer": "szalik",
+          "accept": [],
+          "hint": "szalik",
+          "explanation": "ten szalik, bez zmiany",
+          "grammar_point": "biernik-rzeczownik"
+        },
+        {
+          "id": "h3-4",
+          "answer": "flagę",
+          "accept": [],
+          "hint": "flaga",
+          "explanation": "-a → -ę",
+          "grammar_point": "biernik-rzeczownik"
+        },
+        {
+          "id": "h3-5",
+          "answer": "szalik",
+          "accept": [],
+          "hint": "szalik",
+          "explanation": "rzecz, bez zmiany",
+          "grammar_point": "biernik-rzeczownik"
+        },
+        {
+          "id": "h3-6",
+          "answer": "hymn",
+          "accept": [],
+          "hint": "hymn",
+          "explanation": "rzecz, bez zmiany",
+          "grammar_point": "biernik-rzeczownik"
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Jaki, jaka, jakie? W muzeum",
+      "instruction": "Wybierz dobrą formę.",
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "W pierwszej sali jest ___ mapa.",
+          "answer": "stara",
+          "options": [
+            "stary",
+            "stara",
+            "stare"
+          ],
+          "explanation": "ta mapa → -a",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "h4-2",
+          "text": "Obok wisi ___ portret króla.",
+          "answer": "duży",
+          "options": [
+            "duża",
+            "duży",
+            "duże"
+          ],
+          "explanation": "ten portret → -y",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "h4-3",
+          "text": "To jest ___ krzesło.",
+          "answer": "drewniane",
+          "options": [
+            "drewniana",
+            "drewniany",
+            "drewniane"
+          ],
+          "explanation": "to krzesło → -e",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "h4-4",
+          "text": "Na stole leżą ___ monety.",
+          "answer": "srebrne",
+          "options": [
+            "srebrne",
+            "srebrny",
+            "srebrna"
+          ],
+          "explanation": "dużo rzeczy → -e",
+          "grammar_point": "liczba-mnoga-mianownik"
+        },
+        {
+          "id": "h4-5",
+          "text": "Przewodnik ma ___ głos.",
+          "answer": "niski",
+          "options": [
+            "niska",
+            "niski",
+            "nisky"
+          ],
+          "explanation": "ten głos, po k → -i",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "h4-6",
+          "text": "W drugiej sali jest ___ okno.",
+          "answer": "wysokie",
+          "options": [
+            "wysoka",
+            "wysoke",
+            "wysokie"
+          ],
+          "explanation": "to okno, po k → -ie",
+          "grammar_point": "przymiotnik-mianownik"
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Stolica czego? Wpisz kraj",
+      "instruction": "Wpisz słowo z nawiasu w dobrej formie.",
+      "items": [
+        {
+          "id": "h5-1",
+          "text": "Bratysława to stolica ___. (Słowacja)",
+          "answer": "Słowacji",
+          "explanation": "po j → -i",
+          "grammar_point": "dopelniacz-przyimki"
+        },
+        {
+          "id": "h5-2",
+          "text": "Mińsk to stolica ___. (Białoruś)",
+          "answer": "Białorusi",
+          "explanation": "ś → -si",
+          "grammar_point": "dopelniacz-przyimki"
+        },
+        {
+          "id": "h5-3",
+          "text": "Madryt to stolica ___. (Hiszpania)",
+          "answer": "Hiszpanii",
+          "explanation": "-ia → -ii",
+          "grammar_point": "dopelniacz-przyimki"
+        },
+        {
+          "id": "h5-4",
+          "text": "Wiedeń to stolica ___. (Austria)",
+          "answer": "Austrii",
+          "explanation": "-ia → -ii",
+          "grammar_point": "dopelniacz-przyimki"
+        },
+        {
+          "id": "h5-5",
+          "text": "Kijów to stolica ___. (Ukraina)",
+          "answer": "Ukrainy",
+          "explanation": "n → -y",
+          "grammar_point": "dopelniacz-przyimki"
+        },
+        {
+          "id": "h5-6",
+          "text": "Hamburg to duże miasto ___. (Niemcy)",
+          "answer": "Niemiec",
+          "explanation": "Niemcy → Niemiec",
+          "grammar_point": "dopelniacz-przyimki"
+        }
+      ]
+    },
+    {
+      "block_id": "h6",
+      "part": 1,
+      "exercise_type": "sentence-building",
+      "title": "Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Kliknij błędne słowo i popraw je.",
+      "items": [
+        {
+          "id": "h6-1",
+          "prompt": "Ta piosenka ma trzy kuplety.",
+          "answer": "Ta piosenka ma trzy zwrotki.",
+          "accept": [],
+          "explanation": "część piosenki → zwrotka",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "h6-2",
+          "prompt": "To jest bank dzierżawny.",
+          "answer": "To jest bank państwowy.",
+          "accept": [],
+          "explanation": "państwo → państwowy",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "h6-3",
+          "prompt": "Na ścianie wisi stary mapa.",
+          "answer": "Na ścianie wisi stara mapa.",
+          "accept": [],
+          "explanation": "ta mapa → -a",
+          "grammar_point": "przymiotnik-mianownik"
+        },
+        {
+          "id": "h6-4",
+          "prompt": "Dziewczynka rysuje mała rybę.",
+          "answer": "Dziewczynka rysuje małą rybę.",
+          "accept": [],
+          "explanation": "-a → -ą",
+          "grammar_point": "biernik-przymiotnik"
+        },
+        {
+          "id": "h6-5",
+          "prompt": "W zoo widzimy szary wilk.",
+          "answer": "W zoo widzimy szarego wilka.",
+          "accept": [],
+          "explanation": "zwierzę → -ego, -a",
+          "grammar_point": "biernik-przymiotnik"
+        },
+        {
+          "id": "h6-6",
+          "prompt": "Znam historię tej miasta.",
+          "answer": "Znam historię tego miasta.",
+          "accept": [],
+          "explanation": "to miasto → tego miasta",
+          "grammar_point": "dopelniacz-przyimki"
+        }
+      ]
+    }
+  ]
+}
