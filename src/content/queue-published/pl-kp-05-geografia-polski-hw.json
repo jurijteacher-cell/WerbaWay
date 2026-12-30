@@ -1,0 +1,421 @@
+{
+  "lesson_id": "pl-kp-05-geografia-polski",
+  "exercise_type": "fill-in-blank",
+  "title": "Praca domowa: Ukraina i wakacje",
+  "instruction": "Sześć ćwiczeń: nowe miejsca na mapie.",
+  "estimated_minutes": 25,
+  "blocks": [
+    {
+      "block_id": "h1",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Mapa Ukrainy: uzupełnij tekst",
+      "instruction": "Wybierz dobrą formę.",
+      "text": "Ukraina to duży kraj. Jej stolica, Kijów, leży nad {h1-1}. Na zachodzie są Karpaty. Najwyższa {h1-2} to Howerla. Lato wiele osób spędza nad {h1-3} Czarnym. Ukraina ma siedmiu {h1-4}. Na zachodzie graniczy z Polską, ze Słowacją i z {h1-5}. Na południu {h1-6} graniczy z Rumunią i z Mołdawią.",
+      "items": [
+        {
+          "id": "h1-1",
+          "answer": "Dnieprem",
+          "accept": [],
+          "options": [
+            "Dnieprze",
+            "Dniepr",
+            "Dnieprem"
+          ],
+          "explanation": "woda → nad, -em",
+          "grammar_point": "narzednik-pelny"
+        },
+        {
+          "id": "h1-2",
+          "answer": "góra",
+          "accept": [],
+          "options": [
+            "góra",
+            "górą",
+            "góry"
+          ],
+          "explanation": "to jest co? → góra",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h1-3",
+          "answer": "Morzem",
+          "accept": [],
+          "options": [
+            "Morze",
+            "Morzem",
+            "Morzu"
+          ],
+          "explanation": "-e → -em",
+          "grammar_point": "narzednik-pelny"
+        },
+        {
+          "id": "h1-4",
+          "answer": "sąsiadów",
+          "accept": [],
+          "options": [
+            "sąsiadami",
+            "sąsiady",
+            "sąsiadów"
+          ],
+          "explanation": "siedmiu sąsiadów",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "h1-5",
+          "answer": "Węgrami",
+          "accept": [],
+          "options": [
+            "Węgrami",
+            "Węgry",
+            "Węgrem"
+          ],
+          "explanation": "Węgry → Węgrami",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "h1-6",
+          "answer": "także",
+          "accept": [],
+          "options": [
+            "tak",
+            "taki",
+            "także"
+          ],
+          "explanation": "także = też",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "h2",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Tydzień pod żaglami: wpisz formy",
+      "instruction": "Wpisz słowo w dobrej formie.",
+      "text": "Cześć, Kasiu! Piszę z małej łódki. Jesteśmy na {h2-1} i pływamy po jeziorach. Wieczorem robimy ognisko nad {h2-2}. W sobotę jedziemy na {h2-3}, do Gdyni. Moja siostra woli chodzić po {h2-4}, więc jest teraz w {h2-5}. Mówi, że to jej {h2-6} wakacje!",
+      "items": [
+        {
+          "id": "h2-1",
+          "answer": "Mazurach",
+          "accept": [],
+          "hint": "Mazury",
+          "explanation": "Mazury → na Mazurach",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "h2-2",
+          "answer": "wodą",
+          "accept": [],
+          "hint": "woda",
+          "explanation": "-a → -ą",
+          "grammar_point": "narzednik-pelny"
+        },
+        {
+          "id": "h2-3",
+          "answer": "północ",
+          "accept": [],
+          "hint": "północ",
+          "explanation": "dokąd? → na północ",
+          "grammar_point": "przyimki-kierunku"
+        },
+        {
+          "id": "h2-4",
+          "answer": "górach",
+          "accept": [],
+          "hint": "góry",
+          "explanation": "po górach",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "h2-5",
+          "answer": "Tatrach",
+          "accept": [],
+          "hint": "Tatry",
+          "explanation": "Tatry → w Tatrach",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "h2-6",
+          "answer": "najlepsze",
+          "accept": [],
+          "hint": "dobre",
+          "explanation": "naj- : dobre → najlepsze",
+          "grammar_point": "stopniowanie"
+        }
+      ]
+    },
+    {
+      "block_id": "h3",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Nad, w czy na?",
+      "instruction": "Wybierz dobre słowo.",
+      "items": [
+        {
+          "id": "h3-1",
+          "text": "Hotel stoi ___ jeziorem.",
+          "answer": "nad",
+          "options": [
+            "nad",
+            "na",
+            "w"
+          ],
+          "explanation": "woda → nad",
+          "grammar_point": "narzednik-pelny"
+        },
+        {
+          "id": "h3-2",
+          "text": "Narciarze trenują ___ Alpach.",
+          "answer": "w",
+          "options": [
+            "nad",
+            "na",
+            "w"
+          ],
+          "explanation": "góry → w",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "h3-3",
+          "text": "Babcia urodziła się ___ Pomorzu.",
+          "answer": "na",
+          "options": [
+            "nad",
+            "na",
+            "w"
+          ],
+          "explanation": "region Pomorze → na",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "h3-4",
+          "text": "Paryż leży ___ Sekwaną.",
+          "answer": "nad",
+          "options": [
+            "nad",
+            "na",
+            "w"
+          ],
+          "explanation": "rzeka → nad",
+          "grammar_point": "narzednik-pelny"
+        },
+        {
+          "id": "h3-5",
+          "text": "W niedzielę jedziemy ___ rzekę.",
+          "answer": "nad",
+          "options": [
+            "nad",
+            "na",
+            "w"
+          ],
+          "explanation": "dokąd? → nad rzekę",
+          "grammar_point": "narzednik-pelny"
+        },
+        {
+          "id": "h3-6",
+          "text": "Owce chodzą ___ Beskidach.",
+          "answer": "w",
+          "options": [
+            "nad",
+            "na",
+            "w"
+          ],
+          "explanation": "góry → w",
+          "grammar_point": "miejscownik-miejsce"
+        }
+      ]
+    },
+    {
+      "block_id": "h4",
+      "part": 1,
+      "exercise_type": "fill-in-blank",
+      "title": "Rekordy świata: wpisz formę z naj-",
+      "instruction": "Zmień słowo z nawiasu na formę z naj-.",
+      "items": [
+        {
+          "id": "h4-1",
+          "text": "Mount Everest to ___ góra świata. (wysoka)",
+          "answer": "najwyższa",
+          "explanation": "wysoka → najwyższa",
+          "grammar_point": "stopniowanie"
+        },
+        {
+          "id": "h4-2",
+          "text": "Pacyfik to ___ ocean. (duży)",
+          "answer": "największy",
+          "explanation": "duży → największy",
+          "grammar_point": "stopniowanie"
+        },
+        {
+          "id": "h4-3",
+          "text": "Luty to ___ miesiąc. (krótki)",
+          "answer": "najkrótszy",
+          "explanation": "krótki → najkrótszy",
+          "grammar_point": "stopniowanie"
+        },
+        {
+          "id": "h4-4",
+          "text": "Watykan to ___ państwo świata. (małe)",
+          "answer": "najmniejsze",
+          "explanation": "małe → najmniejsze",
+          "grammar_point": "stopniowanie"
+        },
+        {
+          "id": "h4-5",
+          "text": "Jaka jest ___ rzeka w Ukrainie? (długa)",
+          "answer": "najdłuższa",
+          "explanation": "długa → najdłuższa",
+          "grammar_point": "stopniowanie"
+        },
+        {
+          "id": "h4-6",
+          "text": "To jest nasze ___ zdjęcie. (stare)",
+          "answer": "najstarsze",
+          "explanation": "stare → najstarsze",
+          "grammar_point": "stopniowanie"
+        }
+      ]
+    },
+    {
+      "block_id": "h5",
+      "part": 1,
+      "exercise_type": "sentence-building",
+      "title": "Ułóż zdanie",
+      "instruction": "Ułóż zdanie ze słów.",
+      "items": [
+        {
+          "id": "h5-1",
+          "words": [
+            "Hiszpania",
+            "graniczy",
+            "z",
+            "Francją"
+          ],
+          "answer": "Hiszpania graniczy z Francją.",
+          "accept": [
+            "Z Francją graniczy Hiszpania."
+          ],
+          "explanation": "z kim? → -ą",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "h5-2",
+          "words": [
+            "Wilno",
+            "leży",
+            "na",
+            "wschodzie",
+            "Litwy"
+          ],
+          "answer": "Wilno leży na wschodzie Litwy.",
+          "accept": [
+            "Na wschodzie Litwy leży Wilno."
+          ],
+          "explanation": "gdzie? → na wschodzie",
+          "grammar_point": "miejscownik-miejsce"
+        },
+        {
+          "id": "h5-3",
+          "words": [
+            "W",
+            "sierpniu",
+            "jedziemy",
+            "nad",
+            "morze"
+          ],
+          "answer": "W sierpniu jedziemy nad morze.",
+          "accept": [
+            "Jedziemy w sierpniu nad morze.",
+            "Jedziemy nad morze w sierpniu.",
+            "Nad morze jedziemy w sierpniu."
+          ],
+          "explanation": "dokąd? → nad morze",
+          "grammar_point": "przyimki-kierunku"
+        },
+        {
+          "id": "h5-4",
+          "words": [
+            "Praga",
+            "leży",
+            "nad",
+            "Wełtawą"
+          ],
+          "answer": "Praga leży nad Wełtawą.",
+          "accept": [
+            "Nad Wełtawą leży Praga."
+          ],
+          "explanation": "rzeka → nad, -ą",
+          "grammar_point": "narzednik-pelny"
+        },
+        {
+          "id": "h5-5",
+          "words": [
+            "To",
+            "jest",
+            "najpiękniejsze",
+            "miejsce",
+            "w",
+            "górach"
+          ],
+          "answer": "To jest najpiękniejsze miejsce w górach.",
+          "accept": [
+            "To najpiękniejsze miejsce jest w górach.",
+            "To miejsce w górach jest najpiękniejsze."
+          ],
+          "explanation": "to miejsce → -e",
+          "grammar_point": "stopniowanie"
+        }
+      ]
+    },
+    {
+      "block_id": "h6",
+      "part": 1,
+      "exercise_type": "sentence-building",
+      "title": "Popraw błąd",
+      "instruction": "W każdym zdaniu jest jeden błąd. Kliknij błędne słowo i popraw je.",
+      "items": [
+        {
+          "id": "h6-1",
+          "prompt": "W czerwcu odpoczywałem na morzu w Kołobrzegu.",
+          "answer": "W czerwcu odpoczywałem nad morzem w Kołobrzegu.",
+          "accept": [],
+          "explanation": "hotel, plaża → nad morzem",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "h6-2",
+          "prompt": "Rzeszów leży na schodzie Polski.",
+          "answer": "Rzeszów leży na wschodzie Polski.",
+          "accept": [],
+          "explanation": "strona świata → wschód",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "h6-3",
+          "prompt": "Włochy to ciepła kraina.",
+          "answer": "Włochy to ciepły kraj.",
+          "accept": [],
+          "explanation": "państwo → kraj",
+          "grammar_point": "kalki-uk"
+        },
+        {
+          "id": "h6-4",
+          "prompt": "Szwecja graniczy z Norwegia.",
+          "answer": "Szwecja graniczy z Norwegią.",
+          "accept": [],
+          "explanation": "-a → -ą",
+          "grammar_point": "narzednik-zawod-z"
+        },
+        {
+          "id": "h6-5",
+          "prompt": "To jest najstarsze ulica w mieście.",
+          "answer": "To jest najstarsza ulica w mieście.",
+          "accept": [],
+          "explanation": "ta ulica → -a",
+          "grammar_point": "stopniowanie"
+        }
+      ]
+    }
+  ]
+}

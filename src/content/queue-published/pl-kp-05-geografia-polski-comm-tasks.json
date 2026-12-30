@@ -1,0 +1,101 @@
+{
+  "lesson_id": "pl-kp-05-geografia-polski",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: mapa Polski",
+  "instruction": "Otwórz mapę Polski. Przeczytaj sytuację i rozmawiaj z nauczycielem.",
+  "estimated_minutes": 20,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Co pani wie o Polsce?",
+      "back_scenario": "Rozmowa w konsulacie. Najpierw przeczytaj przykładową rozmowę. Potem rozmawiaj jeszcze raz: teraz konsul pyta Ciebie.",
+      "back_checklist": [
+        "Powiedz, jakie miasto jest stolicą i nad jaką rzeką leży.",
+        "Powiedz, z kim graniczy Polska: minimum cztery kraje.",
+        "Powiedz, gdzie jest morze, a gdzie są góry.",
+        "Powiedz, jaki szczyt jest najwyższy.",
+        "Powiedz, jakie miasto chcesz zobaczyć i dlaczego."
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Konsul",
+          "line": "Porozmawiamy o geografii. Jakie miasto jest stolicą Polski?"
+        },
+        {
+          "speaker": "Iryna",
+          "line": "Warszawa. To największe miasto w Polsce."
+        },
+        {
+          "speaker": "Konsul",
+          "line": "A nad jaką rzeką leży Warszawa?"
+        },
+        {
+          "speaker": "Iryna",
+          "line": "Nad Wisłą."
+        },
+        {
+          "speaker": "Konsul",
+          "line": "Z jakimi krajami graniczy Polska?"
+        },
+        {
+          "speaker": "Iryna",
+          "line": "Na wschodzie z Ukrainą i Białorusią, na zachodzie z Niemcami…"
+        },
+        {
+          "speaker": "Konsul",
+          "line": "A na południu?"
+        },
+        {
+          "speaker": "Iryna",
+          "line": "Na południu z Czechami i ze Słowacją."
+        },
+        {
+          "speaker": "Konsul",
+          "line": "Dobrze. Gdzie są najwyższe góry?"
+        },
+        {
+          "speaker": "Iryna",
+          "line": "Na południu. To Tatry. Najwyższy szczyt to Rysy."
+        },
+        {
+          "speaker": "Konsul",
+          "line": "Była pani w Polsce?"
+        },
+        {
+          "speaker": "Iryna",
+          "line": "Jeszcze nie. Bardzo chcę zobaczyć Kraków, bo mój dziadek stamtąd pochodził."
+        },
+        {
+          "speaker": "Konsul",
+          "line": "To piękne miasto. Dziękuję."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Wakacje: morze, góry czy jezioro?",
+      "back_scenario": "Planujecie razem tydzień w Polsce. Ty chcesz jechać w jedno miejsce, a przyjaciel (nauczyciel) w inne. Musicie wybrać jedno.",
+      "back_checklist": [
+        "Powiedz, dokąd chcesz jechać: nad morze, w góry, na Mazury.",
+        "Powiedz, gdzie to jest: na północy, na południu…",
+        "Powiedz, co tam można robić.",
+        "Zapytaj przyjaciela, dlaczego nie chce tam jechać.",
+        "Wybierzcie jedno miejsce."
+      ]
+    },
+    {
+      "id": "c3",
+      "mode": "play",
+      "front_title": "Zgadnij miasto",
+      "back_scenario": "Wybierz na mapie polskie miasto, ale nie mów, które. Nauczyciel pyta, a Ty odpowiadasz całym zdaniem. Potem zamiana.",
+      "back_checklist": [
+        "Powiedz, czy leży na północy, na południu, na wschodzie czy na zachodzie.",
+        "Powiedz, czy leży nad rzeką albo nad morzem.",
+        "Powiedz, czy jest duże, czy małe.",
+        "Na końcu powiedz: „To jest…”."
+      ]
+    }
+  ]
+}
