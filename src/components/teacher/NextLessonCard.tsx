@@ -4,7 +4,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { useT } from '@/i18n/client';
 import { createClient } from '@/lib/supabase/client';
-import { sendDock } from '@/lib/board/dock-send';
+import { relayDock } from '@/lib/board/dock-send';
 import type { ChatRow } from '@/lib/dock/protocol';
 import type { NextLesson } from '@/lib/lesson-timeline';
 
@@ -28,7 +28,7 @@ export function NextLessonCard({ studentId, next, granted }: { studentId: string
       });
       const j = (await r.json().catch(() => ({}))) as { ok?: boolean; chat?: ChatRow | null };
       if (!r.ok || !j.ok) throw new Error();
-      if (j.chat) void sendDock(createClient(), studentId, [{ k: 'chat', m: j.chat }]);
+      if (j.chat) relayDock(createClient(), studentId, { k: 'chat', m: j.chat });
       setState('done');
     } catch {
       setState('err');

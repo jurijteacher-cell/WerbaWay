@@ -4,6 +4,7 @@ import { loadPage } from '@/lib/pages/pages';
 import { fetchCourseOverrides, withCourse } from '@/lib/pages/course';
 import { randomBytes } from 'crypto';
 import { t as tr } from '@/i18n/server';
+import { dropLessonChat, postLessonChat } from '@/lib/lesson-chat';
 import { syncContent } from '@/lib/pages/store';
 
 export const dynamic = 'force-dynamic';
@@ -109,7 +110,8 @@ export async function GET(req: Request) {
 }
 
 /**
- * POST { slug, studentId, on } — відкрити / закрити лекцію учню
+ * POST { slug, studentId, on } — задати лекцію учню (+ картка з кнопкою в його чат) / закрити (картка зникає).
+ *   Повертає рядок чату / id прибраних карток — клієнт розсилає їх у живий канал учня.
  * POST { slug, link: 'create' | 'revoke' } — створити публічне посилання / вимкнути чинне
  */
 export async function POST(req: Request) {
@@ -122,7 +124,8 @@ export async function POST(req: Request) {
     on?: boolean;
     link?: 'create' | 'revoke';
   };
-  if (!slug || !loadPage(slug)) return NextResponse.json({ error: 'bad request' }, { status: 400 });
+  const page = slug ? loadPage(slug) : null;
+  if (!slug || !page) return NextResponse.json({ error: 'bad request' }, { status: 400 });
 
   if (link === 'revoke') {
     const { error } = await t.supabase.from('lecture_shares').update({ revoked_at: new Date().toISOString() }).eq('lesson_slug', slug).is('revoked_at', null);
@@ -137,9 +140,13 @@ export async function POST(req: Request) {
   }
 
   if (!studentId) return NextResponse.json({ error: 'bad request' }, { status: 400 });
-  const { error } = on
-    ? await t.supabase.from('student_access').upsert({ student_id: studentId, kind: 'lesson', ref: slug, granted_by: t.user.id })
-    : await t.supabase.from('student_access').delete().match({ student_id: studentId, kind: 'lesson', ref: slug });
+  const grant = { student_id: studentId, kind: 'lesson', ref: slug };
+  if (!on) {
+    const { error } = await t.supabase.from('student_access').delete().match(grant);
+    if (error) return NextResponse.json({ error: error.message }, { status: 500 });
+    return NextResponse.json({ ok: true, removed: await dropLessonChat(t.supabase, studentId, slug) });
+  }
+  const { error } = await t.supabase.from('student_access').upsert({ ...grant, granted_by: t.user.id });
   if (error) return NextResponse.json({ error: error.message }, { status: 500 });
-  return NextResponse.json({ ok: true });
+  return NextResponse.json({ ok: true, chat: await postLessonChat(t.supabase, { studentId, teacherId: t.user.id, meta: page.meta }) });
 }

@@ -12,14 +12,17 @@ import {
   CHAT_PAGE,
   CHAT_RENDER_MAX,
   CHAT_WARN,
+  lessonOf,
   type ChatRow,
   type DockMsg,
+  type LessonCard,
   type LocalChat,
 } from '@/lib/dock/protocol';
 import { useDock } from './DockChannel';
 import { WordsPanel } from './WordsPanel';
 import { ChatFileError, uploadChatFile } from '@/lib/dock/chat-file';
 import { CHAT_ACCEPT, CHAT_FILE_MAX, chatFileKind, chatFileName, chatOpenUrl, fileOf, fmtSize, type ChatFile } from '@/lib/dock/chat-file-types';
+import { DOCK_RELAY } from '@/lib/board/dock-send';
 import { openStudentBoard, useStudentBoardState } from '@/lib/board/student-bridge';
 
 const LS_KEY = 'ww.dock';
@@ -336,8 +339,8 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, r
 
   /* ── прокрутка вниз ── */
   const shown = useMemo(() => {
-    // скасоване слово зникає без сліду
-    const live = msgs.filter((m) => !(m.deleted_at && m.kind === 'word' && m.sender_role === 'student'));
+    // скасоване слово й картка закритої лекції зникають без сліду
+    const live = msgs.filter((m) => !(m.deleted_at && ((m.kind === 'word' && m.sender_role === 'student') || lessonOf(m.meta))));
     const base = filterSlug ? live.filter((m) => m.lesson_slug === filterSlug) : live;
     return base.slice(-CHAT_RENDER_MAX);
   }, [msgs, filterSlug]);
@@ -520,6 +523,20 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, r
       window.removeEventListener('ww:word-unchat', del);
     };
   }, [studentId]);
+  // викладач задав / закрив лекцію деінде на сторінці («Поділитися», «Наступна лекція») — шлемо нашим каналом
+  useEffect(() => {
+    const on = (e: Event) => {
+      const d = (e as CustomEvent<{ studentId: string; msg: DockMsg }>).detail;
+      if (d?.studentId !== studentId) return;
+      e.preventDefault();
+      const { msg } = d;
+      if (msg.k === 'chat') setMsgs((p) => mergeRows(p, [msg.m]));
+      if (msg.k === 'chat-del') setMsgs((p) => p.map((x) => (x.id === msg.id ? { ...x, deleted_at: new Date().toISOString() } : x)));
+      void send(msg);
+    };
+    window.addEventListener(DOCK_RELAY, on);
+    return () => window.removeEventListener(DOCK_RELAY, on);
+  }, [studentId, send]);
   async function more() {
     const first = msgs[0];
     if (!first || loadingMore) return;
@@ -582,7 +599,9 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, r
       );
       prevDay = day;
     }
-    if (m.lesson_slug && m.lesson_slug !== prevSlug) {
+    const card = m.deleted_at ? null : lessonOf(m.meta);
+    // картка лекції сама є посиланням — чип над нею зайвий
+    if (m.lesson_slug && m.lesson_slug !== prevSlug && !card) {
       items.push(
         <div key={`l-${m.id}`} className="ww-dock-lessonchip">
           <Link href={`/learn/${m.lesson_slug}${typeof m.page_idx === 'number' ? `?p=${m.page_idx + 1}` : ''}`}>
@@ -616,7 +635,9 @@ export function ClassDock({ role, studentId, studentName, lesson, defaultOpen, r
           onPointerLeave={cancelPress}
           onPointerCancel={cancelPress}
         >
-          {!del && fileOf(m.meta) ? (
+          {card ? (
+            <LessonBody l={card} onGo={() => !desktop && toggle(false)} t={t} />
+          ) : !del && fileOf(m.meta) ? (
             <FileBody f={fileOf(m.meta)!} local={!!m.local} t={t} />
           ) : (
             <p className="ww-dock-body">{del ? t('повідомлення видалено') : m.kind === 'word' ? <><b>{role === 'teacher' && !own ? t('Учень додав слово') : t('Нове слово')}:</b> {wordBody(m, locale)}</> : <Linkified text={m.body} />}</p>
@@ -867,6 +888,22 @@ function wordBody(m: { body: string; meta?: Record<string, unknown> | null }, lo
   const term = m.meta?.term;
   const tr = (m.meta?.i18n as Record<string, { t?: string }> | null | undefined)?.[locale]?.t;
   return typeof term === 'string' && tr ? `${term} — ${tr}` : m.body;
+}
+
+/** «Нова лекція»: назва й кнопка; на телефоні аркуш чату згортається, щоб не закривати лекцію */
+function LessonBody({ l, onGo, t }: { l: LessonCard; onGo: () => void; t: (k: string) => string }) {
+  return (
+    <div className="ww-dock-lesson" data-testid="dock-lesson">
+      <p className="ww-dock-lesson-label">{t('Нова лекція')}</p>
+      <p className="ww-dock-lesson-title">
+        {l.icon && !/[/:]/.test(l.icon) ? `${l.icon} ` : ''}
+        {l.title}
+      </p>
+      <Link href={`/learn/${l.slug}`} onClick={onGo} className="ww-btn ww-btn-primary ww-btn-sm">
+        {t('Перейти до лекції')}
+      </Link>
+    </div>
+  );
 }
 
 /** Картинка (мініатюра, клік — відкрити повністю) або картка документа з назвою й розміром */

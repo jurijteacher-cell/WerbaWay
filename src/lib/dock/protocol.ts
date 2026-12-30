@@ -49,6 +49,14 @@ export type DockPresence = {
   at: number;
 };
 
+/** Картка «Нова лекція» в чаті (meta.lesson; пише сервер — src/lib/lesson-chat.ts) */
+export type LessonCard = { slug: string; title: string; icon: string | null };
+export function lessonOf(meta: Record<string, unknown> | null | undefined): LessonCard | null {
+  const l = meta?.lesson as Partial<LessonCard> | null | undefined;
+  if (!l || typeof l.slug !== 'string' || !/^[a-z0-9][a-z0-9-]*$/.test(l.slug) || typeof l.title !== 'string') return null;
+  return { slug: l.slug, title: l.title, icon: typeof l.icon === 'string' ? l.icon : null };
+}
+
 export const CHAT_MAX = 2000;
 export const CHAT_WARN = 1800;
 /** скільки повідомлень рендеримо (старіші — «Показати раніше») */

@@ -1,13 +1,14 @@
 import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import { loadPage } from '@/lib/pages/pages';
+import { postLessonChat } from '@/lib/lesson-chat';
 import { syncContent } from '@/lib/pages/store';
 
 export const dynamic = 'force-dynamic';
 
 /**
  * POST { studentId, slug } — задати учню лекцію одним кліком (картка учня → «Наступна лекція»):
- * відкриває лекцію в його «Курсі» (student_access, kind=lesson) і пише в чат класу повідомлення з посиланням.
+ * відкриває лекцію в його «Курсі» (student_access, kind=lesson) і пише в чат класу картку з кнопкою «Перейти до лекції».
  * Повертає рядок чату — клієнт розсилає його в живий канал учня.
  */
 export async function POST(req: Request) {
@@ -27,19 +28,6 @@ export async function POST(req: Request) {
   const { error } = await supabase.from('student_access').upsert({ student_id: studentId, kind: 'lesson', ref: slug, granted_by: user.id });
   if (error) return NextResponse.json({ error: error.message }, { status: 500 });
 
-  const title = `${page.meta.icon ? `${page.meta.icon} ` : ''}${page.meta.title}`;
-  const { data: chat } = await supabase
-    .from('class_messages')
-    .insert({
-      student_id: studentId,
-      sender_id: user.id,
-      sender_role: 'teacher',
-      kind: 'text',
-      body: `📚 Наступна лекція вже відкрита: ${title}`,
-      lesson_slug: slug,
-      page_idx: 0,
-    })
-    .select()
-    .single();
-  return NextResponse.json({ ok: true, chat: chat ?? null });
+  const chat = await postLessonChat(supabase, { studentId, teacherId: user.id, meta: page.meta });
+  return NextResponse.json({ ok: true, chat });
 }

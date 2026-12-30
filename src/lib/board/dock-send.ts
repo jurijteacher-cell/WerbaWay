@@ -26,3 +26,15 @@ export async function sendDock(supabase: SupabaseClient, uid: string, msgs: Dock
     void supabase.removeChannel(ch);
   }
 }
+
+/** Подія «передай учневі»: detail = {studentId, msg} */
+export const DOCK_RELAY = 'ww:dock-relay';
+
+/**
+ * Повідомлення учневі з будь-якого місця сторінки викладача. Чат цього учня вже відкрито в цій вкладці — шле він
+ * (другий канал з тією самою назвою зламав би його) і одразу показує в себе; ні — разовий канал.
+ */
+export function relayDock(supabase: SupabaseClient, studentId: string, msg: DockMsg) {
+  const taken = !window.dispatchEvent(new CustomEvent(DOCK_RELAY, { cancelable: true, detail: { studentId, msg } }));
+  if (!taken) void sendDock(supabase, studentId, [msg]).catch(() => false);
+}

@@ -9,6 +9,9 @@ import { LiveBadge } from '@/components/live/LiveBadge';
 import { useLiveStatuses } from '@/components/live/useLiveStatuses';
 import { guestTopic } from '@/lib/live/protocol';
 import { guestLabel } from '@/lib/guest';
+import { createClient } from '@/lib/supabase/client';
+import { relayDock } from '@/lib/board/dock-send';
+import type { ChatRow } from '@/lib/dock/protocol';
 import { relDay } from '@/lib/students';
 
 type Student = { id: string; name: string; lesson: boolean; viaCourse: boolean; done: boolean };
@@ -16,7 +19,8 @@ type Tab = 'student' | 'link';
 
 /**
  * «Поділитися» лекцією (лише викладач):
- *  • учню — лекція одразу з'являється в його «Курсі» (student_access, kind=lesson);
+ *  • учню — лекція одразу з'являється в його «Курсі» (student_access, kind=lesson),
+ *    а в чат приходить картка з кнопкою «Перейти до лекції»;
  *  • за посиланням — /s/<токен>, відкривається без входу й реєстрації.
  */
 export function ShareButton({ slug, title, compact }: { slug: string; title: string; compact?: boolean }) {
@@ -95,6 +99,11 @@ function ShareDialog({ slug, title, onClose }: { slug: string; title: string; on
     setBusy(null);
     if (!r?.ok) return setErr(t("Не вдалося зберегти. Спробуйте ще раз."));
     setData((d) => d && { ...d, students: d.students.map((x) => (x.id === s.id ? { ...x, lesson: on } : x)) });
+    const j = (await r.json().catch(() => ({}))) as { chat?: ChatRow | null; removed?: string[] };
+    if (on && !j.chat) return setErr(t("Лекцію відкрито, але повідомлення в чат не надіслалося."));
+    const supabase = createClient();
+    if (j.chat) relayDock(supabase, s.id, { k: 'chat', m: j.chat });
+    for (const id of j.removed ?? []) relayDock(supabase, s.id, { k: 'chat-del', id });
   }
 
   async function linkAction(action: 'create' | 'revoke') {
@@ -163,7 +172,7 @@ function ShareDialog({ slug, title, onClose }: { slug: string; title: string; on
 
         {tab === 'student' ? (
           <div className="px-5 pb-5 pt-3">
-            <p className="mb-3 text-sm text-paper-muted">{t("Лекція одразу з’явиться в розділі «Курс» учня.")}</p>
+            <p className="mb-3 text-sm text-paper-muted">{t("Лекція одразу з’явиться в «Курсі» учня, а в чат йому прийде повідомлення з кнопкою.")}</p>
             <input
               value={q}
               onChange={(e) => setQ(e.target.value)}
@@ -179,7 +188,6 @@ function ShareDialog({ slug, title, onClose }: { slug: string; title: string; on
               )}
               <ul className="space-y-1">
                 {list.map((s) => {
-                  const has = s.lesson || s.viaCourse;
                   return (
                     <li key={s.id} className="flex items-center gap-3 rounded-xl px-2 py-1.5 hover:bg-ink-soft">
                       <span className="min-w-0 flex-1">
@@ -188,18 +196,14 @@ function ShareDialog({ slug, title, onClose }: { slug: string; title: string; on
                           {s.done ? t("пройдено разом") : s.viaCourse ? t("відкрито через курс") : s.lesson ? t("відкрито") : t("ще не відкрито")}
                         </span>
                       </span>
-                      {s.viaCourse && !s.lesson ? (
-                        <span className="text-xs font-medium text-correct">{t("✓ курс")}</span>
-                      ) : (
-                        <button
-                          type="button"
-                          disabled={busy === s.id}
-                          onClick={() => void toggle(s)}
-                          className={`ww-btn ww-btn-sm ${has ? 'ww-btn-success' : 'ww-btn-primary'}`}
-                        >
-                          {busy === s.id ? '…' : s.lesson ? t("✓ Відкрито") : t("Відкрити")}
-                        </button>
-                      )}
+                      <button
+                        type="button"
+                        disabled={busy === s.id}
+                        onClick={() => void toggle(s)}
+                        className={`ww-btn ww-btn-sm ${s.lesson ? 'ww-btn-success' : 'ww-btn-primary'}`}
+                      >
+                        {busy === s.id ? '…' : s.lesson ? t("✓ Задано") : t("Задати")}
+                      </button>
                     </li>
                   );
                 })}
