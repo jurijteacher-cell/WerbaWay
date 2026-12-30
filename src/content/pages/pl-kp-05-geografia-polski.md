@@ -263,7 +263,7 @@ Z kim graniczy?
 
 <b>Пастка 1.</b> «Відпочиваємо <b>на</b> морі» — польською <i>na morzu</i> є корабель, а людина на пляжі — <b>nad morzem</b>: ✗ <i>Byłam na morzu</i> → ✓ <i>Byłam <b>nad morzem</b></i>.
 
-<b>Пастка 2.</b> «Їдемо <b>на</b> море» — ✗ <i>Jedziemy na morze</i> → ✓ <i>Jedziemy <b>nad morze</b></i>. Рух, тому слово не змінюється.
+<b>Пастка 2.</b> «Їдемо <b>на</b> море» — ✗ <i>Jedziemy na morze</i> → ✓ <i>Jedziemy <b>nad morze</b></i>. Це рух, тому <i>morze</i> лишається як у словнику.
 
 <b>Пастка 3.</b> «Київ стоїть <b>на</b> Дніпрі» — ✗ <i>Kijów leży na Dnieprze</i> → ✓ <i>Kijów leży <b>nad Dnieprem</b></i>.
 
