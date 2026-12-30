@@ -1,6 +1,6 @@
 ---
 teacherOf: pl-kp-05-geografia-polski
-title: "TEACHER · Od morza do gór: geografia Polski"
+title: TEACHER · Od morza do gór: geografia Polski
 icon: 🧑‍🏫
 level: A1
 number: 5

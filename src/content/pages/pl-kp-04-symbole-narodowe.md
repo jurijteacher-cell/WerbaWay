@@ -1,5 +1,5 @@
 ---
-title: "Symbole narodowe: flaga, godło, hymn"
+title: Symbole narodowe: flaga, godło, hymn
 icon: 🦅
 level: A1
 number: 4

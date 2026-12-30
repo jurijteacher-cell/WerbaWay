@@ -1,6 +1,6 @@
 ---
 teacherOf: pl-kp-04-symbole-narodowe
-title: "TEACHER · Symbole narodowe: flaga, godło, hymn"
+title: TEACHER · Symbole narodowe: flaga, godło, hymn
 icon: 🧑‍🏫
 level: A1
 number: 4

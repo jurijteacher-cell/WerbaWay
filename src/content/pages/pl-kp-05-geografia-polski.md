@@ -1,5 +1,5 @@
 ---
-title: "Od morza do gór: geografia Polski"
+title: Od morza do gór: geografia Polski
 icon: 🗺️
 level: A1
 number: 5
