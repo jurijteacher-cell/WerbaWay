@@ -378,7 +378,7 @@ Czasownik „pracować” na siedem sposobów · Easy Polish
 - Co pomaga, a co przeszkadza?
 - Twoje zdanie: jak uczyć się najlepiej?
 
-![Dorośli ludzie siedzą w jasnej sali z drewnianymi ławkami i słuchają. Fot. Vitaly Gariev / Unsplash](https://images.unsplash.com/photo-1758270704113-9fb2ac81788f?w=1400&q=80&fm=jpg&fit=max)
+![Mężczyzna z książką stoi przed grupą, sześć osób siedzi w ławkach i słucha. Fot. Vitaly Gariev / Unsplash](https://images.unsplash.com/photo-1758270704113-9fb2ac81788f?w=1400&q=80&fm=jpg&fit=max)
 
 <embed source="https://werba-way.vercel.app/embed/pl-telc-mow-05-prezentacja/comm-tasks">
 Zadania komunikacyjne: prezentacja
@@ -419,9 +419,9 @@ Na egzaminie telc piszesz e-mail półoficjalny: do szkoły, firmy, redakcji. Za
 
 | Część e-maila | Zwroty |
 | --- | --- |
-| <b>Powitanie</b> | Szanowny Panie, · Szanowna Pani, · Szanowni Państwo, |
+| <b>Powitanie</b> | Szanowny Panie,<br>Szanowna Pani,<br>Szanowni Państwo, |
 | <b>Dlaczego piszę?</b> | piszę w sprawie + dopełniacz (kursu, ogłoszenia) |
-| <b>Prośba i pytanie</b> | Proszę o informację, czy… / ile… · Chciałbym / Chciałabym zapytać, czy… |
+| <b>Prośba i pytanie</b> | Proszę o informację, czy… / ile…<br>Chciałbym / Chciałabym zapytać, czy… |
 | <b>Zakończenie</b> | Z góry dziękuję za odpowiedź. |
 | <b>Pożegnanie</b> | Z poważaniem (bez kropki i przecinka), niżej imię i nazwisko |
 
