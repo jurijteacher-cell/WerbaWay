@@ -1,0 +1,102 @@
+{
+  "lesson_id": "pl-kp-06-znani-polacy",
+  "exercise_type": "flip-task",
+  "title": "Zadania komunikacyjne: znani Polacy",
+  "instruction": "Przeczytaj sytuację i rozmawiaj z nauczycielem.",
+  "estimated_minutes": 20,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Jakich Polaków pani zna?",
+      "back_scenario": "Rozmowa w konsulacie. Najpierw przeczytaj przykładową rozmowę. Potem rozmawiaj jeszcze raz: teraz konsul pyta Ciebie.",
+      "back_checklist": [
+        "Powiedz trzy nazwiska.",
+        "Powiedz o jednej osobie, kim była.",
+        "Powiedz, co ta osoba zrobiła.",
+        "Powiedz na głos jeden rok.",
+        "Powiedz, kogo cenisz najbardziej i dlaczego."
+      ],
+      "model_dialogue": [
+        {
+          "speaker": "Konsul",
+          "line": "Jakich znanych Polaków pani zna?"
+        },
+        {
+          "speaker": "Oksana",
+          "line": "Znam kilka osób. Na przykład Chopina, Kopernika i Marię Skłodowską-Curie."
+        },
+        {
+          "speaker": "Konsul",
+          "line": "Dobrze. Kim była Maria Skłodowska-Curie?"
+        },
+        {
+          "speaker": "Oksana",
+          "line": "Była fizyczką i chemiczką. Odkryła polon i rad."
+        },
+        {
+          "speaker": "Konsul",
+          "line": "Ile razy dostała Nagrodę Nobla?"
+        },
+        {
+          "speaker": "Oksana",
+          "line": "Dwa razy: w tysiąc dziewięćset trzecim i w tysiąc dziewięćset jedenastym roku."
+        },
+        {
+          "speaker": "Konsul",
+          "line": "A kogo pani ceni najbardziej?"
+        },
+        {
+          "speaker": "Oksana",
+          "line": "Najbardziej cenię Chopina, bo bardzo lubię jego muzykę."
+        },
+        {
+          "speaker": "Konsul",
+          "line": "Gdzie on się urodził?"
+        },
+        {
+          "speaker": "Oksana",
+          "line": "W Żelazowej Woli, blisko Warszawy. Potem wyjechał do Paryża."
+        },
+        {
+          "speaker": "Konsul",
+          "line": "Zna pani jakiegoś polskiego pisarza?"
+        },
+        {
+          "speaker": "Oksana",
+          "line": "Tak, Henryka Sienkiewicza. Napisał „Quo vadis”. Oglądałam film."
+        },
+        {
+          "speaker": "Konsul",
+          "line": "Bardzo dobrze. Dziękuję."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "Zgadnij, kto to był",
+      "back_scenario": "Wybierz jedną osobę z lekcji, ale nie mów nazwiska. Nauczyciel zadaje pytania, a Ty odpowiadasz całym zdaniem. Potem zamiana.",
+      "back_checklist": [
+        "Powiedz, czy to mężczyzna, czy kobieta.",
+        "Powiedz, w którym wieku ta osoba żyła.",
+        "Powiedz, kim była z zawodu.",
+        "Powiedz, co zrobiła.",
+        "Na końcu powiedz: „To był…” albo „To była…”."
+      ]
+    },
+    {
+      "id": "c3",
+      "mode": "play",
+      "front_title": "Nowy pomnik w mieście",
+      "back_scenario": "W Twoim mieście będzie nowy pomnik. Pracujesz w ratuszu. Ty chcesz pomnik jednej osoby, a kolega (nauczyciel) innej. Musicie wybrać jedną.",
+      "back_checklist": [
+        "Powiedz, czyj pomnik chcesz zobaczyć.",
+        "Powiedz, kim była ta osoba i co zrobiła.",
+        "Zapytaj kolegę, kogo on wybiera i dlaczego.",
+        "Powiedz, gdzie pomnik będzie stał.",
+        "Wybierzcie jedną osobę."
+      ]
+    }
+  ]
+}

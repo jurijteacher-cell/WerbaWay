@@ -36,3 +36,11 @@ wiosną · latem · jesienią · zimą
 
 - Про час самого свята *w* і *na* взаємозамінні; запрошення й мета — лише *na* (zapraszam na święta, prezenty na święta).
 - Пастка укр / рос: «після свят» → ✗ po świąt → ✓ po świętach.
+
+## 5. Рік: w którym roku? (додано 02.01.2027; джерело: zpe.gov.pl «Odmiana liczebnika i zaimka»)
+- Змінюються **лише дві останні цифри**, початок — звичайне число: w tysiąc osiemset **dziesiątym** roku, w dwa tysiące **piątym** roku.
+- 21–99: змінюються **обидва** слова: w tysiąc dziewięćset **siedemdziesiątym ósmym** roku. Пастка укр / рос: «сорок дев'ятому» → ✗ czterdzieści dziewiątym.
+- -ym; лише drugi, trzeci → **-im**.
+- Круглі: 2000 — w **dwutysięcznym** roku, 1900 — w tysiąc **dziewięćsetnym** roku. ✗ *dwutysięczny pierwszy* → ✓ *dwa tysiące pierwszy*.
+- Дата з днем — рік у dopełniaczu: piątego maja tysiąc osiemset **dwudziestego pierwszego** roku.
+- Століття: w **dziewiętnastym** wieku (18**10** → 18 + 1).

@@ -11,7 +11,7 @@
 | 3 | pl-kp-03-o-sobie-korzenie | Nazywam się… Ja i moje polskie korzenie | готово 2026-10-27, перероблено за стандартом 2026-12-27 |
 | 4 | pl-kp-04-symbole-narodowe | Symbole narodowe: flaga, godło, hymn | готово 2026-12-30 |
 | 5 | pl-kp-05-geografia-polski | Od morza do gór: geografia Polski | готово 2026-12-30 |
-| 6 | — | Znani Polacy | план |
+| 6 | pl-kp-06-znani-polacy | Znani Polacy: kim byli i co zrobili | готово 2027-01-02 |
 | 7 | — | Pełna symulacja rozmowy z konsulem (+ текст deklaracji) | план |
 
 Блок «o sobie i polskich korzeniach» не проходили до 2026-10-27 — закрито уроком 03.
@@ -46,3 +46,9 @@
 - Граматика — 3 порції: na północy / na północ, graniczy z (g1–g4) · nad morzem, w górach, na Mazurach (g5–g7) · największy (g8–g10) · gz. Консул: k1.
 - Теги: miejscownik-miejsce, przyimki-kierunku, narzednik-zawod-z, narzednik-pelny, stopniowanie, kalki-uk.
 - ДЗ — карта України (h1), Мазури, рекорди світу.
+
+## Урок 06 (02.01.2027)
+- Марта робить шість карток перед розмовою: Kopernik, Chopin (t1), Mickiewicz, Skłodowska-Curie (t2), Jan Paweł II, Iga Świątek (t3–t4); нотатка «jeszcze osiem nazwisk» — Sienkiewicz, Szymborska, Tokarczuk, Matejko, Piłsudski, Wałęsa, Wajda, Lewandowski (t5–t6).
+- Граматика — 3 порції: wielkim polskim poetą, to / był (g1–g4) · co zrobił, umarł / zaczęła / mogła, został (g5–g8) · рік і століття (g9–g13) · gz. Консул: k1, шаблон «чотири речення про людину».
+- Теги: narzednik-pelny, czas-przeszly, czas-przeszly-nieregularny, data-pelna, kalki-uk. Довідник — `ref/daty.md` §5.
+- ДЗ — Lem, Banach (Львів), важливі роки; відео — Kościuszko.
