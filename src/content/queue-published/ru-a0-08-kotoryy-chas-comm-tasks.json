@@ -1,0 +1,113 @@
+{
+  "lesson_id": "ru-a0-08-kotoryy-chas",
+  "exercise_type": "flip-task",
+  "title": "Communication tasks: days and times",
+  "instruction": "Переверни карточку, прочитай ситуацию и говори.",
+  "instruction_uk": "Flip the card, read the situation and talk. Use the phrases on the card.",
+  "estimated_minutes": 12,
+  "items": [
+    {
+      "id": "c1",
+      "mode": "read-then-play",
+      "front_title": "Договори́лись! — fixing a day and a time",
+      "back_scenario": "First read the sample conversation with your teacher (Liza invites Tom to the cinema). Then play it for real: invite your teacher to a café, to the park or to football. The first time you suggest does not work — find another one. Then swap roles: your teacher invites you.",
+      "back_checklist": [
+        "Спроси́: Что ты де́лаешь в …? — Ask about a day.",
+        "Предложи́ вре́мя: Дава́й в … часо́в. — Suggest a time.",
+        "Скажи́ «нет»: В … я не могу́. — Say a time does not work.",
+        "Найди́ друго́е вре́мя: А в …? — Find another time.",
+        "Скажи́: Договори́лись! До …! — Close the deal."
+      ],
+      "comm_group": "Вре́мя — time",
+      "model_dialogue": [
+        {
+          "speaker": "Ли́за",
+          "voice": "ru-RU-female",
+          "line": "Алло́, Том! Что ты де́лаешь в пя́тницу?"
+        },
+        {
+          "speaker": "Том",
+          "voice": "ru-RU-male",
+          "line": "Приве́т, Ли́за! Днём я рабо́таю, а ве́чером свобо́ден."
+        },
+        {
+          "speaker": "Ли́за",
+          "voice": "ru-RU-female",
+          "line": "Отли́чно! Я хочу́ в кино́. Ты то́же?"
+        },
+        {
+          "speaker": "Том",
+          "voice": "ru-RU-male",
+          "line": "Да, хочу́! Во ско́лько фильм?"
+        },
+        {
+          "speaker": "Ли́за",
+          "voice": "ru-RU-female",
+          "line": "В шесть часо́в."
+        },
+        {
+          "speaker": "Том",
+          "voice": "ru-RU-male",
+          "line": "В шесть я не могу́. Я ещё на рабо́те."
+        },
+        {
+          "speaker": "Ли́за",
+          "voice": "ru-RU-female",
+          "line": "А в во́семь ве́чера?"
+        },
+        {
+          "speaker": "Том",
+          "voice": "ru-RU-male",
+          "line": "Да, в во́семь хорошо́. Где кино́?"
+        },
+        {
+          "speaker": "Ли́за",
+          "voice": "ru-RU-female",
+          "line": "В це́нтре. А пото́м у́жинаем в кафе́?"
+        },
+        {
+          "speaker": "Том",
+          "voice": "ru-RU-male",
+          "line": "Коне́чно! Договори́лись."
+        },
+        {
+          "speaker": "Ли́за",
+          "voice": "ru-RU-female",
+          "line": "До пя́тницы!"
+        },
+        {
+          "speaker": "Том",
+          "voice": "ru-RU-male",
+          "line": "Пока́!"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "mode": "play",
+      "front_title": "На вокза́ле — when is the bus?",
+      "back_scenario": "You are at the bus station in Tiraspol. You want to go to Chișinău tomorrow. Ask the cashier (your teacher) when the buses are, choose one, ask the price and repeat the time to be sure. The cashier has buses at 7:30, 12:00 and 16:15.",
+      "back_checklist": [
+        "Поздоро́вайся. — Say hello.",
+        "Спроси́: Когда́ за́втра авто́бус в Кишинёв? — Ask when the buses are.",
+        "Вы́бери вре́мя: Я хочу́ биле́т на двена́дцать часо́в. — Choose a bus (на = «for» a time).",
+        "Спроси́: Ско́лько сто́ит биле́т? — Ask the price.",
+        "Повтори́: За́втра, в двена́дцать часо́в. Спаси́бо! — Repeat the time."
+      ],
+      "comm_group": "Вре́мя — time"
+    },
+    {
+      "id": "c3",
+      "mode": "play",
+      "front_title": "Моя́ неде́ля — your real week",
+      "back_scenario": "Tell your teacher about your real week: one sentence for each day, at least three clock times. Your teacher asks two questions after every second day. Then ask your teacher about their week and find one day when you are both free.",
+      "back_checklist": [
+        "Назови́ все семь дней: В понеде́льник я … — Name all seven days.",
+        "Назови́ вре́мя три ра́за: в де́вять утра́ … — Say a clock time three times.",
+        "Скажи́, когда́ ты отдыха́ешь. — Say when you rest.",
+        "Спроси́: А что вы де́лаете в …? — Ask about your teacher’s week."
+      ],
+      "comm_group": "Неде́ля — the week"
+    }
+  ]
+}

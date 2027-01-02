@@ -1,0 +1,1350 @@
+{
+  "lesson_id": "ru-a0-08-kotoryy-chas",
+  "exercise_type": "fill-in-blank",
+  "title": "Exercises: кото́рый час? во ско́лько? в како́й день?",
+  "instruction": "Try first, then press Sprawdź (check).",
+  "eyebrow": "exercises",
+  "estimated_minutes": 30,
+  "blocks": [
+    {
+      "block_id": "t1",
+      "part": 1,
+      "exercise_type": "ordering",
+      "title": "Text. Put the phone call in order",
+      "instruction": "Что бы́ло снача́ла, а что пото́м?",
+      "instruction_uk": "Click the sentences in the order of the phone call.",
+      "items": [
+        {
+          "id": "t1-1",
+          "prompt": "Анто́н звони́т.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-2",
+          "prompt": "Ма́йк говори́т: «Я в авто́бусе».",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-3",
+          "prompt": "Анто́н спра́шивает, кото́рый час.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-4",
+          "prompt": "Ма́йк говори́т, во ско́лько он в Кишинёве.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-5",
+          "prompt": "Ма́йк расска́зывает про понеде́льник.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-6",
+          "prompt": "Ма́йк говори́т про самолёт.",
+          "grammar_point": "czytanie"
+        },
+        {
+          "id": "t1-7",
+          "prompt": "Анто́н и Ма́йк говоря́т: «Договори́лись!»",
+          "grammar_point": "czytanie"
+        }
+      ]
+    },
+    {
+      "block_id": "t2",
+      "part": 1,
+      "exercise_type": "cloze-text",
+      "title": "Text. Mike's plans, retold",
+      "instruction": "Выбери правильный вариант.",
+      "instruction_uk": "Pick what is true for the text.",
+      "text": "Сего́дня воскресе́нье. Ма́йк {t2-1}. Сейча́с {t2-2}. Он в Кишинёве {t2-3}. В понеде́льник у́тром он {t2-4}, а ве́чером у́жинает {t2-5}. Самолёт {t2-6}, в де́вять утра́. Анто́н звони́т {t2-7}, в час дня.",
+      "items": [
+        {
+          "id": "t2-1",
+          "answer": "в авто́бусе",
+          "grammar_point": "czytanie",
+          "explanation": "He says: Я в авто́бусе.",
+          "options": [
+            "в самолёте",
+            "в авто́бусе",
+            "в кафе́"
+          ]
+        },
+        {
+          "id": "t2-2",
+          "answer": "два часа́",
+          "grammar_point": "czytanie",
+          "explanation": "Сейча́с два часа́.",
+          "options": [
+            "семь часо́в",
+            "четы́ре часа́",
+            "два часа́"
+          ]
+        },
+        {
+          "id": "t2-3",
+          "answer": "в четы́ре часа́",
+          "grammar_point": "czytanie",
+          "explanation": "He arrives at four.",
+          "options": [
+            "в де́вять часо́в",
+            "в четы́ре часа́",
+            "в два часа́"
+          ]
+        },
+        {
+          "id": "t2-4",
+          "answer": "рабо́тает",
+          "grammar_point": "czytanie",
+          "explanation": "У́тром я рабо́таю.",
+          "options": [
+            "рабо́тает",
+            "у́жинает",
+            "отдыха́ет"
+          ]
+        },
+        {
+          "id": "t2-5",
+          "answer": "в кафе́",
+          "grammar_point": "czytanie",
+          "explanation": "В семь часо́в у́жинаю в кафе́.",
+          "options": [
+            "до́ма",
+            "в кафе́",
+            "в це́нтре"
+          ]
+        },
+        {
+          "id": "t2-6",
+          "answer": "во вто́рник",
+          "grammar_point": "czytanie",
+          "explanation": "The flight is on Tuesday.",
+          "options": [
+            "во вто́рник",
+            "в суббо́ту",
+            "в понеде́льник"
+          ]
+        },
+        {
+          "id": "t2-7",
+          "answer": "в суббо́ту",
+          "grammar_point": "czytanie",
+          "explanation": "Анто́н звони́т в суббо́ту.",
+          "options": [
+            "во вто́рник",
+            "в воскресе́нье",
+            "в суббо́ту"
+          ]
+        }
+      ]
+    },
+    {
+      "block_id": "w1",
+      "part": 2,
+      "exercise_type": "ordering",
+      "title": "Put the days of the week in order",
+      "instruction": "Поста́вь дни неде́ли по поря́дку.",
+      "instruction_uk": "The Russian week starts on Monday.",
+      "items": [
+        {
+          "id": "w1-1",
+          "prompt": "понеде́льник",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "w1-2",
+          "prompt": "вто́рник",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "w1-3",
+          "prompt": "среда́",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "w1-4",
+          "prompt": "четве́рг",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "w1-5",
+          "prompt": "пя́тница",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "w1-6",
+          "prompt": "суббо́та",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "w1-7",
+          "prompt": "воскресе́нье",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "w2",
+      "part": 2,
+      "exercise_type": "matching",
+      "title": "Match the word and its meaning",
+      "instruction": "Соедини слово и значение.",
+      "instruction_uk": "Match the word and its meaning.",
+      "items": [
+        {
+          "id": "w2-1",
+          "left": "за́втракать",
+          "right": "to eat in the morning",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "w2-2",
+          "left": "обе́дать",
+          "right": "to eat in the middle of the day",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "w2-3",
+          "left": "у́жинать",
+          "right": "to eat in the evening",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "w2-4",
+          "left": "отдыха́ть",
+          "right": "to rest, not to work",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "w2-5",
+          "left": "звони́ть",
+          "right": "to phone",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "w2-6",
+          "left": "за́втра",
+          "right": "the day after today",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "w2-7",
+          "left": "неде́ля",
+          "right": "seven days",
+          "grammar_point": "slownictwo"
+        },
+        {
+          "id": "w2-8",
+          "left": "час",
+          "right": "sixty minutes",
+          "grammar_point": "slownictwo"
+        }
+      ]
+    },
+    {
+      "block_id": "g1",
+      "part": 3,
+      "exercise_type": "fill-in-blank",
+      "title": "Час, часа́ or часо́в?",
+      "instruction": "Выбери правильный вариант.",
+      "instruction_uk": "Look only at the number.",
+      "items": [
+        {
+          "id": "g1-1",
+          "text": "Сейча́с два ___.",
+          "answer": "часа́",
+          "options": [
+            "час",
+            "часо́в",
+            "часа́"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "2, 3, 4 → часа́."
+        },
+        {
+          "id": "g1-2",
+          "text": "Сейча́с пять ___.",
+          "answer": "часо́в",
+          "options": [
+            "час",
+            "часа́",
+            "часо́в"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "5 and more → часо́в."
+        },
+        {
+          "id": "g1-3",
+          "text": "Сейча́с ___. (1:00)",
+          "answer": "час",
+          "options": [
+            "часа́",
+            "час",
+            "часо́в"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "1 → час, without «one»."
+        },
+        {
+          "id": "g1-4",
+          "text": "Сейча́с четы́ре ___.",
+          "answer": "часа́",
+          "options": [
+            "часа́",
+            "час",
+            "часо́в"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "2, 3, 4 → часа́."
+        },
+        {
+          "id": "g1-5",
+          "text": "Сейча́с де́вять ___.",
+          "answer": "часо́в",
+          "options": [
+            "часо́в",
+            "часа́",
+            "час"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "5 and more → часо́в."
+        },
+        {
+          "id": "g1-6",
+          "text": "Сейча́с три ___.",
+          "answer": "часа́",
+          "options": [
+            "часо́в",
+            "часа́",
+            "час"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "2, 3, 4 → часа́."
+        },
+        {
+          "id": "g1-7",
+          "text": "Сейча́с двена́дцать ___.",
+          "answer": "часо́в",
+          "options": [
+            "часа́",
+            "час",
+            "часо́в"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "11–14 → always часо́в."
+        },
+        {
+          "id": "g1-8",
+          "text": "Сейча́с четы́рнадцать ___.",
+          "answer": "часо́в",
+          "options": [
+            "часо́в",
+            "час",
+            "часа́"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "11–14 → always часо́в, even with a 4 at the end."
+        },
+        {
+          "id": "g1-9",
+          "text": "Сейча́с два́дцать оди́н ___.",
+          "answer": "час",
+          "options": [
+            "часо́в",
+            "час",
+            "часа́"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "The last digit is 1 → час."
+        },
+        {
+          "id": "g1-10",
+          "text": "Сейча́с два́дцать два ___.",
+          "answer": "часа́",
+          "options": [
+            "часа́",
+            "часо́в",
+            "час"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "The last digit is 2 → часа́."
+        }
+      ]
+    },
+    {
+      "block_id": "g2",
+      "part": 3,
+      "exercise_type": "fill-in-blank",
+      "title": "Write the time in words",
+      "instruction": "Впиши время словами.",
+      "instruction_uk": "Number + час / часа́ / часо́в. Stress marks are not needed.",
+      "items": [
+        {
+          "id": "g2-1",
+          "text": "3:00 — Сейча́с ___.",
+          "answer": "три часа́",
+          "accept": [
+            "три часа"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "3 → часа́."
+        },
+        {
+          "id": "g2-2",
+          "text": "6:00 — Сейча́с ___.",
+          "answer": "шесть часо́в",
+          "accept": [
+            "шесть часов"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "6 → часо́в."
+        },
+        {
+          "id": "g2-3",
+          "text": "2:00 — Сейча́с ___.",
+          "answer": "два часа́",
+          "accept": [
+            "два часа"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "2 → часа́."
+        },
+        {
+          "id": "g2-4",
+          "text": "8:00 — Сейча́с ___.",
+          "answer": "во́семь часо́в",
+          "accept": [
+            "восемь часов"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "8 → часо́в."
+        },
+        {
+          "id": "g2-5",
+          "text": "1:00 — Сейча́с ___.",
+          "answer": "час",
+          "accept": [
+            "оди́н час",
+            "один час"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Just час. «Оди́н час» is understood, but people say час."
+        },
+        {
+          "id": "g2-6",
+          "text": "10:00 — Сейча́с ___.",
+          "answer": "де́сять часо́в",
+          "accept": [
+            "десять часов"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "10 → часо́в."
+        },
+        {
+          "id": "g2-7",
+          "text": "11:00 — Сейча́с ___.",
+          "answer": "оди́ннадцать часо́в",
+          "accept": [
+            "одиннадцать часов"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "11 → часо́в."
+        }
+      ]
+    },
+    {
+      "block_id": "g3",
+      "part": 3,
+      "exercise_type": "matching",
+      "title": "Match the clock and the words",
+      "instruction": "Соедини часы и слова.",
+      "instruction_uk": "Match the clock and the words.",
+      "items": [
+        {
+          "id": "g3-1",
+          "left": "2:30",
+          "right": "два три́дцать",
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g3-2",
+          "left": "12:30",
+          "right": "двена́дцать три́дцать",
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g3-3",
+          "left": "5:15",
+          "right": "пять пятна́дцать",
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g3-4",
+          "left": "5:50",
+          "right": "пять пятьдеся́т",
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g3-5",
+          "left": "10:45",
+          "right": "де́сять со́рок пять",
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g3-6",
+          "left": "19:20",
+          "right": "девятна́дцать два́дцать",
+          "grammar_point": "godzina"
+        },
+        {
+          "id": "g3-7",
+          "left": "9:20",
+          "right": "де́вять два́дцать",
+          "grammar_point": "godzina"
+        }
+      ]
+    },
+    {
+      "block_id": "g4",
+      "part": 4,
+      "exercise_type": "fill-in-blank",
+      "title": "Утра́, дня, ве́чера or но́чи?",
+      "instruction": "Выбери правильный вариант.",
+      "instruction_uk": "Which part of the day is it?",
+      "items": [
+        {
+          "id": "g4-1",
+          "text": "8:00 — Я за́втракаю в во́семь часо́в ___.",
+          "answer": "утра́",
+          "options": [
+            "ве́чера",
+            "утра́",
+            "дня"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Morning → утра́."
+        },
+        {
+          "id": "g4-2",
+          "text": "19:00 — Мы у́жинаем в семь часо́в ___.",
+          "answer": "ве́чера",
+          "options": [
+            "ве́чера",
+            "утра́",
+            "но́чи"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "Evening → ве́чера."
+        },
+        {
+          "id": "g4-3",
+          "text": "14:00 — Па́па обе́дает в два часа́ ___.",
+          "answer": "дня",
+          "options": [
+            "утра́",
+            "дня",
+            "но́чи"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "2 p.m. → дня."
+        },
+        {
+          "id": "g4-4",
+          "text": "2:00 — Сейча́с два часа́ ___. Все спят (are sleeping).",
+          "answer": "но́чи",
+          "options": [
+            "ве́чера",
+            "но́чи",
+            "дня"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "2 a.m. → но́чи."
+        },
+        {
+          "id": "g4-5",
+          "text": "13:00 — Анто́н звони́т в час ___.",
+          "answer": "дня",
+          "options": [
+            "дня",
+            "но́чи",
+            "ве́чера"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "1 p.m. → дня."
+        },
+        {
+          "id": "g4-6",
+          "text": "1:00 — Авто́бус в аэропо́рт в час ___.",
+          "answer": "но́чи",
+          "options": [
+            "дня",
+            "утра́",
+            "но́чи"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "1 a.m. → но́чи, not утра́."
+        },
+        {
+          "id": "g4-7",
+          "text": "21:00 — Фильм в де́вять часо́в ___.",
+          "answer": "ве́чера",
+          "options": [
+            "дня",
+            "ве́чера",
+            "утра́"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "9 p.m. → ве́чера."
+        },
+        {
+          "id": "g4-8",
+          "text": "6:00 — По́езд (train) в шесть часо́в ___.",
+          "answer": "утра́",
+          "options": [
+            "но́чи",
+            "ве́чера",
+            "утра́"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "6 a.m. → утра́."
+        }
+      ]
+    },
+    {
+      "block_id": "g5",
+      "part": 4,
+      "exercise_type": "fill-in-blank",
+      "title": "У́тром or утра́?",
+      "instruction": "Выбери правильный вариант.",
+      "instruction_uk": "Is there a clock time in front? Then утра́, дня, ве́чера. No clock time → у́тром, днём, ве́чером.",
+      "items": [
+        {
+          "id": "g5-1",
+          "text": "___ я за́втракаю до́ма.",
+          "answer": "У́тром",
+          "options": [
+            "Утра́",
+            "У́тром",
+            "У́тро"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "No clock time → у́тром."
+        },
+        {
+          "id": "g5-2",
+          "text": "Я рабо́таю в де́вять ___.",
+          "answer": "утра́",
+          "options": [
+            "утра́",
+            "у́тро",
+            "у́тром"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "After a clock time → утра́."
+        },
+        {
+          "id": "g5-3",
+          "text": "___ мы смо́трим телеви́зор.",
+          "answer": "Ве́чером",
+          "options": [
+            "Ве́чера",
+            "Ве́чер",
+            "Ве́чером"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "No clock time → ве́чером."
+        },
+        {
+          "id": "g5-4",
+          "text": "Мы у́жинаем в во́семь ___.",
+          "answer": "ве́чера",
+          "options": [
+            "ве́чер",
+            "ве́чера",
+            "ве́чером"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "After a clock time → ве́чера."
+        },
+        {
+          "id": "g5-5",
+          "text": "___ я обе́даю в кафе́.",
+          "answer": "Днём",
+          "options": [
+            "Дня",
+            "День",
+            "Днём"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "No clock time → днём."
+        },
+        {
+          "id": "g5-6",
+          "text": "Самолёт в три часа́ ___.",
+          "answer": "дня",
+          "options": [
+            "днём",
+            "день",
+            "дня"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "After a clock time → дня."
+        },
+        {
+          "id": "g5-7",
+          "text": "Что ты де́лаешь ___?",
+          "answer": "ве́чером",
+          "options": [
+            "ве́чером",
+            "ве́чера",
+            "в ве́чер"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "No clock time → ве́чером, one word."
+        }
+      ]
+    },
+    {
+      "block_id": "g6",
+      "part": 5,
+      "exercise_type": "fill-in-blank",
+      "title": "On which day? Does the word change?",
+      "instruction": "Посмотри на конец слова.",
+      "instruction_uk": "Look only at the last letter.",
+      "items": [
+        {
+          "id": "g6-1",
+          "text": "суббо́та → в …",
+          "answer": "-а → -у",
+          "options": [
+            "no change",
+            "-а → -у"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Ends in -а → в суббо́ту."
+        },
+        {
+          "id": "g6-2",
+          "text": "четве́рг → в …",
+          "answer": "no change",
+          "options": [
+            "no change",
+            "-а → -у"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Ends in a consonant → в четве́рг."
+        },
+        {
+          "id": "g6-3",
+          "text": "вто́рник → во …",
+          "answer": "no change",
+          "options": [
+            "no change",
+            "-а → -у"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Ends in a consonant → во вто́рник."
+        },
+        {
+          "id": "g6-4",
+          "text": "среда́ → в …",
+          "answer": "-а → -у",
+          "options": [
+            "no change",
+            "-а → -у"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Ends in -а → в сре́ду."
+        },
+        {
+          "id": "g6-5",
+          "text": "воскресе́нье → в …",
+          "answer": "no change",
+          "options": [
+            "-а → -у",
+            "no change"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Ends in -е → в воскресе́нье."
+        },
+        {
+          "id": "g6-6",
+          "text": "пя́тница → в …",
+          "answer": "-а → -у",
+          "options": [
+            "-а → -у",
+            "no change"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Ends in -а → в пя́тницу."
+        },
+        {
+          "id": "g6-7",
+          "text": "понеде́льник → в …",
+          "answer": "no change",
+          "options": [
+            "no change",
+            "-а → -у"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Ends in a consonant → в понеде́льник."
+        }
+      ]
+    },
+    {
+      "block_id": "g7",
+      "part": 5,
+      "exercise_type": "fill-in-blank",
+      "title": "Write the day in the right form",
+      "instruction": "Впиши слово в нужной форме.",
+      "instruction_uk": "The word in brackets is the dictionary form.",
+      "items": [
+        {
+          "id": "g7-1",
+          "text": "В ___ я рабо́таю. (понеде́льник)",
+          "answer": "понеде́льник",
+          "accept": [
+            "понедельник"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Consonant → no change.",
+          "hint": "понеде́льник"
+        },
+        {
+          "id": "g7-2",
+          "text": "В ___ мы гуля́ем в па́рке. (суббо́та)",
+          "answer": "суббо́ту",
+          "accept": [
+            "субботу"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "-а → -у.",
+          "hint": "суббо́та"
+        },
+        {
+          "id": "g7-3",
+          "text": "В ___ ма́ма до́ма. (среда́)",
+          "answer": "сре́ду",
+          "accept": [
+            "среду"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "-а → -у, and the stress moves: сре́ду.",
+          "hint": "среда́"
+        },
+        {
+          "id": "g7-4",
+          "text": "Во ___ А́нна обе́дает в кафе́. (вто́рник)",
+          "answer": "вто́рник",
+          "accept": [
+            "вторник"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Consonant → no change.",
+          "hint": "вто́рник"
+        },
+        {
+          "id": "g7-5",
+          "text": "В ___ Э́дик игра́ет в футбо́л. (пя́тница)",
+          "answer": "пя́тницу",
+          "accept": [
+            "пятницу"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "-а → -у.",
+          "hint": "пя́тница"
+        },
+        {
+          "id": "g7-6",
+          "text": "В ___ они́ отдыха́ют. (воскресе́нье)",
+          "answer": "воскресе́нье",
+          "accept": [
+            "воскресенье"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "-е → no change.",
+          "hint": "воскресе́нье"
+        },
+        {
+          "id": "g7-7",
+          "text": "В ___ я звоню́ домо́й (home). (четве́рг)",
+          "answer": "четве́рг",
+          "accept": [
+            "четверг"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "Consonant → no change.",
+          "hint": "четве́рг"
+        }
+      ]
+    },
+    {
+      "block_id": "g8",
+      "part": 5,
+      "exercise_type": "cloze-text",
+      "title": "Anna's week — text with gaps",
+      "instruction": "Впиши слово в нужной форме.",
+      "instruction_uk": "Write each word in the right form.",
+      "text": "А́нна живёт в Ри́ге. В {g8-1} она́ рабо́тает в во́семь часо́в {g8-2}. В {g8-3} она́ и па́па обе́дают вме́сте в три {g8-4}. В {g8-5} ве́чером А́нна смо́трит фильм в семь {g8-6}. В {g8-7} она́ не рабо́тает. {g8-8} она́ гото́вит за́втрак, а пото́м гуля́ет в па́рке.",
+      "items": [
+        {
+          "id": "g8-1",
+          "answer": "понеде́льник",
+          "grammar_point": "przyimki-czasu",
+          "explanation": "No change.",
+          "accept": [
+            "понедельник"
+          ],
+          "hint": "понеде́льник"
+        },
+        {
+          "id": "g8-2",
+          "answer": "утра́",
+          "grammar_point": "przyimki-czasu",
+          "explanation": "After a clock time → утра́.",
+          "accept": [
+            "утра"
+          ],
+          "hint": "morning: у́тром / утра́"
+        },
+        {
+          "id": "g8-3",
+          "answer": "сре́ду",
+          "grammar_point": "przyimki-czasu",
+          "explanation": "-а → -у.",
+          "accept": [
+            "среду"
+          ],
+          "hint": "среда́"
+        },
+        {
+          "id": "g8-4",
+          "answer": "часа́",
+          "grammar_point": "przyimki-czasu",
+          "explanation": "2, 3, 4 → часа́.",
+          "accept": [
+            "часа"
+          ],
+          "hint": "час"
+        },
+        {
+          "id": "g8-5",
+          "answer": "пя́тницу",
+          "grammar_point": "przyimki-czasu",
+          "explanation": "-а → -у.",
+          "accept": [
+            "пятницу"
+          ],
+          "hint": "пя́тница"
+        },
+        {
+          "id": "g8-6",
+          "answer": "часо́в",
+          "grammar_point": "przyimki-czasu",
+          "explanation": "5 and more → часо́в.",
+          "accept": [
+            "часов"
+          ],
+          "hint": "час"
+        },
+        {
+          "id": "g8-7",
+          "answer": "суббо́ту",
+          "grammar_point": "przyimki-czasu",
+          "explanation": "-а → -у.",
+          "accept": [
+            "субботу"
+          ],
+          "hint": "суббо́та"
+        },
+        {
+          "id": "g8-8",
+          "answer": "У́тром",
+          "grammar_point": "przyimki-czasu",
+          "explanation": "No clock time → у́тром.",
+          "accept": [
+            "Утром",
+            "у́тром",
+            "утром"
+          ],
+          "hint": "morning: у́тром / утра́"
+        }
+      ]
+    },
+    {
+      "block_id": "g9",
+      "part": 5,
+      "exercise_type": "sentence-building",
+      "title": "Build the sentence",
+      "instruction": "Составь предложение из слов.",
+      "instruction_uk": "Put the words in order.",
+      "items": [
+        {
+          "id": "g9-1",
+          "words": [
+            "кото́рый",
+            "час?"
+          ],
+          "answer": "Кото́рый час?",
+          "accept": [
+            "Который час?"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "What time is it?"
+        },
+        {
+          "id": "g9-2",
+          "words": [
+            "во",
+            "ско́лько",
+            "ты",
+            "обе́даешь?"
+          ],
+          "answer": "Во ско́лько ты обе́даешь?",
+          "accept": [
+            "Во сколько ты обедаешь?",
+            "Ты во ско́лько обе́даешь?",
+            "Ты во сколько обедаешь?",
+            "Ты обе́даешь во ско́лько?",
+            "Ты обедаешь во сколько?",
+            "Во ско́лько обе́даешь ты?",
+            "Во сколько обедаешь ты?"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "What time do you have lunch?"
+        },
+        {
+          "id": "g9-3",
+          "words": [
+            "я",
+            "за́втракаю",
+            "в",
+            "семь",
+            "утра́."
+          ],
+          "answer": "Я за́втракаю в семь утра́.",
+          "accept": [
+            "Я завтракаю в семь утра.",
+            "В семь утра́ я за́втракаю.",
+            "В семь утра я завтракаю.",
+            "Я в семь утра́ за́втракаю.",
+            "Я в семь утра завтракаю."
+          ],
+          "grammar_point": "godzina",
+          "explanation": "I have breakfast at seven in the morning."
+        },
+        {
+          "id": "g9-4",
+          "words": [
+            "что",
+            "ты",
+            "де́лаешь",
+            "в",
+            "пя́тницу?"
+          ],
+          "answer": "Что ты де́лаешь в пя́тницу?",
+          "accept": [
+            "Что ты делаешь в пятницу?",
+            "В пя́тницу что ты де́лаешь?",
+            "В пятницу что ты делаешь?",
+            "Что де́лаешь ты в пя́тницу?",
+            "Что делаешь ты в пятницу?",
+            "Что в пя́тницу ты де́лаешь?",
+            "Что в пятницу ты делаешь?",
+            "Ты что де́лаешь в пя́тницу?",
+            "Ты что делаешь в пятницу?"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "What are you doing on Friday?"
+        },
+        {
+          "id": "g9-5",
+          "words": [
+            "самолёт",
+            "во",
+            "вто́рник",
+            "в",
+            "час",
+            "дня."
+          ],
+          "answer": "Самолёт во вто́рник в час дня.",
+          "accept": [
+            "Самолёт во вторник в час дня.",
+            "Самолет во вторник в час дня.",
+            "Во вто́рник в час дня самолёт.",
+            "Во вторник в час дня самолёт.",
+            "Во вторник в час дня самолет.",
+            "Во вто́рник самолёт в час дня.",
+            "Во вторник самолёт в час дня.",
+            "Во вторник самолет в час дня.",
+            "Самолёт в час дня во вто́рник.",
+            "Самолёт в час дня во вторник.",
+            "Самолет в час дня во вторник.",
+            "В час дня во вто́рник самолёт.",
+            "В час дня во вторник самолёт.",
+            "В час дня во вторник самолет."
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "The flight is on Tuesday at 1 p.m."
+        },
+        {
+          "id": "g9-6",
+          "words": [
+            "в",
+            "воскресе́нье",
+            "мы",
+            "не",
+            "рабо́таем."
+          ],
+          "answer": "В воскресе́нье мы не рабо́таем.",
+          "accept": [
+            "В воскресенье мы не работаем.",
+            "Мы не рабо́таем в воскресе́нье.",
+            "Мы не работаем в воскресенье.",
+            "Мы в воскресе́нье не рабо́таем.",
+            "Мы в воскресенье не работаем."
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "On Sunday we don't work."
+        }
+      ]
+    },
+    {
+      "block_id": "g10",
+      "part": 6,
+      "exercise_type": "sentence-building",
+      "title": "Find the mistake",
+      "instruction": "В каждом предложении одна ошибка. Напиши предложение правильно.",
+      "instruction_uk": "One mistake per sentence — the ones English speakers really make.",
+      "items": [
+        {
+          "id": "g10-1",
+          "prompt": "На суббо́ту я до́ма.",
+          "answer": "В суббо́ту я до́ма.",
+          "accept": [
+            "В субботу я дома.",
+            "Я до́ма в суббо́ту.",
+            "Я дома в субботу."
+          ],
+          "grammar_point": "kalki-en",
+          "explanation": "English «on Saturday» → Russian в суббо́ту."
+        },
+        {
+          "id": "g10-2",
+          "prompt": "Э́то пять часо́в.",
+          "answer": "Сейча́с пять часо́в.",
+          "accept": [
+            "Сейчас пять часов.",
+            "Пять часо́в.",
+            "Пять часов."
+          ],
+          "grammar_point": "kalki-en",
+          "explanation": "«It is five» has no «it» in Russian: Сейча́с пять часо́в."
+        },
+        {
+          "id": "g10-3",
+          "prompt": "В у́тро я рабо́таю.",
+          "answer": "У́тром я рабо́таю.",
+          "accept": [
+            "Утром я работаю.",
+            "Я рабо́таю у́тром.",
+            "Я работаю утром."
+          ],
+          "grammar_point": "kalki-en",
+          "explanation": "«In the morning» is one word: у́тром."
+        },
+        {
+          "id": "g10-4",
+          "prompt": "В среда́ мы обе́даем в кафе́.",
+          "answer": "В сре́ду мы обе́даем в кафе́.",
+          "accept": [
+            "В среду мы обедаем в кафе.",
+            "Мы обе́даем в кафе́ в сре́ду.",
+            "Мы обедаем в кафе в среду."
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "-а → -у: в сре́ду."
+        },
+        {
+          "id": "g10-5",
+          "prompt": "Сейча́с три часо́в.",
+          "answer": "Сейча́с три часа́.",
+          "accept": [
+            "Сейчас три часа.",
+            "Три часа́.",
+            "Три часа."
+          ],
+          "grammar_point": "godzina",
+          "explanation": "2, 3, 4 → часа́."
+        },
+        {
+          "id": "g10-6",
+          "prompt": "В неде́лю я не рабо́таю. (on Sunday)",
+          "answer": "В воскресе́нье я не рабо́таю.",
+          "accept": [
+            "В воскресенье я не работаю.",
+            "Я не рабо́таю в воскресе́нье.",
+            "Я не работаю в воскресенье."
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "Неде́ля is a week (not Polish niedziela). Sunday = воскресе́нье."
+        }
+      ]
+    },
+    {
+      "block_id": "gz",
+      "part": 7,
+      "exercise_type": "fill-in-blank",
+      "title": "All together",
+      "instruction": "Все темы урока вместе.",
+      "instruction_uk": "Mixed practice from the whole lesson.",
+      "items": [
+        {
+          "id": "gz-1",
+          "text": "Сейча́с шесть ___.",
+          "answer": "часо́в",
+          "options": [
+            "час",
+            "часа́",
+            "часо́в"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "5 and more → часо́в."
+        },
+        {
+          "id": "gz-2",
+          "text": "___ авто́бус? — В два часа́.",
+          "answer": "Во ско́лько",
+          "options": [
+            "Кото́рый час",
+            "В како́й день",
+            "Во ско́лько"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "The answer is «at two», so the question is «at what time?»."
+        },
+        {
+          "id": "gz-3",
+          "text": "В ___ я отдыха́ю.",
+          "answer": "суббо́ту",
+          "options": [
+            "суббо́ту",
+            "суббо́те",
+            "суббо́та"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "-а → -у."
+        },
+        {
+          "id": "gz-4",
+          "text": "Фильм в во́семь ___.",
+          "answer": "ве́чера",
+          "options": [
+            "ве́чер",
+            "ве́чера",
+            "ве́чером"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "After a clock time → ве́чера."
+        },
+        {
+          "id": "gz-5",
+          "text": "___? — Сейча́с час.",
+          "answer": "Кото́рый час",
+          "options": [
+            "Когда́",
+            "Во ско́лько",
+            "Кото́рый час"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "The answer tells the time now."
+        },
+        {
+          "id": "gz-6",
+          "text": "___ вто́рник я рабо́таю.",
+          "answer": "Во",
+          "options": [
+            "Во",
+            "В",
+            "На"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "во вто́рник — the extra о makes it easier to say."
+        },
+        {
+          "id": "gz-7",
+          "text": "___ я гуля́ю в па́рке.",
+          "answer": "Днём",
+          "options": [
+            "В день",
+            "Днём",
+            "Дня"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "No clock time → днём."
+        },
+        {
+          "id": "gz-8",
+          "text": "Хлеб сто́ит три ___.",
+          "answer": "рубля́",
+          "options": [
+            "рубля́",
+            "рубле́й",
+            "часа́"
+          ],
+          "grammar_point": "liczebnik-rzeczownik",
+          "explanation": "3 → рубля́ — the same step as три часа́."
+        },
+        {
+          "id": "gz-9",
+          "text": "В четве́рг я хочу́ ___ в кафе́.",
+          "answer": "ры́бу",
+          "options": [
+            "ры́бу",
+            "ры́ба",
+            "ры́бе"
+          ],
+          "grammar_point": "biernik-rzeczownik",
+          "explanation": "Lesson 7: after хочу́, -а → -у."
+        },
+        {
+          "id": "gz-10",
+          "text": "___? — В пя́тницу.",
+          "answer": "В како́й день",
+          "options": [
+            "Кото́рый час",
+            "Во ско́лько",
+            "В како́й день"
+          ],
+          "grammar_point": "przyimki-czasu",
+          "explanation": "The answer is a day."
+        },
+        {
+          "id": "gz-11",
+          "text": "В авто́бусе Ма́йк е́дет два ___.",
+          "answer": "часа́",
+          "options": [
+            "час",
+            "часа́",
+            "часо́в"
+          ],
+          "grammar_point": "godzina",
+          "explanation": "2 → часа́. Here it means two hours."
+        },
+        {
+          "id": "gz-12",
+          "text": "— Дава́й в семь. — Хорошо́, ___!",
+          "answer": "договори́лись",
+          "options": [
+            "приходи́те ещё",
+            "договори́лись",
+            "сда́чи не на́до"
+          ],
+          "grammar_point": "slownictwo",
+          "explanation": "You have fixed the time: договори́лись!"
+        }
+      ]
+    }
+  ]
+}
