@@ -1,7 +1,7 @@
 # Карта граматики: тема → конкретні вправи на сайті
 
 Згенеровано `python3 scripts/grammar_map.py` (не правити вручну, перегенерувати після нових лекцій).
-Сторінок лекцій: 235 · вікон вправ (grammar / grammar-board / hw / exam): 1849 · тем: 136.
+Сторінок лекцій: 236 · вікон вправ (grammar / grammar-board / hw / exam): 1864 · тем: 136.
 Теги канонізовані через `docs/grammar-registry.json`. Розділ 1: лекція → блоки (gN — вікно grammar, hw:/exam:/grammar-board: — інші вікна). Розділ 2: кожне вікно embed з назвами блоків.
 Службові теги (slownictwo, kalki-*, czytanie…) не показано.
 
@@ -116,7 +116,7 @@
 - pl-nier-06-dopelniacz: t2, g6, el2
 - pl-nier-07-liczebniki-i-ceny: t2, g2, g3, gz, el1, el2, hw:h1
 
-### `czas-przeszly` — минулий час · A1 — 101 блоків у 22 лекціях
+### `czas-przeszly` — минулий час · A1 — 107 блоків у 23 лекціях
 - pl-a1-01-wczoraj: g1, g2, g3, g4, g5, hw:h2, hw:h3
 - pl-a2-mow-07-praca: hw:h2
 - pl-a2-53b-co-robilas-w-weekend: t2, g1, g2, g3, g4, g5, g6, g7, g8, g9, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
@@ -135,12 +135,13 @@
 - pl-telc-b1-korekta-02-kalki-i-kolokacje: g8, gz
 - pl-czasy-02-czas-przeszly: t2, g1, g2, g3, g4, g8, g9, gz, hw:h1, hw:h2, hw:h3, hw:h4
 - pl-kp-03-o-sobie-korzenie: g10, g11, g12, g13, g17, gz, hw:h1, hw:h2, hw:h3, hw:h5
+- pl-kp-06-znani-polacy: g5, g6, gz, hw:h1, hw:h2, hw:h5
 - pl-ksieg-01-moja-droga-zawodowa: g2, hw:h3
 - pl-telc-b1-03-wspomnienia: g2, g4, g7, hw:h2, hw:h3
 - pl-telc-mow-04-to-mi-przypomina: g1, g2, g8, gz, hw:h2, hw:h3
 - pl-telc-mow-05-prezentacja: t3
 
-### `czas-przeszly-nieregularny` — минулий: неправильні · A1 — 43 блоків у 11 лекціях
+### `czas-przeszly-nieregularny` — минулий: неправильні · A1 — 46 блоків у 12 лекціях
 - pl-a1-01-wczoraj: g8
 - pl-a2-53d-zjadl-poszedl-zaczal: t2, g1, g2, g3, g4, g5, g6, g7, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
 - pl-a2-54-powtorka-praca: g1
@@ -150,6 +151,7 @@
 - pl-a2-88-egzamin-a2: g1
 - pl-b1-group-02-szkola: g7, gz
 - pl-czasy-02-czas-przeszly: t2, g5, g6, g7, g8, g9, gz, hw:h1, hw:h2, hw:h3, hw:h4
+- pl-kp-06-znani-polacy: g7, gz, hw:h5
 - pl-telc-b1-03-wspomnienia: g5, g7, hw:h2, hw:h3
 - pl-telc-mow-04-to-mi-przypomina: g5, hw:h3
 
@@ -540,13 +542,14 @@
 - pl-remont-03-harmonogram-prac: t3, g1, g2, gz, el2, hw:h1
 - pl-remont-04-sciany-i-sufity: gz
 
-### `data-pelna` — повна дата · A2 — 33 блоків у 9 лекціях
+### `data-pelna` — повна дата · A2 — 42 блоків у 10 лекціях
 - pl-a2-51-umowa-i-urlop: t2, g3, g5, hw:h1, hw:h2, hw:h3, hw:h5
 - pl-a2-54-powtorka-praca: g1, g2, g3, g4, hw:h1, hw:h2, hw:h3
 - pl-a2-55-kontrolna-praca: g1, hw:h1, hw:h2
 - pl-a2-57-robilam-czy-zrobilam: g3
 - pl-b1-group-02-wydarzenia: g1, g2, g4, g7, g8, gz, hw:h2, hw:h3
 - pl-b1-group-r1-powtorka: g2
+- pl-kp-06-znani-polacy: g9, g10, g11, g12, gz, hw:h1, hw:h2, hw:h3, hw:h5
 - pl-ksieg-03-faktura-i-korekta: g4
 - pl-nier-07-liczebniki-i-ceny: g8, el1, el2, hw:h3
 - pl-remont-03-harmonogram-prac: el2
@@ -651,7 +654,7 @@
 - pl-a2-83-kontrolna-ludzie-i-opinie: g1, hw:h1, hw:h2
 - pl-a2-87-powtorka-generalna: t2, g3, el2
 
-### `narzednik-pelny` — орудний з прикметником · A2 — 131 блоків у 27 лекціях
+### `narzednik-pelny` — орудний з прикметником · A2 — 139 блоків у 28 лекціях
 - pl-a0-en-03-kawiarnia: g3, g8, hw:h2
 - pl-a1-09a-z-kim-czym: g10, g11, g12, g13, gz, hw:h6
 - pl-a1-en-04-kim-jestes: g18, g19, g20, t3, gz, hw:h6
@@ -669,6 +672,7 @@
 - pl-b1-group-r4-powtorka: exam:e3
 - pl-telc-b1-korekta-02-kalki-i-kolokacje: g8
 - pl-kp-05-geografia-polski: g5, g6, gz, hw:h1, hw:h2, hw:h3, hw:h5
+- pl-kp-06-znani-polacy: g1, g2, g3, gz, hw:h1, hw:h2, hw:h4, hw:h5
 - pl-kpk1-r02-powtorka: g4, g5, g9, hw:h2, hw:h3
 - pl-preg-06-wizyta-po-pologu: g1, g2, g3, g4, g5, hw:h2, hw:h3
 - pl-preg-r3-powtorka: g4, g6, hw:h2
@@ -2778,6 +2782,16 @@
 - `pl-kp-05-geografia-polski/grammar?blocks=g8,g9,g10` (§🧩 4. Gramatyka: gdzie leży i co jest naj-): g8 «Połącz słowo z formą naj-» → `stopniowanie` · g9 «Największy, największa, największe? Wybierz f» → `stopniowanie` · g10 «Naj-: wpisz formę» → `stopniowanie`
 - `pl-kp-05-geografia-polski/grammar?blocks=gz` (§🧩 4. Gramatyka: gdzie leży i co jest naj-): gz «Ćwiczenia zbiorcze: mapa Polski» → `miejscownik-miejsce`, `stopniowanie`, `narzednik-zawod-z`, `narzednik-pelny`, `przyimki-kierunku`
 - `pl-kp-05-geografia-polski/hw` (§🏠 8. Praca domowa): h1 «Mapa Ukrainy: uzupełnij tekst» → `narzednik-pelny`, `narzednik-zawod-z` · h2 «Tydzień pod żaglami: wpisz formy» → `miejscownik-miejsce`, `narzednik-pelny`, `przyimki-kierunku`, `stopniowanie` · h3 «Nad, w czy na?» → `narzednik-pelny`, `miejscownik-miejsce` · h4 «Rekordy świata: wpisz formę z naj-» → `stopniowanie` · h5 «Ułóż zdanie» → `narzednik-zawod-z`, `miejscownik-miejsce`, `przyimki-kierunku`, `narzednik-pelny`, `stopniowanie` · h6 «Popraw błąd» → `narzednik-zawod-z`, `stopniowanie`
+
+### pl-kp-06-znani-polacy — Znani Polacy: kim byli i co zrobili (A1, №6)
+- `pl-kp-06-znani-polacy/grammar?blocks=g1,g2` (§🧩 4. Gramatyka: kim był, co zrobił, w którym roku): g1 «-ym, -im czy -ą? Wybierz końcówkę» → `narzednik-pelny` · g2 «Jakim? Jaką? Wpisz formę» → `narzednik-pelny`
+- `pl-kp-06-znani-polacy/grammar?blocks=g3,g4` (§🧩 4. Gramatyka: kim był, co zrobił, w którym roku): g3 «To czy był? Popatrz na formę» → `narzednik-pelny`
+- `pl-kp-06-znani-polacy/grammar?blocks=g5,g6` (§🧩 4. Gramatyka: kim był, co zrobił, w którym roku): g5 «Kto to zrobił? Popatrz na końcówkę» → `czas-przeszly` · g6 «Co zrobił? Co zrobiła? Wpisz formę» → `czas-przeszly`
+- `pl-kp-06-znani-polacy/grammar?blocks=g7,g8` (§🧩 4. Gramatyka: kim był, co zrobił, w którym roku): g7 «Umarł, zaczął, mógł: wybierz formę» → `czas-przeszly-nieregularny`
+- `pl-kp-06-znani-polacy/grammar?blocks=g9,g10,g11` (§🧩 4. Gramatyka: kim był, co zrobił, w którym roku): g9 «Połącz rok z zapisem słowami» → `data-pelna` · g10 «W którym roku? Wybierz formę» → `data-pelna` · g11 «Koniec roku: wpisz słowo» → `data-pelna`
+- `pl-kp-06-znani-polacy/grammar?blocks=g12,g13` (§🧩 4. Gramatyka: kim był, co zrobił, w którym roku): g12 «Który to wiek?» → `data-pelna`
+- `pl-kp-06-znani-polacy/grammar?blocks=gz` (§🧩 4. Gramatyka: kim był, co zrobił, w którym roku): gz «Ćwiczenia zbiorcze: kto, co i kiedy» → `narzednik-pelny`, `data-pelna`, `czas-przeszly`, `czas-przeszly-nieregularny`
+- `pl-kp-06-znani-polacy/hw` (§🏠 8. Praca domowa): h1 «Stanisław Lem: uzupełnij tekst» → `data-pelna`, `narzednik-pelny`, `czas-przeszly` · h2 «Matematyk z lwowskiej kawiarni: wpisz formy» → `czas-przeszly`, `narzednik-pelny`, `data-pelna` · h3 «Ważne lata: wybierz formę» → `data-pelna` · h4 «Jakim? Jaką? Wpisz formę» → `narzednik-pelny` · h5 «Ułóż zdanie» → `narzednik-pelny`, `czas-przeszly`, `czas-przeszly-nieregularny`, `data-pelna`
 
 ### pl-kpk1-r02-powtorka — Kim jesteś? Jaki jesteś? Powtórka: lekcje 1–5 (A1, №5)
 - `pl-kpk1-r02-powtorka/grammar?blocks=g1-g2` (§📚 2. Słownictwo): g1 «1. Jaki on jest? Przeciwieństwa» → `przymiotnik-mianownik` · g2 «2. Pan i pani: zawody» → `rodzaj-rzeczownika`
