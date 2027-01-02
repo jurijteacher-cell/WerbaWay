@@ -1,7 +1,7 @@
 # Карта граматики: тема → конкретні вправи на сайті
 
 Згенеровано `python3 scripts/grammar_map.py` (не правити вручну, перегенерувати після нових лекцій).
-Сторінок лекцій: 234 · вікон вправ (grammar / grammar-board / hw / exam): 1839 · тем: 136.
+Сторінок лекцій: 235 · вікон вправ (grammar / grammar-board / hw / exam): 1849 · тем: 136.
 Теги канонізовані через `docs/grammar-registry.json`. Розділ 1: лекція → блоки (gN — вікно grammar, hw:/exam:/grammar-board: — інші вікна). Розділ 2: кожне вікно embed з назвами блоків.
 Службові теги (slownictwo, kalki-*, czytanie…) не показано.
 
@@ -88,7 +88,7 @@
 - pl-telc-mow-03-wyglada-na: g1, g2, gz, el2, hw:h2, hw:h3, hw:h5
 - pl-telc-mow-04-to-mi-przypomina: g7, g8, g9, gz, hw:h4
 
-### `biernik-rzeczownik` — знахідний іменників · A1 — 92 блоків у 20 лекціях
+### `biernik-rzeczownik` — знахідний іменників · A1 — 95 блоків у 21 лекціях
 - pl-a0-en-03-kawiarnia: g6, g7, g8, hw:h1, hw:h2
 - pl-a0-en-04-sklep: g1, g6, gz, hw:h1, hw:h3
 - pl-a1-09b-kogo-co: g1, g2, g3, g5, g6, g8, g9, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
@@ -109,6 +109,7 @@
 - pl-telc-mow-02-jak-wyglada: g7, g8, gz, hw:h3, hw:h5, hw:h6
 - pl-telc-mow-05-prezentacja: g5, g10, g11
 - ru-a0-07-v-kafe: g3, g4, g5, g6, gz, hw:h2, hw:h4, hw:h5
+- ru-a0-08-kotoryy-chas: g10, gz, hw:h4
 
 ### `ceny-zloty` — ціни · A1 — 12 блоків у 3 лекціях
 - pl-ksieg-04-vat-i-jpk: g2, hw:h1
@@ -194,7 +195,7 @@
 - pl-ksieg-04-vat-i-jpk: g2
 - pl-nier-06-dopelniacz: t2, g1, gz, el1, el2, hw:h1
 
-### `godzina` — години · A1 — 42 блоків у 10 лекціях
+### `godzina` — години · A1 — 54 блоків у 11 лекціях
 - pl-a1-01-wczoraj: g6, g7
 - pl-a2-51-umowa-i-urlop: t2, g4, g5, hw:h2, hw:h3
 - pl-a2-52a-ktora-godzina: t2, g1, g2, g3, g4, g5, g6, g7, g8, g9, gz, hw:h1, hw:h2, hw:h3, hw:h4, hw:h5
@@ -205,6 +206,7 @@
 - pl-a2-88-egzamin-a2: g1
 - pl-nier-07-liczebniki-i-ceny: t2, g10, gz, el1, el2, hw:h4
 - pl-trener-01-zawod-trenera: g6
+- ru-a0-08-kotoryy-chas: g1, g2, g3, g4, g5, g9, g10, gz, hw:h1, hw:h3, hw:h4, hw:h5
 
 ### `grac-w-na` — grać w / na · A1 — 8 блоків у 2 лекціях
 - pl-a2-mow-03-wolny-czas: t2, g2, g5, hw:h2, hw:h3
@@ -283,7 +285,7 @@
 - pl-kp-04-symbole-narodowe: g4, gz, hw:h4
 - pl-nier-04-rodzaj-i-przymiotnik: g5, g6, g8, gz, hw:h3
 
-### `liczebnik-rzeczownik` — числівник + іменник · A1 — 75 блоків у 20 лекціях
+### `liczebnik-rzeczownik` — числівник + іменник · A1 — 76 блоків у 21 лекціях
 - pl-a0-en-03-kawiarnia: g2, hw:h3
 - pl-a2-72-rezerwacja-ile-osob-ile-nocy: t2, g2, g7, g5, hw:h2, hw:h3, hw:h5
 - pl-a2-72a-dwoch-kolegow-dwoje-dzieci: el2
@@ -304,6 +306,7 @@
 - pl-remont-05-podloga-i-plytki: gz
 - ru-a0-06-na-granitse: g3, g5, gz, hw:h3
 - ru-a0-07-v-kafe: g7, g8, gz, hw:h3, hw:h4
+- ru-a0-08-kotoryy-chas: gz
 
 ### `lubic-podobac` — lubić і podobać się · A1 — 13 блоків у 5 лекціях
 - pl-a0-en-05-co-robisz: gz, hw:h4, hw:h5
@@ -697,7 +700,7 @@
 - pl-a2-87-powtorka-generalna: g5
 - pl-a2-88-egzamin-a2: g1, hw:h1, hw:h2
 
-### `przyimki-czasu` — прийменники часу · A2 — 85 блоків у 26 лекціях
+### `przyimki-czasu` — прийменники часу · A2 — 92 блоків у 27 лекціях
 - pl-a2-mow-07-praca: t2, g3, g5, hw:h3
 - pl-a2-51-umowa-i-urlop: g4, g5, hw:h2, hw:h5
 - pl-a2-52b-od-dziewiatej-do-piatej: g1, g3, g4, g5, g6, hw:h3, hw:h4, hw:h5
@@ -724,6 +727,7 @@
 - pl-telc-b1-03-wspomnienia: g7, hw:h3
 - pl-telc-b1-04-zakupy: g7
 - pl-telc-mow-04-to-mi-przypomina: el2
+- ru-a0-08-kotoryy-chas: g6, g7, g8, g9, gz, hw:h2, hw:h3
 
 ### `przyimki-kierunku` — де, куди, звідки · A2 — 79 блоків у 20 лекціях
 - pl-a2-mow-03-wolny-czas: t2, g2, hw:h2, hw:h3
@@ -2757,7 +2761,7 @@
 - `pl-kp-03-o-sobie-korzenie/grammar?blocks=gz` (§🧩 4. Gramatyka: kim jestem i skąd jest moja rodzin): gz «Ćwiczenia zbiorcze: ja i moja rodzina» → `narzednik-zawod-z`, `dopelniacz-przyimki`, `liczebnik-rzeczownik`, `czas-przeszly`, `miejscownik-miejsce`
 - `pl-kp-03-o-sobie-korzenie/hw` (§🏠 8. Praca domowa): h1 «Rodzina pana Igora: wpisz formę» → `liczebnik-rzeczownik`, `narzednik-zawod-z`, `czas-przeszly`, `dopelniacz-przyimki`, `miejscownik-miejsce` · h2 «Szukam rodziny w Polsce: uzupełnij ogłoszenie» → `dopelniacz-przyimki`, `narzednik-zawod-z`, `liczebnik-rzeczownik`, `czas-przeszly` · h3 «Praca Zoriany: wpisz słowa» → `narzednik-zawod-z`, `czas-przeszly`, `miejscownik-miejsce`, `dopelniacz-przyimki`, `liczebnik-rzeczownik` · h4 «Lata czy lat? Muzeum rodzinne» → `liczebnik-rzeczownik` · h5 «Mieszkam, pochodzę, urodziłem się: wybierz fo» → `dopelniacz-przyimki`, `miejscownik-miejsce`, `czas-przeszly` · h6 «Popraw błąd» → `narzednik-zawod-z`, `dopelniacz-przyimki`
 
-### pl-kp-04-symbole-narodowe — "Symbole narodowe: flaga, godło, hymn" (A1, №4)
+### pl-kp-04-symbole-narodowe — Symbole narodowe: flaga, godło, hymn (A1, №4)
 - `pl-kp-04-symbole-narodowe/grammar?blocks=g1,g2` (§🧩 4. Gramatyka: jaki orzeł, jaka flaga, jakie godł): g1 «Ten, ta czy to? Popatrz na koniec słowa» → `rodzaj-rzeczownika` · g2 «Jaki? Jaka? Jakie? Wybierz kolor» → `przymiotnik-mianownik`
 - `pl-kp-04-symbole-narodowe/grammar?blocks=g3` (§🧩 4. Gramatyka: jaki orzeł, jaka flaga, jakie godł): g3 «Inne słowa: pieśń, książę, poeta» → `rodzaj-rzeczownika`
 - `pl-kp-04-symbole-narodowe/grammar?blocks=g4` (§🧩 4. Gramatyka: jaki orzeł, jaka flaga, jakie godł): g4 «Jedna flaga, dużo flag: wpisz formę» → `liczba-mnoga-mianownik`
@@ -2767,7 +2771,7 @@
 - `pl-kp-04-symbole-narodowe/grammar?blocks=gz` (§🧩 4. Gramatyka: jaki orzeł, jaka flaga, jakie godł): gz «Ćwiczenia zbiorcze: symbole Polski» → `dopelniacz-przyimki`, `biernik-rzeczownik`, `przymiotnik-mianownik`, `przeczenie-dopelniacz`, `rodzaj-rzeczownika`, `liczba-mnoga-mianownik`
 - `pl-kp-04-symbole-narodowe/hw` (§🏠 8. Praca domowa): h2 «Syrenka z Warszawy: uzupełnij tekst» → `przymiotnik-mianownik`, `biernik-rzeczownik`, `dopelniacz-przyimki` · h3 «Koszulka na mecz: wpisz formy» → `biernik-rzeczownik` · h4 «Jaki, jaka, jakie? W muzeum» → `przymiotnik-mianownik`, `liczba-mnoga-mianownik` · h5 «Stolica czego? Wpisz kraj» → `dopelniacz-przyimki` · h6 «Popraw błąd» → `biernik-przymiotnik`, `przymiotnik-mianownik`, `dopelniacz-przyimki`
 
-### pl-kp-05-geografia-polski — "Od morza do gór: geografia Polski" (A1, №5)
+### pl-kp-05-geografia-polski — Od morza do gór: geografia Polski (A1, №5)
 - `pl-kp-05-geografia-polski/grammar?blocks=g1,g2` (§🧩 4. Gramatyka: gdzie leży i co jest naj-): g1 «Na północy czy na południu? Popatrz na mapę» → `miejscownik-miejsce` · g2 «Gdzie czy dokąd? Wybierz formę» → `przyimki-kierunku`
 - `pl-kp-05-geografia-polski/grammar?blocks=g3,g4` (§🧩 4. Gramatyka: gdzie leży i co jest naj-): g3 «Z kim graniczy Polska? Wybierz formę» → `narzednik-zawod-z` · g4 «Kto z kim graniczy? Wpisz kraj» → `narzednik-zawod-z`
 - `pl-kp-05-geografia-polski/grammar?blocks=g5,g6,g7` (§🧩 4. Gramatyka: gdzie leży i co jest naj-): g5 «Nad, w czy na? Wybierz słowo» → `narzednik-pelny`, `miejscownik-miejsce` · g6 «Nad czym? W czym? Wpisz formę» → `narzednik-pelny`, `miejscownik-miejsce`
@@ -3195,4 +3199,13 @@
 - `ru-a0-07-v-kafe/grammar?blocks=g8` (§💶 7. Grammar 3: Ско́лько сто́ит? — рубль, рубля́, ): g8 «Build the sentence — paying» → `grzecznosc-chcialbym`, `liczebnik-rzeczownik`
 - `ru-a0-07-v-kafe/grammar?blocks=gz` (§💶 7. Grammar 3: Ско́лько сто́ит? — рубль, рубля́, ): gz «All together» → `modalne-bezokolicznik`, `biernik-rzeczownik`, `liczebnik-rzeczownik`, `grzecznosc-chcialbym`
 - `ru-a0-07-v-kafe/hw` (§🏠 10. Homework — 25 minutes): h1 «Хоте́ть — a picnic» → `modalne-bezokolicznik` · h2 «At the market — the «what?» form» → `biernik-rzeczownik` · h3 «Prices — рубль, рубля́ or рубле́й?» → `liczebnik-rzeczownik` · h4 «Correct the sentence» → `modalne-bezokolicznik`, `biernik-rzeczownik`, `liczebnik-rzeczownik` · h5 «Words that never change» → `biernik-rzeczownik`
+
+### ru-a0-08-kotoryy-chas — Кото́рый час? What time is it? — в пять часо́в, в суббо́ту (A0, №8)
+- `ru-a0-08-kotoryy-chas/grammar?blocks=g1,g2,g3` (§🕐 5. Grammar 1: Кото́рый час? — час, часа́, часо́в): g1 «Час, часа́ or часо́в?» → `godzina` · g2 «Write the time in words» → `godzina` · g3 «Match the clock and the words» → `godzina`
+- `ru-a0-08-kotoryy-chas/grammar?blocks=g4,g5` (§⏰ 6. Grammar 2: Во ско́лько? — в пять часо́в ве́че): g4 «Утра́, дня, ве́чера or но́чи?» → `godzina` · g5 «У́тром or утра́?» → `godzina`
+- `ru-a0-08-kotoryy-chas/grammar?blocks=g6,g7` (§📅 7. Grammar 3: В како́й день? — в сре́ду, в суббо): g6 «On which day? Does the word change?» → `przyimki-czasu` · g7 «Write the day in the right form» → `przyimki-czasu`
+- `ru-a0-08-kotoryy-chas/grammar?blocks=g8,g9` (§📅 7. Grammar 3: В како́й день? — в сре́ду, в суббо): g8 «Anna's week — text with gaps» → `przyimki-czasu` · g9 «Build the sentence» → `godzina`, `przyimki-czasu`
+- `ru-a0-08-kotoryy-chas/grammar?blocks=g10` (§📅 7. Grammar 3: В како́й день? — в сре́ду, в суббо): g10 «Find the mistake» → `biernik-rzeczownik`, `godzina`
+- `ru-a0-08-kotoryy-chas/grammar?blocks=gz` (§📅 7. Grammar 3: В како́й день? — в сре́ду, в суббо): gz «All together» → `godzina`, `przyimki-czasu`, `liczebnik-rzeczownik`, `biernik-rzeczownik`
+- `ru-a0-08-kotoryy-chas/hw` (§🏠 10. Homework — 25 minutes): h1 «Liza's Friday — the time» → `godzina` · h2 «David's diary — the days» → `przyimki-czasu` · h3 «Choose the right words» → `godzina`, `przyimki-czasu` · h4 «Correct the sentence» → `godzina`, `biernik-rzeczownik` · h5 «Match the question and the answer» → `godzina`
 
